@@ -55,13 +55,11 @@ impl<L: Listeners<String>> EventStoreWithListeners<String, String, L> {
     ) -> Result<(), persistent::Error> {
         // 1) Load fresh events from OPFS into memory
         if let Some(stream_id) = stream_id_to_sync.clone() {
-            Self::load_from_local_storage(store, user_directory, stream_id.clone(), modifier)
-                .await?;
+            Self::load_from_opfs(store, user_directory, stream_id.clone(), modifier).await?;
         } else {
             let mut streams = user_directory.event_stream_directories().await?;
             while let Some((stream_id, _)) = streams.next().await {
-                Self::load_from_local_storage(store, user_directory, stream_id.clone(), modifier)
-                    .await?;
+                Self::load_from_opfs(store, user_directory, stream_id.clone(), modifier).await?;
             }
         }
 
@@ -86,8 +84,8 @@ impl<L: Listeners<String>> EventStoreWithListeners<String, String, L> {
 
         Ok(())
     }
-    /// Reload events from local storage and merge with current state
-    pub async fn load_from_local_storage(
+    /// Reload events from OPFS and merge with current state
+    pub async fn load_from_opfs(
         store: &RefCell<Self>,
         user_directory: &UserDirectory,
         stream_id: String,
@@ -112,7 +110,7 @@ impl<L: Listeners<String>> EventStoreWithListeners<String, String, L> {
         let stored_events = event_log_file
             .read_records(&counts)
             .await
-            .inspect_err(|e| log::error!("Failed to reload from local storage: {e:?}"))?;
+            .inspect_err(|e| log::error!("Failed to reload from OPFS: {e:?}"))?;
 
         let mut events_to_add: BTreeMap<String, Vec<Timestamped<crate::data_model::RawJson>>> =
             BTreeMap::new();
@@ -329,7 +327,7 @@ impl<L: Listeners<String>> EventStoreWithListeners<String, String, L> {
                 .await?
                 .read_records(&copied_counts)
                 .await
-                .inspect_err(|e| log::error!("Failed to reload from local storage: {e:?}"))?;
+                .inspect_err(|e| log::error!("Failed to reload from OPFS: {e:?}"))?;
             target_log.append_records(&events).await?;
             // Keep the claim until every source stream is gone, including during cleanup.
             logged_out_directory
@@ -836,7 +834,7 @@ pub fn parse_device_counts(bytes: &[u8]) -> BTreeMap<String, usize> {
         let entry = counts.entry(device_id.clone()).or_insert(0);
         let expected = *entry;
         // Logs written before `jsons` selected by index can repeat an index after a backdated
-        // event; skip the repeat exactly as `load_from_local_storage` does.
+        // event; skip the repeat exactly as `load_from_opfs` does.
         if within_device_index < expected {
             log::error!(
                 "OPFS duplicate index for device {device_id}: expected {expected}, found {within_device_index}"

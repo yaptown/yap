@@ -328,7 +328,7 @@ impl Weapon {
             .borrow()
             .loaded_at_least_once(&READING_STREAM.to_owned())
         {
-            self.load_from_local_storage(READING_STREAM.into()).await?;
+            self.load_from_opfs(READING_STREAM.into()).await?;
         }
         let prefer_cache = position.is_some();
         let position = match position.or_else(|| self.book_position(language, &slug)) {
@@ -603,7 +603,7 @@ impl Weapon {
             bridgerton::platform::PerfTimer::new(format!("Initial load from disk for {stream_id}"))
         });
 
-        EventStore::load_from_local_storage(
+        EventStore::load_from_opfs(
             &self.store,
             &self.directories.current_user_directory_handle,
             stream_id.clone(),
@@ -668,10 +668,7 @@ impl Weapon {
             .map(|timestamp| EarliestUnsyncedEvent { timestamp })
     }
 
-    pub async fn load_from_local_storage(
-        &self,
-        stream_id: String,
-    ) -> Result<(), bridgerton::Error> {
+    pub async fn load_from_opfs(&self, stream_id: String) -> Result<(), bridgerton::Error> {
         let Some(_persistence) = self
             .persistence_guard(weblocks::AcquireOptions::shared())
             .await?
@@ -681,7 +678,7 @@ impl Weapon {
 
         let _flusher = FlushLater::new(self);
 
-        EventStore::load_from_local_storage(
+        EventStore::load_from_opfs(
             &self.store,
             &self.directories.current_user_directory_handle,
             stream_id.clone(),
@@ -5691,7 +5688,7 @@ mod tests {
             .await
             .unwrap();
         weapon
-            .load_from_local_storage("deck_selection".into())
+            .load_from_opfs("deck_selection".into())
             .await
             .unwrap();
         assert_eq!(std::fs::read_dir(&path).unwrap().count(), 0);
