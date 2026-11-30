@@ -322,9 +322,9 @@ pub async fn generate_llm_aligned_entries(
     candidate_words: &[String],
     golden_entries: &[AlignedEntry],
     word_morphology: &std::collections::BTreeMap<String, String>,
-) -> Vec<AlignedEntry> {
+) -> anyhow::Result<Vec<AlignedEntry>> {
     if candidate_words.is_empty() {
-        return Vec::new();
+        return Ok(Vec::new());
     }
 
     let language = course.target_language;
@@ -414,15 +414,22 @@ Here are {n} real examples:
             (word.clone(), user)
         })
         .collect::<Vec<_>>();
-    let results: Vec<AlignedEntry> = chat_client
+    let responses = chat_client
         .batch_chat_with_system_prompt_fn::<_, _, EtymologyResponse>(
             system_prompt,
             &prompts,
             |(_, prompt)| prompt.clone(),
             |batch| crate::report_batch_progress(&pb, 0, prompts.len(), batch),
         )
-        .await
-        .unwrap_or_default()
+        .await?;
+    // A service failure must not replace a course's analyses with just its golden seed.
+    if !crate::cache_only()
+        && responses.iter().all(|(_, result)| result.is_err())
+        && let Some((_, Err(error))) = responses.first()
+    {
+        anyhow::bail!("every {language} etymology request failed: {error}");
+    }
+    let results = responses
         .into_iter()
         .filter_map(|((word, _), response)| {
             let response = response.ok()?;
@@ -456,7 +463,7 @@ Here are {n} real examples:
 
     pb.finish_with_message(format!("{:.2}", chat_client.cost().unwrap_or(0.0)));
 
-    results
+    Ok(results)
 }
 
 /// Load the golden JSONL, ask the LLM to split any `candidate_words` that
@@ -486,7 +493,7 @@ pub async fn augment_with_llm_aligned(
     );
 
     let llm_entries =
-        generate_llm_aligned_entries(course, &uncovered, &golden_entries, word_morphology).await;
+        generate_llm_aligned_entries(course, &uncovered, &golden_entries, word_morphology).await?;
     println!("  LLM produced {} aligned entries", llm_entries.len());
 
     let mut aligned = golden_entries;

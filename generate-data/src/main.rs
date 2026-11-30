@@ -16,17 +16,14 @@ use generate_data::morphology_analysis;
 use generate_data::target_sentences::TargetSentences;
 use generate_data::translate::{TranslationBackend, Translator};
 
+type TranslationWarmup = tokio::task::JoinHandle<anyhow::Result<Translator>>;
+
 /// A course's inputs, loading in the background: the corpus first (subtitle
 /// segmentation batches included), then the translation warmup spawned from
 /// it, so every course's batch latency overlaps everything else.
 struct CourseWarmup {
     course: Course,
-    loaded: tokio::task::JoinHandle<
-        anyhow::Result<(
-            TargetSentences,
-            tokio::task::JoinHandle<anyhow::Result<Translator>>,
-        )>,
-    >,
+    loaded: tokio::task::JoinHandle<anyhow::Result<(TargetSentences, Option<TranslationWarmup>)>>,
 }
 
 #[tokio::main]
@@ -40,7 +37,7 @@ async fn main() -> anyhow::Result<()> {
     let _ = rustls::crypto::ring::default_provider().install_default();
 
     // Parse CLI args. Supported forms:
-    //   generate-data [--cache-only] [--pronunciation-audio-only] [<lang>...]
+    //   generate-data [--cache-only] [--pronunciation-audio-only | --tts-only] [<lang>...]
     //   generate-data --measure-cache DIR [--measure-cache-from PRIOR_PREPARATION]
     //       [--measure-allow-modal] <lang>
     // Measurement never submits tysm inference. The explicit Modal opt-in only
@@ -57,6 +54,7 @@ async fn main() -> anyhow::Result<()> {
         cache_only,
         sync_cache_only,
         pronunciation_audio_only,
+        tts_only,
         readings_sample,
         measure_cache,
         measure_allow_modal,
@@ -167,7 +165,7 @@ async fn main() -> anyhow::Result<()> {
     // Spanish dialects, `por` for por_for_eng and por_for_fra) read and refresh
     // the same out/<corpus>/ files, so those load one at a time. Other pipeline
     // stages should move toward this all-courses fan-out shape over time.
-    println!("Warming translation caches for {} courses…", courses.len());
+    println!("Loading inputs for {} courses…", courses.len());
     let mut corpus_locks: HashMap<&'static str, std::sync::Arc<tokio::sync::Mutex<()>>> =
         HashMap::new();
     let warmups: Vec<CourseWarmup> = courses
@@ -184,6 +182,9 @@ async fn main() -> anyhow::Result<()> {
                         .await
                         .context("Failed to get target sentences")?
                 };
+                if tts_only {
+                    return Ok((sentence_corpus, None));
+                }
                 let translator = Translator::new(
                     course.target_language, // translate from target to native
                     course.native_language,
@@ -214,7 +215,7 @@ async fn main() -> anyhow::Result<()> {
                     );
                     anyhow::Ok(translator)
                 });
-                anyhow::Ok((sentence_corpus, translator))
+                anyhow::Ok((sentence_corpus, Some(translator)))
             });
             CourseWarmup { course, loaded }
         })
@@ -286,7 +287,7 @@ async fn main() -> anyhow::Result<()> {
                 )
             })
             .collect();
-        let (inventories, (mut translations_map, translator)) = tokio::try_join!(
+        let (inventories, translation_result) = tokio::try_join!(
             generate_data::StageTimer::run(
                 "sense assignment",
                 generate_data::usage_discovery::assign_senses(
@@ -299,6 +300,9 @@ async fn main() -> anyhow::Result<()> {
                 )
             ),
             generate_data::StageTimer::run("translations", async {
+                let Some(translator) = translator else {
+                    return Ok(None);
+                };
                 let translator = translator
                     .await
                     .context("Translation cache warmup task failed")??;
@@ -313,7 +317,7 @@ async fn main() -> anyhow::Result<()> {
                 )
                 .await
                 .context("Failed to translate sentences")?;
-                anyhow::Ok((translations, translator))
+                anyhow::Ok(Some((translations, translator)))
             }),
         )?;
         readings
@@ -326,7 +330,7 @@ async fn main() -> anyhow::Result<()> {
             )
             .await?;
         readings
-            .read_english_heteronyms(
+            .read_heteronyms(
                 course.target_language,
                 &nlp_sentences,
                 &restricted_nlp_sentences,
@@ -342,6 +346,17 @@ async fn main() -> anyhow::Result<()> {
         let banned_words = generate_data::pipeline::load_banned_words(course)?;
         let restricted_sentences = std::mem::take(&mut sentence_corpus.restricted_sentences);
         let lang = course.target_language;
+        let segmenter = if lang == language_utils::Language::Japanese {
+            Some(generate_data::readings::furigana::Segmenter::load().await?)
+        } else {
+            None
+        };
+        let segment =
+            |text: &str, reading: &str| segmenter.as_ref().unwrap().segment(text, reading);
+        let segment_ruby = segmenter
+            .as_ref()
+            .map(|_| &segment as &generate_data::sentence_phonemes::RubySegmenter<'_>);
+
         let source_data_path = format!(
             "./generate-data/data/{}",
             course.target_language.corpus_code()
@@ -353,15 +368,6 @@ async fn main() -> anyhow::Result<()> {
         let encoded_sentences: Vec<(String, EncodedSentence)> = nlp_sentences
             .iter()
             .map(|(text, info)| (text.clone(), info.sentence.clone()))
-            .collect();
-        let all_encoded_sentences: Vec<(String, EncodedSentence)> = encoded_sentences
-            .iter()
-            .cloned()
-            .chain(
-                restricted_nlp_sentences
-                    .iter()
-                    .map(|(text, info)| (text.clone(), info.sentence.clone())),
-            )
             .collect();
 
         let canonical_phrases = readings.canonical_phrases(&nlp_sentences);
@@ -383,6 +389,34 @@ async fn main() -> anyhow::Result<()> {
             String,
             language_utils::ReadingSentence<Gram<String>, String>,
         )> = convert_to_grams(&encoded_sentences, &nlp_sentences);
+
+        // The TTS corpus includes app sentences that need no dictionary entry or translation.
+        if tts_only {
+            let frequencies = generate_data::frequencies::compute_reading_gram_frequencies(
+                &encoded_sentences_with_grams,
+                &gram_vocabulary,
+            );
+            export_tts(
+                lang,
+                &native_specific_dir,
+                &encoded_sentences_with_grams,
+                &frequencies,
+                segment_ruby,
+            )?;
+            continue;
+        }
+        let (mut translations_map, translator) =
+            translation_result.expect("a full course warms translations");
+
+        let all_encoded_sentences: Vec<(String, EncodedSentence)> = encoded_sentences
+            .iter()
+            .cloned()
+            .chain(
+                restricted_nlp_sentences
+                    .iter()
+                    .map(|(text, info)| (text.clone(), info.sentence.clone())),
+            )
+            .collect();
 
         // Convert ALL encoded sentences (including restricted) to grams for per-source frequencies
         let all_encoded_sentences_with_grams: Vec<(
@@ -1895,44 +1929,13 @@ async fn main() -> anyhow::Result<()> {
             strokes.len()
         );
 
-        let segmenter = if course.target_language == language_utils::Language::Japanese {
-            Some(generate_data::readings::furigana::Segmenter::load().await?)
-        } else {
-            None
-        };
-        let segment =
-            |text: &str, reading: &str| segmenter.as_ref().unwrap().segment(text, reading);
-        let segment_ruby = segmenter
-            .as_ref()
-            .map(|_| &segment as &generate_data::sentence_phonemes::RubySegmenter<'_>);
-
-        let phonemes_timer = std::time::Instant::now();
-        let sentence_phonemes = generate_data::sentence_phonemes::phonemize_sentences(
-            course.target_language,
+        let sentence_phonemes = export_tts(
+            lang,
+            &native_specific_dir,
             &encoded_sentences_with_grams,
-            segment_ruby,
-        );
-        println!(
-            "sentence phonemes[{}]: {} of {} sentences phonemized in {:.0}s; without phonemes: {:?}",
-            course.target_language.code(),
-            sentence_phonemes.phonemes.len(),
-            encoded_sentences_with_grams.len(),
-            phonemes_timer.elapsed().as_secs_f64(),
-            sentence_phonemes.missing
-        );
-        // TTS training reads these (lexide/tts); every run rewrites them.
-        let tts_rows = native_specific_dir.join("tts_sentences.jsonl");
-        let (written, with_readings) = generate_data::sentence_phonemes::write_tts_rows(
-            &tts_rows,
-            &encoded_sentences_with_grams,
-            &sentence_phonemes.phonemes,
             &reading_frequencies,
+            segment_ruby,
         )?;
-        println!(
-            "sentence phonemes[{}]: wrote {written} TTS rows ({with_readings} with readings) to {}",
-            course.target_language.code(),
-            tts_rows.display()
-        );
 
         // Create consolidated data structure
         let consolidated_data = pack_builder::ConsolidatedLanguageData {
@@ -2013,6 +2016,52 @@ async fn pronunciation_guides(
     Ok((sounds, guides))
 }
 
+fn export_tts(
+    language: language_utils::Language,
+    native_specific_dir: &Path,
+    sentences: &[(
+        String,
+        language_utils::ReadingSentence<Gram<String>, String>,
+    )],
+    frequencies: &[language_utils::ReadingGramFrequencyEntry<String>],
+    segment_ruby: Option<&generate_data::sentence_phonemes::RubySegmenter<'_>>,
+) -> anyhow::Result<generate_data::sentence_phonemes::SentencePhonemes> {
+    let phonemes_timer = std::time::Instant::now();
+    let sentence_phonemes =
+        generate_data::sentence_phonemes::phonemize_sentences(language, sentences, segment_ruby);
+    println!(
+        "sentence phonemes[{}]: {} of {} sentences phonemized in {:.0}s; without phonemes: {:?}",
+        language.code(),
+        sentence_phonemes.phonemes.len(),
+        sentences.len(),
+        phonemes_timer.elapsed().as_secs_f64(),
+        sentence_phonemes.missing
+    );
+    // TTS training reads these (lexide/tts); every run rewrites them.
+    let tts_rows = native_specific_dir.join("tts_sentences.jsonl");
+    let mut pending = tempfile::Builder::new();
+    #[cfg(unix)]
+    {
+        use std::os::unix::fs::PermissionsExt;
+        pending.permissions(std::fs::Permissions::from_mode(0o666));
+    }
+    let pending = pending.tempfile_in(native_specific_dir)?;
+    let (written, with_readings) = generate_data::sentence_phonemes::write_tts_rows(
+        pending.path(),
+        sentences,
+        &sentence_phonemes.phonemes,
+        frequencies,
+    )?;
+    pending.persist(&tts_rows)?;
+    println!(
+        "sentence phonemes[{}]: wrote {written} TTS rows ({with_readings} with readings) to {}",
+        language.code(),
+        tts_rows.display()
+    );
+
+    Ok(sentence_phonemes)
+}
+
 /// The main binary intentionally uses a small manual parser, not clap.
 #[derive(Debug, Default)]
 struct Args {
@@ -2020,6 +2069,7 @@ struct Args {
     cache_only: bool,
     sync_cache_only: bool,
     pronunciation_audio_only: bool,
+    tts_only: bool,
     readings_sample: Option<generate_data::readings::sample_run::Sample>,
     measure_cache: Option<PathBuf>,
     measure_allow_modal: bool,
@@ -2065,6 +2115,7 @@ impl Args {
                             .into(),
                     );
                 }
+                "--tts-only" => parsed.tts_only = true,
                 "--cache-only" => parsed.cache_only = true,
                 "--sync-cache" => parsed.sync_cache_only = true,
                 "--pronunciation-audio-only" => parsed.pronunciation_audio_only = true,
@@ -2086,6 +2137,14 @@ impl Args {
         anyhow::ensure!(
             !parsed.measure_allow_modal || parsed.measure_cache.is_some(),
             "--measure-allow-modal requires --measure-cache; it permits only Lexide and token-embedding inference"
+        );
+        anyhow::ensure!(
+            !parsed.tts_only
+                || (!parsed.sync_cache_only
+                    && !parsed.pronunciation_audio_only
+                    && parsed.readings_sample.is_none()
+                    && parsed.measure_cache.is_none()),
+            "--tts-only conflicts with sync/audio/sample/measurement modes"
         );
         if parsed.measure_cache.is_some() {
             anyhow::ensure!(
@@ -2244,6 +2303,8 @@ mod args_tests {
     fn rejects_conflicts_unknown_flags_and_unknown_languages() {
         for args in [
             vec!["--pronunciation-audio-only", "--sync-cache"],
+            vec!["--tts-only", "--pronunciation-audio-only"],
+            vec!["--tts-only", "--measure-cache", "scratch", "rus"],
             vec!["--wat"],
             vec!["en"],
         ] {
@@ -2261,6 +2322,7 @@ mod args_tests {
         );
         assert!(parse(&["--sync-cache"]).unwrap().sync_cache_only);
         assert!(parse(&["--cache-only"]).unwrap().cache_only);
+        assert!(parse(&["--tts-only", "spa-es"]).unwrap().tts_only);
         assert!(!parse(&[]).unwrap().pronunciation_audio_only);
     }
 }

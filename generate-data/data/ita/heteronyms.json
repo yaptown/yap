@@ -1,0 +1,121 @@
+{
+ "ancora": [
+  {
+   "gloss": "still; again",
+   "pos": [
+    "ADV"
+   ],
+   "reading": "a n k ˈo r a"
+  },
+  {
+   "gloss": "anchor",
+   "pos": [
+    "NOUN"
+   ],
+   "reading": "ˈa n k o r a"
+  }
+ ],
+ "principi": [
+  {
+   "gloss": "principles",
+   "pos": [
+    "NOUN"
+   ],
+   "lemma": "principio",
+   "reading": "p r i n tʃ ˈi p i"
+  },
+  {
+   "gloss": "princes",
+   "pos": [
+    "NOUN"
+   ],
+   "lemma": "principe",
+   "reading": "p r ˈi n tʃ i p i"
+  }
+ ],
+ "legge": [
+  {
+   "gloss": "law",
+   "pos": [
+    "NOUN"
+   ],
+   "reading": "l ˈe dʒ dʒ e"
+  },
+  {
+   "gloss": "reads",
+   "pos": [
+    "VERB"
+   ],
+   "lemma": "leggere",
+   "reading": "l ˈɛ dʒ dʒ e"
+  }
+ ],
+ "subito": [
+  {
+   "gloss": "immediately",
+   "pos": [
+    "ADV"
+   ],
+   "reading": "s ˈu b i t o"
+  },
+  {
+   "gloss": "undergone",
+   "pos": [
+    "VERB"
+   ],
+   "lemma": "subire",
+   "reading": "s u b ˈi t o"
+  }
+ ],
+ "capitano": [
+  {
+   "gloss": "captain",
+   "pos": [
+    "NOUN"
+   ],
+   "reading": "k a p i t ˈa n o"
+  },
+  {
+   "gloss": "happen",
+   "pos": [
+    "VERB"
+   ],
+   "lemma": "capitare",
+   "reading": "k ˈa p i t a n o"
+  }
+ ],
+ "venti": [
+  {
+   "gloss": "twenty",
+   "pos": [
+    "NUM"
+   ],
+   "reading": "v ˈe n t i"
+  },
+  {
+   "gloss": "winds",
+   "pos": [
+    "NOUN"
+   ],
+   "lemma": "vento",
+   "reading": "v ˈɛ n t i"
+  }
+ ],
+ "pesca": [
+  {
+   "gloss": "peach",
+   "pos": [
+    "NOUN"
+   ],
+   "reading": "p ˈɛ s k a"
+  },
+  {
+   "gloss": "fishing; fishes",
+   "pos": [
+    "NOUN",
+    "VERB"
+   ],
+   "reading": "p ˈe s k a"
+  }
+ ]
+}

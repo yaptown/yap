@@ -1,7 +1,7 @@
 #[cfg(test)]
 mod db_info;
 
-use movie_subtitles::llm_segment::batch_jobs::SMALL_BATCH_THRESHOLD;
+use movie_subtitles::llm_segment::small_batch_threshold;
 use std::sync::atomic::{AtomicBool, Ordering};
 
 static CACHE_ONLY: AtomicBool = AtomicBool::new(false);
@@ -124,7 +124,7 @@ impl StageTimer {
 /// translator keeps its own, everything else adds one via [`base_chat_client`].
 pub fn uncached_chat_client(model: &str) -> anyhow::Result<tysm::chat_completions::ChatClient> {
     let client = tysm::chat_completions::ChatClient::from_env(model)?
-        .with_small_batch_threshold(SMALL_BATCH_THRESHOLD);
+        .with_small_batch_threshold(small_batch_threshold());
     Ok(if movie_subtitles::llm_segment::no_batch() {
         client.with_no_batch()
     } else {

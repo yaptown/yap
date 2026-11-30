@@ -1,8 +1,6 @@
-//! English heteronyms (read, lead, tear, record): each occurrence gets the
-//! pronunciation it has in its sentence, for g2p to say. Part of speech,
-//! lemma, capitalization and the occurrence's sense settle most of them; a
-//! few grammar cues settle most of read's tenses; only what is left asks the
-//! model. English readings are never shown: English text has no ruby base.
+//! Context-dependent word pronunciations for espeak. Part of speech, lemma,
+//! capitalization, grammar and assigned senses settle most occurrences.
+//! The model chooses among the remaining pronunciations in context.
 //!
 //! A gram's reading is one segment per word, joined by ` | `, empty for a
 //! word that is not a heteronym (`ɹ ˈɛ d | ` for "read it"), each segment in
@@ -10,7 +8,7 @@
 use super::*;
 use language_utils::Whitespace;
 
-/// The heteronym table (`data/eng/heteronyms.json`): per lowercase spelling,
+/// The per-language heteronym table: per lowercase spelling,
 /// its pronunciations, each with the tags it needs.
 pub struct Heteronyms(BTreeMap<String, Vec<Entry>>);
 
@@ -59,11 +57,21 @@ fn tag(word: &language_utils::Word<String>) -> (String, Option<&str>) {
     }
 }
 
-impl Heteronyms {
-    pub fn load() -> Result<Self> {
-        Self::load_from("generate-data/data/eng/heteronyms.json")
-    }
+pub fn has_table(language: Language) -> bool {
+    matches!(
+        language,
+        Language::English
+            | Language::French
+            | Language::German
+            | Language::Italian
+            | Language::PortugueseBrazilian
+            | Language::Russian
+            | Language::SpanishPeninsular
+            | Language::SpanishLatinAmerican
+    )
+}
 
+impl Heteronyms {
     fn load_from(path: &str) -> Result<Self> {
         Ok(Self(serde_json::from_reader(std::fs::File::open(path)?)?))
     }
@@ -88,6 +96,15 @@ impl Heteronyms {
                     .text
                     .starts_with(|c: char| c.is_alphabetic() || matches!(c, '\'' | '’'))
             })
+        {
+            return Resolution::None;
+        }
+        // A French or Italian elision (l’est, l’ancora) is one engine
+        // word. A hint for its suffix would make g2p refuse the sentence.
+        if i > 0
+            && words[i - 1].whitespace == Whitespace::None
+            && words[i - 1].word.text.chars().any(char::is_alphabetic)
+            && words[i - 1].word.text.ends_with(['\'', '’'])
         {
             return Resolution::None;
         }
@@ -155,6 +172,27 @@ fn grammar_cue(words: &[Literal<String>], i: usize) -> Option<&'static str> {
     ];
     let word = words[i].word.text.to_lowercase();
     let previous = |n: usize| i.checked_sub(n).map(|j| words[j].word.text.to_lowercase());
+    // The musical Band is feminine. The ribbon and volume are neuter and
+    // masculine, with the same vowel. "der Band" also admits feminine dative.
+    if word == "band" {
+        return match previous(1)?.as_str() {
+            "die" | "eine" | "einer" | "meine" | "deine" => Some("music group"),
+            "das" | "ein" | "einem" | "dem" | "den" | "einen" => Some("ribbon"),
+            _ => None,
+        };
+    }
+    // The tagger supplies no Case or Number feature. Genitive-only
+    // prepositions and inflected demonstratives distinguish these noun forms.
+    if matches!(word.as_str(), "дома" | "города" | "воды") {
+        return match previous(1)?.as_str() {
+            "без" | "для" | "до" | "из" | "из-за" | "около" | "от" | "у" | "возле" | "этого"
+            | "этой" | "того" | "моего" | "нашего" => Some("genitive singular"),
+            "эти" | "наши" | "ваши" | "мои" | "твои" => {
+                Some("nominative or accusative plural")
+            }
+            _ => None,
+        };
+    }
     let to = words
         .get(i + 1)
         .is_some_and(|l| l.word.text.eq_ignore_ascii_case("to"));
@@ -211,7 +249,7 @@ struct Answer {
     choice: usize,
 }
 
-const SYSTEM: &str = "Choose how the marked English word is pronounced in its sentence. We insert « and » around the word to show which one to judge; they are not part of the original text. The choices give each pronunciation with the meaning or form it belongs to, in IPA. Judge this occurrence in context (tense, meaning, what the sentence is about), not the word's most common pronunciation. Return the index of the choice.";
+const SYSTEM: &str = "Choose how the marked {language} word is pronounced in its sentence. We insert « and » around the word to show which one to judge; they are not part of the original text. The choices give each pronunciation with the meaning or form it belongs to, in IPA. Judge this occurrence in context (tense, meaning, what the sentence is about), not the word's most common pronunciation. Return the index of the choice.";
 
 impl Request {
     pub fn new(text: &str, bytes: (usize, usize), candidates: &[&Entry]) -> Self {
@@ -245,16 +283,18 @@ impl Request {
 }
 
 /// The model's choice for each request (None when it gave no valid answer).
-/// Batched unless `live` (small samples that should not wait for a batch).
-pub async fn ask(requests: &[Request], live: bool) -> Result<Vec<Option<String>>> {
+/// Submit cache misses through the Batch API.
+async fn ask(language: Language, requests: &[Request]) -> Result<Vec<Option<String>>> {
     if requests.is_empty() {
         return Ok(Vec::new());
     }
-    let mut client = crate::base_chat_client("gpt-6-luna").with_reasoning_effort("low");
-    if live {
-        client = client.with_no_batch();
-    }
-    let answers = batch::<_, Answer>(&client, SYSTEM, requests, |r| {
+    let client = crate::apply_cache_only(
+        crate::base_chat_client("gpt-6-luna")
+            .with_reasoning_effort("low")
+            .with_small_batch_threshold(0),
+    );
+    let prompt = SYSTEM.replace("{language}", language.prompt_name());
+    let answers = batch::<_, Answer>(&client, &prompt, requests, |r| {
         serde_json::to_string(r).unwrap()
     })
     .await?;
@@ -286,7 +326,7 @@ fn word_bytes(text: &str, words: &[Literal<String>]) -> Vec<(usize, usize)> {
 impl CorpusReadings {
     /// Run after sense assignment, so an occurrence's sense can settle its
     /// pronunciation (tear "drop from the eye" vs "rip").
-    pub async fn read_english_heteronyms(
+    pub async fn read_heteronyms(
         &mut self,
         language: Language,
         app: &BTreeMap<String, SentenceInfo>,
@@ -294,10 +334,13 @@ impl CorpusReadings {
         interners: &GramInterners,
         inventories: &BTreeMap<Gram<String>, UsageInventory>,
     ) -> Result<()> {
-        if language != Language::English {
+        if !has_table(language) {
             return Ok(());
         }
-        let table = Heteronyms::load()?;
+        let table = Heteronyms::load_from(&format!(
+            "generate-data/data/{}/heteronyms.json",
+            language.corpus_code()
+        ))?;
         // Per occurrence (its key and sense), each word's pronunciation; a
         // question leaves a placeholder that its answer fills.
         type Occurrence = ((String, usize), u32, Vec<Option<String>>);
@@ -356,8 +399,11 @@ impl CorpusReadings {
                 }
             }
         }
-        println!("readings[eng]: heteronym words settled by tags={settled}, asked={asking}");
-        for ((occurrence, word), answer) in asked.into_iter().zip(ask(&requests, false).await?) {
+        println!(
+            "readings[{}]: heteronym words settled by tags={settled}, asked={asking}",
+            language.code()
+        );
+        for ((occurrence, word), answer) in asked.into_iter().zip(ask(language, &requests).await?) {
             occurrences[occurrence].2[word] = answer;
         }
         for (key, sense, readings) in occurrences {
@@ -426,6 +472,39 @@ mod tests {
             Resolution::Ask(_) => Some("?".into()),
             Resolution::None => None,
         }
+    }
+
+    #[test]
+    fn german_articles_can_distinguish_the_band() {
+        let table = Heteronyms::load_from("data/deu/heteronyms.json").unwrap();
+        for (article, reading) in [("die", "b ˈɛ n t"), ("das", "b ˈa n t")] {
+            let words = words(&format!("{article}/DET Band/NOUN/Band"));
+            assert!(
+                matches!(table.resolve(&words, 1, None), Resolution::Settled(r) if r == reading)
+            );
+        }
+        assert!(matches!(
+            table.resolve(&words("der/DET Band/NOUN/Band"), 1, None),
+            Resolution::Ask(_)
+        ));
+    }
+
+    #[test]
+    fn russian_case_and_number_settle_stress_when_visible() {
+        let table = Heteronyms::load_from("data/rus/heteronyms.json").unwrap();
+        for (spec, reading) in [
+            ("без/ADP воды/NOUN/вода", "v ʌ d ˈɨ"),
+            ("эти/DET воды/NOUN/вода", "v ˈo d ɨ"),
+            ("наши/DET дома/NOUN/дом", "d ʌ m ˈɑ"),
+        ] {
+            assert!(
+                matches!(table.resolve(&words(spec), 1, None), Resolution::Settled(r) if r == reading)
+            );
+        }
+        assert!(matches!(
+            table.resolve(&words("дома/NOUN/дом"), 0, None),
+            Resolution::Ask(_)
+        ));
     }
 
     #[test]
@@ -542,20 +621,34 @@ mod tests {
 
     #[test]
     fn every_reading_is_a_word_g2p_can_say() {
-        let table = Heteronyms::load_from("data/eng/heteronyms.json").unwrap();
-        for (form, entries) in &table.0 {
-            for entry in entries {
-                let readings = [g2p::Reading {
-                    start: 0,
-                    end: form.len(),
-                    reading: entry.reading.clone(),
-                }];
-                let hints = g2p::Hints {
-                    readings: &readings,
-                    ..Default::default()
-                };
-                g2p::phonemize_with(g2p::Language::English, form, &hints)
-                    .unwrap_or_else(|e| panic!("{form} {:?}: {e}", entry.reading));
+        for language in [
+            Language::English,
+            Language::French,
+            Language::German,
+            Language::Italian,
+            Language::PortugueseBrazilian,
+            Language::Russian,
+            Language::SpanishPeninsular,
+            Language::SpanishLatinAmerican,
+        ] {
+            let table =
+                Heteronyms::load_from(&format!("data/{}/heteronyms.json", language.corpus_code()))
+                    .unwrap();
+            let voice = crate::sentence_phonemes::g2p_language(language).unwrap();
+            for (form, entries) in &table.0 {
+                for entry in entries {
+                    let readings = [g2p::Reading {
+                        start: 0,
+                        end: form.len(),
+                        reading: entry.reading.clone(),
+                    }];
+                    let hints = g2p::Hints {
+                        readings: &readings,
+                        ..Default::default()
+                    };
+                    g2p::phonemize_with(voice, form, &hints)
+                        .unwrap_or_else(|e| panic!("{form} {:?}: {e}", entry.reading));
+                }
             }
         }
     }

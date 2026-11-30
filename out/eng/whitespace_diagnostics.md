@@ -1,8 +1,8 @@
 # Whitespace Prediction Diagnostics
 
-Total predictions: 4121116
-Total errors: 13009
-Accuracy: 99.68%
+Total predictions: 4136146
+Total errors: 13023
+Accuracy: 99.69%
 
 ## Error Patterns (sorted by frequency)
 
@@ -14,7 +14,7 @@ Accuracy: 99.68%
   - "I can't help it, I always want some more."
   - "I can't stand it any longer," he says.
 
-### "can" + "not" (744 occurrences)
+### "can" + "not" (745 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
@@ -38,7 +38,7 @@ Accuracy: 99.68%
   - "Can't you see"?
   - Can't I come in?
 
-### "," + "“" (390 occurrences)
+### "," + "“" (391 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
@@ -46,7 +46,7 @@ Accuracy: 99.68%
   - A look of contempt came over him, and he said, “Why not?” “Mr. Beebe—I have misled you—I have misled myself—” “Oh, rubbish, Miss Honeychurch!”
   - After a long and silent inspection, Mr. Scogan would suddenly look up and ask, in a hoarse whisper, some horrifying question, such as, “Have you ever been hit on the head with a hammer by a young man with red hair?”
 
-### "”" + "“" (157 occurrences)
+### "”" + "“" (160 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
@@ -134,7 +134,7 @@ Accuracy: 99.68%
   - And here it is, number one from Billy Mack, it's "Christmas Is All Around."
   - And it's "more often".
 
-### "—" + "and" (45 occurrences)
+### "—" + "and" (46 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
@@ -1438,6 +1438,14 @@ Accuracy: 99.68%
   - And then we did "Blood Bath II".
   - How did "Jacky" get so rich?
 
+### "it" + "—" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dinner was a five-course, three-hour, no-phones-allowed affair, and by the end of it—somewhere between the cheese and the second dessert—my parents were holding hands.
+  - The long and short of it—mostly the long—is that the goat has been returned and nobody's pressing charges.
+  - “The only question is whether we will live through it—and that is not really a question, since certain death is the only alternative. We must do it.” “We sure must,” answered Seaton soberly.
+
 ### "me" + ":" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -1966,14 +1974,6 @@ Accuracy: 99.68%
   - He peddled his "miracle cure" to desperate cancer patients.
   - They called them his "Diamond Dogs."
 
-### "it" + "—" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Dinner was a five-course, three-hour, no-phones-allowed affair, and by the end of it—somewhere between the cheese and the second dessert—my parents were holding hands.
-  - The long and short of it—mostly the long—is that the goat has been returned and nobody's pressing charges.
-  - “Yes, gold! See, pounds of gold! I found it—washed it out of the stream—picked it out grain by grain, nugget by nugget!” “Gold!” he cried.
-
 ### "little" + """ (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2013,6 +2013,14 @@ Accuracy: 99.68%
   - It spells out "pigs"?
   - Should I take out "actual"?
   - You put your little bamboo sticks in the sand, spell out "help."
+
+### "patients" + "'" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - She recorded the patients' affects after each short film.
+  - The clinicians scored the patients' affects separately.
+  - The nurses' station's down the hall, the visitors' lounge is to your left, and the patients' garden's closed on account of somebody's goat.
 
 ### "prefer" + """ (3 occurrences)
 - Predicted: None
@@ -2360,6 +2368,13 @@ Accuracy: 99.68%
 - Examples:
   - "That's all we ask," we'll beg on our hands and knees.
   - Is there an "ism" we haven't worshipped.
+
+### "'" + "affects" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - She recorded the patients' affects after each short film.
+  - The clinicians scored the patients' affects separately.
 
 ### "'" + "cat" (2 occurrences)
 - Predicted: None
@@ -4835,6 +4850,12 @@ Accuracy: 99.68%
 - Examples:
   - In the third quarter, the Steelers blitzed, the Bengals' quarterback scrambled, and somebody in section two hundred lost an entire Bud Light to the row below.
 
+### "'" + "recoils" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - The billiard balls' recoils were caught on film.
+
 ### "'" + "rescuers" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -6971,6 +6992,12 @@ Accuracy: 99.68%
 - Examples:
   - Like the lady in The Widow's Lapdog ?
 
+### "Laplace" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Bernoulli, Euler, Lagrange, Laplace: that's quite a chain of teachers.
+
 ### "Laredo" + ":" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -7912,6 +7939,12 @@ Accuracy: 99.68%
 - Actual: None
 - Examples:
   - Dear person who writes the little jokes on tea bags: I see you, and you deserve a raise.
+
+### "balls" + "'" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - The billiard balls' recoils were caught on film.
 
 ### "balms" + "'" (1 occurrences)
 - Predicted: Space
@@ -10660,12 +10693,6 @@ Accuracy: 99.68%
 - Actual: None
 - Examples:
   - Time, money, patience—we'd run out of two and were borrowing the third.
-
-### "patients" + "'" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - The nurses' station's down the hall, the visitors' lounge is to your left, and the patients' garden's closed on account of somebody's goat.
 
 ### "pause" + "—" (1 occurrences)
 - Predicted: Space

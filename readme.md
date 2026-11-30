@@ -102,6 +102,10 @@ Each individual step writes artifacts to a file in the out/ directory, for you t
 
 The NLP is extremely slow. It runs on [lexide](https://github.com/anchpop/lexide)'s Modal endpoint (currently an A100-80GB serving the fine-tuned model via vLLM).
 
+### TTS training labels
+
+Run `YAP_BATCH_ONLY=1 YAP_NO_BATCH=0 cargo run --release --bin generate-data -- --tts-only rus` to write `out/rus_for_eng/tts_sentences.jsonl`. Target codes select courses as in a full run. This mode exports the phonemizable app corpus after reading assignment, including sentences the dictionary or translation filters would later drop. Source routing, tokenization and gram segmentation use their usual caches. To regenerate both learner archives and the full training export, run the regular course build first and the same targets with `--tts-only` last. Both modes write `tts_sentences.jsonl`.
+
 ### Pronunciation audio only
 
 Run from the repository root; `dotenvy` loads `.env` without shell exports:

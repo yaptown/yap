@@ -1,0 +1,87 @@
+{
+ "weg": [
+  {
+   "gloss": "path",
+   "pos": [
+    "NOUN"
+   ],
+   "lemma": "Weg",
+   "reading": "v ˈeː k"
+  },
+  {
+   "gloss": "away",
+   "pos": [
+    "ADV",
+    "PART"
+   ],
+   "reading": "v ˈɛ k"
+  }
+ ],
+ "modern": [
+  {
+   "gloss": "modern",
+   "pos": [
+    "ADJ"
+   ],
+   "reading": "m oː d ˈɛ ɾ n"
+  },
+  {
+   "gloss": "to rot",
+   "pos": [
+    "VERB"
+   ],
+   "lemma": "modern",
+   "reading": "m ˈoː d ɜ n"
+  }
+ ],
+ "montage": [
+  {
+   "gloss": "assembly",
+   "pos": [
+    "NOUN"
+   ],
+   "lemma": "Montage",
+   "reading": "m ɔ n t ˈɑː ʒ ə"
+  },
+  {
+   "gloss": "Mondays",
+   "pos": [
+    "NOUN"
+   ],
+   "lemma": "Montag",
+   "reading": "m ˈoː n t ɑː ɡ ə"
+  }
+ ],
+ "umfahren": [
+  {
+   "gloss": "knock over by driving into",
+   "pos": [
+    "VERB"
+   ],
+   "reading": "ˈʊ m f ˌɑː r ə n"
+  },
+  {
+   "gloss": "drive around",
+   "pos": [
+    "VERB"
+   ],
+   "reading": "ʊ m f ˈɑː r ə n"
+  }
+ ],
+ "band": [
+  {
+   "pos": [
+    "NOUN"
+   ],
+   "gloss": "music group",
+   "reading": "b ˈɛ n t"
+  },
+  {
+   "pos": [
+    "NOUN"
+   ],
+   "gloss": "ribbon; volume of a book; bond",
+   "reading": "b ˈa n t"
+  }
+ ]
+}

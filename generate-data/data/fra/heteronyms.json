@@ -1,0 +1,91 @@
+{
+ "fils": [
+  {
+   "gloss": "son",
+   "pos": [
+    "NOUN"
+   ],
+   "lemma": "fils",
+   "reading": "f i s"
+  },
+  {
+   "gloss": "threads",
+   "pos": [
+    "NOUN"
+   ],
+   "lemma": "fil",
+   "reading": "f i l"
+  }
+ ],
+ "est": [
+  {
+   "gloss": "east",
+   "pos": [
+    "NOUN",
+    "ADJ"
+   ],
+   "lemma": "est",
+   "reading": "ɛ s t"
+  }
+ ],
+ "couvent": [
+  {
+   "gloss": "brood",
+   "pos": [
+    "VERB"
+   ],
+   "lemma": "couver",
+   "reading": "k u v"
+  }
+ ],
+ "content": [
+  {
+   "gloss": "recount",
+   "pos": [
+    "VERB"
+   ],
+   "lemma": "conter",
+   "reading": "k ɔ̃ t"
+  }
+ ],
+ "violent": [
+  {
+   "gloss": "violate",
+   "pos": [
+    "VERB"
+   ],
+   "lemma": "violer",
+   "reading": "v j ɔ l"
+  }
+ ],
+ "président": [
+  {
+   "gloss": "preside",
+   "pos": [
+    "VERB"
+   ],
+   "lemma": "présider",
+   "reading": "p ʁ e z i d"
+  }
+ ],
+ "excellent": [
+  {
+   "gloss": "excel",
+   "pos": [
+    "VERB"
+   ],
+   "lemma": "exceller",
+   "reading": "ɛ k s ɛ l"
+  }
+ ],
+ "résident": [
+  {
+   "gloss": "reside",
+   "pos": [
+    "VERB"
+   ],
+   "lemma": "résider",
+   "reading": "ʁ e z i d"
+  }
+ ]
+}

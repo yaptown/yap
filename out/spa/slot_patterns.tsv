@@ -1,5 +1,5 @@
 term	realization	matches	good	total	precision	kept	example_failure	example_failure_bound_words
-dar algo	filled	8758	8	12	0.67	yes	"A ti y a mí nos da tristeza".	da … tristeza
+dar algo	filled	8759	8	12	0.67	yes	"A ti y a mí nos da tristeza".	da … tristeza
 ser alguien	filled	5209	0	12	0.00	no	"El paraíso es esto."	es … esto
 dar algo	clitic	412	10	12	0.83	yes	Lo que me dé la gana.	Lo … dé
 necesito su ayuda	clitic	90	12	12	1.00	yes		

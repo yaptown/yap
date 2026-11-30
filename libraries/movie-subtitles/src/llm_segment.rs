@@ -81,12 +81,21 @@ pub fn no_batch() -> bool {
     std::env::var("YAP_NO_BATCH").is_ok_and(|v| !v.is_empty() && v != "0")
 }
 
+/// Force even small groups of uncached labels through the provider's Batch API.
+pub fn small_batch_threshold() -> usize {
+    if std::env::var("YAP_BATCH_ONLY").as_deref() == Ok("1") {
+        0
+    } else {
+        batch_jobs::SMALL_BATCH_THRESHOLD
+    }
+}
+
 /// The segmentation client with the default Batch API transport and cache.
 /// Callers with an explicit live option can override its small-batch threshold.
 pub fn batch_client() -> anyhow::Result<ChatClient> {
     Ok(ChatClient::from_env(MODEL)?
         .with_cache_directory("./.cache")
-        .with_small_batch_threshold(batch_jobs::SMALL_BATCH_THRESHOLD)
+        .with_small_batch_threshold(small_batch_threshold())
         .with_reasoning_effort("none"))
 }
 

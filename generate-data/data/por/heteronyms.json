@@ -1,0 +1,103 @@
+{
+ "gosto": [
+  {
+   "gloss": "taste",
+   "pos": [
+    "NOUN"
+   ],
+   "reading": "ɡ ˈo s t ʊ"
+  },
+  {
+   "gloss": "I like",
+   "pos": [
+    "VERB"
+   ],
+   "lemma": "gostar",
+   "reading": "ɡ ˈɔ s t ʊ"
+  }
+ ],
+ "jogo": [
+  {
+   "gloss": "game",
+   "pos": [
+    "NOUN"
+   ],
+   "reading": "ʒ ˈo ɡ ʊ"
+  },
+  {
+   "gloss": "I play",
+   "pos": [
+    "VERB"
+   ],
+   "lemma": "jogar",
+   "reading": "ʒ ˈɔ ɡ ʊ"
+  }
+ ],
+ "olho": [
+  {
+   "gloss": "eye",
+   "pos": [
+    "NOUN"
+   ],
+   "reading": "ˈo ʎ ʊ"
+  },
+  {
+   "gloss": "I look",
+   "pos": [
+    "VERB"
+   ],
+   "lemma": "olhar",
+   "reading": "ˈɔ ʎ ʊ"
+  }
+ ],
+ "acordo": [
+  {
+   "gloss": "agreement",
+   "pos": [
+    "NOUN"
+   ],
+   "reading": "ˌa k ˈo ɾ d ʊ"
+  },
+  {
+   "gloss": "I wake",
+   "pos": [
+    "VERB"
+   ],
+   "lemma": "acordar",
+   "reading": "ˌa k ˈɔ ɾ d ʊ"
+  }
+ ],
+ "colher": [
+  {
+   "gloss": "spoon",
+   "pos": [
+    "NOUN"
+   ],
+   "reading": "k o ʎ ˈɛ ɾ"
+  },
+  {
+   "gloss": "to harvest",
+   "pos": [
+    "VERB"
+   ],
+   "lemma": "colher",
+   "reading": "k o ʎ ˈe ɾ"
+  }
+ ],
+ "sede": [
+  {
+   "gloss": "sêde: thirst, need or desire to drink, including figurative thirst (ter sede, matar a sede)",
+   "pos": [
+    "NOUN"
+   ],
+   "reading": "s ˈe dʒ ɪ"
+  },
+  {
+   "gloss": "séde: headquarters, seat or premises of an institution (a sede da empresa)",
+   "pos": [
+    "NOUN"
+   ],
+   "reading": "s ˈɛ dʒ ɪ"
+  }
+ ]
+}

@@ -246,8 +246,8 @@ fn sentence_phonemes(
                 }
                 assert_eq!(cursor, end, "ruby segments spell {surface:?}");
             }
-            Language::English => {
-                let words: Vec<_> = crate::readings::english::word_readings(reading).collect();
+            l if crate::readings::heteronyms::has_table(l) => {
+                let words: Vec<_> = crate::readings::heteronyms::word_readings(reading).collect();
                 assert_eq!(
                     words.len(),
                     word_spans[i].len(),
@@ -277,9 +277,40 @@ fn sentence_phonemes(
         readings: &readings,
         words: &words,
     };
-    let phonemized = g2p::phonemize_with(g2p_language, text, &hints).map_err(refusal)?;
+    let phonemized = phonemize_with_hints(g2p_language, text, &hints).map_err(refusal)?;
     split_by_gram(&phonemized, &gram_spans, &word_breaks)
         .ok_or_else(|| "g2p gave no phoneme spans".into())
+}
+
+/// espeak can consume a word as part of a dictionary phrase and refuse its
+/// hint. Keep that sentence when its ordinary pronunciation already realizes
+/// every requested reading at the original byte range.
+fn phonemize_with_hints(
+    language: g2p::Language,
+    text: &str,
+    hints: &g2p::Hints<'_>,
+) -> Result<g2p::Phonemized, g2p::Error> {
+    match g2p::phonemize_with(language, text, hints) {
+        Err(g2p::Error::Unlabelable(code)) if code.starts_with("reading_not_a_word:") => {
+            let ordinary = g2p::phonemize(language, text)?;
+            let phones = tokens(&ordinary);
+            let matches = hints.readings.iter().all(|reading| {
+                phones
+                    .iter()
+                    .filter_map(|(i, token)| {
+                        let &(start, end) = ordinary.phoneme_text_spans.get(*i)?;
+                        (start < reading.end && end > reading.start).then(|| token.to_string())
+                    })
+                    .eq(reading.reading.split_whitespace())
+            });
+            if matches {
+                Ok(ordinary)
+            } else {
+                Err(g2p::Error::Unlabelable(code))
+            }
+        }
+        result => result,
+    }
 }
 
 /// A per-sentence refusal becomes a count; a broken backend (Python not on
@@ -401,6 +432,27 @@ fn tokens(phonemized: &g2p::Phonemized) -> Vec<(usize, PhonemeToken<'_>)> {
 mod tests {
     use super::*;
     use language_utils::sentence_phonemes;
+
+    #[test]
+    fn a_dictionary_phrase_must_realize_every_requested_reading() {
+        let text = "На этой улице построили новые дома.";
+        let start = text.find("дома").unwrap();
+        for (reading, valid) in [("d ʌ m ˈɑ", true), ("d ˈo m a", false)] {
+            let readings = [g2p::Reading {
+                start,
+                end: start + "дома".len(),
+                reading: reading.into(),
+            }];
+            let hints = g2p::Hints {
+                readings: &readings,
+                words: &[],
+            };
+            assert_eq!(
+                phonemize_with_hints(g2p::Language::Russian, text, &hints).is_ok(),
+                valid
+            );
+        }
+    }
 
     /// Joining the gram sequences gives the sentence's tokens, and parsing
     /// them back gives g2p's phonemes.

@@ -391,7 +391,7 @@ async fn later_stages(
     }
     if measure!(
         "heteronym-readings",
-        readings.read_english_heteronyms(
+        readings.read_heteronyms(
             lang,
             &segmented.nlp_sentences,
             &segmented.restricted_nlp_sentences,

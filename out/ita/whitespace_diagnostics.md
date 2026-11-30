@@ -1,7 +1,7 @@
 # Whitespace Prediction Diagnostics
 
-Total predictions: 3604476
-Total errors: 6385
+Total predictions: 3604246
+Total errors: 6381
 Accuracy: 99.82%
 
 ## Error Patterns (sorted by frequency)
@@ -782,14 +782,6 @@ Accuracy: 99.82%
   - Guido, ti sei fatto male ?
   - Le ho fatto male ?
 
-### "me" + "!" (7 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - A me !
-  - Anche per me !
-  - Dai, fammi fare un botto anche a me !
-
 ### "niente" + "!" (7 occurrences)
 - Predicted: None
 - Actual: Space
@@ -941,6 +933,14 @@ Accuracy: 99.82%
   - Continua a spedirmi lettere, lo "Sfianca".
   - Ha portato lo "Storpio".
   - Ogni guardia americana ha un equivalente cubano, lo "specchio".
+
+### "me" + "!" (6 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Anche per me !
+  - Dai, fammi fare un botto anche a me !
+  - Katia, fallo per me !
 
 ### "niente" + "?" (6 occurrences)
 - Predicted: None
@@ -6889,18 +6889,6 @@ Accuracy: 99.82%
 - Examples:
   - Si gonfia lo stomaco, c'è scritto sulla Domenica del Corriere !
 
-### "Cosa" + "!" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Cosa !
-
-### "Cosa" + "?" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Cosa ?
-
 ### "Così" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -9108,12 +9096,6 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Tu "la bua" ce l'hai nella testa !
-
-### "Tutti" + "!" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Tutti !
 
 ### "Tutto" + "!" (1 occurrences)
 - Predicted: None

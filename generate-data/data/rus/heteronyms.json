@@ -1,0 +1,184 @@
+{
+ "замок": [
+  {
+   "gloss": "castle",
+   "pos": [
+    "NOUN"
+   ],
+   "reading": "z ˈɑ m ʌ k"
+  },
+  {
+   "gloss": "lock",
+   "pos": [
+    "NOUN"
+   ],
+   "reading": "z a m ˈo k"
+  }
+ ],
+ "мука": [
+  {
+   "gloss": "torment",
+   "pos": [
+    "NOUN"
+   ],
+   "reading": "m ˈu k a"
+  },
+  {
+   "gloss": "flour",
+   "pos": [
+    "NOUN"
+   ],
+   "reading": "m u k ˈɑ"
+  }
+ ],
+ "плачу": [
+  {
+   "gloss": "I weep",
+   "pos": [
+    "VERB"
+   ],
+   "lemma": "плакать",
+   "reading": "p ɫ ˈɑ tʃʲ u"
+  },
+  {
+   "gloss": "I pay",
+   "pos": [
+    "VERB"
+   ],
+   "lemma": "платить",
+   "reading": "p ɫ a tʃʲ ˈʉ"
+  }
+ ],
+ "стоит": [
+  {
+   "gloss": "costs; is worth",
+   "pos": [
+    "VERB",
+    "AUX"
+   ],
+   "lemma": "стоить",
+   "reading": "s t ˈo i t"
+  },
+  {
+   "gloss": "stands",
+   "pos": [
+    "VERB"
+   ],
+   "lemma": "стоять",
+   "reading": "s t ʌ ˈi t"
+  }
+ ],
+ "стою": [
+  {
+   "gloss": "I cost",
+   "pos": [
+    "VERB"
+   ],
+   "lemma": "стоить",
+   "reading": "s t ˈo j u"
+  },
+  {
+   "gloss": "I stand",
+   "pos": [
+    "VERB"
+   ],
+   "lemma": "стоять",
+   "reading": "s t ʌ j ˈu"
+  }
+ ],
+ "дорога": [
+  {
+   "gloss": "road",
+   "pos": [
+    "NOUN"
+   ],
+   "reading": "d ʌ r ˈo ɡ a"
+  },
+  {
+   "gloss": "dear; costly",
+   "pos": [
+    "ADJ"
+   ],
+   "lemma": "дорогой",
+   "reading": "d ʌ r ʌ ɡ ˈɑ"
+  }
+ ],
+ "потом": [
+  {
+   "gloss": "later",
+   "pos": [
+    "ADV"
+   ],
+   "reading": "p ʌ t ˈo m"
+  },
+  {
+   "gloss": "sweat (instrumental)",
+   "pos": [
+    "NOUN"
+   ],
+   "lemma": "пот",
+   "reading": "p ˈo t ʌ m"
+  }
+ ],
+ "дома": [
+  {
+   "gloss": "at home",
+   "pos": [
+    "ADV"
+   ],
+   "reading": "d ˈo m a"
+  },
+  {
+   "pos": [
+    "NOUN"
+   ],
+   "lemma": "дом",
+   "gloss": "genitive singular",
+   "reading": "d ˈo m a"
+  },
+  {
+   "pos": [
+    "NOUN"
+   ],
+   "lemma": "дом",
+   "gloss": "nominative or accusative plural",
+   "reading": "d ʌ m ˈɑ"
+  }
+ ],
+ "города": [
+  {
+   "pos": [
+    "NOUN"
+   ],
+   "lemma": "город",
+   "gloss": "genitive singular",
+   "reading": "ɡ ˈo r ʌ d a"
+  },
+  {
+   "pos": [
+    "NOUN"
+   ],
+   "lemma": "город",
+   "gloss": "nominative or accusative plural",
+   "reading": "ɡ ʌ r ʌ d ˈɑ"
+  }
+ ],
+ "воды": [
+  {
+   "pos": [
+    "NOUN"
+   ],
+   "lemma": "вода",
+   "gloss": "genitive singular",
+   "reading": "v ʌ d ˈɨ"
+  },
+  {
+   "pos": [
+    "NOUN"
+   ],
+   "lemma": "вода",
+   "gloss": "nominative or accusative plural",
+   "reading": "v ˈo d ɨ"
+  }
+ ]
+}

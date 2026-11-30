@@ -1,0 +1,29 @@
+{
+ "mi": [
+  {
+   "gloss": "musical note E",
+   "pos": [
+    "NOUN"
+   ],
+   "reading": "m ˈi"
+  }
+ ],
+ "la": [
+  {
+   "gloss": "musical note A",
+   "pos": [
+    "NOUN"
+   ],
+   "reading": "l ˈa"
+  }
+ ],
+ "si": [
+  {
+   "gloss": "musical note B",
+   "pos": [
+    "NOUN"
+   ],
+   "reading": "s ˈi"
+  }
+ ]
+}
