@@ -256,8 +256,8 @@ const channel = new BroadcastChannel('weapon-opfs-sync');
 
 channel.onmessage = (event) => {
     if (event.data?.type === 'opfs-written') {
-        // Reload affected stream from local storage
-        weapon.load_from_local_storage(event.data.stream_id);
+        // Reload affected stream from OPFS
+        weapon.load_from_opfs(event.data.stream_id);
     }
 };
 ```

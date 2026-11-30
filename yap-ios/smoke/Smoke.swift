@@ -49,7 +49,7 @@ private func check(_ condition: Bool, file: StaticString = #file, line: UInt = #
         let modifier = syncKeys.removeFirst()
         try await weapon.sync(stream_id: "reviews", access_token: nil, attempt_supabase: false, modifier: modifier, upload: false)
         syncKeys.removeAll()
-        try await weapon.load_from_local_storage(stream_id: "reviews")
+        try await weapon.load_from_opfs(stream_id: "reviews")
         let beforeInvalidEvents = weapon.num_events
         for (invalidEvent, message) in [("{", "EOF"), ("{}", "missing field")] {
             do {
@@ -156,7 +156,7 @@ private func check(_ condition: Bool, file: StaticString = #file, line: UInt = #
         weapon.add_deck_event_at(event: goal, timestamp_ms: future)
         check(weapon.get_stream_num_events(stream_id: "reviews")! == reviewCount + 2)
         weapon.request_streams()
-        try await weapon.load_from_local_storage(stream_id: "deck_selection")
+        try await weapon.load_from_opfs(stream_id: "deck_selection")
         try weapon.add_deck_selection_event(event: .SelectBothLanguages(native: .English, target: .French))
         let selection = weapon.get_deck_selection_state()!
         check(selection.native_language == .English && selection.target_language == .French)
@@ -177,8 +177,8 @@ private func check(_ condition: Bool, file: StaticString = #file, line: UInt = #
         let reopened = try await Weapon.create(user_id: nil) { _, _ in }
         check(reopened.device_id == device)
         reopened.request_streams()
-        try await reopened.load_from_local_storage(stream_id: "reviews")
-        try await reopened.load_from_local_storage(stream_id: "deck_selection")
+        try await reopened.load_from_opfs(stream_id: "reviews")
+        try await reopened.load_from_opfs(stream_id: "deck_selection")
         check(reopened.get_stream_num_events(stream_id: "reviews") == reviewCount + 2)
         check(reopened.get_deck_selection_state() == selection)
         // Disable fixture downloads; reopening must use the shared chunk cache.
