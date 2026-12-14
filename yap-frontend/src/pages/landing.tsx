@@ -1,4 +1,5 @@
 import { t } from "@/lib/i18n";
+import { TargetLanguageText } from "@/components/TargetLanguageText";
 import { LanguageIcon } from "@/components/LanguageIcon";
 import { useEffect, useMemo, useRef, useState, type RefObject } from "react";
 import { Link, useNavigate, useOutletContext } from "react-router-dom";
@@ -6,7 +7,6 @@ import {
   account_copy,
   get_showcase_data,
   type CourseShowcase,
-  type Language,
 } from "../../../yap-frontend-rs/pkg";
 import { ShaderCanvas, ShaderTexture } from "@/components/shader-canvas";
 import { DotGridCanvas } from "@/components/dot-grid-canvas";
@@ -17,7 +17,7 @@ import { getShaderBackgroundCss } from "@/lib/shader-colors";
 import { Card } from "@/components/ui/card";
 import { LANGUAGES, detectBrowserLanguage } from "@/lib/languages";
 import { AnimatePresence, motion } from "framer-motion";
-import { Moon, MoreVertical, Volume2 } from "lucide-react";
+import { ArrowDown, ArrowRight, Moon, MoreVertical, Volume2 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { SiteFooter } from "@/components/site-footer";
 import { APP_STORE_URL, IS_IOS } from "@/lib/ios-app";
@@ -74,10 +74,7 @@ function LandingHeader({ userInfo }: { userInfo: UserInfo | undefined }) {
 
   return (
     <header
-      className={cn(
-        "landing-themed absolute inset-x-0 top-0 z-20 flex h-20 items-center justify-between gap-4 bg-transparent!",
-        GUTTER,
-      )}
+      className="landing-frame landing-themed absolute inset-x-0 top-0 z-20 flex h-20 items-center justify-between gap-2 bg-transparent!"
     >
       <div className="flex items-center gap-8">
         <Link
@@ -104,7 +101,7 @@ function LandingHeader({ userInfo }: { userInfo: UserInfo | undefined }) {
         {userInfo ? (
           <Link
             to="/settings"
-            className="px-2 py-1 text-[14px] text-(--fg-dim) transition-colors hover:text-(--fg)"
+            className="max-w-[20vw] truncate px-2 py-1 text-[14px] text-(--fg-dim) transition-colors hover:text-(--fg)"
             title={t("common-settings")}
           >
             {userInfo.displayName || userInfo.email}
@@ -151,51 +148,41 @@ function WorldCanvas({
   );
 }
 
-function GitHubSourceButton({ className }: { className?: string }) {
-  return (
-    <a
-      href={GITHUB_REPO_URL}
-      className={cn("landing-btn landing-btn-outline", className)}
-    >
-      <GitHubIcon className="size-4 shrink-0" />
-      <span>GitHub</span>
-    </a>
-  );
-}
-
 /** The call to action crossfades into the app: the browser keeps a snapshot
  *  of this page and landing.css blurs and fades it out over the next one. On
  *  iOS the App Store comes first, with the browser as a quiet fallback. */
 function CallToAction({
   className,
-  includeGitHub = false,
+  hero = false,
 }: {
   className?: string;
-  includeGitHub?: boolean;
+  hero?: boolean;
 }) {
-  if (!IS_IOS) {
-    return (
-      <div className={cn("flex flex-wrap items-center gap-3", className)}>
-        <Link to="/select-language" viewTransition className="landing-btn">
-          {t("idle-start-learning")}
-        </Link>
-        {includeGitHub && <GitHubSourceButton />}
-      </div>
-    );
-  }
   return (
-    <div className={cn("flex flex-wrap items-center gap-3", className)}>
-      <a href={APP_STORE_URL} className="landing-btn">
-        {t("ios-app-download")}
-      </a>
+    <div
+      className={cn(
+        "flex flex-wrap items-center gap-3",
+        hero && "max-md:justify-center",
+        className,
+      )}
+    >
+      {IS_IOS && (
+        <a href={APP_STORE_URL} className="landing-btn">
+          {t("ios-app-download")}
+        </a>
+      )}
       <Link
         to="/select-language"
         viewTransition
-        className="landing-btn landing-btn-outline"
+        className={cn("landing-btn", IS_IOS && "landing-btn-outline")}
       >
-        {t("ios-app-get-started-in-browser")}
+        {IS_IOS ? t("ios-app-get-started-in-browser") : t("idle-start-learning")}
+        {hero && !IS_IOS && <ArrowRight aria-hidden size={21} />}
       </Link>
-      {includeGitHub && <GitHubSourceButton />}
+      <a href={GITHUB_REPO_URL} className="landing-btn landing-btn-outline">
+        <GitHubIcon className="size-4 shrink-0" />
+        <span>GitHub</span>
+      </a>
     </div>
   );
 }
@@ -207,66 +194,51 @@ function veil(percent: number) {
 
 type Corpus = ReturnType<typeof useCorpus>;
 
-/** "Learn how X people actually talk", with X taken from the courses on
- *  offer, or from every language we know of until the data is in. */
-function peopleOf(targets: Language[] | undefined): string[] {
-  const langs =
-    targets && targets.length > 0
-      ? targets
-      : (Object.keys(LANGUAGES) as Language[]).filter((l) => l !== "English");
-  return [...new Set(langs.map((l) => LANGUAGES[l].people))];
-}
-
-/** One word at a time from the list, a few seconds each, fading in. The
- *  word sits on its own line so its length never reflows the rest. */
-function RotatingWord({ words }: { words: string[] }) {
-  const [i, setI] = useState(0);
-  useEffect(() => {
-    const id = setInterval(() => setI((n) => (n + 1) % words.length), 2600);
-    return () => clearInterval(id);
-  }, [words.length]);
-  const word = words[i % words.length];
-  return (
-    <span key={word} className="landing-word text-(--pink)">
-      {word}
-    </span>
-  );
-}
-
-function Hero({ corpus }: { corpus: Corpus }) {
-  const people = useMemo(() => peopleOf(corpus?.targets), [corpus]);
+function Hero() {
   const slot = useRef<HTMLDivElement>(null);
   return (
-    <div className="landing-hero landing-themed relative flex min-h-svh flex-col overflow-hidden">
+    <div className="landing-hero landing-themed relative overflow-hidden">
       <WorldCanvas slot={slot} className="absolute inset-0 h-full w-full" />
       <div className="landing-grain" />
-      {/* Where the world sits: under the copy on narrow screens, beside it
-          on wide ones. */}
-      <div
-        ref={slot}
-        className="pointer-events-none aspect-square w-full md:absolute md:top-[54%] md:left-[75%] md:w-[min(46vw,86svh)] md:-translate-1/2"
-      />
-
-      <div
-        className={cn(
-          "relative z-[1] flex flex-col items-start gap-7 pt-28 max-md:-order-1 md:pointer-events-none md:flex-1 md:justify-center md:gap-8 md:py-24 md:*:pointer-events-auto",
-          GUTTER,
-        )}
-      >
-        <h1 className="landing-disp m-0 text-[clamp(34px,5vw,76px)] leading-[1.0]">
-          {t("landing-hero.before")}
-          <br />
-          <RotatingWord words={people} />
-          <br />
-          {t("landing-hero.after")}
-        </h1>
-        <p
-          className="m-0 max-w-[520px] text-[18px] leading-[1.5] text-(--fg-soft) max-md:max-w-[85%] md:text-[21px]"
-          style={{ textWrap: "pretty" }}
-        >
-          {t("landing-yap-teaches-words-in-real-contexts-every-sentence-comes")}
-        </p>
-        <CallToAction includeGitHub />
+      <div className="landing-frame landing-intro">
+        <div className="landing-copy">
+          <h1 className="landing-disp">
+            {t("landing-hero.before")}{" "}
+            <span>
+              {t("landing-hero.after")}
+              <svg aria-hidden viewBox="0 0 320 20" preserveAspectRatio="none">
+                <path
+                  fill="currentColor"
+                  d="M2 15Q116 -8 315 8Q324 11 314 14Q151 7 6 20Q-2 20 2 15Z"
+                />
+              </svg>
+            </span>
+          </h1>
+          <p>{t("landing-hero.description")}</p>
+          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-4 md:justify-start">
+            <CallToAction hero />
+            {!IS_IOS && (
+              <a
+                href="#how-it-works"
+                className="inline-flex items-center gap-2 font-bold"
+              >
+                {t("about-how-it-works")}
+                <ArrowDown aria-hidden size={17} />
+              </a>
+            )}
+          </div>
+        </div>
+        <div ref={slot} className="landing-world" aria-hidden>
+          <span className="landing-bubble">
+            <TargetLanguageText language="French">Bonjour !</TargetLanguageText>
+          </span>
+          <span className="landing-bubble">
+            <TargetLanguageText language="Japanese">こんにちは</TargetLanguageText>
+          </span>
+          <span className="landing-bubble">
+            <TargetLanguageText language="SpanishLatinAmerican">¡Hola!</TargetLanguageText>
+          </span>
+        </div>
       </div>
     </div>
   );
@@ -304,6 +276,7 @@ function Product() {
   ];
   return (
     <section
+      id="how-it-works"
       className={cn(
         "landing-themed relative border-t border-(--rule) py-24 md:py-32",
         GUTTER,
@@ -761,7 +734,6 @@ function Coda() {
               {t("landing-recall-of-one-word-over-forty-days-each-dot")}
             </div>
             <CallToAction
-              includeGitHub
               className="shrink-0 self-start sm:self-auto"
             />
           </div>
@@ -793,7 +765,6 @@ function useCorpus() {
     return {
       courses,
       sentences: Math.floor(total / 10_000) * 10_000,
-      targets: courses.map((c) => c.targetLanguage),
     };
   }, []);
 }
@@ -822,7 +793,7 @@ export function LandingPage() {
   return (
     <div className="landing landing-night relative z-10 -mb-4 ml-[calc(50%-50vw)] w-screen overflow-hidden">
       <LandingHeader userInfo={userInfo} />
-      <Hero corpus={corpus} />
+      <Hero />
       <Product />
       <Showcase corpus={corpus} />
       <Coda />
