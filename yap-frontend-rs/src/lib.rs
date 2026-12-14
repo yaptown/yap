@@ -3786,7 +3786,7 @@ impl Deck {
 
         // Workload stats
         let past_week_challenge_average = self.get_past_week_challenge_average();
-        let upcoming = self.get_upcoming_week_review_stats();
+        let upcoming = self.get_next_three_weeks_review_stats();
         let cards_added_past_16_hours = self.get_cards_added_in_past_hours(16.0);
 
         let easy_cards_remaining = 5_u32.saturating_sub(self.num_cards_added() as u32);
@@ -4078,7 +4078,7 @@ impl Deck {
         total_challenges as f64 / 7.0
     }
 
-    fn get_upcoming_week_review_stats(&self) -> UpcomingReviewStats {
+    fn get_next_three_weeks_review_stats(&self) -> UpcomingReviewStats {
         let now = Utc::now();
         let three_weeks_later = now + chrono::Duration::days(21);
 
