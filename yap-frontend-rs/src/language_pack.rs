@@ -507,7 +507,7 @@ async fn read_cached_language_data(
     let chunk_filenames = language_data_chunk_filenames(part, meta);
 
     for (chunk_index, filename) in chunk_filenames.iter().enumerate() {
-        if get_cached_chunk_file(
+        if get_or_evict_cached_chunk(
             language_directory_handle,
             filename,
             language_data_chunk_len(meta.size, chunk_index),
@@ -521,7 +521,7 @@ async fn read_cached_language_data(
 
     let mut bytes = rkyv::util::AlignedVec::with_capacity(meta.size);
     for (chunk_index, filename) in chunk_filenames.iter().enumerate() {
-        let chunk_file = match get_cached_chunk_file(
+        let chunk_file = match get_or_evict_cached_chunk(
             language_directory_handle,
             filename,
             language_data_chunk_len(meta.size, chunk_index),
@@ -572,7 +572,8 @@ async fn download_and_cache_language_data(
         let expected_chunk_len = language_data_chunk_len(meta.size, chunk_index);
 
         if let Some(chunk_file) =
-            get_cached_chunk_file(language_directory_handle, filename, expected_chunk_len).await?
+            get_or_evict_cached_chunk(language_directory_handle, filename, expected_chunk_len)
+                .await?
         {
             if collect_bytes {
                 let chunk_bytes = chunk_file
@@ -771,7 +772,9 @@ async fn fetch_language_data_chunk(
     Ok(chunk_bytes)
 }
 
-async fn get_cached_chunk_file(
+/// Returns the cached chunk if its size matches; a wrong-sized chunk is
+/// deleted from OPFS so it gets re-downloaded.
+async fn get_or_evict_cached_chunk(
     language_directory_handle: &mut DirectoryHandle,
     filename: &str,
     expected_chunk_len: usize,
@@ -964,7 +967,7 @@ mod native_tests {
         assert!(!path.join(&filename).exists());
         std::fs::write(path.join(&filename), b"truncated").unwrap();
         assert!(
-            get_cached_chunk_file(&mut directory, &filename, 4)
+            get_or_evict_cached_chunk(&mut directory, &filename, 4)
                 .await
                 .unwrap()
                 .is_none()
