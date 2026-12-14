@@ -1,0 +1,78 @@
+/* Center the gallery across the app's narrower reading column. */
+.course-picker {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(20px, 3vw, 32px);
+  width: min(60rem, 94vw);
+  padding-block: clamp(24px, 4vw, 60px);
+}
+
+.course-picker h1 {
+  max-width: 19ch;
+  text-align: center;
+  text-wrap: balance;
+  font-size: clamp(2.1rem, 5vw, 3.65rem);
+  font-weight: 900;
+  line-height: 1.04;
+  letter-spacing: -0.045em;
+}
+
+/* Keep short rows centered, including courses offered in a single language. */
+.course-options {
+  --gap: clamp(10px, 1.6vw, 18px);
+  --columns: 2;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  gap: var(--gap);
+}
+
+@media (width >= 700px) {
+  .course-options {
+    --columns: 4;
+  }
+}
+
+@media (width >= 900px) {
+  .course-options:has(> :nth-child(5):last-child) {
+    --columns: 5;
+  }
+}
+
+.course-options > button {
+  width: calc((100% + var(--gap)) / var(--columns) - var(--gap));
+  overflow-wrap: anywhere;
+}
+
+.course-option {
+  cursor: pointer;
+  border-radius: 1.5rem;
+  border: 1px solid color-mix(in srgb, var(--foreground) 14%, transparent);
+  background: color-mix(in srgb, var(--card) 74%, transparent);
+  box-shadow: 0 4px 0 color-mix(in srgb, var(--foreground) 10%, transparent);
+}
+
+.course-option:is(:hover, :focus-visible) {
+  background: var(--card);
+  border-color: var(--foreground);
+}
+
+.course-option:focus-visible {
+  outline: 3px solid var(--ring);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .course-option {
+    transition: transform 160ms, background-color 160ms, border-color 160ms;
+  }
+  .course-option:hover {
+    transform: translateY(-3px);
+  }
+  .course-option:active {
+    transform: translateY(2px);
+  }
+}

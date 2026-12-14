@@ -1,9 +1,9 @@
 import { t } from "@/lib/i18n";
 import * as Sentry from "@sentry/react";
-import { Fragment, useState, useEffect, useMemo } from "react";
+import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
+import "./CoursePicker.css";
 import { ArrowRight, Check, ChevronsUpDown } from "lucide-react";
 import {
   OnboardingFlow,
@@ -73,8 +73,15 @@ export function CoursePicker({
   onBack,
   purpose = "App",
 }: CoursePickerProps) {
-  const [selectionState, setSelectionState] = useState<LanguageSelectionState>({
-    stage: "selectingNative",
+  const [availableCourses] = useState(get_available_courses);
+  const nativeLanguages = [
+    ...new Set(availableCourses.map((course) => course.nativeLanguage)),
+  ];
+  const [selectionState, setSelectionState] = useState<LanguageSelectionState>(() => {
+    const nativeLanguage = detectBrowserLanguage();
+    return nativeLanguage && nativeLanguages.includes(nativeLanguage)
+      ? { stage: "selectingTarget", nativeLanguage }
+      : { stage: "selectingNative" };
   });
   const [comboboxOpen, setComboboxOpen] = useState(false);
   const weapon = useWeapon();
@@ -93,34 +100,6 @@ export function CoursePicker({
       });
     }
   };
-
-  const availableCourses = useMemo(() => get_available_courses(), []);
-
-  const nativeLanguages = useMemo(() => {
-    const uniqueNative = new Set<Language>();
-    availableCourses.forEach((course) => {
-      uniqueNative.add(course.nativeLanguage);
-    });
-    return Array.from(uniqueNative);
-  }, [availableCourses]);
-
-  const detectedLanguage = useMemo(() => {
-    const detectedLang = detectBrowserLanguage();
-    return detectedLang && nativeLanguages.includes(detectedLang)
-      ? detectedLang
-      : null;
-  }, [nativeLanguages]);
-
-  useEffect(() => {
-    if (selectionState.stage !== "selectingNative") return;
-
-    if (detectedLanguage) {
-      setSelectionState({
-        stage: "selectingTarget",
-        nativeLanguage: detectedLanguage,
-      });
-    }
-  }, [selectionState.stage, detectedLanguage]);
 
   const targetLanguages =
     selectionState.stage === "selectingNative"
@@ -172,139 +151,44 @@ export function CoursePicker({
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -20 }}
-              className="w-full max-w-4xl gap-4 flex flex-col items-center"
+              className="course-picker"
             >
-              <div className="text-center">
-                <h1
-                  className="text-5xl font-bold mb-4"
-                  style={{ textWrap: "balance" }}
-                >
-                  {t("course-picker-what-s-your-native-language")}
-                </h1>
-                <p className="text-xl text-muted-foreground mb-8">
-                  {t("course-picker-so-we-can-talk-to-you")}
-                </p>
+              <div className="flex flex-col gap-3 text-center">
+                <h1>{t("course-picker-what-s-your-native-language")}</h1>
+                <p>{t("course-picker-so-we-can-talk-to-you")}</p>
               </div>
 
-              <div className="grid grid-cols-2 gap-x-6 gap-y-10 w-full max-w-2xl">
+              <div className="course-options">
                 {nativeLanguages.map((lang) => (
-                  <motion.button
+                  <LanguageTile
                     key={lang}
-                    type="button"
-                    whileHover={{ scale: 1.05 }}
-                    whileTap={{ scale: 0.97 }}
-                    className="flex flex-col items-center gap-1 rounded-2xl p-2 cursor-pointer text-center"
+                    language={lang}
+                    name={LANGUAGES[lang].iSpeak}
+                    variant={nativeLanguageNames[lang]}
                     onClick={() => {
                       setSelectionState({
                         stage: "selectingTarget",
                         nativeLanguage: lang,
                       });
                     }}
-                  >
-                    <LanguageIcon
-                      icon={LANGUAGES[lang].icon}
-                      className="size-32 md:size-40"
-                    />
-                    <span>
-                      <span className="block text-2xl font-bold">
-                        {LANGUAGES[lang].iSpeak}
-                      </span>
-                      <span className="block text-lg text-muted-foreground">
-                        {nativeLanguageNames[lang]}
-                      </span>
-                    </span>
-                  </motion.button>
+                  />
                 ))}
               </div>
             </motion.div>
           ) : selectionState.stage === "selectingTarget" ? (
             <div
               key="target-selection"
-              className="w-full max-w-4xl gap-4 flex flex-col items-center gap-8"
+              className="course-picker"
             >
-              <div className="text-center">
-                <h1
-                  className="text-5xl font-bold mb-4 mt-16"
-                  style={{ textWrap: "balance" }}
-                >
-                  <span className="highlight animate-fade-in">
-                    {purpose === "AnkiDeck"
-                      ? t(
-                          "course-picker-what-language-would-you-like-an-anki-deck-for",
-                        )
-                      : t(
-                          "course-picker-view-what-language-will-you-speak-next",
-                        )}
-                  </span>
-                </h1>
-              </div>
-
-              {showResumeButton && currentTargetLanguage && onResume && (
-                <>
-                  <Card
-                    className="w-full max-w-md flex-row items-center gap-4 p-5 cursor-pointer transition-shadow hover:shadow-xl"
-                    onClick={onResume}
-                    animate
-                  >
-                    <LanguageIcon
-                      icon={LANGUAGES[currentTargetLanguage].icon}
-                      className="size-14"
-                    />
-                    <div className="text-left">
-                      <h3 className="text-xl md:text-2xl font-bold">
-                        {t("onboarding-resume-course", {
-                          language: String(
-                            get_language_name(currentTargetLanguage).full,
-                          ),
-                        })}
-                      </h3>
-                      <p className="text-sm text-muted-foreground">
-                        {t("course-picker-continue-where-you-left-off")}
-                      </p>
-                    </div>
-                    <ArrowRight className="h-6 w-6 ml-auto" />
-                  </Card>
-                  <SectionDivider
-                    label={t("course-picker-or-choose-a-different-language")}
-                  />
-                </>
-              )}
-
-              {(
-                [
-                  ["stable", null],
-                  ["beta", t("course-picker-beta-languages")],
-                  ["alpha", t("course-picker-alpha-languages")],
-                ] as const
-              ).map(([status, label]) => {
-                const languages = targetLanguages.filter(
-                  (lang) => LANGUAGES[lang].status === status,
-                );
-                if (languages.length === 0) return null;
-                return (
-                  <Fragment key={status}>
-                    {label && <SectionDivider label={label} />}
-                    <div className="grid md:grid-cols-3 grid-cols-2 gap-x-6 gap-y-10 w-full">
-                      {languages.map((lang) => (
-                        <LanguageTile
-                          key={lang}
-                          language={lang}
-                          onClick={() =>
-                            handleTargetLanguageSelected(
-                              selectionState.nativeLanguage,
-                              lang,
-                            )
-                          }
-                        />
-                      ))}
-                    </div>
-                  </Fragment>
-                );
-              })}
+              <h1>
+                {purpose === "AnkiDeck"
+                  ? t("course-picker-what-language-would-you-like-an-anki-deck-for")
+                  : t("course-picker-view-what-language-will-you-speak-next")}
+              </h1>
 
               {/* Native language selector */}
-              <div className="flex items-center justify-center gap-2 mb-6">
-                <span className="text-lg text-muted-foreground animate-fade-in">
+              <div className="flex flex-wrap items-center justify-center gap-2">
+                <span className="text-sm font-semibold">
                   {t("course-picker-native-language")}
                 </span>
                 <Popover open={comboboxOpen} onOpenChange={setComboboxOpen}>
@@ -312,9 +196,9 @@ export function CoursePicker({
                     <Button
                       variant="outline"
                       role="combobox"
+                      aria-label={t("course-picker-native-language")}
                       aria-expanded={comboboxOpen}
-                      className="w-[180px] justify-between animate-fade-in"
-                      animate
+                      className="rounded-full bg-card/70 px-4 gap-2"
                     >
                       <>
                         <LanguageIcon
@@ -326,7 +210,7 @@ export function CoursePicker({
                       <ChevronsUpDown className="ml-2 h-4 w-4 shrink-0 opacity-50" />
                     </Button>
                   </PopoverTrigger>
-                  <PopoverContent className="w-[180px] p-0">
+                  <PopoverContent className="w-56 p-0">
                     <Command>
                       <CommandInput
                         placeholder={t("course-picker-search-language")}
@@ -370,13 +254,73 @@ export function CoursePicker({
                 </Popover>
               </div>
 
-              <div className="text-center mb-12">
-                <p className="text-xl text-muted-foreground/70">
-                  {t(
-                    "course-picker-yap-town-is-great-for-beginner-and-intermediate-students",
-                  )}
-                </p>
-              </div>
+              {showResumeButton && currentTargetLanguage && onResume && (
+                <>
+                  <button
+                    type="button"
+                    className="course-option flex w-full max-w-lg items-center gap-4 p-5"
+                    onClick={onResume}
+                  >
+                    <LanguageIcon
+                      icon={LANGUAGES[currentTargetLanguage].icon}
+                      className="size-14"
+                    />
+                    <span className="text-left">
+                      <span className="block text-xl font-bold">
+                        {t("onboarding-resume-course", {
+                          language: String(
+                            get_language_name(currentTargetLanguage).full,
+                          ),
+                        })}
+                      </span>
+                      <span className="text-sm text-muted-foreground">
+                        {t("course-picker-continue-where-you-left-off")}
+                      </span>
+                    </span>
+                    <ArrowRight className="h-6 w-6 ml-auto" />
+                  </button>
+                  <SectionDivider
+                    label={t("course-picker-or-choose-a-different-language")}
+                  />
+                </>
+              )}
+
+              {(
+                [
+                  ["stable", null],
+                  ["beta", t("course-picker-beta-languages")],
+                  ["alpha", t("course-picker-alpha-languages")],
+                ] as const
+              ).map(([status, label]) => {
+                const languages = targetLanguages.filter(
+                  (lang) => LANGUAGES[lang].status === status,
+                );
+                if (languages.length === 0) return null;
+                return (
+                  <section key={status} className="flex w-full flex-col gap-4">
+                    {label && <SectionDivider label={label} />}
+                    <div className="course-options">
+                      {languages.map((lang) => (
+                        <LanguageTile
+                          key={lang}
+                          language={lang}
+                          {...get_language_name(lang)}
+                          onClick={() =>
+                            handleTargetLanguageSelected(
+                              selectionState.nativeLanguage,
+                              lang,
+                            )
+                          }
+                        />
+                      ))}
+                    </div>
+                  </section>
+                );
+              })}
+
+              <p className="text-center text-sm text-balance">
+                {t("course-picker-yap-town-is-great-for-beginner-and-intermediate-students")}
+              </p>
             </div>
           ) : selectionState.stage === "onboarding" ? (
             <OnboardingFlow
@@ -408,42 +352,41 @@ export function CoursePicker({
 
 function LanguageTile({
   language,
+  name,
+  variant,
   onClick,
 }: {
   language: Language;
+  name: string;
+  variant?: string | null;
   onClick: () => void;
 }) {
-  const { name, variant } = get_language_name(language);
   return (
-    <motion.button
+    <button
       type="button"
-      whileHover={{ scale: 1.05 }}
-      whileTap={{ scale: 0.97 }}
-      className="flex flex-col items-center gap-1 rounded-2xl p-2 cursor-pointer text-center"
+      className="course-option group flex flex-col items-center gap-2 px-2 py-4 text-center md:py-5"
       onClick={onClick}
     >
       <LanguageIcon
         icon={LANGUAGES[language].icon}
-        className="size-32 md:size-40"
+        className="size-20 motion-safe:transition-transform motion-safe:group-hover:-rotate-6 sm:size-24 lg:size-28"
       />
-      <span>
-        <span className="block text-2xl md:text-3xl font-bold">{name}</span>
-        {variant && (
-          <span className="block text-base md:text-lg text-muted-foreground">
-            {variant}
-          </span>
-        )}
+      <span className="flex min-h-11 flex-col justify-center gap-0.5">
+        <span className="font-heading text-lg leading-tight font-extrabold md:text-xl">
+          {name}
+        </span>
+        {variant && <span className="text-sm leading-tight opacity-80">{variant}</span>}
       </span>
-    </motion.button>
+    </button>
   );
 }
 
 function SectionDivider({ label }: { label: string }) {
   return (
-    <div className="w-full max-w-md flex items-center gap-3 text-xs uppercase tracking-wider text-muted-foreground">
-      <span className="flex-1 border-t" />
+    <h2 className="flex w-full items-center gap-4 text-xs font-bold tracking-widest uppercase">
+      <span className="flex-1 border-t border-current/25" />
       {label}
-      <span className="flex-1 border-t" />
-    </div>
+      <span className="flex-1 border-t border-current/25" />
+    </h2>
   );
 }
