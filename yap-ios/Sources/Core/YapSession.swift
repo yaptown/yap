@@ -102,7 +102,7 @@ struct CurriculumDraft: Equatable { let selection: SentenceListSelection? }
                 listeners.append(weapon.subscribe_to_stream(stream_id: stream) { [weak self] in self?.recompute() })
             }
             weapon.request_streams()
-            for stream in event_streams() { try await weapon.load_from_local_storage(stream_id: stream) }
+            for stream in event_streams() { try await weapon.load_from_opfs(stream_id: stream) }
             guard active else { return }
             recompute()
             syncSoon()
