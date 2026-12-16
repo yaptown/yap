@@ -43,3 +43,16 @@ const { title, description, courseSlug } = Astro.props;
     </div>
   </body>
 </html>
+<style is:global>
+  .dark {
+    --muted-foreground: oklch(0.81 0.0206 328.6);
+  }
+  .dark .prose-invert {
+    --tw-prose-invert-body: oklch(93% 0.006 258.338);
+    --tw-prose-invert-lead: oklch(82% 0.014 261.325);
+    --tw-prose-invert-captions: oklch(80% 0.014 261.325);
+    --tw-prose-invert-counters: oklch(80% 0.014 261.325);
+    --tw-prose-invert-bullets: oklch(65% 0.02 256.802);
+    --tw-prose-invert-pre-code: oklch(93% 0.006 258.338);
+  }
+</style>
