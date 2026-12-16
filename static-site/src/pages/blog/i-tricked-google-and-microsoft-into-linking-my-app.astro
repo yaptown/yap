@@ -10,13 +10,16 @@ import Author from '../../components/Author.astro';
     <h1 class="text-3xl font-bold mb-2">I tricked Google and Microsoft into linking my app</h1>
     <p class="text-sm text-muted-foreground mb-8">December 15, 2026</p>
     <p>
-      <a href="https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/">Microsoft's Edge blog</a> used to, and <a href="https://developer.chrome.com/blog/install-element-ot">Chrome's developer blog</a> still does, link to me! <a href="https://news.ycombinator.com/item?id=50871783">This comment from a bystander on HN</a> explains the trick (and also alerted Microsoft to their mistake).
-    </p>
-    <p>
       Our story begins with a new feature being added to HTML, the “Install Element”. The details aren’t super important, but it’s relevant to developers of Progressive Web Apps. A few months ago, <a href="https://developer.chrome.com/blog/install-element-ot">Chrome's developer blog got a post about this element</a>. As I was reading it, I noticed that it (accidentally?) linked to a dummy url they used as an example, <code>awesome-app.com</code>. Confused, I tapped it, and saw that it led nowhere. With my heart racing, I ran over to my laptop, opened Cloudflare domains, and checked whether it was available. Soon, it was mine, and I immediately set up a redirect to my language-learning app <a href="https://yap.town">yap.town</a>. And this is how Google ended up linking to my site in their official blog!
     </p>
     <p>
-      Google has not seemed to notice. However, when Microsoft was announcing the same feature previously announced by Chrome, they (or their agent) just copied the exact example Chrome used. Meaning their site <em>also</em> inadvertently linked to me.
+      Google has not seemed to notice. However, when <a href="https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/">Microsoft was announcing the same feature</a> previously announced by Chrome, they (or their agent) just copied the exact example Chrome used. Meaning their site <em>also</em> inadvertently linked to me.
+    </p>
+    <p>
+      I have no idea if this led to any SEO benefit for my site. Honestly, it was just more of a joke to myself. But I think it was pretty funny. Let that be a lesson: never link to any unclaimed domains!
+    </p>
+    <p>
+      <a href="https://news.ycombinator.com/item?id=50871783">This comment from a bystander on HN</a> explains the trick (and also alerted Microsoft to their mistake).
     </p>
   </article>
   <Author />
