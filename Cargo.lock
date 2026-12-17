@@ -2349,8 +2349,8 @@ dependencies = [
 
 [[package]]
 name = "g2p"
-version = "0.9.0"
-source = "git+https://github.com/anchpop/g2p?rev=77023b4365cc48ad5a49a65826cf4e1c802ff21c#77023b4365cc48ad5a49a65826cf4e1c802ff21c"
+version = "0.10.0"
+source = "git+https://github.com/anchpop/g2p?rev=0034608e6ceb743b594696b58be702901edbf2bb#0034608e6ceb743b594696b58be702901edbf2bb"
 dependencies = [
  "cmake",
  "dirs",
@@ -2358,6 +2358,7 @@ dependencies = [
  "jpreprocess",
  "jpreprocess-core",
  "jpreprocess-dictionary",
+ "jpreprocess-njd",
  "libc",
  "serde",
  "serde_json",
@@ -2370,8 +2371,8 @@ dependencies = [
 
 [[package]]
 name = "g2p-types"
-version = "0.5.0"
-source = "git+https://github.com/anchpop/g2p?rev=77023b4365cc48ad5a49a65826cf4e1c802ff21c#77023b4365cc48ad5a49a65826cf4e1c802ff21c"
+version = "0.5.1"
+source = "git+https://github.com/anchpop/g2p?rev=0034608e6ceb743b594696b58be702901edbf2bb#0034608e6ceb743b594696b58be702901edbf2bb"
 dependencies = [
  "serde",
  "unicode-normalization",
@@ -3796,7 +3797,7 @@ checksum = "09edd9e8b54e49e587e4f6295a7d29c3ea94d469cb40ab8ca70b288248a81db2"
 [[package]]
 name = "lexide"
 version = "0.5.0"
-source = "git+https://github.com/anchpop/lexide.git?rev=ad735b473a5d81029bf474a5e3a15c2a4b353bce#ad735b473a5d81029bf474a5e3a15c2a4b353bce"
+source = "git+https://github.com/anchpop/lexide.git?rev=d219e686b4384a644b6c5390d7012df0a2f672d2#d219e686b4384a644b6c5390d7012df0a2f672d2"
 dependencies = [
  "anyhow",
  "async-stream",
@@ -3823,7 +3824,7 @@ dependencies = [
 [[package]]
 name = "lexide-types"
 version = "0.1.1"
-source = "git+https://github.com/anchpop/lexide.git?rev=ad735b473a5d81029bf474a5e3a15c2a4b353bce#ad735b473a5d81029bf474a5e3a15c2a4b353bce"
+source = "git+https://github.com/anchpop/lexide.git?rev=d219e686b4384a644b6c5390d7012df0a2f672d2#d219e686b4384a644b6c5390d7012df0a2f672d2"
 dependencies = [
  "serde",
  "serde_plain",
