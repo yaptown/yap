@@ -76,7 +76,7 @@ abort-signal = "0.1.0"
 # the renderer, not an assertion that a deployed model used identical labels;
 # corpus response keys separate actual WAV content and exact target sequences.
 # Needs cmake + a C compiler to build the embedded espeak fork.
-g2p = { git = "https://github.com/anchpop/g2p", rev = "0034608e6ceb743b594696b58be702901edbf2bb" }
+g2p = { git = "https://github.com/anchpop/g2p", rev = "be594c303c0e0cc626a9d26613349fbebafb136c" }
 xxhash-rust = { version = "0.8.15", features = ["xxh3", "const_xxh3"] }
 indexmap = { version = "2" }
 chrono = "0.4.44"
@@ -91,8 +91,8 @@ wasm-logger = "0.2.0"
 unicode-normalization = "0.1.25"
 # Shared browser/native named locks.
 weblocks = { git = "https://github.com/anchpop/weblocks", rev = "b4e7db5af829e357ab67407609e1fb896ee30cde" }
-lexide = { git = "https://github.com/anchpop/lexide.git", rev = "8b414e5cb3c88992811b6458b74c1b6b28ce9cd8", default-features = false }
-lexide-types = { git = "https://github.com/anchpop/lexide.git", rev = "8b414e5cb3c88992811b6458b74c1b6b28ce9cd8" }
+lexide = { git = "https://github.com/anchpop/lexide.git", rev = "680bf3edc5204d9fba8f8289d205b3403d4ef761", default-features = false }
+lexide-types = { git = "https://github.com/anchpop/lexide.git", rev = "680bf3edc5204d9fba8f8289d205b3403d4ef761" }
 indicatif = "0.18"
 
 [workspace.dependencies.rkyv]

@@ -277,7 +277,8 @@ fn sentence_phonemes(
         readings: &readings,
         words: &words,
     };
-    let phonemized = phonemize_with_hints(g2p_language, text, &hints).map_err(refusal)?;
+    let phonemized = phonemize_with_hints(g2p_language, text, &hints, &gram_spans, &word_breaks)
+        .map_err(refusal)?;
     split_by_gram(&phonemized, &gram_spans, &word_breaks)
         .ok_or_else(|| "g2p gave no phoneme spans".into())
 }
@@ -289,10 +290,22 @@ fn phonemize_with_hints(
     language: g2p::Language,
     text: &str,
     hints: &g2p::Hints<'_>,
+    grams: &[(usize, usize)],
+    word_breaks: &[usize],
 ) -> Result<g2p::Phonemized, g2p::Error> {
-    match g2p::phonemize_with(language, text, hints) {
+    // Match split_by_gram's ownership test on original phone starts. An
+    // eSpeak word can cover several grams (sweet-talk); once t+t has been
+    // normalized to tː, the source of the second t is no longer recoverable.
+    let cuts: Vec<_> = grams
+        .iter()
+        .map(|&(_, end)| end)
+        .chain(word_breaks.iter().copied())
+        .collect();
+    let phonemize =
+        |hints: &g2p::Hints<'_>| g2p::phonemize_with_boundaries(language, text, hints, &cuts);
+    match phonemize(hints) {
         Err(g2p::Error::Unlabelable(code)) if code.starts_with("reading_not_a_word:") => {
-            let ordinary = g2p::phonemize(language, text)?;
+            let ordinary = phonemize(&g2p::Hints::default())?;
             let phones = tokens(&ordinary);
             let matches = hints.readings.iter().all(|reading| {
                 phones
@@ -448,7 +461,7 @@ mod tests {
                 words: &[],
             };
             assert_eq!(
-                phonemize_with_hints(g2p::Language::Russian, text, &hints).is_ok(),
+                phonemize_with_hints(g2p::Language::Russian, text, &hints, &[], &[]).is_ok(),
                 valid
             );
         }
@@ -499,10 +512,31 @@ mod tests {
             spans.push((start, cursor));
             breaks.extend(gram.match_indices(' ').map(|(i, _)| start + i + 1));
         }
-        let phonemized = g2p::phonemize(language, text).unwrap();
+        let phonemized =
+            phonemize_with_hints(language, text, &g2p::Hints::default(), &spans, &breaks).unwrap();
         let sequences = split_by_gram(&phonemized, &spans, &breaks).unwrap();
         assert_joins(&phonemized, &sequences);
         sequences
+    }
+
+    #[test]
+    fn preserve_both_sides_of_a_repeated_consonant_between_grams() {
+        for (language, left, right, phone) in [
+            (g2p::Language::English, "sweet", "talk", "t"),
+            (g2p::Language::English, "cluck", "cluck", "k"),
+            (g2p::Language::French, "Aime", "moi", "m"),
+            (g2p::Language::Russian, "рок", "клуб", "k"),
+        ] {
+            let text = format!("{left}-{right}");
+            let seq = split(language, &text, &[left, "-", right]);
+            assert_eq!(seq[0].split_whitespace().last(), Some(phone), "{seq:?}");
+            assert!(seq[1].is_empty(), "{seq:?}");
+            assert_eq!(seq[2].split_whitespace().next(), Some(phone), "{seq:?}");
+        }
+        let phrase = split(g2p::Language::English, "with the", &["with the"]);
+        assert!(phrase[0].contains("ð # ð"), "{phrase:?}");
+        let one = split(g2p::Language::English, "sweet-talk", &["sweet-talk"]);
+        assert!(one[0].split_whitespace().any(|p| p == "tː"), "{one:?}");
     }
 
     #[test]
@@ -515,7 +549,6 @@ mod tests {
         assert_eq!(french[0], "s");
         assert_eq!(french[4], "", "punctuation is silent");
         assert!(french.iter().any(|s| s.contains('ˈ')), "{french:?}");
-        // A geminate across the boundary goes to the first gram.
         let english = split(
             g2p::Language::English,
             "I'm with them.",
