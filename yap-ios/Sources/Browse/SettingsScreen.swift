@@ -41,7 +41,7 @@ struct SettingsScreen: View {
                         Divider()
                         Link(destination: URL(string: "https://yap.town/terms")!) { SettingsRow(L("common-terms")) { Image(systemName: "arrow.up.right") } }
                         Divider()
-                        Link(destination: URL(string: "https://yap.town/about")!) { SettingsRow(L("common-credits")) { Image(systemName: "arrow.up.right") } }
+                        NavigationLink { AboutView(initialSection: .credits) } label: { SettingsRow(L("common-credits")) { Image(systemName: "chevron.right") } }
                     }
                     if let sync, let weapon = session.weapon { diagnostics(sync, deviceId: weapon.device_id) }
                 }.padding(20).frame(maxWidth: .readableColumn).frame(maxWidth: .infinity)

@@ -6,6 +6,10 @@ struct CoursePickerView: View {
     let session: YapSession
     var onSelected: () -> Void = {}
     @State private var native: Language = .English
+    @State private var showAbout = false
+    @Environment(\.dynamicTypeSize) private var typeSize
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    private var showWelcome: Bool { !session.choosingCourse && auth.userId == nil }
     private var courses: [Course] { get_available_courses() }
     private var natives: [Language] { Array(Set(courses.map(\.native_language))).sorted { String(describing: $0) < String(describing: $1) } }
     private var onboarded: [Language] {
@@ -25,33 +29,62 @@ struct CoursePickerView: View {
                     session.onboardingCourse = nil; onSelected()
                 }.id(course)
             } else {
-                ScrollView {
-                    VStack(spacing: 32) {
-                        Text(L("course-picker-view-what-language-will-you-speak-next")).font(.largeTitle.bold()).multilineTextAlignment(.center)
-                        if let current { resumeCard(current); divider(L("course-picker-or-choose-a-different-language")) }
-                        ForEach([CourseMaturity.Stable, .Beta, .Alpha], id: \.self) { maturity in
-                            let section = targets.filter { get_language_metadata(language: $0.target_language).status == maturity }
-                            if !section.isEmpty {
-                                if maturity != .Stable { divider(maturity == .Beta ? L("course-picker-beta-languages") : L("course-picker-alpha-languages")) }
-                                LazyVGrid(columns: [GridItem(.flexible(), spacing: 16, alignment: .top), GridItem(.flexible(), spacing: 16, alignment: .top)], spacing: 32) {
-                                    ForEach(section, id: \.self, content: tile)
+                ScrollViewReader { reader in
+                    ScrollView {
+                        VStack(spacing: 24) {
+                            if showWelcome {
+                                WelcomeView { startLearning(reader) }
+                                Divider()
+                            }
+                            VStack(spacing: 14) {
+                                Text(L("course-picker-view-what-language-will-you-speak-next"))
+                                    .font(.system(.largeTitle, design: .rounded, weight: .black))
+                                    .multilineTextAlignment(.center).accessibilityAddTraits(.isHeader)
+                                nativePicker
+                            }.id("courses")
+                            if let current {
+                                resumeCard(current)
+                                divider(L("course-picker-or-choose-a-different-language"))
+                            }
+                            ForEach([CourseMaturity.Stable, .Beta, .Alpha], id: \.self) { maturity in
+                                let section = targets.filter { get_language_metadata(language: $0.target_language).status == maturity }
+                                if !section.isEmpty {
+                                    VStack(spacing: 16) {
+                                        if maturity != .Stable {
+                                            divider(maturity == .Beta ? L("course-picker-beta-languages") : L("course-picker-alpha-languages"))
+                                        }
+                                        LazyVGrid(columns: [GridItem(.adaptive(minimum: typeSize.isAccessibilitySize ? 280 : 132), spacing: 12)], spacing: 12) {
+                                            ForEach(section, id: \.self, content: tile)
+                                        }
+                                    }
                                 }
                             }
+                            Text(L("course-picker-yap-town-is-great-for-beginner-and-intermediate-students"))
+                                .font(.subheadline).foregroundStyle(Color.yapMuted).multilineTextAlignment(.center)
+                        }.padding(16).frame(maxWidth: 768).frame(maxWidth: .infinity)
+                    }
+                    #if DEBUG
+                    .onChange(of: DebugHarness.shared.commandID) { _, _ in
+                        switch DebugHarness.shared.command {
+                        case "start-learning": startLearning(reader)
+                        case "about": showAbout = true
+                        default: break
                         }
-                        HStack {
-                            Text(L("course-picker-native-language")).foregroundStyle(Color.yapMuted)
-                            Picker(L("course-picker-view-native-language"), selection: $native) {
-                                ForEach(natives, id: \.self) { language in Text(get_language_metadata(language: language).native_name).tag(language) }
-                            }.pickerStyle(.menu)
-                        }
-                        Text(L("course-picker-yap-town-is-great-for-beginner-and-intermediate-students"))
-                            .font(.subheadline).foregroundStyle(Color.yapMuted).multilineTextAlignment(.center)
-                    }.padding(20).frame(maxWidth: .readableColumn).frame(maxWidth: .infinity)
-                }.navigationTitle(L("course-picker-view-choose-a-course")).navigationBarTitleDisplayMode(.inline)
+                    }
+                    #endif
+                }
+                .navigationTitle(showWelcome ? "Yap.Town" : L("course-picker-view-choose-a-course"))
+                .navigationBarTitleDisplayMode(.inline)
+                .navigationDestination(isPresented: $showAbout) { AboutView() }
             }
         }
         .containerBackground(.clear, for: .navigation)
         .toolbar {
+            ToolbarItem(placement: .topBarLeading) {
+                if showWelcome && session.onboardingCourse == nil {
+                    Button(L("common-about")) { showAbout = true }
+                }
+            }
             ToolbarItem(placement: .topBarTrailing) {
                 if auth.userId == nil && !session.choosingCourse {
                     Button(account_copy().sign_in_action) { authSheet.present(tab: .signIn) }
@@ -71,14 +104,45 @@ struct CoursePickerView: View {
         }
         #endif
     }
+    private func startLearning(_ reader: ScrollViewProxy) {
+        withAnimation(reduceMotion ? nil : .easeInOut) { reader.scrollTo("courses", anchor: .top) }
+    }
+
+    private var nativePicker: some View {
+        HStack(spacing: 8) {
+            Text(L("course-picker-native-language")).font(.subheadline.bold())
+            Picker(L("course-picker-view-native-language"), selection: $native) {
+                ForEach(natives, id: \.self) { language in
+                    let metadata = get_language_metadata(language: language)
+                    Text(metadata.native_name).tag(language)
+                }
+            }
+            .pickerStyle(.menu).padding(.horizontal, 4)
+            .background(Tokens.palette.card.color.opacity(0.75), in: Capsule())
+        }
+    }
+
     private func tile(_ course: Course) -> some View {
         let name = get_language_name(language: course.target_language)
         return Button { select(course) } label: {
-            VStack(spacing: 2) {
-                icon(course, size: 144)
-                Text(name.name).font(.title2.bold()).foregroundStyle(Color.yapText)
-                if let variant = name.variant { Text(variant).font(.subheadline).foregroundStyle(Color.yapMuted) }
-            }.frame(maxWidth: .infinity).contentShape(Rectangle())
+            VStack(spacing: 8) {
+                icon(course, size: 84)
+                VStack(spacing: 2) {
+                    Text(name.name).font(.headline.bold()).foregroundStyle(Color.yapText)
+                    if let variant = name.variant {
+                        Text(variant).font(.subheadline).foregroundStyle(Color.yapMuted)
+                    }
+                }.frame(minHeight: 44)
+            }
+            .multilineTextAlignment(.center).padding(.horizontal, 6).padding(.vertical, 14)
+            .frame(maxWidth: .infinity)
+            .background {
+                RoundedRectangle(cornerRadius: 20)
+                    .fill(Tokens.palette.card.color.opacity(0.75))
+                    .shadow(color: Color.yapText.opacity(0.08), radius: 0, y: 3)
+            }
+            .overlay(RoundedRectangle(cornerRadius: 20).strokeBorder(Color.yapText.opacity(0.14)))
+            .contentShape(RoundedRectangle(cornerRadius: 20))
         }.buttonStyle(.plain)
     }
     private func resumeCard(_ course: Course) -> some View {
@@ -102,7 +166,7 @@ struct CoursePickerView: View {
     private func divider(_ label: String) -> some View {
         HStack(spacing: 12) {
             VStack { Divider() }
-            Text(label.uppercased()).font(.caption.weight(.semibold)).tracking(1).foregroundStyle(Color.yapMuted).fixedSize()
+            Text(label.uppercased()).font(.caption.weight(.semibold)).tracking(1).foregroundStyle(Color.yapMuted).multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true).layoutPriority(1)
             VStack { Divider() }
         }
     }

@@ -24,7 +24,8 @@ import {
   registerPasskeyCeremony,
   signInWithPasskeyModal,
 } from "@/auth/passkey";
-import { KeyRound } from "lucide-react";
+import { ArrowRight, KeyRound } from "lucide-react";
+import balloon from "@/assets/balloon.svg";
 import type { Session } from "@supabase/supabase-js";
 
 interface AuthDialogProps {
@@ -220,7 +221,7 @@ export function AuthDialog({
   return (
     <Dialog open={open} onOpenChange={handleOpenChange}>
       <DialogContent
-        className="sm:max-w-md translate-y-[-80%] sm:translate-y-[-50%]"
+        className="max-h-[calc(100dvh-2rem)] gap-5 overflow-y-auto overscroll-contain rounded-3xl p-5 sm:max-w-md sm:p-7 [&_[data-slot=common-close]]:top-3 [&_[data-slot=common-close]]:right-3 [&_[data-slot=common-close]]:p-2"
         onPointerDownOutside={(e) => e.preventDefault()}
         onInteractOutside={(e) => e.preventDefault()}
         onOpenAutoFocus={(e) => {
@@ -234,29 +235,32 @@ export function AuthDialog({
       >
         {passkeyOffer ? (
           <>
-            <DialogHeader>
-              <DialogTitle>
+            <DialogHeader className="items-center sm:text-center">
+              <KeyRound aria-hidden className="size-9 text-primary" />
+              <DialogTitle className="text-2xl font-extrabold text-balance">
                 {t("auth-dialog-skip-the-password-next-time")}
               </DialogTitle>
-              <DialogDescription>
+              <DialogDescription className="text-balance">
                 {t("auth-dialog-set-up-a-passkey-to-sign-in-with-your")}
               </DialogDescription>
             </DialogHeader>
-            <div className="space-y-4">
-              {error && <p className="text-sm text-negative">{error}</p>}
+            <div className="flex flex-col gap-2">
+              {error && (
+                <p role="alert" className="text-sm text-negative">
+                  {error}
+                </p>
+              )}
               <Button
-                className="w-full"
+                className="h-11"
                 disabled={loading}
                 onClick={handleCreatePasskey}
               >
-                <KeyRound className="mr-2 h-4 w-4" />
                 {loading
                   ? t("auth-dialog-working")
                   : t("auth-dialog-set-up-a-passkey")}
               </Button>
               <Button
                 variant="ghost"
-                className="w-full"
                 disabled={loading}
                 onClick={handleDeclinePasskey}
               >
@@ -266,118 +270,130 @@ export function AuthDialog({
           </>
         ) : (
           <>
-            <DialogHeader>
-              <DialogTitle>{copy.dialog_title}</DialogTitle>
-              <DialogDescription>{copy.dialog_description}</DialogDescription>
+            <DialogHeader className="items-center sm:text-center">
+              <img
+                src={balloon}
+                alt=""
+                width={136}
+                height={83}
+                className="h-20 w-auto [@media(max-height:700px)]:h-12"
+              />
+              <DialogTitle className="text-[clamp(1.35rem,6vw,1.8rem)] leading-tight font-black tracking-tight text-balance">
+                {copy.dialog_title}
+              </DialogTitle>
+              <DialogDescription className="max-w-xs text-balance">
+                {copy.dialog_description}
+              </DialogDescription>
             </DialogHeader>
             <Tabs
               value={view}
               onValueChange={(v) => onViewChange(v as "signin" | "signup")}
-              className="w-full"
+              className="min-w-0 gap-5"
             >
-              <TabsList className="grid w-full grid-cols-2">
-                <TabsTrigger value="signin">{copy.sign_in_tab}</TabsTrigger>
-                <TabsTrigger value="signup">{copy.sign_up_tab}</TabsTrigger>
+              <TabsList className="grid h-11 w-full grid-cols-2 rounded-xl p-1">
+                <TabsTrigger className="rounded-lg font-bold" value="signin">
+                  {copy.sign_in_tab}
+                </TabsTrigger>
+                <TabsTrigger className="rounded-lg font-bold" value="signup">
+                  {copy.sign_up_tab}
+                </TabsTrigger>
               </TabsList>
-              <TabsContent value="signin">
-                <form onSubmit={handleSignIn} className="space-y-4">
-                  <div className="space-y-2">
-                    <Label htmlFor="signin-email">{copy.email_label}</Label>
-                    <Input
-                      id="signin-email"
-                      type="email"
-                      ref={signinEmailRef}
-                      autoComplete="username webauthn"
-                      value={email}
-                      onChange={(e) => setEmail(e.target.value)}
-                      required
-                      disabled={loading}
-                    />
-                  </div>
-                  <div className="space-y-2">
-                    <Label htmlFor="signin-password">
-                      {copy.password_label}
-                    </Label>
-                    <Input
-                      id="signin-password"
-                      type="password"
-                      autoComplete="current-password"
-                      value={password}
-                      onChange={(e) => setPassword(e.target.value)}
-                      required
-                      disabled={loading}
-                    />
-                  </div>
-                  {error && <p className="text-sm text-negative">{error}</p>}
-                  <Button type="submit" className="w-full" disabled={loading}>
-                    {loading ? copy.signing_in_button : copy.sign_in_button}
-                  </Button>
-                  {browserSupportsWebAuthn() && (
-                    <>
-                      <div className="flex items-center gap-3">
-                        <div className="h-px flex-1 bg-border" />
-                        <span className="text-xs text-muted-foreground">
-                          {t("auth-dialog-or")}
-                        </span>
-                        <div className="h-px flex-1 bg-border" />
-                      </div>
-                      <Button
-                        type="button"
-                        variant="outline"
-                        className="w-full"
-                        disabled={loading}
-                        onClick={handlePasskeySignIn}
-                      >
-                        <KeyRound className="mr-2 h-4 w-4" />
-                        {t("auth-dialog-sign-in-with-a-passkey")}
-                      </Button>
-                    </>
-                  )}
-                  <div className="text-center">
-                    <Link
-                      to="/forgot-password"
-                      onClick={() => handleOpenChange(false)}
-                      className="text-sm text-muted-foreground hover:text-foreground underline"
+              {(["signin", "signup"] as const).map((mode) => {
+                const signingIn = mode === "signin";
+                const submitLabel = signingIn
+                  ? copy.sign_in_button
+                  : copy.sign_up_button;
+                const pendingLabel = signingIn
+                  ? copy.signing_in_button
+                  : copy.signing_up_button;
+                return (
+                  <TabsContent key={mode} value={mode}>
+                    <form
+                      onSubmit={signingIn ? handleSignIn : handleSignUp}
+                      className="flex flex-col gap-4"
                     >
-                      {copy.forgot_password}
-                    </Link>
-                  </div>
-                </form>
-              </TabsContent>
-              <TabsContent value="signup">
-                <form onSubmit={handleSignUp} className="space-y-4">
-                  <div className="space-y-2">
-                    <Label htmlFor="signup-email">{copy.email_label}</Label>
-                    <Input
-                      id="signup-email"
-                      type="email"
-                      autoComplete="email"
-                      value={email}
-                      onChange={(e) => setEmail(e.target.value)}
-                      required
-                      disabled={loading}
-                    />
-                  </div>
-                  <div className="space-y-2">
-                    <Label htmlFor="signup-password">
-                      {copy.password_label}
-                    </Label>
-                    <Input
-                      id="signup-password"
-                      type="password"
-                      autoComplete="new-password"
-                      value={password}
-                      onChange={(e) => setPassword(e.target.value)}
-                      required
-                      disabled={loading}
-                    />
-                  </div>
-                  {error && <p className="text-sm text-negative">{error}</p>}
-                  <Button type="submit" className="w-full" disabled={loading}>
-                    {loading ? copy.signing_up_button : copy.sign_up_button}
-                  </Button>
-                </form>
-              </TabsContent>
+                      <div className="flex flex-col gap-2">
+                        <Label htmlFor={`${mode}-email`}>
+                          {copy.email_label}
+                        </Label>
+                        <Input
+                          id={`${mode}-email`}
+                          type="email"
+                          className="h-11 rounded-xl"
+                          ref={signingIn ? signinEmailRef : undefined}
+                          autoComplete={
+                            signingIn ? "username webauthn" : "email"
+                          }
+                          value={email}
+                          onChange={(e) => setEmail(e.target.value)}
+                          required
+                          disabled={loading}
+                        />
+                      </div>
+                      <div className="flex flex-col gap-2">
+                        <div className="flex flex-wrap items-baseline justify-between gap-x-2 gap-y-1">
+                          <Label htmlFor={`${mode}-password`}>
+                            {copy.password_label}
+                          </Label>
+                          {signingIn && (
+                            <Link
+                              to="/forgot-password"
+                              onClick={() => handleOpenChange(false)}
+                              className="text-sm font-medium text-muted-foreground underline underline-offset-4 hover:text-foreground"
+                            >
+                              {copy.forgot_password}
+                            </Link>
+                          )}
+                        </div>
+                        <Input
+                          id={`${mode}-password`}
+                          type="password"
+                          className="h-11 rounded-xl"
+                          autoComplete={
+                            signingIn ? "current-password" : "new-password"
+                          }
+                          value={password}
+                          onChange={(e) => setPassword(e.target.value)}
+                          required
+                          disabled={loading}
+                        />
+                      </div>
+                      {error && (
+                        <p role="alert" className="text-sm text-negative">
+                          {error}
+                        </p>
+                      )}
+                      <Button
+                        type="submit"
+                        className="h-12 rounded-xl text-base font-bold"
+                        disabled={loading}
+                      >
+                        {loading ? pendingLabel : submitLabel}
+                        {!loading && <ArrowRight aria-hidden />}
+                      </Button>
+                      {signingIn && browserSupportsWebAuthn() && (
+                        <>
+                          <div className="flex items-center gap-3 text-xs text-muted-foreground">
+                            <div className="h-px flex-1 bg-border" />
+                            {t("auth-dialog-or")}
+                            <div className="h-px flex-1 bg-border" />
+                          </div>
+                          <Button
+                            type="button"
+                            variant="outline"
+                            className="h-auto min-h-11 rounded-xl font-semibold whitespace-normal"
+                            disabled={loading}
+                            onClick={handlePasskeySignIn}
+                          >
+                            <KeyRound aria-hidden />
+                            {t("auth-dialog-sign-in-with-a-passkey")}
+                          </Button>
+                        </>
+                      )}
+                    </form>
+                  </TabsContent>
+                );
+              })}
             </Tabs>
           </>
         )}

@@ -102,7 +102,7 @@ struct HomeScreen: View {
                             HStack(spacing: 12) {
                                 Link("GitHub", destination: URL(string: "https://github.com/yaptown/yap")!)
                                 Link("Discord", destination: URL(string: "https://discord.gg/mpgqfsH")!)
-                                Link(L("common-about"), destination: URL(string: "https://yap.town/about")!)
+                                NavigationLink(L("common-about")) { AboutView() }
                                 Link(L("common-privacy"), destination: URL(string: "https://yap.town/privacy")!)
                                 Link(L("common-terms"), destination: URL(string: "https://yap.town/terms")!)
                             }
