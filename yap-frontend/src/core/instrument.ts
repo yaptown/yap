@@ -107,6 +107,16 @@ Sentry.init({
       return null;
     }
 
+    // A view transition (react-router's `viewTransition` navigations) that
+    // the browser skips — tab hidden, another transition started, or the
+    // engine just declining to animate — rejects its `ready` promise with
+    // this AbortError. React Router doesn't observe that promise, so some
+    // browsers (e.g. Samsung Internet) report it as unhandled. The
+    // navigation itself still happens; only the animation is dropped.
+    if (message.includes("Transition was skipped")) {
+      return null;
+    }
+
     // Environmental audio-hardware failure surfaced by Howler's internal
     // AudioContext setup (e.g. the OS refuses to open an audio session).
     // Not something our code triggers or can recover from.
