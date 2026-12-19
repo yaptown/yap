@@ -419,19 +419,26 @@ private struct WordsIntoMemory: View {
                     // Ease in: words drift, then get pulled in.
                     let pull = phase < 0.35 ? phase / 0.35 * 0.2 : 0.2 + pow((phase - 0.35) / 0.65, 2) * 0.8
                     let opacity = phase < 0.15 ? phase / 0.15 : phase > 0.85 ? (1 - phase) / 0.15 : 1
-                    let fill = Self.inks[index % Self.inks.count]
-                    Text(word).font(.body.weight(.semibold)).foregroundStyle(Self.ink)
-                        .padding(.horizontal, 12).padding(.vertical, 3)
-                        .background { Capsule().fill(fill).offset(x: 2.5, y: 2) }
-                        .background(fill, in: Capsule())
-                        .overlay { Capsule().strokeBorder(Self.ink, lineWidth: 2) }
-                        .fixedSize()
-                        .scaleEffect(1 - 0.7 * max(0, (phase - 0.35) / 0.65))
+                    let scale = 1 - 0.7 * max(0, (phase - 0.35) / 0.65)
+                    let x = cos(angle) * 130 * (1 - pull)
+                    let y = sin(angle) * 80 * (1 - pull)
+                    chip(word, index: index)
+                        .scaleEffect(scale)
                         .opacity(reduceMotion ? 1 : opacity)
-                        .offset(x: cos(angle) * 130 * (1 - pull), y: sin(angle) * 80 * (1 - pull))
+                        .offset(x: x, y: y)
                 }
             }.frame(maxWidth: .infinity).frame(height: 260)
         }.accessibilityHidden(true)
+    }
+
+    private func chip(_ word: String, index: Int) -> some View {
+        let fill = Self.inks[index % Self.inks.count]
+        return Text(word).font(.body.weight(.semibold)).foregroundStyle(Self.ink)
+            .padding(.horizontal, 12).padding(.vertical, 3)
+            .background { Capsule().fill(fill).offset(x: 2.5, y: 2) }
+            .background(fill, in: Capsule())
+            .overlay { Capsule().strokeBorder(Self.ink, lineWidth: 2) }
+            .fixedSize()
     }
 }
 

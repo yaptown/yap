@@ -1,4 +1,8 @@
 use crate::Result;
+use language_utils::language_pack::{
+    LANGUAGE_DATA_CHUNK_SIZE, PackPart, course_from_directory_slug, language_data_chunk_count,
+    language_data_chunk_len, pack_chunk_key, parse_hash_metadata,
+};
 use std::{
     collections::HashMap,
     fs::{self, File},
@@ -29,29 +33,34 @@ pub struct PackServer {
 struct Object {
     part: &'static str,
     path: PathBuf,
-    size: u64,
+    start: u64,
+    length: usize,
 }
 
 impl PackServer {
     pub fn start(packs: &Path) -> Result<Self> {
-        let metadata = fs::read_to_string(packs.join("fra_for_eng/language_data.hash"))?;
-        let lines: Vec<_> = metadata.trim().lines().collect();
-        if lines.len() != 2 {
-            return Err("Expected core and sentences metadata".into());
-        }
+        let slug = "fra_for_eng";
+        let course = course_from_directory_slug(slug).unwrap();
+        let dir = packs.join(slug);
+        let metadata = parse_hash_metadata(&fs::read_to_string(dir.join("language_data.hash"))?)?;
         let mut objects = HashMap::new();
-        for (part, line) in ["core", "sentences"].into_iter().zip(lines) {
-            let (hash, size) = line.split_once(';').ok_or("invalid pack metadata")?;
-            let hash: u64 = hash.trim().parse()?;
-            let size: u64 = size.trim().parse()?;
-            let path = packs.join(format!("fra_for_eng/language_data_{part}.rkyv"));
-            if size == 0 || fs::metadata(&path)?.len() != size {
-                return Err(format!("Invalid fixture size for {part}").into());
+        for part in PackPart::ALL {
+            let meta = metadata.part(part);
+            let path = dir.join(part.filename());
+            if fs::metadata(&path)?.len() != meta.size as u64 {
+                return Err(format!("Invalid fixture size for {}", part.slug()).into());
             }
-            objects.insert(
-                format!("/fra_for_eng/language_data_{part}_{hash}.rkyv"),
-                Object { part, path, size },
-            );
+            for index in 0..language_data_chunk_count(meta.size) {
+                objects.insert(
+                    format!("/{}", pack_chunk_key(course, part, meta, index)),
+                    Object {
+                        part: part.slug(),
+                        path: path.clone(),
+                        start: (index * LANGUAGE_DATA_CHUNK_SIZE) as u64,
+                        length: language_data_chunk_len(meta.size, index),
+                    },
+                );
+            }
         }
         let server = Server::http("127.0.0.1:0")?;
         let url = format!("http://{}", server.server_addr());
@@ -111,75 +120,51 @@ fn handle(request: Request, objects: &HashMap<String, Object>, stats: &mut Stats
         request.respond(Response::empty(503))?;
         return Ok(());
     }
-    let range = request
-        .headers()
-        .iter()
-        .find(|h| h.field.equiv("Range"))
-        .map(|h| h.value.as_str())
-        .unwrap_or("");
-    let Some((start, end)) = byte_range(range, object.size) else {
-        request.respond(
-            Response::empty(416)
-                .with_header(header("Content-Range", format!("bytes */{}", object.size))),
-        )?;
-        return Ok(());
-    };
     let mut file = File::open(&object.path)?;
-    file.seek(SeekFrom::Start(start))?;
-    let length = end - start + 1;
+    file.seek(SeekFrom::Start(object.start))?;
     let response = Response::new(
-        206.into(),
-        vec![
-            header("Content-Type", "application/octet-stream"),
-            header("Accept-Ranges", "bytes"),
-            header(
-                "Content-Range",
-                format!("bytes {start}-{end}/{}", object.size),
-            ),
-        ],
-        file.take(length),
-        Some(length.try_into()?),
+        200.into(),
+        vec![header("Content-Type", "application/octet-stream")],
+        file.take(object.length as u64),
+        Some(object.length),
         None,
     )
     .with_chunked_threshold(usize::MAX);
     request.respond(response)?;
-    stats.downloads.push((object.part, start));
+    stats.downloads.push((object.part, object.start));
     Ok(())
-}
-
-fn byte_range(value: &str, size: u64) -> Option<(u64, u64)> {
-    let (start, end) = value.strip_prefix("bytes=")?.split_once('-')?;
-    if start.is_empty()
-        || end.is_empty()
-        || !start.bytes().all(|b| b.is_ascii_digit())
-        || !end.bytes().all(|b| b.is_ascii_digit())
-    {
-        return None;
-    }
-    let start = start.parse::<u64>().ok()?;
-    let end = end.parse::<u64>().ok()?;
-    (start < size && end >= start).then(|| (start, end.min(size - 1)))
 }
 
 #[cfg(test)]
 mod tests {
     use super::*;
+    use std::io::Write;
+    use std::net::TcpStream;
 
     #[test]
-    fn explicit_ranges_only() {
-        assert_eq!(byte_range("bytes=2-99", 10), Some((2, 9)));
-        assert_eq!(byte_range("bytes=0-0", 10), Some((0, 0)));
-        for range in [
-            "",
-            "bytes=0-",
-            "bytes=-2",
-            "bytes=10-12",
-            "bytes=4-2",
-            "bytes=0-1,3-4",
-            "bytes=+1-2",
-            "bytes=1-2 ",
-        ] {
-            assert_eq!(byte_range(range, 10), None, "{range}");
-        }
+    fn serves_final_partial_chunk_as_standalone_object() -> Result<()> {
+        let tmp = tempfile::tempdir()?;
+        let dir = tmp.path().join("fra_for_eng");
+        fs::create_dir(&dir)?;
+        let size = LANGUAGE_DATA_CHUNK_SIZE + 3;
+        fs::write(dir.join("language_data.hash"), format!("123;{size}\n456;1"))?;
+        let mut core = File::create(dir.join(PackPart::Core.filename()))?;
+        core.seek(SeekFrom::Start(LANGUAGE_DATA_CHUNK_SIZE as u64))?;
+        core.write_all(b"end")?;
+        fs::write(dir.join(PackPart::Sentences.filename()), b"s")?;
+        let server = PackServer::start(tmp.path())?;
+        let mut stream = TcpStream::connect(server.url.strip_prefix("http://").unwrap())?;
+        stream.write_all(
+            b"GET /fra_for_eng/language_data_core_123.chunk_1_of_2.rkyv HTTP/1.0\r\n\r\n",
+        )?;
+        let mut response = String::new();
+        stream.read_to_string(&mut response)?;
+        assert!(response.lines().next().unwrap().contains(" 200 "));
+        assert!(response.ends_with("\r\n\r\nend"));
+        assert_eq!(
+            server.finish()?.downloads,
+            [("core", LANGUAGE_DATA_CHUNK_SIZE as u64)]
+        );
+        Ok(())
     }
 }
