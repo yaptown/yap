@@ -151,8 +151,11 @@ private struct ConfettiCannons: View {
     }
 
     // canvas-confetti's defaults, so the burst reads the same on both hosts.
-    private static let colors: [Color] = [0x26ccff, 0xa25afd, 0xff5e7e, 0x88ff5a, 0xfcff42, 0xffa62d, 0xff36ff].map { hex in
-        Color(red: Double(hex >> 16 & 0xff) / 255, green: Double(hex >> 8 & 0xff) / 255, blue: Double(hex & 0xff) / 255)
+    private static let colors: [Color] = [0x26ccff, 0xa25afd, 0xff5e7e, 0x88ff5a, 0xfcff42, 0xffa62d, 0xff36ff].map { (hex: Int) in
+        let red = Double((hex >> 16) & 0xff) / 255
+        let green = Double((hex >> 8) & 0xff) / 255
+        let blue = Double(hex & 0xff) / 255
+        return Color(red: red, green: green, blue: blue)
     }
     private static let lifetime = 3.0
     private static let drag = 6.3 // per second: canvas-confetti's 0.9 velocity decay per frame
