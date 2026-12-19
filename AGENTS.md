@@ -18,7 +18,7 @@ Yap.Town is a language learning application with a Rust-based backend and React 
 
 - **yap-frontend-rs**: WASM module built with Rust providing core language learning logic, spaced repetition (FSRS), and offline data storage via OPFS
 - **yap-frontend**: React/TypeScript frontend using Vite, with Tailwind CSS and Radix UI components
-- **yap-ios**: Native SwiftUI app, bridged to the same Rust core through `libraries/bridgerton`
+- **yap-ios**: Native SwiftUI app, bridged to the same Rust core through the `bridgerton` crate
 - **yap-frontend-reducers**: Pure per-challenge state machines (state + events → new state + effects-as-data, plus a `view(state)` function) shared by both frontends and, eventually, the MCP widget
 - **generate-data**: Rust binary that extracts sentences from Anki decks and generates dictionary data using Python NLP
 - **language-utils**: Shared Rust library containing language processing types and utilities
@@ -71,6 +71,9 @@ cmake --version
 
 # Generate dictionary data from Anki decks
 cargo run --bin generate-data
+
+# Install the pinned CLI for web and iOS builds
+cargo install-bridgerton
 
 # Build WASM module (wraps wasm-pack)
 CARGO_PROFILE_RELEASE_LTO=true cargo bridgerton web --package yap-frontend-rs --release

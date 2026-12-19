@@ -57,6 +57,9 @@ jobs:
             ${{ runner.os }}-cargo-web-
             ${{ runner.os }}-cargo-
 
+      - name: Install Bridgerton CLI
+        run: cargo install-bridgerton
+
       - name: Install wasm-pack
         run: curl https://rustwasm.github.io/wasm-pack/installer/init.sh -sSf | sh
 

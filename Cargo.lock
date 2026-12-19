@@ -610,18 +610,10 @@ dependencies = [
 ]
 
 [[package]]
-name = "bridge-fixture"
-version = "0.0.0"
-dependencies = [
- "bridgerton",
- "futures-timer",
- "gloo-timers",
- "wasm-bindgen",
-]
-
-[[package]]
 name = "bridgerton"
-version = "0.1.0"
+version = "0.2.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "ae997a297a9a240316500238f08b73fff85ed10222a7bb53287f31484be4a32a"
 dependencies = [
  "abort-signal",
  "bridgerton-macros",
@@ -640,7 +632,6 @@ dependencies = [
  "tokio",
  "wasm-bindgen",
  "wasm-bindgen-futures",
- "wasm-bindgen-test",
  "wasm-logger",
  "web-sys",
  "web-time",
@@ -649,7 +640,9 @@ dependencies = [
 
 [[package]]
 name = "bridgerton-macros"
-version = "0.1.0"
+version = "0.2.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "e494b1c912300a8b604f39156d3e4ff9d6c3a3edf064f4f1cf6a845f559ad504"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -773,17 +766,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "bea8dcd42434048e4f7a304411d9273a411f647446c1234a65ce0554923f4cff"
 dependencies = [
  "libbz2-rs-sys",
-]
-
-[[package]]
-name = "cargo-bridgerton"
-version = "0.1.0"
-dependencies = [
- "clap",
- "libloading",
- "serde_json",
- "sha2 0.10.9",
- "shlex",
 ]
 
 [[package]]
@@ -3841,16 +3823,6 @@ name = "libc"
 version = "0.2.186"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "68ab91017fe16c622486840e4c83c9a37afeff978bd239b5293d61ece587de66"
-
-[[package]]
-name = "libloading"
-version = "0.9.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "754ca22de805bb5744484a5b151a9e1a8e837d5dc232c2d7d8c2e3492edc8b60"
-dependencies = [
- "cfg-if",
- "windows-link 0.2.1",
-]
 
 [[package]]
 name = "libm"
