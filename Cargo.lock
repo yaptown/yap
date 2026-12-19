@@ -8708,6 +8708,7 @@ version = "0.1.0"
 dependencies = [
  "clap",
  "dotenvy",
+ "language-utils",
  "naga",
  "serde_json",
  "tempfile",

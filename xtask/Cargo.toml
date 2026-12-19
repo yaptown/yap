@@ -6,6 +6,7 @@ edition = "2024"
 [dependencies]
 clap = { version = "4.6.7", features = ["derive"] }
 dotenvy = "0.15.7"
+language-utils = { path = "../language-utils" }
 naga = { version = "30.0.1", features = ["wgsl-in", "glsl-out", "msl-out"] }
 serde_json.workspace = true
 tempfile.workspace = true
