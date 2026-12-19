@@ -29,6 +29,8 @@ jobs:
           key: ${{ runner.os }}-cargo-ios-${{ hashFiles('**/Cargo.lock') }}
           restore-keys: |
             ${{ runner.os }}-cargo-ios-
+      - name: Install Bridgerton CLI
+        run: cargo install-bridgerton
       - name: Install XcodeGen
         run: brew install xcodegen
       - name: Build simulator app

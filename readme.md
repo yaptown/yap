@@ -74,9 +74,10 @@ Of course, in addition to being the most effective language learning app, I coul
 
 ## Build Process
 
-Build the rust library
+From the repository root, install the pinned Bridgerton CLI (also used by iOS) and build the Rust library:
 
 ```bash
+cargo install-bridgerton
 cargo bridgerton web --package yap-frontend-rs
 ```
 

@@ -12,8 +12,6 @@ COPY yap-mcp/Cargo.toml yap-mcp/Cargo.toml
 COPY language-utils/Cargo.toml language-utils/Cargo.toml
 COPY libraries/audio-codec/Cargo.toml libraries/audio-codec/Cargo.toml
 COPY libraries/autograde-core/Cargo.toml libraries/autograde-core/Cargo.toml
-COPY libraries/bridgerton/Cargo.toml libraries/bridgerton/Cargo.toml
-COPY libraries/bridgerton/macros/Cargo.toml libraries/bridgerton/macros/Cargo.toml
 COPY libraries/eyedee/Cargo.toml libraries/eyedee/Cargo.toml
 COPY libraries/imdex_map/Cargo.toml libraries/imdex_map/Cargo.toml
 COPY libraries/knowledge-graph/Cargo.toml libraries/knowledge-graph/Cargo.toml
@@ -29,7 +27,7 @@ COPY yap-frontend-rs/Cargo.toml yap-frontend-rs/Cargo.toml
 # `cargo xtask dockerfiles` are generated from cargo metadata: edit Cargo.toml
 # and rerun `cargo xtask dockerfiles` rather than these lists.
 # >>> cargo xtask dockerfiles: members
-RUN sed -i '/^members = \[/,/^\]/c\members = [\n    "yap-mcp",\n    "language-utils",\n    "libraries/audio-codec",\n    "libraries/autograde-core",\n    "libraries/bridgerton",\n    "libraries/bridgerton/macros",\n    "libraries/eyedee",\n    "libraries/imdex_map",\n    "libraries/knowledge-graph",\n    "libraries/movie-subtitles",\n    "libraries/omnigram",\n    "libraries/pack-builder",\n    "libraries/weapon",\n    "libraries/yap-i18n",\n    "yap-frontend-reducers",\n    "yap-frontend-rs",\n]' Cargo.toml
+RUN sed -i '/^members = \[/,/^\]/c\members = [\n    "yap-mcp",\n    "language-utils",\n    "libraries/audio-codec",\n    "libraries/autograde-core",\n    "libraries/eyedee",\n    "libraries/imdex_map",\n    "libraries/knowledge-graph",\n    "libraries/movie-subtitles",\n    "libraries/omnigram",\n    "libraries/pack-builder",\n    "libraries/weapon",\n    "libraries/yap-i18n",\n    "yap-frontend-reducers",\n    "yap-frontend-rs",\n]' Cargo.toml
 # <<< cargo xtask dockerfiles
 # cargo-chef needs stub files for every target declared in the manifests
 # >>> cargo xtask dockerfiles: stubs
@@ -46,13 +44,6 @@ RUN mkdir -p libraries/audio-codec/src \
     && touch libraries/audio-codec/src/lib.rs
 RUN mkdir -p libraries/autograde-core/src \
     && touch libraries/autograde-core/src/lib.rs
-RUN mkdir -p libraries/bridgerton/src libraries/bridgerton/tests \
-    && touch libraries/bridgerton/src/lib.rs \
-    && echo "fn main() {}" > libraries/bridgerton/tests/default_generics.rs \
-    && echo "fn main() {}" > libraries/bridgerton/tests/platform.rs \
-    && echo "fn main() {}" > libraries/bridgerton/tests/tokio_context.rs
-RUN mkdir -p libraries/bridgerton/macros/src \
-    && touch libraries/bridgerton/macros/src/lib.rs
 RUN mkdir -p libraries/eyedee/src \
     && touch libraries/eyedee/src/lib.rs
 RUN mkdir -p libraries/imdex_map/src \
@@ -101,7 +92,6 @@ COPY yap-mcp yap-mcp
 COPY language-utils language-utils
 COPY libraries/audio-codec libraries/audio-codec
 COPY libraries/autograde-core libraries/autograde-core
-COPY libraries/bridgerton libraries/bridgerton
 COPY libraries/eyedee libraries/eyedee
 COPY libraries/imdex_map libraries/imdex_map
 COPY libraries/knowledge-graph libraries/knowledge-graph

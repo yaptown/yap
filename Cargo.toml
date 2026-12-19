@@ -1,5 +1,4 @@
 [workspace]
-exclude = ["libraries/bridgerton/fuzz"]
 members = [
     "publish-packs",
     "yap-ai-backend",
@@ -14,10 +13,6 @@ members = [
     "libraries/knowledge-graph",
     "libraries/imdex_map",
     "libraries/eyedee",
-    "libraries/bridgerton",
-    "libraries/bridgerton/macros",
-    "libraries/bridgerton/fixture",
-    "libraries/bridgerton/cli",
     "libraries/course-spot-check",
     "libraries/sentence-sampler",
     "libraries/clean-nlp-data",
@@ -48,7 +43,7 @@ resolver = "3"
 [workspace.dependencies]
 omnigram = { path = "libraries/omnigram" }
 pack-builder = { path = "libraries/pack-builder" }
-bridgerton = { path = "libraries/bridgerton" }
+bridgerton = "=0.2.0"
 web-time = "1.1.0"
 html2text = "0.17"
 html-escape = "0.2"
