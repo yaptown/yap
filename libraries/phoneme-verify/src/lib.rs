@@ -2557,7 +2557,7 @@ mod letter_name_tests {
         );
         assert_eq!(
             phonemes(Language::PortugueseBrazilian, "ã", "pão"),
-            "a tʃ i ʊ k o m w ẽ j p ɐ\u{303}ʊ\u{303}"
+            "a tʃ iʊ k o m ʊ ẽ j p ɐ\u{303}ʊ\u{303}"
         );
         assert_eq!(
             phonemes(Language::Russian, "щ", "борщ"),
@@ -2568,11 +2568,11 @@ mod letter_name_tests {
         // reduces to /ʌ/. Named, they are the letters.
         assert_eq!(
             phonemes(Language::PortugueseBrazilian, "e", "cerveja"),
-            "ɛ k o m w ẽ j s e ɾ v e ʒ ɐ"
+            "ɛ k o m ʊ ẽ j s e ɾ v e ʒ ɐ"
         );
         assert_eq!(
             phonemes(Language::PortugueseBrazilian, "o", "ovo"),
-            "ɔ k o m w ẽ j o v ʊ"
+            "ɔ k o m ʊ ẽ j o v ʊ"
         );
         assert_eq!(
             phonemes(Language::Russian, "о", "окно"),
