@@ -199,7 +199,7 @@ export function WeaponProvider({
         const currentState = stateRef.current;
         if (currentState.type === "ready") {
           currentState.weapon
-            .load_from_local_storage(streamId)
+            .load_from_opfs(streamId)
             .then(() => {
               console.log(`Successfully reloaded stream ${streamId} from OPFS`);
             })
