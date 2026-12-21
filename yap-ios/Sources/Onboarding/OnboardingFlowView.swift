@@ -169,28 +169,56 @@ private struct ChoicesStep: View {
     let options: [OnboardingOption]
     let choose: @MainActor (OnboardingChoice) -> Void
     @State private var picked: OnboardingChoice?
+    @Environment(\.dynamicTypeSize) private var typeSize
+
+    private var illustrated: Bool {
+        if case .HeardAbout = options.first?.choice { return true }
+        return false
+    }
+
     var body: some View {
         VStack(spacing: 24) {
             Text(title).font(.title.bold()).multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
-            VStack(spacing: 12) {
+            let columns = illustrated && !typeSize.isAccessibilitySize ? 2 : 1
+            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 12), count: columns), spacing: 12) {
                 ForEach(Array(options.enumerated()), id: \.offset) { index, option in
                     let selected = picked.map { $0 == option.choice } ?? option.selected
                     Button {
                         if picked == nil { picked = option.choice }
                     } label: {
-                        HStack(spacing: 14) {
-                            choiceIcon(option.choice).font(.title3).foregroundStyle(Color.yapMuted).frame(width: 28)
-                            VStack(alignment: .leading, spacing: 2) {
-                                Text(option.label).font(.body.weight(.medium)).foregroundStyle(Color.yapText)
-                                if let detail = option.detail { Text(detail).font(.subheadline).foregroundStyle(Color.yapMuted) }
-                            }.multilineTextAlignment(.leading)
-                            Spacer(minLength: 0)
-                            if selected { Image(systemName: "checkmark.circle.fill").foregroundStyle(Color.yapAccent).transition(.scale) }
+                        Group {
+                            if illustrated {
+                                VStack(spacing: 8) {
+                                    choiceIcon(option.choice).resizable().scaledToFit()
+                                        .frame(width: 64, height: 64).accessibilityHidden(true)
+                                    Text(option.label).font(.headline).foregroundStyle(Color.yapText)
+                                        .multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
+                                }
+                                .padding(.horizontal, 6).padding(.vertical, 14)
+                                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                                .background(Tokens.palette.card.color.opacity(0.85))
+                                .overlay(alignment: .topTrailing) {
+                                    if selected {
+                                        Image(systemName: "checkmark.circle.fill").foregroundStyle(Color.yapAccent).padding(8)
+                                    }
+                                }
+                            } else {
+                                HStack(spacing: 14) {
+                                    choiceIcon(option.choice).font(.title3).foregroundStyle(Color.yapMuted).frame(width: 28)
+                                    VStack(alignment: .leading, spacing: 2) {
+                                        Text(option.label).font(.body.weight(.medium)).foregroundStyle(Color.yapText)
+                                        if let detail = option.detail { Text(detail).font(.subheadline).foregroundStyle(Color.yapMuted) }
+                                    }.multilineTextAlignment(.leading)
+                                    Spacer(minLength: 0)
+                                    if selected { Image(systemName: "checkmark.circle.fill").foregroundStyle(Color.yapAccent).transition(.scale) }
+                                }
+                                .padding(.horizontal, 16).padding(.vertical, 12).frame(maxWidth: .infinity, minHeight: 60)
+                            }
                         }
-                        .padding(.horizontal, 16).padding(.vertical, 12).frame(maxWidth: .infinity, minHeight: 60)
-                        .background(Color.yapAccent.opacity(selected ? 0.15 : 0.04), in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+                        .background(Color.yapAccent.opacity(selected ? 0.15 : 0.04))
+                        .clipShape(RoundedRectangle(cornerRadius: illustrated ? 20 : 14))
                         .overlay {
-                            RoundedRectangle(cornerRadius: 14, style: .continuous)
+                            RoundedRectangle(cornerRadius: illustrated ? 20 : 14)
                                 .strokeBorder(selected ? Color.yapAccent : Color.yapBorder, lineWidth: selected ? 2 : 1)
                         }
                         .contentShape(Rectangle())
@@ -213,11 +241,7 @@ private struct ChoicesStep: View {
     private func choiceIcon(_ choice: OnboardingChoice) -> Image {
         switch choice {
         case let .HeardAbout(value):
-            let symbols: [HeardAbout: String] = [
-                .FriendsOrFamily: "person.2", .Reddit: "globe", .TikTok: "video", .GoogleSearch: "magnifyingglass",
-                .YouTube: "play.rectangle", .TwitterX: "globe", .Other: "questionmark.circle",
-            ]
-            return Image(systemName: symbols[value]!)
+            return Image("ui.source-\(value)")
         case let .Motivation(value):
             let symbols: [Motivation: String] = [
                 .SpendTimeProductively: "clock", .SupportMyEducation: "graduationcap", .ConnectWithPeople: "heart",

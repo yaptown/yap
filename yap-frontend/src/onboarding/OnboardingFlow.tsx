@@ -14,11 +14,6 @@ import {
   ArrowRight,
   ArrowLeft,
   Check,
-  Users,
-  Globe,
-  Video,
-  Search,
-  Youtube,
   HelpCircle,
   Clock,
   GraduationCap,
@@ -297,7 +292,13 @@ function ChoicesScreen({
       >
         {view.title}
       </h2>
-      <div className="flex flex-col gap-3 w-full">
+      <div
+        className={
+          view.step === "HeardAbout"
+            ? "grid grid-cols-2 gap-3 w-full"
+            : "flex flex-col gap-3 w-full"
+        }
+      >
         {content.options.map((option, i) => (
           <motion.div
             key={option.choice.value}
@@ -305,15 +306,40 @@ function ChoicesScreen({
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.05 * i, duration: 0.25, ease: "easeOut" }}
           >
-            <OptionButton
-              label={option.label}
-              detail={option.detail}
-              icon={choiceIcon(option.choice)}
-              selected={
-                picked ? picked.value === option.choice.value : option.selected
-              }
-              onClick={() => setPicked((current) => current ?? option.choice)}
-            />
+            {option.choice.type === "HeardAbout" ? (
+              <Button
+                variant="outline"
+                aria-pressed={
+                  picked
+                    ? picked.value === option.choice.value
+                    : option.selected
+                }
+                onClick={() => setPicked((current) => current ?? option.choice)}
+                className="group relative h-full w-full flex-col gap-2 rounded-[20px] border-foreground/15 bg-card/85 px-2 py-3.5 text-base font-bold tracking-normal whitespace-normal shadow-[0_3px_0_var(--border)] hover:border-primary/50 active:scale-[0.98] aria-pressed:border-primary aria-pressed:ring-1 aria-pressed:ring-primary"
+              >
+                <LanguageIcon
+                  icon={`ui.source-${option.choice.value}`}
+                  className="size-16"
+                />
+                {option.label}
+                <Check
+                  aria-hidden
+                  className="absolute top-3 right-3 hidden group-aria-pressed:block"
+                />
+              </Button>
+            ) : (
+              <OptionButton
+                label={option.label}
+                detail={option.detail}
+                icon={choiceIcon(option.choice)}
+                selected={
+                  picked
+                    ? picked.value === option.choice.value
+                    : option.selected
+                }
+                onClick={() => setPicked((current) => current ?? option.choice)}
+              />
+            )}
           </motion.div>
         ))}
       </div>
@@ -657,20 +683,10 @@ function SrsConclusionScreen({
 }
 
 // Icons are platform presentation; the choices, order and labels come from Rust.
-function choiceIcon(choice: OnboardingChoice): LucideIcon {
+function choiceIcon(
+  choice: Exclude<OnboardingChoice, { type: "HeardAbout" }>,
+): LucideIcon {
   switch (choice.type) {
-    case "HeardAbout": {
-      const icons: Record<HeardAbout, LucideIcon> = {
-        FriendsOrFamily: Users,
-        Reddit: Globe,
-        TikTok: Video,
-        GoogleSearch: Search,
-        YouTube: Youtube,
-        TwitterX: Globe,
-        Other: HelpCircle,
-      };
-      return icons[choice.value];
-    }
     case "Motivation": {
       const icons: Record<Motivation, LucideIcon> = {
         SpendTimeProductively: Clock,
