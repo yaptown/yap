@@ -83,6 +83,26 @@ export function AuthDialog({
   const [passkeyOffer, setPasskeyOffer] = useState(false);
   const signinEmailRef = useRef<HTMLInputElement>(null);
 
+  // Android can shrink only the visual viewport when the keyboard opens.
+  // Fixed positioning and dvh still refer to the taller layout viewport.
+  const [viewport, setViewport] = useState<{ top: number; height: number }>();
+  useEffect(() => {
+    const visible = window.visualViewport;
+    if (!open || !visible) return;
+    const update = () => {
+      if (visible.scale !== 1) return;
+      setViewport({ top: visible.offsetTop, height: visible.height });
+    };
+    update();
+    visible.addEventListener("resize", update);
+    visible.addEventListener("scroll", update);
+    return () => {
+      visible.removeEventListener("resize", update);
+      visible.removeEventListener("scroll", update);
+    };
+  }, [open]);
+  const compact = viewport && viewport.height < 580;
+
   // The dialog outlives sign-ins now (it's mounted in a provider, not in
   // Header's signed-out branch), so clear everything on close — the
   // password must not sit in React state indefinitely. Every close path,
@@ -221,7 +241,14 @@ export function AuthDialog({
   return (
     <Dialog open={open} onOpenChange={handleOpenChange}>
       <DialogContent
-        className="max-h-[calc(100dvh-2rem)] gap-5 overflow-y-auto overscroll-contain rounded-3xl p-5 sm:max-w-md sm:p-7 [&_[data-slot=common-close]]:top-3 [&_[data-slot=common-close]]:right-3 [&_[data-slot=common-close]]:p-2"
+        style={
+          viewport && {
+            top: viewport.top + viewport.height / 2,
+            maxHeight: viewport.height - 24,
+          }
+        }
+        data-compact={compact || undefined}
+        className="max-h-[calc(100dvh-2rem)] auto-rows-max gap-5 overflow-y-auto data-[compact]:gap-3 data-[compact]:p-4 overscroll-contain rounded-3xl p-5 sm:max-w-md sm:p-7 [&_[data-slot=common-close]]:top-3 [&_[data-slot=common-close]]:right-3 [&_[data-slot=common-close]]:p-2"
         onPointerDownOutside={(e) => e.preventDefault()}
         onInteractOutside={(e) => e.preventDefault()}
         onOpenAutoFocus={(e) => {
@@ -270,25 +297,41 @@ export function AuthDialog({
           </>
         ) : (
           <>
-            <DialogHeader className="items-center sm:text-center">
+            <DialogHeader
+              className={
+                compact ? "px-8 text-center" : "items-center sm:text-center"
+              }
+            >
               <img
                 src={balloon}
                 alt=""
                 width={136}
                 height={83}
-                className="h-20 w-auto [@media(max-height:700px)]:h-12"
+                className={
+                  compact
+                    ? "hidden"
+                    : "h-20 w-auto [@media(max-height:700px)]:h-12"
+                }
               />
-              <DialogTitle className="text-[clamp(1.35rem,6vw,1.8rem)] leading-tight font-black tracking-tight text-balance">
+              <DialogTitle
+                className={
+                  compact
+                    ? "text-lg font-black"
+                    : "text-[clamp(1.35rem,6vw,1.8rem)] leading-tight font-black tracking-tight text-balance"
+                }
+              >
                 {copy.dialog_title}
               </DialogTitle>
-              <DialogDescription className="max-w-xs text-balance">
+              <DialogDescription
+                className={compact ? "sr-only" : "max-w-xs text-balance"}
+              >
                 {copy.dialog_description}
               </DialogDescription>
             </DialogHeader>
             <Tabs
               value={view}
               onValueChange={(v) => onViewChange(v as "signin" | "signup")}
-              className="min-w-0 gap-5"
+              className={compact ? "min-w-0 gap-3" : "min-w-0 gap-5"}
             >
               <TabsList className="grid h-11 w-full grid-cols-2 rounded-xl p-1">
                 <TabsTrigger className="rounded-lg font-bold" value="signin">
