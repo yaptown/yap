@@ -107,6 +107,11 @@ private struct PronunciationRow: View {
     }
 }
 
+struct PronunciationPattern: View {
+    let view: PronunciationView
+    var body: some View { Text(view.positioned_pattern).font(.title2.bold()) }
+}
+
 private struct PronunciationCard: View, Equatable {
     let view: PronunciationView
 
@@ -114,7 +119,7 @@ private struct PronunciationCard: View, Equatable {
         StudyCard(animated: true, raised: true) {
             HStack(alignment: .center, spacing: 8) {
                 Color.clear.frame(width: 44, height: 44)
-                Text(view.positioned_pattern).font(.title2.bold()).multilineTextAlignment(.center).frame(maxWidth: .infinity)
+                PronunciationPattern(view: view).multilineTextAlignment(.center).frame(maxWidth: .infinity)
                 Color.clear.frame(width: 44, height: 44)
             }
             if let note = view.position_note {

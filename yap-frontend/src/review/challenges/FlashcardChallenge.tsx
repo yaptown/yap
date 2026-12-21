@@ -20,6 +20,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
+import { ChallengeCard } from "./ChallengeCard";
 import {
   motion,
   useMotionValue,
@@ -65,14 +66,14 @@ interface FlashcardChallengeProps {
   reportIssue?: { label: string; onClick: () => void };
 }
 
-const CardFront = ({
+export const FlashcardFront = ({
   content,
   targetLanguage,
-  revealed,
+  revealed = false,
 }: {
   content: CardContent;
   targetLanguage: Language;
-  revealed: boolean;
+  revealed?: boolean;
 }) => {
   return match(content)
     .with({ type: "Listening" }, () => {
@@ -624,8 +625,8 @@ export const FlashcardChallenge = function FlashcardChallenge({
           animate={controls}
           style={{ x, rotate }}
         >
-          <Card
-            variant="review"
+          <ChallengeCard
+            mode="review"
             className={`p-5 cursor-pointer transition-all hover:shadow-lg overflow-hidden flashcard h-full gap-0 ${
               !showAnswer ? "spin-on-hover" : ""
             }`}
@@ -634,7 +635,6 @@ export const FlashcardChallenge = function FlashcardChallenge({
                 toggleAnswer();
               }
             }}
-            animate
           >
             {/* Swipe feedback overlays */}
             <motion.div
@@ -671,7 +671,7 @@ export const FlashcardChallenge = function FlashcardChallenge({
                 >
                   {!listening && (
                     <div className="text-left">
-                      <CardFront
+                      <FlashcardFront
                         content={content}
                         targetLanguage={targetLanguage}
                         revealed={showAnswer}
@@ -744,7 +744,7 @@ export const FlashcardChallenge = function FlashcardChallenge({
                 </div>
               )}
             </div>
-          </Card>
+          </ChallengeCard>
         </motion.div>
 
         {showAnswer && view.grammar_tips.length > 0 && (

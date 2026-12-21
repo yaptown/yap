@@ -1,21 +1,103 @@
 import type { ComponentProps } from "react";
 import {
-  type Challenge,
   type ChallengeDraft,
-  type Gram,
+  type ChallengeView as Prompt,
+  type HomeScreenView,
+  type Language,
+  translation_start,
+  translation_view,
   flashcard_view,
   pronunciation_view,
 } from "../../../../yap-frontend-rs/pkg";
-import { FlashcardChallenge } from "./FlashcardChallenge";
-import { PronunciationChallenge } from "./PronunciationChallenge";
+import { TargetLanguageText } from "@/components/TargetLanguageText";
+import { ChallengeCard } from "./ChallengeCard";
+import { ChallengeSentence } from "./translation-verdict";
+import { FlashcardChallenge, FlashcardFront } from "./FlashcardChallenge";
+import {
+  PronunciationChallenge,
+  PronunciationPattern,
+} from "./PronunciationChallenge";
 import { TranslationChallenge } from "./TranslationChallenge";
-import { TranscriptionChallenge } from "./TranscriptionChallenge";
+import {
+  TranscriptionChallenge,
+  TranscriptionInstructions,
+} from "./TranscriptionChallenge";
+
+function pronunciationView(
+  challenge: Extract<Prompt["challenge"], { type: "PronunciationChallenge" }>,
+  language: Language,
+) {
+  return pronunciation_view(
+    challenge.pattern,
+    challenge.guide,
+    challenge.cues,
+    challenge.is_new,
+    challenge.times_type_seen,
+    language,
+  );
+}
+
+type PreviewProps = {
+  home: HomeScreenView;
+  // Captured Home fixtures contain only the projected headline.
+  prompt?: Prompt;
+};
+
+export function ChallengePreview({ home, prompt }: PreviewProps) {
+  return (
+    <ChallengeCard mode="preview" upNext={home.up_next}>
+      <PreviewPrompt home={home} prompt={prompt} />
+    </ChallengeCard>
+  );
+}
+
+function PreviewPrompt({ home, prompt }: PreviewProps) {
+  const { up_next: upNext, target_language: targetLanguage } = home;
+  const challenge = prompt?.challenge;
+  switch (challenge?.type) {
+    case "TranslateComprehensibleSentence": {
+      const view = translation_view(prompt?.translation ?? translation_start(), challenge, {
+        targetLanguage,
+        nativeLanguage: home.native_language,
+      });
+      return (
+        <ChallengeSentence
+          words={view.words}
+          chunks={view.chunks}
+          targetLanguage={targetLanguage}
+        />
+      );
+    }
+    case "PronunciationChallenge":
+      return (
+        <PronunciationPattern
+          view={pronunciationView(challenge, targetLanguage)}
+          targetLanguage={targetLanguage}
+        />
+      );
+    case "FlashCardReview":
+      if (upNext.kind === "Flashcard" && challenge.flashcard.content.type === "Gram") {
+        return (
+          <FlashcardFront content={challenge.flashcard.content} targetLanguage={targetLanguage} />
+        );
+      }
+      break;
+    case "TranscribeComprehensibleSentence":
+      return <TranscriptionInstructions mode="preview" text={upNext.headline} />;
+  }
+  // Listening prompts must never expose the answer on Home.
+  return (
+    <p className="text-4xl font-bold break-words">
+      <TargetLanguageText language={targetLanguage}>{upNext.headline}</TargetLanguageText>
+    </p>
+  );
+}
 
 type Props = Omit<
   ComponentProps<typeof TranscriptionChallenge>,
   "challenge" | "onComplete" | "initialInputs"
 > & {
-  challenge: Challenge<Gram<string>>;
+  challenge: Prompt["challenge"];
   onRating: NonNullable<ComponentProps<typeof FlashcardChallenge>["onRating"]>;
   onCantSpeak: () => void;
   totalCount: number;
@@ -54,14 +136,7 @@ export function ChallengeView({
 }: Props) {
   return currentChallenge.type === "PronunciationChallenge" ? (
     <PronunciationChallenge
-      view={pronunciation_view(
-        currentChallenge.pattern,
-        currentChallenge.guide,
-        currentChallenge.cues,
-        currentChallenge.is_new,
-        currentChallenge.times_type_seen,
-        targetLanguage,
-      )}
+      view={pronunciationView(currentChallenge, targetLanguage)}
       onRating={onRating}
       accessToken={accessToken}
       onCantSpeak={onCantSpeak}

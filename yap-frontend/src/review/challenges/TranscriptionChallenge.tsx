@@ -34,7 +34,7 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { languageToLangAttr } from "@/lib/utils";
-import { Card } from "@/components/ui/card";
+import { ChallengeCard } from "./ChallengeCard";
 import { AudioButton } from "../../audio/AudioButton";
 import { VideoClipPlayer } from "../../audio/VideoClipPlayer";
 import { playSoundEffect } from "@/lib/sound-effects";
@@ -231,7 +231,7 @@ export const TranscriptionChallenge = memo(function TranscriptionChallenge({
   const content = (
     <div className="flex flex-col flex-1 justify-between">
       <div className="flex flex-1 flex-col gap-2">
-        <Card variant="review" animate className="p-5 relative gap-0">
+        <ChallengeCard mode="review" className="p-5 relative gap-0">
           {challenge.second_chance && (
             <Badge className="absolute -top-2 -left-2 -rotate-12 z-10 shadow-sm text-sm">
               {t("translation-second-chance")}
@@ -252,9 +252,7 @@ export const TranscriptionChallenge = memo(function TranscriptionChallenge({
                   onSuccess={() => setAudioError(false)}
                   visualizer
                 />
-                <p className="text-sm text-muted-foreground">
-                  {view.instructions}
-                </p>
+                <TranscriptionInstructions mode="review" text={view.instructions} />
               </div>
               <div className="text-center pt-4">
                 <div className="text-2xl font-semibold leading-relaxed">
@@ -396,7 +394,7 @@ export const TranscriptionChallenge = memo(function TranscriptionChallenge({
               </div>
             )}
           </div>
-        </Card>
+        </ChallengeCard>
 
         {audioError && onCantListen && editing && (
           <AudioErrorBanner onSkip={onCantListen} />
@@ -863,4 +861,18 @@ function TranscriptionDraftKeyboard() {
 }
 function TranscriptionDraftSubmit() {
   return useContext(TranscriptionDraftContext)!.submit;
+}
+
+export function TranscriptionInstructions({
+  mode,
+  text,
+}: {
+  mode: "preview" | "review";
+  text: string;
+}) {
+  return (
+    <p className={mode === "preview" ? "text-4xl font-bold break-words" : "text-sm text-muted-foreground"}>
+      {text}
+    </p>
+  );
 }

@@ -151,10 +151,11 @@ struct StudyCard<Content: View>: View {
     /// The web's `<Card animate>`: study-step cards fade and grow in as they appear.
     var animated = false
     var raised = false
+    var inset: CGFloat = 16
     @ViewBuilder var content: Content
     var body: some View {
         VStack(alignment: alignment, spacing: spacing) { content }
-            .frame(maxWidth: .infinity, alignment: Alignment(horizontal: alignment, vertical: .center)).padding(16)
+            .frame(maxWidth: .infinity, alignment: Alignment(horizontal: alignment, vertical: .center)).padding(inset)
             .cardSurface(raised: raised)
             .modifier(Entrance(scale: animated ? 0.95 : 1, rise: 0, duration: animated ? 0.3 : 0))
     }

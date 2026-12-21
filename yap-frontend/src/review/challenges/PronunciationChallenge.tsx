@@ -10,7 +10,7 @@ import type {
 import { SentenceChunks } from "@/components/SentenceChunks";
 import Markdown from "react-markdown";
 import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
+import { ChallengeCard } from "./ChallengeCard";
 import { Fragment, useCallback, useEffect, useState } from "react";
 import { languageToLangAttr } from "@/lib/utils";
 import { AudioButton } from "../../audio/AudioButton";
@@ -28,6 +28,19 @@ interface PronunciationChallengeProps {
   onCantSpeak: () => void;
   targetLanguage: Language;
   nativeLanguage: Language;
+}
+
+export function PronunciationPattern({
+  view,
+  targetLanguage,
+}: Pick<PronunciationChallengeProps, "view" | "targetLanguage">) {
+  return (
+    <div data-review-title className="text-3xl font-bold">
+      <TargetLanguageText language={targetLanguage}>
+        {view.positioned_pattern}
+      </TargetLanguageText>
+    </div>
+  );
 }
 
 export function PronunciationChallenge({
@@ -92,14 +105,10 @@ export function PronunciationChallenge({
           </div>
         )}
 
-        <Card variant="review" animate className="pt-4 pb-4 pl-4 pr-4">
+        <ChallengeCard mode="review" className="p-4">
           <div className="flex flex-col gap-4">
             <div className="flex flex-col items-center gap-1">
-              <div data-review-title className="text-center text-3xl font-bold">
-                <TargetLanguageText language={targetLanguage}>
-                  {view.positioned_pattern}
-                </TargetLanguageText>
-              </div>
+              <PronunciationPattern view={view} targetLanguage={targetLanguage} />
               {view.position_note && (
                 <span className="text-xs text-muted-foreground/80">
                   {view.position_note}
@@ -137,7 +146,7 @@ export function PronunciationChallenge({
               </div>
             )}
           </div>
-        </Card>
+        </ChallengeCard>
       </div>
 
       <div className="flex flex-col">

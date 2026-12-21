@@ -1,30 +1,22 @@
 import { LanguageIcon } from "@/components/LanguageIcon";
 import { Link, useNavigate, useViewTransitionState } from "react-router-dom";
 import {
-  ArrowRight,
   BookOpen,
   Check,
   ChevronDown,
   ChevronRight,
-  Headphones,
-  Keyboard,
-  Languages,
   Library,
-  MessageCircle,
-  Mic,
   Search,
-  Sparkles,
   Zap,
   type LucideIcon,
 } from "lucide-react";
-import { ChallengeSentence } from "@/review/challenges/translation-verdict";
-import { translation_start, translation_view, type TranslationView } from "../../../yap-frontend-rs/pkg";
+import { ChallengePreview } from "@/review/challenges/ChallengeView";
 import type {
+  ChallengeView,
   Deck,
   DeckEvent,
   HomeScreenView,
   HomeStatView,
-  UpNextKind,
 } from "../../../yap-frontend-rs/pkg";
 import type { UserInfo } from "@/app/context";
 import { DeckPage } from "@/app/DeckPage";
@@ -38,7 +30,6 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { WeekProgressStrip } from "@/review/WeekProgressStrip";
-import { TargetLanguageText } from "@/components/TargetLanguageText";
 import { IdleScreen } from "@/review/IdleScreen";
 import {
   sentenceListToSelection,
@@ -76,12 +67,6 @@ function LiveHomeScreen({ deck, userInfo }: HomeProps) {
   const { step } = useStudyReviewView(selection);
   const view = study.getHomeView(selection);
   const prompt = step.type === "Challenge" ? step.view : undefined;
-  const translation = prompt?.challenge.type === "TranslateComprehensibleSentence"
-    ? translation_view(prompt.translation ?? translation_start(), prompt.challenge, {
-        targetLanguage: view.target_language,
-        nativeLanguage: view.native_language,
-      })
-    : undefined;
   const navigate = useNavigate();
   const addEvent = (event: DeckEvent) => {
     study.actions.addEvent(event);
@@ -98,7 +83,7 @@ function LiveHomeScreen({ deck, userInfo }: HomeProps) {
       deck={deck}
       userInfo={userInfo}
       view={view}
-      translation={translation}
+      prompt={prompt}
       addEvent={addEvent}
       undoRestrictions={study.actions.undoRestrictions}
       setSentenceList={setSentenceList}
@@ -112,7 +97,7 @@ function HomeContent({
   deck,
   userInfo,
   view,
-  translation,
+  prompt,
   inert = false,
   addEvent = () => {},
   undoRestrictions = () => {},
@@ -121,7 +106,7 @@ function HomeContent({
   setGoal = () => {},
 }: HomeProps & {
   view: HomeScreenView;
-  translation?: TranslationView;
+  prompt?: ChallengeView;
   inert?: boolean;
   addEvent?: (event: DeckEvent) => void;
   undoRestrictions?: () => void;
@@ -181,35 +166,7 @@ function HomeContent({
             data-review-transition={transitioningToReview || undefined}
             className="group rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
           >
-            <Card variant="review" className="p-6 gap-0 transition-none">
-              <p className="mb-1.5 flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.15em] text-muted-foreground">
-                <KindIcon kind={upNext.kind} />
-                {upNext.eyebrow}
-              </p>
-              {translation ? (
-                <ChallengeSentence
-                  words={translation.words}
-                  chunks={translation.chunks}
-                  targetLanguage={view.target_language}
-                />
-              ) : (
-                <p
-                  className="text-4xl font-bold break-words"
-                  data-review-title={upNext.kind === "Flashcard" || upNext.kind === "Pronunciation" || undefined}
-                >
-                  <TargetLanguageText language={view.target_language}>
-                    {upNext.headline}
-                  </TargetLanguageText>
-                </p>
-              )}
-              <span className="mt-5 flex items-center justify-between gap-2 h-12 px-5 rounded-xl bg-primary text-primary-foreground font-medium shadow-xs transition-all group-hover:bg-primary/90">
-                {upNext.action_label}
-                <ArrowRight
-                  className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
-                  aria-hidden
-                />
-              </span>
-            </Card>
+            <ChallengePreview home={view} prompt={prompt} />
           </Link>
         )}
         {/* Everything below Up Next is one quiet panel of progress, so the
@@ -300,20 +257,6 @@ function HomeContent({
       </main>
     </TopPageLayout>
   );
-}
-
-const KIND_ICONS: Record<UpNextKind, LucideIcon> = {
-  Flashcard: MessageCircle,
-  Listening: Headphones,
-  Pronunciation: Mic,
-  Translation: Languages,
-  Transcription: Keyboard,
-  Other: Sparkles,
-};
-
-function KindIcon({ kind }: { kind: UpNextKind }) {
-  const Icon = KIND_ICONS[kind];
-  return <Icon className="h-3.5 w-3.5" aria-hidden />;
 }
 
 function HomeStat({ stat, icon: Icon }: { stat: HomeStatView; icon: LucideIcon }) {

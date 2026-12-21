@@ -13,23 +13,20 @@ struct HomeScreen: View {
     @State private var sync: SyncStatusView?
     // While a route covers Home, reuse the last view instead of asking Rust again; keeping
     // the subtree mounted preserves scroll position for the way back.
-    private final class Snapshot { var view: HomeScreenView? }
+    private final class Snapshot {
+        var view: HomeScreenView?
+        var challenge: Challenge_Gram_String?
+    }
     private func screenView() -> HomeScreenView {
         if let view { return view }
         if isVisible || snapshot.view == nil {
             let deck = review.deck
+            snapshot.challenge = review.currentChallenge
             snapshot.view = deck.home_screen_view(inputs: review.inputs(
                 sentenceList: review.session.curriculumDraft.map(\.selection) ?? deck.get_sentence_list()))
         }
         return snapshot.view!
     }
-    private func translationPreview(_ upNext: UpNextView) -> TranslationView? {
-        guard upNext.kind == .Translation,
-              case let .TranslateComprehensibleSentence(sentence) = review.currentChallenge,
-              sentence.target_language == upNext.headline, let course = review.course else { return nil }
-        return translation_view(state: translation_start(), sentence: sentence, course: course)
-    }
-
     // Adding cards from Home means "study these now" — after the add fires, jump
     // to Review so the user lands on the cards they just committed to (mirrors
     // web). In fixture mode `navigate` is a no-op and hit-testing is off.
@@ -59,9 +56,13 @@ struct HomeScreen: View {
                         } else {
                             // The whole card starts the review, not just its button.
                             Button { navigate(.review) } label: {
-                                UpNextCard(upNext: view.up_next, translation: translationPreview(view.up_next))
+                                UpNextCard(
+                                    upNext: view.up_next,
+                                    challenge: self.view == nil ? snapshot.challenge : nil,
+                                    course: Course(native_language: view.native_language, target_language: view.target_language)
+                                )
                             }
-                                .buttonStyle(.plain)
+                            .buttonStyle(.plain)
                         }
                         // Everything below Up Next is one quiet panel of progress, so
                         // the next thing to study stays the only card that stands out.
@@ -355,11 +356,27 @@ struct DictionarySearchBar: View {
     }
 }
 
-/// Up Next: the page's one headline and its one saturated control. It sits on the
-/// same surface as the panel below, so it stands out by content, not by glow.
 private struct UpNextCard: View {
     let upNext: UpNextView
-    let translation: TranslationView?
+    let challenge: Challenge_Gram_String?
+    let course: Course
+
+    @ViewBuilder private var prompt: some View {
+        switch (upNext.kind, challenge) {
+        case let (.Translation, .TranslateComprehensibleSentence(sentence)?) where sentence.target_language == upNext.headline:
+            TranslationSentence(view: translation_view(state: translation_start(), sentence: sentence, course: course))
+        case let (.Flashcard, .FlashCardReview(_, card, _, _)?):
+            FlashcardFront(content: card.content)
+        case let (.Pronunciation, .PronunciationChallenge(_, pattern, guide, cues, isNew, timesSeen)?):
+            PronunciationPattern(view: pronunciation_view(pattern: pattern, guide: guide, cues: cues, is_new: isNew,
+                                                           times_type_seen: timesSeen, target_language: course.target_language))
+        default:
+            // Audio-only challenges and captured fixtures have a safe headline.
+            Text(upNext.headline).font(.system(size: 34, weight: .bold)).foregroundStyle(Color.yapText)
+                .minimumScaleFactor(0.6).fixedSize(horizontal: false, vertical: true)
+        }
+    }
+
     private var symbol: String {
         switch upNext.kind {
         case .Flashcard: "text.bubble"
@@ -371,18 +388,10 @@ private struct UpNextCard: View {
         }
     }
     var body: some View {
-        VStack(alignment: .leading, spacing: 0) {
+        StudyCard(spacing: 0, raised: true, inset: 20) {
             Label(upNext.eyebrow.uppercased(), systemImage: symbol)
                 .font(.caption.weight(.semibold)).tracking(1.5).foregroundStyle(Color.yapMuted)
-            Group {
-                if let translation {
-                    TranslationSentence(view: translation)
-                } else {
-                    Text(upNext.headline).font(.system(size: 34, weight: .bold)).foregroundStyle(Color.yapText)
-                        .minimumScaleFactor(0.6).fixedSize(horizontal: false, vertical: true)
-                }
-            }
-            .padding(.top, 6)
+            prompt.padding(.top, 6)
             HStack {
                 Text(upNext.action_label)
                 Spacer(minLength: 8)
@@ -393,8 +402,6 @@ private struct UpNextCard: View {
             .background(Color.yapAccent, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
             .padding(.top, 20)
         }
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .padding(20).raisedCardSurface()
     }
 }
 

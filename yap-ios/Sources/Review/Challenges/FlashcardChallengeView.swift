@@ -4,6 +4,21 @@ func gramText(_ gram: [Literal_String]) -> String {
     gram.map { $0.word.text + $0.whitespace }.joined().trimmingCharacters(in: .whitespacesAndNewlines)
 }
 
+struct FlashcardFront: View {
+    let content: CardContent
+    var revealed = false
+
+    var body: some View {
+        if case let .Gram(gram, ruby, prefix, _, _) = content {
+            HStack(alignment: .lastTextBaseline, spacing: 0) {
+                if let prefix { Text(prefix.prefix + prefix.separator).foregroundStyle(Color.yapMuted.opacity(0.6)) }
+                RubyText(text: gramText(gram), segments: revealed ? ruby : [], rubyFont: .subheadline.weight(.medium))
+            }
+            .font(.system(size: 34, weight: .bold, design: .rounded))
+        }
+    }
+}
+
 struct FlashcardChallengeView: View {
     @Environment(BackgroundController.self) private var background
     @Environment(AudioPlayer.self) private var audio
@@ -43,13 +58,10 @@ struct FlashcardChallengeView: View {
                         AudioButton(request: request, reviewCount: screen.total_reviews, autoplay: true, kind: .visualizer)
                             .frame(maxWidth: .infinity)
                     }
-                } else if case let .Gram(gram, ruby, prefix, _, _) = flashcard.content {
+                } else {
                     HStack(alignment: .center, spacing: 12) {
-                        HStack(alignment: .lastTextBaseline, spacing: 0) {
-                            if let prefix { Text(prefix.prefix + prefix.separator).foregroundStyle(Color.yapMuted.opacity(0.6)) }
-                            RubyText(text: gramText(gram), segments: revealed ? ruby : [], rubyFont: .subheadline.weight(.medium))
-                        }
-                            .font(.system(size: 34, weight: .bold, design: .rounded)).textSelection(.enabled)
+                        FlashcardFront(content: flashcard.content, revealed: revealed)
+                            .textSelection(.enabled)
                             .frame(maxWidth: .infinity, alignment: .leading)
                         if let request = flashcard.audio {
                             AudioButton(request: request, reviewCount: screen.total_reviews, autoplay: revealed, kind: .prominent)

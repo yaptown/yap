@@ -39,7 +39,7 @@ import {
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
+import { ChallengeCard } from "./ChallengeCard";
 import {
   Collapsible,
   CollapsibleContent,
@@ -621,7 +621,7 @@ export const TranslationChallenge = memo(function TranslationChallenge({
   const content = (
     <div className="flex flex-col flex-1 justify-between">
       <div className="flex flex-1 flex-col gap-2">
-        <Card variant="review" animate className="p-5 relative gap-2">
+        <ChallengeCard mode="review" className="p-5 relative gap-2">
           {view.badge && (
             <Badge className="absolute -top-2 -left-2 -rotate-12 z-10 shadow-sm text-sm">
               {view.badge}
@@ -724,7 +724,7 @@ export const TranslationChallenge = memo(function TranslationChallenge({
               ))}
             </div>
           )}
-        </Card>
+        </ChallengeCard>
 
         {/* Movie posters - hidden after grading */}
         {editing && <MoviePosterGrid movieData={movieData} deck={deck} />}
