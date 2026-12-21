@@ -106,13 +106,13 @@ extension View {
     /// The entire card is a single action. The solid lower edge distinguishes it from a panel.
     func raisedCardSurface(cornerRadius: CGFloat = 16, selected: Bool = false) -> some View {
         let shape = RoundedRectangle(cornerRadius: cornerRadius, style: .continuous)
-        return background(Tokens.palette.card.color.opacity(0.85))
+        return background(Tokens.palette.card.color.opacity(0.75))
             .clipShape(shape)
             .overlay {
                 shape.strokeBorder(selected ? Color.yapAccent : Color.yapText.opacity(0.15),
                                    lineWidth: selected ? 2 : 1)
             }
-            .background { shape.fill(Color.yapBorder).offset(y: 3) }
+            .background { shape.offset(y: 3).subtracting(shape).fill(Color.yapBorder) }
             .contentShape(shape)
     }
 

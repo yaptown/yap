@@ -6,8 +6,7 @@ import type {
   GoalOptionView,
 } from "../../../../yap-frontend-rs/pkg";
 import { Button } from "../../components/ui/button";
-import { Check } from "lucide-react";
-import { raisedCard } from "@/components/raised-card";
+import { cn } from "@/lib/utils";
 
 export function DailyGoalEditor({
   target,
@@ -22,23 +21,23 @@ export function DailyGoalEditor({
 }) {
   const [pendingTarget, setPendingTarget] = useState(target);
   return (
-    <div className="flex w-full flex-col items-center gap-4">
-      <div className="grid w-full grid-cols-2 gap-3">
+    <div className="flex flex-col items-center gap-3">
+      <div className="flex w-full rounded-lg border overflow-hidden">
         {options.map((option) => (
           <button
             key={option.target}
             type="button"
             aria-pressed={option.target === pendingTarget}
             onClick={() => setPendingTarget(option.target)}
-            className={`${raisedCard} relative flex cursor-pointer flex-col items-center justify-center gap-0.5 rounded-xl px-6 py-2.5 text-sm font-bold [overflow-wrap:anywhere]`}
-          >
-            <span>{option.label}</span>
-            <span className="text-xs font-normal text-muted-foreground">
-              {option.duration_label}
-            </span>
-            {option.target === pendingTarget && (
-              <Check aria-hidden className="absolute right-2 size-3.5" />
+            className={cn(
+              "flex-1 px-3 py-2 text-sm font-medium transition-colors border-r last:border-r-0",
+              option.target === pendingTarget
+                ? "bg-primary text-primary-foreground"
+                : "hover:bg-muted",
             )}
+          >
+            <div>{option.label}</div>
+            <div className="text-xs opacity-70">{option.duration_label}</div>
           </button>
         ))}
       </div>
