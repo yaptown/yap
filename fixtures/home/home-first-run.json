@@ -65,7 +65,7 @@
             "name": "Basic",
             "level": 3,
             "total_levels": 13,
-            "percent_known": 0.0,
+            "level_progress_percent": 0.0,
             "percent_of_usage": 37.37426589508962
           },
           "recommend_more_cards": true

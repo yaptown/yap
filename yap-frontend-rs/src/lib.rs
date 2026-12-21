@@ -2799,16 +2799,16 @@ impl Deck {
                     })
             }
             None => {
-                let percent_known = Self::essential_position_with(
+                let level_progress_percent = Self::essential_position_with(
                     &self.context.language_pack,
                     &self.context.language_pack.gram_frequencies,
                     known_written,
                     known_listening,
                 )
                 .tier_info
-                .percent_known;
+                .level_progress_percent;
                 ComprehensionScore {
-                    percent_known,
+                    percent_known: level_progress_percent,
                     all_available_learned: false,
                 }
             }
@@ -7619,7 +7619,7 @@ mod tests {
             "  Current tier: {} (tier {}), level {}/{}",
             tier.name, tier.tier, tier.level, tier.total_levels
         );
-        println!("  Level progress: {:.1}%", tier.percent_known);
+        println!("  Level progress: {:.1}%", tier.level_progress_percent);
 
         let sentence_list = deck.sentence_list.clone();
 

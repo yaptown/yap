@@ -165,7 +165,7 @@
             "name": "Advanced",
             "level": 11,
             "total_levels": 30,
-            "percent_known": 3.2445668809305177,
+            "level_progress_percent": 3.2445668809305177,
             "percent_of_usage": 67.10443441627044
           },
           "recommend_more_cards": true

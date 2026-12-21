@@ -43,7 +43,7 @@ pub struct TierInfo {
     /// Total number of levels in this tier
     pub total_levels: u32,
     /// Progress through the current effort slice in equivalent words (0-100)
-    pub percent_known: f64,
+    pub level_progress_percent: f64,
     /// Cumulative corpus coverage reached at the end of this level (0-100)
     pub percent_of_usage: f64,
 }
@@ -126,7 +126,7 @@ pub(crate) fn position(frequencies: &ArchivedFrequencyList, coverage: f64) -> Es
                     name: name(),
                     level: (level_idx + 1) as u32,
                     total_levels: total_levels as u32,
-                    percent_known: level_percent(words, level_start, level_end),
+                    level_progress_percent: level_percent(words, level_start, level_end),
                     percent_of_usage: if frequencies.total_count == 0 {
                         0.0
                     } else {
@@ -188,13 +188,16 @@ mod tests {
             (
                 zero.tier_info.tier,
                 zero.tier_info.level,
-                zero.tier_info.percent_known
+                zero.tier_info.level_progress_percent
             ),
             (1, 1, 0.0)
         );
         let boundary = position(&frequencies, 6.2);
         assert_eq!(
-            (boundary.tier_info.level, boundary.tier_info.percent_known),
+            (
+                boundary.tier_info.level,
+                boundary.tier_info.level_progress_percent
+            ),
             (2, 0.0)
         );
         let next_tier = position(&frequencies, 40.0);
@@ -209,7 +212,7 @@ mod tests {
             (
                 all.tier_info.tier,
                 all.tier_info.level,
-                all.tier_info.percent_known
+                all.tier_info.level_progress_percent
             ),
             (2, 2, 100.0)
         );
