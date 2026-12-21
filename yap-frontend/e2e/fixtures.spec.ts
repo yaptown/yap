@@ -84,6 +84,13 @@ test("capture screen and challenge fixtures", async ({ page, request }) => {
       await expect(page.getByRole("menuitem").first()).toBeVisible();
       await page.keyboard.press("Escape");
     }
+    if (name === "flashcard-written") {
+      const card = page.locator(".flashcard");
+      const reveal = card.getByText("Show English", { exact: true });
+      await expect(reveal).toBeVisible();
+      await card.getByRole("heading").tap();
+      await expect(reveal).toBeHidden();
+    }
     if (name === "dictation-empty") {
       // A long answer must wrap inside the field rather than push its
       // unbreakable run (field + attached ".") past the sentence's edge.

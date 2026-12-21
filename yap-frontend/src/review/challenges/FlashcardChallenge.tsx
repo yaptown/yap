@@ -414,6 +414,7 @@ export const FlashcardChallenge = function FlashcardChallenge({
 }: FlashcardChallengeProps) {
   const x = useMotionValue(0);
   const controls = animationControls();
+  const listening = content.type === "Listening";
   const [isDragging, setIsDragging] = useState(false);
   const [showAnswer, setShowAnswer] = useState(false);
   const [hasBeenOpened, setHasBeenOpened] = useState(false);
@@ -663,53 +664,44 @@ export const FlashcardChallenge = function FlashcardChallenge({
               <div className="justify-center gap-2 flex flex-col items-center w-full">
                 <div
                   className={`flex w-full items-center ${
-                    content.type === "Listening"
+                    listening
                       ? "justify-center"
                       : "justify-between gap-3"
                   }`}
-                  onClick={(e) => e.stopPropagation()}
                 >
-                  {content.type === "Listening" ? (
-                    audioRequest && (
+                  {!listening && (
+                    <div className="text-left">
+                      <CardFront
+                        content={content}
+                        targetLanguage={targetLanguage}
+                        revealed={showAnswer}
+                      />
+                    </div>
+                  )}
+                  {audioRequest && (
+                    <div className="flex shrink-0" onClick={(e) => e.stopPropagation()}>
                       <AudioButton
                         audioRequest={audioRequest}
                         accessToken={accessToken}
-                        autoPlay
+                        autoPlay={listening || showAnswer}
                         autoplayed={autoplayed}
                         setAutoplayed={setAutoplayed}
                         onError={() => setAudioError(true)}
                         onSuccess={() => setAudioError(false)}
-                        visualizer
+                        visualizer={listening}
+                        variant={listening ? undefined : "default"}
+                        className={
+                          listening
+                            ? undefined
+                            : "h-14 w-14 shrink-0 rounded-full bg-primary hover:bg-primary/90 shadow-lg shadow-primary/30 [&_svg]:fill-current"
+                        }
                       />
-                    )
-                  ) : (
-                    <>
-                      <div className="text-left">
-                        <CardFront
-                          content={content}
-                          targetLanguage={targetLanguage}
-                          revealed={showAnswer}
-                        />
-                      </div>
-                      {audioRequest && (
-                        <AudioButton
-                          audioRequest={audioRequest}
-                          accessToken={accessToken}
-                          autoPlay={showAnswer}
-                          autoplayed={autoplayed}
-                          setAutoplayed={setAutoplayed}
-                          onError={() => setAudioError(true)}
-                          onSuccess={() => setAudioError(false)}
-                          variant="default"
-                          className="h-14 w-14 shrink-0 rounded-full bg-primary hover:bg-primary/90 shadow-lg shadow-primary/30 [&_svg]:fill-current"
-                        />
-                      )}
-                    </>
+                    </div>
                   )}
                 </div>
                 {view.subtitle && (
                   <span
-                    className={`text-sm text-muted-foreground ${content.type === "Listening" ? "" : "self-start"}`}
+                    className={`text-sm text-muted-foreground ${listening ? "" : "self-start"}`}
                   >
                     {view.subtitle}
                   </span>
@@ -732,7 +724,7 @@ export const FlashcardChallenge = function FlashcardChallenge({
               ) : (
                 <div
                   className={`flex gap-2 ${
-                    content.type === "Listening"
+                    listening
                       ? "flex-col items-center"
                       : "items-center"
                   }`}
@@ -800,7 +792,7 @@ export const FlashcardChallenge = function FlashcardChallenge({
           >
             {!showAnswer && (
               <>
-                {audioError && onCantListen && content.type === "Listening" && (
+                {audioError && onCantListen && listening && (
                   <AudioErrorBanner onSkip={onCantListen} />
                 )}
                 {onCantListen && view.cant_listen_label && (
