@@ -14,13 +14,6 @@ import {
   ArrowRight,
   ArrowLeft,
   Check,
-  HelpCircle,
-  Clock,
-  GraduationCap,
-  Heart,
-  Briefcase,
-  Plane,
-  Sparkles,
   SignalZero,
   SignalLow,
   SignalMedium,
@@ -31,7 +24,6 @@ import {
 import type {
   Language,
   HeardAbout,
-  Motivation,
   ExperienceLevel,
   DailyReviewTarget,
   OnboardingSelections,
@@ -294,19 +286,21 @@ function ChoicesScreen({
       </h2>
       <div
         className={
-          view.step === "HeardAbout"
+          view.step === "HeardAbout" || view.step === "Motivation"
             ? "grid grid-cols-2 gap-3 w-full"
             : "flex flex-col gap-3 w-full"
         }
       >
         {content.options.map((option, i) => (
           <motion.div
+            className="min-w-0 last:odd:col-span-full"
             key={option.choice.value}
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.05 * i, duration: 0.25, ease: "easeOut" }}
           >
-            {option.choice.type === "HeardAbout" ? (
+            {option.choice.type === "HeardAbout" ||
+            option.choice.type === "Motivation" ? (
               <Button
                 variant="outline"
                 aria-pressed={
@@ -315,13 +309,32 @@ function ChoicesScreen({
                     : option.selected
                 }
                 onClick={() => setPicked((current) => current ?? option.choice)}
-                className="group relative h-full w-full flex-col gap-2 rounded-[20px] border-foreground/15 bg-card/85 px-2 py-3.5 text-base font-bold tracking-normal whitespace-normal shadow-[0_3px_0_var(--border)] hover:border-primary/50 active:scale-[0.98] aria-pressed:border-primary aria-pressed:ring-1 aria-pressed:ring-primary"
+                data-motivation={
+                  option.choice.type === "Motivation" || undefined
+                }
+                data-wide={
+                  (option.choice.type === "Motivation" &&
+                    option.choice.value === "Other") ||
+                  undefined
+                }
+                className="group relative h-full w-full flex-col gap-2 [@media(max-height:740px)]:data-[motivation]:py-1.5 [@media(max-height:740px)]:data-[motivation]:gap-1 data-[wide]:flex-row data-[wide]:py-2.5 rounded-[20px] border-foreground/15 bg-card/85 px-2 py-3.5 text-base font-bold tracking-normal whitespace-normal text-balance [overflow-wrap:anywhere] leading-tight shadow-[0_3px_0_var(--border)] hover:border-primary/50 active:scale-[0.98] aria-pressed:border-primary aria-pressed:ring-1 aria-pressed:ring-primary"
               >
                 <LanguageIcon
-                  icon={`ui.source-${option.choice.value}`}
-                  className="size-16"
+                  icon={
+                    option.choice.type === "Motivation" &&
+                    option.choice.value !== "Other"
+                      ? `ui.motivation-${option.choice.value}`
+                      : `ui.source-${option.choice.value}`
+                  }
+                  className={
+                    option.choice.type === "Motivation"
+                      ? "size-13 [@media(max-height:740px)]:size-9 group-data-[wide]:size-8"
+                      : "size-16"
+                  }
                 />
-                {option.label}
+                <span className="flex items-center group-data-[motivation]:min-h-10 group-data-[wide]:min-h-0">
+                  {option.label}
+                </span>
                 <Check
                   aria-hidden
                   className="absolute top-3 right-3 hidden group-aria-pressed:block"
@@ -684,21 +697,9 @@ function SrsConclusionScreen({
 
 // Icons are platform presentation; the choices, order and labels come from Rust.
 function choiceIcon(
-  choice: Exclude<OnboardingChoice, { type: "HeardAbout" }>,
+  choice: Exclude<OnboardingChoice, { type: "HeardAbout" | "Motivation" }>,
 ): LucideIcon {
   switch (choice.type) {
-    case "Motivation": {
-      const icons: Record<Motivation, LucideIcon> = {
-        SpendTimeProductively: Clock,
-        SupportMyEducation: GraduationCap,
-        ConnectWithPeople: Heart,
-        BoostMyCareer: Briefcase,
-        PrepareForTravel: Plane,
-        JustForFun: Sparkles,
-        Other: HelpCircle,
-      };
-      return icons[choice.value];
-    }
     case "Experience": {
       const icons: Record<ExperienceLevel, LucideIcon> = {
         New: SignalZero,

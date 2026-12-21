@@ -170,63 +170,28 @@ private struct ChoicesStep: View {
     let choose: @MainActor (OnboardingChoice) -> Void
     @State private var picked: OnboardingChoice?
     @Environment(\.dynamicTypeSize) private var typeSize
+    @ScaledMetric(relativeTo: .headline) private var twoLines: CGFloat = 44
 
     private var illustrated: Bool {
-        if case .HeardAbout = options.first?.choice { return true }
-        return false
+        switch options.first?.choice {
+        case .HeardAbout, .Motivation: true
+        default: false
+        }
     }
 
     var body: some View {
         VStack(spacing: 24) {
             Text(title).font(.title.bold()).multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
             let columns = illustrated && !typeSize.isAccessibilitySize ? 2 : 1
-            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 12), count: columns), spacing: 12) {
-                ForEach(Array(options.enumerated()), id: \.offset) { index, option in
-                    let selected = picked.map { $0 == option.choice } ?? option.selected
-                    Button {
-                        if picked == nil { picked = option.choice }
-                    } label: {
-                        Group {
-                            if illustrated {
-                                VStack(spacing: 8) {
-                                    choiceIcon(option.choice).resizable().scaledToFit()
-                                        .frame(width: 64, height: 64).accessibilityHidden(true)
-                                    Text(option.label).font(.headline).foregroundStyle(Color.yapText)
-                                        .multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
-                                }
-                                .padding(.horizontal, 6).padding(.vertical, 14)
-                                .frame(maxWidth: .infinity, maxHeight: .infinity)
-                                .background(Tokens.palette.card.color.opacity(0.85))
-                                .overlay(alignment: .topTrailing) {
-                                    if selected {
-                                        Image(systemName: "checkmark.circle.fill").foregroundStyle(Color.yapAccent).padding(8)
-                                    }
-                                }
-                            } else {
-                                HStack(spacing: 14) {
-                                    choiceIcon(option.choice).font(.title3).foregroundStyle(Color.yapMuted).frame(width: 28)
-                                    VStack(alignment: .leading, spacing: 2) {
-                                        Text(option.label).font(.body.weight(.medium)).foregroundStyle(Color.yapText)
-                                        if let detail = option.detail { Text(detail).font(.subheadline).foregroundStyle(Color.yapMuted) }
-                                    }.multilineTextAlignment(.leading)
-                                    Spacer(minLength: 0)
-                                    if selected { Image(systemName: "checkmark.circle.fill").foregroundStyle(Color.yapAccent).transition(.scale) }
-                                }
-                                .padding(.horizontal, 16).padding(.vertical, 12).frame(maxWidth: .infinity, minHeight: 60)
-                            }
+            Grid(horizontalSpacing: 12, verticalSpacing: 12) {
+                ForEach(Array(stride(from: 0, to: options.count, by: columns)), id: \.self) { start in
+                    GridRow {
+                        ForEach(start..<min(start + columns, options.count), id: \.self) { index in
+                            let wide = columns == 2 && start == options.count - 1
+                            choiceButton(options[index], index: index, wide: wide)
+                                .gridCellColumns(wide ? 2 : 1)
                         }
-                        .background(Color.yapAccent.opacity(selected ? 0.15 : 0.04))
-                        .clipShape(RoundedRectangle(cornerRadius: illustrated ? 20 : 14))
-                        .overlay {
-                            RoundedRectangle(cornerRadius: illustrated ? 20 : 14)
-                                .strokeBorder(selected ? Color.yapAccent : Color.yapBorder, lineWidth: selected ? 2 : 1)
-                        }
-                        .contentShape(Rectangle())
-                        .animation(.easeOut(duration: 0.15), value: selected)
                     }
-                    .buttonStyle(PressableButtonStyle())
-                    .accessibilityAddTraits(selected ? .isSelected : [])
-                    .fadeIn(duration: 0.25, delay: 0.05 * Double(index))
                 }
             }
         }
@@ -237,17 +202,65 @@ private struct ChoicesStep: View {
         }
     }
 
+    private func choiceButton(_ option: OnboardingOption, index: Int, wide: Bool) -> some View {
+        let selected = picked.map { $0 == option.choice } ?? option.selected
+        return Button {
+            if picked == nil { picked = option.choice }
+        } label: {
+            Group {
+                if illustrated {
+                    let layout = wide ? AnyLayout(HStackLayout(spacing: 10)) : AnyLayout(VStackLayout(spacing: 6))
+                    let compact = options.count > 6
+                    let size: CGFloat = wide ? 32 : (compact ? 52 : 64)
+                    layout {
+                        choiceIcon(option.choice).resizable().scaledToFit()
+                            .frame(width: size, height: size).accessibilityHidden(true)
+                        Text(option.label).font(.headline).foregroundStyle(Color.yapText)
+                            .multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
+                            .frame(minHeight: compact && !wide ? twoLines : nil)
+                    }
+                    .padding(.horizontal, 6).padding(.vertical, wide ? 10 : 14)
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+                    .background(Tokens.palette.card.color.opacity(0.85))
+                    .overlay(alignment: .topTrailing) {
+                        if selected {
+                            Image(systemName: "checkmark.circle.fill").foregroundStyle(Color.yapAccent).padding(8)
+                        }
+                    }
+                } else {
+                    HStack(spacing: 14) {
+                        choiceIcon(option.choice).font(.title3).foregroundStyle(Color.yapMuted).frame(width: 28)
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text(option.label).font(.body.weight(.medium)).foregroundStyle(Color.yapText)
+                            if let detail = option.detail { Text(detail).font(.subheadline).foregroundStyle(Color.yapMuted) }
+                        }.multilineTextAlignment(.leading)
+                        Spacer(minLength: 0)
+                        if selected { Image(systemName: "checkmark.circle.fill").foregroundStyle(Color.yapAccent).transition(.scale) }
+                    }
+                    .padding(.horizontal, 16).padding(.vertical, 12).frame(maxWidth: .infinity, minHeight: 60)
+                }
+            }
+            .background(Color.yapAccent.opacity(selected ? 0.15 : 0.04))
+            .clipShape(RoundedRectangle(cornerRadius: illustrated ? 20 : 14))
+            .overlay {
+                RoundedRectangle(cornerRadius: illustrated ? 20 : 14)
+                    .strokeBorder(selected ? Color.yapAccent : Color.yapBorder, lineWidth: selected ? 2 : 1)
+            }
+            .contentShape(Rectangle())
+            .animation(.easeOut(duration: 0.15), value: selected)
+        }
+        .buttonStyle(PressableButtonStyle())
+        .accessibilityAddTraits(selected ? .isSelected : [])
+        .fadeIn(duration: 0.25, delay: 0.05 * Double(index))
+    }
+
     /// Icons are platform presentation; the choices, order and labels come from Rust.
     private func choiceIcon(_ choice: OnboardingChoice) -> Image {
         switch choice {
         case let .HeardAbout(value):
             return Image("ui.source-\(value)")
         case let .Motivation(value):
-            let symbols: [Motivation: String] = [
-                .SpendTimeProductively: "clock", .SupportMyEducation: "graduationcap", .ConnectWithPeople: "heart",
-                .BoostMyCareer: "briefcase", .PrepareForTravel: "airplane", .JustForFun: "sparkles", .Other: "questionmark.circle",
-            ]
-            return Image(systemName: symbols[value]!)
+            return Image(value == .Other ? "ui.source-Other" : "ui.motivation-\(value)")
         case let .Experience(value):
             let levels: [ExperienceLevel] = [.New, .CommonWords, .BasicConversations, .VariousTopics, .MostTopics]
             return Image(systemName: "cellularbars", variableValue: Double(levels.firstIndex(of: value)!) / 4)
