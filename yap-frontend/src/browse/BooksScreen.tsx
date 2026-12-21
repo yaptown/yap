@@ -70,7 +70,7 @@ function BookCard({ book }: { book: BookCardView }) {
       to={`/books/${encodeURIComponent(book.slug)}`}
       className="group rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
     >
-      <Card className="gap-4 p-4 transition-colors group-hover:bg-muted/40">
+      <Card variant="raised" className="gap-4 p-4">
         <div className="flex items-center gap-4">
           <BookCover book={book} />
           <div className="flex min-w-0 flex-1 flex-col gap-1">

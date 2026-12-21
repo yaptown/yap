@@ -116,12 +116,7 @@ struct CurriculumBrowser: View {
                                     }
                                 }
                         }
-                        .background(Color(uiColor: .systemBackground).opacity(0.6))
-                        .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
-                        .overlay {
-                            RoundedRectangle(cornerRadius: 10, style: .continuous)
-                                .strokeBorder(isSelected ? Color.yapAccent : Color.yapBorder, lineWidth: isSelected ? 2.5 : 1)
-                        }
+                        .raisedCardSurface(cornerRadius: 10, selected: isSelected)
                     }
                     .buttonStyle(.plain)
                     .accessibilityLabel(lists.title(.Movie(id: movie.id)))
@@ -175,9 +170,7 @@ struct CurriculumBrowser: View {
                 }
             }
             .padding(12).frame(maxWidth: .infinity, alignment: .leading)
-            .insetSurface()
-            .overlay { if isSelected { RoundedRectangle(cornerRadius: 12).strokeBorder(Color.yapAccent, lineWidth: 2) } }
-            .contentShape(Rectangle())
+            .raisedCardSurface(cornerRadius: 12, selected: isSelected)
         }
         .buttonStyle(.plain).accessibilityAddTraits(isSelected ? .isSelected : [])
     }

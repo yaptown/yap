@@ -83,7 +83,7 @@ private struct BookCard: View {
                 Text(teaser).font(.subheadline).foregroundStyle(Color.yapMuted)
             }
         }
-        .padding(16).frame(maxWidth: .infinity, alignment: .leading).quietSurface()
+        .padding(16).frame(maxWidth: .infinity, alignment: .leading).raisedCardSurface()
     }
 }
 

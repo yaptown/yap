@@ -255,7 +255,8 @@ function ListCard({
       className="w-full text-left rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
     >
       <Card
-        className={`p-3 flex-row items-center gap-3 ${selected ? "ring-2 ring-primary" : "hover:bg-muted/50"}`}
+        variant="raised"
+        className={`p-3 flex-row items-center gap-3 ${selected ? "ring-2 ring-primary" : ""}`}
       >
         {icon && (
           <Headphones className="h-5 w-5 shrink-0 text-muted-foreground" />

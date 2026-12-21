@@ -378,7 +378,7 @@ private struct UpNextCard: View {
             .padding(.top, 20)
         }
         .frame(maxWidth: .infinity, alignment: .leading)
-        .padding(20).quietSurface().contentShape(Rectangle())
+        .padding(20).raisedCardSurface()
     }
 }
 

@@ -221,18 +221,31 @@ private struct ChoicesStep: View {
                     }
                     .padding(.horizontal, 6).padding(.vertical, wide ? 10 : 14)
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
-                    .background(Tokens.palette.card.color.opacity(0.85))
                     .overlay(alignment: .topTrailing) {
                         if selected {
                             Image(systemName: "checkmark.circle.fill").foregroundStyle(Color.yapAccent).padding(8)
                         }
                     }
+                } else if case .Experience = option.choice {
+                    HStack(spacing: 12) {
+                        if !typeSize.isAccessibilitySize {
+                            choiceIcon(option.choice).resizable().scaledToFit()
+                                .frame(width: 54, height: 54).accessibilityHidden(true)
+                        }
+                        Text(option.label).font(.headline).foregroundStyle(Color.yapText)
+                            .multilineTextAlignment(.leading).fixedSize(horizontal: false, vertical: true)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                        Image(systemName: selected ? "checkmark.circle.fill" : "chevron.right")
+                            .foregroundStyle(selected ? Color.yapAccent : Color.yapMuted)
+                            .frame(width: 20).accessibilityHidden(true)
+                    }
+                    .padding(.leading, 12).padding(.trailing, 16).padding(.vertical, 11)
                 } else {
                     HStack(spacing: 14) {
                         choiceIcon(option.choice).font(.title3).foregroundStyle(Color.yapMuted).frame(width: 28)
                         VStack(alignment: .leading, spacing: 2) {
-                            Text(option.label).font(.body.weight(.medium)).foregroundStyle(Color.yapText)
-                            if let detail = option.detail { Text(detail).font(.subheadline).foregroundStyle(Color.yapMuted) }
+                            Text(option.label).font(.headline).foregroundStyle(Color.yapText)
+                            if let detail = option.detail { Text(detail).font(.subheadline).foregroundStyle(Color.yapMuted).fixedSize(horizontal: false, vertical: true) }
                         }.multilineTextAlignment(.leading)
                         Spacer(minLength: 0)
                         if selected { Image(systemName: "checkmark.circle.fill").foregroundStyle(Color.yapAccent).transition(.scale) }
@@ -240,13 +253,7 @@ private struct ChoicesStep: View {
                     .padding(.horizontal, 16).padding(.vertical, 12).frame(maxWidth: .infinity, minHeight: 60)
                 }
             }
-            .background(Color.yapAccent.opacity(selected ? 0.15 : 0.04))
-            .clipShape(RoundedRectangle(cornerRadius: illustrated ? 20 : 14))
-            .overlay {
-                RoundedRectangle(cornerRadius: illustrated ? 20 : 14)
-                    .strokeBorder(selected ? Color.yapAccent : Color.yapBorder, lineWidth: selected ? 2 : 1)
-            }
-            .contentShape(Rectangle())
+            .raisedCardSurface(cornerRadius: illustrated ? 20 : 14, selected: selected)
             .animation(.easeOut(duration: 0.15), value: selected)
         }
         .buttonStyle(PressableButtonStyle())
@@ -262,8 +269,7 @@ private struct ChoicesStep: View {
         case let .Motivation(value):
             return Image(value == .Other ? "ui.source-Other" : "ui.motivation-\(value)")
         case let .Experience(value):
-            let levels: [ExperienceLevel] = [.New, .CommonWords, .BasicConversations, .VariousTopics, .MostTopics]
-            return Image(systemName: "cellularbars", variableValue: Double(levels.firstIndex(of: value)!) / 4)
+            return Image("ui.experience-\(value)")
         case let .StudyGoal(value):
             let goals: [DailyReviewTarget] = [.Casual, .Regular, .Serious, .Intense]
             return Image(systemName: "cellularbars", variableValue: Double(goals.firstIndex(of: value)! + 1) / 4)

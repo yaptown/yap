@@ -170,7 +170,7 @@ function HomeContent({
             to="/learn"
             className="group rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
           >
-            <Card className="p-6 gap-0 transition-colors group-hover:bg-muted/40">
+            <Card variant="raised" className="p-6 gap-0">
               <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.15em] text-muted-foreground">
                 <KindIcon kind={upNext.kind} />
                 {upNext.eyebrow}

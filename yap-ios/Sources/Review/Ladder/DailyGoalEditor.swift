@@ -4,6 +4,7 @@ struct DailyGoalEditor: View {
     let target: DailyReviewTarget
     let options: [GoalOptionView]
     let addEvent: (DeckEvent) -> Void
+    @Environment(\.dynamicTypeSize) private var typeSize
     @State private var pendingTarget: DailyReviewTarget
     init(target: DailyReviewTarget, options: [GoalOptionView], addEvent: @escaping (DeckEvent) -> Void) {
         self.target = target; self.options = options; self.addEvent = addEvent
@@ -11,27 +12,29 @@ struct DailyGoalEditor: View {
     }
     var body: some View {
         VStack(spacing: 12) {
-            // Every option in view at once, like the web's segmented row.
-            HStack(spacing: 0) {
-                ForEach(Array(options.enumerated()), id: \.offset) { index, goal in
-                    if index > 0 { Rectangle().fill(Color.yapBorder).frame(width: 1) }
+            let columns = Array(repeating: GridItem(.flexible(), spacing: 12), count: typeSize.isAccessibilitySize ? 1 : 2)
+            LazyVGrid(columns: columns, spacing: 12) {
+                ForEach(options, id: \.target) { goal in
                     let selected = goal.target == pendingTarget
                     Button { pendingTarget = goal.target } label: {
                         VStack(spacing: 2) {
-                            Text(goal.label).font(.subheadline.weight(.medium))
-                            Text(goal.duration_label).font(.caption).opacity(0.7)
+                            Text(goal.label).font(.subheadline.bold())
+                            Text(goal.duration_label).font(.caption).foregroundStyle(Color.yapMuted)
                         }
-                        .lineLimit(1).minimumScaleFactor(0.8)
-                        .frame(maxWidth: .infinity, maxHeight: .infinity).padding(.vertical, 8).padding(.horizontal, 4)
-                        .foregroundStyle(selected ? Color.yapOnAccent : Color.yapText)
-                        .background(selected ? Color.yapAccent : .clear)
-                        .contentShape(Rectangle())
+                        .multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
+                        .padding(.horizontal, 24).padding(.vertical, 10)
+                        .frame(maxWidth: .infinity, maxHeight: .infinity)
+                        .foregroundStyle(Color.yapText)
+                        .overlay(alignment: .trailing) {
+                            if selected {
+                                Image(systemName: "checkmark").font(.caption.bold())
+                                    .foregroundStyle(Color.yapAccent).padding(.trailing, 8).accessibilityHidden(true)
+                            }
+                        }
+                        .raisedCardSurface(cornerRadius: 12, selected: selected)
                     }.buttonStyle(.plain).accessibilityAddTraits(selected ? .isSelected : [])
                 }
             }
-            .fixedSize(horizontal: false, vertical: true)
-            .clipShape(RoundedRectangle(cornerRadius: 8))
-            .overlay { RoundedRectangle(cornerRadius: 8).strokeBorder(Color.yapBorder) }
             Button(L("daily-goal-editor-set-goal")) {
                 if let goal = options.first(where: { $0.target == pendingTarget }) { addEvent(goal.event) }
             }

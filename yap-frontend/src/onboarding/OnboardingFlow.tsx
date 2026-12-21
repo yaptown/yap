@@ -1,3 +1,4 @@
+import { raisedCard } from "@/components/raised-card";
 import { LanguageIcon } from "@/components/LanguageIcon";
 import { TargetLanguageText } from "@/components/TargetLanguageText";
 import {
@@ -14,7 +15,7 @@ import {
   ArrowRight,
   ArrowLeft,
   Check,
-  SignalZero,
+  ChevronRight,
   SignalLow,
   SignalMedium,
   SignalHigh,
@@ -24,7 +25,6 @@ import {
 import type {
   Language,
   HeardAbout,
-  ExperienceLevel,
   DailyReviewTarget,
   OnboardingSelections,
   OnboardingPurpose,
@@ -221,37 +221,46 @@ function OptionButton({
   detail,
   selected,
   onClick,
-  icon: Icon,
+  choice,
 }: {
   label: string;
   detail?: string;
   selected: boolean;
   onClick: () => void;
-  icon?: LucideIcon;
+  choice: Extract<OnboardingChoice, { type: "Experience" | "StudyGoal" }>;
 }) {
+  const Icon =
+    choice.type === "StudyGoal" ? studyGoalIcons[choice.value] : null;
   return (
     <Button
       variant="outline"
-      size="lg"
+      aria-pressed={selected}
       onClick={onClick}
-      className={`w-full h-auto min-h-14 text-left justify-between text-base py-3 transition-all active:scale-[0.98] ${
-        selected
-          ? "border-primary bg-primary/10 ring-2 ring-primary/30"
-          : "hover:border-primary/40"
-      }`}
+      className={`${raisedCard} h-auto w-full justify-start gap-3 px-3 py-2.5 text-left text-base leading-tight font-bold tracking-normal whitespace-normal active:scale-[0.98] [@media(max-height:740px)]:py-2`}
     >
-      <span className="flex items-center gap-3">
-        {Icon && <Icon className="h-5 w-5 shrink-0 text-muted-foreground" />}
-        <span className="flex flex-col">
-          {label}
-          {detail && (
-            <span className="text-sm font-normal text-muted-foreground">
-              {detail}
-            </span>
-          )}
-        </span>
+      {choice.type === "Experience" ? (
+        <LanguageIcon
+          icon={`ui.experience-${choice.value}`}
+          className="size-14 [@media(max-height:740px)]:size-10"
+        />
+      ) : (
+        Icon && (
+          <Icon aria-hidden className="size-6 shrink-0 text-muted-foreground" />
+        )
+      )}
+      <span className="flex min-w-0 flex-1 flex-col gap-0.5 [overflow-wrap:anywhere]">
+        {label}
+        {detail && (
+          <span className="text-sm font-normal text-muted-foreground">
+            {detail}
+          </span>
+        )}
       </span>
-      {selected && <Check className="h-4 w-4 text-primary shrink-0" />}
+      {selected ? (
+        <Check aria-hidden />
+      ) : (
+        <ChevronRight aria-hidden className="text-muted-foreground" />
+      )}
     </Button>
   );
 }
@@ -317,7 +326,7 @@ function ChoicesScreen({
                     option.choice.value === "Other") ||
                   undefined
                 }
-                className="group relative h-full w-full flex-col gap-2 [@media(max-height:740px)]:data-[motivation]:py-1.5 [@media(max-height:740px)]:data-[motivation]:gap-1 data-[wide]:flex-row data-[wide]:py-2.5 rounded-[20px] border-foreground/15 bg-card/85 px-2 py-3.5 text-base font-bold tracking-normal whitespace-normal text-balance [overflow-wrap:anywhere] leading-tight shadow-[0_3px_0_var(--border)] hover:border-primary/50 active:scale-[0.98] aria-pressed:border-primary aria-pressed:ring-1 aria-pressed:ring-primary"
+                className={`${raisedCard} group relative h-full w-full flex-col gap-2 [@media(max-height:740px)]:data-[motivation]:py-1.5 [@media(max-height:740px)]:data-[motivation]:gap-1 data-[wide]:flex-row data-[wide]:py-2.5 rounded-[20px] px-2 py-3.5 text-base font-bold tracking-normal whitespace-normal text-balance [overflow-wrap:anywhere] leading-tight active:scale-[0.98]`}
               >
                 <LanguageIcon
                   icon={
@@ -344,7 +353,7 @@ function ChoicesScreen({
               <OptionButton
                 label={option.label}
                 detail={option.detail}
-                icon={choiceIcon(option.choice)}
+                choice={option.choice}
                 selected={
                   picked
                     ? picked.value === option.choice.value
@@ -695,32 +704,12 @@ function SrsConclusionScreen({
   );
 }
 
-// Icons are platform presentation; the choices, order and labels come from Rust.
-function choiceIcon(
-  choice: Exclude<OnboardingChoice, { type: "HeardAbout" | "Motivation" }>,
-): LucideIcon {
-  switch (choice.type) {
-    case "Experience": {
-      const icons: Record<ExperienceLevel, LucideIcon> = {
-        New: SignalZero,
-        CommonWords: SignalLow,
-        BasicConversations: SignalMedium,
-        VariousTopics: SignalHigh,
-        MostTopics: Signal,
-      };
-      return icons[choice.value];
-    }
-    case "StudyGoal": {
-      const icons: Record<DailyReviewTarget, LucideIcon> = {
-        Casual: SignalLow,
-        Regular: SignalMedium,
-        Serious: SignalHigh,
-        Intense: Signal,
-      };
-      return icons[choice.value];
-    }
-  }
-}
+const studyGoalIcons: Record<DailyReviewTarget, LucideIcon> = {
+  Casual: SignalLow,
+  Regular: SignalMedium,
+  Serious: SignalHigh,
+  Intense: Signal,
+};
 
 function NotificationScreen({
   view,

@@ -8,6 +8,7 @@ interface MoviePosterCardProps {
   movie: MovieMetadataBasic;
   deck: Deck;
   className?: string;
+  raised?: boolean;
   overlayExtra?: ReactNode;
   children?: ReactNode;
 }
@@ -16,13 +17,14 @@ export function MoviePosterCard({
   movie,
   deck,
   className,
+  raised,
   overlayExtra,
   children,
 }: MoviePosterCardProps) {
   return (
     <Card
       key={movie.id}
-      variant="opaque"
+      variant={raised ? "raised" : "opaque"}
       className={`overflow-hidden p-0 transition-all group gap-0${className ? ` ${className}` : ""}`}
       animate
     >

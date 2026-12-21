@@ -52,6 +52,7 @@ export function Movies({
       <div className="grid grid-cols-3 sm:grid-cols-4 gap-3">
         {visibleMovies.map((movie) => (
           <MoviePosterCard
+            raised
             key={movie.id}
             movie={movie}
             deck={deck}

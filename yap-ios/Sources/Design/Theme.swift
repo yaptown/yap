@@ -55,7 +55,7 @@ extension Color {
     @MainActor static let yapInfoField = Tokens.palette.info_field.color
 }
 
-/// The one card surface, shared by study and browse screens in both schemes:
+/// The default card surface for study and browse screens:
 /// Liquid Glass on iOS 26, a translucent material before it.
 private struct CardSurface: ViewModifier {
     @Environment(\.accessibilityReduceTransparency) private var reduceTransparency
@@ -102,6 +102,19 @@ extension View {
     func readableListMargins() -> some View { modifier(ReadableListMargins()) }
 
     func cardSurface() -> some View { modifier(CardSurface()) }
+
+    /// The entire card is a single action. The solid lower edge distinguishes it from a panel.
+    func raisedCardSurface(cornerRadius: CGFloat = 16, selected: Bool = false) -> some View {
+        let shape = RoundedRectangle(cornerRadius: cornerRadius, style: .continuous)
+        return background(Tokens.palette.card.color.opacity(0.85))
+            .clipShape(shape)
+            .overlay {
+                shape.strokeBorder(selected ? Color.yapAccent : Color.yapText.opacity(0.15),
+                                   lineWidth: selected ? 2 : 1)
+            }
+            .background { shape.fill(Color.yapBorder).offset(y: 3) }
+            .contentShape(shape)
+    }
 
     /// A lighter surface than a card, for secondary panels that shouldn't compete
     /// with the card beside them (the web's `light` card variant).
