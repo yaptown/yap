@@ -101,9 +101,11 @@ private struct ReadableListMargins: ViewModifier {
 extension View {
     func readableListMargins() -> some View { modifier(ReadableListMargins()) }
 
-    func cardSurface() -> some View { modifier(CardSurface()) }
+    @ViewBuilder func cardSurface(raised: Bool = false) -> some View {
+        if raised { raisedCardSurface() } else { modifier(CardSurface()) }
+    }
 
-    /// The entire card is a single action. The solid lower edge distinguishes it from a panel.
+    /// Shared by tappable choices and the review prompt they open.
     func raisedCardSurface(cornerRadius: CGFloat = 16, selected: Bool = false) -> some View {
         let shape = RoundedRectangle(cornerRadius: cornerRadius, style: .continuous)
         return background(Tokens.palette.card.color.opacity(0.75))
@@ -148,11 +150,12 @@ struct StudyCard<Content: View>: View {
     var spacing: CGFloat = 12
     /// The web's `<Card animate>`: study-step cards fade and grow in as they appear.
     var animated = false
+    var raised = false
     @ViewBuilder var content: Content
     var body: some View {
         VStack(alignment: alignment, spacing: spacing) { content }
             .frame(maxWidth: .infinity, alignment: Alignment(horizontal: alignment, vertical: .center)).padding(16)
-            .cardSurface()
+            .cardSurface(raised: raised)
             .modifier(Entrance(scale: animated ? 0.95 : 1, rise: 0, duration: animated ? 0.3 : 0))
     }
 }

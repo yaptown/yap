@@ -148,7 +148,8 @@ function Review({
         dailyGoalPercent: view.progress * 100,
         backButton: {
           label: t("common-home"),
-          onBack: () => navigate("/home"),
+          onBack: () =>
+            navigate("/home", { viewTransition: !!currentChallenge }),
         },
       }}
     >

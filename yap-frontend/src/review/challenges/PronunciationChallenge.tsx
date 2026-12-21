@@ -92,10 +92,10 @@ export function PronunciationChallenge({
           </div>
         )}
 
-        <Card animate className="pt-4 pb-4 pl-4 pr-4">
+        <Card variant="review" animate className="pt-4 pb-4 pl-4 pr-4">
           <div className="flex flex-col gap-4">
             <div className="flex flex-col items-center gap-1">
-              <div className="text-center text-3xl font-bold">
+              <div data-review-title className="text-center text-3xl font-bold">
                 <TargetLanguageText language={targetLanguage}>
                   {view.positioned_pattern}
                 </TargetLanguageText>

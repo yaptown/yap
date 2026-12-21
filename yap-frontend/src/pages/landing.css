@@ -384,10 +384,8 @@
   }
 }
 
-/* Pressing the call to action navigates with a view transition (the only
-   link in the app that opts in), so these rules only ever run for leaving
-   the landing: the snapshot of it blurs and fades out while the app fades in
-   underneath, both over the same half second. */
+/* The landing blurs away as the app fades in. Other routes with shared
+   elements override this root animation in index.css. */
 ::view-transition-old(root) {
   animation: landing-leave 0.5s ease-in both;
 }

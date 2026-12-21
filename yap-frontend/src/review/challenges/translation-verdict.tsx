@@ -56,27 +56,22 @@ export function ChallengeSentence({
   onWordTap,
 }: ChallengeSentenceProps) {
   return (
-    <h2 className="text-3xl font-bold leading-tight">
+    <h2 data-review-title className="text-3xl font-bold leading-tight">
       <SentenceChunks chunks={chunks}>
         {(i, last) => {
           const word = words[i];
           const colorClass = tintClasses[word.tint];
-          const interactive = word.tappable && !!onWordTap;
+          const tap = word.tappable ? onWordTap : undefined;
 
           return (
             <span key={i}>
               <span
                 className={cn(
                   colorClass,
-                  interactive
-                    ? "cursor-pointer underline-offset-3 underline decoration-dotted hover:decoration-solid hover:decoration-3 transition-transform hover:scale-105 inline-block"
-                    : "",
+                  word.tappable && "inline-block underline-offset-3 underline decoration-dotted",
+                  tap && "cursor-pointer hover:decoration-solid hover:decoration-3 transition-transform hover:scale-105",
                 )}
-                onClick={() => {
-                  if (interactive) {
-                    onWordTap(i);
-                  }
-                }}
+                onClick={tap && (() => tap(i))}
               >
                 <TargetLanguageText language={targetLanguage}>
                   <Ruby segments={word.ruby}>{word.text}</Ruby>

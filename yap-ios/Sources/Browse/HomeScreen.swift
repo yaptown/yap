@@ -23,6 +23,13 @@ struct HomeScreen: View {
         }
         return snapshot.view!
     }
+    private func translationPreview(_ upNext: UpNextView) -> TranslationView? {
+        guard upNext.kind == .Translation,
+              case let .TranslateComprehensibleSentence(sentence) = review.currentChallenge,
+              sentence.target_language == upNext.headline, let course = review.course else { return nil }
+        return translation_view(state: translation_start(), sentence: sentence, course: course)
+    }
+
     // Adding cards from Home means "study these now" — after the add fires, jump
     // to Review so the user lands on the cards they just committed to (mirrors
     // web). In fixture mode `navigate` is a no-op and hit-testing is off.
@@ -51,7 +58,9 @@ struct HomeScreen: View {
                                 .environment(\.embeddedInHome, true)
                         } else {
                             // The whole card starts the review, not just its button.
-                            Button { navigate(.review) } label: { UpNextCard(upNext: view.up_next) }
+                            Button { navigate(.review) } label: {
+                                UpNextCard(upNext: view.up_next, translation: translationPreview(view.up_next))
+                            }
                                 .buttonStyle(.plain)
                         }
                         // Everything below Up Next is one quiet panel of progress, so
@@ -350,6 +359,7 @@ struct DictionarySearchBar: View {
 /// same surface as the panel below, so it stands out by content, not by glow.
 private struct UpNextCard: View {
     let upNext: UpNextView
+    let translation: TranslationView?
     private var symbol: String {
         switch upNext.kind {
         case .Flashcard: "text.bubble"
@@ -364,9 +374,15 @@ private struct UpNextCard: View {
         VStack(alignment: .leading, spacing: 0) {
             Label(upNext.eyebrow.uppercased(), systemImage: symbol)
                 .font(.caption.weight(.semibold)).tracking(1.5).foregroundStyle(Color.yapMuted)
-            Text(upNext.headline).font(.system(size: 34, weight: .bold)).foregroundStyle(Color.yapText)
-                .minimumScaleFactor(0.6).fixedSize(horizontal: false, vertical: true)
-                .padding(.top, 6)
+            Group {
+                if let translation {
+                    TranslationSentence(view: translation)
+                } else {
+                    Text(upNext.headline).font(.system(size: 34, weight: .bold)).foregroundStyle(Color.yapText)
+                        .minimumScaleFactor(0.6).fixedSize(horizontal: false, vertical: true)
+                }
+            }
+            .padding(.top, 6)
             HStack {
                 Text(upNext.action_label)
                 Spacer(minLength: 8)

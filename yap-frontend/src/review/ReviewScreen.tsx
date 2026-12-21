@@ -1,3 +1,4 @@
+import { useViewTransitionState } from "react-router-dom";
 import type { ReviewHost, ReviewActions } from "./ReviewActions";
 import type { ReviewScreenView } from "../../../yap-frontend-rs/pkg";
 import { ChallengeView } from "./challenges/ChallengeView";
@@ -18,8 +19,12 @@ export function ReviewScreen({
   actions: ReviewActions;
 }) {
   const step = view.step;
+  const transitioningHome = useViewTransitionState("/home");
   return (
-    <div className="flex flex-col flex-1 gap-2">
+    <div
+      className="flex flex-col flex-1 gap-2"
+      data-review-transition={transitioningHome || undefined}
+    >
       {(() => {
         switch (step.type) {
           case "PlacementTest":

@@ -294,3 +294,144 @@ ol {
     animation: none;
   }
 }
+
+@utility raised-surface {
+  @apply bg-card/75;
+  box-shadow: 0 3px var(--border);
+}
+
+/* Only pair Up Next with the prompt on Home ↔ Review navigation. Other
+   transitions (notably dictionary search) keep these cards in the page. */
+:root:has([data-review-transition])::view-transition-old(root),
+:root:has([data-review-transition])::view-transition-new(root) {
+  animation: revert;
+  animation-duration: 160ms;
+}
+
+/* Capture the fully visible prompt instead of its card-in starting style. */
+[data-review-transition] .review-prompt {
+  transition: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Reveal the greeting from behind the moving card, independently of
+     the page crossfade. The course picker is a separate route. */
+  .home-greeting:has(+ [data-review-transition]) {
+    view-transition-name: home-greeting;
+  }
+
+  ::view-transition-group(home-greeting) {
+    z-index: 0;
+  }
+
+  ::view-transition-old(home-greeting) {
+    animation: reveal-greeting 420ms cubic-bezier(0.84, 0, 0.68, 1) reverse both;
+  }
+
+  ::view-transition-new(home-greeting) {
+    animation: reveal-greeting 420ms cubic-bezier(0.32, 0, 0.16, 1) both;
+  }
+
+  @keyframes reveal-greeting {
+    from { clip-path: inset(0 0 calc(100% + 1rem)); }
+    to { clip-path: inset(0 0 -1rem); }
+  }
+
+  /* Keep the fill visible while the browser captures the card. Giving it a
+     separate name keeps it out of the fading controls' snapshot. */
+  [data-review-transition] .review-prompt {
+    view-transition-name: review-card;
+    position: relative;
+    isolation: isolate;
+    background: transparent;
+    border-color: transparent;
+    box-shadow: none;
+  }
+
+  [data-review-transition] .review-prompt::before {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    z-index: -1;
+    view-transition-name: review-fill;
+  }
+
+  /* The moving group takes over the fill for the duration of the animation. */
+  ::view-transition-group(review-fill) {
+    display: none;
+  }
+
+  [data-review-transition] [data-review-title] {
+    width: fit-content;
+    max-width: 100%;
+    view-transition-name: review-title;
+  }
+
+  ::view-transition-group(review-card),
+  ::view-transition-group(review-title) {
+    animation-duration: 420ms;
+    animation-timing-function: cubic-bezier(0.32, 0, 0.16, 1);
+  }
+
+  [data-review-transition] .review-prompt::before,
+  ::view-transition-group(review-card) {
+    @apply raised-surface rounded-xl border border-foreground/15;
+    box-sizing: border-box;
+    corner-shape: squircle;
+  }
+
+  ::view-transition-group(review-card) {
+    z-index: 1;
+    overflow: clip;
+  }
+
+  ::view-transition-old(review-card),
+  ::view-transition-new(review-card) {
+    height: 100%;
+    object-fit: none;
+    object-position: center top;
+  }
+
+  ::view-transition-old(review-card) {
+    animation: review-hide 420ms ease-out both;
+  }
+
+  ::view-transition-new(review-card) {
+    animation: review-show 420ms ease-out both;
+  }
+
+  /* Move one copy of the phrase all the way to its destination. The live
+     text takes over when the browser removes the transition overlay. */
+  ::view-transition-group(review-title) {
+    z-index: 2;
+  }
+
+  ::view-transition-old(review-title) {
+    height: 100%;
+    object-fit: contain;
+    object-position: left center;
+    animation: none;
+  }
+
+  ::view-transition-new(review-title) {
+    animation: none;
+    opacity: 0;
+  }
+
+  @keyframes review-show {
+    0%, 67% { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes review-hide {
+    from { opacity: 1; }
+    25%, 100% { opacity: 0; }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root:has([data-review-transition])::view-transition-old(root),
+  :root:has([data-review-transition])::view-transition-new(root) {
+    animation: none;
+  }
+}

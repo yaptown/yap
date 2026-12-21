@@ -33,30 +33,13 @@ struct TranslationChallengeView: View {
         return PendingReview(key: slot.key, identity: slot.identity)
     }
     private var editing: Bool { if case .Editing = state.phase { true } else { false } }
-    private var hasRuby: Bool { view.words.contains { !$0.ruby.isEmpty } }
     var body: some View {
         ReviewStepScrollView {
-            StudyCard(spacing: 20, animated: true) {
+            StudyCard(spacing: 20, animated: true, raised: true) {
                 if let badge = view.badge { ReviewBadge(text: badge) }
                 HStack(alignment: .top, spacing: 12) {
-                    SentenceFlow(spacing: 0) {
-                        ForEach(Array(view.chunks.enumerated()), id: \.offset) { _, chunk in
-                            HStack(spacing: 0) {
-                                ForEach(chunk.indices, id: \.self) { index in
-                                    let word = view.words[Int(index)]
-                                    let text = HStack(alignment: .lastTextBaseline, spacing: 0) {
-                                        RubyText(text: word.text, segments: word.ruby, rubyFont: .caption.weight(.medium), reserve: hasRuby)
-                                        Text(word.whitespace)
-                                    }
-                                        .underline(word.tappable, pattern: .dot)
-                                        .font(.title.bold()).foregroundStyle(tint(word.tint))
-                                    if word.tappable {
-                                        Button { send(.WordTapped(index: index)) } label: { text.frame(minHeight: 44) }.buttonStyle(.plain)
-                                    } else { text }
-                                }
-                            }
-                        }
-                    }.frame(maxWidth: .infinity).padding(.top, 10)
+                    TranslationSentence(view: view) { send(.WordTapped(index: $0)) }
+                        .frame(maxWidth: .infinity).padding(.top, 10)
                     AudioButton(request: sentence.audio, reviewCount: screen.total_reviews, autoplay: !editing && hasClip == false, kind: .prominent)
                 }
                 answerField
@@ -131,16 +114,6 @@ struct TranslationChallengeView: View {
         }
         .contentShape(Rectangle()).onTapGesture { if editing { focused = true } }
         .animation(.easeOut(duration: 0.2), value: line)
-    }
-    private func tint(_ tint: TranslationWordTint) -> Color {
-        switch tint {
-        case .Neutral: .yapText
-        case .Obvious: .yapText.opacity(0.45)
-        case .Highlighted: .yapHighlight
-        case .Perfect, .Remembered: .yapPositiveForeground
-        case .Tapped: .yapCautionForeground
-        case .Forgot: .yapNegativeForeground
-        }
     }
     private func gradeRow(_ item: TranslationGradeItemView, index: Int) -> some View {
         let display = item.label
@@ -224,4 +197,42 @@ struct TranslationChallengeView: View {
         }
     }
     #endif
+}
+
+struct TranslationSentence: View {
+    let view: TranslationView
+    var onWordTap: ((UInt64) -> Void)?
+    private var hasRuby: Bool { view.words.contains { !$0.ruby.isEmpty } }
+
+    var body: some View {
+        SentenceFlow(spacing: 0) {
+            ForEach(Array(view.chunks.enumerated()), id: \.offset) { _, chunk in
+                HStack(spacing: 0) {
+                    ForEach(chunk.indices, id: \.self) { index in
+                        let word = view.words[Int(index)]
+                        let text = HStack(alignment: .lastTextBaseline, spacing: 0) {
+                            RubyText(text: word.text, segments: word.ruby, rubyFont: .caption.weight(.medium), reserve: hasRuby)
+                            Text(word.whitespace)
+                        }
+                            .underline(word.tappable, pattern: .dot)
+                            .font(.title.bold()).foregroundStyle(tint(word.tint))
+                        if word.tappable, let onWordTap {
+                            Button { onWordTap(index) } label: { text.frame(minHeight: 44) }.buttonStyle(.plain)
+                        } else { text }
+                    }
+                }
+            }
+        }
+    }
+
+    private func tint(_ tint: TranslationWordTint) -> Color {
+        switch tint {
+        case .Neutral: .yapText
+        case .Obvious: .yapText.opacity(0.45)
+        case .Highlighted: .yapHighlight
+        case .Perfect, .Remembered: .yapPositiveForeground
+        case .Tapped: .yapCautionForeground
+        case .Forgot: .yapNegativeForeground
+        }
+    }
 }

@@ -82,7 +82,7 @@ const CardFront = ({
       const text = gramDisplayText(content.gram);
       const wordPrefix = content.prefix;
       return (
-        <h2 className="text-4xl font-bold">
+        <h2 data-review-title className="text-4xl font-bold">
           <TargetLanguageText language={targetLanguage}>
             {wordPrefix && (
               <span className="text-muted-foreground/60">
@@ -624,6 +624,7 @@ export const FlashcardChallenge = function FlashcardChallenge({
           style={{ x, rotate }}
         >
           <Card
+            variant="review"
             className={`p-5 cursor-pointer transition-all hover:shadow-lg overflow-hidden flashcard h-full gap-0 ${
               !showAnswer ? "spin-on-hover" : ""
             }`}

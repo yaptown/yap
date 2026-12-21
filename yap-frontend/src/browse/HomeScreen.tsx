@@ -1,6 +1,5 @@
 import { LanguageIcon } from "@/components/LanguageIcon";
-import { useMemo } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useNavigate, useViewTransitionState } from "react-router-dom";
 import {
   ArrowRight,
   BookOpen,
@@ -18,6 +17,8 @@ import {
   Zap,
   type LucideIcon,
 } from "lucide-react";
+import { ChallengeSentence } from "@/review/challenges/translation-verdict";
+import { translation_start, translation_view, type TranslationView } from "../../../yap-frontend-rs/pkg";
 import type {
   Deck,
   DeckEvent,
@@ -71,12 +72,16 @@ function LiveHomeScreen({ deck, userInfo }: HomeProps) {
   const { sentenceList, setSentenceList, clearSentenceList } = useSentenceList(
     deck.get_sentence_list(),
   );
-  useStudyReviewView(sentenceListToSelection(sentenceList));
-  const { getHomeView } = study;
-  const view = useMemo(
-    () => getHomeView(sentenceListToSelection(sentenceList)),
-    [getHomeView, sentenceList],
-  );
+  const selection = sentenceListToSelection(sentenceList);
+  const { step } = useStudyReviewView(selection);
+  const view = study.getHomeView(selection);
+  const prompt = step.type === "Challenge" ? step.view : undefined;
+  const translation = prompt?.challenge.type === "TranslateComprehensibleSentence"
+    ? translation_view(prompt.translation ?? translation_start(), prompt.challenge, {
+        targetLanguage: view.target_language,
+        nativeLanguage: view.native_language,
+      })
+    : undefined;
   const navigate = useNavigate();
   const addEvent = (event: DeckEvent) => {
     study.actions.addEvent(event);
@@ -93,6 +98,7 @@ function LiveHomeScreen({ deck, userInfo }: HomeProps) {
       deck={deck}
       userInfo={userInfo}
       view={view}
+      translation={translation}
       addEvent={addEvent}
       undoRestrictions={study.actions.undoRestrictions}
       setSentenceList={setSentenceList}
@@ -106,6 +112,7 @@ function HomeContent({
   deck,
   userInfo,
   view,
+  translation,
   inert = false,
   addEvent = () => {},
   undoRestrictions = () => {},
@@ -114,6 +121,7 @@ function HomeContent({
   setGoal = () => {},
 }: HomeProps & {
   view: HomeScreenView;
+  translation?: TranslationView;
   inert?: boolean;
   addEvent?: (event: DeckEvent) => void;
   undoRestrictions?: () => void;
@@ -123,6 +131,7 @@ function HomeContent({
 }) {
   const navigate = useNavigate();
   const upNext = view.up_next;
+  const transitioningToReview = useViewTransitionState("/learn");
 
   return (
     <TopPageLayout
@@ -135,7 +144,7 @@ function HomeContent({
       <main className="flex flex-col gap-4 py-4" aria-label={view.title}>
         {/* A tagline, not a headline: Up Next's word is the page's one
             headline. The course inside it is the course switcher. */}
-        <h1 className="pt-4 text-2xl font-medium tracking-tight">
+        <h1 className="home-greeting pt-4 text-2xl font-medium tracking-tight">
           {view.greeting_lead}{" "}
           <button
             type="button"
@@ -168,18 +177,31 @@ function HomeContent({
           // The whole card starts the review, not just its button.
           <Link
             to="/learn"
+            viewTransition={upNext.kind !== "Other"}
+            data-review-transition={transitioningToReview || undefined}
             className="group rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
           >
-            <Card variant="raised" className="p-6 gap-0">
-              <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.15em] text-muted-foreground">
+            <Card variant="review" className="p-6 gap-0 transition-none">
+              <p className="mb-1.5 flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.15em] text-muted-foreground">
                 <KindIcon kind={upNext.kind} />
                 {upNext.eyebrow}
               </p>
-              <p className="mt-1.5 text-4xl font-bold break-words">
-                <TargetLanguageText language={view.target_language}>
-                  {upNext.headline}
-                </TargetLanguageText>
-              </p>
+              {translation ? (
+                <ChallengeSentence
+                  words={translation.words}
+                  chunks={translation.chunks}
+                  targetLanguage={view.target_language}
+                />
+              ) : (
+                <p
+                  className="text-4xl font-bold break-words"
+                  data-review-title={upNext.kind === "Flashcard" || upNext.kind === "Pronunciation" || undefined}
+                >
+                  <TargetLanguageText language={view.target_language}>
+                    {upNext.headline}
+                  </TargetLanguageText>
+                </p>
+              )}
               <span className="mt-5 flex items-center justify-between gap-2 h-12 px-5 rounded-xl bg-primary text-primary-foreground font-medium shadow-xs transition-all group-hover:bg-primary/90">
                 {upNext.action_label}
                 <ArrowRight

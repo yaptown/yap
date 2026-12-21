@@ -36,7 +36,7 @@ struct TranscriptionChallengeView: View {
     private var editing: Bool { if case .Editing = state.phase { true } else { false } }
     var body: some View {
         ReviewStepScrollView {
-            StudyCard(spacing: 20, animated: true) {
+            StudyCard(spacing: 20, animated: true, raised: true) {
                 if sentence.second_chance { ReviewBadge(text: L("transcription-challenge-view-second-chance")) }
                 // Like the web: a big speaker on top, then the sentence with its blanks inline.
                 VStack(spacing: 4) {

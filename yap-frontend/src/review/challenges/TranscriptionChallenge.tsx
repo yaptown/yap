@@ -231,7 +231,7 @@ export const TranscriptionChallenge = memo(function TranscriptionChallenge({
   const content = (
     <div className="flex flex-col flex-1 justify-between">
       <div className="flex flex-1 flex-col gap-2">
-        <Card animate className="p-5 relative gap-0">
+        <Card variant="review" animate className="p-5 relative gap-0">
           {challenge.second_chance && (
             <Badge className="absolute -top-2 -left-2 -rotate-12 z-10 shadow-sm text-sm">
               {t("translation-second-chance")}

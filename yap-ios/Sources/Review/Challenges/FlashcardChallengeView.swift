@@ -35,7 +35,7 @@ struct FlashcardChallengeView: View {
             if !revealed, let prompt = view.tutorial_prompt {
                 TutorialHint(prompt: prompt).fadeIn()
             }
-            StudyCard(animated: true) {
+            StudyCard(animated: true, raised: true) {
                 // A listening card leads with the big visualizer; a written one puts
                 // the word first with its audio top-right, like the sentence challenges.
                 if listening {

@@ -111,7 +111,7 @@ private struct PronunciationCard: View, Equatable {
     let view: PronunciationView
 
     var body: some View {
-        StudyCard(animated: true) {
+        StudyCard(animated: true, raised: true) {
             HStack(alignment: .center, spacing: 8) {
                 Color.clear.frame(width: 44, height: 44)
                 Text(view.positioned_pattern).font(.title2.bold()).multilineTextAlignment(.center).frame(maxWidth: .infinity)
