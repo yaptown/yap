@@ -144,7 +144,7 @@ function BrowserTabs({
           selected={selected === undefined}
           onClick={() => onChoose(undefined)}
           title={essentialTitle}
-          percentKnown={lists.tier.percent_known}
+          percentKnown={lists.tier.level_progress_percent}
           done={false}
         />
       </TabsContent>

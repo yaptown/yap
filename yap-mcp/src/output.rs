@@ -257,8 +257,9 @@ pub struct TierOut {
     /// 1-indexed level within this tier.
     pub level: u32,
     pub total_levels: u32,
-    /// Percentage of this tier's words the user knows.
-    pub percent_known: f64,
+    /// Progress (0-100) through the current level, which resets at each
+    /// level boundary; not a share of the tier's words.
+    pub level_progress_percent: f64,
 }
 
 #[derive(Serialize, JsonSchema)]

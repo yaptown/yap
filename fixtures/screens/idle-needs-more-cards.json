@@ -77,7 +77,7 @@
             "name": "Core",
             "level": 1,
             "total_levels": 10,
-            "percent_known": 3.352745698022571,
+            "level_progress_percent": 3.352745698022571,
             "percent_of_usage": 25.719179142205668
           },
           "recommend_more_cards": true

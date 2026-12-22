@@ -731,8 +731,10 @@ impl Deck {
     ) -> (CurriculumView, NoCardsReadyInfo) {
         let navigation = self.curriculum_navigation(sentence_list);
         let info = self.get_no_cards_ready_info(banned, navigation.selection.clone());
-        let progress = self
-            .get_sentence_list_progress(navigation.selection.clone(), info.tier_info.percent_known);
+        let progress = self.get_sentence_list_progress(
+            navigation.selection.clone(),
+            info.tier_info.level_progress_percent,
+        );
         let sentence_list_label = match &navigation.selection {
             None => yap_i18n::tr!(
                 "curriculum-tier-level",
@@ -824,8 +826,8 @@ impl Deck {
                 },
             })
             .collect();
-        let progress =
-            self.get_sentence_list_progress(navigation.selection.clone(), tier.percent_known);
+        let progress = self
+            .get_sentence_list_progress(navigation.selection.clone(), tier.level_progress_percent);
         let (menu_label, item, level_label, subtitle) = match &navigation.selection {
             None => (
                 essential_name,
@@ -2362,7 +2364,7 @@ mod tests {
                 name: "Elementary".into(),
                 level: 5,
                 total_levels: 7,
-                percent_known: 70.0,
+                level_progress_percent: 70.0,
                 percent_of_usage: 24.8,
             },
             deck.curriculum_navigation(None),

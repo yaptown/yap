@@ -84,7 +84,7 @@ struct CurriculumBrowser: View {
     }
 
     private func essential(_ lists: SentenceListModel) -> some View {
-        row(title: lists.title(nil), selection: nil, progress: deck.get_sentence_list_progress(selection: nil, essential_percent_known: lists.tier.percent_known), icon: nil)
+        row(title: lists.title(nil), selection: nil, progress: deck.get_sentence_list_progress(selection: nil, essential_level_progress_percent: lists.tier.level_progress_percent), icon: nil)
     }
 
     private func sortedMovies(_ lists: SentenceListModel) -> [MovieStats] {
@@ -145,7 +145,7 @@ struct CurriculumBrowser: View {
                     ForEach(lists.lessons.filter { $0.level == level }, id: \.lesson) { lesson in
                         let selection = SentenceListSelection.PimsleurLesson(level: level, lesson: lesson.lesson)
                         row(title: L("curriculum-lesson", ["lesson": lesson.lesson]), selection: selection,
-                            progress: deck.get_sentence_list_progress(selection: selection, essential_percent_known: lists.tier.percent_known),
+                            progress: deck.get_sentence_list_progress(selection: selection, essential_level_progress_percent: lists.tier.level_progress_percent),
                             icon: "headphones")
                     }
                 }

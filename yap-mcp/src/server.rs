@@ -2025,7 +2025,7 @@ impl YapMcp {
                 tier: tier.tier,
                 level: tier.level,
                 total_levels: tier.total_levels,
-                percent_known: tier.percent_known,
+                level_progress_percent: tier.level_progress_percent,
             },
             recent_days: past_days,
         })

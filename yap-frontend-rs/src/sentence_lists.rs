@@ -114,11 +114,11 @@ impl Deck {
     pub fn get_sentence_list_progress(
         &self,
         selection: Option<SentenceListSelection>,
-        essential_percent_known: f64,
+        essential_level_progress_percent: f64,
     ) -> SentenceListProgress {
         let source = match &selection {
             None => {
-                return SentenceListProgress::new(essential_percent_known, false);
+                return SentenceListProgress::new(essential_level_progress_percent, false);
             }
             Some(SentenceListSelection::Movie { id }) => {
                 language_utils::FrequencySourceId::Movie(id.clone())
