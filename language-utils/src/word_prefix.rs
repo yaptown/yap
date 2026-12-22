@@ -1,10 +1,10 @@
-use crate::features::{Morphology, WordPrefix};
-use crate::{Atom, Gram, GramDefinition, Language, WordType};
+use crate::features::{Case, Morphology, WordPrefix};
+use crate::{Atom, Gram, GramDefinition, Language, PartOfSpeech, WordType};
 
 /// Grammatical context displayed before a written gram.
 pub fn compute_word_prefix(
     gram: &Gram<String>,
-    morphology: Option<&Morphology>,
+    morphology: &[Morphology],
     language: Language,
 ) -> Option<WordPrefix> {
     match gram.atoms() {
@@ -12,7 +12,16 @@ pub fn compute_word_prefix(
             let WordType::Heteronym(h) = &word.word_type else {
                 return None;
             };
-            morphology?.get_prefix(&h.word, h.pos, language)
+            let readings = Morphology::ordinary_readings(morphology);
+            let nominative = readings.iter().find(|reading| {
+                h.pos == PartOfSpeech::Noun && reading.case == Some(Case::Nominative)
+            });
+            nominative
+                .or(readings.first())
+                .copied()
+                // An all-unknown noun still gets its language's default article.
+                .or((!morphology.is_empty()).then(Morphology::default))?
+                .get_prefix(&h.word, h.pos, language)
         }
         [] | [_] => None,
         _ => Morphology::get_multiword_prefix(gram, language),
@@ -27,8 +36,8 @@ pub fn prefixed_text(
 ) -> String {
     let display = gram.to_display_string(language);
     let morphology = match definition {
-        GramDefinition::Dictionary(entry) => entry.morphology.first(),
-        GramDefinition::Phrasebook(_) => None,
+        GramDefinition::Dictionary(entry) => entry.morphology.as_slice(),
+        GramDefinition::Phrasebook(_) => &[],
     };
     match compute_word_prefix(gram, morphology, language) {
         Some(prefix) => format!("{}{}{display}", prefix.prefix, prefix.separator),
@@ -40,7 +49,7 @@ pub fn prefixed_text(
 mod tests {
     use super::*;
     use crate::features::{Number, Person};
-    use crate::{DictionaryEntry, Heteronym, PartOfSpeech, Word};
+    use crate::{DictionaryEntry, Heteronym, Word};
 
     #[test]
     fn french_third_person_est_has_same_front_as_il_est() {
@@ -78,5 +87,60 @@ mod tests {
             prefixed_text(&est, &definition, Language::French),
             prefixed_text(&phrase, &definition, Language::French)
         );
+    }
+
+    #[test]
+    fn prefix_follows_the_most_ordinary_reading() {
+        use crate::features::{Mood, Tense, VerbForm};
+        let front = |word: &str, pos, language, readings: &[Morphology]| {
+            let gram = Gram(vec![Atom::Tok(Word {
+                text: word.into(),
+                word_type: WordType::Heteronym(Heteronym {
+                    word: word.into(),
+                    lemma: word.into(),
+                    pos,
+                }),
+            })]);
+            compute_word_prefix(&gram, readings, language)
+                .map(|prefix| prefix.prefix)
+                .unwrap_or_default()
+        };
+        let finite = |person, mood| Morphology {
+            person: Some(person),
+            number: Some(Number::Singular),
+            mood: Some(mood),
+            ..Default::default()
+        };
+        let infinitive = Morphology {
+            verb_form: Some(VerbForm::Infinitive),
+            ..Default::default()
+        };
+        let past = Morphology {
+            tense: Some(Tense::Past),
+            ..Default::default()
+        };
+        use Language::{English, French, German, PortugueseBrazilian, SpanishLatinAmerican};
+        use PartOfSpeech::{Noun, Verb};
+        assert_eq!(front("said", Verb, English, &[past]), "");
+        assert_eq!(front("come", Verb, English, &[infinitive, past]), "to");
+        let venha = [
+            finite(Person::First, Mood::Subjunctive),
+            finite(Person::Third, Mood::Imperative),
+        ];
+        assert_eq!(front("venha", Verb, PortugueseBrazilian, &venha), "");
+        let reste = [
+            finite(Person::Second, Mood::Imperative),
+            finite(Person::First, Mood::Indicative),
+        ];
+        assert_eq!(front("reste", Verb, French, &reste), "je");
+        let waere = [finite(Person::First, Mood::Subjunctive)];
+        assert_eq!(front("wäre", Verb, German, &waere), "ich");
+        let feminine = Morphology {
+            gender: Some(crate::features::Gender::Feminine),
+            ..Default::default()
+        };
+        assert_eq!(front("agua", Noun, SpanishLatinAmerican, &[feminine]), "el");
+        assert_eq!(front("casa", Noun, SpanishLatinAmerican, &[feminine]), "la");
+        assert_eq!(front("chat", Noun, French, &[Morphology::default()]), "le");
     }
 }

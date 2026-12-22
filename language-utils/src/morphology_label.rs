@@ -1,5 +1,5 @@
-//! Display-only morphology: never changes the first-reading prefix used by cards.
-use crate::features::{Morphology, Number, Person, Polite, Tense};
+//! Display-only morphology.
+use crate::features::{Mood, Morphology, Number, Person, Polite, Tense, VerbForm};
 
 pub fn morphology_label(readings: &[Morphology]) -> String {
     morphology_label_with(readings, str::to_owned)
@@ -7,8 +7,16 @@ pub fn morphology_label(readings: &[Morphology]) -> String {
 
 /// Hosts localize display labels without changing course content or card identity.
 pub fn morphology_label_with(readings: &[Morphology], label: impl Fn(&str) -> String) -> String {
-    let mut rows: Vec<[String; 3]> = readings
-        .iter()
+    let mut rows: Vec<[String; 4]> = Morphology::ordinary_readings(readings)
+        .into_iter()
+        .map(|m| match m.verb_form {
+            // Hindi declines its infinitives, but the name says enough.
+            Some(VerbForm::Infinitive) => Morphology {
+                verb_form: m.verb_form,
+                ..Default::default()
+            },
+            _ => m,
+        })
         .map(|m| {
             let mut agreement = Vec::new();
             if let Some(person) = m.person {
@@ -47,23 +55,34 @@ pub fn morphology_label_with(readings: &[Morphology], label: impl Fn(&str) -> St
                     Polite::Humb => "humble",
                 }));
             }
-            let tense = m
-                .tense
-                .map(|tense| {
-                    label(match tense {
-                        Tense::Past => "past tense",
-                        Tense::Present => "present tense",
-                        Tense::Future => "future tense",
-                        Tense::Imperfect => "imperfect tense",
-                        Tense::Pluperfect => "pluperfect tense",
-                    })
-                })
-                .unwrap_or_default();
+            let form = match (m.verb_form, m.tense) {
+                // Commands have no tense of their own, but Hindi has future ones.
+                (_, tense) if m.mood == Some(Mood::Imperative) => {
+                    (tense == Some(Tense::Future)).then_some("future tense")
+                }
+                (Some(VerbForm::Infinitive), _) => Some("infinitive"),
+                (Some(VerbForm::Gerund), _) => Some("gerund"),
+                (Some(VerbForm::Participle), Some(Tense::Past)) => Some("past participle"),
+                (Some(VerbForm::Participle), Some(Tense::Present)) => Some("present participle"),
+                (Some(VerbForm::Participle), _) => Some("participle"),
+                (None, Some(Tense::Past)) => Some("past tense"),
+                (None, Some(Tense::Present)) => Some("present tense"),
+                (None, Some(Tense::Future)) => Some("future tense"),
+                (None, Some(Tense::Imperfect)) => Some("imperfect tense"),
+                (None, Some(Tense::Pluperfect)) => Some("pluperfect tense"),
+                (None, None) => None,
+            };
+            let form = form.map(&label).unwrap_or_default();
+            let mood = match m.mood {
+                // The indicative is the default, so naming it adds nothing.
+                None | Some(Mood::Indicative) => String::new(),
+                Some(mood) => label(&format!("{mood:?}").to_lowercase()),
+            };
             let case = m
                 .case
                 .map(|case| label(&format!("{case:?}").to_lowercase()))
                 .unwrap_or_default();
-            [agreement.join(&label(" ")), tense, case]
+            [agreement.join(&label(" ")), form, mood, case]
         })
         .filter(|row| row.iter().any(|s| !s.is_empty()))
         .collect();
@@ -80,7 +99,7 @@ pub fn morphology_label_with(readings: &[Morphology], label: impl Fn(&str) -> St
     let Some(first) = rows.first() else {
         return String::new();
     };
-    let shared: Vec<_> = (0..3)
+    let shared: Vec<_> = (0..4)
         .filter(|&column| rows.iter().all(|row| row[column] == first[column]))
         .collect();
     let mut parts = Vec::new();
@@ -158,5 +177,45 @@ mod tests {
             "1st-person plural / 3rd-person plural / 2nd-person formal, present tense"
         );
         assert_eq!(morphology_label(&[]), "");
+    }
+
+    #[test]
+    fn names_moods_and_non_finite_forms() {
+        let finite = |person, tense, mood| Morphology {
+            person: Some(person),
+            number: Some(Number::Singular),
+            tense,
+            mood: Some(mood),
+            ..Default::default()
+        };
+        let non_finite = |verb_form, tense| Morphology {
+            verb_form: Some(verb_form),
+            tense,
+            ..Default::default()
+        };
+        let falar = [
+            non_finite(VerbForm::Infinitive, None),
+            finite(Person::First, Some(Tense::Future), Mood::Subjunctive),
+        ];
+        assert_eq!(morphology_label(&falar), "infinitive");
+        let fosse = [finite(
+            Person::Third,
+            Some(Tense::Imperfect),
+            Mood::Subjunctive,
+        )];
+        assert_eq!(
+            morphology_label(&fosse),
+            "3rd-person singular, imperfect tense, subjunctive"
+        );
+        let karo = [
+            finite(Person::Second, Some(Tense::Future), Mood::Subjunctive),
+            finite(Person::Second, Some(Tense::Present), Mood::Imperative),
+        ];
+        assert_eq!(morphology_label(&karo), "2nd-person singular, imperative");
+        let come = [
+            non_finite(VerbForm::Infinitive, None),
+            non_finite(VerbForm::Participle, Some(Tense::Past)),
+        ];
+        assert_eq!(morphology_label(&come), "infinitive / past participle");
     }
 }

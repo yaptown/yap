@@ -485,13 +485,17 @@ impl LanguagePack {
         language: crate::Language,
     ) -> Option<crate::features::WordPrefix> {
         let morphology = match self.definition_metadata(self.senses_of(gram).first()?)? {
-            GramDefinition::Dictionary(entry) => entry.morphology.first().map(|value| {
-                rkyv::deserialize::<crate::features::Morphology, rkyv::rancor::Error>(value)
-                    .unwrap()
-            }),
-            GramDefinition::Phrasebook(_) => None,
+            GramDefinition::Dictionary(entry) => entry
+                .morphology
+                .iter()
+                .map(|value| {
+                    rkyv::deserialize::<crate::features::Morphology, rkyv::rancor::Error>(value)
+                        .unwrap()
+                })
+                .collect(),
+            GramDefinition::Phrasebook(_) => vec![],
         };
-        crate::compute_word_prefix(&self.resolve_gram(&gram), morphology.as_ref(), language)
+        crate::compute_word_prefix(&self.resolve_gram(&gram), &morphology, language)
     }
 
     pub fn reading_gram(&self, key: GramKey) -> &SpurReadingGram {

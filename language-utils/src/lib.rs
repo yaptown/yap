@@ -1091,6 +1091,11 @@ pub struct SentenceInfo {
     /// Multiword terms found in this sentence; `matched_word_indices` index
     /// into the decoded word sequence (one word per `Tok` atom, in order).
     pub multiword_terms: MultiwordTerms<MultiwordTermMatch<TaggedGram<Gram<String>>>>,
+    /// Indices into `sentence.tokens` of grams used in a meaning the course
+    /// doesn't teach. They carry the gram's usual sense so the sentence stays
+    /// readable, but the sentence can't be used to practise that sense.
+    #[serde(default)]
+    pub untaught_meanings: Vec<usize>,
 }
 
 impl SentenceInfo {

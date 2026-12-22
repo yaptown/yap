@@ -3026,6 +3026,30 @@ pub async fn assign_senses(
             }
         }
     }
+    let attested: HashSet<_> = first_choices
+        .into_iter()
+        .filter(|&(_, count)| count >= crate::sense_labels::MIN_ATTESTATIONS)
+        .map(|(choice, _)| choice)
+        .collect();
+    // Uses that match none of the meanings we teach. A gram with no attested
+    // meaning at all keeps its sentences: its card shows the dictionary entry.
+    let taught: HashSet<_> = attested.iter().map(|&(gram, _)| gram).collect();
+    if !language_utils::readings::supports_readings(language) {
+        for (text, info) in app.iter_mut().chain(restricted.iter_mut()) {
+            for (index, token) in info.sentence.tokens.iter().enumerate() {
+                let untaught = match labels.get(text, index) {
+                    Some(crate::sense_labels::Label::Untaught) => true,
+                    Some(crate::sense_labels::Label::Ranked(senses)) => !senses
+                        .iter()
+                        .any(|&sense| attested.contains(&(token.gram, sense))),
+                    Some(crate::sense_labels::Label::Unanswered) | None => false,
+                };
+                if untaught && taught.contains(&token.gram) {
+                    info.untaught_meanings.push(index);
+                }
+            }
+        }
+    }
     let mut inventories = BTreeMap::new();
     struct Classifier {
         available: Vec<bool>,
@@ -3052,11 +3076,7 @@ pub async fn assign_senses(
             .map(|i| {
                 readings.has_observed_sense(&inventory.gram, i as u32)
                     || (!language_utils::readings::supports_readings(language)
-                        && first_choices
-                            .get(&(gram, NonZeroU32::new(i as u32).unwrap()))
-                            .copied()
-                            .unwrap_or(0)
-                            >= crate::sense_labels::MIN_ATTESTATIONS)
+                        && attested.contains(&(gram, NonZeroU32::new(i as u32).unwrap())))
             })
             .collect();
         // Like an absent inventory, a monosemous gram uses the implicit entry.
@@ -3150,7 +3170,8 @@ pub async fn assign_senses(
                         }
                     }
                     // Defer to the frozen frequency choice below, not a centroid.
-                    crate::sense_labels::Label::FrequencyFallback => token.sense = None,
+                    crate::sense_labels::Label::Untaught
+                    | crate::sense_labels::Label::Unanswered => token.sense = None,
                 }
                 continue;
             }
@@ -3411,6 +3432,7 @@ mod tests {
             matched_word_indices: vec![0, 1],
         };
         let mut info = SentenceInfo {
+            untaught_meanings: Vec::new(),
             sentence: EncodedSentence {
                 tokens: vec![
                     TaggedGram {

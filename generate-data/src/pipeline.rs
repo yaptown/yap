@@ -1081,6 +1081,7 @@ pub async fn segment_corpus(
                 out.insert(
                     text.clone(),
                     SentenceInfo {
+                        untaught_meanings: Vec::new(),
                         sentence: sentence.clone(),
                         multiword_terms: matches.remove(text).unwrap_or_else(empty_terms).map(
                             |term| {

@@ -1352,6 +1352,7 @@ mod tests {
             nlp.insert(
                 text.into(),
                 SentenceInfo {
+                    untaught_meanings: Vec::new(),
                     sentence: EncodedSentence {
                         tokens: vec![TaggedGram {
                             gram: language_utils::SpurGram::try_from_usize(i).unwrap(),
@@ -1415,6 +1416,7 @@ mod tests {
         let mut app = BTreeMap::from([(
             "帮助人".into(),
             SentenceInfo {
+                untaught_meanings: Vec::new(),
                 sentence: EncodedSentence {
                     tokens,
                     capitalize_first: false,
@@ -2505,6 +2507,7 @@ mod tests {
                     (
                         s.into(),
                         SentenceInfo {
+                            untaught_meanings: Vec::new(),
                             sentence: language_utils::EncodedSentence {
                                 tokens: vec![],
                                 capitalize_first: false,

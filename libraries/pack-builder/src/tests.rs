@@ -344,6 +344,30 @@ mod sense_tests {
             native_language: Language::French,
         };
         let repeated = build(data.clone(), course, None);
+        let practice = |data: ConsolidatedLanguageData| {
+            let pack = build(data, course, None);
+            let bank = pack.resolve_entry(&tagged("bank")).unwrap();
+            pack.sentences_containing(&bank).count()
+        };
+        assert_eq!(practice(data.clone()), 1);
+        let untaught = ConsolidatedLanguageData {
+            nlp_sentences: vec![(
+                "bank".into(),
+                language_utils::SentenceInfo {
+                    sentence: language_utils::EncodedSentence {
+                        tokens: vec![],
+                        capitalize_first: false,
+                    },
+                    multiword_terms: language_utils::MultiwordTerms {
+                        high_confidence: vec![],
+                        low_confidence: vec![],
+                    },
+                    untaught_meanings: vec![0],
+                },
+            )],
+            ..data.clone()
+        };
+        assert_eq!(practice(untaught), 0);
         let generated = build(data, course, None);
         assert_eq!(generated.core.bytes(), repeated.core.bytes());
         assert_eq!(generated.sentences.bytes(), repeated.sentences.bytes());

@@ -218,6 +218,7 @@ mod tests {
             app.insert(
                 text.into(),
                 SentenceInfo {
+                    untaught_meanings: Vec::new(),
                     sentence: EncodedSentence {
                         tokens: vec![TaggedGram {
                             gram: key,

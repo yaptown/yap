@@ -779,16 +779,32 @@ pub fn build(
                 }
             }
         }
+        let untaught_meanings: FxHashMap<SentenceSpur, &[usize]> = language_data
+            .nlp_sentences
+            .iter()
+            .filter(|(_, info)| !info.untaught_meanings.is_empty())
+            .map(|(text, info)| (sentence_key(text), info.untaught_meanings.as_slice()))
+            .collect();
         let mut by_key = vec![Vec::new(); needed.len()];
         for slot in 0..encoded_sentences.len() {
             let sentence = SentenceSpur::try_from_usize(slot).unwrap();
             let id = u32::try_from(slot).unwrap();
-            for symbol in encoded_sentences.try_resolve(&sentence).unwrap() {
-                if let language_utils::sentence_codec::SymbolKind::Gram(key) = symbol.kind() {
-                    let k = key.index() as usize;
-                    if needed[k] && by_key[k].last() != Some(&id) {
-                        by_key[k].push(id);
-                    }
+            let untaught = untaught_meanings
+                .get(&sentence)
+                .copied()
+                .unwrap_or_default();
+            // Word grams come first, so positions line up with `sentence.tokens`.
+            let grams = encoded_sentences
+                .try_resolve(&sentence)
+                .unwrap()
+                .filter_map(|symbol| match symbol.kind() {
+                    language_utils::sentence_codec::SymbolKind::Gram(key) => Some(key),
+                    _ => None,
+                });
+            for (position, key) in grams.enumerate() {
+                let k = key.index() as usize;
+                if needed[k] && !untaught.contains(&position) && by_key[k].last() != Some(&id) {
+                    by_key[k].push(id);
                 }
             }
         }

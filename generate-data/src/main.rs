@@ -1205,6 +1205,7 @@ async fn main() -> anyhow::Result<()> {
                     new_sentences.insert(
                         text.clone(),
                         language_utils::SentenceInfo {
+                            untaught_meanings: Vec::new(),
                             sentence,
                             multiword_terms: homophone_matches
                                 .remove(text)

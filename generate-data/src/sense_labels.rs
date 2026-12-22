@@ -16,7 +16,10 @@ pub struct SenseLabels(BTreeMap<(String, usize), Label>);
 
 pub(crate) enum Label {
     Ranked(Vec<NonZeroU32>),
-    FrequencyFallback,
+    /// None of the gram's meanings, or part of a fixed expression.
+    Untaught,
+    /// The model gave no usable answer.
+    Unanswered,
 }
 
 impl FromIterator<((String, usize), NonZeroU32)> for SenseLabels {
@@ -221,10 +224,10 @@ pub async fn generate(
                         "missing_meaning": missing_meaning,
                     })
                 )?;
-                Label::FrequencyFallback
+                Label::Untaught
             }
             Ok(Answer::Absorber { id }) if request.absorbers.iter().any(|u| u.id == id) => {
-                Label::FrequencyFallback
+                Label::Untaught
             }
             other => {
                 log::warn!(
@@ -233,7 +236,7 @@ pub async fn generate(
                     request.marked_sentence,
                     other
                 );
-                Label::FrequencyFallback
+                Label::Unanswered
             }
         };
         labels

@@ -312,8 +312,28 @@ pub enum DeixisRef {}
 pub enum Degree {}
 
 /// Even though the name of the feature seems to suggest that it is used exclusively with verbs, it is not the case. Some verb forms in some languages actually form a gray zone between verbs and other parts of speech (nouns, adjectives and adverbs). For instance, participles may be either classified as verbs or as adjectives, depending on language and context. In both cases VerbForm=Part may be used to separate them from other verb forms or other types of adjectives.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, JsonSchema)]
-pub enum VerbForm {}
+#[bridgerton::bridge(transparent)]
+#[derive(
+    Debug,
+    Clone,
+    Copy,
+    PartialEq,
+    Eq,
+    Hash,
+    JsonSchema,
+    Ord,
+    PartialOrd,
+    serde::Deserialize,
+    serde::Serialize,
+    rkyv::Archive,
+    rkyv::Serialize,
+    rkyv::Deserialize,
+)]
+pub enum VerbForm {
+    Infinitive,
+    Participle,
+    Gerund,
+}
 
 /// Mood is a feature that expresses modality and subclassifies finite verb forms.
 #[bridgerton::bridge(transparent)]
@@ -1762,6 +1782,10 @@ pub struct Morphology {
     pub case: Option<Case>,
     pub mood: Option<Mood>,
     pub aspect: Option<Aspect>,
+    /// Set for non-finite verb forms only. `None` also covers forms we could
+    /// not classify.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub verb_form: Option<VerbForm>,
 }
 
 /// Represents a grammatical prefix for a word (like articles in French)
@@ -1928,10 +1952,32 @@ impl Polite {
 }
 
 impl Morphology {
+    /// The readings a learner should see for one spelling, in data order.
+    /// Commands and subjunctives often share their spelling with a more
+    /// ordinary form (Portuguese "falar" is both the infinitive and a future
+    /// subjunctive), so they only count when there is nothing more ordinary.
+    pub fn ordinary_readings(readings: &[Morphology]) -> Vec<Morphology> {
+        let rank = |reading: &Morphology| match reading.mood {
+            Some(Mood::Subjunctive) => 2,
+            Some(Mood::Imperative) => 1,
+            _ => 0,
+        };
+        let known = readings
+            .iter()
+            .filter(|reading| **reading != Morphology::default());
+        let best = known.clone().map(rank).min();
+        known
+            .filter(|reading| Some(rank(reading)) == best)
+            .copied()
+            .collect()
+    }
+
     /// Leipzig-glossing-style summary of this Morphology, joining populated
     /// features with dots in a conventional order:
     /// `PERSON.NUMBER.GENDER.CASE.TENSE.MOOD.ASPECT.POLITENESS`.
     /// Empty features are omitted. Returns `""` if every field is `None`.
+    ///
+    /// The verb form is left out: these glosses are part of cached prompts.
     ///
     /// Example: `"3.SG.PRS.IND"` for third-person singular present indicative.
     pub fn leipzig(&self) -> String {
@@ -2015,6 +2061,13 @@ impl Morphology {
         pos: PartOfSpeech,
         language: Language,
     ) -> Option<WordPrefix> {
+        match self.mood {
+            // "tu viens", but the command is just "viens".
+            Some(Mood::Imperative) => return None,
+            // "que je vienne" needs its "que"; German "ich wäre" stands alone.
+            Some(Mood::Subjunctive) if language != Language::German => return None,
+            _ => {}
+        }
         match (language, pos) {
             (Language::French, PartOfSpeech::Noun) => self.get_french_noun_prefix(word),
             (Language::French, PartOfSpeech::Verb | PartOfSpeech::Aux) => {
@@ -2022,7 +2075,7 @@ impl Morphology {
             }
             (Language::French, _) => None,
             (Language::SpanishLatinAmerican | Language::SpanishPeninsular, PartOfSpeech::Noun) => {
-                self.get_spanish_noun_prefix()
+                self.get_spanish_noun_prefix(word)
             }
             (
                 Language::SpanishLatinAmerican | Language::SpanishPeninsular,
@@ -2069,6 +2122,14 @@ impl Morphology {
     }
 
     fn get_french_noun_prefix(&self, word: &str) -> Option<WordPrefix> {
+        // Titles go straight before a name.
+        if matches!(
+            word.to_lowercase().as_str(),
+            "m." | "mme" | "mlle" | "monsieur" | "madame" | "mademoiselle"
+        ) {
+            return None;
+        }
+
         // Plural: always "les" (no orthographic elision, only spoken liaison)
         if let Some(Number::Plural) = self.number {
             return Some(WordPrefix {
@@ -2097,7 +2158,7 @@ impl Morphology {
         })
     }
 
-    fn get_spanish_noun_prefix(&self) -> Option<WordPrefix> {
+    fn get_spanish_noun_prefix(&self, word: &str) -> Option<WordPrefix> {
         let prefix = match self.number {
             Some(Number::Plural) => {
                 // Plural articles
@@ -2110,6 +2171,7 @@ impl Morphology {
             _ => {
                 // Singular articles (including None, which defaults to singular)
                 match self.gender {
+                    Some(Gender::Feminine) if starts_with_stressed_a(word) => "el",
                     Some(Gender::Feminine) => "la",
                     Some(Gender::Masculine) | None => "el",
                     _ => "el", // Default to masculine
@@ -2285,14 +2347,13 @@ impl Morphology {
                 prefix: prefix.to_string(),
                 separator: " ".to_string(),
             })
-        } else if pos == PartOfSpeech::Aux {
-            // Auxiliaries/modals don't take "to" prefix
-            None
         } else {
-            // Infinitive: add "to"
-            Some(WordPrefix {
-                prefix: "to".to_string(),
-                separator: " ".to_string(),
+            // Auxiliaries/modals don't take "to" prefix
+            (self.verb_form == Some(VerbForm::Infinitive) && pos != PartOfSpeech::Aux).then(|| {
+                WordPrefix {
+                    prefix: "to".to_string(),
+                    separator: " ".to_string(),
+                }
             })
         }
     }
@@ -2436,6 +2497,33 @@ impl Morphology {
             separator: " ".to_string(),
         })
     }
+}
+
+/// Feminine Spanish nouns that take "el" in the singular because they start
+/// with a stressed a sound: "el agua fría".
+fn starts_with_stressed_a(word: &str) -> bool {
+    matches!(
+        word.to_lowercase().as_str(),
+        "agua"
+            | "águila"
+            | "ala"
+            | "alba"
+            | "alga"
+            | "alma"
+            | "ancla"
+            | "ansia"
+            | "arca"
+            | "área"
+            | "arma"
+            | "arpa"
+            | "asa"
+            | "aula"
+            | "ave"
+            | "habla"
+            | "hacha"
+            | "hada"
+            | "hambre"
+    )
 }
 
 /// Returns true if the word starts with a sound that triggers French elision.

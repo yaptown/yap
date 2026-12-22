@@ -1,4 +1,4 @@
-use language_utils::features::Morphology;
+use language_utils::features::{Morphology, VerbForm};
 use language_utils::{GramFrequencyEntry, Heteronym, Language, PartOfSpeech};
 use std::collections::{BTreeMap, BTreeSet};
 use std::fs::File;
@@ -28,18 +28,43 @@ pub async fn create_morphology(
         .cloned()
         .collect();
 
-    if remaining_heteronyms.is_empty() {
-        return Ok(morphology);
+    if !remaining_heteronyms.is_empty() {
+        let remaining_heteronyms = remaining_heteronyms.into_iter().collect::<Vec<_>>();
+        morphology.extend(
+            llm_morphology::get_morphology(language, &remaining_heteronyms, &CHAT_CLIENT).await?,
+        );
     }
 
-    let remaining_heteronyms = remaining_heteronyms.into_iter().collect::<Vec<_>>();
-    let llm_morphology =
-        llm_morphology::get_morphology(language, &remaining_heteronyms, &CHAT_CLIENT).await?;
-
-    // Merge Wiktionary and LLM morphology
-    morphology.extend(llm_morphology);
+    for (heteronym, readings) in custom_morphology(language)? {
+        // Only words this course teaches have an entry to replace.
+        morphology
+            .entry(heteronym)
+            .and_modify(|entry| *entry = readings);
+    }
 
     Ok(morphology)
+}
+
+/// Hand-written readings that replace the generated ones, one
+/// `[heteronym, [reading, …]]` per line. Impersonal verbs ("hay") go here
+/// without a person, so nothing gives them a subject.
+fn custom_morphology(
+    language: Language,
+) -> anyhow::Result<Vec<(Heteronym<String>, Vec<Morphology>)>> {
+    let path = format!(
+        "generate-data/data/{}/custom_morphology.jsonl",
+        language.corpus_code()
+    );
+    if !std::path::Path::new(&path).exists() {
+        return Ok(Vec::new());
+    }
+    std::fs::read_to_string(&path)?
+        .lines()
+        .map(|line| {
+            serde_json::from_str(line)
+                .map_err(|error| anyhow::anyhow!("Failed to parse {path}: {error}: {line}"))
+        })
+        .collect()
 }
 
 mod llm_morphology {
@@ -395,6 +420,7 @@ If this word has a fixed grammatical aspect, provide it. If aspect is not applic
                         case: case[i],
                         mood: mood[i],
                         aspect: aspect[i],
+                        verb_form: None,
                     }],
                 )
             })
@@ -590,6 +616,7 @@ pub mod gold_morphology {
                 case: None,
                 mood: None,
                 aspect: None,
+                ..Default::default()
             });
 
         morphology
@@ -687,14 +714,8 @@ pub mod gold_morphology {
             add_morph(
                 infinitive,
                 Morphology {
-                    gender: None,
-                    number: None,
-                    politeness: None,
-                    tense: None,
-                    person: None,
-                    case: None,
-                    mood: None,
-                    aspect: None,
+                    verb_form: Some(VerbForm::Infinitive),
+                    ..Default::default()
                 },
             );
 
@@ -702,14 +723,9 @@ pub mod gold_morphology {
             add_morph(
                 &conjugation.present_participle,
                 Morphology {
-                    gender: None,
-                    number: None,
-                    politeness: None,
+                    verb_form: Some(VerbForm::Participle),
                     tense: Some(Tense::Present),
-                    person: None,
-                    case: None,
-                    mood: None,
-                    aspect: None,
+                    ..Default::default()
                 },
             );
 
@@ -720,14 +736,11 @@ pub mod gold_morphology {
             add_morph(
                 pp_base,
                 Morphology {
+                    verb_form: Some(VerbForm::Participle),
                     gender: Some(Gender::Masculine),
                     number: Some(Number::Singular),
-                    politeness: None,
                     tense: Some(Tense::Past),
-                    person: None,
-                    case: None,
-                    mood: None,
-                    aspect: None,
+                    ..Default::default()
                 },
             );
 
@@ -740,14 +753,11 @@ pub mod gold_morphology {
             add_morph(
                 &pp_fem_sg,
                 Morphology {
+                    verb_form: Some(VerbForm::Participle),
                     gender: Some(Gender::Feminine),
                     number: Some(Number::Singular),
-                    politeness: None,
                     tense: Some(Tense::Past),
-                    person: None,
-                    case: None,
-                    mood: None,
-                    aspect: None,
+                    ..Default::default()
                 },
             );
 
@@ -760,14 +770,11 @@ pub mod gold_morphology {
             add_morph(
                 &pp_masc_pl,
                 Morphology {
+                    verb_form: Some(VerbForm::Participle),
                     gender: Some(Gender::Masculine),
                     number: Some(Number::Plural),
-                    politeness: None,
                     tense: Some(Tense::Past),
-                    person: None,
-                    case: None,
-                    mood: None,
-                    aspect: None,
+                    ..Default::default()
                 },
             );
 
@@ -776,14 +783,11 @@ pub mod gold_morphology {
             add_morph(
                 &pp_fem_pl,
                 Morphology {
+                    verb_form: Some(VerbForm::Participle),
                     gender: Some(Gender::Feminine),
                     number: Some(Number::Plural),
-                    politeness: None,
                     tense: Some(Tense::Past),
-                    person: None,
-                    case: None,
-                    mood: None,
-                    aspect: None,
+                    ..Default::default()
                 },
             );
 
@@ -809,14 +813,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Present),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Indicative),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -826,14 +827,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Imperfect),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Indicative),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -843,14 +841,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Past),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Indicative),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -860,14 +855,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Future),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Indicative),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -877,14 +869,10 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
-                        tense: None,
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Conditional),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -894,14 +882,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Present),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Subjunctive),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -911,14 +896,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Imperfect),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Subjunctive),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -933,14 +915,10 @@ pub mod gold_morphology {
                     add_morph(
                         form,
                         Morphology {
-                            gender: None,
                             number: Some(imperative_numbers[i]),
-                            politeness: None,
-                            tense: None,
                             person: Some(imperative_persons[i]),
-                            case: None,
                             mood: Some(Mood::Imperative),
-                            aspect: None,
+                            ..Default::default()
                         },
                     );
                 }
@@ -1082,14 +1060,8 @@ pub mod gold_morphology {
             add_morph(
                 infinitive,
                 Morphology {
-                    gender: None,
-                    number: None,
-                    politeness: None,
-                    tense: None,
-                    person: None,
-                    case: None,
-                    mood: None,
-                    aspect: None,
+                    verb_form: Some(VerbForm::Infinitive),
+                    ..Default::default()
                 },
             );
 
@@ -1097,14 +1069,9 @@ pub mod gold_morphology {
             add_morph(
                 &conjugation.gerund,
                 Morphology {
-                    gender: None,
-                    number: None,
-                    politeness: None,
+                    verb_form: Some(VerbForm::Gerund),
                     tense: Some(Tense::Present),
-                    person: None,
-                    case: None,
-                    mood: None,
-                    aspect: None,
+                    ..Default::default()
                 },
             );
 
@@ -1112,28 +1079,22 @@ pub mod gold_morphology {
             add_morph(
                 &conjugation.past_participle_masculine_singular,
                 Morphology {
+                    verb_form: Some(VerbForm::Participle),
                     gender: Some(Gender::Masculine),
                     number: Some(Number::Singular),
-                    politeness: None,
                     tense: Some(Tense::Past),
-                    person: None,
-                    case: None,
-                    mood: None,
-                    aspect: None,
+                    ..Default::default()
                 },
             );
 
             add_morph(
                 &conjugation.past_participle_feminine_singular,
                 Morphology {
+                    verb_form: Some(VerbForm::Participle),
                     gender: Some(Gender::Feminine),
                     number: Some(Number::Singular),
-                    politeness: None,
                     tense: Some(Tense::Past),
-                    person: None,
-                    case: None,
-                    mood: None,
-                    aspect: None,
+                    ..Default::default()
                 },
             );
 
@@ -1159,14 +1120,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Present),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Indicative),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1175,14 +1133,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Imperfect),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Indicative),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1191,14 +1146,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Past),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Indicative),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1207,14 +1159,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Future),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Indicative),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1223,14 +1172,10 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
-                        tense: None,
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Conditional),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1240,14 +1185,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Present),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Subjunctive),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1256,14 +1198,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Imperfect),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Subjunctive),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1272,14 +1211,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Future),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Subjunctive),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1304,14 +1240,10 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(imperative_numbers[i]),
-                        politeness: None,
-                        tense: None,
                         person: Some(imperative_persons[i]),
-                        case: None,
                         mood: Some(Mood::Imperative),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1404,14 +1336,8 @@ pub mod gold_morphology {
             add_morph(
                 infinitive,
                 Morphology {
-                    gender: None,
-                    number: None,
-                    politeness: None,
-                    tense: None,
-                    person: None,
-                    case: None,
-                    mood: None,
-                    aspect: None,
+                    verb_form: Some(VerbForm::Infinitive),
+                    ..Default::default()
                 },
             );
 
@@ -1419,14 +1345,9 @@ pub mod gold_morphology {
             add_morph(
                 &conjugation.gerund,
                 Morphology {
-                    gender: None,
-                    number: None,
-                    politeness: None,
+                    verb_form: Some(VerbForm::Gerund),
                     tense: Some(Tense::Present),
-                    person: None,
-                    case: None,
-                    mood: None,
-                    aspect: None,
+                    ..Default::default()
                 },
             );
 
@@ -1434,14 +1355,10 @@ pub mod gold_morphology {
             add_morph(
                 &conjugation.past_participle,
                 Morphology {
-                    gender: None,
+                    verb_form: Some(VerbForm::Participle),
                     number: Some(Number::Singular),
-                    politeness: None,
                     tense: Some(Tense::Past),
-                    person: None,
-                    case: None,
-                    mood: None,
-                    aspect: None,
+                    ..Default::default()
                 },
             );
 
@@ -1468,14 +1385,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Present),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Indicative),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1484,14 +1398,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Imperfect),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Indicative),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1500,14 +1411,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Past),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Indicative),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1516,14 +1424,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Pluperfect),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Indicative),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1532,14 +1437,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Future),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Indicative),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1548,14 +1450,10 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
-                        tense: None,
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Conditional),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1565,14 +1463,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Present),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Subjunctive),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1581,14 +1476,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Imperfect),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Subjunctive),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1597,14 +1489,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Future),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Subjunctive),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1629,14 +1518,10 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(imperative_numbers[i]),
-                        politeness: None,
-                        tense: None,
                         person: Some(imperative_persons[i]),
-                        case: None,
                         mood: Some(Mood::Imperative),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1728,14 +1613,8 @@ pub mod gold_morphology {
             add_morph(
                 infinitive,
                 Morphology {
-                    gender: None,
-                    number: None,
-                    politeness: None,
-                    tense: None,
-                    person: None,
-                    case: None,
-                    mood: None,
-                    aspect: None,
+                    verb_form: Some(VerbForm::Infinitive),
+                    ..Default::default()
                 },
             );
 
@@ -1743,14 +1622,9 @@ pub mod gold_morphology {
             add_morph(
                 &conjugation.gerund,
                 Morphology {
-                    gender: None,
-                    number: None,
-                    politeness: None,
+                    verb_form: Some(VerbForm::Gerund),
                     tense: Some(Tense::Present),
-                    person: None,
-                    case: None,
-                    mood: None,
-                    aspect: None,
+                    ..Default::default()
                 },
             );
 
@@ -1758,14 +1632,10 @@ pub mod gold_morphology {
             add_morph(
                 &conjugation.past_participle,
                 Morphology {
-                    gender: None,
+                    verb_form: Some(VerbForm::Participle),
                     number: Some(Number::Singular),
-                    politeness: None,
                     tense: Some(Tense::Past),
-                    person: None,
-                    case: None,
-                    mood: None,
-                    aspect: None,
+                    ..Default::default()
                 },
             );
 
@@ -1792,14 +1662,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Present),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Indicative),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1808,14 +1675,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Imperfect),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Indicative),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1824,14 +1688,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Past),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Indicative),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1840,14 +1701,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Future),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Indicative),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1856,14 +1714,10 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
-                        tense: None,
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Conditional),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1873,14 +1727,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Present),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Subjunctive),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1889,14 +1740,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Imperfect),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Subjunctive),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -1921,14 +1769,10 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(imperative_numbers[i]),
-                        politeness: None,
-                        tense: None,
                         person: Some(imperative_persons[i]),
-                        case: None,
                         mood: Some(Mood::Imperative),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -2017,14 +1861,8 @@ pub mod gold_morphology {
             add_morph(
                 infinitive,
                 Morphology {
-                    gender: None,
-                    number: None,
-                    politeness: None,
-                    tense: None,
-                    person: None,
-                    case: None,
-                    mood: None,
-                    aspect: None,
+                    verb_form: Some(VerbForm::Infinitive),
+                    ..Default::default()
                 },
             );
 
@@ -2032,14 +1870,9 @@ pub mod gold_morphology {
             add_morph(
                 &conjugation.present_participle,
                 Morphology {
-                    gender: None,
-                    number: None,
-                    politeness: None,
+                    verb_form: Some(VerbForm::Participle),
                     tense: Some(Tense::Present),
-                    person: None,
-                    case: None,
-                    mood: None,
-                    aspect: None,
+                    ..Default::default()
                 },
             );
 
@@ -2047,14 +1880,9 @@ pub mod gold_morphology {
             add_morph(
                 &conjugation.past_participle,
                 Morphology {
-                    gender: None,
-                    number: None,
-                    politeness: None,
+                    verb_form: Some(VerbForm::Participle),
                     tense: Some(Tense::Past),
-                    person: None,
-                    case: None,
-                    mood: None,
-                    aspect: None,
+                    ..Default::default()
                 },
             );
 
@@ -2081,14 +1909,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Present),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Indicative),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -2098,14 +1923,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Past),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Indicative),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -2115,14 +1937,11 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(numbers[i]),
-                        politeness: None,
                         tense: Some(Tense::Present),
                         person: Some(persons[i]),
-                        case: None,
                         mood: Some(Mood::Subjunctive),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -2140,6 +1959,7 @@ pub mod gold_morphology {
                         case: None,
                         mood: Some(Mood::Subjunctive),
                         aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -2152,14 +1972,10 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
                         number: Some(imperative_numbers[i]),
-                        politeness: None,
-                        tense: None,
                         person: Some(imperative_persons[i]),
-                        case: None,
                         mood: Some(Mood::Imperative),
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -2199,12 +2015,8 @@ pub mod gold_morphology {
                     Morphology {
                         gender: Some(gender),
                         number: Some(Number::Singular),
-                        politeness: None,
-                        tense: None,
-                        person: None,
                         case: Some(Case::Nominative),
-                        mood: None,
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -2215,12 +2027,8 @@ pub mod gold_morphology {
                     Morphology {
                         gender: Some(gender),
                         number: Some(Number::Singular),
-                        politeness: None,
-                        tense: None,
-                        person: None,
                         case: Some(Case::Genitive),
-                        mood: None,
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -2231,12 +2039,8 @@ pub mod gold_morphology {
                     Morphology {
                         gender: Some(gender),
                         number: Some(Number::Singular),
-                        politeness: None,
-                        tense: None,
-                        person: None,
                         case: Some(Case::Dative),
-                        mood: None,
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -2247,12 +2051,8 @@ pub mod gold_morphology {
                     Morphology {
                         gender: Some(gender),
                         number: Some(Number::Singular),
-                        politeness: None,
-                        tense: None,
-                        person: None,
                         case: Some(Case::Accusative),
-                        mood: None,
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -2264,12 +2064,8 @@ pub mod gold_morphology {
                     Morphology {
                         gender: Some(gender),
                         number: Some(Number::Plural),
-                        politeness: None,
-                        tense: None,
-                        person: None,
                         case: Some(Case::Nominative),
-                        mood: None,
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -2280,12 +2076,8 @@ pub mod gold_morphology {
                     Morphology {
                         gender: Some(gender),
                         number: Some(Number::Plural),
-                        politeness: None,
-                        tense: None,
-                        person: None,
                         case: Some(Case::Genitive),
-                        mood: None,
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -2296,12 +2088,8 @@ pub mod gold_morphology {
                     Morphology {
                         gender: Some(gender),
                         number: Some(Number::Plural),
-                        politeness: None,
-                        tense: None,
-                        person: None,
                         case: Some(Case::Dative),
-                        mood: None,
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -2312,12 +2100,8 @@ pub mod gold_morphology {
                     Morphology {
                         gender: Some(gender),
                         number: Some(Number::Plural),
-                        politeness: None,
-                        tense: None,
-                        person: None,
                         case: Some(Case::Accusative),
-                        mood: None,
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -2391,18 +2175,36 @@ pub mod gold_morphology {
                     .push(morph);
             };
 
+            // Modals have no infinitive or -s form, whatever their table says.
+            if matches!(
+                infinitive,
+                "can" | "may" | "must" | "shall" | "should" | "will"
+            ) {
+                add_morph(
+                    infinitive,
+                    Morphology {
+                        tense: Some(Tense::Present),
+                        mood: Some(Mood::Indicative),
+                        ..Default::default()
+                    },
+                );
+                add_morph(
+                    &conjugation.simple_past,
+                    Morphology {
+                        tense: Some(Tense::Past),
+                        mood: Some(Mood::Indicative),
+                        ..Default::default()
+                    },
+                );
+                return morphology;
+            }
+
             // Infinitive / base form
             add_morph(
                 infinitive,
                 Morphology {
-                    gender: None,
-                    number: None,
-                    politeness: None,
-                    tense: None,
-                    person: None,
-                    case: None,
-                    mood: None,
-                    aspect: None,
+                    verb_form: Some(VerbForm::Infinitive),
+                    ..Default::default()
                 },
             );
 
@@ -2410,14 +2212,11 @@ pub mod gold_morphology {
             add_morph(
                 &conjugation.third_person_singular,
                 Morphology {
-                    gender: None,
                     number: Some(Number::Singular),
-                    politeness: None,
                     tense: Some(Tense::Present),
                     person: Some(Person::Third),
-                    case: None,
                     mood: Some(Mood::Indicative),
-                    aspect: None,
+                    ..Default::default()
                 },
             );
 
@@ -2425,14 +2224,9 @@ pub mod gold_morphology {
             add_morph(
                 &conjugation.present_participle,
                 Morphology {
-                    gender: None,
-                    number: None,
-                    politeness: None,
+                    verb_form: Some(VerbForm::Participle),
                     tense: Some(Tense::Present),
-                    person: None,
-                    case: None,
-                    mood: None,
-                    aspect: None,
+                    ..Default::default()
                 },
             );
 
@@ -2440,14 +2234,9 @@ pub mod gold_morphology {
             add_morph(
                 &conjugation.simple_past,
                 Morphology {
-                    gender: None,
-                    number: None,
-                    politeness: None,
                     tense: Some(Tense::Past),
-                    person: None,
-                    case: None,
                     mood: Some(Mood::Indicative),
-                    aspect: None,
+                    ..Default::default()
                 },
             );
 
@@ -2455,14 +2244,9 @@ pub mod gold_morphology {
             add_morph(
                 &conjugation.past_participle,
                 Morphology {
-                    gender: None,
-                    number: None,
-                    politeness: None,
+                    verb_form: Some(VerbForm::Participle),
                     tense: Some(Tense::Past),
-                    person: None,
-                    case: None,
-                    mood: None,
-                    aspect: None,
+                    ..Default::default()
                 },
             );
 
@@ -2575,14 +2359,8 @@ pub mod gold_morphology {
             add_morph(
                 &conjugation.infinitive,
                 Morphology {
-                    gender: None,
-                    number: None,
-                    politeness: None,
-                    tense: None,
-                    person: None,
-                    case: None,
-                    mood: None,
-                    aspect: None,
+                    verb_form: Some(VerbForm::Infinitive),
+                    ..Default::default()
                 },
             );
 
@@ -2609,14 +2387,11 @@ pub mod gold_morphology {
                     add_morph(
                         form,
                         Morphology {
-                            gender: None,
                             number: Some(numbers[i]),
-                            politeness: None,
                             tense: Some(Tense::Present),
                             person: Some(persons[i]),
-                            case: None,
                             mood: Some(Mood::Indicative),
-                            aspect: None,
+                            ..Default::default()
                         },
                     );
                 }
@@ -2628,14 +2403,11 @@ pub mod gold_morphology {
                     add_morph(
                         form,
                         Morphology {
-                            gender: None,
                             number: Some(numbers[i]),
-                            politeness: None,
                             tense: Some(Tense::Future),
                             person: Some(persons[i]),
-                            case: None,
                             mood: Some(Mood::Indicative),
-                            aspect: None,
+                            ..Default::default()
                         },
                     );
                 }
@@ -2659,20 +2431,17 @@ pub mod gold_morphology {
                         case: None,
                         mood: Some(Mood::Indicative),
                         aspect: None,
+                        ..Default::default()
                     },
                 );
             }
             add_morph(
                 &conjugation.past_plural,
                 Morphology {
-                    gender: None,
                     number: Some(Number::Plural),
-                    politeness: None,
                     tense: Some(Tense::Past),
-                    person: None,
-                    case: None,
                     mood: Some(Mood::Indicative),
-                    aspect: None,
+                    ..Default::default()
                 },
             );
 
@@ -2683,14 +2452,10 @@ pub mod gold_morphology {
                     add_morph(
                         form,
                         Morphology {
-                            gender: None,
                             number: Some(imp_numbers[i]),
-                            politeness: None,
-                            tense: None,
                             person: Some(Person::Second),
-                            case: None,
                             mood: Some(Mood::Imperative),
-                            aspect: None,
+                            ..Default::default()
                         },
                     );
                 }
@@ -2701,14 +2466,9 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
-                        number: None,
-                        politeness: None,
+                        verb_form: Some(VerbForm::Participle),
                         tense: Some(Tense::Present),
-                        person: None,
-                        case: None,
-                        mood: None,
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -2716,14 +2476,9 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
-                        number: None,
-                        politeness: None,
+                        verb_form: Some(VerbForm::Participle),
                         tense: Some(Tense::Past),
-                        person: None,
-                        case: None,
-                        mood: None,
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -2731,14 +2486,9 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
-                        number: None,
-                        politeness: None,
+                        verb_form: Some(VerbForm::Participle),
                         tense: Some(Tense::Present),
-                        person: None,
-                        case: None,
-                        mood: None,
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -2746,14 +2496,9 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
-                        number: None,
-                        politeness: None,
+                        verb_form: Some(VerbForm::Participle),
                         tense: Some(Tense::Past),
-                        person: None,
-                        case: None,
-                        mood: None,
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -2763,14 +2508,9 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
-                        number: None,
-                        politeness: None,
+                        verb_form: Some(VerbForm::Gerund),
                         tense: Some(Tense::Present),
-                        person: None,
-                        case: None,
-                        mood: None,
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -2778,14 +2518,9 @@ pub mod gold_morphology {
                 add_morph(
                     form,
                     Morphology {
-                        gender: None,
-                        number: None,
-                        politeness: None,
+                        verb_form: Some(VerbForm::Gerund),
                         tense: Some(Tense::Past),
-                        person: None,
-                        case: None,
-                        mood: None,
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -2859,12 +2594,8 @@ pub mod gold_morphology {
                         Morphology {
                             gender: Some(gender),
                             number: Some(Number::Singular),
-                            politeness: None,
-                            tense: None,
-                            person: None,
                             case: Some(case),
-                            mood: None,
-                            aspect: None,
+                            ..Default::default()
                         },
                     );
                 }
@@ -2874,12 +2605,8 @@ pub mod gold_morphology {
                         Morphology {
                             gender: Some(gender),
                             number: Some(Number::Plural),
-                            politeness: None,
-                            tense: None,
-                            person: None,
                             case: Some(case),
-                            mood: None,
-                            aspect: None,
+                            ..Default::default()
                         },
                     );
                 }
@@ -2922,6 +2649,7 @@ pub mod gold_morphology {
                                 case: Some(case),
                                 mood: None,
                                 aspect: None,
+                                ..Default::default()
                             },
                         );
                     }
@@ -3110,12 +2838,7 @@ pub mod gold_morphology {
                     Morphology {
                         gender: Some(Gender::Masculine),
                         number: Some(Number::Singular),
-                        politeness: None,
-                        tense: None,
-                        person: None,
-                        case: None,
-                        mood: None,
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -3125,12 +2848,7 @@ pub mod gold_morphology {
                     Morphology {
                         gender: Some(Gender::Neuter),
                         number: Some(Number::Singular),
-                        politeness: None,
-                        tense: None,
-                        person: None,
-                        case: None,
-                        mood: None,
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -3140,12 +2858,7 @@ pub mod gold_morphology {
                     Morphology {
                         gender: Some(Gender::Feminine),
                         number: Some(Number::Singular),
-                        politeness: None,
-                        tense: None,
-                        person: None,
-                        case: None,
-                        mood: None,
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -3153,14 +2866,8 @@ pub mod gold_morphology {
                 add_morph(
                     word,
                     Morphology {
-                        gender: None,
                         number: Some(Number::Plural),
-                        politeness: None,
-                        tense: None,
-                        person: None,
-                        case: None,
-                        mood: None,
-                        aspect: None,
+                        ..Default::default()
                     },
                 );
             }
@@ -3315,8 +3022,10 @@ pub mod gold_morphology {
                         base.aspect = Some(Aspect::Imperfect);
                         base.mood = Some(Mood::Indicative);
                     }
+                    "inf" => base.verb_form = Some(VerbForm::Infinitive),
+                    "part" => base.verb_form = Some(VerbForm::Participle),
                     // Form-type markers with no morphological content of their own.
-                    "part" | "stem" | "inf" | "conj" | "form" => {}
+                    "stem" | "conj" | "form" => {}
                     _ => {
                         // Silently ignore unknown tags; Wiktionary occasionally introduces new ones.
                     }
