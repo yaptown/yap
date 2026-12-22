@@ -151,6 +151,34 @@ struct ReviewDefinitionsView: View, Equatable {
     }
 }
 
+/// Definitions of the words the learner tapped, newest first. Each opens up
+/// under the sentence in the tapped word's own color, with a flash to draw the
+/// eye. Ones restored from a saved draft are simply there.
+struct TappedDefinitionsView: View, Equatable {
+    let definitions: [ReviewDefinition]
+    var body: some View {
+        ForEach(Array(definitions.reversed().enumerated()).reversed(), id: \.offset) { _, entry in
+            CompactDefinitionRow(entry: entry).equatable()
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(.horizontal, 16).padding(.vertical, 12)
+                .background(Color.yapCautionSurface)
+                .transition(FlashIn())
+        }
+    }
+}
+
+/// Fades and grows in under a wash of the caution color that lingers, then clears.
+private struct FlashIn: Transition {
+    func body(content: Content, phase: TransitionPhase) -> some View {
+        content
+            .background(Color.yapCaution.opacity(phase.isIdentity ? 0 : 0.4).animation(.easeOut(duration: 1).delay(0.35), value: phase))
+            .clipShape(RoundedRectangle(cornerRadius: 10))
+            .scaleEffect(phase.isIdentity ? 1 : 0.92, anchor: .top)
+            // Wait for the answer below to slide clear before showing over it.
+            .animation(.easeOut(duration: 0.2).delay(0.15)) { $0.opacity(phase.isIdentity ? 1 : 0) }
+    }
+}
+
 private struct CompactDefinitionRow: View, Equatable {
     let entry: ReviewDefinition
     private var word: String { entry.definition.headword }

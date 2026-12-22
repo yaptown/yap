@@ -37,10 +37,13 @@ struct TranslationChallengeView: View {
         ReviewStepScrollView {
             StudyCard(spacing: 20, animated: true, raised: true) {
                 if let badge = view.badge { ReviewBadge(text: badge) }
-                HStack(alignment: .top, spacing: 12) {
-                    TranslationSentence(view: view) { send(.WordTapped(index: $0)) }
-                        .frame(maxWidth: .infinity).padding(.top, 10)
-                    AudioButton(request: sentence.audio, reviewCount: screen.total_reviews, autoplay: !editing && hasClip == false, kind: .prominent)
+                VStack(alignment: .leading, spacing: 12) {
+                    HStack(alignment: .top, spacing: 12) {
+                        TranslationSentence(view: view) { send(.WordTapped(index: $0)) }
+                            .frame(maxWidth: .infinity).padding(.top, 10)
+                        AudioButton(request: sentence.audio, reviewCount: screen.total_reviews, autoplay: !editing && hasClip == false, kind: .prominent)
+                    }
+                    TappedDefinitionsView(definitions: view.tapped_definitions).equatable()
                 }
                 answerField
                 if editing { ProperNounGroupsView(groups: view.proper_nouns).equatable() }
@@ -61,7 +64,7 @@ struct TranslationChallengeView: View {
                 }
                 VideoClipView( language: screen.target_language, text: sentence.target_language,
                     reviewCount: screen.total_reviews, autoplay: !editing, available: $hasClip)
-                ReviewDefinitionsView(definitions: view.definitions).equatable()
+                ReviewDefinitionsView(definitions: view.forgotten_definitions).equatable()
             }
             if editing {
                 MoviePosterGrid(movies: host.deck.sentence_posters(movie_ids: sentence.movie_titles.map { $0.first }, sentence: sentence.target_language)).equatable()
@@ -131,7 +134,8 @@ struct TranslationChallengeView: View {
     private func send(_ event: TranslationEvent) {
         if case .ItemGraded = event { background.bump(30) }
         if case .CancelGrading = event { gradingTask?.cancel() }
-        apply(translation_transition(state: state, event: event, sentence: sentence, course: course))
+        let step = translation_transition(state: state, event: event, sentence: sentence, course: course)
+        if case .WordTapped = event { withAnimation(.easeOut(duration: 0.3)) { apply(step) } } else { apply(step) }
     }
     private func apply(_ step: TranslationStep) {
         let hadGradeSection = view.grade_section != nil

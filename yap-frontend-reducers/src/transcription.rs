@@ -579,6 +579,22 @@ fn blank_tint(result: Option<&PartGraded>) -> BlankTint {
     }
 }
 
+/// "Fill in the blanks" only makes sense beside words the learner can read. When
+/// all that's provided is names and punctuation, they're writing the whole line.
+pub fn transcription_instructions(parts: &[Part], language: Language) -> String {
+    let provides_words = parts
+        .iter()
+        .any(|part| matches!(part, Part::Provided { part } if part.word.heteronym().is_some()));
+    if provides_words {
+        yap_i18n::tr!("transcription-listen-and-fill-in-the-blanks")
+    } else {
+        yap_i18n::tr!(
+            "transcription-write-the-words-you-hear",
+            language = yap_i18n::tr!("language-name.common", language = language.code())
+        )
+    }
+}
+
 #[bridgerton::bridge]
 #[bridgerton::stable]
 pub fn transcription_view(
@@ -745,7 +761,7 @@ pub fn transcription_view(
         },
         cant_listen_label: yap_i18n::tr!("transcription-can-t-listen-now"),
         correct_label: yap_i18n::tr!("transcription-correct-sentence"),
-        instructions: yap_i18n::tr!("transcription-listen-and-fill-in-the-blanks"),
+        instructions: transcription_instructions(&challenge.parts, language),
         placeholder: yap_i18n::tr!("transcription-write-what-you-hear"),
         chunks: transcription_sentence_chunks(challenge.parts, language),
         can_continue: matches!(
@@ -1429,6 +1445,22 @@ mod reducer_tests {
     fn view_contract_and_tint_priority_match_web_including_typos() {
         let view = transcription_view(graded());
         assert_eq!(view.instructions, "Listen and fill in the blanks");
+        let mut name = literal();
+        name.word.word_type =
+            serde_json::from_value(serde_json::json!({"type": "Other", "other_tag": "PROPN"}))
+                .unwrap();
+        assert_eq!(
+            transcription_instructions(
+                &[
+                    Part::AskedToTranscribe {
+                        parts: vec![literal()]
+                    },
+                    Part::Provided { part: name },
+                ],
+                Language::SpanishLatinAmerican,
+            ),
+            "Write the Spanish words you hear"
+        );
         assert_eq!(view.placeholder, "Write what you hear");
         assert_eq!(view.submit_label, "Check Answer");
         assert_eq!(view.blanks.len(), 1);

@@ -84,6 +84,19 @@ test("capture screen and challenge fixtures", async ({ page, request }) => {
       await expect(page.getByRole("menuitem").first()).toBeVisible();
       await page.keyboard.press("Escape");
     }
+    if (name === "translation-empty") {
+      const definition = page.locator("[data-tapped-definition]");
+      await expect(definition).toHaveCount(0);
+      await page.locator("h2").getByText("est", { exact: true }).tap();
+      await expect(definition).toHaveCount(1);
+      await page.waitForTimeout(400); // opening animation
+      const sentence = (await page.locator("h2").first().boundingBox())!;
+      const opened = (await definition.boundingBox())!;
+      const answer = (await page.locator("textarea").first().boundingBox())!;
+      expect(opened.height).toBeGreaterThan(40);
+      expect(opened.y).toBeGreaterThanOrEqual(sentence.y + sentence.height);
+      expect(opened.y + opened.height).toBeLessThanOrEqual(answer.y);
+    }
     if (name === "flashcard-written") {
       const card = page.locator(".flashcard");
       const reveal = card.getByText("Show English", { exact: true });

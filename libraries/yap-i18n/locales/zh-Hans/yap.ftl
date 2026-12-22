@@ -1131,6 +1131,7 @@ transcription-perfect-you-transcribed-everything-correctly = 完美！你全部�
 transcription-phonetically-identical = 读音相同
 transcription-phonetically-similar = 读音相近
 transcription-the-llm-was-not-able-to-grade-this-transcription = 大模型无法为这次听写评分
+transcription-write-the-words-you-hear = 写出你听到的{ $language }单词
 transcription-write-what-you-hear = 写下你听到的内容
 transcription-your-answer = 你的答案：
 translation-challenge-failed-to-grade-automatically = 自动评分失败

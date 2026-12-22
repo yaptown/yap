@@ -20,6 +20,7 @@ import {
   type TranslateComprehensibleSentence,
   type ManualTranslationGrade,
   type DefinitionView,
+  type ReviewDefinition,
   autograde_translation,
   translation_pending_slot,
   translation_start,
@@ -46,6 +47,8 @@ import {
   CollapsibleTrigger,
 } from "@/components/ui/collapsible";
 import {
+  AnimatePresence,
+  MotionConfig,
   motion,
   useMotionValue,
   useTransform,
@@ -367,6 +370,55 @@ export function GramDefinitionDisplay({
   );
 }
 
+// Definitions of the words the learner tapped, newest first. Each opens up under
+// the sentence in the tapped word's own colour, with a flash to draw the eye.
+// Ones restored from a saved draft are simply there.
+function TappedDefinitions({
+  definitions,
+  targetLanguage,
+}: {
+  definitions: ReviewDefinition[];
+  targetLanguage: Language;
+}) {
+  return (
+    <MotionConfig reducedMotion="user">
+      <AnimatePresence initial={false}>
+        {definitions.map((entry, i) => (
+          <motion.div
+            key={definitions.length - i}
+            data-tapped-definition
+            className="overflow-hidden"
+            initial={{ height: 0, opacity: 0 }}
+            animate={{ height: "auto", opacity: 1 }}
+            transition={{ duration: 0.3, ease: "easeOut" }}
+          >
+            <div className="pt-3">
+              <motion.div
+                className="relative overflow-hidden rounded-lg bg-caution-surface"
+                initial={{ scale: 0.92 }}
+                animate={{ scale: 1 }}
+                transition={{ duration: 0.3, ease: "easeOut" }}
+              >
+                <motion.div
+                  className="absolute inset-0 bg-caution pointer-events-none"
+                  initial={{ opacity: 0.4 }}
+                  animate={{ opacity: 0 }}
+                  transition={{ duration: 1, ease: "easeOut", delay: 0.2 }}
+                />
+                <GramDefinitionDisplay
+                  definition={entry.definition}
+                  breakdown={entry.breakdown}
+                  targetLanguage={targetLanguage}
+                />
+              </motion.div>
+            </div>
+          </motion.div>
+        ))}
+      </AnimatePresence>
+    </MotionConfig>
+  );
+}
+
 // Recursive reducer effects are not covered by React Compiler; compare every prop, including actions.
 export const TranslationChallenge = memo(function TranslationChallenge({
   sentence,
@@ -415,7 +467,6 @@ export const TranslationChallenge = memo(function TranslationChallenge({
   const correctTranslation = view.correct_translation ?? "";
   const gradeItems = view.grade_section?.items ?? [];
   const canContinue = view.can_continue;
-  const tappedDefinitions = view.definitions;
   const verdict: TranslationVerdictData | null = view.verdict
     ? {
         correctTranslation: view.verdict.correct_translation,
@@ -628,23 +679,29 @@ export const TranslationChallenge = memo(function TranslationChallenge({
             </Badge>
           )}
           <div className="space-y-6">
-            <div className="flex items-start gap-3">
-              <div className="flex-1 pt-2">
-                <ChallengeSentence
-                  words={view.words}
-                  chunks={view.chunks}
-                  onWordTap={handleWordTap}
-                  targetLanguage={targetLanguage}
+            <div>
+              <div className="flex items-start gap-3">
+                <div className="flex-1 pt-2">
+                  <ChallengeSentence
+                    words={view.words}
+                    chunks={view.chunks}
+                    onWordTap={handleWordTap}
+                    targetLanguage={targetLanguage}
+                  />
+                </div>
+                <AudioButton
+                  audioRequest={sentence.audio}
+                  accessToken={accessToken}
+                  autoPlay={!editing && !hasClip}
+                  autoplayed={autoplayed}
+                  setAutoplayed={setAutoplayed}
+                  variant="default"
+                  className="h-14 w-14 shrink-0 rounded-full bg-primary hover:bg-primary/90 shadow-lg shadow-primary/30 [&_svg]:fill-current"
                 />
               </div>
-              <AudioButton
-                audioRequest={sentence.audio}
-                accessToken={accessToken}
-                autoPlay={!editing && !hasClip}
-                autoplayed={autoplayed}
-                setAutoplayed={setAutoplayed}
-                variant="default"
-                className="h-14 w-14 shrink-0 rounded-full bg-primary hover:bg-primary/90 shadow-lg shadow-primary/30 [&_svg]:fill-current"
+              <TappedDefinitions
+                definitions={view.tapped_definitions}
+                targetLanguage={targetLanguage}
               />
             </div>
 
@@ -712,9 +769,9 @@ export const TranslationChallenge = memo(function TranslationChallenge({
               deck={deck}
             />
           </div>
-          {tappedDefinitions.length > 0 && (
+          {view.forgotten_definitions.length > 0 && (
             <div className="space-y-2">
-              {tappedDefinitions.map((entry, i) => (
+              {view.forgotten_definitions.map((entry, i) => (
                 <GramDefinitionDisplay
                   key={i}
                   definition={entry.definition}

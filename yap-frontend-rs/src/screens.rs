@@ -1180,8 +1180,8 @@ fn challenge_preview(
             UpNextKind::Translation,
             yap_i18n::tr!("common-translation"),
         ),
-        Challenge::TranscribeComprehensibleSentence(_) => (
-            yap_i18n::tr!("transcription-listen-and-fill-in-the-blanks"),
+        Challenge::TranscribeComprehensibleSentence(sentence) => (
+            yap_frontend_reducers::transcription_instructions(&sentence.parts, language),
             UpNextKind::Transcription,
             yap_i18n::tr!("common-transcription"),
         ),
@@ -2333,7 +2333,7 @@ mod tests {
             (
                 include_str!("../../fixtures/challenges/dictation-empty.json"),
                 "Transcription",
-                Some("Listen and fill in the blanks"),
+                Some("Write the French words you hear"),
             ),
         ] {
             let Fixture::Review(view) = parse_fixture(fixture.into()).unwrap() else {

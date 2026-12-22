@@ -1242,6 +1242,7 @@ transcription-perfect-you-transcribed-everything-correctly = Parfait ! Tu as to
 transcription-phonetically-identical = Phonétiquement identique
 transcription-phonetically-similar = Phonétiquement proche
 transcription-the-llm-was-not-able-to-grade-this-transcription = Le LLM n’a pas pu noter cette transcription
+transcription-write-the-words-you-hear = Écris les mots que tu entends en { $language }
 transcription-write-what-you-hear = Écris ce que tu entends
 transcription-your-answer = Ta réponse :
 translation-challenge-failed-to-grade-automatically = Échec de la correction automatique

@@ -196,7 +196,8 @@ pub struct ReviewDefinition {
 pub struct TranslationReviewFeedback {
     pub grade_items: Vec<TranslationGradeItem>,
     pub can_continue: bool,
-    pub definitions: Vec<ReviewDefinition>,
+    pub tapped_definitions: Vec<ReviewDefinition>,
+    pub forgotten_definitions: Vec<ReviewDefinition>,
     pub tapped_gram_groups: Vec<usize>,
     pub hinted_literal_indices: Vec<usize>,
 }
@@ -238,31 +239,32 @@ pub fn get_translation_review_feedback(
             tapped_gram_groups.push(group);
         }
     }
-    let mut groups = tapped_gram_groups.clone();
-    let mut definitions = vec![];
+    let gram_definition = |group: usize| {
+        let definition = sentence.gram_definitions_for_lookup.get(group)?.clone()?;
+        Some(ReviewDefinition {
+            definition: definition_view(definition),
+            breakdown: sentence
+                .gram_breakdowns_for_lookup
+                .get(group)
+                .cloned()
+                .flatten(),
+        })
+    };
+    let tapped_definitions = tapped_gram_groups
+        .iter()
+        .rev()
+        .filter_map(|&group| gram_definition(group))
+        .collect();
+    let mut forgotten_definitions = vec![];
     if let Some(grade) = &grade {
         for (i, value) in grade.literal_grades.iter().enumerate() {
             if value == &Some(Remembered::Forgot)
                 && let Some(&group) = sentence.literal_gram_indices.get(i)
                 && seen.insert(group)
             {
-                groups.push(group);
+                forgotten_definitions.extend(gram_definition(group));
             }
         }
-    }
-    for group in groups {
-        if let Some(Some(definition)) = sentence.gram_definitions_for_lookup.get(group) {
-            definitions.push(ReviewDefinition {
-                definition: definition_view(definition.clone()),
-                breakdown: sentence
-                    .gram_breakdowns_for_lookup
-                    .get(group)
-                    .cloned()
-                    .flatten(),
-            });
-        }
-    }
-    if let Some(grade) = &grade {
         for phrase in &grade.phrases_forgot {
             if let Some(i) = sentence
                 .unique_target_language_phrases
@@ -270,7 +272,7 @@ pub fn get_translation_review_feedback(
                 .position(|g| g == phrase)
                 && let Some(Some(definition)) = sentence.phrase_definitions.get(i)
             {
-                definitions.push(ReviewDefinition {
+                forgotten_definitions.push(ReviewDefinition {
                     definition: definition_view(definition.clone()),
                     breakdown: sentence.phrase_breakdowns.get(i).cloned().flatten(),
                 });
@@ -280,7 +282,8 @@ pub fn get_translation_review_feedback(
     TranslationReviewFeedback {
         can_continue: is_perfect || items.iter().any(TranslationGradeItem::has_grade),
         grade_items: items,
-        definitions,
+        tapped_definitions,
+        forgotten_definitions,
         tapped_gram_groups,
         hinted_literal_indices,
     }
@@ -679,7 +682,13 @@ pub struct TranslationView {
     pub can_continue: bool,
     pub continue_label: String,
     pub autograde_error: Option<String>,
-    pub definitions: Vec<ReviewDefinition>,
+    /// Words the learner tapped, newest first, shown directly under the
+    /// sentence. Only ever grows, at the front, so an entry's distance from the
+    /// end identifies it.
+    pub tapped_definitions: Vec<ReviewDefinition>,
+    /// Words and phrases graded as forgotten that weren't already tapped, shown
+    /// after the verdict.
+    pub forgotten_definitions: Vec<ReviewDefinition>,
 }
 
 #[bridgerton::bridge]
@@ -1044,7 +1053,8 @@ pub fn translation_view(
             ),
         continue_label: yap_i18n::tr!("common-continue"),
         autograde_error,
-        definitions: feedback.definitions,
+        tapped_definitions: feedback.tapped_definitions,
+        forgotten_definitions: feedback.forgotten_definitions,
     }
 }
 
@@ -1251,6 +1261,34 @@ mod reducer_tests {
         );
         assert!(view.submission.is_none());
         assert!(!view.can_continue);
+    }
+    #[test]
+    fn newest_tapped_definition_comes_first() {
+        let mut sentence = sentence();
+        sentence.target_language_literals[1] = sentence.target_language_literals[0].clone();
+        sentence.literal_gram_indices = vec![0, 1];
+        sentence.gram_definitions_for_lookup = ["first", "second"]
+            .map(|word| {
+                Some(GramDefinition::Dictionary(
+                    language_utils::DictionaryEntry {
+                        target_language_word: word.into(),
+                        definitions: vec![],
+                        morphology: vec![],
+                        segments: vec![],
+                    },
+                ))
+            })
+            .into();
+        let state = TranslationState {
+            tapped: vec![0, 1],
+            ..start()
+        };
+        let headwords: Vec<_> = super::translation_view(state, sentence, course())
+            .tapped_definitions
+            .into_iter()
+            .map(|entry| entry.definition.headword)
+            .collect();
+        assert_eq!(headwords, ["second", "first"]);
     }
     #[test]
     fn submit_is_single_shot_and_cancel_discards_submission() {
@@ -1507,7 +1545,7 @@ mod reducer_tests {
         );
         assert_eq!(view.words[0].tint, TranslationWordTint::Highlighted);
         let state = translation_transition(state, TranslationEvent::WordTapped { index: 0 }).state;
-        assert_eq!(translation_view(state.clone()).definitions.len(), 1);
+        assert_eq!(translation_view(state.clone()).tapped_definitions.len(), 1);
         let state = translation_transition(
             state,
             TranslationEvent::Submit {
@@ -1524,10 +1562,10 @@ mod reducer_tests {
         response.literal_grades[0] = Some(Remembered::Forgot);
         let mut state = translation_transition(state, TranslationEvent::Graded { response }).state;
         let view = translation_view(state.clone());
-        assert_eq!(
-            view.definitions.len(),
-            1,
-            "tapped and forgotten share one definition"
+        assert_eq!(view.tapped_definitions.len(), 1);
+        assert!(
+            view.forgotten_definitions.is_empty(),
+            "a tapped word's definition isn't repeated when it's forgotten"
         );
         assert_eq!(
             view.words[0].tint,
@@ -1543,10 +1581,10 @@ mod reducer_tests {
         let verdict = view.verdict.unwrap();
         assert_eq!(verdict.headline.tone, VerdictTone::Wrong);
         state.tapped.clear();
-        assert_eq!(
-            translation_view(state.clone()).words[0].tint,
-            TranslationWordTint::Forgot
-        );
+        let view = translation_view(state.clone());
+        assert_eq!(view.words[0].tint, TranslationWordTint::Forgot);
+        assert!(view.tapped_definitions.is_empty());
+        assert_eq!(view.forgotten_definitions.len(), 1);
         let state = translation_transition(
             state,
             TranslationEvent::ItemGraded {
@@ -1558,7 +1596,7 @@ mod reducer_tests {
         let view = translation_view(state);
         assert_eq!(view.words[0].tint, TranslationWordTint::Remembered);
         assert_eq!(view.words[1].tint, TranslationWordTint::Neutral);
-        assert!(view.definitions.is_empty());
+        assert!(view.forgotten_definitions.is_empty());
     }
 
     #[test]

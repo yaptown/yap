@@ -1175,6 +1175,7 @@ transcription-perfect-you-transcribed-everything-correctly = Perfect! You transc
 transcription-phonetically-identical = Phonetically identical
 transcription-phonetically-similar = Phonetically similar
 transcription-the-llm-was-not-able-to-grade-this-transcription = The LLM was not able to grade this transcription
+transcription-write-the-words-you-hear = Write the { $language } words you hear
 transcription-write-what-you-hear = Write what you hear
 transcription-your-answer = Your answer:
 translation-challenge-failed-to-grade-automatically = Failed to grade automatically
