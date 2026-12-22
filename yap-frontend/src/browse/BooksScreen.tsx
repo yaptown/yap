@@ -13,6 +13,7 @@ import {
   chat_book_sentence,
   explain_book_sentence,
   type BookCardView,
+  type BookPosition,
   type BookSentenceEvent,
   type BookSentenceHighlight,
   type BookSentenceState,
@@ -181,8 +182,8 @@ function TableOfContents({
 
 const TEXT_SIZE_KEY = "yap-reader-text-size";
 
-/** Where to open a chapter: the saved paragraph, or its last page when paging backwards. */
-type Opening = number | "end";
+/** Where to open a chapter: a position, or its last page when paging backwards. */
+type Opening = BookPosition | "end";
 type OpeningTurn = { before: PageSnapshot; direction: 1 | -1; layout: ReaderLayout };
 
 /** The paragraph and UTF-16 offset of the character drawn under a point, if any. */
@@ -204,6 +205,21 @@ function textAt(x: number, y: number): { paragraph: number; offset: number } | u
       return { paragraph: Number(paragraph.dataset.paragraph), offset: range.toString().length - 1 };
     }
   }
+}
+
+/** Where the character at a UTF-16 offset into a paragraph ends, clamped to the paragraph. */
+function characterRect(paragraph: HTMLElement, offset = 0): DOMRect {
+  const range = document.createRange();
+  range.selectNodeContents(paragraph);
+  const texts = document.createTreeWalker(paragraph, NodeFilter.SHOW_TEXT);
+  let left = offset + 1;
+  for (let node = texts.nextNode() as Text | null; node; node = texts.nextNode() as Text | null) {
+    if (left <= node.length) { range.setEnd(node, left); break; }
+    left -= node.length;
+  }
+  // Measured from the paragraph's start, since a space swallowed by a line break has no box itself.
+  const rects = range.getClientRects();
+  return rects[rects.length - 1] ?? paragraph.getBoundingClientRect();
 }
 
 /** A turn under way: the sheet, if one is drawn, and what finishing it does. */
@@ -238,7 +254,7 @@ function ChapterPages({
   controlsShown: boolean;
   paused: boolean;
   language: Language;
-  remember: (paragraph: number) => void;
+  remember: (position: BookPosition) => void;
   /** Turning beyond the first or last page moves to the neighbouring chapter. */
   turnPast: (direction: 1 | -1, before: PageSnapshot) => void;
   /** Called on every page turn the reader makes. */
@@ -257,7 +273,8 @@ function ChapterPages({
   const [page, setPage] = useState(0);
   const [pages, setPages] = useState(1);
   const [leafCount, setLeafCount] = useState(1);
-  // The paragraph to keep in view when the layout changes (resize, text size).
+  // The reading position: where the last page turned to starts. Relayouts (resize, text
+  // size) keep it in view without moving it, so they never drift.
   const anchor = useRef<Opening>(opening);
   const arrival = useRef(openingTurn);
 
@@ -266,6 +283,22 @@ function ChapterPages({
   const blocks = useCallback(() => [...flow.current!.querySelectorAll<HTMLElement>("[data-paragraph]")], []);
   const pageOf = useCallback((rect: DOMRect) =>
     Math.floor((rect.left - flow.current!.getBoundingClientRect().left + 1) / stride), [stride]);
+  /** The reading position of a page: its first character. */
+  const startOf = useCallback((page: number): BookPosition | undefined => {
+    const paragraph = blocks().findIndex((block) => {
+      const rects = block.getClientRects();
+      return pageOf(rects[rects.length - 1]) >= page;
+    });
+    if (paragraph < 0) return;
+    const block = blocks()[paragraph];
+    let [low, high] = [0, block.textContent!.length - 1];
+    while (low < high) {
+      const middle = (low + high) >> 1;
+      if (pageOf(characterRect(block, middle)) >= page) high = middle;
+      else low = middle + 1;
+    }
+    return { chapter: view.position.chapter, paragraph, offset: low };
+  }, [blocks, pageOf, view]);
   const rememberRef = useRef(remember);
   useLayoutEffect(() => { rememberRef.current = remember; });
 
@@ -281,12 +314,12 @@ function ChapterPages({
       const total = Math.ceil(leaves / layout.columns);
       setLeafCount(leaves);
       const target = anchor.current;
-      const block = target === "end" ? undefined : blocks()[target];
+      const block = target === "end" ? undefined : blocks()[target.paragraph];
       setPages(total);
-      const next = block ? Math.min(pageOf(block.getClientRects()[0]), total - 1) : target === "end" ? total - 1 : 0;
+      const next = target === "end" ? total - 1 : block ? Math.min(pageOf(characterRect(block, target.offset)), total - 1) : 0;
       setPage(next);
-      const first = blocks().findIndex((block) => [...block.getClientRects()].some((rect) => pageOf(rect) >= next));
-      if (first >= 0) rememberRef.current(first);
+      const position = target === "end" ? startOf(next) : target;
+      if (position) rememberRef.current(position);
       const transition = arrival.current;
       if (animateArrival && transition) {
         arrival.current = undefined;
@@ -300,7 +333,7 @@ function ChapterPages({
     place();
     document.fonts.ready.then(() => place(true));
     return () => { cancelled = true; cancelTurn.current?.(); cancelTurn.current = undefined; };
-  }, [layout, view, blocks, pageOf]);
+  }, [layout, view, blocks, pageOf, startOf]);
 
   /** Lifts the page toward `direction`, or nothing while another turn is under way.
    * Past the first or last page there is no sheet, and finishing changes chapter. */
@@ -313,8 +346,8 @@ function ChapterPages({
       return { commit: () => turnPast(direction, before) };
     }
     const commit = () => {
-      const first = blocks().findIndex((block) => [...block.getClientRects()].some((rect) => pageOf(rect) >= next));
-      if (first >= 0) { anchor.current = first; rememberRef.current(first); }
+      const position = startOf(next);
+      if (position) { anchor.current = position; rememberRef.current(position); }
       setPage(next);
     };
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return { commit };
@@ -686,28 +719,25 @@ export function BookReader({ language, nativeLanguage, slug }: { language: Langu
     [size, textSize],
   );
   // undefined opens at the saved position; otherwise a chapter's start or end.
-  const [request, setRequest] = useState<{ chapter: number; opening: Opening; revision: number; turn?: OpeningTurn }>();
+  const [request, setRequest] = useState<{ chapter: number; atEnd: boolean; revision: number; turn?: OpeningTurn }>();
   const [opened, setOpened] = useState<{ opening: Opening; revision: number; turn?: OpeningTurn }>();
   useEffect(() => {
     let cancelled = false;
-    weapon.load_book(language, slug, request === undefined ? undefined : { chapter: request.chapter, paragraph: 0 })
+    weapon.load_book(language, slug, request === undefined ? undefined : { chapter: request.chapter, paragraph: 0, offset: 0 })
       .then((v) => {
         if (cancelled) return;
         setView(v);
-        setOpened({ opening: request?.opening ?? v.position.paragraph, revision: request?.revision ?? 0, turn: request?.turn });
+        setOpened({ opening: request?.atEnd ? "end" : v.position, revision: request?.revision ?? 0, turn: request?.turn });
       })
       .catch(() => !cancelled && setFailed(true));
     return () => {
       cancelled = true;
     };
   }, [weapon, language, slug, request]);
-  const remember = (chapter: number) => (paragraph: number) => {
-    weapon.save_book_position(language, slug, { chapter, paragraph });
-  };
-  const open = (chapter: number, opening: Opening, turn?: OpeningTurn) => {
+  const open = (chapter: number, atEnd: boolean, turn?: OpeningTurn) => {
     closeTutor();
     setContentsOpen(false);
-    setRequest((previous) => ({ chapter, opening, revision: (previous?.revision ?? 0) + 1, turn }));
+    setRequest((previous) => ({ chapter, atEnd, revision: (previous?.revision ?? 0) + 1, turn }));
   };
 
   return (
@@ -739,7 +769,7 @@ export function BookReader({ language, nativeLanguage, slug }: { language: Langu
           controlsShown={barShown}
           paused={contentsOpen || settingsOpen}
           language={language}
-          remember={remember(view.position.chapter)}
+          remember={(position) => weapon.save_book_position(language, slug, position)}
           turned={() => { closeTutor(); setBarShown(false); }}
           highlight={tutorView?.highlight ? { paragraph: tutorView.paragraph_index, range: tutorView.highlight } : undefined}
           tapText={(paragraph, offset) => {
@@ -749,7 +779,7 @@ export function BookReader({ language, nativeLanguage, slug }: { language: Langu
           tapAway={tutor && closeTutor}
           turnPast={(direction, before) => {
             const chapter = direction === 1 ? view.next : view.previous;
-            if (chapter != null) open(chapter, direction === 1 ? 0 : "end", { before, direction, layout });
+            if (chapter != null) open(chapter, direction === -1, { before, direction, layout });
           }}
           tapMiddle={() => setBarShown((shown) => !shown)}
         />
@@ -768,7 +798,7 @@ export function BookReader({ language, nativeLanguage, slug }: { language: Langu
                 {view.author}
               </DialogDescription>
             </DialogHeader>
-            <TableOfContents view={view} language={language} select={(chapter) => open(chapter, 0)} />
+            <TableOfContents view={view} language={language} select={(chapter) => open(chapter, false)} />
           </DialogContent>
         </Dialog>
       )}

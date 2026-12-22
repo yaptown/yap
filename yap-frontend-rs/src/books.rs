@@ -104,6 +104,10 @@ pub struct BooksScreenView {
 pub struct BookPosition {
     pub chapter: usize,
     pub paragraph: usize,
+    /// UTF-16 offset into the paragraph of the page's first character, since a
+    /// page can start partway through a paragraph. Absent from older events.
+    #[serde(default)]
+    pub offset: usize,
 }
 #[bridgerton::bridge(transparent)]
 #[derive(Clone, Debug, Serialize, Deserialize)]
@@ -256,21 +260,23 @@ pub fn reader_layout(width: f64, height: f64, text_size: Option<u32>) -> ReaderL
     }
 }
 
-/// None at the very start: opening a book saves its first paragraph, and
+/// None at the very start: opening a book saves its first page, and
 /// glancing at a book isn't starting it.
 fn progress(book: &Book, position: &BookPosition) -> Option<BookProgressView> {
     let chapter = book
         .chapters
         .iter()
         .find(|c| c.position == position.chapter)?;
-    if position.paragraph == 0 && chapter.position == book.chapters.first()?.position {
+    if (position.paragraph, position.offset) == (0, 0)
+        && chapter.position == book.chapters.first()?.position
+    {
         return None;
     }
     let length = |paragraphs: &[BookParagraph]| -> usize {
         paragraphs
             .iter()
             .map(|p| match p {
-                BookParagraph::Paragraph(text) => text.len(),
+                BookParagraph::Paragraph(text) => text.encode_utf16().count(),
                 BookParagraph::SceneBreak => 0,
             })
             .sum()
@@ -283,7 +289,7 @@ fn progress(book: &Book, position: &BookPosition) -> Option<BookProgressView> {
         .map(|c| length(&c.paragraphs))
         .sum();
     let within = position.paragraph.min(chapter.paragraphs.len());
-    let read = earlier + length(&chapter.paragraphs[..within]);
+    let read = (earlier + length(&chapter.paragraphs[..within]) + position.offset).min(total);
     let percent = read as f64 / total.max(1) as f64 * 100.0;
     Some(BookProgressView {
         percent,
@@ -320,13 +326,18 @@ fn reader(edition: Edition, language: Language, position: BookPosition) -> BookR
         .find(|c| c.position == position.chapter)
         .or(book.chapters.first());
     let position = chapter
-        .map(|c| BookPosition {
-            chapter: c.position,
-            paragraph: if c.position == position.chapter {
-                position.paragraph.min(c.paragraphs.len().saturating_sub(1))
+        .map(|c| {
+            if c.position == position.chapter {
+                BookPosition {
+                    paragraph: position.paragraph.min(c.paragraphs.len().saturating_sub(1)),
+                    ..position
+                }
             } else {
-                0
-            },
+                BookPosition {
+                    chapter: c.position,
+                    ..Default::default()
+                }
+            }
         })
         .unwrap_or_default();
     let mut parts: Vec<BookPartView> = vec![];
@@ -672,8 +683,23 @@ mod tests {
     #[test]
     fn progress_starts_past_the_opening_and_counts_text() {
         let book = edition().book;
-        let at = |chapter, paragraph| progress(&book, &BookPosition { chapter, paragraph });
+        let place = |chapter, paragraph, offset| {
+            progress(
+                &book,
+                &BookPosition {
+                    chapter,
+                    paragraph,
+                    offset,
+                },
+            )
+        };
+        let at = |chapter, paragraph| place(chapter, paragraph, 0);
         assert!(at(0, 0).is_none());
+        assert_eq!(
+            place(0, 0, 2).unwrap().percent,
+            25.0,
+            "a page can start inside the first paragraph"
+        );
         assert!(at(1, 5).is_none(), "an unavailable chapter has no place");
         let halfway = at(2, 0).unwrap();
         assert_eq!(halfway.percent_label, "50% read");
@@ -756,6 +782,7 @@ mod tests {
             BookPosition {
                 chapter: 2,
                 paragraph: 99,
+                offset: 0,
             },
         );
         assert_eq!(view.position.paragraph, 1);
@@ -767,10 +794,23 @@ mod tests {
             BookPosition {
                 chapter: 1,
                 paragraph: 99,
+                offset: 7,
             },
         );
-        assert_eq!(recovered.position.chapter, 0);
-        assert_eq!(recovered.position.paragraph, 0);
+        assert_eq!(recovered.position, BookPosition::default());
+    }
+    #[test]
+    fn positions_saved_before_offsets_still_read() {
+        let position: BookPosition =
+            serde_json::from_str(r#"{"chapter":3,"paragraph":12}"#).unwrap();
+        assert_eq!(
+            position,
+            BookPosition {
+                chapter: 3,
+                paragraph: 12,
+                offset: 0
+            }
+        );
     }
     #[test]
     fn zero_availability_retains_structure() {

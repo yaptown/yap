@@ -109,8 +109,8 @@ private struct BookCard: View {
     }
 }
 
-/// Where to open a chapter: a paragraph, or its last page when paging backwards.
-private enum Opening: Equatable { case paragraph(Int), end }
+/// Where to open a chapter: a position, or its last page when paging backwards.
+private enum Opening { case position(BookPosition), end }
 
 struct BookReaderScreen: View {
     let session: YapSession
@@ -123,7 +123,7 @@ struct BookReaderScreen: View {
     @State private var tutor: BookSentenceState?
     @State private var tutorTask: Task<Void, Never>?
     @State private var view: BookReaderView?
-    @State private var opening = Opening.paragraph(0)
+    @State private var opening = Opening.end
     /// Bumped on every completed load, so reopening the current chapter starts it afresh.
     @State private var loads = 0
     @State private var failed = false
@@ -155,7 +155,7 @@ struct BookReaderScreen: View {
                                  turned: { closeTutor(); withAnimation { barShown = false } },
                                  turnPast: { direction in
                                      guard let chapter = direction == 1 ? view.next : view.previous else { return false }
-                                     Task { await load(chapter: chapter, opening: direction == 1 ? .paragraph(0) : .end) }
+                                     Task { await load(chapter: chapter, atEnd: direction == -1) }
                                      return true
                                  },
                                  tapMiddle: { withAnimation { barShown.toggle() } })
@@ -206,7 +206,7 @@ struct BookReaderScreen: View {
             if let view {
                 BookContents(view: view, copy: copy, paper: paper) { chapter in
                     showingContents = false
-                    Task { await load(chapter: chapter, opening: .paragraph(0)) }
+                    Task { await load(chapter: chapter) }
                 }.presentationDetents([.medium, .large])
             }
         }
@@ -234,22 +234,22 @@ struct BookReaderScreen: View {
             }
             if command == "contents" { showingContents.toggle() }
             if command == "bar" { withAnimation { barShown.toggle() } }
-            if command.hasPrefix("chapter "), let chapter = UInt64(command.dropFirst(8)) { Task { await load(chapter: chapter, opening: .paragraph(0)) } }
+            if command.hasPrefix("chapter "), let chapter = UInt64(command.dropFirst(8)) { Task { await load(chapter: chapter) } }
             if command.hasPrefix("text-size "), let step = Int(command.dropFirst(10)) { textSize = step }
         }
         #endif
     }
     /// nil opens at the saved position; a chapter opens at its start or end.
-    private func load(chapter: UInt64? = nil, opening requested: Opening = .paragraph(0)) async {
+    private func load(chapter: UInt64? = nil, atEnd: Bool = false) async {
         requestID += 1
         let request = requestID
         do {
             guard let weapon = session.weapon else { return }
-            let result = try await weapon.load_book(language: language, slug: slug, position: chapter.map { BookPosition(chapter: $0, paragraph: 0) })
+            let result = try await weapon.load_book(language: language, slug: slug, position: chapter.map { BookPosition(chapter: $0, paragraph: 0, offset: 0) })
             guard request == requestID, !Task.isCancelled else { return }
             closeTutor()
             view = result
-            opening = chapter == nil ? .paragraph(Int(result.position.paragraph)) : requested
+            opening = atEnd ? .end : .position(result.position)
             loads += 1
             failed = false
         } catch { if request == requestID { failed = true } }
@@ -285,9 +285,8 @@ struct BookReaderScreen: View {
             }
         }
     }
-    private func remember(_ paragraph: Int) {
-        guard let view else { return }
-        session.weapon?.save_book_position(language: language, slug: slug, position: BookPosition(chapter: view.position.chapter, paragraph: UInt64(paragraph)))
+    private func remember(_ position: BookPosition) {
+        session.weapon?.save_book_position(language: language, slug: slug, position: position)
     }
 }
 
@@ -347,7 +346,7 @@ private struct ChapterPages: View {
     let paper: Paper
     let controlsShown: Bool
     let opening: Opening
-    let remember: (Int) -> Void
+    let remember: (BookPosition) -> Void
     /// The tutor's sentence, as a UTF-16 range within its paragraph.
     let highlight: (paragraph: Int, range: BookSentenceHighlight)?
     /// A tap on a paragraph's text, at a UTF-16 offset.
@@ -361,11 +360,9 @@ private struct ChapterPages: View {
     let tapMiddle: () -> Void
     @State private var pagination: Pagination?
     @State private var spread = 0
-    // The paragraph to keep in view when the layout changes (rotation, text size).
-    @State private var anchor: Opening?
-    // Set when the layout picked the spread, so the spread it lands on doesn't move the anchor:
-    // a paragraph straddling two pages would otherwise pull every relayout back a page.
-    @State private var placed = false
+    // The reading position: where the last page turned to starts. Relayouts (rotation, text
+    // size) keep it in view without moving it, so they never drift.
+    @State private var anchor: BookPosition?
     var body: some View {
         let spreads = pagination?.spreads(layout) ?? 1
         CurlPages(pagination: pagination, layout: layout, paper: paper, spread: $spread,
@@ -401,10 +398,12 @@ private struct ChapterPages: View {
                 if !turnPast(new < 0 ? -1 : 1) { withAnimation { spread = old } }
                 return
             }
-            guard let pagination else { return }
-            let first = pagination.firstParagraph(onPage: new * Int(layout.columns))
-            if placed { placed = false } else { anchor = .paragraph(first); turned() }
-            remember(first)
+            // The layout, not the reader, moved to the anchor's spread.
+            guard let pagination, let anchor, spreadIndex(of: anchor, in: pagination) != new else { return }
+            let start = pagination.position(atPage: new * Int(layout.columns), chapter: view.position.chapter)
+            self.anchor = start
+            turned()
+            remember(start)
         }
         #if DEBUG
         .onChange(of: DebugHarness.shared.commandID) { _, _ in
@@ -429,18 +428,18 @@ private struct ChapterPages: View {
         let pagination = Pagination(view: view, layout: layout, paper: paper)
         pagination.highlight(highlight, color: paper.highlight)
         self.pagination = pagination
-        let spreads = pagination.spreads(layout)
-        let target = switch anchor ?? opening {
-        case let .paragraph(paragraph): pagination.page(ofParagraph: paragraph) / Int(layout.columns)
-        case .end: spreads - 1
-        }
-        let next = min(target, spreads - 1)
-        if next != spread { placed = true; spread = next }
-        if anchor == nil {
-            let first = pagination.firstParagraph(onPage: next * Int(layout.columns))
-            anchor = opening == .end ? .paragraph(first) : opening
-            remember(first)
-        }
+        let position = anchor ?? {
+            switch opening {
+            case let .position(position): position
+            case .end: pagination.position(atPage: (pagination.spreads(layout) - 1) * Int(layout.columns), chapter: view.position.chapter)
+            }
+        }()
+        if anchor == nil { remember(position) }
+        anchor = position
+        spread = spreadIndex(of: position, in: pagination)
+    }
+    private func spreadIndex(of position: BookPosition, in pagination: Pagination) -> Int {
+        pagination.page(of: position) / Int(layout.columns)
     }
 }
 
@@ -669,16 +668,18 @@ private struct CurlPages: UIViewControllerRepresentable {
     func spreads(_ layout: ReaderLayout) -> Int {
         (containers.count + Int(layout.columns) - 1) / Int(layout.columns)
     }
-    func page(ofParagraph paragraph: Int) -> Int {
-        guard starts.indices.contains(paragraph) else { return 0 }
-        let glyph = layoutManager.glyphIndexForCharacter(at: starts[paragraph])
+    func page(of position: BookPosition) -> Int {
+        guard starts.indices.contains(Int(position.paragraph)) else { return 0 }
+        let character = min(starts[Int(position.paragraph)] + Int(position.offset), storage.length - 1)
+        let glyph = layoutManager.glyphIndexForCharacter(at: character)
         return layoutManager.textContainer(forGlyphAt: glyph, effectiveRange: nil).flatMap { containers.firstIndex(of: $0) } ?? 0
     }
-    /// The first paragraph with any text on this page: the reading position.
-    func firstParagraph(onPage page: Int) -> Int {
-        guard containers.indices.contains(page) else { return starts.count - 1 }
+    /// The reading position of a page: its first character.
+    func position(atPage page: Int, chapter: UInt64) -> BookPosition {
         let start = layoutManager.characterRange(forGlyphRange: layoutManager.glyphRange(for: containers[page]), actualGlyphRange: nil).location
-        return max(0, (starts.lastIndex { $0 <= start }) ?? 0)
+        // The heading comes before the first paragraph.
+        guard let paragraph = starts.lastIndex(where: { $0 <= start }) else { return BookPosition(chapter: chapter, paragraph: 0, offset: 0) }
+        return BookPosition(chapter: chapter, paragraph: UInt64(paragraph), offset: UInt64(start - starts[paragraph]))
     }
 
     /// The paragraph and UTF-16 offset of the character drawn under a point on a page.

@@ -5579,6 +5579,7 @@ mod tests {
                     position: BookPosition {
                         chapter,
                         paragraph: 5,
+                        offset: 40,
                     },
                 },
                 None,
@@ -5595,7 +5596,8 @@ mod tests {
                 weapon.book_position(language, slug),
                 Some(BookPosition {
                     chapter,
-                    paragraph: 5
+                    paragraph: 5,
+                    offset: 40
                 })
             );
         }
@@ -5617,6 +5619,7 @@ mod tests {
         let position = BookPosition {
             chapter: 2,
             paragraph: 10,
+            offset: 40,
         };
         weapon.save_book_position(Language::French, "book".into(), position.clone());
         weapon.save_book_position(Language::French, "book".into(), position);
