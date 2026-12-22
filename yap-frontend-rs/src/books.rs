@@ -1,8 +1,9 @@
 //! Official books and device-local reading state, independent of deck events.
-use crate::persistent;
+use crate::{persistent, reading::ReadingPositions};
 use bridgerton::Error;
+use chrono::{DateTime, Utc};
 use language_utils::{
-    Language,
+    Course, Language,
     book::{Book, BookParagraph},
     book_sentence::{
         BookContext, ExplainSentenceRequest, SentenceChatReply, SentenceChatRequest,
@@ -73,12 +74,29 @@ pub struct BookCardView {
     pub teaser: Option<String>,
     /// The cover image's URL, when the book has one; hosts fall back to a drawn tile.
     pub cover: Option<String>,
+    /// Present once the learner has read past the book's opening.
+    pub progress: Option<BookProgressView>,
+}
+#[bridgerton::bridge(transparent)]
+#[derive(Clone, Debug, Serialize, Deserialize)]
+pub struct BookProgressView {
+    /// How much of the available text is behind the learner, on a 0–100 scale.
+    pub percent: f64,
+    pub percent_label: String,
+    pub chapter_title: String,
+}
+#[bridgerton::bridge(transparent)]
+#[derive(Clone, Debug, Serialize, Deserialize)]
+pub struct BookSectionView {
+    pub title: Option<String>,
+    pub books: Vec<BookCardView>,
 }
 #[bridgerton::bridge(transparent)]
 #[derive(Clone, Debug, Serialize, Deserialize)]
 pub struct BooksScreenView {
     pub copy: BooksCopy,
-    pub books: Vec<BookCardView>,
+    /// Started books, most recently read first, then the rest of the catalog.
+    pub sections: Vec<BookSectionView>,
 }
 /// Serialized in reading events (`crate::reading`), so its shape must stay readable.
 #[bridgerton::bridge(transparent)]
@@ -236,6 +254,62 @@ pub fn reader_layout(width: f64, height: f64, text_size: Option<u32>) -> ReaderL
         smaller: step.checked_sub(1),
         larger: Some(step + 1).filter(|&s| (s as usize) < TEXT_SIZES.len()),
     }
+}
+
+/// None at the very start: opening a book saves its first paragraph, and
+/// glancing at a book isn't starting it.
+fn progress(book: &Book, position: &BookPosition) -> Option<BookProgressView> {
+    let chapter = book
+        .chapters
+        .iter()
+        .find(|c| c.position == position.chapter)?;
+    if position.paragraph == 0 && chapter.position == book.chapters.first()?.position {
+        return None;
+    }
+    let length = |paragraphs: &[BookParagraph]| -> usize {
+        paragraphs
+            .iter()
+            .map(|p| match p {
+                BookParagraph::Paragraph(text) => text.len(),
+                BookParagraph::SceneBreak => 0,
+            })
+            .sum()
+    };
+    let total: usize = book.chapters.iter().map(|c| length(&c.paragraphs)).sum();
+    let earlier: usize = book
+        .chapters
+        .iter()
+        .filter(|c| c.position < position.chapter)
+        .map(|c| length(&c.paragraphs))
+        .sum();
+    let within = position.paragraph.min(chapter.paragraphs.len());
+    let read = earlier + length(&chapter.paragraphs[..within]);
+    let percent = read as f64 / total.max(1) as f64 * 100.0;
+    Some(BookProgressView {
+        percent,
+        percent_label: yap_i18n::tr!("books-progress", percent = format!("{percent:.0}")),
+        chapter_title: chapter.title.clone(),
+    })
+}
+
+/// `books` pairs each card with when it was last read.
+fn sections(books: Vec<(BookCardView, Option<DateTime<Utc>>)>) -> Vec<BookSectionView> {
+    let (mut started, rest): (Vec<_>, Vec<_>) = books
+        .into_iter()
+        .partition(|(book, _)| book.progress.is_some());
+    started.sort_by_key(|(_, read_at)| std::cmp::Reverse(*read_at));
+    let rest_title = (!started.is_empty()).then(|| yap_i18n::tr!("books-more"));
+    [
+        (Some(yap_i18n::tr!("books-continue-reading")), started),
+        (rest_title, rest),
+    ]
+    .into_iter()
+    .filter(|(_, books)| !books.is_empty())
+    .map(|(title, books)| BookSectionView {
+        title,
+        books: books.into_iter().map(|(book, _)| book).collect(),
+    })
+    .collect()
 }
 
 fn reader(edition: Edition, language: Language, position: BookPosition) -> BookReaderView {
@@ -407,11 +481,14 @@ async fn cached<T: DeserializeOwned + Serialize>(
         Err(e) => read(key).await.ok_or(e),
     }
 }
-#[bridgerton::bridge]
-pub async fn load_books(
-    language: Language,
-    native_language: Language,
+pub(crate) async fn load_books(
+    course: Course,
+    mut positions: ReadingPositions,
 ) -> Result<BooksScreenView, Error> {
+    let Course {
+        target_language: language,
+        native_language,
+    } = course;
     let rows: Vec<CatalogRow> = cached(
         &format!("{}-{}-catalog.json", language.code(), native_language.code()),
         false,
@@ -419,21 +496,50 @@ pub async fn load_books(
         serde_json::json!({"requested_language": language.code(), "native_language": native_language.code()}),
     )
     .await?;
-    Ok(BooksScreenView {
-        copy: books_copy(),
-        books: rows
-            .into_iter()
-            .map(|r| BookCardView {
+    let books = futures::future::join_all(rows.into_iter().map(|r| {
+        let reading = positions.0.remove(&(language, r.slug.clone()));
+        async move {
+            // A book started on another device isn't cached here yet, so this may
+            // fetch it. Offline, it just shows without its progress.
+            let progress = match &reading {
+                Some(reading) => load_edition(language, &r.slug, true)
+                    .await
+                    .ok()
+                    .and_then(|edition| progress(&edition.book, &reading.position)),
+                None => None,
+            };
+            let card = BookCardView {
                 slug: r.slug,
                 title: r.title,
                 author: r.author,
-                teaser: r.teaser,
+                // The teaser sells the book; a learner who's in it needs their place.
+                teaser: r.teaser.filter(|_| progress.is_none()),
                 cover: r
                     .cover
                     .map(|key| format!("{}/{key}", crate::utils::packs_origin())),
-            })
-            .collect(),
+                progress,
+            };
+            (card, reading.map(|reading| reading.read_at))
+        }
+    }))
+    .await;
+    Ok(BooksScreenView {
+        copy: books_copy(),
+        sections: sections(books),
     })
+}
+async fn load_edition(
+    language: Language,
+    slug: &str,
+    prefer_cache: bool,
+) -> Result<Edition, Error> {
+    cached(
+        &key(language, slug, "edition"),
+        prefer_cache,
+        "book_edition",
+        serde_json::json!({"requested_language": language.code(), "requested_slug": slug}),
+    )
+    .await
 }
 pub(crate) async fn load_book(
     language: Language,
@@ -441,13 +547,7 @@ pub(crate) async fn load_book(
     position: BookPosition,
     prefer_cache: bool,
 ) -> Result<BookReaderView, Error> {
-    let edition = cached(
-        &key(language, &slug, "edition"),
-        prefer_cache,
-        "book_edition",
-        serde_json::json!({"requested_language": language.code(), "requested_slug": slug}),
-    )
-    .await?;
+    let edition = load_edition(language, &slug, prefer_cache).await?;
     Ok(reader(edition, language, position))
 }
 
@@ -567,6 +667,66 @@ mod tests {
         assert_eq!(
             view.parts[0].chapters[1].title,
             "Section 2 — not yet available"
+        );
+    }
+    #[test]
+    fn progress_starts_past_the_opening_and_counts_text() {
+        let book = edition().book;
+        let at = |chapter, paragraph| progress(&book, &BookPosition { chapter, paragraph });
+        assert!(at(0, 0).is_none());
+        assert!(at(1, 5).is_none(), "an unavailable chapter has no place");
+        let halfway = at(2, 0).unwrap();
+        assert_eq!(halfway.percent_label, "50% read");
+        assert_eq!(halfway.chapter_title, "Chapter 2");
+        assert_eq!(at(2, 99).unwrap().percent, 100.0);
+    }
+    #[test]
+    fn started_books_lead_most_recent_first() {
+        let card = |slug: &str, started: bool, read_at: Option<i64>| {
+            let progress = started.then(|| BookProgressView {
+                percent: 5.0,
+                percent_label: String::new(),
+                chapter_title: String::new(),
+            });
+            (
+                BookCardView {
+                    slug: slug.into(),
+                    title: String::new(),
+                    author: String::new(),
+                    teaser: None,
+                    cover: None,
+                    progress,
+                },
+                read_at.and_then(|at| DateTime::from_timestamp(at, 0)),
+            )
+        };
+        let shown = |books| {
+            sections(books)
+                .into_iter()
+                .map(|s| (s.title, s.books.into_iter().map(|b| b.slug).collect()))
+                .collect::<Vec<(Option<String>, Vec<String>)>>()
+        };
+        assert_eq!(
+            shown(vec![
+                card("new", false, None),
+                card("older", true, Some(1)),
+                card("glanced", false, Some(3)),
+                card("latest", true, Some(2)),
+            ]),
+            [
+                (
+                    Some("Continue reading".into()),
+                    vec!["latest".into(), "older".into()]
+                ),
+                (
+                    Some("More books".into()),
+                    vec!["new".into(), "glanced".into()]
+                ),
+            ]
+        );
+        assert_eq!(
+            shown(vec![card("new", false, None)]),
+            [(None, vec!["new".into()])]
         );
     }
     #[test]

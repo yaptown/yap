@@ -39,11 +39,7 @@ export function StatsScreen({
         },
       }}
     >
-      <Stats
-        view={view}
-        targetLanguage={view.target_language}
-        timestampMs={inputs.timestamp_ms}
-      />
+      <Stats view={view} timestampMs={inputs.timestamp_ms} />
     </TopPageLayout>
   );
 }

@@ -1015,7 +1015,7 @@ pub fn translation_view(
             yap_i18n::tr!("common-check-answer")
         },
         grade_section: grade.map(|_| TranslationGradeSection {
-            title: yap_i18n::tr!("translation-grade-words"),
+            title: yap_i18n::tr!("translation-adjust-results"),
             subtitle: yap_i18n::tr!("translation-mark-as-remembered-or-forgot"),
             open_by_default: autograde_error.is_some(),
             items: feedback
@@ -1573,7 +1573,7 @@ mod reducer_tests {
             "taps outrank manual grades"
         );
         let section = view.grade_section.unwrap();
-        assert_eq!(section.title, "Grade Words");
+        assert_eq!(section.title, "Adjust my results");
         assert_eq!(section.subtitle, "Mark as remembered (✓) or forgot (✗)");
         assert!(!section.open_by_default);
         assert_eq!(section.items[0].label, "chat");

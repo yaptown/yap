@@ -436,7 +436,6 @@ goal-regular = Regular
 goal-serious = Serio
 header-sign-out = Cerrar sesión
 home-accomplishment = Logro
-home-audio-pending = Audio pendiente
 home-cards-studied = { $count ->
         [one] Tarjeta estudiada
        *[other] Tarjetas estudiadas
@@ -659,7 +658,6 @@ language-name =
         [tha] { "" }
        *[other] { $language }
     }
-leeches-leeches-are-cards-you-re-really-struggling-with-the = Las sanguijuelas son tarjetas que te cuestan muchísimo. Las pocas más difíciles pueden llevarte un tiempo desproporcionado, así que es más eficiente apartarlas por un tiempo.
 loading-archive-error = Error de rkyv: { $error }
 loading-chunk-size = El fragmento { $index } de datos del idioma descargado tenía { $actual } bytes; se esperaban { $expected }
 loading-deserializing-language-data = Deserializando los datos del idioma
@@ -939,20 +937,6 @@ plan-reading-cards = { $count ->
         [one] { $count } tarjeta de lectura
        *[other] { $count } tarjetas de lectura
     }
-pos-short-adj = adj
-pos-short-adp = adp
-pos-short-adv = adv
-pos-short-aux = aux
-pos-short-cconj = conj
-pos-short-det = det
-pos-short-intj = interj
-pos-short-noun = sust
-pos-short-num = núm
-pos-short-part = part
-pos-short-pron = pron
-pos-short-sconj = conj sub
-pos-short-sym = sím
-pos-short-verb = verbo
 profile-bio-length = { $count }/500 caracteres
 profile-display-name-prompt = ¡Completaste { $count } repasos! Elige un nombre público para personalizar tu perfil.
 profile-followers = { $count ->
@@ -1047,9 +1031,12 @@ stats-frequency-knowledge = Frecuencia: { $frequency } · Conocimiento: { $knowl
 stats-frequency-label = Frecuencia: { $frequency }
 stats-knowledge-percent = Conocimiento: { $percent } %
 stats-language-coverage = { $percent } % del { $language } cotidiano
-stats-leeches = { $count ->
-        [one] { $count } sanguijuela
-       *[other] { $count } sanguijuelas
+stats-all-time = Desde el principio
+stats-difficult-words = Palabras difíciles
+stats-difficult-words-note = Estas palabras se te siguen escapando. Las pocas más difíciles pueden llevarte más tiempo del que merecen, así que Yap las aparta por un tiempo.
+stats-vocabulary-explanation = { $count ->
+        [0] Aprende algunas de las palabras más comunes y esto empezará a subir.
+       *[other] De cada 100 palabras que encuentres, conocerás unas { $count }. Las palabras comunes son las que más lo hacen subir.
     }
 stats-loading-chart = Cargando gráfico...
 stats-screen-frequency-rank = Rango de frecuencia
@@ -1168,7 +1155,6 @@ transcription-correct-sentence = Frase correcta
 transcription-correct-with-typo = Correcta con errata
 transcription-english-translation-click-to-reveal = Traducción al inglés (haz clic para verla):
 transcription-grade-word = Calificar { $word }
-transcription-grade-words-manually = Calificar palabras a mano
 transcription-incorrect = Incorrecta
 transcription-listen = Escucha:
 transcription-listen-and-fill-in-the-blanks = Escucha y completa los espacios
@@ -1185,7 +1171,7 @@ translation-challenge-failed-to-grade-automatically = No se pudo calificar autom
 translation-challenge-mark-as-forgot = Marcar como olvidada
 translation-challenge-mark-as-remembered = Marcar como recordada
 translation-correct-translation = Traducción correcta
-translation-grade-words = Calificar palabras
+translation-adjust-results = Ajustar mis resultados
 translation-mark-as-remembered-or-forgot = Marca cada una como recordada (✓) u olvidada (✗)
 translation-perfect-you-translated-it-correctly = ¡Perfecto! ¡La tradujiste bien!
 translation-second-chance = ¡Segunda oportunidad!
@@ -1266,6 +1252,9 @@ books-text-smaller = Texto más pequeño
 books-text-larger = Texto más grande
 books-home-caption = Lee novelas completas en { $language }
 books-section-unavailable = Sección { $number } — todavía no disponible
+books-continue-reading = Seguir leyendo
+books-more = Más libros
+books-progress = { $percent } % leído
 books-machine-translated = Este capítulo se ha traducido automáticamente.
 
 books-appearance = Temas y ajustes
@@ -1294,7 +1283,7 @@ your-cards-summary = { $count ->
         [one] { $number } tarjeta que añadiste
        *[other] { $number } tarjetas que añadiste
     }
-assumed-known-title = Se dan por sabidas
+assumed-known-title = Palabras que quizá ya conoces
 assumed-known-summary = { $count ->
         [one] { $number } palabra que Yap da por sabida
        *[other] { $number } palabras que Yap da por sabidas

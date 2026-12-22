@@ -3,50 +3,19 @@
   "view": {
     "target_language": "French",
     "title": "Stats",
-    "xp": 197.0,
-    "total_reviews": 171,
-    "tiles": [
-      {
-        "eyebrow": "XP",
-        "value": "197",
-        "caption": null
-      },
-      {
-        "eyebrow": "Reviews",
-        "value": "171",
-        "caption": null
-      },
-      {
-        "eyebrow": "Streak",
-        "value": "2 days",
-        "caption": "0 / 5 min today"
-      },
-      {
-        "eyebrow": "Vocabulary",
-        "value": "10.2%",
-        "caption": "of everyday French"
-      }
-    ],
-    "percent_known": 0.10246544526835044,
-    "due": {
-      "title": "Due words",
-      "ready_now": 2,
-      "total": 6,
-      "label": "2 ready now · 6 cards"
+    "streak": {
+      "title": "Streak",
+      "days": 2,
+      "days_label": "2 days",
+      "today_label": "0 / 5 min today"
     },
-    "your_cards": {
-      "title": "Your cards",
-      "count": 6,
-      "label": "6 cards you added"
+    "vocabulary": {
+      "title": "Vocabulary",
+      "percent": 10.246544526835045,
+      "percent_label": "10.2%",
+      "caption": "of everyday French",
+      "explanation": "About 10 of every 100 words you come across will be ones you know. Common words raise this fastest."
     },
-    "assumed_known": {
-      "title": "Assumed known",
-      "count": 1240,
-      "label": "1,240 words Yap counts as known"
-    },
-    "leeches": [],
-    "leech_count": 0,
-    "leeches_label": "0 leeches",
     "activity": {
       "title": "Activity",
       "summary": "171 reviews · 9 active days in the past year",
@@ -2545,82 +2514,114 @@
       "less_label": "Less",
       "more_label": "More"
     },
-    "review_total": {
-      "title": "Total reviews",
-      "points": [
+    "due": {
+      "title": "Due words",
+      "ready_now": 2,
+      "total": 6,
+      "label": "2 ready now · 6 cards"
+    },
+    "your_cards": {
+      "title": "Your cards",
+      "count": 6,
+      "label": "6 cards you added"
+    },
+    "assumed_known": {
+      "title": "Words you probably know",
+      "count": 1240,
+      "label": "1,240 words Yap counts as known"
+    },
+    "difficult": null,
+    "all_time": {
+      "title": "All time",
+      "totals": [
         {
-          "day": 0,
-          "total": 0,
-          "label": "Mar 23, 2026 · 0 reviews"
+          "value": "197",
+          "caption": "XP earned",
+          "note": null
         },
         {
-          "day": 1,
-          "total": 1,
-          "label": "Mar 24, 2026 · 1 review"
-        },
-        {
-          "day": 121,
-          "total": 3,
-          "label": "Jul 22, 2026 · 3 reviews"
-        },
-        {
-          "day": 181,
-          "total": 6,
-          "label": "Sep 20, 2026 · 6 reviews"
-        },
-        {
-          "day": 196,
-          "total": 11,
-          "label": "Oct 5, 2026 · 11 reviews"
-        },
-        {
-          "day": 208,
-          "total": 21,
-          "label": "Oct 17, 2026 · 21 reviews"
-        },
-        {
-          "day": 212,
-          "total": 41,
-          "label": "Oct 21, 2026 · 41 reviews"
-        },
-        {
-          "day": 216,
-          "total": 71,
-          "label": "Oct 25, 2026 · 71 reviews"
-        },
-        {
-          "day": 220,
-          "total": 121,
-          "label": "Oct 29, 2026 · 121 reviews"
-        },
-        {
-          "day": 221,
-          "total": 171,
-          "label": "Oct 30, 2026 · 171 reviews"
+          "value": "171",
+          "caption": "Reviews",
+          "note": null
         }
       ],
-      "ticks": [
-        {
-          "day": 0,
-          "label": "Mar 23"
-        },
-        {
-          "day": 55,
-          "label": "May 17"
-        },
-        {
-          "day": 110,
-          "label": "Jul 11"
-        },
-        {
-          "day": 165,
-          "label": "Sep 4"
-        },
-        {
-          "day": 221,
-          "label": "Oct 30"
-        }
-      ]
+      "reviews": {
+        "title": "Total reviews",
+        "points": [
+          {
+            "day": 0,
+            "total": 0,
+            "label": "Mar 23, 2026 · 0 reviews"
+          },
+          {
+            "day": 1,
+            "total": 1,
+            "label": "Mar 24, 2026 · 1 review"
+          },
+          {
+            "day": 121,
+            "total": 3,
+            "label": "Jul 22, 2026 · 3 reviews"
+          },
+          {
+            "day": 181,
+            "total": 6,
+            "label": "Sep 20, 2026 · 6 reviews"
+          },
+          {
+            "day": 196,
+            "total": 11,
+            "label": "Oct 5, 2026 · 11 reviews"
+          },
+          {
+            "day": 208,
+            "total": 21,
+            "label": "Oct 17, 2026 · 21 reviews"
+          },
+          {
+            "day": 212,
+            "total": 41,
+            "label": "Oct 21, 2026 · 41 reviews"
+          },
+          {
+            "day": 216,
+            "total": 71,
+            "label": "Oct 25, 2026 · 71 reviews"
+          },
+          {
+            "day": 220,
+            "total": 121,
+            "label": "Oct 29, 2026 · 121 reviews"
+          },
+          {
+            "day": 221,
+            "total": 171,
+            "label": "Oct 30, 2026 · 171 reviews"
+          }
+        ],
+        "ticks": [
+          {
+            "day": 0,
+            "label": "Mar 23"
+          },
+          {
+            "day": 55,
+            "label": "May 17"
+          },
+          {
+            "day": 110,
+            "label": "Jul 11"
+          },
+          {
+            "day": 165,
+            "label": "Sep 4"
+          },
+          {
+            "day": 221,
+            "label": "Oct 30"
+          }
+        ]
+      }
     }
   }
 }

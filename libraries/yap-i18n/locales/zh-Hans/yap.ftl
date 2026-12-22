@@ -423,7 +423,6 @@ goal-regular = 常规
 goal-serious = 认真
 header-sign-out = 退出登录
 home-accomplishment = 成就
-home-audio-pending = 音频准备中
 home-cards-studied = { $count ->
        *[other] 已学卡片
     }
@@ -642,7 +641,6 @@ language-name =
         [tha] { "" }
        *[other] { $language }
     }
-leeches-leeches-are-cards-you-re-really-struggling-with-the = 难点卡片是你学得特别吃力的卡片。最难的那几张可能会占用不成比例的时间，所以先把它们放一放会更有效率。
 loading-archive-error = Rkyv 错误：{ $error }
 loading-chunk-size = 下载的语言数据块 { $index } 大小为 { $actual } 字节，预期为 { $expected } 字节
 loading-deserializing-language-data = 正在解析语言数据
@@ -911,20 +909,6 @@ plan-pronunciation-cards = { $count ->
 plan-reading-cards = { $count ->
        *[other] { $count } 张阅读卡片
     }
-pos-short-adj = 形
-pos-short-adp = 介
-pos-short-adv = 副
-pos-short-aux = 助动
-pos-short-cconj = 连
-pos-short-det = 限定
-pos-short-intj = 叹
-pos-short-noun = 名
-pos-short-num = 数
-pos-short-part = 小品
-pos-short-pron = 代
-pos-short-sconj = 从连
-pos-short-sym = 符
-pos-short-verb = 动
 profile-bio-length = { $count }/500 字
 profile-display-name-prompt = 你已经完成了 { $count } 次复习！设置一个显示名称，让个人资料更有你的风格。
 profile-followers = { $count ->
@@ -1016,8 +1000,12 @@ stats-frequency-knowledge = 词频：{ $frequency } · 掌握程度：{ $knowled
 stats-frequency-label = 词频：{ $frequency }
 stats-knowledge-percent = 掌握程度：{ $percent }%
 stats-language-coverage = { $percent }% 的日常{ $language }
-stats-leeches = { $count ->
-       *[other] { $count } 张难点卡片
+stats-all-time = 累计
+stats-difficult-words = 难点词
+stats-difficult-words-note = 这些词你总是记不牢。最难的那几个可能会占用过多时间，所以 Yap 会先把它们放一放。
+stats-vocabulary-explanation = { $count ->
+        [0] 学会几个最常用的词，这个数字就会开始上升。
+       *[other] 你遇到的每 100 个词里，大约有 { $count } 个是你认识的。学常用词提升得最快。
     }
 stats-loading-chart = 正在加载图表…
 stats-screen-frequency-rank = 词频排名
@@ -1121,7 +1109,6 @@ transcription-correct-sentence = 正确的句子
 transcription-correct-with-typo = 正确（有拼写错误）
 transcription-english-translation-click-to-reveal = 翻译（点击显示）：
 transcription-grade-word = 给“{ $word }”评分
-transcription-grade-words-manually = 手动评分
 transcription-incorrect = 错误
 transcription-listen = 听：
 transcription-listen-and-fill-in-the-blanks = 听音频，填空
@@ -1138,7 +1125,7 @@ translation-challenge-failed-to-grade-automatically = 自动评分失败
 translation-challenge-mark-as-forgot = 标记为忘了
 translation-challenge-mark-as-remembered = 标记为记住了
 translation-correct-translation = 正确的翻译
-translation-grade-words = 给单词评分
+translation-adjust-results = 调整我的结果
 translation-mark-as-remembered-or-forgot = 标记为记住了（✓）或忘了（✗）
 translation-perfect-you-translated-it-correctly = 完美！你翻译对了！
 translation-second-chance = 再给一次机会！
@@ -1219,6 +1206,9 @@ books-text-smaller = 缩小字号
 books-text-larger = 放大字号
 books-home-caption = 阅读{ $language }长篇小说全文
 books-section-unavailable = 第 { $number } 节 — 暂未提供
+books-continue-reading = 继续阅读
+books-more = 更多书籍
+books-progress = 已读 { $percent }%
 books-machine-translated = 本章由机器翻译。
 
 books-appearance = 主题与设置
@@ -1246,7 +1236,7 @@ your-cards-title = 你的卡片
 your-cards-summary = { $count ->
        *[other] 你添加的 { $number } 张卡片
     }
-assumed-known-title = 默认已会
+assumed-known-title = 你可能已经认识的词
 assumed-known-summary = { $count ->
        *[other] Yap 认为你已会的 { $number } 个词
     }

@@ -2,6 +2,7 @@
 
 use std::collections::BTreeMap;
 
+use chrono::{DateTime, Utc};
 use language_utils::Language;
 use weapon::data_model::{Event, Timestamped};
 
@@ -36,8 +37,13 @@ impl Event for ReadingEvent {
     }
 }
 
+pub struct ReadingPosition {
+    pub position: BookPosition,
+    pub read_at: DateTime<Utc>,
+}
+
 #[derive(Default)]
-pub struct ReadingPositions(pub BTreeMap<(Language, String), BookPosition>);
+pub struct ReadingPositions(pub BTreeMap<(Language, String), ReadingPosition>);
 
 impl weapon::AppState for ReadingPositions {
     type Event = ReadingEvent;
@@ -49,9 +55,13 @@ impl weapon::AppState for ReadingPositions {
             slug,
             position,
         } = &event.event;
-        partial
-            .0
-            .insert((*language, slug.clone()), position.clone());
+        partial.0.insert(
+            (*language, slug.clone()),
+            ReadingPosition {
+                position: position.clone(),
+                read_at: event.timestamp,
+            },
+        );
         partial
     }
 

@@ -12,8 +12,8 @@ import { DeleteAccountSettings } from "@/browse/delete-account-settings";
 import { ConnectorSettings } from "@/browse/connector-settings";
 
 // Everything about the signed-in account, in one place. Like the iOS
-// SettingsScreen, the account card comes first and ends with sign-out and
-// account deletion.
+// SettingsScreen, the account card comes first and ends with sign-out;
+// deleting the account sits below everything else.
 export function SettingsPage() {
   const { userInfo } = useOutletContext<AppContextType>();
   const navigate = useNavigate();
@@ -71,12 +71,12 @@ export function SettingsPage() {
               <LogOut />
               {t("header-sign-out")}
             </Button>
-            <DeleteAccountSettings />
           </CardContent>
         </Card>
         <NotificationSettings />
         <PasskeySettings />
         <ConnectorSettings />
+        <DeleteAccountSettings />
       </main>
     </TopPageLayout>
   );

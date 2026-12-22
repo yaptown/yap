@@ -2,7 +2,8 @@ import SwiftUI
 
 /// Account first (who is signed in, their name, whether their progress is
 /// saved), then preferences and about; identifiers and sync internals sit in a
-/// collapsed diagnostics section at the bottom. Course switching lives on Home.
+/// collapsed diagnostics section, with account deletion below everything else.
+/// Course switching lives on Home.
 struct SettingsScreen: View {
     @Environment(AuthStore.self) private var auth
     @Environment(AuthSheet.self) private var authSheet
@@ -44,6 +45,7 @@ struct SettingsScreen: View {
                         NavigationLink { AboutView(initialSection: .credits) } label: { SettingsRow(L("common-credits")) { Image(systemName: "chevron.right") } }
                     }
                     if let sync, let weapon = session.weapon { diagnostics(sync, deviceId: weapon.device_id) }
+                    if auth.userId != nil { deleteAccountSection() }
                 }.padding(20).frame(maxWidth: .readableColumn).frame(maxWidth: .infinity)
             }
         }
@@ -103,8 +105,12 @@ struct SettingsScreen: View {
             Button(role: .destructive) { Task { await auth.signOut() } } label: { RowLabel(L("settings-screen-sign-out")) }
                 .disabled(auth.busy || deleting)
             if let error = auth.error { Text(error).font(.footnote).foregroundStyle(Color.yapNegativeForeground).padding(.bottom, 8) }
-            Divider()
-            let copy = account_copy()
+        }
+    }
+
+    private func deleteAccountSection() -> some View {
+        let copy = account_copy()
+        return CardSection {
             Button(role: .destructive) { confirmingDelete = true } label: { RowLabel(deleting ? copy.deleting_account : copy.delete_account_action) }
                 .disabled(auth.busy || deleting)
                 .alert(copy.delete_account_title, isPresented: $confirmingDelete) {

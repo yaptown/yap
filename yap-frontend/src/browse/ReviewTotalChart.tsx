@@ -10,7 +10,7 @@ const chartConfig = {
 export function ReviewTotalChart({ view }: { view: ReviewTotalView }) {
   const labels = new Map(view.ticks.map((tick) => [tick.day, tick.label]));
   return (
-    <ChartContainer config={chartConfig} className="h-[220px] w-full">
+    <ChartContainer config={chartConfig} className="h-[120px] w-full">
       <LineChart data={view.points} margin={{ left: 0, right: 16 }}>
         <CartesianGrid strokeWidth={0.5} vertical={false} />
         <XAxis
@@ -21,7 +21,7 @@ export function ReviewTotalChart({ view }: { view: ReviewTotalView }) {
           tickFormatter={(day: number) => labels.get(day) ?? ""}
           className="text-xs"
         />
-        <YAxis width={40} allowDecimals={false} className="text-xs" />
+        <YAxis width={40} tickCount={3} allowDecimals={false} className="text-xs" />
         <ChartTooltip
           content={({ active, payload }) =>
             active && payload?.[0] ? (

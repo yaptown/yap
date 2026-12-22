@@ -48,7 +48,7 @@ export function DeleteAccountSettings() {
   return (
     <Dialog onOpenChange={() => setFailed(false)}>
       <DialogTrigger asChild>
-        <Button variant="ghost" className="justify-start text-destructive">
+        <Button variant="ghost" className="self-start text-destructive">
           <Trash2 />
           {copy.delete_account_action}
         </Button>

@@ -10,8 +10,8 @@ struct ReviewTotalChart: View {
         return view.points.last { Int($0.day) <= day } ?? view.points.first
     }
     var body: some View {
-        StudyCard {
-            Text(view.title).font(.title2.bold()).foregroundStyle(Color.yapText)
+        VStack(alignment: .leading, spacing: 8) {
+            Text(view.title).font(.subheadline).foregroundStyle(Color.yapMuted)
             Chart {
                 ForEach(view.points, id: \.day) { point in
                     LineMark(x: .value("day", Int(point.day)), y: .value("total", Int(point.total)))
@@ -31,8 +31,8 @@ struct ReviewTotalChart: View {
                         }
                     }
                 }
-                .chartYAxis { AxisMarks(position: .leading) { _ in AxisGridLine(stroke: StrokeStyle(lineWidth: 0.5)).foregroundStyle(.secondary.opacity(0.25)); AxisValueLabel() } }
-                .chartXSelection(value: $day).frame(height: 200)
+                .chartYAxis { AxisMarks(position: .leading, values: .automatic(desiredCount: 3)) { _ in AxisGridLine(stroke: StrokeStyle(lineWidth: 0.5)).foregroundStyle(.secondary.opacity(0.25)); AxisValueLabel() } }
+                .chartXSelection(value: $day).frame(height: 120)
             if let selected { Text(selected.label).font(.caption).foregroundStyle(Color.yapMuted) }
         }
     }

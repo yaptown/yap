@@ -245,7 +245,7 @@ challenge-remembered-all = Remembered all
 challenge-remembered-the-rest = Remembered the rest
 challenge-reveal-language = Show { $language }
 challenge-show-language-word = Show { $language } word
-challenge-subordinating-conjunction = Subordinating Conjunction
+challenge-subordinating-conjunction = Subordinating conjunction
 challenge-symbol = Symbol
 challenge-then-tap-to-see-if-you-re-right = Then, tap to see if you're right!
 challenge-use-arrow-keys = Use the arrow keys
@@ -433,7 +433,6 @@ goal-regular = Regular
 goal-serious = Serious
 header-sign-out = Sign Out
 home-accomplishment = Accomplishment
-home-audio-pending = Audio pending
 home-cards-studied = { $count ->
         [one] Card studied
        *[other] Cards studied
@@ -656,7 +655,6 @@ language-name =
         [tha] { "" }
        *[other] { $language }
     }
-leeches-leeches-are-cards-you-re-really-struggling-with-the = Leeches are cards you're really struggling with. The hardest few cards can take disproportionate time, so it's more efficient to set them aside for a while.
 loading-archive-error = Rkyv error: { $error }
 loading-chunk-size = Downloaded language data chunk { $index } had { $actual } bytes, expected { $expected }
 loading-deserializing-language-data = Deserializing language data
@@ -936,20 +934,6 @@ plan-reading-cards = { $count ->
         [one] { $count } reading card
        *[other] { $count } reading cards
     }
-pos-short-adj = adj
-pos-short-adp = adp
-pos-short-adv = adv
-pos-short-aux = aux
-pos-short-cconj = cconj
-pos-short-det = det
-pos-short-intj = intj
-pos-short-noun = noun
-pos-short-num = num
-pos-short-part = part
-pos-short-pron = pron
-pos-short-sconj = sconj
-pos-short-sym = sym
-pos-short-verb = verb
 profile-bio-length = { $count }/500 characters
 profile-display-name-prompt = You've completed { $count } reviews! Set a display name to personalize your profile.
 profile-followers = { $count ->
@@ -1044,9 +1028,12 @@ stats-frequency-knowledge = Frequency: { $frequency } · Knowledge: { $knowledge
 stats-frequency-label = Frequency: { $frequency }
 stats-knowledge-percent = Knowledge: { $percent }%
 stats-language-coverage = { $percent }% of everyday { $language }
-stats-leeches = { $count ->
-        [one] { $count } leech
-       *[other] { $count } leeches
+stats-all-time = All time
+stats-difficult-words = Difficult words
+stats-difficult-words-note = These words keep slipping away. The hardest few can take up more than their share of your time, so Yap sets them aside for a while.
+stats-vocabulary-explanation = { $count ->
+        [0] Learn a few of the most common words and this starts to climb.
+       *[other] About { $count } of every 100 words you come across will be ones you know. Common words raise this fastest.
     }
 stats-loading-chart = Loading chart...
 stats-screen-frequency-rank = Frequency rank
@@ -1165,7 +1152,6 @@ transcription-correct-sentence = Correct sentence
 transcription-correct-with-typo = Correct with typo
 transcription-english-translation-click-to-reveal = English translation (click to reveal):
 transcription-grade-word = Grade { $word }
-transcription-grade-words-manually = Grade Words Manually
 transcription-incorrect = Incorrect
 transcription-listen = Listen:
 transcription-listen-and-fill-in-the-blanks = Listen and fill in the blanks
@@ -1182,7 +1168,7 @@ translation-challenge-failed-to-grade-automatically = Failed to grade automatica
 translation-challenge-mark-as-forgot = Mark as Forgot
 translation-challenge-mark-as-remembered = Mark as remembered
 translation-correct-translation = Correct translation
-translation-grade-words = Grade Words
+translation-adjust-results = Adjust my results
 translation-mark-as-remembered-or-forgot = Mark as remembered (✓) or forgot (✗)
 translation-perfect-you-translated-it-correctly = Perfect! You translated it correctly!
 translation-second-chance = Second Chance!
@@ -1263,6 +1249,9 @@ books-text-smaller = Smaller text
 books-text-larger = Larger text
 books-home-caption = Read whole novels in { $language }
 books-section-unavailable = Section { $number } — not yet available
+books-continue-reading = Continue reading
+books-more = More books
+books-progress = { $percent }% read
 books-machine-translated = This chapter is machine translated.
 
 books-appearance = Themes & Settings
@@ -1292,7 +1281,7 @@ your-cards-summary = { $count ->
         [one] { $number } card you added
        *[other] { $number } cards you added
     }
-assumed-known-title = Assumed known
+assumed-known-title = Words you probably know
 assumed-known-summary = { $count ->
         [one] { $number } word Yap counts as known
        *[other] { $number } words Yap counts as known

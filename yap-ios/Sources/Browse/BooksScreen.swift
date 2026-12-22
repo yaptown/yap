@@ -2,6 +2,7 @@ import CoreText
 import SwiftUI
 
 struct BooksScreen: View {
+    let session: YapSession
     let language: Language
     let nativeLanguage: Language
     @State private var catalog: BooksScreenView?
@@ -11,24 +12,34 @@ struct BooksScreen: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
                 if failed { Text(copy.failed).foregroundStyle(Color.yapMuted) }
-                if let books = catalog?.books {
-                    if books.isEmpty { Text(copy.empty).foregroundStyle(Color.yapMuted) }
-                    ForEach(books, id: \.slug) { book in
-                        NavigationLink(value: CourseRoute.book(book.slug)) {
-                            BookCard(book: book)
-                        }.buttonStyle(.plain)
+                if let sections = catalog?.sections {
+                    if sections.isEmpty { Text(copy.empty).foregroundStyle(Color.yapMuted) }
+                    ForEach(Array(sections.enumerated()), id: \.offset) { index, section in
+                        if let title = section.title {
+                            Text(title).font(.headline).foregroundStyle(Color.yapText).padding(.top, index == 0 ? 0 : 16)
+                        }
+                        ForEach(section.books, id: \.slug) { book in
+                            NavigationLink(value: CourseRoute.book(book.slug)) {
+                                BookCard(book: book)
+                            }.buttonStyle(.plain)
+                        }
                     }
                 } else if !failed { ProgressView(copy.loading).frame(maxWidth: .infinity) }
             }.padding(20).frame(maxWidth: .readableColumn).frame(maxWidth: .infinity)
         }.navigationTitle(copy.title)
             .task {
-                do { catalog = try await load_books(language: language, native_language: nativeLanguage) } catch { failed = true }
+                // Runs again on the way back from a book, so its progress is current.
+                guard let weapon = session.weapon else { return }
+                do {
+                    catalog = try await weapon.load_books(course: Course(native_language: nativeLanguage, target_language: language))
+                    failed = false
+                } catch { failed = catalog == nil }
             }
             #if DEBUG
             .onAppear { DebugHarness.shared.activeScreen = .books }
             .onChange(of: DebugHarness.shared.commandID) { _, _ in
                 guard DebugHarness.shared.activeScreen == .books, DebugHarness.shared.command == "status" else { return }
-                DebugHarness.log("books count=\(catalog?.books.count ?? 0) failed=\(failed)")
+                DebugHarness.log("books sections=\(catalog?.sections.map(\.books.count) ?? []) failed=\(failed)")
             }
             #endif
     }
@@ -74,10 +85,21 @@ private struct BookCard: View {
                 BookCover(book: book)
                 VStack(alignment: .leading, spacing: 4) {
                     Text(book.title).font(.system(.title3, design: .serif).weight(.semibold)).foregroundStyle(Color.yapText)
+                        .fixedSize(horizontal: false, vertical: true)
                     Text(book.author).foregroundStyle(Color.yapMuted)
                 }
                 Spacer(minLength: 0)
                 Image(systemName: "chevron.right").font(.footnote).foregroundStyle(Color.yapMuted)
+            }
+            if let progress = book.progress {
+                VStack(spacing: 8) {
+                    ThinProgressBar(percent: progress.percent).accessibilityHidden(true)
+                    HStack(alignment: .firstTextBaseline, spacing: 16) {
+                        Text(progress.chapter_title).lineLimit(1)
+                        Spacer(minLength: 0)
+                        Text(progress.percent_label).monospacedDigit().fixedSize()
+                    }.font(.subheadline).foregroundStyle(Color.yapMuted)
+                }
             }
             if let teaser = book.teaser {
                 Text(teaser).font(.subheadline).foregroundStyle(Color.yapMuted)
@@ -91,7 +113,7 @@ private struct BookCard: View {
 private enum Opening: Equatable { case paragraph(Int), end }
 
 struct BookReaderScreen: View {
-    @Environment(YapSession.self) private var session
+    let session: YapSession
     let language: Language
     let nativeLanguage: Language
     let slug: String
@@ -492,10 +514,14 @@ private struct CurlPages: UIViewControllerRepresentable {
             let current = (controller.viewControllers?.first as? Leaf)?.index
             guard changed || current != first else { return }
             pagination = nextPagination
-            let leaves = parent.layout.columns == 2 ? [leaf(first), leaf(first + 1)] : [leaf(first), leaf(first, back: true)]
+            let animated = !changed && current != nil && !parent.reduceMotion
+            // UIKit throws unless a single page comes with its reverse exactly when the turn is animated.
+            let leaves = if parent.layout.columns == 2 { [leaf(first), leaf(first + 1)] }
+                else if animated { [leaf(first), leaf(first, back: true)] }
+                else { [leaf(first)] }
             turning = true
             controller.setViewControllers(leaves, direction: first >= (current ?? 0) ? .forward : .reverse,
-                                          animated: !changed && current != nil && !parent.reduceMotion) { [weak self, weak controller] _ in
+                                          animated: animated) { [weak self, weak controller] _ in
                 guard let self, let controller else { return }
                 turning = false
                 // A resize or appearance change during the curl must still reach UIKit.

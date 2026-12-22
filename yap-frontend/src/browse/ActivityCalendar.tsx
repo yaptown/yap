@@ -22,9 +22,9 @@ export function ActivityCalendar({ view }: { view: ActivityView }) {
     if (element) element.scrollLeft = element.scrollWidth;
   }, []);
   return (
-    <Card className="p-4 gap-3 min-w-0">
+    <Card className="p-5 gap-4 min-w-0">
       <div className="flex flex-col gap-1">
-        <h2 className="text-lg font-semibold">{view.title}</h2>
+        <h2 className="text-xl font-semibold">{view.title}</h2>
         <p className="text-sm text-muted-foreground">{view.summary}</p>
       </div>
       <div className="flex gap-1.5 text-[10px] leading-none text-muted-foreground">
@@ -40,9 +40,9 @@ export function ActivityCalendar({ view }: { view: ActivityView }) {
         </div>
         <div ref={scroller} className="min-w-0 flex-1 overflow-x-auto">
           <div
-            className={`grid gap-[2px] ${ROWS}`}
+            className={`grid gap-[2px] [--cell:13px] sm:[--cell:8px] ${ROWS}`}
             style={{
-              gridTemplateColumns: `repeat(${view.weeks.length}, minmax(8px, 1fr))`,
+              gridTemplateColumns: `repeat(${view.weeks.length}, minmax(var(--cell), 1fr))`,
             }}
           >
             {view.weeks.map((week, column) => [

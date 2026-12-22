@@ -42,7 +42,7 @@
         "due_timestamp_ms": 1793332940675.0,
         "state": "new",
         "card_text": "je suis",
-        "card_subtitle": "pron"
+        "card_subtitle": "Pronoun"
       },
       {
         "card_indicator": {
@@ -67,7 +67,7 @@
         "due_timestamp_ms": 1793332940675.0,
         "state": "new",
         "card_text": "ça",
-        "card_subtitle": "pron"
+        "card_subtitle": "Pronoun"
       },
       {
         "card_indicator": {
@@ -92,7 +92,7 @@
         "due_timestamp_ms": 1793332940675.0,
         "state": "new",
         "card_text": "est",
-        "card_subtitle": "verb"
+        "card_subtitle": "Verb"
       },
       {
         "card_indicator": {
@@ -128,7 +128,7 @@
         "due_timestamp_ms": 1793332940675.0,
         "state": "new",
         "card_text": "a un",
-        "card_subtitle": "verb"
+        "card_subtitle": "Verb"
       },
       {
         "card_indicator": {
@@ -164,7 +164,7 @@
         "due_timestamp_ms": 1793332940675.0,
         "state": "new",
         "card_text": "est le",
-        "card_subtitle": "verb"
+        "card_subtitle": "Verb"
       },
       {
         "card_indicator": {
@@ -200,7 +200,7 @@
         "due_timestamp_ms": 1793332940675.0,
         "state": "new",
         "card_text": "qu'il",
-        "card_subtitle": "sconj"
+        "card_subtitle": "Subordinating conjunction"
       },
       {
         "card_indicator": {
@@ -236,7 +236,7 @@
         "due_timestamp_ms": 1793332940675.0,
         "state": "new",
         "card_text": "c'est",
-        "card_subtitle": "pron"
+        "card_subtitle": "Pronoun"
       },
       {
         "card_indicator": {
@@ -272,7 +272,7 @@
         "due_timestamp_ms": 1793332940675.0,
         "state": "new",
         "card_text": "je ne",
-        "card_subtitle": "pron"
+        "card_subtitle": "Pronoun"
       }
     ],
     "pagination": null

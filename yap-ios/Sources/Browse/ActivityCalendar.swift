@@ -3,10 +3,10 @@ import SwiftUI
 /// The web's ActivityCalendar: a year of days, shaded by how much the learner reviewed.
 struct ActivityCalendar: View {
     let view: ActivityView
-    private let cell: CGFloat = 11
+    private let cell: CGFloat = 14
     private let gap: CGFloat = 3
     var body: some View {
-        StudyCard(spacing: 12) {
+        StudyCard(spacing: 16, inset: 20) {
             VStack(alignment: .leading, spacing: 4) {
                 Text(view.title).font(.title2.bold()).foregroundStyle(Color.yapText)
                 Text(view.summary).font(.subheadline).foregroundStyle(Color.yapMuted)

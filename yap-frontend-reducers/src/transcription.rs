@@ -711,7 +711,7 @@ pub fn transcription_view(
             compare_label: yap_i18n::tr!("transcription-listen"),
             translation_label: yap_i18n::tr!("transcription-english-translation-click-to-reveal"),
             translation_revealed: *translation_revealed,
-            word_grades_title: yap_i18n::tr!("transcription-grade-words-manually"),
+            word_grades_title: yap_i18n::tr!("translation-adjust-results"),
             word_grades_open_by_default: grade.autograding_error.is_some(),
             word_grades,
         })

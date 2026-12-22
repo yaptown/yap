@@ -1036,12 +1036,36 @@ pub struct DueSummaryView {
     pub label: String,
 }
 
+/// How much of the everyday language the learner knows, and what that means.
 #[bridgerton::bridge(transparent)]
 #[derive(Clone, Debug, Serialize, Deserialize)]
-pub struct StatTileView {
-    pub eyebrow: String,
-    pub value: String,
-    pub caption: Option<String>,
+pub struct VocabularyView {
+    pub title: String,
+    /// On a 0–100 scale.
+    pub percent: f64,
+    pub percent_label: String,
+    /// "of everyday French"
+    pub caption: String,
+    pub explanation: String,
+}
+
+/// Cards the learner keeps forgetting, which the scheduler has set aside.
+#[bridgerton::bridge(transparent)]
+#[derive(Clone, Debug, Serialize, Deserialize)]
+pub struct DifficultWordsView {
+    pub title: String,
+    pub note: String,
+    pub cards: Vec<CardSummary>,
+}
+
+/// Lifetime totals, at the bottom of Stats.
+#[bridgerton::bridge(transparent)]
+#[derive(Clone, Debug, Serialize, Deserialize)]
+pub struct AllTimeView {
+    pub title: String,
+    pub totals: Vec<HomeStatView>,
+    /// None until the first review.
+    pub reviews: Option<ReviewTotalView>,
 }
 
 #[bridgerton::bridge(transparent)]
@@ -1083,19 +1107,15 @@ pub fn frequency_knowledge_ticks() -> Vec<FrequencyKnowledgeTick> {
 pub struct StatsScreenView {
     pub target_language: Language,
     pub title: String,
-    pub xp: f64,
-    pub total_reviews: u64,
-    pub tiles: Vec<StatTileView>,
+    pub streak: StreakCardView,
+    pub vocabulary: VocabularyView,
     pub activity: ActivityView,
-    /// None until the first review.
-    pub review_total: Option<ReviewTotalView>,
-    pub percent_known: f64,
     pub due: DueSummaryView,
     pub your_cards: WordListSummaryView,
     pub assumed_known: WordListSummaryView,
-    pub leeches: Vec<CardSummary>,
-    pub leech_count: u64,
-    pub leeches_label: String,
+    /// None when no word is giving the learner trouble.
+    pub difficult: Option<DifficultWordsView>,
+    pub all_time: AllTimeView,
 }
 
 #[bridgerton::bridge(transparent)]
@@ -1261,7 +1281,7 @@ impl Deck {
                         } else {
                             yap_i18n::tr!("home-connect-to-download-audio")
                         },
-                        yap_i18n::tr!("home-audio-pending"),
+                        yap_i18n::tr!("common-review"),
                     ),
                     IdleScreenView::ReviewPlanOffer(_) => (
                         yap_i18n::tr!("home-your-study-plan-is-ready"),
@@ -1367,13 +1387,9 @@ impl Deck {
         banned: Vec<ChallengeRequirements>,
         timestamp_ms: f64,
     ) -> StatsScreenView {
-        let percent_known = self.get_percent_of_words_known();
         let review = self.get_review_info(banned, timestamp_ms);
-        let leeches = self.get_leeches();
-        let leech_count = leeches.len() as u64;
-        let xp = self.get_xp();
-        let total_reviews = self.get_total_reviews();
-        let streak = self.streak_card_view(timestamp_ms);
+        let percent = self.get_percent_of_words_known() * 100.0;
+        let difficult = self.get_leeches();
         let today = DateTime::<Utc>::from_timestamp_millis(timestamp_ms as i64)
             .unwrap_or_else(Utc::now)
             .with_timezone(&self.context.timezone)
@@ -1381,43 +1397,46 @@ impl Deck {
         StatsScreenView {
             target_language: self.get_target_language(),
             title: yap_i18n::tr!("common-stats"),
-            xp,
-            total_reviews,
-            tiles: vec![
-                StatTileView {
-                    eyebrow: yap_i18n::tr!("stats-xp"),
-                    value: format!("{xp:.0}"),
-                    caption: None,
-                },
-                StatTileView {
-                    eyebrow: yap_i18n::tr!("common-reviews"),
-                    value: total_reviews.to_string(),
-                    caption: None,
-                },
-                StatTileView {
-                    eyebrow: streak.title,
-                    value: streak.days_label,
-                    caption: Some(streak.today_label),
-                },
-                StatTileView {
-                    eyebrow: yap_i18n::tr!("stats-vocabulary"),
-                    value: format!("{:.1}%", percent_known * 100.0),
-                    caption: Some(yap_i18n::tr!(
-                        "stats-everyday-language",
-                        language = (get_language_metadata(self.get_target_language()).common_name)
-                            .to_string()
-                    )),
-                },
-            ],
+            streak: self.streak_card_view(timestamp_ms),
+            vocabulary: VocabularyView {
+                title: yap_i18n::tr!("stats-vocabulary"),
+                percent,
+                percent_label: format!("{percent:.1}%"),
+                caption: yap_i18n::tr!(
+                    "stats-everyday-language",
+                    language =
+                        (get_language_metadata(self.get_target_language()).common_name).to_string()
+                ),
+                explanation: yap_i18n::tr!(
+                    "stats-vocabulary-explanation",
+                    count = percent.round() as u32
+                ),
+            },
             activity: activity::activity_view(&self.stats.past_days, today),
-            review_total: activity::review_total_view(&self.stats.past_days, today),
-            percent_known,
             due: self.due_summary_view(review.due_count() as u64),
             your_cards: self.your_cards_summary(self.added_card_count()),
             assumed_known: self.assumed_known_summary(self.assumed_known_senses().len()),
-            leeches,
-            leech_count,
-            leeches_label: yap_i18n::tr!("stats-leeches", count = leech_count),
+            difficult: (!difficult.is_empty()).then(|| DifficultWordsView {
+                title: yap_i18n::tr!("stats-difficult-words"),
+                note: yap_i18n::tr!("stats-difficult-words-note"),
+                cards: difficult,
+            }),
+            all_time: AllTimeView {
+                title: yap_i18n::tr!("stats-all-time"),
+                totals: vec![
+                    HomeStatView {
+                        value: format!("{:.0}", self.get_xp()),
+                        caption: yap_i18n::tr!("home-xp-earned"),
+                        note: None,
+                    },
+                    HomeStatView {
+                        value: self.get_total_reviews().to_string(),
+                        caption: yap_i18n::tr!("common-reviews"),
+                        note: None,
+                    },
+                ],
+                reviews: activity::review_total_view(&self.stats.past_days, today),
+            },
         }
     }
 
@@ -2117,25 +2136,20 @@ mod tests {
     }
 
     #[test]
-    fn stats_tiles_separate_labels_values_and_captions() {
-        let deck = Deck::default();
-        let view = deck.stats_screen_view(vec![], inputs().timestamp_ms);
-        assert_eq!(
-            view.tiles
-                .iter()
-                .map(|tile| tile.eyebrow.as_str())
-                .collect::<Vec<_>>(),
-            ["XP", "Reviews", "Streak", "Vocabulary"]
-        );
-        assert_eq!(view.tiles[0].value, "0");
-        assert_eq!(view.tiles[1].value, "0");
-        assert!(view.tiles[0].caption.is_none());
-        assert!(view.tiles[1].caption.is_none());
-        assert_eq!(
-            view.tiles[3].value,
-            format!("{:.1}%", view.percent_known * 100.0)
-        );
-        assert_eq!(view.tiles[3].caption.as_deref(), Some("of everyday French"));
+    fn stats_explains_vocabulary_and_hides_an_empty_difficult_section() {
+        let mut deck = with_due_cards();
+        let now = inputs().timestamp_ms;
+        let view = deck.stats_screen_view(vec![], now);
+        let percent = deck.get_percent_of_words_known() * 100.0;
+        assert_eq!(view.vocabulary.percent, percent);
+        assert_eq!(view.vocabulary.percent_label, format!("{percent:.1}%"));
+        assert_eq!(view.vocabulary.caption, "of everyday French");
+        assert!(view.difficult.is_none());
+        deck.leeches
+            .extend(deck.cards.keys().map(|card| (*card, 0)));
+        let difficult = deck.stats_screen_view(vec![], now).difficult.unwrap();
+        assert_eq!(difficult.title, "Difficult words");
+        assert_eq!(json(difficult.cards), json(deck.get_leeches()));
         let options = deck.goal_options_view();
         assert_eq!(options[0].label, "Casual");
         assert_eq!(options[0].duration_label, "5m");
@@ -2240,11 +2254,6 @@ mod tests {
             assert_eq!(home.due_count, due.ready_now);
             assert_eq!(stats.due.total, due.total);
             assert_eq!(due.total, deck.get_all_cards_summary().len() as u64);
-            assert_eq!(stats.xp, deck.get_xp());
-            assert_eq!(stats.total_reviews, deck.get_total_reviews());
-            assert_eq!(stats.percent_known, deck.get_percent_of_words_known());
-            assert_eq!(stats.leech_count, stats.leeches.len() as u64);
-            assert_eq!(json(stats.leeches), json(deck.get_leeches()));
         }
     }
 
@@ -2302,9 +2311,7 @@ mod tests {
             format!("{}{}{}", week.before, week.emphasis, week.after),
             tomorrow.today_label
         );
-        assert_eq!(stats.tiles[2].eyebrow, tomorrow.title);
-        assert_eq!(stats.tiles[2].value, tomorrow.days_label);
-        assert_eq!(stats.tiles[2].caption, Some(tomorrow.today_label));
+        assert_eq!(json(stats.streak), json(tomorrow));
     }
 
     #[test]

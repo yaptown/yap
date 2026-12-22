@@ -317,19 +317,19 @@ impl Weapon {
         store.get_or_insert_default::<EventType<ReadingEvent>>(READING_STREAM.into(), None);
     }
 
+    /// The catalog, with the books the learner has started first.
+    pub async fn load_books(&self, course: Course) -> Result<BooksScreenView, bridgerton::Error> {
+        self.ensure_reading_loaded().await?;
+        books::load_books(course, self.reading_positions()).await
+    }
+
     pub async fn load_book(
         &self,
         language: Language,
         slug: String,
         position: Option<BookPosition>,
     ) -> Result<BookReaderView, bridgerton::Error> {
-        if !self
-            .store
-            .borrow()
-            .loaded_at_least_once(&READING_STREAM.to_owned())
-        {
-            self.load_from_local_storage(READING_STREAM.into()).await?;
-        }
+        self.ensure_reading_loaded().await?;
         let prefer_cache = position.is_some();
         let position = match position.or_else(|| self.book_position(language, &slug)) {
             Some(position) => position,
@@ -860,16 +860,32 @@ impl Weapon {
 }
 
 impl Weapon {
-    fn book_position(&self, language: Language, slug: &str) -> Option<BookPosition> {
+    async fn ensure_reading_loaded(&self) -> Result<(), bridgerton::Error> {
+        if !self
+            .store
+            .borrow()
+            .loaded_at_least_once(&READING_STREAM.to_owned())
+        {
+            self.load_from_local_storage(READING_STREAM.into()).await?;
+        }
+        Ok(())
+    }
+
+    fn reading_positions(&self) -> ReadingPositions {
         self.store
             .borrow()
             .get::<EventType<ReadingEvent>>(READING_STREAM.into())
-            .and_then(|stream| {
-                stream
-                    .state::<ReadingEvent, ReadingPositions>(ReadingPositions::default(), &())
-                    .0
-                    .remove(&(language, slug.to_owned()))
+            .map(|stream| {
+                stream.state::<ReadingEvent, ReadingPositions>(ReadingPositions::default(), &())
             })
+            .unwrap_or_default()
+    }
+
+    fn book_position(&self, language: Language, slug: &str) -> Option<BookPosition> {
+        self.reading_positions()
+            .0
+            .remove(&(language, slug.to_owned()))
+            .map(|reading| reading.position)
     }
 }
 
@@ -2606,7 +2622,7 @@ impl Deck {
                         if let language_utils::Atom::Tok(word) = atom
                             && let language_utils::WordType::Heteronym(h) = &word.word_type
                         {
-                            return Some(crate::challenge_views::part_of_speech_short_label(h.pos));
+                            return Some(crate::challenge_views::part_of_speech_label(h.pos));
                         }
                         None
                     });

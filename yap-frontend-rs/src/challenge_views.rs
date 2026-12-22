@@ -111,25 +111,6 @@ pub(crate) fn part_of_speech_label(pos: PartOfSpeech) -> String {
     }
 }
 
-pub(crate) fn part_of_speech_short_label(pos: PartOfSpeech) -> String {
-    match pos {
-        PartOfSpeech::Adj => yap_i18n::tr!("pos-short-adj"),
-        PartOfSpeech::Adp => yap_i18n::tr!("pos-short-adp"),
-        PartOfSpeech::Adv => yap_i18n::tr!("pos-short-adv"),
-        PartOfSpeech::Aux => yap_i18n::tr!("pos-short-aux"),
-        PartOfSpeech::Cconj => yap_i18n::tr!("pos-short-cconj"),
-        PartOfSpeech::Det => yap_i18n::tr!("pos-short-det"),
-        PartOfSpeech::Intj => yap_i18n::tr!("pos-short-intj"),
-        PartOfSpeech::Noun => yap_i18n::tr!("pos-short-noun"),
-        PartOfSpeech::Num => yap_i18n::tr!("pos-short-num"),
-        PartOfSpeech::Part => yap_i18n::tr!("pos-short-part"),
-        PartOfSpeech::Pron => yap_i18n::tr!("pos-short-pron"),
-        PartOfSpeech::Sconj => yap_i18n::tr!("pos-short-sconj"),
-        PartOfSpeech::Sym => yap_i18n::tr!("pos-short-sym"),
-        PartOfSpeech::Verb => yap_i18n::tr!("pos-short-verb"),
-    }
-}
-
 #[bridgerton::bridge]
 #[bridgerton::stable]
 pub fn flashcard_view(

@@ -12,7 +12,6 @@ import {
   books_copy,
   chat_book_sentence,
   explain_book_sentence,
-  load_books,
   type BookCardView,
   type BookSentenceEvent,
   type BookSentenceHighlight,
@@ -34,6 +33,7 @@ import { TopPageLayout } from "@/components/TopPageLayout";
 import { TargetLanguageText } from "@/components/TargetLanguageText";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
+import { Progress } from "@/components/ui/progress";
 import {
   Dialog,
   DialogContent,
@@ -64,7 +64,7 @@ function BookCover({ book }: { book: BookCardView }) {
   );
 }
 
-function BookCard({ book }: { book: BookCardView }) {
+function BookCard({ book, language }: { book: BookCardView; language: Language }) {
   return (
     <Link
       to={`/books/${encodeURIComponent(book.slug)}`}
@@ -79,6 +79,17 @@ function BookCard({ book }: { book: BookCardView }) {
           </div>
           <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden />
         </div>
+        {book.progress && (
+          <div className="flex flex-col gap-2">
+            <Progress value={book.progress.percent} aria-label={book.title} />
+            <div className="flex justify-between gap-4 text-sm text-muted-foreground">
+              <span className="truncate">
+                <TargetLanguageText language={language}>{book.progress.chapter_title}</TargetLanguageText>
+              </span>
+              <span className="shrink-0 tabular-nums">{book.progress.percent_label}</span>
+            </div>
+          </div>
+        )}
         {book.teaser && <p className="text-sm leading-relaxed text-muted-foreground">{book.teaser}</p>}
       </Card>
     </Link>
@@ -88,17 +99,19 @@ function BookCard({ book }: { book: BookCardView }) {
 function Catalog({ language, nativeLanguage }: { language: Language; nativeLanguage: Language }) {
   const { userInfo } = useOutletContext<AppContextType>();
   const navigate = useNavigate();
+  const weapon = useWeapon();
   const [view, setView] = useState<BooksScreenView>();
   const [failed, setFailed] = useState(false);
   useEffect(() => {
     let cancelled = false;
-    load_books(language, nativeLanguage)
+    weapon
+      .load_books({ targetLanguage: language, nativeLanguage })
       .then((v) => !cancelled && setView(v))
       .catch(() => !cancelled && setFailed(true));
     return () => {
       cancelled = true;
     };
-  }, [language, nativeLanguage]);
+  }, [weapon, language, nativeLanguage]);
   const copy = view?.copy ?? books_copy();
   return (
     <TopPageLayout
@@ -113,8 +126,13 @@ function Catalog({ language, nativeLanguage }: { language: Language; nativeLangu
         </p>
       )}
       {!view && !failed && <p className="text-muted-foreground">{copy.loading}</p>}
-      {view?.books.length === 0 && <p className="text-muted-foreground">{copy.empty}</p>}
-      {view?.books.map((book) => <BookCard key={book.slug} book={book} />)}
+      {view?.sections.length === 0 && <p className="text-muted-foreground">{copy.empty}</p>}
+      {view?.sections.map((section, i) => (
+        <section key={i} className="flex flex-col gap-4 not-last:pb-4">
+          {section.title && <h2 className="text-lg font-semibold">{section.title}</h2>}
+          {section.books.map((book) => <BookCard key={book.slug} book={book} language={language} />)}
+        </section>
+      ))}
     </main>
     </TopPageLayout>
   );

@@ -187,6 +187,20 @@ struct LabeledProgressBar: View, Equatable {
     }
 }
 
+/// The web's default `Progress`: a hairline track for progress that has its label beside it.
+struct ThinProgressBar: View {
+    let percent: Double
+    var body: some View {
+        let fraction = min(max(percent / 100, 0), 1)
+        Capsule().fill(Color.yapAccent.opacity(0.1))
+            .overlay(alignment: .leading) {
+                GeometryReader { Color.yapAccent.frame(width: $0.size.width * fraction) }
+            }
+            .frame(height: 8).clipShape(Capsule())
+            .accessibilityElement().accessibilityValue(Text(fraction, format: .percent.precision(.fractionLength(0))))
+    }
+}
+
 /// A titled group of rows on the shared card surface.
 struct CardSection<Content: View>: View {
     var title: String?
