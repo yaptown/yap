@@ -376,6 +376,19 @@ impl std::ops::Deref for PackCore {
     }
 }
 
+/// How closely a sentence matches the wording of a gram it contains, best
+/// first. Phrases are attached to sentences by lemma, so "ça va" counts as an
+/// occurrence of "ça ira".
+#[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
+pub enum GramFit {
+    /// The gram's own words, side by side.
+    Exact,
+    /// Other forms of its words, or a small gap between them.
+    Close,
+    /// Scattered words that may not be the phrase at all.
+    Loose,
+}
+
 /// The assembled runtime pack. Never serialized itself — the on-disk/wire
 /// format is the [`LanguagePackCore`] + [`LanguagePackSentences`] pair, put
 /// back together by [`LanguagePack::from_parts`].
@@ -685,6 +698,47 @@ impl LanguagePack {
             (None, sentences)
         };
         single.into_iter().flatten().chain(merged)
+    }
+
+    /// How closely `sentence`, which must contain `gram`, matches its wording.
+    pub fn gram_fit(&self, sentence: SentenceSpur, gram: &TaggedGram<SpurGram>) -> GramFit {
+        let words_of = |gram: SpurGram| {
+            self.gram_rodeo
+                .resolve(&gram)
+                .iter()
+                .filter_map(|atom| match atom {
+                    // Words keep their capital after an opening "¿" or quote.
+                    Atom::Tok(word) => Some(self.string_rodeo.resolve(&word.text).to_lowercase()),
+                    Atom::Control(_) => None,
+                })
+        };
+        let wanted: Vec<String> = words_of(gram.gram).collect();
+        // A single word is only ever attached to sentences with that exact form.
+        if wanted.len() <= 1 {
+            return GramFit::Exact;
+        }
+        let Some(grams) = self.sentence_grams(sentence) else {
+            return GramFit::Loose;
+        };
+        let words: Vec<String> = grams
+            .grams
+            .iter()
+            .flat_map(|entry| {
+                let (SentenceGram::Learnable(entry) | SentenceGram::Obvious(entry)) = entry;
+                words_of(entry.sense.gram)
+            })
+            .collect();
+        if words.windows(wanted.len()).any(|window| window == wanted) {
+            GramFit::Exact
+        } else if grams
+            .multiword_terms
+            .iter()
+            .any(|term| term.gram.sense == *gram)
+        {
+            GramFit::Close
+        } else {
+            GramFit::Loose
+        }
     }
 
     /// Sentences containing the required sense (if any) whose other learnable

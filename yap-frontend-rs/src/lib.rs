@@ -4257,9 +4257,9 @@ impl Deck {
         NextCardsIterator::new(self, allowed_cards, sentence_list, limit)
     }
 
-    /// Pick a comprehensible sentence matching the filter: sentences with a
-    /// movie clip beat sentences without one, and within each group the
-    /// least-reviewed wins. When no clip manifest has loaded yet,
+    /// Pick a comprehensible sentence matching the filter: sentences closest to
+    /// the gram's own wording win, then sentences with a movie clip, then the
+    /// least-reviewed. When no clip manifest has loaded yet,
     /// `sentence_key_has_clip` is uniformly false and this degrades to plain
     /// least-reviewed — clip knowledge improves selection but never gates it.
     fn pick_comprehensible_sentence(
@@ -4276,6 +4276,7 @@ impl Deck {
             .into_iter()
             .min_by_key(|sentence| {
                 (
+                    required_gram.map(|gram| language_pack.gram_fit(*sentence, gram)),
                     !clips::sentence_key_has_clip(language, language_pack, *sentence),
                     *sentences_reviewed.get(sentence).unwrap_or(&0),
                 )
@@ -7255,6 +7256,30 @@ mod tests {
         assert!(!has(keys[0]), "unknown until the pack is registered");
         clips::register_pack(Language::French, &pack);
         assert!(has(keys[0]) && has(keys[1]) && !has(keys[2]));
+    }
+
+    #[test]
+    fn gram_fit_prefers_the_phrase_in_its_own_words() {
+        use language_utils::language_pack::GramFit;
+        let pack = language_utils::language_pack::load_split_dir(std::path::Path::new(
+            "../out/fra_for_eng",
+        ))
+        .unwrap();
+        let gram = pack.string_to_grams.get("ce serait bien").unwrap()[0];
+        let mut literal = 0;
+        let mut inflected = 0;
+        for sentence in pack.sentences_containing(&gram) {
+            let fit = pack.gram_fit(sentence, &gram);
+            let text = pack.sentence_text(sentence).to_lowercase();
+            if text.contains("ce serait bien ") {
+                assert_eq!(fit, GramFit::Exact, "{text}");
+                literal += 1;
+            } else if !text.contains("ce serait bien") {
+                assert!(fit > GramFit::Exact, "{text}");
+                inflected += 1;
+            }
+        }
+        assert!(literal > 0 && inflected > 0, "{literal} {inflected}");
     }
 
     #[test]
