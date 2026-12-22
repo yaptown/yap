@@ -90,26 +90,33 @@ serve(async (req) => {
             return { skipped: true, userId: notification.user_id, reason: 'disabled' }
           }
 
-          // Send notification via OneSignal
-          const notificationData = {
-            app_id: ONESIGNAL_APP_ID,
-            headings: { en: notification.title },
-            contents: { en: notification.body },
-            include_external_user_ids: [notification.user_id],
-            // web_url, not url: url also opens a browser from the iOS app's notifications.
-            web_url: notification.url || 'https://yap.town'
+          const send = async (platform: { isIos: true } | { isAnyWeb: true }) => {
+            const response = await fetch('https://onesignal.com/api/v1/notifications', {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+                'Authorization': `Basic ${ONESIGNAL_REST_API_KEY}`
+              },
+              body: JSON.stringify({
+                app_id: ONESIGNAL_APP_ID,
+                headings: { en: notification.title },
+                contents: { en: notification.body },
+                include_external_user_ids: [notification.user_id],
+                // web_url, not url: url also opens a browser from the iOS app's notifications.
+                web_url: notification.url || 'https://yap.town',
+                ...platform
+              })
+            })
+            return { response, result: await response.json() }
           }
 
-          const response = await fetch('https://onesignal.com/api/v1/notifications', {
-            method: 'POST',
-            headers: {
-              'Content-Type': 'application/json',
-              'Authorization': `Basic ${ONESIGNAL_REST_API_KEY}`
-            },
-            body: JSON.stringify(notificationData)
-          })
-
-          const result = await response.json()
+          // The iOS app and the home-screen web app are separate subscriptions on one
+          // account, so sending to both would show every reminder twice on the phone.
+          // OneSignal answers 200 with an empty id when nobody could receive the message.
+          let { response, result } = await send({ isIos: true })
+          if (response.ok && !result.id) {
+            ({ response, result } = await send({ isAnyWeb: true }))
+          }
 
           if (response.ok) {
             // Mark notification as sent
