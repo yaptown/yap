@@ -875,8 +875,28 @@ impl LanguagePack {
     /// - Multi-atom grams → **word-level** decomposition, but only when the
     ///   phrase has a `Phrasebook` entry flagged `compositional` (for idiomatic
     ///   phrases, per-word glosses are misleading).
+    ///
+    /// Glosses are each piece's most common sense, whatever the phrase;
+    /// `breakdown_overrides` corrects the ones where that misleads.
     #[allow(clippy::type_complexity)]
     pub fn compute_breakdown(
+        &self,
+        gram_spur: SpurGram,
+    ) -> Option<Vec<(String, Option<String>, Option<String>)>> {
+        let mut breakdown = self.generated_breakdown(gram_spur)?;
+        if let Some(glosses) = self.sentences.breakdown_overrides.get(&gram_spur) {
+            if glosses.is_empty() {
+                return None;
+            }
+            for ((_, _, gloss), custom) in breakdown.iter_mut().zip(glosses.iter()) {
+                *gloss = Some(custom.to_string());
+            }
+        }
+        Some(breakdown)
+    }
+
+    #[allow(clippy::type_complexity)]
+    fn generated_breakdown(
         &self,
         gram_spur: SpurGram,
     ) -> Option<Vec<(String, Option<String>, Option<String>)>> {
@@ -979,6 +999,9 @@ pub struct LanguagePackSentences {
     pub ruby_segmentations: BTreeMap<(String, String), Vec<crate::readings::RubySegment>>,
     /// Cross-gram redundancy sets keyed by exact prefixed text, judged per course.
     pub redundant_senses: FxHashMap<Spur, Vec<Vec<TaggedGram<SpurGram>>>>,
+    /// Hand-written glosses replacing a gram's generated breakdown, in piece
+    /// order; empty hides the breakdown.
+    pub breakdown_overrides: FxHashMap<SpurGram, Vec<String>>,
     pub prefixed_text: FxHashMap<SpurGram, Spur>,
     pub grams_with_prefixed_text: FxHashMap<Spur, Vec<TaggedGram<SpurGram>>>,
     /// Downloaded stroke forms; not needed by the placement-test core.
@@ -1031,6 +1054,7 @@ impl LanguagePackSentences {
             gram_readings: FxHashMap::default(),
             ruby_segmentations: BTreeMap::new(),
             redundant_senses: FxHashMap::default(),
+            breakdown_overrides: FxHashMap::default(),
             prefixed_text: FxHashMap::default(),
             grams_with_prefixed_text: FxHashMap::default(),
             strokes: crate::StrokeTable::default(),

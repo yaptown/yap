@@ -1,7 +1,7 @@
 # Whitespace Prediction Diagnostics
 
-Total predictions: 1977090
-Total errors: 21010
+Total predictions: 1977051
+Total errors: 21008
 Accuracy: 98.94%
 
 ## Error Patterns (sorted by frequency)
@@ -6022,13 +6022,6 @@ Accuracy: 98.94%
   - 大夫, 时间到了, 马上天黑了
   - 是的, 马上就去.
 
-### "-" + "“" (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - “你是不是生我气啊？” - “没有啊。你怎么会这么想啊？”
-  - “我在波士顿工作” - “我也工作在波士顿”
-
 ### "-" + "好" (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -6042,13 +6035,6 @@ Accuracy: 98.94%
 - Examples:
   - 致命的错误 - 是汤一定要烫 - 是
   - 致命的错误 - 是汤一定要烫 - 是
-
-### "”" + "-" (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - “你是不是生我气啊？” - “没有啊。你怎么会这么想啊？”
-  - “我在波士顿工作” - “我也工作在波士顿”
 
 ### "”" + "！" (2 occurrences)
 - Predicted: None
@@ -14630,6 +14616,12 @@ Accuracy: 98.94%
 - Examples:
   - 不管如何, 我们这个小国见证了这个奇迹之中的奇迹诞生 - "区"
 
+### "-" + "“" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - “你是不是生我气啊？” - “没有啊。你怎么会这么想啊？”
+
 ### "-" + "《" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -14971,6 +14963,12 @@ Accuracy: 98.94%
 - Actual: Space
 - Examples:
   - ”那你怎么看玛丽？“ ”她看起来挺古怪的。“
+
+### "”" + "-" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - “你是不是生我气啊？” - “没有啊。你怎么会这么想啊？”
 
 ### "”" + "-=" (1 occurrences)
 - Predicted: None

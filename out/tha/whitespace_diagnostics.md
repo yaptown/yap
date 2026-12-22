@@ -1,7 +1,7 @@
 # Whitespace Prediction Diagnostics
 
-Total predictions: 1186175
-Total errors: 72450
+Total predictions: 1186137
+Total errors: 72448
 Accuracy: 93.89%
 
 ## Error Patterns (sorted by frequency)
@@ -230330,12 +230330,6 @@ Accuracy: 93.89%
 - Examples:
   - ฉันเสียใจที่ไม่ได้กอดเธอ ในคืนสุดท้ายที่เราจะได้อยู่ด้วยกัน
 
-### "เธอ" + "ไป" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - เธอ ไปโซล นั้นอะไร?
-
 ### "เธอ" + "ไว้" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -268207,12 +268201,6 @@ Accuracy: 93.89%
 - Actual: Space
 - Examples:
   - คุณใช่แท็กซี่โซล คนนั้นหรือเปล่า
-
-### "โซล" + "นั้น" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - เธอ ไปโซล นั้นอะไร?
 
 ### "โซล" + "บราเธอร์ส" (1 occurrences)
 - Predicted: None

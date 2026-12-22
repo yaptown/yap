@@ -1333,6 +1333,14 @@ async fn main() -> anyhow::Result<()> {
             ),
         )
         .await?;
+        // After every step that writes or prompts with card text, since each
+        // correction quotes the finished card.
+        generate_data::card_corrections::apply(
+            Path::new("generate-data/data"),
+            *course,
+            &mut phrasebook,
+            &mut gram_keyed_dictionary,
+        )?;
 
         // Write all NLP sentences to file (now that we have both main and homophone sentences)
         let target_language_nlp_file = corpus_dir.join("target_language_sentences_nlp.jsonl");
@@ -1937,9 +1945,13 @@ async fn main() -> anyhow::Result<()> {
             segment_ruby,
         )?;
 
+        let breakdown_overrides =
+            generate_data::custom_breakdowns::load(Path::new("generate-data/data"), *course)?;
+
         // Create consolidated data structure
         let consolidated_data = pack_builder::ConsolidatedLanguageData {
             redundant_senses,
+            breakdown_overrides,
             strokes,
             target_language_sentences,
             translations,

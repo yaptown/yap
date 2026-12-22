@@ -173,8 +173,10 @@ pub fn migrating_chat_client(model: &str) -> tysm::chat_completions::ChatClient 
 pub use phoneme_verify as audio_verification;
 pub mod books;
 pub mod cache_remote;
+pub mod card_corrections;
 pub mod corpus_samples;
 pub mod curated_notes;
+pub mod custom_breakdowns;
 pub mod custom_definitions;
 pub mod custom_phrasebook;
 pub mod dialect;

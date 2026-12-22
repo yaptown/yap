@@ -533,6 +533,15 @@ pub fn build(
             })
             .collect();
 
+        let breakdown_overrides = language_data
+            .breakdown_overrides
+            .iter()
+            .filter_map(|(gram, glosses)| {
+                let gram = gram.get_interned(&rodeo)?.get_interned(&gram_rodeo)?;
+                Some((gram, glosses.clone()))
+            })
+            .collect();
+
         let gram_readings = derive_readings(encoded.iter().map(|(_, sentence)| sentence), &rodeo);
         let mut reading_grams = lasso::Rodeo::<SpurReadingGram, GramKey>::new();
         let mut reading_keys: FxHashMap<_, Vec<_>> = FxHashMap::default();
@@ -792,6 +801,7 @@ pub fn build(
             prefixed_text,
             grams_with_prefixed_text,
             redundant_senses,
+            breakdown_overrides,
             target_language: course.target_language,
             translation_rodeo,
             translations,

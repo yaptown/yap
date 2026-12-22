@@ -8,6 +8,8 @@ use std::collections::BTreeMap;
 pub struct ConsolidatedLanguageData {
     /// Learner-facing redundancy sets, keyed by the exact prefixed front.
     pub redundant_senses: BTreeMap<String, Vec<Vec<TaggedGram<Gram<String>>>>>,
+    /// Hand-written breakdown glosses in piece order; empty hides the breakdown.
+    pub breakdown_overrides: BTreeMap<Gram<String>, Vec<String>>,
     /// Downloaded stroke forms for the course's writable units.
     pub strokes: StrokeTable,
     /// All target language sentences from Anki cards

@@ -3945,6 +3945,7 @@
 [{"surface":"ing","canonical":"ing","tag":"nom"},["topping"]]
 [{"surface":"ing","canonical":"ing","tag":"prog"},["badgering","bringing","continuing","counting","dealing","feeding","folding","forging","giving","itching"]]
 [{"surface":"ing","canonical":"ing","tag":"prog/adj"},["appealing","binding","blinding","charming","depressing","devastating","flashing","irritating","leading","missing"]]
+[{"surface":"ing","canonical":"ing","tag":"prog/adj/n.sg"},["aging"],1]
 [{"surface":"ing","canonical":"ing","tag":"prog/adj/nmlz"},["freezing","smoking","standing"],3]
 [{"surface":"ing","canonical":"ing","tag":"prog/coll"},["clothing","housing"],2]
 [{"surface":"ing","canonical":"ing","tag":"prog/ger"},["editing","gathering","heating","logging","mourning","screaming","swelling"]]

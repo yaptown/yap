@@ -1,12 +1,12 @@
 # Whitespace Prediction Diagnostics
 
-Total predictions: 1867546
-Total errors: 94348
+Total predictions: 1867175
+Total errors: 94336
 Accuracy: 94.95%
 
 ## Error Patterns (sorted by frequency)
 
-### "거" + "야" (8191 occurrences)
+### "거" + "야" (8190 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
@@ -38,7 +38,7 @@ Accuracy: 94.95%
   - "왜 우리 목소리는 다 똑같은 거지?"
   - "젭 감바르델라가 뭐라고 한 거지?"
 
-### "말" + "이야" (1027 occurrences)
+### "말" + "이야" (1026 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
@@ -134,7 +134,7 @@ Accuracy: 94.95%
   - 가, 이 새끼야
   - 가, 이 새끼야!
 
-### "거기" + "서" (300 occurrences)
+### "거기" + "서" (299 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
@@ -606,14 +606,6 @@ Accuracy: 94.95%
   - 가는 중이에요
   - 가는 중이에요!
 
-### "어디" + "야" (80 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 가 저기가 어디야?
-  - 거기 어디야?
-  - 고향이 어디야?
-
 ### "그들" + "에게" (79 occurrences)
 - Predicted: Space
 - Actual: None
@@ -621,6 +613,14 @@ Accuracy: 94.95%
   - "그들에게 이 영화를 바친다"
   - "크리스 칼"이라고 하는 건데, 그들에게는 신성시되는 물건입니다.
   - 가끔 가서 친구들을 만나는 것 모두 모르는 사람들인데 난 그들에게 관심도 없다 곧 다들 사라질 테니까 나가세요?
+
+### "어디" + "야" (79 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 가 저기가 어디야?
+  - 거기 어디야?
+  - 고향이 어디야?
 
 ### "끝" + "이야" (78 occurrences)
 - Predicted: Space
@@ -2502,14 +2502,6 @@ Accuracy: 94.95%
   - 그걸로 끝이에요
   - 그러면 오늘은 이게 그냥 끝이에요?
 
-### "나" + "예요" (21 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그 천방지축 이게 나예요
-  - 그것도 나예요
-  - 그게 나예요
-
 ### "다행" + "이에요" (21 occurrences)
 - Predicted: Space
 - Actual: None
@@ -2621,6 +2613,14 @@ Accuracy: 94.95%
   - 그 뱀들의 눈은 아름답고 뱀의 혀는 달콤할 것이니 용맹한 짐승들아 뱀의 눈을 보지 마라
   - 그렇게 되면 티끌로 된 몸은 땅에서 왔으니 땅으로 돌아가고 숨은 하느님께 받은 것이니 하느님께로 돌아가리라
   - 꺼지지 않는 불과 같이 우주에 성전이 번질 것이니!
+
+### "나" + "예요" (20 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그 천방지축 이게 나예요
+  - 그것도 나예요
+  - 그게 나예요
 
 ### "너" + "라면" (20 occurrences)
 - Predicted: Space
@@ -15158,14 +15158,6 @@ Accuracy: 94.95%
   - 신고하려던 참이에요
   - 우린 저 애랑 "하일 히틀러" 하던 참이에요.
 
-### "책" + "이요" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - "이 책 누구 책이지?" "제 책이요."
-  - 내 책이요?
-  - 배와 관련된 것들에 관한 책이요.
-
 ### "처음" + "이었다" (5 occurrences)
 - Predicted: Space
 - Actual: None
@@ -18190,14 +18182,6 @@ Accuracy: 94.95%
   - 다음 주 화요일이 오빠 생일인 거 알지?
   - 아이 생일인 거 잊었어?
 
-### "서" + "요" (4 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 거기서요!
-  - 스스로 밝히라고 하죠 지금 여기서요
-  - 어떻게 여기서요
-
 ### "서비스" + "입니다" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -20461,6 +20445,14 @@ Accuracy: 94.95%
   - 네, 참 좋은 책이에요.
   - 참 좋은 책이에요.
   - 책이에요 마법의 책!
+
+### "책" + "이요" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - "이 책 누구 책이지?" "제 책이요."
+  - 내 책이요?
+  - 배와 관련된 것들에 관한 책이요.
 
 ### "책" + "인데" (4 occurrences)
 - Predicted: Space
@@ -26462,6 +26454,14 @@ Accuracy: 94.95%
   - 여기서부턴 별로 유쾌하지 않을 걸세
   - 전 부서에 알릴 테니 여기서부턴 우리가 맡지
 
+### "서" + "요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 스스로 밝히라고 하죠 지금 여기서요
+  - 어떻게 여기서요
+  - 여기서요
+
 ### "서류" + "예요" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -28413,14 +28413,6 @@ Accuracy: 94.95%
   - 그러니, 이제 우리에게 그 무엇도 더 주지 마시고 우리에게서 그 무엇도 가져가지 말아주세요
   - 이걸 우리에게서 빼앗지 말아주세요
   - 주의 얼굴을 우리에게서 숨기지 마시고 주의 종을 노하여 버리지 마시고 주는 우리의 도움이 되셨나이다
-
-### "우리" + "요" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 무슨 이유에선지 너희 셋까지 함께해야 하고 우리요?
-  - 본인의 자식들, 우리요
-  - 우리요
 
 ### "우리들" + "에게" (3 occurrences)
 - Predicted: Space
@@ -37664,13 +37656,6 @@ Accuracy: 94.95%
   - 성자는 늑대에게 휴전을 청하기로 사람들과 약속했지
   - 엄마는 늑대에게 잡아먹혔어
 
-### "는" + "―" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 나는―!
-  - 하지만 이 오니는―!
-
 ### "는" + "야" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -41345,13 +41330,6 @@ Accuracy: 94.95%
 - Examples:
   - 윌리엄슨의 가슴까지 차오른 물이었다.
   - 특히 기억나는 것은 영화에 나오던 물이었다
-
-### "물" + "이요" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 물이요
-  - 반은 소다, 반은 물이요
 
 ### "물건" + "이거든" (2 occurrences)
 - Predicted: Space
@@ -50886,6 +50864,13 @@ Accuracy: 94.95%
 - Examples:
   - 우리밖에 없어요
   - 우리밖에 없잖아!
+
+### "우리" + "요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 무슨 이유에선지 너희 셋까지 함께해야 하고 우리요?
+  - 본인의 자식들, 우리요
 
 ### "우리들" + "이지" (2 occurrences)
 - Predicted: Space
@@ -66619,12 +66604,6 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 거기서라니?
-
-### "거기" + "서요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 거기서요
 
 ### "거기" + "와는" (1 occurrences)
 - Predicted: Space
@@ -91172,6 +91151,12 @@ Accuracy: 94.95%
 - Examples:
   - 늑대들이야.
 
+### "는" + "―" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 하지만 이 오니는―!
+
 ### "는" + "거" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -92221,12 +92206,6 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 갑판을 뜯어낸 대형 단돛대선인 것 같아요.
-
-### "단두애" + "예요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 청라만 마도산 단두애예요
 
 ### "단둘" + "이라서" (1 occurrences)
 - Predicted: Space
@@ -114547,6 +114526,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 어릴 때 아빠가 프랑스로 데려가셨었어 배를 타고 전부 물이었어?
+
+### "물" + "이요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 반은 소다, 반은 물이요
 
 ### "물" + "이잖아" (1 occurrences)
 - Predicted: Space

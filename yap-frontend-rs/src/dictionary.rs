@@ -348,6 +348,7 @@ mod tests {
         let pack = pack_builder::build(
             ConsolidatedLanguageData {
                 redundant_senses,
+                breakdown_overrides: Default::default(),
                 strokes: Default::default(),
                 target_language_sentences: vec![],
                 translations: vec![],
