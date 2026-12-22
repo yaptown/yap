@@ -3,11 +3,11 @@
   "view": {
     "target_language": "French",
     "summary": {
-      "title": "Words you probably know",
+      "title": "Words you probably already knew",
       "count": 3501,
       "label": "3,501 words Yap counts as known"
     },
-    "note": "Yap thinks you already know these words, but if you want to study them you can add them to your deck.",
+    "note": "Yap thinks you already knew these words, but if you want to study them you can add them to your deck.",
     "frequency_knowledge_chart_title": "Word knowledge by frequency",
     "frequency_knowledge_chart_data": [
       {

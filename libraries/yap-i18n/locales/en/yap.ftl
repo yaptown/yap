@@ -1031,10 +1031,6 @@ stats-language-coverage = { $percent }% of everyday { $language }
 stats-all-time = All time
 stats-difficult-words = Difficult words
 stats-difficult-words-note = These words keep slipping away. The hardest few can take up more than their share of your time, so Yap sets them aside for a while.
-stats-vocabulary-explanation = { $count ->
-        [0] Learn a few of the most common words and this starts to climb.
-       *[other] About { $count } of every 100 words you come across will be ones you know. Common words raise this fastest.
-    }
 stats-loading-chart = Loading chart...
 stats-screen-frequency-rank = Frequency rank
 stats-screen-knowledge = Knowledge (%)
@@ -1281,12 +1277,12 @@ your-cards-summary = { $count ->
         [one] { $number } card you added
        *[other] { $number } cards you added
     }
-assumed-known-title = Words you probably know
+assumed-known-title = Words you probably already knew
 assumed-known-summary = { $count ->
         [one] { $number } word Yap counts as known
        *[other] { $number } words Yap counts as known
     }
-assumed-known-note = Yap thinks you already know these words, but if you want to study them you can add them to your deck.
+assumed-known-note = Yap thinks you already knew these words, but if you want to study them you can add them to your deck.
 
 assumed-known-frequency-rank = Frequency rank { $rank }
 pagination-previous = Previous

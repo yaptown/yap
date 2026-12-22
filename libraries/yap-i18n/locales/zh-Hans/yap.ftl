@@ -1003,10 +1003,6 @@ stats-language-coverage = { $percent }% 的日常{ $language }
 stats-all-time = 累计
 stats-difficult-words = 难点词
 stats-difficult-words-note = 这些词你总是记不牢。最难的那几个可能会占用过多时间，所以 Yap 会先把它们放一放。
-stats-vocabulary-explanation = { $count ->
-        [0] 学会几个最常用的词，这个数字就会开始上升。
-       *[other] 你遇到的每 100 个词里，大约有 { $count } 个是你认识的。学常用词提升得最快。
-    }
 stats-loading-chart = 正在加载图表…
 stats-screen-frequency-rank = 词频排名
 stats-screen-knowledge = 掌握程度（%）
@@ -1236,11 +1232,11 @@ your-cards-title = 你的卡片
 your-cards-summary = { $count ->
        *[other] 你添加的 { $number } 张卡片
     }
-assumed-known-title = 你可能已经认识的词
+assumed-known-title = 你可能早就认识的词
 assumed-known-summary = { $count ->
        *[other] Yap 认为你已会的 { $number } 个词
     }
-assumed-known-note = Yap 认为你已经认识这些词，但如果想学习它们，可以把它们加入你的牌组。
+assumed-known-note = Yap 认为你早就认识这些词，但如果想学习它们，可以把它们加入你的牌组。
 
 assumed-known-frequency-rank = 词频排名第 { $rank } 位
 pagination-previous = 上一页

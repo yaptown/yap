@@ -1036,7 +1036,7 @@ pub struct DueSummaryView {
     pub label: String,
 }
 
-/// How much of the everyday language the learner knows, and what that means.
+/// How much of the everyday language the learner knows.
 #[bridgerton::bridge(transparent)]
 #[derive(Clone, Debug, Serialize, Deserialize)]
 pub struct VocabularyView {
@@ -1046,7 +1046,6 @@ pub struct VocabularyView {
     pub percent_label: String,
     /// "of everyday French"
     pub caption: String,
-    pub explanation: String,
 }
 
 /// Cards the learner keeps forgetting, which the scheduler has set aside.
@@ -1406,10 +1405,6 @@ impl Deck {
                     "stats-everyday-language",
                     language =
                         (get_language_metadata(self.get_target_language()).common_name).to_string()
-                ),
-                explanation: yap_i18n::tr!(
-                    "stats-vocabulary-explanation",
-                    count = percent.round() as u32
                 ),
             },
             activity: activity::activity_view(&self.stats.past_days, today),
@@ -2136,7 +2131,7 @@ mod tests {
     }
 
     #[test]
-    fn stats_explains_vocabulary_and_hides_an_empty_difficult_section() {
+    fn stats_shows_vocabulary_and_hides_an_empty_difficult_section() {
         let mut deck = with_due_cards();
         let now = inputs().timestamp_ms;
         let view = deck.stats_screen_view(vec![], now);

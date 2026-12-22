@@ -1098,10 +1098,6 @@ stats-language-coverage = { $percent } % { $language ->
 stats-all-time = Depuis le début
 stats-difficult-words = Mots difficiles
 stats-difficult-words-note = Ces mots t’échappent encore. Les plus difficiles peuvent te prendre plus de temps qu’ils ne le méritent, alors Yap les met de côté pendant un moment.
-stats-vocabulary-explanation = { $count ->
-        [0] Apprends quelques-uns des mots les plus courants et ce chiffre commencera à monter.
-       *[other] Sur 100 mots que tu croises, tu en connais environ { $count }. Ce sont les mots courants qui font le plus vite monter ce chiffre.
-    }
 stats-loading-chart = Chargement du graphique…
 stats-screen-frequency-rank = Rang de fréquence
 stats-screen-knowledge = Connaissance (%)
@@ -1347,12 +1343,12 @@ your-cards-summary = { $count ->
         [one] { $number } carte que tu as ajoutée
        *[other] { $number } cartes que tu as ajoutées
     }
-assumed-known-title = Mots que tu connais sûrement
+assumed-known-title = Mots que tu connaissais sûrement déjà
 assumed-known-summary = { $count ->
         [one] { $number } mot que Yap considère comme connu
        *[other] { $number } mots que Yap considère comme connus
     }
-assumed-known-note = Yap pense que tu connais déjà ces mots, mais si tu veux les étudier, tu peux les ajouter à ton paquet.
+assumed-known-note = Yap pense que tu connaissais déjà ces mots, mais si tu veux les étudier, tu peux les ajouter à ton paquet.
 
 assumed-known-frequency-rank = Rang de fréquence { $rank }
 pagination-previous = Précédent

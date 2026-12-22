@@ -49,22 +49,19 @@ private struct StatsSummary: View {
     let streak: StreakCardView
     let vocabulary: VocabularyView
     var body: some View {
-        VStack(alignment: .leading, spacing: 16) {
-            HStack(alignment: .top, spacing: 16) {
-                figure(title: streak.title, caption: streak.today_label) {
-                    HStack(spacing: 8) {
-                        Image(systemName: streak.days > 0 ? "flame.fill" : "flame").font(.title)
-                            .foregroundStyle(streak.days > 0 ? Color.yapCaution : Color.yapMuted)
-                            .accessibilityHidden(true)
-                        Text(streak.days_label)
-                    }
-                }
-                VStack(alignment: .leading, spacing: 8) {
-                    figure(title: vocabulary.title, caption: vocabulary.caption) { Text(vocabulary.percent_label) }
-                    ThinProgressBar(percent: vocabulary.percent).accessibilityLabel(vocabulary.title)
+        HStack(alignment: .top, spacing: 16) {
+            figure(title: streak.title, caption: streak.today_label) {
+                HStack(spacing: 8) {
+                    Image(systemName: streak.days > 0 ? "flame.fill" : "flame").font(.title)
+                        .foregroundStyle(streak.days > 0 ? Color.yapCaution : Color.yapMuted)
+                        .accessibilityHidden(true)
+                    Text(streak.days_label)
                 }
             }
-            Text(vocabulary.explanation).font(.subheadline).foregroundStyle(Color.yapMuted)
+            VStack(alignment: .leading, spacing: 8) {
+                figure(title: vocabulary.title, caption: vocabulary.caption) { Text(vocabulary.percent_label) }
+                ThinProgressBar(percent: vocabulary.percent).accessibilityLabel(vocabulary.title)
+            }
         }
     }
     private func figure(title: String, caption: String, @ViewBuilder value: () -> some View) -> some View {

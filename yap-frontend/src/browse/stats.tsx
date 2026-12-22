@@ -57,44 +57,37 @@ export function Stats({
 
 // The two numbers to be proud of sit straight on the background, larger than
 // anything in the cards below.
-function Summary({
-  view: { streak, vocabulary },
-}: {
-  view: StatsScreenView;
-}) {
+function Summary({ view: { streak, vocabulary } }: { view: StatsScreenView }) {
   return (
-    <section className="flex flex-col gap-4">
-      <div className="grid grid-cols-2 gap-4">
-        <div className="flex flex-col gap-1">
-          <h2 className="text-sm text-muted-foreground">{streak.title}</h2>
-          <p className="flex items-center gap-2 text-4xl font-bold tracking-tight sm:text-5xl">
-            <Flame
-              aria-hidden
-              className={cn(
-                "size-[0.8em] shrink-0",
-                streak.days > 0
-                  ? "fill-caution text-caution"
-                  : "text-muted-foreground",
-              )}
-            />
-            {streak.days_label}
-          </p>
-          <p className="text-sm text-muted-foreground">{streak.today_label}</p>
-        </div>
-        <div className="flex flex-col gap-1">
-          <h2 className="text-sm text-muted-foreground">{vocabulary.title}</h2>
-          <p className="text-4xl font-bold tracking-tight tabular-nums sm:text-5xl">
-            {vocabulary.percent_label}
-          </p>
-          <p className="text-sm text-muted-foreground">{vocabulary.caption}</p>
-          <Progress
-            value={vocabulary.percent}
-            aria-label={vocabulary.title}
-            className="mt-1"
+    <section className="grid grid-cols-2 gap-4">
+      <div className="flex flex-col gap-1">
+        <h2 className="text-sm text-muted-foreground">{streak.title}</h2>
+        <p className="flex items-center gap-2 text-4xl font-bold tracking-tight sm:text-5xl">
+          <Flame
+            aria-hidden
+            className={cn(
+              "size-[0.8em] shrink-0",
+              streak.days > 0
+                ? "fill-caution text-caution"
+                : "text-muted-foreground",
+            )}
           />
-        </div>
+          {streak.days_label}
+        </p>
+        <p className="text-sm text-muted-foreground">{streak.today_label}</p>
       </div>
-      <p className="text-sm text-muted-foreground">{vocabulary.explanation}</p>
+      <div className="flex flex-col gap-1">
+        <h2 className="text-sm text-muted-foreground">{vocabulary.title}</h2>
+        <p className="text-4xl font-bold tracking-tight tabular-nums sm:text-5xl">
+          {vocabulary.percent_label}
+        </p>
+        <p className="text-sm text-muted-foreground">{vocabulary.caption}</p>
+        <Progress
+          value={vocabulary.percent}
+          aria-label={vocabulary.title}
+          className="mt-1"
+        />
+      </div>
     </section>
   );
 }
