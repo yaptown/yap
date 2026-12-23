@@ -258,7 +258,7 @@ impl ReviewInfo {
             .resolve(&gram.gram)
             .resolve(&language_pack.string_rodeo);
         let literals =
-            atoms_to_literals(gram_resolved.as_ref(), deck.context.course.target_language);
+            language_utils::front_literals(&gram_resolved, deck.context.course.target_language);
 
         let prefix = language_pack.word_prefix(gram.gram, deck.context.course.target_language);
         let mut eligible: Vec<_> = language_pack

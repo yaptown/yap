@@ -1,1 +1,3 @@
 ["il me",{"meaning":"he/it … me","additional_notes":"Il is the subject ('he' or impersonal 'it'), and me is the object ('me' or 'to me'). The verb determines the natural English phrasing."}]
+["ne aucun", {"meaning": "not … any, no", "additional_notes": "The verb goes between “ne” and “aucun”. “Aucune” goes with feminine nouns.", "target_language_example": "Je n'ai aucun problème.", "native_language_example": "I don't have any problem."}]
+["ne nulle part", {"meaning": "not … anywhere, nowhere", "additional_notes": "The verb goes between “ne” and “nulle part”.", "target_language_example": "Il ne va nulle part.", "native_language_example": "He isn't going anywhere."}]

@@ -87,7 +87,10 @@ pub async fn ensure_multiword_terms_file(
 
     let banned_terms = match target_language {
         Language::French => vec!["de le", "de les", "à le", "à les", "fait que", "aller y"],
-        Language::SpanishLatinAmerican | Language::SpanishPeninsular => vec!["de el", "a el"], // Spanish contractions that become "del" and "al"
+        Language::SpanishLatinAmerican | Language::SpanishPeninsular => {
+            // "del" and "al"; and "supuesto que" matches "supongo que" by lemma.
+            vec!["de el", "a el", "supuesto que"]
+        }
         Language::English => vec!["me thinketh"],
         Language::Korean => vec![],
         Language::German => vec!["daß"],
@@ -95,9 +98,9 @@ pub async fn ensure_multiword_terms_file(
         Language::ChineseSimplified
         | Language::ChineseTraditional
         | Language::Japanese
-        | Language::Russian
-        | Language::PortugueseBrazilian
-        | Language::PortugueseEuropean => vec![],
+        | Language::Russian => vec![],
+        // Terms match by lemma, so nearly every match is "foi que", "vou que"….
+        Language::PortugueseBrazilian | Language::PortugueseEuropean => vec!["vai que"],
         // Surname misparsed as lo + fare, matching ordinary "lo ... fare" sentences.
         Language::Italian => vec!["Lo Faso"],
         Language::Hindi => vec![],

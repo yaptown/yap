@@ -62,20 +62,8 @@ pub(crate) fn render(
                     (index, atom)
                 })
         });
-    let mut capitalize = capitalize;
-    for (_, word, whitespace) in crate::render_words(atoms, false, cx.language) {
-        if capitalize {
-            capitalize = false;
-            let mut chars = word.text.chars();
-            if let Some(first) = chars.next() {
-                for c in first.to_uppercase() {
-                    emit(c.encode_utf8(&mut [0; 4]))?;
-                }
-            }
-            emit(chars.as_str())?;
-        } else {
-            emit(&word.text)?;
-        }
+    for (_, word, whitespace) in crate::render_words(atoms, capitalize, cx.language) {
+        emit(&word.text)?;
         emit(whitespace.as_str())?;
     }
     ControlFlow::Continue(())

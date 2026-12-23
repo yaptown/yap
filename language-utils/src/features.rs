@@ -289,6 +289,11 @@ pub enum Case {
     Perlative,
     /// The temporal case is used to indicate time.
     Temporal,
+    // Hindi's form before a postposition. Prompts and the parsed data call it
+    // accusative, as Universal Dependencies does; `create_morphology` renames
+    // it. Skipped so the cached prompts' schema stays the same.
+    #[schemars(skip)]
+    Oblique,
 }
 
 /// Definiteness is typically a feature of nouns, adjectives and articles. Its value distinguishes whether we are talking about something known and concrete, or something general or unknown. It can be marked on definite and indefinite articles, or directly on nouns, adjectives etc. In Arabic, definiteness is also called the "state".
@@ -1934,6 +1939,8 @@ impl Case {
             Case::Subelative => "SUBEL",
             Case::Perlative => "PER",
             Case::Temporal => "TEMP",
+            // Not "OBL": these glosses are part of cached prompts.
+            Case::Oblique => "ACC",
         }
     }
 }
@@ -2068,6 +2075,22 @@ impl Morphology {
                 ..*self
             };
             return plural.get_prefix(word, pos, language);
+        }
+        // Taught first as something said without a subject or article: "¿verdad?",
+        // "allez !", "vamos comer" (let's eat).
+        let stands_alone = match language {
+            Language::SpanishLatinAmerican | Language::SpanishPeninsular => {
+                (word, pos) == ("verdad", PartOfSpeech::Noun)
+            }
+            Language::French => matches!(
+                (word, pos),
+                ("allez", PartOfSpeech::Verb) | ("allons", PartOfSpeech::Aux)
+            ),
+            Language::PortugueseBrazilian | Language::PortugueseEuropean => word == "vamos",
+            _ => false,
+        };
+        if stands_alone {
+            return None;
         }
         match self.mood {
             // "tu viens", but the command is just "viens".
@@ -2581,18 +2604,19 @@ fn starts_with_french_vowel_sound(word: &str) -> bool {
 }
 
 fn get_korean_multiword_prefix(gram: &Gram<String>) -> Option<WordPrefix> {
-    // Find the leftmost (innermost) auxiliary verb in the gram. For a
-    // construction like 싶지 않다, this lands on 싶다, whose selector (-고)
+    // Only a gram that opens with an auxiliary is missing its main verb. For a
+    // construction like 싶지 않다, that is 싶다, whose selector (-고)
     // is what attaches to the preceding main verb in the full sentence
     // (e.g., 나가고 싶지 않다). The outer 않다 is internal to the negation
     // and its own selector (-지) is already satisfied by 싶지.
-    let aux_lemma = gram.0.iter().find_map(|atom| match atom {
+    // 보고 싶다 has its main verb already.
+    let aux_lemma = match gram.0.first()? {
         Atom::Tok(Word {
             word_type: WordType::Heteronym(h),
             ..
-        }) if h.pos == PartOfSpeech::Aux => Some(h.lemma.as_str()),
-        _ => None,
-    })?;
+        }) if h.pos == PartOfSpeech::Aux => h.lemma.as_str(),
+        _ => return None,
+    };
 
     let ending = korean_auxiliary_selector(aux_lemma)?;
 

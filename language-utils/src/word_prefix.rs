@@ -1,5 +1,109 @@
 use crate::features::{Case, Morphology, WordPrefix};
-use crate::{Atom, Gram, GramDefinition, Language, PartOfSpeech, WordType};
+use crate::{
+    Atom, Gram, GramDefinition, Language, Literal, OtherWord, OtherWordType, PartOfSpeech,
+    Whitespace, Word, WordType, atoms_to_literals, literals_to_text,
+};
+
+/// Phrases whose words a sentence nearly always keeps apart ("não vi
+/// ninguém"). Side by side they read as a mistake, so the front shows the gap.
+fn split_phrases(language: Language) -> &'static [&'static str] {
+    match language {
+        Language::French => &[
+            "ne … aucun",
+            "ne … guère",
+            "ne … jamais",
+            "ne … nulle part",
+            "ne … pas",
+            "ne … personne",
+            "ne … plus",
+            "ne … point",
+            "ne … que",
+            "ne … rien",
+        ],
+        Language::SpanishLatinAmerican | Language::SpanishPeninsular => &[
+            "ni … ni",
+            "no … más que",
+            "no … nada",
+            "no … nadie",
+            "no … ninguna",
+            "no … ninguno",
+            "no … nunca",
+            "no … sino",
+            "no solo … sino también",
+            "no sólo … sino también",
+        ],
+        Language::PortugueseBrazilian | Language::PortugueseEuropean => &[
+            "não … jamais",
+            "não … mais",
+            "não … nada",
+            "não … nenhum",
+            "não … nenhuma",
+            "não … ninguém",
+            "não … nunca",
+            "não … senão",
+            "não só … mas também",
+            "nem … nem",
+        ],
+        Language::German => &[
+            "entweder … oder",
+            "je … desto",
+            "je … umso",
+            "nicht … sondern",
+            "nicht nur … sondern auch",
+            "sowohl … als auch",
+            "weder … noch",
+        ],
+        Language::Italian => &[
+            "non … che",
+            "non … mai",
+            "non … nessuno",
+            "non … niente",
+            "non … nulla",
+            "non … più",
+            "non solo … ma anche",
+            "né … né",
+        ],
+        Language::Korean => &[
+            "도 … 도",
+            "든 … 든",
+            "아무 … 나",
+            "아무 … 도",
+            "아무 … 이나",
+        ],
+        Language::English
+        | Language::Russian
+        | Language::Hindi
+        | Language::Thai
+        | Language::Japanese
+        | Language::ChineseSimplified
+        | Language::ChineseTraditional => &[],
+    }
+}
+
+/// The words on a written card's front, after any prefix.
+pub fn front_literals(gram: &Gram<String>, language: Language) -> Vec<Literal<String>> {
+    let mut literals = atoms_to_literals(gram.atoms(), language);
+    let text = literals_to_text(&literals);
+    if let Some(split) = split_phrases(language)
+        .iter()
+        .find(|split| split.replace(" … ", " ") == text)
+    {
+        let gap = split.split(' ').position(|word| word == "…").unwrap();
+        literals.insert(
+            gap,
+            Literal {
+                word: Word {
+                    text: "…".to_string(),
+                    word_type: WordType::Other(OtherWord {
+                        other_tag: OtherWordType::Punct,
+                    }),
+                },
+                whitespace: Whitespace::Space,
+            },
+        );
+    }
+    literals
+}
 
 /// Grammatical context displayed before a written gram.
 pub fn compute_word_prefix(
@@ -34,7 +138,7 @@ pub fn prefixed_text(
     definition: &GramDefinition,
     language: Language,
 ) -> String {
-    let display = gram.to_display_string(language);
+    let display = literals_to_text(&front_literals(gram, language));
     let morphology = match definition {
         GramDefinition::Dictionary(entry) => entry.morphology.as_slice(),
         GramDefinition::Phrasebook(_) => &[],
@@ -86,6 +190,40 @@ mod tests {
         assert_eq!(
             prefixed_text(&est, &definition, Language::French),
             prefixed_text(&phrase, &definition, Language::French)
+        );
+    }
+
+    #[test]
+    fn split_phrases_show_their_gap() {
+        let gram = |words: &[&str]| {
+            Gram(
+                words
+                    .iter()
+                    .map(|word| {
+                        Atom::Tok(Word {
+                            text: word.to_string(),
+                            word_type: WordType::Heteronym(Heteronym {
+                                word: word.to_string(),
+                                lemma: word.to_string(),
+                                pos: PartOfSpeech::Adv,
+                            }),
+                        })
+                    })
+                    .collect(),
+            )
+        };
+        let front = |words, language| literals_to_text(&front_literals(&gram(words), language));
+        assert_eq!(
+            front(&["não", "ninguém"], Language::PortugueseBrazilian),
+            "não … ninguém"
+        );
+        assert_eq!(
+            front(&["ne", "nulle", "part"], Language::French),
+            "ne … nulle part"
+        );
+        assert_eq!(
+            front(&["ne", "pas", "avoir"], Language::French),
+            "ne pas avoir"
         );
     }
 

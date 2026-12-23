@@ -1866,7 +1866,8 @@ pub mod german {
     #[derive(Debug, Clone, PartialEq, Eq, serde::Serialize, serde::Deserialize)]
     pub struct GermanNounDeclension {
         pub lemma: String,
-        pub gender: GermanGender,
+        /// None for plural-only nouns ("Eltern").
+        pub gender: Option<GermanGender>,
 
         // Singular forms (nominative, genitive, dative, accusative)
         // Optional because some pages lack a full declension table
@@ -1903,7 +1904,7 @@ pub mod german {
         let lemma = noun.to_string();
 
         // Parse gender from NavHead
-        let gender = parse_noun_gender(&german_section)?;
+        let gender = parse_noun_gender(&german_section);
 
         // Parse singular forms (optional - some pages lack a full declension table)
         let nominative_singular = parse_noun_form(&german_section, "nom", "s").ok();
@@ -1916,6 +1917,12 @@ pub mod german {
         let genitive_plural = parse_noun_form(&german_section, "gen", "p").ok();
         let dative_plural = parse_noun_form(&german_section, "dat", "p").ok();
         let accusative_plural = parse_noun_form(&german_section, "acc", "p").ok();
+
+        let gender = match gender {
+            Ok(gender) => Some(gender),
+            Err(_) if nominative_plural.is_some() => None,
+            Err(error) => return Err(error),
+        };
 
         Ok(GermanNounDeclension {
             lemma,
@@ -2151,7 +2158,7 @@ pub mod german {
                 .expect("Failed to parse Mann declension");
 
             assert_eq!(declension.lemma, "Mann");
-            assert_eq!(declension.gender, GermanGender::Masculine);
+            assert_eq!(declension.gender, Some(GermanGender::Masculine));
             assert_eq!(declension.nominative_singular, Some("Mann".to_string()));
             assert_eq!(declension.nominative_plural, Some("Männer".to_string()));
             assert_eq!(declension.dative_plural, Some("Männern".to_string()));
@@ -2166,7 +2173,7 @@ pub mod german {
                 .expect("Failed to parse Frau declension");
 
             assert_eq!(declension.lemma, "Frau");
-            assert_eq!(declension.gender, GermanGender::Feminine);
+            assert_eq!(declension.gender, Some(GermanGender::Feminine));
             assert_eq!(declension.nominative_singular, Some("Frau".to_string()));
             assert_eq!(declension.nominative_plural, Some("Frauen".to_string()));
         }
@@ -2180,7 +2187,7 @@ pub mod german {
                 .expect("Failed to parse Kind declension");
 
             assert_eq!(declension.lemma, "Kind");
-            assert_eq!(declension.gender, GermanGender::Neuter);
+            assert_eq!(declension.gender, Some(GermanGender::Neuter));
             assert_eq!(declension.nominative_singular, Some("Kind".to_string()));
             assert_eq!(declension.nominative_plural, Some("Kinder".to_string()));
         }
@@ -2194,7 +2201,7 @@ pub mod german {
                 .expect("Failed to parse Hund declension");
 
             assert_eq!(declension.lemma, "Hund");
-            assert_eq!(declension.gender, GermanGender::Masculine);
+            assert_eq!(declension.gender, Some(GermanGender::Masculine));
             assert_eq!(declension.nominative_singular, Some("Hund".to_string()));
             assert_eq!(declension.nominative_plural, Some("Hunde".to_string()));
         }
@@ -2208,7 +2215,7 @@ pub mod german {
                 .expect("Failed to parse Kreativität declension");
 
             assert_eq!(declension.lemma, "Kreativität");
-            assert_eq!(declension.gender, GermanGender::Feminine);
+            assert_eq!(declension.gender, Some(GermanGender::Feminine));
             assert_eq!(
                 declension.nominative_singular,
                 Some("Kreativität".to_string())
@@ -2238,7 +2245,7 @@ pub mod german {
                 .expect("Failed to parse Meisterwerk declension");
 
             assert_eq!(declension.lemma, "Meisterwerk");
-            assert_eq!(declension.gender, GermanGender::Neuter);
+            assert_eq!(declension.gender, Some(GermanGender::Neuter));
             // No declension table - singular forms are None
             assert_eq!(declension.nominative_singular, None);
         }

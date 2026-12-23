@@ -800,6 +800,7 @@ morphology-masculine = masculin
 morphology-necessitative = nécessitatif
 morphology-neuter = neutre
 morphology-nominative = nominatif
+morphology-oblique = oblique
 morphology-optative = optatif
 morphology-participle = participe
 morphology-partitive = partitif

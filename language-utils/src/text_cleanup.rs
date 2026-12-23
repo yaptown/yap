@@ -182,8 +182,32 @@ fn levenshtein_distance(a: &str, b: &str) -> usize {
 pub fn cleanup_sentence(sentence: String, language: Language) -> String {
     match language {
         Language::French => cleanup_french_sentence(sentence),
+        Language::SpanishLatinAmerican | Language::SpanishPeninsular => {
+            restore_opening_mark(&sentence.split_whitespace().collect::<Vec<_>>().join(" "))
+        }
         _ => sentence.split_whitespace().collect::<Vec<_>>().join(" "),
     }
+}
+
+/// Give a Spanish question or exclamation the "¿" or "¡" that subtitles often
+/// drop. After a comma the mark may belong mid-sentence ("Oye, ¿qué haces?"),
+/// so those are left alone.
+fn restore_opening_mark(sentence: &str) -> String {
+    const QUOTES: &[char] = &['"', '“', '”', '«', '»', '„'];
+    let core = sentence.trim_end_matches(QUOTES);
+    let ending = &core[core.trim_end_matches(['?', '!']).len()..];
+    if ending.is_empty() || sentence.contains(['¿', '¡', ',']) {
+        return sentence.to_string();
+    }
+    let mark = if ending.contains('?') { '¿' } else { '¡' };
+    // "¿Cómo?" with the quotes outside, ¿"Cómo"? with them inside.
+    let opening_quotes = if core.len() < sentence.len() {
+        sentence.len() - sentence.trim_start_matches(QUOTES).len()
+    } else {
+        0
+    };
+    let (quotes, rest) = sentence.split_at(opening_quotes);
+    format!("{quotes}{mark}{rest}")
 }
 
 /// French punctuation boundaries: only !/? introduce missing whitespace.
@@ -229,6 +253,24 @@ pub fn cleanup_french_sentence(sentence: String) -> String {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn spanish_opening_marks_are_restored() {
+        for (input, expected) in [
+            ("Sigues fumando?", "¿Sigues fumando?"),
+            ("Mientes!", "¡Mientes!"),
+            ("\"Quién lo dice?\"", "\"¿Quién lo dice?\""),
+            ("\"Debería estar\"?", "¿\"Debería estar\"?"),
+            ("¿Estás despierto?", "¿Estás despierto?"),
+            ("Oye, qué haces?", "Oye, qué haces?"),
+            ("No lo sé.", "No lo sé."),
+        ] {
+            assert_eq!(
+                cleanup_sentence(input.into(), Language::SpanishPeninsular),
+                expected
+            );
+        }
+    }
 
     #[test]
     fn french_punctuation_spacing() {

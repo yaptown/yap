@@ -1,4 +1,4 @@
-use language_utils::features::{Morphology, VerbForm};
+use language_utils::features::{Case, Morphology, Polite, VerbForm};
 use language_utils::{GramFrequencyEntry, Heteronym, Language, PartOfSpeech};
 use std::collections::{BTreeMap, BTreeSet};
 use std::fs::File;
@@ -35,6 +35,12 @@ pub async fn create_morphology(
         );
     }
 
+    match language {
+        Language::Hindi => name_hindi_oblique(&mut morphology),
+        Language::Korean => mark_korean_politeness(&mut morphology),
+        _ => {}
+    }
+
     for (heteronym, readings) in custom_morphology(language)? {
         // Only words this course teaches have an entry to replace.
         morphology
@@ -43,6 +49,89 @@ pub async fn create_morphology(
     }
 
     Ok(morphology)
+}
+
+/// Hindi nouns, adjectives and participles have two forms, direct and oblique.
+/// Universal Dependencies files the second under accusative, which would tell
+/// a learner that लड़कों is an object form. Pronouns are the exception: इसे and
+/// इसको really are object forms.
+fn name_hindi_oblique(morphology: &mut BTreeMap<Heteronym<String>, Vec<Morphology>>) {
+    let object_endings = [
+        "को",
+        "न्हें",
+        "न्हे",
+        "मुझे",
+        "मुझें",
+        "तुझे",
+        "हमें",
+        "इसे",
+        "उसे",
+        "किसे",
+        "जिसे",
+    ];
+    for (heteronym, readings) in morphology {
+        if heteronym.pos == PartOfSpeech::Pron
+            && object_endings
+                .iter()
+                .any(|ending| heteronym.word.ends_with(ending))
+        {
+            continue;
+        }
+        for reading in readings {
+            if reading.case == Some(Case::Accusative) {
+                reading.case = Some(Case::Oblique);
+            }
+        }
+    }
+}
+
+/// The LLM often leaves out that a Korean predicate is polite, but its ending
+/// settles it: 요, 죠, 시오, 쇼 and ㅂ니다/ㅂ니까.
+fn mark_korean_politeness(morphology: &mut BTreeMap<Heteronym<String>, Vec<Morphology>>) {
+    for (heteronym, readings) in morphology {
+        if !matches!(
+            heteronym.pos,
+            PartOfSpeech::Verb | PartOfSpeech::Aux | PartOfSpeech::Adj
+        ) || !has_polite_ending(&heteronym.word)
+        {
+            continue;
+        }
+        for reading in readings {
+            if matches!(reading.politeness, None | Some(Polite::Informal)) {
+                reading.politeness = Some(Polite::Formal);
+            }
+        }
+    }
+}
+
+fn has_polite_ending(word: &str) -> bool {
+    // 갑니다, but not 아니다 or 가니까. A bare 니다 is the ending on its own.
+    let after_bieup = |stem: &str| {
+        stem.chars().last().is_none_or(|syllable| {
+            const FINAL_BIEUP: u32 = 17;
+            ('가'..='힣').contains(&syllable)
+                && (u32::from(syllable) - u32::from('가')) % 28 == FINAL_BIEUP
+        })
+    };
+    ["요", "죠", "시오", "쇼"]
+        .iter()
+        .any(|ending| word.ends_with(ending))
+        || ["니다", "니까"]
+            .iter()
+            .any(|ending| word.strip_suffix(ending).is_some_and(after_bieup))
+}
+
+#[cfg(test)]
+mod korean_tests {
+    #[test]
+    fn polite_endings() {
+        for polite in ["가요", "갑니다", "합니까", "그렇죠", "가십시오"] {
+            assert!(super::has_polite_ending(polite), "{polite}");
+        }
+        for plain in ["아니다", "가니까", "가", "간다"] {
+            assert!(!super::has_polite_ending(plain), "{plain}");
+        }
+    }
 }
 
 /// Hand-written readings that replace the generated ones, one
@@ -1989,11 +2078,11 @@ pub mod gold_morphology {
         ) -> BTreeMap<Heteronym<String>, Vec<Morphology>> {
             let mut morphology = BTreeMap::new();
 
-            let gender = match declension.gender {
+            let gender = declension.gender.map(|gender| match gender {
                 GermanGender::Masculine => Gender::Masculine,
                 GermanGender::Feminine => Gender::Feminine,
                 GermanGender::Neuter => Gender::Neuter,
-            };
+            });
 
             // Helper to add a morphology entry
             let mut add_morph = |word: &str, morph: Morphology| {
@@ -2013,7 +2102,7 @@ pub mod gold_morphology {
                 add_morph(
                     nom_sg,
                     Morphology {
-                        gender: Some(gender),
+                        gender,
                         number: Some(Number::Singular),
                         case: Some(Case::Nominative),
                         ..Default::default()
@@ -2025,7 +2114,7 @@ pub mod gold_morphology {
                 add_morph(
                     gen_sg,
                     Morphology {
-                        gender: Some(gender),
+                        gender,
                         number: Some(Number::Singular),
                         case: Some(Case::Genitive),
                         ..Default::default()
@@ -2037,7 +2126,7 @@ pub mod gold_morphology {
                 add_morph(
                     dat_sg,
                     Morphology {
-                        gender: Some(gender),
+                        gender,
                         number: Some(Number::Singular),
                         case: Some(Case::Dative),
                         ..Default::default()
@@ -2049,7 +2138,7 @@ pub mod gold_morphology {
                 add_morph(
                     acc_sg,
                     Morphology {
-                        gender: Some(gender),
+                        gender,
                         number: Some(Number::Singular),
                         case: Some(Case::Accusative),
                         ..Default::default()
@@ -2062,7 +2151,7 @@ pub mod gold_morphology {
                 add_morph(
                     nom_pl,
                     Morphology {
-                        gender: Some(gender),
+                        gender,
                         number: Some(Number::Plural),
                         case: Some(Case::Nominative),
                         ..Default::default()
@@ -2074,7 +2163,7 @@ pub mod gold_morphology {
                 add_morph(
                     gen_pl,
                     Morphology {
-                        gender: Some(gender),
+                        gender,
                         number: Some(Number::Plural),
                         case: Some(Case::Genitive),
                         ..Default::default()
@@ -2086,7 +2175,7 @@ pub mod gold_morphology {
                 add_morph(
                     dat_pl,
                     Morphology {
-                        gender: Some(gender),
+                        gender,
                         number: Some(Number::Plural),
                         case: Some(Case::Dative),
                         ..Default::default()
@@ -2098,7 +2187,7 @@ pub mod gold_morphology {
                 add_morph(
                     acc_pl,
                     Morphology {
-                        gender: Some(gender),
+                        gender,
                         number: Some(Number::Plural),
                         case: Some(Case::Accusative),
                         ..Default::default()

@@ -416,6 +416,18 @@ pub fn is_proper_sentence(text: &str, language: Language) -> bool {
             if last_char != '.' && last_char != '!' && last_char != '?' {
                 return false;
             }
+
+            // Subtitles often drop the opening mark. `cleanup_sentence` restores
+            // it where its place is certain; the rest would teach the mistake.
+            let text = language_utils::text_cleanup::cleanup_sentence(text.to_string(), language);
+            if matches!(
+                language,
+                Language::SpanishLatinAmerican | Language::SpanishPeninsular
+            ) && (text.contains('?') && !text.contains('¿')
+                || text.contains('!') && !text.contains('¡'))
+            {
+                return false;
+            }
         }
         Language::Russian => {
             // Russian sentences should not contain Latin letters

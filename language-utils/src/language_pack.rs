@@ -423,10 +423,28 @@ impl LanguagePack {
         Some(total)
     }
 
+    /// The gram a card stands for in this pack. Older packs taught the capital
+    /// of "¿Qué…" as a word of its own; those cards now mean "qué".
+    pub fn current_gram(&self, gram: &Gram<String>) -> Option<SpurGram> {
+        let taught = |gram: &Gram<String>| {
+            self.intern_gram(gram)
+                .filter(|&gram| !self.senses_of(gram).is_empty())
+        };
+        taught(gram).or_else(|| {
+            let mut lowercase = gram.clone();
+            let first = lowercase.0.iter_mut().find_map(|atom| match atom {
+                crate::Atom::Tok(word) => Some(word),
+                crate::Atom::Control(_) => None,
+            })?;
+            first.text = crate::lowercase_first_letter(&first.text).0;
+            taught(&lowercase)
+        })
+    }
+
     /// The requested vocabulary entry, falling back to the most frequent sense
     /// for untagged or stale identities. Foreign grams have no entry.
     pub fn resolve_entry(&self, entry: &TaggedGram<Gram<String>>) -> Option<TaggedGram<SpurGram>> {
-        let gram = self.intern_gram(&entry.gram)?;
+        let gram = self.current_gram(&entry.gram)?;
         let requested = TaggedGram {
             gram,
             sense: entry.sense,

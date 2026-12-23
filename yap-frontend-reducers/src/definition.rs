@@ -92,6 +92,7 @@ pub fn morphology_label(morphology: Vec<Morphology>) -> String {
         "subelative" => yap_i18n::tr!("morphology-subelative"),
         "perlative" => yap_i18n::tr!("morphology-perlative"),
         "temporal" => yap_i18n::tr!("morphology-temporal"),
+        "oblique" => yap_i18n::tr!("morphology-oblique"),
         " " => yap_i18n::tr!("common-word-separator"),
         ", " => yap_i18n::tr!("common-list-comma"),
         " / " => yap_i18n::tr!("common-alternative-separator"),

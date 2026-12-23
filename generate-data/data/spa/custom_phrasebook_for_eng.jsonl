@@ -1,1 +1,3 @@
 ["lo he",{"meaning":"I have … it"}]
+["ni ni", {"meaning": "neither … nor", "additional_notes": "Links two excluded alternatives, usually after a negative verb.", "target_language_example": "No tengo ni tiempo ni dinero.", "native_language_example": "I have neither time nor money."}]
+["no nunca", {"meaning": "never", "additional_notes": "The verb goes between the two words. “Nunca” can also go before the verb, without “no”: nunca llego tarde.", "target_language_example": "No llego nunca tarde.", "native_language_example": "I never arrive late."}]

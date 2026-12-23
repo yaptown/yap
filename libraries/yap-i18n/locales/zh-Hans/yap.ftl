@@ -756,6 +756,7 @@ morphology-masculine = 阳性
 morphology-necessitative = 必要式
 morphology-neuter = 中性
 morphology-nominative = 主格
+morphology-oblique = 间接格
 morphology-optative = 祈愿式
 morphology-participle = 分词
 morphology-partitive = 部分格

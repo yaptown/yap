@@ -197,6 +197,7 @@ impl TokenView for lexide::Token {
             D::Fixed => PieceDep::Fixed,
             D::Mark => PieceDep::Mark,
             D::Nummod => PieceDep::Nummod,
+            D::Nsubj | D::NsubjPass => PieceDep::Nsubj,
             D::Obj => PieceDep::Obj,
             _ => return None,
         })
@@ -216,6 +217,7 @@ impl TokenView for lexide::Token {
             PieceDep::Fixed => D::Fixed,
             PieceDep::Mark => D::Mark,
             PieceDep::Nummod => D::Nummod,
+            PieceDep::Nsubj => D::Nsubj,
             PieceDep::Obj => D::Obj,
         };
     }
@@ -241,6 +243,7 @@ pub enum PieceDep {
     Fixed,
     Mark,
     Nummod,
+    Nsubj,
     Obj,
 }
 
@@ -262,6 +265,7 @@ impl PieceDep {
             PieceDep::Fixed => "fixed",
             PieceDep::Mark => "mark",
             PieceDep::Nummod => "nummod",
+            PieceDep::Nsubj => "nsubj",
             PieceDep::Obj => "obj",
         }
     }
@@ -283,6 +287,7 @@ impl PieceDep {
             PieceDep::Fixed,
             PieceDep::Mark,
             PieceDep::Nummod,
+            PieceDep::Nsubj,
             PieceDep::Obj,
         ]
         .into_iter()
@@ -2421,13 +2426,22 @@ const FRENCH_ARTICLES: &[&str] = &["le", "la", "les", "l'", "un", "une"];
 pub fn fix_french<T: TokenView + Clone>(tokens: &mut [T]) -> Vec<String> {
     let mut notes = Vec::new();
     for token in tokens.iter_mut() {
-        if token.pos() != PartOfSpeechTag::Pron || token.dep_label() != Some(PieceDep::Det) {
+        if token.pos() != PartOfSpeechTag::Pron {
             continue;
         }
         let surface = token
             .text()
             .to_lowercase()
             .replace(['\u{2019}', '\u{02BC}'], "'");
+        // "T'es là ?" is a clipped "tu", not the "te" of "je t'aime".
+        if surface == "t'" && token.dep_label() == Some(PieceDep::Nsubj) && token.lemma() != "tu" {
+            token.set_lemma("tu".to_string());
+            notes.push(format!("subject {:?}: lemma -> tu", token.text()));
+            continue;
+        }
+        if token.dep_label() != Some(PieceDep::Det) {
+            continue;
+        }
         if !FRENCH_ARTICLES.contains(&surface.as_str()) {
             continue;
         }
@@ -2436,6 +2450,19 @@ pub fn fix_french<T: TokenView + Clone>(tokens: &mut [T]) -> Vec<String> {
             "article {:?} attached as det: PRON -> DET",
             token.text()
         ));
+    }
+    notes
+}
+
+/// Russian: "рад" has only short forms, so the "радый" the tagger derives for
+/// it is not a word.
+fn fix_russian<T: TokenView + Clone>(tokens: &mut [T]) -> Vec<String> {
+    let mut notes = Vec::new();
+    for token in tokens.iter_mut() {
+        if token.pos() == PartOfSpeechTag::Adj && token.lemma() == "радый" {
+            token.set_lemma("рад".to_string());
+            notes.push(format!("{:?}: lemma радый -> рад", token.text()));
+        }
     }
     notes
 }
@@ -2461,6 +2488,7 @@ pub fn correct_tokens<T: TokenView + Clone>(
         Language::Korean => fix_korean(tokens),
         Language::Thai => fix_thai(tokens),
         Language::French => fix_french(tokens),
+        Language::Russian => fix_russian(tokens),
         _ => Vec::new(),
     }
 }
@@ -2686,6 +2714,17 @@ mod tests {
         assert_eq!(toks[1].pos, tag_to_lexide_pos(Det));
         assert_eq!(notes.len(), 1, "only the article is in scope, not `tous`");
         // Idempotent: a second pass has nothing left to say.
+        assert!(fix_french(&mut toks).is_empty());
+    }
+
+    #[test]
+    fn french_subject_t_is_tu() {
+        use lexide::DependencyRelation as D;
+        // "T'es là, je t'aime."
+        let mut toks = vec![ltok("T'", Pron, D::Nsubj, 2), ltok("t'", Pron, D::Obj, 6)];
+        fix_french(&mut toks);
+        assert_eq!(toks[0].lemma.lemma, "tu");
+        assert_eq!(toks[1].lemma.lemma, "t'");
         assert!(fix_french(&mut toks).is_empty());
     }
 

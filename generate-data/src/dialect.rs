@@ -3,10 +3,12 @@
 //! Thus sibling builds reuse the same cached answer, including neutral answers.
 
 use std::collections::{BTreeSet, HashMap};
+use std::sync::LazyLock;
 
 use anyhow::Result;
 use language_utils::Language;
 use movie_subtitles::llm_segment::{batch_jobs, unusable_answer};
+use regex::Regex;
 use schemars::JsonSchema;
 use serde::{Deserialize, Serialize, de::DeserializeOwned};
 use tysm::chat_completions::{ChatClient, ChatMessage};
@@ -180,9 +182,46 @@ pub async fn judge<'a>(
     };
     match language.corpus_code() {
         "spa" => judge_with::<SpanishAnswer>(language, &sentences, &client).await,
-        "por" => judge_with::<PortugueseAnswer>(language, &sentences, &client).await,
+        "por" => {
+            let mut labels = judge_with::<PortugueseAnswer>(language, &sentences, &client).await?;
+            for (sentence, label) in &mut labels {
+                if has_brazilian_grammar(sentence) {
+                    *label = label.and(Dialect::Only(Language::PortugueseBrazilian));
+                }
+            }
+            Ok(labels)
+        }
         _ => anyhow::bail!("no dialect judge for {}", language.corpus_code()),
     }
+}
+
+/// Everyday Brazilian constructions the model lets through as neutral: "por
+/// que" asking why (European "porque"), "tenho certeza" without its article,
+/// a subject followed by its clitic ("Ele me disse"), and "qual é, …".
+fn has_brazilian_grammar(sentence: &str) -> bool {
+    static WHY: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(concat!(
+            r"(?i)(?:^\W*|[,:;] |\b(?:e|mas|então|me|sei|sabes?|sabem|saber|sabia|saiba|entend\w+|",
+            r"perceb\w+|pergunt\w+|expli\w+|diz\w*|disse) )por que (\w+)"
+        ))
+        .unwrap()
+    });
+    static OTHER: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(concat!(
+            r"(?i)\b(?:ter|tenh\w+|tens|t[eê]m|temos|tinha\w*|tive|teve|tendo) certeza\b",
+            r"|^\W*(?:eu|tu|el[ea]s?|nós|vocês?) (?:(?:me|te|se|lhes?|nos) |o [^q])",
+            r"|^\W*qual é[,!]"
+        ))
+        .unwrap()
+    });
+    // "Por que razão" asks "for what reason", which is fine in both.
+    let asks_why = WHY.captures(sentence).is_some_and(|found| {
+        !matches!(
+            found[1].to_lowercase().as_str(),
+            "razão" | "razões" | "motivo" | "motivos" | "meio" | "meios" | "caminho" | "lado"
+        )
+    });
+    asks_why || OTHER.is_match(sentence)
 }
 
 async fn judge_with<T: DeserializeOwned + JsonSchema + Into<Dialect>>(
@@ -231,6 +270,32 @@ async fn judge_with<T: DeserializeOwned + JsonSchema + Into<Dialect>>(
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn brazilian_grammar_is_recognised() {
+        for brazilian in [
+            "Por que estás atrasado?",
+            "Não sei por que ele veio.",
+            "Tenho certeza.",
+            "Eles o têm?",
+            "Ele me disse isso.",
+            "Qual é, Saoirse!",
+        ] {
+            assert!(has_brazilian_grammar(brazilian), "{brazilian}");
+        }
+        for either in [
+            "Por que razão vieste?",
+            "É a razão por que ela está atrasada.",
+            "Tenho a certeza.",
+            "Como podes ter tanta certeza?",
+            "Ele disse-me isso.",
+            "Vocês os dois, venham cá.",
+            "Ele o quê?",
+            "Qual é o teu nome?",
+        ] {
+            assert!(!has_brazilian_grammar(either), "{either}");
+        }
+    }
 
     #[test]
     fn sibling_requests_are_identical() {

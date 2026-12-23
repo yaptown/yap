@@ -770,6 +770,7 @@ morphology-masculine = masculine
 morphology-necessitative = necessitative
 morphology-neuter = neuter
 morphology-nominative = nominative
+morphology-oblique = oblique
 morphology-optative = optative
 morphology-participle = participle
 morphology-partitive = partitive

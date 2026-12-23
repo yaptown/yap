@@ -1732,13 +1732,10 @@ impl weapon::AppState for Deck {
                             })
                             .collect(),
                     };
-                    // Lowercase the first letter to match encoded grams
-                    if let Some((first_literal, _)) = statuses.first_mut() {
-                        language_utils::normalize_word_capitalization_for_gram_matching(
-                            &mut first_literal.word,
-                            context.course.target_language,
-                        );
-                    }
+                    language_utils::remove_sentence_capital(
+                        statuses.iter_mut().map(|(literal, _)| &mut literal.word),
+                        context.course.target_language,
+                    );
                     // Intern all texts, skipping any not found
                     statuses
                         .into_iter()
@@ -2020,13 +2017,10 @@ impl weapon::AppState for Deck {
                         })
                         .collect();
 
-                    // Lowercase the first letter to match encoded grams
-                    if let Some((first_literal, _)) = grades.first_mut() {
-                        language_utils::normalize_word_capitalization_for_gram_matching(
-                            &mut first_literal.word,
-                            context.course.target_language,
-                        );
-                    }
+                    language_utils::remove_sentence_capital(
+                        grades.iter_mut().map(|(literal, _)| &mut literal.word),
+                        context.course.target_language,
+                    );
 
                     // Intern all texts and filter to only graded parts
                     grades

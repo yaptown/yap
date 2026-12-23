@@ -106,7 +106,7 @@ impl CardIndicator<Gram<String>, String> {
                 CardIndicator::WrittenGram { gram }
             }
             CardIndicator::ListeningGram { gram } => {
-                let gram = pack.intern_gram(gram)?;
+                let gram = pack.current_gram(gram).or_else(|| pack.intern_gram(gram))?;
                 CardIndicator::ListeningGram { gram }
             }
             CardIndicator::LetterPronunciation { pattern, position } => {

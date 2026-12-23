@@ -723,6 +723,13 @@ mod sense_tests {
             [2, 1]
         );
         assert!(pack.resolve_entry(&request("foreign", 1)).is_none());
+        // A card from when sentence-initial capitals were words of their own.
+        let mut capitalized = request("bank", 1);
+        let Atom::Tok(word) = &mut capitalized.gram.0[0] else {
+            unreachable!()
+        };
+        word.text = "Bank".into();
+        assert_eq!(pack.resolve_entry(&capitalized), Some(exact));
     }
 
     #[test]

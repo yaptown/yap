@@ -1,7 +1,7 @@
 # Whitespace Prediction Diagnostics
 
-Total predictions: 4409043
-Total errors: 5609
+Total predictions: 4403351
+Total errors: 5597
 Accuracy: 99.87%
 
 ## Error Patterns (sorted by frequency)
@@ -22,7 +22,7 @@ Accuracy: 99.87%
   - "A decir verdad, tengo vértigo." "¡Eres un cobarde!"
   - "A ella le gusta la música." "A mí también."
 
-### "," + """ (217 occurrences)
+### "," + """ (215 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
@@ -46,7 +46,7 @@ Accuracy: 99.87%
   - «Amanda está embarazada.» «¿Va a ser niño o niña?»
   - «Es un problema.» «No es ningún problema.»
 
-### "es" + """ (94 occurrences)
+### "es" + """ (93 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
@@ -84,7 +84,7 @@ Accuracy: 99.87%
 - Examples:
   - "Escopeta" rima con "morisqueta".
   - "Pyar hota hai" y Paro, se escriben con "p".
-  - A qué te refieres con "felicidad"?
+  - Abrimos con "Sweet Caroline", ¿de acuerdo?
 
 ### "un" + """ (73 occurrences)
 - Predicted: None
@@ -166,13 +166,13 @@ Accuracy: 99.87%
   - Aquí está la "medicina especial".
   - Charlie, ¿qué es la "pintura de guerra"?
 
-### "en" + """ (43 occurrences)
+### "en" + """ (42 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Acaso no lo ha leído en "la Semana"?
   - Acompáñennos en "Mientras usted duerme".
   - Aparentemente, no está muy contento aquí, en "Shangri-La".
+  - Búscala en "McDonald's".
 
 ### "que" + """ (39 occurrences)
 - Predicted: None
@@ -228,7 +228,7 @@ Accuracy: 99.87%
 - Examples:
   - "El trío de la lucha contra el crimen violento" o "Sonrisas de los imparables."
   - "Midwest Living" o "Country".
-  - "Polca Yamahoozie" o "Bésame Polca"?
+  - Contesta con "sí" o con "no".
 
 ### "hacer" + "te" (31 occurrences)
 - Predicted: Space
@@ -340,7 +340,7 @@ Accuracy: 99.87%
 - Examples:
   - "El trío de la lucha contra el crimen violento" o "Sonrisas de los imparables."
   - "Midwest Living" o "Country".
-  - "Polca Yamahoozie" o "Bésame Polca"?
+  - Decir "siempre" o "nunca" desinfla las afirmaciones.
 
 ### "una" + """ (24 occurrences)
 - Predicted: None
@@ -530,9 +530,9 @@ Accuracy: 99.87%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Y "Mamá Rosa"?
   - Y "Negrita" en algo juvenil, más juguetón.
   - Y "buma".
+  - Y "gracias a Dios", como se suele decir.
 
 ### "decía" + """ (11 occurrences)
 - Predicted: None
@@ -691,8 +691,8 @@ Accuracy: 99.87%
 - Actual: Space
 - Examples:
   - Entonces, ¿de qué "tipo" parezco?
-  - Por qué "mi"?
   - ¡Ah qué "Torito"!
+  - ¿Por qué "difícilmente"?
 
 ### "su" + """ (9 occurrences)
 - Predicted: None
@@ -731,8 +731,8 @@ Accuracy: 99.87%
 - Actual: Space
 - Examples:
   - Dijo "Pa".
-  - Dijo "culata"?
   - Dijo "mamá".
+  - ¿Dijo "Ah", "Oh", o fue simplemente un gemido?
 
 ### "Un" + """ (8 occurrences)
 - Predicted: None
@@ -740,7 +740,7 @@ Accuracy: 99.87%
 - Examples:
   - Un "arma-pedos".
   - Un "calavera", carajo.
-  - Un "edificio fantasma"?
+  - Un "heil" pequeñito.
 
 ### "digo" + """ (8 occurrences)
 - Predicted: None
@@ -914,9 +914,9 @@ Accuracy: 99.87%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Deberíamos llamarnos las "cigüeñas"?
   - Eres un miembro de las "Dagas Voladoras".
   - No a todos los ingleses les gustan las "fish and chips".
+  - No tengo mucha mano para las "mates".
 
 ### "llamar" + """ (7 occurrences)
 - Predicted: None
@@ -986,9 +986,9 @@ Accuracy: 99.87%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Cómo "tomizado"?
   - ¿Cómo "Jacú" se hizo rico?
   - ¿Cómo "Terry-Torio"?
+  - ¿Cómo "a quién"?
 
 ### "Di" + """ (6 occurrences)
 - Predicted: None
@@ -1210,9 +1210,9 @@ Accuracy: 99.87%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - A quién llamas "abuelo"?
   - Haz lo que llamas "lo del trapo mojado".
   - Le llamas "Willy" y de repente es una persona que tiene mamá.
+  - ¿A eso le llamas "castigo"?
 
 ### "llame" + """ (5 occurrences)
 - Predicted: None
@@ -1595,8 +1595,8 @@ Accuracy: 99.87%
 - Actual: Space
 - Examples:
   - Al "Grand Hotel".
-  - Al "teaaatro"?
   - ¿Al "pantión"?
+  - ¿Al "teaaatro"?
 
 ### "Amanda" + "»" (3 occurrences)
 - Predicted: Space
@@ -2152,8 +2152,8 @@ Accuracy: 99.87%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - A "La dama y el vagabundo"?
   - A "Smokey Pete's".
+  - ¿A "La dama y el vagabundo"?
 
 ### "Agatha" + "—" (2 occurrences)
 - Predicted: Space
@@ -2782,8 +2782,8 @@ Accuracy: 99.87%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Cómo que se "suponía"?
   - Llore hasta que se "desogue".
+  - ¿Cómo que se "suponía"?
 
 ### "señora" + "»" (2 occurrences)
 - Predicted: Space
@@ -3097,7 +3097,7 @@ Accuracy: 99.87%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - "Señor" Collignon?
+  - ¿"Señor" Collignon?
 
 ### """ + "Eddie" (1 occurrences)
 - Predicted: None
@@ -3128,12 +3128,6 @@ Accuracy: 99.87%
 - Actual: Space
 - Examples:
   - "El trabajo te hace libre" Howard W.
-
-### """ + "Jacquart" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Jacques-Henri, cuánto tiempo has tenido el nombre de" Jacquart?"
 
 ### """ + "Munna" (1 occurrences)
 - Predicted: None
@@ -4051,7 +4045,7 @@ Accuracy: 99.87%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Yo-yo-yo te estaba mirando en-- en Free-Vee!
+  - ¡Yo-yo-yo te estaba mirando en-- en Free-Vee!
 
 ### "-" + "estaba" (1 occurrences)
 - Predicted: None
@@ -4917,18 +4911,6 @@ Accuracy: 99.87%
 - Examples:
   - ¡¡Gritemos "vivan los novios", y tiremos arroz, ya está!!
 
-### "Gwangju" + "?" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Ciudadanos de Gwangju, ciudadanos de Gwangju ?
-
-### "Han" + "?" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Bajo el tercer puente del río Han ?
-
 ### "Hay" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -5689,7 +5671,7 @@ Accuracy: 99.87%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Ve "Durand"?
+  - ¿Ve "Durand"?
 
 ### "Ven" + "." (1 occurrences)
 - Predicted: None
@@ -5941,7 +5923,7 @@ Accuracy: 99.87%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Nunca olvidaré ese anhelo ?
+  - ¿Nunca olvidaré ese anhelo ?
 
 ### "antemano" + "—" (1 occurrences)
 - Predicted: Space
@@ -6031,7 +6013,7 @@ Accuracy: 99.87%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Qué crueldad que el tiempo me la haya arrebatado ?
+  - ¿Qué crueldad que el tiempo me la haya arrebatado ?
 
 ### "arriba" + "'" (1 occurrences)
 - Predicted: Space
@@ -6487,7 +6469,7 @@ Accuracy: 99.87%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Cuantas tazas de café consumiste ?
+  - ¿Cuantas tazas de café consumiste ?
 
 ### "contenido" + "»" (1 occurrences)
 - Predicted: Space
@@ -6529,7 +6511,7 @@ Accuracy: 99.87%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Sus ojos resplandecientes aún brillan en mi corazón ?
+  - ¿Sus ojos resplandecientes aún brillan en mi corazón ?
 
 ### "coronavirus" + """ (1 occurrences)
 - Predicted: None
@@ -6963,12 +6945,6 @@ Accuracy: 99.87%
 - Examples:
   - Cada día .
 
-### "día" + "?" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - A veces, cuando me siento solo, recuerdo aquel día ?
-
 ### "dígale" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -7345,13 +7321,13 @@ Accuracy: 99.87%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - El agua del río fluye ?
+  - ¿El agua del río fluye ?
 
 ### "fluyendo" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Sigue fluyendo ?
+  - ¿Sigue fluyendo ?
 
 ### "for" + "»" (1 occurrences)
 - Predicted: Space
@@ -7417,7 +7393,7 @@ Accuracy: 99.87%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - La gente "joven"?
+  - ¿La gente "joven"?
 
 ### "gente" + "?" (1 occurrences)
 - Predicted: None
@@ -7675,7 +7651,7 @@ Accuracy: 99.87%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Cómo se dice en inglés "marganets"?
+  - ¿Cómo se dice en inglés "marganets"?
 
 ### "insultando" + "¡" (1 occurrences)
 - Predicted: Space
@@ -7723,13 +7699,13 @@ Accuracy: 99.87%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - E hicimos un solemne juramento ?
+  - ¿E hicimos un solemne juramento ?
 
 ### "justicia" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Luchamos por la justicia ?
+  - ¿Luchamos por la justicia ?
 
 ### "la" + ""Pensione Fiorini" (1 occurrences)
 - Predicted: None
@@ -8185,7 +8161,7 @@ Accuracy: 99.87%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Su corto cabello era como una brizna de hierba recién mojada ?
+  - ¿Su corto cabello era como una brizna de hierba recién mojada ?
 
 ### "momento" + """ (1 occurrences)
 - Predicted: None
@@ -9061,7 +9037,7 @@ Accuracy: 99.87%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Preferimos morir de pie que vivir de rodillas ?
+  - ¿Preferimos morir de pie que vivir de rodillas ?
 
 ### "rojo" + """ (1 occurrences)
 - Predicted: None
@@ -9080,6 +9056,12 @@ Accuracy: 99.87%
 - Actual: None
 - Examples:
   - «Así que remonté el cauce seco del río».
+
+### "río Han" + "?" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - ¿Bajo el tercer puente del río Han ?
 
 ### "sabio" + """ (1 occurrences)
 - Predicted: None
@@ -9309,12 +9291,6 @@ Accuracy: 99.87%
 - Examples:
   - «¿Eres un estudiante japonés?» «Sí, lo soy».
 
-### "soñar" + "?" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - A veces, cuando la echo de menos, comienzo a soñar ?
-
 ### "su" + ""Coloso" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -9399,17 +9375,11 @@ Accuracy: 99.87%
 - Examples:
   - ¿Es un taxi "taxi", o un taxi simpático?
 
-### "te" + """" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - ¡Cómo que te ""enviaron""?
-
 ### "templo" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - El templo "Orquidea"?
+  - ¿El templo "Orquidea"?
 
 ### "tenemos" + """ (1 occurrences)
 - Predicted: None
@@ -9559,7 +9529,7 @@ Accuracy: 99.87%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Por la mañana tomaríamos el primer tren ?
+  - ¿Por la mañana tomaríamos el primer tren ?
 
 ### "tumbos" + "»" (1 occurrences)
 - Predicted: Space
@@ -9673,7 +9643,7 @@ Accuracy: 99.87%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Ayer te volví a ver ?
+  - ¿Ayer te volví a ver ?
 
 ### "verbal" + "—" (1 occurrences)
 - Predicted: Space
@@ -9740,12 +9710,6 @@ Accuracy: 99.87%
 - Actual: None
 - Examples:
   - Le dijimos: 'Así es la vida'.
-
-### "viento" + "?" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Como un pájaro, como el viento ?
 
 ### "vimos" + """ (1 occurrences)
 - Predicted: None
@@ -9872,12 +9836,6 @@ Accuracy: 99.87%
 - Actual: Space
 - Examples:
   - ¿ Esto es un sueño?
-
-### "¿" + "Literatura" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - ¿ Literatura!
 
 ### "¿" + "Ocurre" (1 occurrences)
 - Predicted: None
@@ -10035,12 +9993,6 @@ Accuracy: 99.87%
 - Examples:
   - ¿Un último "que se jodan"?
 
-### "únanse" + "?" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Ciudadanos de Gwangju, únanse ?
-
 ### "‑" + "sensible" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -10195,13 +10147,13 @@ Accuracy: 99.87%
 - Predicted: Space
 - Actual: None
 - Examples:
-  - ”Espera”?
+  - ¿”Espera”?
 
 ### "”" + "Practicar" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - ”Practicar”?
+  - ¿”Practicar”?
 
 ### "”" + "Somos" (1 occurrences)
 - Predicted: Space

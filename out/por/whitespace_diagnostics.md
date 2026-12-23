@@ -1,12 +1,12 @@
 # Whitespace Prediction Diagnostics
 
-Total predictions: 2492707
-Total errors: 3069
+Total predictions: 2465569
+Total errors: 3041
 Accuracy: 99.88%
 
 ## Error Patterns (sorted by frequency)
 
-### """ + """ (281 occurrences)
+### """ + """ (273 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
@@ -22,7 +22,7 @@ Accuracy: 99.88%
   - "Em desespero de causa, mandou-me o irmão gémeo, "Artur de Montfort.
   - "Excelentíssima Senhora, "perdoe-me a audácia de lhe mandar esta carta.
 
-### "de" + """ (107 occurrences)
+### "de" + """ (102 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
@@ -30,7 +30,7 @@ Accuracy: 99.88%
   - "Pédia" de "enciclopédia", "wiki" relembrando o espírito explorador dos Vikings.
   - "Quioto" é um anagrama de "Tóquio".
 
-### "o" + """ (82 occurrences)
+### "o" + """ (81 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
@@ -70,14 +70,6 @@ Accuracy: 99.88%
   - "Bomba" em chinês.
   - "Esposas" significa "esposas" e "algemas" em espanhol.
 
-### "disse" + """ (44 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Acho que ela disse "feder".
-  - Dan, descobriu o cinzel, e disse "Se as pedras falassem".
-  - E agora eu disse "merda".
-
 ### "com" + """ (42 occurrences)
 - Predicted: None
 - Actual: Space
@@ -85,6 +77,14 @@ Accuracy: 99.88%
   - "Felizarda" rima com "espingarda".
   - "Mentes Perigosas" com "The OC"?
   - Até lá, fiquem com "Roobaroo".
+
+### "disse" + """ (42 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Acho que ela disse "feder".
+  - Dan, descobriu o cinzel, e disse "Se as pedras falassem".
+  - E agora eu disse "merda".
 
 ### "dizer" + """ (41 occurrences)
 - Predicted: None
@@ -110,7 +110,7 @@ Accuracy: 99.88%
   - Agora, somos a "Joy Division."
   - Ao chegar a "Kuzmich", chorava e a "ouço rumores" já não se ouvia com o pranto.
 
-### "do" + """ (30 occurrences)
+### "do" + """ (29 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
@@ -142,7 +142,7 @@ Accuracy: 99.88%
   - Acho que "ladrão" é mais preciso.
   - Acho que "muito" é um exagero.
 
-### "diz" + """ (26 occurrences)
+### "diz" + """ (25 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
@@ -158,14 +158,6 @@ Accuracy: 99.88%
   - Terei aprendido mais uma língua estrangeira.
   - Terei aprendido mais uma.
 
-### "se" + """ (24 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - A Coreia do Sul chama-se "Hanguk" em coreano.
-  - A Espanha chama-se "Espainia" em basco.
-  - A Noruega chama-se "Norge" em norueguês.
-
 ### "," + "«" (23 occurrences)
 - Predicted: None
 - Actual: Space
@@ -173,6 +165,14 @@ Accuracy: 99.88%
   - A trote, «Sultão»!
   - Amanda, querida», respondeu Keith, «um ladrão teria atacado na rua.
   - Amanda», disse Jerry, «atirou-se do topo do mastro grande.
+
+### "se" + """ (23 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - A Coreia do Sul chama-se "Hanguk" em coreano.
+  - A Espanha chama-se "Espainia" em basco.
+  - A Noruega chama-se "Norge" em norueguês.
 
 ### "significa" + """ (22 occurrences)
 - Predicted: None
@@ -238,14 +238,6 @@ Accuracy: 99.88%
   - É "Deus" ou "deus"?
   - É "Ngaati".
 
-### "uma" + """ (14 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - E hoje em dia nos pedem para desenvolver uma "nova consciência".
-  - Ela era uma "Band-Aid".
-  - Ela era uma "Rainha Negra" muito famosa.
-
 ### "chamado" + """ (13 occurrences)
 - Predicted: None
 - Actual: Space
@@ -261,6 +253,14 @@ Accuracy: 99.88%
   - Como todos os "Outros", teve que escolher entre Luz e Escuridão.
   - Deixarei isso para os "humanos."
   - Desculpe, os "bagaginhas"?
+
+### "uma" + """ (13 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - E hoje em dia nos pedem para desenvolver uma "nova consciência".
+  - Ela era uma "Band-Aid".
+  - Ela era uma "Rainha Negra" muito famosa.
 
 ### "ao" + """ (12 occurrences)
 - Predicted: None
@@ -726,14 +726,6 @@ Accuracy: 99.88%
   - I can't have pets.
   - My knees can't endure it.
 
-### "chama" + """ (4 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - A primeira delas é que o projeto agora se chama "Aquarius".
-  - Esse sistema chama "soundtrack".
-  - Padre, chama "Padinho Ciço"!
-
 ### "chamamos" + """ (4 occurrences)
 - Predicted: None
 - Actual: Space
@@ -942,6 +934,14 @@ Accuracy: 99.88%
   - «Cem, capitã», concluiu Henrison.
   - «És capitã», disse Clorinda.
 
+### "chama" + """ (3 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - A primeira delas é que o projeto agora se chama "Aquarius".
+  - Esse sistema chama "soundtrack".
+  - Padre, chama "Padinho Ciço"!
+
 ### "disser" + """ (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1089,13 +1089,6 @@ Accuracy: 99.88%
 - Examples:
   - As pessoas "vestem" a própria história de vida no rosto.
   - Quero "congelar" a imagem do prédio todo.
-
-### """ + "agora" (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "Shoeses" agora devem ter salto alto com bico fino.
-  - Por que do "meu Senhor" agora?
 
 ### """ + "ano" (2 occurrences)
 - Predicted: None
@@ -1293,13 +1286,6 @@ Accuracy: 99.88%
   - Jeff "Babey".
   - Vocais de Jeff "Bebay".
 
-### "Joe" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Menos Joe "Descalço".
-  - Por que era chamado de Joe "Descalço"?
-
 ### "Kat" + "»" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -1454,13 +1440,6 @@ Accuracy: 99.88%
   - Assim, são chamados "Os seis viajantes" pelos pescadores.
   - É um dos chamados "supertoscanos".
 
-### "chamam" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Eu sei por que te chamam "a Bovarinha".
-  - Falava eu do descaminho do mundo, daquilo a que chamam "progresso".
-
 ### "chamar" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1586,13 +1565,6 @@ Accuracy: 99.88%
 - Examples:
   - Não era "nada".
   - O jornal era "Pif o cão" e não o "Gato Hércules".
-
-### "escrever" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Eu disse para escrever "Estação".
-  - Por que era tão difícil escrever "espada"?
 
 ### "essa" + """ (2 occurrences)
 - Predicted: None
@@ -2012,6 +1984,12 @@ Accuracy: 99.88%
 - Examples:
   - Claro, mas não farão nada até que algo "dramático" aconteça.
 
+### """ + "agora" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - "Shoeses" agora devem ter salto alto com bico fino.
+
 ### """ + "aguda" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2059,12 +2037,6 @@ Accuracy: 99.88%
 - Actual: Space
 - Examples:
   - Esse "Kevo" aí era filho seu?
-
-### """ + "basta" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Não tenho certeza se "implícito" basta para o dia do casamento.
 
 ### """ + "cedida" (1 occurrences)
 - Predicted: None
@@ -3206,6 +3178,12 @@ Accuracy: 99.88%
 - Examples:
   - «Jim», disse eu, «como está a correr a limpeza do canal de descarga?»
 
+### "Joe" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Menos Joe "Descalço".
+
 ### "Jules Verne" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -4118,6 +4096,12 @@ Accuracy: 99.88%
 - Examples:
   - «Conheço o homem certo», respondeu.
 
+### "chamam" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Falava eu do descaminho do mundo, daquilo a que chamam "progresso".
+
 ### "chame" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -4688,6 +4672,12 @@ Accuracy: 99.88%
 - Examples:
   - Eu vou colocar uma placa esclito "Vetelinálio".
 
+### "escrever" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Eu disse para escrever "Estação".
+
 ### "escrita" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -4933,12 +4923,6 @@ Accuracy: 99.88%
 - Actual: Space
 - Examples:
   - Esse feriado está muito sem graça - deveríamos ter voltado para casa.
-
-### "gritam" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Por que vocês não gritam "beija"?
 
 ### "gritam" + "." (1 occurrences)
 - Predicted: None
@@ -5689,12 +5673,6 @@ Accuracy: 99.88%
 - Actual: Space
 - Examples:
   - É como responder "eu respiro" à pergunta "qual o seu trabalho?"
-
-### "perguntar" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Valerka, por que não se deve perguntar "aonde vai"?
 
 ### "perguntar" + "»" (1 occurrences)
 - Predicted: Space

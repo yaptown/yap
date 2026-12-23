@@ -65,7 +65,7 @@ use han_script_tables::{SIMPLIFIED_ONLY, TRADITIONAL_ONLY};
 pub mod clip_content_ratings;
 pub mod features;
 pub mod word_prefix;
-pub use word_prefix::{compute_word_prefix, prefixed_text};
+pub use word_prefix::{compute_word_prefix, front_literals, prefixed_text};
 pub mod indexmap;
 pub mod language_pack;
 pub mod sentence_codec;
@@ -5454,6 +5454,7 @@ pub fn capitalize_first_letter(s: &str) -> String {
 ///   ("oK") distinct from the mid-sentence form. Two letters, not one, so
 ///   that elided clitics ("L'", "J'", "C'" — one uppercase letter plus an
 ///   apostrophe) still normalize to their lowercase grams.
+/// - Abbreviations ("Sr.", "Dr."): "M." (monsieur) is not "m.".
 pub fn first_letter_always_capitalized<S: AsRef<str>>(word: &Word<S>, language: Language) -> bool {
     // English "I" is always capitalized
     if language == Language::English && word.text.as_ref() == "I" {
@@ -5465,6 +5466,9 @@ pub fn first_letter_always_capitalized<S: AsRef<str>>(word: &Word<S>, language: 
     {
         return true;
     }
+    if text.len() > 1 && text.ends_with('.') {
+        return true;
+    }
     match &word.word_type {
         WordType::Other(other) => matches!(other.other_tag, OtherWordType::Propn),
         WordType::Heteronym(h) => language == Language::German && h.pos == PartOfSpeech::Noun,
@@ -5474,7 +5478,7 @@ pub fn first_letter_always_capitalized<S: AsRef<str>>(word: &Word<S>, language: 
 /// Lowercase the first letter of a word to match encoded gram form,
 /// but only if the word's capitalization isn't intrinsic (e.g. proper nouns,
 /// German nouns). Returns whether a change was made.
-pub fn normalize_word_capitalization_for_gram_matching(
+fn normalize_word_capitalization_for_gram_matching(
     word: &mut Word<String>,
     language: Language,
 ) -> bool {
@@ -5658,6 +5662,24 @@ pub fn sentence_chunks(tokens: &[(&str, Whitespace)], language: Language) -> Vec
     chunks
 }
 
+/// The first token this holds for carries the sentence's capital letter:
+/// "¿Qué…" opens with punctuation, and its capital is on "Qué".
+fn takes_sentence_capital<S: AsRef<str>>(word: &Word<S>) -> bool {
+    word.text.as_ref().contains(char::is_alphanumeric)
+}
+
+/// Take the sentence's capital letter off the word carrying it, so the words of
+/// a displayed sentence match its encoded grams. Returns whether there was one.
+pub fn remove_sentence_capital<'a>(
+    words: impl IntoIterator<Item = &'a mut Word<String>>,
+    language: Language,
+) -> bool {
+    words
+        .into_iter()
+        .find(|word| takes_sentence_capital(word))
+        .is_some_and(|word| normalize_word_capitalization_for_gram_matching(word, language))
+}
+
 /// Convert a sequence of Literals into a sequence of Atoms.
 ///
 /// This is the forward conversion that removes explicit whitespace and
@@ -5670,16 +5692,11 @@ pub fn literals_to_atoms(
         return (Vec::new(), false);
     }
 
+    let mut words: Vec<_> = literals.iter().map(|l| l.word.clone()).collect();
+    let capitalize_first = remove_sentence_capital(&mut words, language);
+
     let mut atoms = Vec::new();
-    let mut capitalize_first = false;
-
-    for (i, literal) in literals.iter().enumerate() {
-        let mut word = literal.word.clone();
-
-        if i == 0 && normalize_word_capitalization_for_gram_matching(&mut word, language) {
-            capitalize_first = true;
-        }
-
+    for (i, (literal, word)) in literals.iter().zip(words).enumerate() {
         // Emit the word token
         atoms.push(Atom::Tok(word.clone()));
 
@@ -5710,7 +5727,7 @@ pub fn render_words<S: AsRef<str> + From<String>>(
             let Atom::Tok(mut word) = atom else {
                 continue;
             };
-            if capitalize_first {
+            if capitalize_first && takes_sentence_capital(&word) {
                 word.text = capitalize_first_letter(word.text.as_ref()).into();
                 capitalize_first = false;
             }
@@ -5838,7 +5855,7 @@ mod capitalization_tests {
 
     #[test]
     fn all_caps_tokens_keep_their_capitalization() {
-        for caps in ["OK", "DVD", "ADN", "L.A."] {
+        for caps in ["OK", "DVD", "ADN", "L.A.", "M.", "Sr."] {
             assert!(
                 first_letter_always_capitalized(&word(caps, PartOfSpeech::Intj), Language::French),
                 "{caps} should keep its capitalization"
