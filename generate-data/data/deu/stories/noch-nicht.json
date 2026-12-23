@@ -1,0 +1,373 @@
+{
+  "language": "deu",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "Noch nicht!",
+  "title_english": "Not Yet!",
+  "genre": "family",
+  "names": [
+    "Theo"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Sohn"
+      ],
+      "english": "son"
+    },
+    {
+      "forms": [
+        "schlafen",
+        "schläft",
+        "schlafe",
+        "schläfst"
+      ],
+      "english": "to sleep"
+    },
+    {
+      "forms": [
+        "Wasser"
+      ],
+      "english": "water"
+    },
+    {
+      "forms": [
+        "Monster"
+      ],
+      "english": "monster"
+    },
+    {
+      "forms": [
+        "Bett"
+      ],
+      "english": "bed"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Theo ist mein Sohn. Ich möchte, dass er jetzt schläft.",
+        "„Noch nicht! Ich will noch Wasser, bitte!“"
+      ],
+      "english": [
+        "Theo is my son. I'd like him to go to sleep now.",
+        "“Not yet! I want some more water, please!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that here is some water for him.",
+          "answers": [
+            "Hier ist Wasser für dich.",
+            "Hier, das Wasser ist für dich."
+          ],
+          "to": "water"
+        },
+        {
+          "english": "Tell him no, he's going to sleep now.",
+          "answers": [
+            "Nein, du schläfst jetzt.",
+            "Nein, jetzt schläfst du."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "text": [
+        "Theo hat jetzt sein Wasser. Aber er schläft nicht.",
+        "„Was ist denn noch?“",
+        "„Ich kann nicht schlafen. Hier ist ein Monster!“"
+      ],
+      "english": [
+        "Theo has his water now. But he isn't sleeping.",
+        "“What is it now?”",
+        "“I can't sleep. There's a monster here!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that there are no monsters here.",
+          "answers": [
+            "Hier gibt es keine Monster.",
+            "Es gibt hier keine Monster."
+          ],
+          "to": "none"
+        },
+        {
+          "english": "Ask him where the monster is.",
+          "answers": [
+            "Wo ist das Monster?",
+            "Wo ist das Monster denn?"
+          ],
+          "to": "where"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "„Aber ich kann nicht schlafen!“",
+        "„Warum denn nicht?“",
+        "„Hier ist ein Monster!“"
+      ],
+      "english": [
+        "“But I can't sleep!”",
+        "“Why not?”",
+        "“There's a monster here!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that there are no monsters here.",
+          "answers": [
+            "Hier gibt es keine Monster.",
+            "Es gibt hier keine Monster."
+          ],
+          "to": "none"
+        },
+        {
+          "english": "Ask him where the monster is.",
+          "answers": [
+            "Wo ist das Monster?",
+            "Wo ist das Monster denn?"
+          ],
+          "to": "where"
+        }
+      ]
+    },
+    {
+      "id": "none",
+      "text": [
+        "„Doch! Ich habe es gesehen!“",
+        "„Jetzt ist es nicht da, Theo.“",
+        "„Jetzt nicht. Aber es ist immer da, wenn ich schlafe!“"
+      ],
+      "english": [
+        "“Yes, there are! I saw it!”",
+        "“It isn't there now, Theo.”",
+        "“Not now. But it's always there when I'm asleep!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're here.",
+          "answers": [
+            "Ich bin hier.",
+            "Ich bin da.",
+            "Ich bin doch hier."
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Tell him that you have to sleep too.",
+          "answers": [
+            "Ich muss auch schlafen."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "„Da ist es! Das Monster kann auch nicht schlafen.“",
+        "„Warum nicht?“",
+        "„Es hat kein Wasser.“"
+      ],
+      "english": [
+        "“There it is! The monster can't sleep either.”",
+        "“Why not?”",
+        "“It doesn't have any water.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that here is some water for the monster.",
+          "answers": [
+            "Hier ist Wasser für das Monster.",
+            "Hier, das Wasser ist für das Monster."
+          ],
+          "to": "mwater"
+        },
+        {
+          "english": "Tell him that there's nothing there.",
+          "answers": [
+            "Da ist nichts.",
+            "Da ist doch nichts."
+          ],
+          "to": "gone"
+        }
+      ]
+    },
+    {
+      "id": "mwater",
+      "text": [
+        "Jetzt hat das Monster Wasser.",
+        "„Und? Schläft das Monster jetzt?“",
+        "„Ja. Und ich schlafe jetzt auch.“",
+        "Theo schläft wirklich. Und das Wasser? Das ist jetzt für mich."
+      ],
+      "english": [
+        "Now the monster has water.",
+        "“Well? Is the monster asleep now?”",
+        "“Yes. And I'm going to sleep now too.”",
+        "Theo really is asleep. And the water? That's for me now."
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "„Bist du auch noch hier, wenn ich schlafe?“",
+        "„Ja, dann bin ich auch noch hier.“",
+        "„Gut. Aber das ist noch nicht alles.“"
+      ],
+      "english": [
+        "“Will you still be here when I'm asleep?”",
+        "“Yes, I'll still be here then too.”",
+        "“Good. But that isn't everything yet.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what else there is.",
+          "answers": [
+            "Was ist denn noch?",
+            "Was ist noch?",
+            "Was gibt es denn noch?",
+            "Was denn noch?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell him that you can't take any more.",
+          "answers": [
+            "Ich kann nicht mehr.",
+            "Theo, ich kann nicht mehr."
+          ],
+          "to": "tired"
+        }
+      ]
+    },
+    {
+      "id": "gone",
+      "text": [
+        "„Doch! Aber es hat dich gesehen, und jetzt ist es nicht mehr da.“",
+        "„Gut. Dann kannst du jetzt schlafen.“",
+        "„Noch nicht! Das ist noch nicht alles.“"
+      ],
+      "english": [
+        "“Yes, there is! But it saw you, and now it isn't there anymore.”",
+        "“Good. Then you can sleep now.”",
+        "“Not yet! That isn't everything yet.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what else there is.",
+          "answers": [
+            "Was ist denn noch?",
+            "Was ist noch?",
+            "Was gibt es denn noch?",
+            "Was denn noch?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell him that you can't take any more.",
+          "answers": [
+            "Ich kann nicht mehr.",
+            "Theo, ich kann nicht mehr."
+          ],
+          "to": "tired"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "„Bist du morgen auch hier?“",
+        "„Ja, Theo. Ich bin immer für dich da.“",
+        "„Dann ist ja alles gut.“",
+        "Und jetzt schläft er."
+      ],
+      "english": [
+        "“Will you be here tomorrow too?”",
+        "“Yes, Theo. I'm always here for you.”",
+        "“Then everything's all right.”",
+        "And now he's asleep."
+      ]
+    },
+    {
+      "id": "tired",
+      "text": [
+        "Ich kann wirklich nicht mehr. Ich schlafe schon.",
+        "„Schläfst du?“",
+        "„Jetzt nicht mehr, Theo. Und du?“",
+        "„Noch nicht!“"
+      ],
+      "english": [
+        "I really can't take any more. I'm already asleep.",
+        "“Are you asleep?”",
+        "“Not anymore, Theo. What about you?”",
+        "“Not yet!”"
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "Theo ist jetzt im Bett, und ich bin auch im Bett. Ich schlafe schon. Aber dann ist da etwas!",
+        "Ist es das Monster? Nein, es ist Theo.",
+        "„Kann ich hier schlafen?“"
+      ],
+      "english": [
+        "Theo is in bed now, and I'm in bed too. I'm already asleep. But then something is there!",
+        "Is it the monster? No, it's Theo.",
+        "“Can I sleep here?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, he can sleep here.",
+          "answers": [
+            "Ja, hier kannst du schlafen.",
+            "Ja, das kannst du."
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Tell him no, not here.",
+          "answers": [
+            "Nein, hier nicht.",
+            "Nein, nicht hier."
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "„Gut! Hier gibt es keine Monster.“",
+        "„Dann kannst du ja jetzt schlafen.“",
+        "„Ja. Und morgen? Kann ich morgen auch hier schlafen?“",
+        "„Morgen? Ich weiß nicht, Theo.“",
+        "Aber Theo schläft schon."
+      ],
+      "english": [
+        "“Good! There are no monsters here.”",
+        "“Then you can sleep now.”",
+        "“Yes. And tomorrow? Can I sleep here tomorrow too?”",
+        "“Tomorrow? I don't know, Theo.”",
+        "But Theo is already asleep."
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "„Aber ich kann nicht zurück! Da ist das Monster!“",
+        "„Dann bin ich auch da.“",
+        "Jetzt ist Theo wieder im Bett und schläft. Ich bin auch da. Nur das Monster ist nicht mehr da."
+      ],
+      "english": [
+        "“But I can't go back! The monster is there!”",
+        "“Then I'll be there too.”",
+        "Now Theo is back in bed and asleep. I'm there too. Only the monster isn't there anymore."
+      ]
+    }
+  ]
+}

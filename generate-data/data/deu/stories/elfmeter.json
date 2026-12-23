@@ -1,0 +1,593 @@
+{
+  "language": "deu",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "Elfmeter",
+  "title_english": "Penalty Kick",
+  "genre": "sport",
+  "names": [
+    "Toni",
+    "Brandt"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Elfmeter"
+      ],
+      "english": "penalty kick"
+    },
+    {
+      "forms": [
+        "schießen",
+        "schieße",
+        "schießt",
+        "schieß",
+        "geschossen"
+      ],
+      "english": "to shoot"
+    },
+    {
+      "forms": [
+        "reingehen",
+        "reingeht"
+      ],
+      "english": "to go in"
+    },
+    {
+      "forms": [
+        "gewinnen",
+        "gewinnt",
+        "gewonnen"
+      ],
+      "english": "to win"
+    },
+    {
+      "forms": [
+        "Tor"
+      ],
+      "english": "goal"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Mein Freund Toni ist Lehrer, und er sagt immer: „In der Schule haben wir kein Geld für Bücher.“ Aber heute arbeiten wir nicht. Heute spielen wir!",
+        "Wir waren noch nie Meister, und heute können wir es werden. Aber dafür müssen wir gewinnen. Wenn niemand gewinnt, bleiben die Jungs aus der Stadt Meister.",
+        "Toni ist noch nicht da. Aber ein Mann kommt zu mir.",
+        "„Ich bin Herr Brandt“, sagt er. „Bei Ihnen schießen doch immer Sie die Elfmeter, nicht wahr?“",
+        "„Ja. Warum?“",
+        "„Wenn es heute einen Elfmeter gibt, dann soll er nicht reingehen“, sagt Brandt. „Wenn die Jungs aus der Stadt Meister bleiben, werde ich viel Geld haben. Und Sie auch! Das hier ist dann für Sie.“",
+        "Es ist Geld, sehr viel Geld. So viel habe ich noch nie gesehen!"
+      ],
+      "english": [
+        "My friend Toni is a teacher, and he always says, “We have no money for books at the school.” But today we're not working. Today we play!",
+        "We've never been champions, and today we can be. But for that we have to win. If nobody wins, the boys from the city stay champions.",
+        "Toni isn't here yet. But a man comes up to me.",
+        "“I'm Mr. Brandt,” he says. “You're the one who always takes the penalties for your team, aren't you?”",
+        "“Yes. Why?”",
+        "“If there's a penalty today, it shouldn't go in,” says Brandt. “If the boys from the city stay champions, I'll have a lot of money. And so will you! This will be yours.”",
+        "It's money, a lot of money. I've never seen so much money!"
+      ],
+      "choices": [
+        {
+          "english": "Agree to do it.",
+          "answers": [
+            "Gut, ich mache es.",
+            "In Ordnung, ich mache es.",
+            "Gut, ich mache das."
+          ],
+          "to": "accept"
+        },
+        {
+          "english": "Say that you don't want his money.",
+          "answers": [
+            "Ich will Ihr Geld nicht.",
+            "Nein, ich will das Geld nicht.",
+            "Ich will kein Geld."
+          ],
+          "to": "refuse"
+        },
+        {
+          "english": "Ask what happens if there's no penalty.",
+          "answers": [
+            "Und wenn es keinen Elfmeter gibt?",
+            "Was ist, wenn es keinen Elfmeter gibt?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "„Dann haben Sie Glück“, sagt Brandt. „Dann ist das Geld trotzdem für Sie. Aber wenn es einen Elfmeter gibt und er reingeht, will ich mein Geld zurück.“"
+      ],
+      "english": [
+        "“Then you're lucky,” says Brandt. “Then the money is still yours. But if there's a penalty and it goes in, I want my money back.”"
+      ],
+      "choices": [
+        {
+          "english": "Agree to do it.",
+          "answers": [
+            "Gut, ich mache es.",
+            "In Ordnung, ich mache es.",
+            "Gut, ich mache das."
+          ],
+          "to": "accept"
+        },
+        {
+          "english": "Say that you don't want his money.",
+          "answers": [
+            "Ich will Ihr Geld nicht.",
+            "Nein, ich will das Geld nicht.",
+            "Ich will kein Geld."
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "accept",
+      "text": [
+        "Brandt gibt mir das Geld und geht. Dann kommt Toni.",
+        "„Alle Kinder aus der Schule sind da!“, sagt er. „Sie wollen sehen, wie wir gewinnen.“",
+        "Dann sieht er mich an. „Was ist los? Wer war der Mann?“"
+      ],
+      "english": [
+        "Brandt gives me the money and leaves. Then Toni comes.",
+        "“All the children from the school are here!” he says. “They want to see us win.”",
+        "Then he looks at me. “What's the matter? Who was that man?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: the man gave you money.",
+          "answers": [
+            "Er hat mir Geld gegeben.",
+            "Der Mann hat mir Geld gegeben.",
+            "Ich habe Geld von ihm bekommen."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell him that you don't know the man.",
+          "answers": [
+            "Ich kenne den Mann nicht.",
+            "Ich kenne ihn nicht."
+          ],
+          "to": "game_secret"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "„Geld? Für was denn?“",
+        "„Wenn es einen Elfmeter gibt, soll er nicht reingehen.“",
+        "„Nein!“, sagt Toni. „Das kannst du nicht machen. Die Kinder wollen uns gewinnen sehen! Bitte gib ihm das Geld zurück.“",
+        "Ich verstehe Toni. Aber es ist so viel Geld!"
+      ],
+      "english": [
+        "“Money? What for?”",
+        "“If there's a penalty, it's not supposed to go in.”",
+        "“No!” says Toni. “You can't do that. The children want to see us win! Please give him the money back.”",
+        "I understand Toni. But it's so much money!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll give the money back.",
+          "answers": [
+            "Ich gebe das Geld zurück.",
+            "Ich gebe ihm das Geld zurück.",
+            "Gut, ich gebe es zurück."
+          ],
+          "to": "game_clean_back"
+        },
+        {
+          "english": "Tell him that you need the money.",
+          "answers": [
+            "Ich brauche das Geld.",
+            "Aber ich brauche das Geld."
+          ],
+          "to": "end_told"
+        }
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "„Denken Sie noch mal darüber nach“, sagt Brandt. „Ich gebe Ihnen noch mehr, viel mehr! Dann müssen Sie vielleicht nie wieder arbeiten!“"
+      ],
+      "english": [
+        "“Think it over again,” says Brandt. “I'll give you even more, much more! Then maybe you'll never have to work again!”"
+      ],
+      "choices": [
+        {
+          "english": "Agree to do it.",
+          "answers": [
+            "Gut, ich mache es.",
+            "In Ordnung, ich mache es.",
+            "Gut, ich mache das."
+          ],
+          "to": "accept"
+        },
+        {
+          "english": "Say no: you want to win.",
+          "answers": [
+            "Nein, ich will gewinnen.",
+            "Nein, wir wollen gewinnen.",
+            "Ich will gewinnen."
+          ],
+          "to": "refuse2"
+        }
+      ]
+    },
+    {
+      "id": "refuse2",
+      "text": [
+        "„Das ist ein Fehler“, sagt Brandt, und dann geht er.",
+        "Und dann kommt Toni. „Was wollte der Mann?“",
+        "„Er wollte mir Geld geben. Und wenn es einen Elfmeter gibt, soll er nicht reingehen. Aber ich will gewinnen.“",
+        "„Sehr gut!“, sagt Toni. „Alle Kinder aus der Schule sind da. Sie wollen sehen, wie wir gewinnen.“",
+        "Dann spielen wir. Wir sind besser als die Jungs aus der Stadt, aber noch hat keiner ein Tor geschossen. Und als wir schon alle müde sind, gibt es einen Elfmeter für uns!",
+        "Wenn er reingeht, sind wir Meister. Wenn nicht, bleiben die Jungs aus der Stadt Meister.",
+        "„Schieß du, Toni! Schieß!“ Das sind die Kinder aus der Schule. Sie wollen, dass Toni schießt.",
+        "Aber Toni hat noch nie einen Elfmeter geschossen, und bei mir geht fast jeder rein."
+      ],
+      "english": [
+        "“That's a mistake,” says Brandt, and then he leaves.",
+        "And then Toni comes. “What did that man want?”",
+        "“He wanted to give me money. And if there's a penalty, it's not supposed to go in. But I want to win.”",
+        "“Very good!” says Toni. “All the children from the school are here. They want to see us win.”",
+        "Then we play. We're better than the boys from the city, but nobody has scored a goal yet. And when we're all tired, there's a penalty for us!",
+        "If it goes in, we're the champions. If not, the boys from the city stay champions.",
+        "“You shoot, Toni! Shoot!” That's the children from the school. They want Toni to shoot.",
+        "But Toni has never taken a penalty, and almost every one of mine goes in."
+      ],
+      "choices": [
+        {
+          "english": "Shoot yourself.",
+          "answers": [
+            "Ich schieße selbst.",
+            "Ich schieße den Elfmeter selbst.",
+            "Ich schieße."
+          ],
+          "to": "end_meister"
+        },
+        {
+          "english": "Tell Toni to shoot.",
+          "answers": [
+            "Toni, schieß du!",
+            "Schieß du, Toni!",
+            "Toni, du schießt!"
+          ],
+          "to": "toni_clean"
+        }
+      ]
+    },
+    {
+      "id": "game_clean_back",
+      "text": [
+        "Ich finde Brandt draußen. „Hier haben Sie Ihr Geld zurück. Ich will gewinnen!“",
+        "„Das ist ein Fehler“, sagt er. Aber jetzt geht es mir besser.",
+        "„Danke!“, sagt Toni. „Und jetzt spielen wir!“",
+        "Dann spielen wir. Wir sind besser als die Jungs aus der Stadt, aber noch hat keiner ein Tor geschossen. Und als wir schon alle müde sind, gibt es einen Elfmeter für uns!",
+        "Wenn er reingeht, sind wir Meister. Wenn nicht, bleiben die Jungs aus der Stadt Meister.",
+        "„Schieß du, Toni! Schieß!“ Das sind die Kinder aus der Schule. Sie wollen, dass Toni schießt.",
+        "Aber Toni hat noch nie einen Elfmeter geschossen, und bei mir geht fast jeder rein."
+      ],
+      "english": [
+        "I find Brandt outside. “Here's your money back. I want to win!”",
+        "“That's a mistake,” he says. But now I feel better.",
+        "“Thank you!” says Toni. “And now let's play!”",
+        "Then we play. We're better than the boys from the city, but nobody has scored a goal yet. And when we're all tired, there's a penalty for us!",
+        "If it goes in, we're the champions. If not, the boys from the city stay champions.",
+        "“You shoot, Toni! Shoot!” That's the children from the school. They want Toni to shoot.",
+        "But Toni has never taken a penalty, and almost every one of mine goes in."
+      ],
+      "choices": [
+        {
+          "english": "Shoot yourself.",
+          "answers": [
+            "Ich schieße selbst.",
+            "Ich schieße den Elfmeter selbst.",
+            "Ich schieße."
+          ],
+          "to": "end_meister"
+        },
+        {
+          "english": "Tell Toni to shoot.",
+          "answers": [
+            "Toni, schieß du!",
+            "Schieß du, Toni!",
+            "Toni, du schießt!"
+          ],
+          "to": "toni_clean"
+        }
+      ]
+    },
+    {
+      "id": "game_secret",
+      "text": [
+        "„Na gut“, sagt Toni. „Dann komm! Wir müssen spielen.“",
+        "Dann spielen wir. Wir sind besser als die Jungs aus der Stadt, aber noch hat keiner ein Tor geschossen. Und als wir schon alle müde sind, gibt es einen Elfmeter für uns!",
+        "Wenn er reingeht, sind wir Meister. Wenn nicht, bleiben die Jungs aus der Stadt Meister.",
+        "Ich denke an das Geld. Toni weiß nichts davon."
+      ],
+      "english": [
+        "“All right,” says Toni. “Then come on! We have to play.”",
+        "Then we play. We're better than the boys from the city, but nobody has scored a goal yet. And when we're all tired, there's a penalty for us!",
+        "If it goes in, we're the champions. If not, the boys from the city stay champions.",
+        "I think about the money. Toni knows nothing about it."
+      ],
+      "choices": [
+        {
+          "english": "Shoot so that it doesn't go in: you want the money.",
+          "answers": [
+            "Ich will das Geld.",
+            "Der Elfmeter soll nicht reingehen.",
+            "Er soll nicht reingehen."
+          ],
+          "to": "miss"
+        },
+        {
+          "english": "Shoot to win.",
+          "answers": [
+            "Ich will gewinnen.",
+            "Der Elfmeter soll reingehen.",
+            "Er soll reingehen."
+          ],
+          "to": "win"
+        }
+      ]
+    },
+    {
+      "id": "win",
+      "text": [
+        "Ich schieße, und der Elfmeter geht rein. Wir haben gewonnen! Wir sind Meister!",
+        "Aber dann kommt Brandt zu mir. „Sind Sie verrückt?“, sagt er. „Das Geld war nicht für so einen Elfmeter! Ich will es zurück.“",
+        "Ich könnte es ihm geben. Aber ich denke auch an die Kinder. Sie haben ja kein Geld für Bücher."
+      ],
+      "english": [
+        "I shoot, and the penalty goes in. We've won! We're the champions!",
+        "But then Brandt comes to me. “Are you crazy?” he says. “The money wasn't for a penalty like that! I want it back.”",
+        "I could give it to him. But I'm also thinking of the children. They have no money for books, after all."
+      ],
+      "choices": [
+        {
+          "english": "Give him his money.",
+          "answers": [
+            "Hier ist Ihr Geld.",
+            "Hier haben Sie Ihr Geld."
+          ],
+          "to": "end_back"
+        },
+        {
+          "english": "Tell him that the money is for the children now.",
+          "answers": [
+            "Das Geld ist jetzt für die Kinder.",
+            "Das Geld ist für die Kinder."
+          ],
+          "to": "end_books"
+        }
+      ]
+    },
+    {
+      "id": "end_meister",
+      "text": [
+        "Ich schieße, und der Elfmeter geht rein. Wir haben gewonnen! Wir sind Meister!",
+        "„Meister! Meister!“ Die Kinder kommen alle zu uns.",
+        "Nur Brandt ist nicht glücklich.",
+        "„Und wie viel Geld gibt es dafür?“, will ein Mädchen wissen.",
+        "„Nichts“, sagt Toni. „Aber wir sind Meister! Das ist viel besser.“"
+      ],
+      "english": [
+        "I shoot, and the penalty goes in. We've won! We're the champions!",
+        "“Champions! Champions!” The children all come over to us.",
+        "Only Brandt isn't happy.",
+        "“And how much money do you get for that?” a girl wants to know.",
+        "“None,” says Toni. “But we're champions! That's much better.”"
+      ]
+    },
+    {
+      "id": "toni_clean",
+      "text": [
+        "„Ich?“, sagt Toni. „Aber ich habe noch nie einen Elfmeter geschossen!“",
+        "Er macht es trotzdem, für die Kinder. Er schießt, und der Elfmeter geht nicht rein. Die Jungs aus der Stadt bleiben Meister.",
+        "Da kommt Brandt zu mir. „Toni kann es nicht, und trotzdem schießt er für Sie. Das haben Sie gut gemacht!“, sagt er. „Hier, jetzt ist das Geld doch für Sie.“",
+        "Aber ich habe das nicht für Brandt gemacht. Ich wollte gewinnen!"
+      ],
+      "english": [
+        "“Me?” says Toni. “But I've never taken a penalty!”",
+        "He does it anyway, for the children. He shoots, and the penalty doesn't go in. The boys from the city are still the champions.",
+        "Then Brandt comes up to me. “Toni can't do it, and even so he shoots for you. You did that well!” he says. “Here, now the money is yours after all.”",
+        "But I didn't do that for Brandt. I wanted to win!"
+      ],
+      "choices": [
+        {
+          "english": "Say that you don't want his money.",
+          "answers": [
+            "Ich will Ihr Geld nicht.",
+            "Nein, ich will das Geld nicht.",
+            "Ich will kein Geld."
+          ],
+          "to": "end_toni"
+        },
+        {
+          "english": "Say that the money is for the children.",
+          "answers": [
+            "Das Geld ist für die Kinder.",
+            "Dann ist das Geld für die Kinder."
+          ],
+          "to": "end_toni_books"
+        }
+      ]
+    },
+    {
+      "id": "end_toni",
+      "text": [
+        "Brandt geht, und sein Geld geht mit ihm.",
+        "„Tut mir leid“, sagt Toni. „Du hättest schießen sollen.“",
+        "Dann kommt ein Mädchen aus der Schule zu uns. „Der war fast gut!“, sagt sie. „Darf ich auch mal?“",
+        "Sie schießt, und ihr Elfmeter geht rein! Jetzt wollen alle Kinder schießen.",
+        "„Na dann“, sagt Toni, und wir spielen weiter, bis wir nicht mehr können."
+      ],
+      "english": [
+        "Brandt leaves, and his money leaves with him.",
+        "“I'm sorry,” says Toni. “You should have taken the penalty.”",
+        "Then a girl from the school comes over to us. “That one was almost good!” she says. “Can I have a go too?”",
+        "She shoots, and her penalty goes in! Now all the children want to shoot.",
+        "“Well then,” says Toni, and we go on playing until we can't anymore."
+      ]
+    },
+    {
+      "id": "end_toni_books",
+      "text": [
+        "„Für die Kinder?“, sagt Brandt. „Na gut. Ich habe ja jetzt genug Geld.“",
+        "Er gibt es Toni und geht.",
+        "„Tut mir leid“, sagt Toni zu mir. „Du hättest schießen sollen.“",
+        "„Schon gut. Was macht ihr mit dem Geld?“",
+        "„Ich mag den Mann nicht“, sagt Toni. „Aber wir brauchen Bücher. Sehr viele Bücher!“",
+        "Wir sind nicht Meister. Aber die Kinder sind trotzdem glücklich, und wir beide auch."
+      ],
+      "english": [
+        "“For the children?” says Brandt. “All right. I have enough money now, after all.”",
+        "He gives it to Toni and leaves.",
+        "“I'm sorry,” Toni says to me. “You should have taken the penalty.”",
+        "“It's all right. What will you do with the money?”",
+        "“I don't like that man,” says Toni. “But we need books. A lot of books!”",
+        "We're not champions. But the children are happy anyway, and so are the two of us."
+      ]
+    },
+    {
+      "id": "miss",
+      "text": [
+        "Ich schieße, und der Elfmeter geht nicht rein. Die Jungs aus der Stadt bleiben Meister.",
+        "Toni kommt sofort zu mir. „So ist das manchmal“, sagt er. „Du bist trotzdem der Beste von uns.“",
+        "Er ist so nett zu mir, und er weiß nichts von dem Geld."
+      ],
+      "english": [
+        "I shoot, and the penalty doesn't go in. The boys from the city are still the champions.",
+        "Toni comes to me right away. “That's how it goes sometimes,” he says. “You're still the best of us.”",
+        "He's so nice to me, and he knows nothing about the money."
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: the man gave you money.",
+          "answers": [
+            "Der Mann hat mir Geld gegeben.",
+            "Ich habe Geld von dem Mann bekommen.",
+            "Ich habe Geld bekommen."
+          ],
+          "to": "end_confess"
+        },
+        {
+          "english": "Thank him.",
+          "answers": [
+            "Danke, Toni.",
+            "Danke.",
+            "Ich danke dir, Toni."
+          ],
+          "to": "end_silent"
+        }
+      ]
+    },
+    {
+      "id": "end_told",
+      "text": [
+        "„Dann bist du nicht mehr mein Freund“, sagt Toni.",
+        "Dann spielen wir. Wir sind besser als die Jungs aus der Stadt, aber noch hat keiner ein Tor geschossen. Und als wir schon alle müde sind, gibt es einen Elfmeter für uns!",
+        "Wenn er reingeht, sind wir Meister. Wenn nicht, bleiben die Jungs aus der Stadt Meister.",
+        "Ich schieße immer die Elfmeter, das wissen alle. Toni sieht mich an. „Ich weiß, das willst du nicht wirklich“, sagt er. „Bitte! Für die Kinder!“",
+        "Aber ich denke an das Geld. Ich schieße, und der Elfmeter geht nicht rein. Die Jungs aus der Stadt bleiben Meister.",
+        "Die Kinder wissen nicht, warum. Aber Toni weiß es. Er sagt nichts und geht.",
+        "Jetzt habe ich viel Geld. Ich muss nicht mehr jeden Tag arbeiten, und ich kann mir kaufen, was ich will.",
+        "Aber Toni will nicht mehr mit mir spielen. Und mit mir reden will er auch nicht mehr."
+      ],
+      "english": [
+        "“Then you're not my friend anymore,” says Toni.",
+        "Then we play. We're better than the boys from the city, but nobody has scored a goal yet. And when we're all tired, there's a penalty for us!",
+        "If it goes in, we're the champions. If not, the boys from the city stay champions.",
+        "I always take the penalties, everyone knows that. Toni looks at me. “I know you don't really want this,” he says. “Please! For the children!”",
+        "But I think about the money. I shoot, and the penalty doesn't go in. The boys from the city are still the champions.",
+        "The children don't know why. But Toni knows. He says nothing and leaves.",
+        "Now I have a lot of money. I don't have to work every day anymore, and I can buy whatever I want.",
+        "But Toni doesn't want to play with me anymore. And he doesn't want to talk to me anymore either."
+      ]
+    },
+    {
+      "id": "end_back",
+      "text": [
+        "„Das war ein Fehler“, sagt Brandt. Dann geht er mit seinem Geld.",
+        "Morgen muss ich wieder arbeiten, wie jeden Tag. Aber heute bin ich Meister!",
+        "Toni kommt zu mir. „Wo warst du denn?“, sagt er. „Die Kinder warten schon auf dich!“",
+        "Er weiß immer noch nichts von dem Geld. Und das ist gut so."
+      ],
+      "english": [
+        "“That was a mistake,” says Brandt. Then he leaves with his money.",
+        "Tomorrow I have to work again, like every day. But today I'm a champion!",
+        "Toni comes up to me. “Where were you?” he says. “The children are waiting for you!”",
+        "He still knows nothing about the money. And that's a good thing."
+      ]
+    },
+    {
+      "id": "end_books",
+      "text": [
+        "„Sie sind wirklich verrückt!“, sagt Brandt. „Das werde ich der Polizei sagen!“",
+        "„Gern. Aber dann müssen Sie auch die Wahrheit sagen.“",
+        "Das will Brandt nicht. Er sagt nichts mehr und geht.",
+        "Dann gehe ich zu Toni. „Hier, das ist für die Kinder.“",
+        "„So viel Geld! Woher hast du das?“",
+        "„Von dem Mann. Mein Elfmeter sollte nicht reingehen. Aber dann wollte ich doch gewinnen.“",
+        "„Und warum hast du mir nichts gesagt?“, will Toni wissen.",
+        "„Ich hatte Angst.“",
+        "Toni sieht das Geld an, und dann mich. „So etwas machst du nie wieder!“, sagt er. „Aber gut. Wir kaufen Bücher.“"
+      ],
+      "english": [
+        "“You really are crazy!” says Brandt. “I'm going to tell the police!”",
+        "“Go ahead. But then you'll have to tell the truth too.”",
+        "Brandt doesn't want that. He says nothing more and leaves.",
+        "Then I go to Toni. “Here, this is for the children.”",
+        "“So much money! Where did you get it?”",
+        "“From that man. My penalty wasn't supposed to go in. But then I wanted to win after all.”",
+        "“And why didn't you tell me anything?” Toni wants to know.",
+        "“I was afraid.”",
+        "Toni looks at the money, and then at me. “You're never doing anything like that again!” he says. “But all right. We'll buy books.”"
+      ]
+    },
+    {
+      "id": "end_confess",
+      "text": [
+        "„Du hast Geld bekommen?“, sagt Toni. „Und deshalb sind wir jetzt nicht Meister?“",
+        "„Ja. Es tut mir leid.“",
+        "„Wir waren so gut! Heute hätte unser Tag sein können.“",
+        "„Ich weiß. Ich gebe das Geld zurück. Und dann? Spielen wir noch zusammen?“",
+        "„Ich weiß es nicht“, sagt Toni. „Ich brauche Zeit.“",
+        "Dann muss ich allein nach Hause gehen."
+      ],
+      "english": [
+        "“You got money?” says Toni. “And that's why we aren't champions now?”",
+        "“Yes. I'm sorry.”",
+        "“We were so good! Today could have been our day.”",
+        "“I know. I'll give the money back. And then? Will we still play together?”",
+        "“I don't know,” says Toni. “I need time.”",
+        "Then I have to go home alone."
+      ]
+    },
+    {
+      "id": "end_silent",
+      "text": [
+        "Bald habe ich ein neues Auto. „Woher hast du denn so viel Geld?“, will Toni wissen.",
+        "„Mein Onkel hat es mir gegeben.“",
+        "„Du hast wirklich Glück“, sagt Toni. Er ist immer noch so nett zu mir.",
+        "Ich bin nicht glücklich. Aber die Wahrheit kann ich ihm jetzt nicht mehr sagen."
+      ],
+      "english": [
+        "Soon I have a new car. “Where did you get so much money?” Toni wants to know.",
+        "“My uncle gave it to me.”",
+        "“You really are lucky,” says Toni. He's still so nice to me.",
+        "I'm not happy. But I can't tell him the truth anymore now."
+      ]
+    }
+  ]
+}

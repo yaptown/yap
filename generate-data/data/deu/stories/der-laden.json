@@ -1,0 +1,483 @@
+{
+  "language": "deu",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "Der Laden",
+  "title_english": "The Shop",
+  "genre": "fantasy",
+  "names": [
+    "Ottilie"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Laden"
+      ],
+      "english": "shop"
+    },
+    {
+      "forms": [
+        "Stimme"
+      ],
+      "english": "voice"
+    },
+    {
+      "forms": [
+        "Mut"
+      ],
+      "english": "courage"
+    },
+    {
+      "forms": [
+        "singen",
+        "singe",
+        "gesungen"
+      ],
+      "english": "to sing"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Es regnet, und mein Hund ist weg! Ich suche ihn schon den ganzen Tag.",
+        "Da sehe ich einen kleinen Laden. Ich komme hier oft vorbei, aber diesen Laden habe ich noch nie gesehen. Da steht: „Haben Sie etwas verloren?“",
+        "Drin sitzt eine Frau und trinkt Tee. „Guten Tag, ich bin Ottilie“, sagt sie. „Suchen Sie jemanden?“",
+        "„Ja, meinen Hund.“"
+      ],
+      "english": [
+        "It's raining, and my dog is gone! I've been looking for him all day.",
+        "Then I see a small shop. I often come past here, but I've never seen this shop before. A sign says, “Have you lost something?”",
+        "Inside, a woman is sitting and drinking tea. “Hello, I'm Ottilie,” she says. “Are you looking for somebody?”",
+        "“Yes, my dog.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if he's here.",
+          "answers": [
+            "Ist er hier?",
+            "Ist er bei Ihnen?"
+          ],
+          "to": "dog"
+        },
+        {
+          "english": "Ask her what kind of shop this is.",
+          "answers": [
+            "Was ist das für ein Laden?",
+            "Was für ein Laden ist das?"
+          ],
+          "to": "what"
+        }
+      ]
+    },
+    {
+      "id": "dog",
+      "text": [
+        "„Ja“, sagt Ottilie, und da kommt er auch schon! Er ist sehr glücklich.",
+        "„Woher haben Sie ihn?“",
+        "„Alles, was Menschen verlieren, kommt irgendwann zu mir“, sagt Ottilie. „Und hier können sie es dann kaufen. Auch Dinge, die man nicht sehen kann. Für den Hund will ich nichts haben. Seit er da ist, habe ich nichts mehr zu essen. Bitte nehmen Sie ihn mit!“",
+        "Dann sieht sie in ein Buch. „Sie haben noch mehr verloren. Ihr Vater ist tot, nicht wahr? Seine Stimme ist auch hier. Und Ihr Mut.“"
+      ],
+      "english": [
+        "“Yes,” says Ottilie, and here he comes already! He's very happy.",
+        "“Where did you get him?”",
+        "“Everything that people lose comes to me sooner or later,” says Ottilie. “And then they can buy it here. Also things you can't see. I don't want anything for the dog. Since he's been here, I've had nothing left to eat. Please take him with you!”",
+        "Then she looks in a book. “You've lost more than that. Your father is dead, isn't he? His voice is here too. And your courage.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'd like to hear your father.",
+          "answers": [
+            "Ich möchte meinen Vater hören.",
+            "Ich will meinen Vater hören."
+          ],
+          "to": "voice"
+        },
+        {
+          "english": "Tell her that you'd like to have your courage back.",
+          "answers": [
+            "Ich möchte meinen Mut zurück.",
+            "Ich will meinen Mut zurück."
+          ],
+          "to": "courage"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": [
+        "„Alles, was Menschen verlieren, kommt irgendwann zu mir“, sagt Ottilie. „Und hier können sie es dann kaufen. Auch Dinge, die man nicht sehen kann.“",
+        "„Ist mein Hund dann auch hier?“",
+        "„Natürlich!“, sagt sie, und da kommt er auch schon. Er ist sehr glücklich.",
+        "„Für den Hund will ich nichts haben“, sagt Ottilie. „Seit er da ist, habe ich nichts mehr zu essen. Bitte nehmen Sie ihn mit!“",
+        "Dann sieht sie in ein Buch. „Sie haben noch mehr verloren. Ihr Vater ist tot, nicht wahr? Seine Stimme ist auch hier. Und Ihr Mut.“"
+      ],
+      "english": [
+        "“Everything that people lose comes to me sooner or later,” says Ottilie. “And then they can buy it here. Also things you can't see.”",
+        "“Is my dog here too, then?”",
+        "“Of course!” she says, and here he comes already. He's very happy.",
+        "“I don't want anything for the dog,” says Ottilie. “Since he's been here, I've had nothing left to eat. Please take him with you!”",
+        "Then she looks in a book. “You've lost more than that. Your father is dead, isn't he? His voice is here too. And your courage.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'd like to hear your father.",
+          "answers": [
+            "Ich möchte meinen Vater hören.",
+            "Ich will meinen Vater hören."
+          ],
+          "to": "voice"
+        },
+        {
+          "english": "Tell her that you'd like to have your courage back.",
+          "answers": [
+            "Ich möchte meinen Mut zurück.",
+            "Ich will meinen Mut zurück."
+          ],
+          "to": "courage"
+        }
+      ]
+    },
+    {
+      "id": "voice",
+      "text": [
+        "Mein Vater ist schon lange tot, und ich weiß nicht mehr, wie seine Stimme war.",
+        "Aber jetzt höre ich ihn! „Na, mein Schatz? Hast du Hunger?“ Das hat Papa immer gesagt!",
+        "„Was wollen Sie dafür haben?“",
+        "„Kein Geld“, sagt Ottilie. „Wissen Sie noch, wie Sie schwimmen gelernt haben? Ihr Vater war den ganzen Tag bei Ihnen. Diesen Tag möchte ich haben. Dann können Sie immer seine Stimme hören. Aber an den Tag können Sie sich nie wieder erinnern.“"
+      ],
+      "english": [
+        "My father has been dead for a long time, and I don't know any more what his voice was like.",
+        "But now I hear him! “Well, my darling? Are you hungry?” That's what Dad always said!",
+        "“What do you want for it?”",
+        "“No money,” says Ottilie. “Do you remember learning to swim? Your father was with you all day. I'd like to have that day. Then you can always hear his voice. But you'll never be able to remember the day again.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she can have the day.",
+          "answers": [
+            "Sie können den Tag haben.",
+            "Gut, Sie können den Tag haben."
+          ],
+          "to": "sure_voice"
+        },
+        {
+          "english": "Tell her that you don't want to forget the day.",
+          "answers": [
+            "Ich will den Tag nicht vergessen.",
+            "Nein, ich will diesen Tag nicht vergessen."
+          ],
+          "to": "no_voice"
+        },
+        {
+          "english": "Ask her if it has to be that day.",
+          "answers": [
+            "Muss es dieser Tag sein?",
+            "Muss es denn dieser Tag sein?"
+          ],
+          "to": "else_voice"
+        }
+      ]
+    },
+    {
+      "id": "else_voice",
+      "text": [
+        "„Ja“, sagt Ottilie. „Für seine Stimme will ich einen Tag mit ihm haben, und der Tag muss sehr schön sein. Was schlecht war, will ja niemand kaufen.“",
+        "Und das war der beste Tag mit Papa."
+      ],
+      "english": [
+        "“Yes,” says Ottilie. “For his voice I want a day with him, and the day has to be very lovely. After all, nobody wants to buy something that was bad.”",
+        "And that was the best day with Dad."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she can have the day.",
+          "answers": [
+            "Sie können den Tag haben.",
+            "Gut, Sie können den Tag haben."
+          ],
+          "to": "sure_voice"
+        },
+        {
+          "english": "Tell her that you don't want to forget the day.",
+          "answers": [
+            "Ich will den Tag nicht vergessen.",
+            "Nein, ich will diesen Tag nicht vergessen."
+          ],
+          "to": "no_voice"
+        }
+      ]
+    },
+    {
+      "id": "sure_voice",
+      "text": [
+        "„Gut“, sagt Ottilie. „Dann denken Sie jetzt noch einmal an diesen Tag. Wenn Sie dann ja sagen, ist er weg.“",
+        "Ich denke an den Tag mit Papa. Das Wasser war kalt, und ich hatte Angst. Aber er war immer bei mir, und am Ende konnte ich schwimmen.",
+        "„Sind Sie sicher?“, sagt Ottilie."
+      ],
+      "english": [
+        "“All right,” says Ottilie. “Then think of that day once more now. If you say yes after that, it's gone.”",
+        "I think of the day with Dad. The water was cold, and I was scared. But he was always with me, and in the end I could swim.",
+        "“Are you sure?” says Ottilie."
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you're sure.",
+          "answers": [
+            "Ja, ich bin sicher.",
+            "Ja, ich bin mir sicher."
+          ],
+          "to": "end_voice"
+        },
+        {
+          "english": "Tell her no, you don't want to forget the day.",
+          "answers": [
+            "Nein, ich will den Tag nicht vergessen.",
+            "Nein, ich will diesen Tag nicht vergessen."
+          ],
+          "to": "no_voice"
+        }
+      ]
+    },
+    {
+      "id": "no_voice",
+      "text": [
+        "„Das kann ich verstehen“, sagt Ottilie. „Aber es gibt noch einen anderen Weg. Haben Sie noch Familie?“",
+        "„Meine Schwester. Aber wir haben schon lange nicht mehr miteinander gesprochen.“",
+        "„Vielleicht hat sie noch einen alten Film von ihm“, sagt Ottilie. „Dann können Sie ihn auch hören.“"
+      ],
+      "english": [
+        "“I can understand that,” says Ottilie. “But there's another way. Do you still have family?”",
+        "“My sister. But we haven't spoken to each other for a long time.”",
+        "“Maybe she still has an old film of him,” says Ottilie. “Then you can hear him too.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to talk to her.",
+          "answers": [
+            "Ich will mit ihr reden.",
+            "Ich möchte mit ihr reden."
+          ],
+          "to": "end_sister"
+        },
+        {
+          "english": "Say that you want to go home now.",
+          "answers": [
+            "Ich will jetzt nach Hause.",
+            "Ich möchte jetzt nach Hause gehen."
+          ],
+          "to": "end_dog"
+        }
+      ]
+    },
+    {
+      "id": "courage",
+      "text": [
+        "Ottilie sieht noch einmal in das Buch. „Sie haben in der Schule gesungen, und niemand wollte es hören“, sagt sie. „Da haben Sie Ihren Mut verloren.“",
+        "Das stimmt. Früher wollte ich immer nur singen. Aber danach habe ich nur noch gesungen, wenn ich allein war.",
+        "„Und was wollen Sie dafür haben?“",
+        "„Kein Geld. Wissen Sie noch, wie Sie als Kind krank waren? Ihre Oma hat den ganzen Tag mit Ihnen gesungen. Diesen Tag möchte ich haben. Dann haben Sie nie wieder Angst, wenn Sie singen. Aber an den Tag können Sie sich nie wieder erinnern.“"
+      ],
+      "english": [
+        "Ottilie looks in the book once more. “You sang at school, and nobody wanted to hear it,” she says. “That's when you lost your courage.”",
+        "That's right. I used to want to sing all the time. But after that I only sang when I was alone.",
+        "“And what do you want for it?”",
+        "“No money. Do you remember being ill as a child? Your grandma sang with you all day. I'd like to have that day. Then you'll never be afraid again when you sing. But you'll never be able to remember the day again.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she can have the day.",
+          "answers": [
+            "Sie können den Tag haben.",
+            "Gut, Sie können den Tag haben."
+          ],
+          "to": "sure_courage"
+        },
+        {
+          "english": "Tell her that you don't want to forget the day.",
+          "answers": [
+            "Ich will den Tag nicht vergessen.",
+            "Nein, ich will diesen Tag nicht vergessen."
+          ],
+          "to": "no_courage"
+        },
+        {
+          "english": "Ask her if it has to be that day.",
+          "answers": [
+            "Muss es dieser Tag sein?",
+            "Muss es denn dieser Tag sein?"
+          ],
+          "to": "else_courage"
+        }
+      ]
+    },
+    {
+      "id": "else_courage",
+      "text": [
+        "„Ja“, sagt Ottilie. „Für Ihren Mut will ich einen Tag haben, an dem Sie gesungen haben, und der Tag muss sehr schön sein. Was schlecht war, will ja niemand kaufen.“",
+        "Und das war der beste Tag mit Oma."
+      ],
+      "english": [
+        "“Yes,” says Ottilie. “For your courage I want a day when you sang, and the day has to be very lovely. After all, nobody wants to buy something that was bad.”",
+        "And that was the best day with Grandma."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she can have the day.",
+          "answers": [
+            "Sie können den Tag haben.",
+            "Gut, Sie können den Tag haben."
+          ],
+          "to": "sure_courage"
+        },
+        {
+          "english": "Tell her that you don't want to forget the day.",
+          "answers": [
+            "Ich will den Tag nicht vergessen.",
+            "Nein, ich will diesen Tag nicht vergessen."
+          ],
+          "to": "no_courage"
+        }
+      ]
+    },
+    {
+      "id": "sure_courage",
+      "text": [
+        "„Gut“, sagt Ottilie. „Dann denken Sie jetzt noch einmal an diesen Tag. Wenn Sie dann ja sagen, ist er weg.“",
+        "Ich denke an den Tag mit Oma. Ich war sehr krank und konnte nicht schlafen. Aber sie hat gesungen, und dann habe ich auch gesungen, und alles war wieder gut.",
+        "„Sind Sie sicher?“, sagt Ottilie."
+      ],
+      "english": [
+        "“All right,” says Ottilie. “Then think of that day once more now. If you say yes after that, it's gone.”",
+        "I think of the day with Grandma. I was very ill and couldn't sleep. But she sang, and then I sang too, and everything was all right again.",
+        "“Are you sure?” says Ottilie."
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you're sure.",
+          "answers": [
+            "Ja, ich bin sicher.",
+            "Ja, ich bin mir sicher."
+          ],
+          "to": "end_courage"
+        },
+        {
+          "english": "Tell her no, you don't want to forget the day.",
+          "answers": [
+            "Nein, ich will den Tag nicht vergessen.",
+            "Nein, ich will diesen Tag nicht vergessen."
+          ],
+          "to": "no_courage"
+        }
+      ]
+    },
+    {
+      "id": "no_courage",
+      "text": [
+        "„Das kann ich verstehen“, sagt Ottilie. „Aber es gibt noch einen anderen Weg. Sie können Ihren Mut auch selbst suchen. Man braucht nur viel mehr Zeit dafür.“",
+        "„Und wie macht man das?“",
+        "„Man muss einfach anfangen“, sagt sie. „Singen Sie doch hier etwas. Hier sind nur Ihr Hund und ich.“"
+      ],
+      "english": [
+        "“I can understand that,” says Ottilie. “But there's another way. You can also look for your courage yourself. You just need a lot more time for it.”",
+        "“And how do you do that?”",
+        "“You just have to start,” she says. “Why don't you sing something here? There's only your dog and me here.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her all right, you're going to sing for her.",
+          "answers": [
+            "Gut, ich werde für Sie singen.",
+            "Gut, ich singe für Sie."
+          ],
+          "to": "end_sing"
+        },
+        {
+          "english": "Say that you want to go home now.",
+          "answers": [
+            "Ich will jetzt nach Hause.",
+            "Ich möchte jetzt nach Hause gehen."
+          ],
+          "to": "end_dog"
+        }
+      ]
+    },
+    {
+      "id": "end_voice",
+      "text": [
+        "Zu Hause gebe ich dem Hund etwas zu essen. „Na, mein Schatz?“, höre ich da. „Hast du Hunger?“ Papa ist wieder bei mir.",
+        "Dann kommt meine Schwester mich besuchen. „Weißt du noch, wie du schwimmen gelernt hast?“, sagt sie. „Papa war den ganzen Tag mit dir im Wasser!“",
+        "„Nein, das weiß ich nicht mehr. Wie war es denn?“",
+        "Sie erzählt mir alles. Der Tag muss sehr schön gewesen sein."
+      ],
+      "english": [
+        "At home I give the dog something to eat. “Well, my darling?” I hear then. “Are you hungry?” Dad is with me again.",
+        "Then my sister comes to visit me. “Do you remember learning to swim?” she says. “Dad was in the water with you all day!”",
+        "“No, I don't remember that any more. What was it like?”",
+        "She tells me everything. The day must have been very lovely."
+      ]
+    },
+    {
+      "id": "end_courage",
+      "text": [
+        "Eine Woche später singe ich in der Stadt, und viele Leute hören mir zu. Und ich habe überhaupt keine Angst mehr!",
+        "Meine Mutter ist auch da. „Das hat Oma mit dir gesungen!“, sagt sie. „Weißt du noch? Du warst krank, und sie war den ganzen Tag bei dir.“",
+        "Ich versuche, mich zu erinnern. Aber da ist nichts.",
+        "Ich singe es noch einmal, für Oma."
+      ],
+      "english": [
+        "A week later I sing in town, and lots of people listen to me. And I'm not afraid at all any more!",
+        "My mother is there too. “Grandma sang that with you!” she says. “Do you remember? You were ill, and she was with you all day.”",
+        "I try to remember. But there's nothing there.",
+        "I sing it once more, for Grandma."
+      ]
+    },
+    {
+      "id": "end_sister",
+      "text": [
+        "Ich danke Ottilie. Dann besuchen der Hund und ich meine Schwester.",
+        "„Du?“, sagt sie. „Ist etwas passiert?“",
+        "„Nein. Hast du noch einen alten Film von Papa?“",
+        "„Ja, natürlich! Komm rein, dann sehen wir ihn uns zusammen an.“",
+        "„Na, mein Schatz? Hast du Hunger?“, sagt Papa in dem Film. Wir lachen beide. Und dann reden wir bis zum Morgen."
+      ],
+      "english": [
+        "I thank Ottilie. Then the dog and I visit my sister.",
+        "“You?” she says. “Has something happened?”",
+        "“No. Do you still have an old film of Dad?”",
+        "“Yes, of course! Come in, and we'll watch it together.”",
+        "“Well, my darling? Are you hungry?” Dad says in the film. We both laugh. And then we talk until morning."
+      ]
+    },
+    {
+      "id": "end_sing",
+      "text": [
+        "Zuerst habe ich Angst, und man kann mich kaum hören. Aber Ottilie trinkt Tee und hört mir zu, und der Hund auch.",
+        "„Das war schön“, sagt sie. „Und jetzt müssen Sie das immer wieder machen.“",
+        "Also singe ich jetzt für meine Freunde, und einmal habe ich sogar in der Stadt gesungen. Ich habe immer noch ein bisschen Angst, aber ich singe trotzdem.",
+        "Und dabei denke ich immer an den Tag mit Oma."
+      ],
+      "english": [
+        "At first I'm scared, and you can hardly hear me. But Ottilie drinks tea and listens to me, and so does the dog.",
+        "“That was lovely,” she says. “And now you have to do it again and again.”",
+        "So now I sing for my friends, and once I even sang in town. I'm still a little scared, but I sing anyway.",
+        "And when I do, I always think of the day with Grandma."
+      ]
+    },
+    {
+      "id": "end_dog",
+      "text": [
+        "„In Ordnung“, sagt Ottilie. „Dann nur der Hund.“",
+        "Wir gehen nach Hause, der Hund und ich.",
+        "Eine Woche später will ich Ottilie noch einmal besuchen. Aber da ist kein Laden mehr.",
+        "Den Tag, den sie haben wollte, habe ich immer noch. Und ich will ihn nie vergessen."
+      ],
+      "english": [
+        "“All right,” says Ottilie. “Just the dog, then.”",
+        "We go home, the dog and I.",
+        "A week later I want to visit Ottilie once more. But the shop isn't there any more.",
+        "I still have the day that she wanted. And I never want to forget it."
+      ]
+    }
+  ]
+}

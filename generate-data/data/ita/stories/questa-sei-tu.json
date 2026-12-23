@@ -1,0 +1,354 @@
+{
+  "language": "ita",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "Questa sei tu",
+  "title_english": "This Is You",
+  "genre": "family",
+  "names": [
+    "Mimì"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "mamma"
+      ],
+      "english": "mom"
+    },
+    {
+      "forms": [
+        "disegno",
+        "disegni"
+      ],
+      "english": "drawing"
+    },
+    {
+      "forms": [
+        "naso"
+      ],
+      "english": "nose"
+    },
+    {
+      "forms": [
+        "piace"
+      ],
+      "english": "(mi piace: I like it)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Mimì ha un disegno per me.",
+        "«Mamma, questa sei tu!»",
+        "Sono io? Ma in questo disegno sono senza naso!",
+        "«Ti piace?»"
+      ],
+      "english": [
+        "Mimì has a drawing for me.",
+        "“Mom, this is you!”",
+        "That's me? But in this drawing I have no nose!",
+        "“Do you like it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you like it a lot.",
+          "answers": [
+            "Sì, mi piace molto.",
+            "Mi piace molto.",
+            "Sì, molto."
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Tell her that this isn't you.",
+          "answers": [
+            "Questa non sono io.",
+            "Non sono io."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "«Davvero? E che cosa ti piace di più?»"
+      ],
+      "english": [
+        "“Really? And what do you like most?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you like the nose.",
+          "answers": [
+            "Mi piace il naso.",
+            "Il naso."
+          ],
+          "to": "liar"
+        },
+        {
+          "english": "Tell her you like everything.",
+          "answers": [
+            "Mi piace tutto.",
+            "Tutto."
+          ],
+          "to": "all"
+        }
+      ]
+    },
+    {
+      "id": "liar",
+      "text": [
+        "«Il naso? Ma il naso non c'è! Non è vero che ti piace!»"
+      ],
+      "english": [
+        "“The nose? But there is no nose! It's not true that you like it!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her no, you don't like it.",
+          "answers": [
+            "No, non mi piace.",
+            "Non mi piace."
+          ],
+          "to": "dad"
+        },
+        {
+          "english": "Tell her you like it, but you want a nose.",
+          "answers": [
+            "Mi piace, ma voglio il naso.",
+            "Mi piace, ma voglio anche il naso.",
+            "Sì, mi piace, ma voglio il naso."
+          ],
+          "to": "nose"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "«Sì che sei tu!»",
+        "«Ma io ho il naso, Mimì!»",
+        "«Allora non ti piace?»"
+      ],
+      "english": [
+        "“It is so you!”",
+        "“But I have a nose, Mimì!”",
+        "“So you don't like it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her no, you don't like it.",
+          "answers": [
+            "No, non mi piace.",
+            "Non mi piace."
+          ],
+          "to": "dad"
+        },
+        {
+          "english": "Tell her you like it, but you want a nose.",
+          "answers": [
+            "Mi piace, ma voglio il naso.",
+            "Mi piace, ma voglio anche il naso.",
+            "Sì, mi piace, ma voglio il naso."
+          ],
+          "to": "nose"
+        }
+      ]
+    },
+    {
+      "id": "dad",
+      "text": [
+        "«No? Allora non sei tu. È papà!»"
+      ],
+      "english": [
+        "“No? Then it isn't you. It's Dad!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, it's Dad.",
+          "answers": [
+            "Sì, è papà.",
+            "È papà."
+          ],
+          "to": "end_dad"
+        },
+        {
+          "english": "Tell her no, it's you, but you want a nose.",
+          "answers": [
+            "No, sono io, ma voglio il naso.",
+            "Sono io, ma voglio il naso."
+          ],
+          "to": "nose"
+        }
+      ]
+    },
+    {
+      "id": "all",
+      "text": [
+        "«Tutto? Allora ne ho ancora per te! Questo è per te, e questo è per te, e anche questo! Sei sempre tu!»",
+        "Sono sempre io, e sono sempre senza naso."
+      ],
+      "english": [
+        "“Everything? Then I have more for you! This one's for you, and this one's for you, and this one too! It's always you!”",
+        "It's always me, and I never have a nose."
+      ],
+      "choices": [
+        {
+          "english": "Tell her you want them all.",
+          "answers": [
+            "Li voglio tutti.",
+            "Li voglio tutti!"
+          ],
+          "to": "end_all"
+        },
+        {
+          "english": "Ask her where the nose is.",
+          "answers": [
+            "Dov'è il naso?",
+            "E il naso dov'è?",
+            "Ma dov'è il naso?"
+          ],
+          "to": "nose"
+        }
+      ]
+    },
+    {
+      "id": "nose",
+      "text": [
+        "«Il naso non c'è, mamma. Il naso non lo so fare»."
+      ],
+      "english": [
+        "“There is no nose, Mom. I don't know how to do noses.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she wants to do it with you.",
+          "answers": [
+            "Lo vuoi fare con me?",
+            "Vuoi fare il naso con me?"
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell her you like it even without a nose.",
+          "answers": [
+            "Mi piace anche senza naso.",
+            "Mi piace anche senza il naso."
+          ],
+          "to": "end_nonose"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "«Sì! Ma il naso lo voglio fare io!»",
+        "Adesso il naso c'è. Ma è troppo: io non ci sono più, c'è solo il naso!",
+        "«Adesso sei davvero tu, mamma!»"
+      ],
+      "english": [
+        "“Yes! But I want to do the nose myself!”",
+        "Now there's a nose. But it's too much: I'm not there anymore, there's only nose!",
+        "“Now it's really you, Mom!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you like it a lot.",
+          "answers": [
+            "Mi piace molto.",
+            "Sì, mi piace molto."
+          ],
+          "to": "end_like"
+        },
+        {
+          "english": "Tell her that your nose isn't like that.",
+          "answers": [
+            "Il mio naso non è così.",
+            "Il mio naso non è così!",
+            "Ma il mio naso non è così."
+          ],
+          "to": "end_nose"
+        }
+      ]
+    },
+    {
+      "id": "end_like",
+      "text": [
+        "«Anche a me! E domani voglio fare papà».",
+        "«Anche lui senza naso?»",
+        "«No! Adesso il naso lo so fare!»"
+      ],
+      "english": [
+        "“Me too! And tomorrow I want to do Dad.”",
+        "“With no nose either?”",
+        "“No! Now I know how to do noses!”"
+      ]
+    },
+    {
+      "id": "end_nose",
+      "text": [
+        "«Sì che è così!»",
+        "Ora anche papà è a casa.",
+        "«Papà, è così il naso della mamma?»",
+        "«No, Mimì. La mamma ha ancora più naso!»",
+        "«Ehi!»"
+      ],
+      "english": [
+        "“Yes, it is!”",
+        "Now Dad's home too.",
+        "“Dad, is Mom's nose like this?”",
+        "“No, Mimì. Mom has even more nose!”",
+        "“Hey!”"
+      ]
+    },
+    {
+      "id": "end_nonose",
+      "text": [
+        "«Davvero? Anche senza naso?»",
+        "«Sì, perché è per me».",
+        "«Ti voglio bene, mamma».",
+        "«Anche io ti voglio bene, Mimì»."
+      ],
+      "english": [
+        "“Really? Even without a nose?”",
+        "“Yes, because it's for me.”",
+        "“I love you, Mom.”",
+        "“I love you too, Mimì.”"
+      ]
+    },
+    {
+      "id": "end_all",
+      "text": [
+        "«Tutti? Davvero?»",
+        "Adesso a casa ci sono i disegni di Mimì: qui, lì e anche lì. Io ci sono sempre, il naso mai.",
+        "Ora anche papà è a casa.",
+        "«Ma chi è questa?»",
+        "«Papà, è la mamma!»"
+      ],
+      "english": [
+        "“All of them? Really?”",
+        "Now there are drawings by Mimì at home: here, there, and there too. I'm always in them, and the nose never is.",
+        "Now Dad's home too.",
+        "“But who's this?”",
+        "“Dad, it's Mom!”"
+      ]
+    },
+    {
+      "id": "end_dad",
+      "text": [
+        "Ora anche papà è a casa.",
+        "«Papà, questo sei tu!»",
+        "«Sono io? Mi piace molto!»",
+        "E adesso papà ha un disegno, e io no."
+      ],
+      "english": [
+        "Now Dad's home too.",
+        "“Dad, this is you!”",
+        "“That's me? I like it a lot!”",
+        "And now Dad has a drawing, and I don't."
+      ]
+    }
+  ]
+}

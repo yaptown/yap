@@ -1,0 +1,509 @@
+{
+  "language": "kor",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "호랑이의 일자리",
+  "title_english": "The Tiger’s Job",
+  "genre": "fairy tale",
+  "names": [
+    "분이",
+    "칠복"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "호랑이"
+      ],
+      "english": "tiger"
+    },
+    {
+      "forms": [
+        "소",
+        "소들"
+      ],
+      "english": "cow"
+    },
+    {
+      "forms": [
+        "일자리"
+      ],
+      "english": "job"
+    },
+    {
+      "forms": [
+        "지켜",
+        "지키는",
+        "지킬",
+        "지킬게요"
+      ],
+      "english": "guard, look after"
+    },
+    {
+      "forms": [
+        "가셔도",
+        "계시죠",
+        "주실"
+      ],
+      "english": "go (찾고 계시죠: you’re looking for, aren’t you; 주실: will give) — polite, about the boss"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "옛날, 어느 작은 마을이에요. 나는 여기에 살아요. 우리 집에는 소가 많아요. 나는 분이가 제일 좋아요. 분이는 아주 착한 소예요.",
+        "그런데 어젯밤에 누가 분이를 끌고 갔어요. 그래서 오늘 아침 일찍 나는 마을 사람들한테 얘기했어요. “밤에 우리 소를 지킬 사람이 필요해요. 매일 밥을 줄게요.”",
+        "그리고 점심시간에 드디어 누가 왔어요. 그런데 사람이 아니에요. 아주 큰 호랑이예요. 우리 소들이 다 내 뒤에 숨어요.",
+        "“안녕하십니까, 사장님.” 호랑이가 말해요. “일자리 때문에 왔습니다. 산에서 사람들 얘기를 들었어요. 밤에 소를 지키는 일이죠? 저는 정말 열심히 할 수 있어요.”"
+      ],
+      "english": [
+        "Long ago, in a small village. I live here. We have a lot of cows. I like Buni the best. Buni is a very good cow.",
+        "But last night somebody took Buni away. So early this morning I told the people of the village, “I need someone to guard our cows at night. I’ll give them food every day.”",
+        "And at lunchtime, someone finally came. But it isn’t a person. It’s a very big tiger. All our cows hide behind me.",
+        "“Hello, boss,” says the tiger. “I’ve come about the job. I heard people talking on the mountain. It’s guarding the cows at night, right? I can work really hard.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him where Buni is.",
+          "answers": [
+            "분이는 어디 있어요?",
+            "분이 어디 있어요?",
+            "우리 분이는 어디 있어요?"
+          ],
+          "to": "buni"
+        },
+        {
+          "english": "Ask him why he wants to do this job.",
+          "answers": [
+            "왜 이 일을 하고 싶어요?",
+            "이 일을 왜 하고 싶어요?",
+            "왜 이 일이 하고 싶어요?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that you don’t need a tiger.",
+          "answers": [
+            "호랑이는 필요 없어요.",
+            "저는 호랑이가 필요 없어요.",
+            "우리는 호랑이가 필요 없어요."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "buni",
+      "text": [
+        "“제가 안 먹었어요! 어젯밤에 제가 이 집 앞에서 다 봤어요. 어떤 남자가 분이를 끌고 갔어요. 불이 없어서 얼굴은 못 봤어요. 하지만 그 남자 냄새는 알아요. 분이는 지금도 이 근처에 있어요. 분이 냄새가 나요.”",
+        "“그런데 왜 이 일을 하고 싶어요?”",
+        "“산에는 먹을 게 없어요. 그래서 한 달 전에 산에서 이 마을 소를 먹었어요. 칠복이라는 사람 소였어요. 지금도 정말 미안해요. 이제 그런 건 싫어요. 저도 일을 하고 싶어요. 그리고 매일 밥을 먹고 싶어요.”",
+        "칠복이는 내 친구예요. 칠복이도 소가 있었어요. 그런데 한 달 전에 어떤 호랑이가 그 소를 먹었어요. 그게 이 호랑이예요!",
+        "“그 남자가 분이한테 말했어요. ‘내일 밤에는 네 친구도 데리고 갈게’라고요. 그러니까 오늘 밤에 또 올 거예요. 제가 여기서 소를 지킬게요. 아니면, 지금 저랑 같이 분이한테 가셔도 돼요. 어떻게 할까요?”"
+      ],
+      "english": [
+        "“I didn’t eat her! I saw everything last night, in front of this house. A man took Buni away. There was no light, so I didn’t see his face. But I know that man’s smell. Buni is still near here. I can smell her.”",
+        "“But why do you want to do this job?”",
+        "“There’s nothing to eat on the mountain. So a month ago, on the mountain, I ate a cow from this village. It belonged to a man called Chilbok. I’m still really sorry. I don’t want that anymore. I want to work too. And I want to eat every day.”",
+        "Chilbok is my friend. He had a cow too. But a month ago a tiger ate it. It was this tiger!",
+        "“That man told Buni, ‘Tomorrow night I’ll take a friend of yours too.’ So he’ll come again tonight. I’ll guard the cows here. Or you can go to Buni with me now. What shall we do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to guard the cows tonight.",
+          "answers": [
+            "오늘 밤에 소를 지켜 주세요.",
+            "오늘 밤에 우리 소를 지켜 주세요.",
+            "오늘 밤에 여기서 소를 지켜요."
+          ],
+          "to": "night"
+        },
+        {
+          "english": "Say you want to go to Buni now.",
+          "answers": [
+            "지금 분이한테 가고 싶어요.",
+            "지금 분이한테 가요.",
+            "지금 같이 분이한테 가요."
+          ],
+          "to": "find"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“산에는 먹을 게 없어요. 그래서 한 달 전에 산에서 이 마을 소를 먹었어요. 칠복이라는 사람 소였어요. 지금도 정말 미안해요. 이제 그런 건 싫어요. 저도 일을 하고 싶어요. 그리고 매일 밥을 먹고 싶어요.”",
+        "칠복이는 내 친구예요. 칠복이도 소가 있었어요. 그런데 한 달 전에 어떤 호랑이가 그 소를 먹었어요. 그게 이 호랑이예요!",
+        "“그럼 우리 분이도 먹었어요?”",
+        "“아니에요! 어젯밤에 제가 이 집 앞에서 다 봤어요. 어떤 남자가 분이를 끌고 갔어요. 불이 없어서 얼굴은 못 봤어요. 하지만 그 남자 냄새는 알아요. 분이는 지금도 이 근처에 있어요. 분이 냄새가 나요.”",
+        "“그 남자가 분이한테 말했어요. ‘내일 밤에는 네 친구도 데리고 갈게’라고요. 그러니까 오늘 밤에 또 올 거예요. 제가 여기서 소를 지킬게요. 아니면, 지금 저랑 같이 분이한테 가셔도 돼요. 어떻게 할까요?”"
+      ],
+      "english": [
+        "“There’s nothing to eat on the mountain. So a month ago, on the mountain, I ate a cow from this village. It belonged to a man called Chilbok. I’m still really sorry. I don’t want that anymore. I want to work too. And I want to eat every day.”",
+        "Chilbok is my friend. He had a cow too. But a month ago a tiger ate it. It was this tiger!",
+        "“Then did you eat our Buni too?”",
+        "“No! I saw everything last night, in front of this house. A man took Buni away. There was no light, so I didn’t see his face. But I know that man’s smell. Buni is still near here. I can smell her.”",
+        "“That man told Buni, ‘Tomorrow night I’ll take a friend of yours too.’ So he’ll come again tonight. I’ll guard the cows here. Or you can go to Buni with me now. What shall we do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to guard the cows tonight.",
+          "answers": [
+            "오늘 밤에 소를 지켜 주세요.",
+            "오늘 밤에 우리 소를 지켜 주세요.",
+            "오늘 밤에 여기서 소를 지켜요."
+          ],
+          "to": "night"
+        },
+        {
+          "english": "Say you want to go to Buni now.",
+          "answers": [
+            "지금 분이한테 가고 싶어요.",
+            "지금 분이한테 가요.",
+            "지금 같이 분이한테 가요."
+          ],
+          "to": "find"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "“네, 알겠습니다. 다들 그렇게 말해요.” 호랑이는 천천히 돌아가요. 그런데 갑자기 멈춰요.",
+        "“사장님, 지금 소를 찾고 계시죠? 어젯밤에 제가 이 집 앞에서 다 봤어요. 어떤 남자가 사장님 소를 끌고 갔어요. 불이 없어서 얼굴은 못 봤어요. 하지만 그 남자 냄새는 알아요. 그 소는 지금도 이 근처에 있어요. 소 냄새가 나요.”",
+        "“그 소가 우리 분이예요! 그런데 왜 나를 도와줘요?”",
+        "“산에는 먹을 게 없어요. 그래서 한 달 전에 산에서 이 마을 소를 먹었어요. 칠복이라는 사람 소였어요. 지금도 정말 미안해요. 이제 그런 건 싫어요. 저도 일을 하고 싶어요. 그리고 매일 밥을 먹고 싶어요.”",
+        "칠복이는 내 친구예요. 칠복이도 소가 있었어요. 그런데 한 달 전에 어떤 호랑이가 그 소를 먹었어요. 그게 이 호랑이예요!",
+        "“그 남자가 분이한테 말했어요. ‘내일 밤에는 네 친구도 데리고 갈게’라고요. 그러니까 오늘 밤에 또 올 거예요. 제가 여기서 소를 지킬게요. 아니면, 지금 저랑 같이 분이한테 가셔도 돼요. 어떻게 할까요?”"
+      ],
+      "english": [
+        "“Yes, I understand. Everyone says that.” The tiger slowly turns to go. But suddenly he stops.",
+        "“Boss, you’re looking for a cow, aren’t you? I saw everything last night, in front of this house. A man took your cow away. There was no light, so I didn’t see his face. But I know that man’s smell. The cow is still near here. I can smell her.”",
+        "“That cow is our Buni! But why are you helping me?”",
+        "“There’s nothing to eat on the mountain. So a month ago, on the mountain, I ate a cow from this village. It belonged to a man called Chilbok. I’m still really sorry. I don’t want that anymore. I want to work too. And I want to eat every day.”",
+        "Chilbok is my friend. He had a cow too. But a month ago a tiger ate it. It was this tiger!",
+        "“That man told Buni, ‘Tomorrow night I’ll take a friend of yours too.’ So he’ll come again tonight. I’ll guard the cows here. Or you can go to Buni with me now. What shall we do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to guard the cows tonight.",
+          "answers": [
+            "오늘 밤에 소를 지켜 주세요.",
+            "오늘 밤에 우리 소를 지켜 주세요.",
+            "오늘 밤에 여기서 소를 지켜요."
+          ],
+          "to": "night"
+        },
+        {
+          "english": "Say you want to go to Buni now.",
+          "answers": [
+            "지금 분이한테 가고 싶어요.",
+            "지금 분이한테 가요.",
+            "지금 같이 분이한테 가요."
+          ],
+          "to": "find"
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "text": [
+        "밤에 호랑이는 소들 옆에 앉아 있어요. 소들은 호랑이가 너무 무서워요. 그래서 못 자요. 그런데 호랑이가 조용히 노래를 해요. 노래는 정말 못해요. 하지만 소들은 그 노래가 좋은 것 같아요. 이제 다 자고 있어요.",
+        "나는 문 뒤에 숨어 있어요. 갑자기 어떤 남자가 조용히 들어와요. 불이 없어서 얼굴이 안 보여요. 그 남자가 호랑이 머리에 손을 올려요.",
+        "“자, 나랑 같이 가자. 그런데 넌 왜 이렇게 머리가 큰 거야?”",
+        "“안녕하십니까.” 호랑이가 말해요.",
+        "“호랑이… 호랑이다!”",
+        "나는 불을 들고 나와요. 그 남자는 칠복이예요!",
+        "“칠복아, 분이를 끌고 간 사람이 너야?”",
+        "“미안해. 분이는 우리 집에 있어. 나는 이제 소가 없잖아. 소가 없으면 일을 못 해. 일을 못 하면 우리 애들 밥이 없어. 그런데 분이는 혼자 있으면 밥을 안 먹어. 그래서 친구가 필요해. 그런데… 너희 집에 왜 호랑이가 있어?”",
+        "“한 달 전에 제가 칠복 씨 소를 먹었어요.” 호랑이가 말해요. “정말 죄송합니다.”",
+        "칠복이는 화가 나 있어요. 하지만 호랑이가 무서워요. 그래서 내 뒤에 숨어요. “나는 이제 어떡해?” 칠복이가 나한테 말해요."
+      ],
+      "english": [
+        "At night the tiger is sitting beside the cows. The cows are very scared of the tiger. So they can’t sleep. But then the tiger quietly sings. He’s a really bad singer. But the cows seem to like his song. Now they’re all asleep.",
+        "I’m hiding behind the door. Suddenly a man comes in quietly. There’s no light, so I can’t see his face. The man puts his hand on the tiger’s head.",
+        "“Come on, let’s go. But why is your head so big?”",
+        "“Good evening,” says the tiger.",
+        "“A tiger… it’s a tiger!”",
+        "I come out with a light. The man is Chilbok!",
+        "“Chilbok, are you the one who took Buni?”",
+        "“I’m sorry. Buni is at my house. I don’t have a cow anymore, you know. Without a cow I can’t work. If I can’t work, there’s no food for my kids. But when Buni is alone, she doesn’t eat. So she needs a friend. But… why is there a tiger at your house?”",
+        "“A month ago I ate your cow,” says the tiger. “I’m truly sorry.”",
+        "Chilbok is angry. But he’s afraid of the tiger. So he hides behind me. “What am I going to do now?” Chilbok says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell the tiger to help Chilbok.",
+          "answers": [
+            "칠복이를 도와줘요.",
+            "칠복이를 좀 도와줘요.",
+            "이제 칠복이를 도와줘요."
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Tell Chilbok that he can work with Buni.",
+          "answers": [
+            "분이를 데리고 일을 해도 돼.",
+            "분이랑 같이 일을 해도 돼.",
+            "분이하고 같이 일을 해도 돼."
+          ],
+          "to": "share"
+        },
+        {
+          "english": "Say: let’s go to the people of the village.",
+          "answers": [
+            "사람들한테 가자.",
+            "다 같이 사람들한테 가자.",
+            "같이 사람들한테 가자."
+          ],
+          "to": "call"
+        }
+      ]
+    },
+    {
+      "id": "find",
+      "text": [
+        "나는 호랑이하고 같이 집에서 나가요. 길에 있는 사람들이 호랑이를 보고 도망쳐요.",
+        "“안녕하십니까!” 호랑이가 말해요. 사람들은 더 빨리 뛰어요.",
+        "호랑이가 어떤 집 앞에서 멈춰요. “여기예요. 분이 냄새가 나요. 그 남자 냄새도 나요.”",
+        "여기는 칠복이 집이에요! 집 뒤에 분이가 있어요. 분이는 나를 보고 바로 나한테 와요. 그때 칠복이가 집에서 나와요.",
+        "“칠복아, 분이를 끌고 간 사람이 너야?”",
+        "“미안해. 나는 이제 소가 없잖아. 소가 없으면 일을 못 해. 일을 못 하면 우리 애들 밥이 없어. 그런데 분이는 혼자 있으면 밥을 안 먹어. 그래서 친구가 필요해. 그리고… 호랑이… 호랑이다! 네 뒤에 호랑이가 있어!”",
+        "“한 달 전에 제가 칠복 씨 소를 먹었어요.” 호랑이가 말해요. “정말 죄송합니다.”",
+        "칠복이는 화가 나 있어요. 하지만 호랑이가 무서워요. 그래서 분이 뒤에 숨어요. “나는 이제 어떡해?” 칠복이가 나한테 말해요."
+      ],
+      "english": [
+        "I leave the house with the tiger. People in the street see the tiger and run away.",
+        "“Hello!” says the tiger. The people run even faster.",
+        "The tiger stops in front of a house. “It’s here. I can smell Buni. I can smell that man too.”",
+        "This is Chilbok’s house! Behind the house is Buni. Buni sees me and comes straight to me. Just then Chilbok comes out of the house.",
+        "“Chilbok, are you the one who took Buni?”",
+        "“I’m sorry. I don’t have a cow anymore, you know. Without a cow I can’t work. If I can’t work, there’s no food for my kids. But when Buni is alone, she doesn’t eat. So she needs a friend. And… a tiger… it’s a tiger! There’s a tiger behind you!”",
+        "“A month ago I ate your cow,” says the tiger. “I’m truly sorry.”",
+        "Chilbok is angry. But he’s afraid of the tiger. So he hides behind Buni. “What am I going to do now?” Chilbok says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell the tiger to help Chilbok.",
+          "answers": [
+            "칠복이를 도와줘요.",
+            "칠복이를 좀 도와줘요.",
+            "이제 칠복이를 도와줘요."
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Tell Chilbok that he can work with Buni.",
+          "answers": [
+            "분이를 데리고 일을 해도 돼.",
+            "분이랑 같이 일을 해도 돼.",
+            "분이하고 같이 일을 해도 돼."
+          ],
+          "to": "share"
+        },
+        {
+          "english": "Say: let’s go to the people of the village.",
+          "answers": [
+            "사람들한테 가자.",
+            "다 같이 사람들한테 가자.",
+            "같이 사람들한테 가자."
+          ],
+          "to": "call"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "text": [
+        "“네! 소 대신 제가 할게요.” 호랑이가 말해요. “저는 힘이 아주 좋아요.”",
+        "“소 대신 호랑이가? 말도 안 돼!” 칠복이가 말해요.",
+        "분이는 다시 우리 집에 와요. 그리고 다음 날 아침, 호랑이는 칠복이 집에 가서 일을 해요. 처음에 칠복이는 아주 멀리 서 있어요. 그런데 호랑이는 소보다 훨씬 빨리 일을 해요. 문제는 하나예요. 소는 말을 안 해요. 그런데 호랑이는 계속 말을 해요.",
+        "저녁에 나는 칠복이 집에 가 봐요. 칠복이 애들이 호랑이 위에 앉아 있어요. 애들은 호랑이를 아주 좋아해요.",
+        "호랑이가 나한테 와서 말해요. “사장님, 오늘 일은 다 끝났어요. 그런데 저는 어디서 자요?”"
+      ],
+      "english": [
+        "“Yes! I’ll do it in place of the cow,” says the tiger. “I’m very strong.”",
+        "“A tiger instead of a cow? That’s crazy!” says Chilbok.",
+        "Buni comes back to our house. And the next morning, the tiger goes to Chilbok’s house and works. At first Chilbok stands very far away. But the tiger works much faster than a cow. There’s one problem. Cows don’t talk. But the tiger talks all the time.",
+        "In the evening I go to Chilbok’s house to see. Chilbok’s kids are sitting on top of the tiger. The kids like the tiger a lot.",
+        "The tiger comes to me and says, “Boss, today’s work is all done. But where do I sleep?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to sleep at your house.",
+          "answers": [
+            "우리 집에서 자요.",
+            "우리 집에 와서 자요.",
+            "오늘은 우리 집에서 자요."
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Tell him to sleep at Chilbok’s house.",
+          "answers": [
+            "칠복이 집에서 자요.",
+            "여기 칠복이 집에서 자요.",
+            "오늘은 칠복이 집에서 자요."
+          ],
+          "to": "chil"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "text": [
+        "“정말? 내가 네 소를 끌고 간 사람인데?” 칠복이가 말해요.",
+        "“우린 친구잖아. 일이 있을 때는 분이랑 같이 해. 그리고 다음에는 먼저 나한테 말해. ‘도와줘’라고.”",
+        "“고마워. 정말 고마워.” 칠복이가 말해요. 이제 칠복이 애들도 매일 밥을 먹을 수 있어요.",
+        "그런데 호랑이는 걱정이 있어요. “사장님, 이제 분이를 찾았어요. 소를 끌고 가는 사람도 없어요. 그래도 저한테 일자리를 주실 거예요?”"
+      ],
+      "english": [
+        "“Really? But I’m the one who took your cow,” says Chilbok.",
+        "“We’re friends. When you have work, do it with Buni. And next time, tell me first. Say ‘help me.’”",
+        "“Thank you. Thank you so much,” says Chilbok. Now Chilbok’s kids can eat every day too.",
+        "But the tiger is worried. “Boss, we’ve found Buni now. And there’s nobody taking cows anymore. Will you still give me a job?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, there is a job.",
+          "answers": [
+            "네, 일자리가 있어요.",
+            "네, 일자리 있어요.",
+            "네, 일자리는 있어요."
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Tell him no, there’s no job now.",
+          "answers": [
+            "아니요, 이제 일자리는 없어요.",
+            "아니요, 일자리는 없어요.",
+            "이제 일자리는 없어요."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "“감사합니다, 사장님!” 호랑이가 말해요.",
+        "이제 호랑이는 우리 집에 살아요. 밤에는 우리 소를 지켜요. 칠복이가 일이 많은 날에는, 칠복이 집에도 가서 일을 해요. 밥도 정말 많이 먹어요. 하지만 괜찮아요. 우리 집에 호랑이가 있으니까, 이제 아무도 우리 소를 못 가져가요.",
+        "소들도 이제는 호랑이가 안 무서워요. 밤에 호랑이는 소들한테 노래를 해 줘요. 노래는 정말 못해요. 하지만 소들은 그 노래가 없으면 안 자요.",
+        "소들은 다 잘 자요. 나는 그 노래 때문에 못 자요."
+      ],
+      "english": [
+        "“Thank you, boss!” says the tiger.",
+        "Now the tiger lives at our house. At night he guards our cows. On days when Chilbok has a lot of work, he goes and works at Chilbok’s house too. He eats an awful lot, too. But that’s all right. With a tiger at our house, nobody can take our cows anymore.",
+        "The cows aren’t afraid of the tiger anymore, either. At night the tiger sings to the cows. He’s a really bad singer. But the cows won’t sleep without his song.",
+        "The cows all sleep well. I can’t sleep because of that song."
+      ]
+    },
+    {
+      "id": "chil",
+      "text": [
+        "“안 돼!” 칠복이가 말해요. “호랑이는 밖에서 자.” 그리고 칠복이는 혼자 집에 들어가요. 아직도 화가 나 있어요.",
+        "그런데 칠복이가 금방 다시 나와요. 손에 밥을 들고 있어요. “자, 먹어. 오늘 일 많이 했잖아.”",
+        "호랑이는 매일 정말 열심히 일을 해요. 한 달 후에 칠복이는 새 소를 사요. 이제 호랑이는 밤에 그 소를 지켜요.",
+        "칠복이가 나한테 말해요. “저 호랑이는 밥을 너무 많이 먹어. 말도 너무 많아.” 그런데 저녁 시간에 칠복이는 호랑이 밥을 제일 먼저 줘요."
+      ],
+      "english": [
+        "“No!” says Chilbok. “The tiger sleeps outside.” And Chilbok goes into the house alone. He is still angry.",
+        "But soon Chilbok comes out again. He has some rice in his hands. “Here, eat. You did a lot of work today.”",
+        "The tiger works really hard every day. A month later, Chilbok buys a new cow. Now the tiger guards that cow at night.",
+        "Chilbok says to me, “That tiger eats too much. And he talks too much.” But at dinner time, Chilbok gives the tiger his food first."
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "“네, 알겠습니다. 감사합니다, 사장님.” 호랑이는 천천히 산으로 돌아가요.",
+        "그리고 어느 날 밤에 소들이 갑자기 다 일어나요. 나는 밖으로 나가요. 밖에 호랑이가 있어요. 그런데 다른 호랑이예요! 이 호랑이는 일자리 때문에 온 게 아니에요. 소 때문에 왔어요.",
+        "그때 내 뒤에서 누가 말해요. “안녕하십니까.”",
+        "우리 호랑이예요! 다른 호랑이는 우리 호랑이를 보고 도망쳐요.",
+        "“밤에는 항상 산에서 여기를 보고 있었어요.” 호랑이가 말해요. “그냥 걱정이 됐어요. 그럼 저는 이만 갈게요.”",
+        "“가지 마요!” 내가 말해요. “일자리가 있어요. 지금부터요. 그런데 먼저 밥 먹어요.”"
+      ],
+      "english": [
+        "“Yes, I understand. Thank you, boss.” The tiger slowly goes back to the mountain.",
+        "And then one night, all the cows suddenly get up. I go outside. There’s a tiger out there. But it’s a different tiger! This tiger hasn’t come about a job. He’s come about the cows.",
+        "Then someone says behind me, “Good evening.”",
+        "It’s our tiger! The other tiger sees our tiger and runs away.",
+        "“At night I was always watching this place from the mountain,” says the tiger. “I was just worried. Well, I’ll be going now.”",
+        "“Don’t go!” I say. “There’s a job. Starting now. But first, let’s eat.”"
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "우리는 다 같이 마을 사람들한테 가요. 나는 분이 얘기도 하고, 칠복이 얘기도 하고, 호랑이 얘기도 해요. 그런데 다들 호랑이만 봐요. 그리고 총을 가져와요.",
+        "“저 호랑이가 칠복이 소를 먹었어! 죽여야 해!”",
+        "호랑이는 내 뒤에 숨어요. 하지만 이렇게 큰 호랑이가 어떻게 숨어요? 다 보여요.",
+        "“사장님, 저는 그냥 일을 하고 싶었어요.” 호랑이가 조용히 말해요."
+      ],
+      "english": [
+        "We all go to the people of the village together. I tell them about Buni, about Chilbok, and about the tiger. But they all look only at the tiger. And they bring their guns.",
+        "“That tiger ate Chilbok’s cow! We have to kill it!”",
+        "The tiger hides behind me. But how can such a big tiger hide? You can see all of him.",
+        "“Boss, I only wanted to work,” the tiger says quietly."
+      ],
+      "choices": [
+        {
+          "english": "Tell the people that he works at your house.",
+          "answers": [
+            "이 호랑이는 우리 집에서 일을 해요.",
+            "호랑이는 우리 집에서 일을 해요.",
+            "이 호랑이는 지금 우리 집에서 일을 해요."
+          ],
+          "to": "save"
+        },
+        {
+          "english": "Tell the tiger to go, quickly.",
+          "answers": [
+            "빨리 가세요!",
+            "빨리 가요!",
+            "어서 가요!"
+          ],
+          "to": "run"
+        }
+      ]
+    },
+    {
+      "id": "save",
+      "text": [
+        "“일을 해요? 호랑이가요?” 사람들이 말해요.",
+        "“네. 밤에 소를 지키는 일이에요. 한 달 전 일은 정말 미안하다고 했어요. 다시는 안 그럴 거예요.”",
+        "그때 칠복이가 말해요. “그건 제 소였어요. 그래서 저도 화가 나 있어요. 하지만 저도 나쁜 짓을 했어요. 애들 밥 때문에 친구 소를 끌고 갔어요. 저희 둘한테 기회를 한 번만 더 주세요.”",
+        "사람들은 오랫동안 얘기를 해요. 그리고 다들 총을 내려요.",
+        "분이는 다시 우리 집에 와요. 그리고 이제 호랑이는 밤에 마을 소를 다 지켜요. 칠복이도 같이 해요. 그래서 마을 사람들은 둘한테 매일 밥을 줘요. 이 집에서도 밥을 줘요. 저 집에서도 밥을 줘요.",
+        "“사장님, 저는 이제 산에는 못 가요.” 호랑이가 말해요. “여기 밥이 너무 맛있어요.”"
+      ],
+      "english": [
+        "“He works? A tiger?” say the people.",
+        "“Yes. His job is guarding cows at night. He said he’s truly sorry about what happened a month ago. He won’t do it again.”",
+        "Then Chilbok says, “That was my cow. So I’m angry too. But I did a bad thing as well. Because my kids had no food, I took my friend’s cow. Give the two of us one more chance.”",
+        "The people talk for a long time. Then they all lower their guns.",
+        "Buni comes back to our house. And now the tiger guards all the village’s cows at night. Chilbok does it with him. So the villagers give the two of them food every day. This house gives some, and that house gives some too.",
+        "“Boss, I can’t go back to the mountain now,” says the tiger. “The food here is too good.”"
+      ]
+    },
+    {
+      "id": "run",
+      "text": [
+        "호랑이는 산으로 도망쳐요. 정말 빨리 뛰어요. 사람들은 호랑이를 못 잡아요.",
+        "그리고 칠복이가 우리 집에 분이를 데리고 와요. “미안해. 다시는 안 할게.” 칠복이가 말해요.",
+        "다음 날 아침, 칠복이가 밖으로 나와요. 밤에 누가 산에서 나무를 가져왔어요! 집 앞에 아주 많이 있어요. 이제 매일 아침 그래요. 칠복이는 그 나무를 사람들한테 줘요. 그럼 사람들은 칠복이한테 돈을 줘요. 이제 칠복이 애들은 매일 밥을 먹어요.",
+        "칠복이도 그게 누군지 알아요. 그래서 밤에 문 앞에 밥을 놓고 자요. 아침에 보면 밥은 없어요. 나무만 있어요.",
+        "이제 호랑이한테도 일자리가 있어요."
+      ],
+      "english": [
+        "The tiger runs to the mountain. He runs really fast. The people can’t catch him.",
+        "And Chilbok brings Buni to my house. “I’m sorry. I’ll never do it again,” says Chilbok.",
+        "The next morning, Chilbok comes outside. In the night someone brought wood from the mountain! There’s a whole lot of it in front of the house. Now it’s like that every morning. Chilbok gives the wood to people. Then the people give Chilbok money. Now Chilbok’s kids eat every day.",
+        "Chilbok knows who it is, too. So at night he leaves some rice in front of the door and goes to bed. In the morning, the rice is gone. There’s only wood.",
+        "Now the tiger has a job too."
+      ]
+    }
+  ]
+}

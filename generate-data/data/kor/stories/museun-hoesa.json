@@ -1,0 +1,664 @@
+{
+  "language": "kor",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "무슨 회사예요?",
+  "title_english": "What Does This Company Do?",
+  "genre": "satire",
+  "names": [
+    "성식"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "회사"
+      ],
+      "english": "company"
+    },
+    {
+      "forms": [
+        "사장님"
+      ],
+      "english": "boss (of the company)"
+    },
+    {
+      "forms": [
+        "면접",
+        "면접 보는 분"
+      ],
+      "english": "job interview (면접 보는 분: the person who has an interview)"
+    },
+    {
+      "forms": [
+        "받아",
+        "받을게요",
+        "받았어요",
+        "받았잖아요",
+        "받네요"
+      ],
+      "english": "answer (the phone); get"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "나는 지금 일이 없어요. 그래서 오늘 면접을 봐요. 회사 이름은 ‘좋은 회사’예요. 이 회사는 돈을 많이 줘요. 그런데 이 회사가 뭘 하는지 나는 몰라요.",
+        "회사 안에는 문이 정말 많이 있어요. 큰 문도 있어요. 작은 문도 있어요. 그런데 문 뒤에는 아무것도 없어요. 그냥 문이에요.",
+        "“안녕하세요. 저는 성식입니다. 오늘 면접은 제가 해요. 자, 여기 앉아 주세요.”",
+        "“우리 회사는 아주 좋은 회사입니다. 아주 중요한 일을 하고 있습니다. 여기서 일하고 싶어요?”"
+      ],
+      "english": [
+        "I don’t have a job right now. So today I have a job interview. The company is called ‘Good Company’. It pays a lot of money. But I don’t know what this company does.",
+        "Inside the company there are a whole lot of doors. There are big doors, and there are small doors. But there’s nothing behind the doors. They’re just doors.",
+        "“Hello. I’m Seongsik. I’m doing the interview today. Here, please have a seat.”",
+        "“Our company is a very good company. We’re doing very important work. Do you want to work here?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what this company does.",
+          "answers": [
+            "이 회사는 뭘 해요?",
+            "이 회사는 무슨 일을 해요?",
+            "여기는 무슨 회사예요?"
+          ],
+          "to": "what"
+        },
+        {
+          "english": "Ask him what all these doors are.",
+          "answers": [
+            "이 문은 다 뭐예요?",
+            "저 문은 다 뭐예요?",
+            "이 문이 다 뭐예요?"
+          ],
+          "to": "doors"
+        },
+        {
+          "english": "Tell him yes, you want to work here.",
+          "answers": [
+            "네, 여기서 일하고 싶어요.",
+            "네, 일하고 싶어요.",
+            "네, 이 회사에서 일하고 싶어요."
+          ],
+          "to": "yes"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": [
+        "“우리는 아주 중요한 일을 하고 있습니다.”",
+        "“네. 그런데 그게 무슨 일이에요?”",
+        "성식 씨가 뒤에 누가 있는지 봐요. 아무도 없어요. 이제 성식 씨가 말해요.",
+        "“사실은 저도 몰라요. 저는 이 회사에 오래 있었어요. 그런데 우리가 뭘 하는지 몰라요. 다른 사람들도 몰라요.”"
+      ],
+      "english": [
+        "“We’re doing very important work.”",
+        "“Yes. But what work is that?”",
+        "Seongsik looks to see who is behind him. There’s nobody. Now he says:",
+        "“The truth is, I don’t know either. I’ve been at this company for a long time. But I don’t know what we do. The other people don’t know either.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what he does here every day.",
+          "answers": [
+            "여기서 매일 뭘 해요?",
+            "그럼 매일 뭘 해요?",
+            "여기서 매일 무슨 일을 해요?"
+          ],
+          "to": "day"
+        },
+        {
+          "english": "Ask him why he doesn’t talk to the boss.",
+          "answers": [
+            "왜 사장님한테 말을 안 해요?",
+            "왜 사장님한테 말 안 해요?",
+            "왜 사장님이랑 얘기를 안 해요?"
+          ],
+          "to": "whynot"
+        }
+      ]
+    },
+    {
+      "id": "doors",
+      "text": [
+        "“그 문이요? 그건 원래 여기 있었어요. 왜 있는지는 아무도 몰라요.”",
+        "“아무도 몰라요? 그럼 이 회사는 뭘 해요?”",
+        "성식 씨가 뒤에 누가 있는지 봐요. 아무도 없어요. 이제 성식 씨가 말해요.",
+        "“사실은 저도 몰라요. 저는 이 회사에 오래 있었어요. 그런데 우리가 뭘 하는지 몰라요. 다른 사람들도 몰라요.”"
+      ],
+      "english": [
+        "“Those doors? They’ve always been here. Nobody knows why.”",
+        "“Nobody knows? Then what does this company do?”",
+        "Seongsik looks to see who is behind him. There’s nobody. Now he says:",
+        "“The truth is, I don’t know either. I’ve been at this company for a long time. But I don’t know what we do. The other people don’t know either.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what he does here every day.",
+          "answers": [
+            "여기서 매일 뭘 해요?",
+            "그럼 매일 뭘 해요?",
+            "여기서 매일 무슨 일을 해요?"
+          ],
+          "to": "day"
+        },
+        {
+          "english": "Ask him why he doesn’t talk to the boss.",
+          "answers": [
+            "왜 사장님한테 말을 안 해요?",
+            "왜 사장님한테 말 안 해요?",
+            "왜 사장님이랑 얘기를 안 해요?"
+          ],
+          "to": "whynot"
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "“좋아요! 정말 좋아요! 그럼 오늘 사장님이랑도 얘기해 보세요.”",
+        "“네, 감사합니다. 그런데 여기서 저는 무슨 일을 해요?”",
+        "성식 씨가 뒤에 누가 있는지 봐요. 아무도 없어요. 이제 성식 씨가 말해요.",
+        "“사실은 저도 몰라요. 저는 이 회사에 오래 있었어요. 그런데 우리가 뭘 하는지 몰라요. 다른 사람들도 몰라요.”"
+      ],
+      "english": [
+        "“Great! Really great! Then talk to the boss today, too.”",
+        "“Yes, thank you. But what work will I do here?”",
+        "Seongsik looks to see who is behind him. There’s nobody. Now he says:",
+        "“The truth is, I don’t know either. I’ve been at this company for a long time. But I don’t know what we do. The other people don’t know either.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what he does here every day.",
+          "answers": [
+            "여기서 매일 뭘 해요?",
+            "그럼 매일 뭘 해요?",
+            "여기서 매일 무슨 일을 해요?"
+          ],
+          "to": "day"
+        },
+        {
+          "english": "Ask him why he doesn’t talk to the boss.",
+          "answers": [
+            "왜 사장님한테 말을 안 해요?",
+            "왜 사장님한테 말 안 해요?",
+            "왜 사장님이랑 얘기를 안 해요?"
+          ],
+          "to": "whynot"
+        }
+      ]
+    },
+    {
+      "id": "day",
+      "text": [
+        "“매일 여기 앉아 있어요. 그냥 문도 보고, 다른 사람들이랑 얘기도 해요. 돈은 많이 줘요.”",
+        "“그게 다예요?”",
+        "“전화도 매일 와요. 그런데 아무도 전화를 안 받아요. 뭐라고 말해요? 우리는 아무것도 몰라요.”",
+        "“사장님은 다 알 것 같아요. 그런데 ‘우리 회사는 뭘 해요?’ 사장님한테 이제 그런 말은 못 해요.”"
+      ],
+      "english": [
+        "“I sit here every day. I just look at the doors, and I talk with the other people. The pay is good.”",
+        "“Is that all?”",
+        "“The phone rings every day, too. But nobody answers it. What would we say? We don’t know anything.”",
+        "“I think the boss knows everything. But ‘What does our company do?’ I can’t say that to him now.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to talk to the boss.",
+          "answers": [
+            "사장님이랑 얘기하고 싶어요.",
+            "저는 사장님이랑 얘기하고 싶어요.",
+            "사장님이랑 얘기를 하고 싶어요."
+          ],
+          "to": "boss"
+        },
+        {
+          "english": "Tell him that you’re going home.",
+          "answers": [
+            "저는 집에 갈게요.",
+            "저는 그냥 집에 갈게요.",
+            "그럼 저는 집에 갈게요."
+          ],
+          "to": "go"
+        }
+      ]
+    },
+    {
+      "id": "whynot",
+      "text": [
+        "“못 해요. 저는 여기 너무 오래 있었어요. ‘사장님, 우리 회사는 뭘 해요?’ 이제 그런 말은 절대 못 해요.”",
+        "“다른 사람들은요?”",
+        "“다들 그래요. 그래서 우리는 전화도 안 받아요. 전화는 매일 와요. 그런데 할 말이 없어요.”"
+      ],
+      "english": [
+        "“I can’t. I’ve been here too long. ‘Boss, what does our company do?’ I could never say that now.”",
+        "“And the other people?”",
+        "“They’re all the same. That’s why we don’t answer the phone, either. It rings every day. But we have nothing to say.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to talk to the boss.",
+          "answers": [
+            "사장님이랑 얘기하고 싶어요.",
+            "저는 사장님이랑 얘기하고 싶어요.",
+            "사장님이랑 얘기를 하고 싶어요."
+          ],
+          "to": "boss"
+        },
+        {
+          "english": "Tell him that you’re going home.",
+          "answers": [
+            "저는 집에 갈게요.",
+            "저는 그냥 집에 갈게요.",
+            "그럼 저는 집에 갈게요."
+          ],
+          "to": "go"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "“정말요? 하지만 여기는 돈을 많이 줘요.”",
+        "“네. 그런데 뭘 하는지 아무도 몰라요. 저는 그런 일은 싫어요.”",
+        "성식 씨가 나를 봐요. “사실은 저도 싫어요. 그럼 저는 어떻게 해요?”"
+      ],
+      "english": [
+        "“Really? But they pay a lot here.”",
+        "“Yes. But nobody knows what they’re doing. I don’t like work like that.”",
+        "Seongsik looks at me. “The truth is, I don’t like it either. So what should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to come with you.",
+          "answers": [
+            "저랑 같이 가요.",
+            "그럼 저랑 같이 가요.",
+            "같이 가요."
+          ],
+          "to": "cafe"
+        },
+        {
+          "english": "Tell him: let’s talk to the boss first.",
+          "answers": [
+            "먼저 사장님이랑 얘기해요.",
+            "그럼 먼저 사장님이랑 얘기해요.",
+            "우리 먼저 사장님이랑 얘기해요."
+          ],
+          "to": "boss"
+        }
+      ]
+    },
+    {
+      "id": "boss",
+      "text": [
+        "사장님이 와요. 성식 씨가 말해요. “사장님, 오늘 면접 보는 분입니다.”",
+        "“아, 어서 와요! 우리 회사는 정말 좋은 회사예요. 여기서 일하고 싶어요?”",
+        "그때 전화가 와요. 사장님은 전화를 안 받아요. 성식 씨도 안 받아요. 전화는 계속 와요."
+      ],
+      "english": [
+        "The boss comes. Seongsik says, “Boss, this is the person who has an interview today.”",
+        "“Ah, welcome! Our company is a really good company. Do you want to work here?”",
+        "Just then the phone rings. The boss doesn’t answer it. Seongsik doesn’t answer it either. It keeps ringing."
+      ],
+      "choices": [
+        {
+          "english": "Ask the boss what this company does.",
+          "answers": [
+            "사장님, 이 회사는 뭘 해요?",
+            "이 회사는 뭘 해요?",
+            "사장님, 이 회사는 무슨 일을 해요?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell them that you’ll answer the phone.",
+          "answers": [
+            "제가 전화를 받을게요.",
+            "제가 전화 받을게요.",
+            "제가 받을게요."
+          ],
+          "to": "phone0"
+        },
+        {
+          "english": "Tell him yes, you want to work here.",
+          "answers": [
+            "네, 여기서 일하고 싶어요.",
+            "네, 일하고 싶어요.",
+            "네, 이 회사에서 일하고 싶어요."
+          ],
+          "to": "job"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "“그건 성식 씨가 잘 알아요.”",
+        "“네? 저요? 저는 몰라요, 사장님!”",
+        "“성식 씨도 몰라요? 난 성식 씨가 다 아는 줄 알았어요!”",
+        "“그럼 사장님은요?” 성식 씨가 말해요.",
+        "“사실은 나도 몰라요. 여기는 원래 우리 아버지 회사였어요. 아버지는 ‘정말 좋은 회사야. 이제 네 회사야’라고만 했어요. 난 ‘무슨 회사예요?’ 그런 말은 할 수가 없었어요.”",
+        "전화가 아직도 와요."
+      ],
+      "english": [
+        "“Seongsik knows that very well.”",
+        "“Pardon? Me? I don’t know, boss!”",
+        "“You don’t know either, Seongsik? I thought you knew everything!”",
+        "“And you, boss?” says Seongsik.",
+        "“No, the truth is, I don’t know either. This used to be my father’s company. All he said was, ‘It’s a really good company. It’s your company now.’ I couldn’t say, ‘What does it do?’”",
+        "The phone is still ringing."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that this looks like a door company.",
+          "answers": [
+            "여기는 문 회사인 것 같아요.",
+            "이 회사는 문 회사인 것 같아요.",
+            "문 회사인 것 같아요."
+          ],
+          "to": "guess"
+        },
+        {
+          "english": "Tell them that you know, but you want to talk about money first.",
+          "answers": [
+            "저는 알아요. 그런데 먼저 돈 얘기를 하고 싶어요.",
+            "제가 알아요. 하지만 먼저 돈 얘기를 해요.",
+            "저는 알아요. 그런데 먼저 돈 얘기를 해요."
+          ],
+          "to": "money"
+        },
+        {
+          "english": "Tell them that you’ll answer the phone.",
+          "answers": [
+            "제가 전화를 받을게요.",
+            "제가 전화 받을게요.",
+            "제가 받을게요."
+          ],
+          "to": "phone"
+        }
+      ]
+    },
+    {
+      "id": "guess",
+      "text": [
+        "“문 회사요?”",
+        "“네. 여기는 문이 정말 많이 있잖아요.”",
+        "사장님이랑 성식 씨가 문을 봐요. 여기도 문, 저기도 문, 또 문…",
+        "“맞아요!” 사장님이 말해요. “아버지는 집에서도 항상 문 얘기만 했어요! 난 ‘아버지, 문 얘기 좀 그만해요’라고 했어요.”",
+        "“그럼 이제 우리도 할 말이 있어요!” 성식 씨가 말해요. 전화가 아직도 와요."
+      ],
+      "english": [
+        "“A door company?”",
+        "“Yes. There are a whole lot of doors here.”",
+        "The boss and Seongsik look at the doors. A door here, a door there, another door…",
+        "“That’s right!” says the boss. “Even at home, my father only ever talked about doors! I said, ‘Dad, please stop talking about doors.’”",
+        "“Then now we have something to say!” says Seongsik. The phone is still ringing."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you’ll answer the phone.",
+          "answers": [
+            "제가 전화를 받을게요.",
+            "제가 전화 받을게요.",
+            "제가 받을게요."
+          ],
+          "to": "order"
+        },
+        {
+          "english": "Tell Seongsik to answer the phone.",
+          "answers": [
+            "성식 씨, 전화 받아 보세요.",
+            "성식 씨가 전화를 받아 보세요.",
+            "성식 씨, 전화를 받아 주세요."
+          ],
+          "to": "order2"
+        }
+      ]
+    },
+    {
+      "id": "phone0",
+      "text": [
+        "“네, ‘좋은 회사’입니다.”",
+        "“아, 이제 전화를 받네요! 저는 손님인데요. 매일 전화를 했어요! 우리 집 문은 언제 와요?”",
+        "“문이요?”",
+        "“네, 문이요! 거기는 문 회사잖아요! 돈은 사장님이 벌써 받았잖아요! 지금 우리 집에는 문이 없어요!”",
+        "나는 사장님이랑 성식 씨한테 말해요. “여기는 문 회사예요! 손님 돈도 벌써 받았어요!”",
+        "“문 회사요?” 사장님이 말해요. “사실은 난 우리 회사가 뭘 하는지 몰라요. 여기는 원래 우리 아버지 회사였어요. 그런데 아버지는 ‘정말 좋은 회사야’라고만 했어요. 그럼 그 돈은 아버지가 받았어요!”",
+        "이제 둘 다 문을 봐요. “아!”",
+        "손님은 아직도 기다려요."
+      ],
+      "english": [
+        "“Hello, ‘Good Company’.”",
+        "“Ah, now you answer the phone! I’m a customer. I’ve called every day! When is my door coming?”",
+        "“Your door?”",
+        "“Yes, my door! You’re a door company! The boss already got the money! My house has no door right now!”",
+        "I say to the boss and Seongsik, “This is a door company! We already got the customer’s money, too!”",
+        "“A door company?” says the boss. “The truth is, I don’t know what our company does. This used to be my father’s company. But all he said was, ‘It’s a really good company.’ So it was my father who got that money!”",
+        "Now they both look at the doors. “Ah!”",
+        "The customer is still waiting."
+      ],
+      "choices": [
+        {
+          "english": "Tell the customer you’re coming right now.",
+          "answers": [
+            "지금 바로 갈게요.",
+            "네, 지금 바로 갈게요.",
+            "지금 갈게요."
+          ],
+          "to": "bring"
+        },
+        {
+          "english": "Tell the customer to wait a little more.",
+          "answers": [
+            "조금만 더 기다려 주세요.",
+            "죄송합니다. 조금만 더 기다려 주세요.",
+            "조금 더 기다려 주세요."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "text": [
+        "“네, ‘좋은 회사’입니다.”",
+        "“아, 이제 전화를 받네요! 저는 손님인데요. 매일 전화를 했어요! 우리 집 문은 언제 와요?”",
+        "“문이요?”",
+        "“네, 문이요! 거기는 문 회사잖아요! 돈은 사장님이 벌써 받았잖아요! 지금 우리 집에는 문이 없어요!”",
+        "나는 사장님이랑 성식 씨한테 말해요. “여기는 문 회사예요! 손님 돈도 벌써 받았어요!” 둘 다 문을 봐요. “아!”",
+        "“그럼 그 돈은 우리 아버지가 받았어요!” 사장님이 말해요.",
+        "손님은 아직도 기다려요."
+      ],
+      "english": [
+        "“Hello, ‘Good Company’.”",
+        "“Ah, now you answer the phone! I’m a customer. I’ve called every day! When is my door coming?”",
+        "“Your door?”",
+        "“Yes, my door! You’re a door company! The boss already got the money! My house has no door right now!”",
+        "I say to the boss and Seongsik, “This is a door company! We already got the customer’s money, too!” They both look at the doors. “Ah!”",
+        "“So it was my father who got that money!” says the boss.",
+        "The customer is still waiting."
+      ],
+      "choices": [
+        {
+          "english": "Tell the customer you’re coming right now.",
+          "answers": [
+            "지금 바로 갈게요.",
+            "네, 지금 바로 갈게요.",
+            "지금 갈게요."
+          ],
+          "to": "bring"
+        },
+        {
+          "english": "Tell the customer to wait a little more.",
+          "answers": [
+            "조금만 더 기다려 주세요.",
+            "죄송합니다. 조금만 더 기다려 주세요.",
+            "조금 더 기다려 주세요."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "text": [
+        "“네, 문 회사입니다!”",
+        "“아, 이제 전화를 받네요! 저는 손님인데요. 매일 전화를 했어요! 우리 집 문은 언제 와요? 돈은 사장님이 벌써 받았잖아요! 지금 우리 집에는 문이 없어요!”",
+        "나는 사장님이랑 성식 씨한테 말해요. “여기는 진짜 문 회사예요! 손님 돈도 벌써 받았어요!” 둘 다 정말 좋아해요. “그럼 그 돈은 우리 아버지가 받았어요!” 사장님이 말해요. 그런데 손님은 기분이 안 좋아요."
+      ],
+      "english": [
+        "“Hello, door company!”",
+        "“Ah, now you answer the phone! I’m a customer. I’ve called every day! When is my door coming? The boss already got the money! My house has no door right now!”",
+        "I say to the boss and Seongsik, “This really is a door company! We already got the customer’s money, too!” They’re both delighted. “So it was my father who got that money!” says the boss. But the customer isn’t happy."
+      ],
+      "choices": [
+        {
+          "english": "Tell the customer you’re coming right now.",
+          "answers": [
+            "지금 바로 갈게요.",
+            "네, 지금 바로 갈게요.",
+            "지금 갈게요."
+          ],
+          "to": "bring"
+        },
+        {
+          "english": "Tell the customer to wait a little more.",
+          "answers": [
+            "조금만 더 기다려 주세요.",
+            "죄송합니다. 조금만 더 기다려 주세요.",
+            "조금 더 기다려 주세요."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "order2",
+      "text": [
+        "“네, 문 회사입니다!” 성식 씨가 말해요. 기분이 정말 좋아 보여요.",
+        "“아, 이제 전화를 받네요! 저는 손님인데요. 매일 전화를 했어요! 우리 집 문은 언제 와요? 돈은 사장님이 벌써 받았잖아요! 지금 우리 집에는 문이 없어요!”",
+        "“그 돈은 우리 아버지가 받았어요!” 사장님이 말해요. 성식 씨는 나를 봐요. “뭐라고 말해요? 전 전화를 받아 본 적이 없어요!” 그리고 나한테 그 전화를 줘요."
+      ],
+      "english": [
+        "“Hello, door company!” says Seongsik. He looks really happy.",
+        "“Ah, now you answer the phone! I’m a customer. I’ve called every day! When is my door coming? The boss already got the money! My house has no door right now!”",
+        "“My father got that money!” says the boss. Seongsik looks at me. “What do I say? I’ve never answered the phone before!” And he gives me the phone."
+      ],
+      "choices": [
+        {
+          "english": "Tell the customer you’re coming right now.",
+          "answers": [
+            "지금 바로 갈게요.",
+            "네, 지금 바로 갈게요.",
+            "지금 갈게요."
+          ],
+          "to": "bring"
+        },
+        {
+          "english": "Tell the customer to wait a little more.",
+          "answers": [
+            "조금만 더 기다려 주세요.",
+            "죄송합니다. 조금만 더 기다려 주세요.",
+            "조금 더 기다려 주세요."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "bring",
+      "text": [
+        "우리는 다 같이 손님 집에 가요. 사장님도, 성식 씨도, 나도 가요. 물론 문도 같이 가요.",
+        "손님은 정말 좋아해요. “아, 문이다! 이제 진짜 집 같아요. 고마워요!”",
+        "성식 씨가 그 문을 봐요. “이게 우리 일이에요? 정말 좋은 일이네요!”",
+        "이제 나도 이 회사 사람이에요. 우리는 전화도 잘 받아요. 그리고 회사 이름은 이제 ‘좋은 문 회사’예요."
+      ],
+      "english": [
+        "We all go to the customer’s house together. The boss goes, Seongsik goes, and I go. And of course the door comes with us.",
+        "The customer is delighted. “Ah, a door! Now it’s like a real house. Thank you!”",
+        "Seongsik looks at the door. “This is our job? It’s a really good job!”",
+        "Now I belong to this company, too. And we always answer the phone. And the company is called ‘Good Door Company’ now."
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "“또요? 더는 못 기다려요! 이제 다른 회사에 갈 거예요!”",
+        "우리는 손님한테 다시 전화를 해요. 하지만 이제는 손님이 전화를 안 받아요.",
+        "사장님은 기분이 안 좋아 보여요. “그 손님은 매일 전화를 했어요. 그런데 우리는 안 받았어요.”",
+        "그때 전화가 또 와요. 이제는 다들 전화를 보고 있어요. “내가 받을게요!” 사장님이 말해요.",
+        "“네, 문 회사입니다! 네? 큰 문이요? 네, 손님, 지금 바로 갈게요!” 다른 손님이에요!",
+        "이제 우리는 손님 전화를 다 받아요."
+      ],
+      "english": [
+        "“Again? I can’t wait any longer! I’m going to another company now!”",
+        "We call the customer back. But now it’s the customer who doesn’t answer the phone.",
+        "The boss looks unhappy. “That customer called every day. But we didn’t answer.”",
+        "Just then the phone rings again. Now everyone is looking at the phone. “I’ll answer it!” says the boss.",
+        "“Hello, door company! Pardon? A big door? Yes, we’re coming right now!” It’s another customer!",
+        "Now we answer every customer’s call."
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "“좋아요, 좋아요! 돈은 많이 줄게요! 빨리 말해 봐요!”",
+        "“여기는 문 회사예요. 문이 이렇게 많이 있잖아요.”",
+        "사장님이랑 성식 씨가 문을 봐요. “세상에! 문 회사!”",
+        "이제 나는 이 회사에서 일해요. 전화는 내가 다 받아요. 돈도 아주 많이 받아요. 사장님도 나를 ‘선생님’이라고 해요.",
+        "성식 씨는 매일 나한테 와요. “선생님, 이건 뭐예요?”",
+        "“그것도 문이에요, 성식 씨.”"
+      ],
+      "english": [
+        "“All right, all right! I’ll pay you a lot! Quick, tell us!”",
+        "“This is a door company. There are so many doors here.”",
+        "The boss and Seongsik look at the doors. “My goodness! A door company!”",
+        "Now I work at this company. I answer all the calls. I get a lot of money, too. Even the boss calls me ‘Teacher’.",
+        "Seongsik comes to me every day. “Teacher, what is this?”",
+        "“That’s a door too, Seongsik.”"
+      ]
+    },
+    {
+      "id": "job",
+      "text": [
+        "“좋아요! 그럼 내일부터 와 주세요!”",
+        "이제 나는 ‘좋은 회사’ 사람이에요. 매일 성식 씨랑 같이 앉아 있어요. 우리는 그냥 문을 보고, 얘기를 해요. 전화가 매일 와요. 하지만 아무도 안 받아요.",
+        "돈은 정말 많이 줘요. 오늘은 엄마가 나한테 전화를 해요.",
+        "“그런데 거기는 뭘 하는 회사야?”",
+        "“음… 아주 중요한 일을 해.”",
+        "“그래? 무슨 일?”",
+        "“엄마, 미안해. 나 지금 할 일이 있어. 나중에 얘기해.” 그리고 나는 다시 문을 봐요."
+      ],
+      "english": [
+        "“Great! Then please come from tomorrow on!”",
+        "Now I belong to ‘Good Company’. I sit with Seongsik every day. We just look at the doors and talk. The phone rings every day. But nobody answers it.",
+        "They really do pay a lot. Today Mum calls me.",
+        "“By the way, what does that company do?”",
+        "“Um… We do very important work.”",
+        "“Oh? What work?”",
+        "“Sorry, Mum. I have work to do right now. Let’s talk later.” And I go back to looking at the doors."
+      ]
+    },
+    {
+      "id": "cafe",
+      "text": [
+        "우리는 회사에서 나와요. 성식 씨는 기분이 정말 좋아 보여요. “이제 우리는 뭘 해요?”",
+        "저기 작은 밥집이 있어요. 우리는 그 집 문을 봐요. ‘우리랑 같이 일해요!’",
+        "“안녕하세요.” 내가 말해요. “여기는 무슨 일을 해요?”",
+        "“네? 밥집인데요. 손님한테 밥을 줘요.”",
+        "“와, 정말 좋은 일이네요!” 성식 씨가 말해요.",
+        "이제 우리는 둘 다 여기서 일해요. 돈은 많이 안 줘요. 그래도 우리는 우리가 뭘 하는지 잘 알아요."
+      ],
+      "english": [
+        "We come out of the company. Seongsik looks really happy. “What do we do now?”",
+        "There’s a small restaurant over there. We look at the door: ‘Come and work with us!’",
+        "“Hello,” I say. “What work do you do here?”",
+        "“Pardon? It’s a restaurant. We give customers food.”",
+        "“Wow, that’s a really good job!” says Seongsik.",
+        "Now we both work here. The pay isn’t much. But we know very well what we do."
+      ]
+    }
+  ]
+}

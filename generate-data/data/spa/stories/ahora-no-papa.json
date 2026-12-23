@@ -1,0 +1,504 @@
+{
+  "language": "spa",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "Ahora no, papá",
+  "title_english": "Not Now, Dad",
+  "genre": "mystery",
+  "names": [
+    "Raúl",
+    "Teresa",
+    "Sol"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "novia"
+      ],
+      "english": "girlfriend"
+    },
+    {
+      "forms": [
+        "carta"
+      ],
+      "english": "letter"
+    },
+    {
+      "forms": [
+        "domingos"
+      ],
+      "english": "Sundays"
+    },
+    {
+      "forms": [
+        "dice",
+        "digo"
+      ],
+      "english": "says"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "En casa somos tres: mi padre, el perro y yo. Mi hermano Raúl ya tiene su casa.",
+        "Anoche, mi padre quería hablar conmigo.",
+        "—Ahora no, papá —le dije—. Tengo mucho trabajo. Mañana.",
+        "Esta mañana, papá no está en casa. El perro tampoco.",
+        "¿Dónde está mi padre?"
+      ],
+      "english": [
+        "There are three of us at home: my father, the dog and me. My brother Raúl has his own house now.",
+        "Last night, my father wanted to talk to me.",
+        "“Not now, Dad,” I told him. “I have a lot of work. Tomorrow.”",
+        "This morning, Dad isn't at home. Neither is the dog.",
+        "Where is my father?"
+      ],
+      "choices": [
+        {
+          "english": "Look for something from Dad in the house.",
+          "answers": [
+            "Voy a buscar algo de papá en la casa.",
+            "Voy a buscar por toda la casa."
+          ],
+          "to": "letter"
+        },
+        {
+          "english": "Call your brother.",
+          "answers": [
+            "Voy a llamar a mi hermano.",
+            "Quiero llamar a mi hermano."
+          ],
+          "to": "brother"
+        }
+      ]
+    },
+    {
+      "id": "letter",
+      "text": [
+        "En la cama de papá hay una carta para mí:",
+        "«Anoche te quería decir algo: tengo novia. Se llama Teresa, y su casa está en la ciudad, en la calle Sol. Hoy voy a estar con ella. El perro viene conmigo. Nos vemos esta noche. Papá».",
+        "Papá está bien. ¡Y tiene novia!",
+        "Anoche me quería decir eso, y yo no tenía tiempo para él."
+      ],
+      "english": [
+        "On Dad's bed there's a letter for me:",
+        "“Last night I wanted to tell you something: I have a girlfriend. Her name is Teresa, and her house is in the city, on Sol Street. Today I'm going to be with her. The dog is coming with me. See you tonight. Dad.”",
+        "Dad is fine. And he has a girlfriend!",
+        "Last night he wanted to tell me that, and I didn't have time for him."
+      ],
+      "choices": [
+        {
+          "english": "Go to the city to talk to Dad.",
+          "answers": [
+            "Voy a ir a la ciudad.",
+            "Quiero ir a la ciudad a hablar con papá."
+          ],
+          "to": "city"
+        },
+        {
+          "english": "Talk to Dad tonight, at home.",
+          "answers": [
+            "Voy a hablar con papá esta noche, en casa.",
+            "Quiero hablar con él en casa esta noche."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "brother",
+      "text": [
+        "—¡Raúl, papá no está en casa!",
+        "—Lo sé —dice mi hermano—. Está bien. Está con su novia.",
+        "—¿Papá tiene novia?",
+        "—Sí. Se llama Teresa, y su casa está en la ciudad, en la calle Sol. Papá me lo dijo ayer. También te lo quería decir a ti.",
+        "Es verdad. Anoche papá quería hablar conmigo, y yo le dije que no."
+      ],
+      "english": [
+        "“Raúl, Dad isn't home!”",
+        "“I know,” says my brother. “He's fine. He's with his girlfriend.”",
+        "“Dad has a girlfriend?”",
+        "“Yes. Her name is Teresa, and her house is in the city, on Sol Street. Dad told me yesterday. He wanted to tell you too.”",
+        "It's true. Last night Dad wanted to talk to me, and I told him no."
+      ],
+      "choices": [
+        {
+          "english": "Ask your brother what Teresa is like.",
+          "answers": [
+            "¿Cómo es Teresa?",
+            "¿Y cómo es ella?"
+          ],
+          "to": "teresa"
+        },
+        {
+          "english": "Ask your brother when Dad is going to be home.",
+          "answers": [
+            "¿Cuándo va a estar en casa?",
+            "¿Cuándo viene papá a casa?"
+          ],
+          "to": "when"
+        }
+      ]
+    },
+    {
+      "id": "teresa",
+      "text": [
+        "—Papá me dijo que le gusta mucho hablar con ella. Ella siempre tiene tiempo para él.",
+        "—Y yo nunca tengo tiempo para él.",
+        "—Es verdad —dice mi hermano—. Pero todavía puedes hablar con papá. Hoy está en casa de Teresa. Esta noche va a estar contigo."
+      ],
+      "english": [
+        "“Dad told me that he really likes talking to her. She always has time for him.”",
+        "“And I never have time for him.”",
+        "“That's true,” says my brother. “But you can still talk to Dad. Today he's at Teresa's house. Tonight he's going to be with you.”"
+      ],
+      "choices": [
+        {
+          "english": "Go to the city to talk to Dad.",
+          "answers": [
+            "Voy a ir a la ciudad.",
+            "Quiero ir a la ciudad a hablar con papá."
+          ],
+          "to": "city"
+        },
+        {
+          "english": "Talk to Dad tonight, at home.",
+          "answers": [
+            "Voy a hablar con papá esta noche, en casa.",
+            "Quiero hablar con él en casa esta noche."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "when",
+      "text": [
+        "—Esta noche. Pero te quiere decir algo más.",
+        "—¿Qué es?",
+        "—Tienes que hablar con él. Hoy está en casa de Teresa."
+      ],
+      "english": [
+        "“Tonight. But he wants to tell you something else.”",
+        "“What is it?”",
+        "“You have to talk to him. Today he's at Teresa's house.”"
+      ],
+      "choices": [
+        {
+          "english": "Go to the city to talk to Dad.",
+          "answers": [
+            "Voy a ir a la ciudad.",
+            "Quiero ir a la ciudad a hablar con papá."
+          ],
+          "to": "city"
+        },
+        {
+          "english": "Talk to Dad tonight, at home.",
+          "answers": [
+            "Voy a hablar con papá esta noche, en casa.",
+            "Quiero hablar con él en casa esta noche."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "city",
+      "text": [
+        "Una hora después, estoy en la ciudad, en la calle Sol. ¡Ahí está el perro, en la puerta! Esa es la casa de Teresa.",
+        "Luego viene papá.",
+        "—¡Eres tú! —me dice.",
+        "—Hola, papá. Anoche no tenía tiempo para ti. Lo siento.",
+        "Con él hay una mujer.",
+        "—Hola. Yo soy Teresa. ¿Quieres comer con nosotros?"
+      ],
+      "english": [
+        "An hour later, I'm in the city, on Sol Street. There's the dog, at the door! That's Teresa's house.",
+        "Then Dad comes.",
+        "“It's you!” he says to me.",
+        "“Hi, Dad. Last night I didn't have time for you. I'm sorry.”",
+        "There's a woman with him.",
+        "“Hello. I'm Teresa. Do you want to eat with us?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you want to eat with them.",
+          "answers": [
+            "Sí, quiero comer con ustedes.",
+            "Sí, gracias."
+          ],
+          "to": "eat"
+        },
+        {
+          "english": "Tell her that first you want to talk to your father.",
+          "answers": [
+            "Primero quiero hablar con mi padre.",
+            "Primero tengo que hablar con papá."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "eat",
+      "text": [
+        "Me gusta mucho la comida de Teresa. Papá habla mucho, y ella siempre lo escucha.",
+        "Nunca vi a papá tan feliz.",
+        "Después de comer, papá me dice:",
+        "—Quiero vivir aquí, con Teresa. Anoche también te quería decir eso. ¿Qué te parece?"
+      ],
+      "english": [
+        "I like Teresa's food a lot. Dad talks a lot, and she always listens to him.",
+        "I've never seen Dad so happy.",
+        "After eating, Dad says to me:",
+        "“I want to live here, with Teresa. Last night I wanted to tell you that too. What do you think?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that seems very good to you.",
+          "answers": [
+            "Me parece muy bien.",
+            "Está muy bien, papá."
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell him that you want him at home with you.",
+          "answers": [
+            "Te quiero en casa conmigo.",
+            "Papá, te quiero en casa conmigo."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "Papá y yo vamos a la calle con el perro.",
+        "—Ahora sí tengo tiempo, papá. ¿Qué me quieres decir?",
+        "—Quiero vivir aquí, con Teresa. Me gusta mucho estar con ella. ¿Qué te parece?"
+      ],
+      "english": [
+        "Dad and I go out to the street with the dog.",
+        "“Now I do have time, Dad. What do you want to tell me?”",
+        "“I want to live here, with Teresa. I really like being with her. What do you think?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that seems very good to you.",
+          "answers": [
+            "Me parece muy bien.",
+            "Está muy bien, papá."
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell him that you want him at home with you.",
+          "answers": [
+            "Te quiero en casa conmigo.",
+            "Papá, te quiero en casa conmigo."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "Voy a comprar comida para papá y para mí.",
+        "Por la noche, papá está en la puerta con el perro.",
+        "—Hola, papá. Ven a comer conmigo. Anoche no tenía tiempo para ti, pero hoy sí.",
+        "Papá está muy feliz. Habla mucho de Teresa, y hoy tengo tiempo para él.",
+        "Después de comer, papá me dice:",
+        "—Quiero vivir con Teresa, en la ciudad. Anoche también te quería decir eso. ¿Qué te parece?"
+      ],
+      "english": [
+        "I go and buy food for Dad and me.",
+        "At night, Dad is at the door with the dog.",
+        "“Hi, Dad. Come and eat with me. Last night I didn't have time for you, but today I do.”",
+        "Dad is very happy. He talks a lot about Teresa, and today I have time for him.",
+        "After eating, Dad says to me:",
+        "“I want to live with Teresa, in the city. Last night I wanted to tell you that too. What do you think?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that seems very good to you.",
+          "answers": [
+            "Me parece muy bien.",
+            "Está muy bien, papá."
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell him that you want him at home with you.",
+          "answers": [
+            "Te quiero en casa conmigo.",
+            "Papá, te quiero en casa conmigo."
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Tell him that first you want to meet Teresa.",
+          "answers": [
+            "Primero quiero conocer a Teresa.",
+            "Quiero conocer a Teresa."
+          ],
+          "to": "meet"
+        }
+      ]
+    },
+    {
+      "id": "meet",
+      "text": [
+        "Hoy Teresa viene a comer a casa.",
+        "Papá habla mucho, y ella siempre lo escucha. El perro está muy feliz con ella. Papá también.",
+        "Por la noche, Teresa se va, y papá me dice:",
+        "—Bueno, ya sabes quién es Teresa. Quiero vivir con ella. ¿Qué te parece?"
+      ],
+      "english": [
+        "Today Teresa comes to the house to eat.",
+        "Dad talks a lot, and she always listens to him. The dog is very happy with her. So is Dad.",
+        "At night, Teresa leaves, and Dad says to me:",
+        "“Well, now you know who Teresa is. I want to live with her. What do you think?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that seems very good to you.",
+          "answers": [
+            "Me parece muy bien.",
+            "Está muy bien, papá."
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell him that you want him at home with you.",
+          "answers": [
+            "Te quiero en casa conmigo.",
+            "Papá, te quiero en casa conmigo."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "good",
+      "text": [
+        "—¡Gracias! —dice papá—. Para mí es difícil hablar de esto. ¿Vas a estar bien en casa sin tu padre?"
+      ],
+      "english": [
+        "“Thank you!” says Dad. “It's difficult for me to talk about this. Are you going to be OK at home without your father?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, and that you're going to see him on Sundays.",
+          "answers": [
+            "Sí, y te voy a ver los domingos.",
+            "Sí, y los domingos voy a estar contigo."
+          ],
+          "to": "end_visit"
+        },
+        {
+          "english": "Ask him if the dog can live with you.",
+          "answers": [
+            "¿El perro puede vivir conmigo?",
+            "¿Puede vivir conmigo el perro?"
+          ],
+          "to": "end_dog"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "Papá ya no parece feliz.",
+        "—¿Por qué? —me dice."
+      ],
+      "english": [
+        "Dad doesn't look happy anymore.",
+        "“Why?” he says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you need him at home.",
+          "answers": [
+            "Te necesito en casa.",
+            "Papá, te necesito en casa."
+          ],
+          "to": "end_stay"
+        },
+        {
+          "english": "Tell him that he's too old.",
+          "answers": [
+            "Eres demasiado viejo.",
+            "Ya eres muy viejo, papá."
+          ],
+          "to": "end_old"
+        },
+        {
+          "english": "Tell him you're sorry, and that he can live with Teresa.",
+          "answers": [
+            "Lo siento, papá. Puedes vivir con Teresa.",
+            "Lo siento. Puedes ir a vivir con ella."
+          ],
+          "to": "end_visit"
+        }
+      ]
+    },
+    {
+      "id": "end_visit",
+      "text": [
+        "Ahora papá está en la ciudad, con Teresa y el perro.",
+        "Los domingos voy a la ciudad a comer con ellos. Papá habla de todo: de Teresa, del trabajo, de la vida.",
+        "A veces tengo mucho trabajo. Pero ahora siempre tengo tiempo para mi padre."
+      ],
+      "english": [
+        "Now Dad is in the city, with Teresa and the dog.",
+        "On Sundays I go to the city to eat with them. Dad talks about everything: about Teresa, about work, about life.",
+        "Sometimes I have a lot of work. But now I always have time for my father."
+      ]
+    },
+    {
+      "id": "end_dog",
+      "text": [
+        "—Sí —dice papá—. Así vas a tener un amigo en casa.",
+        "Ahora papá está con Teresa, y el perro está conmigo. Los domingos, papá viene a casa para estar con el perro.",
+        "—¿Y conmigo no quieres estar? —le digo hoy.",
+        "—¡Claro que sí! —dice papá—. Contigo también."
+      ],
+      "english": [
+        "“Yes,” says Dad. “That way you're going to have a friend at home.”",
+        "Now Dad is with Teresa, and the dog is with me. On Sundays, Dad comes to the house to be with the dog.",
+        "“And don't you want to be with me?” I say to him today.",
+        "“Of course I do!” says Dad. “With you too.”"
+      ]
+    },
+    {
+      "id": "end_stay",
+      "text": [
+        "—Está bien —dice papá—. Entonces voy a vivir en casa contigo.",
+        "Ahora tengo tiempo para él todos los días. Eso me gusta mucho.",
+        "Pero papá sólo está con Teresa los domingos. A veces está en la ventana, y sé que quiere estar con ella."
+      ],
+      "english": [
+        "“All right,” says Dad. “Then I'm going to live at home with you.”",
+        "Now I have time for him every day. I like that a lot.",
+        "But Dad is only with Teresa on Sundays. Sometimes he's at the window, and I know that he wants to be with her."
+      ]
+    },
+    {
+      "id": "end_old",
+      "text": [
+        "—Soy viejo, pero no soy un niño —dice papá—. Voy a vivir con Teresa.",
+        "Ahora papá está en la ciudad, y el perro también. Papá habla con mi hermano todos los días. Conmigo no quiere hablar.",
+        "Hoy voy a ir a casa de Teresa. Le quiero decir a papá que lo siento."
+      ],
+      "english": [
+        "“I'm old, but I'm not a child,” says Dad. “I'm going to live with Teresa.”",
+        "Now Dad is in the city, and so is the dog. Dad talks to my brother every day. He doesn't want to talk to me.",
+        "Today I'm going to go to Teresa's house. I want to tell Dad that I'm sorry."
+      ]
+    }
+  ]
+}

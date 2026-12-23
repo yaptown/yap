@@ -1,0 +1,483 @@
+{
+  "language": "zho-hans",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "算命",
+  "title_english": "The Fortune-Teller",
+  "genre": "con story",
+  "names": [
+    "半仙",
+    "余",
+    "小军"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "算命"
+      ],
+      "english": "to tell fortunes"
+    },
+    {
+      "forms": [
+        "信封"
+      ],
+      "english": "envelope"
+    },
+    {
+      "forms": [
+        "去世"
+      ],
+      "english": "to pass away"
+    },
+    {
+      "forms": [
+        "难听"
+      ],
+      "english": "awful to listen to"
+    },
+    {
+      "forms": [
+        "准"
+      ],
+      "english": "accurate"
+    },
+    {
+      "forms": [
+        "塞"
+      ],
+      "english": "to push into a narrow space"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "我在车站外面给人算命，大家都叫我余半仙。其实我不会算命，我只会看人：看他们的鞋，看他们的手，听他们说话。",
+        "今天来了一个女人，她的鞋很旧，人看起来很累。她把一张照片放在我的桌子上。",
+        "“这是我儿子小军，”她说，“三年前，他拿了家里所有的钱去做生意，结果钱都没了。他爸很生气，叫他别再回家。他就再也没回来，也没给我们打过电话。”",
+        "“去年，他爸去世了。去世以前，他跟我说：‘我不生气了，你去把小军找回来。’有人说，在这个城市见过他。请您告诉我，他还活着吗？”",
+        "我看了照片，差点喊出来。这个人我认识！小军就住在我楼上。他在餐馆洗盘子，晚上常常来找我喝酒，一喝酒就唱歌，唱得很难听。他还欠我一百块钱。",
+        "他跟我说过，他拿了家里的钱，不敢回去见父母。他让我别告诉任何人他在哪儿，我答应了。可是他不知道，他爸已经去世了。"
+      ],
+      "english": [
+        "I tell fortunes outside the station. Everyone calls me Yu the Half-Immortal. I can't really tell fortunes. I just know how to look at people: I look at their shoes, I look at their hands, I listen to how they talk.",
+        "Today a woman came. Her shoes were old, and she looked very tired. She put a photo on my table.",
+        "“This is my son, Xiaojun,” she said. “Three years ago he took all our family's money to start a business, and he ended up losing everything. His dad was furious and told him never to come home again. So he never came back, and he's never phoned us, either.”",
+        "“Last year his dad passed away. Before he died, he said to me, ‘I'm not angry anymore. Go and find Xiaojun and bring him back.’ Somebody said they'd seen him in this city. Please tell me, is he still alive?”",
+        "I looked at the photo and nearly shouted. I knew him! Xiaojun lives right upstairs from me. He washes dishes in a restaurant, and in the evenings he often comes over to drink with me. As soon as he drinks he sings, and he sings terribly. He also owes me a hundred yuan.",
+        "He'd told me that he took his family's money and didn't dare go back and face his parents. He asked me not to tell anyone where he was, and I promised. But he doesn't know that his dad has passed away."
+      ],
+      "choices": [
+        {
+          "english": "Tell her he's still alive.",
+          "answers": [
+            "他还活着。",
+            "您儿子还活着。",
+            "小军还活着。"
+          ],
+          "to": "alive"
+        },
+        {
+          "english": "Tell her you know her son.",
+          "answers": [
+            "我认识您儿子。",
+            "我认识小军。",
+            "我认识他。"
+          ],
+          "to": "know"
+        },
+        {
+          "english": "Tell her you're sorry, but you can't help her.",
+          "answers": [
+            "对不起，我帮不了您。",
+            "对不起，我不能帮您。",
+            "对不起，我没办法帮您。"
+          ],
+          "to": "other"
+        }
+      ]
+    },
+    {
+      "id": "alive",
+      "text": [
+        "“您确定吗？”她问，“别人也这么说过。来您这儿以前，我找过六个算命的。三个说他活着，三个说他死了。可是谁都说不出他在哪儿。”",
+        "“他喜欢唱歌，”我说，“可是唱得很难听。”",
+        "她惊讶得站了起来。“对！他小时候就这样！您真厉害！”她拿出一个信封，里面都是钱，“只要您告诉我他在哪儿，这些钱都是您的。这是我跟亲戚借的。”"
+      ],
+      "english": [
+        "“Are you sure?” she asked. “Other people have said that, too. Before I came to you, I went to six fortune-tellers. Three said he was alive, and three said he was dead. But none of them could tell me where he was.”",
+        "“He likes to sing,” I said, “but he sings terribly.”",
+        "She was so amazed that she stood up. “Yes! He was like that when he was little! You're really good!” She took out an envelope full of money. “If you just tell me where he is, all this money is yours. I borrowed it from relatives.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: you know him.",
+          "answers": [
+            "其实我认识他。",
+            "其实我认识您儿子。",
+            "我认识小军。"
+          ],
+          "to": "know"
+        },
+        {
+          "english": "Tell her he isn't here, and she should stop looking for him.",
+          "answers": [
+            "他不在这里，您别找了。",
+            "他不在这儿，别找他了。",
+            "他不在这里，别再找他了。"
+          ],
+          "to": "e_far"
+        },
+        {
+          "english": "Ask her to wait here for a while.",
+          "answers": [
+            "请您在这里等一会儿。",
+            "您在这里等我一会儿。",
+            "请在这儿等我一下。"
+          ],
+          "to": "upstairs"
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "text": [
+        "她拿着照片，去找旁边那个算命的。他也不会算命，可是他什么都敢说。",
+        "“你儿子被鬼抓走了，”他对她说，“你把钱都给我，我让鬼放他回家。”",
+        "她真的开始拿钱了。"
+      ],
+      "english": [
+        "She took the photo and went to the fortune-teller next to me. He can't tell fortunes either, but he'll say anything.",
+        "“Your son's been taken by a ghost,” he told her. “Give me all your money, and I'll make the ghost let him go home.”",
+        "She actually started taking out her money."
+      ],
+      "choices": [
+        {
+          "english": "Tell her not to give him money: you'll take her to Xiaojun.",
+          "answers": [
+            "别给他钱，我带您去找小军！",
+            "不要给他钱！我带您去见小军。",
+            "别给他钱，我带您去见您儿子！"
+          ],
+          "to": "door"
+        },
+        {
+          "english": "Tell her not to believe him, and to wait here for you.",
+          "answers": [
+            "别相信他，在这里等我。",
+            "您别相信他，在这里等我一下。",
+            "不要相信他，请在这儿等我。"
+          ],
+          "to": "upstairs"
+        }
+      ]
+    },
+    {
+      "id": "know",
+      "text": [
+        "“您认识他？”她抓住我的手，“他好吗？”",
+        "“他很好，在餐馆工作。可是他没有钱还给家里，所以不敢见您。他让我别告诉任何人他在哪儿。”",
+        "“原来您不会算命。”她说。",
+        "“不会。”",
+        "“没关系，”她说，“会算命的我都找过了，没有一个认识我儿子。”"
+      ],
+      "english": [
+        "“You know him?” She grabbed my hand. “Is he all right?”",
+        "“He's fine. He works in a restaurant. But he has no money to pay the family back, so he doesn't dare to see you. He asked me not to tell anyone where he is.”",
+        "“So you can't tell fortunes after all,” she said.",
+        "“No.”",
+        "“That's all right,” she said. “I've been to all the ones who can, and not one of them knew my son.”"
+      ],
+      "choices": [
+        {
+          "english": "Offer to take her to him.",
+          "answers": [
+            "我带您去找他。",
+            "走吧，我带您去见他。",
+            "我带您去见小军。"
+          ],
+          "to": "door"
+        },
+        {
+          "english": "Say you'll go and talk to him first.",
+          "answers": [
+            "我先去跟他谈谈。",
+            "我先跟他谈谈。",
+            "我先去找他谈谈。"
+          ],
+          "to": "upstairs"
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "text": [
+        "小军今天不上班，应该在家。我带她上楼去找他。",
+        "“小军，是我！”我喊。",
+        "门开了。小军看见了我，也看见了站在我后面的妈妈。他马上把门关上了。",
+        "“你答应过我的！”他在里面对我喊。"
+      ],
+      "english": [
+        "Xiaojun wasn't working today, so he was probably home. I took her upstairs to see him.",
+        "“Xiaojun, it's me!” I called.",
+        "The door opened. Xiaojun saw me, and he saw his mother standing behind me. He shut the door at once.",
+        "“You promised me!” he shouted at me from inside."
+      ],
+      "choices": [
+        {
+          "english": "Ask his mother to tell him about his father.",
+          "answers": [
+            "您把他爸爸的事告诉他吧。",
+            "您跟他说说他爸爸的事吧。",
+            "跟他说他爸爸的事吧。"
+          ],
+          "to": "e_door"
+        },
+        {
+          "english": "Tell his mother he needs a little time.",
+          "answers": [
+            "他需要一点时间。",
+            "给他一点时间吧。",
+            "您给他一点时间吧。"
+          ],
+          "to": "e_photo"
+        }
+      ]
+    },
+    {
+      "id": "upstairs",
+      "text": [
+        "小军今天不上班。我上楼的时候，他正在洗衣服。",
+        "“你妈妈来了，”我说，“她在车站，拿着你的照片找你。”",
+        "“你告诉她我住在这儿了？”",
+        "“没有。”",
+        "他开始收拾东西。“我得走，”他说，“我爸不许我回家。我还没赚够钱，怎么见他们？”"
+      ],
+      "english": [
+        "Xiaojun wasn't working today. When I got upstairs, he was washing clothes.",
+        "“Your mother's here,” I said. “She's at the station with your photo, looking for you.”",
+        "“Did you tell her I live here?”",
+        "“No.”",
+        "He started packing his things. “I have to go,” he said. “My dad won't let me come home. I haven't made enough money yet. How can I face them?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that his father has died.",
+          "answers": [
+            "你爸爸去世了。",
+            "你爸爸已经去世了。",
+            "你爸爸去年去世了。"
+          ],
+          "to": "father"
+        },
+        {
+          "english": "Tell him his mother doesn't want money, she just wants to see him.",
+          "answers": [
+            "你妈妈不要钱，她只想见你。",
+            "她不想要钱，只想见你。",
+            "她不要钱，她想见你。"
+          ],
+          "to": "money"
+        },
+        {
+          "english": "Tell him to go, then.",
+          "answers": [
+            "那你走吧。",
+            "你走吧。",
+            "好，你走吧。"
+          ],
+          "to": "e_run"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "“她不要，可是我要还。”小军说。",
+        "他从床下面拿出一个信封，里面都是钱。“我洗盘子赚的钱都在这里了，”他说，“可是还不够。等我赚够了，我就回家。”"
+      ],
+      "english": [
+        "“She may not want it, but I'm going to pay it back,” said Xiaojun.",
+        "From under the bed he took out an envelope full of money. “This is all the money I've made washing dishes,” he said. “But it still isn't enough. When I've made enough, I'll go home.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him not to wait: his father has already died.",
+          "answers": [
+            "别等了，你爸爸已经去世了。",
+            "不要再等了，你爸爸已经去世了。",
+            "别再等了，你爸爸去世了。"
+          ],
+          "to": "father"
+        },
+        {
+          "english": "Offer to give the money to his mother for him.",
+          "answers": [
+            "我帮你把钱给她吧。",
+            "我帮你把钱给你妈妈。",
+            "我可以帮你把钱给她。"
+          ],
+          "to": "e_env"
+        }
+      ]
+    },
+    {
+      "id": "father",
+      "text": [
+        "小军坐在床上，很久没有动。“什么时候的事？”他问。",
+        "“去年。他去世以前跟你妈妈说，他不生气了，让她把你找回来。”",
+        "“我一直想给他打电话，”小军说，“可是我想，等有了钱再打吧。”"
+      ],
+      "english": [
+        "Xiaojun sat on the bed and didn't move for a long time. “When did it happen?” he asked.",
+        "“Last year. Before he died he told your mother that he wasn't angry anymore, and that she should find you and bring you back.”",
+        "“I kept wanting to phone him,” said Xiaojun. “But I thought, I'll wait until I have some money.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him his mother is waiting for him, and he should go.",
+          "answers": [
+            "你妈妈在等你，快去吧。",
+            "去吧，你妈妈在等你。",
+            "你妈在等你，你去吧。"
+          ],
+          "to": "e_meet"
+        },
+        {
+          "english": "Offer to sit with him for a while.",
+          "answers": [
+            "我陪你坐一会儿吧。",
+            "我陪你坐一会儿。",
+            "我在这儿陪你一会儿。"
+          ],
+          "to": "e_sit"
+        }
+      ]
+    },
+    {
+      "id": "e_meet",
+      "text": [
+        "小军跟我一起去了车站。他妈妈坐在我的椅子上，正在看那张照片。",
+        "“妈。”他说。",
+        "她站起来，摸了摸他的脸。“你的头发怎么这么长？”她问。",
+        "小军拿出一个信封给她。“这是我洗盘子赚的钱，”他说，“还不够。剩下的，我每个月还一点。”",
+        "“好，”她说，“那你每个月都得回家，自己拿给我。”",
+        "小军笑了。“余半仙，你看，”他对我说，“我妈算得比你准。”"
+      ],
+      "english": [
+        "Xiaojun went to the station with me. His mother was sitting on my chair, looking at the photo.",
+        "“Mom,” he said.",
+        "She stood up and touched his face. “Why is your hair so long?” she asked.",
+        "Xiaojun took out an envelope and gave it to her. “This is the money I've made washing dishes,” he said. “It isn't enough. I'll pay back the rest a little every month.”",
+        "“Fine,” she said. “Then you'll have to come home every month and give it to me yourself.”",
+        "Xiaojun smiled. “You see, Half-Immortal Yu?” he said to me. “My mom is better at working things out than you are.”"
+      ]
+    },
+    {
+      "id": "e_sit",
+      "text": [
+        "我们坐了一个小时。小军告诉我，他爸也喜欢唱歌，唱得比他还难听。",
+        "后来，我们一起去了车站。外面很冷，可是他妈妈还在等。她太累了，坐在我的椅子上睡着了，手里还拿着那张照片。",
+        "小军让她继续睡。他脱下外套，放在她身上，然后坐在她旁边，等她醒来。",
+        "我收拾好自己的东西，慢慢走回家。我想，他们有很多话要说。"
+      ],
+      "english": [
+        "We sat for an hour. Xiaojun told me that his dad liked to sing, too, and sang even worse than he does.",
+        "Then we went to the station together. It was cold out, but his mother was still waiting. She was so tired that she'd fallen asleep on my chair, with the photo still in her hand.",
+        "Xiaojun let her go on sleeping. He took off his coat, laid it over her, and then sat down next to her and waited for her to wake up.",
+        "I packed up my things and walked home slowly. I thought, they have a lot to say to each other."
+      ]
+    },
+    {
+      "id": "e_run",
+      "text": [
+        "小军拿了一些衣服，马上就走了。他说，到了新的地方，他会给我打电话。我还没说他爸的事，他已经下楼了。",
+        "我回到车站，告诉他妈妈，小军就住在我楼上，可是他刚刚走了，我也不知道他去了哪里。",
+        "她没有骂我。她上楼看了小军的房间，坐在他的床上，坐了很久。最后，她带走了他留下的一件外套。",
+        "我一直在等小军的电话，可是他没有打来。他还不知道他爸去世了，也不知道他爸已经原谅了他。"
+      ],
+      "english": [
+        "Xiaojun took some clothes and left at once. He said he'd phone me when he got to wherever he was going. I hadn't told him about his dad yet, and he was already downstairs.",
+        "I went back to the station and told his mother that Xiaojun had been living right upstairs from me, but that he'd just left, and I didn't know where he'd gone.",
+        "She didn't yell at me. She went upstairs to see Xiaojun's room, and sat on his bed for a long time. In the end she took a coat he'd left behind.",
+        "I kept waiting for Xiaojun to phone, but he never did. He still doesn't know that his dad has passed away, or that his dad had forgiven him."
+      ]
+    },
+    {
+      "id": "e_far",
+      "text": [
+        "“那他在别的城市吗？”她问，“他会回来吗？”",
+        "“会的，”我说，“您在家等他就行。”",
+        "“别人都不知道他唱歌难听，只有您知道，”她说，“我相信您。”她把信封放在我的桌子上，坐火车回家了。我没有把钱还给她。",
+        "晚上，小军来找我喝酒。“今天生意怎么样？”他问。",
+        "“很好。”我说。",
+        "他喝了酒，又开始唱歌。他妈妈的信封就在我的外套里。那天晚上，我一点酒都喝不下去。"
+      ],
+      "english": [
+        "“Then is he in another city?” she asked. “Will he come back?”",
+        "“He will,” I said. “Just wait for him at home.”",
+        "“Nobody else knew that he sings terribly. Only you did,” she said. “I believe you.” She put the envelope on my table and took the train home. I didn't give the money back to her.",
+        "In the evening Xiaojun came over to drink with me. “How was business today?” he asked.",
+        "“Very good,” I said.",
+        "He had some drinks and started singing again. His mother's envelope was right there in my coat. That night I couldn't drink a thing."
+      ]
+    },
+    {
+      "id": "e_door",
+      "text": [
+        "她把手放在门上。“小军，”她说，“你爸去年去世了。去世以前，他跟我说，他不生气了，让我把你找回来。”",
+        "过了很久，门开了。小军站在那里，哭得像个孩子。我没有进去，自己下楼了。",
+        "晚上，他们一起坐火车回家。走以前，小军来找我，把一百块钱放在桌子上。",
+        "“我不欠你钱了，”他说，“可是你答应过我，不告诉任何人。”",
+        "“我知道，”我说，“对不起。”",
+        "他没有说再见。我不后悔，可是没有人陪我喝酒了。"
+      ],
+      "english": [
+        "She put her hand on the door. “Xiaojun,” she said, “your dad passed away last year. Before he died he told me that he wasn't angry anymore, and that I should find you and bring you back.”",
+        "After a long time the door opened. Xiaojun was standing there, crying like a child. I didn't go in. I went downstairs by myself.",
+        "That evening they took the train home together. Before they left, Xiaojun came to see me and put a hundred yuan on the table.",
+        "“I don't owe you money anymore,” he said. “But you promised me you wouldn't tell anyone.”",
+        "“I know,” I said. “I'm sorry.”",
+        "He didn't say goodbye. I don't regret it, but I have nobody to drink with anymore."
+      ]
+    },
+    {
+      "id": "e_photo",
+      "text": [
+        "“好，我不逼他。”她说。",
+        "她把自己的号码写在照片后面，从门下面塞了进去。“小军，妈不生气，”她对着门说，“你什么时候想打电话，就什么时候打。”",
+        "下楼以后，我问她：“您为什么没说他爸爸的事？”",
+        "“我不想在门外面说，”她说，“等他愿意见我，我再告诉他。”",
+        "她坐火车回家了。那天晚上，小军没来喝酒。我听见他在楼上走路，走了很久。后来，他停下来了。",
+        "“喂，妈？”他说。"
+      ],
+      "english": [
+        "“All right, I won't push him,” she said.",
+        "She wrote her phone number on the back of the photo and slid it under the door. “Xiaojun, I'm not angry,” she said to the door. “Phone me whenever you feel like it.”",
+        "When we were downstairs I asked her, “Why didn't you tell him about his father?”",
+        "“I didn't want to say it through a door,” she said. “I'll tell him when he's willing to see me.”",
+        "She took the train home. That night Xiaojun didn't come over to drink. I heard him walking around upstairs for a long time. Then he stopped.",
+        "“Hello, Mom?” he said."
+      ]
+    },
+    {
+      "id": "e_env",
+      "text": [
+        "我回到车站，把信封给了他妈妈。“我刚才去见了小军，”我说，“这是他给您的。他想等钱够了再见您。”",
+        "她站了起来，然后又慢慢坐下。“我很想见他，”她说，“可是我不想逼他。他吃得好吗？睡得好吗？”",
+        "“吃得还可以，睡得不好。”",
+        "她把信封还给了我。“请您告诉他，这些钱我不要，”她说，“他想还，就自己拿回家来还。再告诉他，他爸已经原谅他了。”",
+        "她坐火车回家了。我把信封还给小军，把她的话告诉了他，也告诉他，他爸去世了。那天晚上，他没有唱歌。",
+        "冬天的时候，他来还我那一百块钱，手里还拿着一张火车票。我没问他要去哪儿。这个我算得出来。"
+      ],
+      "english": [
+        "I went back to the station and gave his mother the envelope. “I've just been to see Xiaojun,” I said. “This is from him. He wants to wait until he has enough money before he sees you.”",
+        "She stood up, and then slowly sat down again. “I really want to see him,” she said. “But I don't want to push him. Is he eating well? Is he sleeping well?”",
+        "“He eats all right. He doesn't sleep well.”",
+        "She gave the envelope back to me. “Please tell him I don't want this money,” she said. “If he wants to pay it back, he can bring it home himself. And tell him his dad forgave him.”",
+        "She took the train home. I gave the envelope back to Xiaojun and told him what she'd said, and I told him that his dad had passed away. He didn't sing that night.",
+        "In the winter he came to pay me back that hundred yuan, and he had a train ticket in his hand. I didn't ask him where he was going. That much I could work out."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "language": "hin",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "सीधे जाइए!",
+  "title_english": "Go Straight On!",
+  "genre": "comedy",
+  "names": [
+    "बनवारी"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "सीधे"
+      ],
+      "english": "straight on"
+    },
+    {
+      "forms": [
+        "दाएँ"
+      ],
+      "english": "right (the direction)"
+    },
+    {
+      "forms": [
+        "बाएँ"
+      ],
+      "english": "left"
+    },
+    {
+      "forms": [
+        "जाइए"
+      ],
+      "english": "please go"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "आज मुझे स्कूल में काम है। लेकिन स्कूल कहाँ है? मुझे नहीं पता है।",
+        "वहाँ एक घर है, और घर के बाहर एक आदमी है।",
+        "“मैं बनवारी हूँ। आपको कहाँ जाना है?”"
+      ],
+      "english": [
+        "Today I have some work at the school. But where is the school? I don't know.",
+        "There's a house over there, and there's a man outside the house.",
+        "“I'm Banwari. Where do you have to go?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him where the school is.",
+          "answers": [
+            "स्कूल कहाँ है?",
+            "जी, स्कूल कहाँ है?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Ask him if his home is right here.",
+          "answers": [
+            "आपका घर यहीं है?",
+            "क्या आपका घर यहीं है?"
+          ],
+          "to": "local"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "“स्कूल? मुझे पता है! सीधे जाइए। नहीं, दाएँ… नहीं, नहीं, सीधे!”",
+        "मुझे लगता है कि बनवारी जी को नहीं पता है।"
+      ],
+      "english": [
+        "“The school? I know! Go straight on. No, right… No, no, straight on!”",
+        "I think that Banwari-ji doesn't know."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if it's straight on or right.",
+          "answers": [
+            "सीधे या दाएँ?"
+          ],
+          "to": "press"
+        },
+        {
+          "english": "Say all right, straight on.",
+          "answers": [
+            "ठीक है, सीधे।",
+            "ठीक है, मुझे सीधे जाना है।"
+          ],
+          "to": "straight"
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "text": [
+        "“हाँ, यह मेरा घर है! मुझे यहाँ सब पता है, और यहाँ सब मुझे जानते हैं।”",
+        "“तो स्कूल कहाँ है?”",
+        "“स्कूल? सीधे जाइए। नहीं, दाएँ… नहीं, नहीं, सीधे!”",
+        "मुझे लगता है कि बनवारी जी को नहीं पता है।"
+      ],
+      "english": [
+        "“Yes, this is my house! I know everything here, and everyone here knows me.”",
+        "“So where is the school?”",
+        "“The school? Go straight on. No, right… No, no, straight on!”",
+        "I think that Banwari-ji doesn't know."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if it's straight on or right.",
+          "answers": [
+            "सीधे या दाएँ?"
+          ],
+          "to": "press"
+        },
+        {
+          "english": "Say all right, straight on.",
+          "answers": [
+            "ठीक है, सीधे।",
+            "ठीक है, मुझे सीधे जाना है।"
+          ],
+          "to": "straight"
+        }
+      ]
+    },
+    {
+      "id": "press",
+      "text": [
+        "“सीधे! या दाएँ… या बाएँ…”",
+        "“आपको नहीं पता है?”",
+        "“मुझे सब पता है! मैं बनवारी हूँ!”",
+        "अब यहाँ दो बच्चे भी हैं।"
+      ],
+      "english": [
+        "“Straight on! Or right… Or left…”",
+        "“You don't know?”",
+        "“I know everything! I'm Banwari!”",
+        "Now there are two children here too."
+      ],
+      "choices": [
+        {
+          "english": "Ask the children where the school is.",
+          "answers": [
+            "स्कूल कहाँ है?",
+            "क्या तुम्हें पता है कि स्कूल कहाँ है?"
+          ],
+          "to": "kids"
+        },
+        {
+          "english": "Tell him that you need to phone the school.",
+          "answers": [
+            "मुझे स्कूल में फ़ोन करना है।",
+            "मुझे स्कूल को फ़ोन करना है।"
+          ],
+          "to": "phone"
+        }
+      ]
+    },
+    {
+      "id": "straight",
+      "text": [
+        "सीधे, सीधे, सीधे… लेकिन यहाँ स्कूल नहीं है। यहाँ बस पानी है!",
+        "अब मैं फिर से बनवारी जी के घर के बाहर हूँ।",
+        "“बनवारी जी, वहाँ बस पानी है!”",
+        "“पानी? हाँ, हाँ, मुझे पता है! तो दाएँ जाइए!”"
+      ],
+      "english": [
+        "Straight on, straight on, straight on… But there's no school here. There's only water here!",
+        "Now I'm outside Banwari-ji's house again.",
+        "“Banwari-ji, there's only water there!”",
+        "“Water? Yes, yes, I know! So go right!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he can come with you.",
+          "answers": [
+            "आप मेरे साथ चल सकते हैं?",
+            "क्या आप मेरे साथ चल सकते हैं?"
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell him that you need to phone the school.",
+          "answers": [
+            "मुझे स्कूल में फ़ोन करना है।",
+            "मुझे स्कूल को फ़ोन करना है।"
+          ],
+          "to": "phone"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "text": [
+        "“बाएँ! हम भी स्कूल जा रहे हैं।”",
+        "“नहीं, नहीं! सीधे! मुझे सब पता है!”"
+      ],
+      "english": [
+        "“Left! We're going to school too.”",
+        "“No, no! Straight on! I know everything!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to go left.",
+          "answers": [
+            "मुझे बाएँ जाना है।"
+          ],
+          "to": "left"
+        },
+        {
+          "english": "Say that you have to go straight on.",
+          "answers": [
+            "मुझे सीधे जाना है।"
+          ],
+          "to": "lost"
+        }
+      ]
+    },
+    {
+      "id": "left",
+      "text": [
+        "बाएँ… और यहाँ स्कूल है! बच्चे भी मेरे साथ हैं।",
+        "“क्या बनवारी जी को नहीं पता है कि स्कूल कहाँ है?”",
+        "“नहीं! बनवारी जी हमारे दोस्त हैं, लेकिन उन्हें कुछ नहीं पता है!”"
+      ],
+      "english": [
+        "Left… And here's the school! The children are with me too.",
+        "“Doesn't Banwari-ji know where the school is?”",
+        "“No! Banwari-ji is our friend, but he doesn't know anything!”"
+      ]
+    },
+    {
+      "id": "lost",
+      "text": [
+        "सीधे, सीधे, सीधे…",
+        "यहाँ स्कूल नहीं है। यहाँ बच्चे भी नहीं हैं। यहाँ बस पानी है!",
+        "मुझे वापस जाना है। और अब मुझे पता है कि बनवारी जी को कुछ नहीं पता है।"
+      ],
+      "english": [
+        "Straight on, straight on, straight on…",
+        "There's no school here. There are no children here either. There's only water here!",
+        "I have to go back. And now I know that Banwari-ji doesn't know anything."
+      ]
+    },
+    {
+      "id": "phone",
+      "text": [
+        "अब स्कूल के लोग फ़ोन पर हैं।",
+        "“स्कूल? मैं हूँ ना!”",
+        "अरे! अब मेरा फ़ोन बनवारी जी के पास है!",
+        "“मैं बनवारी हूँ! मेरे घर से स्कूल कहाँ है? हाँ… हाँ… मुझे पता है!”"
+      ],
+      "english": [
+        "Now the people from the school are on the phone.",
+        "“The school? Leave it to me!”",
+        "Hey! Now Banwari-ji has my phone!",
+        "“I'm Banwari! Where is the school from my house? Yes… Yes… I know!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what they're saying.",
+          "answers": [
+            "वे क्या कह रहे हैं?",
+            "वे लोग क्या कह रहे हैं?"
+          ],
+          "to": "says"
+        },
+        {
+          "english": "Tell him that you want your phone.",
+          "answers": [
+            "मुझे अपना फ़ोन चाहिए।"
+          ],
+          "to": "mine"
+        }
+      ]
+    },
+    {
+      "id": "says",
+      "text": [
+        "“वे कह रहे हैं कि मेरे घर से बाएँ जाना है।”",
+        "“तो अब आपको पता है?”",
+        "“हाँ! अब मुझे सब पता है!”",
+        "बाएँ… और यहाँ स्कूल है! बनवारी जी भी मेरे साथ हैं।"
+      ],
+      "english": [
+        "“They're saying that you have to go left from my house.”",
+        "“So now you know?”",
+        "“Yes! Now I know everything!”",
+        "Left… And here's the school! Banwari-ji is with me too."
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "अब फ़ोन मेरे पास है।",
+        "“मुझे स्कूल जाना है, लेकिन बनवारी जी को नहीं पता है कि स्कूल कहाँ है।”",
+        "“हाँ, हमें पता है कि उन्हें नहीं पता है! बनवारी जी के घर से बाएँ जाइए।”",
+        "बाएँ… और यहाँ स्कूल है!"
+      ],
+      "english": [
+        "Now I have the phone.",
+        "“I have to go to the school, but Banwari-ji doesn't know where the school is.”",
+        "“Yes, we know that he doesn't know! From Banwari-ji's house, go left.”",
+        "Left… And here's the school!"
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "“हाँ, हाँ, क्यों नहीं!”",
+        "हम दाएँ जा रहे हैं, फिर बाएँ, फिर सीधे…",
+        "और अब हम कहाँ हैं? फिर से बनवारी जी के घर के बाहर!"
+      ],
+      "english": [
+        "“Yes, yes, why not!”",
+        "We're going right, then left, then straight on…",
+        "And where are we now? Outside Banwari-ji's house again!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he doesn't know where the school is.",
+          "answers": [
+            "आपको नहीं पता है कि स्कूल कहाँ है।"
+          ],
+          "to": "admit"
+        },
+        {
+          "english": "Tell him that you need to phone the school.",
+          "answers": [
+            "मुझे स्कूल में फ़ोन करना है।",
+            "मुझे स्कूल को फ़ोन करना है।"
+          ],
+          "to": "phone"
+        }
+      ]
+    },
+    {
+      "id": "admit",
+      "text": [
+        "“हाँ… मुझे नहीं पता है। मेरे बच्चे नहीं हैं, तो स्कूल में मेरा क्या काम?”",
+        "“कोई बात नहीं, बनवारी जी।”",
+        "अरे, वहाँ दो बच्चे हैं!",
+        "“स्कूल कहाँ है?”",
+        "“बाएँ! हम भी स्कूल जा रहे हैं।”",
+        "अब हम सब स्कूल जा रहे हैं, बच्चे भी और बनवारी जी भी।",
+        "“बाएँ! अब मुझे भी पता है!”"
+      ],
+      "english": [
+        "“Yes… I don't know. I don't have children, so what would I do at a school?”",
+        "“It doesn't matter, Banwari-ji.”",
+        "Oh, there are two children over there!",
+        "“Where is the school?”",
+        "“Left! We're going to school too.”",
+        "Now we're all going to the school, the children and Banwari-ji too.",
+        "“Left! Now I know too!”"
+      ]
+    }
+  ]
+}

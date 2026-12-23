@@ -1,0 +1,296 @@
+{
+  "language": "ita",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "Oggi piove",
+  "title_english": "It's Raining Today",
+  "genre": "everyday",
+  "names": [
+    "Birba",
+    "Paola"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "cane"
+      ],
+      "english": "dog"
+    },
+    {
+      "forms": [
+        "piove"
+      ],
+      "english": "it's raining, it rains"
+    },
+    {
+      "forms": [
+        "uscire",
+        "esco",
+        "usciamo"
+      ],
+      "english": "to go out (esco: I go out, usciamo: we go out)"
+    },
+    {
+      "forms": [
+        "ombrello"
+      ],
+      "english": "umbrella"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "A casa ci sono io, c'è Paola e c'è Birba, il nostro cane.",
+        "Birba ha bisogno di uscire, ma oggi piove.",
+        "«Paola, Birba ha bisogno di uscire!»",
+        "«Lo so. Ma piove, e io non voglio uscire»."
+      ],
+      "english": [
+        "At home there's me, there's Paola and there's Birba, our dog.",
+        "Birba needs to go out, but it's raining today.",
+        "“Paola, Birba needs to go out!”",
+        "“I know. But it's raining, and I don't want to go out.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll go out with Birba.",
+          "answers": [
+            "Esco io con Birba.",
+            "Esco con Birba.",
+            "Con Birba esco io."
+          ],
+          "to": "me"
+        },
+        {
+          "english": "Suggest that she does it today and you do it tomorrow.",
+          "answers": [
+            "Oggi tu, domani io.",
+            "Tu oggi, io domani."
+          ],
+          "to": "deal"
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "«Davvero? Ma piove molto! L'ombrello è lì»."
+      ],
+      "english": [
+        "“Really? But it's raining a lot! The umbrella is there.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want the umbrella.",
+          "answers": [
+            "Voglio l'ombrello.",
+            "Io voglio l'ombrello."
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Suggest that you all go out.",
+          "answers": [
+            "Usciamo tutti.",
+            "Perché non usciamo tutti?"
+          ],
+          "to": "all"
+        }
+      ]
+    },
+    {
+      "id": "deal",
+      "text": [
+        "«Io oggi e tu domani? No! Oggi piove. E se domani non piove?»"
+      ],
+      "english": [
+        "“Me today and you tomorrow? No! It's raining today. And what if it doesn't rain tomorrow?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that maybe it will rain tomorrow too.",
+          "answers": [
+            "Forse piove anche domani.",
+            "Forse anche domani piove."
+          ],
+          "to": "pact"
+        },
+        {
+          "english": "Suggest that you go out together when it isn't raining anymore.",
+          "answers": [
+            "Usciamo quando non piove più.",
+            "Quando non piove più, usciamo."
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Suggest that you all go out today.",
+          "answers": [
+            "Usciamo tutti oggi.",
+            "Oggi usciamo tutti."
+          ],
+          "to": "all"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "Adesso esco con Birba. Piove molto. Io ho l'ombrello, ma Birba non ha niente.",
+        "E ora Birba non è più qui! È andato a casa, da Paola.",
+        "Adesso sono a casa anche io.",
+        "«Birba, perché sei a casa?»",
+        "«Piove molto, e Birba non ha un ombrello! Ma ha davvero bisogno di uscire»."
+      ],
+      "english": [
+        "Now I go out with Birba. It's raining a lot. I have the umbrella, but Birba has nothing.",
+        "And now Birba isn't here anymore! He's gone home, to Paola.",
+        "Now I'm home too.",
+        "“Birba, why are you at home?”",
+        "“It's raining a lot, and Birba doesn't have an umbrella! But he really needs to go out.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest to Paola that you all go out.",
+          "answers": [
+            "Usciamo tutti.",
+            "Perché non usciamo tutti?"
+          ],
+          "to": "all"
+        },
+        {
+          "english": "Suggest to Paola that you go out together when it isn't raining anymore.",
+          "answers": [
+            "Usciamo quando non piove più.",
+            "Quando non piove più, usciamo."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "Ma piove, piove e piove.",
+        "«Piove da un'ora! Io non voglio uscire, ma Birba ha bisogno di uscire adesso!»"
+      ],
+      "english": [
+        "But it rains, and rains, and rains.",
+        "“It's been raining for an hour! I don't want to go out, but Birba needs to go out now!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Paola that you're all going out now.",
+          "answers": [
+            "Usciamo tutti adesso.",
+            "Adesso usciamo tutti."
+          ],
+          "to": "all"
+        },
+        {
+          "english": "Tell Paola not now, it's raining.",
+          "answers": [
+            "Non adesso, piove.",
+            "No, non adesso. Piove.",
+            "Adesso no, piove."
+          ],
+          "to": "oops"
+        }
+      ]
+    },
+    {
+      "id": "all",
+      "text": [
+        "«Tutti? Io, tu e Birba? Ma c'è solo un ombrello! Per chi è?»"
+      ],
+      "english": [
+        "“All of us? Me, you and Birba? But there's only one umbrella! Who is it for?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that the umbrella is for Birba.",
+          "answers": [
+            "L'ombrello è per Birba.",
+            "È per Birba."
+          ],
+          "to": "dog"
+        },
+        {
+          "english": "Say that you don't need an umbrella.",
+          "answers": [
+            "Non ho bisogno di un ombrello.",
+            "Io non ho bisogno di un ombrello."
+          ],
+          "to": "none"
+        }
+      ]
+    },
+    {
+      "id": "dog",
+      "text": [
+        "«Per Birba? Ma è un cane!»",
+        "«Sì, ma è il nostro cane».",
+        "«È vero, e ha bisogno di uscire. Usciamo!»",
+        "Adesso usciamo tutti. Piove molto.",
+        "Io non ho niente e Paola non ha niente. Ma Birba ha l'ombrello!"
+      ],
+      "english": [
+        "“For Birba? But he's a dog!”",
+        "“Yes, but he's our dog.”",
+        "“That's true, and he needs to go out. Let's go out!”",
+        "Now we all go out. It's raining a lot.",
+        "I have nothing and Paola has nothing. But Birba has the umbrella!"
+      ]
+    },
+    {
+      "id": "none",
+      "text": [
+        "«Davvero? Io sì!»",
+        "Adesso usciamo tutti. Piove molto, e solo Paola ha l'ombrello.",
+        "Ma come? Non piove più!",
+        "«Paola, per chi è l'ombrello adesso?»",
+        "«Per nessuno!»"
+      ],
+      "english": [
+        "“Really? I do!”",
+        "Now we all go out. It's raining a lot, and only Paola has the umbrella.",
+        "What? It isn't raining anymore!",
+        "“Paola, who is the umbrella for now?”",
+        "“For nobody!”"
+      ]
+    },
+    {
+      "id": "pact",
+      "text": [
+        "«È vero, forse piove anche domani. Oggi esco io, domani tu».",
+        "Adesso Paola non è più a casa. È con Birba, e ha l'ombrello.",
+        "Io sono a casa, e qui non piove. Domani esco io.",
+        "Ma forse domani non piove!"
+      ],
+      "english": [
+        "“That's true, maybe it'll rain tomorrow too. I'll go out today, you tomorrow.”",
+        "Now Paola isn't at home anymore. She's with Birba, and she has the umbrella.",
+        "I'm at home, and it isn't raining here. Tomorrow I'll go out.",
+        "But maybe it won't rain tomorrow!"
+      ]
+    },
+    {
+      "id": "oops",
+      "text": [
+        "Piove, piove, piove… E adesso non piove più!",
+        "«Birba, usciamo!»",
+        "Ma che cosa c'è lì? È di Birba…",
+        "«No, Birba! Qui no!»",
+        "Adesso Birba non ha più bisogno di uscire."
+      ],
+      "english": [
+        "It rains, and rains, and rains… And now it isn't raining anymore!",
+        "“Birba, let's go out!”",
+        "But what's that there? It's from Birba…",
+        "“No, Birba! Not here!”",
+        "Now Birba doesn't need to go out anymore."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "language": "fra",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "Il n'y a plus de soupe",
+  "title_english": "There's No More Soup",
+  "genre": "everyday",
+  "names": [
+    "Thomas"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "soupe"
+      ],
+      "english": "soup"
+    },
+    {
+      "forms": [
+        "serveur"
+      ],
+      "english": "waiter"
+    },
+    {
+      "forms": [
+        "carte"
+      ],
+      "english": "menu (in a restaurant)"
+    },
+    {
+      "forms": [
+        "poisson"
+      ],
+      "english": "fish"
+    },
+    {
+      "forms": [
+        "bon",
+        "bonne"
+      ],
+      "english": "good"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Thomas est le serveur. Moi, j'ai la carte.",
+        "Sur la carte, il y a de la soupe, et il y a du poisson.",
+        "— Je suis à vous !"
+      ],
+      "english": [
+        "Thomas is the waiter. I have the menu.",
+        "On the menu there's soup, and there's fish.",
+        "“I'm all yours!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he has soup.",
+          "answers": [
+            "Vous avez de la soupe ?",
+            "Est-ce que vous avez de la soupe ?",
+            "Il y a de la soupe ?"
+          ],
+          "to": "soup"
+        },
+        {
+          "english": "Ask him if he has fish.",
+          "answers": [
+            "Vous avez du poisson ?",
+            "Est-ce que vous avez du poisson ?",
+            "Il y a du poisson ?"
+          ],
+          "to": "fish"
+        }
+      ]
+    },
+    {
+      "id": "soup",
+      "text": [
+        "— Non, il n'y a plus de soupe.",
+        "— Mais c'est sur la carte !",
+        "— Sur la carte, oui. Mais ici, il n'y en a plus."
+      ],
+      "english": [
+        "“No, there's no more soup.”",
+        "“But it's on the menu!”",
+        "“On the menu, yes. But here, there isn't any left.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he has fish.",
+          "answers": [
+            "Vous avez du poisson ?",
+            "Est-ce que vous avez du poisson ?",
+            "Et le poisson ?"
+          ],
+          "to": "fish"
+        },
+        {
+          "english": "Ask him what he has today.",
+          "answers": [
+            "Qu'est-ce que vous avez aujourd'hui ?"
+          ],
+          "to": "today"
+        }
+      ]
+    },
+    {
+      "id": "fish",
+      "text": [
+        "— Du poisson ? Oui, il y en a.",
+        "— Il est d'aujourd'hui, votre poisson ?",
+        "— Non, pas vraiment…"
+      ],
+      "english": [
+        "“Fish? Yes, there is some.”",
+        "“Is your fish from today?”",
+        "“No, not really…”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want the fish.",
+          "answers": [
+            "Je veux le poisson.",
+            "Je veux du poisson."
+          ],
+          "to": "plate"
+        },
+        {
+          "english": "Tell him that you don't want this fish.",
+          "answers": [
+            "Je ne veux pas de ce poisson.",
+            "Je veux pas de ce poisson."
+          ],
+          "to": "nofish"
+        }
+      ]
+    },
+    {
+      "id": "plate",
+      "text": [
+        "Maintenant, j'ai le poisson. Ce n'est vraiment pas du poisson d'aujourd'hui !",
+        "— Il est bon, votre poisson ?"
+      ],
+      "english": [
+        "Now I have the fish. This fish really isn't from today!",
+        "“Is your fish good?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, it's good.",
+          "answers": [
+            "Oui, il est bon.",
+            "Il est bon, oui."
+          ],
+          "to": "sick"
+        },
+        {
+          "english": "Tell him that you don't want this fish.",
+          "answers": [
+            "Je ne veux pas de ce poisson.",
+            "Je veux pas de ce poisson."
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "sick",
+      "text": [
+        "Un peu de poisson, et un peu de poisson, et un peu de poisson… Maintenant, il n'y en a plus.",
+        "— Thomas, je vais pas bien du tout ! C'est votre poisson !",
+        "— Je sais…"
+      ],
+      "english": [
+        "A little fish, and a little fish, and a little fish… Now there's none left.",
+        "“Thomas, I don't feel well at all! It's your fish!”",
+        "“I know…”"
+      ]
+    },
+    {
+      "id": "share",
+      "text": [
+        "— Pour vous et pour moi ? Oui, je veux bien.",
+        "Maintenant, Thomas est avec moi, et on a de la soupe.",
+        "— Elle est très bonne, votre soupe, Thomas !"
+      ],
+      "english": [
+        "“For you and for me? Yes, I'd like that.”",
+        "Now Thomas is with me, and we have soup.",
+        "“Your soup is very good, Thomas!”"
+      ]
+    },
+    {
+      "id": "all",
+      "text": [
+        "— Tout ? Et moi ?",
+        "— C'est sur la carte. C'est pour moi.",
+        "Maintenant, j'ai de la soupe. Mais Thomas, lui, n'a rien."
+      ],
+      "english": [
+        "“All of it? What about me?”",
+        "“It's on the menu. It's for me.”",
+        "Now I have soup. But Thomas has nothing."
+      ]
+    },
+    {
+      "id": "none",
+      "text": [
+        "— Oui, c'est pour moi. Et il n'y a rien pour vous.",
+        "Thomas a de la soupe. Moi, je n'ai que la carte."
+      ],
+      "english": [
+        "“Yes, it's for me. And there's nothing for you.”",
+        "Thomas has soup. I only have the menu."
+      ]
+    },
+    {
+      "id": "today",
+      "text": [
+        "— Aujourd'hui, il y a du poisson. Et là, il y a un peu de soupe. Mais elle est à moi !",
+        "— Vous avez de la soupe, et moi, je n'ai rien !"
+      ],
+      "english": [
+        "“Today there's fish. And here there's a little soup. But it's mine!”",
+        "“You have soup, and I have nothing!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest a little for him and a little for you.",
+          "answers": [
+            "Un peu pour vous et un peu pour moi.",
+            "Un peu pour vous, un peu pour moi ?"
+          ],
+          "to": "share"
+        },
+        {
+          "english": "Tell him that you want all of it.",
+          "answers": [
+            "Je veux tout.",
+            "Moi, je veux tout !"
+          ],
+          "to": "all"
+        },
+        {
+          "english": "Tell him that you don't want his soup.",
+          "answers": [
+            "Je ne veux pas de votre soupe.",
+            "Je veux pas de votre soupe."
+          ],
+          "to": "none"
+        }
+      ]
+    },
+    {
+      "id": "nofish",
+      "text": [
+        "— Mais il n'y a que ça ! Il n'y a plus de soupe.",
+        "— Et ça ? C'est de la soupe, non ?",
+        "— Oui… Mais elle est à moi !"
+      ],
+      "english": [
+        "“But that's all there is! There's no more soup.”",
+        "“And that? It's soup, isn't it?”",
+        "“Yes… But it's mine!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest a little for him and a little for you.",
+          "answers": [
+            "Un peu pour vous et un peu pour moi.",
+            "Un peu pour vous, un peu pour moi ?"
+          ],
+          "to": "share"
+        },
+        {
+          "english": "Tell him that you want all of it.",
+          "answers": [
+            "Je veux tout.",
+            "Moi, je veux tout !"
+          ],
+          "to": "all"
+        },
+        {
+          "english": "Tell him that you don't want his soup.",
+          "answers": [
+            "Je ne veux pas de votre soupe.",
+            "Je veux pas de votre soupe."
+          ],
+          "to": "none"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "Maintenant, c'est Thomas qui a le poisson.",
+        "— Il n'y a que ça ! Il n'y a plus de soupe.",
+        "— Et ça ? C'est de la soupe, non ?",
+        "— Oui… Mais elle est à moi !"
+      ],
+      "english": [
+        "Now Thomas is the one who has the fish.",
+        "“That's all there is! There's no more soup.”",
+        "“And that? It's soup, isn't it?”",
+        "“Yes… But it's mine!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest a little for him and a little for you.",
+          "answers": [
+            "Un peu pour vous et un peu pour moi.",
+            "Un peu pour vous, un peu pour moi ?"
+          ],
+          "to": "share"
+        },
+        {
+          "english": "Tell him that you want all of it.",
+          "answers": [
+            "Je veux tout.",
+            "Moi, je veux tout !"
+          ],
+          "to": "all"
+        },
+        {
+          "english": "Tell him that you don't want his soup.",
+          "answers": [
+            "Je ne veux pas de votre soupe.",
+            "Je veux pas de votre soupe."
+          ],
+          "to": "none"
+        }
+      ]
+    }
+  ]
+}

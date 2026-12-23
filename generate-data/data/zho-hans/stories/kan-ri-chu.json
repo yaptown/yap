@@ -1,0 +1,501 @@
+{
+  "language": "zho-hans",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "看日出",
+  "title_english": "Watching the Sunrise",
+  "genre": "adventure",
+  "names": [
+    "大伟",
+    "雯雯"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "日出",
+        "太阳"
+      ],
+      "english": "sunrise (太阳: the sun)"
+    },
+    {
+      "forms": [
+        "爬泰山",
+        "泰山",
+        "爬",
+        "山",
+        "山顶",
+        "上山"
+      ],
+      "english": "to climb Mount Tai (爬: to climb; 山: mountain; 山顶: mountaintop; 上山: to go up the mountain)"
+    },
+    {
+      "forms": [
+        "手机"
+      ],
+      "english": "cell phone"
+    },
+    {
+      "forms": [
+        "冷"
+      ],
+      "english": "cold"
+    },
+    {
+      "forms": [
+        "好看"
+      ],
+      "english": "beautiful, nice to look at"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "今晚，我和大伟、雯雯一起爬泰山。我们想在山顶看日出。",
+        "雯雯走得最快。大伟走不快，所以我帮他拿着东西，他的手机也在我这里。",
+        "“我得坐一下，”大伟说，“你们先走吧，我马上就来。”"
+      ],
+      "english": [
+        "Tonight I'm climbing Mount Tai with Dawei and Wenwen. We want to watch the sunrise from the top.",
+        "Wenwen walks the fastest. Dawei can't walk fast, so I'm carrying his things for him. I have his phone too.",
+        "“I have to sit down for a bit,” says Dawei. “You two go ahead. I'll be right along.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you two will go first.",
+          "answers": [
+            "好，我们先走。",
+            "好，那我们先走了。",
+            "好的，我们先走。"
+          ],
+          "to": "top"
+        },
+        {
+          "english": "Tell him you'll wait for him.",
+          "answers": [
+            "我们等你。",
+            "我们在这里等你。",
+            "我们一起等你。"
+          ],
+          "to": "nowait"
+        }
+      ]
+    },
+    {
+      "id": "nowait",
+      "text": [
+        "“别等我，”大伟说，“你们等我，日出可不会等你们。”",
+        "雯雯看着我。她很想去山顶看日出，可是她也不想让大伟一个人走。"
+      ],
+      "english": [
+        "“Don't wait for me,” says Dawei. “You'd wait for me, but the sunrise won't wait for you.”",
+        "Wenwen looks at me. She really wants to see the sunrise from the top, but she doesn't want to let Dawei walk alone either."
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you two will go first.",
+          "answers": [
+            "好，我们先走。",
+            "好，那我们先走了。",
+            "好的，我们先走。"
+          ],
+          "to": "top"
+        },
+        {
+          "english": "Tell Wenwen to go first, without you two.",
+          "answers": [
+            "雯雯，你先走吧。",
+            "你先走吧，雯雯。",
+            "雯雯，你先去山顶吧。"
+          ],
+          "to": "slow"
+        }
+      ]
+    },
+    {
+      "id": "top",
+      "text": [
+        "我和雯雯到了山顶。这里很冷，有很多人在等日出。",
+        "我们等了又等，可是大伟一直没来。",
+        "“给他打电话吧。”雯雯说。",
+        "“他的手机还在我这里，我忘了给他。”",
+        "“那我们怎么找他？”雯雯很担心。"
+      ],
+      "english": [
+        "Wenwen and I get to the top. It's cold here, and a lot of people are waiting for the sunrise.",
+        "We wait and wait, but Dawei doesn't come.",
+        "“Give him a call,” says Wenwen.",
+        "“I still have his phone. I forgot to give it to him.”",
+        "“Then how do we find him?” Wenwen is very worried."
+      ],
+      "choices": [
+        {
+          "english": "Tell her let's wait for him here.",
+          "answers": [
+            "我们在这里等他吧。",
+            "在这里等他吧。",
+            "我们等他吧。"
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Tell her you'll go and look for him.",
+          "answers": [
+            "我去找他。",
+            "我去找大伟。",
+            "我去找他吧。"
+          ],
+          "to": "down"
+        },
+        {
+          "english": "Ask the people here if they've seen your friend.",
+          "answers": [
+            "你们看到我朋友了吗？",
+            "你们看见我的朋友了吗？",
+            "有没有人看到我的朋友？"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "大家都说没看到。",
+        "有个男人走过来，问我们：“那你们看到我儿子了吗？上山的人很多，我找不到他了。他走得很快，我以为他已经到山顶了，可是他不在这里。”",
+        "“他一个人？”雯雯问。",
+        "“对。我告诉过他，找不到我，就在那里等我，哪里都别去。”"
+      ],
+      "english": [
+        "Everyone says they haven't.",
+        "A man walks up and asks us, “Then have you seen my son? There were so many people coming up the mountain that I lost him. He walks fast, and I thought he was already at the top. But he isn't here.”",
+        "“He's alone?” asks Wenwen.",
+        "“Yes. I've told him that if he can't find me, he should wait for me right there and not go anywhere.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest going to look for them together.",
+          "answers": [
+            "我们一起去找他们吧。",
+            "我们一起去找吧。",
+            "一起去找他们吧。"
+          ],
+          "to": "downf"
+        },
+        {
+          "english": "Suggest waiting for them here.",
+          "answers": [
+            "我们在这里等他们吧。",
+            "在这里等他们吧。",
+            "我们在这里等吧。"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "我们又等了等。有个男人也在找人，他问了很多人，又过来问我们：“你们看到我儿子了吗？”",
+        "“没有，”我说，“我们也在等一个朋友。”",
+        "“上山的人很多，我找不到他了，”他说，“他走得很快，我以为他已经到山顶了，可是他不在这里。我告诉过他，找不到我，就在那里等我，哪里都别去。”"
+      ],
+      "english": [
+        "We wait some more. There's a man who is looking for someone too. He asks a lot of people, and then he comes and asks us, “Have you seen my son?”",
+        "“No,” I say. “We're waiting for a friend too.”",
+        "“There were so many people coming up the mountain that I lost him,” he says. “He walks fast, and I thought he was already at the top, but he isn't here. I've told him that if he can't find me, he should wait for me right there and not go anywhere.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest going to look for them together.",
+          "answers": [
+            "我们一起去找他们吧。",
+            "我们一起去找吧。",
+            "一起去找他们吧。"
+          ],
+          "to": "downf"
+        },
+        {
+          "english": "Suggest waiting for them here.",
+          "answers": [
+            "我们在这里等他们吧。",
+            "在这里等他们吧。",
+            "我们在这里等吧。"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "“那我再等一下，”那个男人说，“也许有人会跟他一起上来。”",
+        "可是他坐不住，一直在看上山的人。大伟没来，那个孩子也没来。",
+        "“太阳快要出来了。”雯雯说。",
+        "“我不看了，”那个男人说，“我得去找我儿子。”"
+      ],
+      "english": [
+        "“Then I'll wait a little longer,” says the man. “Maybe somebody will come up with him.”",
+        "But he can't sit still. He keeps watching the people coming up the mountain. Dawei doesn't come, and neither does the boy.",
+        "“The sun will be coming up soon,” says Wenwen.",
+        "“I'm not going to watch,” says the man. “I have to go and look for my son.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll go with him.",
+          "answers": [
+            "我跟你一起去。",
+            "我跟你去。",
+            "我和你一起去。"
+          ],
+          "to": "downf"
+        },
+        {
+          "english": "Suggest to Wenwen that you two watch the sunrise first.",
+          "answers": [
+            "我们先看日出吧。",
+            "雯雯，我们先看日出吧。",
+            "先看日出吧。"
+          ],
+          "to": "saw"
+        }
+      ]
+    },
+    {
+      "id": "saw",
+      "text": [
+        "那个男人一个人走了。",
+        "太阳出来了。大家都很高兴，可是我一直想着大伟。",
+        "看了日出，我和雯雯就去找他。他和那个男人坐在一起，还有一个孩子。",
+        "“这孩子找不到爸爸，我不能让他一个人在这里，”大伟说，“现在他爸爸来找他了，可是你们没有来找我。”",
+        "“对不起，”我说，“我应该来找你的。”",
+        "“好了好了，”他说，“你们看到日出了吗？”",
+        "“看到了，”雯雯说，“可是我们应该跟你一起看。”",
+        "回去的时候，没有人先走。大伟想坐，我们就一起坐。"
+      ],
+      "english": [
+        "The man leaves by himself.",
+        "The sun comes up. Everyone is so happy, but I can't stop thinking about Dawei.",
+        "After the sunrise, Wenwen and I go and look for him. He's sitting with that man and a boy.",
+        "“This boy couldn't find his dad, and I couldn't leave him here alone,” says Dawei. “Now his dad has come looking for him. But you two didn't come looking for me.”",
+        "“I'm sorry,” I say. “I should have come to look for you.”",
+        "“All right, all right,” he says. “Did you see the sunrise?”",
+        "“We did,” says Wenwen. “But we should have watched it with you.”",
+        "On the way back, nobody goes ahead. When Dawei wants to sit, we all sit."
+      ]
+    },
+    {
+      "id": "downf",
+      "text": [
+        "我和孩子的爸爸去找他们。雯雯在山顶等，要是大伟来了，她就给我打电话。",
+        "我们跑着跑着，就看到了大伟。他和一个孩子坐在一起，孩子穿着他的衣服。",
+        "“爸爸！”孩子跑了过来。",
+        "“他找不到爸爸，又很冷，”大伟说，“我不能让他一个人在这里。”",
+        "“太谢谢你了！”孩子的爸爸说。",
+        "我给雯雯打电话：“找到大伟了！”",
+        "太阳马上就要出来了。"
+      ],
+      "english": [
+        "The boy's father and I go to look for them. Wenwen waits at the top. If Dawei comes, she'll phone me.",
+        "We run and run, and then we see Dawei. He's sitting with a boy, and the boy is wearing his jacket.",
+        "“Dad!” The boy comes running.",
+        "“He couldn't find his dad, and he was cold,” says Dawei. “I couldn't leave him here alone.”",
+        "“Thank you so much!” says the boy's father.",
+        "I phone Wenwen. “We found Dawei!”",
+        "The sun is about to come up."
+      ],
+      "choices": [
+        {
+          "english": "Suggest running to the top.",
+          "answers": [
+            "我们跑去山顶吧！",
+            "快跑去山顶吧！",
+            "我们跑到山顶吧！"
+          ],
+          "to": "run"
+        },
+        {
+          "english": "Suggest watching it here.",
+          "answers": [
+            "我们就在这里看吧。",
+            "在这里看吧。",
+            "我们在这里看日出吧。"
+          ],
+          "to": "here"
+        }
+      ]
+    },
+    {
+      "id": "down",
+      "text": [
+        "“好，我在这里等，”雯雯说，“他来了，我就给你打电话。”",
+        "我一个人去找大伟。他和一个孩子坐在一起，孩子穿着他的衣服。",
+        "“这孩子找不到爸爸了，”大伟说，“他爸爸说过，找不到他，就在那里等，哪里都别去。我不能让孩子一个人在这里。”",
+        "我看了看时间。太阳快要出来了。"
+      ],
+      "english": [
+        "“OK, I'll wait here,” says Wenwen. “If he comes, I'll phone you.”",
+        "I go to look for Dawei on my own. He's sitting with a boy, and the boy is wearing his jacket.",
+        "“This boy can't find his dad,” says Dawei. “His dad has told him that if he can't find him, he should wait right there and not go anywhere. I can't leave the kid here alone.”",
+        "I check the time. The sun will be coming up soon."
+      ],
+      "choices": [
+        {
+          "english": "Phone Wenwen and ask her to look for the boy's father.",
+          "answers": [
+            "雯雯，你帮我们找他爸爸吧。",
+            "雯雯，帮我找孩子的爸爸。",
+            "你能帮我们找他爸爸吗？"
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell Dawei to go and see the sunrise, and that you'll wait here with the boy.",
+          "answers": [
+            "你去看日出吧，我和孩子在这里等。",
+            "你去看日出吧，我跟他一起等。",
+            "你去看日出，我和他在这里等。"
+          ],
+          "to": "kid"
+        }
+      ]
+    },
+    {
+      "id": "slow",
+      "text": [
+        "雯雯先走了。我和大伟走走坐坐。",
+        "快到山顶的时候，我们看到一个孩子一个人坐着。他很冷，大伟就把自己的衣服给他穿。",
+        "“你爸爸妈妈呢？”我问。",
+        "“我找不到爸爸了，”孩子说，“他说过，找不到他，就在那里等，哪里都别去。”",
+        "“我们不能让他一个人在这里。”大伟说。可是太阳快要出来了。"
+      ],
+      "english": [
+        "Wenwen goes ahead. Dawei and I walk a bit and sit a bit.",
+        "When we're almost at the top, we see a boy sitting all alone. He's cold, so Dawei gives him his own jacket to wear.",
+        "“Where are your mom and dad?” I ask.",
+        "“I can't find my dad,” says the boy. “He's told me that if I can't find him, I should wait right there and not go anywhere.”",
+        "“We can't leave him here alone,” says Dawei. But the sun will be coming up soon."
+      ],
+      "choices": [
+        {
+          "english": "Phone Wenwen and ask her to look for the boy's father.",
+          "answers": [
+            "雯雯，你帮我们找他爸爸吧。",
+            "雯雯，帮我找孩子的爸爸。",
+            "你能帮我们找他爸爸吗？"
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell Dawei to go and see the sunrise, and that you'll wait here with the boy.",
+          "answers": [
+            "你去看日出吧，我和孩子在这里等。",
+            "你去看日出吧，我跟他一起等。",
+            "你去看日出，我和他在这里等。"
+          ],
+          "to": "kid"
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "“雯雯，我和大伟看到一个孩子，他找不到爸爸了。”我说。我也告诉她我们在哪里。",
+        "“好，我去问问大家。”她说。",
+        "我们等了一下，她又打电话来了：“找到了！他爸爸就在山顶，也在找他。他已经去你们那里了！”",
+        "他真的跑来了。“爸爸！”孩子叫。",
+        "“太谢谢你们了！”孩子的爸爸说，“我以为他已经到山顶了。”",
+        "太阳马上就要出来了。"
+      ],
+      "english": [
+        "“Wenwen, Dawei and I have found a boy who can't find his dad,” I say. I tell her where we are too.",
+        "“OK, I'll ask everyone,” she says.",
+        "We wait a bit, and she phones back. “Found him! His dad is up here at the top, and he's looking for him too. He's already on his way to you!”",
+        "And he really does come running. “Dad!” shouts the boy.",
+        "“Thank you both so much!” says the boy's father. “I thought he was already at the top.”",
+        "The sun is about to come up."
+      ],
+      "choices": [
+        {
+          "english": "Suggest running to the top.",
+          "answers": [
+            "我们跑去山顶吧！",
+            "快跑去山顶吧！",
+            "我们跑到山顶吧！"
+          ],
+          "to": "run"
+        },
+        {
+          "english": "Suggest watching it here.",
+          "answers": [
+            "我们就在这里看吧。",
+            "在这里看吧。",
+            "我们在这里看日出吧。"
+          ],
+          "to": "here"
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "text": [
+        "大伟太想看日出了，跑得比谁都快。孩子和他爸爸也跟我们一起跑。",
+        "“快来！”雯雯在山顶叫，“太阳要出来了！”",
+        "我们都到了。我没见过这样的日出，大家看着，都忘了说话。",
+        "雯雯看着大伟，问：“你的衣服呢？你不冷吗？”",
+        "大伟看了看那个孩子，孩子还穿着他的衣服。",
+        "“你不问，我都没觉得冷，”他说，“现在好冷啊！”"
+      ],
+      "english": [
+        "Dawei wants to see the sunrise so badly that he runs faster than anyone. The boy and his father run with us too.",
+        "“Hurry!” Wenwen shouts from the top. “The sun's coming up!”",
+        "We all make it. I've never seen a sunrise like it. Everyone watches, and we all forget to talk.",
+        "Wenwen looks at Dawei and asks, “Where's your jacket? Aren't you cold?”",
+        "Dawei looks at the boy, who is still wearing his jacket.",
+        "“I didn't even feel cold until you asked,” he says. “Now I'm freezing!”"
+      ]
+    },
+    {
+      "id": "here",
+      "text": [
+        "我给雯雯打电话：“我们不去山顶了，就在这里看。你一个人可以吗？”",
+        "“可以，”她说，“别说了，快看！”",
+        "太阳出来了。雯雯在手机里叫：“出来了，出来了！你们看到了吗？”",
+        "“看到了！”我们一起说。",
+        "这里不是山顶，可是也没有那么多人。孩子的爸爸有很多吃的，我们坐在一起吃。",
+        "雯雯也来了。“日出我看过了，”她说，“现在我想吃东西！”"
+      ],
+      "english": [
+        "I phone Wenwen. “We're not coming to the top. We'll watch it from here. Will you be OK on your own?”",
+        "“I'll be fine,” she says. “Stop talking and look!”",
+        "The sun comes up. Wenwen is shouting over the phone, “It's up, it's up! Can you see it?”",
+        "“We can see it!” we all say together.",
+        "This isn't the top, but it isn't so crowded either. The boy's father has a lot of food, and we sit and eat together.",
+        "Wenwen comes too. “I've seen the sunrise,” she says. “Now I want something to eat!”"
+      ]
+    },
+    {
+      "id": "kid",
+      "text": [
+        "“也许他爸爸在山顶，我去找找。”大伟说。他坐了一下，现在又能跑了。我和孩子坐在一起等。",
+        "“你不想去山顶看日出吗？”孩子问我。",
+        "“想，”我说，“可是这里也能看。你看，太阳出来了！”",
+        "“这是我看过的最好看的日出。”孩子说。",
+        "“你看过很多吗？”",
+        "“没有，就看过这一个。”",
+        "大伟和雯雯来找我们了，孩子的爸爸也来了。“爸爸，我看到日出了！”孩子叫。",
+        "“谢谢你让我去山顶，”大伟说，“现在把东西给我吧，我来拿。”"
+      ],
+      "english": [
+        "“Maybe his dad is at the top. I'll go and look,” says Dawei. He's had a rest, so now he can run again. The boy and I sit and wait together.",
+        "“Don't you want to go to the top and see the sunrise?” the boy asks me.",
+        "“I do,” I say. “But we can see it from here too. Look, the sun's coming up!”",
+        "“That's the most beautiful sunrise I've ever seen,” says the boy.",
+        "“Have you seen a lot of them?”",
+        "“No, just this one.”",
+        "Dawei and Wenwen come to find us, and so does the boy's father. “Dad, I saw the sunrise!” shouts the boy.",
+        "“Thank you for letting me go to the top,” Dawei says to me. “Now give me the things. I'll carry them.”"
+      ]
+    }
+  ]
+}

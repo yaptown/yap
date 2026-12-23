@@ -1,0 +1,381 @@
+{
+  "language": "zho-hans",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "往前走",
+  "title_english": "Straight Ahead",
+  "genre": "comedy",
+  "names": [
+    "老魏"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "往前走"
+      ],
+      "english": "to go straight ahead"
+    },
+    {
+      "forms": [
+        "地铁站"
+      ],
+      "english": "subway station"
+    },
+    {
+      "forms": [
+        "手机"
+      ],
+      "english": "phone"
+    },
+    {
+      "forms": [
+        "问"
+      ],
+      "english": "to ask"
+    },
+    {
+      "forms": [
+        "医院"
+      ],
+      "english": "hospital"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "我要去地铁站，但是不知道怎么走。今天我忘了拿手机。",
+        "“你在找什么？”一个人说，“问我吧！我是老魏，我什么都知道！”",
+        "“地铁站在哪里？”",
+        "“地铁站啊……地铁站……往前走！”",
+        "我觉得他不知道。"
+      ],
+      "english": [
+        "I have to get to the subway station, but I don't know the way. I forgot my phone today.",
+        "“What are you looking for?” says a man. “Ask me! I'm Lao Wei, and I know everything!”",
+        "“Where's the subway station?”",
+        "“The subway station… The subway station… Straight ahead!”",
+        "I don't think he knows."
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll go straight ahead.",
+          "answers": [
+            "好，我往前走。",
+            "好的，我往前走。",
+            "好，那我往前走。"
+          ],
+          "to": "ahead"
+        },
+        {
+          "english": "Ask him if he really knows.",
+          "answers": [
+            "您真的知道吗？",
+            "您是不是真的知道？"
+          ],
+          "to": "really"
+        },
+        {
+          "english": "Ask him to go with you.",
+          "answers": [
+            "您跟我一起去吧。",
+            "您能跟我一起去吗？",
+            "我们一起去吧。"
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "ahead",
+      "text": [
+        "我往前走，然后再往前走。那里没有地铁站，什么都没有！我就回来了。",
+        "“那里没有地铁站！”我说。",
+        "“没有？”老魏说，“那……也许现在没有了！”",
+        "那里有个女人，也许她知道。"
+      ],
+      "english": [
+        "I go straight ahead, and then straight ahead some more. There's no subway station there. There's nothing at all! So I come back.",
+        "“There's no subway station there!” I say.",
+        "“No?” says Lao Wei. “Then… maybe it isn't there anymore!”",
+        "There's a woman over there. Maybe she knows."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you think he doesn't know.",
+          "answers": [
+            "我觉得您不知道。",
+            "您不知道吧？"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Say you'll go and ask the woman.",
+          "answers": [
+            "我去问她。",
+            "我去问问她。",
+            "我去问那个女人。"
+          ],
+          "to": "woman"
+        }
+      ]
+    },
+    {
+      "id": "really",
+      "text": [
+        "“我怎么会不知道？”老魏说，“你往前走，然后再往前走，然后……还是往前走！”"
+      ],
+      "english": [
+        "“How could I not know?” says Lao Wei. “You go straight ahead, and then straight ahead some more, and then… still straight ahead!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you think he doesn't know.",
+          "answers": [
+            "我觉得您不知道。",
+            "您不知道吧？"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him OK, you'll go straight ahead.",
+          "answers": [
+            "好，我往前走。",
+            "好的，我往前走。",
+            "好，那我往前走。"
+          ],
+          "to": "ahead"
+        },
+        {
+          "english": "Ask him to go with you.",
+          "answers": [
+            "您跟我一起去吧。",
+            "您能跟我一起去吗？",
+            "我们一起去吧。"
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "“好啊！跟我来！”老魏说。",
+        "我们往前走，然后再往前走，没有看到地铁站。",
+        "“到了吗？”我说。",
+        "“快了，快了！”",
+        "那里有个女人，也许她知道。"
+      ],
+      "english": [
+        "“Sure! Follow me!” says Lao Wei.",
+        "We go straight ahead, and then straight ahead some more, and we don't see a subway station.",
+        "“Are we there?” I say.",
+        "“Almost, almost!”",
+        "There's a woman over there. Maybe she knows."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you think he doesn't know.",
+          "answers": [
+            "我觉得您不知道。",
+            "您不知道吧？"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Say you'll go and ask the woman.",
+          "answers": [
+            "我去问她。",
+            "我去问问她。",
+            "我去问那个女人。"
+          ],
+          "to": "woman2"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“……好吧，我不知道。”老魏说，“我没去过地铁站。”",
+        "“那您为什么不说？”",
+        "“你都问我了，我怎么能说不知道？”"
+      ],
+      "english": [
+        "“…All right, I don't know,” says Lao Wei. “I've never been to the subway station.”",
+        "“Then why didn't you say so?”",
+        "“You asked me! How could I say I didn't know?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he has a phone.",
+          "answers": [
+            "您有手机吗？",
+            "您有没有手机？"
+          ],
+          "to": "phone"
+        },
+        {
+          "english": "Tell him to just say “I don't know.”",
+          "answers": [
+            "您就说“我不知道”吧。",
+            "您就说不知道吧。",
+            "您说“不知道”就好了。"
+          ],
+          "to": "practice"
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "text": [
+        "“有啊，你看！”",
+        "我看了一下他的手机。“老魏，地铁站不在您说的地方，在那里！”",
+        "“手机什么都知道啊！”老魏说，“那明天有人问我，我就去问手机！”"
+      ],
+      "english": [
+        "“Sure, look!”",
+        "I take a look at his phone. “Lao Wei, the subway station isn't where you said, it's over there!”",
+        "“So the phone knows everything!” says Lao Wei. “Then if somebody asks me tomorrow, I'll go and ask the phone!”"
+      ]
+    },
+    {
+      "id": "practice",
+      "text": [
+        "然后有个人来问老魏：“我要去看医生。您知道医院在哪里吗？”",
+        "“医院啊……往前走……不，我不知道！”",
+        "“好的，那我去问别人。”",
+        "“我说不知道，他也没说什么！”老魏说。",
+        "我也问那个人：“您知道地铁站在哪里吗？”",
+        "“知道，我就是从那里来的！你从这里走，很快就到了。”"
+      ],
+      "english": [
+        "Then someone comes and asks Lao Wei, “I have to see a doctor. Do you know where the hospital is?”",
+        "“The hospital… Straight ahead… No, I don't know!”",
+        "“OK, I'll go and ask somebody else then.”",
+        "“I said I didn't know, and he didn't mind at all!” says Lao Wei.",
+        "I ask that person too, “Do you know where the subway station is?”",
+        "“Yes, that's where I came from! Go this way, and you'll be there soon.”"
+      ]
+    },
+    {
+      "id": "woman",
+      "text": [
+        "“地铁站？我也在找！”她说，“我问了那个人，他说往前走。我去了，那里什么都没有！”",
+        "她说的是老魏。"
+      ],
+      "english": [
+        "“The subway station? I'm looking for it too!” she says. “I asked that man, and he said straight ahead. I went, and there's nothing there!”",
+        "She means Lao Wei."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Lao Wei doesn't know.",
+          "answers": [
+            "老魏不知道。",
+            "他不知道。"
+          ],
+          "to": "not_ahead"
+        },
+        {
+          "english": "Suggest that the two of you go and ask Lao Wei again.",
+          "answers": [
+            "我们再去问问老魏吧。",
+            "我们再问一下老魏吧。",
+            "我们再去问他吧。"
+          ],
+          "to": "again"
+        }
+      ]
+    },
+    {
+      "id": "not_ahead",
+      "text": [
+        "“那他为什么说往前走？”",
+        "“我觉得他不想说自己不知道。”",
+        "“好，那我们就不往前走！”",
+        "我们去了老魏没说的地方，地铁站就在那里！"
+      ],
+      "english": [
+        "“Then why did he say straight ahead?”",
+        "“I think he doesn't want to say that he doesn't know.”",
+        "“OK, then we won't go straight ahead!”",
+        "We go where Lao Wei didn't tell us to go, and there's the subway station!"
+      ]
+    },
+    {
+      "id": "woman2",
+      "text": [
+        "“地铁站？我也在找！”她说，“我问了这个人，他说往前走。可是这里什么都没有！”",
+        "她说的是老魏。"
+      ],
+      "english": [
+        "“The subway station? I'm looking for it too!” she says. “I asked this man, and he said straight ahead. But there's nothing here!”",
+        "She means Lao Wei."
+      ],
+      "choices": [
+        {
+          "english": "Tell Lao Wei that you think he doesn't know.",
+          "answers": [
+            "我觉得您不知道。",
+            "您不知道吧？"
+          ],
+          "to": "three"
+        },
+        {
+          "english": "Suggest that you all stop going straight ahead.",
+          "answers": [
+            "我们别往前走了。",
+            "那我们别往前走了。",
+            "我们不要往前走了。"
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "“好，不往前走了！”她说。",
+        "我们走啊走，然后看到了地铁站！",
+        "“你们看，地铁站！”老魏说，“我说过，我什么都知道！”"
+      ],
+      "english": [
+        "“OK, no more straight ahead!” she says.",
+        "We walk and walk, and then we see the subway station!",
+        "“Look, the subway station!” says Lao Wei. “I told you, I know everything!”"
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "“老魏，”她说，“您说的地方没有地铁站！您真的知道吗？”",
+        "“……好吧，我不知道。”老魏说，“我们一起找吧！”",
+        "我们不往前走了。走啊走，然后我看到了地铁站！",
+        "“这就是地铁站啊！”老魏说，“现在我真的知道了！你们再问我一次吧！”"
+      ],
+      "english": [
+        "“Lao Wei,” she says, “there's no subway station where you said! Do you really know?”",
+        "“…All right, I don't know,” says Lao Wei. “Let's look for it together!”",
+        "We don't go straight ahead anymore. We walk and walk, and then I see the subway station!",
+        "“So this is the subway station!” says Lao Wei. “Now I really do know! Ask me one more time!”"
+      ]
+    },
+    {
+      "id": "three",
+      "text": [
+        "“……好吧，我不知道。”老魏说，“我们一起找吧！”",
+        "然后有个人来问我们：“地铁站在哪里？”",
+        "“往前走！”老魏说。",
+        "“别往前走！”我和她一起说。",
+        "“好吧，好吧。”老魏说，“你也来吧，我们一起找！”"
+      ],
+      "english": [
+        "“…All right, I don't know,” says Lao Wei. “Let's look for it together!”",
+        "Then someone comes and asks us, “Where's the subway station?”",
+        "“Straight ahead!” says Lao Wei.",
+        "“Not straight ahead!” she and I say together.",
+        "“All right, all right,” says Lao Wei. “You come too, and we'll all look for it together!”"
+      ]
+    }
+  ]
+}

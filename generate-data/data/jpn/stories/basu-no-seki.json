@@ -1,0 +1,354 @@
+{
+  "language": "jpn",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "バスの席",
+  "title_english": "A Seat on the Bus",
+  "genre": "everyday",
+  "names": [
+    "ハル"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "席",
+        "バスの席"
+      ],
+      "english": "seat (バスの席: a seat on the bus)"
+    },
+    {
+      "forms": [
+        "座る",
+        "座って",
+        "座りたい",
+        "座らない",
+        "座った"
+      ],
+      "english": "to sit, to sit down (座って: sit down; 座りたい: want to sit)"
+    },
+    {
+      "forms": [
+        "おばあさん"
+      ],
+      "english": "old woman"
+    },
+    {
+      "forms": [
+        "子"
+      ],
+      "english": "child"
+    },
+    {
+      "forms": [
+        "どうぞ"
+      ],
+      "english": "please, go ahead"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ハルは私の子だ。今日は、もうバスの席がない。",
+        "でも、今、私たちの前に席がある！",
+        "「座りたい！」とハル。私も座りたい。",
+        "でも、ここにはおばあさんもいる。おばあさんも席を見る。"
+      ],
+      "english": [
+        "Haru is my child. Today there are no seats left on the bus.",
+        "But now there's a seat in front of us!",
+        "“I want to sit down!” says Haru. I want to sit down too.",
+        "But there's an old woman here too. She looks at the seat too."
+      ],
+      "choices": [
+        {
+          "english": "Tell the old woman to please sit down.",
+          "answers": [
+            "どうぞ、座ってください。",
+            "どうぞ。座ってください。"
+          ],
+          "to": "offer"
+        },
+        {
+          "english": "Tell Haru to sit down.",
+          "answers": [
+            "ハル、座って。",
+            "ハルが座って。"
+          ],
+          "to": "haru"
+        },
+        {
+          "english": "Tell Haru that you're the one who's going to sit.",
+          "answers": [
+            "私が座る。",
+            "私が座るよ。"
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "offer",
+      "text": [
+        "「私はいいですよ」とおばあさん。",
+        "おばあさんはハルを見る。「どうぞ、ここに座って」",
+        "「座りたい！」とハル。"
+      ],
+      "english": [
+        "“I'm fine,” says the old woman.",
+        "She looks at Haru. “Please, sit here.”",
+        "“I want to sit down!” says Haru."
+      ],
+      "choices": [
+        {
+          "english": "Tell Haru to sit down.",
+          "answers": [
+            "ハル、座って。",
+            "ハルが座って。"
+          ],
+          "to": "haru"
+        },
+        {
+          "english": "Tell the old woman that it's all right, and to please sit down.",
+          "answers": [
+            "いいんです。どうぞ、座ってください。",
+            "いいんですよ。どうぞ、座ってください。"
+          ],
+          "to": "oba"
+        }
+      ]
+    },
+    {
+      "id": "haru",
+      "text": [
+        "ハルが座る。「ハルの席！」",
+        "「おばあさんも座りたい？」とハル。",
+        "「ちょっとね」とおばあさん。"
+      ],
+      "english": [
+        "Haru sits down. “My seat!”",
+        "“Do you want to sit down too?” Haru asks the old woman.",
+        "“A little,” says the old woman."
+      ],
+      "choices": [
+        {
+          "english": "Tell Haru that it's better for the old woman to sit there.",
+          "answers": [
+            "おばあさんが座った方がいいよ。",
+            "おばあさんが座った方がいいと思う。"
+          ],
+          "to": "give"
+        },
+        {
+          "english": "Ask the old woman to please sit with Haru.",
+          "answers": [
+            "ハルと一緒に座ってください。",
+            "ハルと座ってください。"
+          ],
+          "to": "lap2"
+        },
+        {
+          "english": "Tell Haru that it's OK to sit there.",
+          "answers": [
+            "ハルが座っていいよ。",
+            "座っていいよ。"
+          ],
+          "to": "stare"
+        }
+      ]
+    },
+    {
+      "id": "oba",
+      "text": [
+        "「いいんですか？　では……」とおばあさん。",
+        "おばあさんが座った。",
+        "「ハルも！」とハル。",
+        "「一緒に座る？」とおばあさん。"
+      ],
+      "english": [
+        "“Are you sure? Well, then…” says the old woman.",
+        "The old woman sits down.",
+        "“Me too!” says Haru.",
+        "“Shall we sit together?” says the old woman."
+      ],
+      "choices": [
+        {
+          "english": "Tell Haru to sit with the old woman.",
+          "answers": [
+            "おばあさんと一緒に座って。",
+            "ハル、おばあさんと一緒に座って。"
+          ],
+          "to": "lap"
+        },
+        {
+          "english": "Tell Haru that it's the old woman's seat.",
+          "answers": [
+            "それはおばあさんの席だよ。",
+            "おばあさんの席だよ。"
+          ],
+          "to": "stand"
+        }
+      ]
+    },
+    {
+      "id": "oba2",
+      "text": [
+        "「いいんですか？　では……」とおばあさん。",
+        "私の席に、おばあさんが座る。",
+        "「ハルも！」とハル。",
+        "「一緒に座る？」とおばあさん。"
+      ],
+      "english": [
+        "“Are you sure? Well, then…” says the old woman.",
+        "The old woman sits down in my seat.",
+        "“Me too!” says Haru.",
+        "“Shall we sit together?” says the old woman."
+      ],
+      "choices": [
+        {
+          "english": "Tell Haru to sit with the old woman.",
+          "answers": [
+            "おばあさんと一緒に座って。",
+            "ハル、おばあさんと一緒に座って。"
+          ],
+          "to": "lap"
+        },
+        {
+          "english": "Tell Haru that it's the old woman's seat.",
+          "answers": [
+            "それはおばあさんの席だよ。",
+            "おばあさんの席だよ。"
+          ],
+          "to": "stand"
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "私が座る。とてもいい席だ。",
+        "でも、ハルが私を見る。おばあさんも私を見る。",
+        "「ハルも座りたい！」とハル。"
+      ],
+      "english": [
+        "I sit down. It's a very good seat.",
+        "But Haru looks at me. The old woman looks at me too.",
+        "“I want to sit down too!” says Haru."
+      ],
+      "choices": [
+        {
+          "english": "Tell the old woman to please sit down.",
+          "answers": [
+            "どうぞ、座ってください。",
+            "どうぞ。座ってください。"
+          ],
+          "to": "oba2"
+        },
+        {
+          "english": "Suggest to Haru that you sit together.",
+          "answers": [
+            "ハル、一緒に座る？",
+            "一緒に座る？"
+          ],
+          "to": "book"
+        }
+      ]
+    },
+    {
+      "id": "lap",
+      "text": [
+        "ハルはおばあさんと一緒に座る。",
+        "ハルの席は、おばあさんだ。",
+        "「とてもいい席だよ」とハル。",
+        "「そうなの？」とおばあさん。",
+        "私の席はない。でも、これでいい。"
+      ],
+      "english": [
+        "Haru sits with the old woman.",
+        "Haru's seat is the old woman.",
+        "“It's a very good seat,” says Haru.",
+        "“Is it?” says the old woman.",
+        "There's no seat for me. But this is fine."
+      ]
+    },
+    {
+      "id": "lap2",
+      "text": [
+        "「いいんですか？　では……」とおばあさん。",
+        "おばあさんが座る。ハルも一緒に座る。",
+        "ハルの席は、おばあさんだ。",
+        "「とてもいい席だよ」とハル。",
+        "「そうなの？」とおばあさん。",
+        "私の席はない。でも、これでいい。"
+      ],
+      "english": [
+        "“Are you sure? Well, then…” says the old woman.",
+        "The old woman sits down. Haru sits with her.",
+        "Haru's seat is the old woman.",
+        "“It's a very good seat,” says Haru.",
+        "“Is it?” says the old woman.",
+        "There's no seat for me. But this is fine."
+      ]
+    },
+    {
+      "id": "give",
+      "text": [
+        "「そうだね。おばあさん、座って」とハル。",
+        "おばあさんが座る。「とてもいい子ですね」",
+        "「ハルはいい子？」",
+        "「とてもいい子だよ。私の子だからね」"
+      ],
+      "english": [
+        "“You're right. Sit down,” Haru says to the old woman.",
+        "The old woman sits down. “What a good child.”",
+        "“Am I a good child?”",
+        "“A very good child. You're mine, after all.”"
+      ]
+    },
+    {
+      "id": "stand",
+      "text": [
+        "だから、ハルは座らない。",
+        "「いい子ですね」とおばあさん。",
+        "「でも、座りたい……」とハル。",
+        "「私もだよ」"
+      ],
+      "english": [
+        "So Haru doesn't sit down.",
+        "“What a good child,” says the old woman.",
+        "“But I want to sit down…” says Haru.",
+        "“So do I.”"
+      ]
+    },
+    {
+      "id": "stare",
+      "text": [
+        "「いい席！」とハル。",
+        "でも、おばあさんの席はない。",
+        "おばあさんが私を見る。",
+        "本当に、これでいいのかな……。"
+      ],
+      "english": [
+        "“Good seat!” says Haru.",
+        "But there's no seat for the old woman.",
+        "The old woman looks at me.",
+        "Is this really OK…?"
+      ]
+    },
+    {
+      "id": "book",
+      "text": [
+        "ハルは私と一緒に座る。ハルの席は、私だ。",
+        "「いい席だね」とハル。",
+        "でも、おばあさんの席はない。",
+        "おばあさんが私を見る。私はハルを見る。"
+      ],
+      "english": [
+        "Haru sits with me. Haru's seat is me.",
+        "“It's a good seat,” says Haru.",
+        "But there's no seat for the old woman.",
+        "The old woman looks at me. I look at Haru."
+      ]
+    }
+  ]
+}

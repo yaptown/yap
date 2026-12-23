@@ -1,0 +1,252 @@
+{
+  "language": "por",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "O gato não sai",
+  "title_english": "The Cat Won't Get Off",
+  "genre": "everyday",
+  "names": [
+    "Mingau"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "gato"
+      ],
+      "english": "cat"
+    },
+    {
+      "forms": [
+        "cama"
+      ],
+      "english": "bed"
+    },
+    {
+      "forms": [
+        "sai"
+      ],
+      "english": "gets off, gets out"
+    },
+    {
+      "forms": [
+        "olha"
+      ],
+      "english": "look"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Por hoje é só. Agora eu quero a cama.",
+        "Mas quem está na cama? O Mingau, o gato."
+      ],
+      "english": [
+        "That's it for today. Now I want my bed.",
+        "But who's on the bed? Mingau, the cat."
+      ],
+      "choices": [
+        {
+          "english": "Ask him to get off the bed, please.",
+          "answers": [
+            "Sai da cama, por favor.",
+            "Mingau, sai da cama, por favor.",
+            "Por favor, sai da cama."
+          ],
+          "to": "please"
+        },
+        {
+          "english": "Tell him that beds aren't for cats.",
+          "answers": [
+            "Cama não é para gato.",
+            "A cama não é para gato."
+          ],
+          "to": "notcats"
+        }
+      ]
+    },
+    {
+      "id": "please",
+      "text": [
+        "Nada. O gato não sai.",
+        "Eu quero a cama, mas ele também."
+      ],
+      "english": [
+        "Nothing. The cat doesn't get off.",
+        "I want the bed, but so does he."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to move over, please.",
+          "answers": [
+            "Mais para lá, por favor.",
+            "Mingau, mais para lá, por favor."
+          ],
+          "to": "over"
+        },
+        {
+          "english": "Trick him: look, a cat over there!",
+          "answers": [
+            "Olha lá, um gato!",
+            "Olha lá, Mingau, um gato!"
+          ],
+          "to": "look"
+        }
+      ]
+    },
+    {
+      "id": "notcats",
+      "text": [
+        "Mas o gato não sai. Para ele, cama é só para gato!"
+      ],
+      "english": [
+        "But the cat doesn't get off. To him, beds are only for cats!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to move over, please.",
+          "answers": [
+            "Mais para lá, por favor.",
+            "Mingau, mais para lá, por favor."
+          ],
+          "to": "over"
+        },
+        {
+          "english": "Trick him: look, a cat over there!",
+          "answers": [
+            "Olha lá, um gato!",
+            "Olha lá, Mingau, um gato!"
+          ],
+          "to": "look"
+        }
+      ]
+    },
+    {
+      "id": "over",
+      "text": [
+        "Agora o Mingau está mais para lá. Ele lá, e eu aqui, na cama.",
+        "Mas é muito gato para uma cama só!"
+      ],
+      "english": [
+        "Now Mingau is further over. Him over there, and me here, on the bed.",
+        "But that's a lot of cat for just one bed!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to move over more.",
+          "answers": [
+            "Mais para lá!",
+            "Mais para lá, Mingau.",
+            "Mais, Mingau, mais para lá."
+          ],
+          "to": "fall"
+        },
+        {
+          "english": "Tell him that you don't want the bed anymore.",
+          "answers": [
+            "Eu não quero mais a cama.",
+            "Não quero mais a cama."
+          ],
+          "to": "give"
+        }
+      ]
+    },
+    {
+      "id": "fall",
+      "text": [
+        "Mais para lá… Mais… Mais… E o Mingau não está mais na cama!",
+        "Agora, na cama, só eu.",
+        "Mas, para o Mingau, a cama é do gato."
+      ],
+      "english": [
+        "Further over… More… More… And Mingau isn't on the bed anymore!",
+        "Now, in the bed, just me.",
+        "But as far as Mingau is concerned, the bed belongs to the cat."
+      ],
+      "choices": [
+        {
+          "english": "Invite him onto the bed: you too, Mingau.",
+          "answers": [
+            "Você também, Mingau.",
+            "Mingau, você também."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell him that today the bed isn't for him.",
+          "answers": [
+            "Hoje a cama não é para você."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "look",
+      "text": [
+        "— Olha lá, um gato!",
+        "O Mingau sai da cama!",
+        "Mas nada de gato lá. E agora, na cama, só eu!",
+        "Mas, para o Mingau, a cama é do gato."
+      ],
+      "english": [
+        "“Look, a cat over there!”",
+        "Mingau gets off the bed!",
+        "But there's no cat over there. And now, in the bed, just me!",
+        "But as far as Mingau is concerned, the bed belongs to the cat."
+      ],
+      "choices": [
+        {
+          "english": "Invite him onto the bed: you too, Mingau.",
+          "answers": [
+            "Você também, Mingau.",
+            "Mingau, você também."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell him that today the bed isn't for him.",
+          "answers": [
+            "Hoje a cama não é para você."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "Agora o Mingau também está na cama. Eu aqui, e ele aqui também.",
+        "É muito gato para uma cama só, mas é assim que eu quero."
+      ],
+      "english": [
+        "Now Mingau is on the bed too. Me here, and him here too.",
+        "It's a lot of cat for just one bed, but that's how I want it."
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "O Mingau está aqui, está lá, está aqui… Mas na cama, não!",
+        "Uma cama, e só eu. É assim que eu quero."
+      ],
+      "english": [
+        "Mingau is here, he's there, he's here… But not on the bed!",
+        "One bed, and just me. That's how I want it."
+      ]
+    },
+    {
+      "id": "give",
+      "text": [
+        "O Mingau sai da cama! Se eu não quero, ele também não.",
+        "Mas eu quero! Agora a cama é só… Não. O Mingau já está na cama.",
+        "Se eu quero, ele também."
+      ],
+      "english": [
+        "Mingau gets off the bed! If I don't want it, he doesn't either.",
+        "But I do want it! Now the bed is all… No. Mingau is already on the bed.",
+        "If I want it, so does he."
+      ]
+    }
+  ]
+}

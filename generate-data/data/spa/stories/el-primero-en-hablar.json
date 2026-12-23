@@ -1,0 +1,624 @@
+{
+  "language": "spa",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "El último concierto",
+  "title_english": "The Last Concert",
+  "genre": "music",
+  "names": [
+    "Lalo",
+    "Gabi"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "banda"
+      ],
+      "english": "band"
+    },
+    {
+      "forms": [
+        "concierto",
+        "conciertos"
+      ],
+      "english": "concert"
+    },
+    {
+      "forms": [
+        "canción",
+        "canciones"
+      ],
+      "english": "song"
+    },
+    {
+      "forms": [
+        "llama"
+      ],
+      "english": "calls (me llama: calls me)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "inicio",
+      "text": [
+        "En nuestra banda somos tres: Lalo, Gabi y yo. Gabi hace la música, y Lalo canta conmigo.",
+        "Antes Lalo era mi amigo, pero ahora no nos hablamos. Si él me quiere decir algo, se lo dice a Gabi, y Gabi me lo dice a mí. Es así desde hace diez años.",
+        "Todo fue por un concierto muy importante. Había mucha gente, y Lalo no vino. Tuve que cantar sola, y lo hice muy mal. Lalo nunca me dijo por qué no vino, y yo nunca le pregunté.",
+        "Gabi está cansado de trabajar así. Por eso, el concierto de esta noche es el último.",
+        "El concierto empieza en cinco minutos. Gabi viene corriendo.",
+        "—Tenemos un problema —me dice—. Lalo está en el baño y no quiere salir."
+      ],
+      "english": [
+        "There are three of us in our band: Lalo, Gabi and me. Gabi makes the music, and Lalo sings with me.",
+        "Lalo used to be my friend, but now we don't speak to each other. If he wants to tell me something, he tells Gabi, and Gabi tells me. It's been like this for ten years.",
+        "It was all because of a very important concert. There were a lot of people, and Lalo didn't come. I had to sing alone, and I did it very badly. Lalo never told me why he didn't come, and I never asked him.",
+        "Gabi is tired of working like this. That's why tonight's concert is the last one.",
+        "The concert starts in five minutes. Gabi comes running.",
+        "“We have a problem,” he tells me. “Lalo is in the bathroom and he doesn't want to come out.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask why he doesn't want to come out.",
+          "answers": [
+            "¿Por qué no quiere salir?",
+            "¿Y por qué no quiere salir?"
+          ],
+          "to": "porque"
+        },
+        {
+          "english": "Tell Gabi to tell Lalo that he has to come out.",
+          "answers": [
+            "Dile a Lalo que tiene que salir.",
+            "Dile a Lalo que tiene que venir."
+          ],
+          "to": "mensaje"
+        }
+      ]
+    },
+    {
+      "id": "porque",
+      "text": [
+        "—Porque tiene miedo —dice Gabi—. Siempre tiene miedo antes de un concierto. Yo hablo con él hasta que está mejor. Pero hoy no me escucha.",
+        "—¿Lalo tiene miedo? No lo sabía.",
+        "—Hace diez años fue igual. Llegó al concierto, vio a toda la gente, le dio miedo y se fue a casa.",
+        "—¿Por eso no vino? ¿Y tú lo sabes desde hace diez años?",
+        "—Sí. Lalo siempre me dice: «No le digas nada». Tiene miedo de que te vayas de la banda. Pero hoy es la última noche, y creo que tienes que saberlo.",
+        "Ahora ya sé por qué no vino. Pero la gente está esperando."
+      ],
+      "english": [
+        "“Because he's scared,” says Gabi. “He's always scared before a concert. I talk to him until he's better. But today he isn't listening to me.”",
+        "“Lalo is scared? I didn't know that.”",
+        "“Ten years ago it was the same. He got to the concert, saw all the people, got scared and went home.”",
+        "“That's why he didn't come? And you've known for ten years?”",
+        "“Yes. Lalo always tells me, ‘Don't tell her anything.’ He's scared that you're going to leave the band. But today is the last night, and I think you have to know.”",
+        "Now I know why he didn't come. But the people are waiting."
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to talk to him.",
+          "answers": [
+            "Voy a hablar con él.",
+            "Yo voy a hablar con él."
+          ],
+          "to": "lalo"
+        },
+        {
+          "english": "Say that you can sing alone.",
+          "answers": [
+            "Puedo cantar sola.",
+            "Yo puedo cantar sola."
+          ],
+          "to": "sola"
+        }
+      ]
+    },
+    {
+      "id": "mensaje",
+      "text": [
+        "Gabi va a hablar con Lalo y vuelve.",
+        "—Dice que no puede salir. Tiene miedo de la gente.",
+        "—Dile que la gente está esperando.",
+        "Gabi va y vuelve otra vez.",
+        "—Dice que ya lo sabe, y que por eso tiene miedo. Escúchame. Hace diez años fue igual. Lalo llegó al concierto, vio a toda la gente, le dio miedo y se fue a casa.",
+        "—¿Por eso no vino? ¿Y tú lo sabes desde hace diez años?",
+        "—Sí. Lalo siempre me dice: «No le digas nada». Tiene miedo de que te vayas de la banda. Pero hoy es la última noche, y creo que tienes que saberlo. ¿Qué vas a hacer?"
+      ],
+      "english": [
+        "Gabi goes to talk to Lalo and comes back.",
+        "“He says he can't come out. He's scared of the people.”",
+        "“Tell him that the people are waiting.”",
+        "Gabi goes and comes back again.",
+        "“He says he knows, and that's why he's scared. Listen to me. Ten years ago it was the same. Lalo got to the concert, saw all the people, got scared and went home.”",
+        "“That's why he didn't come? And you've known for ten years?”",
+        "“Yes. Lalo always tells me, ‘Don't tell her anything.’ He's scared that you're going to leave the band. But today is the last night, and I think you have to know. What are you going to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to talk to him.",
+          "answers": [
+            "Voy a hablar con él.",
+            "Yo voy a hablar con él."
+          ],
+          "to": "lalo"
+        },
+        {
+          "english": "Say that you can sing alone.",
+          "answers": [
+            "Puedo cantar sola.",
+            "Yo puedo cantar sola."
+          ],
+          "to": "sola"
+        }
+      ]
+    },
+    {
+      "id": "lalo",
+      "text": [
+        "Voy a ver a Lalo. Está en el baño, en el suelo.",
+        "—Hola, Lalo —le digo.",
+        "—Hola —me dice él—. ¡Estás hablando conmigo!",
+        "—Sí. Gabi me dijo que tienes miedo.",
+        "—Es verdad. Y hace diez años también tuve miedo. Por eso no pude cantar contigo esa noche. Lo siento mucho."
+      ],
+      "english": [
+        "I go to see Lalo. He's in the bathroom, on the floor.",
+        "“Hello, Lalo,” I say to him.",
+        "“Hello,” he says to me. “You're talking to me!”",
+        "“Yes. Gabi told me that you're scared.”",
+        "“It's true. And ten years ago I was scared too. That's why I couldn't sing with you that night. I'm very sorry.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he went so long without talking.",
+          "answers": [
+            "¿Por qué tanto tiempo sin hablar?",
+            "¿Por qué tanto tiempo sin hablar conmigo?"
+          ],
+          "to": "nunca"
+        },
+        {
+          "english": "Tell him that what he did wasn't right.",
+          "answers": [
+            "Eso no estuvo bien.",
+            "No estuvo bien lo que hiciste."
+          ],
+          "to": "noche"
+        }
+      ]
+    },
+    {
+      "id": "nunca",
+      "text": [
+        "—Porque tenía miedo de decir la verdad —dice Lalo—. Y cada día era más difícil.",
+        "—Yo quería saber la verdad, pero tampoco hice nada. Los dos tenemos la culpa.",
+        "Lalo se ríe un poco. Ya está mejor.",
+        "—¡Un minuto! —nos dice Gabi desde la puerta."
+      ],
+      "english": [
+        "“Because I was scared of telling the truth,” says Lalo. “And every day it was harder.”",
+        "“I wanted to know the truth, but I didn't do anything either. We're both to blame.”",
+        "Lalo laughs a little. He's better now.",
+        "“One minute!” Gabi says to us from the door."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to sing with him.",
+          "answers": [
+            "Quiero cantar contigo.",
+            "Ven a cantar conmigo."
+          ],
+          "to": "juntos"
+        },
+        {
+          "english": "Tell him to stay here, and that you'll sing alone.",
+          "answers": [
+            "Quédate aquí. Voy a cantar sola.",
+            "Quédate aquí. Yo puedo cantar sola."
+          ],
+          "to": "queda"
+        }
+      ]
+    },
+    {
+      "id": "noche",
+      "text": [
+        "—Había mucha gente, y olvidé la mitad de la canción —le digo—. Luego me fui a casa, y no quería ver a nadie.",
+        "—No lo sabía —dice Lalo—. Lo siento mucho, de verdad. Tú lo haces muy bien, y me encanta cantar contigo.",
+        "Es la primera vez que me dice eso. Me siento un poco mejor, y creo que él también.",
+        "—Gracias —le digo.",
+        "—¡Un minuto! —nos dice Gabi desde la puerta."
+      ],
+      "english": [
+        "“There were a lot of people, and I forgot half of the song,” I tell him. “Then I went home, and I didn't want to see anybody.”",
+        "“I didn't know that,” says Lalo. “I'm really very sorry. You do it very well, and I love singing with you.”",
+        "It's the first time he's told me that. I feel a little better, and I think he does too.",
+        "“Thank you,” I tell him.",
+        "“One minute!” Gabi says to us from the door."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to sing with him.",
+          "answers": [
+            "Quiero cantar contigo.",
+            "Ven a cantar conmigo."
+          ],
+          "to": "juntos"
+        },
+        {
+          "english": "Tell him to stay here, and that you'll sing alone.",
+          "answers": [
+            "Quédate aquí. Voy a cantar sola.",
+            "Quédate aquí. Yo puedo cantar sola."
+          ],
+          "to": "queda"
+        }
+      ]
+    },
+    {
+      "id": "juntos",
+      "text": [
+        "—Está bien —dice Lalo—. Vamos.",
+        "Ahora estamos los dos delante de la gente. Gabi empieza la primera canción. Lalo tiene que cantar primero, pero no puede. Abre la boca, pero no canta.",
+        "Gabi para la música. Todo el mundo está mirando a Lalo."
+      ],
+      "english": [
+        "“All right,” says Lalo. “Let's go.”",
+        "Now the two of us are in front of the people. Gabi starts the first song. Lalo has to sing first, but he can't. He opens his mouth, but he doesn't sing.",
+        "Gabi stops the music. Everybody is looking at Lalo."
+      ],
+      "choices": [
+        {
+          "english": "Tell Lalo that you'll sing first.",
+          "answers": [
+            "Yo voy a cantar primero.",
+            "Voy a cantar yo primero."
+          ],
+          "to": "primero"
+        },
+        {
+          "english": "Ask the people if they want to sing with Lalo.",
+          "answers": [
+            "¿Quieren cantar con Lalo?",
+            "¿Todos quieren cantar con Lalo?"
+          ],
+          "to": "gente"
+        }
+      ]
+    },
+    {
+      "id": "primero",
+      "text": [
+        "Gabi empieza otra vez, y yo hago la parte de Lalo. Él me mira sólo a mí, y no a la gente. Después de un minuto, empieza a cantar conmigo. Primero canta muy bajo, y luego más fuerte.",
+        "A la gente le encanta. Lalo ya no tiene miedo, y el resto del concierto va muy bien.",
+        "Después del concierto, vamos a cenar los tres.",
+        "—No quiero que este sea el último concierto —me dice Lalo—. Quiero seguir en la banda contigo. ¿Y tú?",
+        "—Si ustedes dos ya pueden hablar, yo también quiero seguir —dice Gabi."
+      ],
+      "english": [
+        "Gabi starts again, and I do Lalo's part. He looks only at me, and not at the people. After a minute, he starts to sing with me. First he sings very quietly, and then louder.",
+        "The people love it. Lalo isn't scared anymore, and the rest of the concert goes very well.",
+        "After the concert, the three of us go to dinner.",
+        "“I don't want this to be the last concert,” Lalo says to me. “I want to stay in the band with you. What about you?”",
+        "“If you two can talk now, I want to keep going too,” says Gabi."
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you want to keep singing with him.",
+          "answers": [
+            "Sí, quiero cantar contigo.",
+            "Sí, yo también quiero seguir."
+          ],
+          "to": "banda"
+        },
+        {
+          "english": "Tell him you don't want to stay in the band, but you can be friends.",
+          "answers": [
+            "No quiero seguir en la banda, pero podemos ser amigos.",
+            "No quiero estar en la banda, pero podemos ser amigos."
+          ],
+          "to": "amigos"
+        },
+        {
+          "english": "Tell him no, you don't want to see him anymore.",
+          "answers": [
+            "No, ya no te quiero ver.",
+            "No. No te quiero ver más."
+          ],
+          "to": "adios"
+        }
+      ]
+    },
+    {
+      "id": "gente",
+      "text": [
+        "—¡Sí! —dicen todos.",
+        "—¡Te queremos, Lalo! —dice una mujer.",
+        "Gabi empieza otra vez, y toda la gente canta. Todos se saben la canción. Lalo los escucha, y luego canta con ellos.",
+        "Ya no tiene miedo, y el resto del concierto va muy bien.",
+        "Después del concierto, vamos a cenar los tres.",
+        "—No quiero que este sea el último concierto —me dice Lalo—. Quiero seguir en la banda contigo. ¿Y tú?",
+        "—Si ustedes dos ya pueden hablar, yo también quiero seguir —dice Gabi."
+      ],
+      "english": [
+        "“Yes!” everybody says.",
+        "“We love you, Lalo!” says a woman.",
+        "Gabi starts again, and all the people sing. They all know the song. Lalo listens to them, and then he sings with them.",
+        "He isn't scared anymore, and the rest of the concert goes very well.",
+        "After the concert, the three of us go to dinner.",
+        "“I don't want this to be the last concert,” Lalo says to me. “I want to stay in the band with you. What about you?”",
+        "“If you two can talk now, I want to keep going too,” says Gabi."
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you want to keep singing with him.",
+          "answers": [
+            "Sí, quiero cantar contigo.",
+            "Sí, yo también quiero seguir."
+          ],
+          "to": "banda"
+        },
+        {
+          "english": "Tell him you don't want to stay in the band, but you can be friends.",
+          "answers": [
+            "No quiero seguir en la banda, pero podemos ser amigos.",
+            "No quiero estar en la banda, pero podemos ser amigos."
+          ],
+          "to": "amigos"
+        },
+        {
+          "english": "Tell him no, you don't want to see him anymore.",
+          "answers": [
+            "No, ya no te quiero ver.",
+            "No. No te quiero ver más."
+          ],
+          "to": "adios"
+        }
+      ]
+    },
+    {
+      "id": "queda",
+      "text": [
+        "—Gracias —dice Lalo—. Te voy a escuchar desde aquí.",
+        "Ahora estoy sola delante de la gente. Hace diez años lo hice muy mal, pero hoy todo va bien. Yo no tengo miedo.",
+        "Al final del concierto, alguien viene hacia donde estoy. ¡Es Lalo!",
+        "—Todavía tengo miedo —me dice—, pero quiero cantar una canción contigo.",
+        "Es la mejor canción de la noche.",
+        "Después del concierto, vamos a cenar los tres.",
+        "—No quiero que este sea el último concierto —me dice Lalo—. Quiero seguir en la banda contigo. ¿Y tú?",
+        "—Si ustedes dos ya pueden hablar, yo también quiero seguir —dice Gabi."
+      ],
+      "english": [
+        "“Thank you,” says Lalo. “I'm going to listen to you from here.”",
+        "Now I'm alone in front of the people. Ten years ago I did it very badly, but today everything goes well. I'm not scared.",
+        "At the end of the concert, somebody comes toward where I am. It's Lalo!",
+        "“I'm still scared,” he tells me, “but I want to sing one song with you.”",
+        "It's the best song of the night.",
+        "After the concert, the three of us go to dinner.",
+        "“I don't want this to be the last concert,” Lalo says to me. “I want to stay in the band with you. What about you?”",
+        "“If you two can talk now, I want to keep going too,” says Gabi."
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you want to keep singing with him.",
+          "answers": [
+            "Sí, quiero cantar contigo.",
+            "Sí, yo también quiero seguir."
+          ],
+          "to": "banda"
+        },
+        {
+          "english": "Tell him you don't want to stay in the band, but you can be friends.",
+          "answers": [
+            "No quiero seguir en la banda, pero podemos ser amigos.",
+            "No quiero estar en la banda, pero podemos ser amigos."
+          ],
+          "to": "amigos"
+        },
+        {
+          "english": "Tell him no, you don't want to see him anymore.",
+          "answers": [
+            "No, ya no te quiero ver.",
+            "No. No te quiero ver más."
+          ],
+          "to": "adios"
+        }
+      ]
+    },
+    {
+      "id": "sola",
+      "text": [
+        "Ahora estoy sola delante de la gente. Hace diez años lo hice muy mal, pero hoy la primera canción va bien.",
+        "Después de la canción, Gabi me dice algo muy bajo:",
+        "—Lalo ya no está en el baño. Está al lado de la puerta y te escucha. Quiere cantar contigo, pero todavía tiene miedo.",
+        "Ahora viene una canción para dos personas."
+      ],
+      "english": [
+        "Now I'm alone in front of the people. Ten years ago I did it very badly, but today the first song goes well.",
+        "After the song, Gabi tells me something very quietly:",
+        "“Lalo isn't in the bathroom anymore. He's next to the door and he's listening to you. He wants to sing with you, but he's still scared.”",
+        "Now comes a song for two people."
+      ],
+      "choices": [
+        {
+          "english": "Tell Lalo to come and sing with you.",
+          "answers": [
+            "Ven a cantar conmigo.",
+            "Lalo, ven a cantar conmigo."
+          ],
+          "to": "viene"
+        },
+        {
+          "english": "Tell the people that you're going to sing alone.",
+          "answers": [
+            "Voy a cantar sola.",
+            "Hoy voy a cantar sola."
+          ],
+          "to": "solafin"
+        }
+      ]
+    },
+    {
+      "id": "viene",
+      "text": [
+        "Lalo viene. Tiene mucho miedo, pero viene.",
+        "—¡Estás hablando conmigo! —me dice.",
+        "—Sí. Y ahora, a cantar.",
+        "Primero canta muy bajo, y luego más fuerte. A la gente le encanta, y el resto del concierto va muy bien.",
+        "—Siento mucho lo de hace diez años —me dice al final—. Tuve miedo.",
+        "—Ya lo sé —le digo—. Gabi me lo dijo.",
+        "Después del concierto, vamos a cenar los tres.",
+        "—No quiero que este sea el último concierto —me dice Lalo—. Quiero seguir en la banda contigo. ¿Y tú?",
+        "—Si ustedes dos ya pueden hablar, yo también quiero seguir —dice Gabi."
+      ],
+      "english": [
+        "Lalo comes. He's very scared, but he comes.",
+        "“You're talking to me!” he says to me.",
+        "“Yes. And now, let's sing.”",
+        "First he sings very quietly, and then louder. The people love it, and the rest of the concert goes very well.",
+        "“I'm very sorry about what happened ten years ago,” he tells me at the end. “I was scared.”",
+        "“I know,” I tell him. “Gabi told me.”",
+        "After the concert, the three of us go to dinner.",
+        "“I don't want this to be the last concert,” Lalo says to me. “I want to stay in the band with you. What about you?”",
+        "“If you two can talk now, I want to keep going too,” says Gabi."
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you want to keep singing with him.",
+          "answers": [
+            "Sí, quiero cantar contigo.",
+            "Sí, yo también quiero seguir."
+          ],
+          "to": "banda"
+        },
+        {
+          "english": "Tell him you don't want to stay in the band, but you can be friends.",
+          "answers": [
+            "No quiero seguir en la banda, pero podemos ser amigos.",
+            "No quiero estar en la banda, pero podemos ser amigos."
+          ],
+          "to": "amigos"
+        },
+        {
+          "english": "Tell him no, you don't want to see him anymore.",
+          "answers": [
+            "No, ya no te quiero ver.",
+            "No. No te quiero ver más."
+          ],
+          "to": "adios"
+        }
+      ]
+    },
+    {
+      "id": "banda",
+      "text": [
+        "—¡Muy bien! —dice Gabi—. Entonces este no fue el último concierto.",
+        "Ahora Lalo y yo hablamos todos los días. Él todavía tiene miedo antes de los conciertos, pero ahora yo hablo con él hasta que está mejor.",
+        "Después de los conciertos, vamos a casa los tres en el coche. Gabi quiere dormir, pero no puede, porque Lalo y yo hablamos toda la noche."
+      ],
+      "english": [
+        "“Great!” says Gabi. “Then this wasn't the last concert.”",
+        "Now Lalo and I talk every day. He's still scared before concerts, but now I talk to him until he's better.",
+        "After the concerts, the three of us go home in the car. Gabi wants to sleep, but he can't, because Lalo and I talk all night."
+      ]
+    },
+    {
+      "id": "amigos",
+      "text": [
+        "—Quiero estar más tiempo en casa —le digo.",
+        "—Lo entiendo —dice Lalo—. A mí me gusta la banda, pero ser tu amigo es más importante.",
+        "Esa noche fue el fin de la banda. Ahora yo trabajo con niños, y Gabi trabaja con otra banda.",
+        "Lalo viene a cenar a mi casa casi todos los días. Hablamos de todo, y después de la cena le gusta cantar conmigo en la cocina. Allí Lalo no tiene miedo, porque sólo estamos nosotros dos."
+      ],
+      "english": [
+        "“I want to spend more time at home,” I tell him.",
+        "“I understand,” says Lalo. “I like the band, but being your friend is more important.”",
+        "That night was the end of the band. Now I work with children, and Gabi works with another band.",
+        "Lalo comes to dinner at my house almost every day. We talk about everything, and after dinner he likes to sing with me in the kitchen. There Lalo isn't scared, because it's only the two of us."
+      ]
+    },
+    {
+      "id": "adios",
+      "text": [
+        "—¿Por qué no? —dice Lalo. Está muy triste.",
+        "—Hoy todo fue bien —le digo—. Pero todavía estoy triste por lo de hace diez años. Quiero empezar algo nuevo, sin ti.",
+        "Me voy a casa. La banda se acabó.",
+        "Ahora trabajo sola, y me va bien. Lalo ya no canta. Gabi dice que está triste, y que todavía escucha nuestras canciones."
+      ],
+      "english": [
+        "“Why not?” says Lalo. He's very sad.",
+        "“Today everything went well,” I tell him. “But I'm still sad about what happened ten years ago. I want to start something new, without you.”",
+        "I go home. The band is over.",
+        "Now I work alone, and I'm doing well. Lalo doesn't sing anymore. Gabi says that he's sad, and that he still listens to our songs."
+      ]
+    },
+    {
+      "id": "solafin",
+      "text": [
+        "Es una canción para dos, pero la hago sola. No es fácil, pero a la gente le encanta. El resto del concierto también va muy bien.",
+        "Al final, Lalo ya no está al lado de la puerta. Se fue a casa, igual que hace diez años.",
+        "La banda se acabó, pero ahora sé que puedo cantar sola, y dentro de un mes voy a dar otro concierto.",
+        "Por la mañana, Gabi me llama por teléfono.",
+        "—Tengo un mensaje de Lalo —me dice—. Dice: «Siento mucho lo de hace diez años, y también lo de anoche»."
+      ],
+      "english": [
+        "It's a song for two, but I do it alone. It isn't easy, but the people love it. The rest of the concert goes very well too.",
+        "At the end, Lalo isn't next to the door anymore. He went home, the same as ten years ago.",
+        "The band is over, but now I know that I can sing alone, and in a month I'm going to give another concert.",
+        "In the morning, Gabi calls me on the telephone.",
+        "“I have a message from Lalo,” he tells me. “He says, ‘I'm very sorry about ten years ago, and about last night too.’”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to talk to Lalo.",
+          "answers": [
+            "Quiero hablar con él.",
+            "Quiero hablar con Lalo."
+          ],
+          "to": "telefono"
+        },
+        {
+          "english": "Ask him to tell Lalo thank you.",
+          "answers": [
+            "Dile a Lalo que gracias.",
+            "Dile a Lalo que muchas gracias."
+          ],
+          "to": "gracias"
+        }
+      ]
+    },
+    {
+      "id": "telefono",
+      "text": [
+        "Lalo está con Gabi. Un momento después, Lalo tiene el teléfono.",
+        "—¿Hola? —dice Lalo.",
+        "—Hola —le digo—. Soy yo.",
+        "—¡Estás hablando conmigo!",
+        "—Sí. Esta vez no necesito a Gabi.",
+        "Lalo se ríe. Hablamos una hora. Ya no tenemos una banda, pero ahora podemos ser amigos otra vez."
+      ],
+      "english": [
+        "Lalo is with Gabi. A moment later, Lalo has the telephone.",
+        "“Hello?” says Lalo.",
+        "“Hello,” I tell him. “It's me.”",
+        "“You're talking to me!”",
+        "“Yes. This time I don't need Gabi.”",
+        "Lalo laughs. We talk for an hour. We don't have a band anymore, but now we can be friends again."
+      ]
+    },
+    {
+      "id": "gracias",
+      "text": [
+        "Gabi está con Lalo, y se lo dice.",
+        "—Lalo está feliz —me dice Gabi—. ¿Quieres hablar con él?",
+        "—No —le digo—. Ahora no.",
+        "Ya no estoy triste por lo de Lalo, pero no quiero volver a trabajar con él. Ahora prefiero cantar sola."
+      ],
+      "english": [
+        "Gabi is with Lalo, and he tells him.",
+        "“Lalo is happy,” Gabi tells me. “Do you want to talk to him?”",
+        "“No,” I tell him. “Not now.”",
+        "I'm not sad about Lalo anymore, but I don't want to work with him again. Now I prefer to sing alone."
+      ]
+    }
+  ]
+}

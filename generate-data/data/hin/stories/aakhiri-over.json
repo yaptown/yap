@@ -1,0 +1,596 @@
+{
+  "language": "hin",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "आखिरी ओवर",
+  "title_english": "The Last Over",
+  "genre": "sport",
+  "names": [
+    "यूसुफ़",
+    "चौधरी",
+    "कानपुर"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ओवर"
+      ],
+      "english": "over (six balls in cricket, all bowled by one player)"
+    },
+    {
+      "forms": [
+        "गेंद",
+        "गेंदें"
+      ],
+      "english": "ball"
+    },
+    {
+      "forms": [
+        "रन"
+      ],
+      "english": "run (a point in cricket)"
+    },
+    {
+      "forms": [
+        "जीत",
+        "जीतना"
+      ],
+      "english": "win (जीत गए: won)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "यह मेरी ज़िंदगी का सबसे बड़ा मैच था। हमें कानपुर से जीतना था। पूरा शहर देख रहा था, और मेरे पापा भी।",
+        "यूसुफ़ हमारा कप्तान था, और मेरा सबसे अच्छा दोस्त भी। “आखिरी ओवर तेरा है,” उसने मुझसे कहा था।",
+        "मैच के बीच में मैं पानी के लिए अंदर गया। वहाँ एक आदमी था, और उसके हाथ में बहुत सारा पैसा था।",
+        "“मैं चौधरी हूँ,” उसने कहा। “मुझे आपके बारे में सब पता है। आखिरी ओवर आपका है ना? मुझे एक खराब ओवर चाहिए। अगर कानपुर वाले जीत गए, तो यह पैसा आपका है। और आपके पापा की दुकान बंद हो रही है। उन्हें पैसे की ज़रूरत है।”",
+        "यह सच था।"
+      ],
+      "english": [
+        "It was the biggest match of my life. We had to win against Kanpur. The whole city was watching, and my dad too.",
+        "Yusuf was our captain, and my best friend too. “The last over is yours,” he had told me.",
+        "In the middle of the match I went inside for some water. There was a man there, and he had a lot of money in his hand.",
+        "“I'm Chaudhary,” he said. “I know everything about you. The last over is yours, isn't it? I want a bad over. If Kanpur wins, this money is yours. And your dad's shop is closing. He needs money.”",
+        "That was true."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you don't want his money.",
+          "answers": [
+            "मुझे आपका पैसा नहीं चाहिए।",
+            "मुझे यह पैसा नहीं चाहिए।"
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Ask him what you have to do.",
+          "answers": [
+            "मुझे क्या करना होगा?",
+            "मुझे क्या करना है?"
+          ],
+          "to": "how"
+        }
+      ]
+    },
+    {
+      "id": "how",
+      "text": [
+        "“बहुत आसान है,” चौधरी ने कहा। “आखिरी ओवर में एक-दो खराब गेंदें, बस! ऐसा तो हर मैच में होता है। किसी को कुछ पता नहीं होगा।”",
+        "उसने पैसा मेरे हाथ में दे दिया। इतना पैसा मैंने पहले कभी नहीं देखा था।"
+      ],
+      "english": [
+        "“It's very easy,” said Chaudhary. “One or two bad balls in the last over, that's all! That happens in every match. Nobody will know anything.”",
+        "He put the money in my hand. I had never seen so much money before."
+      ],
+      "choices": [
+        {
+          "english": "Tell him all right.",
+          "answers": [
+            "ठीक है।",
+            "ठीक है, मैं तैयार हूँ।"
+          ],
+          "to": "took"
+        },
+        {
+          "english": "Tell him no, you don't want his money.",
+          "answers": [
+            "नहीं, मुझे आपका पैसा नहीं चाहिए।",
+            "नहीं, मुझे यह पैसा नहीं चाहिए।"
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "“ठीक है,” चौधरी ने कहा। “लेकिन मैं मैच के बाद भी यहीं हूँ। अगर कानपुर वाले जीत गए, तो यह पैसा आपका है।”",
+        "फिर वह अपना पैसा लेकर चला गया। मैं बहुत परेशान था।"
+      ],
+      "english": [
+        "“All right,” said Chaudhary. “But I'll still be here after the match. If Kanpur wins, this money is yours.”",
+        "Then he left with his money. I was very worried."
+      ],
+      "choices": [
+        {
+          "english": "Decide to tell Yusuf.",
+          "answers": [
+            "मुझे यूसुफ़ को बताना है।",
+            "मुझे यूसुफ़ को सब बताना है।"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Decide not to tell anybody.",
+          "answers": [
+            "मुझे किसी को नहीं बताना है।",
+            "किसी को नहीं बताना है।"
+          ],
+          "to": "over_silent"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "“एक आदमी मुझे बहुत सारा पैसा दे रहा था,” मैंने यूसुफ़ को बताया। “उसे एक खराब ओवर चाहिए।”",
+        "“और तूने क्या कहा?” यूसुफ़ ने पूछा।",
+        "“मैंने पैसा नहीं लिया। लेकिन पापा की दुकान बंद हो रही है, और हमें पैसे की बहुत ज़रूरत है।”",
+        "“तूने मुझे सच बताया,” यूसुफ़ ने कहा। “मुझे तेरी बात पर भरोसा है। लेकिन अब तू बता: आखिरी ओवर तेरा है, या किसी और का?”"
+      ],
+      "english": [
+        "“A man was offering me a lot of money,” I told Yusuf. “He wants a bad over.”",
+        "“And what did you say?” asked Yusuf.",
+        "“I didn't take the money. But Dad's shop is closing, and we need money very badly.”",
+        "“You told me the truth,” said Yusuf. “I trust your word. But now you tell me: is the last over yours, or somebody else's?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the last over is yours.",
+          "answers": [
+            "वह ओवर मेरा है।",
+            "मेरा है।"
+          ],
+          "to": "over_told"
+        },
+        {
+          "english": "Tell him to give it to somebody else.",
+          "answers": [
+            "किसी और को दे दे।",
+            "यह ओवर किसी और को दे दे।"
+          ],
+          "to": "other"
+        }
+      ]
+    },
+    {
+      "id": "took",
+      "text": [
+        "मैंने पैसा अपने पास रख लिया, और चौधरी चला गया।",
+        "तब यूसुफ़ अंदर आया। “तू यहाँ है?” उसने पूछा। “सब ठीक है ना? तू परेशान लग रहा है।”"
+      ],
+      "english": [
+        "I kept the money, and Chaudhary left.",
+        "Then Yusuf came in. “You're here?” he asked. “Everything's all right, isn't it? You look worried.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: you have Chaudhary's money.",
+          "answers": [
+            "मेरे पास चौधरी का पैसा है।",
+            "सच यह है कि मेरे पास चौधरी का पैसा है।"
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Tell him that everything's all right.",
+          "answers": [
+            "सब ठीक है।",
+            "हाँ, सब ठीक है।"
+          ],
+          "to": "over_took"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "“चौधरी?” यूसुफ़ ने कहा। “वह कौन है?”",
+        "“एक आदमी है,” मैंने कहा। “उसे एक खराब ओवर चाहिए, और मुझे पैसा चाहिए। पापा की दुकान बंद हो रही है।”",
+        "यूसुफ़ बहुत परेशान हो गया। “अब तू बता,” उसने कहा। “तुझे चौधरी का पैसा चाहिए, या तुझे हमारे साथ जीतना है?”"
+      ],
+      "english": [
+        "“Chaudhary?” said Yusuf. “Who's that?”",
+        "“He's a man,” I said. “He wants a bad over, and I need money. Dad's shop is closing.”",
+        "Yusuf became very upset. “Now you tell me,” he said. “Do you want Chaudhary's money, or do you want to win with us?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to win.",
+          "answers": [
+            "मुझे जीतना है।",
+            "मुझे तेरे साथ जीतना है।"
+          ],
+          "to": "give_back"
+        },
+        {
+          "english": "Tell him that you want the money.",
+          "answers": [
+            "मुझे पैसा चाहिए।",
+            "मुझे यह पैसा चाहिए।"
+          ],
+          "to": "end_out"
+        }
+      ]
+    },
+    {
+      "id": "give_back",
+      "text": [
+        "“तो चल मेरे साथ,” यूसुफ़ ने कहा। हम दोनों चौधरी के पास गए, और मैंने उसका पैसा वापस कर दिया।",
+        "“अगर कानपुर वाले जीत गए, तो यह पैसा फिर भी आपका है,” चौधरी ने मुझसे कहा। “हम आपके आदमी नहीं हैं!” यूसुफ़ ने उससे कहा।",
+        "फिर आखिरी ओवर आया। पहली पाँच गेंदें अच्छी थीं। अब सिर्फ़ एक गेंद थी, और कानपुर को दो रन चाहिए थे। मेरे सामने उनका कप्तान था।",
+        "यूसुफ़ मेरे पास आया। “उनके कप्तान को ध्यान से देख,” उसने कहा। “वह ऊपर वाली गेंद को बहुत दूर मार सकता है, और नीचे वाली को नहीं। लेकिन तेरी पहली पाँच गेंदें नीचे थीं, और अब शायद वह नीचे ही देख रहा है। तो आखिरी गेंद ऊपर या नीचे?”"
+      ],
+      "english": [
+        "“Then come with me,” said Yusuf. We both went to Chaudhary, and I gave his money back.",
+        "“If Kanpur wins, this money is still yours,” Chaudhary said to me. “We're not your men!” Yusuf told him.",
+        "Then the last over came. The first five balls were good. Now there was only one ball, and Kanpur needed two runs. In front of me was their captain.",
+        "Yusuf came up to me. “Watch their captain carefully,” he said. “He can hit a high ball a very long way, but not a low one. But your first five balls were low, and maybe now he's only watching low. So, the last ball, high or low?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him low.",
+          "answers": [
+            "नीचे।",
+            "नीचे ही।"
+          ],
+          "to": "end_win"
+        },
+        {
+          "english": "Tell him high.",
+          "answers": [
+            "ऊपर।",
+            "इस बार ऊपर।"
+          ],
+          "to": "lose"
+        }
+      ]
+    },
+    {
+      "id": "over_told",
+      "text": [
+        "“बहुत अच्छा,” यूसुफ़ ने कहा। फिर आखिरी ओवर आया। पहली पाँच गेंदें अच्छी थीं। अब सिर्फ़ एक गेंद थी, और कानपुर को दो रन चाहिए थे। मेरे सामने उनका कप्तान था।",
+        "यूसुफ़ मेरे पास आया। “उनके कप्तान को ध्यान से देख,” उसने कहा। “वह ऊपर वाली गेंद को बहुत दूर मार सकता है, और नीचे वाली को नहीं। लेकिन तेरी पहली पाँच गेंदें नीचे थीं, और अब शायद वह नीचे ही देख रहा है। तो आखिरी गेंद ऊपर या नीचे?”"
+      ],
+      "english": [
+        "“Very good,” said Yusuf. Then the last over came. The first five balls were good. Now there was only one ball, and Kanpur needed two runs. In front of me was their captain.",
+        "Yusuf came up to me. “Watch their captain carefully,” he said. “He can hit a high ball a very long way, but not a low one. But your first five balls were low, and maybe now he's only watching low. So, the last ball, high or low?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him low.",
+          "answers": [
+            "नीचे।",
+            "नीचे ही।"
+          ],
+          "to": "end_win"
+        },
+        {
+          "english": "Tell him high.",
+          "answers": [
+            "ऊपर।",
+            "इस बार ऊपर।"
+          ],
+          "to": "lose"
+        }
+      ]
+    },
+    {
+      "id": "over_silent",
+      "text": [
+        "फिर आखिरी ओवर आया। पहली पाँच गेंदें अच्छी थीं। अब सिर्फ़ एक गेंद थी, और कानपुर को दो रन चाहिए थे। मेरे सामने उनका कप्तान था।",
+        "चौधरी मुझे देख रहा था। पापा भी मुझे देख रहे थे। एक खराब गेंद, और पापा की दुकान बंद नहीं होगी।"
+      ],
+      "english": [
+        "Then the last over came. The first five balls were good. Now there was only one ball, and Kanpur needed two runs. In front of me was their captain.",
+        "Chaudhary was watching me. Dad was watching me too. One bad ball, and Dad's shop won't close."
+      ],
+      "choices": [
+        {
+          "english": "Decide that you need the money.",
+          "answers": [
+            "मुझे पैसा चाहिए।",
+            "मुझे वह पैसा चाहिए।"
+          ],
+          "to": "sold"
+        },
+        {
+          "english": "Decide that you have to win.",
+          "answers": [
+            "मुझे जीतना है।",
+            "हमें जीतना है।"
+          ],
+          "to": "aim"
+        }
+      ]
+    },
+    {
+      "id": "over_took",
+      "text": [
+        "फिर आखिरी ओवर आया। पहली पाँच गेंदें अच्छी थीं। अब सिर्फ़ एक गेंद थी, और कानपुर को दो रन चाहिए थे। मेरे सामने उनका कप्तान था।",
+        "चौधरी मुझे देख रहा था। उसका पैसा मेरे पास था। लेकिन यूसुफ़ और पापा भी मुझे देख रहे थे।"
+      ],
+      "english": [
+        "Then the last over came. The first five balls were good. Now there was only one ball, and Kanpur needed two runs. In front of me was their captain.",
+        "Chaudhary was watching me. I had his money. But Yusuf and Dad were watching me too."
+      ],
+      "choices": [
+        {
+          "english": "Decide that you need the money.",
+          "answers": [
+            "मुझे पैसा चाहिए।",
+            "मुझे यह पैसा चाहिए।"
+          ],
+          "to": "sold"
+        },
+        {
+          "english": "Decide that you have to win.",
+          "answers": [
+            "मुझे जीतना है।",
+            "हमें जीतना है।"
+          ],
+          "to": "end_win_took"
+        }
+      ]
+    },
+    {
+      "id": "aim",
+      "text": [
+        "तब यूसुफ़ मेरे पास आया। “उनके कप्तान को ध्यान से देख,” उसने कहा। “वह ऊपर वाली गेंद को बहुत दूर मार सकता है, और नीचे वाली को नहीं। लेकिन तेरी पहली पाँच गेंदें नीचे थीं, और अब शायद वह नीचे ही देख रहा है। तो आखिरी गेंद ऊपर या नीचे?”"
+      ],
+      "english": [
+        "Then Yusuf came up to me. “Watch their captain carefully,” he said. “He can hit a high ball a very long way, but not a low one. But your first five balls were low, and maybe now he's only watching low. So, the last ball, high or low?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him low.",
+          "answers": [
+            "नीचे।",
+            "नीचे ही।"
+          ],
+          "to": "end_win"
+        },
+        {
+          "english": "Tell him high.",
+          "answers": [
+            "ऊपर।",
+            "इस बार ऊपर।"
+          ],
+          "to": "lose"
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "text": [
+        "“ठीक है,” यूसुफ़ ने कहा। “तो आखिरी ओवर मेरा है। लेकिन तू मेरे पास ही रहना।”",
+        "उसकी पहली पाँच गेंदें अच्छी थीं। अब सिर्फ़ एक गेंद थी, और कानपुर को दो रन चाहिए थे। यूसुफ़ के सामने उनका कप्तान था।",
+        "“वह ऊपर वाली गेंद को बहुत दूर मार सकता है, और नीचे वाली को नहीं,” यूसुफ़ ने मुझसे कहा। “लेकिन मेरी पहली पाँच गेंदें नीचे थीं, और अब शायद वह नीचे ही देख रहा है। तो आखिरी गेंद ऊपर या नीचे? तू बता।”"
+      ],
+      "english": [
+        "“All right,” said Yusuf. “Then the last over is mine. But you stay close to me.”",
+        "His first five balls were good. Now there was only one ball, and Kanpur needed two runs. In front of Yusuf was their captain.",
+        "“He can hit a high ball a very long way, but not a low one,” Yusuf said to me. “But my first five balls were low, and maybe now he's only watching low. So, the last ball, high or low? You tell me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him low.",
+          "answers": [
+            "नीचे।",
+            "नीचे ही।"
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Tell him high.",
+          "answers": [
+            "ऊपर।",
+            "इस बार ऊपर।"
+          ],
+          "to": "end_not_mine"
+        }
+      ]
+    },
+    {
+      "id": "lose",
+      "text": [
+        "मुझे लगा कि उनका कप्तान नीचे ही देख रहा है। लेकिन वह ऊपर वाली गेंद के लिए भी तैयार था, और उसने उसे बहुत दूर मारा। दो रन! कानपुर वाले जीत गए।",
+        "मैच के बाद चौधरी मेरे पास आया। “बहुत बढ़िया!” उसने कहा। “अब यह पैसा आपका है।”",
+        "“मैंने यह आपके लिए नहीं किया,” मैंने कहा। “मुझे सच में जीतना था।”",
+        "“कोई बात नहीं,” चौधरी ने कहा। “पैसा फिर भी आपका है।”"
+      ],
+      "english": [
+        "I thought their captain was only watching low. But he was ready for a high ball too, and he hit it a very long way. Two runs! Kanpur won.",
+        "After the match Chaudhary came up to me. “Excellent!” he said. “Now this money is yours.”",
+        "“I didn't do it for you,” I said. “I really wanted to win.”",
+        "“It doesn't matter,” said Chaudhary. “The money is still yours.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you don't want his money.",
+          "answers": [
+            "मुझे आपका पैसा नहीं चाहिए।",
+            "मुझे यह पैसा नहीं चाहिए।"
+          ],
+          "to": "end_proud"
+        },
+        {
+          "english": "Tell him all right, you need the money.",
+          "answers": [
+            "ठीक है, मुझे पैसा चाहिए।",
+            "मुझे पैसा चाहिए।"
+          ],
+          "to": "end_doubt"
+        }
+      ]
+    },
+    {
+      "id": "sold",
+      "text": [
+        "मेरी आखिरी गेंद बहुत खराब थी। उनके कप्तान ने उसे बहुत दूर मारा, और कानपुर वाले जीत गए। चौधरी का पैसा अब मेरा था।",
+        "घर पर मैंने वह पैसा पापा को दे दिया। “अब आपकी दुकान बंद नहीं होगी,” मैंने कहा।",
+        "“इतना पैसा?” पापा ने पूछा। “यह कहाँ से आया?”"
+      ],
+      "english": [
+        "My last ball was very bad. Their captain hit it a very long way, and Kanpur won. Chaudhary's money was mine now.",
+        "At home I gave that money to Dad. “Now your shop won't close,” I said.",
+        "“So much money?” asked Dad. “Where did it come from?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: this is the money for a bad over.",
+          "answers": [
+            "यह एक खराब ओवर का पैसा है।",
+            "यह खराब ओवर का पैसा है।"
+          ],
+          "to": "end_return"
+        },
+        {
+          "english": "Tell him that a friend gave it.",
+          "answers": [
+            "एक दोस्त ने दिया है।",
+            "यह पैसा एक दोस्त ने दिया है।"
+          ],
+          "to": "end_owned"
+        }
+      ]
+    },
+    {
+      "id": "end_win",
+      "text": [
+        "मेरी गेंद नीचे थी, और उनके कप्तान से कुछ नहीं हुआ। हम जीत गए! यूसुफ़ बहुत खुश था, और पूरा शहर भी। चौधरी अपना पैसा लेकर निकल गया।",
+        "घर पर मैंने पापा को उस पैसे के बारे में बताया। “वह पैसा हमारा हो सकता था,” मैंने कहा। “लेकिन अब आपकी दुकान बंद हो रही है।”",
+        "“तो क्या हुआ?” पापा ने कहा। “दुकान के बिना भी मैं ठीक हूँ। मुझे ऐसा ही बेटा चाहिए था।”"
+      ],
+      "english": [
+        "My ball was low, and their captain couldn't do anything. We won! Yusuf was very happy, and so was the whole city. Chaudhary left with his money.",
+        "At home I told Dad about that money. “That money could have been ours,” I said. “But now your shop is closing.”",
+        "“So what?” said Dad. “I'm all right without the shop too. This is just the kind of son I wanted.”"
+      ]
+    },
+    {
+      "id": "end_win_took",
+      "text": [
+        "मेरी आखिरी गेंद बहुत अच्छी थी। उनके कप्तान से कुछ नहीं हुआ, और हम जीत गए!",
+        "मैच के बाद चौधरी मेरे पास आया। “मेरा पैसा वापस कीजिए!” उसने कहा, और मैंने उसका पैसा वापस कर दिया।",
+        "यूसुफ़ ने यह सब देखा। “उसका पैसा तेरे पास क्यों था?” उसने पूछा।",
+        "“उसे एक खराब ओवर चाहिए था,” मैंने कहा। “और पहले मैंने हाँ कहा था।”",
+        "यूसुफ़ बहुत परेशान हो गया। “तूने मुझसे झूठ बोला,” उसने कहा। “लेकिन फिर तूने सही काम किया। अब से मुझे सब कुछ पहले बताना।”"
+      ],
+      "english": [
+        "My last ball was very good. Their captain couldn't do anything, and we won!",
+        "After the match Chaudhary came up to me. “Give me my money back!” he said, and I gave his money back.",
+        "Yusuf saw all this. “Why did you have his money?” he asked.",
+        "“He wanted a bad over,” I said. “And at first I said yes.”",
+        "Yusuf was very upset. “You lied to me,” he said. “But then you did the right thing. From now on, tell me everything first.”"
+      ]
+    },
+    {
+      "id": "end_together",
+      "text": [
+        "यूसुफ़ की गेंद नीचे थी, और उनके कप्तान से कुछ नहीं हुआ। हम जीत गए!",
+        "“यह तेरी भी जीत है,” यूसुफ़ ने मुझसे कहा। “आखिरी गेंद के बारे में तूने ही बताया था।”",
+        "पापा के पास अभी भी पैसा नहीं था। लेकिन यूसुफ़ ने पूरे शहर को बताया कि मैंने उसकी मदद की थी। दूसरे दिन सब लोग पापा की दुकान पर आए। उसके बाद पापा की दुकान बंद नहीं हुई।"
+      ],
+      "english": [
+        "Yusuf's ball was low, and their captain couldn't do anything. We won!",
+        "“This is your win too,” Yusuf said to me. “You were the one who told me about the last ball.”",
+        "Dad still had no money. But Yusuf told the whole city that I had helped him. The next day everybody came to Dad's shop. After that Dad's shop didn't close."
+      ]
+    },
+    {
+      "id": "end_not_mine",
+      "text": [
+        "यूसुफ़ की गेंद ऊपर थी। लेकिन उनका कप्तान ऊपर वाली गेंद के लिए भी तैयार था, और उसने उसे बहुत दूर मारा। दो रन! कानपुर वाले जीत गए।",
+        "“सॉरी, यूसुफ़,” मैंने कहा। “यह मेरी गलती है। लेकिन मैंने उस पैसे के लिए ऐसा नहीं किया!”",
+        "“मुझे पता है,” यूसुफ़ ने कहा। “तूने तो मुझे पहले ही सब सच बता दिया था। और गेंद मेरी थी।”",
+        "बाहर चौधरी अपना पैसा लेकर मेरे पास आया, लेकिन मैंने नहीं लिया। पापा की दुकान बंद हो गई। लेकिन यूसुफ़ अब भी मेरा सबसे अच्छा दोस्त है।"
+      ],
+      "english": [
+        "Yusuf's ball was high. But their captain was ready for a high ball too, and he hit it a very long way. Two runs! Kanpur won.",
+        "“Sorry, Yusuf,” I said. “It's my fault. But I didn't do it for that money!”",
+        "“I know,” said Yusuf. “You'd told me the whole truth beforehand. And it was my ball.”",
+        "Outside, Chaudhary came up to me with his money, but I didn't take it. Dad's shop closed. But Yusuf is still my best friend."
+      ]
+    },
+    {
+      "id": "end_proud",
+      "text": [
+        "चौधरी अपना पैसा लेकर चला गया। “वह कौन था?” पापा ने मुझसे पूछा, और मैंने उन्हें सब कुछ बता दिया।",
+        "कानपुर वाले जीत गए थे, और पापा की दुकान भी बंद हो गई। लेकिन पापा ने सबको बताया, “मेरा बेटा अच्छा इंसान है। उसने वह पैसा नहीं लिया।”"
+      ],
+      "english": [
+        "Chaudhary left with his money. “Who was that?” asked Dad, and I told him everything.",
+        "Kanpur had won, and Dad's shop closed too. But Dad told everybody, “My son is a good person. He didn't take that money.”"
+      ]
+    },
+    {
+      "id": "end_out",
+      "text": [
+        "“तो आज तू हमारे साथ नहीं खेल रहा है,” यूसुफ़ ने कहा।",
+        "आखिरी ओवर अब यूसुफ़ का था, और वे सब मेरे बिना जीत गए। फिर चौधरी आया, और मैंने उसका पैसा वापस कर दिया।",
+        "अब मेरे पास पैसा भी नहीं है, और दोस्त भी नहीं।"
+      ],
+      "english": [
+        "“Then you're not playing with us today,” said Yusuf.",
+        "The last over was Yusuf's now, and they all won without me. Then Chaudhary came, and I gave his money back.",
+        "Now I have no money, and no friend either."
+      ]
+    },
+    {
+      "id": "end_return",
+      "text": [
+        "“खराब ओवर के लिए?” पापा ने कहा। मैंने उन्हें चौधरी के बारे में सब कुछ बता दिया।",
+        "“मुझे ऐसा पैसा नहीं चाहिए,” पापा ने कहा। तो हम दोनों पुलिस के पास गए, और फिर यूसुफ़ के घर।",
+        "अब मैं मैच नहीं खेल सकता, और दुकान भी बंद हो गई। लेकिन अब मुझे किसी से झूठ नहीं बोलना है।"
+      ],
+      "english": [
+        "“For a bad over?” said Dad. I told him everything about Chaudhary.",
+        "“I don't want money like that,” said Dad. So the two of us went to the police, and then to Yusuf's house.",
+        "Now I can't play in matches, and the shop has closed too. But now I don't have to lie to anybody."
+      ]
+    },
+    {
+      "id": "end_owned",
+      "text": [
+        "“तुम्हारा दोस्त बहुत अच्छा इंसान है!” पापा ने कहा। वे बहुत खुश थे, लेकिन मैं नहीं।",
+        "कुछ दिन बाद चौधरी का फ़ोन आया। “मुझे एक और खराब ओवर चाहिए,” उसने कहा।",
+        "“नहीं,” मैंने कहा। “अब कभी नहीं।”",
+        "“तो मैं सब लोगों को बता दूँगा कि आपने मेरा पैसा लिया था,” चौधरी ने कहा। “अब आप मेरे आदमी हैं।”"
+      ],
+      "english": [
+        "“Your friend is a very good person!” said Dad. He was very happy, but I wasn't.",
+        "A few days later Chaudhary phoned. “I want another bad over,” he said.",
+        "“No,” I said. “Never again.”",
+        "“Then I'll tell everybody that you took my money,” said Chaudhary. “You're my man now.”"
+      ]
+    },
+    {
+      "id": "end_doubt",
+      "text": [
+        "मैंने पैसा ले लिया, और पापा की दुकान बंद नहीं हुई।",
+        "लेकिन यूसुफ़ ने मुझे चौधरी के साथ देखा था। “तूने उसका पैसा ले लिया?” उसने पूछा।",
+        "“मैच के बाद,” मैंने कहा। “मैंने उसके लिए खराब ओवर नहीं किया! मुझे सच में जीतना था!”",
+        "“लेकिन पैसा तो तेरे पास है,” यूसुफ़ ने कहा। “अब मुझे तेरी बात पर विश्वास नहीं है।” उसके बाद आखिरी ओवर हमेशा किसी और को मिला।"
+      ],
+      "english": [
+        "I took the money, and Dad's shop didn't close.",
+        "But Yusuf had seen me with Chaudhary. “You took his money?” he asked.",
+        "“After the match,” I said. “I didn't bowl a bad over for him! I really wanted to win!”",
+        "“But you have the money,” said Yusuf. “Now I don't believe what you say.” After that somebody else always got the last over."
+      ]
+    }
+  ]
+}

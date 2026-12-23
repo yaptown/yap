@@ -1,0 +1,525 @@
+{
+  "language": "fra",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "Le café est froid",
+  "title_english": "The Coffee Is Cold",
+  "genre": "spy comedy",
+  "names": [
+    "Boris"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "café"
+      ],
+      "english": "coffee; café"
+    },
+    {
+      "forms": [
+        "froid"
+      ],
+      "english": "cold"
+    },
+    {
+      "forms": [
+        "sac"
+      ],
+      "english": "bag"
+    },
+    {
+      "forms": [
+        "espion",
+        "espionne"
+      ],
+      "english": "spy"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Je suis au café. Il y a aussi un homme, tout seul, avec un sac. Il regarde les gens, puis il regarde la porte.",
+        "J'ai envie de parler un peu, et mon café est froid. Alors, je dis à l'homme :",
+        "— Le café est froid.",
+        "— Enfin ! me dit-il. C'est vous ! Moi, c'est Boris. Et voici le sac.",
+        "— Le sac ?",
+        "— On m'a dit : « Un espion va venir. Il va te dire que le café est froid. Le sac est pour lui. »",
+        "Mais moi, je ne suis pas un espion. J'ai juste un café froid !"
+      ],
+      "english": [
+        "I'm at the café. There's also a man, all alone, with a bag. He looks at the people, then he looks at the door.",
+        "I feel like talking a bit, and my coffee is cold. So I say to the man:",
+        "“The coffee is cold.”",
+        "“At last!” he says to me. “It's you! I'm Boris. And here's the bag.”",
+        "“The bag?”",
+        "“I was told, ‘A spy is going to come. He's going to tell you that the coffee is cold. The bag is for him.’”",
+        "But I'm not a spy. I just have a cold coffee!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're not a spy.",
+          "answers": [
+            "Je ne suis pas un espion.",
+            "Mais je ne suis pas un espion."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Thank him for the bag and say goodbye.",
+          "answers": [
+            "Merci pour le sac. Au revoir !",
+            "Merci pour le sac, et au revoir."
+          ],
+          "to": "take"
+        },
+        {
+          "english": "Ask him what's in the bag.",
+          "answers": [
+            "Qu'est-ce qu'il y a dans le sac ?",
+            "Il y a quoi dans le sac ?"
+          ],
+          "to": "what"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": [
+        "— Je ne sais pas, dit Boris. On ne me dit jamais rien, à moi. Je suis là depuis hier avec ce sac, et je ne sais même pas pourquoi.",
+        "— Et vous ne regardez pas dans le sac ?",
+        "— Non ! J'ai trop peur."
+      ],
+      "english": [
+        "“I don't know,” says Boris. “They never tell me anything. I've been here since yesterday with this bag, and I don't even know why.”",
+        "“And you don't look in the bag?”",
+        "“No! I'm too scared.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to look together.",
+          "answers": [
+            "On regarde ensemble.",
+            "On va voir ensemble ce qu'il y a dans le sac."
+          ],
+          "to": "open"
+        },
+        {
+          "english": "Tell him that you're not a spy.",
+          "answers": [
+            "Je ne suis pas un espion.",
+            "Vous savez, je ne suis pas un espion."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "text": [
+        "Dans le sac, il y a de l'argent. Beaucoup d'argent !",
+        "— Oh ! dit Boris. Et moi, je n'ai même pas de quoi manger !",
+        "Il regarde encore l'argent.",
+        "— Mais il est pour vous, me dit-il. C'est vous, l'espion."
+      ],
+      "english": [
+        "In the bag, there's money. A lot of money!",
+        "“Oh!” says Boris. “And I don't even have anything to eat!”",
+        "He looks at the money again.",
+        "“But it's for you,” he says to me. “You're the spy.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're not a spy.",
+          "answers": [
+            "Je ne suis pas un espion.",
+            "Non, je ne suis pas un espion."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Thank him for the bag and say goodbye.",
+          "answers": [
+            "Merci pour le sac. Au revoir !",
+            "Merci pour le sac, et au revoir."
+          ],
+          "to": "take"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Quoi ? Mais vous avez dit : « Le café est froid » !",
+        "— Oui. Mon café est froid, et c'est tout !",
+        "— Oh là là, dit Boris. Alors, vous savez tout, pour le sac et pour moi ! Il ne faut pas le dire !"
+      ],
+      "english": [
+        "“What? But you said, ‘The coffee is cold’!”",
+        "“Yes. My coffee is cold, and that's all!”",
+        "“Oh dear,” says Boris. “Then you know everything, about the bag and about me! You mustn't tell!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you haven't seen anything.",
+          "answers": [
+            "Je n'ai rien vu.",
+            "Moi, je n'ai rien vu."
+          ],
+          "to": "quiet"
+        },
+        {
+          "english": "Tell him that you can wait with him.",
+          "answers": [
+            "Je peux attendre avec vous.",
+            "Je peux attendre ici avec vous."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "quiet",
+      "text": [
+        "— Rien ? me dit Boris. Oh, merci ! Merci beaucoup !",
+        "Puis je vois une femme à la porte. Elle n'était pas là avant, et elle n'a pas encore de café.",
+        "— Le café est froid, dit-elle à Boris.",
+        "Boris me regarde. Il ne sait pas quoi faire.",
+        "— C'est l'espionne ? me dit-il. Ou elle a juste un café froid, comme vous ?"
+      ],
+      "english": [
+        "“Nothing?” Boris says to me. “Oh, thank you! Thank you very much!”",
+        "Then I see a woman at the door. She wasn't here before, and she doesn't have a coffee yet.",
+        "“The coffee is cold,” she says to Boris.",
+        "Boris looks at me. He doesn't know what to do.",
+        "“Is that the spy?” he says to me. “Or does she just have a cold coffee, like you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's the spy.",
+          "answers": [
+            "C'est l'espionne.",
+            "C'est elle, l'espionne."
+          ],
+          "to": "right"
+        },
+        {
+          "english": "Tell him that she just has a cold coffee.",
+          "answers": [
+            "Elle a juste un café froid.",
+            "Elle a juste un café froid, comme moi."
+          ],
+          "to": "wrong"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "— Avec moi ? Oh, merci ! me dit Boris.",
+        "On parle un peu, tous les deux.",
+        "— Vous savez, je n'aime pas être espion, me dit-il. Un jour, je voudrais avoir un café à moi. Et chez moi, le café ne sera pas froid !",
+        "Puis je vois une femme à la porte. Elle n'était pas là avant, et elle n'a pas encore de café.",
+        "— Le café est froid, dit-elle à Boris.",
+        "Boris me regarde. Il ne sait pas quoi faire.",
+        "— C'est l'espionne ? me dit-il. Ou elle a juste un café froid, comme vous ?"
+      ],
+      "english": [
+        "“With me? Oh, thank you!” Boris says to me.",
+        "The two of us talk a bit.",
+        "“You know, I don't like being a spy,” he says to me. “One day, I'd like to have a café of my own. And at my place, the coffee won't be cold!”",
+        "Then I see a woman at the door. She wasn't here before, and she doesn't have a coffee yet.",
+        "“The coffee is cold,” she says to Boris.",
+        "Boris looks at me. He doesn't know what to do.",
+        "“Is that the spy?” he says to me. “Or does she just have a cold coffee, like you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's the spy.",
+          "answers": [
+            "C'est l'espionne.",
+            "C'est elle, l'espionne."
+          ],
+          "to": "right"
+        },
+        {
+          "english": "Tell him that she just has a cold coffee.",
+          "answers": [
+            "Elle a juste un café froid.",
+            "Elle a juste un café froid, comme moi."
+          ],
+          "to": "wrong"
+        }
+      ]
+    },
+    {
+      "id": "right",
+      "text": [
+        "— Alors, voici le sac, madame, dit Boris.",
+        "— Merci, Boris. Et lui, c'est qui ? C'est un espion ?",
+        "— Non, madame. Mais il m'a dit que l'espionne, c'est vous.",
+        "La femme me regarde.",
+        "— Vraiment ? C'est très bien, ça ! J'ai besoin de quelqu'un comme vous. Vous voulez être espion ?"
+      ],
+      "english": [
+        "“Then here's the bag, madam,” says Boris.",
+        "“Thank you, Boris. And who's he? Is he a spy?”",
+        "“No, madam. But he told me that you're the spy.”",
+        "The woman looks at me.",
+        "“Really? That's very good! I need someone like you. Do you want to be a spy?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you'd like that.",
+          "answers": [
+            "Oui, je veux bien.",
+            "Oui, je veux être espion."
+          ],
+          "to": "endspy"
+        },
+        {
+          "english": "Tell her no, you just want a coffee.",
+          "answers": [
+            "Non, je veux juste un café.",
+            "Non merci, je veux juste un café."
+          ],
+          "to": "endhot"
+        }
+      ]
+    },
+    {
+      "id": "wrong",
+      "text": [
+        "— D'accord, me dit Boris.",
+        "Puis il parle à la femme :",
+        "— Oui, madame. Ici, le café est toujours froid.",
+        "La femme regarde Boris. Elle regarde le sac. Puis elle s'en va, sans rien dire.",
+        "— Oh là là, dit Boris. Mais elle n'a même pas de café, elle ! C'est l'espionne !"
+      ],
+      "english": [
+        "“All right,” Boris says to me.",
+        "Then he talks to the woman:",
+        "“Yes, madam. The coffee's always cold here.”",
+        "The woman looks at Boris. She looks at the bag. Then she leaves without saying anything.",
+        "“Oh dear,” says Boris. “But she doesn't even have a coffee! She's the spy!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to go and see her, quickly.",
+          "answers": [
+            "Allez vite la voir !",
+            "Vite, allez la voir !"
+          ],
+          "to": "endfree"
+        },
+        {
+          "english": "Tell him that the bag is yours and his now.",
+          "answers": [
+            "Le sac est à nous, maintenant.",
+            "Maintenant, le sac est à nous."
+          ],
+          "to": "endcafe"
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "text": [
+        "Je suis dehors avec le sac. Par la porte du café, je vois une femme avec Boris.",
+        "— Le café est froid, lui dit-elle.",
+        "— Quoi ? Vous aussi ? dit Boris. Mais le sac n'est plus là !",
+        "Alors, c'est elle, l'espionne. Et j'ai le sac !"
+      ],
+      "english": [
+        "I'm outside with the bag. Through the café door, I see a woman with Boris.",
+        "“The coffee is cold,” she says to him.",
+        "“What? You too?” says Boris. “But the bag isn't here any more!”",
+        "So she's the spy. And I have the bag!"
+      ],
+      "choices": [
+        {
+          "english": "Go and give it to her: “Here's your bag.”",
+          "answers": [
+            "Voici votre sac.",
+            "Voici votre sac, madame."
+          ],
+          "to": "giveback"
+        },
+        {
+          "english": "Tell yourself that you have to leave quickly.",
+          "answers": [
+            "Je dois partir vite.",
+            "Je dois vite partir."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "giveback",
+      "text": [
+        "La femme me regarde.",
+        "— Merci. Mais vous, vous êtes qui ?",
+        "— Personne. J'ai juste un café froid.",
+        "— Et vous êtes encore là, avec le sac ? C'est bien, ça. J'ai besoin de quelqu'un comme vous. Vous voulez être espion ?"
+      ],
+      "english": [
+        "The woman looks at me.",
+        "“Thank you. But who are you?”",
+        "“Nobody. I just have a cold coffee.”",
+        "“And you're still here, with the bag? That's good. I need someone like you. Do you want to be a spy?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you'd like that.",
+          "answers": [
+            "Oui, je veux bien.",
+            "Oui, je veux être espion."
+          ],
+          "to": "endspy"
+        },
+        {
+          "english": "Tell her no, you just want a coffee.",
+          "answers": [
+            "Non, je veux juste un café.",
+            "Non merci, je veux juste un café."
+          ],
+          "to": "endhot"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "Je suis à la maison, avec le sac. Dans le sac, il y a beaucoup d'argent.",
+        "Mais il y a quelqu'un dehors. C'est Boris ! Il m'a vu partir, et il est venu.",
+        "— S'il vous plaît, me dit-il, il me faut ce sac ! Il est pour une femme, et elle me fait très peur !"
+      ],
+      "english": [
+        "I'm at home with the bag. In the bag, there's a lot of money.",
+        "But there's somebody outside. It's Boris! He saw me leave, and he came.",
+        "“Please,” he says to me, “I need that bag! It's for a woman, and she really scares me!”"
+      ],
+      "choices": [
+        {
+          "english": "Give it to him: “Here's the bag.”",
+          "answers": [
+            "Voici le sac.",
+            "Voici votre sac."
+          ],
+          "to": "endreturn"
+        },
+        {
+          "english": "Tell him that you don't know who he is.",
+          "answers": [
+            "Je ne sais pas qui vous êtes.",
+            "Je ne sais pas qui vous êtes, monsieur."
+          ],
+          "to": "endrich"
+        }
+      ]
+    },
+    {
+      "id": "endspy",
+      "text": [
+        "Le jour d'après, je suis dans un autre café. J'ai un sac, moi aussi.",
+        "On m'a dit : « Un espion va venir, et il va te dire qu'il veut de l'eau. Le sac est pour lui. »",
+        "— Je voudrais de l'eau, me dit un homme.",
+        "— Moi aussi ! dit une femme.",
+        "— Moi aussi, s'il vous plaît ! dit une fille.",
+        "Oh là là. Qui est l'espion ?"
+      ],
+      "english": [
+        "The next day, I'm in another café. I have a bag now too.",
+        "I was told, “A spy is going to come, and he's going to tell you that he wants some water. The bag is for him.”",
+        "“I'd like some water,” a man says to me.",
+        "“Me too!” says a woman.",
+        "“Me too, please!” says a girl.",
+        "Oh dear. Which one is the spy?"
+      ]
+    },
+    {
+      "id": "endhot",
+      "text": [
+        "— Juste un café ? D'accord, me dit la femme. Et elle s'en va avec le sac.",
+        "— Et moi, me dit Boris, je ne veux plus être espion. Je veux avoir un café à moi.",
+        "Et un jour, il l'a fait ! Je vais souvent le voir dans son café.",
+        "— Ça va, le café ? me dit-il toujours. Il n'est pas froid ?",
+        "— Non, Boris. C'est un bon café !"
+      ],
+      "english": [
+        "“Just a coffee? All right,” the woman says to me. And she leaves with the bag.",
+        "“And I don't want to be a spy any more,” Boris says to me. “I want to have a café of my own.”",
+        "And one day, he did it! I often go and see him in his café.",
+        "“Is the coffee all right?” he always says to me. “It isn't cold?”",
+        "“No, Boris. It's a good coffee!”"
+      ]
+    },
+    {
+      "id": "endfree",
+      "text": [
+        "Boris va la voir avec le sac. Par la porte, je vois la femme. Elle lui parle, puis elle s'en va avec le sac.",
+        "— Alors, Boris ?",
+        "— Elle a le sac. Mais elle m'a dit : « Être espion, ce n'est pas pour vous. »",
+        "— Et ça va ?",
+        "— Oh oui ! me dit-il. Je suis là depuis hier, avec ce sac. Je peux enfin aller dormir !"
+      ],
+      "english": [
+        "Boris goes to see her with the bag. Through the door, I see the woman. She talks to him, then she leaves with the bag.",
+        "“So, Boris?”",
+        "“She has the bag. But she told me, ‘Being a spy isn't for you.’”",
+        "“And are you all right?”",
+        "“Oh yes!” he says to me. “I've been here since yesterday with that bag. I can finally go and sleep!”"
+      ]
+    },
+    {
+      "id": "endcafe",
+      "text": [
+        "— À nous ? dit Boris. C'est vrai, la femme n'est plus là. Et moi, je ne veux plus être espion !",
+        "Dans le sac, il y avait beaucoup d'argent. Et maintenant, on a un café, Boris et moi.",
+        "Mais un jour, la femme est à la porte. Elle veut toujours le sac.",
+        "— Le café est froid, dit-elle.",
+        "— Non, madame, dit Boris. Pas ici !"
+      ],
+      "english": [
+        "“Ours?” says Boris. “It's true, the woman's gone. And I don't want to be a spy any more!”",
+        "In the bag, there was a lot of money. And now we have a café, Boris and I.",
+        "But one day, the woman is at the door. She still wants the bag.",
+        "“The coffee is cold,” she says.",
+        "“No, madam,” says Boris. “Not here!”"
+      ]
+    },
+    {
+      "id": "endreturn",
+      "text": [
+        "— Merci ! Oh, merci ! me dit Boris.",
+        "Et il s'en va très vite avec le sac.",
+        "Un peu plus tard, Boris est là, dehors, sans le sac.",
+        "— Elle a le sac ! Tout va bien ! Vous voulez un café avec moi ?",
+        "— Je veux bien. Mais pas dans ce café. Là-bas, il est toujours froid !"
+      ],
+      "english": [
+        "“Thank you! Oh, thank you!” Boris says to me.",
+        "And he hurries off with the bag.",
+        "A little later, Boris is outside, without the bag.",
+        "“She has the bag! Everything's fine! Do you want a coffee with me?”",
+        "“I'd like that. But not in that café. It's always cold there!”"
+      ]
+    },
+    {
+      "id": "endrich",
+      "text": [
+        "— C'est moi, Boris ! Avec le café froid !",
+        "— Au revoir, monsieur.",
+        "Boris s'en va, tout seul.",
+        "J'ai beaucoup d'argent, maintenant. Mais quand je suis dans un café, j'ai peur. Je regarde les gens, puis je regarde la porte. Et je ne parle à personne."
+      ],
+      "english": [
+        "“It's me, Boris! With the cold coffee!”",
+        "“Goodbye, sir.”",
+        "Boris leaves, all alone.",
+        "I have a lot of money now. But when I'm in a café, I'm afraid. I look at the people, then I look at the door. And I don't talk to anyone."
+      ]
+    }
+  ]
+}

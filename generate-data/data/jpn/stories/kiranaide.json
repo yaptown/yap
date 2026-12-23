@@ -1,0 +1,529 @@
+{
+  "language": "jpn",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "切らないで",
+  "title_english": "Don't Hang Up",
+  "genre": "hospital drama",
+  "names": [
+    "ミオ"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "救急車"
+      ],
+      "english": "ambulance"
+    },
+    {
+      "forms": [
+        "息"
+      ],
+      "english": "breath"
+    },
+    {
+      "forms": [
+        "起きない",
+        "起きた"
+      ],
+      "english": "doesn't wake up (起きた: woke up)"
+    },
+    {
+      "forms": [
+        "切らないで",
+        "切る",
+        "切らない",
+        "切った"
+      ],
+      "english": "don't hang up (切る: to hang up the phone)"
+    },
+    {
+      "forms": [
+        "握って"
+      ],
+      "english": "to hold, to grip"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "私の仕事は、電話に出て、救急車を送ることだ。今夜は雨で、とても寒い。また電話が鳴った。",
+        "「はい、どうしましたか？」",
+        "「あのね……ママが起きないの」",
+        "小さな女の子の声だ。",
+        "「名前を教えて」",
+        "「ミオ」",
+        "「ミオちゃん、家には、ほかに誰かいる？」",
+        "「いない。ママとミオだけ」"
+      ],
+      "english": [
+        "My job is to answer the phone and send ambulances. It's raining tonight, and very cold. The phone rang again.",
+        "“Hello, what's happened?”",
+        "“Um… Mummy won't wake up.”",
+        "It's a little girl's voice.",
+        "“Tell me your name.”",
+        "“Mio.”",
+        "“Mio, is there anybody else at home?”",
+        "“No. Just Mummy and me.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her where her home is.",
+          "answers": [
+            "家はどこ？",
+            "ミオちゃんの家はどこ？"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Ask her if her mother is breathing.",
+          "answers": [
+            "ママは息をしている？",
+            "ママは息をしてるの？"
+          ],
+          "to": "breath1"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "「ここだよ。ミオの家だよ」",
+        "「住所を知ってる？」",
+        "「知らない」",
+        "電話の場所を調べる。でも、わかるのは、駅の近くだということだけだ。駅の近くには、家がたくさんある。",
+        "「パパに電話する！　パパは、別の町で仕事をしてるの。この電話、切るね」"
+      ],
+      "english": [
+        "“Here. It's my home.”",
+        "“Do you know the address?”",
+        "“No.”",
+        "I check where the phone is. But all it tells me is that it's near the station. There are lots of homes near the station.",
+        "“I'm going to phone Daddy! Daddy's working in another town. I'm hanging up now.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her not to hang up.",
+          "answers": [
+            "切らないで。",
+            "電話を切らないで。"
+          ],
+          "to": "breath2"
+        },
+        {
+          "english": "Tell her to call her father.",
+          "answers": [
+            "パパに電話して。",
+            "いいよ、パパに電話して。"
+          ],
+          "to": "hang"
+        }
+      ]
+    },
+    {
+      "id": "hang",
+      "text": [
+        "「わかった！」",
+        "「パパに、私にも電話をしてって言ってね！」と私は言った。",
+        "ミオちゃんは電話を切った。私はまだ、住所を知らない。",
+        "私は、まず駅へ救急車を送る。でも、駅からどの家に行けばいいのか、わからない。",
+        "パパは仕事で忙しいだろう。すぐに電話に出てくれるだろうか。"
+      ],
+      "english": [
+        "“OK!”",
+        "“Tell Daddy to phone me too!” I said.",
+        "Mio hung up. I still don't know the address.",
+        "First, I send an ambulance to the station. But I don't know which home it should go to from there.",
+        "Her father must be busy at work. Will he answer the phone right away?"
+      ],
+      "choices": [
+        {
+          "english": "Call Mio.",
+          "answers": [
+            "ミオちゃんに電話する。",
+            "私がミオちゃんに電話する。"
+          ],
+          "to": "breath2b"
+        },
+        {
+          "english": "Wait for a call from her father.",
+          "answers": [
+            "パパの電話を待つ。",
+            "パパからの電話を待つ。"
+          ],
+          "to": "end_father"
+        }
+      ]
+    },
+    {
+      "id": "breath1",
+      "text": [
+        "「わからない……」",
+        "「ママの顔の近くに行って。静かにして……息の音がする？」",
+        "「……うん。するよ」",
+        "よかった。でも、起きないのは、とても危険だ。",
+        "「ミオちゃん、家の住所を知ってる？」",
+        "「知らない」",
+        "電話の場所を調べる。でも、わかるのは、駅の近くだということだけだ。駅の近くには、家がたくさんある。私は、まず駅へ救急車を送る。"
+      ],
+      "english": [
+        "“I don't know…”",
+        "“Go close to Mummy's face. Be very quiet… Can you hear her breathing?”",
+        "“…Yes. I can.”",
+        "Good. But if she won't wake up, that's very dangerous.",
+        "“Mio, do you know your address?”",
+        "“No.”",
+        "I check where the phone is. But all it tells me is that it's near the station. There are lots of homes near the station. First, I send an ambulance to the station."
+      ],
+      "choices": [
+        {
+          "english": "Ask her if her mother is ill.",
+          "answers": [
+            "ママは病気なの？",
+            "ママは病気？"
+          ],
+          "to": "medicine"
+        },
+        {
+          "english": "Ask her what she can see from her home.",
+          "answers": [
+            "家から何が見える？",
+            "家から、何が見えるの？"
+          ],
+          "to": "window"
+        },
+        {
+          "english": "Ask her if there's anybody nearby.",
+          "answers": [
+            "近くに誰かいる？",
+            "家の近くに誰かいる？"
+          ],
+          "to": "neighbour"
+        }
+      ]
+    },
+    {
+      "id": "breath2",
+      "text": [
+        "「……わかった。切らない」",
+        "「いい子だね。ママの顔の近くに行って。静かにして……息の音がする？」",
+        "「うん。するよ」",
+        "よかった。でも、起きないのは、とても危険だ。私は、まず駅へ救急車を送る。早く、家の場所を知りたい。"
+      ],
+      "english": [
+        "“…OK. I won't hang up.”",
+        "“Good girl. Go close to Mummy's face. Be very quiet… Can you hear her breathing?”",
+        "“Yes. I can.”",
+        "Good. But if she won't wake up, that's very dangerous. First, I send an ambulance to the station. I want to know quickly where her home is."
+      ],
+      "choices": [
+        {
+          "english": "Ask her if her mother is ill.",
+          "answers": [
+            "ママは病気なの？",
+            "ママは病気？"
+          ],
+          "to": "medicine"
+        },
+        {
+          "english": "Ask her what she can see from her home.",
+          "answers": [
+            "家から何が見える？",
+            "家から、何が見えるの？"
+          ],
+          "to": "window"
+        },
+        {
+          "english": "Ask her if there's anybody nearby.",
+          "answers": [
+            "近くに誰かいる？",
+            "家の近くに誰かいる？"
+          ],
+          "to": "neighbour"
+        }
+      ]
+    },
+    {
+      "id": "breath2b",
+      "text": [
+        "「何度も電話したけど、パパが電話に出てくれないの……」とミオちゃんが言う。",
+        "「大丈夫だよ。私がいるから。もう電話を切らないでね。ママの顔の近くに行って。静かにして……息の音がする？」",
+        "「うん。するよ」",
+        "よかった。でも、起きないのは、とても危険だ。早く、家の場所を知りたい。"
+      ],
+      "english": [
+        "“I called lots of times, but Daddy won't answer…” says Mio.",
+        "“It's all right. I'm here. Don't hang up again, OK? Go close to Mummy's face. Be very quiet… Can you hear her breathing?”",
+        "“Yes. I can.”",
+        "Good. But if she won't wake up, that's very dangerous. I want to know quickly where her home is."
+      ],
+      "choices": [
+        {
+          "english": "Ask her if her mother is ill.",
+          "answers": [
+            "ママは病気なの？",
+            "ママは病気？"
+          ],
+          "to": "medicine"
+        },
+        {
+          "english": "Ask her what she can see from her home.",
+          "answers": [
+            "家から何が見える？",
+            "家から、何が見えるの？"
+          ],
+          "to": "window"
+        },
+        {
+          "english": "Ask her if there's anybody nearby.",
+          "answers": [
+            "近くに誰かいる？",
+            "家の近くに誰かいる？"
+          ],
+          "to": "neighbour"
+        }
+      ]
+    },
+    {
+      "id": "medicine",
+      "text": [
+        "「うん。毎日、薬を飲んでいるの。ここにあるよ。何か書いてあるけど、ミオにはわからない」",
+        "「絵はある？」",
+        "「あるよ。青い鳥！」",
+        "青い鳥の絵なら、知っている。駅の近くの病院の薬だ。",
+        "私は、別の電話でその病院に電話をする。",
+        "「救急車を送るので、住所を教えてください。小さな女の子のお母さんです。女の子の名前はミオちゃんです」",
+        "病院の人は、ミオちゃんのママをよく知っていた。すぐに住所を教えてくれた。",
+        "「ミオちゃん、家がわかったよ。もうすぐ救急車が来るからね。ドアを開けて、ママのところで待っていて」",
+        "「ねえ……ママ、死ぬの？」"
+      ],
+      "english": [
+        "“Yes. She takes medicine every day. It's here. There's something written on it, but I can't tell what it says.”",
+        "“Is there a picture?”",
+        "“Yes. A blue bird!”",
+        "I know that picture of a blue bird. The medicine is from the hospital near the station.",
+        "I call that hospital on another phone.",
+        "“I'm sending an ambulance, so please tell me the address. It's for the mother of a little girl. The girl's name is Mio.”",
+        "The person at the hospital knew Mio's mother well. They told me the address right away.",
+        "“Mio, I know where your home is now. The ambulance will be there soon. Open the door, and then wait with Mummy.”",
+        "“Tell me… is Mummy going to die?”"
+      ],
+      "choices": [
+        {
+          "english": "Promise her that her mother will be fine.",
+          "answers": [
+            "ママは大丈夫だよ。約束する。",
+            "約束する。ママは大丈夫だよ。"
+          ],
+          "to": "end_promise"
+        },
+        {
+          "english": "Tell her that you don't know.",
+          "answers": [
+            "私にもわからない。",
+            "わからない。"
+          ],
+          "to": "end_honest"
+        }
+      ]
+    },
+    {
+      "id": "neighbour",
+      "text": [
+        "「隣に住んでいるおばあちゃんがいるよ。ミオ、行ってくる！」",
+        "「うん、すぐに戻って来てね。電話は切らないで、そこに置いて」",
+        "ドアの音がした。それから、何の音もしない。とても長い時間に思えた。おばあちゃんは、もう寝ているのだろうか。",
+        "すると、突然、おばあちゃんの声がした。",
+        "「私は、隣に住んでいる者です。大変です、急いでください！」",
+        "おばあちゃんは、すぐに住所を教えてくれた。これで、救急車がミオちゃんの家に行ける。",
+        "おばあちゃんは外に出て、救急車を待つと言う。私は、またミオちゃんと二人だ。",
+        "「ねえ……ママ、死ぬの？」"
+      ],
+      "english": [
+        "“There's the old lady who lives next door. I'll go and get her!”",
+        "“Yes, and come straight back. Don't hang up the phone, just put it down there.”",
+        "I heard a door. After that, there wasn't a sound. It felt like a very long time. Was the old lady already asleep?",
+        "Then, suddenly, I heard the old lady's voice.",
+        "“I live next door. It's serious, please hurry!”",
+        "The old lady told me the address right away. Now the ambulance can go to Mio's home.",
+        "The old lady says she'll go outside and wait for the ambulance. It's just Mio and me again.",
+        "“Tell me… is Mummy going to die?”"
+      ],
+      "choices": [
+        {
+          "english": "Promise her that her mother will be fine.",
+          "answers": [
+            "ママは大丈夫だよ。約束する。",
+            "約束する。ママは大丈夫だよ。"
+          ],
+          "to": "end_promise"
+        },
+        {
+          "english": "Tell her that you don't know.",
+          "answers": [
+            "私にもわからない。",
+            "わからない。"
+          ],
+          "to": "end_honest"
+        }
+      ]
+    },
+    {
+      "id": "window",
+      "text": [
+        "「大きな時計！」",
+        "「学校の時計かな？」",
+        "「うん。学校の隣に、公園もあるよ」",
+        "その学校なら、知っている。私は、救急車の人に学校の名前を教える。でも、学校の近くにも、家がたくさんある。",
+        "しばらくして、ミオちゃんが言った。",
+        "「救急車の音がする！　もう近くにいるよ！」",
+        "「どの家ですか？」と、救急車の人が私に言う。"
+      ],
+      "english": [
+        "“A big clock!”",
+        "“Is it a school clock?”",
+        "“Yes. There's a park next to the school too.”",
+        "I know that school. I tell the ambulance crew the name of the school. But there are lots of homes near the school too.",
+        "After a while, Mio spoke.",
+        "“I can hear the ambulance! It's close now!”",
+        "“Which home is it?” the ambulance man says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell Mio to stay at home.",
+          "answers": [
+            "家にいて。",
+            "家で待って。"
+          ],
+          "to": "end_umbrella"
+        },
+        {
+          "english": "Tell Mio to go to the ambulance.",
+          "answers": [
+            "救急車のところに行って。",
+            "救急車のところへ行って。"
+          ],
+          "to": "end_street"
+        }
+      ]
+    },
+    {
+      "id": "end_umbrella",
+      "text": [
+        "「わかった。家にいる」",
+        "「ミオちゃん、何か赤い物はある？」",
+        "「あるよ！　ミオ、赤い傘を持ってる！」",
+        "「いいね！　じゃあ、家の中から、その傘を、外にいる人に見せて」",
+        "そして、私は救急車の人に言った。「窓を見てください。赤い傘を持っている女の子がいます」",
+        "「赤い傘を見つけた！　あの家だ！」と、救急車の人が言った。",
+        "「ミオちゃん、ドアを開けて。もう大丈夫だよ」",
+        "ドアの音がした。大人の声がする。私は静かに待つ。",
+        "「……ミオ？」と、女の人の声がした。",
+        "「ママが起きた！　ママが起きたよ！」",
+        "「よかったね、ミオちゃん。じゃあ、電話を切る？」",
+        "「うん、切る！　ありがとう！」"
+      ],
+      "english": [
+        "“OK. I'll stay at home.”",
+        "“Mio, do you have anything red?”",
+        "“Yes! I have a red umbrella!”",
+        "“Great! Then stay inside, and show that umbrella to the people outside.”",
+        "And I said to the ambulance man, “Please look at the windows. There's a girl with a red umbrella.”",
+        "“I've found a red umbrella! It's that house!” said the ambulance man.",
+        "“Mio, open the door. It's all right now.”",
+        "I heard the door. I can hear grown-ups' voices. I wait quietly.",
+        "“…Mio?” said a woman's voice.",
+        "“Mummy woke up! Mummy woke up!”",
+        "“I'm so glad, Mio. So, shall we hang up?”",
+        "“Yes, I'll hang up! Thank you!”"
+      ]
+    },
+    {
+      "id": "end_street",
+      "text": [
+        "「わかった！」",
+        "ドアの音がした。それから、何の音もしない。",
+        "「ミオちゃん？　ミオちゃん？」",
+        "ミオちゃんは返事をしない。電話を家に置いて、外に行ったのだろう。雨の、とても寒い夜なのに。",
+        "やっと、救急車の人が言った。",
+        "「女の子がいました！　急に車の前に出て来たんです。もう少しで事故になるところだった！」",
+        "救急車の人は、ミオちゃんと一緒に家へ行って、ママを見つけた。ママは病院に行って、すぐによくなった。",
+        "でも、ミオちゃんは雨の中にいたので、病気になってしまった。今は、ミオちゃんが病院で寝ている。ママは、その隣に座っている。"
+      ],
+      "english": [
+        "“OK!”",
+        "I heard a door. After that, there wasn't a sound.",
+        "“Mio? Mio?”",
+        "Mio doesn't answer. She must have left the phone at home and gone outside, on such a cold, rainy night.",
+        "At last, the ambulance man spoke.",
+        "“We've got the girl! She suddenly came out in front of the car. There was nearly an accident!”",
+        "The ambulance crew went to the home with Mio, and found her mother. Her mother went to hospital, and soon got better.",
+        "But because Mio had been out in the rain, she fell ill. Now it's Mio who is in bed at the hospital. Her mother is sitting beside her."
+      ]
+    },
+    {
+      "id": "end_father",
+      "text": [
+        "私は待つ。ミオちゃんは今、パパに電話しているはずだ。でも、パパからの電話は、なかなか来ない。",
+        "やっと、男の人が電話をしてきた。",
+        "「ミオの父です！　今、ミオと話したんです。ママが起きないって！　仕事で、ずっと電話を見ていなかったんです」",
+        "パパは、すぐに住所を教えてくれた。",
+        "救急車は、急いでその家に行った。ママは生きている。でも、もう少しで死ぬところだった。これからしばらく、病院にいることになった。",
+        "パパが電話に出るまで、ミオちゃんはずっと一人で、ママの隣に座っていたそうだ。"
+      ],
+      "english": [
+        "I wait. Mio must be phoning her father now. But the call from her father doesn't come for a long time.",
+        "At last, a man called.",
+        "“I'm Mio's father! I've just talked to Mio. She says her mum won't wake up! I was working, and I hadn't looked at my phone all this time.”",
+        "Her father told me the address right away.",
+        "The ambulance hurried to that home. Her mother is alive. But she very nearly died. She'll have to stay in hospital for some time.",
+        "They say that until her father answered the phone, Mio had been sitting beside her mother all that time, on her own."
+      ]
+    },
+    {
+      "id": "end_promise",
+      "text": [
+        "「約束？」",
+        "「うん、約束だよ」",
+        "でも、私は医者ではない。ママがよくなるかどうか、私にはわからない。",
+        "その時、電話からドアの音がした。救急車の人が着いた。もう大丈夫だ。私は電話を切った。",
+        "その夜、私はずっと、あの約束のことを考えていた。",
+        "ある日、手紙が来た。中に、ママとミオちゃんの絵がある。その下に、『ママは元気だよ。約束、ありがとう』と書いてある。",
+        "本当によかった。でも、もう、あんな約束はしない。"
+      ],
+      "english": [
+        "“You promise?”",
+        "“Yes, I promise.”",
+        "But I'm not a doctor. I don't know whether her mother will get better.",
+        "Just then, I heard a door over the phone. The ambulance crew has arrived. It's all right now. I hung up.",
+        "That night, I kept thinking about that promise.",
+        "One day, a letter came. Inside, there's a picture of Mio and her mother. Under it is written, “Mummy is well. Thank you for the promise.”",
+        "I'm so glad. But I won't make a promise like that again."
+      ]
+    },
+    {
+      "id": "end_honest",
+      "text": [
+        "「わからないの？」",
+        "「うん。でも、ママは息をしているよね。それは、とてもいいことだよ。ママの手を握って、私と一緒に待っていて」",
+        "「……うん」",
+        "私たちは、好きな動物の話をした。ミオちゃんは猫が好きだ。その時、電話からドアの音がした。救急車の人が着いた。もう大丈夫だ。",
+        "次の日、女の人が電話をしてきた。",
+        "「ミオの母です。私は毎日薬を飲んでいるのですが、昨日は、飲むのを忘れたんです。でも、もう大丈夫です。さっき、家に帰って来たんです」",
+        "「よかったです！」",
+        "「ミオが言っていました。電話の人は、わからない時は、わからないと言ってくれたって。だから、電話の人が大好きだって」"
+      ],
+      "english": [
+        "“You don't know?”",
+        "“No. But Mummy's breathing, isn't she? That's a very good thing. Hold Mummy's hand, and wait together with me.”",
+        "“…OK.”",
+        "We talked about animals we like. Mio likes cats. Then I heard a door over the phone. The ambulance crew has arrived. It's all right now.",
+        "The next day, a woman called.",
+        "“I'm Mio's mother. I take medicine every day, but yesterday I forgot to take it. But I'm all right now. I came home a little while ago.”",
+        "“I'm so glad!”",
+        "“Mio told me that when the person on the phone didn't know, they said they didn't know. She said that's why she loves the person on the phone.”"
+      ]
+    }
+  ]
+}

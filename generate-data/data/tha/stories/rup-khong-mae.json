@@ -1,0 +1,517 @@
+{
+  "language": "tha",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "รูปของแม่",
+  "title_english": "Mom's Photo",
+  "genre": "mystery",
+  "names": [
+    "สุดา",
+    "ประวิทย์"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "คุณตา"
+      ],
+      "english": "grandfather (your mother's father)"
+    },
+    {
+      "forms": [
+        "จดหมาย"
+      ],
+      "english": "letter"
+    },
+    {
+      "forms": [
+        "เบอร์"
+      ],
+      "english": "phone number"
+    },
+    {
+      "forms": [
+        "วันต่อมา"
+      ],
+      "english": "the next day"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "แม่ไม่อยู่บ้าน จะกลับมาคืนนี้ ฉันก็เลยช่วยเก็บห้องให้แม่",
+        "ในหนังสือเก่าของแม่มีรูปอยู่รูปหนึ่ง เป็นรูปของแม่ที่ถ่ายไว้ก่อนฉันเกิด",
+        "แม่ยืนอยู่กับผู้ชายคนหนึ่ง สองคนยิ้มให้กัน ดูมีความสุขมาก แต่ผู้ชายคนนี้ไม่ใช่พ่อ",
+        "ในรูปมีคนเขียนไว้ว่า “สุดากับประวิทย์” สุดาคือชื่อแม่ แล้วประวิทย์คือใคร"
+      ],
+      "english": [
+        "Mom is out and won't be back until tonight, so I'm tidying her room for her.",
+        "Inside an old book of hers there's a photo. It's of Mom, taken before I was born.",
+        "Mom is standing with a man. They're smiling at each other and look very happy. But this man isn't Dad.",
+        "Somebody has written on the photo: “Suda and Prawit.” Suda is Mom's name. So who is Prawit?"
+      ],
+      "choices": [
+        {
+          "english": "Go and ask Dad who Prawit is.",
+          "answers": [
+            "พ่อคะ ประวิทย์คือใครคะ",
+            "ประวิทย์เป็นใครคะ",
+            "พ่อรู้จักประวิทย์ไหมคะ"
+          ],
+          "to": "dad"
+        },
+        {
+          "english": "Wait and ask Mom tonight.",
+          "answers": [
+            "รอถามแม่คืนนี้",
+            "คืนนี้จะถามแม่",
+            "ฉันจะรอถามแม่คืนนี้"
+          ],
+          "to": "mom_new"
+        }
+      ]
+    },
+    {
+      "id": "dad",
+      "text": [
+        "พ่อดูรูปแล้วก็ยิ้ม “นี่ลุงประวิทย์ พี่ชายของแม่”",
+        "“แม่มีพี่ชายด้วยเหรอคะ ทำไมไม่มีใครเคยบอกหนูเลย”",
+        "“แม่กับลุงเลิกคุยกันนานแล้ว ก่อนลูกเกิดอีก แม่ไม่ชอบพูดเรื่องนี้”"
+      ],
+      "english": [
+        "Dad looks at the photo and smiles. “This is your uncle Prawit, your mom's older brother.”",
+        "“Mom has a brother? Why has nobody ever told me?”",
+        "“Your mom and he stopped talking a long time ago, before you were even born. She doesn't like to talk about it.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Dad why they don't talk.",
+          "answers": [
+            "ทำไมแม่กับลุงไม่คุยกันคะ",
+            "ทำไมไม่คุยกันคะ",
+            "ทำไมเขาไม่คุยกันคะ"
+          ],
+          "to": "dadwhy"
+        },
+        {
+          "english": "Tell him you'll ask Mom yourself.",
+          "answers": [
+            "หนูจะถามแม่เองค่ะ",
+            "เดี๋ยวหนูถามแม่เองค่ะ",
+            "หนูจะถามแม่ค่ะ"
+          ],
+          "to": "mom_known"
+        }
+      ]
+    },
+    {
+      "id": "dadwhy",
+      "text": [
+        "“ลุงอยากไปทำงานบนเรือ แต่คุณตาอยากให้ลุงอยู่ช่วยงานที่ร้าน ลุงไม่ยอม คุณตาก็เลยโกรธมาก แล้วลุงก็ออกจากบ้านไป”",
+        "“แต่ตอนนี้คุณตาไม่อยู่แล้วนะคะ”",
+        "“ใช่ แต่แม่ก็ยังไม่คุยกับลุง ลุงเคยส่งจดหมายมาทุกปีด้วย แม่เก็บไว้ในห้อง แต่แม่ไม่เคยตอบเลย”"
+      ],
+      "english": [
+        "“Your uncle wanted to go and work on a ship, but Grandpa wanted him to stay and help in the shop. He wouldn't stay. So Grandpa was very angry, and your uncle left home.”",
+        "“But Grandpa isn't alive any more.”",
+        "“That's right, but your mom still doesn't talk to him. He used to send a letter every year. Your mom keeps them in her room. But she has never answered.”"
+      ],
+      "choices": [
+        {
+          "english": "Go and look for your uncle's letters.",
+          "answers": [
+            "ไปหาจดหมายของลุง",
+            "ฉันจะไปหาจดหมายของลุง",
+            "หนูจะไปหาจดหมายของลุงค่ะ"
+          ],
+          "to": "letters"
+        },
+        {
+          "english": "Tell him you'll ask Mom yourself.",
+          "answers": [
+            "หนูจะถามแม่เองค่ะ",
+            "เดี๋ยวหนูถามแม่เองค่ะ",
+            "หนูจะถามแม่ค่ะ"
+          ],
+          "to": "mom_known"
+        }
+      ]
+    },
+    {
+      "id": "letters",
+      "text": [
+        "ฉันกลับเข้าไปในห้องแม่ แล้วก็เจอจดหมายของลุง แม่เก็บไว้ทั้งหมดเลย ฉันอ่านจดหมายสุดท้าย",
+        "“สุดา ตอนนี้พี่ไม่ได้ทำงานบนเรือแล้ว พี่มีบ้านแล้วนะ พี่คิดถึงสุดา นี่เบอร์ของพี่ โทรมานะ พี่จะรอ”",
+        "จดหมายนี้มาเมื่อสามปีก่อน แล้วก็ไม่มีมาอีกเลย"
+      ],
+      "english": [
+        "I go back into Mom's room and find my uncle's letters. Mom has kept every one of them. I read the last one.",
+        "“Suda, I don't work on the ship any more. I have a house now. I miss you. This is my number. Call me. I'll be waiting.”",
+        "This letter came three years ago. After that, no more came."
+      ],
+      "choices": [
+        {
+          "english": "Call your uncle now, without telling Mom.",
+          "answers": [
+            "โทรหาลุงตอนนี้เลย ไม่บอกแม่",
+            "ฉันจะโทรหาลุงตอนนี้โดยไม่บอกแม่",
+            "โทรหาลุงตอนนี้โดยไม่บอกแม่"
+          ],
+          "to": "secret"
+        },
+        {
+          "english": "Wait and talk to Mom first.",
+          "answers": [
+            "รอคุยกับแม่ก่อน",
+            "ฉันจะคุยกับแม่ก่อน",
+            "คุยกับแม่ก่อนดีกว่า"
+          ],
+          "to": "mom_letter"
+        }
+      ]
+    },
+    {
+      "id": "mom_new",
+      "text": [
+        "คืนนี้แม่กลับมา แล้วฉันก็เอารูปให้แม่ดู “แม่คะ ผู้ชายคนนี้คือใครคะ”",
+        "แม่นั่งลงแล้วมองรูป “ประวิทย์ พี่ชายของแม่ เขาเป็นลุงของลูก”",
+        "“หนูมีลุงด้วยเหรอคะ แล้วทำไมหนูไม่เคยเจอลุงเลย”",
+        "“เขาออกจากบ้านไปทำงานบนเรือ คุณตาอยากให้เขาอยู่ช่วยงานที่ร้าน แต่เขาไม่ยอม คุณตาก็เลยโกรธมาก แล้วแม่ก็ไม่ได้คุยกับเขาอีกเลย”"
+      ],
+      "english": [
+        "When Mom gets back tonight, I show her the photo. “Mom, who is this man?”",
+        "Mom sits down and looks at the photo. “Prawit, my older brother. He's your uncle.”",
+        "“I have an uncle? Then why have I never met him?”",
+        "“He left home to work on a ship. Grandpa wanted him to stay and help in the shop, but he wouldn't. So Grandpa was very angry, and I never talked to him again.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she doesn't talk to him.",
+          "answers": [
+            "ทำไมแม่ไม่คุยกับลุงคะ",
+            "ทำไมไม่คุยกับเขาคะ"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask her if she misses him.",
+          "answers": [
+            "แม่คิดถึงลุงไหมคะ",
+            "แม่คิดถึงเขาไหมคะ",
+            "คิดถึงลุงไหมคะ"
+          ],
+          "to": "miss"
+        }
+      ]
+    },
+    {
+      "id": "mom_known",
+      "text": [
+        "คืนนี้แม่กลับมา แล้วฉันก็เอารูปให้แม่ดู “แม่คะ พ่อบอกว่านี่คือลุงประวิทย์”",
+        "แม่นั่งลงแล้วมองรูป “ใช่ พี่ชายของแม่ แม่น่าจะบอกลูกนานแล้ว”",
+        "“เขาไปทำงานบนเรือ แต่คุณตาไม่อยากให้ไป คุณตาโกรธมาก แล้วแม่ก็ไม่ได้คุยกับเขาอีกเลย”"
+      ],
+      "english": [
+        "When Mom gets back tonight, I show her the photo. “Mom, Dad says this is Uncle Prawit.”",
+        "Mom sits down and looks at the photo. “Yes. My older brother. I should have told you long ago.”",
+        "“He went to work on a ship, but Grandpa didn't want him to go. Grandpa was very angry, and I never talked to him again.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she doesn't talk to him.",
+          "answers": [
+            "ทำไมแม่ไม่คุยกับลุงคะ",
+            "ทำไมไม่คุยกับเขาคะ"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask her if she misses him.",
+          "answers": [
+            "แม่คิดถึงลุงไหมคะ",
+            "แม่คิดถึงเขาไหมคะ",
+            "คิดถึงลุงไหมคะ"
+          ],
+          "to": "miss"
+        }
+      ]
+    },
+    {
+      "id": "mom_letter",
+      "text": [
+        "คืนนี้แม่กลับมา แล้วฉันก็เอาจดหมายให้แม่ดู “แม่คะ หนูอ่านจดหมายสุดท้ายของลุงแล้ว ลุงรอแม่โทรหานะคะ”",
+        "แม่นั่งลง “แม่ไม่เคยตอบเขาเลย คุณตาห้ามไว้ แล้วแม่ก็กลัวคุณตา”",
+        "“ตอนนี้คุณตาไม่อยู่แล้ว แม่ก็โทรหาลุงได้แล้วนี่คะ”",
+        "“แต่แม่กลัวว่าเขาจะโกรธที่แม่ไม่เคยตอบ แล้วเขาก็ไม่ได้ส่งจดหมายมาสามปีแล้ว เขาคงโกรธแม่จริงๆ”"
+      ],
+      "english": [
+        "When Mom gets back tonight, I show her the letter. “Mom, I've read Uncle Prawit's last letter. He's waiting for you to call.”",
+        "Mom sits down. “I never answered him. Grandpa wouldn't let me, and I was afraid of Grandpa.”",
+        "“Grandpa isn't alive any more. So you can call him, can't you?”",
+        "“But I'm afraid he's angry that I never answered. And he hasn't sent a letter for three years. He must really be angry with me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll call him for her.",
+          "answers": [
+            "หนูโทรหาลุงให้ค่ะ",
+            "หนูจะโทรหาลุงให้ค่ะ",
+            "เดี๋ยวหนูโทรหาลุงให้นะคะ"
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell her to write him a letter.",
+          "answers": [
+            "แม่เขียนจดหมายถึงลุงสิคะ",
+            "แม่เขียนจดหมายหาลุงสิคะ",
+            "แม่ส่งจดหมายไปหาลุงสิคะ"
+          ],
+          "to": "end_letter"
+        },
+        {
+          "english": "Tell her you won't talk about it any more.",
+          "answers": [
+            "หนูจะไม่พูดเรื่องนี้แล้วค่ะ",
+            "หนูไม่พูดเรื่องนี้แล้วค่ะ"
+          ],
+          "to": "end_drop"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“คุณตาห้ามไว้ แล้วแม่ก็กลัวคุณตา ลุงส่งจดหมายมาทุกปี แม่อ่านแล้วก็เก็บไว้ แต่ไม่เคยตอบเลย”",
+        "“ตอนนี้คุณตาไม่อยู่แล้ว แม่ก็คุยกับลุงได้แล้วนี่คะ”",
+        "“สามปีก่อน ลุงเขียนมาบอกว่ามีบ้านแล้ว แล้วก็ให้เบอร์มา เขาบอกว่าจะรอแม่โทรหา แต่แม่กลัวว่าเขาจะโกรธที่แม่ไม่เคยตอบ ก็เลยไม่ได้โทรหา แล้วลุงก็ไม่ส่งจดหมายมาอีกเลย เขาคงโกรธแม่จริงๆ”"
+      ],
+      "english": [
+        "“Grandpa wouldn't let me, and I was afraid of him. Your uncle sent a letter every year. I read them and kept them, but I never answered.”",
+        "“Grandpa isn't alive any more. So you can talk to him, can't you?”",
+        "“Three years ago he wrote that he had a house now, and gave me his number. He said he'd wait for me to call. But I was afraid he'd be angry that I'd never answered, so I didn't. And he never sent another letter. He must really be angry with me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll call him for her.",
+          "answers": [
+            "หนูโทรหาลุงให้ค่ะ",
+            "หนูจะโทรหาลุงให้ค่ะ",
+            "เดี๋ยวหนูโทรหาลุงให้นะคะ"
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell her to write him a letter.",
+          "answers": [
+            "แม่เขียนจดหมายถึงลุงสิคะ",
+            "แม่เขียนจดหมายหาลุงสิคะ",
+            "แม่ส่งจดหมายไปหาลุงสิคะ"
+          ],
+          "to": "end_letter"
+        },
+        {
+          "english": "Tell her you won't talk about it any more.",
+          "answers": [
+            "หนูจะไม่พูดเรื่องนี้แล้วค่ะ",
+            "หนูไม่พูดเรื่องนี้แล้วค่ะ"
+          ],
+          "to": "end_drop"
+        }
+      ]
+    },
+    {
+      "id": "miss",
+      "text": [
+        "“คิดถึงสิ ลุงส่งจดหมายมาทุกปี แม่ก็อ่าน แล้วก็เก็บไว้ แต่แม่ไม่เคยตอบเลย คุณตาห้ามไว้ แล้วแม่ก็กลัวคุณตา”",
+        "“ตอนนี้คุณตาไม่อยู่แล้ว แม่ก็คุยกับลุงได้แล้วนี่คะ”",
+        "“สามปีก่อน ลุงเขียนมาบอกว่ามีบ้านแล้ว แล้วก็ให้เบอร์มา เขาบอกว่าจะรอแม่โทรหา แต่แม่กลัวว่าเขาจะโกรธที่แม่ไม่เคยตอบ ก็เลยไม่ได้โทรหา แล้วลุงก็ไม่ส่งจดหมายมาอีกเลย เขาคงโกรธแม่จริงๆ”"
+      ],
+      "english": [
+        "“Of course I do. He sent a letter every year. I read them and kept them, but I never answered. Grandpa wouldn't let me, and I was afraid of him.”",
+        "“Grandpa isn't alive any more. So you can talk to him, can't you?”",
+        "“Three years ago he wrote that he had a house now, and gave me his number. He said he'd wait for me to call. But I was afraid he'd be angry that I'd never answered, so I didn't. And he never sent another letter. He must really be angry with me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll call him for her.",
+          "answers": [
+            "หนูโทรหาลุงให้ค่ะ",
+            "หนูจะโทรหาลุงให้ค่ะ",
+            "เดี๋ยวหนูโทรหาลุงให้นะคะ"
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell her to write him a letter.",
+          "answers": [
+            "แม่เขียนจดหมายถึงลุงสิคะ",
+            "แม่เขียนจดหมายหาลุงสิคะ",
+            "แม่ส่งจดหมายไปหาลุงสิคะ"
+          ],
+          "to": "end_letter"
+        },
+        {
+          "english": "Tell her you won't talk about it any more.",
+          "answers": [
+            "หนูจะไม่พูดเรื่องนี้แล้วค่ะ",
+            "หนูไม่พูดเรื่องนี้แล้วค่ะ"
+          ],
+          "to": "end_drop"
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "แม่เอาเบอร์มาให้ฉัน แล้วก็นั่งรออยู่กับฉัน",
+        "“สวัสดีครับ” เสียงผู้ชายพูด",
+        "“ลุงประวิทย์ใช่ไหมคะ หนูเป็นลูกแม่สุดาค่ะ”",
+        "“ลูกสุดาเหรอ! สุดาเป็นยังไงบ้าง”",
+        "“แม่กลัวว่าลุงจะโกรธค่ะ ลุงไม่ได้ส่งจดหมายมาสามปีแล้ว”",
+        "“ลุงไม่ได้โกรธ แค่คิดว่าสุดาคงไม่อยากอ่าน ลุงก็เลยเลิกส่ง”"
+      ],
+      "english": [
+        "Mom gives me the number and sits waiting with me.",
+        "“Hello,” says a man's voice.",
+        "“Is that Uncle Prawit? I'm Suda's daughter.”",
+        "“Suda's daughter! How is Suda?”",
+        "“Mom's afraid you're angry. You haven't sent a letter for three years.”",
+        "“I'm not angry. I just thought Suda probably didn't want to read them, so I stopped sending them.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Mom to talk to him.",
+          "answers": [
+            "แม่คุยกับลุงสิคะ",
+            "แม่คะ คุยกับลุงสิคะ",
+            "แม่คุยกับลุงเองนะคะ"
+          ],
+          "to": "end_talk"
+        },
+        {
+          "english": "Ask your uncle to come to your house.",
+          "answers": [
+            "ลุงมาหาเราที่บ้านได้ไหมคะ",
+            "ลุงมาที่บ้านเรานะคะ",
+            "ลุงมาบ้านเราได้ไหมคะ"
+          ],
+          "to": "end_visit"
+        }
+      ]
+    },
+    {
+      "id": "secret",
+      "text": [
+        "“สวัสดีครับ” เสียงผู้ชายพูด",
+        "“ลุงประวิทย์ใช่ไหมคะ หนูเป็นลูกแม่สุดาค่ะ หนูอ่านจดหมายของลุงแล้ว”",
+        "“ลูกสุดาเหรอ! ลุงรอมาสามปี คิดว่าสุดาคงไม่อยากคุยกับลุงแล้ว สุดาให้หนูโทรมาใช่ไหม”"
+      ],
+      "english": [
+        "“Hello,” says a man's voice.",
+        "“Is that Uncle Prawit? I'm Suda's daughter. I've read your letter.”",
+        "“Suda's daughter! I waited for three years. I thought Suda didn't want to talk to me any more. Did she ask you to call?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: Mom doesn't know.",
+          "answers": [
+            "แม่ไม่รู้ค่ะ",
+            "แม่ยังไม่รู้ค่ะ",
+            "ไม่ใช่ค่ะ แม่ไม่รู้"
+          ],
+          "to": "end_truth"
+        },
+        {
+          "english": "Lie: tell him yes, she wants to see him.",
+          "answers": [
+            "ใช่ค่ะ แม่อยากเจอลุง",
+            "ค่ะ แม่อยากเจอลุง",
+            "ใช่ค่ะ แม่อยากเจอลุงมาก"
+          ],
+          "to": "end_lie"
+        }
+      ]
+    },
+    {
+      "id": "end_talk",
+      "text": [
+        "“พี่…” แม่พูดได้แค่นี้ แล้วก็ร้องไห้",
+        "“ไม่ต้องร้องไห้ พี่ไม่ไปไหนแล้ว” ลุงบอก",
+        "คืนนี้แม่คุยกับลุงนานมาก แม่เล่าเรื่องฉัน เรื่องพ่อ แล้วก็เรื่องคุณตา"
+      ],
+      "english": [
+        "“Prawit…” That's all Mom can say, and then she's crying.",
+        "“Don't cry. I'm not going anywhere now,” my uncle tells her.",
+        "Tonight Mom talks with my uncle for a very long time. She tells him about me, about Dad, and about Grandpa."
+      ]
+    },
+    {
+      "id": "end_visit",
+      "text": [
+        "“ถ้าสุดาอยากเจอ ลุงไปพรุ่งนี้เลย”",
+        "ฉันมองแม่ แม่ได้ยินแล้วก็พูดว่า “บอกเขาว่าแม่จะรอ”",
+        "วันต่อมา ลุงก็มาที่บ้านเรา ฉันถ่ายรูปแม่กับลุงให้ สองคนยิ้มเหมือนในรูปเก่าเลย"
+      ],
+      "english": [
+        "“If Suda wants to see me, I'll come tomorrow.”",
+        "I look at Mom. She's heard, and she says, “Tell him I'll be waiting.”",
+        "The next day my uncle comes to our house. I take a photo of Mom and him. They're both smiling just as they are in the old photo."
+      ]
+    },
+    {
+      "id": "end_letter",
+      "text": [
+        "แม่คิดอยู่นาน แล้วก็เริ่มเขียน ฉันนั่งอยู่กับแม่จนแม่เขียนเสร็จ",
+        "“พี่ประวิทย์ ฉันอ่านจดหมายของพี่ทุกปีนะ ฉันขอโทษที่ไม่เคยตอบ”",
+        "แล้ววันหนึ่งลุงก็ส่งจดหมายกลับมา ในนั้นมีรูปบ้านของลุง แล้วก็เขียนว่า “พี่ไม่เคยโกรธเลย มาหาพี่นะ”"
+      ],
+      "english": [
+        "Mom thinks for a long time, and then she starts to write. I sit with her until she's finished.",
+        "“Prawit, I read your letters every year. I'm sorry I never answered.”",
+        "Then one day my uncle sends a letter back. In it there's a photo of his house, and he's written: “I was never angry. Come and see me.”"
+      ]
+    },
+    {
+      "id": "end_drop",
+      "text": [
+        "“ขอบคุณนะลูก” แม่บอก แล้วก็เก็บรูปไว้ในหนังสือ",
+        "คืนนี้ฉันเห็นแม่นั่งอ่านจดหมายเก่าของลุงอยู่คนเดียว",
+        "แม่ยังคิดถึงลุง แต่แม่ไม่โทรหาเขา แล้วฉันก็ไม่ได้พูดอะไร"
+      ],
+      "english": [
+        "“Thank you, dear,” says Mom, and puts the photo back in the book.",
+        "Later that night I see Mom sitting alone, reading my uncle's old letters.",
+        "She still misses him, but she doesn't call him. And I don't say anything."
+      ]
+    },
+    {
+      "id": "end_truth",
+      "text": [
+        "“งั้นหนูบอกแม่นะ ว่าลุงไม่เคยโกรธเลยที่แม่ไม่ตอบจดหมาย แล้วลุงก็ยังรออยู่”",
+        "เมื่อแม่กลับมา ฉันก็บอกแม่ทุกอย่าง แม่ถามแค่ว่า “เขาไม่โกรธแม่จริงๆ เหรอ”",
+        "“จริงค่ะ” ฉันตอบ แล้วคืนนี้แม่ก็โทรหาลุงเองเลย"
+      ],
+      "english": [
+        "“Then tell your mom that I was never angry with her for not answering my letters. And I'm still waiting.”",
+        "When Mom gets back, I tell her everything. All she asks is, “He's really not angry with me?”",
+        "“Really,” I answer. And that same night, Mom calls my uncle herself."
+      ]
+    },
+    {
+      "id": "end_lie",
+      "text": [
+        "คืนนี้ฉันไม่ได้บอกแม่ว่าโทรหาลุงแล้ว วันต่อมา ลุงก็มาที่บ้าน แม่เปิดประตู แล้วก็พูดอะไรไม่ได้เลย",
+        "“สุดาบอกว่าอยากเจอพี่ไม่ใช่เหรอ” ลุงถาม แม่มองหน้าฉัน แล้วก็รู้ว่าฉันโกหก",
+        "“ฉันไม่ได้บอก แต่ฉันอยากเจอพี่จริงๆ เข้ามาสิพี่”",
+        "แม่กับลุงคุยกันนานมาก สองคนดูมีความสุข แต่ตอนลุงกลับไปแล้ว แม่บอกฉันว่า “อย่าทำแบบนี้อีกนะลูก”"
+      ],
+      "english": [
+        "Tonight I don't tell Mom that I've called my uncle. The next day my uncle comes to the house. Mom opens the door and can't say a word.",
+        "“Didn't you say you wanted to see me?” my uncle asks. Mom looks at me, and knows that I lied.",
+        "“I didn't say it. But I really do want to see you. Come in.”",
+        "Mom and my uncle talk for a very long time. They both look happy. But once he has gone, Mom tells me, “Don't ever do that again.”"
+      ]
+    }
+  ]
+}

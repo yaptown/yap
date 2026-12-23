@@ -1,0 +1,574 @@
+{
+  "language": "por",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "Hoje eu sou o Paulo",
+  "title_english": "Today I'm Paulo",
+  "genre": "family drama",
+  "names": [
+    "Paulo",
+    "Iracema",
+    "Teresa",
+    "João"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "vovó"
+      ],
+      "english": "grandma"
+    },
+    {
+      "forms": [
+        "foto"
+      ],
+      "english": "photo"
+    },
+    {
+      "forms": [
+        "criança",
+        "crianças"
+      ],
+      "english": "child"
+    },
+    {
+      "forms": [
+        "perdoar",
+        "perdoo",
+        "perdoa",
+        "perdoou"
+      ],
+      "english": "to forgive (eu te perdoo: I forgive you)"
+    },
+    {
+      "forms": [
+        "contei",
+        "contou",
+        "conta"
+      ],
+      "english": "I told (contou: told; conta: tells)"
+    },
+    {
+      "forms": [
+        "lembra"
+      ],
+      "english": "remembers"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "A vovó Iracema está aqui em casa com a gente. Às vezes ela não sabe quem eu sou.",
+        "Hoje ela olha para mim e diz:",
+        "— Paulo! Você veio!",
+        "Eu não sou o Paulo. O Paulo era o irmão dela. A mamãe me disse que ele morreu há muito tempo.",
+        "— Paulo, eu preciso te dizer uma coisa — diz a vovó. — É sobre o papai e a Teresa."
+      ],
+      "english": [
+        "Grandma Iracema is here at home with us. Sometimes she doesn't know who I am.",
+        "Today she looks at me and says:",
+        "“Paulo! You came!”",
+        "I'm not Paulo. Paulo was her brother. Mom told me that he died a long time ago.",
+        "“Paulo, I need to tell you something,” says Grandma. “It's about Dad and Teresa.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're not Paulo.",
+          "answers": [
+            "Eu não sou o Paulo.",
+            "Não sou o Paulo.",
+            "Vovó, eu não sou o Paulo."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Ask her what she wants to tell you.",
+          "answers": [
+            "O que você quer me dizer?",
+            "O que você quer me contar?",
+            "O que você precisa me dizer?"
+          ],
+          "to": "confess"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "— Você queria se casar com a Teresa — diz a vovó —, e o papai não queria. Então você me disse que queria ir embora com ela.",
+        "Eu não sei quem é a Teresa. A vovó nunca me contou nada sobre isso.",
+        "— Você me disse para não falar nada para o papai. Mas eu contei tudo para ele! E ele te disse para ir embora e nunca mais voltar. Foi por causa de mim!",
+        "A vovó não está feliz."
+      ],
+      "english": [
+        "“You wanted to marry Teresa,” says Grandma, “and Dad didn't want it. So you told me that you wanted to go away with her.”",
+        "I don't know who Teresa is. Grandma never told me anything about this.",
+        "“You told me not to say anything to Dad. But I told him everything! And he told you to leave and never come back. It was because of me!”",
+        "Grandma isn't happy."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she was only a child.",
+          "answers": [
+            "Você era só uma criança.",
+            "Você era apenas uma criança."
+          ],
+          "to": "child"
+        },
+        {
+          "english": "Ask her why she told her dad everything.",
+          "answers": [
+            "Por que você contou tudo para o papai?",
+            "Por que você contou tudo para ele?",
+            "Por que você contou tudo ao papai?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that you forgive her.",
+          "answers": [
+            "Eu te perdoo.",
+            "Eu te perdoo, Iracema."
+          ],
+          "to": "forgive"
+        }
+      ]
+    },
+    {
+      "id": "child",
+      "text": [
+        "— Era — diz a vovó. — Mas você era o meu irmão, e nunca mais veio me ver. Nem quando o papai morreu.",
+        "— Você nunca vai me perdoar, não é?"
+      ],
+      "english": [
+        "“I was,” says Grandma. “But you were my brother, and you never came to see me again. Not even when Dad died.”",
+        "“You're never going to forgive me, are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you forgive her.",
+          "answers": [
+            "Eu te perdoo.",
+            "Eu te perdoo, Iracema."
+          ],
+          "to": "forgive"
+        },
+        {
+          "english": "Tell her the truth: you're not Paulo.",
+          "answers": [
+            "Eu não sou o Paulo.",
+            "A verdade é que eu não sou o Paulo."
+          ],
+          "to": "late"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Porque eu não queria ficar sem você! — diz a vovó. — Eu era só uma criança, e você era o meu melhor amigo. Mas aí o papai te disse para ir embora, e eu não queria isso!",
+        "— Você nunca vai me perdoar, não é?"
+      ],
+      "english": [
+        "“Because I didn't want to be without you!” says Grandma. “I was only a child, and you were my best friend. But then Dad told you to leave, and I didn't want that!”",
+        "“You're never going to forgive me, are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you forgive her.",
+          "answers": [
+            "Eu te perdoo.",
+            "Eu te perdoo, Iracema."
+          ],
+          "to": "forgive"
+        },
+        {
+          "english": "Tell her the truth: you're not Paulo.",
+          "answers": [
+            "Eu não sou o Paulo.",
+            "A verdade é que eu não sou o Paulo."
+          ],
+          "to": "late"
+        }
+      ]
+    },
+    {
+      "id": "forgive",
+      "text": [
+        "— De verdade? — diz a vovó. — Você me perdoa mesmo?",
+        "— Eu te perdoo.",
+        "— Eu queria tanto ouvir isso!",
+        "Agora a minha mãe chegou do trabalho.",
+        "— Olha quem está aqui! — diz a vovó. — É o Paulo! Ele me perdoou!",
+        "A mamãe não sabe o que dizer. Ela vem falar só comigo.",
+        "— O que está acontecendo?"
+      ],
+      "english": [
+        "“Really?” says Grandma. “Do you really forgive me?”",
+        "“I forgive you.”",
+        "“I wanted to hear that so much!”",
+        "Now my mom has come home from work.",
+        "“Look who's here!” says Grandma. “It's Paulo! He forgave me!”",
+        "Mom doesn't know what to say. She comes to talk to just me.",
+        "“What's going on?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Mom, just the two of you, that today you're Paulo.",
+          "answers": [
+            "Hoje eu sou o Paulo.",
+            "Mãe, hoje eu sou o Paulo."
+          ],
+          "to": "play"
+        },
+        {
+          "english": "Go back to Grandma and tell her that you're not Paulo.",
+          "answers": [
+            "Eu não sou o Paulo.",
+            "Vovó, eu não sou o Paulo."
+          ],
+          "to": "late2"
+        }
+      ]
+    },
+    {
+      "id": "play",
+      "text": [
+        "— Ah! — diz a mamãe. Então ela vem com uma foto, e a vovó também quer ver.",
+        "— Olha, Paulo! — diz a mamãe. — Você e a Teresa!",
+        "Na foto tem um homem, uma mulher e duas crianças. O nome de todos está ali: “Paulo, Teresa, João e Iracema”.",
+        "Iracema! É o nome da vovó! Ninguém me disse isso.",
+        "— E a Teresa? — diz a vovó. — Você é feliz com ela?"
+      ],
+      "english": [
+        "“Ah!” says Mom. Then she comes with a photo, and Grandma wants to see it too.",
+        "“Look, Paulo!” says Mom. “You and Teresa!”",
+        "In the photo there are a man, a woman and two children. Everyone's name is there: “Paulo, Teresa, João and Iracema”.",
+        "Iracema! It's Grandma's name! Nobody told me that.",
+        "“How is Teresa?” says Grandma. “Are you happy with her?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you're very happy.",
+          "answers": [
+            "Sim, eu sou muito feliz.",
+            "Sou muito feliz.",
+            "Sim, muito feliz."
+          ],
+          "to": "end_happy"
+        },
+        {
+          "english": "Tell her that your daughter has her name.",
+          "answers": [
+            "A minha filha tem o seu nome.",
+            "Minha filha tem o seu nome."
+          ],
+          "to": "end_name"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "— Não? — diz a vovó. — Então o Paulo não me perdoou.",
+        "Agora a minha mãe chegou do trabalho.",
+        "— O que aconteceu? — diz ela.",
+        "— O Paulo queria ir embora com a Teresa, e eu contei tudo para o papai — diz a vovó. — E o Paulo nunca mais veio me ver."
+      ],
+      "english": [
+        "“No?” says Grandma. “Then Paulo didn't forgive me.”",
+        "Now my mom has come home from work.",
+        "“What happened?” she says.",
+        "“Paulo wanted to go away with Teresa, and I told Dad everything,” says Grandma. “And Paulo never came to see me again.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Mom what she knows about Paulo.",
+          "answers": [
+            "Mãe, o que você sabe sobre o Paulo?",
+            "O que você sabe sobre o Paulo?",
+            "O que você sabe do Paulo?"
+          ],
+          "to": "photo"
+        },
+        {
+          "english": "Tell Grandma that you're going to stay here with her.",
+          "answers": [
+            "Eu vou ficar aqui com você.",
+            "Vou ficar aqui com você."
+          ],
+          "to": "end_stay"
+        }
+      ]
+    },
+    {
+      "id": "late2",
+      "text": [
+        "— Não? — diz a vovó. Ela não está mais feliz. — Então o Paulo não me perdoou.",
+        "— Perdoar o quê? — diz a mamãe.",
+        "— Ele queria ir embora com a Teresa, e eu contei tudo para o papai. E ele nunca mais veio me ver."
+      ],
+      "english": [
+        "“No?” says Grandma. She isn't happy anymore. “Then Paulo didn't forgive me.”",
+        "“Forgive what?” says Mom.",
+        "“He wanted to go away with Teresa, and I told Dad everything. And he never came to see me again.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Mom what she knows about Paulo.",
+          "answers": [
+            "Mãe, o que você sabe sobre o Paulo?",
+            "O que você sabe sobre o Paulo?",
+            "O que você sabe do Paulo?"
+          ],
+          "to": "photo"
+        },
+        {
+          "english": "Tell Grandma that you're going to stay here with her.",
+          "answers": [
+            "Eu vou ficar aqui com você.",
+            "Vou ficar aqui com você."
+          ],
+          "to": "end_stay"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Não? — diz a vovó. — Então onde está o Paulo? Eu preciso falar com ele."
+      ],
+      "english": [
+        "“No?” says Grandma. “Then where's Paulo? I need to talk to him.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Paulo died.",
+          "answers": [
+            "O Paulo morreu.",
+            "Ele morreu, vovó.",
+            "O Paulo morreu há muito tempo."
+          ],
+          "to": "died"
+        },
+        {
+          "english": "Tell her that she can talk to you.",
+          "answers": [
+            "Você pode falar comigo.",
+            "Pode falar comigo."
+          ],
+          "to": "tell"
+        }
+      ]
+    },
+    {
+      "id": "died",
+      "text": [
+        "— Morreu? — diz a vovó. — O meu irmão morreu? E ninguém me disse nada?",
+        "A gente já disse isso a ela. Mas às vezes ela não lembra mais, e para ela é a primeira vez.",
+        "— Então eu não posso mais falar com ele."
+      ],
+      "english": [
+        "“Died?” says Grandma. “My brother died? And nobody told me anything?”",
+        "We've already told her. But sometimes she doesn't remember anymore, and for her it's the first time.",
+        "“Then I can't talk to him anymore.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she can talk to you.",
+          "answers": [
+            "Você pode falar comigo.",
+            "Pode falar comigo."
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Tell her that you're going to stay here with her.",
+          "answers": [
+            "Eu vou ficar aqui com você.",
+            "Vou ficar aqui com você."
+          ],
+          "to": "end_again"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "— O Paulo queria se casar com a Teresa — diz a vovó —, e o papai não queria. Então o Paulo me disse que queria ir embora com ela.",
+        "— E depois?",
+        "— Eu contei tudo para o papai! Ele disse para o Paulo ir embora e nunca mais voltar. Eu era só uma criança. Mas o Paulo nunca me perdoou.",
+        "A minha mãe já chegou do trabalho, e a vovó conta tudo de novo para ela."
+      ],
+      "english": [
+        "“Paulo wanted to marry Teresa,” says Grandma, “and Dad didn't want it. So Paulo told me that he wanted to go away with her.”",
+        "“And then?”",
+        "“I told Dad everything! He told Paulo to leave and never come back. I was only a child. But Paulo never forgave me.”",
+        "My mom is already home from work, and Grandma tells her everything again."
+      ],
+      "choices": [
+        {
+          "english": "Ask Mom what she knows about Paulo.",
+          "answers": [
+            "Mãe, o que você sabe sobre o Paulo?",
+            "O que você sabe sobre o Paulo?",
+            "O que você sabe do Paulo?"
+          ],
+          "to": "photo"
+        },
+        {
+          "english": "Tell Grandma that you're going to stay here with her.",
+          "answers": [
+            "Eu vou ficar aqui com você.",
+            "Vou ficar aqui com você."
+          ],
+          "to": "end_stay"
+        }
+      ]
+    },
+    {
+      "id": "photo",
+      "text": [
+        "— Eu tenho uma foto dele — diz a mamãe. — A Teresa trouxe para a gente quando o Paulo morreu.",
+        "A vovó já viu essa foto. Mas às vezes ela não lembra mais das coisas, e hoje parece que é a primeira vez.",
+        "Na foto tem um homem, uma mulher e duas crianças. O nome de todos está ali: “Paulo, Teresa, João e Iracema”.",
+        "— Iracema? — diz a vovó. — Mas esse é o meu nome!",
+        "— É. O Paulo queria o seu nome para ela — diz a mamãe. — E ela quer conhecer você."
+      ],
+      "english": [
+        "“I have a photo of him,” says Mom. “Teresa brought it to us when Paulo died.”",
+        "Grandma has seen this photo before. But sometimes she doesn't remember things anymore, and today it seems like the first time.",
+        "In the photo there are a man, a woman and two children. Everyone's name is there: “Paulo, Teresa, João and Iracema”.",
+        "“Iracema?” says Grandma. “But that's my name!”",
+        "“Yes. Paulo wanted your name for her,” says Mom. “And she wants to meet you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Grandma that Paulo forgave her.",
+          "answers": [
+            "O Paulo te perdoou.",
+            "Ele te perdoou.",
+            "O Paulo te perdoou, vovó."
+          ],
+          "to": "end_forgave"
+        },
+        {
+          "english": "Ask Grandma if she wants to meet Paulo's daughter, Iracema.",
+          "answers": [
+            "Você quer conhecer a Iracema?",
+            "Quer conhecer a Iracema?",
+            "Vovó, você quer conhecer a Iracema?"
+          ],
+          "to": "end_meet"
+        }
+      ]
+    },
+    {
+      "id": "end_happy",
+      "text": [
+        "— Que bom! — diz a vovó. — Então você fez muito bem! Sabe, eu também não gosto muito do papai.",
+        "— Mãe! — diz a mamãe. A vovó nunca disse isso do pai dela!",
+        "A vovó quer ver a foto de novo. Depois ela quer comer.",
+        "— Você gosta da comida daqui, Paulo? — ela me diz. — Você pode voltar sempre."
+      ],
+      "english": [
+        "“Great!” says Grandma. “Then you did very well! You know, I don't like Dad very much either.”",
+        "“Mom!” says my mom. Grandma has never said that about her father!",
+        "Grandma wants to see the photo again. Then she wants to eat.",
+        "“Do you like the food here, Paulo?” she says to me. “You can always come back.”"
+      ]
+    },
+    {
+      "id": "end_name",
+      "text": [
+        "— O meu nome? — diz a vovó. — Depois do que eu fiz?",
+        "— É. Eu queria o seu nome para ela.",
+        "A vovó não diz mais nada. Ela só olha para a foto.",
+        "Mais tarde, ela quer dormir.",
+        "— Até amanhã, Paulo — diz ela.",
+        "— Até amanhã, Iracema."
+      ],
+      "english": [
+        "“My name?” says Grandma. “After what I did?”",
+        "“Yes. I wanted your name for her.”",
+        "Grandma doesn't say anything else. She just looks at the photo.",
+        "Later, she wants to sleep.",
+        "“See you tomorrow, Paulo,” she says.",
+        "“See you tomorrow, Iracema.”"
+      ]
+    },
+    {
+      "id": "end_stay",
+      "text": [
+        "— Que bom — diz a vovó. Ela não quer falar mais, e eu também não.",
+        "Mais tarde a mamãe vem com uma foto do Paulo. Mas a vovó já foi dormir.",
+        "Na foto, o Paulo está muito feliz, com a Teresa e duas crianças. O nome de todos está ali. E o nome de uma das crianças é Iracema, como a vovó!",
+        "Amanhã a vovó vai ver essa foto."
+      ],
+      "english": [
+        "“Good,” says Grandma. She doesn't want to talk anymore, and neither do I.",
+        "Later Mom comes with a photo of Paulo. But Grandma has already gone to sleep.",
+        "In the photo, Paulo is very happy, with Teresa and two children. Everyone's name is there. And one of the children's names is Iracema, like Grandma!",
+        "Tomorrow Grandma is going to see this photo."
+      ]
+    },
+    {
+      "id": "end_again",
+      "text": [
+        "A vovó não diz mais nada, e eu também não.",
+        "À noite, ela olha para mim de novo.",
+        "— Paulo! Você veio! Eu preciso te dizer uma coisa.",
+        "Para ela, o irmão ainda está aqui.",
+        "E eu não quero dizer de novo que ele morreu.",
+        "— Pode falar, Iracema. Eu tenho muito tempo."
+      ],
+      "english": [
+        "Grandma doesn't say anything else, and neither do I.",
+        "That night, she looks at me again.",
+        "“Paulo! You came! I need to tell you something.”",
+        "For her, her brother is still here.",
+        "And I don't want to say again that he died.",
+        "“Go ahead, Iracema. I have plenty of time.”"
+      ]
+    },
+    {
+      "id": "end_forgave",
+      "text": [
+        "— Você acha? — diz a vovó.",
+        "— Eu acho que sim. Ele queria ouvir o seu nome em casa todos os dias.",
+        "Agora a foto está com a vovó, e ela não quer me dar.",
+        "— É minha — diz ela. — É do meu irmão.",
+        "Amanhã talvez eu seja o Paulo de novo. Mas a foto vai estar aqui."
+      ],
+      "english": [
+        "“Do you think so?” says Grandma.",
+        "“I think so. He wanted to hear your name at home every day.”",
+        "Now Grandma has the photo, and she doesn't want to give it to me.",
+        "“It's mine,” she says. “It's my brother's.”",
+        "Tomorrow maybe I'll be Paulo again. But the photo will be here."
+      ]
+    },
+    {
+      "id": "end_meet",
+      "text": [
+        "— Quero! — diz a vovó.",
+        "A mamãe vai falar com a Iracema. E mais tarde ela está aqui em casa!",
+        "— Quem é você? — diz a vovó.",
+        "— Eu sou a Iracema.",
+        "— Não! A Iracema sou eu!",
+        "— Eu também! O meu pai era o Paulo. Ele me disse: “Você tem o nome da minha irmã.”",
+        "— Viu? — a vovó me diz. — Ele me perdoou!"
+      ],
+      "english": [
+        "“I do!” says Grandma.",
+        "Mom goes and talks to Iracema. And later she's here in our house!",
+        "“Who are you?” says Grandma.",
+        "“I'm Iracema.”",
+        "“No! I'm Iracema!”",
+        "“Me too! My father was Paulo. He told me, ‘You have my sister's name.’”",
+        "“See?” Grandma tells me. “He forgave me!”"
+      ]
+    }
+  ]
+}

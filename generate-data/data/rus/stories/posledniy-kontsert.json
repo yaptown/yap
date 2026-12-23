@@ -1,0 +1,625 @@
+{
+  "language": "rus",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "Последний концерт",
+  "title_english": "The Last Concert",
+  "genre": "music",
+  "names": [
+    "Жора",
+    "Жоре",
+    "Жору",
+    "Жоры",
+    "Кира",
+    "Киры",
+    "Кире",
+    "Киру",
+    "Кирой",
+    "Жорой",
+    "Снег"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "концерт",
+        "концерта"
+      ],
+      "english": "concert"
+    },
+    {
+      "forms": [
+        "барабаны"
+      ],
+      "english": "drums"
+    },
+    {
+      "forms": [
+        "сцена",
+        "сцене"
+      ],
+      "english": "stage"
+    },
+    {
+      "forms": [
+        "спеть"
+      ],
+      "english": "to sing (once, a whole song)"
+    },
+    {
+      "forms": [
+        "разговаривает"
+      ],
+      "english": "talks (to), is on speaking terms"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Мы вместе уже много лет. Жора поёт, Кира тоже поёт, а моя работа — барабаны. Но есть одна проблема: Жора уже семь лет не разговаривает с Кирой, а она с ним.",
+        "Раньше они были как брат и сестра. Но однажды Кира ушла от нас: она хотела петь одна. Жора получил от неё только письмо. Через месяц она опять была с нами, но Жора ничего ей не сказал. И она ему тоже.",
+        "Поэтому всё говорю я. «Скажи ей, что она слишком тихо поёт». «Скажи ему, что он дурак». Недавно я им сказал: «Я так больше не могу. Ещё один концерт — и конец». Сегодня наш последний концерт.",
+        "До концерта ещё час. Кира у себя в комнате, а Жора у себя.",
+        "— Скажи ему, — говорит мне Кира, — что сегодня я хочу спеть «Снег». Вместе с ним.",
+        "Эту песню Жора и Кира сделали вместе: он написал слова, а она — музыку. Раньше её знал весь город. Но уже семь лет «Снег» никто не слышал."
+      ],
+      "english": [
+        "We've been together for many years. Zhora sings, Kira sings too, and my job is the drums. But there's one problem: for seven years Zhora hasn't talked to Kira, and she hasn't talked to him.",
+        "They used to be like brother and sister. But one day Kira left us: she wanted to sing on her own. All Zhora got from her was a letter. A month later she came back, but Zhora didn't say anything to her. And she didn't say anything to him either.",
+        "So I do all the talking. “Tell her that she sings too quietly.” “Tell him that he's a fool.” Not long ago I told them, “I can't go on like this. One more concert, and that's the end.” Tonight is our last concert.",
+        "There's still an hour until the concert. Kira is in her room, and Zhora is in his.",
+        "“Tell him,” Kira says to me, “that tonight I want to sing ‘Snow’. Together with him.”",
+        "Zhora and Kira made that song together: he wrote the words, and she wrote the music. The whole city used to know it. But nobody has heard “Snow” for seven years."
+      ],
+      "choices": [
+        {
+          "english": "Agree: you'll tell him.",
+          "answers": [
+            "Хорошо, я скажу ему.",
+            "Хорошо, скажу.",
+            "Хорошо, я ему скажу."
+          ],
+          "to": "zhora"
+        },
+        {
+          "english": "Ask her why she wants to sing it tonight.",
+          "answers": [
+            "Почему ты хочешь петь «Снег» сегодня?",
+            "Почему сегодня?",
+            "А почему сегодня?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Say that she should tell him herself.",
+          "answers": [
+            "Скажи ему сама.",
+            "Скажи ему это сама."
+          ],
+          "to": "herself"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Потому что это последний раз, — говорит она. — «Снег» надо петь вместе. Без Жоры это совсем не то. Я поняла это, когда была одна.",
+        "— А Жора это знает?",
+        "— Нет. Как я ему скажу? Он ведь меня не слушает."
+      ],
+      "english": [
+        "“Because it's the last time,” she says. “‘Snow’ has to be sung together. Without Zhora it's not the same at all. I realized that when I was on my own.”",
+        "“And does Zhora know that?”",
+        "“No. How would I tell him? He doesn't listen to me, you know.”"
+      ],
+      "choices": [
+        {
+          "english": "Agree: you'll tell him that.",
+          "answers": [
+            "Хорошо, я скажу ему.",
+            "Хорошо, скажу.",
+            "Хорошо, я ему скажу."
+          ],
+          "to": "zhora3"
+        },
+        {
+          "english": "Say that she should tell him herself.",
+          "answers": [
+            "Скажи ему сама.",
+            "Скажи ему это сама."
+          ],
+          "to": "herself"
+        }
+      ]
+    },
+    {
+      "id": "herself",
+      "text": [
+        "— Сама? — говорит Кира. — Ну хорошо. Пойдём со мной.",
+        "Мы уже у двери Жоры, и вдруг она говорит:",
+        "— Тихо! Ты слышишь?",
+        "Жора там один, и он поёт. Он поёт «Снег»!",
+        "— Он поёт «Снег» один, — говорит Кира. — Значит, со мной он петь не хочет. Нет, я не могу. Иди к нему ты. А я буду у себя."
+      ],
+      "english": [
+        "“Myself?” says Kira. “Well, all right. Come with me.”",
+        "We're already at Zhora's door, and suddenly she says:",
+        "“Quiet! Do you hear that?”",
+        "Zhora is alone in there, and he's singing. He's singing “Snow”!",
+        "“He's singing ‘Snow’ alone,” says Kira. “So he doesn't want to sing with me. No, I can't. You go to him. I'll be in my room.”"
+      ],
+      "choices": [
+        {
+          "english": "Agree to go in to Zhora without her.",
+          "answers": [
+            "Хорошо, я пойду к нему.",
+            "Хорошо, я пойду.",
+            "Хорошо, я пойду один."
+          ],
+          "to": "zhora2"
+        },
+        {
+          "english": "Tell Zhora through the door that Kira is here.",
+          "answers": [
+            "Жора, Кира здесь!",
+            "Жора, здесь Кира."
+          ],
+          "to": "face"
+        }
+      ]
+    },
+    {
+      "id": "zhora",
+      "text": [
+        "Жора сидит у себя. На столе у него лежит какое-то письмо.",
+        "— Кира хочет спеть «Снег», — говорю я. — Вместе с тобой.",
+        "— Нет, — говорит он. — Она ушла и даже не сказала «до свидания». Вот её письмо. Здесь только два слова: «Так надо». Два слова! А ведь мы были как брат и сестра!"
+      ],
+      "english": [
+        "Zhora is sitting in his room. There's some letter lying on his table.",
+        "“Kira wants to sing ‘Snow’,” I say. “Together with you.”",
+        "“No,” he says. “She left and didn't even say goodbye. Here's her letter. There are only two words in it: ‘I must.’ Two words! And we were like brother and sister!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Kira says \"forgive me\", even though she didn't say it.",
+          "answers": [
+            "Кира говорит: «Прости меня».",
+            "Она говорит: «Прости меня».",
+            "Кира говорит: «Прости»."
+          ],
+          "to": "sorry"
+        },
+        {
+          "english": "Tell him that then you won't play tonight.",
+          "answers": [
+            "Тогда я сегодня не буду играть.",
+            "Тогда я не буду играть.",
+            "А я тогда не буду играть."
+          ],
+          "to": "strike"
+        },
+        {
+          "english": "Agree: you'll tell Kira no.",
+          "answers": [
+            "Хорошо, я скажу ей «нет».",
+            "Хорошо, я скажу ей.",
+            "Хорошо, я так и скажу."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "zhora3",
+      "text": [
+        "Жора сидит у себя. На столе у него лежит какое-то письмо.",
+        "— Кира хочет спеть «Снег» вместе с тобой, — говорю я. — Она поняла, что без тебя это совсем не то.",
+        "— А почему она мне сама этого не сказала? — говорит он. — Она ушла и даже не сказала «до свидания». Вот её письмо. Здесь только два слова: «Так надо». Два слова! А ведь мы были как брат и сестра! Нет, петь с ней я не буду."
+      ],
+      "english": [
+        "Zhora is sitting in his room. There's some letter lying on his table.",
+        "“Kira wants to sing ‘Snow’ together with you,” I say. “She's realized that without you it's not the same at all.”",
+        "“And why didn't she tell me that herself?” he says. “She left and didn't even say goodbye. Here's her letter. There are only two words in it: ‘I must.’ Two words! And we were like brother and sister! No, I won't sing with her.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Kira says \"forgive me\", even though she didn't say it.",
+          "answers": [
+            "Кира говорит: «Прости меня».",
+            "Она говорит: «Прости меня».",
+            "Кира говорит: «Прости»."
+          ],
+          "to": "sorry"
+        },
+        {
+          "english": "Tell him that then you won't play tonight.",
+          "answers": [
+            "Тогда я сегодня не буду играть.",
+            "Тогда я не буду играть.",
+            "А я тогда не буду играть."
+          ],
+          "to": "strike"
+        },
+        {
+          "english": "Agree: you'll tell Kira no.",
+          "answers": [
+            "Хорошо, я скажу ей «нет».",
+            "Хорошо, я скажу ей.",
+            "Хорошо, я так и скажу."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "zhora2",
+      "text": [
+        "— Мы слышали «Снег», — говорю я ему. — Кира и я. Сегодня она хочет спеть его вместе с тобой.",
+        "— Нет, — говорит Жора. — Когда я один, я могу петь что хочу. А с ней не буду.",
+        "На столе у него лежит какое-то письмо.",
+        "— Она ушла и даже не сказала «до свидания», — говорит он. — Вот её письмо. Здесь только два слова: «Так надо». Два слова! А ведь мы были как брат и сестра!"
+      ],
+      "english": [
+        "“We heard ‘Snow’,” I tell him. “Kira and I. Tonight she wants to sing it together with you.”",
+        "“No,” says Zhora. “When I'm alone, I can sing what I want. But I won't do it with her.”",
+        "There's some letter lying on his table.",
+        "“She left and didn't even say goodbye,” he says. “Here's her letter. There are only two words in it: ‘I must.’ Two words! And we were like brother and sister!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Kira says \"forgive me\", even though she didn't say it.",
+          "answers": [
+            "Кира говорит: «Прости меня».",
+            "Она говорит: «Прости меня».",
+            "Кира говорит: «Прости»."
+          ],
+          "to": "sorry"
+        },
+        {
+          "english": "Tell him that then you won't play tonight.",
+          "answers": [
+            "Тогда я сегодня не буду играть.",
+            "Тогда я не буду играть.",
+            "А я тогда не буду играть."
+          ],
+          "to": "strike"
+        },
+        {
+          "english": "Agree: you'll tell Kira no.",
+          "answers": [
+            "Хорошо, я скажу ей «нет».",
+            "Хорошо, я скажу ей.",
+            "Хорошо, я так и скажу."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "face",
+      "text": [
+        "Теперь Кира стоит рядом с Жорой. Но говорят они только со мной.",
+        "— Скажи ей, что это моя комната, — говорит Жора.",
+        "— Скажи ему, что я это знаю, — говорит Кира. — И что сегодня я хочу спеть «Снег» вместе с ним.",
+        "— Скажи ей, что с ней я петь не буду. Только один! Она ушла и даже не сказала «до свидания». Я получил от неё письмо, и там было только два слова: «Так надо»!",
+        "Она же рядом с ним! Зачем им я?"
+      ],
+      "english": [
+        "Now Kira is standing next to Zhora. But they only talk to me.",
+        "“Tell her that this is my room,” says Zhora.",
+        "“Tell him that I know that,” says Kira. “And that tonight I want to sing ‘Snow’ together with him.”",
+        "“Tell her that I won't sing with her. Only alone! She left and didn't even say goodbye. I got a letter from her, and there were only two words in it: ‘I must’!”",
+        "She's right next to him! What do they need me for?"
+      ],
+      "choices": [
+        {
+          "english": "Say that then you won't play tonight.",
+          "answers": [
+            "Тогда я сегодня не буду играть.",
+            "Тогда я не буду играть.",
+            "Я сегодня не буду играть."
+          ],
+          "to": "strike"
+        },
+        {
+          "english": "Tell Kira that she can sing the song alone.",
+          "answers": [
+            "Кира, ты можешь петь одна.",
+            "Ты можешь петь одна.",
+            "Кира, можешь петь одна."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "strike",
+      "text": [
+        "— Как это не будешь? — говорит Жора.",
+        "— Семь лет я за вас говорю! Больше не могу. Сначала вы двое должны поговорить без меня. А потом я буду играть.",
+        "Теперь я на улице, один. До концерта пять минут. Сначала меня нашёл Жора, а потом Кира.",
+        "— Скажи ей, что нам пора, — говорит он мне.",
+        "— Скажи ему, что у меня есть часы, — говорит она.",
+        "Я не говорю ни слова.",
+        "— Он что, идиот? — говорит Жора.",
+        "— Кажется, да, — говорит Кира.",
+        "Наконец-то! Он говорит с ней, а она с ним."
+      ],
+      "english": [
+        "“What do you mean, you won't?” says Zhora.",
+        "“For seven years I've been doing your talking! I can't any more. First you two have to talk without me. And then I'll play.”",
+        "Now I'm outside, alone. It's five minutes until the concert. First Zhora found me, and then Kira.",
+        "“Tell her that it's time for us to go,” he says to me.",
+        "“Tell him that I have a watch,” she says.",
+        "I don't say a word.",
+        "“What is he, an idiot?” says Zhora.",
+        "“It looks like it,” says Kira.",
+        "Finally! He's talking to her, and she's talking to him."
+      ],
+      "choices": [
+        {
+          "english": "Say that you'll wait for them on the stage.",
+          "answers": [
+            "Я буду ждать вас на сцене.",
+            "Я буду ждать на сцене.",
+            "Я буду ждать вас там."
+          ],
+          "to": "end_talk"
+        },
+        {
+          "english": "Ask them if they'll sing \"Snow\".",
+          "answers": [
+            "Вы будете петь «Снег»?",
+            "Так вы будете петь «Снег»?",
+            "Так что, вы будете петь «Снег»?"
+          ],
+          "to": "end_snow"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "— Она так и сказала: «Прости»? — говорит Жора.",
+        "— Да, — говорю я.",
+        "— Я ждал этого семь лет! Хорошо. Скажи ей, что мы будем петь.",
+        "Я иду к Кире. Я говорю ей, что Жора будет петь «Снег» вместе с ней. Но что ещё я сказал ему, она не знает.",
+        "Мы уже на сцене, и концерт идёт отлично. Наконец остался только «Снег».",
+        "— Семь лет я ждал одного слова, — говорит Жора всем. — И сегодня Кира мне его сказала: «Прости». Спасибо, Кира!",
+        "— Что я сказала? — тихо говорит мне Кира."
+      ],
+      "english": [
+        "“She really said that: ‘Sorry’?” says Zhora.",
+        "“Yes,” I say.",
+        "“I've waited for that for seven years! All right. Tell her that we'll sing.”",
+        "I go to Kira. I tell her that Zhora will sing “Snow” together with her. But she doesn't know what else I told him.",
+        "We're on stage already, and the concert is going very well. Finally, only “Snow” is left.",
+        "“For seven years I've waited for one word,” Zhora tells everyone. “And today Kira said it to me: ‘Sorry.’ Thank you, Kira!”",
+        "“I said what?” Kira says to me quietly."
+      ],
+      "choices": [
+        {
+          "english": "Say that it's time to play.",
+          "answers": [
+            "Пора играть.",
+            "Нам пора играть.",
+            "Сейчас надо играть."
+          ],
+          "to": "end_play"
+        },
+        {
+          "english": "Tell Zhora that it was you who said it, not her.",
+          "answers": [
+            "Это сказал я.",
+            "Это я сказал, а не она.",
+            "Жора, это сказал я."
+          ],
+          "to": "end_me"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "— Нет? — говорит Кира. — Хорошо. Но сегодня последний раз, и я всё равно буду петь «Снег». Даже одна.",
+        "Я иду к Жоре и говорю ему об этом. Он ничего не отвечает.",
+        "Мы уже на сцене, и концерт идёт отлично. Наконец остался только «Снег». Кира готова, а Жора стоит рядом и ничего не говорит.",
+        "Сначала должны быть барабаны, а потом голос. Кира ждёт меня."
+      ],
+      "english": [
+        "“No?” says Kira. “All right. But tonight is the last time, and I'm going to sing ‘Snow’ anyway. Even alone.”",
+        "I go to Zhora and tell him about it. He doesn't answer.",
+        "We're on stage already, and the concert is going very well. Finally, only “Snow” is left. Kira is ready, and Zhora stands next to her and says nothing.",
+        "The drums should come first, and then the voice. Kira is waiting for me."
+      ],
+      "choices": [
+        {
+          "english": "Decide to play for Kira.",
+          "answers": [
+            "Я буду играть.",
+            "Я буду играть для Киры.",
+            "Надо играть."
+          ],
+          "to": "end_half"
+        },
+        {
+          "english": "Decide not to play without Zhora.",
+          "answers": [
+            "Я не буду играть без Жоры.",
+            "Без Жоры я играть не буду.",
+            "Я не могу играть без Жоры."
+          ],
+          "to": "end_wait"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "— И буду! — говорит Кира. — Сегодня ведь последний раз. Скажи ему, что я буду петь «Снег» одна.",
+        "— Скажи ей, что мне всё равно, — говорит Жора.",
+        "Мы уже на сцене, и концерт идёт отлично. Наконец остался только «Снег». Кира готова, а Жора стоит рядом и ничего не говорит.",
+        "Сначала должны быть барабаны, а потом голос. Кира ждёт меня."
+      ],
+      "english": [
+        "“And I will!” says Kira. “Tonight is the last time, after all. Tell him that I'm going to sing ‘Snow’ alone.”",
+        "“Tell her that I don't care,” says Zhora.",
+        "We're on stage already, and the concert is going very well. Finally, only “Snow” is left. Kira is ready, and Zhora stands next to her and says nothing.",
+        "The drums should come first, and then the voice. Kira is waiting for me."
+      ],
+      "choices": [
+        {
+          "english": "Decide to play for Kira.",
+          "answers": [
+            "Я буду играть.",
+            "Я буду играть для Киры.",
+            "Надо играть."
+          ],
+          "to": "end_half"
+        },
+        {
+          "english": "Decide not to play without Zhora.",
+          "answers": [
+            "Я не буду играть без Жоры.",
+            "Без Жоры я играть не буду.",
+            "Я не могу играть без Жоры."
+          ],
+          "to": "end_wait"
+        }
+      ]
+    },
+    {
+      "id": "end_talk",
+      "text": [
+        "Сцена готова, и я уже там. Пора играть, а Жоры и Киры всё ещё нет.",
+        "Наконец они здесь.",
+        "— Простите, что так долго, — говорит Жора всем. — Нам нужно было поговорить.",
+        "— Семь лет! — говорит Кира.",
+        "Сначала барабаны, потом голос Киры, потом голос Жоры. Это «Снег»! Семь лет его никто не слышал.",
+        "После концерта Жора говорит нам:",
+        "— Где мы будем играть на следующей неделе?",
+        "— Как это? — говорю я. — Сегодня же был последний концерт!",
+        "— Он был последний, потому что ты устал говорить за нас, — говорит Кира. — Но теперь мы можем и сами. Ты с нами?",
+        "— Конечно! — говорю я."
+      ],
+      "english": [
+        "The stage is ready, and I'm there already. It's time to play, and Zhora and Kira still aren't here.",
+        "At last they're here.",
+        "“Sorry it took so long,” Zhora tells everyone. “We needed to talk.”",
+        "“Seven years!” says Kira.",
+        "First the drums, then Kira's voice, then Zhora's voice. It's “Snow”! For seven years nobody has heard it.",
+        "After the concert Zhora says to us:",
+        "“Where are we going to play next week?”",
+        "“What do you mean?” I say. “Tonight was the last concert!”",
+        "“It was the last one because you were tired of talking for us,” says Kira. “But now we can do it ourselves. Are you with us?”",
+        "“Of course!” I say."
+      ]
+    },
+    {
+      "id": "end_snow",
+      "text": [
+        "— Ты ещё помнишь слова? — говорит Жора Кире.",
+        "— Помню, — говорит она. — И письмо помню. Там надо было написать ещё одно слово: «Прости».",
+        "— Да, надо было, — говорит он. — Ну, пойдём. Нам пора.",
+        "И вот наконец «Снег»: сначала голос Киры, потом голос Жоры. Как раньше!",
+        "Это был наш лучший концерт! И теперь Жора часто звонит Кире. Сам, без меня."
+      ],
+      "english": [
+        "“Do you still remember the words?” Zhora says to Kira.",
+        "“I do,” she says. “And I remember the letter. I should have written one more word in it: ‘Sorry.’”",
+        "“Yes, you should have,” he says. “Well, let's go. It's time.”",
+        "And then at last “Snow”: first Kira's voice, then Zhora's voice. Like before!",
+        "It was our best concert! And now Zhora often phones Kira. By himself, without me."
+      ]
+    },
+    {
+      "id": "end_play",
+      "text": [
+        "Барабаны, голос Киры, голос Жоры... Всё так, как было семь лет назад!",
+        "После концерта Кира говорит мне:",
+        "— Ты сказал ему «прости» за меня?",
+        "— Да. Сама ты этого никогда не скажешь.",
+        "— Хорошо. Больше за меня ничего говорить не надо.",
+        "И она идёт к Жоре.",
+        "— Жора, прости меня, — говорит она.",
+        "— Опять? — говорит он. — Ты ведь уже сказала это сегодня!"
+      ],
+      "english": [
+        "The drums, Kira's voice, Zhora's voice... Everything's just as it was seven years ago!",
+        "After the concert Kira says to me:",
+        "“You told him ‘sorry’ for me?”",
+        "“Yes. You'd never say it yourself.”",
+        "“All right. You don't need to say anything for me any more.”",
+        "And she goes over to Zhora.",
+        "“Zhora, forgive me,” she says.",
+        "“Again?” he says. “You already said that today!”"
+      ]
+    },
+    {
+      "id": "end_me",
+      "text": [
+        "— Ты? — говорит Жора. — Значит, она ничего не сказала?",
+        "Он уходит, и Кира идёт за ним. А я остался на сцене один.",
+        "— Простите, — говорю я всем. — Это конец.",
+        "Я иду к Жоре. Кира тоже там.",
+        "— Ты мне даже не позвонил! — говорит она. — Я всё это время была одна, а ты не позвонил!",
+        "— А ты? — говорит он. — «Так надо»! Это что, письмо?",
+        "Они говорят так уже час, и я им не нужен."
+      ],
+      "english": [
+        "“You?” says Zhora. “So she didn't say anything?”",
+        "He leaves, and Kira goes after him. And I'm left alone on the stage.",
+        "“I'm sorry,” I tell everyone. “That's the end.”",
+        "I go to Zhora's room. Kira is there too.",
+        "“You didn't even phone me!” she says. “All that time I was on my own, and you didn't phone!”",
+        "“And you?” he says. “‘I must’! You call that a letter?”",
+        "They've been talking like this for an hour already, and they don't need me."
+      ]
+    },
+    {
+      "id": "end_half",
+      "text": [
+        "Барабаны, потом голос Киры. Она поёт очень хорошо. Но там, где должен петь Жора, только барабаны.",
+        "И вдруг за него поёт какая-то женщина. А потом почти все! Его слова знает весь город.",
+        "После концерта Жора говорит мне:",
+        "— Скажи ей... Нет, ничего ей не говори.",
+        "И он идёт домой. И Кира тоже идёт домой, одна.",
+        "Больше не надо говорить ни «скажи ей», ни «скажи ему». Семь лет я этого хотел, а теперь совсем не рад."
+      ],
+      "english": [
+        "The drums, then Kira's voice. She sings very well. But where Zhora should be singing, there are only the drums.",
+        "And suddenly some woman sings for him. And then almost everyone! The whole city knows his words.",
+        "After the concert Zhora says to me:",
+        "“Tell her... No, don't tell her anything.”",
+        "And he goes home. And Kira goes home too, alone.",
+        "No more “tell her”, no more “tell him”. For seven years I wanted that, and now I'm not glad at all."
+      ]
+    },
+    {
+      "id": "end_wait",
+      "text": [
+        "— Ну что же ты? — говорит мне Кира.",
+        "— Без Жоры не буду, — говорю я.",
+        "На сцене очень тихо.",
+        "— Идиот! — говорит мне Жора. — Люди хотят «Снег»!",
+        "Потом он говорит Кире:",
+        "— Хорошо, давай вместе.",
+        "Он сказал это ей, а не мне!",
+        "И вот барабаны, потом голос Киры, потом голос Жоры. Как раньше!",
+        "Через два часа после концерта я иду домой, а Кира всё ещё сидит у Жоры. Они говорят, и я им не нужен."
+      ],
+      "english": [
+        "“What are you waiting for?” Kira says to me.",
+        "“Not without Zhora,” I say.",
+        "It's very quiet on the stage.",
+        "“Idiot!” Zhora says to me. “People want ‘Snow’!”",
+        "Then he says to Kira:",
+        "“All right, let's do it together.”",
+        "He said that to her, and not to me!",
+        "And now the drums, then Kira's voice, then Zhora's voice. Like before!",
+        "Two hours after the concert I go home, and Kira is still sitting in Zhora's room. They're talking, and they don't need me."
+      ]
+    }
+  ]
+}

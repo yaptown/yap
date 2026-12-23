@@ -1,0 +1,460 @@
+{
+  "language": "fra",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "Dans la cabine",
+  "title_english": "In the Cable Car",
+  "genre": "two-hander",
+  "names": [
+    "Sylvie",
+    "Pascal"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "cabine"
+      ],
+      "english": "cable car"
+    },
+    {
+      "forms": [
+        "moteur"
+      ],
+      "english": "motor"
+    },
+    {
+      "forms": [
+        "virer",
+        "vire"
+      ],
+      "english": "to fire"
+    },
+    {
+      "forms": [
+        "signer",
+        "signe"
+      ],
+      "english": "to sign"
+    },
+    {
+      "forms": [
+        "reçoit",
+        "reçois"
+      ],
+      "english": "gets (a letter)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "La dernière cabine de la journée rentre en ville. Dedans, il n'y a que Pascal et moi, et la montagne est déjà derrière nous.",
+        "Pascal travaille dans cette cabine depuis dix ans, et il connaît très bien le moteur. Moi, je travaille au bureau. Le chef a trouvé un homme plus jeune et moins cher. Le nouveau est là depuis lundi, en bas, et maintenant, le chef veut virer Pascal. C'est à moi de lui dire.",
+        "Je suis venue pour ça, mais j'ai honte, et je n'ai encore rien dit.",
+        "Puis la cabine s'arrête, juste au-dessus de la forêt.",
+        "— N'aie pas peur, Sylvie, dit Pascal. C'est le moteur. Il est vieux, comme moi. Quand il a trop chaud, il s'arrête."
+      ],
+      "english": [
+        "The last cable car of the day is going back to the city. Inside, there's only Pascal and me, and the mountain is already behind us.",
+        "Pascal has worked in this cable car for ten years, and he knows the motor very well. I work at the office. The boss has found a younger, cheaper man. The new guy has been here since Monday, down below, and now the boss wants to fire Pascal. I'm the one who has to tell him.",
+        "That's what I came for, but I'm ashamed, and I haven't said anything yet.",
+        "Then the cable car stops, right above the forest.",
+        "“Don't be afraid, Sylvie,” says Pascal. “It's the motor. It's old, like me. When it gets too hot, it stops.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him now that he's being fired.",
+          "answers": [
+            "Pascal, on va te virer.",
+            "Pascal, on te vire."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Ask if you're going to stay here for long.",
+          "answers": [
+            "On va rester ici longtemps ?",
+            "On va attendre longtemps ?"
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "— Non, dit-il, juste dix minutes.",
+        "Il prend la radio.",
+        "— C'est Pascal. Le moteur est trop chaud. Il ne faut pas y toucher pendant dix minutes.",
+        "— D'accord ! dit quelqu'un de très jeune.",
+        "— C'est le nouveau, me dit Pascal. Il est gentil, mais il ne connaît pas encore le moteur.",
+        "Puis il me dit :",
+        "— Je t'ai écrit trois fois cette année. Il faut changer ce moteur, Sylvie. Tu ne m'as jamais répondu.",
+        "C'est vrai. J'ai tout lu, mais pour le chef, un nouveau moteur était trop cher."
+      ],
+      "english": [
+        "“No,” he says, “just ten minutes.”",
+        "He takes the radio.",
+        "“It's Pascal. The motor's too hot. You mustn't touch it for ten minutes.”",
+        "“OK!” says somebody very young.",
+        "“That's the new guy,” Pascal tells me. “He's nice, but he doesn't know the motor yet.”",
+        "Then he says to me:",
+        "“I've written to you three times this year. This motor has to be changed, Sylvie. You never answered me.”",
+        "It's true. I read it all, but for the boss, a new motor was too expensive."
+      ],
+      "choices": [
+        {
+          "english": "Admit that you read everything.",
+          "answers": [
+            "J'ai tout lu.",
+            "C'est vrai, j'ai tout lu."
+          ],
+          "to": "read"
+        },
+        {
+          "english": "Say that you never saw anything.",
+          "answers": [
+            "Je n'ai rien vu.",
+            "Je n'ai jamais rien vu."
+          ],
+          "to": "deny"
+        }
+      ]
+    },
+    {
+      "id": "read",
+      "text": [
+        "— Et alors ?",
+        "— Le chef a dit que c'était trop cher.",
+        "— Et toi, qu'est-ce que tu as dit ?",
+        "— Rien.",
+        "— Au moins, tu dis la vérité, dit Pascal.",
+        "Il commence à faire froid. Il a du pain avec lui, et il m'en donne la moitié.",
+        "— Et le nouveau, demande-t-il, pourquoi il est là ? J'ai demandé un moteur, pas un homme."
+      ],
+      "english": [
+        "“And?”",
+        "“The boss said it was too expensive.”",
+        "“And what did you say?”",
+        "“Nothing.”",
+        "“At least you're telling the truth,” says Pascal.",
+        "It's starting to get cold. He has some bread with him, and he gives me half of it.",
+        "“And the new guy,” he asks, “why is he here? I asked for a motor, not a man.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: he's here because Pascal is being fired.",
+          "answers": [
+            "Il est là parce qu'on te vire.",
+            "Il est là parce qu'on va te virer."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Say that he's here to help him.",
+          "answers": [
+            "Il est là pour t'aider.",
+            "C'est pour t'aider."
+          ],
+          "to": "lied"
+        }
+      ]
+    },
+    {
+      "id": "deny",
+      "text": [
+        "— C'est bizarre, dit Pascal. La dernière fois, je suis venu au bureau pour te donner la lettre. Tu m'as même dit merci.",
+        "Il comprend que je n'ai pas dit la vérité, et j'ai encore plus honte.",
+        "Il commence à faire froid. Il a du pain avec lui, et il m'en donne quand même la moitié.",
+        "— Et le nouveau, demande-t-il, pourquoi il est là ? J'ai demandé un moteur, pas un homme."
+      ],
+      "english": [
+        "“That's strange,” says Pascal. “The last time, I came to the office to give you the letter. You even said thank you.”",
+        "He realises that I haven't told the truth, and I'm even more ashamed.",
+        "It's starting to get cold. He has some bread with him, and he gives me half of it anyway.",
+        "“And the new guy,” he asks, “why is he here? I asked for a motor, not a man.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: he's here because Pascal is being fired.",
+          "answers": [
+            "Il est là parce qu'on te vire.",
+            "Il est là parce qu'on va te virer."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Say that he's here to help him.",
+          "answers": [
+            "Il est là pour t'aider.",
+            "C'est pour t'aider."
+          ],
+          "to": "lied"
+        }
+      ]
+    },
+    {
+      "id": "lied",
+      "text": [
+        "Pascal a l'air très content. Moi, j'ai besoin de lui pour le moteur, et j'ai peur de lui dire la vérité.",
+        "— C'est une bonne nouvelle, dit-il. J'ai mal partout, tu sais. Je vais tout lui apprendre : le moteur, le vent, le froid. Et dans deux ans, je peux arrêter de travailler.",
+        "Dix minutes après, il prend la radio, et il dit au nouveau ce qu'il faut faire. La cabine bouge enfin.",
+        "— On arrive dans cinq minutes, me dit-il.",
+        "Si je ne dis rien, il va tout apprendre lundi, par une lettre du chef."
+      ],
+      "english": [
+        "Pascal looks very happy. As for me, I need him for the motor, and I'm afraid to tell him the truth.",
+        "“That's good news,” he says. “I ache all over, you know. I'm going to teach him everything: the motor, the wind, the cold. And in two years, I can stop working.”",
+        "Ten minutes later, he takes the radio and tells the new guy what to do. At last, the cable car moves.",
+        "“We'll be there in five minutes,” he tells me.",
+        "If I say nothing, he'll find it all out on Monday, from a letter from the boss."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you didn't tell the truth, and that he's being fired.",
+          "answers": [
+            "Je n'ai pas dit la vérité. On va te virer.",
+            "Je n'ai pas dit la vérité. On te vire."
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Say nothing.",
+          "answers": [
+            "Je ne dis rien.",
+            "Je ne lui dis rien."
+          ],
+          "to": "end_letter"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "— Alors, c'est pour ça que tu es venue ? dit Pascal.",
+        "— Le chef veut quelqu'un de plus jeune et de moins cher. Le nouveau va faire ton travail.",
+        "— Dix ans ! dit-il. En dix ans, personne n'a jamais été blessé ici ! Et je vous demande un nouveau moteur depuis trois ans !",
+        "Il commence à faire nuit. Quelques minutes après, le nouveau l'appelle à la radio.",
+        "— Pascal ? Le moteur n'est plus chaud. Qu'est-ce que je dois faire, maintenant ?",
+        "Pascal me donne la radio.",
+        "— C'est à toi de répondre, Sylvie. Moi, je ne travaille plus ici.",
+        "Mais je ne comprends rien à ce moteur."
+      ],
+      "english": [
+        "“So that's why you came?” says Pascal.",
+        "“The boss wants somebody younger and cheaper. The new guy is going to do your job.”",
+        "“Ten years!” he says. “In ten years, nobody has ever been hurt here! And I've been asking you all for a new motor for three years!”",
+        "It's starting to get dark. A few minutes later, the new guy calls him on the radio.",
+        "“Pascal? The motor isn't hot anymore. What do I have to do now?”",
+        "Pascal gives me the radio.",
+        "“You're the one who has to answer, Sylvie. I don't work here anymore.”",
+        "But I don't understand anything about this motor."
+      ],
+      "choices": [
+        {
+          "english": "Ask him to help you all, please.",
+          "answers": [
+            "S'il te plaît, il faut nous aider.",
+            "Tu peux nous aider, s'il te plaît ?"
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Promise him that he can stay in his job.",
+          "answers": [
+            "Tu peux rester. C'est promis.",
+            "Tu vas rester. C'est promis."
+          ],
+          "to": "promise"
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "text": [
+        "Il attend un peu, puis il me prend la radio.",
+        "— Je ne fais pas ça pour le chef, dit-il. J'ai froid, et toi aussi.",
+        "Il parle doucement au nouveau, et il lui dit ce qu'il faut faire. La cabine bouge enfin.",
+        "— On arrive dans cinq minutes, me dit-il. Je dois signer quelque chose, non ?",
+        "C'est vrai. Le papier est prêt."
+      ],
+      "english": [
+        "He waits a little, then he takes the radio from me.",
+        "“I'm not doing this for the boss,” he says. “I'm cold, and so are you.”",
+        "He speaks gently to the new guy, and he tells him what to do. At last, the cable car moves.",
+        "“We'll be there in five minutes,” he tells me. “I have to sign something, don't I?”",
+        "It's true. The paper is ready."
+      ],
+      "choices": [
+        {
+          "english": "Say no: you're going to talk to the boss for him.",
+          "answers": [
+            "Non, je vais parler au chef pour toi."
+          ],
+          "to": "end_fight"
+        },
+        {
+          "english": "Say yes, he has to sign.",
+          "answers": [
+            "Oui, tu dois signer.",
+            "Oui, il faut signer."
+          ],
+          "to": "end_sign"
+        }
+      ]
+    },
+    {
+      "id": "promise",
+      "text": [
+        "Pascal me croit. Il prend la radio, et il dit au nouveau ce qu'il faut faire. La cabine bouge enfin.",
+        "Puis il me demande :",
+        "— Mais tu as le droit de me garder ? C'est toi qui as décidé ça ?",
+        "Je n'ai pas le droit. C'est le chef qui a décidé, et il veut le virer."
+      ],
+      "english": [
+        "Pascal believes me. He takes the radio and tells the new guy what to do. At last, the cable car moves.",
+        "Then he asks me:",
+        "“But are you allowed to keep me? Is it you who decided that?”",
+        "I'm not allowed to. It's the boss who decided, and he wants to fire him."
+      ],
+      "choices": [
+        {
+          "english": "Say no, but that you're going to talk to the boss for him.",
+          "answers": [
+            "Non, mais je vais parler au chef pour toi.",
+            "Non. Mais je vais parler au chef pour toi."
+          ],
+          "to": "end_fight"
+        },
+        {
+          "english": "Say yes, it was you.",
+          "answers": [
+            "Oui, c'est moi."
+          ],
+          "to": "end_false"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "— Pourquoi tu ne me l'as pas dit tout de suite ? demande-t-il.",
+        "— J'avais besoin de toi pour le moteur, dis-je. Et j'avais honte.",
+        "— Alors, le nouveau n'est pas là pour m'aider.",
+        "— Non. Il est plus jeune et moins cher.",
+        "Il ne me regarde plus.",
+        "— Et maintenant ? demande-t-il. Qu'est-ce qui va se passer ?"
+      ],
+      "english": [
+        "“Why didn't you tell me right away?” he asks.",
+        "“I needed you for the motor,” I say. “And I was ashamed.”",
+        "“So the new guy isn't here to help me.”",
+        "“No. He's younger and cheaper.”",
+        "He isn't looking at me anymore.",
+        "“And now?” he asks. “What's going to happen?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to talk to the boss for him.",
+          "answers": [
+            "Je vais parler au chef pour toi.",
+            "Pour toi, je vais parler au chef."
+          ],
+          "to": "end_fight"
+        },
+        {
+          "english": "Say that he has to sign something.",
+          "answers": [
+            "Tu dois signer quelque chose.",
+            "Tu dois signer."
+          ],
+          "to": "end_sign"
+        }
+      ]
+    },
+    {
+      "id": "end_fight",
+      "text": [
+        "— On va voir, dit Pascal.",
+        "Quand on arrive, j'appelle le chef devant Pascal.",
+        "— J'étais dans la cabine, et le moteur s'est arrêté, dis-je. Le nouveau ne savait pas quoi faire. Il faut garder Pascal, et changer le moteur.",
+        "— C'est trop cher, dit le chef.",
+        "— Alors, demain, je raconte tout à la télé.",
+        "Le lundi, le chef appelle Pascal : il garde son travail, et il va avoir un nouveau moteur. Moi, je reçois une lettre du chef. C'est moi qu'on vire.",
+        "Le soir, Pascal m'appelle.",
+        "— Merci, Sylvie, dit-il. Demain, je vais marcher dans la montagne. Viens avec moi.",
+        "— Je n'ai plus de travail, Pascal.",
+        "— Alors, tu as le temps."
+      ],
+      "english": [
+        "“We'll see,” says Pascal.",
+        "When we arrive, I call the boss in front of Pascal.",
+        "“I was in the cable car, and the motor stopped,” I say. “The new guy didn't know what to do. We have to keep Pascal, and change the motor.”",
+        "“It's too expensive,” says the boss.",
+        "“Then tomorrow, I'm telling everything on TV.”",
+        "On Monday, the boss calls Pascal: he's keeping his job, and he's going to have a new motor. I get a letter from the boss. I'm the one who's being fired.",
+        "In the evening, Pascal calls me.",
+        "“Thank you, Sylvie,” he says. “Tomorrow, I'm going walking in the mountains. Come with me.”",
+        "“I don't have a job anymore, Pascal.”",
+        "“Then you have time.”"
+      ]
+    },
+    {
+      "id": "end_false",
+      "text": [
+        "— Alors, merci, Sylvie, dit-il. Tu m'as fait peur !",
+        "Quand on arrive, il appelle sa femme pour lui dire que tout va bien.",
+        "Le lundi, il reçoit une lettre du chef. On ne veut plus de lui. Il part, et il ne me dit même pas au revoir.",
+        "Un mois plus tard, la cabine s'arrête encore, avec dix personnes dedans. Le nouveau m'appelle.",
+        "— Qu'est-ce que je dois faire ?",
+        "Il n'y a qu'un homme qui connaît ce moteur. Je l'appelle dix fois, mais il ne veut pas me répondre."
+      ],
+      "english": [
+        "“Then thank you, Sylvie,” he says. “You scared me!”",
+        "When we arrive, he calls his wife to tell her that everything's fine.",
+        "On Monday, he gets a letter from the boss. They don't want him anymore. He leaves, and he doesn't even say goodbye to me.",
+        "A month later, the cable car stops again, with ten people inside. The new guy calls me.",
+        "“What do I have to do?”",
+        "There's only one man who knows this motor. I call him ten times, but he won't answer me."
+      ]
+    },
+    {
+      "id": "end_sign",
+      "text": [
+        "Je lui donne le papier du chef, et il signe. Moi, je pense qu'il va partir tout de suite. Mais quand on arrive, il va d'abord voir le nouveau.",
+        "— Tu n'as rien fait de mal, lui dit-il. Viens, je vais te montrer le moteur.",
+        "Il reste avec lui pendant deux heures. Puis il me donne les clés, et il rentre chez lui à pied.",
+        "Trois mois plus tard, je pars en week-end à la montagne, très loin d'ici. Devant une autre cabine, il y a Pascal. Il travaille ici, maintenant.",
+        "— Bonjour, Sylvie, dit-il. Tu peux monter, n'aie pas peur. Ici, quand je demande un nouveau moteur, on m'écoute."
+      ],
+      "english": [
+        "I give him the boss's paper, and he signs. I think that he's going to leave right away. But when we arrive, first he goes to see the new guy.",
+        "“You haven't done anything wrong,” he tells him. “Come on, I'm going to show you the motor.”",
+        "He stays with him for two hours. Then he gives me the keys, and he walks home.",
+        "Three months later, I go away for the weekend in the mountains, very far from here. In front of another cable car, there's Pascal. He works here now.",
+        "“Hello, Sylvie,” he says. “You can get in, don't be afraid. Here, when I ask for a new motor, they listen to me.”"
+      ]
+    },
+    {
+      "id": "end_letter",
+      "text": [
+        "Quand on arrive, Pascal me dit au revoir, et il va montrer le moteur au nouveau.",
+        "Le lundi, il entre dans mon bureau, la lettre du chef à la main.",
+        "— Dans la cabine, tu avais déjà vu cette lettre ? demande-t-il.",
+        "— Oui.",
+        "— Et tu m'as dit que le nouveau était là pour m'aider. Moi, je t'ai donné du pain.",
+        "Il pose les clés de la cabine sur la table.",
+        "— Le nouveau va bientôt t'écrire, dit-il. Le moteur est trop vieux. Cette fois, il faut lui répondre."
+      ],
+      "english": [
+        "When we arrive, Pascal says goodbye to me, and he goes to show the new guy the motor.",
+        "On Monday, he comes into my office with the boss's letter in his hand.",
+        "“In the cable car, had you already seen this letter?” he asks.",
+        "“Yes.”",
+        "“And you told me that the new guy was here to help me. I gave you bread.”",
+        "He puts the keys to the cable car down on the table.",
+        "“The new guy is going to write to you soon,” he says. “The motor's too old. This time, you have to answer him.”"
+      ]
+    }
+  ]
+}

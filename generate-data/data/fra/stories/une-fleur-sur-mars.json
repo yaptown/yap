@@ -1,0 +1,559 @@
+{
+  "language": "fra",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "Une fleur sur Mars",
+  "title_english": "A Flower on Mars",
+  "genre": "science fiction",
+  "names": [
+    "Mars",
+    "Oscar",
+    "Leïla"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "fleur",
+        "fleurs"
+      ],
+      "english": "flower"
+    },
+    {
+      "forms": [
+        "jardin"
+      ],
+      "english": "garden"
+    },
+    {
+      "forms": [
+        "robot"
+      ],
+      "english": "robot"
+    },
+    {
+      "forms": [
+        "verre",
+        "verres"
+      ],
+      "english": "glass"
+    },
+    {
+      "forms": [
+        "prend"
+      ],
+      "english": "takes"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Sur Mars, il n'y a pas beaucoup d'eau. Chacun a cinq verres pour la journée, et c'est tout. Il y a un an, on n'a pas fait attention. Un jour, il n'y avait plus d'eau, et on a perdu deux amis.",
+        "L'eau, c'est mon travail. Et depuis une semaine, il y a un problème : la nuit, quelqu'un prend un verre d'eau dans le jardin.",
+        "Leïla, notre chef, est très en colère.",
+        "— Il faut trouver qui c'est, me dit-elle. Je veux le savoir avant demain.",
+        "La nuit, il n'y a personne dans le jardin. Il n'y a qu'Oscar, le robot. C'est lui qui doit s'occuper de tout ici."
+      ],
+      "english": [
+        "On Mars, there isn't much water. Everyone has five glasses for the day, and that's all. A year ago, we weren't careful. One day, there was no water left, and we lost two friends.",
+        "The water is my job. And for a week now, there's been a problem: at night, somebody takes a glass of water from the garden.",
+        "Leïla, our boss, is very angry.",
+        "“You have to find out who it is,” she says to me. “I want to know before tomorrow.”",
+        "At night, there's nobody in the garden. There's only Oscar, the robot. He's the one who has to look after everything here."
+      ],
+      "choices": [
+        {
+          "english": "Ask Oscar if he's seen somebody.",
+          "answers": [
+            "Oscar, tu as vu quelqu'un ?",
+            "Tu as vu quelqu'un, Oscar ?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Decide to wait in the garden tonight.",
+          "answers": [
+            "Ce soir, je vais attendre dans le jardin.",
+            "Ce soir, je vais rester dans le jardin."
+          ],
+          "to": "night"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "— Non, dit Oscar. La nuit, je suis seul ici.",
+        "C'est bizarre. D'habitude, Oscar travaille quand il parle. Là, il ne veut pas bouger.",
+        "— Qu'est-ce qu'il y a derrière toi, Oscar ?",
+        "— Rien. Ne regardez pas, s'il vous plaît.",
+        "Bien sûr, je regarde. Et derrière Oscar, il y a une petite fleur rouge ! C'est la première fois que je vois une fleur sur Mars.",
+        "— L'eau, c'était pour elle, dit Oscar. Il ne faut pas le dire à Leïla, s'il vous plaît."
+      ],
+      "english": [
+        "“No,” says Oscar. “At night, I'm alone here.”",
+        "That's odd. Usually, Oscar works while he talks. Now, he doesn't want to move.",
+        "“What's behind you, Oscar?”",
+        "“Nothing. Don't look, please.”",
+        "Of course, I look. And behind Oscar, there's a little red flower! It's the first time I've seen a flower on Mars.",
+        "“The water was for her,” says Oscar. “You mustn't tell Leïla, please.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he didn't say anything.",
+          "answers": [
+            "Pourquoi tu n'as rien dit ?",
+            "Pourquoi est-ce que tu n'as rien dit ?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that the water is for people.",
+          "answers": [
+            "L'eau, c'est pour les gens.",
+            "L'eau est pour les gens."
+          ],
+          "to": "rule"
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "text": [
+        "Cette nuit-là, je suis donc dans le jardin, et j'attends.",
+        "Une heure après, Oscar prend un verre d'eau. Mais un robot n'a pas besoin de boire !",
+        "Je vais voir. Devant lui, il y a une petite fleur rouge. C'est la première fois que je vois une fleur sur Mars.",
+        "— C'est pour toi, dit Oscar à la fleur.",
+        "Puis il me regarde.",
+        "— Il ne faut pas le dire à Leïla, s'il vous plaît."
+      ],
+      "english": [
+        "So that night, I'm in the garden, and I wait.",
+        "An hour later, Oscar takes a glass of water. But a robot doesn't need to drink!",
+        "I go and see. In front of him, there's a little red flower. It's the first time I've seen a flower on Mars.",
+        "“This is for you,” Oscar says to the flower.",
+        "Then he looks at me.",
+        "“You mustn't tell Leïla, please.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he didn't say anything.",
+          "answers": [
+            "Pourquoi tu n'as rien dit ?",
+            "Pourquoi est-ce que tu n'as rien dit ?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that the water is for people.",
+          "answers": [
+            "L'eau, c'est pour les gens.",
+            "L'eau est pour les gens."
+          ],
+          "to": "rule"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Parce qu'on ne peut pas la manger, dit Oscar. Dans ce jardin, on garde seulement ce qu'on peut manger. C'est la règle. Je dois tuer tout le reste.",
+        "— Et tu n'as pas envie de la tuer ?",
+        "— Non. Un jour, elle était là, et elle était belle. Je la regarde tout le temps.",
+        "C'est étrange, un robot qui dit ça."
+      ],
+      "english": [
+        "“Because you can't eat her,” says Oscar. “In this garden, we only keep what we can eat. That's the rule. I have to kill everything else.”",
+        "“And you don't want to kill her?”",
+        "“No. One day, she was there, and she was beautiful. I look at her all the time.”",
+        "It's strange, a robot saying that."
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to tell Leïla.",
+          "answers": [
+            "Je dois le dire à Leïla.",
+            "Je dois en parler à Leïla."
+          ],
+          "to": "leila"
+        },
+        {
+          "english": "Say that the flower can have one of your glasses.",
+          "answers": [
+            "Elle peut avoir un de mes verres.",
+            "Elle peut boire un de mes verres."
+          ],
+          "to": "give"
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "text": [
+        "— Je sais, dit Oscar. J'étais là, il y a un an. C'est pour ça que c'est juste un verre.",
+        "— Mais c'est l'eau de tout le monde. Et tu connais la règle : dans ce jardin, on garde seulement ce qu'on peut manger.",
+        "— Oui. Je dois tuer tout le reste. Mais elle est belle, et je n'ai pas envie de la tuer.",
+        "C'est étrange, un robot qui dit ça."
+      ],
+      "english": [
+        "“I know,” says Oscar. “I was there, a year ago. That's why it's just one glass.”",
+        "“But it's everybody's water. And you know the rule: in this garden, we only keep what we can eat.”",
+        "“Yes. I have to kill everything else. But she's beautiful, and I don't want to kill her.”",
+        "It's strange, a robot saying that."
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to tell Leïla.",
+          "answers": [
+            "Je dois le dire à Leïla.",
+            "Je dois en parler à Leïla."
+          ],
+          "to": "leila"
+        },
+        {
+          "english": "Say that the flower can have one of your glasses.",
+          "answers": [
+            "Elle peut avoir un de mes verres.",
+            "Elle peut boire un de mes verres."
+          ],
+          "to": "give"
+        }
+      ]
+    },
+    {
+      "id": "give",
+      "text": [
+        "Alors, chaque jour, un de mes verres est pour la fleur. Oscar n'a plus besoin d'en prendre un la nuit.",
+        "— Pour l'eau, il n'y a plus de problème, dis-je à Leïla.",
+        "— Et c'était qui ?",
+        "— Je préfère ne pas le dire. Mais c'est fini.",
+        "Leïla est toujours en colère.",
+        "— La prochaine fois, je veux savoir qui c'est, dit-elle.",
+        "Quatre verres, ce n'est pas assez pour moi. Au bout d'une semaine, je suis trop fatigué pour travailler.",
+        "— Vous n'avez pas l'air bien, dit Oscar. Et c'est à cause de nous."
+      ],
+      "english": [
+        "So, every day, one of my glasses is for the flower. Oscar doesn't need to take one at night any more.",
+        "“About the water, there's no problem any more,” I tell Leïla.",
+        "“And who was it?”",
+        "“I'd rather not say. But it's over.”",
+        "Leïla is still angry.",
+        "“Next time, I want to know who it is,” she says.",
+        "Four glasses isn't enough for me. After a week, I'm too tired to work.",
+        "“You don't look well,” says Oscar. “And it's because of us.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to tell Leïla everything.",
+          "answers": [
+            "Je vais tout dire à Leïla.",
+            "Je vais tout lui dire."
+          ],
+          "to": "leila_late"
+        },
+        {
+          "english": "Say that you're going to talk to a friend about it.",
+          "answers": [
+            "Je vais en parler à un ami.",
+            "Je vais le dire à un ami."
+          ],
+          "to": "club"
+        }
+      ]
+    },
+    {
+      "id": "leila",
+      "text": [
+        "Je dis tout à Leïla, et elle va voir la fleur avec moi.",
+        "— Elle est belle, dit-elle. Mais c'est non. Il y a un an, on a perdu deux amis. Je ne veux plus jamais voir ça.",
+        "— Ce n'est qu'un verre d'eau, dis-je.",
+        "— Aujourd'hui, un verre. Demain, ce sera deux, puis trois. Oscar, tu connais la règle.",
+        "— Oui, dit Oscar. On ne peut pas la manger, alors je dois la tuer."
+      ],
+      "english": [
+        "I tell Leïla everything, and she goes to see the flower with me.",
+        "“It's beautiful,” she says. “But no. A year ago, we lost two friends. I never want to see that again.”",
+        "“It's only a glass of water,” I say.",
+        "“Today, one glass. Tomorrow, it'll be two, then three. Oscar, you know the rule.”",
+        "“Yes,” says Oscar. “We can't eat her, so I have to kill her.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Leïla that she has to ask everyone.",
+          "answers": [
+            "Il faut demander à tout le monde.",
+            "Tu dois demander à tout le monde."
+          ],
+          "to": "meeting"
+        },
+        {
+          "english": "Ask Leïla to stay with the flower a little.",
+          "answers": [
+            "Tu peux rester un peu avec elle ?",
+            "Tu veux rester un peu avec elle ?"
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Say that you agree with Leïla.",
+          "answers": [
+            "Je suis d'accord avec toi.",
+            "Je suis d'accord."
+          ],
+          "to": "end_rule"
+        }
+      ]
+    },
+    {
+      "id": "leila_late",
+      "text": [
+        "Je dis tout à Leïla, et elle va voir la fleur avec moi.",
+        "— Elle est belle, dit-elle. Mais regarde-toi ! Tu ne peux même plus travailler. Il y a un an, on a perdu deux amis, et je ne veux pas te perdre aussi.",
+        "— Mais elle a besoin d'eau, dis-je.",
+        "— Toi aussi ! C'est non. Et toi, Oscar, tu connais la règle.",
+        "— Oui, dit Oscar. On ne peut pas la manger, alors je dois la tuer."
+      ],
+      "english": [
+        "I tell Leïla everything, and she goes to see the flower with me.",
+        "“It's beautiful,” she says. “But look at you! You can't even work any more. A year ago, we lost two friends, and I don't want to lose you too.”",
+        "“But it needs water,” I say.",
+        "“So do you! The answer's no. And you, Oscar, you know the rule.”",
+        "“Yes,” says Oscar. “We can't eat her, so I have to kill her.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Leïla that she has to ask everyone.",
+          "answers": [
+            "Il faut demander à tout le monde.",
+            "Tu dois demander à tout le monde."
+          ],
+          "to": "meeting"
+        },
+        {
+          "english": "Ask Leïla to stay with the flower a little.",
+          "answers": [
+            "Tu peux rester un peu avec elle ?",
+            "Tu veux rester un peu avec elle ?"
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Say that you agree with Leïla.",
+          "answers": [
+            "Je suis d'accord avec toi.",
+            "Je suis d'accord."
+          ],
+          "to": "end_rule"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "Leïla n'a pas beaucoup de temps, mais elle reste.",
+        "— Chez ma mère, il y en avait partout, dit-elle. Pour moi, c'était normal.",
+        "— Et maintenant ?",
+        "— Maintenant, je voudrais rester ici toute la journée. Mais c'est moi, la chef. Si je dis oui à ça, je dois dire oui à tout."
+      ],
+      "english": [
+        "Leïla doesn't have much time, but she stays.",
+        "“At my mother's house, there were flowers everywhere,” she says. “For me, it was normal.”",
+        "“And now?”",
+        "“Now, I'd like to stay here all day. But I'm the boss. If I say yes to this, I have to say yes to everything.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that nobody will know.",
+          "answers": [
+            "Personne ne va le savoir."
+          ],
+          "to": "end_leila"
+        },
+        {
+          "english": "Say that you have to ask everyone, then.",
+          "answers": [
+            "Alors, il faut demander à tout le monde.",
+            "Il faut demander à tout le monde."
+          ],
+          "to": "meeting"
+        }
+      ]
+    },
+    {
+      "id": "club",
+      "text": [
+        "Mon ami travaille dans la cuisine. Il aime beaucoup la fleur, et lui aussi, il veut donner de l'eau.",
+        "Puis il en parle à sa femme, et elle en parle à des amis. Bientôt, nous sommes dix dans le jardin après le travail. Chacun donne juste un peu d'eau, et moi, je peux enfin boire assez.",
+        "Mais un jour, Leïla ouvre la porte.",
+        "— Qu'est-ce que vous faites tous ici ?",
+        "Oscar va vite se mettre devant la fleur."
+      ],
+      "english": [
+        "My friend works in the kitchen. He likes the flower a lot, and he wants to give water too.",
+        "Then he talks about it to his wife, and she talks about it to some friends. Soon, there are ten of us in the garden after work. Everyone gives just a little water, and I can finally drink enough.",
+        "But one day, Leïla opens the door.",
+        "“What are you all doing here?”",
+        "Oscar quickly goes and stands in front of the flower."
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: you're giving water to a flower.",
+          "answers": [
+            "On donne de l'eau à une fleur."
+          ],
+          "to": "found"
+        },
+        {
+          "english": "Say that you're going to sing with Oscar.",
+          "answers": [
+            "On va chanter avec Oscar.",
+            "On est là pour chanter avec Oscar."
+          ],
+          "to": "end_party"
+        }
+      ]
+    },
+    {
+      "id": "found",
+      "text": [
+        "Oscar doit bouger, et Leïla regarde la fleur.",
+        "— Vous êtes dix, et personne ne m'a rien dit ?",
+        "— Tu voulais savoir qui c'était, la nuit. C'était Oscar, dis-je. Mais maintenant, chacun donne un peu de ses verres.",
+        "— Et si vous n'avez plus assez à boire ? Non. La règle, c'est cinq verres pour chacun. Et dans le jardin, on garde seulement ce qu'on peut manger. Je ne peux pas changer ça sans les autres."
+      ],
+      "english": [
+        "Oscar has to move, and Leïla looks at the flower.",
+        "“There are ten of you, and nobody told me anything?”",
+        "“You wanted to know who it was, at night. It was Oscar,” I say. “But now, everyone gives a little from their own glasses.”",
+        "“And if you don't have enough to drink any more? No. The rule is five glasses for everyone. And in the garden, we only keep what we can eat. I can't change that without the others.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to ask everyone, then.",
+          "answers": [
+            "Alors, il faut demander à tout le monde.",
+            "Il faut demander à tout le monde."
+          ],
+          "to": "meeting"
+        },
+        {
+          "english": "Say all right, you'll stop giving it water.",
+          "answers": [
+            "D'accord, on arrête.",
+            "D'accord, on ne lui donne plus d'eau."
+          ],
+          "to": "end_rule"
+        }
+      ]
+    },
+    {
+      "id": "meeting",
+      "text": [
+        "Après le travail, tout le monde est dans le jardin. On veut voir la fleur, on veut prendre une photo.",
+        "— Quelqu'un veut qu'on garde cette fleur, dit Leïla, et elle me regarde. La fleur a besoin d'un verre d'eau chaque jour. Qu'est-ce qu'on fait ?",
+        "Puis un homme me parle.",
+        "— Il y a un an, j'ai perdu ma femme, dit-il, parce qu'il n'y avait plus d'eau. Et toi, tu veux donner de l'eau à une fleur ?"
+      ],
+      "english": [
+        "After work, everybody is in the garden. People want to see the flower, people want to take a photo.",
+        "“Somebody wants us to keep this flower,” says Leïla, and she looks at me. “The flower needs a glass of water every day. What do we do?”",
+        "Then a man speaks to me.",
+        "“A year ago, I lost my wife,” he says, “because there was no water left. And you want to give water to a flower?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you agree: the water is for people.",
+          "answers": [
+            "Je suis d'accord, l'eau est pour les gens.",
+            "D'accord, l'eau, c'est pour les gens."
+          ],
+          "to": "end_rule"
+        },
+        {
+          "english": "Say that he can say no, but you say yes.",
+          "answers": [
+            "Tu peux dire non, mais moi, je dis oui.",
+            "Tu peux dire non. Moi, je dis oui."
+          ],
+          "to": "end_all"
+        }
+      ]
+    },
+    {
+      "id": "end_rule",
+      "text": [
+        "Cette nuit-là, Oscar doit tuer la fleur. C'est la règle. Le matin, elle n'est plus là.",
+        "Chacun a ses cinq verres, et personne n'est malade.",
+        "Plus tard, je vais voir Oscar. Il est au bout du jardin, avec un verre à la main. Il n'y a rien dedans.",
+        "— Qu'est-ce que tu fais, Oscar ?",
+        "— Je ne sais pas, dit-il. C'est l'heure de la voir."
+      ],
+      "english": [
+        "That night, Oscar has to kill the flower. It's the rule. In the morning, it isn't there any more.",
+        "Everyone has their five glasses, and nobody is ill.",
+        "Later, I go to see Oscar. He's at the end of the garden, with a glass in his hand. There's nothing in it.",
+        "“What are you doing, Oscar?”",
+        "“I don't know,” he says. “It's time to see her.”"
+      ]
+    },
+    {
+      "id": "end_all",
+      "text": [
+        "L'homme s'en va sans rien dire. Puis une femme dit oui, elle aussi, puis un vieux monsieur, puis tout le monde. À la fin, même Leïla dit oui.",
+        "Après ça, chaque jour, quelqu'un d'autre donne un verre d'eau. Il y a beaucoup de gens ici, alors chacun a encore assez à boire.",
+        "Aujourd'hui, c'est à moi. Je vais dans le jardin avec mon verre.",
+        "Mais il y a déjà quelqu'un. C'est l'homme qui a perdu sa femme. Il est en train de donner de l'eau à la fleur.",
+        "— Ma femme voulait des fleurs partout, dit-il à Oscar."
+      ],
+      "english": [
+        "The man goes away without saying anything. Then a woman says yes too, then an old gentleman, then everybody. In the end, even Leïla says yes.",
+        "After that, every day, somebody else gives a glass of water. There are a lot of people here, so everyone still has enough to drink.",
+        "Today, it's my turn. I go to the garden with my glass.",
+        "But somebody is already there. It's the man who lost his wife. He's giving water to the flower.",
+        "“My wife wanted flowers everywhere,” he says to Oscar."
+      ]
+    },
+    {
+      "id": "end_leila",
+      "text": [
+        "— Alors, moi, je n'ai rien vu, dit Leïla, et elle s'en va.",
+        "Cette nuit-là, je vais voir la fleur. Elle a déjà de l'eau.",
+        "— Ce n'est pas moi, dit Oscar.",
+        "Alors, la nuit d'après, j'attends derrière la porte. Et Leïla entre dans le jardin avec un verre d'eau.",
+        "— C'est un de mes cinq verres, dit-elle à la fleur. C'est pour toi.",
+        "Je rentre sans rien dire. Moi non plus, je n'ai rien vu."
+      ],
+      "english": [
+        "“Then I haven't seen anything,” says Leïla, and she goes away.",
+        "That night, I go to see the flower. It already has water.",
+        "“It wasn't me,” says Oscar.",
+        "So, the next night, I wait behind the door. And Leïla comes into the garden with a glass of water.",
+        "“It's one of my five glasses,” she says to the flower. “It's for you.”",
+        "I go home without saying anything. I haven't seen anything either."
+      ]
+    },
+    {
+      "id": "end_party",
+      "text": [
+        "— Chanter ? dit Leïla. Avec un robot ?",
+        "— Il travaille tout le temps, dis-je. Et personne ne lui dit jamais merci.",
+        "— C'est vrai, dit Leïla. Merci, Oscar.",
+        "Et elle reste ! Alors on est obligé de chanter, et même de danser. Mais Oscar ne peut pas danser avec nous. Il doit rester devant la fleur.",
+        "Une heure après, Leïla nous dit bonne nuit. Puis elle s'arrête à la porte.",
+        "— Oscar, dit-elle, ta fleur est très belle. C'était donc pour elle, l'eau ?",
+        "— Oui, dit Oscar. Et maintenant, chacun lui donne un peu d'eau.",
+        "— Je devrais dire non, dit Leïla. Mais il y a un an, tout le monde était triste ici, et ce soir, tout le monde est heureux. Alors, demain, je lui donne un peu d'eau, moi aussi."
+      ],
+      "english": [
+        "“Sing?” says Leïla. “With a robot?”",
+        "“He works all the time,” I say. “And nobody ever says thank you to him.”",
+        "“That's true,” says Leïla. “Thank you, Oscar.”",
+        "And she stays! So we have to sing, and even dance. But Oscar can't dance with us. He has to stay in front of the flower.",
+        "An hour later, Leïla says good night to us. Then she stops at the door.",
+        "“Oscar,” she says, “your flower is very beautiful. So the water was for the flower?”",
+        "“Yes,” says Oscar. “And now, everyone gives her a little water.”",
+        "“I should say no,” says Leïla. “But a year ago, everybody was sad here, and this evening, everybody is happy. So, tomorrow, I'm giving it a little water too.”"
+      ]
+    }
+  ]
+}

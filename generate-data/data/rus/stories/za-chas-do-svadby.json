@@ -1,0 +1,510 @@
+{
+  "language": "rus",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "Только он и я",
+  "title_english": "Just Him and Me",
+  "genre": "comedy of manners",
+  "names": [
+    "Даша",
+    "Даши",
+    "Даше",
+    "Дашу",
+    "Дашей",
+    "Никита",
+    "Никиты",
+    "Никите",
+    "Никиту",
+    "Никитой"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "свадьба",
+        "свадьбы"
+      ],
+      "english": "wedding"
+    },
+    {
+      "forms": [
+        "жить",
+        "живёт"
+      ],
+      "english": "to live"
+    },
+    {
+      "forms": [
+        "мама",
+        "мамы",
+        "маме",
+        "мамой"
+      ],
+      "english": "mum"
+    },
+    {
+      "forms": [
+        "знала"
+      ],
+      "english": "knew (said of a woman)"
+    },
+    {
+      "forms": [
+        "по телефону"
+      ],
+      "english": "on the phone"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Сегодня у Даши свадьба, уже совсем скоро. Даша мне как сестра.",
+        "— Я так люблю Никиту! — говорит она. — И у нас будет свой дом: только он и я! Ни моя мама, ни его мама не будет жить с нами. Моя мама всегда говорит, что мне делать. Хватит!",
+        "— А где он сейчас? — говорю я.",
+        "— Не знаю. Можешь его найти?",
+        "Вот и Никита, он на улице. Он говорит по телефону с мамой:",
+        "— Мама, я жду тебя! Хорошо, что все вещи у тебя с собой. Завтра ты уже будешь жить с нами! Даша? Нет, она пока не знает. Ей лучше узнать об этом после свадьбы."
+      ],
+      "english": [
+        "Today is Dasha's wedding, very soon now. Dasha is like a sister to me.",
+        "“I love Nikita so much!” she says. “And we'll have our own home: just him and me! Neither my mum nor his mum is going to live with us. My mum always tells me what to do. Enough!”",
+        "“And where is he now?” I say.",
+        "“I don't know. Can you find him?”",
+        "And there's Nikita, he's outside. He's talking to his mum on the phone:",
+        "“Mum, I'm waiting for you! It's good that you have all your things with you. Tomorrow you'll already be living with us! Dasha? No, she doesn't know yet. It's better for her to find out about it after the wedding.”"
+      ],
+      "choices": [
+        {
+          "english": "Talk to Nikita.",
+          "answers": [
+            "Мне надо поговорить с Никитой.",
+            "Я хочу поговорить с Никитой."
+          ],
+          "to": "nikita"
+        },
+        {
+          "english": "Go back to Dasha and talk to her.",
+          "answers": [
+            "Мне надо поговорить с Дашей.",
+            "Я хочу поговорить с Дашей."
+          ],
+          "to": "dasha"
+        }
+      ]
+    },
+    {
+      "id": "nikita",
+      "text": [
+        "— Никита, твоя мама будет жить с вами? — говорю я.",
+        "— Да, — говорит он. — Она живёт совсем одна, и это плохо. Я не могу её так оставить.",
+        "— А почему Даша ничего об этом не знает?",
+        "— Боюсь. Она может сказать, что свадьбы не будет. А я её люблю!"
+      ],
+      "english": [
+        "“Nikita, your mum is going to live with you two?” I say.",
+        "“Yes,” he says. “She lives all alone, and that's bad. I can't leave her like that.”",
+        "“And why doesn't Dasha know anything about it?”",
+        "“I'm afraid. She might say that there won't be a wedding. And I love her!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to tell Dasha the truth.",
+          "answers": [
+            "Ты должен сказать Даше правду.",
+            "Скажи Даше правду.",
+            "Тебе надо сказать Даше правду."
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Ask him what his mum wants.",
+          "answers": [
+            "А чего хочет твоя мама?",
+            "Чего хочет твоя мама?",
+            "Что хочет твоя мама?"
+          ],
+          "to": "mom"
+        },
+        {
+          "english": "Tell him that you're not going to say anything to Dasha.",
+          "answers": [
+            "Я ничего не буду говорить Даше.",
+            "Я не буду ничего говорить Даше.",
+            "Хорошо, я ничего не буду говорить Даше."
+          ],
+          "to": "silent"
+        }
+      ]
+    },
+    {
+      "id": "mom",
+      "text": [
+        "— Мама? Она хочет жить с нами, — говорит Никита. — А вот и она, можешь спросить.",
+        "С ней собака и все её вещи.",
+        "— Вы правда хотите жить с Дашей и Никитой? — говорю я ей.",
+        "— Нет, конечно! — говорит она тихо. — У меня есть свой дом и друзья. Но Никита так хочет мне помочь! Он хороший сын, и я сказала «да»."
+      ],
+      "english": [
+        "“Mum? She wants to live with us,” says Nikita. “And here she comes, you can ask.”",
+        "With her are her dog and all her things.",
+        "“Do you really want to live with Dasha and Nikita?” I say to her.",
+        "“Of course not!” she says quietly. “I have my own home and friends. But Nikita wants to help me so much! He's a good son, and I said yes.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she has to tell Nikita the truth.",
+          "answers": [
+            "Вы должны сказать Никите правду.",
+            "Вам надо сказать Никите правду.",
+            "Вам нужно сказать Никите правду."
+          ],
+          "to": "end_mom"
+        },
+        {
+          "english": "Tell her that you're not going to say anything to Nikita and Dasha.",
+          "answers": [
+            "Я ничего не буду им говорить.",
+            "Хорошо, я ничего не буду им говорить.",
+            "Я ничего не буду говорить Никите и Даше."
+          ],
+          "to": "silent"
+        }
+      ]
+    },
+    {
+      "id": "dasha",
+      "text": [
+        "— Ну что, где Никита? — говорит Даша.",
+        "— На улице. Он говорит с мамой.",
+        "— Что-то не так? — говорит она. — Я тебя хорошо знаю. Что случилось?"
+      ],
+      "english": [
+        "“Well, where's Nikita?” says Dasha.",
+        "“Outside. He's talking to his mum.”",
+        "“Is something wrong?” she says. “I know you well. What's happened?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Nikita's mum is going to live with them.",
+          "answers": [
+            "Мама Никиты будет жить с вами.",
+            "Его мама будет жить с вами."
+          ],
+          "to": "dasha_knows"
+        },
+        {
+          "english": "Tell her that everything's all right.",
+          "answers": [
+            "Всё в порядке.",
+            "Всё хорошо.",
+            "Ничего, всё хорошо."
+          ],
+          "to": "silent"
+        },
+        {
+          "english": "Tell her that she has to talk to Nikita.",
+          "answers": [
+            "Тебе надо поговорить с Никитой.",
+            "Тебе нужно поговорить с Никитой."
+          ],
+          "to": "tell_dasha"
+        }
+      ]
+    },
+    {
+      "id": "dasha_knows",
+      "text": [
+        "— С нами? — говорит Даша. — Кто это сказал?",
+        "— Никита. Он сказал это маме, а я была рядом. Тебе он хотел сказать об этом после свадьбы.",
+        "— После свадьбы? Тогда свадьбы не будет!"
+      ],
+      "english": [
+        "“With us?” says Dasha. “Who said that?”",
+        "“Nikita. He said it to his mum, and I was nearby. He wanted to tell you about it after the wedding.”",
+        "“After the wedding? Then there won't be a wedding!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that first she has to talk to Nikita.",
+          "answers": [
+            "Сначала тебе надо поговорить с Никитой.",
+            "Сначала тебе нужно поговорить с Никитой.",
+            "Сначала надо поговорить с Никитой."
+          ],
+          "to": "tell_dasha"
+        },
+        {
+          "english": "Tell her to come to your place with you.",
+          "answers": [
+            "Пошли ко мне.",
+            "Пошли ко мне домой.",
+            "Тогда пошли ко мне."
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "Теперь мы все вместе: Даша, Никита и я.",
+        "— Даша, я боюсь тебе это говорить, — говорит Никита. — Моя мама совсем одна, и завтра она будет жить с нами. Она уже здесь, и все её вещи тоже.",
+        "— Значит, ты всё решил сам? — говорит Даша. — Хорошо! Тогда и моя мама будет жить с нами!",
+        "— Твоя мама? — говорит Никита. Мама Даши всегда говорит ему, что он всё делает не так.",
+        "А мне Даша говорит тихо:",
+        "— Я этого не хочу! Я просто хочу, чтобы он понял. Ты можешь мне помочь?"
+      ],
+      "english": [
+        "Now we are all together: Dasha, Nikita and I.",
+        "“Dasha, I'm afraid to tell you this,” says Nikita. “My mum is all alone, and tomorrow she's going to live with us. She's already here, and so are all her things.”",
+        "“So you decided everything by yourself?” says Dasha. “All right! Then my mum is going to live with us too!”",
+        "“Your mum?” says Nikita. Dasha's mum always tells him that he does everything wrong.",
+        "And to me Dasha says quietly:",
+        "“I don't want that! I just want him to understand. Can you help me?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that two mums is a good thing.",
+          "answers": [
+            "Две мамы — это очень хорошо!",
+            "Две мамы — это хорошо!",
+            "Две мамы — это отлично!"
+          ],
+          "to": "two"
+        },
+        {
+          "english": "Say that Nikita's mum can live nearby.",
+          "answers": [
+            "Мама Никиты может жить рядом.",
+            "Твоя мама может жить рядом.",
+            "Его мама может жить рядом."
+          ],
+          "to": "end_near"
+        }
+      ]
+    },
+    {
+      "id": "tell_dasha",
+      "text": [
+        "Теперь мы все вместе: Даша, Никита и я.",
+        "— Никита, — говорит Даша, — ты ничего не хочешь мне сказать?",
+        "— Хочу, но боюсь, — говорит он. — Моя мама совсем одна, и завтра она будет жить с нами. Она уже здесь, и все её вещи тоже.",
+        "— Значит, ты всё решил сам? — говорит Даша. — Хорошо! Тогда и моя мама будет жить с нами!",
+        "— Твоя мама? — говорит Никита. Мама Даши всегда говорит ему, что он всё делает не так.",
+        "А мне Даша говорит тихо:",
+        "— Я этого не хочу! Я просто хочу, чтобы он понял. Ты можешь мне помочь?"
+      ],
+      "english": [
+        "Now we are all together: Dasha, Nikita and I.",
+        "“Nikita,” says Dasha, “isn't there something you want to tell me?”",
+        "“There is, but I'm afraid,” he says. “My mum is all alone, and tomorrow she's going to live with us. She's already here, and so are all her things.”",
+        "“So you decided everything by yourself?” says Dasha. “All right! Then my mum is going to live with us too!”",
+        "“Your mum?” says Nikita. Dasha's mum always tells him that he does everything wrong.",
+        "And to me Dasha says quietly:",
+        "“I don't want that! I just want him to understand. Can you help me?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that two mums is a good thing.",
+          "answers": [
+            "Две мамы — это очень хорошо!",
+            "Две мамы — это хорошо!",
+            "Две мамы — это отлично!"
+          ],
+          "to": "two"
+        },
+        {
+          "english": "Say that Nikita's mum can live nearby.",
+          "answers": [
+            "Мама Никиты может жить рядом.",
+            "Твоя мама может жить рядом.",
+            "Его мама может жить рядом."
+          ],
+          "to": "end_near"
+        }
+      ]
+    },
+    {
+      "id": "silent",
+      "text": [
+        "Даше я ничего не сказала. И вот свадьба. А после свадьбы Никита говорит:",
+        "— Даша, завтра моя мама уже будет жить с нами.",
+        "— С нами? — говорит Даша. — Почему я ничего об этом не знала?",
+        "— Прости. Она живёт одна, и это плохо, — говорит он. — Она уже здесь, и все её вещи тоже.",
+        "Потом Никита пошёл за кофе, и Даша говорит мне:",
+        "— А ты? Ты об этом знала?"
+      ],
+      "english": [
+        "I didn't say anything to Dasha. And here's the wedding. And after the wedding Nikita says:",
+        "“Dasha, tomorrow my mum will already be living with us.”",
+        "“With us?” says Dasha. “Why didn't I know anything about this?”",
+        "“I'm sorry. She lives alone, and that's bad,” he says. “She's already here, and so are all her things.”",
+        "Then Nikita goes off to get coffee, and Dasha says to me:",
+        "“And you? Did you know about this?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: you knew.",
+          "answers": [
+            "Да, я знала.",
+            "Да, я об этом знала.",
+            "Я знала. Прости."
+          ],
+          "to": "end_known"
+        },
+        {
+          "english": "Tell her that you didn't know.",
+          "answers": [
+            "Нет, я не знала.",
+            "Я не знала.",
+            "Я ничего не знала."
+          ],
+          "to": "end_lie"
+        }
+      ]
+    },
+    {
+      "id": "end_mom",
+      "text": [
+        "— Хорошо, — говорит она. — Никита! Даша! Идите сюда! Я не хочу с вами жить!",
+        "— С нами? — говорит Даша. — Никита, что это значит?",
+        "Теперь Никита должен всё ей рассказать.",
+        "— Почему я ничего об этом не знала? — говорит она ему. А потом говорит его маме: — Спасибо вам!",
+        "И вот свадьба. Даша и мама Никиты всё время вместе.",
+        "— Похоже, они теперь друзья, — говорю я.",
+        "— Да, — говорит Никита. — И теперь они всегда вместе против меня!"
+      ],
+      "english": [
+        "“All right,” she says. “Nikita! Dasha! Come here! I don't want to live with you!”",
+        "“With us?” says Dasha. “Nikita, what does this mean?”",
+        "Now Nikita has to tell her everything.",
+        "“Why didn't I know anything about this?” she says to him. And then she says to his mum: “Thank you!”",
+        "And here's the wedding. Dasha and Nikita's mum are together all the time.",
+        "“It looks like they're friends now,” I say.",
+        "“Yes,” says Nikita. “And now they're always together against me!”"
+      ]
+    },
+    {
+      "id": "two",
+      "text": [
+        "— Отлично! — говорит Даша. — Значит, завтра у нас в доме две мамы: твоя и моя!",
+        "— Нет! — говорит Никита. — Я всё понял. Только ты и я!",
+        "Потом он говорит мне:",
+        "— А что мне теперь делать с мамой? Все её вещи уже здесь!"
+      ],
+      "english": [
+        "“Great!” says Dasha. “So tomorrow there will be two mums in our home: yours and mine!”",
+        "“No!” says Nikita. “I get it now. Just you and me!”",
+        "Then he says to me:",
+        "“But what am I supposed to do with Mum now? All her things are already here!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to tell his mum the truth.",
+          "answers": [
+            "Ты должен сказать маме правду.",
+            "Скажи маме правду.",
+            "Тебе надо сказать маме правду."
+          ],
+          "to": "end_two"
+        },
+        {
+          "english": "Tell him that she can live nearby.",
+          "answers": [
+            "Она может жить рядом.",
+            "Мама может жить рядом.",
+            "Твоя мама может жить рядом."
+          ],
+          "to": "end_near"
+        }
+      ]
+    },
+    {
+      "id": "end_two",
+      "text": [
+        "Никита говорит маме:",
+        "— Мама, прости. Ты не можешь жить с нами.",
+        "— Отлично! — говорит она. — Я сказала «да», только чтобы тебе было хорошо. У меня есть свой дом, друзья и собака!",
+        "И вот свадьба. Даша говорит мне:",
+        "— Теперь у нас действительно будет свой дом. Спасибо тебе!"
+      ],
+      "english": [
+        "Nikita says to his mum:",
+        "“Mum, I'm sorry. You can't live with us.”",
+        "“Great!” she says. “I only said yes to make you happy. I have my own home, friends and a dog!”",
+        "And here's the wedding. Dasha says to me:",
+        "“Now we really will have our own home. Thank you!”"
+      ]
+    },
+    {
+      "id": "end_near",
+      "text": [
+        "— Рядом? — говорит Даша. — Рядом можно. Только теперь, Никита, ты всегда должен говорить мне правду!",
+        "— Хорошо, — говорит Никита. — Прости меня.",
+        "После свадьбы всё хорошо. Теперь мама Никиты живёт рядом. У неё свой дом, а у Даши и Никиты свой.",
+        "— Можно к вам? — говорит она каждый день.",
+        "— Сегодня можно, — говорит Даша. — А завтра нет!"
+      ],
+      "english": [
+        "“Nearby?” says Dasha. “Nearby is OK. Only from now on, Nikita, you always have to tell me the truth.”",
+        "“All right,” says Nikita. “I'm sorry.”",
+        "After the wedding everything's fine. Now Nikita's mum lives nearby. She has her own home, and Dasha and Nikita have theirs.",
+        "“Can I come in?” she says every day.",
+        "“Today you can,” says Dasha. “But tomorrow, no!”"
+      ]
+    },
+    {
+      "id": "end_leave",
+      "text": [
+        "Мы с Дашей у меня дома. Свадьбы сегодня не будет.",
+        "Потом ко мне пришёл Никита.",
+        "— Даша, прости! — говорит он. — Я не могу жить без тебя. А мама сказала мне, что она не хочет с нами жить. У неё есть свой дом!",
+        "— Это хорошо, — говорит Даша. — Но я тебе больше не верю.",
+        "— А как же свадьба?",
+        "— Не сейчас. Может быть, потом."
+      ],
+      "english": [
+        "Dasha and I are at my place. There won't be a wedding today.",
+        "Then Nikita came to my place.",
+        "“Dasha, I'm sorry!” he says. “I can't live without you. And Mum has told me that she doesn't want to live with us. She has her own home!”",
+        "“That's good,” says Dasha. “But I don't trust you any more.”",
+        "“And what about the wedding?”",
+        "“Not now. Maybe later.”"
+      ]
+    },
+    {
+      "id": "end_known",
+      "text": [
+        "— Ты мне как сестра! — говорит Даша. — И ты ничего мне не сказала! А я не хочу жить с его мамой!",
+        "Мама Никиты была рядом.",
+        "— Я тоже этого не хочу! — говорит она. — У меня есть свой дом! Это Никита так решил.",
+        "Никита весь день говорил Даше «прости», и теперь у них всё хорошо. А его мама живёт у себя.",
+        "Но со мной Даша пока не говорит. Я ведь ей как сестра, и надо было сразу сказать ей правду."
+      ],
+      "english": [
+        "“You're like a sister to me!” says Dasha. “And you didn't tell me anything! And I don't want to live with his mum!”",
+        "Nikita's mum was nearby.",
+        "“I don't want that either!” she says. “I have my own home! It was Nikita who decided that.”",
+        "Nikita said sorry to Dasha all day, and now everything is fine with them. And his mum lives at her own place.",
+        "But Dasha isn't talking to me for now. I'm like a sister to her, after all, and I should have told her the truth right away."
+      ]
+    },
+    {
+      "id": "end_lie",
+      "text": [
+        "— Хорошо, что у меня есть ты, — говорит она. — Ты всегда говоришь мне правду. А его маме я не могу сказать «нет»: она уже здесь.",
+        "Теперь мама Никиты живёт с ними. А Даша каждый день у меня.",
+        "— Дома его мама, — говорит она. — Можно мне остаться у тебя?",
+        "— Конечно, — говорю я.",
+        "Она до сих пор не знает, что я всё знала."
+      ],
+      "english": [
+        "“It's good that I have you,” she says. “You always tell me the truth. But I can't say no to his mum: she's already here.”",
+        "Now Nikita's mum lives with them. And Dasha is at my place every day.",
+        "“His mum's at home,” she says. “Can I stay at your place?”",
+        "“Of course,” I say.",
+        "She still doesn't know that I knew everything."
+      ]
+    }
+  ]
+}

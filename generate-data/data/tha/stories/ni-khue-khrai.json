@@ -1,0 +1,431 @@
+{
+  "language": "tha",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "นี่คือใคร",
+  "title_english": "Who Is This?",
+  "genre": "everyday",
+  "names": [
+    "เอิร์น"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "รูป"
+      ],
+      "english": "picture"
+    },
+    {
+      "forms": [
+        "วาด",
+        "วาดรูป",
+        "วาดเป็น",
+        "วาดรูปไม่เป็น"
+      ],
+      "english": "to draw (วาดรูป: to draw a picture; วาดเป็น: can draw, to know how to draw; วาดรูปไม่เป็น: can't draw)"
+    },
+    {
+      "forms": [
+        "หัว"
+      ],
+      "english": "head"
+    },
+    {
+      "forms": [
+        "ใหญ่"
+      ],
+      "english": "big"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "บ้านเรามีแม่ ฉัน แล้วก็เอิร์น เอิร์นยังเป็นเด็กอยู่",
+        "วันนี้เอิร์นวาดรูป แล้วเอามาให้ฉันดู “พี่! ดูสิ!”",
+        "ในรูปมีบ้าน แล้วก็มีคนอยู่คนหนึ่ง คนนี้หัวใหญ่มาก ใหญ่แบบนี้ อยู่ในบ้านไม่ได้แน่ๆ"
+      ],
+      "english": [
+        "In our family there's Mum, me and Earn. Earn is still little.",
+        "Today Earn has drawn a picture, and she brings it to show me. “Look!”",
+        "In the picture there's a house and a person. This person has a very big head. With a head this big, there's no way to live in the house."
+      ],
+      "choices": [
+        {
+          "english": "Ask her who this is.",
+          "answers": [
+            "นี่คือใคร",
+            "นี่ใคร",
+            "คนนี้คือใคร"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Ask her if this is Mum.",
+          "answers": [
+            "นี่แม่ใช่ไหม",
+            "นี่คือแม่ใช่ไหม",
+            "นี่แม่เหรอ"
+          ],
+          "to": "ismum"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "“พี่ไง! ชอบไหม”",
+        "ฉันดูรูป ไม่เหมือนฉันเลย"
+      ],
+      "english": [
+        "“It's you! Do you like it?”",
+        "I look at the picture. It doesn't look like me at all."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like it a lot.",
+          "answers": [
+            "ชอบมาก",
+            "พี่ชอบมาก",
+            "พี่ชอบมากเลย"
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell her it doesn't look like you.",
+          "answers": [
+            "ไม่เหมือนพี่เลย",
+            "ไม่เหมือนพี่",
+            "มันไม่เหมือนพี่เลย"
+          ],
+          "to": "notlike"
+        },
+        {
+          "english": "Ask her why the head is so big.",
+          "answers": [
+            "ทำไมหัวใหญ่แบบนี้",
+            "ทำไมหัวพี่ใหญ่แบบนี้ล่ะ",
+            "ทำไมหัวใหญ่ล่ะ"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "ismum",
+      "text": [
+        "“ไม่ใช่! แม่หัวไม่ใหญ่ นี่พี่ไง! ชอบไหม”",
+        "ฉันดูรูป ไม่เหมือนฉันเลย"
+      ],
+      "english": [
+        "“No! Mum's head isn't big. This is you! Do you like it?”",
+        "I look at the picture. It doesn't look like me at all."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like it a lot.",
+          "answers": [
+            "ชอบมาก",
+            "พี่ชอบมาก",
+            "พี่ชอบมากเลย"
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell her it doesn't look like you.",
+          "answers": [
+            "ไม่เหมือนพี่เลย",
+            "ไม่เหมือนพี่",
+            "มันไม่เหมือนพี่เลย"
+          ],
+          "to": "notlike"
+        },
+        {
+          "english": "Ask her why the head is so big.",
+          "answers": [
+            "ทำไมหัวใหญ่แบบนี้",
+            "ทำไมหัวพี่ใหญ่แบบนี้ล่ะ",
+            "ทำไมหัวใหญ่ล่ะ"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“ก็พี่รู้ทุกอย่าง หัวก็เลยใหญ่ไง”",
+        "เอิร์นคิดว่าฉันรู้ทุกอย่าง!"
+      ],
+      "english": [
+        "“Because you know everything. That's why your head is big.”",
+        "Earn thinks I know everything!"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like the picture.",
+          "answers": [
+            "พี่ชอบรูปนี้",
+            "ชอบรูปนี้",
+            "พี่ชอบรูปนี้นะ"
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell her that you don't know everything.",
+          "answers": [
+            "พี่ไม่ได้รู้ทุกอย่าง",
+            "พี่ไม่ได้รู้ทุกอย่างหรอก",
+            "พี่ไม่รู้ทุกอย่างหรอก"
+          ],
+          "to": "notknow"
+        }
+      ]
+    },
+    {
+      "id": "notknow",
+      "text": [
+        "“เหรอ แล้วพี่ไม่รู้อะไร”",
+        "“พี่วาดรูปไม่เป็น”",
+        "“เอิร์นวาดเป็น! มาวาดกับเอิร์นสิ พี่จะวาดใคร”"
+      ],
+      "english": [
+        "“Really? What don't you know?”",
+        "“I can't draw.”",
+        "“I can! Come and draw with me. Who are you going to draw?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll draw her.",
+          "answers": [
+            "พี่จะวาดเอิร์น",
+            "พี่วาดเอิร์นนะ",
+            "วาดเอิร์น"
+          ],
+          "to": "earn"
+        },
+        {
+          "english": "Tell her that you'll draw yourself.",
+          "answers": [
+            "พี่จะวาดตัวเอง",
+            "พี่วาดตัวเองนะ",
+            "วาดตัวเอง"
+          ],
+          "to": "self"
+        }
+      ]
+    },
+    {
+      "id": "notlike",
+      "text": [
+        "“ไม่เหมือนเพราะหัวใหญ่เหรอ งั้นเดี๋ยวเอิร์นวาดให้อีกรูป”",
+        "แล้วเอิร์นก็เอาอีกรูปมาให้ดู คนนี้ไม่มีหัวเลย!",
+        "“แบบนี้เหมือนพี่ไหม”"
+      ],
+      "english": [
+        "“It doesn't look like you because the head is big? Then I'll draw you another one.”",
+        "Then Earn brings me another picture. This person has no head at all!",
+        "“Does this one look like you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you want the picture with the big head.",
+          "answers": [
+            "พี่อยากได้รูปหัวใหญ่",
+            "เอารูปหัวใหญ่",
+            "พี่เอารูปที่หัวใหญ่"
+          ],
+          "to": "bighead"
+        },
+        {
+          "english": "Tell her you want to draw too.",
+          "answers": [
+            "พี่อยากวาดด้วย",
+            "พี่ก็อยากวาด",
+            "ขอพี่วาดด้วยสิ"
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "bighead",
+      "text": [
+        "“เห็นไหม รูปนี้เหมือนพี่!”",
+        "“ทำไมพี่ต้องหัวใหญ่ล่ะ”",
+        "“ก็พี่รู้ทุกอย่างไง”",
+        "ฉันดูรูปหัวใหญ่ ตอนนี้ฉันชอบมันมากเลย"
+      ],
+      "english": [
+        "“You see? This one looks like you!”",
+        "“Why do I have to have a big head?”",
+        "“Because you know everything.”",
+        "I look at the picture with the big head. Now I like it a lot."
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "“ได้สิ! พี่จะวาดใคร”"
+      ],
+      "english": [
+        "“Sure! Who are you going to draw?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll draw her.",
+          "answers": [
+            "พี่จะวาดเอิร์น",
+            "พี่วาดเอิร์นนะ",
+            "วาดเอิร์น"
+          ],
+          "to": "earn"
+        },
+        {
+          "english": "Tell her that you'll draw yourself.",
+          "answers": [
+            "พี่จะวาดตัวเอง",
+            "พี่วาดตัวเองนะ",
+            "วาดตัวเอง"
+          ],
+          "to": "self"
+        }
+      ]
+    },
+    {
+      "id": "earn",
+      "text": [
+        "ฉันวาดเอิร์น แล้วเอารูปให้เอิร์นดู",
+        "“นี่เอิร์นเหรอ ไม่เหมือนเอิร์นเลย!”",
+        "“ไม่ชอบเหรอ”",
+        "“ชอบสิ! พี่วาดเอิร์นอีกนะ”"
+      ],
+      "english": [
+        "I draw Earn, and I show her the picture.",
+        "“Is this me? It doesn't look like me at all!”",
+        "“Don't you like it?”",
+        "“I do! Draw me again!”"
+      ]
+    },
+    {
+      "id": "self",
+      "text": [
+        "ฉันวาดตัวเอง ในรูปนี้ หัวฉันไม่ใหญ่",
+        "“ไม่ใช่แบบนี้! พี่รู้ทุกอย่าง หัวต้องใหญ่สิ แต่พี่วาดรูปไม่เป็น!”",
+        "เอิร์นช่วยวาดหัวให้ฉัน ตอนนี้หัวฉันใหญ่มากๆ",
+        "“นี่สิพี่!” เอิร์นบอก"
+      ],
+      "english": [
+        "I draw myself. In this picture, my head isn't big.",
+        "“Not like this! You know everything, so your head has to be big. But you can't draw!”",
+        "Earn helps by drawing my head for me. Now my head is very, very big.",
+        "“Now that's you!” Earn says."
+      ]
+    },
+    {
+      "id": "like",
+      "text": [
+        "“งั้นเอิร์นให้พี่นะ เอาไปไว้ที่ทำงานสิ ทุกคนจะได้เห็น”"
+      ],
+      "english": [
+        "“Then it's for you. Put it up at work, so everyone can see it.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, you'll take it to work.",
+          "answers": [
+            "ได้ พี่จะเอาไปที่ทำงาน",
+            "ก็ได้ พี่จะเอาไปไว้ที่ทำงาน",
+            "ได้ เดี๋ยวพี่เอาไปที่ทำงาน"
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Tell her that you'll keep it at home.",
+          "answers": [
+            "พี่จะเอาไว้ที่บ้าน",
+            "พี่เอาไว้ที่บ้านนะ",
+            "เอาไว้ที่บ้านนะ"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "text": [
+        "ที่ทำงาน ทุกคนเห็นรูปแล้วถามว่า “นี่คือใคร”",
+        "“ฉันไง”",
+        "ทุกคนดูหัวฉัน แล้วก็ดูรูป “ก็เหมือนนะ! ฉันก็อยากได้รูปแบบนี้”",
+        "ฉันกลับบ้านไปบอกเอิร์น “ได้! แต่พี่หัวใหญ่เพราะพี่รู้ทุกอย่าง แล้วทุกคนรู้ทุกอย่างไหม”"
+      ],
+      "english": [
+        "At work, everyone sees the picture and asks, “Who is this?”",
+        "“It's me.”",
+        "Everyone looks at my head, and then at the picture. “It does look like you! I want a picture like this too.”",
+        "I go home and tell Earn. “OK! But your head is big because you know everything. Does everyone there know everything?”"
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "แม่กลับมาบ้าน เห็นรูปแล้วถามว่า “นี่คือใคร ทำไมหัวใหญ่แบบนี้”",
+        "เอิร์นบอกแม่ว่านี่คือฉัน แล้วก็บอกว่าหัวฉันใหญ่เพราะฉันรู้ทุกอย่าง"
+      ],
+      "english": [
+        "Mum comes home, sees the picture and asks, “Who is this? Why is the head so big?”",
+        "Earn tells Mum that this is me, and that my head is big because I know everything."
+      ],
+      "choices": [
+        {
+          "english": "Ask Earn to draw Mum too.",
+          "answers": [
+            "วาดแม่ด้วยสิ",
+            "เอิร์นวาดแม่ด้วยสิ",
+            "วาดแม่ด้วยนะ"
+          ],
+          "to": "drawmum"
+        },
+        {
+          "english": "Ask Mum if it looks like you.",
+          "answers": [
+            "แม่ เหมือนไหม",
+            "เหมือนไหมแม่",
+            "แม่ว่าเหมือนไหม"
+          ],
+          "to": "alike"
+        }
+      ]
+    },
+    {
+      "id": "drawmum",
+      "text": [
+        "เอิร์นวาดแม่ ในรูปนี้ หัวแม่ไม่ใหญ่เลย",
+        "“แม่ไม่รู้ทุกอย่างเหรอ” แม่ถาม",
+        "“ไม่รู้หรอก แม่ถามเอิร์นทุกอย่างเลย ‘ไปไหน’ ‘ทำอะไรอยู่’ ‘กินอะไรมา’”",
+        "“แม่ถามแบบนั้นเหรอ”",
+        "“เห็นไหม แม่ถามอีกแล้ว!”"
+      ],
+      "english": [
+        "Earn draws Mum. In this picture, Mum's head isn't big at all.",
+        "“Don't I know everything?” Mum asks.",
+        "“No. You ask me about everything. ‘Where are you going?’ ‘What are you doing?’ ‘What did you eat?’”",
+        "“Do I ask that?”",
+        "“See? You're asking again!”"
+      ]
+    },
+    {
+      "id": "alike",
+      "text": [
+        "แม่ดูหัวฉัน แล้วก็ดูรูป “เหมือนมากเลย!”",
+        "ตอนนี้รูปอยู่ในบ้าน คนที่มาบ้านเราก็ถามว่า “นี่คือใคร”",
+        "เอิร์นก็บอกว่าเป็นฉัน แล้วทุกคนก็ดูหัวฉัน"
+      ],
+      "english": [
+        "Mum looks at my head, and then at the picture. “It looks just like you!”",
+        "Now the picture is in the house. People who come to our house ask, “Who is this?”",
+        "Earn tells them it's me, and then everyone looks at my head."
+      ]
+    }
+  ]
+}

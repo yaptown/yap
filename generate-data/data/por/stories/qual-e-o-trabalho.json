@@ -1,0 +1,693 @@
+{
+  "language": "por",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "Qual é o trabalho?",
+  "title_english": "What's the Job?",
+  "genre": "satire",
+  "names": [
+    "Simone",
+    "Arruda"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "medo"
+      ],
+      "english": "fear (ter medo: to be afraid)"
+    },
+    {
+      "forms": [
+        "chefe"
+      ],
+      "english": "boss"
+    },
+    {
+      "forms": [
+        "pombo"
+      ],
+      "english": "pigeon"
+    },
+    {
+      "forms": [
+        "importante"
+      ],
+      "english": "important"
+    },
+    {
+      "forms": [
+        "liga"
+      ],
+      "english": "calls (on the phone)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Eu preciso de um trabalho. Hoje eu estou aqui para falar com a Simone.",
+        "— Muito bem! — diz Simone. — O trabalho é seu. E é muito dinheiro!",
+        "— Que bom! E qual é o trabalho?",
+        "— Isso eu não posso te dizer."
+      ],
+      "english": [
+        "I need a job. Today I'm here to talk to Simone.",
+        "“Very good!” says Simone. “The job is yours. And it's a lot of money!”",
+        "“Great! And what's the job?”",
+        "“That I can't tell you.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why not.",
+          "answers": [
+            "Por que não?",
+            "Por que você não pode me dizer?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that you want the job.",
+          "answers": [
+            "Eu quero o trabalho.",
+            "Quero o trabalho."
+          ],
+          "to": "want"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Porque eu não sei — diz Simone. — Ninguém aqui sabe.",
+        "— Ninguém?",
+        "— Não. Ontem o chefe, o senhor Arruda, estava lá em cima e disse: “Eu preciso de alguém! Eu posso pagar muito!” E ele não disse mais nada.",
+        "— E ninguém foi lá falar com ele?",
+        "— Não! Todo mundo aqui tem medo dele."
+      ],
+      "english": [
+        "“Because I don't know,” says Simone. “Nobody here knows.”",
+        "“Nobody?”",
+        "“No. Yesterday the boss, Mr. Arruda, was upstairs and said, ‘I need somebody! I can pay a lot!’ And he didn't say anything else.”",
+        "“And nobody went there to talk to him?”",
+        "“No! Everybody here is afraid of him.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going to talk to the boss.",
+          "answers": [
+            "Eu vou falar com o chefe.",
+            "Vou falar com o chefe.",
+            "Eu quero falar com o chefe."
+          ],
+          "to": "boss"
+        },
+        {
+          "english": "Tell her that you want the job.",
+          "answers": [
+            "Eu quero o trabalho.",
+            "Quero o trabalho."
+          ],
+          "to": "meeting"
+        },
+        {
+          "english": "Tell her that you don't want the job.",
+          "answers": [
+            "Eu não quero o trabalho.",
+            "Não quero o trabalho."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "want",
+      "text": [
+        "— Que bom! — diz Simone. — Mas eu tenho que te dizer a verdade: eu não sei qual é o trabalho. Ninguém aqui sabe.",
+        "— Ninguém?",
+        "— Não. Ontem o chefe, o senhor Arruda, estava lá em cima e disse: “Eu preciso de alguém! Eu posso pagar muito!” E ele não disse mais nada.",
+        "— E ninguém foi lá falar com ele?",
+        "— Não! Todo mundo aqui tem medo dele."
+      ],
+      "english": [
+        "“Great!” says Simone. “But I have to tell you the truth: I don't know what the job is. Nobody here knows.”",
+        "“Nobody?”",
+        "“No. Yesterday the boss, Mr. Arruda, was upstairs and said, ‘I need somebody! I can pay a lot!’ And he didn't say anything else.”",
+        "“And nobody went there to talk to him?”",
+        "“No! Everybody here is afraid of him.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going to talk to the boss.",
+          "answers": [
+            "Eu vou falar com o chefe.",
+            "Vou falar com o chefe.",
+            "Eu quero falar com o chefe."
+          ],
+          "to": "boss"
+        },
+        {
+          "english": "Tell her that you don't need to know.",
+          "answers": [
+            "Eu não preciso saber.",
+            "Não preciso saber."
+          ],
+          "to": "meeting"
+        },
+        {
+          "english": "Tell her that you don't want the job anymore.",
+          "answers": [
+            "Eu não quero mais o trabalho.",
+            "Não quero mais o trabalho."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "meeting",
+      "text": [
+        "— Então vamos! — diz Simone. — Agora o chefe quer falar com todo mundo.",
+        "Ele está falando há muito tempo.",
+        "— Simone, eu não entendo nada do que ele diz.",
+        "— Eu também não — diz Simone. — Mas ninguém vai dizer isso a ele.",
+        "Então o chefe olha para mim.",
+        "— E você? O que você faz aqui?"
+      ],
+      "english": [
+        "“Then let's go!” says Simone. “The boss wants to talk to everybody now.”",
+        "He's been talking for a long time.",
+        "“Simone, I don't understand anything he says.”",
+        "“Neither do I,” says Simone. “But nobody is going to tell him that.”",
+        "Then the boss looks at me.",
+        "“And you? What do you do here?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "Eu não sei.",
+            "Não sei."
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Tell him that your job is very important.",
+          "answers": [
+            "O meu trabalho é muito importante.",
+            "Meu trabalho é muito importante."
+          ],
+          "to": "bluff"
+        }
+      ]
+    },
+    {
+      "id": "bluff",
+      "text": [
+        "— Muito importante? — diz o chefe. — Que bom! E o que é?",
+        "A Simone também quer saber."
+      ],
+      "english": [
+        "“Very important?” says the boss. “Great! And what is it?”",
+        "Simone wants to know too."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's helping people.",
+          "answers": [
+            "É ajudar as pessoas.",
+            "O meu trabalho é ajudar as pessoas.",
+            "Ajudar as pessoas."
+          ],
+          "to": "helper"
+        },
+        {
+          "english": "Tell him that it's hard to say.",
+          "answers": [
+            "É difícil dizer.",
+            "É difícil de dizer."
+          ],
+          "to": "end_big"
+        }
+      ]
+    },
+    {
+      "id": "helper",
+      "text": [
+        "— Então você pode me ajudar! — diz o chefe. — Vem comigo!",
+        "Agora estamos lá em cima, só o chefe e eu. E ali tem um pombo.",
+        "— Ele chegou ontem — diz o chefe. — Eu tenho medo de pombo! Eu disse: “Eu preciso de alguém!” Mas ninguém veio me ajudar.",
+        "Então esse é o trabalho: o pombo!"
+      ],
+      "english": [
+        "“Then you can help me!” says the boss. “Come with me!”",
+        "Now we're upstairs, just the boss and me. And there's a pigeon there.",
+        "“It arrived yesterday,” says the boss. “I'm afraid of pigeons! I said, ‘I need somebody!’ But nobody came to help me.”",
+        "So that's the job: the pigeon!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to help him with the pigeon.",
+          "answers": [
+            "Eu vou ajudar o senhor com o pombo.",
+            "Vou ajudar o senhor com o pombo.",
+            "Eu posso ajudar o senhor com o pombo."
+          ],
+          "to": "pigeon"
+        },
+        {
+          "english": "Tell him that everybody is afraid of him.",
+          "answers": [
+            "Todo mundo tem medo do senhor.",
+            "Todo mundo aqui tem medo do senhor."
+          ],
+          "to": "afraid"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "— Você não sabe? E quem sabe?",
+        "— Ninguém. Ontem o senhor disse: “Eu preciso de alguém!” Por isso eu estou aqui. Mas o senhor não disse mais nada.",
+        "— Ah! Foi por causa do pombo! — diz o chefe. — Tem um pombo lá em cima, onde eu trabalho. Eu tenho medo de pombo!",
+        "Então eu vou lá em cima com o chefe. É verdade: ali tem um pombo."
+      ],
+      "english": [
+        "“You don't know? And who does?”",
+        "“Nobody. Yesterday you said, ‘I need somebody!’ That's why I'm here. But you didn't say anything else.”",
+        "“Ah! It was because of the pigeon!” says the boss. “There's a pigeon upstairs, where I work. I'm afraid of pigeons!”",
+        "So I go upstairs with the boss. It's true: there's a pigeon there."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to help him with the pigeon.",
+          "answers": [
+            "Eu vou ajudar o senhor com o pombo.",
+            "Vou ajudar o senhor com o pombo.",
+            "Eu posso ajudar o senhor com o pombo."
+          ],
+          "to": "pigeon"
+        },
+        {
+          "english": "Tell him that everybody is afraid of him.",
+          "answers": [
+            "Todo mundo tem medo do senhor.",
+            "Todo mundo aqui tem medo do senhor."
+          ],
+          "to": "afraid"
+        }
+      ]
+    },
+    {
+      "id": "boss",
+      "text": [
+        "O chefe está lá em cima.",
+        "— Senhor Arruda, ontem o senhor disse: “Eu preciso de alguém!” Eu estou aqui para trabalhar. Mas qual é o trabalho?",
+        "— Finalmente! — diz ele. — É o pombo! Olha ali!",
+        "É verdade: tem um pombo ali.",
+        "— Ele chegou ontem — diz o chefe. — Eu tenho medo de pombo, e ninguém veio me ajudar!"
+      ],
+      "english": [
+        "The boss is upstairs.",
+        "“Mr. Arruda, yesterday you said, ‘I need somebody!’ I'm here to work. But what's the job?”",
+        "“Finally!” he says. “It's the pigeon! Look over there!”",
+        "It's true: there's a pigeon there.",
+        "“It arrived yesterday,” says the boss. “I'm afraid of pigeons, and nobody came to help me!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to help him with the pigeon.",
+          "answers": [
+            "Eu vou ajudar o senhor com o pombo.",
+            "Vou ajudar o senhor com o pombo.",
+            "Eu posso ajudar o senhor com o pombo."
+          ],
+          "to": "pigeon"
+        },
+        {
+          "english": "Tell him that everybody is afraid of him.",
+          "answers": [
+            "Todo mundo tem medo do senhor.",
+            "Todo mundo aqui tem medo do senhor."
+          ],
+          "to": "afraid"
+        }
+      ]
+    },
+    {
+      "id": "pigeon",
+      "text": [
+        "Eu tenho um pouco de comida comigo, e o pombo quer comer. Então ele vem comigo até lá fora.",
+        "— Muito bem! — diz o chefe. — Então é só isso. Não tem mais trabalho. Aqui está o seu dinheiro.",
+        "É muito dinheiro por um pombo!"
+      ],
+      "english": [
+        "I have a little food with me, and the pigeon wants to eat. So it comes outside with me.",
+        "“Very good!” says the boss. “Then that's all. There's no more work. Here's your money.”",
+        "It's a lot of money for one pigeon!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going home.",
+          "answers": [
+            "Eu vou para casa.",
+            "Então eu vou para casa.",
+            "Vou para casa."
+          ],
+          "to": "end_money"
+        },
+        {
+          "english": "Tell him that everybody is afraid of him.",
+          "answers": [
+            "Todo mundo tem medo do senhor.",
+            "Todo mundo aqui tem medo do senhor."
+          ],
+          "to": "afraid2"
+        }
+      ]
+    },
+    {
+      "id": "afraid",
+      "text": [
+        "— De mim? — diz o chefe. — Mas eu sou tão bom com todo mundo!",
+        "— Mas ninguém sabe disso, e ninguém quer falar com o senhor.",
+        "— Nossa! E eu aqui, com medo de um pombo! Você pode me ajudar com ele?",
+        "Com um pouco de comida, o pombo vem comigo até lá fora. Agora eu estou com o dinheiro, mas o chefe ainda quer falar comigo.",
+        "— Eu preciso de alguém para me dizer a verdade, sempre. Quer esse trabalho?"
+      ],
+      "english": [
+        "“Of me?” says the boss. “But I'm so good to everybody!”",
+        "“But nobody knows that, and nobody wants to talk to you.”",
+        "“Goodness! And here I am, afraid of a pigeon! Can you help me with it?”",
+        "With a little food, the pigeon comes outside with me. Now I have the money, but the boss still wants to talk to me.",
+        "“I need somebody to tell me the truth, always. Do you want that job?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want this job.",
+          "answers": [
+            "Eu quero esse trabalho.",
+            "Quero esse trabalho."
+          ],
+          "to": "end_truth"
+        },
+        {
+          "english": "Tell him that Simone can do that: she told you the truth.",
+          "answers": [
+            "A Simone pode fazer isso. Ela me disse a verdade.",
+            "A Simone me disse a verdade. Ela pode fazer isso.",
+            "A Simone pode fazer isso."
+          ],
+          "to": "end_simone"
+        }
+      ]
+    },
+    {
+      "id": "afraid2",
+      "text": [
+        "— De mim? — diz o chefe. — Mas eu sou tão bom com todo mundo!",
+        "— Mas ninguém sabe disso, e ninguém quer falar com o senhor.",
+        "— Nossa! E eu com medo de um pombo! Olha, eu preciso de alguém para me dizer a verdade, sempre. Quer esse trabalho?"
+      ],
+      "english": [
+        "“Of me?” says the boss. “But I'm so good to everybody!”",
+        "“But nobody knows that, and nobody wants to talk to you.”",
+        "“Goodness! And there I was, afraid of a pigeon! Look, I need somebody to tell me the truth, always. Do you want that job?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want this job.",
+          "answers": [
+            "Eu quero esse trabalho.",
+            "Quero esse trabalho."
+          ],
+          "to": "end_truth"
+        },
+        {
+          "english": "Tell him that Simone can do that: she told you the truth.",
+          "answers": [
+            "A Simone pode fazer isso. Ela me disse a verdade.",
+            "A Simone me disse a verdade. Ela pode fazer isso.",
+            "A Simone pode fazer isso."
+          ],
+          "to": "end_simone"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "— Não? Mas é muito dinheiro! — diz Simone. — Aqui ninguém sabe o que faz, mas ninguém quer ir embora."
+      ],
+      "english": [
+        "“No? But it's a lot of money!” says Simone. “Here nobody knows what they do, but nobody wants to leave.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her what her job is.",
+          "answers": [
+            "Qual é o seu trabalho?",
+            "E qual é o seu trabalho?",
+            "E você, o que você faz aqui?"
+          ],
+          "to": "hers"
+        },
+        {
+          "english": "Tell her that you have to go.",
+          "answers": [
+            "Eu tenho que ir.",
+            "Tenho que ir.",
+            "Eu tenho que ir embora."
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "hers",
+      "text": [
+        "— O meu trabalho é encontrar pessoas.",
+        "— Pessoas para fazer o quê?",
+        "— Eu não sei. — Ela não está muito feliz. — Sabe, o meu irmão faz comida, e ele precisa de duas pessoas. Mas ele não pode pagar muito."
+      ],
+      "english": [
+        "“My job is to find people.”",
+        "“People to do what?”",
+        "“I don't know.” She isn't very happy. “You know, my brother makes food, and he needs two people. But he can't pay much.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her: let's go work with your brother.",
+          "answers": [
+            "Vamos trabalhar com o seu irmão!",
+            "Vamos trabalhar com seu irmão."
+          ],
+          "to": "end_food"
+        },
+        {
+          "english": "Tell her that she has to talk to the boss.",
+          "answers": [
+            "Você tem que falar com o chefe.",
+            "Você precisa falar com o chefe."
+          ],
+          "to": "end_goes"
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "Já estou lá fora quando alguém diz, lá em cima:",
+        "— Eu preciso de alguém aqui!",
+        "Deve ser o chefe. Mas ninguém vai ajudar, porque as pessoas têm medo dele."
+      ],
+      "english": [
+        "I'm already outside when somebody says, up above:",
+        "“I need somebody here!”",
+        "It must be the boss. But nobody is going to help, because people are afraid of him."
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to help him.",
+          "answers": [
+            "Eu vou ajudar o chefe.",
+            "Vou ajudar o chefe.",
+            "Eu vou lá ajudar."
+          ],
+          "to": "boss2"
+        },
+        {
+          "english": "Say that you're going home.",
+          "answers": [
+            "Eu vou para casa.",
+            "Vou para casa."
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "boss2",
+      "text": [
+        "O chefe está lá em cima.",
+        "— Finalmente alguém veio! Tem um pombo aqui, e eu tenho medo de pombo!",
+        "— Então esse é o trabalho? O pombo? Ninguém me disse isso!",
+        "— Eu já disse ontem, e disse hoje de novo: “Eu preciso de alguém!” Mas ninguém quer saber de mim!"
+      ],
+      "english": [
+        "The boss is upstairs.",
+        "“Somebody came at last! There's a pigeon here, and I'm afraid of pigeons!”",
+        "“So that's the job? The pigeon? Nobody told me that!”",
+        "“I said it yesterday, and today I said it again: ‘I need somebody!’ But nobody cares about me!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to help him with the pigeon.",
+          "answers": [
+            "Eu vou ajudar o senhor com o pombo.",
+            "Vou ajudar o senhor com o pombo.",
+            "Eu posso ajudar o senhor com o pombo."
+          ],
+          "to": "pigeon"
+        },
+        {
+          "english": "Tell him that everybody is afraid of him.",
+          "answers": [
+            "Todo mundo tem medo do senhor.",
+            "Todo mundo aqui tem medo do senhor."
+          ],
+          "to": "afraid"
+        }
+      ]
+    },
+    {
+      "id": "end_big",
+      "text": [
+        "— É difícil? — diz o chefe. — Então é muito importante mesmo!",
+        "Agora eu tenho um trabalho muito importante. Todos os dias o chefe quer falar com a gente, e eu só preciso dizer: “É difícil!”",
+        "É muito dinheiro. Eu ainda não sei qual é o meu trabalho. E ontem eu vi um pombo lá em cima, com o chefe. Isso eu também não entendo.",
+        "Mas é um trabalho tão importante que as pessoas têm medo de mim, e ninguém quer me perguntar nada."
+      ],
+      "english": [
+        "“It's hard?” says the boss. “Then it really is very important!”",
+        "Now I have a very important job. Every day the boss wants to talk to us, and I only need to say, “It's hard!”",
+        "It's a lot of money. I still don't know what my job is. And yesterday I saw a pigeon upstairs, with the boss. I don't understand that either.",
+        "But it's such an important job that people are afraid of me, and nobody wants to ask me anything."
+      ]
+    },
+    {
+      "id": "end_money",
+      "text": [
+        "Em casa, a minha mãe quer saber tudo.",
+        "— Como foi? O trabalho é seu?",
+        "— Era. Mas já fiz tudo.",
+        "— Já? E o que era?",
+        "— Um pombo.",
+        "A minha mãe não sabe o que dizer. Mas ela está muito feliz com o dinheiro."
+      ],
+      "english": [
+        "At home, my mother wants to know everything.",
+        "“How was it? Is the job yours?”",
+        "“It was. But I've already done it all.”",
+        "“Already? And what was it?”",
+        "“A pigeon.”",
+        "My mother doesn't know what to say. But she's very happy with the money."
+      ]
+    },
+    {
+      "id": "end_truth",
+      "text": [
+        "Agora eu sei qual é o meu trabalho.",
+        "Hoje o chefe está falando com todo mundo há muito tempo, e ninguém diz nada. Então eu tenho que trabalhar:",
+        "— Senhor Arruda, não dá para entender nada.",
+        "— Não? — diz ele. — Que bom que você me disse! Então vou tentar de novo.",
+        "E agora a Simone também quer dizer alguma coisa."
+      ],
+      "english": [
+        "Now I know what my job is.",
+        "Today the boss has been talking to everybody for a long time, and nobody says anything. So I have to do my job:",
+        "“Mr. Arruda, it's impossible to understand anything.”",
+        "“No?” he says. “I'm glad you told me! Then I'll try again.”",
+        "And now Simone wants to say something too."
+      ]
+    },
+    {
+      "id": "end_simone",
+      "text": [
+        "O chefe e eu vamos falar com a Simone.",
+        "— Simone, você pode me dizer a verdade? — diz ele.",
+        "— Posso? — diz Simone. — De verdade?",
+        "— Pode.",
+        "E ela diz tudo! Ela está falando há muito tempo, e ainda tem muito para dizer.",
+        "Eu já tenho o dinheiro do pombo, então vou para casa. A Simone nem me viu sair."
+      ],
+      "english": [
+        "The boss and I go and talk to Simone.",
+        "“Simone, can you tell me the truth?” he says.",
+        "“Can I?” says Simone. “Really?”",
+        "“You can.”",
+        "And she says everything! She's been talking for a long time, and she still has a lot to say.",
+        "I already have the money for the pigeon, so I go home. Simone didn't even see me leave."
+      ]
+    },
+    {
+      "id": "end_food",
+      "text": [
+        "O irmão da Simone está muito feliz de nos ver.",
+        "— Qual é o trabalho?",
+        "— Fazer comida para as pessoas — diz ele.",
+        "— E o que mais?",
+        "— É só isso.",
+        "Não é muito dinheiro. Mas a Simone sabe o que fazer, e eu também. E aqui ninguém tem medo do chefe."
+      ],
+      "english": [
+        "Simone's brother is very happy to see us.",
+        "“What's the job?”",
+        "“Making food for people,” he says.",
+        "“And what else?”",
+        "“That's all.”",
+        "It isn't much money. But Simone knows what to do, and so do I. And here nobody is afraid of the boss."
+      ]
+    },
+    {
+      "id": "end_goes",
+      "text": [
+        "A Simone está com medo, mas vai lá em cima. Depois ela está de volta, com um pombo!",
+        "— Era isso! — diz ela. — O chefe tem medo de pombo! Era só isso!",
+        "— Então o trabalho era um pombo?",
+        "— Era, mas eu já fiz tudo — diz Simone. — Agora só tem o meu. Eu vou trabalhar com o meu irmão. Você quer o meu trabalho?",
+        "O pombo olha para mim.",
+        "— Não, eu não quero."
+      ],
+      "english": [
+        "Simone is afraid, but she goes upstairs. Then she's back, with a pigeon!",
+        "“That was it!” she says. “The boss is afraid of pigeons! That was all!”",
+        "“So the job was a pigeon?”",
+        "“It was, but I've already done it all,” says Simone. “Now there's only mine. I'm going to work with my brother. Do you want my job?”",
+        "The pigeon looks at me.",
+        "“No, I don't want it.”"
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "Então eu vou para casa. Ainda não tenho trabalho.",
+        "Mais tarde, a Simone liga para a minha casa.",
+        "— O chefe disse de novo: “Eu preciso de alguém!” Você não quer mesmo o trabalho? Agora é mais dinheiro!",
+        "— E qual é o trabalho?",
+        "— Eu não sei.",
+        "— Então não quero.",
+        "E eu nunca vou saber qual era."
+      ],
+      "english": [
+        "So I go home. I still don't have a job.",
+        "Later, Simone calls my house.",
+        "“The boss said it again: ‘I need somebody!’ You really don't want the job? It's more money now!”",
+        "“And what's the job?”",
+        "“I don't know.”",
+        "“Then I don't want it.”",
+        "And I'll never know what it was."
+      ]
+    }
+  ]
+}

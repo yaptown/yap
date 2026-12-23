@@ -1,0 +1,446 @@
+{
+  "language": "hin",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "काम क्या है?",
+  "title_english": "What Is the Job?",
+  "genre": "satire",
+  "names": [
+    "मल्होत्रा",
+    "शालिनी"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ऑफ़िस"
+      ],
+      "english": "office"
+    },
+    {
+      "forms": [
+        "सुनना",
+        "सुनिए"
+      ],
+      "english": "to listen, to hear (सुनिए: please listen)"
+    },
+    {
+      "forms": [
+        "करता था"
+      ],
+      "english": "used to do (a man)"
+    },
+    {
+      "forms": [
+        "लिखा"
+      ],
+      "english": "wrote, written"
+    },
+    {
+      "forms": [
+        "पूछा"
+      ],
+      "english": "asked"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "मुझे नौकरी चाहिए थी। एक दिन मल्होत्रा साहब ने अपने ऑफ़िस में मुझसे बात की। उस ऑफ़िस की शालिनी जी भी वहाँ थीं।",
+        "“नौकरी आपकी है!” मल्होत्रा साहब ने कहा। “और पैसे भी बहुत अच्छे हैं।”",
+        "“शुक्रिया! और काम क्या है?” मैंने पूछा।",
+        "“काम? वह तो मुझे नहीं पता।”",
+        "“आपको नहीं पता?”",
+        "“नहीं। यह नौकरी मेरे पिताजी के समय से है। अब वे नहीं रहे, और उन्होंने मुझे कभी नहीं बताया कि काम क्या है। लेकिन उन्होंने मुझसे कहा था, ‘बेटा, इस नौकरी में हमेशा कोई होना चाहिए।’ पहले कोई और यह काम करता था।”"
+      ],
+      "english": [
+        "I needed a job. One day Mr Malhotra talked to me in his office. Shalini-ji from that office was there too.",
+        "“The job is yours!” said Mr Malhotra. “And the money is very good too.”",
+        "“Thank you! And what is the work?” I asked.",
+        "“The work? That I don't know.”",
+        "“You don't know?”",
+        "“No. This job has been here since my father's time. He's no longer alive, and he never told me what the work is. But he did say to me, ‘Son, there should always be somebody in this job.’ Somebody else used to do this work.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask who used to do this work.",
+          "answers": [
+            "पहले यह काम कौन करता था?",
+            "यह काम पहले कौन करता था?"
+          ],
+          "to": "before"
+        },
+        {
+          "english": "Ask if anybody else knows what the work is.",
+          "answers": [
+            "क्या किसी और को पता है?",
+            "किसी और को पता है क्या?"
+          ],
+          "to": "shalini"
+        },
+        {
+          "english": "Say that you don't want this job.",
+          "answers": [
+            "मुझे यह नौकरी नहीं चाहिए।"
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "before",
+      "text": [
+        "“एक बहुत अच्छे आदमी,” मल्होत्रा साहब ने कहा। “वे दस साल यहाँ थे। अब वे अपने गाँव में हैं।”",
+        "“और उन्होंने दस साल क्या किया?”",
+        "“पता नहीं। मैंने एक बार उनसे कहा, ‘बहुत काम है?’ उन्होंने कहा, ‘जी साहब, बहुत काम है।’ तो मुझे लगा कि सब ठीक है।”"
+      ],
+      "english": [
+        "“A very good man,” said Mr Malhotra. “He was here for ten years. Now he's in his village.”",
+        "“And what did he do for ten years?”",
+        "“I don't know. I said to him once, ‘Lots of work?’ He said, ‘Yes, sir, lots of work.’ So I thought everything was fine.”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you want this job.",
+          "answers": [
+            "ठीक है, मुझे यह नौकरी चाहिए।",
+            "मुझे यह नौकरी चाहिए।"
+          ],
+          "to": "room"
+        },
+        {
+          "english": "Ask if anybody else knows what the work is.",
+          "answers": [
+            "क्या किसी और को पता है?",
+            "किसी और को पता है क्या?"
+          ],
+          "to": "shalini"
+        }
+      ]
+    },
+    {
+      "id": "shalini",
+      "text": [
+        "“ज़रा मेरे साथ बाहर आइए,” शालिनी जी ने मुझसे कहा।",
+        "बाहर उन्होंने कहा, “मैंने यहाँ सबसे बात की है। किसी को नहीं पता कि आपकी नौकरी का काम क्या है। और सच यह है कि यहाँ किसी को अपना काम भी नहीं पता!”",
+        "“और आपका काम क्या है?” मैंने पूछा।",
+        "“रिपोर्ट। साहब को हर दिन मेरी रिपोर्ट चाहिए।”",
+        "“रिपोर्ट में क्या होता है?”",
+        "“हर दिन एक ही बात। सब ठीक है।”",
+        "फिर हम वापस अंदर गए। “तो? यह नौकरी चाहिए?” मल्होत्रा साहब ने पूछा।"
+      ],
+      "english": [
+        "“Come outside with me for a moment,” Shalini-ji said to me.",
+        "Outside she said, “I've talked to everybody here. Nobody knows what the work of your job is. And the truth is that nobody here even knows their own work!”",
+        "“And what is your work?” I asked.",
+        "“Reports. The boss wants my report every day.”",
+        "“What's in the report?”",
+        "“The same thing every day. Everything is fine.”",
+        "Then we went back inside. “Well? Do you want this job?” asked Mr Malhotra."
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you want this job.",
+          "answers": [
+            "ठीक है, मुझे यह नौकरी चाहिए।",
+            "मुझे यह नौकरी चाहिए।"
+          ],
+          "to": "room"
+        },
+        {
+          "english": "Say that you don't want this job.",
+          "answers": [
+            "मुझे यह नौकरी नहीं चाहिए।"
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "“नहीं, नहीं, प्लीज़!” मल्होत्रा साहब ने कहा। “आपको और पैसे चाहिए? ठीक है, और पैसे! बहुत ज़्यादा पैसे!”",
+        "“लेकिन काम क्या है?”",
+        "“पता नहीं। लेकिन इतने पैसे हैं, तो काम भी बड़ा होगा!”"
+      ],
+      "english": [
+        "“No, no, please!” said Mr Malhotra. “You want more money? All right, more money! A whole lot of money!”",
+        "“But what is the work?”",
+        "“I don't know. But it's so much money, so the work must be big too!”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you want this job.",
+          "answers": [
+            "ठीक है, मुझे यह नौकरी चाहिए।",
+            "मुझे यह नौकरी चाहिए।"
+          ],
+          "to": "room"
+        },
+        {
+          "english": "Say that you have to go home.",
+          "answers": [
+            "मुझे घर जाना है।"
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "room",
+      "text": [
+        "तो नौकरी मेरी हो गई, और मुझे ऑफ़िस में एक कमरा मिल गया। मेरे कमरे में एक फ़ोन था और एक किताब।",
+        "पूरा दिन किसी का फ़ोन नहीं आया। कोई मेरे कमरे में भी नहीं आया। तो मैंने किताब को देखा।",
+        "सबसे पहले मल्होत्रा साहब के पिताजी ने लिखा था: “ऑफ़िस में जो भी परेशान हो, वह इस कमरे में आ सकता है। इस नौकरी का काम है उसकी बात सुनना।”",
+        "उसके बाद पहले वाले आदमी ने लिखा था: “आज भी कोई नहीं आया। किसी को नहीं पता कि यह कमरा क्यों है। मैंने भी किसी को नहीं बताया, क्योंकि यहाँ चाय अच्छी है और काम कुछ नहीं है।”",
+        "तो यह था मेरा काम!"
+      ],
+      "english": [
+        "So the job became mine, and I got a room in the office. In my room there was a telephone and a book.",
+        "All day nobody phoned. Nobody came into my room either. So I looked at the book.",
+        "First, Mr Malhotra's father had written: “Anyone in the office who is troubled can come to this room. The work of this job is to listen to them.”",
+        "After that, the man before me had written: “Nobody came today either. Nobody knows why this room is here. I haven't told anybody either, because the tea here is good and there's no work.”",
+        "So this was my job!"
+      ],
+      "choices": [
+        {
+          "english": "Decide to tell Mr Malhotra.",
+          "answers": [
+            "मुझे मल्होत्रा साहब को बताना है।",
+            "मुझे साहब को बताना है।"
+          ],
+          "to": "boss"
+        },
+        {
+          "english": "Decide to tell Shalini-ji.",
+          "answers": [
+            "मुझे शालिनी जी को बताना है।"
+          ],
+          "to": "friend"
+        },
+        {
+          "english": "Decide not to tell anybody.",
+          "answers": [
+            "मुझे किसी को नहीं बताना है।",
+            "किसी को नहीं बताना है।"
+          ],
+          "to": "quiet"
+        }
+      ]
+    },
+    {
+      "id": "quiet",
+      "text": [
+        "मैंने किसी को कुछ नहीं बताया। हर दिन बहुत अच्छी चाय, और काम कुछ नहीं!",
+        "फिर एक दिन शालिनी जी का फ़ोन आया। “आपके पास एक मिनट है?” उन्होंने पूछा। “मैं बहुत परेशान हूँ, लेकिन यहाँ कोई मेरी बात नहीं सुन रहा है।”"
+      ],
+      "english": [
+        "I didn't tell anybody anything. Very good tea every day, and no work at all!",
+        "Then one day there was a phone call from Shalini-ji. “Do you have a minute?” she asked. “I'm very troubled, but nobody here is listening to me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you have a lot of work.",
+          "answers": [
+            "मुझे बहुत काम है।",
+            "सॉरी, मुझे बहुत काम है।"
+          ],
+          "to": "end_tea"
+        },
+        {
+          "english": "Tell her that your job is to listen to her.",
+          "answers": [
+            "मेरा काम है आपकी बात सुनना।",
+            "आपकी बात सुनना मेरा काम है।"
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "मैंने शालिनी जी को बताया कि किताब में क्या लिखा है और मेरा काम क्या है।",
+        "“सच में? तो आप मेरी बात भी सुनिए,” उन्होंने कहा। “साहब को हर दिन मेरी रिपोर्ट चाहिए, और मेरी रिपोर्ट में हर दिन यही होता है कि सब ठीक है। लेकिन यह झूठ है! इस ऑफ़िस में सब लोग परेशान हैं, क्योंकि किसी को नहीं पता कि उसका काम क्या है। और साहब को यह पता ही नहीं है!”"
+      ],
+      "english": [
+        "I told Shalini-ji what is written in the book and what my job is.",
+        "“Really? Then listen to me too,” she said. “The boss wants my report every day, and every day my report says that everything is fine. But that's a lie! Everyone in this office is troubled, because nobody knows what their job is. And the boss doesn't even know!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to tell the boss the truth.",
+          "answers": [
+            "साहब को सच बताइए।",
+            "आप साहब को सच बताइए।"
+          ],
+          "to": "end_report"
+        },
+        {
+          "english": "Tell her to tell everyone what your job is.",
+          "answers": [
+            "सबको बताइए कि मेरा काम क्या है।",
+            "सबको मेरे काम के बारे में बताइए।"
+          ],
+          "to": "end_all"
+        }
+      ]
+    },
+    {
+      "id": "boss",
+      "text": [
+        "मैंने मल्होत्रा साहब को किताब के बारे में बताया।",
+        "“तो काम यह है! बात सुनना!” उन्होंने कहा।",
+        "वे मेरे सामने बैठ गए। “मैं भी तो इस ऑफ़िस में हूँ,” उन्होंने कहा। “और मैं भी परेशान हूँ। तो क्या मेरी बात सुनना भी आपका काम है?”"
+      ],
+      "english": [
+        "I told Mr Malhotra about the book.",
+        "“So that's the work! Listening!” he said.",
+        "He sat down in front of me. “I'm in this office too, you know,” he said. “And I'm troubled too. So is listening to me also your job?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, and ask what's wrong.",
+          "answers": [
+            "जी हाँ, बताइए, क्या बात है?",
+            "जी हाँ, क्या बात है?"
+          ],
+          "to": "end_boss"
+        },
+        {
+          "english": "Tell him to tell everyone about your job first.",
+          "answers": [
+            "पहले सबको बताइए कि मेरा काम क्या है।",
+            "पहले सबको मेरे काम के बारे में बताइए।"
+          ],
+          "to": "end_all"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "अब मेरे पास नौकरी नहीं थी। लेकिन बाहर किसी ने मुझसे कहा, “एक मिनट!” वे शालिनी जी थीं।",
+        "“मुझे भी यहाँ काम नहीं करना है,” उन्होंने कहा। “दस साल से मेरी हर रिपोर्ट में एक ही बात है: सब ठीक है। लेकिन यह झूठ है! यहाँ किसी को नहीं पता कि उसका काम क्या है।”"
+      ],
+      "english": [
+        "Now I had no job. But outside somebody said to me, “One minute!” It was Shalini-ji.",
+        "“I don't want to work here either,” she said. “For ten years every report of mine has said the same thing: everything is fine. But that's a lie! Nobody here knows what their job is.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to tell the boss the truth.",
+          "answers": [
+            "साहब को सच बताइए।",
+            "आप साहब को सच बताइए।"
+          ],
+          "to": "end_back"
+        },
+        {
+          "english": "Ask her if she knows about another job.",
+          "answers": [
+            "क्या आपको किसी और नौकरी के बारे में पता है?",
+            "आपको किसी और नौकरी के बारे में पता है?"
+          ],
+          "to": "end_books"
+        }
+      ]
+    },
+    {
+      "id": "end_tea",
+      "text": [
+        "“ठीक है, कोई बात नहीं,” शालिनी जी ने कहा, और फ़ोन बंद कर दिया।",
+        "उसके बाद किसी का फ़ोन नहीं आया, और कोई मेरे कमरे में भी नहीं आया।",
+        "अब उस किताब में मैंने भी कुछ लिखा है: “आज भी कोई नहीं आया। चाय अच्छी है।”"
+      ],
+      "english": [
+        "“All right, never mind,” said Shalini-ji, and she hung up.",
+        "After that nobody phoned, and nobody came into my room either.",
+        "Now I've written something in that book too: “Nobody came today either. The tea is good.”"
+      ]
+    },
+    {
+      "id": "end_report",
+      "text": [
+        "उस दिन शालिनी जी की रिपोर्ट में सच था: “कुछ भी ठीक नहीं है। सब लोग परेशान हैं।”",
+        "मल्होत्रा साहब रिपोर्ट लेकर मेरे कमरे में आए। “कल तक तो सब ठीक था!” उन्होंने कहा। “आज क्या हो गया?”",
+        "“आज शालिनी जी ने आपको सच बताया है, साहब,” मैंने कहा।",
+        "उस दिन साहब ने पहली बार ऑफ़िस में सबसे बात की, और फिर सबको एक-एक काम दे दिया।",
+        "और शालिनी जी की रिपोर्ट में अब हर दिन सच होता है।"
+      ],
+      "english": [
+        "That day there was truth in Shalini-ji's report: “Nothing is fine. Everyone is troubled.”",
+        "Mr Malhotra came into my room with the report. “Until yesterday everything was fine!” he said. “What happened today?”",
+        "“Today Shalini-ji told you the truth, sir,” I said.",
+        "That day the boss talked to everyone in the office for the first time, and then gave each person a job to do.",
+        "And now there's truth in Shalini-ji's report every day."
+      ]
+    },
+    {
+      "id": "end_all",
+      "text": [
+        "जल्दी ही मेरे कमरे में दस लोग थे, और मल्होत्रा साहब भी!",
+        "“मुझे नहीं पता कि इस ऑफ़िस में क्या काम होता है,” मल्होत्रा साहब ने कहा।",
+        "“आपको भी नहीं पता?” एक लड़की ने कहा। “मुझे लगा कि सिर्फ़ मुझे नहीं पता!”",
+        "सब लोग बहुत खुश हो गए। अब हर दिन लोग मेरे कमरे में आते हैं और सच बोलते हैं।",
+        "अब मेरे पास सच में बहुत काम है, और चाय के लिए एक मिनट भी नहीं है। लेकिन मुझे यह नौकरी पसंद है।"
+      ],
+      "english": [
+        "Soon there were ten people in my room, and Mr Malhotra too!",
+        "“I don't know what work is done in this office,” said Mr Malhotra.",
+        "“You don't know either?” said a young woman. “I thought I was the only one who didn't know!”",
+        "Everyone became very happy. Now people come to my room every day and tell the truth.",
+        "Now I really do have a lot of work, and not even a minute for tea. But I like this job."
+      ]
+    },
+    {
+      "id": "end_boss",
+      "text": [
+        "“मुझे नहीं पता कि इस ऑफ़िस में क्या काम होता है,” मल्होत्रा साहब ने कहा। “पिताजी को सब पता था। मुझे कुछ नहीं पता! और सबको लगता है कि मुझे पता है।”",
+        "“मुझे भी नहीं पता, साहब,” मैंने कहा। “आप अकेले नहीं हैं।”",
+        "“सच में?” वे बहुत खुश हो गए।",
+        "अब मल्होत्रा साहब हर दिन मेरे कमरे में आते हैं, और चाय भी लेकर आते हैं। हमें अभी भी नहीं पता कि इस ऑफ़िस में क्या होता है। लेकिन मुझे पता है कि मेरा काम क्या है।"
+      ],
+      "english": [
+        "“I don't know what work is done in this office,” said Mr Malhotra. “Father knew everything. I don't know anything! And everyone thinks that I know.”",
+        "“I don't know either, sir,” I said. “You're not alone.”",
+        "“Really?” He became very happy.",
+        "Now Mr Malhotra comes to my room every day, and he brings tea too. We still don't know what goes on in this office. But I know what my job is."
+      ]
+    },
+    {
+      "id": "end_back",
+      "text": [
+        "शालिनी जी ने वापस जाकर साहब को सब बता दिया। फिर मल्होत्रा साहब खुद बाहर आए।",
+        "“यहाँ किसी को अपना काम नहीं पता?” उन्होंने पूछा। “यह मुझे पहले किसी ने क्यों नहीं बताया? अब मैं क्या करूँ?”",
+        "“पहले सबसे बात कीजिए,” मैंने कहा।",
+        "“ठीक है। लेकिन आप भी मेरे साथ आइए। यह आपकी नौकरी है! आपका काम है मुझे सच बताना।”",
+        "इस बार मुझे पता था कि काम क्या है। तो मैंने हाँ कहा।"
+      ],
+      "english": [
+        "Shalini-ji went back and told the boss everything. Then Mr Malhotra came outside himself.",
+        "“Nobody here knows their job?” he asked. “Why did nobody tell me this before? What do I do now?”",
+        "“First talk to everyone,” I said.",
+        "“All right. But you come with me too. This is your job! Your work is to tell me the truth.”",
+        "This time I knew what the work was. So I said yes."
+      ]
+    },
+    {
+      "id": "end_books",
+      "text": [
+        "“हाँ!” शालिनी जी ने कहा। “मेरे भाई को अपने काम के लिए दो लोग चाहिए।”",
+        "“और काम क्या है?” मैंने पूछा।",
+        "“गाड़ी में किताबें लेकर गाँव के स्कूल जाना है।”",
+        "पहली बार किसी ने मुझे बताया कि काम क्या है!",
+        "अब शालिनी जी और मैं साथ में काम करते हैं। पैसे ज़्यादा नहीं हैं। लेकिन बच्चों को किताबें बहुत पसंद हैं, और मुझे यह काम पसंद है।"
+      ],
+      "english": [
+        "“Yes!” said Shalini-ji. “My brother needs two people for his work.”",
+        "“And what is the work?” I asked.",
+        "“You have to go to the village school with books in a car.”",
+        "For the first time somebody told me what the work was!",
+        "Now Shalini-ji and I work together. It isn't a lot of money. But the children like the books a lot, and I like this work."
+      ]
+    }
+  ]
+}

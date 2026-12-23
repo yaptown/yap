@@ -1,0 +1,588 @@
+{
+  "language": "kor",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "씨름",
+  "title_english": "Ssireum",
+  "genre": "sport",
+  "names": [
+    "대근",
+    "만석"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "씨름"
+      ],
+      "english": "ssireum (Korean wrestling)"
+    },
+    {
+      "forms": [
+        "소"
+      ],
+      "english": "cow"
+    },
+    {
+      "forms": [
+        "이겼어",
+        "이겼어요",
+        "이겨요",
+        "이겨",
+        "이길",
+        "이길게",
+        "이기면",
+        "이기는"
+      ],
+      "english": "won (이겨요: win)"
+    },
+    {
+      "forms": [
+        "졌어",
+        "졌어요",
+        "져",
+        "질게"
+      ],
+      "english": "lost (져: lose)"
+    },
+    {
+      "forms": [
+        "팔아야"
+      ],
+      "english": "have to sell"
+    },
+    {
+      "forms": [
+        "다쳤어요",
+        "다쳤어",
+        "다친 손"
+      ],
+      "english": "hurt, got hurt"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "나는 대근이에요. 오늘은 씨름을 하는 날이에요. 사람들이 정말 많이 왔어요.",
+        "나는 오늘 벌써 많은 사람을 이겼어요. 이제 마지막 씨름이에요. 이 씨름을 이기는 사람은 큰 소를 받아요.",
+        "“아빠, 꼭 이겨!” 우리 아들이 말해요. “응, 꼭 이길게.”",
+        "우리 집에는 소가 없어요. 그래서 나는 모든 일을 손으로 해요. 나는 저 소를 꼭 받아야 해요.",
+        "마지막 씨름은 만석이랑 해요. 만석이는 어릴 때부터 내 친구예요. 만석이가 와서 조용히 말해요.",
+        "“대근아, 오늘은 나한테 져 줘.”"
+      ],
+      "english": [
+        "I’m Daegeun. Today is the day of the ssireum. A lot of people have come.",
+        "I’ve already beaten many people today. Now it’s the last match. Whoever wins this match gets a big cow.",
+        "“Dad, you have to win!” says my son. “Yes, I’ll win for sure.”",
+        "We don’t have a cow at home. So I do all the work by hand. I really have to get that cow.",
+        "My last match is with Manseok. Manseok has been my friend since we were little. Manseok comes and says quietly,",
+        "“Daegeun, lose to me today. Please.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why.",
+          "answers": [
+            "왜?",
+            "왜 그래?",
+            "갑자기 왜?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him no, you need the cow.",
+          "answers": [
+            "싫어. 나는 소가 있어야 해.",
+            "안 돼. 나는 소가 있어야 해.",
+            "안 돼. 우리 집에는 소가 있어야 해."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“저 소는 원래 우리 집 소였어. 그런데 우리는 돈이 없었어. 그래서 다른 사람한테 소를 팔아야 했어. 그런데 그 사람이 오늘 여기에 소를 데리고 왔어.”",
+        "“우리 딸은 저 소를 정말 좋아해. 아직도 매일 소를 찾아. 밥도 잘 안 먹어. 나는 저 소를 꼭 집에 데리고 가야 해.”",
+        "만석이 딸이 저기 있어요. 소 옆에 앉아 있어요."
+      ],
+      "english": [
+        "“That cow used to be ours. But we had no money. So we had to sell her to someone else. And today that person brought her here.”",
+        "“My daughter really loves that cow. She still looks for her every day. She hardly eats. I really have to take that cow home.”",
+        "Manseok’s daughter is over there. She’s sitting next to the cow."
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you’ll lose.",
+          "answers": [
+            "알았어. 내가 질게.",
+            "그래, 내가 질게.",
+            "내가 질게."
+          ],
+          "to": "agree"
+        },
+        {
+          "english": "Tell him you’re sorry, but you need the cow too.",
+          "answers": [
+            "미안해. 나도 소가 있어야 해.",
+            "미안해. 하지만 나도 소가 있어야 해.",
+            "미안해. 우리 집에도 소가 있어야 해."
+          ],
+          "to": "match"
+        },
+        {
+          "english": "Tell him that if you win, his child can come every day.",
+          "answers": [
+            "내가 이기면 네 아이는 매일 와도 돼.",
+            "내가 이기면 네 아이는 매일 우리 집에 와도 돼.",
+            "내가 이기면 네 아이가 매일 와도 돼."
+          ],
+          "to": "share"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "“나도 알아. 그래도 잘 들어 봐. 저 소는 원래 우리 집 소였어. 그런데 우리는 돈이 없었어. 그래서 다른 사람한테 소를 팔아야 했어. 그런데 그 사람이 오늘 여기에 소를 데리고 왔어.”",
+        "“우리 딸은 저 소를 정말 좋아해. 아직도 매일 소를 찾아. 밥도 잘 안 먹어. 나는 저 소를 꼭 집에 데리고 가야 해.”",
+        "만석이 딸이 저기 있어요. 소 옆에 앉아 있어요."
+      ],
+      "english": [
+        "“I know. But listen. That cow used to be ours. But we had no money. So we had to sell her to someone else. And today that person brought her here.”",
+        "“My daughter really loves that cow. She still looks for her every day. She hardly eats. I really have to take that cow home.”",
+        "Manseok’s daughter is over there. She’s sitting next to the cow."
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you’ll lose.",
+          "answers": [
+            "알았어. 내가 질게.",
+            "그래, 내가 질게.",
+            "내가 질게."
+          ],
+          "to": "agree"
+        },
+        {
+          "english": "Tell him you’re sorry, but you need the cow too.",
+          "answers": [
+            "미안해. 나도 소가 있어야 해.",
+            "미안해. 하지만 나도 소가 있어야 해.",
+            "미안해. 우리 집에도 소가 있어야 해."
+          ],
+          "to": "match"
+        },
+        {
+          "english": "Tell him that if you win, his child can come every day.",
+          "answers": [
+            "내가 이기면 네 아이는 매일 와도 돼.",
+            "내가 이기면 네 아이는 매일 우리 집에 와도 돼.",
+            "내가 이기면 네 아이가 매일 와도 돼."
+          ],
+          "to": "share"
+        }
+      ]
+    },
+    {
+      "id": "match",
+      "text": [
+        "“그래? 알았어. 그럼 진짜로 하자.” 만석이는 기분이 안 좋아요.",
+        "처음에는 만석이가 이겼어요. 그런데 한 번 더 이겨야 소를 받아요. 두 번째는 내가 이겼어요. 이제 마지막이에요. 이걸 이기는 사람이 소를 받아요.",
+        "그런데 만석이가 계속 손을 봐요. 방금 씨름에서 손을 다쳤어요.",
+        "저 손만 잡아도 내가 이겨요. 하지만 그럼 만석이는 손 때문에 오래 일을 못 해요."
+      ],
+      "english": [
+        "“Is that so? OK. Then let’s do it for real.” Manseok isn’t happy.",
+        "The first time, Manseok won. But you have to win once more to get the cow. The second time, I won. Now it’s the last one. Whoever wins this one gets the cow.",
+        "But Manseok keeps looking at his hand. He hurt his hand in the match just now.",
+        "If I just grab that hand, I win. But then, because of his hand, Manseok can’t work for a long time."
+      ],
+      "choices": [
+        {
+          "english": "Tell yourself that you have to win.",
+          "answers": [
+            "나는 꼭 이겨야 해.",
+            "꼭 이겨야 해.",
+            "그래도 이겨야 해."
+          ],
+          "to": "grab"
+        },
+        {
+          "english": "Ask him if his hand is OK.",
+          "answers": [
+            "손 괜찮아?",
+            "네 손 괜찮아?",
+            "만석아, 손 괜찮아?"
+          ],
+          "to": "clean"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "text": [
+        "“매일? 정말 그래도 돼? 고마워! 그럼 내가 이기면, 내가 매일 소랑 같이 너희 집에 갈게. 너희 집 일도 같이 하자.”",
+        "“좋아! 그럼 우리 둘 다 진짜로 하자!”",
+        "처음에는 만석이가 이겼어요. 그런데 한 번 더 이겨야 소를 받아요. 두 번째는 내가 이겼어요. 이제 마지막이에요. 이걸 이기는 사람이 소를 받아요.",
+        "그런데 만석이가 계속 손을 봐요. 방금 씨름에서 손을 다쳤어요. 그래서 이제 나를 잘 못 잡아요."
+      ],
+      "english": [
+        "“Every day? Is that really OK? Thank you! Then if I win, I’ll come to your place with the cow every day. Let’s do your work together too.”",
+        "“Good! Then let’s both do it for real!”",
+        "The first time, Manseok won. But you have to win once more to get the cow. The second time, I won. Now it’s the last one. Whoever wins this one gets the cow.",
+        "But Manseok keeps looking at his hand. He hurt his hand in the match just now. So he can’t hold on to me well any more."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you’re going to win now.",
+          "answers": [
+            "이제 내가 이길 거야.",
+            "그럼 이제 내가 이길 거야.",
+            "만석아, 이제 내가 이길 거야."
+          ],
+          "to": "swin"
+        },
+        {
+          "english": "Ask him if his hand is OK.",
+          "answers": [
+            "손 괜찮아?",
+            "네 손 괜찮아?",
+            "만석아, 손 괜찮아?"
+          ],
+          "to": "clean"
+        }
+      ]
+    },
+    {
+      "id": "clean",
+      "text": [
+        "“안 괜찮아. 그래도 할 거야. 우리 딸이 보고 있어.”",
+        "지금까지 만석이도 한 번, 나도 한 번 이겼어요. 그리고 우리 집도, 만석이 집도 저 소가 있어야 해요."
+      ],
+      "english": [
+        "“It isn’t OK. But I’m still going to do it. My daughter is watching.”",
+        "So far Manseok has won once, and I’ve won once. And both our homes need that cow."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to stop, because you’ve both won.",
+          "answers": [
+            "그만해. 우리 둘 다 이겼어.",
+            "이제 그만해. 우리 둘 다 이겼어.",
+            "만석아, 그만해. 우리 둘 다 이겼어."
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell him OK, then you should do it for real.",
+          "answers": [
+            "좋아. 진짜로 해야지.",
+            "그래, 진짜로 해야지.",
+            "알았어. 그럼 진짜로 해야지."
+          ],
+          "to": "fair"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "나는 만석이의 괜찮은 손을 들고 말해요. “여러분, 우리 둘 다 이겼어요!”",
+        "“둘 다? 그럼 소는 누구 거야?” 사람들이 말해요.",
+        "“만석이 거, 그리고 제 거예요!”",
+        "“좋아요! 둘 다 정말 잘했어요!” 사람들이 말해요.",
+        "만석이가 나한테 말해요. “대근아, 정말 그래도 돼?”",
+        "“응. 소는 너희 집에 있으면 돼. 네 딸이 정말 좋아해. 그리고 우리 집에 일이 있으면 소를 보내 줘.”",
+        "이제 소는 만석이 집 일도 하고, 우리 집 일도 해요. 그리고 만석이 딸은 밥을 아주 많이 먹어요. 소도 많이 먹어요."
+      ],
+      "english": [
+        "I raise Manseok’s good hand and say, “Everybody, we’ve both won!”",
+        "“Both? Then whose is the cow?” people say.",
+        "“Manseok’s, and mine!”",
+        "“Great! You both did really well!” people say.",
+        "Manseok says to me, “Daegeun, is that really OK?”",
+        "“Yes. The cow can stay at your place. Your daughter really loves her. And when there’s work at my place, send me the cow.”",
+        "Now the cow does the work at Manseok’s place and at ours. And Manseok’s daughter eats a lot. The cow eats a lot too."
+      ]
+    },
+    {
+      "id": "fair",
+      "text": [
+        "나는 만석이의 다친 손을 안 잡아요. 그냥 진짜로 씨름을 해요. 만석이는 손을 다쳤어요. 그래도 정말 잘해요.",
+        "만석이가 이겼어요! 내가 졌어요.",
+        "“아빠, 이제 소도 같이 집에 가?” 만석이 딸이 말해요. “응! 같이 가자!”",
+        "만석이가 나한테 와요. “너는 내 손을 봤어. 이 손만 잡아도 네가 이기는 씨름이었어. 그런데 그렇게 안 했어. 정말 고마워.”",
+        "“우리는 친구잖아.”",
+        "“그럼 내일 소랑 같이 너희 집에 갈게. 소가 네 일도 할 수 있잖아.”",
+        "나는 졌어요. 그런데 기분이 아주 좋아요."
+      ],
+      "english": [
+        "I don’t grab Manseok’s hurt hand. I just wrestle for real. Manseok’s hand is hurt. Even so, he’s really good.",
+        "Manseok won! I lost.",
+        "“Dad, is the cow coming home with us now?” says Manseok’s daughter. “Yes! Let’s go together!”",
+        "Manseok comes to me. “You saw my hand. You only had to grab this hand to win. But you didn’t do that. Thank you so much.”",
+        "“We’re friends.”",
+        "“Then I’ll come to your place tomorrow with the cow. She can do your work too.”",
+        "I lost. But I feel very good."
+      ]
+    },
+    {
+      "id": "swin",
+      "text": [
+        "“그래? 그럼 해 봐!”",
+        "나는 그 손을 안 잡아요. 그래도 내가 이겼어요. 이제 이 큰 소는 우리 집 소예요.",
+        "“잘했어, 대근아.” 만석이가 말해요. “그런데 손을 다쳤어. 이제 일을 어떻게 해?”",
+        "“걱정 마. 너희 집 일도 내가 할게. 소도 있잖아.”",
+        "만석이 딸은 매일 우리 집에 와요. 소한테 물도, 밥도 줘요. 그리고 우리 아들이랑 같이 밥을 먹어요. 이제 그 애는 밥을 아주 잘 먹어요."
+      ],
+      "english": [
+        "“Oh yeah? Then try it!”",
+        "I don’t grab that hand. Even so, I won. Now this big cow is ours.",
+        "“Well done, Daegeun,” says Manseok. “But I’ve hurt my hand. How am I going to work now?”",
+        "“Don’t worry. I’ll do the work at your place too. We have the cow.”",
+        "Manseok’s daughter comes to our place every day. She gives the cow water and food. And she eats with my son. Now she eats very well."
+      ]
+    },
+    {
+      "id": "agree",
+      "text": [
+        "“고마워, 대근아. 정말 고마워. 이건 너랑 나만 알아야 해.”",
+        "처음에 나는 제대로 안 했어요. 그래서 졌어요. 사람들은 아무것도 몰라요. 이제 만석이가 한 번 더 이기면, 소는 만석이 거예요.",
+        "그런데 우리 아들이 나한테 와요.",
+        "“아빠, 왜 그래? 아빠는 씨름을 정말 잘해! 그런데 왜 제대로 안 해?”"
+      ],
+      "english": [
+        "“Thank you, Daegeun. Thank you so much. Only you and I can know about this.”",
+        "The first time, I didn’t do it properly. So I lost. The people don’t notice anything. Now if Manseok wins once more, the cow is his.",
+        "But my son comes to me.",
+        "“Dad, what’s wrong? You’re really good at ssireum! So why aren’t you doing it properly?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the cow used to be Manseok’s.",
+          "answers": [
+            "저 소는 원래 만석이 아저씨 소였어.",
+            "저 소는 원래 만석이 소였어.",
+            "원래 만석이 아저씨 집 소였어."
+          ],
+          "to": "son"
+        },
+        {
+          "english": "Tell him that you’ll win now.",
+          "answers": [
+            "이제 이길게.",
+            "알았어. 이제 이길게.",
+            "아빠가 이제 이길게."
+          ],
+          "to": "real"
+        }
+      ]
+    },
+    {
+      "id": "son",
+      "text": [
+        "“그래서 저 애가 계속 소 옆에 있는 거야?”",
+        "“응. 이제 저 애 집에는 소가 없어. 그래서 저 애는 밥도 잘 안 먹어.”",
+        "“그럼 아빠, 져도 돼. 저 애한테 소를 줘.”",
+        "두 번째도 나는 졌어요. 만석이 딸은 정말 좋아해요. 이제 소랑 같이 집에 가요.",
+        "“대근이도 이제 별로야.” 사람들이 말해요.",
+        "“아니에요! 우리 아빠는 씨름을 정말 잘해요!” 우리 아들이 말해요.",
+        "집에서 우리 아들이 말해요. “아빠, 이제 나랑도 씨름하자.”",
+        "나는 아들한테도 졌어요. 이건 아들이랑 나만 알아요."
+      ],
+      "english": [
+        "“Is that why that girl is always next to the cow?”",
+        "“Yes. There’s no cow at her home any more. So she hardly eats.”",
+        "“Then you can lose, Dad. Give her the cow.”",
+        "The second time, I lost again. Manseok’s daughter is so happy. Now she’s going home with the cow.",
+        "“Daegeun isn’t much good any more,” people say.",
+        "“That’s not true! My dad is really good at ssireum!” says my son.",
+        "At home my son says, “Dad, now wrestle with me too.”",
+        "I lost to my son too. Only my son and I know about that."
+      ]
+    },
+    {
+      "id": "real",
+      "text": [
+        "이제 나는 진짜로 해요. 그래서 두 번째는 내가 이겼어요.",
+        "“대근아, 왜 그래? 아까는 ‘내가 질게’라고 했지?” 만석이가 조용히 말해요.",
+        "마지막도 내가 이겼어요. 우리 아들은 정말 좋아해요. 이제 이 큰 소는 우리 집 소예요.",
+        "그런데 만석이는 나한테 아무 말도 안 해요. 그냥 딸을 데리고 집에 가요.",
+        "다음 날, 만석이 딸이 혼자 우리 집에 왔어요. “아저씨, 소 좀 보고 가도 돼요?”"
+      ],
+      "english": [
+        "Now I do it for real. So the second time, I won.",
+        "“Daegeun, what are you doing? Earlier you said ‘I’ll lose’, didn’t you?” Manseok says quietly.",
+        "I won the last one too. My son is so happy. Now this big cow is ours.",
+        "But Manseok doesn’t say a word to me. He just takes his daughter home.",
+        "The next day, Manseok’s daughter has come to our place alone. “Mister, can I just see the cow?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that this is her cow.",
+          "answers": [
+            "이건 네 소야.",
+            "이 소는 네 소야.",
+            "이 소는 이제 네 소야."
+          ],
+          "to": "give"
+        },
+        {
+          "english": "Tell her that she can come every day.",
+          "answers": [
+            "매일 와도 돼.",
+            "너는 매일 와도 돼.",
+            "그래, 매일 와도 돼."
+          ],
+          "to": "keep"
+        },
+        {
+          "english": "Tell her to go home.",
+          "answers": [
+            "집에 가.",
+            "그냥 집에 가.",
+            "안 돼. 집에 가."
+          ],
+          "to": "cold"
+        }
+      ]
+    },
+    {
+      "id": "grab",
+      "text": [
+        "나는 만석이의 다친 손을 잡아요. 만석이는 이제 아무것도 못 해요. 내가 이겼어요!",
+        "이제 이 큰 소는 우리 집 소예요. 그런데 만석이는 나한테 아무 말도 안 해요. 그냥 딸을 데리고 집에 가요.",
+        "다음 날, 만석이 딸이 혼자 우리 집에 왔어요. “아저씨, 소 좀 보고 가도 돼요?”"
+      ],
+      "english": [
+        "I grab Manseok’s hurt hand. Manseok can’t do anything now. I won!",
+        "Now this big cow is ours. But Manseok doesn’t say a word to me. He just takes his daughter home.",
+        "The next day, Manseok’s daughter has come to our place alone. “Mister, can I just see the cow?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that this is her cow.",
+          "answers": [
+            "이건 네 소야.",
+            "이 소는 네 소야.",
+            "이 소는 이제 네 소야."
+          ],
+          "to": "give2"
+        },
+        {
+          "english": "Tell her that she can come every day.",
+          "answers": [
+            "매일 와도 돼.",
+            "너는 매일 와도 돼.",
+            "그래, 매일 와도 돼."
+          ],
+          "to": "keep2"
+        },
+        {
+          "english": "Tell her to go home.",
+          "answers": [
+            "집에 가.",
+            "그냥 집에 가.",
+            "안 돼. 집에 가."
+          ],
+          "to": "cold"
+        }
+      ]
+    },
+    {
+      "id": "give",
+      "text": [
+        "“네? 정말요?”",
+        "나는 소랑 아이를 데리고 만석이 집에 가요.",
+        "“만석아, 씨름 때문에 정말 미안해. 이 소를 받아.”",
+        "“하지만 네가 이겼어.”",
+        "“네 딸이 밥을 먹어야지. 그리고 난 소보다 친구가 더 좋아.”",
+        "“그럼 너희 집 일은 어떻게 해?”",
+        "“손으로 해야지. 원래 그렇게 했어.”",
+        "“아니야. 일이 있으면 소를 보내 줄게. 이제 손으로 하지 마.”"
+      ],
+      "english": [
+        "“What? Really?”",
+        "I take the cow and the child to Manseok’s place.",
+        "“Manseok, I’m really sorry about the match. Take this cow.”",
+        "“But you won.”",
+        "“Your daughter has to eat. And I like my friend more than a cow.”",
+        "“Then what about the work at your place?”",
+        "“I’ll do it by hand. That’s how I’ve always done it.”",
+        "“No. When there’s work, I’ll send you the cow. Don’t do it by hand any more.”"
+      ]
+    },
+    {
+      "id": "give2",
+      "text": [
+        "“네? 정말요?”",
+        "나는 소랑 아이를 데리고 만석이 집에 가요.",
+        "“만석아, 네 손 때문에 정말 미안해. 이 소를 받아.”",
+        "“하지만 네가 이겼어.”",
+        "“네 딸이 밥을 먹어야지. 그리고 난 소보다 친구가 더 좋아.”",
+        "“고마워. 그런데 나는 아직 손이 안 좋아. 일을 못 해.”",
+        "“걱정 마. 너희 집 일은 내가 할게. 소도 있잖아.”",
+        "이제 나는 매일 만석이 집에 가요. 만석이 딸은 밥을 아주 잘 먹어요. 그리고 만석이는 다시 내 친구예요."
+      ],
+      "english": [
+        "“What? Really?”",
+        "I take the cow and the child to Manseok’s place.",
+        "“Manseok, I’m really sorry about your hand. Take this cow.”",
+        "“But you won.”",
+        "“Your daughter has to eat. And I like my friend more than a cow.”",
+        "“Thank you. But my hand is still hurt. I can’t work.”",
+        "“Don’t worry. I’ll do the work at your place. We have the cow.”",
+        "Now I go to Manseok’s place every day. Manseok’s daughter eats very well. And Manseok is my friend again."
+      ]
+    },
+    {
+      "id": "keep",
+      "text": [
+        "만석이 딸은 매일 우리 집에 와요. 소한테 물도, 밥도 줘요. 이제 우리 아들이랑도 친구예요.",
+        "그리고 오늘은 만석이도 같이 왔어요.",
+        "“우리 딸이 이제 밥을 잘 먹어. 고마워.”",
+        "“만석아, 씨름 때문에 정말 미안해. 여기 앉아. 같이 밥 먹어야지.”",
+        "“좋아. 그런데 다음에는 내가 이길 거야.”"
+      ],
+      "english": [
+        "Manseok’s daughter comes to our place every day. She gives the cow water and food. Now she’s friends with my son too.",
+        "And today Manseok has come along too.",
+        "“My daughter eats well now. Thank you.”",
+        "“Manseok, I’m really sorry about the match. Sit down here. You have to eat with us.”",
+        "“OK. But next time I’m going to win.”"
+      ]
+    },
+    {
+      "id": "keep2",
+      "text": [
+        "만석이 딸은 매일 우리 집에 와요. 소한테 물도, 밥도 줘요. 이제 우리 아들이랑도 친구예요.",
+        "그리고 오늘은 만석이도 같이 왔어요.",
+        "“우리 딸이 이제 밥을 잘 먹어. 고마워.”",
+        "“만석아, 네 손 때문에 정말 미안해. 지금은 어때?”",
+        "“오래 일을 못 했어. 하지만 이제 괜찮아. 다음에는 이 손으로 너를 이길 거야!”",
+        "“좋아. 하지만 먼저 여기 앉아. 같이 밥 먹어야지.”"
+      ],
+      "english": [
+        "Manseok’s daughter comes to our place every day. She gives the cow water and food. Now she’s friends with my son too.",
+        "And today Manseok has come along too.",
+        "“My daughter eats well now. Thank you.”",
+        "“Manseok, I’m really sorry about your hand. How is it now?”",
+        "“I couldn’t work for a long time. But it’s OK now. Next time I’m going to beat you with this hand!”",
+        "“OK. But first sit down here. You have to eat with us.”"
+      ]
+    },
+    {
+      "id": "cold",
+      "text": [
+        "아이는 아무 말도 안 하고 집에 가요. 그리고 이제 우리 집에 안 와요. 만석이도 안 와요.",
+        "소는 일을 정말 잘해요. 이제 나는 일이 별로 없어요. 저녁에는 시간이 아주 많아요.",
+        "그런데 이제 만석이는 내 친구가 아니에요. 그리고 나는 다른 친구가 없어요."
+      ],
+      "english": [
+        "The child goes home without a word. And now she doesn’t come any more. Manseok doesn’t come either.",
+        "The cow works really well. Now I don’t have much work. In the evenings I have lots of time.",
+        "But Manseok isn’t my friend any more. And I have no other friends."
+      ]
+    }
+  ]
+}

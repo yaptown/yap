@@ -1,0 +1,551 @@
+{
+  "language": "kor",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "조금이 조금이지!",
+  "title_english": "A Little Is a Little!",
+  "genre": "workplace comedy",
+  "names": [
+    "복희",
+    "나은",
+    "TV"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "국밥"
+      ],
+      "english": "soup with rice in it"
+    },
+    {
+      "forms": [
+        "맛",
+        "맛있어",
+        "맛있어요",
+        "맛있으면",
+        "맛없어",
+        "맛없어요"
+      ],
+      "english": "taste (맛있어 = it tastes good, 맛없어 = it tastes bad)"
+    },
+    {
+      "forms": [
+        "소금",
+        "넣어",
+        "넣어요",
+        "넣었잖아",
+        "넣었어요",
+        "넣으라고"
+      ],
+      "english": "salt (소금을 넣어요 = I put in salt)"
+    },
+    {
+      "forms": [
+        "설거지"
+      ],
+      "english": "washing the dishes"
+    },
+    {
+      "forms": [
+        "방송국"
+      ],
+      "english": "TV station"
+    },
+    {
+      "forms": [
+        "계세요",
+        "계실",
+        "오세요"
+      ],
+      "english": "is there (오세요: comes) — polite, about an older person"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "여기는 복희 할머니의 국밥집이에요. 국밥은 할머니가 하고, 나는 설거지만 해요. 할머니 국밥은 정말 맛있어요. 그래서 오늘 방송국에서 사람이 와요!",
+        "그런데 할머니가 어제 병원에 갔어요. 이제는 괜찮아요. 하지만 의사가 ‘오늘은 아직 집에 가지 마세요’라고 해요.",
+        "아침에 할머니가 전화를 해요. “국밥은 어제 내가 다 했어. 이제 소금만 넣어! 오늘은 네가 해!”",
+        "“제가요? 할머니, 저는 설거지만 해요!”",
+        "“넌 매일 내 옆에 있잖아. 그러니까 국밥도 잘 알지! 난 내 국밥을 꼭 TV에서 보고 싶어.”"
+      ],
+      "english": [
+        "This is Grandma Bokhee’s soup restaurant. Grandma does the soup, and I only wash the dishes. Her soup is really good. So today somebody is coming from the TV station!",
+        "But Grandma went to the hospital yesterday. She’s OK now. But the doctor says, “Don’t go home yet today.”",
+        "In the morning Grandma phones. “I made all the soup yesterday. Now just put in the salt! Today, you do it!”",
+        "“Me? Grandma, I only wash the dishes.”",
+        "“You’re next to me every day. So you know the soup well too! I really want to see my soup on TV.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her all right.",
+          "answers": [
+            "네, 알았어요.",
+            "알았어요, 할머니.",
+            "알았어요."
+          ],
+          "to": "cook"
+        },
+        {
+          "english": "Tell her you can’t do it.",
+          "answers": [
+            "저는 못 해요.",
+            "할머니, 저는 못 해요.",
+            "못 해요."
+          ],
+          "to": "cannot"
+        }
+      ]
+    },
+    {
+      "id": "cook",
+      "text": [
+        "“그래! 소금은 조금만 넣어. 아주 조금!”",
+        "“얼마나 조금이요?”",
+        "“조금이 조금이지! 그리고 방송국에서 온 사람한테 ‘할머니는 병원에 계세요’라고 하지 마. 그럼 그 사람은 그냥 가!”",
+        "이제 어떤 여자가 국밥집에 들어와요. “안녕하세요! 방송국에서 온 나은이에요. 복희 할머니는요?”"
+      ],
+      "english": [
+        "“Good! Put in only a little salt. Very little!”",
+        "“How little?”",
+        "“A little is a little! And don’t tell the person from the TV station, ‘Grandma is in the hospital.’ They’d just leave!”",
+        "Now a woman comes into the restaurant. “Hello! I’m Naeun, from the TV station. And Grandma Bokhee?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: Grandma isn’t coming today.",
+          "answers": [
+            "할머니는 오늘 안 오세요.",
+            "오늘 할머니는 안 오세요.",
+            "할머니는 오늘 못 오세요."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her that Grandma is coming soon.",
+          "answers": [
+            "할머니는 곧 오세요.",
+            "곧 오세요.",
+            "할머니는 금방 오세요."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "cannot",
+      "text": [
+        "“못 해? 그럼 내가 지금 집에 갈게!”",
+        "“안 돼요, 할머니! 의사가 가지 말라고 했잖아요.”",
+        "“그럼 국밥은 누가 해? 방송국은 어떡해?”"
+      ],
+      "english": [
+        "“You can’t? Then I’m coming home now!”",
+        "“No, Grandma! The doctor told you not to go.”",
+        "“Then who’ll do the soup? What about the TV station?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you can do the soup.",
+          "answers": [
+            "국밥은 제가 할 수 있어요.",
+            "제가 할 수 있어요.",
+            "저도 국밥 할 수 있어요."
+          ],
+          "to": "cook"
+        },
+        {
+          "english": "Tell her you’ll come to her with the person from the TV station.",
+          "answers": [
+            "방송국 사람이랑 할머니한테 갈게요.",
+            "방송국 사람이랑 같이 할머니한테 갈게요.",
+            "할머니한테 방송국 사람이랑 갈게요."
+          ],
+          "to": "hosp"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“네? 왜요?” 나은이 말해요.",
+        "나는 거짓말을 잘 못 해요. “사실 할머니는 지금 병원에 계세요. 이제는 괜찮아요. 그런데 오늘은 못 오세요. 그래서 오늘 국밥은 제가 해요.”",
+        "“아, 그래요? 그런데 사람들은 할머니를 보고 싶어 해요. 어떻게 하죠? 우리가 할머니한테 갈 수도 있어요. 아니면 그냥 여기서 할 수도 있어요.”"
+      ],
+      "english": [
+        "“What? Why?” says Naeun.",
+        "I’m no good at lying. “Actually, Grandma is in the hospital right now. She’s OK now. But she can’t come today. So I’m doing the soup today.”",
+        "“Oh, really? But people want to see Grandma. What shall we do? We could go to her. Or we could just do it here.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her: let’s go to Grandma.",
+          "answers": [
+            "할머니한테 가요.",
+            "같이 할머니한테 가요.",
+            "우리 할머니한테 가요."
+          ],
+          "to": "hosp"
+        },
+        {
+          "english": "Tell her: let’s do it here.",
+          "answers": [
+            "여기서 해요.",
+            "그냥 여기서 해요.",
+            "우리 여기서 해요."
+          ],
+          "to": "taste"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "“좋아요. 그럼 여기서 할머니를 좀 기다려도 돼요?”",
+        "나은은 한 시간을 기다려요. 할머니는 안 와요. 이제 손님이 많이 와요.",
+        "“할머니는 언제 오세요?” 나은이 말해요. “저는 이제 시간이 별로 없어요.”"
+      ],
+      "english": [
+        "“OK. Then can I wait for her here for a bit?”",
+        "Naeun waits for an hour. Grandma doesn’t come. Now a lot of customers are coming.",
+        "“When is Grandma coming?” says Naeun. “I don’t have much time left.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you’re doing the soup today.",
+          "answers": [
+            "오늘 국밥은 제가 해요.",
+            "오늘은 제가 국밥을 해요.",
+            "오늘은 제가 해요."
+          ],
+          "to": "taste2"
+        },
+        {
+          "english": "Call Grandma and tell her to come quickly.",
+          "answers": [
+            "할머니, 빨리 와요!",
+            "할머니, 지금 빨리 와요!"
+          ],
+          "to": "escape"
+        }
+      ]
+    },
+    {
+      "id": "escape",
+      "text": [
+        "“그래! 지금 의사가 없어. 바로 갈게!”",
+        "할머니가 정말 와요! 그런데 이건 할머니 옷이 아니에요. 아직 병원에 있는 사람 같아요.",
+        "“할머니, 이 옷은 뭐예요?” 나은이 말해요.",
+        "“조용히 해! 시간 없어. 자, 이게 내 국밥이야!” 할머니가 소금을 조금 넣어요.",
+        "그때 어떤 남자가 들어와요. “아이고, 의사가 왔어!” 할머니가 말해요.",
+        "“할머니! 여기 계실 줄 알았어요! 지금 다시 병원에 가야 해요!”"
+      ],
+      "english": [
+        "“OK! The doctor isn’t here right now. I’m on my way!”",
+        "Grandma really does come! But these aren’t her clothes. She still looks like a person in the hospital.",
+        "“Grandma, what are these clothes?” says Naeun.",
+        "“Be quiet! There’s no time. Here, this is my soup!” Grandma puts in a little salt.",
+        "Just then a man comes in. “Oh no, the doctor’s here!” says Grandma.",
+        "“Grandma! I knew you’d come here! You have to go back to the hospital right now!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the doctor to try the soup first.",
+          "answers": [
+            "먼저 국밥 좀 먹어 보세요.",
+            "선생님, 먼저 국밥을 먹어 보세요.",
+            "국밥 먼저 먹어 보세요."
+          ],
+          "to": "end_doctor"
+        },
+        {
+          "english": "Tell Grandma that she has to go.",
+          "answers": [
+            "할머니, 지금 가야 해요.",
+            "할머니, 가야 해요.",
+            "할머니는 지금 가야 해요."
+          ],
+          "to": "end_go"
+        }
+      ]
+    },
+    {
+      "id": "end_doctor",
+      "text": [
+        "“저는 시간이 없어요.” 의사가 말해요. 그래도 조금 먹어 봐요. 그리고 조금 더 먹어요. 그리고 다 먹어요.",
+        "“정말 맛있어요! 하나 더 주세요!”",
+        "“그럼 나는 언제 병원에 가?” 할머니가 말해요.",
+        "“이거 먹고 같이 가요.”",
+        "밤에 우리 국밥이 TV에 나와요. 할머니도 나와요. 그런데 할머니 옆에 의사가 있어요. 의사는 계속 국밥만 먹어요.",
+        "이제 그 의사는 매일 우리 집에 와요. 친구들도 데리고 와요."
+      ],
+      "english": [
+        "“I don’t have time,” says the doctor. But he tries a little. Then he eats a little more. Then he eats it all.",
+        "“It’s really good! One more, please!”",
+        "“So when do I go to the hospital?” says Grandma.",
+        "“We’ll go together after I eat this.”",
+        "That night our soup is on TV. Grandma is on too. But the doctor is next to her. He just keeps on eating soup.",
+        "Now that doctor comes to our place every day. He brings his friends too."
+      ]
+    },
+    {
+      "id": "end_go",
+      "text": [
+        "“알았어, 갈게! 그런데 국밥은 얘가 해!” 할머니가 나은한테 말해요. “얘는 매일 내 옆에 있어. 그래서 다 알아!”",
+        "할머니는 의사랑 같이 나가요. 밖에서도 계속 말해요. “소금은 조금만 넣어! 조금만!”",
+        "밤에 그게 TV에 나와요. 사람들은 할머니를 아주 좋아해요.",
+        "이제 사람들은 우리 집에 와서 다 이렇게 말해요. “소금은 조금만 넣어 주세요! 조금만!” 할머니도 이제 집에 왔어요. 나는 설거지도 하고, 할머니랑 국밥도 해요."
+      ],
+      "english": [
+        "“All right, I’m going! But this one here will do the soup!” Grandma tells Naeun. “This one is next to me every day. That’s why this one knows everything!”",
+        "Grandma goes out with the doctor. Even outside she keeps saying, “Put in only a little salt! Only a little!”",
+        "That night it’s on TV. People love Grandma.",
+        "Now people all come to our place and say, “Put in only a little salt, please! Only a little!” Grandma is home now too. I wash the dishes, and I do the soup with Grandma too."
+      ]
+    },
+    {
+      "id": "hosp",
+      "text": [
+        "나는 방송국에서 온 나은이랑 같이 병원에 가요. 우리는 국밥을 가지고 가요. 소금도 가지고 가요.",
+        "“아이고, TV야? 어서 와요!” 할머니가 아주 좋아해요.",
+        "“할머니, 국밥이에요.” 내가 말해요. “소금은 아직 안 넣었어요.”",
+        "“그래? 그럼 지금 네가 넣어! 조금만 넣어. 아주 조금!”"
+      ],
+      "english": [
+        "I go to the hospital with Naeun, from the TV station. We take the soup with us. We take the salt too.",
+        "“Oh my, is it TV? Welcome!” Grandma is delighted.",
+        "“Grandma, here’s the soup,” I say. “I haven’t put the salt in yet.”",
+        "“Is that so? Then you put it in now! Only a little. Just a little!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her how little.",
+          "answers": [
+            "얼마나 조금이요?",
+            "할머니, 얼마나 조금이요?",
+            "조금이 얼마나 조금이에요?"
+          ],
+          "to": "end_hand"
+        },
+        {
+          "english": "Ask her to do it.",
+          "answers": [
+            "할머니가 해 주세요.",
+            "그럼 할머니가 해 주세요.",
+            "할머니가 좀 해 주세요."
+          ],
+          "to": "end_all"
+        }
+      ]
+    },
+    {
+      "id": "end_hand",
+      "text": [
+        "“조금이 조금이지! 자, 이 소금 보여? 이게 조금이야!”",
+        "“아, 이게 조금이에요? 이제 알았어요!” 나는 국밥에 소금을 조금 넣어요.",
+        "할머니가 먹어 봐요. “맛있어! 이게 내 국밥이야! 내일부터 너도 국밥을 해!”",
+        "밤에 우리 둘이 TV에 나와요.",
+        "이제 손님이 와서 나한테 말해요. “조금이 얼마나 조금이에요?” 그럼 나는 소금을 보여 줘요. “잘 봐요. 이게 조금이에요!”"
+      ],
+      "english": [
+        "“A little is a little! Here, see this salt? This is a little!”",
+        "“Oh, this is a little? Now I get it!” I put a little salt in the soup.",
+        "Grandma tries it. “It’s good! This is my soup! From tomorrow, you do the soup too!”",
+        "That night the two of us are on TV.",
+        "Now customers come and say to me, “How little is a little?” Then I show them the salt. “Watch closely. This is a little!”"
+      ]
+    },
+    {
+      "id": "end_all",
+      "text": [
+        "할머니가 소금을 조금 넣어요. 그리고 먹어 봐요. “이 맛이야! 정말 맛있어!”",
+        "병원에 있는 사람들이 할머니 방에 들어와요. “저도 좀 주세요!” “저도요!”",
+        "의사도 와요. “다들 여기서 뭐 해요? 빨리 나가 주세요! …저도 하나 주세요.”",
+        "밤에 그게 다 TV에 나와요. 할머니가 정말 좋아해요.",
+        "“그런데 할머니, 이제 국밥이 하나도 없어요. 내일은 어떡해요?”",
+        "“걱정 마! 나도 내일 집에 가. 내일 또 하면 돼!”"
+      ],
+      "english": [
+        "Grandma puts in a little salt. And she tries it. “That’s the taste! It’s really good!”",
+        "People in the hospital come into Grandma’s room. “Can I have some too?” “Me too!”",
+        "The doctor comes too. “What are you all doing here? Out, please, quickly! …One for me too, please.”",
+        "That night it’s all on TV. Grandma is really happy.",
+        "“But Grandma, there’s no soup left at all now. What about tomorrow?”",
+        "“Don’t worry! I’m going home tomorrow too. We’ll just make more tomorrow!”"
+      ]
+    },
+    {
+      "id": "taste",
+      "text": [
+        "손님이 많아요. 어떤 아저씨는 매일 와요. 할머니 국밥을 정말 좋아해요.",
+        "나는 국밥에 소금을 아주 조금 넣어요. 그리고 그 아저씨한테 줘요. 나은도 옆에 있어요.",
+        "“어때요?” 내가 말해요.",
+        "“이건 할머니 국밥이 아니야. 소금이 거의 없어. 맛없어!”"
+      ],
+      "english": [
+        "There are a lot of customers. One man comes every day. He really likes Grandma’s soup.",
+        "I put very little salt in the soup. And I give it to that man. Naeun is next to us too.",
+        "“How is it?” I say.",
+        "“This isn’t Grandma’s soup. There’s hardly any salt. It’s no good!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him to tell you when it tastes good.",
+          "answers": [
+            "맛있으면 말해 주세요.",
+            "아저씨, 맛있으면 말해 주세요.",
+            "맛있으면 저한테 말해 주세요."
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Put in a lot of salt.",
+          "answers": [
+            "소금을 많이 넣어요.",
+            "소금을 아주 많이 넣어요.",
+            "소금을 더 많이 넣어요."
+          ],
+          "to": "end_salty"
+        }
+      ]
+    },
+    {
+      "id": "taste2",
+      "text": [
+        "“네? 그럼 할머니는 안 오세요?”",
+        "“네. 죄송해요. 할머니는 지금 병원에 계세요. 하지만 이제 괜찮아요.”",
+        "“아이고, 진짜요? 그럼 빨리 해요. 저는 시간이 없어요.”",
+        "손님 중에 한 아저씨가 매일 와요. 할머니 국밥을 정말 좋아해요.",
+        "나는 국밥에 소금을 아주 조금 넣어요. 그리고 그 아저씨한테 줘요. 나은도 옆에 있어요.",
+        "“어때요?” 내가 말해요.",
+        "“이건 할머니 국밥이 아니야. 소금이 거의 없어. 맛없어!”"
+      ],
+      "english": [
+        "“What? So Grandma isn’t coming?”",
+        "“No. I’m sorry. Grandma is in the hospital right now. But she’s OK now.”",
+        "“Oh dear, really? Then let’s do it quickly. I don’t have time.”",
+        "One of the customers, a man, comes every day. He really likes Grandma’s soup.",
+        "I put very little salt in the soup. And I give it to that man. Naeun is next to us too.",
+        "“How is it?” I say.",
+        "“This isn’t Grandma’s soup. There’s hardly any salt. It’s no good!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him to tell you when it tastes good.",
+          "answers": [
+            "맛있으면 말해 주세요.",
+            "아저씨, 맛있으면 말해 주세요.",
+            "맛있으면 저한테 말해 주세요."
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Put in a lot of salt.",
+          "answers": [
+            "소금을 많이 넣어요.",
+            "소금을 아주 많이 넣어요.",
+            "소금을 더 많이 넣어요."
+          ],
+          "to": "end_salty"
+        }
+      ]
+    },
+    {
+      "id": "end_salty",
+      "text": [
+        "나는 소금을 많이 넣어요. 정말 많이 넣어요.",
+        "“물! 물 좀 줘!” 아저씨가 말해요.",
+        "나은도 국밥을 먹어 봐요. “물! 저도 물 좀 주세요!”",
+        "나은이 나를 봐요. “미안해요. 너무 맛없어요. 이건 TV에 못 나가요. 우리 다음에 봐요.” 그리고 그냥 가요. 할머니는 TV에서 국밥을 못 봐요.",
+        "드디어 할머니가 집에 와요. “아저씨한테 다 들었어! 소금은 조금만 넣으라고 했잖아!”",
+        "“그런데 할머니, 조금이 얼마나 조금이에요?”",
+        "할머니가 소금을 가져와요. “자, 잘 봐. 이게 조금이야. 봤지?”",
+        "“아, 이제 알았어요!”",
+        "나는 나은한테 전화를 해요. “우리 집에 다시 와 주세요. 이제 국밥이 정말 맛있어요. 그리고 오늘은 할머니도 계세요!”"
+      ],
+      "english": [
+        "I put in a lot of salt. A whole lot.",
+        "“Water! Give me some water!” says the man.",
+        "Naeun tries the soup too. “Water! Some water for me too, please!”",
+        "Naeun looks at me. “I’m sorry. It’s really bad. This can’t go on TV. See you another time.” And she just leaves. Grandma doesn’t get to see her soup on TV.",
+        "At last Grandma comes home. “I heard all about it from that man! I told you, to put in only a little salt!”",
+        "“But Grandma, how little is a little?”",
+        "Grandma gets the salt. “Here, watch closely. This is a little. See?”",
+        "“Oh, now I get it!”",
+        "I call Naeun. “Please come to our place again. The soup is really good now. And today Grandma is here too!”"
+      ]
+    },
+    {
+      "id": "help",
+      "text": [
+        "“그래, 맛있으면 내가 말해 줄게!” 아저씨가 말해요.",
+        "나는 소금을 조금 넣어요. “아직이야.” 조금 더 넣어요. “아직 아니야.” 아주 조금만 더 넣어요. “됐어! 이 맛이야! 이게 할머니 국밥이야!”",
+        "나은도 먹어 봐요. “정말 맛있어요! 자, 지금부터 하는 말은 TV에 나와요. 이 국밥은 누가 했어요?”"
+      ],
+      "english": [
+        "“Sure, I’ll tell you when it tastes good!” says the man.",
+        "I put in a little salt. “Not yet.” I put in a little more. “Still not it.” I put in just a tiny bit more. “That’s it! That’s the taste! This is Grandma’s soup!”",
+        "Naeun tries it too. “It’s really good! OK, what we say from now on will be on TV. Who made this soup?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that Grandma made it.",
+          "answers": [
+            "할머니가 했어요.",
+            "복희 할머니가 했어요.",
+            "우리 할머니가 했어요."
+          ],
+          "to": "end_credit"
+        },
+        {
+          "english": "Say that you made it.",
+          "answers": [
+            "제가 했어요.",
+            "이 국밥은 제가 했어요.",
+            "이건 제가 했어요."
+          ],
+          "to": "end_me"
+        }
+      ]
+    },
+    {
+      "id": "end_credit",
+      "text": [
+        "밤에 나는 할머니가 있는 병원에 가요. 우리는 같이 TV를 봐요.",
+        "“이 국밥은 누가 했어요?” TV에서 나은이 말해요.",
+        "“할머니가 어제 다 했어요. 저는 소금만 넣었어요.” 내가 말해요.",
+        "할머니가 정말 좋아해요. “내 국밥이 TV에 나와! 너 오늘 참 잘했어. 내일부터 국밥은 우리 같이 해.”",
+        "“그럼 설거지는 누가 해요?”",
+        "“그것도 같이 해!”"
+      ],
+      "english": [
+        "That night I go to the hospital where Grandma is. We watch TV together.",
+        "“Who made this soup?” says Naeun on TV.",
+        "“Grandma made it all yesterday. I only put in the salt,” I say.",
+        "Grandma is really happy. “My soup is on TV! You did really well today. From tomorrow, we’ll do the soup together.”",
+        "“Then who washes the dishes?”",
+        "“We’ll do that together too!”"
+      ]
+    },
+    {
+      "id": "end_me",
+      "text": [
+        "밤에 할머니가 전화를 해요. “TV 봤어! 네가 다 했어? 넌 소금만 넣었잖아!”",
+        "“죄송해요, 할머니.”",
+        "드디어 할머니가 집에 와요. 오늘은 손님도 아주 많이 와요. 다들 나를 보고 싶어 해요.",
+        "“자, 오늘은 진짜로 네가 해. 처음부터 다 해!”",
+        "처음부터요? 나는 하나도 몰라요.",
+        "할머니가 내 얼굴을 봐요. “괜찮아. 내가 옆에 있을 거야. 자, 먼저 물이야!”"
+      ],
+      "english": [
+        "That night Grandma phones. “I saw it on TV! You did it all? You only put in the salt!”",
+        "“I’m sorry, Grandma.”",
+        "At last Grandma comes home. Today a lot of customers come too. They all want to see me.",
+        "“Well then, today you’ll really do it. Do all of it, from the beginning!”",
+        "From the beginning? I don’t know the first thing about it.",
+        "Grandma looks at my face. “It’s OK. I’ll be right beside you. Now, first the water!”"
+      ]
+    }
+  ]
+}

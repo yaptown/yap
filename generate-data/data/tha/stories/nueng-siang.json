@@ -1,0 +1,551 @@
+{
+  "language": "tha",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "หนึ่งเสียง",
+  "title_english": "One Vote",
+  "genre": "social drama",
+  "names": [
+    "ห้วยคำ",
+    "ทวี",
+    "สายใจ"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "เขื่อน"
+      ],
+      "english": "dam"
+    },
+    {
+      "forms": [
+        "เสียง",
+        "ออกเสียง"
+      ],
+      "english": "vote (also “voice, sound”; ออกเสียง: to vote)"
+    },
+    {
+      "forms": [
+        "ผู้ใหญ่บ้าน"
+      ],
+      "english": "village head"
+    },
+    {
+      "forms": [
+        "กับข้าว"
+      ],
+      "english": "cooked food (to eat with rice)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "หมู่บ้านห้วยคำอยู่ติดแม่น้ำ รัฐบาลอยากสร้างเขื่อนที่นี่ เพราะหมู่บ้านอื่นที่อยู่ข้างล่างไม่มีน้ำใช้ปีละหลายเดือน ถ้าสร้าง ห้วยคำจะอยู่ใต้น้ำ ทุกคนต้องย้าย แต่ทุกบ้านจะได้เงินกับที่ดินใหม่",
+        "ฉันทำงานอยู่ในเมือง แต่ชื่อของฉันยังอยู่ที่บ้านของตาทวี ฉันก็เลยออกเสียงได้เหมือนคนในหมู่บ้าน",
+        "คืนนี้ทุกคนมาออกเสียงกันที่วัด คนของรัฐบาลก็มาด้วย เขารอฟังผลอยู่ในรถหน้าวัด ฉันมาถึงเป็นคนสุดท้าย ผู้ใหญ่บ้านนับเสร็จแล้ว",
+        "“อยากให้สร้าง หกสิบเสียง ไม่อยากให้สร้าง หกสิบเสียง” ผู้ใหญ่บ้านบอก “ผมยังไม่ได้เลือก เพราะถ้าเสียงเท่ากัน ผมต้องเป็นคนตัดสิน แต่ยังเหลือเสียงของหลานตาทวีอีกหนึ่งเสียง ไปคิดดูก่อนก็ได้ อีกหนึ่งชั่วโมงค่อยมาบอก”",
+        "ตาทวีไม่อยากให้สร้าง เพราะไม่อยากทิ้งบ้านกับกระดูกของยายที่อยู่หลังวัด ส่วนน้าสายใจ เพื่อนบ้านของตา อยากให้สร้าง เพราะบ้านของน้าอยู่ใกล้แม่น้ำ แล้วน้ำก็เข้าบ้านทุกปี ทั้งสองคนอยากคุยกับฉันก่อน"
+      ],
+      "english": [
+        "The village of Huai Kham is right by the river. The government wants to build a dam here, because other villages further down have no water for several months a year. If it's built, Huai Kham will be under water. Everyone will have to move, but every household will get money and new land.",
+        "I work in the city, but my name is still registered at my grandfather Thawi's house, so I can vote like the people in the village.",
+        "Tonight everyone has come to the temple to vote. A man from the government is here too, waiting in his car in front of the temple to hear the result. I'm the last to arrive. The village head has finished counting.",
+        "“For the dam, sixty votes. Against the dam, sixty votes,” says the village head. “I haven't chosen, because if it's a tie, I'm the one who has to decide. But there's still one vote left, from Thawi's grandchild. You can go and think first. Come and tell us in an hour.”",
+        "Grandpa Thawi doesn't want it built, because he doesn't want to leave his house, or Grandma's bones, which are behind the temple. Aunt Saijai, his neighbour, wants it built, because her house is near the river and the water comes into it every year. They both want to talk to me first."
+      ],
+      "choices": [
+        {
+          "english": "Talk to your grandfather.",
+          "answers": [
+            "คุยกับตาก่อน",
+            "ฉันจะคุยกับตาก่อน",
+            "ขอคุยกับตาก่อน"
+          ],
+          "to": "ta1"
+        },
+        {
+          "english": "Talk to Aunt Saijai.",
+          "answers": [
+            "คุยกับน้าสายใจก่อน",
+            "ฉันจะคุยกับน้าสายใจก่อน",
+            "ขอคุยกับน้าสายใจก่อน"
+          ],
+          "to": "sai1"
+        }
+      ]
+    },
+    {
+      "id": "ta1",
+      "text": [
+        "ฉันเดินกลับบ้านกับตา บ้านหลังนี้ตาสร้างเอง มันอยู่สูงกว่าบ้านอื่นในหมู่บ้าน ข้างบ้านยังมีที่ว่าง ตาปลูกผักไว้นิดหน่อย",
+        "“ตาเดินไปคุยกับยายที่วัดทุกเช้า” ตาบอก “ตาแก่แล้ว ไม่อยากไปเริ่มใหม่ที่อื่น”",
+        "แล้วตาก็ชี้ไปที่บ้านของน้าสายใจข้างล่าง “สายใจทำกับข้าวมาให้ตาทุกวันนะ แต่เรื่องนี้เราคิดไม่เหมือนกัน หลานไปฟังเขาด้วย อย่าเลือกเพราะสงสารตา”"
+      ],
+      "english": [
+        "I walk home with Grandpa. He built this house himself. It stands higher than the other houses in the village. There's still empty land beside it, where he grows a few vegetables.",
+        "“I walk to the temple every morning to talk to your grandmother,” says Grandpa. “I'm old. I don't want to start again somewhere else.”",
+        "Then he points to Aunt Saijai's house down below. “Saijai brings me food every day, you know. But we don't think the same about this. Go and listen to her too. Don't choose just because you feel sorry for me.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he wants to live with you in the city.",
+          "answers": [
+            "ตาไปอยู่ในเมืองด้วยกันไหม",
+            "ตาอยากไปอยู่ในเมืองไหม",
+            "ไปอยู่ในเมืองด้วยกันไหม"
+          ],
+          "to": "ta_ask"
+        },
+        {
+          "english": "Say you'll go and talk to Aunt Saijai.",
+          "answers": [
+            "เดี๋ยวไปคุยกับน้าสายใจ",
+            "ขอไปคุยกับน้าสายใจก่อนนะ",
+            "ไปคุยกับน้าสายใจก่อนนะ"
+          ],
+          "to": "sai2"
+        }
+      ]
+    },
+    {
+      "id": "ta_ask",
+      "text": [
+        "ตาหัวเราะ “ห้องของหลานเล็กกว่าห้องน้ำของตาอีก แล้วหลานก็ทำงานทั้งวัน ตาจะคุยกับใคร”",
+        "“ถ้าต้องย้ายจริงๆ ตาก็ย้ายได้” ตาบอก “แต่ที่นี่ ตาเดินไปไหนก็มีคนเรียกให้กินข้าวด้วย ที่ใหม่จะมีใครรู้จักตาบ้างล่ะ”"
+      ],
+      "english": [
+        "Grandpa laughs. “Your room is smaller than my bathroom. And you work all day. Who would I talk to?”",
+        "“If I really have to move, I can,” he says. “But here, wherever I walk, somebody calls me in to eat with them. Who's going to know me in a new place?”"
+      ],
+      "choices": [
+        {
+          "english": "Say you'll go and talk to Aunt Saijai.",
+          "answers": [
+            "เดี๋ยวไปคุยกับน้าสายใจ",
+            "ขอไปคุยกับน้าสายใจก่อนนะ",
+            "ไปคุยกับน้าสายใจก่อนนะ"
+          ],
+          "to": "sai2"
+        },
+        {
+          "english": "Go back and vote.",
+          "answers": [
+            "กลับไปออกเสียง",
+            "ฉันจะกลับไปออกเสียง",
+            "ฉันจะไปออกเสียงแล้ว"
+          ],
+          "to": "vote"
+        }
+      ]
+    },
+    {
+      "id": "sai1",
+      "text": [
+        "บ้านของน้าสายใจอยู่ใกล้แม่น้ำมาก บนเสาบ้านมีรอยน้ำหลายรอย รอยบนสุดสูงกว่าหัวของฉัน",
+        "“นั่นรอยของปีนี้” น้าบอก “น้ำเข้าบ้านทุกปี ข้าวที่เก็บไว้ในบ้านก็เสียหมด น้าเหนื่อยแล้ว น้าอยากได้ที่ดินที่น้ำไม่ถึง”",
+        "“น้ารู้ว่าตาทวีไม่อยากย้าย” น้าบอก “น้าไม่โกรธหรอก น้าก็ยังทำกับข้าวไปให้ตาทุกวัน”"
+      ],
+      "english": [
+        "Aunt Saijai's house is very close to the river. There are several water marks on the posts of the house. The top one is higher than my head.",
+        "“That's this year's mark,” she says. “The water comes into the house every year, and all the rice I keep in the house is ruined. I'm tired. I want land the water doesn't reach.”",
+        "“I know Grandpa Thawi doesn't want to move,” she says. “I'm not angry. I still take him food that I've cooked, every day.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she doesn't move now.",
+          "answers": [
+            "ทำไมน้าไม่ย้ายตอนนี้เลย",
+            "ทำไมไม่ย้ายตอนนี้ล่ะ",
+            "แล้วทำไมน้าไม่ย้ายตอนนี้ล่ะ"
+          ],
+          "to": "sai_ask"
+        },
+        {
+          "english": "Say you'll go and talk to your grandfather.",
+          "answers": [
+            "เดี๋ยวไปคุยกับตา",
+            "ขอไปคุยกับตาก่อนนะ",
+            "ไปคุยกับตาก่อนนะ"
+          ],
+          "to": "ta2"
+        }
+      ]
+    },
+    {
+      "id": "sai_ask",
+      "text": [
+        "“น้าอยากขายบ้าน แต่ใครจะซื้อบ้านที่น้ำเข้าทุกปีล่ะ” น้าตอบ “ถ้าขายไม่ได้ น้าก็ไม่มีเงินไปซื้อที่อื่น”",
+        "“ถ้าสร้างเขื่อน รัฐบาลจะให้ทั้งเงินทั้งที่ดิน ถ้าไม่สร้าง น้าก็ต้องอยู่ตรงนี้ แล้วก็รอน้ำมาอีกปีหน้า”"
+      ],
+      "english": [
+        "“I'd like to sell the house, but who's going to buy a house that fills with water every year?” she answers. “If I can't sell it, I have no money to buy anywhere else.”",
+        "“If they build the dam, the government will give me both money and land. If they don't, I'll have to stay here and wait for the water to come again next year.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you'll go and talk to your grandfather.",
+          "answers": [
+            "เดี๋ยวไปคุยกับตา",
+            "ขอไปคุยกับตาก่อนนะ",
+            "ไปคุยกับตาก่อนนะ"
+          ],
+          "to": "ta2"
+        },
+        {
+          "english": "Go back and vote.",
+          "answers": [
+            "กลับไปออกเสียง",
+            "ฉันจะกลับไปออกเสียง",
+            "ฉันจะไปออกเสียงแล้ว"
+          ],
+          "to": "vote"
+        }
+      ]
+    },
+    {
+      "id": "sai2",
+      "text": [
+        "บ้านของน้าสายใจอยู่ใกล้แม่น้ำมาก บนเสาบ้านมีรอยน้ำหลายรอย รอยบนสุดสูงกว่าหัวของฉัน",
+        "“นั่นรอยของปีนี้” น้าบอก “น้ำเข้าบ้านทุกปี ข้าวที่เก็บไว้ในบ้านก็เสียหมด น้าขายบ้านก็ไม่ได้ เพราะไม่มีใครอยากซื้อ ถ้าสร้างเขื่อน น้าจะได้ที่ดินที่น้ำไม่ถึง”",
+        "น้ามองขึ้นไปที่บ้านของตา “บ้านตาทวีอยู่สูง น้ำไม่เคยถึง ถ้าน้ามีที่แบบนั้น น้าก็ไม่อยากไปไหนเหมือนกัน”"
+      ],
+      "english": [
+        "Aunt Saijai's house is very close to the river. There are several water marks on the posts of the house. The top one is higher than my head.",
+        "“That's this year's mark,” she says. “The water comes into the house every year, and all the rice I keep in the house is ruined. I can't sell the house either, because nobody wants to buy it. If they build the dam, I'll get land the water doesn't reach.”",
+        "She looks up at Grandpa's house. “Grandpa Thawi's house is high up. The water has never reached it. If I had a place like that, I wouldn't want to go anywhere either.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her she could move up near your grandfather's house.",
+          "answers": [
+            "น้ามาอยู่ใกล้บ้านตาสิ",
+            "น้าย้ายไปอยู่ใกล้บ้านตาก็ได้",
+            "ใกล้บ้านตามีที่ว่าง น้าไปอยู่ได้นะ"
+          ],
+          "to": "land_s"
+        },
+        {
+          "english": "Go and talk to the government man.",
+          "answers": [
+            "ไปคุยกับคนของรัฐบาล",
+            "ฉันจะไปคุยกับคนของรัฐบาล",
+            "ขอไปคุยกับคนของรัฐบาลก่อน"
+          ],
+          "to": "official"
+        },
+        {
+          "english": "Go back and vote.",
+          "answers": [
+            "กลับไปออกเสียง",
+            "ฉันจะกลับไปออกเสียง",
+            "ฉันจะไปออกเสียงแล้ว"
+          ],
+          "to": "vote"
+        }
+      ]
+    },
+    {
+      "id": "ta2",
+      "text": [
+        "ฉันเดินขึ้นไปหาตา ตากำลังกินกับข้าวของน้าสายใจ บ้านของตาอยู่สูงกว่าบ้านอื่น น้ำไม่เคยถึง ข้างบ้านยังมีที่ว่าง ตาปลูกผักไว้นิดหน่อย",
+        "“ตาเดินไปคุยกับยายที่วัดทุกเช้า” ตาบอก “ตาแก่แล้ว ไม่อยากไปเริ่มใหม่ที่อื่น”",
+        "ตามองจานข้าว “แต่ตาก็สงสารสายใจนะ น้ำเข้าบ้านเขาทุกปี ถ้าไม่มีเขื่อน เขาจะทำยังไงล่ะ”"
+      ],
+      "english": [
+        "I walk up to see Grandpa. He's eating the food Aunt Saijai made. His house stands higher than the others, and the water has never reached it. There's still empty land beside it, where he grows a few vegetables.",
+        "“I walk to the temple every morning to talk to your grandmother,” says Grandpa. “I'm old. I don't want to start again somewhere else.”",
+        "He looks at his plate. “But I feel sorry for Saijai too. The water gets into her house every year. If there's no dam, what's she going to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if Aunt Saijai can move up here, near his house.",
+          "answers": [
+            "ให้น้าสายใจมาอยู่ใกล้บ้านตาได้ไหม",
+            "น้าสายใจย้ายมาอยู่ใกล้ตาได้ไหม",
+            "ให้น้าสายใจมาอยู่ที่นี่ได้ไหม"
+          ],
+          "to": "land_t"
+        },
+        {
+          "english": "Go and talk to the government man.",
+          "answers": [
+            "ไปคุยกับคนของรัฐบาล",
+            "ฉันจะไปคุยกับคนของรัฐบาล",
+            "ขอไปคุยกับคนของรัฐบาลก่อน"
+          ],
+          "to": "official"
+        },
+        {
+          "english": "Go back and vote.",
+          "answers": [
+            "กลับไปออกเสียง",
+            "ฉันจะกลับไปออกเสียง",
+            "ฉันจะไปออกเสียงแล้ว"
+          ],
+          "to": "vote"
+        }
+      ]
+    },
+    {
+      "id": "land_s",
+      "text": [
+        "“ที่ตรงนั้นเป็นของตานะ ไม่ใช่ของหลาน” น้าสายใจบอก เราก็เลยเดินขึ้นไปถามตาด้วยกัน",
+        "“อยากมาก็มาสิ” ตาตอบทันที “ทำไมไม่ขอตั้งนานแล้ว”",
+        "“ก็กลัวตาเสียดายผัก” น้าสายใจบอก แล้วก็หันมาหาฉัน “งั้นน้าไม่ต้องกลัวน้ำแล้ว จะสร้างเขื่อนหรือไม่สร้าง น้าก็อยู่ได้ หลานเลือกเลยนะ”",
+        "เรากลับไปที่วัด ทุกคนรออยู่ ฉันนึกถึงตา แล้วก็นึกถึงหมู่บ้านอื่นที่ไม่มีน้ำใช้"
+      ],
+      "english": [
+        "“That land is your grandfather's, not yours,” says Aunt Saijai. So we walk up together and ask him.",
+        "“If you want to come, come,” Grandpa answers at once. “Why didn't you ask me long ago?”",
+        "“I was afraid you wouldn't want to give up your vegetables,” says Aunt Saijai. Then she turns to me. “So I don't have to be afraid of the water any more. Dam or no dam, I'll be all right. You choose.”",
+        "We go back to the temple. Everyone is waiting. I think about Grandpa, and about the other villages that have no water."
+      ],
+      "choices": [
+        {
+          "english": "Say you want the dam to be built.",
+          "answers": [
+            "อยากให้สร้าง",
+            "อยากให้สร้างเขื่อนครับ",
+            "อยากให้สร้างเขื่อนค่ะ",
+            "สร้างเถอะ"
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Say you don't want the dam to be built.",
+          "answers": [
+            "ไม่อยากให้สร้าง",
+            "ไม่อยากให้สร้างเขื่อนครับ",
+            "ไม่อยากให้สร้างเขื่อนค่ะ",
+            "อย่าสร้างเลย"
+          ],
+          "to": "end_land"
+        }
+      ]
+    },
+    {
+      "id": "land_t",
+      "text": [
+        "ตามองผักของตาอยู่นาน “ผักพวกนี้ตากินคนเดียวก็ไม่หมดหรอก” ตาบอก “ไปเรียกสายใจมา”",
+        "น้าสายใจเดินขึ้นมา ฟังตาพูด แล้วก็ถามสามครั้งว่าจริงเหรอ",
+        "“งั้นน้าไม่ต้องกลัวน้ำแล้ว” น้าบอกฉัน “จะสร้างเขื่อนหรือไม่สร้าง น้าก็อยู่ได้ หลานเลือกเลยนะ”",
+        "เรากลับไปที่วัด ทุกคนรออยู่ ฉันนึกถึงตา แล้วก็นึกถึงหมู่บ้านอื่นที่ไม่มีน้ำใช้"
+      ],
+      "english": [
+        "Grandpa looks at his vegetables for a long while. “I can never finish these vegetables on my own anyway,” he says. “Go and call Saijai.”",
+        "Aunt Saijai walks up, listens to him, and asks three times if he means it.",
+        "“So I don't have to be afraid of the water any more,” she tells me. “Dam or no dam, I'll be all right. You choose.”",
+        "We go back to the temple. Everyone is waiting. I think about Grandpa, and about the other villages that have no water."
+      ],
+      "choices": [
+        {
+          "english": "Say you want the dam to be built.",
+          "answers": [
+            "อยากให้สร้าง",
+            "อยากให้สร้างเขื่อนครับ",
+            "อยากให้สร้างเขื่อนค่ะ",
+            "สร้างเถอะ"
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Say you don't want the dam to be built.",
+          "answers": [
+            "ไม่อยากให้สร้าง",
+            "ไม่อยากให้สร้างเขื่อนครับ",
+            "ไม่อยากให้สร้างเขื่อนค่ะ",
+            "อย่าสร้างเลย"
+          ],
+          "to": "end_land"
+        }
+      ]
+    },
+    {
+      "id": "official",
+      "text": [
+        "คนของรัฐบาลนั่งรออยู่ในรถหน้าวัด ฉันเล่าเรื่องของตากับน้าสายใจให้เขาฟัง",
+        "“ผมโตที่หมู่บ้านที่ไม่มีน้ำใช้ครับ” เขาบอก “ตอนเด็กๆ ผมต้องเดินไปเอาน้ำวันละสองชั่วโมง ตอนนี้เด็กๆ ที่นั่นก็ยังต้องเดินอยู่”",
+        "“แต่ผมต้องบอกคุณตรงๆ ที่ดินใหม่ไม่ได้อยู่ที่เดียวกันหมด บางบ้านอาจจะต้องอยู่ไกลกัน”"
+      ],
+      "english": [
+        "The government man is waiting in his car in front of the temple. I tell him about Grandpa and Aunt Saijai.",
+        "“I grew up in one of the villages that have no water,” he says. “When I was a child I had to walk two hours a day to get water. The children there still have to.”",
+        "“But I have to be honest with you. The new land isn't all in one place. Some households may end up far from each other.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if your grandfather and Aunt Saijai can live near each other.",
+          "answers": [
+            "ตากับน้าสายใจอยู่ใกล้กันได้ไหมครับ",
+            "ตากับน้าสายใจอยู่ใกล้กันได้ไหมคะ",
+            "ให้ตากับน้าสายใจอยู่ใกล้กันได้ไหม"
+          ],
+          "to": "near"
+        },
+        {
+          "english": "Go back and vote.",
+          "answers": [
+            "กลับไปออกเสียง",
+            "ฉันจะกลับไปออกเสียง",
+            "ฉันจะไปออกเสียงแล้ว"
+          ],
+          "to": "vote"
+        }
+      ]
+    },
+    {
+      "id": "near",
+      "text": [
+        "“ได้ครับ ถ้าสองบ้านมาเลือกที่ดินพร้อมกันตั้งแต่วันแรก” เขาตอบ",
+        "ฉันกลับเข้าไปในวัด แล้วเล่าให้ตากับน้าสายใจฟัง “ตายังไม่อยากไปนะ” ตาบอก “แต่ถ้าต้องไป ได้อยู่ใกล้สายใจก็ดี”",
+        "ผู้ใหญ่บ้านมองนาฬิกา “หมดเวลาแล้ว หลานจะเลือกอะไร”"
+      ],
+      "english": [
+        "“Yes, if the two households come and choose their land together on the very first day,” he answers.",
+        "I go back into the temple and tell Grandpa and Aunt Saijai. “I still don't want to go,” says Grandpa. “But if I have to, it'd be good to be near Saijai.”",
+        "The village head looks at his watch. “Time's up. What do you choose?”"
+      ],
+      "choices": [
+        {
+          "english": "Say you want the dam to be built.",
+          "answers": [
+            "อยากให้สร้าง",
+            "อยากให้สร้างเขื่อนครับ",
+            "อยากให้สร้างเขื่อนค่ะ",
+            "สร้างเถอะ"
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Say you don't want the dam to be built.",
+          "answers": [
+            "ไม่อยากให้สร้าง",
+            "ไม่อยากให้สร้างเขื่อนครับ",
+            "ไม่อยากให้สร้างเขื่อนค่ะ",
+            "อย่าสร้างเลย"
+          ],
+          "to": "end_no"
+        }
+      ]
+    },
+    {
+      "id": "vote",
+      "text": [
+        "ฉันกลับเข้าไปในวัด ไม่นานตาทวีกับน้าสายใจก็มา แล้วก็นั่งลงข้างกัน ทุกคนหยุดคุย",
+        "“หกสิบต่อหกสิบ” ผู้ใหญ่บ้านบอก “หลานจะเลือกอะไร”"
+      ],
+      "english": [
+        "I go back into the temple. Before long Grandpa Thawi and Aunt Saijai come too, and sit down side by side. Everyone stops talking.",
+        "“Sixty to sixty,” says the village head. “What do you choose?”"
+      ],
+      "choices": [
+        {
+          "english": "Say you want the dam to be built.",
+          "answers": [
+            "อยากให้สร้าง",
+            "อยากให้สร้างเขื่อนครับ",
+            "อยากให้สร้างเขื่อนค่ะ",
+            "สร้างเถอะ"
+          ],
+          "to": "end_yes"
+        },
+        {
+          "english": "Say you don't want the dam to be built.",
+          "answers": [
+            "ไม่อยากให้สร้าง",
+            "ไม่อยากให้สร้างเขื่อนครับ",
+            "ไม่อยากให้สร้างเขื่อนค่ะ",
+            "อย่าสร้างเลย"
+          ],
+          "to": "end_no"
+        },
+        {
+          "english": "Say you can't choose.",
+          "answers": [
+            "ฉันเลือกไม่ได้",
+            "เลือกไม่ได้ครับ",
+            "เลือกไม่ได้ค่ะ",
+            "ฉันเลือกไม่ได้จริงๆ"
+          ],
+          "to": "end_head"
+        }
+      ]
+    },
+    {
+      "id": "end_yes",
+      "text": [
+        "น้าสายใจจับมือฉันไว้ ส่วนตาทวีลุกขึ้น แล้วเดินไปหายายที่หลังวัด",
+        "ก่อนน้ำจะมา เราย้ายกระดูกของยายไปที่วัดใหม่ ตาได้บ้านใกล้วัดนั้น ส่วนน้าสายใจได้ที่ดินดีมาก แต่อยู่ไกลจากตา ต้องนั่งรถหนึ่งชั่วโมง",
+        "ปีต่อมา ฝนไม่ตกเลยหลายเดือน น้ำก็ลดลงมาก เราเห็นหลังคาวัดเก่าอยู่กลางน้ำ ฉันพาตานั่งเรือไปดู",
+        "“หมู่บ้านอื่นมีน้ำใช้แล้วใช่ไหม” ตาถาม ฉันบอกว่าใช่ ตาเอามือไปจับหลังคาวัด แล้วก็บอกว่า “กลับกันเถอะ วันนี้วันอาทิตย์ สายใจจะเอากับข้าวมาให้”"
+      ],
+      "english": [
+        "Aunt Saijai takes my hand. Grandpa Thawi gets up and goes to see Grandma, behind the temple.",
+        "Before the water comes, we move Grandma's bones to a new temple. Grandpa gets a house near it. Aunt Saijai gets very good land, but it's far from Grandpa, an hour away by car.",
+        "The next year it doesn't rain for months, and the water goes down a long way. We can see the roof of the old temple in the middle of the water. I take Grandpa out in a boat to look.",
+        "“The other villages have water now, don't they?” he asks. I tell him yes. He puts his hand on the temple roof. Then he says, “Let's go back. It's Sunday. Saijai's bringing me food.”"
+      ]
+    },
+    {
+      "id": "end_no",
+      "text": [
+        "ตาทวียิ้มกว้าง น้าสายใจตบแขนฉันเบาๆ “ไม่เป็นไร น้าอยู่กับน้ำมานานแล้ว”",
+        "คนของรัฐบาลขับรถกลับไปบอกหมู่บ้านอื่นว่ายังไม่มีน้ำใช้เหมือนเดิม",
+        "ปีต่อมา ฝนตกหนักมาก ตาโทรมาปลุกฉันตอนกลางคืน ฉันรีบขับรถกลับไป เราช่วยกันเอาข้าวของน้าสายใจขึ้นไปไว้ที่บ้านตาจนถึงเช้า บนเสาบ้านของน้ามีรอยน้ำใหม่ สูงกว่ารอยของทุกปี",
+        "“ข้างบ้านตายังมีที่ว่าง” ตาบอกน้าสายใจ “ย้ายขึ้นมาอยู่ตรงนี้เถอะ” “ทำไมตาไม่บอกตั้งแต่ปีที่แล้วล่ะ” น้าถาม “ก็ไม่มีใครถาม” ตาตอบ"
+      ],
+      "english": [
+        "Grandpa Thawi smiles broadly. Aunt Saijai pats my arm. “Never mind. I've lived with the water for a long time.”",
+        "The government man drives back to tell the other villages that they still won't have water.",
+        "The next year it rains very hard. Grandpa phones and wakes me in the middle of the night. I drive back as fast as I can, and we carry Aunt Saijai's rice up to Grandpa's house until morning. On the posts of her house there's a new water mark, higher than the one from any other year.",
+        "“There's still empty land beside my house,” Grandpa tells Aunt Saijai. “Move up here.” “Why didn't you say so last year?” she asks. “Nobody asked me,” Grandpa answers."
+      ]
+    },
+    {
+      "id": "end_land",
+      "text": [
+        "คนของรัฐบาลขับรถกลับไปบอกหมู่บ้านอื่นว่ายังไม่มีน้ำใช้เหมือนเดิม ฉันมองตามรถของเขาไปจนไม่เห็นไฟ",
+        "เดือนต่อมา ฉันกลับมาช่วยน้าสายใจย้ายบ้าน บ้านไม้หลังเล็กๆ ใช้คนยกสี่สิบคน คนที่อยากได้เขื่อนกับคนที่ไม่อยากได้ ยกบ้านหลังเดียวกัน",
+        "ตาทวีเดินอยู่ข้างหน้า “ช้าๆ หน่อย!” ตาตะโกน “ระวังผักของตาด้วย!”",
+        "เย็นนั้น น้าสายใจเปิดหน้าต่างบ้าน แล้วส่งกับข้าวให้ตาทางหน้าต่าง"
+      ],
+      "english": [
+        "The government man drives back to tell the other villages that they still won't have water. I watch his car until I can't see its lights.",
+        "The next month I come back to help Aunt Saijai move house. It takes forty people to lift the little wooden house. The people who wanted the dam and the people who didn't are lifting the same house.",
+        "Grandpa Thawi walks in front. “Slowly!” he shouts. “And mind my vegetables!”",
+        "That evening Aunt Saijai opens the window of her house and passes Grandpa his food through it."
+      ]
+    },
+    {
+      "id": "end_together",
+      "text": [
+        "ตาทวีมองพื้นวัดอยู่พักหนึ่ง แล้วก็หันไปหาน้าสายใจ “งั้นที่ใหม่ เราก็อยู่ใกล้กันนะ”",
+        "ใครไปก่อนก็ได้เลือกที่ดินก่อน วันแรก ตากับน้าสายใจเลยไปยืนรอตั้งแต่ฟ้ายังมืด ทั้งสองคนได้ที่ดินติดกัน แล้วเราก็ย้ายกระดูกของยายไปที่วัดใหม่",
+        "เย็นแรกที่บ้านใหม่ ตาเอาเก้าอี้มาวางหน้าบ้าน “แม่น้ำอยู่ทางไหน” ตาถาม",
+        "น้าสายใจชี้ให้ดู จากตรงนี้มองไม่เห็นแม่น้ำ แต่ตาก็หันเก้าอี้ไปทางนั้น แล้วก็นั่งลง"
+      ],
+      "english": [
+        "Grandpa Thawi looks at the temple floor for a while. Then he turns to Aunt Saijai. “Then let's live near each other in the new place.”",
+        "Whoever goes first gets to choose their land first. So on the first day, Grandpa and Aunt Saijai are standing there waiting while it's still dark. They get land side by side, and we move Grandma's bones to the new temple.",
+        "On the first evening at the new house, Grandpa puts a chair out in front. “Which way is the river?” he asks.",
+        "Aunt Saijai points. You can't see the river from here, but Grandpa turns his chair that way and sits down."
+      ]
+    },
+    {
+      "id": "end_head",
+      "text": [
+        "“งั้นผมต้องตัดสินเอง” ผู้ใหญ่บ้านบอก เขานั่งคิดเกือบสองชั่วโมง แล้วก็บอกว่าให้สร้าง",
+        "หลายคนโกรธเขามาก ส่วนคนอื่นก็ยุ่งกับการย้ายบ้านของตัวเอง วันที่เขาย้ายบ้าน มีคนมาช่วยแค่สามคน คือน้าสายใจ ฉัน แล้วก็ตาทวี ตาก็ต้องทิ้งบ้านเหมือนกัน แต่ตาบอกว่าไม่มีใครควรต้องย้ายคนเดียว",
+        "“คืนนั้นหลานอยากให้สร้างหรือไม่อยากให้สร้าง” ผู้ใหญ่บ้านถามฉันตอนที่เรายกโต๊ะด้วยกัน",
+        "ฉันยังตอบเขาไม่ได้ เขาก็เลยถามว่า “งั้นช่วยยกเตียงด้วยได้ไหม” ฉันช่วยเขาจนถึงเย็น"
+      ],
+      "english": [
+        "“Then I have to decide myself,” says the village head. He sits and thinks for almost two hours. Then he says it should be built.",
+        "A lot of people are very angry with him, and the others are busy moving their own houses. On the day he moves house, only three people come to help: Aunt Saijai, me and Grandpa Thawi. Grandpa has to leave his house too, but he says nobody should have to move alone.",
+        "“That night, did you want it built or not?” the village head asks me while we're lifting a table together.",
+        "I still can't give him an answer. So he asks, “Then can you help me with the bed as well?” I help him until evening."
+      ]
+    }
+  ]
+}

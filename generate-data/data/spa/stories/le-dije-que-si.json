@@ -1,0 +1,469 @@
+{
+  "language": "spa",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "Le dije que sí",
+  "title_english": "I Told Her Yes",
+  "genre": "comedy",
+  "names": [
+    "Dolores",
+    "Noemí"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "nadar",
+        "nadó",
+        "nadaron"
+      ],
+      "english": "to swim"
+    },
+    {
+      "forms": [
+        "fría",
+        "frío"
+      ],
+      "english": "cold"
+    },
+    {
+      "forms": [
+        "despacio"
+      ],
+      "english": "slowly"
+    },
+    {
+      "forms": [
+        "entendí"
+      ],
+      "english": "understood (I understood)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "cafe",
+      "text": [
+        "Soy nuevo en el pueblo. Todavía no puedo entender a la gente cuando habla muy rápido.",
+        "Esta mañana fui al café. Una señora, Dolores, me hizo una pregunta. Habla muy rápido, y yo sólo entendí una cosa: «la fiesta».",
+        "Para mí es difícil decir «no entiendo». Así que le dije que sí.",
+        "—¡Dijo que sí! —dijo Dolores, muy feliz.",
+        "Todo el mundo me dio las gracias. El doctor me dio la mano. Pero ¿qué era lo que yo tenía que hacer?"
+      ],
+      "english": [
+        "I'm new in the village. I still can't understand people when they talk very fast.",
+        "This morning I went to the café. A lady, Dolores, asked me a question. She talks very fast, and I only understood one thing: “the party.”",
+        "For me it's difficult to say “I don't understand.” So I told her yes.",
+        "“He said yes!” said Dolores, very happy.",
+        "Everybody thanked me. The doctor shook my hand. But what was it that I had to do?"
+      ],
+      "choices": [
+        {
+          "english": "Ask what you have to do.",
+          "answers": [
+            "¿Qué tengo que hacer?",
+            "¿Y qué tengo que hacer?"
+          ],
+          "to": "hacer"
+        },
+        {
+          "english": "Say thank you and go home.",
+          "answers": [
+            "Gracias. Me voy a casa.",
+            "Gracias por todo. Me voy a casa."
+          ],
+          "to": "casa"
+        }
+      ]
+    },
+    {
+      "id": "hacer",
+      "text": [
+        "Una niña vino a hablar conmigo. Se llama Noemí, y habla más despacio.",
+        "—Hoy es la fiesta —me dijo—. Pero primero, alguien tiene que nadar hasta el barco y volver con flores. El barco está lleno de flores. Sin ellas, no podemos empezar la fiesta. Es así todos los años.",
+        "—¿Y por qué yo?",
+        "—Porque nadie más quiere hacerlo. Dolores te hizo la pregunta en el café, y tú le dijiste que sí. Es hoy, a las cinco.",
+        "Ahora yo tenía un problema muy grande: no sé nadar."
+      ],
+      "english": [
+        "A girl came to talk to me. Her name is Noemí, and she speaks more slowly.",
+        "“Today is the party,” she told me. “But first, somebody has to swim to the boat and come back with flowers. The boat is full of flowers. Without them, we can't start the party. It's like that every year.”",
+        "“And why me?”",
+        "“Because nobody else wants to do it. Dolores asked you the question at the café, and you told her yes. It's today, at five.”",
+        "Now I had a very big problem: I can't swim."
+      ],
+      "choices": [
+        {
+          "english": "Tell Noemí that you can't swim.",
+          "answers": [
+            "No sé nadar.",
+            "Yo no sé nadar."
+          ],
+          "to": "nonadar"
+        },
+        {
+          "english": "Ask her why nobody else wants to do it.",
+          "answers": [
+            "¿Por qué nadie quiere hacerlo?",
+            "¿Por qué nadie más quiere hacerlo?"
+          ],
+          "to": "nadie"
+        }
+      ]
+    },
+    {
+      "id": "casa",
+      "text": [
+        "Una hora después, una niña llegó a mi casa con mucha comida. Se llama Noemí, y habla más despacio.",
+        "—La comida es para ti, porque hoy vas a nadar —me dijo.",
+        "—¿Nadar? ¿Yo?",
+        "—Sí. Hoy es la fiesta. Pero primero, alguien tiene que nadar hasta el barco y volver con flores. El barco está lleno de flores. Sin ellas, no podemos empezar la fiesta. Es así todos los años.",
+        "—¿Y por qué yo?",
+        "—Porque nadie más quiere hacerlo. Dolores te hizo la pregunta en el café, y tú le dijiste que sí. Es hoy, a las cinco.",
+        "Ahora yo tenía un problema muy grande: no sé nadar."
+      ],
+      "english": [
+        "An hour later, a girl arrived at my house with a lot of food. Her name is Noemí, and she speaks more slowly.",
+        "“The food is for you, because today you're going to swim,” she told me.",
+        "“Swim? Me?”",
+        "“Yes. Today is the party. But first, somebody has to swim to the boat and come back with flowers. The boat is full of flowers. Without them, we can't start the party. It's like that every year.”",
+        "“And why me?”",
+        "“Because nobody else wants to do it. Dolores asked you the question at the café, and you told her yes. It's today, at five.”",
+        "Now I had a very big problem: I can't swim."
+      ],
+      "choices": [
+        {
+          "english": "Tell Noemí that you can't swim.",
+          "answers": [
+            "No sé nadar.",
+            "Yo no sé nadar."
+          ],
+          "to": "nonadar"
+        },
+        {
+          "english": "Ask her why nobody else wants to do it.",
+          "answers": [
+            "¿Por qué nadie quiere hacerlo?",
+            "¿Por qué nadie más quiere hacerlo?"
+          ],
+          "to": "nadie"
+        }
+      ]
+    },
+    {
+      "id": "nadie",
+      "text": [
+        "—Porque el agua está muy fría —me dijo Noemí—. Antes siempre iba un hombre de la familia de Dolores, pero era muy viejo y murió el año pasado.",
+        "—¿Y qué dice Dolores?",
+        "—Ella hace la comida para la fiesta, y estaba muy triste. Pero ahora está muy feliz, porque tú le dijiste que sí."
+      ],
+      "english": [
+        "“Because the water is very cold,” Noemí told me. “Before, a man from Dolores's family always went, but he was very old and he died last year.”",
+        "“And what does Dolores say?”",
+        "“She makes the food for the party, and she was very sad. But now she's very happy, because you told her yes.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you can't do it, and you're going to talk to Dolores.",
+          "answers": [
+            "No puedo hacerlo. Voy a hablar con Dolores.",
+            "No puedo. Tengo que hablar con Dolores."
+          ],
+          "to": "dolores"
+        },
+        {
+          "english": "Say that you're going to do it, for Dolores.",
+          "answers": [
+            "Voy a hacerlo por Dolores.",
+            "Lo voy a hacer por ella."
+          ],
+          "to": "playa"
+        }
+      ]
+    },
+    {
+      "id": "nonadar",
+      "text": [
+        "—¿No sabes nadar? —dijo Noemí—. ¿Y por qué le dijiste que sí a Dolores?",
+        "—Porque no entendí la pregunta.",
+        "—Entonces tienes que decir la verdad. O puedes aprender a nadar. Yo te puedo ayudar. Sé nadar, pero soy muy pequeña para ir hasta el barco."
+      ],
+      "english": [
+        "“You can't swim?” said Noemí. “And why did you tell Dolores yes?”",
+        "“Because I didn't understand the question.”",
+        "“Then you have to tell the truth. Or you can learn to swim. I can help you. I can swim, but I'm too little to go to the boat.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you're going to tell Dolores the truth.",
+          "answers": [
+            "Le voy a decir la verdad a Dolores.",
+            "Voy a hablar con Dolores."
+          ],
+          "to": "dolores"
+        },
+        {
+          "english": "Ask Noemí to help you learn.",
+          "answers": [
+            "¿Puedes ayudarme?",
+            "Quiero nadar. ¿Puedes ayudarme?"
+          ],
+          "to": "aprender"
+        },
+        {
+          "english": "Say it's too much, and you're leaving the village.",
+          "answers": [
+            "Es demasiado. Me voy de aquí.",
+            "Me voy de aquí."
+          ],
+          "to": "estacion"
+        }
+      ]
+    },
+    {
+      "id": "aprender",
+      "text": [
+        "Fui con Noemí a la playa. El agua estaba muy fría.",
+        "—¡Más rápido! —me dijo Noemí—. ¡Y sin miedo!",
+        "Un rato después, ya podía nadar un poco. Pero sólo durante un minuto.",
+        "—Un minuto no es suficiente —dijo Noemí—. El barco está muy lejos."
+      ],
+      "english": [
+        "I went with Noemí to the beach. The water was very cold.",
+        "“Faster!” Noemí said to me. “And no fear!”",
+        "A while later, I could swim a little. But only for a minute.",
+        "“A minute isn't enough,” said Noemí. “The boat is very far away.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to do it anyway.",
+          "answers": [
+            "Lo voy a hacer.",
+            "Voy a hacerlo."
+          ],
+          "to": "playa"
+        },
+        {
+          "english": "Say you're going to tell Dolores the truth.",
+          "answers": [
+            "Le voy a decir la verdad a Dolores.",
+            "Voy a hablar con Dolores."
+          ],
+          "to": "dolores"
+        }
+      ]
+    },
+    {
+      "id": "estacion",
+      "text": [
+        "Fui a la estación. El tren era a las cuatro. A las cuatro llegó Noemí, corriendo.",
+        "—¡Espera! —me dijo—. Dolores todavía no sabe nada. Sólo tienes que decir la verdad.",
+        "El tren ya estaba ahí."
+      ],
+      "english": [
+        "I went to the station. The train was at four. At four Noemí arrived, running.",
+        "“Wait!” she said to me. “Dolores doesn't know anything yet. You only have to tell the truth.”",
+        "The train was already there."
+      ],
+      "choices": [
+        {
+          "english": "Go with Noemí.",
+          "answers": [
+            "Está bien, voy contigo.",
+            "Voy contigo."
+          ],
+          "to": "dolores"
+        },
+        {
+          "english": "Say you're sorry, and take the train.",
+          "answers": [
+            "Lo siento, me voy en el tren.",
+            "Lo siento, me voy."
+          ],
+          "to": "fin_tren"
+        }
+      ]
+    },
+    {
+      "id": "dolores",
+      "text": [
+        "Dolores estaba en su casa, con comida para todo el pueblo.",
+        "—Lo siento mucho —le dije—. No puedo nadar hasta el barco. En el café no entendí la pregunta, y le dije que sí.",
+        "Dolores me dijo, muy despacio:",
+        "—Gracias por decir la verdad. Pero nadie más quiere hacerlo, porque el agua está muy fría. Y sin las flores, no podemos empezar la fiesta.",
+        "Estaba muy triste. Yo quería ayudar."
+      ],
+      "english": [
+        "Dolores was at her house, with food for the whole village.",
+        "“I'm very sorry,” I told her. “I can't swim to the boat. At the café I didn't understand the question, and I told you yes.”",
+        "Dolores told me, very slowly:",
+        "“Thank you for telling the truth. But nobody else wants to do it, because the water is very cold. And without the flowers, we can't start the party.”",
+        "She was very sad. I wanted to help."
+      ],
+      "choices": [
+        {
+          "english": "Say that you can all go together.",
+          "answers": [
+            "Podemos ir todos juntos.",
+            "Vamos todos juntos."
+          ],
+          "to": "fin_juntos"
+        },
+        {
+          "english": "Ask Dolores if she can do it herself.",
+          "answers": [
+            "¿Puede hacerlo usted?",
+            "¿Usted puede hacerlo?"
+          ],
+          "to": "fin_dolores"
+        }
+      ]
+    },
+    {
+      "id": "playa",
+      "text": [
+        "A las cinco, todo el pueblo estaba en la playa. El barco con las flores estaba un poco lejos, y el agua estaba muy fría.",
+        "—¡Gracias! —me dijo Dolores.",
+        "Yo tenía mucho miedo. No podía nadar hasta allí."
+      ],
+      "english": [
+        "At five, the whole village was at the beach. The boat with the flowers was a little far away, and the water was very cold.",
+        "“Thank you!” Dolores said to me.",
+        "I was very afraid. I couldn't swim all the way there."
+      ],
+      "choices": [
+        {
+          "english": "Go into the water.",
+          "answers": [
+            "Voy a entrar en el agua.",
+            "Voy al agua."
+          ],
+          "to": "fin_agua"
+        },
+        {
+          "english": "Tell everybody that you can't do it.",
+          "answers": [
+            "No puedo hacerlo.",
+            "Lo siento, no puedo hacerlo."
+          ],
+          "to": "verdad"
+        }
+      ]
+    },
+    {
+      "id": "verdad",
+      "text": [
+        "—Lo siento mucho —le dije a todo el pueblo—. No puedo nadar hasta el barco. En el café no entendí la pregunta, y le dije que sí a Dolores.",
+        "Dolores me dijo, muy despacio:",
+        "—Gracias por decir la verdad. Pero nadie más quiere hacerlo, porque el agua está muy fría. Y sin las flores, no podemos empezar la fiesta.",
+        "Estaba muy triste. Yo quería ayudar."
+      ],
+      "english": [
+        "“I'm very sorry,” I told the whole village. “I can't swim to the boat. At the café I didn't understand the question, and I told Dolores yes.”",
+        "Dolores told me, very slowly:",
+        "“Thank you for telling the truth. But nobody else wants to do it, because the water is very cold. And without the flowers, we can't start the party.”",
+        "She was very sad. I wanted to help."
+      ],
+      "choices": [
+        {
+          "english": "Say that you can all go together.",
+          "answers": [
+            "Podemos ir todos juntos.",
+            "Vamos todos juntos."
+          ],
+          "to": "fin_juntos"
+        },
+        {
+          "english": "Ask Dolores if she can do it herself.",
+          "answers": [
+            "¿Puede hacerlo usted?",
+            "¿Usted puede hacerlo?"
+          ],
+          "to": "fin_dolores"
+        }
+      ]
+    },
+    {
+      "id": "fin_juntos",
+      "text": [
+        "—¿Todos juntos? —dijo Dolores.",
+        "—Sí. Nadie quiere entrar solo en el agua fría. Pero todos juntos es diferente.",
+        "Dolores dijo que sí. Un rato después, todo el pueblo estaba en el agua. ¡Estaba muy fría! Pero nadie estaba solo, y nadie tenía miedo.",
+        "Yo no sé nadar, así que me quedé muy cerca de la playa, con Noemí. Los demás nadaron hasta el barco.",
+        "¡Había flores para todos! La fiesta fue increíble. Y ahora queremos hacerlo así todos los años."
+      ],
+      "english": [
+        "“All together?” said Dolores.",
+        "“Yes. Nobody wants to go into the cold water alone. But all together it's different.”",
+        "Dolores said yes. A while later, the whole village was in the water. It was very cold! But nobody was alone, and nobody was afraid.",
+        "I can't swim, so I stayed very close to the beach, with Noemí. The others swam to the boat.",
+        "There were flowers for everybody! The party was incredible. And now we want to do it like this every year."
+      ]
+    },
+    {
+      "id": "fin_dolores",
+      "text": [
+        "—¿Yo? —dijo Dolores—. Bueno, sí. Sé nadar muy bien.",
+        "—Entonces, ¿por qué no lo hace usted?",
+        "—Porque siempre iba mi marido, y murió el año pasado. Tengo miedo de estar muy triste sin él. Pero ¿sabes una cosa? Lo voy a hacer por él.",
+        "Un rato después, Dolores nadó hasta el barco, muy rápido. Cuando salió del agua, tenía las flores en la mano y estaba muy feliz.",
+        "En la fiesta, me hizo una pregunta, muy rápido.",
+        "—No entiendo —le dije—. ¿Puede hablar más despacio?",
+        "—¿Quieres bailar conmigo? —me dijo, muy despacio.",
+        "Y esta vez le dije que sí porque quería."
+      ],
+      "english": [
+        "“Me?” said Dolores. “Well, yes. I can swim very well.”",
+        "“Then why don't you do it?”",
+        "“Because my husband always went, and he died last year. I'm afraid of being very sad without him. But do you know something? I'm going to do it for him.”",
+        "A while later, Dolores swam to the boat, very fast. When she came out of the water, she had the flowers in her hand and she was very happy.",
+        "At the party, she asked me a question, very fast.",
+        "“I don't understand,” I told her. “Can you speak more slowly?”",
+        "“Do you want to dance with me?” she said to me, very slowly.",
+        "And this time I told her yes because I wanted to."
+      ]
+    },
+    {
+      "id": "fin_agua",
+      "text": [
+        "El agua estaba muy fría. Un minuto después, yo ya tenía agua en la boca y no podía ver la playa.",
+        "—¡No sabe nadar! —dijo el doctor, y fue corriendo hacia el agua.",
+        "El doctor me encontró y me dejó en la playa con Noemí.",
+        "—Yo no quería entrar porque el agua está muy fría —dijo—. Pero ahora ya estoy aquí.",
+        "Y nadó hasta el barco a buscar las flores.",
+        "Yo no fui a la fiesta. Me fui a la cama, con mucho frío. Desde ahí podía oír la música.",
+        "Por la noche, Dolores vino a mi casa con un café y me dijo, muy despacio:",
+        "—Si no sabes nadar, tienes que decir que no.",
+        "Esta vez sí la entendí."
+      ],
+      "english": [
+        "The water was very cold. A minute later, I had water in my mouth and I couldn't see the beach.",
+        "“He can't swim!” said the doctor, and he ran to the water.",
+        "The doctor found me and left me on the beach with Noemí.",
+        "“I didn't want to go in because the water is very cold,” he said. “But I'm here now.”",
+        "And he swam to the boat to get the flowers.",
+        "I didn't go to the party. I went to bed, very cold. From there I could hear the music.",
+        "At night, Dolores came to my house with a coffee and told me, very slowly:",
+        "“If you can't swim, you have to say no.”",
+        "This time I understood her."
+      ]
+    },
+    {
+      "id": "fin_tren",
+      "text": [
+        "Desde el tren vi la playa. Todo el pueblo estaba ahí, y el barco con las flores también. Pero no había nadie en el agua.",
+        "Dolores también estaba en la playa. No le dije la verdad, y eso no estuvo bien.",
+        "Una semana después, en un café muy lejos de allí, un señor me hizo una pregunta, muy rápido.",
+        "—No entiendo —le dije—. ¿Puede hablar más despacio, por favor?",
+        "—¿Quiere leche en el café? —me dijo, más despacio.",
+        "No era tan difícil."
+      ],
+      "english": [
+        "From the train I saw the beach. The whole village was there, and so was the boat with the flowers. But there was nobody in the water.",
+        "Dolores was at the beach too. I didn't tell her the truth, and that wasn't right.",
+        "A week later, in a café very far from there, a man asked me a question, very fast.",
+        "“I don't understand,” I told him. “Can you speak more slowly, please?”",
+        "“Do you want milk in your coffee?” he said, more slowly.",
+        "It wasn't that difficult."
+      ]
+    }
+  ]
+}

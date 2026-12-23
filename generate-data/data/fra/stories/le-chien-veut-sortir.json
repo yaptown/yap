@@ -1,0 +1,334 @@
+{
+  "language": "fra",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "Il pleut, Biscuit !",
+  "title_english": "It's Raining, Biscuit!",
+  "genre": "everyday",
+  "names": [
+    "Biscuit",
+    "Marius",
+    "Hélène"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "chien"
+      ],
+      "english": "dog"
+    },
+    {
+      "forms": [
+        "sortir"
+      ],
+      "english": "to go out"
+    },
+    {
+      "forms": [
+        "pleut"
+      ],
+      "english": "is raining"
+    },
+    {
+      "forms": [
+        "pipi"
+      ],
+      "english": "pee"
+    },
+    {
+      "forms": [
+        "fait"
+      ],
+      "english": "does (faire pipi: to pee)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Je suis Hélène, et je suis avec Marius. Biscuit est là aussi : c'est mon chien.",
+        "Biscuit a besoin de sortir, mais il pleut.",
+        "— Hélène, le chien a besoin de sortir !"
+      ],
+      "english": [
+        "I'm Hélène, and I'm with Marius. Biscuit is here too: he's my dog.",
+        "Biscuit needs to go out, but it's raining.",
+        "“Hélène, the dog needs to go out!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he wants to go out with Biscuit.",
+          "answers": [
+            "Tu veux sortir avec Biscuit ?",
+            "Tu veux sortir avec lui ?",
+            "Est-ce que tu veux sortir avec Biscuit ?"
+          ],
+          "to": "him"
+        },
+        {
+          "english": "Tell him that you don't want to go out.",
+          "answers": [
+            "Je ne veux pas sortir.",
+            "Je veux pas sortir.",
+            "Je ne veux pas sortir, il pleut."
+          ],
+          "to": "nobody"
+        },
+        {
+          "english": "Tell him that you're going to go out with Biscuit.",
+          "answers": [
+            "Je vais sortir avec Biscuit.",
+            "Je vais sortir avec lui."
+          ],
+          "to": "go"
+        }
+      ]
+    },
+    {
+      "id": "him",
+      "text": [
+        "— Moi ? Non ! Il pleut, et ce n'est pas mon chien. C'est ton chien, Hélène !"
+      ],
+      "english": [
+        "“Me? No! It's raining, and he isn't my dog. He's your dog, Hélène!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you two will go out, you and him.",
+          "answers": [
+            "On va sortir, toi et moi.",
+            "Toi et moi, on va sortir."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell him yes, you're going to go out with Biscuit.",
+          "answers": [
+            "Je vais sortir avec Biscuit.",
+            "Je vais sortir avec lui.",
+            "Oui, je vais sortir avec lui."
+          ],
+          "to": "rain"
+        }
+      ]
+    },
+    {
+      "id": "nobody",
+      "text": [
+        "— Toi, tu ne veux pas sortir, et moi non plus. Mais Biscuit, lui, il a besoin de sortir !"
+      ],
+      "english": [
+        "“You don't want to go out, and neither do I. But Biscuit does need to go out!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to go out with Biscuit.",
+          "answers": [
+            "Je vais sortir avec Biscuit.",
+            "Je vais sortir avec lui.",
+            "Oui, je vais sortir avec lui."
+          ],
+          "to": "rain"
+        },
+        {
+          "english": "Say that you two will go out, you and him.",
+          "answers": [
+            "On va sortir, toi et moi.",
+            "Toi et moi, on va sortir."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell Biscuit: not now.",
+          "answers": [
+            "Pas maintenant, Biscuit.",
+            "Non, Biscuit, pas maintenant."
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "— Biscuit, on va sortir !",
+        "Mais Biscuit est avec Marius. Il a besoin de sortir, mais pas quand il pleut !",
+        "— Biscuit, c'est moi, Hélène ! Tu ne veux pas sortir ?"
+      ],
+      "english": [
+        "“Biscuit, we're going out!”",
+        "But Biscuit is with Marius. He needs to go out, but not when it's raining!",
+        "“Biscuit, it's me, Hélène! Don't you want to go out?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Biscuit that he has to go out.",
+          "answers": [
+            "Il faut sortir, Biscuit !",
+            "Biscuit, il faut sortir."
+          ],
+          "to": "rain"
+        },
+        {
+          "english": "Tell Biscuit: not now.",
+          "answers": [
+            "Pas maintenant, Biscuit.",
+            "Pas maintenant."
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "later",
+      "text": [
+        "Maintenant, Biscuit est sur Marius. Il a vraiment besoin de sortir !"
+      ],
+      "english": [
+        "Now Biscuit is on top of Marius. He really needs to go out!"
+      ],
+      "choices": [
+        {
+          "english": "Tell Biscuit that you two are going to go out.",
+          "answers": [
+            "On va sortir, Biscuit !",
+            "Biscuit, on va sortir !",
+            "On va sortir, toi et moi."
+          ],
+          "to": "rain"
+        },
+        {
+          "english": "Tell Biscuit no, it's raining.",
+          "answers": [
+            "Non, Biscuit, il pleut.",
+            "Non, il pleut."
+          ],
+          "to": "pee"
+        }
+      ]
+    },
+    {
+      "id": "rain",
+      "text": [
+        "Maintenant, je suis avec Biscuit. Il pleut sur lui, et il pleut sur moi.",
+        "Mais il ne fait pas pipi."
+      ],
+      "english": [
+        "Now I'm with Biscuit. It's raining on him, and it's raining on me.",
+        "But he doesn't pee."
+      ],
+      "choices": [
+        {
+          "english": "Tell Biscuit that he has to do it now.",
+          "answers": [
+            "Il faut le faire maintenant, Biscuit !",
+            "Biscuit, il faut le faire maintenant."
+          ],
+          "to": "happy"
+        },
+        {
+          "english": "Tell Biscuit that's all, it's raining.",
+          "answers": [
+            "C'est tout, Biscuit, il pleut !",
+            "C'est tout, il pleut."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "— Avec toi ? Oui, je veux bien !",
+        "Maintenant, je suis avec Marius et Biscuit. Il pleut sur nous.",
+        "— J'aime sortir avec toi, Hélène. Et toi ?"
+      ],
+      "english": [
+        "“With you? Yes, I'd like that!”",
+        "Now I'm with Marius and Biscuit. It's raining on us.",
+        "“I like going out with you, Hélène. What about you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like going out with him too.",
+          "answers": [
+            "Moi aussi, j'aime sortir avec toi.",
+            "J'aime sortir avec toi aussi."
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Tell him: not when it's raining!",
+          "answers": [
+            "Pas quand il pleut !",
+            "Non, pas quand il pleut !"
+          ],
+          "to": "swap"
+        }
+      ]
+    },
+    {
+      "id": "happy",
+      "text": [
+        "— Oui, Biscuit ! C'est bien !",
+        "Il fait pipi. Et maintenant, il ne pleut plus !",
+        "Il n'y a que Biscuit et moi ici, et j'aime ça."
+      ],
+      "english": [
+        "“Yes, Biscuit! Good boy!”",
+        "He pees. And now it isn't raining anymore!",
+        "There's only Biscuit and me here, and I like it."
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "Maintenant, je suis avec Marius. Il ne pleut pas ici.",
+        "— Et le pipi de Biscuit, Hélène ?",
+        "— Il n'a pas fait pipi. Il a besoin de sortir. Et maintenant, c'est à toi de sortir avec lui !"
+      ],
+      "english": [
+        "Now I'm with Marius. It isn't raining here.",
+        "“What about Biscuit's pee, Hélène?”",
+        "“He didn't pee. He needs to go out. And now it's your turn to go out with him!”"
+      ]
+    },
+    {
+      "id": "love",
+      "text": [
+        "— On est bien, toi et moi !",
+        "Il pleut sur lui, il pleut sur moi et il pleut sur Biscuit. Mais ce n'est rien."
+      ],
+      "english": [
+        "“We're happy, you and I!”",
+        "It's raining on him, it's raining on me and it's raining on Biscuit. But it's nothing."
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "— Pas besoin de toi, Hélène. Je suis avec Biscuit, moi !",
+        "Maintenant, je suis là où il ne pleut pas. Marius, lui, est avec Biscuit, et il pleut sur lui."
+      ],
+      "english": [
+        "“I don't need you, Hélène. I'm with Biscuit!”",
+        "Now I'm where it isn't raining. Marius is with Biscuit, and it's raining on him."
+      ]
+    },
+    {
+      "id": "pee",
+      "text": [
+        "Il ne pleut pas ici, et c'est bien.",
+        "— Hélène ! Qu'est-ce que c'est ? Il y a du pipi sur moi !",
+        "— Biscuit !",
+        "Maintenant, Biscuit n'a plus besoin de sortir."
+      ],
+      "english": [
+        "It isn't raining here, and that's good.",
+        "“Hélène! What is this? There's pee on me!”",
+        "“Biscuit!”",
+        "Now Biscuit doesn't need to go out anymore."
+      ]
+    }
+  ]
+}

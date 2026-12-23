@@ -1,0 +1,299 @@
+{
+  "language": "jpn",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "もういいかい",
+  "title_english": "Ready?",
+  "genre": "family comedy",
+  "names": [
+    "ソウタ"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "もういいかい"
+      ],
+      "english": "Ready? (what the seeker calls out)"
+    },
+    {
+      "forms": [
+        "見つけた"
+      ],
+      "english": "found you!"
+    },
+    {
+      "forms": [
+        "かくれんぼ"
+      ],
+      "english": "hide-and-seek"
+    },
+    {
+      "forms": [
+        "トイレ"
+      ],
+      "english": "toilet, bathroom"
+    },
+    {
+      "forms": [
+        "鬼"
+      ],
+      "english": "“it” (the one who looks for the others in hide-and-seek)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "私はソウタとかくれんぼをしている。ソウタは、かくれんぼが好きだ。",
+        "私が鬼だ。",
+        "「もういいかい！」",
+        "「もういいよ！　ソウタはトイレにいるよ！」"
+      ],
+      "english": [
+        "I'm playing hide-and-seek with Sota. Sota loves hide-and-seek.",
+        "I'm “it”.",
+        "“Ready?”",
+        "“Ready! I'm in the bathroom!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you've found him.",
+          "answers": [
+            "見つけた！",
+            "ソウタ、見つけた！"
+          ],
+          "to": "found"
+        },
+        {
+          "english": "Ask him if he's in the bathroom.",
+          "answers": [
+            "トイレにいるの？",
+            "ソウタはトイレにいるの？"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "「トイレにいるのは、ソウタじゃないよ！」",
+        "でも、トイレにいるのはソウタだ。"
+      ],
+      "english": [
+        "“The one in the bathroom isn't me!”",
+        "But the one in the bathroom is Sota."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you've found him.",
+          "answers": [
+            "見つけた！",
+            "ソウタ、見つけた！"
+          ],
+          "to": "found"
+        },
+        {
+          "english": "Tell him that it isn't Sota, then.",
+          "answers": [
+            "ソウタじゃないね。",
+            "ソウタじゃないんだね。"
+          ],
+          "to": "nots"
+        }
+      ]
+    },
+    {
+      "id": "nots",
+      "text": [
+        "私はトイレに行く。ソウタを見る。",
+        "「ソウタじゃないね。トイレにいるのは何だろう？」",
+        "「ソウタだよ！　ソウタだよ！」"
+      ],
+      "english": [
+        "I go to the bathroom. I look at Sota.",
+        "“It isn't Sota. What could this be in the bathroom?”",
+        "“It's me! It's me!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you've found him.",
+          "answers": [
+            "見つけた！",
+            "ソウタ、見つけた！"
+          ],
+          "to": "found"
+        },
+        {
+          "english": "Tell him that this is a toilet.",
+          "answers": [
+            "これはトイレだよ。",
+            "これはトイレだね。"
+          ],
+          "to": "silly"
+        }
+      ]
+    },
+    {
+      "id": "silly",
+      "text": [
+        "「トイレじゃないよ！　ソウタだよ！」",
+        "「ソウタだね。見つけた！」",
+        "「ソウタも鬼をする！　ソウタが鬼！」"
+      ],
+      "english": [
+        "“I'm not a toilet! I'm Sota!”",
+        "“So you are. Found you!”",
+        "“I want to be ‘it’ too! Me!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK.",
+          "answers": [
+            "いいよ。",
+            "いいよ、ソウタ。"
+          ],
+          "to": "swap"
+        },
+        {
+          "english": "Tell him that you'll be “it”.",
+          "answers": [
+            "私が鬼だよ。",
+            "私が鬼をするよ。",
+            "私がするよ。"
+          ],
+          "to": "again"
+        }
+      ]
+    },
+    {
+      "id": "found",
+      "text": [
+        "私はトイレを見る。ソウタを見つけた。",
+        "「ソウタも鬼をする！　ソウタが鬼！」"
+      ],
+      "english": [
+        "I look in the bathroom. I've found Sota.",
+        "“I want to be ‘it’ too! Me!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK.",
+          "answers": [
+            "いいよ。",
+            "いいよ、ソウタ。"
+          ],
+          "to": "swap"
+        },
+        {
+          "english": "Tell him that you'll be “it”.",
+          "answers": [
+            "私が鬼だよ。",
+            "私が鬼をするよ。",
+            "私がするよ。"
+          ],
+          "to": "again"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "「いいよ！　ソウタは『もういいよ』も好きだよ！」",
+        "だから、私が鬼だ。",
+        "「もういいかい！」",
+        "「もういいよ！　ソウタはトイレにいるよ！」",
+        "ソウタは、トイレが好きなのだ。"
+      ],
+      "english": [
+        "“OK! I like ‘Ready!’ too!”",
+        "So I'm “it”.",
+        "“Ready?”",
+        "“Ready! I'm in the bathroom!”",
+        "Sota just likes the bathroom."
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "ソウタが鬼だ。私はトイレにいる。",
+        "「もういいかい！」"
+      ],
+      "english": [
+        "Sota is “it”. I'm in the bathroom.",
+        "“Ready?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're ready.",
+          "answers": [
+            "もういいよ。",
+            "もういいよ、ソウタ。"
+          ],
+          "to": "ready"
+        },
+        {
+          "english": "Tell him that you're in the bathroom.",
+          "answers": [
+            "トイレにいるよ。",
+            "私はトイレにいるよ。"
+          ],
+          "to": "told"
+        }
+      ]
+    },
+    {
+      "id": "ready",
+      "text": [
+        "「トイレにいるの？」"
+      ],
+      "english": [
+        "“Are you in the bathroom?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're in the bathroom.",
+          "answers": [
+            "トイレにいるよ。",
+            "私はトイレにいるよ。"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell him that the one in the bathroom is Sota.",
+          "answers": [
+            "トイレにいるのはソウタだよ。",
+            "トイレにいるのは、ソウタだよ。"
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "ソウタがトイレに行く。",
+        "「見つけた！　見つけた！」",
+        "ソウタは「見つけた」も好きだ。私は、ソウタが好きだ。"
+      ],
+      "english": [
+        "Sota goes to the bathroom.",
+        "“Found you! Found you!”",
+        "Sota likes “Found you!” too. And I love Sota."
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "「ソウタじゃないよ！　ソウタは鬼だよ！」",
+        "ソウタがトイレに行く。",
+        "「見つけた！　ソウタじゃないね！」"
+      ],
+      "english": [
+        "“It isn't me! I'm ‘it’!”",
+        "Sota goes to the bathroom.",
+        "“Found you! You're not Sota!”"
+      ]
+    }
+  ]
+}

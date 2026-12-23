@@ -1,0 +1,430 @@
+{
+  "language": "ita",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "Che buono!",
+  "title_english": "Delicious!",
+  "genre": "comedy",
+  "names": [
+    "Ivana"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "buono"
+      ],
+      "english": "good, tasty"
+    },
+    {
+      "forms": [
+        "mangiare",
+        "mangio",
+        "mangi",
+        "mangia"
+      ],
+      "english": "to eat"
+    },
+    {
+      "forms": [
+        "risotto"
+      ],
+      "english": "risotto"
+    },
+    {
+      "forms": [
+        "sale"
+      ],
+      "english": "salt"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Oggi sono a casa di Ivana.",
+        "«Il risotto è pronto! È per te, e stasera è per mio padre. Lui dice che non so fare niente».",
+        "«Grazie, Ivana!»",
+        "Mangio. Oh no! Non è buono. Non è per niente buono! C'è troppo sale!",
+        "«Allora? È buono?»"
+      ],
+      "english": [
+        "Today I'm at Ivana's house.",
+        "“The risotto is ready! It's for you, and tonight it's for my father. He says I can't do anything.”",
+        "“Thank you, Ivana!”",
+        "I eat. Oh no! It's not good. It's not good at all! There's too much salt!",
+        "“Well? Is it good?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's delicious.",
+          "answers": [
+            "Che buono!",
+            "È molto buono!",
+            "Sì, è molto buono."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell her no, it isn't good.",
+          "answers": [
+            "No, non è buono.",
+            "Non è buono.",
+            "Mi dispiace, non è buono."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Ask her what's in the risotto.",
+          "answers": [
+            "Che cosa c'è nel risotto?",
+            "Cosa c'è nel risotto?"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "«C'è tutto quello che ho trovato a casa! Perché? Non è buono?»"
+      ],
+      "english": [
+        "“There's everything I found at home! Why? Isn't it good?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, it's delicious.",
+          "answers": [
+            "Sì, è molto buono.",
+            "Sì, che buono!",
+            "È molto buono."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell her that there's too much salt.",
+          "answers": [
+            "C'è troppo sale.",
+            "Nel risotto c'è troppo sale."
+          ],
+          "to": "salt"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "«Davvero? Allora perché non mangi più? Mangia, mangia! Ne ho fatto tanto!»"
+      ],
+      "english": [
+        "“Really? Then why have you stopped eating? Eat, eat! I've made a lot of it!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her no, thank you, you have to go home.",
+          "answers": [
+            "No, grazie, devo andare a casa.",
+            "No, grazie. Devo andare a casa.",
+            "Grazie, ma devo andare a casa."
+          ],
+          "to": "end_lie"
+        },
+        {
+          "english": "Ask her why she doesn't eat too.",
+          "answers": [
+            "Perché non mangi anche tu?",
+            "E perché non mangi anche tu?"
+          ],
+          "to": "taste_lie"
+        },
+        {
+          "english": "Tell her that it isn't true, it isn't good.",
+          "answers": [
+            "Non è vero, non è buono.",
+            "Non è vero. Non è buono.",
+            "No, non è vero, non è buono."
+          ],
+          "to": "late"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "«No? E perché no? Che cosa c'è che non va bene?»"
+      ],
+      "english": [
+        "“No? Why not? What's wrong with it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that there's too much salt.",
+          "answers": [
+            "C'è troppo sale.",
+            "Nel risotto c'è troppo sale."
+          ],
+          "to": "salt"
+        },
+        {
+          "english": "Tell her to eat some too.",
+          "answers": [
+            "Mangia anche tu."
+          ],
+          "to": "taste"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "«Non è vero? E allora perché prima era buono?»",
+        "«Perché ti voglio bene. Mi dispiace».",
+        "«Anche io ti voglio bene! Ma stasera il risotto è per mio padre! Che cosa c'è che non va bene?»"
+      ],
+      "english": [
+        "“It isn't true? Then why was it good before?”",
+        "“Because I love you. I'm sorry.”",
+        "“I love you too! But tonight the risotto is for my father! What's wrong with it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that there's too much salt.",
+          "answers": [
+            "C'è troppo sale.",
+            "Nel risotto c'è troppo sale."
+          ],
+          "to": "salt"
+        },
+        {
+          "english": "Tell her to eat some too.",
+          "answers": [
+            "Mangia anche tu."
+          ],
+          "to": "taste"
+        }
+      ]
+    },
+    {
+      "id": "salt",
+      "text": [
+        "«Troppo sale? No! Il sale ci vuole!»",
+        "E adesso mangia anche Ivana.",
+        "«Oh no, è vero! È tutto sale! E stasera c'è mio padre! Che cosa devo fare?»"
+      ],
+      "english": [
+        "“Too much salt? No! You need salt!”",
+        "And now Ivana eats some too.",
+        "“Oh no, it's true! It's all salt! And my father is here tonight! What should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you two have to make it again together.",
+          "answers": [
+            "Dobbiamo farlo di nuovo insieme.",
+            "Lo dobbiamo fare di nuovo insieme.",
+            "Dobbiamo fare di nuovo il risotto insieme."
+          ],
+          "to": "redo"
+        },
+        {
+          "english": "Tell her that she can go out to eat with him.",
+          "answers": [
+            "Puoi andare a mangiare fuori con lui.",
+            "Puoi andare fuori a mangiare con lui.",
+            "Puoi mangiare fuori con lui."
+          ],
+          "to": "end_out"
+        },
+        {
+          "english": "Tell her that she has to talk to him.",
+          "answers": [
+            "Devi parlare con lui.",
+            "Tu devi parlare con lui."
+          ],
+          "to": "end_talk"
+        }
+      ]
+    },
+    {
+      "id": "taste",
+      "text": [
+        "Ivana mangia, e poi non mangia più.",
+        "«Oh no! C'è troppo sale! E stasera c'è mio padre! Che cosa devo fare?»"
+      ],
+      "english": [
+        "Ivana eats, and then she stops eating.",
+        "“Oh no! There's too much salt! And my father is here tonight! What should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you two have to make it again together.",
+          "answers": [
+            "Dobbiamo farlo di nuovo insieme.",
+            "Lo dobbiamo fare di nuovo insieme.",
+            "Dobbiamo fare di nuovo il risotto insieme."
+          ],
+          "to": "redo"
+        },
+        {
+          "english": "Tell her that she can go out to eat with him.",
+          "answers": [
+            "Puoi andare a mangiare fuori con lui.",
+            "Puoi andare fuori a mangiare con lui.",
+            "Puoi mangiare fuori con lui."
+          ],
+          "to": "end_out"
+        },
+        {
+          "english": "Tell her that she has to talk to him.",
+          "answers": [
+            "Devi parlare con lui.",
+            "Tu devi parlare con lui."
+          ],
+          "to": "end_talk"
+        }
+      ]
+    },
+    {
+      "id": "taste_lie",
+      "text": [
+        "«Perché è per te! Ma va bene, mangio anche io».",
+        "Ivana mangia, e poi non mangia più.",
+        "«Ma non è vero che è buono! C'è troppo sale!»",
+        "«Lo so. Mi dispiace, Ivana».",
+        "«E stasera c'è mio padre! Che cosa devo fare?»"
+      ],
+      "english": [
+        "“Because it's for you! But all right, I'll eat too.”",
+        "Ivana eats, and then she stops eating.",
+        "“But it isn't true that it's good! There's too much salt!”",
+        "“I know. I'm sorry, Ivana.”",
+        "“And my father is here tonight! What should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you two have to make it again together.",
+          "answers": [
+            "Dobbiamo farlo di nuovo insieme.",
+            "Lo dobbiamo fare di nuovo insieme.",
+            "Dobbiamo fare di nuovo il risotto insieme."
+          ],
+          "to": "redo"
+        },
+        {
+          "english": "Tell her that she can go out to eat with him.",
+          "answers": [
+            "Puoi andare a mangiare fuori con lui.",
+            "Puoi andare fuori a mangiare con lui.",
+            "Puoi mangiare fuori con lui."
+          ],
+          "to": "end_out"
+        },
+        {
+          "english": "Tell her that she has to talk to him.",
+          "answers": [
+            "Devi parlare con lui.",
+            "Tu devi parlare con lui."
+          ],
+          "to": "end_talk"
+        }
+      ]
+    },
+    {
+      "id": "redo",
+      "text": [
+        "«Sì, insieme! Grazie! Ma il sale ci vuole o no?»"
+      ],
+      "english": [
+        "“Yes, together! Thank you! But does it need salt or not?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, but not too much.",
+          "answers": [
+            "Sì, ma non troppo.",
+            "Sì, ma non troppo sale."
+          ],
+          "to": "end_good"
+        },
+        {
+          "english": "Tell her no, without salt.",
+          "answers": [
+            "No, senza sale.",
+            "Senza sale.",
+            "No, niente sale."
+          ],
+          "to": "end_nosalt"
+        }
+      ]
+    },
+    {
+      "id": "end_good",
+      "text": [
+        "Stasera c'è anche il papà di Ivana, e mangia il risotto con noi.",
+        "«Che buono! Ivana, questo risotto è davvero il tuo?»",
+        "«Sì, papà. Adesso lo so fare! Ne vuoi ancora?»"
+      ],
+      "english": [
+        "Tonight Ivana's dad is here too, and he eats the risotto with us.",
+        "“Delicious! Ivana, is this risotto really yours?”",
+        "“Yes, Dad. I can make it now! Do you want some more?”"
+      ]
+    },
+    {
+      "id": "end_nosalt",
+      "text": [
+        "Stasera c'è anche il papà di Ivana, e mangia il risotto con noi.",
+        "«Ivana, è buono! Ma il sale dov'è?»",
+        "«È qui, papà. Ma non troppo, per favore!»"
+      ],
+      "english": [
+        "Tonight Ivana's dad is here too, and he eats the risotto with us.",
+        "“Ivana, it's good! But where's the salt?”",
+        "“It's here, Dad. But not too much, please!”"
+      ]
+    },
+    {
+      "id": "end_out",
+      "text": [
+        "Stasera siamo fuori a mangiare: Ivana, il suo papà e io.",
+        "«Ivana, perché non siamo a casa?»",
+        "«Ho fatto il risotto, papà. Ma c'è troppo sale, e non si può mangiare».",
+        "«Davvero? Anche il mio è sempre così! Non lo so fare neanche io!»"
+      ],
+      "english": [
+        "Tonight we're out eating: Ivana, her dad and I.",
+        "“Ivana, why aren't we at home?”",
+        "“I made risotto, Dad. But there's too much salt, and you can't eat it.”",
+        "“Really? Mine is always like that too! I can't make it either!”"
+      ]
+    },
+    {
+      "id": "end_talk",
+      "text": [
+        "Stasera c'è anche il papà di Ivana.",
+        "«Papà, ho fatto il risotto per te. Ma c'è troppo sale, e non è buono».",
+        "«Per me? Grazie, Ivana! Allora adesso lo dobbiamo fare di nuovo, tu e io insieme».",
+        "E ora il risotto è davvero buono. Mangio anche io con loro!"
+      ],
+      "english": [
+        "Tonight Ivana's dad is here too.",
+        "“Dad, I made risotto for you. But there's too much salt, and it isn't good.”",
+        "“For me? Thank you, Ivana! Then now we have to make it again, you and I together.”",
+        "And now the risotto is really good. I eat with them too!"
+      ]
+    },
+    {
+      "id": "end_lie",
+      "text": [
+        "Stasera sono a casa, e adesso c'è anche Ivana.",
+        "«Mio padre è andato via! Dice che nel risotto c'è troppo sale, e che non so fare niente! Ma per te era buono, no?»",
+        "«No, Ivana. Non era buono neanche per me. Mi dispiace»."
+      ],
+      "english": [
+        "Tonight I'm at home, and now Ivana is here too.",
+        "“My father left! He says there's too much salt in the risotto, and that I can't do anything! But you thought it was good, right?”",
+        "“No, Ivana. I didn't think it was good either. I'm sorry.”"
+      ]
+    }
+  ]
+}

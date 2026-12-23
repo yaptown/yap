@@ -1,0 +1,445 @@
+{
+  "language": "deu",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "Kapitel zwölf",
+  "title_english": "Chapter Twelve",
+  "genre": "metafiction",
+  "names": [
+    "Edgar"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Kapitel"
+      ],
+      "english": "chapter"
+    },
+    {
+      "forms": [
+        "Krimi",
+        "Krimis"
+      ],
+      "english": "crime novel"
+    },
+    {
+      "forms": [
+        "Gärtner"
+      ],
+      "english": "gardener"
+    },
+    {
+      "forms": [
+        "Mörder"
+      ],
+      "english": "murderer"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ich schreibe Krimis. Morgen früh will mein Chef das neue Buch haben, und es ist fast fertig. Nur Kapitel zwölf fehlt noch.",
+        "In dem Buch liegt ein alter Mann tot in seinem Garten. Er war sehr reich. In Kapitel zwölf sage ich endlich, wer der Mörder ist: Edgar, der Gärtner.",
+        "Ich schreibe: „Ja, ich habe ihn umgebracht“, sagt Edgar.",
+        "„Das habe ich nie gesagt!“, ruft da jemand hinter mir.",
+        "In der Küche sitzt ein Mann, den ich noch nie gesehen habe. Er hat Blumen am Hut, und er trinkt meinen Tee. „Guten Abend“, sagt er. „Ich bin Edgar.“"
+      ],
+      "english": [
+        "I write crime novels. Tomorrow morning my boss wants the new book, and it’s almost finished. Only chapter twelve is still missing.",
+        "In the book, an old man is lying dead in his garden. He was very rich. In chapter twelve I finally say who the murderer is: Edgar, the gardener.",
+        "I write: “Yes, I killed him,” says Edgar.",
+        "“I never said that!” somebody behind me calls out.",
+        "There’s a man sitting in the kitchen whom I’ve never seen before. He has flowers on his hat, and he’s drinking my tea. “Good evening,” he says. “I’m Edgar.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him how he got in.",
+          "answers": [
+            "Wie sind Sie in mein Haus gekommen?",
+            "Wie kommen Sie in mein Haus?",
+            "Wie kommen Sie denn hier rein?"
+          ],
+          "to": "how"
+        },
+        {
+          "english": "Tell him that he is the murderer.",
+          "answers": [
+            "Sie sind der Mörder!",
+            "Aber Sie sind doch der Mörder!",
+            "Sie haben ihn umgebracht."
+          ],
+          "to": "murderer"
+        }
+      ]
+    },
+    {
+      "id": "how",
+      "text": [
+        "„Durch die Tür“, sagt Edgar. „In Kapitel zwei haben Sie geschrieben, dass ich jede Tür öffnen kann.“",
+        "Das stimmt. Das habe ich wirklich geschrieben.",
+        "„Und in Kapitel sechs haben Sie geschrieben, dass der alte Mann wie ein Vater für mich war“, sagt er. „Jeden Abend haben wir zusammen im Garten Bier getrunken. Und jetzt soll ich ihn umgebracht haben? Warum denn?“"
+      ],
+      "english": [
+        "“Through the door,” says Edgar. “In chapter two you wrote that I can open any door.”",
+        "That’s true. I really did write that.",
+        "“And in chapter six you wrote that the old man was like a father to me,” he says. “Every evening we drank beer together in the garden. And now I’m supposed to have killed him? Why?”"
+      ],
+      "choices": [
+        {
+          "english": "Say: because nobody expects it.",
+          "answers": [
+            "Weil es niemand erwartet.",
+            "Weil das niemand erwartet.",
+            "Niemand erwartet es."
+          ],
+          "to": "surprise"
+        },
+        {
+          "english": "Say: it was about the money.",
+          "answers": [
+            "Es ging um das Geld.",
+            "Es ging um Geld.",
+            "Es ging um sein Geld."
+          ],
+          "to": "money"
+        }
+      ]
+    },
+    {
+      "id": "murderer",
+      "text": [
+        "„Lesen Sie eigentlich auch, was Sie schreiben?“, fragt Edgar. „In Kapitel drei ist die Katze krank, und ich bleibe die ganze Nacht bei ihr. So einer bringt doch niemanden um!“",
+        "Das stimmt. Das habe ich wirklich geschrieben.",
+        "„Und in Kapitel sechs haben Sie geschrieben, dass der alte Mann wie ein Vater für mich war“, sagt er. „Jeden Abend haben wir zusammen im Garten Bier getrunken. Warum soll ich ihn denn umgebracht haben?“"
+      ],
+      "english": [
+        "“Do you actually read what you write?” asks Edgar. “In chapter three the cat is ill, and I stay with her all night. Somebody like that doesn’t kill anybody!”",
+        "That’s true. I really did write that.",
+        "“And in chapter six you wrote that the old man was like a father to me,” he says. “Every evening we drank beer together in the garden. So why am I supposed to have killed him?”"
+      ],
+      "choices": [
+        {
+          "english": "Say: because nobody expects it.",
+          "answers": [
+            "Weil es niemand erwartet.",
+            "Weil das niemand erwartet.",
+            "Niemand erwartet es."
+          ],
+          "to": "surprise"
+        },
+        {
+          "english": "Say: it was about the money.",
+          "answers": [
+            "Es ging um das Geld.",
+            "Es ging um Geld.",
+            "Es ging um sein Geld."
+          ],
+          "to": "money"
+        }
+      ]
+    },
+    {
+      "id": "surprise",
+      "text": [
+        "„Natürlich erwartet das niemand“, sagt Edgar. „Es kann ja auch nicht sein! Die Leute wollen wissen, wer es war, und sie denken die ganze Zeit darüber nach. Und dann war es einer, der so etwas nie tun würde? Da wäre ich auch wütend!“",
+        "Ich glaube, er hat recht. Aber ich habe nur noch diese Nacht."
+      ],
+      "english": [
+        "“Of course nobody expects it,” says Edgar. “After all, it’s impossible! People want to know who did it, and they think about it the whole time. And then it was somebody who would never do such a thing? I’d be angry too!”",
+        "I think he’s right. But I only have tonight left."
+      ],
+      "choices": [
+        {
+          "english": "Ask him who it was, then.",
+          "answers": [
+            "Wer war es dann?",
+            "Und wer war es dann?",
+            "Wer hat ihn dann umgebracht?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Insist: he is the murderer anyway.",
+          "answers": [
+            "Trotzdem sind Sie der Mörder.",
+            "Sie sind trotzdem der Mörder!",
+            "Nein, Sie sind der Mörder!"
+          ],
+          "to": "force"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "„Welches Geld?“, fragt Edgar. „Wenn er tot ist, bekommt seine Tochter alles. Das steht in Kapitel acht. Dann verkauft sie den Garten, und ich habe keine Arbeit mehr. Ich habe also gar nichts davon!“",
+        "Ich glaube, er hat recht. Aber ich habe nur noch diese Nacht."
+      ],
+      "english": [
+        "“What money?” asks Edgar. “If he’s dead, his daughter gets everything. It says so in chapter eight. Then she sells the garden, and I don’t have a job anymore. So I get nothing out of it at all!”",
+        "I think he’s right. But I only have tonight left."
+      ],
+      "choices": [
+        {
+          "english": "Ask him who it was, then.",
+          "answers": [
+            "Wer war es dann?",
+            "Und wer war es dann?",
+            "Wer hat ihn dann umgebracht?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Insist: he is the murderer anyway.",
+          "answers": [
+            "Trotzdem sind Sie der Mörder.",
+            "Sie sind trotzdem der Mörder!",
+            "Nein, Sie sind der Mörder!"
+          ],
+          "to": "force"
+        }
+      ]
+    },
+    {
+      "id": "force",
+      "text": [
+        "Ich schreibe weiter: „Ich wollte sein Geld“, sagt Edgar. „Darum habe ich ihn umgebracht.“",
+        "Dann sehe ich in die Küche. Edgar ist weg. Nur mein Tee steht noch auf dem Tisch.",
+        "Zwei Stunden später ist das Kapitel fertig, und ich lese es noch einmal. Edgar sagt jetzt alles, was ich will. Aber er klingt nicht mehr wie Edgar."
+      ],
+      "english": [
+        "I go on writing: “I wanted his money,” says Edgar. “That’s why I killed him.”",
+        "Then I look into the kitchen. Edgar is gone. Only my tea is still on the table.",
+        "Two hours later the chapter is finished, and I read it again. Edgar says everything I want now. But he doesn’t sound like Edgar anymore."
+      ],
+      "choices": [
+        {
+          "english": "Decide that your boss can have it like this.",
+          "answers": [
+            "Mein Chef kann es so haben.",
+            "Gut, mein Chef kann es haben.",
+            "Mein Chef kann das Kapitel so haben."
+          ],
+          "to": "end_sent"
+        },
+        {
+          "english": "Decide to write it again.",
+          "answers": [
+            "Ich muss es noch einmal schreiben.",
+            "Ich will es noch einmal schreiben.",
+            "Ich muss das Kapitel noch einmal schreiben."
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "Alles, was ich heute Nacht geschrieben habe, kommt wieder weg.",
+        "„Danke“, sagt da jemand. Edgar sitzt wieder in der Küche, und jetzt isst er mein Brot. „Seit Kapitel sieben habe ich nichts mehr gegessen“, sagt er. „Daran denken Sie ja nie.“",
+        "„Edgar, wer hat ihn denn nun umgebracht?“",
+        "„In Kapitel vier bekommt er von seinem Arzt eine neue Medizin“, sagt er. „Danach haben Sie den Arzt ganz vergessen! Und in Kapitel fünf wollte er unbedingt auf den großen Baum im Garten. Ich habe ihm gesagt, dass das zu gefährlich ist. Und am Morgen danach lag er tot unter dem Baum.“"
+      ],
+      "english": [
+        "Everything I’ve written tonight goes away again.",
+        "“Thank you,” somebody says. Edgar is sitting in the kitchen again, and now he’s eating my bread. “I haven’t eaten anything since chapter seven,” he says. “You never think of that.”",
+        "“Edgar, so who did kill him?”",
+        "“In chapter four he gets a new medicine from his doctor,” he says. “After that you forgot all about the doctor! And in chapter five he really wanted to climb the big tree in the garden. I told him that it was too dangerous. And the morning after that he was lying dead under the tree.”"
+      ],
+      "choices": [
+        {
+          "english": "Decide that it was the doctor.",
+          "answers": [
+            "Dann war es der Arzt.",
+            "Es war der Arzt.",
+            "Der Arzt hat ihn umgebracht."
+          ],
+          "to": "doctor"
+        },
+        {
+          "english": "Decide that nobody killed him.",
+          "answers": [
+            "Niemand hat ihn umgebracht.",
+            "Dann hat ihn niemand umgebracht.",
+            "Niemand hat den alten Mann umgebracht."
+          ],
+          "to": "tree"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "„Endlich fragen Sie mich mal!“, sagt Edgar. „Ich weiß nicht, wer es war, denn in dieser Nacht war ich nicht da. Aber zwei Dinge weiß ich.“",
+        "„In Kapitel vier bekommt der alte Mann von seinem Arzt eine neue Medizin. Danach haben Sie den Arzt ganz vergessen! Und in Kapitel fünf wollte er unbedingt auf den großen Baum im Garten. Ich habe ihm gesagt, dass das zu gefährlich ist. Und am Morgen danach lag er tot unter dem Baum.“"
+      ],
+      "english": [
+        "“At last you’re asking me!” says Edgar. “I don’t know who it was, because I wasn’t there that night. But I do know two things.”",
+        "“In chapter four the old man gets a new medicine from his doctor. After that you forgot all about the doctor! And in chapter five he really wanted to climb the big tree in the garden. I told him that it was too dangerous. And the morning after that he was lying dead under the tree.”"
+      ],
+      "choices": [
+        {
+          "english": "Decide that it was the doctor.",
+          "answers": [
+            "Dann war es der Arzt.",
+            "Es war der Arzt.",
+            "Der Arzt hat ihn umgebracht."
+          ],
+          "to": "doctor"
+        },
+        {
+          "english": "Decide that nobody killed him.",
+          "answers": [
+            "Niemand hat ihn umgebracht.",
+            "Dann hat ihn niemand umgebracht.",
+            "Niemand hat den alten Mann umgebracht."
+          ],
+          "to": "tree"
+        }
+      ]
+    },
+    {
+      "id": "doctor",
+      "text": [
+        "„Gut, der Arzt“, sagt Edgar und macht uns noch einen Tee. „Die Medizin war also falsch, und darum ist er unter dem Baum gestorben. Aber warum hat der Arzt das getan? Das müssen Sie den Leuten diesmal gut erklären!“",
+        "Das ist eine gute Frage. Über den Arzt weiß ich fast nichts. In Kapitel vier sagt er nur: „Guten Tag.“"
+      ],
+      "english": [
+        "“All right, the doctor,” says Edgar and makes us another tea. “So the medicine was wrong, and that’s why he died under the tree. But why did the doctor do it? This time you have to explain it to people properly!”",
+        "That’s a good question. I know almost nothing about the doctor. In chapter four all he says is, “Good day.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that the doctor wanted money.",
+          "answers": [
+            "Der Arzt wollte Geld.",
+            "Er wollte Geld.",
+            "Er hat es für Geld getan."
+          ],
+          "to": "end_money"
+        },
+        {
+          "english": "Say that it was a mistake.",
+          "answers": [
+            "Es war ein Fehler.",
+            "Der Arzt hat einen Fehler gemacht.",
+            "Das war nur ein Fehler."
+          ],
+          "to": "end_mistake"
+        }
+      ]
+    },
+    {
+      "id": "tree",
+      "text": [
+        "„Dann ist er also vom Baum gefallen“, sagt Edgar. „Er wollte nur noch einmal da hoch.“ Er weint ein bisschen, und ich auch.",
+        "Ich schreibe die ganze Nacht. Am Morgen ist das Kapitel fertig, und es ist besser als alles, was ich bisher geschrieben habe.",
+        "Mein Chef liest es sofort und ruft mich an. „Ein Krimi ohne Mörder?“, ruft er. „Das will doch niemand kaufen! Schreiben Sie, dass es der Gärtner war! Das erwartet niemand!“",
+        "Edgar steht neben mir und hört alles."
+      ],
+      "english": [
+        "“Then he fell out of the tree,” says Edgar. “He just wanted to go up there one more time.” He cries a little, and so do I.",
+        "I write all night. In the morning the chapter is finished, and it’s better than anything I’ve written so far.",
+        "My boss reads it right away and calls me. “A crime novel without a murderer?” he shouts. “Nobody wants to buy that! Write that it was the gardener! Nobody expects that!”",
+        "Edgar is standing next to me and hears everything."
+      ],
+      "choices": [
+        {
+          "english": "Tell your boss that the book stays the way it is.",
+          "answers": [
+            "Nein, das Buch bleibt so.",
+            "Nein, es bleibt so, wie es ist.",
+            "Das Buch bleibt, wie es ist."
+          ],
+          "to": "end_stays"
+        },
+        {
+          "english": "Tell your boss that it was the gardener.",
+          "answers": [
+            "Gut, dann war es der Gärtner.",
+            "In Ordnung, es war der Gärtner.",
+            "Gut, der Gärtner war es."
+          ],
+          "to": "end_betray"
+        }
+      ]
+    },
+    {
+      "id": "end_sent",
+      "text": [
+        "Mein Chef ist zufrieden, und das Buch verkauft sich gut. Aber alle haben nur eine Frage: „Warum hat Edgar das getan? Er war doch so nett!“",
+        "„Es ging um das Geld“, sage ich dann. Aber ich glaube es selbst nicht.",
+        "Ich schreibe jetzt einen neuen Krimi. Diesmal war es eine Lehrerin, und sie macht immer genau das, was ich will. Es ist sehr langweilig mit ihr."
+      ],
+      "english": [
+        "My boss is satisfied, and the book sells well. But everybody has only one question: “Why did Edgar do it? He was so nice!”",
+        "“It was about the money,” I say then. But I don’t believe it myself.",
+        "Now I’m writing a new crime novel. This time it was a teacher, and she always does exactly what I want. It’s very boring with her."
+      ]
+    },
+    {
+      "id": "end_money",
+      "text": [
+        "Am Morgen ist Kapitel zwölf fertig: Der alte Mann hatte eine Tochter, und sie wollte sein Geld. Also hat sie den Arzt bezahlt, und er hat ihren Vater umgebracht.",
+        "„Super!“, sagt mein Chef, als er es gelesen hat. „An den Arzt habe ich überhaupt nicht gedacht!“",
+        "Edgar ist auch zufrieden. Er sagt danke und geht zurück in seinen Garten.",
+        "Endlich kann ich etwas essen. Aber in der Küche sitzt schon wieder ein Mann.",
+        "„Guten Tag“, sagt er. „Ich bin der Arzt. Mein Leben lang habe ich Menschen geholfen, und jetzt soll ich jemanden für Geld umgebracht haben? Wir müssen reden.“"
+      ],
+      "english": [
+        "In the morning chapter twelve is finished: the old man had a daughter, and she wanted his money. So she paid the doctor, and he killed her father.",
+        "“Great!” says my boss when he has read it. “I didn’t think of the doctor at all!”",
+        "Edgar is satisfied too. He says thank you and goes back to his garden.",
+        "At last I can eat something. But once again there’s a man sitting in the kitchen.",
+        "“Good day,” he says. “I’m the doctor. I’ve helped people all my life, and now I’m supposed to have killed somebody for money? We have to talk.”"
+      ]
+    },
+    {
+      "id": "end_mistake",
+      "text": [
+        "Ich schreibe bis zum Morgen. In Kapitel zwölf besucht Edgar den Arzt und fragt ihn nach der Medizin. Da sagt der Arzt endlich die Wahrheit: Er war so müde, dass er einen Fehler gemacht hat. Und dann hatte er zu viel Angst, es jemandem zu sagen.",
+        "Mein Chef ruft mich an. „Im Büro weinen alle“, sagt er. „Das ist besser als alles, was Sie bisher geschrieben haben!“",
+        "In der Küche sitzt jetzt noch ein Mann neben Edgar, und sie trinken zusammen Tee.",
+        "„Ich bin der Arzt“, sagt er zu mir. „Danke. Seit Kapitel fünf wollte ich es jemandem sagen.“"
+      ],
+      "english": [
+        "I write until morning. In chapter twelve Edgar visits the doctor and asks him about the medicine. Then the doctor finally tells the truth: he was so tired that he made a mistake. And then he was too scared to tell anybody.",
+        "My boss calls me. “Everybody in the office is crying,” he says. “It’s better than anything you’ve written so far!”",
+        "In the kitchen, another man is now sitting next to Edgar, and they’re drinking tea together.",
+        "“I’m the doctor,” he says to me. “Thank you. I’ve been wanting to tell somebody since chapter five.”"
+      ]
+    },
+    {
+      "id": "end_stays",
+      "text": [
+        "„Dann will ich das Buch nicht“, sagt mein Chef.",
+        "Ich finde jemand anderen, der es haben will. Nicht viele Leute kaufen es, aber manche schreiben mir Briefe. Ein Mann schreibt: „Mein Vater hatte auch so einen Baum.“",
+        "Edgar kommt immer noch zum Tee, und dann lesen wir die Briefe zusammen.",
+        "Letzte Woche hat er lange aus meinem Fenster gesehen. „Das soll ein Garten sein?“, hat er gesagt. Und jetzt sind da draußen überall Blumen."
+      ],
+      "english": [
+        "“Then I don’t want the book,” says my boss.",
+        "I find somebody else who wants it. Not many people buy it, but some of them write me letters. One man writes: “My father had a tree like that too.”",
+        "Edgar still comes over for tea, and then we read the letters together.",
+        "Last week he looked out of my window for a long time. “That’s supposed to be a garden?” he said. And now there are flowers everywhere out there."
+      ]
+    },
+    {
+      "id": "end_betray",
+      "text": [
+        "„Dann machen Sie das ohne mich“, sagt Edgar und geht.",
+        "Ich will Kapitel zwölf noch einmal schreiben. Aber was ist das? Sein Name ist weg, in jedem Kapitel! Da ist nur noch ein Garten ohne Gärtner.",
+        "„Wo bleibt das neue Kapitel zwölf?“, ruft mein Chef am Abend.",
+        "„Ich muss noch einmal ganz neu anfangen“, sage ich. „Und diesmal frage ich Edgar vorher.“"
+      ],
+      "english": [
+        "“Then do it without me,” says Edgar and leaves.",
+        "I want to write chapter twelve again. But what’s this? His name is gone, in every chapter! There’s only a garden without a gardener now.",
+        "“Where’s the new chapter twelve?” my boss shouts in the evening.",
+        "“I have to start all over again,” I say. “And this time I’ll ask Edgar first.”"
+      ]
+    }
+  ]
+}

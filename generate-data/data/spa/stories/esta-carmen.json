@@ -1,0 +1,506 @@
+{
+  "language": "spa",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "¿Está Carmen?",
+  "title_english": "Is Carmen There?",
+  "genre": "romance",
+  "names": [
+    "Carmen",
+    "Luis"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "teléfono"
+      ],
+      "english": "telephone"
+    },
+    {
+      "forms": [
+        "número"
+      ],
+      "english": "number"
+    },
+    {
+      "forms": [
+        "café"
+      ],
+      "english": "café"
+    },
+    {
+      "forms": [
+        "dice",
+        "digo"
+      ],
+      "english": "says"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Es la una de la mañana. Otra vez el teléfono. Es él.",
+        "—Hola. ¿Está Carmen?",
+        "Siempre quiere hablar con Carmen. Pero este no es el número de Carmen. Es mi número.",
+        "Nunca le dije la verdad. Siempre le digo: «Carmen no está». Es que me gusta hablar con él."
+      ],
+      "english": [
+        "It's one in the morning. The telephone again. It's him.",
+        "“Hello. Is Carmen there?”",
+        "He always wants to talk to Carmen. But this isn't Carmen's number. It's my number.",
+        "I never told him the truth. I always tell him, “Carmen isn't here.” The thing is, I like talking to him."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Carmen isn't here right now.",
+          "answers": [
+            "Carmen no está ahora.",
+            "Ahora no está."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell him the truth: this isn't Carmen's number.",
+          "answers": [
+            "Este no es el número de Carmen.",
+            "No es el número de Carmen."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "—Está bien. ¿Y tú? ¿Cómo estás?",
+        "Siempre es así. Carmen no está, y entonces quiere hablar conmigo."
+      ],
+      "english": [
+        "“That's OK. And you? How are you?”",
+        "It's always like this. Carmen isn't here, so then he wants to talk to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're very well.",
+          "answers": [
+            "Estoy muy bien.",
+            "Muy bien, gracias."
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell him you're not very well.",
+          "answers": [
+            "No estoy muy bien.",
+            "No estoy bien."
+          ],
+          "to": "bad"
+        }
+      ]
+    },
+    {
+      "id": "good",
+      "text": [
+        "—¡Qué bien! ¿Y qué hay de nuevo?",
+        "—Nada. ¿Y tú?",
+        "—Nada.",
+        "Me gusta mucho hablar con él. Pero todavía no le dije la verdad."
+      ],
+      "english": [
+        "“Great! And what's new?”",
+        "“Nothing. And you?”",
+        "“Nothing.”",
+        "I really like talking to him. But I still haven't told him the truth."
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: this isn't Carmen's number.",
+          "answers": [
+            "Este no es el número de Carmen.",
+            "No es el número de Carmen."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him that Carmen doesn't want to talk to him.",
+          "answers": [
+            "Carmen no quiere hablar contigo.",
+            "Ella no quiere hablar contigo."
+          ],
+          "to": "cruel"
+        }
+      ]
+    },
+    {
+      "id": "bad",
+      "text": [
+        "—¿No? ¿Qué pasa?",
+        "—No tengo a nadie en la ciudad.",
+        "—Me tienes a mí.",
+        "Ya estoy un poco mejor. Pero todavía no le dije la verdad."
+      ],
+      "english": [
+        "“No? What's wrong?”",
+        "“I don't have anybody in the city.”",
+        "“You have me.”",
+        "I'm a little better now. But I still haven't told him the truth."
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: this isn't Carmen's number.",
+          "answers": [
+            "Este no es el número de Carmen.",
+            "No es el número de Carmen."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him that Carmen doesn't want to talk to him.",
+          "answers": [
+            "Carmen no quiere hablar contigo.",
+            "Ella no quiere hablar contigo."
+          ],
+          "to": "cruel"
+        }
+      ]
+    },
+    {
+      "id": "cruel",
+      "text": [
+        "—¿De verdad?",
+        "—Sí. Lo siento.",
+        "—Bueno. Está bien.",
+        "Pero no es verdad. Yo no sé quién es Carmen."
+      ],
+      "english": [
+        "“Really?”",
+        "“Yes. I'm sorry.”",
+        "“Well. That's OK.”",
+        "But it isn't true. I don't know who Carmen is."
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: it isn't Carmen's number.",
+          "answers": [
+            "No es el número de Carmen.",
+            "Este no es el número de Carmen."
+          ],
+          "to": "truth2"
+        },
+        {
+          "english": "Tell him that you have to go.",
+          "answers": [
+            "Me tengo que ir.",
+            "Me voy."
+          ],
+          "to": "bye"
+        }
+      ]
+    },
+    {
+      "id": "truth2",
+      "text": [
+        "—¿No es el número de Carmen?",
+        "—No. Es mi número. No sé quién es Carmen, y no sé si quiere hablar contigo.",
+        "—Entonces, eso no era verdad. ¿Por qué?"
+      ],
+      "english": [
+        "“It isn't Carmen's number?”",
+        "“No. It's my number. I don't know who Carmen is, and I don't know if she wants to talk to you.”",
+        "“Then that wasn't true. Why?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like talking to him.",
+          "answers": [
+            "Me gusta hablar contigo.",
+            "Es que me gusta hablar contigo."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell him you're sorry.",
+          "answers": [
+            "Lo siento.",
+            "Lo siento mucho."
+          ],
+          "to": "sorry"
+        },
+        {
+          "english": "Ask him who Carmen is.",
+          "answers": [
+            "¿Quién es Carmen?",
+            "¿Y quién es Carmen?"
+          ],
+          "to": "who"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "—¿No es el número de Carmen?",
+        "—No. Es mi número. No sé quién es Carmen.",
+        "—Entonces, ¿por qué siempre es «Carmen no está»?"
+      ],
+      "english": [
+        "“It isn't Carmen's number?”",
+        "“No. It's my number. I don't know who Carmen is.”",
+        "“Then why is it always ‘Carmen isn't here’?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like talking to him.",
+          "answers": [
+            "Me gusta hablar contigo.",
+            "Es que me gusta hablar contigo."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell him you're sorry.",
+          "answers": [
+            "Lo siento.",
+            "Lo siento mucho."
+          ],
+          "to": "sorry"
+        },
+        {
+          "english": "Ask him who Carmen is.",
+          "answers": [
+            "¿Quién es Carmen?",
+            "¿Y quién es Carmen?"
+          ],
+          "to": "who"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "—Está bien. Pero entonces no tengo el número de Carmen."
+      ],
+      "english": [
+        "“It's OK. But then I don't have Carmen's number.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like talking to him.",
+          "answers": [
+            "Me gusta hablar contigo.",
+            "Es que me gusta hablar contigo."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Ask him who Carmen is.",
+          "answers": [
+            "¿Quién es Carmen?",
+            "¿Y quién es Carmen?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Tell him that you have to go.",
+          "answers": [
+            "Me tengo que ir.",
+            "Me voy."
+          ],
+          "to": "bye"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "—Es alguien que me gusta mucho. Estaba en casa de un amigo, y ella me dio este número.",
+        "Ahora lo sé: Carmen le dio mi número, y no el de ella."
+      ],
+      "english": [
+        "“She's someone I like a lot. I was at a friend's house, and she gave me this number.”",
+        "Now I know: Carmen gave him my number, and not hers."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like talking to him.",
+          "answers": [
+            "Me gusta hablar contigo.",
+            "Es que me gusta hablar contigo."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Ask him if his friend has Carmen's number.",
+          "answers": [
+            "¿Tu amigo tiene el número de Carmen?",
+            "¿Tu amigo tiene su número?"
+          ],
+          "to": "help"
+        }
+      ]
+    },
+    {
+      "id": "like",
+      "text": [
+        "—¿Te gusta hablar conmigo?",
+        "—Sí. Mucho.",
+        "—A mí también me gusta hablar contigo."
+      ],
+      "english": [
+        "“You like talking to me?”",
+        "“Yes. A lot.”",
+        "“I like talking to you too.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if you'll see him tomorrow.",
+          "answers": [
+            "¿Te veo mañana?"
+          ],
+          "to": "meet"
+        },
+        {
+          "english": "Ask him who he is.",
+          "answers": [
+            "¿Quién eres?",
+            "¿Quién eres tú?"
+          ],
+          "to": "name"
+        },
+        {
+          "english": "Ask him if he still wants to talk to Carmen.",
+          "answers": [
+            "¿Todavía quieres hablar con Carmen?",
+            "¿Quieres hablar con Carmen todavía?"
+          ],
+          "to": "carmen"
+        }
+      ]
+    },
+    {
+      "id": "name",
+      "text": [
+        "—Me llamo Luis. ¿Y tú?",
+        "Le digo cómo me llamo.",
+        "—Me gusta —me dice Luis."
+      ],
+      "english": [
+        "“My name is Luis. And you?”",
+        "I tell him my name.",
+        "“I like it,” Luis says to me."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if you'll see him tomorrow.",
+          "answers": [
+            "¿Te veo mañana?"
+          ],
+          "to": "meet"
+        },
+        {
+          "english": "Tell him you want to talk to him tomorrow.",
+          "answers": [
+            "Quiero hablar contigo mañana.",
+            "Mañana quiero hablar contigo."
+          ],
+          "to": "friends"
+        }
+      ]
+    },
+    {
+      "id": "carmen",
+      "text": [
+        "—No. Ella me dio tu número, y no el de ella. Creo que no quiere hablar conmigo.",
+        "—Pero yo sí quiero —le digo.",
+        "—Gracias."
+      ],
+      "english": [
+        "“No. She gave me your number, and not hers. I don't think she wants to talk to me.”",
+        "“But I do,” I tell him.",
+        "“Thank you.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if you'll see him tomorrow.",
+          "answers": [
+            "¿Te veo mañana?"
+          ],
+          "to": "meet"
+        },
+        {
+          "english": "Tell him you want to talk to him tomorrow.",
+          "answers": [
+            "Quiero hablar contigo mañana.",
+            "Mañana quiero hablar contigo."
+          ],
+          "to": "friends"
+        }
+      ]
+    },
+    {
+      "id": "meet",
+      "text": [
+        "—¡Sí! ¿Dónde?",
+        "—En el café.",
+        "Ahora estoy en el café. Hay un hombre con un teléfono en la mano.",
+        "—Hola —le digo—. Soy yo.",
+        "—¡Eres tú! —me dice—. ¡Qué bien!"
+      ],
+      "english": [
+        "“Yes! Where?”",
+        "“At the café.”",
+        "Now I'm at the café. There's a man with a telephone in his hand.",
+        "“Hello,” I say to him. “It's me.”",
+        "“It's you!” he says to me. “Great!”"
+      ]
+    },
+    {
+      "id": "friends",
+      "text": [
+        "—Yo también. ¡Hasta mañana!",
+        "Otra vez es la una de la mañana. Otra vez el teléfono. Es él.",
+        "—Hola. ¿Cómo estás?",
+        "Hoy no quiere hablar con Carmen. Quiere hablar conmigo."
+      ],
+      "english": [
+        "“Me too. Until tomorrow!”",
+        "It's one in the morning again. The telephone again. It's him.",
+        "“Hello. How are you?”",
+        "Today he doesn't want to talk to Carmen. He wants to talk to me."
+      ]
+    },
+    {
+      "id": "help",
+      "text": [
+        "—¡Sí! Voy a hablar con él. ¡Gracias!",
+        "Otra vez es la una de la mañana. Otra vez el teléfono. Es él.",
+        "—Hola. Ya tengo el número de Carmen. Pero ella no quiere hablar conmigo.",
+        "—Lo siento mucho.",
+        "—Está bien. ¿Y tú? ¿Quieres hablar conmigo?",
+        "—Sí —le digo—. Siempre."
+      ],
+      "english": [
+        "“Yes! I'm going to talk to him. Thank you!”",
+        "It's one in the morning again. The telephone again. It's him.",
+        "“Hello. I have Carmen's number now. But she doesn't want to talk to me.”",
+        "“I'm very sorry.”",
+        "“It's OK. And you? Do you want to talk to me?”",
+        "“Yes,” I tell him. “Always.”"
+      ]
+    },
+    {
+      "id": "bye",
+      "text": [
+        "—De acuerdo —me dice.",
+        "Otra vez es la una de la mañana. Tengo el teléfono en la mano, pero nada. Y después de eso, nada.",
+        "Nunca le dije que me gusta hablar con él."
+      ],
+      "english": [
+        "“All right,” he tells me.",
+        "It's one in the morning again. I have the telephone in my hand, but nothing. And after that, nothing.",
+        "I never told him that I like talking to him."
+      ]
+    }
+  ]
+}

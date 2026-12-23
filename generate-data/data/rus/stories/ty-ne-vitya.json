@@ -1,0 +1,649 @@
+{
+  "language": "rus",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "Ты не Витя",
+  "title_english": "You're Not Vitya",
+  "genre": "family drama",
+  "names": [
+    "Витя",
+    "Вити",
+    "Витю",
+    "Вите",
+    "Клавдия",
+    "Клавдии"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "бабушка",
+        "бабушки"
+      ],
+      "english": "grandmother"
+    },
+    {
+      "forms": [
+        "внук"
+      ],
+      "english": "grandson"
+    },
+    {
+      "forms": [
+        "брат"
+      ],
+      "english": "brother"
+    },
+    {
+      "forms": [
+        "прочитать",
+        "прочитаем",
+        "читала"
+      ],
+      "english": "to read"
+    },
+    {
+      "forms": [
+        "помнит"
+      ],
+      "english": "remembers"
+    },
+    {
+      "forms": [
+        "уехать"
+      ],
+      "english": "to leave, to move away"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Сегодня я у бабушки Клавдии. Она часто не помнит, кто я.",
+        "— Витя! — говорит она. — Наконец-то! Я жду тебя каждый день. Хочешь кофе? У меня всё есть!",
+        "Но я не Витя, я её внук. Витя — это её брат. Он давно умер. Моя мама ей это сказала, но сегодня бабушка опять этого не помнит. А ещё у Вити есть дочь, я хорошо её знаю."
+      ],
+      "english": [
+        "Today I'm at my grandmother Klavdia's. She often doesn't remember who I am.",
+        "“Vitya!” she says. “At last! I wait for you every day. Do you want coffee? I have everything!”",
+        "But I'm not Vitya, I'm her grandson. Vitya is her brother. He died a long time ago. My mum told her, but today, once again, Grandma doesn't remember it. And Vitya has a daughter, too, I know her well."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're her grandson.",
+          "answers": [
+            "Бабушка, я твой внук.",
+            "Я не Витя, я твой внук.",
+            "Это я, твой внук."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her that yes, it's you, Vitya.",
+          "answers": [
+            "Да, это я, Витя.",
+            "Да, это я.",
+            "Это я, Витя."
+          ],
+          "to": "play"
+        }
+      ]
+    },
+    {
+      "id": "play",
+      "text": [
+        "— Мне надо тебе кое-что сказать, — говорит бабушка. — Ты хотел уехать в город и там работать. А мама у нас была дома, и ей уже давно было очень плохо. И я сказала тебе: «Если ты хочешь уйти от нас, ты мне больше не брат!» И ты ушёл.",
+        "— А потом было письмо от тебя. Я его не читала, я боюсь. Прости меня, Витя!"
+      ],
+      "english": [
+        "“There's something I have to tell you,” says Grandma. “You wanted to move to the city and work there. And our mum was at home, and she'd been very unwell for a long time. And I said to you, ‘If you want to leave us, you're not my brother any more!’ And you left.”",
+        "“And then there was a letter from you. I haven't read it, I'm afraid to. Forgive me, Vitya!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that everything's all right, and you love her.",
+          "answers": [
+            "Всё хорошо, я тебя люблю.",
+            "Всё в порядке. Я люблю тебя.",
+            "Всё хорошо. Я тебя люблю."
+          ],
+          "to": "forgive"
+        },
+        {
+          "english": "Ask her where the letter is.",
+          "answers": [
+            "А где письмо?",
+            "Где это письмо?",
+            "А где это письмо?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell her that you're not Vitya.",
+          "answers": [
+            "Прости, но я не Витя.",
+            "Я не Витя.",
+            "Нет, я не Витя."
+          ],
+          "to": "late"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "— Вот оно, — говорит бабушка. — Что там, Витя? Я всё ещё твоя сестра? Я не могу его прочитать, я боюсь."
+      ],
+      "english": [
+        "“Here it is,” says Grandma. “What does it say, Vitya? Am I still your sister? I can't read it, I'm afraid.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you should read it together.",
+          "answers": [
+            "Давай прочитаем его вместе.",
+            "Давай прочитаем письмо вместе.",
+            "Надо прочитать его вместе."
+          ],
+          "to": "letter_v"
+        },
+        {
+          "english": "Tell her that you're not Vitya.",
+          "answers": [
+            "Прости, но я не Витя.",
+            "Я не Витя.",
+            "Нет, я не Витя."
+          ],
+          "to": "late"
+        }
+      ]
+    },
+    {
+      "id": "forgive",
+      "text": [
+        "— Правда? — говорит бабушка. — Спасибо, Витя! А как ты там? У тебя всё хорошо?",
+        "Я знаю, что у Вити был дом, жена и дочь."
+      ],
+      "english": [
+        "“Really?” says Grandma. “Thank you, Vitya! And how are you doing there? Is everything all right with you?”",
+        "I know that Vitya had a house, a wife and a daughter."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you have a house, a wife and a daughter.",
+          "answers": [
+            "У меня есть дом, жена и дочь.",
+            "Да, у меня есть дом, жена и дочь.",
+            "Да. У меня дом, жена и дочь."
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell her that you're not Vitya.",
+          "answers": [
+            "Прости, но я не Витя.",
+            "Я не Витя.",
+            "Нет, я не Витя."
+          ],
+          "to": "late"
+        }
+      ]
+    },
+    {
+      "id": "good",
+      "text": [
+        "— Жена и дочь! — говорит бабушка. — Как хорошо! А я каждый день думаю, что тебе там плохо, и всё из-за меня.",
+        "Теперь ей хорошо. И она уже хочет спать."
+      ],
+      "english": [
+        "“A wife and a daughter!” says Grandma. “How lovely! And every day I think that you're unhappy there, and all because of me.”",
+        "She feels good now. And she already wants to sleep."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's time to sleep.",
+          "answers": [
+            "Пора спать.",
+            "Тебе пора спать.",
+            "Уже пора спать."
+          ],
+          "to": "end_sleep"
+        },
+        {
+          "english": "Tell her that you should read the letter first.",
+          "answers": [
+            "Но сначала давай прочитаем письмо.",
+            "Сначала надо прочитать письмо.",
+            "Давай сначала прочитаем письмо."
+          ],
+          "to": "letter_v"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "— Не Витя? — говорит бабушка. — А кто же ты?",
+        "— Я твой внук.",
+        "— Внук... Да, да. А где тогда Витя? Он не хочет со мной говорить?"
+      ],
+      "english": [
+        "“Not Vitya?” says Grandma. “Then who are you?”",
+        "“I'm your grandson.”",
+        "“My grandson... Yes, yes. Then where is Vitya? Doesn't he want to talk to me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Vitya died.",
+          "answers": [
+            "Витя умер.",
+            "Бабушка, Витя умер.",
+            "Он умер."
+          ],
+          "to": "dead"
+        },
+        {
+          "english": "Tell her that you should read his letter.",
+          "answers": [
+            "Давай прочитаем письмо.",
+            "Давай прочитаем его письмо.",
+            "Надо прочитать его письмо."
+          ],
+          "to": "letter"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Внук? — говорит бабушка. — Да, да, внук... А где Витя? Мне надо ему кое-что сказать."
+      ],
+      "english": [
+        "“My grandson?” says Grandma. “Yes, yes, my grandson... And where's Vitya? There's something I have to tell him.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her what she wants to tell him.",
+          "answers": [
+            "Что ты хочешь ему сказать?",
+            "А что ты хочешь ему сказать?",
+            "Что ты хочешь сказать Вите?"
+          ],
+          "to": "story"
+        },
+        {
+          "english": "Tell her that Vitya died.",
+          "answers": [
+            "Витя умер.",
+            "Бабушка, Витя умер.",
+            "Он умер."
+          ],
+          "to": "dead_early"
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "text": [
+        "— Витя хотел уехать в город и там работать, — говорит бабушка. — А мама у нас была дома, и ей уже давно было очень плохо. И я сказала ему: «Если ты хочешь уйти от нас, ты мне больше не брат!» И он ушёл.",
+        "— А потом было письмо от него. Вот оно. Я его не читала, я боюсь. А теперь я хочу сказать ему: «Прости меня, Витя»."
+      ],
+      "english": [
+        "“Vitya wanted to move to the city and work there,” says Grandma. “And our mum was at home, and she'd been very unwell for a long time. And I said to him, ‘If you want to leave us, you're not my brother any more!’ And he left.”",
+        "“And then there was a letter from him. Here it is. I haven't read it, I'm afraid to. And now I want to say to him, ‘Forgive me, Vitya.’”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you should read the letter.",
+          "answers": [
+            "Давай прочитаем письмо.",
+            "Давай прочитаем его письмо.",
+            "Надо прочитать его письмо."
+          ],
+          "to": "letter"
+        },
+        {
+          "english": "Tell her that Vitya died.",
+          "answers": [
+            "Витя умер.",
+            "Бабушка, Витя умер.",
+            "Он умер."
+          ],
+          "to": "dead"
+        }
+      ]
+    },
+    {
+      "id": "dead",
+      "text": [
+        "— Умер? — говорит бабушка. — Когда?",
+        "— Уже давно.",
+        "— А я жду его каждый день... Я ему так и не сказала «прости»."
+      ],
+      "english": [
+        "“Died?” says Grandma. “When?”",
+        "“A long time ago now.”",
+        "“And I wait for him every day... I never told him I was sorry.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you should read his letter.",
+          "answers": [
+            "Давай прочитаем письмо.",
+            "Давай прочитаем его письмо.",
+            "Надо прочитать его письмо."
+          ],
+          "to": "letter_d"
+        },
+        {
+          "english": "Ask her to tell you about him.",
+          "answers": [
+            "Расскажи мне о нём.",
+            "Бабушка, расскажи мне о нём.",
+            "Расскажи мне о Вите."
+          ],
+          "to": "end_tell"
+        }
+      ]
+    },
+    {
+      "id": "dead_early",
+      "text": [
+        "— Умер? — говорит бабушка. — Когда?",
+        "— Уже давно.",
+        "— А я ему так и не сказала «прости»... Он хотел уехать в город и там работать. А мама у нас была дома, и ей уже давно было очень плохо. И я сказала ему: «Если ты хочешь уйти от нас, ты мне больше не брат!» И он ушёл."
+      ],
+      "english": [
+        "“Died?” says Grandma. “When?”",
+        "“A long time ago now.”",
+        "“And I never told him I was sorry... He wanted to move to the city and work there. And our mum was at home, and she'd been very unwell for a long time. And I said to him, ‘If you want to leave us, you're not my brother any more!’ And he left.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she's still his sister.",
+          "answers": [
+            "Но ты всё ещё его сестра.",
+            "Ты всё ещё его сестра."
+          ],
+          "to": "knows"
+        },
+        {
+          "english": "Say sorry for telling her.",
+          "answers": [
+            "Прости, что я это сказал.",
+            "Прости, что я сказал тебе это."
+          ],
+          "to": "sorry"
+        }
+      ]
+    },
+    {
+      "id": "knows",
+      "text": [
+        "— Правда? — говорит бабушка. — Я не знаю. У меня есть его письмо. Но я его не читала, я боюсь."
+      ],
+      "english": [
+        "“Really?” says Grandma. “I don't know. I have a letter from him. But I haven't read it, I'm afraid to.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you should read the letter together.",
+          "answers": [
+            "Давай прочитаем письмо вместе.",
+            "Давай прочитаем его вместе.",
+            "Надо прочитать его вместе."
+          ],
+          "to": "letter_d"
+        },
+        {
+          "english": "Tell her that Vitya has a daughter.",
+          "answers": [
+            "У Вити есть дочь.",
+            "У него есть дочь.",
+            "Знаешь, у Вити есть дочь."
+          ],
+          "to": "end_daughter"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "— Нет, правду говорить надо, — говорит бабушка. — У меня есть его письмо. Но я его не читала, я боюсь."
+      ],
+      "english": [
+        "“No, the truth has to be told,” says Grandma. “I have a letter from him. But I haven't read it, I'm afraid to.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you should read the letter together.",
+          "answers": [
+            "Давай прочитаем письмо вместе.",
+            "Давай прочитаем его вместе.",
+            "Надо прочитать его вместе."
+          ],
+          "to": "letter_d"
+        },
+        {
+          "english": "Tell her that Vitya has a daughter.",
+          "answers": [
+            "У Вити есть дочь.",
+            "У него есть дочь.",
+            "Знаешь, у Вити есть дочь."
+          ],
+          "to": "end_daughter"
+        }
+      ]
+    },
+    {
+      "id": "letter",
+      "text": [
+        "Вот его письмо:",
+        "«Клавдия! Ты сказала, что я тебе больше не брат. Но ты моя сестра, и я тебя люблю. У меня здесь есть работа и дом, и для тебя здесь всегда есть место. Я буду тебя ждать. Твой брат Витя».",
+        "— Значит, я всё ещё его сестра! — говорит бабушка. — А где он сейчас? Я хочу его увидеть!"
+      ],
+      "english": [
+        "Here is his letter:",
+        "“Klavdia! You said that I'm not your brother any more. But you're my sister, and I love you. I have a job and a house here, and there's always a place here for you. I'll be waiting for you. Your brother Vitya.”",
+        "“So I'm still his sister!” says Grandma. “And where is he now? I want to see him!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that he died.",
+          "answers": [
+            "Витя умер.",
+            "Он умер.",
+            "Бабушка, он умер."
+          ],
+          "to": "dead_l"
+        },
+        {
+          "english": "Tell her that he's at home, and everything's fine.",
+          "answers": [
+            "Он дома, у него всё хорошо.",
+            "Он дома. У него всё в порядке.",
+            "Витя дома, у него всё хорошо."
+          ],
+          "to": "end_lie"
+        }
+      ]
+    },
+    {
+      "id": "letter_d",
+      "text": [
+        "Вот его письмо:",
+        "«Клавдия! Ты сказала, что я тебе больше не брат. Но ты моя сестра, и я тебя люблю. У меня здесь есть работа и дом, и для тебя здесь всегда есть место. Я буду тебя ждать. Твой брат Витя».",
+        "— Значит, я всё ещё его сестра, — говорит бабушка."
+      ],
+      "english": [
+        "Here is his letter:",
+        "“Klavdia! You said that I'm not your brother any more. But you're my sister, and I love you. I have a job and a house here, and there's always a place here for you. I'll be waiting for you. Your brother Vitya.”",
+        "“So I'm still his sister,” says Grandma."
+      ],
+      "choices": [
+        {
+          "english": "Ask her to tell you about him.",
+          "answers": [
+            "Расскажи мне о нём.",
+            "Бабушка, расскажи мне о нём.",
+            "Расскажи мне о Вите."
+          ],
+          "to": "end_tell"
+        },
+        {
+          "english": "Tell her that Vitya has a daughter.",
+          "answers": [
+            "У Вити есть дочь.",
+            "У него есть дочь.",
+            "Знаешь, у Вити есть дочь."
+          ],
+          "to": "end_daughter"
+        }
+      ]
+    },
+    {
+      "id": "letter_v",
+      "text": [
+        "Вот это письмо:",
+        "«Клавдия! Ты сказала, что я тебе больше не брат. Но ты моя сестра, и я тебя люблю. У меня здесь есть работа и дом, и для тебя здесь всегда есть место. Я буду тебя ждать. Твой брат Витя».",
+        "— Бабушка, он тебя любит!",
+        "— «Бабушка»? «Он»? — говорит она. — Ты не Витя. Кто ты?"
+      ],
+      "english": [
+        "This is the letter:",
+        "“Klavdia! You said that I'm not your brother any more. But you're my sister, and I love you. I have a job and a house here, and there's always a place here for you. I'll be waiting for you. Your brother Vitya.”",
+        "“Grandma, he loves you!”",
+        "“‘Grandma’? ‘He’?” she says. “You're not Vitya. Who are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're her grandson.",
+          "answers": [
+            "Я твой внук.",
+            "Прости, я твой внук.",
+            "Бабушка, я твой внук."
+          ],
+          "to": "end_grandson"
+        },
+        {
+          "english": "Tell her that you're her grandson, and Vitya died.",
+          "answers": [
+            "Я твой внук. А Витя умер.",
+            "Я твой внук, а Витя умер.",
+            "Витя умер. Я твой внук."
+          ],
+          "to": "dead_l"
+        }
+      ]
+    },
+    {
+      "id": "dead_l",
+      "text": [
+        "— Умер? — говорит бабушка. — Мой брат... И я ему так и не сказала «прости». Но теперь я знаю, что я всё ещё его сестра."
+      ],
+      "english": [
+        "“Died?” says Grandma. “My brother... And I never told him I was sorry. But now I know that I'm still his sister.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her to tell you about him.",
+          "answers": [
+            "Расскажи мне о нём.",
+            "Бабушка, расскажи мне о нём.",
+            "Расскажи мне о Вите."
+          ],
+          "to": "end_tell"
+        },
+        {
+          "english": "Tell her that Vitya has a daughter.",
+          "answers": [
+            "У Вити есть дочь.",
+            "У него есть дочь.",
+            "Знаешь, у Вити есть дочь."
+          ],
+          "to": "end_daughter"
+        }
+      ]
+    },
+    {
+      "id": "end_sleep",
+      "text": [
+        "— Да, пора, — говорит бабушка. — Спасибо, что пришёл, Витя. Теперь мне так хорошо.",
+        "Я так и не сказал ей, кто я. Правильно это или нет? Не знаю.",
+        "Но я давно не видел, чтобы ей было так хорошо."
+      ],
+      "english": [
+        "“Yes, it's time,” says Grandma. “Thank you for coming, Vitya. I feel so good now.”",
+        "I never told her who I am. Is that right or not? I don't know.",
+        "But I haven't seen her so happy for a long time."
+      ]
+    },
+    {
+      "id": "end_lie",
+      "text": [
+        "— Дома! — говорит бабушка. — Как хорошо! Тогда я хочу поехать в город.",
+        "И теперь так каждый день. Она часто не помнит, кто я, но помнит, что ей надо ехать в город.",
+        "— Когда нам ехать в город? — говорит она. — Витя ведь ждать не любит!",
+        "— Скоро.",
+        "Её вещи уже у дома. Там и подарок для Вити."
+      ],
+      "english": [
+        "“At home!” says Grandma. “How wonderful! Then I want to go to the city.”",
+        "And now it's like this every day. She often doesn't remember who I am, but she remembers that she has to go to the city.",
+        "“When are we going to the city?” she says. “Vitya doesn't like waiting, you know!”",
+        "“Soon.”",
+        "Her things are already outside the house. There's a present for Vitya there too."
+      ]
+    },
+    {
+      "id": "end_grandson",
+      "text": [
+        "— Да, — говорит бабушка. — Ты мой внук. Ты хороший мальчик. Но больше так не делай.",
+        "— Не буду. Прости.",
+        "— А где Витя?",
+        "— Он давно умер.",
+        "— Умер... — говорит бабушка. — Но письмо правда от него?",
+        "— Да, это правда.",
+        "— Тогда давай прочитаем его ещё раз, — говорит она. — Как хорошо, что я всё ещё его сестра!"
+      ],
+      "english": [
+        "“Yes,” says Grandma. “You're my grandson. You're a good boy. But don't do that again.”",
+        "“I won't. I'm sorry.”",
+        "“And where is Vitya?”",
+        "“He died a long time ago.”",
+        "“Died...” says Grandma. “But is the letter really from him?”",
+        "“Yes, it really is.”",
+        "“Then let's read it again,” she says. “How good it is that I'm still his sister!”"
+      ]
+    },
+    {
+      "id": "end_tell",
+      "text": [
+        "— О Вите? Хорошо, — говорит бабушка. — Мама ему говорит: «Витя, домой!» А он уже где-то на улице, и с ним опять собака. И я, конечно, тоже с ним. Мы всегда были вместе.",
+        "Весь день она говорит о нём, и ей уже не так плохо.",
+        "— А знаешь, ты у меня такой же, как он, — говорит она. — Поэтому иногда ты для меня — Витя."
+      ],
+      "english": [
+        "“About Vitya? All right,” says Grandma. “Mum says to him, ‘Vitya, come home!’ And he's already off in the street somewhere, and he has a dog with him again. And I'm with him too, of course. We were always together.”",
+        "She talks about him all day, and she doesn't feel so bad any more.",
+        "“And you know, you're just like him,” she says. “That's why sometimes, to me, you're Vitya.”"
+      ]
+    },
+    {
+      "id": "end_daughter",
+      "text": [
+        "— Его дочь? — говорит бабушка. — А она знает, кто я?",
+        "— Конечно, знает. Я позвоню ей прямо сейчас.",
+        "— Привет, — говорит бабушка. — Я Клавдия, сестра Вити.",
+        "— Клавдия! — говорит его дочь. — Папа всё время говорил о вас! Он так хотел вас увидеть, но от вас ничего не было. А можно мне к вам?",
+        "— Можно, — говорит бабушка. — Я буду ждать."
+      ],
+      "english": [
+        "“His daughter?” says Grandma. “And does she know who I am?”",
+        "“Of course she does. I'll phone her right now.”",
+        "“Hello,” says Grandma. “I'm Klavdia, Vitya's sister.”",
+        "“Klavdia!” says his daughter. “Dad talked about you all the time! He wanted to see you so much, but he never heard anything from you. And may I come and visit you?”",
+        "“You may,” says Grandma. “I'll be waiting.”"
+      ]
+    }
+  ]
+}

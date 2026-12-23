@@ -1,0 +1,511 @@
+{
+  "language": "jpn",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "温かいそば",
+  "title_english": "Hot Soba",
+  "genre": "historical comedy",
+  "names": [
+    "新之助様",
+    "新之助",
+    "江戸"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "温かい",
+        "温かく",
+        "温かかった"
+      ],
+      "english": "warm, hot"
+    },
+    {
+      "forms": [
+        "毒"
+      ],
+      "english": "poison"
+    },
+    {
+      "forms": [
+        "そば",
+        "そば屋"
+      ],
+      "english": "soba noodles (そば屋: soba shop, soba seller)"
+    },
+    {
+      "forms": [
+        "食べる",
+        "食べた",
+        "食べて",
+        "食べたい",
+        "食べない",
+        "食べに",
+        "食べろ",
+        "食べ"
+      ],
+      "english": "to eat"
+    },
+    {
+      "forms": [
+        "父親"
+      ],
+      "english": "father"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "昔の江戸の話だ。新之助様はまだ若い。江戸で一番大きな家の息子だ。",
+        "新之助様を殺すために、誰かが料理に毒を入れるかもしれない。だから、まず私が食べる。それが私の仕事だ。",
+        "私が食べた後で、みんなはしばらく私を見ている。私がまだ生きているなら、毒はない。それで、新之助様が食べる。でも、その料理はもう温かくない。",
+        "今夜、新之助様が私の部屋に来た。",
+        "「俺は今まで、温かい物を食べたことがない。どんなものなのか、知りたいんだ。今夜、町に行って、温かいそばを食べるぞ。お前も来てくれ」"
+      ],
+      "english": [
+        "This is a story of old Edo. Lord Shinnosuke is still young. He's the son of the biggest house in Edo.",
+        "Somebody might put poison in the food to kill Lord Shinnosuke. So I eat it first. That's my job.",
+        "After I've eaten, everyone watches me for a while. If I'm still alive, there's no poison. Then Lord Shinnosuke eats. But by then the food isn't hot anymore.",
+        "Tonight Lord Shinnosuke came to my room.",
+        "“I've never eaten anything hot in my life. I want to know what it's like. Tonight I'm going to town to eat hot soba. Come with me.”"
+      ],
+      "choices": [
+        {
+          "english": "Go with him.",
+          "answers": [
+            "一緒に行く。",
+            "私も一緒に行く。"
+          ],
+          "to": "stall"
+        },
+        {
+          "english": "Tell him he mustn't go.",
+          "answers": [
+            "行ってはいけません。",
+            "今夜、行ってはいけません。"
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Buy the soba alone.",
+          "answers": [
+            "私が一人でそばを買う。",
+            "一人でそばを買う。"
+          ],
+          "to": "buy"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "「そうか……。わかった」と新之助様は言った。",
+        "でも、後で部屋に行ってみると、誰もいない。新之助様は、一人で町に行ったんだ！",
+        "新之助様の父親は、まだ何も知らない。"
+      ],
+      "english": [
+        "“I see... All right,” said Lord Shinnosuke.",
+        "But when I go to his room later, nobody is there. Lord Shinnosuke has gone to town alone!",
+        "Lord Shinnosuke's father doesn't know anything yet."
+      ],
+      "choices": [
+        {
+          "english": "Look for Lord Shinnosuke by yourself.",
+          "answers": [
+            "一人で新之助様を探す。",
+            "私は一人で新之助様を探す。"
+          ],
+          "to": "found"
+        },
+        {
+          "english": "Tell Lord Shinnosuke's father.",
+          "answers": [
+            "新之助様の父親に話す。",
+            "新之助様の父親に話をする。"
+          ],
+          "to": "dad_told"
+        }
+      ]
+    },
+    {
+      "id": "buy",
+      "text": [
+        "私は一人で町に行って、温かいそばを買う。そして、急いで帰る。",
+        "でも、大きな家なので、とても時間がかかる。新之助様の部屋に着くと、そばはもう温かくない。",
+        "「これが温かいそばなのか？」",
+        "「いいえ。町では、とても温かかったんですが……」",
+        "「俺の所に来る料理は、いつもこうだ」"
+      ],
+      "english": [
+        "I go to town alone and buy hot soba. Then I hurry back.",
+        "But the house is so big that it takes a very long time. By the time I get to Lord Shinnosuke's room, the soba isn't hot anymore.",
+        "“Is this hot soba?”",
+        "“No. In town it was very hot, but...”",
+        "“The food that comes to me is always like this.”"
+      ],
+      "choices": [
+        {
+          "english": "Go to town with him after all.",
+          "answers": [
+            "一緒に行く。",
+            "じゃあ、一緒に行く。"
+          ],
+          "to": "stall"
+        },
+        {
+          "english": "Call the soba seller here.",
+          "answers": [
+            "ここにそば屋を呼ぶ。",
+            "家にそば屋を呼ぶ。"
+          ],
+          "to": "dad_house"
+        }
+      ]
+    },
+    {
+      "id": "stall",
+      "text": [
+        "私たちは静かに家を出る。町に、小さなそば屋がある。私たちはそこに座って待っている。",
+        "そば屋の男がそばを出す。とても温かい。見ただけでわかる。",
+        "新之助様は、すぐに食べるつもりだ。",
+        "でも、これは家の料理じゃない。毒があるかもしれない。"
+      ],
+      "english": [
+        "We leave the house quietly. In town there's a small soba shop. We sit there and wait.",
+        "The soba man puts soba in front of us. It's very hot. You can tell just by looking.",
+        "Lord Shinnosuke is going to eat it right away.",
+        "But this isn't food from the house. There may be poison in it."
+      ],
+      "choices": [
+        {
+          "english": "Eat a little of it yourself.",
+          "answers": [
+            "私が少し食べる。",
+            "私がそばを少し食べる。"
+          ],
+          "to": "taste"
+        },
+        {
+          "english": "Tell him to eat it right away.",
+          "answers": [
+            "すぐに食べてください。",
+            "早く食べてください。"
+          ],
+          "to": "eat"
+        }
+      ]
+    },
+    {
+      "id": "taste",
+      "text": [
+        "私は、新之助様のそばを少し食べた。とても温かい。「毒はないようです。でも、まだわからないんです」と私は言う。",
+        "家では、しばらくしてから新之助様が食べる。だから、今日もそうする。",
+        "「おい、どうして食べないんだ？」とそば屋が言う。「俺のそばに毒があると言うのか？」",
+        "「早く食べたい」と新之助様も言う。そばは、まだ温かい。"
+      ],
+      "english": [
+        "I ate a little of Lord Shinnosuke's soba. It's very hot. “There doesn't seem to be any poison. But I can't tell yet,” I say.",
+        "At home, Lord Shinnosuke eats only after a while. So we do the same today.",
+        "“Hey, why aren't you eating?” says the soba seller. “Are you saying there's poison in my soba?”",
+        "“I want to eat it now,” says Lord Shinnosuke too. The soba is still hot."
+      ],
+      "choices": [
+        {
+          "english": "Tell him he can eat now.",
+          "answers": [
+            "もう食べてもいいです。",
+            "もう食べてもいいですよ。"
+          ],
+          "to": "eat"
+        },
+        {
+          "english": "Tell him he mustn't eat yet.",
+          "answers": [
+            "まだ食べてはいけません。",
+            "まだ食べないでください。"
+          ],
+          "to": "cold"
+        }
+      ]
+    },
+    {
+      "id": "cold",
+      "text": [
+        "「わかった」と新之助様は言う。",
+        "しばらくしても、私はまだ生きている。毒はない。でも、そばはもう温かくない。",
+        "「それは、もう俺のそばじゃない。二度と来るな」とそば屋が言う。",
+        "新之助様は、そのそばを全部食べた。「町に行っても、家と同じなんだな。もういいよ。家に帰るぞ」",
+        "新之助様は今も、温かい物を食べたことがない。毒はないのに、私が「まだ食べてはいけない」と言ったからだ。"
+      ],
+      "english": [
+        "“All right,” says Lord Shinnosuke.",
+        "After a while, I'm still alive. There's no poison. But the soba isn't hot anymore.",
+        "“That's not my soba anymore. Don't ever come back,” says the soba seller.",
+        "Lord Shinnosuke ate all of that soba. “Even when I go to town, it's the same as at home. Never mind, then. We're going home.”",
+        "Even now, Lord Shinnosuke has never eaten anything hot. That's because I told him not to eat yet, even though there was no poison."
+      ]
+    },
+    {
+      "id": "eat",
+      "text": [
+        "「温かい！　これが温かいそばか！　すごいぞ！」",
+        "新之助様は、すぐに全部食べた。「もっとくれ！」",
+        "「よく食べるな」とそば屋が言う。この若い男が誰なのか、そば屋は知らない。",
+        "私も自分のそばを食べる。もう帰る時間だけど、新之助様はもっと食べたいようだ。家の人が、私たちを探しているかもしれない。"
+      ],
+      "english": [
+        "“It's hot! So this is hot soba! It's amazing!”",
+        "Lord Shinnosuke finished it all right away. “Give me more!”",
+        "“You eat a lot,” says the soba seller. He doesn't know who this young man is.",
+        "I eat my own soba too. It's time to go home, but Lord Shinnosuke seems to want more. The people at the house may be looking for us."
+      ],
+      "choices": [
+        {
+          "english": "Say it's time to go home.",
+          "answers": [
+            "もう家に帰る時間です。",
+            "家に帰る時間です。"
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Say he can eat more.",
+          "answers": [
+            "もっと食べてもいいです。",
+            "もっと食べてもいいですよ。"
+          ],
+          "to": "dad_stall"
+        }
+      ]
+    },
+    {
+      "id": "found",
+      "text": [
+        "私は町で新之助様を探す。そして、小さなそば屋で、やっと新之助様を見つけた。",
+        "「お前も来たのか！　温かいそばは、すごいぞ！」",
+        "「あんた、この人の友達か？」とそば屋が私に言う。「この人は、たくさん食べた。でも、お金がないと言うんだ」",
+        "新之助様は、お金のことを何も知らない。自分で何かを買うことがないからだ。"
+      ],
+      "english": [
+        "I look for Lord Shinnosuke in town. And in a small soba shop, I finally found him.",
+        "“You came too! Hot soba is amazing!”",
+        "“Are you this person's friend?” the soba seller says to me. “He ate a lot. But he says he has no money.”",
+        "Lord Shinnosuke doesn't know anything about money. That's because he never buys anything himself."
+      ],
+      "choices": [
+        {
+          "english": "Give the soba seller the money.",
+          "answers": [
+            "そば屋にお金を出す。",
+            "お金を出す。"
+          ],
+          "to": "paid"
+        },
+        {
+          "english": "Suggest that he help with the soba seller's work.",
+          "answers": [
+            "そば屋の仕事を手伝うのはどうでしょう。",
+            "仕事を手伝うのはどうでしょう。"
+          ],
+          "to": "work"
+        }
+      ]
+    },
+    {
+      "id": "paid",
+      "text": [
+        "「お金があるなら、いいんだ。あんたも座って、食べろ」とそば屋が言う。",
+        "私も温かいそばを食べる。もう帰る時間だけど、新之助様はもっと食べたいようだ。家の人が、私たちを探しているかもしれない。"
+      ],
+      "english": [
+        "“If you have money, that's fine. You sit down and eat too,” says the soba seller.",
+        "I eat hot soba too. It's time to go home, but Lord Shinnosuke seems to want more. The people at the house may be looking for us."
+      ],
+      "choices": [
+        {
+          "english": "Say it's time to go home.",
+          "answers": [
+            "もう家に帰る時間です。",
+            "家に帰る時間です。"
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Say he can eat more.",
+          "answers": [
+            "もっと食べてもいいです。",
+            "もっと食べてもいいですよ。"
+          ],
+          "to": "dad_stall"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "text": [
+        "「俺が仕事をするのか？　面白いな！」と新之助様が言う。",
+        "「おい、水を持って来い！　もっと早く！」とそば屋が言う。この若い男が誰なのか、そば屋は知らない。",
+        "江戸で一番大きな家の息子が、そば屋を手伝っている。でも、とても楽しいようだ。",
+        "仕事の後で、そば屋がまた温かいそばを出す。「よくやった。お金はもういい。食べろ」",
+        "今も時々、新之助様はそば屋の仕事を手伝う。そのことを、新之助様の父親はまだ知らない。"
+      ],
+      "english": [
+        "“I'm going to work? Sounds fun!” says Lord Shinnosuke.",
+        "“Hey, bring water! Faster!” says the soba seller. He doesn't know who this young man is.",
+        "The son of the biggest house in Edo is helping a soba seller. But he seems to be having a lot of fun.",
+        "After the work, the soba seller serves hot soba again. “Well done. Forget the money. Eat.”",
+        "Even now, Lord Shinnosuke sometimes helps with the soba seller's work. His father still doesn't know about it."
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "私たちは、静かに家に戻る。新之助様の父親は、何も知らないようだ。",
+        "家の食事は、今も温かくない。まず私が食べて、しばらくしてから新之助様が食べるからだ。",
+        "でも、時々、新之助様が私の部屋に来て言う。",
+        "「今夜、町に行くぞ。お前も来てくれ」"
+      ],
+      "english": [
+        "We go back to the house quietly. Lord Shinnosuke's father doesn't seem to know anything.",
+        "The meals at the house still aren't hot. That's because I eat first, and Lord Shinnosuke eats only after a while.",
+        "But sometimes Lord Shinnosuke comes to my room and says:",
+        "“I'm going to town tonight. Come with me.”"
+      ]
+    },
+    {
+      "id": "dad_stall",
+      "text": [
+        "新之助様は、またそばを食べる。",
+        "「新之助！　ここで何をしているんだ？　みんな、お前を探しているんだぞ！」",
+        "新之助様の父親だ！　家の人もたくさん来ている。",
+        "父親は私に言う。「新之助を守るのが、お前の仕事だ。毒があるかもしれないんだぞ！」"
+      ],
+      "english": [
+        "Lord Shinnosuke eats more soba.",
+        "“Shinnosuke! What are you doing here? Everybody is looking for you!”",
+        "It's Lord Shinnosuke's father! A lot of people from the house have come too.",
+        "His father says to me, “Your job is to protect Shinnosuke. There may be poison!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the soba is hot, and ask him to eat.",
+          "answers": [
+            "そばはとても温かいです。食べてください。",
+            "温かいそばです。食べてください。"
+          ],
+          "to": "all_eat"
+        },
+        {
+          "english": "Say it's your fault.",
+          "answers": [
+            "私のせいです。",
+            "全部、私のせいです。"
+          ],
+          "to": "fired"
+        }
+      ]
+    },
+    {
+      "id": "dad_house",
+      "text": [
+        "そば屋が家に来た。そして、新之助様の部屋で、そばを作る。",
+        "私が食べる前に、新之助様が全部食べてしまった。「温かい！　これが温かいそばか！　すごいぞ！　もっとくれ！」",
+        "そば屋は、次のそばを作る。",
+        "「新之助！　何をしているんだ？　その男は誰だ？」",
+        "新之助様の父親だ！　父親は私に言う。「新之助を守るのが、お前の仕事だ。毒があるかもしれないんだぞ！」"
+      ],
+      "english": [
+        "The soba seller came to the house. And he makes soba in Lord Shinnosuke's room.",
+        "Before I could eat, Lord Shinnosuke had eaten it all. “It's hot! So this is hot soba! It's amazing! Give me more!”",
+        "The soba seller makes the next bowl.",
+        "“Shinnosuke! What are you doing? Who is that man?”",
+        "It's Lord Shinnosuke's father! His father says to me, “Your job is to protect Shinnosuke. There may be poison!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the soba is hot, and ask him to eat.",
+          "answers": [
+            "そばはとても温かいです。食べてください。",
+            "温かいそばです。食べてください。"
+          ],
+          "to": "all_eat"
+        },
+        {
+          "english": "Say it's your fault.",
+          "answers": [
+            "私のせいです。",
+            "全部、私のせいです。"
+          ],
+          "to": "fired"
+        }
+      ]
+    },
+    {
+      "id": "dad_told",
+      "text": [
+        "「何？　新之助が一人で町に行ったのか？」",
+        "私は、新之助様の父親と一緒に町に行く。新之助様は小さなそば屋にいた。",
+        "「みんな、来たのか！　温かいそばは、すごいぞ！」",
+        "父親は私に言う。「町の料理には、毒があるかもしれないんだぞ！　新之助を守るのが、お前の仕事だ。どうして新之助と一緒にいないんだ？」"
+      ],
+      "english": [
+        "“What? Shinnosuke went to town alone?”",
+        "I go to town together with Lord Shinnosuke's father. Lord Shinnosuke was in a small soba shop.",
+        "“You've all come! Hot soba is amazing!”",
+        "His father says to me, “There may be poison in food from the town! Your job is to protect Shinnosuke. Why weren't you with him?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the soba is hot, and ask him to eat.",
+          "answers": [
+            "そばはとても温かいです。食べてください。",
+            "温かいそばです。食べてください。"
+          ],
+          "to": "all_eat"
+        },
+        {
+          "english": "Say it's your fault.",
+          "answers": [
+            "私のせいです。",
+            "全部、私のせいです。"
+          ],
+          "to": "fired"
+        }
+      ]
+    },
+    {
+      "id": "all_eat",
+      "text": [
+        "「俺に食べろと言うのか？」と父親が言う。",
+        "「毒はないよ。俺はもう食べた。ほら、まだ生きている」と新之助様が言う。",
+        "父親は座って、そばを食べた。「……温かいな。俺も、温かい物を食べたことがないんだ」",
+        "父親は、もう一度言った。「温かいな……。毒の心配より、温かい料理の方が大切だ」",
+        "今、そば屋は新之助様の家で料理をしている。それが新しい仕事だ。",
+        "新之助様と父親と私は、みんな一緒に食べる。だから、料理はいつも温かい。"
+      ],
+      "english": [
+        "“You're telling me to eat?” says his father.",
+        "“There's no poison. I've already eaten. Look, I'm still alive,” says Lord Shinnosuke.",
+        "His father sat down and ate the soba. “...It's hot. I've never eaten anything hot either.”",
+        "His father said it again. “It's hot... Hot food is more important than worrying about poison.”",
+        "Now the soba seller cooks at Lord Shinnosuke's house. That's his new job.",
+        "Lord Shinnosuke, his father and I all eat together. So the food is always hot."
+      ]
+    },
+    {
+      "id": "fired",
+      "text": [
+        "「そうだ、お前のせいだ。お前の仕事はもうない。二度とこの家に来るな」",
+        "「違う！　俺が町のそばを食べたいと言ったんだ！」と新之助様が言う。でも、もう無理だ。",
+        "今、私は小さなそば屋で仕事をしている。もう毒の心配はない。そして、食事はいつも温かい。",
+        "時々、若い男が一人でそばを食べに来る。私はその人をよく知っている。だから、いつも一番温かいそばを出す。"
+      ],
+      "english": [
+        "“Yes, it's your fault. You have no job anymore. Don't ever come to this house again.”",
+        "“No! I was the one who said I wanted to eat soba from the town!” says Lord Shinnosuke. But it's no use now.",
+        "Now I work at a small soba shop. I don't have to worry about poison anymore. And my meals are always hot.",
+        "Sometimes a young man comes alone to eat soba. I know him well. So I always serve him the hottest soba."
+      ]
+    }
+  ]
+}

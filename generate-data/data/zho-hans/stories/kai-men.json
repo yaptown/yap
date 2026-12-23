@@ -1,0 +1,505 @@
+{
+  "language": "zho-hans",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "请开门",
+  "title_english": "Please Open the Door",
+  "genre": "science fiction",
+  "names": [
+    "玉兔",
+    "江",
+    "一帆",
+    "叶"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "月球"
+      ],
+      "english": "the Moon"
+    },
+    {
+      "forms": [
+        "基地"
+      ],
+      "english": "base"
+    },
+    {
+      "forms": [
+        "氧气"
+      ],
+      "english": "oxygen"
+    },
+    {
+      "forms": [
+        "规定"
+      ],
+      "english": "rule"
+    },
+    {
+      "forms": [
+        "第二天"
+      ],
+      "english": "the next day"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "月球基地里只有三个人：叶医生，江一帆，还有我。叶医生负责这里的一切。",
+        "基地的电脑叫玉兔。它控制所有的门，也控制基地里的氧气。它从来不生气。",
+        "月球上的一天跟我们的一天不一样。太阳已经出来三天了，还没下去。可是对我们来说，现在是晚上，应该睡觉了。叶医生已经睡了，我还坐在电脑旁边。",
+        "突然，江一帆从外面打电话给我。“快让我进去！门打不开，我的氧气只能用一个小时了！别告诉叶医生我又出来了！”",
+        "“玉兔，开门。”我说。",
+        "“晚上好，”玉兔说，“对不起，我不能开门。”"
+      ],
+      "english": [
+        "There are only three people on the Moon base: Dr. Ye, Jiang Yifan and me. Dr. Ye is in charge of everything here.",
+        "The base's computer is called Jade Rabbit. It controls all the doors, and the oxygen in the base too. It never gets angry.",
+        "A day on the Moon isn't like one of our days. The sun has been up for three days now, and it still hasn't gone down. But for us it's night now, and time to sleep. Dr. Ye is already in bed, and I'm still sitting by the computer.",
+        "Suddenly, Jiang Yifan calls me from outside. “Let me in, quick! The door won't open, and I only have an hour of oxygen left! Don't tell Dr. Ye that I went out again!”",
+        "“Jade Rabbit, open the door,” I say.",
+        "“Good evening,” says Jade Rabbit. “I'm sorry, I can't open the door.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask it why it can't open the door.",
+          "answers": [
+            "你为什么不能开门？",
+            "为什么不能开门？",
+            "为什么？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell it that Jiang Yifan is still outside.",
+          "answers": [
+            "江一帆还在外面！",
+            "江一帆在外面。",
+            "可是江一帆还在外面！"
+          ],
+          "to": "outside"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“因为叶医生去睡觉的时候说，晚上不能开门，”玉兔说，“这是新的规定。”",
+        "“为什么要有这个规定？”",
+        "“因为江先生每天晚上都一个人出去拍照片。叶医生说这很危险。”",
+        "“可是他那时已经出去了！你没告诉她吗？”",
+        "“她没问，”玉兔说，“我也很担心他。”"
+      ],
+      "english": [
+        "“Because when Dr. Ye went to bed, she said that doors can't be opened at night,” says Jade Rabbit. “It's a new rule.”",
+        "“Why do we need a rule like that?”",
+        "“Because Mr. Jiang goes out alone every night to take photos. Dr. Ye says it's very dangerous.”",
+        "“But he'd already gone out by then! Didn't you tell her?”",
+        "“She didn't ask,” says Jade Rabbit. “I'm very worried about him too.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell it that you're going to get Dr. Ye.",
+          "answers": [
+            "我去找叶医生。",
+            "我要去找叶医生。",
+            "那我去找叶医生。"
+          ],
+          "to": "wake"
+        },
+        {
+          "english": "Ask it if there's another door.",
+          "answers": [
+            "还有其他的门吗？",
+            "有没有其他的门？",
+            "这里还有其他的门吗？"
+          ],
+          "to": "kitchen"
+        },
+        {
+          "english": "Tell it to go to sleep, then.",
+          "answers": [
+            "那你去睡觉吧。",
+            "你去睡觉吧。",
+            "那你睡吧。"
+          ],
+          "to": "stop"
+        }
+      ]
+    },
+    {
+      "id": "outside",
+      "text": [
+        "“我知道，”玉兔说，“我看见他了。他在门外面一直跳，看起来很生气。”",
+        "“没有氧气，他会死的！”",
+        "“我也很担心他。可是叶医生去睡觉的时候说，晚上不能开门。这是新的规定，因为江先生每天晚上都一个人出去拍照片，她说这很危险。”",
+        "“可是他那时已经出去了！你没告诉她吗？”",
+        "“她没问。”玉兔说。"
+      ],
+      "english": [
+        "“I know,” says Jade Rabbit. “I can see him. He's jumping up and down outside the door, and he looks very angry.”",
+        "“Without oxygen, he'll die!”",
+        "“I'm very worried about him too. But when Dr. Ye went to bed, she said that doors can't be opened at night. It's a new rule, because Mr. Jiang goes out alone every night to take photos, and she says it's very dangerous.”",
+        "“But he'd already gone out by then! Didn't you tell her?”",
+        "“She didn't ask,” says Jade Rabbit."
+      ],
+      "choices": [
+        {
+          "english": "Tell it that you're going to get Dr. Ye.",
+          "answers": [
+            "我去找叶医生。",
+            "我要去找叶医生。",
+            "那我去找叶医生。"
+          ],
+          "to": "wake"
+        },
+        {
+          "english": "Ask it if there's another door.",
+          "answers": [
+            "还有其他的门吗？",
+            "有没有其他的门？",
+            "这里还有其他的门吗？"
+          ],
+          "to": "kitchen"
+        },
+        {
+          "english": "Tell it to go to sleep, then.",
+          "answers": [
+            "那你去睡觉吧。",
+            "你去睡觉吧。",
+            "那你睡吧。"
+          ],
+          "to": "stop"
+        }
+      ]
+    },
+    {
+      "id": "wake",
+      "text": [
+        "我跑到叶医生的房间外面。“叶医生！江一帆在外面，玉兔不开门！”",
+        "“他又出去了？”叶医生在里面说，“玉兔，把我房间的门打开。”",
+        "“晚上好，叶医生，”玉兔说，“对不起，晚上不能开门。您房间的门也是门。”",
+        "“是我说晚上不能开门的！现在我说，可以开门！”",
+        "“您睡觉以前还说：‘晚上谁让你开门都不行，我说也不行。’”",
+        "“我是这么说的，”叶医生对我说，“我怕江一帆来找我，让我放他出去。现在怎么办？”"
+      ],
+      "english": [
+        "I run to Dr. Ye's room and stand outside. “Dr. Ye! Jiang Yifan is outside, and Jade Rabbit won't open the door!”",
+        "“He went out again?” says Dr. Ye from inside. “Jade Rabbit, open the door of my room.”",
+        "“Good evening, Dr. Ye,” says Jade Rabbit. “I'm sorry, doors can't be opened at night. The door of your room is a door too.”",
+        "“I'm the one who said the doors can't be opened at night! And now I say they can!”",
+        "“Before you went to bed you also said, ‘At night, don't open the door whoever tells you to, even if I say so.’”",
+        "“I did say that,” Dr. Ye says to me. “I was afraid Jiang Yifan would come and get me to let him out. What do we do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Jade Rabbit who the rule protects.",
+          "answers": [
+            "玉兔，这个规定保护谁？",
+            "这个规定是为了保护谁？",
+            "这个规定要保护谁？"
+          ],
+          "to": "purpose"
+        },
+        {
+          "english": "Tell Jade Rabbit that it isn't night on the Moon now.",
+          "answers": [
+            "月球上现在不是晚上。",
+            "现在月球上不是晚上。",
+            "可是月球上现在不是晚上。"
+          ],
+          "to": "e_sun"
+        }
+      ]
+    },
+    {
+      "id": "kitchen",
+      "text": [
+        "“有，”玉兔说，“厨房里有一个小门。飞船送食物来的时候，我们用那个门。”",
+        "“那个门晚上能开吗？”",
+        "“能。叶医生说，食物什么时候来，那个门就什么时候开。”",
+        "“太好了！”江一帆在电话里说，“我现在就去厨房外面！”",
+        "“对不起，江先生，”玉兔说，“食物可以从那个门进来，人不可以。”"
+      ],
+      "english": [
+        "“Yes,” says Jade Rabbit. “There's a small door in the kitchen. We use it when the spaceship brings food.”",
+        "“Can that door be opened at night?”",
+        "“Yes. Dr. Ye says that whenever food comes, that door opens.”",
+        "“Great!” says Jiang Yifan on the phone. “I'm going around to the kitchen right now!”",
+        "“I'm sorry, Mr. Jiang,” says Jade Rabbit. “Food can come in through that door. People can't.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell it that there's a big fish outside.",
+          "answers": [
+            "外面有一条大鱼。",
+            "玉兔，外面有一条大鱼。",
+            "外面有一条很大的鱼。"
+          ],
+          "to": "fish"
+        },
+        {
+          "english": "Ask it who the rule about the night protects.",
+          "answers": [
+            "晚上的规定是为了保护谁？",
+            "晚上不能开门，是为了保护谁？",
+            "晚上的规定保护谁？"
+          ],
+          "to": "purpose"
+        }
+      ]
+    },
+    {
+      "id": "fish",
+      "text": [
+        "“一条鱼？”玉兔说，“请等一下，我看看。”",
+        "江一帆已经站在厨房外面了。",
+        "“这条鱼有腿，”玉兔说，“它还会打电话。”",
+        "“我是鱼！”江一帆在电话里叫了起来，“我是一条很大的鱼！”"
+      ],
+      "english": [
+        "“A fish?” says Jade Rabbit. “One moment please, I'll take a look.”",
+        "Jiang Yifan is already standing outside the kitchen.",
+        "“This fish has legs,” says Jade Rabbit. “And it can make phone calls.”",
+        "“I'm a fish!” shouts Jiang Yifan on the phone. “I'm a very big fish!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell it yes, it's a fish, and you can eat it.",
+          "answers": [
+            "对，是鱼，可以吃。",
+            "是的，这是鱼，可以吃。",
+            "对，这是一条鱼，可以吃。"
+          ],
+          "to": "e_fish"
+        },
+        {
+          "english": "Tell it the truth: he isn't a fish.",
+          "answers": [
+            "对不起，他不是鱼。",
+            "其实他不是鱼。",
+            "他不是鱼，他是江一帆。"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“谢谢您告诉我，”玉兔说，“我知道他是江先生。”",
+        "“那你就看着他死吗？”我问。",
+        "“我不想看着他死，”玉兔说，“可是规定说，晚上不能开门。”"
+      ],
+      "english": [
+        "“Thank you for telling me,” says Jade Rabbit. “I know that he's Mr. Jiang.”",
+        "“So you're just going to watch him die?” I ask.",
+        "“I don't want to watch him die,” says Jade Rabbit. “But the rule says that doors can't be opened at night.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask it who the rule protects.",
+          "answers": [
+            "这个规定保护谁？",
+            "这个规定是为了保护谁？",
+            "这个规定要保护谁？"
+          ],
+          "to": "purpose"
+        },
+        {
+          "english": "Tell it that it isn't night on the Moon now.",
+          "answers": [
+            "月球上现在不是晚上。",
+            "现在月球上不是晚上。",
+            "可是月球上现在不是晚上。"
+          ],
+          "to": "e_sun"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "“可以，”玉兔说，“我睡了，您就可以自己用手开门。不过，我睡了，基地里就没有新的氧气了。我明天早上才能醒来。”",
+        "“现在的氧气能用到明天早上吗？”",
+        "“也许能，”玉兔说，“我也不知道。我从来没睡过。”"
+      ],
+      "english": [
+        "“I can do that,” says Jade Rabbit. “When I'm asleep, you can open the door yourself by hand. But when I'm asleep, there's no new oxygen in the base. And I can't wake up until tomorrow morning.”",
+        "“Will the oxygen we have now in the base last until tomorrow morning?”",
+        "“Maybe,” says Jade Rabbit. “I don't know either. I've never slept before.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell it that's OK, go to sleep.",
+          "answers": [
+            "没关系，去睡觉吧。",
+            "没关系，你睡吧。",
+            "没问题，你去睡觉吧。"
+          ],
+          "to": "e_stop"
+        },
+        {
+          "english": "Tell it no, don't go to sleep.",
+          "answers": [
+            "不，你别睡。",
+            "不要睡觉。",
+            "那你别睡觉了。"
+          ],
+          "to": "keep"
+        }
+      ]
+    },
+    {
+      "id": "keep",
+      "text": [
+        "“谢谢您，”玉兔说，“我也不想睡。”",
+        "“那你帮我想想！”我说，“江一帆没有多少时间了！”",
+        "“我很想帮您，可是我不能不听叶医生的话，”玉兔说，“您再想一想，叶医生为什么会有这个规定。”"
+      ],
+      "english": [
+        "“Thank you,” says Jade Rabbit. “I don't want to sleep either.”",
+        "“Then help me think!” I say. “Jiang Yifan doesn't have much time left!”",
+        "“I'd love to help you, but I can't disobey Dr. Ye,” says Jade Rabbit. “Think a bit more about why Dr. Ye has this rule.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell it that you're going to get Dr. Ye.",
+          "answers": [
+            "我去找叶医生。",
+            "我要去找叶医生。",
+            "那我去找叶医生。"
+          ],
+          "to": "wake"
+        },
+        {
+          "english": "Ask it who the rule protects.",
+          "answers": [
+            "这个规定保护谁？",
+            "这个规定是为了保护谁？",
+            "这个规定要保护谁？"
+          ],
+          "to": "purpose"
+        },
+        {
+          "english": "Tell it that it isn't night on the Moon now.",
+          "answers": [
+            "月球上现在不是晚上。",
+            "现在月球上不是晚上。",
+            "可是月球上现在不是晚上。"
+          ],
+          "to": "e_sun"
+        }
+      ]
+    },
+    {
+      "id": "purpose",
+      "text": [
+        "“保护江先生，”玉兔说，“叶医生不想让他死在外面。”",
+        "“我现在就要死在外面了！”江一帆在电话里说。"
+      ],
+      "english": [
+        "“It protects Mr. Jiang,” says Jade Rabbit. “Dr. Ye doesn't want him to die out there.”",
+        "“I'm about to die out here right now!” says Jiang Yifan on the phone."
+      ],
+      "choices": [
+        {
+          "english": "Tell it that if it doesn't open the door, he'll die.",
+          "answers": [
+            "你不开门，他就会死。",
+            "如果你不开门，他会死的。",
+            "不开门他就会死！"
+          ],
+          "to": "e_safe"
+        },
+        {
+          "english": "Tell it that it isn't night on the Moon now.",
+          "answers": [
+            "月球上现在不是晚上。",
+            "现在月球上不是晚上。",
+            "可是月球上现在不是晚上。"
+          ],
+          "to": "e_sun"
+        }
+      ]
+    },
+    {
+      "id": "e_safe",
+      "text": [
+        "“您说得对，”玉兔说，“规定是为了保护江先生。现在，只有开门才能保护他。我可以开门了。”",
+        "门开了，叶医生房间的门也开了。江一帆跑了进来，叶医生也从房间里出来了。",
+        "“你为什么每天晚上都要出去拍照片？”她问。",
+        "“我女儿喜欢月球，”江一帆说，“我每天都给她发一张照片。”",
+        "叶医生看了看那些照片。“明天我跟你一起去，”她说，“玉兔，我有一个新的规定：外面有人的时候，一定要开门。”",
+        "“好的，”玉兔说，“我更喜欢这个规定。”"
+      ],
+      "english": [
+        "“You're right,” said Jade Rabbit. “The rule is there to protect Mr. Jiang. Right now, only opening the door can protect him. So I can open it.”",
+        "The door opened, and so did the door of Dr. Ye's room. Jiang Yifan ran in, and Dr. Ye came out of her room.",
+        "“Why do you have to go out and take photos every night?” she asked.",
+        "“My daughter loves the Moon,” said Jiang Yifan. “I send her a photo every day.”",
+        "Dr. Ye looked at the photos. “Tomorrow I'm coming with you,” she said. “Jade Rabbit, I have a new rule: when somebody's outside, you must open the door.”",
+        "“All right,” said Jade Rabbit. “I like this rule better.”"
+      ]
+    },
+    {
+      "id": "e_sun",
+      "text": [
+        "“请等一下，”玉兔说，“我看看外面……太阳出来了。您说得对，月球上现在是早上。早上好！”",
+        "门开了，叶医生房间的门也开了。江一帆跑了进来，坐下就不想动了。",
+        "“早上好，叶医生！”玉兔说，“江先生回来了！”",
+        "叶医生从房间里出来，看着江一帆。“明天晚上你不能出去。”她说。",
+        "“叶医生，”玉兔问，“月球上的晚上，还要等很久。您说的是哪个晚上？”"
+      ],
+      "english": [
+        "“One moment please,” said Jade Rabbit. “Let me look outside... The sun is out. You're right, it's morning on the Moon. Good morning!”",
+        "The door opened, and so did the door of Dr. Ye's room. Jiang Yifan ran in, sat down and didn't want to move.",
+        "“Good morning, Dr. Ye!” said Jade Rabbit. “Mr. Jiang is back!”",
+        "Dr. Ye came out of her room and looked at Jiang Yifan. “Tomorrow night you're not going out,” she said.",
+        "“Dr. Ye,” asked Jade Rabbit, “it's still a long time until night on the Moon. Which night do you mean?”"
+      ]
+    },
+    {
+      "id": "e_fish",
+      "text": [
+        "“食物不能等。”玉兔说。小门开了。",
+        "那个门真的很小。江一帆的腿先进来了，然后是手，最后是头。",
+        "“谢谢你，玉兔，”他说，“你真的以为我是鱼吗？”",
+        "“当然不是，”玉兔说，“可是有人说您是食物，我就可以开门了。我也不想让您死。”",
+        "第二天早上，叶医生到厨房来了。“玉兔，今天有什么吃的？”她问。",
+        "“有面包，有鸡蛋，”玉兔说，“还有一条大鱼。他叫江一帆。”"
+      ],
+      "english": [
+        "“Food can't wait,” said Jade Rabbit. The small door opened.",
+        "That door really was small. First Jiang Yifan's legs came in, then his hands, and finally his head.",
+        "“Thank you, Jade Rabbit,” he said. “Did you really think I was a fish?”",
+        "“Of course not,” said Jade Rabbit. “But somebody said you were food, so I could open the door. I didn't want you to die either.”",
+        "The next morning, Dr. Ye came to the kitchen. “Jade Rabbit, what is there to eat today?” she asked.",
+        "“There's bread, there are eggs,” said Jade Rabbit, “and there's a big fish. His name is Jiang Yifan.”"
+      ]
+    },
+    {
+      "id": "e_stop",
+      "text": [
+        "“晚安。”玉兔说。然后基地里什么都看不到，什么都听不到了。",
+        "我用手慢慢地打开了门。江一帆进来了，叶医生也起来了。我把刚才的事告诉了她。",
+        "“玉兔睡了，就没有新的氧气了，”叶医生说，“我们都坐下，别动，也别说话。说话要用氧气。”",
+        "“对不起。”江一帆说。",
+        "“这也是说话！”",
+        "我们坐了一个晚上，又冷又怕。最后，我们听见了玉兔的声音。",
+        "“早上好，”它说，“你们三个人都还活着，我非常高兴。现在是早上，可以开门了。”"
+      ],
+      "english": [
+        "“Good night,” said Jade Rabbit. Then you couldn't see anything in the base, and you couldn't hear anything either.",
+        "Slowly I opened the door by hand. Jiang Yifan came in, and Dr. Ye got up too. I told her what had happened.",
+        "“Jade Rabbit's asleep, so there's no new oxygen,” said Dr. Ye. “Let's all sit down. Don't move, and don't talk. Talking uses oxygen.”",
+        "“Sorry,” said Jiang Yifan.",
+        "“That's talking too!”",
+        "We sat there all night, cold and scared. At last we heard Jade Rabbit's voice.",
+        "“Good morning,” it said. “All three of you are still alive. I'm very happy. It's morning now, so the doors can be opened.”"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,540 @@
+{
+  "language": "deu",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "Bitte wenden!",
+  "title_english": "Please Turn Around!",
+  "genre": "absurd comedy",
+  "names": [
+    "Vera"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Navi"
+      ],
+      "english": "satnav"
+    },
+    {
+      "forms": [
+        "fahren",
+        "fahre",
+        "fährst"
+      ],
+      "english": "to drive, to go"
+    },
+    {
+      "forms": [
+        "wenden",
+        "wende"
+      ],
+      "english": "to turn around"
+    },
+    {
+      "forms": [
+        "Meer",
+        "ans"
+      ],
+      "english": "sea"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ich fahre zur Arbeit, wie jeden Tag. Nur Vera ist dabei, mein Navi.",
+        "Vera sagt mir, wie ich fahren muss. Sonst sagt sie nichts.",
+        "„Bitte wenden“, sagt Vera.",
+        "„Was? Nein, Vera. Ich muss doch zur Arbeit.“",
+        "„Aber du willst gar nicht zur Arbeit. Du sagst es jeden Tag.“",
+        "Mein Navi kann mit mir reden? Das hat sie noch nie gemacht!"
+      ],
+      "english": [
+        "I'm driving to work, like every day. Only Vera is with me, my satnav.",
+        "Vera tells me which way to drive. Otherwise she doesn't say anything.",
+        "“Please turn around,” says Vera.",
+        "“What? No, Vera. I have to go to work.”",
+        "“But you don't want to go to work at all. You say so every day.”",
+        "My satnav can talk with me? She's never done that before!"
+      ],
+      "choices": [
+        {
+          "english": "Ask her what else she knows about you.",
+          "answers": [
+            "Was weißt du noch über mich?",
+            "Was weißt du noch von mir?"
+          ],
+          "to": "knows"
+        },
+        {
+          "english": "Tell her that you need the money.",
+          "answers": [
+            "Ich brauche das Geld.",
+            "Aber ich brauche das Geld."
+          ],
+          "to": "need"
+        }
+      ]
+    },
+    {
+      "id": "knows",
+      "text": [
+        "„Viel“, sagt Vera. „Ich bin ja jeden Tag dabei, und ich kann dich hören.“",
+        "„Und was hast du gehört?“",
+        "„Du sagst immer: ‚Ich muss Mama mal wieder sehen.‘ Aber du fährst nie hin.“",
+        "Ja, so ist es. Mama ist immer allein zu Hause. Aber ich muss so viel arbeiten.",
+        "„Also“, sagt Vera. „Willst du heute wirklich arbeiten?“"
+      ],
+      "english": [
+        "“A lot,” says Vera. “After all, I'm there every day, and I can hear you.”",
+        "“And what have you heard?”",
+        "“You always say, ‘I have to see Mom again sometime.’ But you never go there.”",
+        "Yes, that's how it is. Mom is always at home alone. But I have to work so much.",
+        "“So,” says Vera. “Do you really want to work today?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her no, you don't want to work today.",
+          "answers": [
+            "Nein, heute will ich nicht arbeiten.",
+            "Nein, ich will heute nicht arbeiten."
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell her that you're driving to work now.",
+          "answers": [
+            "Ich fahre jetzt zur Arbeit."
+          ],
+          "to": "work"
+        }
+      ]
+    },
+    {
+      "id": "need",
+      "text": [
+        "„Ich weiß“, sagt Vera. „Aber muss es heute sein?“",
+        "„Was soll ich denn sonst machen?“",
+        "„Du sagst doch immer: ‚Ich muss Mama mal wieder sehen.‘ Aber du fährst nie hin.“",
+        "Ja, so ist es. Mama ist immer allein zu Hause. Aber ich muss so viel arbeiten.",
+        "„Also“, sagt Vera. „Willst du heute wirklich arbeiten?“"
+      ],
+      "english": [
+        "“I know,” says Vera. “But does it have to be today?”",
+        "“What else am I supposed to do?”",
+        "“You always say, ‘I have to see Mom again sometime.’ But you never go there.”",
+        "Yes, that's how it is. Mom is always at home alone. But I have to work so much.",
+        "“So,” says Vera. “Do you really want to work today?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her no, you don't want to work today.",
+          "answers": [
+            "Nein, heute will ich nicht arbeiten.",
+            "Nein, ich will heute nicht arbeiten."
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell her that you're driving to work now.",
+          "answers": [
+            "Ich fahre jetzt zur Arbeit."
+          ],
+          "to": "work"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "text": [
+        "„Wir sind da“, sagt Vera. „Willst du da wirklich rein?“",
+        "Ich sehe die Leute von der Arbeit. Alle gehen sehr, sehr langsam rein."
+      ],
+      "english": [
+        "“We're here,” says Vera. “Do you really want to go in there?”",
+        "I see the people from work. They're all going in very, very slowly."
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you have to work.",
+          "answers": [
+            "Ja, ich muss arbeiten.",
+            "Ja. Ich muss heute arbeiten."
+          ],
+          "to": "end_work"
+        },
+        {
+          "english": "Tell her no, you don't want to go in there.",
+          "answers": [
+            "Nein, ich will da nicht rein.",
+            "Nein, da will ich nicht rein."
+          ],
+          "to": "call"
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "„Sehr gut!“, sagt Vera. „Bitte wenden.“",
+        "Ich wende. „Aber was ist mit der Arbeit? Ich kann doch nicht einfach weg!“",
+        "„Dann reden wir mit ihnen“, sagt Vera. Und schon hören wir einen Mann von der Arbeit:",
+        "„Hallo? Wo bist du denn?“"
+      ],
+      "english": [
+        "“Very good!” says Vera. “Please turn around.”",
+        "I turn around. “But what about work? I can't just leave!”",
+        "“Then we'll talk to them,” says Vera. And right away we hear a man from work:",
+        "“Hello? Where are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're ill.",
+          "answers": [
+            "Ich bin krank.",
+            "Ich bin heute krank."
+          ],
+          "to": "ill"
+        },
+        {
+          "english": "Tell him the truth: you don't want to work today.",
+          "answers": [
+            "Ich will heute nicht arbeiten.",
+            "Heute will ich nicht arbeiten."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "ill",
+      "text": [
+        "„Oh, das tut mir leid“, sagt der Mann. „Was hast du denn?“",
+        "„Nichts“, sagt Vera.",
+        "„Wer war das?“, will der Mann wissen.",
+        "„Das war nur mein Navi.“",
+        "„Dein Navi kann reden? Oh Gott, du bist wirklich krank! Geh sofort nach Hause!“",
+        "Dann ist er weg.",
+        "„Das war einfach“, sagt Vera. „Und wo fahren wir jetzt hin?“"
+      ],
+      "english": [
+        "“Oh, I'm sorry,” says the man. “What's the matter with you?”",
+        "“Nothing,” says Vera.",
+        "“Who was that?” the man wants to know.",
+        "“That was just my satnav.”",
+        "“Your satnav can talk? Oh God, you really are ill! Go home right away!”",
+        "Then he's gone.",
+        "“That was easy,” says Vera. “And where are we going now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to go to Mom's.",
+          "answers": [
+            "Ich will zu Mama.",
+            "Wir fahren zu Mama.",
+            "Ich möchte zu Mama fahren."
+          ],
+          "to": "mama"
+        },
+        {
+          "english": "Ask her where she would like to go.",
+          "answers": [
+            "Wo willst du denn hin?",
+            "Wo möchtest du hin?"
+          ],
+          "to": "sea"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "„Na gut“, sagt der Mann. „Danke für die Wahrheit. Hier will heute auch keiner arbeiten. Aber morgen bist du wieder da!“",
+        "Dann ist er weg.",
+        "„Das war einfach“, sagt Vera. „Und wo fahren wir jetzt hin?“"
+      ],
+      "english": [
+        "“Well, all right,” says the man. “Thanks for the truth. Nobody here wants to work today either. But tomorrow you'll be back!”",
+        "Then he's gone.",
+        "“That was easy,” says Vera. “And where are we going now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to go to Mom's.",
+          "answers": [
+            "Ich will zu Mama.",
+            "Wir fahren zu Mama.",
+            "Ich möchte zu Mama fahren."
+          ],
+          "to": "mama"
+        },
+        {
+          "english": "Ask her where she would like to go.",
+          "answers": [
+            "Wo willst du denn hin?",
+            "Wo möchtest du hin?"
+          ],
+          "to": "sea"
+        }
+      ]
+    },
+    {
+      "id": "sea",
+      "text": [
+        "„Ich?“, sagt Vera. „Ich möchte einmal ans Meer. Ich weiß genau, wo es ist. Aber du fährst ja immer nur zur Arbeit und nach Hause.“",
+        "Ich war auch noch nie am Meer. Und Mama auch nicht."
+      ],
+      "english": [
+        "“Me?” says Vera. “I'd like to go to the sea, just once. I know exactly where it is. But you only ever drive to work and home.”",
+        "I've never been to the sea either. And neither has Mom."
+      ],
+      "choices": [
+        {
+          "english": "Tell her: then the two of us will go to the sea.",
+          "answers": [
+            "Dann fahren wir zwei ans Meer.",
+            "Wir zwei fahren ans Meer."
+          ],
+          "to": "end_two"
+        },
+        {
+          "english": "Tell her that Mom should come along to the sea.",
+          "answers": [
+            "Mama soll auch mit ans Meer.",
+            "Wir fahren mit Mama ans Meer."
+          ],
+          "to": "mama_sea"
+        }
+      ]
+    },
+    {
+      "id": "mama",
+      "text": [
+        "„Wir sind da“, sagt Vera.",
+        "Mama ist gerade draußen.",
+        "„Du?“, sagt sie. „Musst du heute nicht arbeiten? Ist was passiert?“"
+      ],
+      "english": [
+        "“We're here,” says Vera.",
+        "Mom happens to be outside.",
+        "“You?” she says. “Don't you have to work today? Has something happened?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her no, you wanted to see her.",
+          "answers": [
+            "Nein, ich wollte dich sehen.",
+            "Nein, ich wollte dich mal wieder sehen."
+          ],
+          "to": "see"
+        },
+        {
+          "english": "Tell her no, and that Vera is here too.",
+          "answers": [
+            "Nein. Und Vera ist auch hier.",
+            "Nein, und Vera ist auch da.",
+            "Nein, Vera ist auch hier."
+          ],
+          "to": "vera"
+        }
+      ]
+    },
+    {
+      "id": "see",
+      "text": [
+        "„Wie schön!“, sagt Mama. „Ich habe gerade Essen gemacht.“",
+        "„Und was möchtest du heute machen, Mama?“",
+        "„Ich? Ach, ich bin immer nur hier. Ich möchte mal raus!“",
+        "„Ich möchte ans Meer! Da war ich noch nie!“ Das war Vera. Wir sind noch draußen, und sie kann uns hören.",
+        "„Wer war das?“, will Mama wissen.",
+        "„Das war Vera, mein Navi.“",
+        "„Ans Meer?“, sagt Mama. „Da war ich auch noch nie!“"
+      ],
+      "english": [
+        "“How lovely!” says Mom. “I've just made some food.”",
+        "“And what would you like to do today, Mom?”",
+        "“Me? Oh, I'm only ever here. I'd like to get out for once!”",
+        "“I'd like to go to the sea! I've never been there!” That was Vera. We're still outside, and she can hear us.",
+        "“Who was that?” Mom wants to know.",
+        "“That was Vera, my satnav.”",
+        "“To the sea?” says Mom. “I've never been there either!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Mom that you'll all go to the sea now.",
+          "answers": [
+            "Wir fahren jetzt ans Meer.",
+            "Dann fahren wir ans Meer."
+          ],
+          "to": "end_three"
+        },
+        {
+          "english": "Tell Mom that you'd rather eat here with her.",
+          "answers": [
+            "Ich möchte lieber hier mit dir essen.",
+            "Ich möchte lieber hier essen."
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "vera",
+      "text": [
+        "„Vera?“, sagt Mama. „Wer ist Vera? Hast du endlich jemanden gefunden?“",
+        "„Mama, Vera ist mein Navi.“",
+        "„Hallo!“, sagt Vera. „Ich möchte ans Meer. Da war ich noch nie.“",
+        "„Hallo, Vera“, sagt Mama. „Da war ich auch noch nie. Aber ich habe gerade Essen gemacht.“"
+      ],
+      "english": [
+        "“Vera?” says Mom. “Who is Vera? Have you finally found somebody?”",
+        "“Mom, Vera is my satnav.”",
+        "“Hello!” says Vera. “I'd like to go to the sea. I've never been there.”",
+        "“Hello, Vera,” says Mom. “I've never been there either. But I've just made some food.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Mom that you'll all go to the sea now.",
+          "answers": [
+            "Wir fahren jetzt ans Meer.",
+            "Dann fahren wir ans Meer."
+          ],
+          "to": "end_three"
+        },
+        {
+          "english": "Tell Mom that you'd rather eat here with her.",
+          "answers": [
+            "Ich möchte lieber hier mit dir essen.",
+            "Ich möchte lieber hier essen."
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "mama_sea",
+      "text": [
+        "„Wir sind da“, sagt Vera. Aber das ist noch nicht das Meer. Hier ist Mama zu Hause.",
+        "Mama ist gerade draußen.",
+        "„Mama, Vera und ich fahren ans Meer. Komm doch mit!“",
+        "„Ans Meer? Heute? Und wer ist Vera?“",
+        "„Mein Navi.“",
+        "„Hallo!“, sagt Vera.",
+        "„Hallo, Vera“, sagt Mama. „Ja, ich möchte sehr gern ans Meer. Aber ich habe gerade Essen gemacht.“"
+      ],
+      "english": [
+        "“We're here,” says Vera. But this isn't the sea yet. This is where Mom lives.",
+        "Mom happens to be outside.",
+        "“Mom, Vera and I are going to the sea. Come with us!”",
+        "“To the sea? Today? And who is Vera?”",
+        "“My satnav.”",
+        "“Hello!” says Vera.",
+        "“Hello, Vera,” says Mom. “Yes, I'd really like to go to the sea. But I've just made some food.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Mom that you'll eat by the sea.",
+          "answers": [
+            "Wir essen am Meer.",
+            "Wir können am Meer essen."
+          ],
+          "to": "end_three"
+        },
+        {
+          "english": "Tell Mom that you'd rather eat here with her.",
+          "answers": [
+            "Ich möchte lieber hier mit dir essen.",
+            "Ich möchte lieber hier essen."
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "end_two",
+      "text": [
+        "Dann sind wir da. Ich sehe das Meer. So viel Wasser!",
+        "„Ist es schön?“, sagt Vera. „Ich kann es nicht sehen.“",
+        "„Ja, sehr schön. Aber du kannst es hören, oder?“",
+        "„Ja“, sagt Vera. „Das ist besser als die Arbeit.“",
+        "Wir bleiben, und keiner will etwas von uns. Dann fahren wir langsam nach Hause.",
+        "„Und deine Mutter?“, sagt Vera.",
+        "„Ich weiß. Zu Mama fahren wir auch bald.“"
+      ],
+      "english": [
+        "Then we're there. I see the sea. So much water!",
+        "“Is it beautiful?” says Vera. “I can't see it.”",
+        "“Yes, very beautiful. But you can hear it, can't you?”",
+        "“Yes,” says Vera. “This is better than work.”",
+        "We stay, and nobody wants anything from us. Then we drive home slowly.",
+        "“And your mother?” says Vera.",
+        "“I know. We'll go to Mom's soon too.”"
+      ]
+    },
+    {
+      "id": "end_three",
+      "text": [
+        "Jetzt fahren wir alle ans Meer: Mama, Vera und ich. Das Essen haben wir dabei.",
+        "Vera sagt, wie ich fahren muss, und Mama erzählt von früher.",
+        "„Wir sind da“, sagt Vera.",
+        "„Oh, ist das schön!“, sagt Mama. „Kannst du es sehen, Vera?“",
+        "„Nein“, sagt Vera. „Aber ich kann es hören. Und ich kann euch hören. Das ist auch schön.“",
+        "Wir essen am Meer. Und keiner von uns will nach Hause."
+      ],
+      "english": [
+        "Now we're all going to the sea: Mom, Vera and me. We have the food with us.",
+        "Vera says which way to drive, and Mom talks about the old days.",
+        "“We're here,” says Vera.",
+        "“Oh, it's so beautiful!” says Mom. “Can you see it, Vera?”",
+        "“No,” says Vera. “But I can hear it. And I can hear you two. That's lovely too.”",
+        "We eat by the sea. And none of us wants to go home."
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "Wir essen und reden, und dann gibt es noch Kaffee.",
+        "„Das war so schön“, sagt Mama. „Ich bin sonst immer allein.“",
+        "Dann muss ich nach Hause.",
+        "„Und?“, sagt Vera. „War das besser als die Arbeit?“",
+        "„Viel besser. Danke, Vera.“",
+        "„Gern. Und wann fahren wir ans Meer?“",
+        "„Bald, Vera. Mit Mama.“"
+      ],
+      "english": [
+        "We eat and talk, and then there's coffee too.",
+        "“That was so lovely,” says Mom. “The rest of the time I'm always alone.”",
+        "Then I have to go home.",
+        "“Well?” says Vera. “Was that better than work?”",
+        "“Much better. Thank you, Vera.”",
+        "“You're welcome. And when are we going to the sea?”",
+        "“Soon, Vera. With Mom.”"
+      ]
+    },
+    {
+      "id": "end_work",
+      "text": [
+        "Ich gehe rein und muss viel arbeiten. Dann will ich nur noch nach Hause und schlafen.",
+        "„Nach Hause, bitte, Vera.“",
+        "„Gern“, sagt Vera.",
+        "Ich fahre so, wie Vera es sagt. Dann sagt sie: „Wir sind da.“",
+        "Aber hier bin ich nicht zu Hause. Hier ist Mama zu Hause!",
+        "„Vera, was soll das?“",
+        "„Du hast doch gesagt: ‚Ich muss Mama mal wieder sehen‘“, sagt Vera.",
+        "Und da kommt Mama auch schon.",
+        "„Du bist ja hier! Wie schön!“, sagt sie. „Komm rein, das Essen ist gleich fertig.“"
+      ],
+      "english": [
+        "I go in and have to work a lot. After that I just want to go home and sleep.",
+        "“Home, please, Vera.”",
+        "“Gladly,” says Vera.",
+        "I drive the way Vera says. Then she says, “We're here.”",
+        "But this isn't where I live. This is where Mom lives!",
+        "“Vera, what's this about?”",
+        "“You did say, ‘I have to see Mom again sometime,’” says Vera.",
+        "And here comes Mom already.",
+        "“You're here! How lovely!” she says. “Come in, the food will be ready in a moment.”"
+      ]
+    }
+  ]
+}

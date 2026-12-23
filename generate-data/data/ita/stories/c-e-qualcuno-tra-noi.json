@@ -1,0 +1,425 @@
+{
+  "language": "ita",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "C'è qualcuno tra noi?",
+  "title_english": "Is There Anyone Among Us?",
+  "genre": "con story",
+  "names": [
+    "Dario",
+    "Irma"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "medium"
+      ],
+      "english": "medium (someone who talks to the dead)"
+    },
+    {
+      "forms": [
+        "bocca"
+      ],
+      "english": "mouth"
+    },
+    {
+      "forms": [
+        "mare"
+      ],
+      "english": "sea"
+    },
+    {
+      "forms": [
+        "dormiva",
+        "dormivo"
+      ],
+      "english": "was sleeping"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Faccio la medium, ma non so parlare con i morti. È tutta una bugia.",
+        "Prima cerco informazioni su chi viene da me. Poi dico quello che la gente vuole sentire: «Sta bene», «La ama», «È qui con noi». E la gente mi paga.",
+        "Questa sera è venuta la signora Irma. Suo marito, Dario, è morto un mese fa, mentre dormiva. Era un insegnante, e sono stati insieme per trent'anni. Non so altro.",
+        "La stanza è al buio. «C'è qualcuno tra noi?» chiedo, e con i piedi faccio rumore sotto il tavolo.",
+        "«Dario? Sei tu?» dice Irma."
+      ],
+      "english": [
+        "I work as a medium, but I can't talk to the dead. It's all a lie.",
+        "First I look for information on whoever is coming to see me. Then I say what people want to hear: “He's well,” “He loves you,” “He's here with us.” And people pay me.",
+        "This evening Signora Irma has come. Her husband, Dario, died a month ago, while he was sleeping. He was a teacher, and they were together for thirty years. I don't know anything else.",
+        "The room is dark. “Is there anyone among us?” I ask, and I make a noise under the table with my feet.",
+        "“Dario? Is it you?” says Irma."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Dario loves her.",
+          "answers": [
+            "Dario la ama.",
+            "Suo marito la ama."
+          ],
+          "to": "ama"
+        },
+        {
+          "english": "Ask her what she wants to know.",
+          "answers": [
+            "Che cosa vuole sapere?",
+            "Cosa vuole sapere?",
+            "Signora, che cosa vuole sapere?"
+          ],
+          "to": "sapere"
+        }
+      ]
+    },
+    {
+      "id": "ama",
+      "text": [
+        "«In trent'anni Dario non mi ha mai detto una cosa del genere» dice Irma.",
+        "Ho sbagliato. Voglio dire qualcos'altro, ma la bocca parla da sola: «Quella notte non dormivo».",
+        "Io non volevo dirlo. Non so nemmeno che cosa significa.",
+        "Ma Irma è già in piedi. «L'ultima notte, a letto, gli ho chiesto: “Sei felice?”» dice. «Lui non ha risposto. Ho pensato: “Dorme”. Il giorno dopo era morto. Non l'ho mai detto a nessuno. Lei come fa a saperlo?»",
+        "E allora sento la voce di un uomo, ma nella stanza non c'è nessun uomo. «Sono Dario» dice. «Ho parlato io, con la tua bocca. Ma è difficile, non posso farlo sempre». Lo posso sentire solo io."
+      ],
+      "english": [
+        "“In thirty years Dario never said a thing like that to me,” says Irma.",
+        "I've made a mistake. I want to say something else, but my mouth speaks by itself: “That night I wasn't sleeping.”",
+        "I didn't mean to say it. I don't even know what it means.",
+        "But Irma is already on her feet. “On the last night, in bed, I asked him, ‘Are you happy?’” she says. “He didn't answer. I thought, ‘He's asleep.’ The next day he was dead. I've never told anyone. How do you know about it?”",
+        "And then I hear a man's voice, but there's no man in the room. “I'm Dario,” it says. “That was me talking, with your mouth. But it's hard, I can't always do it.” Only I can hear him."
+      ],
+      "choices": [
+        {
+          "english": "Ask Dario if he was happy.",
+          "answers": [
+            "Dario, eri felice?",
+            "Eri felice, Dario?",
+            "Eri felice?"
+          ],
+          "to": "risposta"
+        },
+        {
+          "english": "Tell Irma that that's enough for tonight.",
+          "answers": [
+            "Per stasera basta così.",
+            "Basta così per stasera.",
+            "Signora, per stasera basta così."
+          ],
+          "to": "basta"
+        }
+      ]
+    },
+    {
+      "id": "sapere",
+      "text": [
+        "«Una cosa sola» dice Irma. «Ma non la dico a lei. Se Dario è qui, lui sa che cosa voglio sapere».",
+        "Non so che cosa dire. Ma la bocca parla da sola: «Quella notte non dormivo».",
+        "Io non volevo dirlo. Non so nemmeno che cosa significa.",
+        "Ma Irma è già in piedi. «L'ultima notte, a letto, gli ho chiesto: “Sei felice?”» dice. «Lui non ha risposto. Ho pensato: “Dorme”. Il giorno dopo era morto. Non l'ho mai detto a nessuno. Lei come fa a saperlo?»",
+        "E allora sento la voce di un uomo, ma nella stanza non c'è nessun uomo. «Sono Dario» dice. «Ho parlato io, con la tua bocca. Ma è difficile, non posso farlo sempre». Lo posso sentire solo io."
+      ],
+      "english": [
+        "“Just one thing,” says Irma. “But I'm not telling you. If Dario is here, he knows what I want to know.”",
+        "I don't know what to say. But my mouth speaks by itself: “That night I wasn't sleeping.”",
+        "I didn't mean to say it. I don't even know what it means.",
+        "But Irma is already on her feet. “On the last night, in bed, I asked him, ‘Are you happy?’” she says. “He didn't answer. I thought, ‘He's asleep.’ The next day he was dead. I've never told anyone. How do you know about it?”",
+        "And then I hear a man's voice, but there's no man in the room. “I'm Dario,” it says. “That was me talking, with your mouth. But it's hard, I can't always do it.” Only I can hear him."
+      ],
+      "choices": [
+        {
+          "english": "Ask Dario if he was happy.",
+          "answers": [
+            "Dario, eri felice?",
+            "Eri felice, Dario?",
+            "Eri felice?"
+          ],
+          "to": "risposta"
+        },
+        {
+          "english": "Tell Irma that that's enough for tonight.",
+          "answers": [
+            "Per stasera basta così.",
+            "Basta così per stasera.",
+            "Signora, per stasera basta così."
+          ],
+          "to": "basta"
+        }
+      ]
+    },
+    {
+      "id": "risposta",
+      "text": [
+        "«No» dice Dario. «Non ero felice. Ma non è colpa di Irma. Non mi piaceva il mio lavoro, e non mi piaceva questa città. Volevo vivere al mare, e non l'ho mai detto a mia moglie. Quella notte ho avuto paura di rispondere».",
+        "«Allora?» mi chiede Irma. «Che cosa dice? Era felice?»",
+        "La gente mi paga per sentire cose belle. Questa volta so la verità, e non è bella."
+      ],
+      "english": [
+        "“No,” says Dario. “I wasn't happy. But it isn't Irma's fault. I didn't like my job, and I didn't like this city. I wanted to live by the sea, and I never told my wife. That night I was afraid to answer.”",
+        "“Well?” Irma asks me. “What does he say? Was he happy?”",
+        "People pay me to hear nice things. This time I know the truth, and it isn't nice."
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, he was happy.",
+          "answers": [
+            "Sì, era felice.",
+            "Sì, Dario era felice.",
+            "Era felice."
+          ],
+          "to": "si"
+        },
+        {
+          "english": "Tell her no, he wasn't happy.",
+          "answers": [
+            "No, non era felice.",
+            "Non era felice.",
+            "Mi dispiace, non era felice."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "basta",
+      "text": [
+        "«Allora torno domani» dice Irma. «Devo sapere la risposta». Mi paga e va via.",
+        "Ma Dario non va via. Il giorno dopo vado a comprare il pane, e la bocca parla di nuovo da sola: «Mi manca mia moglie». Il ragazzo che vende il pane non sa che cosa dire.",
+        "«Che cosa vuoi da me?» chiedo a Dario.",
+        "«Devi dire la verità a Irma» dice lui. «Non ero felice, ma non è colpa sua. Non mi piaceva il mio lavoro, e non mi piaceva questa città. Volevo vivere al mare, e non l'ho mai detto a mia moglie. Quella notte ho avuto paura di rispondere».",
+        "La sera Irma è di nuovo da me. «Allora?» mi chiede. «Era felice?»",
+        "La gente mi paga per sentire cose belle. Questa volta so la verità, e non è bella."
+      ],
+      "english": [
+        "“Then I'll come back tomorrow,” says Irma. “I have to know the answer.” She pays me and leaves.",
+        "But Dario doesn't leave. The next day I go to buy bread, and my mouth speaks by itself again: “I miss my wife.” The boy who sells the bread doesn't know what to say.",
+        "“What do you want from me?” I ask Dario.",
+        "“You have to tell Irma the truth,” he says. “I wasn't happy, but it isn't her fault. I didn't like my job, and I didn't like this city. I wanted to live by the sea, and I never told my wife. That night I was afraid to answer.”",
+        "In the evening Irma is at my place again. “Well?” she asks me. “Was he happy?”",
+        "People pay me to hear nice things. This time I know the truth, and it isn't nice."
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, he was happy.",
+          "answers": [
+            "Sì, era felice.",
+            "Sì, Dario era felice.",
+            "Era felice."
+          ],
+          "to": "si"
+        },
+        {
+          "english": "Tell her no, he wasn't happy.",
+          "answers": [
+            "No, non era felice.",
+            "Non era felice.",
+            "Mi dispiace, non era felice."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "si",
+      "text": [
+        "«Grazie» dice Irma. «Adesso sto meglio. Posso tornare anche domani, e tutti i giorni? Voglio parlare ancora con lui. I soldi non sono un problema».",
+        "«Hai detto una bugia!» mi dice Dario. È molto arrabbiato. «E non voglio vederla qui tutti i giorni. Deve uscire, deve vedere le sue amiche. Io sono morto, lei no».",
+        "Ma i soldi mi servono."
+      ],
+      "english": [
+        "“Thank you,” says Irma. “I feel better now. Can I come back tomorrow too, and every day? I want to talk to him some more. Money isn't a problem.”",
+        "“You told a lie!” Dario says to me. He's very angry. “And I don't want to see her here every day. She has to go out, she has to see her friends. I'm dead, she isn't.”",
+        "But I need the money."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she can come back whenever she wants.",
+          "answers": [
+            "Può tornare quando vuole.",
+            "Certo, può tornare quando vuole.",
+            "Sì, può tornare quando vuole."
+          ],
+          "to": "giorni"
+        },
+        {
+          "english": "Tell her that it isn't true: Dario wasn't happy.",
+          "answers": [
+            "Non è vero, Dario non era felice.",
+            "Non è vero, non era felice.",
+            "Dario non era felice."
+          ],
+          "to": "verita"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "«Allora è colpa mia» dice Irma.",
+        "«No!» mi dice Dario. «Glielo devi dire! Il mare!»"
+      ],
+      "english": [
+        "“Then it's my fault,” says Irma.",
+        "“No!” Dario says to me. “You have to tell her! The sea!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Dario wanted to live by the sea.",
+          "answers": [
+            "Dario voleva vivere al mare.",
+            "Voleva vivere al mare.",
+            "No, Dario voleva vivere al mare."
+          ],
+          "to": "mare"
+        },
+        {
+          "english": "Tell her that she hasn't done anything wrong.",
+          "answers": [
+            "Lei non ha fatto niente di male.",
+            "Non ha fatto niente di male.",
+            "No, lei non ha fatto niente di male."
+          ],
+          "to": "mare"
+        }
+      ]
+    },
+    {
+      "id": "verita",
+      "text": [
+        "«Come non era felice?» dice Irma. «Prima mi dice di sì, e adesso mi dice di no?»",
+        "«Prima ho detto una bugia. La gente mi paga per sentire cose belle. Ma questa è la verità».",
+        "«E perché dovrei credere a lei?»"
+      ],
+      "english": [
+        "“What do you mean, he wasn't happy?” says Irma. “First you tell me yes, and now you tell me no?”",
+        "“Before, I told a lie. People pay me to hear nice things. But this is the truth.”",
+        "“And why should I believe you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're not a real medium.",
+          "answers": [
+            "Non sono una vera medium.",
+            "Io non sono una vera medium.",
+            "La verità è che non sono una vera medium."
+          ],
+          "to": "finta"
+        },
+        {
+          "english": "Tell her that Dario wanted to live by the sea.",
+          "answers": [
+            "Dario voleva vivere al mare.",
+            "Voleva vivere al mare.",
+            "Suo marito voleva vivere al mare."
+          ],
+          "to": "mare"
+        }
+      ]
+    },
+    {
+      "id": "mare",
+      "text": [
+        "«Dario voleva vivere al mare» dico. «Non gli piaceva il suo lavoro, e non gli piaceva questa città. Lei non ha fatto niente di male, signora. Ma lui aveva paura di dirlo».",
+        "«Al mare?» dice Irma. «Ecco perché aveva tutti quei libri sul mare! Ma anch'io volevo vivere al mare! Lui però non diceva niente, e così non ho mai detto niente nemmeno io».",
+        "«Trent'anni!» dice Dario. «Che stupidi!»",
+        "Lo dico a Irma, e lei inizia a ridere. Poi mi guarda.",
+        "«E adesso che cosa devo fare?» chiede. «Me lo deve dire Dario. Faccio quello che vuole lui».",
+        "«E io che ne so?» mi dice Dario. «Sono morto»."
+      ],
+      "english": [
+        "“Dario wanted to live by the sea,” I say. “He didn't like his job, and he didn't like this city. You haven't done anything wrong, signora. But he was afraid to say it.”",
+        "“By the sea?” says Irma. “So that's why he had all those books about the sea! I wanted to live by the sea too! But he didn't say anything, and so I never said anything either.”",
+        "“Thirty years!” says Dario. “How stupid we were!”",
+        "I tell Irma, and she starts to laugh. Then she looks at me.",
+        "“And what should I do now?” she asks. “Dario has to tell me. I'll do what he wants.”",
+        "“How should I know?” Dario says to me. “I'm dead.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Dario says to go to the sea.",
+          "answers": [
+            "Dario dice di andare al mare.",
+            "Dario dice che deve andare al mare.",
+            "Deve andare al mare, dice Dario."
+          ],
+          "to": "consiglio"
+        },
+        {
+          "english": "Ask her what she wants to do.",
+          "answers": [
+            "E lei che cosa vuole fare?",
+            "Che cosa vuole fare lei?",
+            "Lei che cosa vuole fare?"
+          ],
+          "to": "decide"
+        }
+      ]
+    },
+    {
+      "id": "giorni",
+      "text": [
+        "E così Irma viene da me tutti i giorni.",
+        "All'inizio Dario è molto arrabbiato. Poi non vuole più parlare con me. Adesso è di nuovo tutta una bugia: «Sta bene», «È felice», «È qui con noi».",
+        "Con i soldi di Irma ho comprato una macchina nuova. Lei non vede più le amiche e non va più in vacanza. Vuole solo stare qui, al buio, a parlare con suo marito.",
+        "«Dario è ancora felice?» mi chiede ogni volta.",
+        "«Sì» dico io. Ma lei non è felice, e io lo vedo."
+      ],
+      "english": [
+        "And so Irma comes to me every day.",
+        "At first Dario is very angry. Then he doesn't want to talk to me any more. Now it's all a lie again: “He's well,” “He's happy,” “He's here with us.”",
+        "With Irma's money I've bought a new car. She doesn't see her friends any more, and she doesn't go on holiday any more. She only wants to be here, in the dark, talking to her husband.",
+        "“Is Dario still happy?” she asks me every time.",
+        "“Yes,” I say. But she isn't happy, and I can see it."
+      ]
+    },
+    {
+      "id": "finta",
+      "text": [
+        "«Non sono una vera medium» dico. «Cerco informazioni, e poi dico quello che la gente vuole sentire. Suo marito è il primo morto che sento davvero».",
+        "«La gente viene qui perché sta male» dice Irma. «E lei non dice la verità a nessuno!»",
+        "Va verso la porta. Ma la bocca parla di nuovo da sola: «Irma, volevo vivere al mare. Con te».",
+        "Lei si ferma. «Ecco perché aveva tutti quei libri sul mare» dice piano. «Anch'io volevo vivere lì, Dario. Anch'io».",
+        "Da quel giorno non sento più nessuno, e non faccio più la medium. Sto cercando un lavoro. Uno vero, questa volta."
+      ],
+      "english": [
+        "“I'm not a real medium,” I say. “I look for information, and then I say what people want to hear. Your husband is the first dead person I've really heard.”",
+        "“People come here because they're suffering,” says Irma. “And you don't tell anyone the truth!”",
+        "She goes towards the door. But my mouth speaks by itself again: “Irma, I wanted to live by the sea. With you.”",
+        "She stops. “So that's why he had all those books about the sea,” she says softly. “I wanted to live there too, Dario. Me too.”",
+        "Since that day I haven't heard anyone, and I don't work as a medium any more. I'm looking for a job. A real one, this time."
+      ]
+    },
+    {
+      "id": "consiglio",
+      "text": [
+        "È una bugia. Ma Irma è così felice! «Allora vado» dice.",
+        "Vende la casa e va a vivere al mare. Sta bene lì, ma mi chiama tutti i giorni. «Che cosa dice Dario?» mi chiede. «Devo comprare un cane? Devo cambiare macchina?»",
+        "Dario non parla più con me: Irma sa la verità, e lui è in pace. Così io dico sempre la stessa cosa: «Dice di sì, signora».",
+        "Adesso Irma ha un cane, un gatto e una macchina rossa. Dice che Dario non è mai stato così gentile."
+      ],
+      "english": [
+        "It's a lie. But Irma is so happy! “Then I'll go,” she says.",
+        "She sells her house and goes to live by the sea. She's fine there, but she calls me every day. “What does Dario say?” she asks me. “Should I buy a dog? Should I get a new car?”",
+        "Dario doesn't talk to me any more: Irma knows the truth, and he's at peace. So I always say the same thing: “He says yes, signora.”",
+        "Now Irma has a dog, a cat and a red car. She says Dario has never been so kind."
+      ]
+    },
+    {
+      "id": "decide",
+      "text": [
+        "«Io?» dice Irma. Ci deve pensare. «Io voglio andare al mare. Per un mese. Poi vediamo se mi piace».",
+        "«Brava» dice la mia bocca, da sola. «Ciao, Irma».",
+        "«Ciao, Dario» dice lei.",
+        "Da quel giorno Dario non parla più con me. Irma è andata al mare per un mese, tre anni fa. È ancora lì.",
+        "Io non faccio più la medium. La gente viene ancora, ma adesso dico la verità: «Qui ci siamo solo io e lei. Vuole parlare?» E molti vogliono parlare."
+      ],
+      "english": [
+        "“Me?” says Irma. She has to think about it. “I want to go to the sea. For a month. Then we'll see if I like it.”",
+        "“Good for you,” says my mouth, by itself. “Bye, Irma.”",
+        "“Bye, Dario,” she says.",
+        "Since that day Dario hasn't talked to me. Irma went to the sea for a month, three years ago. She's still there.",
+        "I don't work as a medium any more. People still come, but now I tell the truth: “It's just you and me here. Do you want to talk?” And many people do want to talk."
+      ]
+    }
+  ]
+}

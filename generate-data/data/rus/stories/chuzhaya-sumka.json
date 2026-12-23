@@ -1,0 +1,545 @@
+{
+  "language": "rus",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "Сумка для Алины",
+  "title_english": "A Bag for Alina",
+  "genre": "spy thriller",
+  "names": [
+    "Роман",
+    "Романа",
+    "Романом",
+    "Алина",
+    "Алины",
+    "Алине"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "сумка",
+        "сумку",
+        "сумке"
+      ],
+      "english": "bag"
+    },
+    {
+      "forms": [
+        "имена"
+      ],
+      "english": "names"
+    },
+    {
+      "forms": [
+        "полиция",
+        "полиции"
+      ],
+      "english": "police"
+    },
+    {
+      "forms": [
+        "вода",
+        "воду",
+        "воде"
+      ],
+      "english": "water"
+    },
+    {
+      "forms": [
+        "посадить в тюрьму"
+      ],
+      "english": "to put in prison"
+    },
+    {
+      "forms": [
+        "уходит"
+      ],
+      "english": "leaves"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Я на улице, у воды. Со мной моя собака.",
+        "— Роман! Ты и твоя собака, всё правильно! — говорит мне какой-то человек. — Возьми эту сумку. Она для Алины, и только для Алины! Алина — учитель, она сейчас в школе. А мне надо уйти. За мной полиция!",
+        "И он быстро ушёл. Но я не Роман! И я не знаю, кто она, эта Алина. А сумка теперь у меня."
+      ],
+      "english": [
+        "I'm in the street, by the water. My dog is with me.",
+        "“Roman! You and your dog, that's right!” some man says to me. “Take this bag. It's for Alina, and only for Alina! Alina is a teacher, she's at the school now. And I have to go. The police are after me!”",
+        "And he left quickly. But I'm not Roman! And I don't know who this Alina is. And now I have the bag."
+      ],
+      "choices": [
+        {
+          "english": "Look at what's in the bag.",
+          "answers": [
+            "Надо посмотреть, что в сумке.",
+            "Я хочу посмотреть, что в сумке.",
+            "Я хочу знать, что в сумке."
+          ],
+          "to": "look"
+        },
+        {
+          "english": "Go to the school.",
+          "answers": [
+            "Я пойду в школу.",
+            "Мне надо в школу.",
+            "Надо пойти в школу."
+          ],
+          "to": "man"
+        },
+        {
+          "english": "Wait here: maybe he'll come back.",
+          "answers": [
+            "Я буду ждать здесь.",
+            "Лучше подождать здесь.",
+            "Надо подождать."
+          ],
+          "to": "man"
+        }
+      ]
+    },
+    {
+      "id": "look",
+      "text": [
+        "В сумке не деньги и не книги. Там имена. Так много людей! И ещё там письмо:",
+        "«Алина! Вот имена всех, кто сказал нам правду о полиции. Капитан полиции хочет их найти. Он хочет всех посадить в тюрьму. Он не должен увидеть эти имена!»"
+      ],
+      "english": [
+        "What's in the bag isn't money, and it isn't books. It's names. So many people! And there's a letter there too:",
+        "“Alina! Here are the names of everyone who told us the truth about the police. The police captain wants to find them. He wants to put them all in prison. He must not see these names!”"
+      ],
+      "choices": [
+        {
+          "english": "Go to the school.",
+          "answers": [
+            "Я пойду в школу.",
+            "Мне надо в школу.",
+            "Надо пойти в школу."
+          ],
+          "to": "man"
+        },
+        {
+          "english": "Leave the bag here.",
+          "answers": [
+            "Лучше оставить сумку здесь.",
+            "Надо оставить сумку здесь.",
+            "Я хочу оставить сумку здесь."
+          ],
+          "to": "man"
+        }
+      ]
+    },
+    {
+      "id": "man",
+      "text": [
+        "Но рядом уже стоит ещё один человек. Моя собака не хочет, чтобы он был здесь.",
+        "— Простите, но Роман — это я, — говорит он. — И это моя сумка."
+      ],
+      "english": [
+        "But there's already another man standing next to me. My dog doesn't want him here.",
+        "“Excuse me, but I'm Roman,” he says. “And that's my bag.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him who the bag is for.",
+          "answers": [
+            "А для кого эта сумка?",
+            "Для кого эта сумка?",
+            "Для кого сумка?"
+          ],
+          "to": "test"
+        },
+        {
+          "english": "Tell him that you are Roman.",
+          "answers": [
+            "Нет, это я Роман!",
+            "Но Роман — это я!",
+            "Я Роман."
+          ],
+          "to": "bluff"
+        },
+        {
+          "english": "Give him the bag.",
+          "answers": [
+            "Хорошо, вот сумка.",
+            "Вот сумка, пожалуйста.",
+            "Пожалуйста, вот сумка."
+          ],
+          "to": "gave"
+        }
+      ]
+    },
+    {
+      "id": "test",
+      "text": [
+        "— Для кого? — говорит он. — Для меня, конечно!",
+        "Но это не так. Сумка для Алины, и Роман должен это знать. Значит, этот человек — не Роман. Он просто слышал имя."
+      ],
+      "english": [
+        "“Who for?” he says. “For me, of course!”",
+        "But that's not right. The bag is for Alina, and Roman ought to know that. So this man isn't Roman. He just heard the name."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have to go.",
+          "answers": [
+            "Простите, мне пора идти.",
+            "Мне пора идти.",
+            "Простите, мне надо идти."
+          ],
+          "to": "alina"
+        },
+        {
+          "english": "Throw the bag into the water.",
+          "answers": [
+            "Сумку — в воду!",
+            "Сумку в воду!",
+            "Лучше сумку в воду!"
+          ],
+          "to": "water"
+        }
+      ]
+    },
+    {
+      "id": "bluff",
+      "text": [
+        "— Вы Роман? — говорит он. — Отлично! Наш капитан давно хочет вас увидеть. Сумку — мне, и идите за мной!"
+      ],
+      "english": [
+        "“You're Roman?” he says. “Excellent! Our captain has been wanting to see you for a long time. Give me the bag, and follow me!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're not Roman, and give him the bag.",
+          "answers": [
+            "Нет, я не Роман. Вот сумка.",
+            "Я не Роман! Вот сумка.",
+            "Простите, я не Роман. Вот сумка."
+          ],
+          "to": "gave"
+        },
+        {
+          "english": "Throw the bag into the water.",
+          "answers": [
+            "Сумку — в воду!",
+            "Сумку в воду!",
+            "Лучше сумку в воду!"
+          ],
+          "to": "water"
+        }
+      ]
+    },
+    {
+      "id": "gave",
+      "text": [
+        "— Спасибо, — говорит он. — Это всё, что мне было нужно. А вас здесь не было. Хорошо?",
+        "Он уже в машине. А в машине — полиция!"
+      ],
+      "english": [
+        "“Thank you,” he says. “This is all I needed. And you were never here. All right?”",
+        "He's already in the car. And in the car are the police!"
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to tell Alina.",
+          "answers": [
+            "Надо сказать об этом Алине.",
+            "Я должен сказать об этом Алине.",
+            "Мне надо сказать об этом Алине."
+          ],
+          "to": "alina_late"
+        },
+        {
+          "english": "Go home: it isn't your problem.",
+          "answers": [
+            "Это не моя проблема. Я пойду домой.",
+            "Я пойду домой.",
+            "Это не моя проблема."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "Я почти дома, но всё ещё думаю о сумке. На улице стоит человек. У него тоже есть собака.",
+        "— Простите, меня зовут Роман, — говорит он. — Я должен был быть у воды раньше, но пришёл только сейчас. Там была сумка для Алины. Вы видели её?",
+        "У него есть собака, и он знает, что сумка для Алины. Это точно Роман!",
+        "— А что в этой сумке?",
+        "— Имена всех, кто сказал нам правду о полиции. Капитан полиции хочет всех посадить в тюрьму. Если сумка у него, я должен найти их раньше, чем он!"
+      ],
+      "english": [
+        "I'm almost home, but I'm still thinking about the bag. A man is standing in the street. He has a dog too.",
+        "“Excuse me, my name is Roman,” he says. “I was supposed to be by the water earlier, but I've only just come. There was a bag for Alina there. Have you seen it?”",
+        "He has a dog, and he knows that the bag is for Alina. It's definitely Roman!",
+        "“And what's in this bag?”",
+        "“The names of everyone who told us the truth about the police. The police captain wants to put them all in prison. If he has the bag, I have to find them before he does!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the police have the bag, but you have a car.",
+          "answers": [
+            "Сумка у полиции. Но у меня есть машина.",
+            "Сумка у полиции, но у меня есть машина.",
+            "Она у полиции. Но у меня есть машина."
+          ],
+          "to": "end_late"
+        },
+        {
+          "english": "Tell him that you haven't seen anything.",
+          "answers": [
+            "Нет, я ничего не видел.",
+            "Я ничего не видел.",
+            "Ничего не видел."
+          ],
+          "to": "end_prison"
+        }
+      ]
+    },
+    {
+      "id": "alina_late",
+      "text": [
+        "Алина ещё в школе.",
+        "— Алина, у меня была для вас сумка. Но теперь она у полиции.",
+        "— У полиции?! — говорит Алина. — Там имена всех, кто сказал нам правду о полиции! Капитан хочет всех посадить в тюрьму. Им всем надо уйти отсюда, и прямо сейчас! Я знаю, где они. Но туда надо ехать, и очень быстро!"
+      ],
+      "english": [
+        "Alina is still at the school.",
+        "“Alina, I had a bag for you. But now the police have it.”",
+        "“The police?!” says Alina. “It has the names of everyone who told us the truth about the police! The captain wants to put them all in prison. They all have to get away from here, right now! I know where they are. But we have to drive there, and very fast!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you have a car.",
+          "answers": [
+            "У меня есть машина.",
+            "Я могу помочь, у меня есть машина.",
+            "Я могу помочь. У меня есть машина."
+          ],
+          "to": "end_late"
+        },
+        {
+          "english": "Tell her you're sorry, but you can't help.",
+          "answers": [
+            "Простите, я не могу помочь.",
+            "Простите, но я не могу вам помочь.",
+            "Я не могу вам помочь."
+          ],
+          "to": "end_prison"
+        }
+      ]
+    },
+    {
+      "id": "alina",
+      "text": [
+        "— Сначала сумка! — говорит он.",
+        "Но рядом моя собака, и он ей очень не нравится. И он быстро уходит.",
+        "Теперь я в школе.",
+        "— Вы Алина? Это вам. Но я не Роман.",
+        "— Да, Романа я знаю, — говорит она. — Спасибо! Здесь имена всех, кто сказал нам правду о полиции. Капитан полиции хочет всех посадить в тюрьму, и он уже знает о сумке. Поэтому сегодня вечером им надо уйти отсюда. Но у нас только одна машина."
+      ],
+      "english": [
+        "“First the bag!” he says.",
+        "But my dog is next to me, and she really doesn't like him. And he leaves quickly.",
+        "Now I'm at the school.",
+        "“Are you Alina? This is for you. But I'm not Roman.”",
+        "“Yes, I know Roman,” she says. “Thank you! These are the names of everyone who told us the truth about the police. The police captain wants to put them all in prison, and he already knows about the bag. So this evening they have to get away from here. But we have only one car.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you have a car.",
+          "answers": [
+            "У меня есть машина.",
+            "Я могу помочь, у меня есть машина.",
+            "У меня тоже есть машина."
+          ],
+          "to": "end_drive"
+        },
+        {
+          "english": "Ask her where Roman is.",
+          "answers": [
+            "А где Роман?",
+            "Где Роман?",
+            "А где сам Роман?"
+          ],
+          "to": "roman"
+        },
+        {
+          "english": "Say sorry, you have to go home.",
+          "answers": [
+            "Простите, мне пора домой.",
+            "Простите, мне надо домой.",
+            "Мне пора домой."
+          ],
+          "to": "end_safe"
+        }
+      ]
+    },
+    {
+      "id": "roman",
+      "text": [
+        "— Роман ещё дома, — говорит Алина. — Его собака сегодня хочет только спать. А наш человек никогда не видел Романа. Он только знал, что с Романом будет собака.",
+        "— А там был я, и со мной собака!",
+        "— Да, — говорит она. — Хорошо, что это были вы."
+      ],
+      "english": [
+        "“Roman is still at home,” says Alina. “All his dog wants to do today is sleep. And our man has never seen Roman. He only knew that Roman would have a dog with him.”",
+        "“And there I was, with a dog!”",
+        "“Yes,” she says. “I'm glad it was you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you have a car.",
+          "answers": [
+            "У меня есть машина.",
+            "Я могу помочь, у меня есть машина.",
+            "У меня тоже есть машина."
+          ],
+          "to": "end_drive"
+        },
+        {
+          "english": "Say sorry, you have to go home.",
+          "answers": [
+            "Простите, мне пора домой.",
+            "Простите, мне надо домой.",
+            "Мне пора домой."
+          ],
+          "to": "end_safe"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "text": [
+        "Сумку — в воду! И вот её уже нет, есть только вода.",
+        "— Что это было?! — говорит он. — Там было всё, что нам нужно!",
+        "Но моя собака уже рядом с ним, и он ей очень не нравится. И он быстро уходит."
+      ],
+      "english": [
+        "Into the water with the bag! And now it's gone, there's only water.",
+        "“What was that?!” he says. “Everything we need was in there!”",
+        "But my dog is already next to him, and she really doesn't like him. And he leaves quickly."
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to tell Alina.",
+          "answers": [
+            "Надо сказать об этом Алине.",
+            "Я должен сказать об этом Алине.",
+            "Мне надо сказать об этом Алине."
+          ],
+          "to": "end_water"
+        },
+        {
+          "english": "Go home.",
+          "answers": [
+            "Я пойду домой.",
+            "Мне пора домой.",
+            "Пора домой."
+          ],
+          "to": "end_water_home"
+        }
+      ]
+    },
+    {
+      "id": "end_drive",
+      "text": [
+        "Сегодня вечером у меня в машине люди. Мать, отец, дети. И моя собака.",
+        "— Куда мы? — говорит мальчик.",
+        "— Туда, где вас никто не знает, — говорит Алина.",
+        "А потом она говорит мне:",
+        "— Спасибо! Хотите и дальше работать с нами? У нас будет два Романа.",
+        "— Хочу."
+      ],
+      "english": [
+        "This evening there are people in my car. A mother, a father, children. And my dog.",
+        "“Where are we going?” says a boy.",
+        "“To a place where nobody knows you,” says Alina.",
+        "And later she says to me:",
+        "“Thank you! Do you want to go on working with us? We'll have two Romans.”",
+        "“I do.”"
+      ]
+    },
+    {
+      "id": "end_safe",
+      "text": [
+        "— Конечно, — говорит Алина. — Спасибо вам. Только никто не должен об этом знать.",
+        "А на улице опять этот человек.",
+        "— Где сумка? — говорит он.",
+        "— Какая сумка? У меня есть только собака.",
+        "Моя собака опять рядом с ним. И он уходит. А я не знаю, где сейчас эти люди. И так даже лучше: если я не знаю, я не могу сказать."
+      ],
+      "english": [
+        "“Of course,” says Alina. “Thank you. Only nobody must know about this.”",
+        "And in the street there's that man again.",
+        "“Where's the bag?” he says.",
+        "“What bag? All I have is a dog.”",
+        "My dog is next to him again. And he leaves. And I don't know where those people are now. And it's even better that way: if I don't know, I can't tell."
+      ]
+    },
+    {
+      "id": "end_water",
+      "text": [
+        "Алина ещё в школе.",
+        "— Алина, у меня была для вас сумка. Но теперь она в воде. Какой-то человек очень хотел эту сумку! А он не Роман.",
+        "— В воде? — говорит она. — Отлично! Там имена всех, кто сказал нам правду о полиции. Капитан полиции хочет их найти. Хорошо, что теперь он не может их найти!",
+        "— А вы можете?",
+        "— Конечно. Это мои друзья."
+      ],
+      "english": [
+        "Alina is still at the school.",
+        "“Alina, I had a bag for you. But now it's in the water. Some man really wanted that bag! And he isn't Roman.”",
+        "“In the water?” she says. “Excellent! It has the names of everyone who told us the truth about the police. The police captain wants to find them. It's good that he can't find them now!”",
+        "“And can you?”",
+        "“Of course. They're my friends.”"
+      ]
+    },
+    {
+      "id": "end_water_home",
+      "text": [
+        "Сегодня вечером моя собака опять хочет к воде. Там стоит женщина.",
+        "— Простите, меня зовут Алина, — говорит она. — Я ищу сумку. Там имена людей. Капитан полиции хочет всех посадить в тюрьму. Он не должен найти эту сумку!",
+        "— Она не у полиции. Она там, в воде.",
+        "— Правда? Спасибо! — говорит Алина. — Теперь я наконец могу спать."
+      ],
+      "english": [
+        "This evening my dog wants to go to the water again. A woman is standing there.",
+        "“Excuse me, my name is Alina,” she says. “I'm looking for a bag. There are people's names in it. The police captain wants to put them all in prison. He must not find that bag!”",
+        "“The police don't have it. It's there, in the water.”",
+        "“Really? Thank you!” says Alina. “Now at last I can sleep.”"
+      ]
+    },
+    {
+      "id": "end_late",
+      "text": [
+        "И вот мы уже в машине. Сначала один дом, потом ещё один, и ещё один...",
+        "— Капитан полиции знает о вас! Вам надо уйти, прямо сейчас!",
+        "Мы были у всех, и никто не в тюрьме. Но домой им больше нельзя.",
+        "И всё это из-за меня: это я дал сумку полиции."
+      ],
+      "english": [
+        "And so we're already in the car. First one house, then another, and another...",
+        "“The police captain knows about you! You have to leave, right now!”",
+        "We went to all of them, and nobody is in prison. But they can't go home any more.",
+        "And it's all because of me: it was I who gave the bag to the police."
+      ]
+    },
+    {
+      "id": "end_prison",
+      "text": [
+        "Сегодня полиция говорит, что всё хорошо: эти люди уже в тюрьме.",
+        "Их имена были в сумке. И это я дал сумку полиции.",
+        "А Алина? Я не знаю, где она. В школе теперь новый учитель.",
+        "Я мог бы им помочь, но не стал."
+      ],
+      "english": [
+        "Today the police say that everything is fine: those people are already in prison.",
+        "Their names were in the bag. And it was I who gave the bag to the police.",
+        "And Alina? I don't know where she is. There's a new teacher at the school now.",
+        "I could have helped them, but I didn't."
+      ]
+    }
+  ]
+}

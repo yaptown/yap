@@ -1,0 +1,668 @@
+{
+  "language": "rus",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "Кто написал это письмо?",
+  "title_english": "Who Wrote This Letter?",
+  "genre": "school",
+  "names": [
+    "Инна",
+    "Марковна",
+    "Егор",
+    "Егора",
+    "Егору",
+    "Егором"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "экзамен"
+      ],
+      "english": "exam"
+    },
+    {
+      "forms": [
+        "директор",
+        "директору"
+      ],
+      "english": "head teacher"
+    },
+    {
+      "forms": [
+        "сестра",
+        "сестру",
+        "сестре"
+      ],
+      "english": "sister"
+    },
+    {
+      "forms": [
+        "узнает",
+        "узнают"
+      ],
+      "english": "finds out"
+    },
+    {
+      "forms": [
+        "проверяю"
+      ],
+      "english": "I'm marking, checking"
+    },
+    {
+      "forms": [
+        "готовит"
+      ],
+      "english": "cooks"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Меня зовут Инна Марковна. Я учитель. Вчера в школе был экзамен, и сегодня вечером я проверяю работы.",
+        "А вот это не работа. Это письмо:",
+        "«Инна Марковна, вы можете мне помочь? Моя мама уже давно в больнице, а отца у нас нет. Дома только я и моя маленькая сестра. Ей пять лет. Я не написал экзамен, потому что всё время думаю об этом. Никто ничего не знает. Если кто-то узнает, сестру могут забрать. Что мне делать?»",
+        "Письмо написал мальчик. Но кто? Он не написал, как его зовут."
+      ],
+      "english": [
+        "My name is Inna Markovna. I'm a teacher. Yesterday there was an exam at school, and this evening I'm marking the papers.",
+        "But this one isn't an exam paper. It's a letter:",
+        "“Inna Markovna, can you help me? My mum has been in hospital for a long time now, and we don't have a father. At home there's only me and my little sister. She's five. I didn't do the exam, because I think about this all the time. Nobody knows anything. If somebody finds out, they could take my sister away. What should I do?”",
+        "A boy wrote the letter. But who? He didn't write what his name is."
+      ],
+      "choices": [
+        {
+          "english": "Decide to look through all the papers again.",
+          "answers": [
+            "Надо посмотреть все работы ещё раз.",
+            "Надо ещё раз посмотреть работы.",
+            "Надо посмотреть работы ещё раз."
+          ],
+          "to": "find"
+        },
+        {
+          "english": "Decide to ask all the children.",
+          "answers": [
+            "Надо спросить у всех.",
+            "Мне надо спросить у всех.",
+            "Надо спросить у детей."
+          ],
+          "to": "class"
+        },
+        {
+          "english": "Decide to tell the head teacher.",
+          "answers": [
+            "Надо сказать директору.",
+            "Мне надо сказать директору.",
+            "Нужно сказать директору."
+          ],
+          "to": "dir"
+        }
+      ]
+    },
+    {
+      "id": "find",
+      "text": [
+        "И я смотрю все работы ещё раз. Здесь работы всех, кроме Егора.",
+        "Значит, письмо написал он! Егор — хороший мальчик, но он часто спит в школе. Теперь я понимаю почему.",
+        "Утром Егор в школе. Он очень тихо сидит и ничего мне не говорит. И вот уже пора домой."
+      ],
+      "english": [
+        "And I look at all the papers again. Everybody's papers are here, except Yegor's.",
+        "So he wrote the letter! Yegor is a good boy, but he often sleeps at school. Now I understand why.",
+        "In the morning Yegor is at school. He sits very quietly and doesn't say anything to me. And now it's already time to go home."
+      ],
+      "choices": [
+        {
+          "english": "Ask Yegor to wait.",
+          "answers": [
+            "Егор, подожди, пожалуйста.",
+            "Егор, подожди.",
+            "Подожди, Егор."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Decide not to say anything to him yet.",
+          "answers": [
+            "Лучше пока ничего не говорить.",
+            "Пока не надо ничего говорить.",
+            "Пока лучше ничего не говорить."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "class",
+      "text": [
+        "Утром я говорю всем:",
+        "— Кто-то написал мне письмо. Кто это был?",
+        "— А что там? Про любовь? — говорит одна девочка.",
+        "Всем очень интересно. Всем, но не Егору. Он вдруг ушёл.",
+        "Значит, это он написал письмо!"
+      ],
+      "english": [
+        "In the morning I say to everybody:",
+        "“Somebody wrote me a letter. Who was it?”",
+        "“What does it say? Is it about love?” says a girl.",
+        "Everybody is very interested. Everybody but Yegor. He suddenly walked out.",
+        "So he's the one who wrote the letter!"
+      ],
+      "choices": [
+        {
+          "english": "Go after Yegor and call to him to wait.",
+          "answers": [
+            "Егор, подожди!",
+            "Подожди, Егор!",
+            "Подожди меня, Егор!"
+          ],
+          "to": "run"
+        },
+        {
+          "english": "Decide not to say anything to him yet.",
+          "answers": [
+            "Лучше пока ничего не говорить.",
+            "Пока не надо ничего говорить.",
+            "Пока лучше ничего не говорить."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "Здесь только мы с Егором.",
+        "— Это ты написал мне письмо?",
+        "— Да. Вы никому не сказали?",
+        "— Нет, никому. А где сейчас твоя сестра?",
+        "— Дома, одна. Пока я в школе, она сидит дома и ждёт меня.",
+        "Ей только пять лет, и она весь день одна! Надо что-то делать."
+      ],
+      "english": [
+        "There's only Yegor and me here.",
+        "“Did you write me the letter?”",
+        "“Yes. You haven't told anybody?”",
+        "“No, nobody. Where's your sister now?”",
+        "“At home, on her own. While I'm at school, she sits at home and waits for me.”",
+        "She's only five, and she's on her own all day! Something has to be done."
+      ],
+      "choices": [
+        {
+          "english": "Say that you should go to his sister.",
+          "answers": [
+            "Пошли к сестре!",
+            "Пошли к сестре вместе.",
+            "Нам надо к сестре.",
+            "Надо идти к сестре."
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Say that you have to tell the head teacher.",
+          "answers": [
+            "Надо сказать директору.",
+            "Мне надо сказать директору.",
+            "Нам надо сказать директору."
+          ],
+          "to": "dir2"
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "text": [
+        "Егор стоит на улице. Ему очень плохо.",
+        "— Зачем вы сказали это всем? — говорит он. — Теперь все узнают!",
+        "— Прости меня, Егор. Я не хотела, чтобы тебе было плохо. А где сейчас твоя сестра?",
+        "— Дома, одна. Пока я в школе, она сидит дома и ждёт меня.",
+        "Ей только пять лет, и она весь день одна! Надо что-то делать."
+      ],
+      "english": [
+        "Yegor is standing outside. He feels awful.",
+        "“Why did you say that to everybody?” he says. “Now they'll all find out!”",
+        "“Forgive me, Yegor. I didn't want you to feel bad. Where's your sister now?”",
+        "“At home, on her own. While I'm at school, she sits at home and waits for me.”",
+        "She's only five, and she's on her own all day! Something has to be done."
+      ],
+      "choices": [
+        {
+          "english": "Say that you should go to his sister.",
+          "answers": [
+            "Пошли к сестре!",
+            "Пошли к сестре вместе.",
+            "Нам надо к сестре.",
+            "Надо идти к сестре."
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Say that you have to tell the head teacher.",
+          "answers": [
+            "Надо сказать директору.",
+            "Мне надо сказать директору.",
+            "Нам надо сказать директору."
+          ],
+          "to": "dir2"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "Я жду. Прошло несколько дней, но Егор ничего мне не говорит. А сегодня его нет в школе, и я иду к нему домой.",
+        "— Инна Марковна! — говорит Егор. — Вы знаете, что письмо от меня?",
+        "— Да, Егор. Я знаю.",
+        "— Хорошо, что вы здесь. Сестре очень плохо! Она не хочет есть и всё время спит.",
+        "— Доктор её видел?",
+        "— Нет! Если доктор узнает, что мама в больнице, он может забрать сестру. Не говорите никому, пожалуйста!"
+      ],
+      "english": [
+        "I wait. A few days have passed, but Yegor doesn't say anything to me. And today he isn't at school, so I go to his home.",
+        "“Inna Markovna!” says Yegor. “Do you know that the letter is from me?”",
+        "“Yes, Yegor. I know.”",
+        "“It's good that you're here. My sister is very ill! She doesn't want to eat and she sleeps all the time.”",
+        "“Has a doctor seen her?”",
+        "“No! If a doctor finds out that Mum is in hospital, he could take my sister away. Please don't tell anybody!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you all have to go to the hospital.",
+          "answers": [
+            "Нам надо в больницу.",
+            "Нам нужно в больницу.",
+            "Надо идти в больницу.",
+            "Надо ехать в больницу."
+          ],
+          "to": "hosp2"
+        },
+        {
+          "english": "Promise that nobody will find out.",
+          "answers": [
+            "Хорошо, никто не узнает.",
+            "Никто не узнает.",
+            "Никто об этом не узнает."
+          ],
+          "to": "end_secret2"
+        }
+      ]
+    },
+    {
+      "id": "dir",
+      "text": [
+        "Утром директор уже всё знает.",
+        "— А кто написал это письмо? — говорит он. — Кто не написал экзамен?",
+        "И я смотрю работы ещё раз. Работы Егора здесь нет!",
+        "— Значит, это он, — говорит директор. — Дети не могут жить дома без матери. Я позвоню в полицию. Детей надо забрать."
+      ],
+      "english": [
+        "In the morning the head teacher already knows everything.",
+        "“And who wrote this letter?” he says. “Who didn't do the exam?”",
+        "And I look at the papers again. Yegor's paper isn't here!",
+        "“So it's him,” says the head teacher. “Children can't live at home without their mother. I'll call the police. The children have to be taken away.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if you can wait one day.",
+          "answers": [
+            "Можно подождать один день?",
+            "А можно подождать один день?",
+            "Можно один день подождать?"
+          ],
+          "to": "home2"
+        },
+        {
+          "english": "Tell him that it'll be better that way.",
+          "answers": [
+            "Да, так будет лучше.",
+            "Хорошо, так будет лучше.",
+            "Так будет лучше."
+          ],
+          "to": "end_police"
+        }
+      ]
+    },
+    {
+      "id": "dir2",
+      "text": [
+        "— Нет, пожалуйста! — говорит Егор.",
+        "Но я иду к директору, и теперь он всё знает.",
+        "— Дети не могут жить дома без матери, — говорит он. — Я позвоню в полицию. Детей надо забрать."
+      ],
+      "english": [
+        "“No, please!” says Yegor.",
+        "But I go to the head teacher, and now he knows everything.",
+        "“Children can't live at home without their mother,” he says. “I'll call the police. The children have to be taken away.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if you can wait one day.",
+          "answers": [
+            "Можно подождать один день?",
+            "А можно подождать один день?",
+            "Можно один день подождать?"
+          ],
+          "to": "home3"
+        },
+        {
+          "english": "Tell him that it'll be better that way.",
+          "answers": [
+            "Да, так будет лучше.",
+            "Хорошо, так будет лучше.",
+            "Так будет лучше."
+          ],
+          "to": "end_police"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "Вот мы и у Егора дома. Его сестра сидит на кухне. На столе только хлеб и молоко.",
+        "— Вы доктор? — говорит она. — Когда мама будет дома?",
+        "— Нет, я учитель. Ты хочешь есть?",
+        "Она очень хочет есть. Я иду в магазин, и теперь на столе хороший ужин.",
+        "Наконец девочка спит, и Егор тихо говорит мне:",
+        "— Спасибо! Только не говорите никому, пожалуйста. Мама тоже не знает, что нам так плохо. Она думает, что у нас всё хорошо."
+      ],
+      "english": [
+        "And here we are at Yegor's home. His sister is sitting in the kitchen. There's only bread and milk on the table.",
+        "“Are you a doctor?” she says. “When will Mum be home?”",
+        "“No, I'm a teacher. Are you hungry?”",
+        "She's very hungry. I go to the shop, and now there's a good dinner on the table.",
+        "At last the girl is asleep, and Yegor says to me quietly:",
+        "“Thank you! Just please don't tell anybody. Mum doesn't know either that things are this bad for us. She thinks everything's fine with us.”"
+      ],
+      "choices": [
+        {
+          "english": "Promise that nobody will find out.",
+          "answers": [
+            "Хорошо, никто не узнает.",
+            "Никто не узнает.",
+            "Никто об этом не узнает."
+          ],
+          "to": "end_secret"
+        },
+        {
+          "english": "Say that you all have to go to the hospital.",
+          "answers": [
+            "Нам надо в больницу.",
+            "Нам нужно в больницу.",
+            "Надо идти в больницу.",
+            "Надо ехать в больницу."
+          ],
+          "to": "hosp"
+        }
+      ]
+    },
+    {
+      "id": "home2",
+      "text": [
+        "Директор говорит: «Хорошо, один день. Если завтра с ними кто-то будет, полиция не нужна».",
+        "Вечером я иду к Егору домой. Его сестра сидит на кухне. На столе только хлеб и молоко.",
+        "— Егор, я знаю, что письмо от тебя, — говорю я. — И директор уже всё знает.",
+        "— Вы ему сказали? А я думал, вы хотите мне помочь!",
+        "— Я хочу помочь. Если завтра с вами кто-то будет, полиция не нужна. Твоя мама знает, что вам так плохо?",
+        "— Нет. Она думает, что у нас всё хорошо."
+      ],
+      "english": [
+        "The head teacher says, “All right, one day. If somebody is with them tomorrow, we don't need the police.”",
+        "In the evening I go to Yegor's home. His sister is sitting in the kitchen. There's only bread and milk on the table.",
+        "“Yegor, I know that the letter is from you,” I say. “And the head teacher already knows everything.”",
+        "“You told him? And I thought you wanted to help me!”",
+        "“I do want to help. If somebody is with you tomorrow, we don't need the police. Does your mum know that things are this bad for you?”",
+        "“No. She thinks everything's fine with us.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you all have to go to the hospital.",
+          "answers": [
+            "Нам надо в больницу.",
+            "Нам нужно в больницу.",
+            "Надо идти в больницу.",
+            "Надо ехать в больницу."
+          ],
+          "to": "hosp"
+        },
+        {
+          "english": "Tell him to talk to the head teacher himself.",
+          "answers": [
+            "Скажи всё директору сам.",
+            "Ты должен сам сказать всё директору.",
+            "Ты сам должен сказать это директору."
+          ],
+          "to": "end_dir"
+        }
+      ]
+    },
+    {
+      "id": "home3",
+      "text": [
+        "Директор говорит: «Хорошо, один день. Если завтра с ними кто-то будет, полиция не нужна».",
+        "Вечером я иду к Егору домой. Его сестра сидит на кухне. На столе только хлеб и молоко.",
+        "— Зачем вы ему сказали? — говорит Егор. — Я думал, вы хотите мне помочь!",
+        "— Я хочу помочь. Если завтра с вами кто-то будет, полиция не нужна. Твоя мама знает, что вам так плохо?",
+        "— Нет. Она думает, что у нас всё хорошо."
+      ],
+      "english": [
+        "The head teacher says, “All right, one day. If somebody is with them tomorrow, we don't need the police.”",
+        "In the evening I go to Yegor's home. His sister is sitting in the kitchen. There's only bread and milk on the table.",
+        "“Why did you tell him?” says Yegor. “I thought you wanted to help me!”",
+        "“I do want to help. If somebody is with you tomorrow, we don't need the police. Does your mum know that things are this bad for you?”",
+        "“No. She thinks everything's fine with us.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you all have to go to the hospital.",
+          "answers": [
+            "Нам надо в больницу.",
+            "Нам нужно в больницу.",
+            "Надо идти в больницу.",
+            "Надо ехать в больницу."
+          ],
+          "to": "hosp"
+        },
+        {
+          "english": "Tell him to talk to the head teacher himself.",
+          "answers": [
+            "Скажи всё директору сам.",
+            "Ты должен сам сказать всё директору.",
+            "Ты сам должен сказать это директору."
+          ],
+          "to": "end_dir"
+        }
+      ]
+    },
+    {
+      "id": "hosp",
+      "text": [
+        "Утром мы уже в больнице: я, Егор и его сестра.",
+        "— Дети! — говорит мама. — Почему вы здесь? А где бабушка?",
+        "— Какая бабушка? — говорю я.",
+        "— Моя мама. Пока я здесь, она живёт у нас дома. Егор сам мне это сказал!",
+        "— Прости, мама, — говорит Егор. — Она не у нас. Она ничего не знает. Я думал, что я всё могу сам.",
+        "— Сынок! — говорит мама. — А я должна быть здесь ещё долго. Что же нам делать?"
+      ],
+      "english": [
+        "In the morning we're at the hospital: me, Yegor and his sister.",
+        "“Children!” says their mum. “Why are you here? And where's Grandma?”",
+        "“What grandma?” I say.",
+        "“My mum. While I'm here, she's living at our home. Yegor told me so himself!”",
+        "“I'm sorry, Mum,” says Yegor. “She isn't at our place. She doesn't know anything. I thought I could do it all myself.”",
+        "“Oh, son!” says his mum. “And I have to be here for a long time yet. What are we going to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to tell Grandma the truth.",
+          "answers": [
+            "Надо сказать ей правду.",
+            "Надо всё ей сказать.",
+            "Нужно сказать ей правду.",
+            "Нам надо сказать ей правду."
+          ],
+          "to": "end_gran"
+        },
+        {
+          "english": "Say that you can stay with them.",
+          "answers": [
+            "Я могу остаться с ними.",
+            "Я могу быть с ними."
+          ],
+          "to": "end_live"
+        }
+      ]
+    },
+    {
+      "id": "hosp2",
+      "text": [
+        "В больнице доктор сразу помог сестре.",
+        "— Вы хотите её забрать? — говорит Егор.",
+        "— Нет, — говорит доктор. — Я хочу ей помочь. Скоро всё будет хорошо.",
+        "А вот и мама Егора: она тоже в больнице.",
+        "— Сынок! — говорит она. — Что случилось? Где твоя сестра? И где бабушка?",
+        "— Какая бабушка? — говорю я.",
+        "— Моя мама. Пока я здесь, она живёт у нас дома. Егор сам мне это сказал!",
+        "— Прости, мама, — говорит Егор. — Она не у нас. Она ничего не знает. Я думал, что я всё могу сам.",
+        "— А я должна быть здесь ещё долго, — говорит мама. — Что же нам делать?"
+      ],
+      "english": [
+        "At the hospital a doctor helped his sister straight away.",
+        "“Do you want to take her away?” says Yegor.",
+        "“No,” says the doctor. “I want to help her. Everything will be fine soon.”",
+        "And here's Yegor's mum: she's in the hospital too.",
+        "“Son!” she says. “What's happened? Where's your sister? And where's Grandma?”",
+        "“What grandma?” I say.",
+        "“My mum. While I'm here, she's living at our home. Yegor told me so himself!”",
+        "“I'm sorry, Mum,” says Yegor. “She isn't at our place. She doesn't know anything. I thought I could do it all myself.”",
+        "“And I have to be here for a long time yet,” says his mum. “What are we going to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to tell Grandma the truth.",
+          "answers": [
+            "Надо сказать ей правду.",
+            "Надо всё ей сказать.",
+            "Нужно сказать ей правду.",
+            "Нам надо сказать ей правду."
+          ],
+          "to": "end_gran"
+        },
+        {
+          "english": "Say that you can stay with them.",
+          "answers": [
+            "Я могу остаться с ними.",
+            "Я могу быть с ними."
+          ],
+          "to": "end_live"
+        }
+      ]
+    },
+    {
+      "id": "end_gran",
+      "text": [
+        "Мама даёт мне свой телефон, и теперь бабушка тоже всё знает.",
+        "— Почему мне никто не сказал?! — говорит она. — Мне нужен билет на поезд, сейчас же!",
+        "Вечером она уже у них дома, и Егору уже не так трудно.",
+        "А ещё Егор наконец написал экзамен. В конце работы — письмо: «Инна Марковна, спасибо вам за всё. Егор».",
+        "На этот раз он написал своё имя."
+      ],
+      "english": [
+        "His mum gives me her phone, and now Grandma knows everything too.",
+        "“Why didn't anybody tell me?!” she says. “I need a train ticket, right now!”",
+        "In the evening she's already at their home, and it isn't so hard for Yegor any more.",
+        "And Yegor has finally done the exam too. At the end of the paper there's a letter: “Inna Markovna, thank you for everything. Yegor.”",
+        "This time he wrote his name."
+      ]
+    },
+    {
+      "id": "end_live",
+      "text": [
+        "— Вы? — говорит мама. — Но вы нас почти не знаете!",
+        "— Я знаю Егора. Он очень хороший мальчик.",
+        "И вот я живу у них. Утром я иду в школу с Егором, и его сестра тоже с нами: ей там очень нравится. Вечером Егор готовит ужин. Раньше я всегда была вечером дома одна, а теперь мне есть с кем поговорить.",
+        "И вот наконец мама дома. Я тоже опять у себя дома, и здесь очень тихо. Но вдруг — телефон. Это Егор.",
+        "— Инна Марковна, где вы? Ужин уже на столе!"
+      ],
+      "english": [
+        "“You?” says their mum. “But you hardly know us!”",
+        "“I know Yegor. He's a very good boy.”",
+        "And so I live at their place. In the morning I go to school with Yegor, and his sister comes with us too: she really likes it there. In the evening Yegor makes dinner. I used to always be at home alone in the evening, and now I have somebody to talk to.",
+        "And at last their mum is home. I'm back at my own home too, and it's very quiet here. But suddenly, the phone. It's Yegor.",
+        "“Inna Markovna, where are you? Dinner's already on the table!”"
+      ]
+    },
+    {
+      "id": "end_secret",
+      "text": [
+        "Теперь вечером я всегда у них. Там есть еда, и Егору уже не так трудно.",
+        "Но весь день его сестра всё ещё дома одна. И однажды мы с Егором пришли, а её нет! Она пошла в больницу, совсем одна.",
+        "Её нашли только ночью, на улице. С ней всё в порядке, но теперь полиция знает всё. Пока мама в больнице, дети не могут жить дома.",
+        "Утром мы с Егором пошли в больницу. Теперь мама тоже всё знает.",
+        "— Егор сказал мне, что бабушка живёт с ними! — говорит она мне. — Почему вы не сказали мне правду?",
+        "Я не знаю, что ей сказать."
+      ],
+      "english": [
+        "Now I'm always at their place in the evening. There's food there, and it isn't so hard for Yegor now.",
+        "But all day his sister is still at home alone. And one day Yegor and I come in, and she isn't there! She has set off for the hospital, all alone.",
+        "They only found her at night, in the street. She's all right, but now the police know everything. While their mum is in hospital, the children can't live at home.",
+        "In the morning Yegor and I went to the hospital. Now his mum knows everything too.",
+        "“Yegor told me that their grandma was living with them!” she says to me. “Why didn't you tell me the truth?”",
+        "I don't know what to say to her."
+      ]
+    },
+    {
+      "id": "end_secret2",
+      "text": [
+        "Вечером я всё ещё у них. Сестре очень плохо, и она уже ничего не говорит.",
+        "— Егор, больше ждать нельзя. Поехали в больницу!",
+        "— Хорошо, что вы здесь, — говорит доктор. — Ещё один день, и было бы поздно!",
+        "Утром сестре уже лучше. Теперь доктор всё знает, и мама тоже. И никто не хочет забрать сестру: пока мама в больнице, я буду жить с ними.",
+        "— Я сказала, что никто не узнает, — говорю я Егору. — Прости меня.",
+        "— Ничего, — говорит он. — Сестре уже лучше."
+      ],
+      "english": [
+        "In the evening I'm still at their place. His sister is very ill, and she isn't saying anything any more.",
+        "“Yegor, we can't wait any longer. Let's go to the hospital!”",
+        "“It's good that you're here,” says the doctor. “One more day, and it would have been too late!”",
+        "In the morning his sister is better. Now the doctor knows everything, and so does their mum. And nobody wants to take his sister away: while their mum is in hospital, I'm going to live with them.",
+        "“I said that nobody would find out,” I say to Yegor. “Forgive me.”",
+        "“It's all right,” he says. “My sister is better now.”"
+      ]
+    },
+    {
+      "id": "end_dir",
+      "text": [
+        "— Я боюсь, — говорит Егор.",
+        "— Я буду с тобой.",
+        "Утром он сам говорит директору:",
+        "— Мама ещё долго будет в больнице. Но я всё могу делать сам! Только сестра весь день одна. Можно она будет со мной в школе?",
+        "— Хорошо, что ты сам мне это сказал, — говорит директор. — Да, можно. А вечером с вами всегда кто-то будет: в школе много людей.",
+        "Теперь мама тоже всё знает, и каждый день сестра Егора с ним в школе. Сегодня вечером у них я, а завтра — директор. Он очень хорошо готовит!"
+      ],
+      "english": [
+        "“I'm afraid,” says Yegor.",
+        "“I'll be with you.”",
+        "In the morning he says to the head teacher himself:",
+        "“Mum is going to be in hospital for a long time yet. But I can do everything myself! It's just that my sister is alone all day. Can she be with me at school?”",
+        "“It's good that you told me this yourself,” says the head teacher. “Yes, she can. And in the evening there'll always be somebody with you: there are a lot of people at the school.”",
+        "Now their mum knows everything too, and every day Yegor's sister is with him at school. This evening I'm at their place, and tomorrow it's the head teacher. He's a very good cook!"
+      ]
+    },
+    {
+      "id": "end_police",
+      "text": [
+        "Вечером полиция уже у Егора. Теперь у детей другой дом. Там есть еда и доктор, и там всегда кто-то есть.",
+        "Потом мама пришла домой, и дети теперь с ней. Всё хорошо.",
+        "Но в школе Егор больше не хочет со мной говорить. Только один раз он сказал мне:",
+        "— Я написал письмо вам, а не в полицию."
+      ],
+      "english": [
+        "In the evening the police are at Yegor's. Now the children have a different home. There's food there, and a doctor, and there's always somebody there.",
+        "Later their mum came home, and the children are with her now. Everything's fine.",
+        "But at school Yegor doesn't want to talk to me any more. Only once he told me:",
+        "“I wrote the letter to you, not to the police.”"
+      ]
+    }
+  ]
+}

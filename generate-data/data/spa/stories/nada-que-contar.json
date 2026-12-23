@@ -1,0 +1,607 @@
+{
+  "language": "spa",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "Nada que contar",
+  "title_english": "Nothing to Report",
+  "genre": "two-hander",
+  "names": [
+    "Simón",
+    "Celia"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "faro"
+      ],
+      "english": "lighthouse"
+    },
+    {
+      "forms": [
+        "barco"
+      ],
+      "english": "boat"
+    },
+    {
+      "forms": [
+        "nota",
+        "notas"
+      ],
+      "english": "note"
+    },
+    {
+      "forms": [
+        "mover"
+      ],
+      "english": "to move"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "noche",
+      "text": [
+        "Simón y yo vivimos en el faro. Es nuestro trabajo y nuestra casa. En la isla no hay nadie más.",
+        "Hace tres años, Simón se llevó mi barco sin decirme nada. Llegó la tormenta, y otro barco lo encontró a él en el agua, pero el mío se perdió. Yo le dije que no quería verlo nunca más. Desde entonces no nos hablamos. Si tengo que decirle algo, prefiero escribir una nota.",
+        "Son las ocho de la noche, y la luz del faro ya no funciona. Desde la ventana veo un barco muy cerca de la isla. Entonces escucho a una mujer por la radio:",
+        "—¡Ayuda! Me llamo Celia. Estoy en un barco con mis dos hijos. No puedo ver la luz del faro. ¡No sé dónde está la isla!",
+        "—Aquí el faro —le digo—. Somos dos. La vamos a ayudar.",
+        "Arriba hay una luz vieja que todavía funciona, pero es un trabajo para dos personas. Una tiene que mover la luz con las manos, y la otra tiene que mirar por la ventana y decir dónde está el barco. Simón está en la cocina y no sabe nada de Celia."
+      ],
+      "english": [
+        "Simón and I live in the lighthouse. It's our job and our home. There's nobody else on the island.",
+        "Three years ago, Simón took my boat without telling me. The storm came, and another boat found him in the water, but mine was lost. I told him that I never wanted to see him again. Since then we haven't spoken. If I have to tell him something, I prefer to write a note.",
+        "It's eight at night, and the lighthouse light has stopped working. From the window I see a boat very close to the island. Then I hear a woman over the radio:",
+        "“Help! My name is Celia. I'm on a boat with my two children. I can't see the light from the lighthouse. I don't know where the island is!”",
+        "“This is the lighthouse,” I tell her. “There are two of us. We're going to help you.”",
+        "Upstairs there's an old light that still works, but it's a job for two people. One has to move the light by hand, and the other has to look through the window and say where the boat is. Simón is in the kitchen and doesn't know anything about Celia."
+      ],
+      "choices": [
+        {
+          "english": "Talk to Simón: tell him you need his help.",
+          "answers": [
+            "Simón, necesito tu ayuda.",
+            "Simón, te necesito."
+          ],
+          "to": "hablar"
+        },
+        {
+          "english": "Write him a note: the light isn't working.",
+          "answers": [
+            "Simón, la luz no funciona.",
+            "La luz no funciona."
+          ],
+          "to": "nota"
+        },
+        {
+          "english": "Go up alone.",
+          "answers": [
+            "Voy a subir solo.",
+            "Voy solo."
+          ],
+          "to": "solo"
+        }
+      ]
+    },
+    {
+      "id": "hablar",
+      "text": [
+        "Simón deja de comer y me mira.",
+        "—¿Me estás hablando a mí? —dice.",
+        "—Sí. La luz no funciona, y hay un barco muy cerca de la isla. Una mujer está ahí con sus dos hijos.",
+        "Simón se pone de pie.",
+        "—¿Qué hago? —dice."
+      ],
+      "english": [
+        "Simón stops eating and looks at me.",
+        "“Are you talking to me?” he says.",
+        "“Yes. The light isn't working, and there's a boat very close to the island. A woman is there with her two children.”",
+        "Simón gets to his feet.",
+        "“What do I do?” he says."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to come upstairs with you.",
+          "answers": [
+            "Ven arriba conmigo.",
+            "Tienes que venir conmigo."
+          ],
+          "to": "arriba"
+        },
+        {
+          "english": "Tell him to stay here and talk to the woman on the radio.",
+          "answers": [
+            "Quédate aquí y habla con ella.",
+            "Tienes que hablar con la mujer."
+          ],
+          "to": "radio"
+        }
+      ]
+    },
+    {
+      "id": "nota",
+      "text": [
+        "Mi nota está en la mesa, delante de Simón: «La luz no funciona».",
+        "Él la lee muy despacio. Luego busca un papel y escribe otra nota: «¿Por qué?».",
+        "Otra nota mía: «No lo sé». Otra nota de Simón: «¿Desde cuándo?». Cinco minutos después, todavía estamos con las notas.",
+        "—¿Dónde están? —dice Celia por la radio—. ¡Mis hijos y yo estamos solos en el barco, y no veo la luz!",
+        "Simón la escucha y me mira. Ahora él también lo sabe todo."
+      ],
+      "english": [
+        "My note is on the table, in front of Simón: “The light isn't working.”",
+        "He reads it very slowly. Then he looks for a piece of paper and writes another note: “Why?”",
+        "Another note from me: “I don't know.” Another note from Simón: “Since when?” Five minutes later, we're still busy with the notes.",
+        "“Where are you?” says Celia over the radio. “My children and I are alone on the boat, and I can't see the light!”",
+        "Simón hears her and looks at me. Now he knows everything too."
+      ],
+      "choices": [
+        {
+          "english": "Talk to him: tell him to come upstairs with you.",
+          "answers": [
+            "Simón, ven arriba conmigo.",
+            "Tienes que venir conmigo."
+          ],
+          "to": "arriba"
+        },
+        {
+          "english": "Talk to him: tell him to stay here and talk to the woman on the radio.",
+          "answers": [
+            "Quédate aquí y habla con ella.",
+            "Tienes que hablar con la mujer."
+          ],
+          "to": "radio"
+        }
+      ]
+    },
+    {
+      "id": "radio",
+      "text": [
+        "Simón se queda en la cocina y habla con Celia por la radio. Yo voy arriba.",
+        "La luz vieja es muy grande, y tengo que estar detrás de ella. La puedo mover, pero desde aquí no puedo ver el mar. No sé dónde está el barco.",
+        "Simón tiene que mirar por la ventana. No puedo hacer las dos cosas a la vez."
+      ],
+      "english": [
+        "Simón stays in the kitchen and talks to Celia over the radio. I go upstairs.",
+        "The old light is very big, and I have to be behind it. I can move it, but from here I can't see the sea. I don't know where the boat is.",
+        "Simón has to look through the window. I can't do both things at once."
+      ],
+      "choices": [
+        {
+          "english": "Call Simón to come up.",
+          "answers": [
+            "¡Simón, ven aquí!",
+            "¡Simón, necesito tu ayuda!"
+          ],
+          "to": "mover"
+        },
+        {
+          "english": "Carry on alone.",
+          "answers": [
+            "Puedo hacerlo solo.",
+            "Voy a hacerlo solo."
+          ],
+          "to": "playa"
+        }
+      ]
+    },
+    {
+      "id": "solo",
+      "text": [
+        "Voy arriba con la radio, sin decirle nada a Simón.",
+        "La luz vieja es muy grande, y tengo que estar detrás de ella. La puedo mover, pero desde aquí no puedo ver el mar. No sé dónde está el barco.",
+        "Voy corriendo a la ventana. Ahí está el barco. Vuelvo a la luz, pero ahora el barco ya está en otro lugar. No puedo hacer las dos cosas a la vez."
+      ],
+      "english": [
+        "I go upstairs with the radio, without saying anything to Simón.",
+        "The old light is very big, and I have to be behind it. I can move it, but from here I can't see the sea. I don't know where the boat is.",
+        "I run to the window. There's the boat. I go back to the light, but now the boat is already somewhere else. I can't do both things at once."
+      ],
+      "choices": [
+        {
+          "english": "Call Simón to come up.",
+          "answers": [
+            "¡Simón, ven aquí!",
+            "¡Simón, necesito tu ayuda!"
+          ],
+          "to": "llega"
+        },
+        {
+          "english": "Carry on alone.",
+          "answers": [
+            "Puedo hacerlo solo.",
+            "Voy a hacerlo solo."
+          ],
+          "to": "playa"
+        }
+      ]
+    },
+    {
+      "id": "arriba",
+      "text": [
+        "Simón y yo vamos arriba con la radio.",
+        "—La luz es muy grande —le digo—. Uno tiene que usar las dos manos para mover la luz. El otro tiene que mirar por la ventana.",
+        "—El lunes me caí en la escalera —dice Simón—, y todavía me duele mucho una mano. Pero voy a hacer lo que tú me digas."
+      ],
+      "english": [
+        "Simón and I go upstairs with the radio.",
+        "“The light is very big,” I tell him. “One of us has to use both hands to move the light. The other has to look through the window.”",
+        "“I fell on the stairs on Monday,” says Simón, “and one of my hands still hurts a lot. But I'll do whatever you tell me.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you'll move the light.",
+          "answers": [
+            "Yo voy a mover la luz.",
+            "Quiero mover la luz."
+          ],
+          "to": "mover"
+        },
+        {
+          "english": "Say you'll look through the window.",
+          "answers": [
+            "Yo voy a mirar por la ventana.",
+            "Quiero mirar por la ventana."
+          ],
+          "to": "mirar"
+        }
+      ]
+    },
+    {
+      "id": "mirar",
+      "text": [
+        "Yo estoy en la ventana, y Simón está con la luz.",
+        "—El barco está a la izquierda —le digo—. Más a la izquierda. ¡Ahí!",
+        "Al principio todo va bien. Pero luego la luz ya no se mueve.",
+        "—¡Mi mano! —dice Simón—. ¡No puedo más!",
+        "El barco está muy cerca de la isla."
+      ],
+      "english": [
+        "I'm at the window, and Simón is with the light.",
+        "“The boat is on the left,” I tell him. “Further left. There!”",
+        "At first everything goes well. But then the light stops moving.",
+        "“My hand!” says Simón. “I can't do any more!”",
+        "The boat is very close to the island."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that now you'll move the light.",
+          "answers": [
+            "Ahora yo voy a mover la luz.",
+            "Ahora la voy a mover yo."
+          ],
+          "to": "mover"
+        },
+        {
+          "english": "Tell him he has to keep going.",
+          "answers": [
+            "Tienes que seguir, Simón.",
+            "Simón, tienes que seguir."
+          ],
+          "to": "dolor"
+        }
+      ]
+    },
+    {
+      "id": "mover",
+      "text": [
+        "Ahora yo estoy con la luz, y Simón está en la ventana con la radio.",
+        "—¡A la derecha! —me dice—. ¡Más! ¡Ahí está el barco!",
+        "Hago lo que él me dice. Ahora la luz va hacia el barco, y Celia puede ver dónde está la isla. Así pasa una hora, y Simón me habla todo el tiempo.",
+        "—¡Ya estamos lejos de la isla! —dice Celia por la radio—. ¡Muchas gracias a los dos!",
+        "Luego vamos a la cocina, y yo hago café para los dos. Es la primera vez en tres años."
+      ],
+      "english": [
+        "Now I'm with the light, and Simón is at the window with the radio.",
+        "“To the right!” he says to me. “More! There's the boat!”",
+        "I do what he tells me. Now the light goes towards the boat, and Celia can see where the island is. An hour goes by like this, and Simón talks to me the whole time.",
+        "“We're far from the island now!” says Celia over the radio. “Thank you both very much!”",
+        "Then we go to the kitchen, and I make coffee for us both. It's the first time in three years."
+      ],
+      "choices": [
+        {
+          "english": "Ask Simón what happened with your boat three years ago.",
+          "answers": [
+            "¿Qué pasó con mi barco?",
+            "Simón, ¿qué pasó con mi barco?"
+          ],
+          "to": "barco"
+        },
+        {
+          "english": "Say sorry for what you said to him three years ago.",
+          "answers": [
+            "Siento mucho lo que te dije.",
+            "Perdón por lo que te dije."
+          ],
+          "to": "perdon"
+        },
+        {
+          "english": "Just say good night to him.",
+          "answers": [
+            "Buenas noches, Simón.",
+            "Buenas noches."
+          ],
+          "to": "silencio"
+        }
+      ]
+    },
+    {
+      "id": "dolor",
+      "text": [
+        "Simón sigue. Usa una sola mano, y la luz se mueve muy despacio hacia el barco.",
+        "—¡Ya veo la luz! —dice Celia por la radio—. ¡Ya sé dónde está la isla!",
+        "Por fin el barco está lejos de la isla. Celia y sus hijos están a salvo, pero a Simón le duele la mano mucho más que antes.",
+        "Luego vamos a la cocina, y yo hago café para los dos. Es la primera vez en tres años."
+      ],
+      "english": [
+        "Simón keeps going. He uses only one hand, and the light moves very slowly towards the boat.",
+        "“I can see the light now!” says Celia over the radio. “Now I know where the island is!”",
+        "Finally the boat is far from the island. Celia and her children are safe, but Simón's hand hurts much more than before.",
+        "Then we go to the kitchen, and I make coffee for us both. It's the first time in three years."
+      ],
+      "choices": [
+        {
+          "english": "Ask Simón what happened with your boat three years ago.",
+          "answers": [
+            "¿Qué pasó con mi barco?",
+            "Simón, ¿qué pasó con mi barco?"
+          ],
+          "to": "barco"
+        },
+        {
+          "english": "Say sorry for what you said to him three years ago.",
+          "answers": [
+            "Siento mucho lo que te dije.",
+            "Perdón por lo que te dije."
+          ],
+          "to": "perdon"
+        },
+        {
+          "english": "Just say good night to him.",
+          "answers": [
+            "Buenas noches, Simón.",
+            "Buenas noches."
+          ],
+          "to": "silencio"
+        }
+      ]
+    },
+    {
+      "id": "barco",
+      "text": [
+        "—Mi madre estaba enferma —dice Simón—. Me lo dijeron por la radio, a las dos de la mañana. Yo sólo quería llegar al hospital, y no podía pensar en nada más. Pero llegó la tormenta, y casi me muero en el mar.",
+        "—¿Por qué no me dijiste eso hace tres años?",
+        "—Porque tú estabas muy enojado, y yo tenía vergüenza. Perdí tu barco. Lo siento mucho."
+      ],
+      "english": [
+        "“My mother was ill,” says Simón. “They told me over the radio, at two in the morning. I just wanted to get to the hospital, and I couldn't think about anything else. But the storm came, and I almost died at sea.”",
+        "“Why didn't you tell me that three years ago?”",
+        "“Because you were very angry, and I was ashamed. I lost your boat. I'm very sorry.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's all right now.",
+          "answers": [
+            "Está bien, Simón.",
+            "Ya no importa."
+          ],
+          "to": "amigos"
+        },
+        {
+          "english": "Tell him that you can buy another boat together.",
+          "answers": [
+            "Podemos comprar otro barco.",
+            "Podemos comprar otro barco juntos."
+          ],
+          "to": "otro"
+        }
+      ]
+    },
+    {
+      "id": "perdon",
+      "text": [
+        "—Yo también lo siento —dice Simón—. Era tu barco, y me fui con él sin decirte nada. Mi madre estaba en el hospital, y yo quería verla. Pero eso no te lo dije nunca.",
+        "—¿Y por qué no?",
+        "—Porque tenía vergüenza. Y después de un año sin hablar, ya no sabía cómo empezar."
+      ],
+      "english": [
+        "“I'm sorry too,” says Simón. “It was your boat, and I went off with it without telling you. My mother was in the hospital, and I wanted to see her. But I never told you that.”",
+        "“And why not?”",
+        "“Because I was ashamed. And after a year without talking, I didn't know how to start anymore.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's all right now.",
+          "answers": [
+            "Está bien, Simón.",
+            "Ya no importa."
+          ],
+          "to": "amigos"
+        },
+        {
+          "english": "Tell him that you can buy another boat together.",
+          "answers": [
+            "Podemos comprar otro barco.",
+            "Podemos comprar otro barco juntos."
+          ],
+          "to": "otro"
+        }
+      ]
+    },
+    {
+      "id": "amigos",
+      "text": [
+        "Simón se ríe por primera vez en mucho tiempo.",
+        "—Tres años con notas —dice—. ¡Y todo por un barco!",
+        "Hablamos hasta las seis de la mañana. Él me dice que su madre ya está bien. Yo le digo que mi hermana tiene un bebé. Son tres años de noticias.",
+        "En el libro del faro hay que escribir lo que pasa cada noche. Casi siempre dice lo mismo: «Nada que contar». Pero hoy tenemos mucho que contar.",
+        "Desde ese día hacemos la cena juntos, y ya no hay notas en la cocina."
+      ],
+      "english": [
+        "Simón laughs for the first time in a long while.",
+        "“Three years with notes,” he says. “And all because of a boat!”",
+        "We talk until six in the morning. He tells me that his mother is well now. I tell him that my sister has a baby. It's three years of news.",
+        "In the lighthouse book you have to write what happens each night. It almost always says the same thing: “Nothing to report.” But today we have a lot to report.",
+        "Since that day we make dinner together, and there are no more notes in the kitchen."
+      ]
+    },
+    {
+      "id": "otro",
+      "text": [
+        "—Espera —dice Simón.",
+        "Va a su habitación y vuelve con una caja llena de dinero.",
+        "—Esto es para tu barco —dice—. Quiero comprar otro, pero todavía me falta la mitad.",
+        "Yo no sabía nada de ese dinero.",
+        "—Yo también tengo un poco de dinero —le digo—. Podemos comprar un barco para los dos.",
+        "Cuando llega el verano, ya tenemos el barco. Es viejo, pero va muy bien. Los domingos vamos juntos a ver a la madre de Simón.",
+        "Sólo hay una cosa importante: nadie se lleva el barco sin hablar primero con el otro."
+      ],
+      "english": [
+        "“Wait,” says Simón.",
+        "He goes to his room and comes back with a box full of money.",
+        "“This is for your boat,” he says. “I want to buy another one, but I still need half.”",
+        "I didn't know anything about that money.",
+        "“I have a little money too,” I tell him. “We can buy a boat for the two of us.”",
+        "When summer comes, we have the boat. It's old, but it runs very well. On Sundays we go together to see Simón's mother.",
+        "There's just one important thing: nobody takes the boat without talking to the other one first."
+      ]
+    },
+    {
+      "id": "silencio",
+      "text": [
+        "—Buenas noches —me dice Simón.",
+        "Cada uno se va a su habitación. Yo quiero decirle algo más, pero no sé cómo empezar.",
+        "Por la mañana viene un hombre para arreglar la luz del faro. Ya no necesitamos la luz vieja.",
+        "En la cocina hay una nota de Simón: «No hay pan». Voy a escribir otra nota: «Está bien».",
+        "Celia y sus hijos están a salvo porque Simón y yo hablamos una noche. Pero ahora ya no nos hablamos, y todo es como antes."
+      ],
+      "english": [
+        "“Good night,” Simón says to me.",
+        "We each go to our own room. I want to say something else to him, but I don't know how to start.",
+        "In the morning a man comes to fix the lighthouse light. We don't need the old light anymore.",
+        "In the kitchen there's a note from Simón: “There's no bread.” I'm going to write another note: “All right.”",
+        "Celia and her children are safe because Simón and I talked for one night. But now we don't talk anymore, and everything is like before."
+      ]
+    },
+    {
+      "id": "playa",
+      "text": [
+        "Sigo solo. Pero no sé hacia dónde tengo que mover la luz, y Celia no puede ver la isla.",
+        "Entonces escucho un ruido muy fuerte. El barco se rompió cerca de la playa.",
+        "Voy corriendo a la playa. Simón también escuchó el ruido, y viene conmigo. Entre los dos podemos sacar del agua a Celia y a sus hijos. Tienen mucho frío y mucho miedo, pero están a salvo.",
+        "Más tarde, Celia toma un café en la cocina con nosotros.",
+        "—¿Qué pasó con la luz? —me pregunta.",
+        "—La luz vieja es un trabajo para dos personas —le digo—, y yo quería hacerlo solo.",
+        "—¿Por qué? Simón estaba ahí para ayudarte."
+      ],
+      "english": [
+        "I carry on alone. But I don't know which way I have to move the light, and Celia can't see the island.",
+        "Then I hear a very loud noise. The boat broke up near the beach.",
+        "I run to the beach. Simón heard the noise too, and he comes with me. Between the two of us we manage to get Celia and her children out of the water. They're very cold and very scared, but they're safe.",
+        "Later, Celia has a coffee in the kitchen with us.",
+        "“What happened with the light?” she asks me.",
+        "“The old light is a job for two people,” I tell her, “and I wanted to do it alone.”",
+        "“Why? Simón was there to help you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're very sorry.",
+          "answers": [
+            "Lo siento mucho.",
+            "Perdón, Celia."
+          ],
+          "to": "error"
+        },
+        {
+          "english": "Tell her that you didn't want Simón's help.",
+          "answers": [
+            "No quería la ayuda de Simón.",
+            "No quería su ayuda."
+          ],
+          "to": "ciudad"
+        }
+      ]
+    },
+    {
+      "id": "error",
+      "text": [
+        "—Lo siento mucho —le digo a Celia—. Necesitaba a Simón arriba conmigo, y no se lo dije.",
+        "—Está bien —dice ella—. Pero la próxima vez tienen que hablar.",
+        "Simón me mira.",
+        "—Yo también tengo que decirte algo —me dice—. Hace tres años me fui con tu barco porque mi madre estaba en el hospital. Nunca te lo dije. Lo siento de verdad.",
+        "Celia necesita otro barco, y Simón y yo vamos a pagar la mitad.",
+        "Ahora Simón y yo hablamos todos los días. Y cuando hay un trabajo para dos personas, lo hacemos juntos."
+      ],
+      "english": [
+        "“I'm very sorry,” I tell Celia. “I needed Simón upstairs with me, and I didn't tell him.”",
+        "“All right,” she says. “But next time you have to talk.”",
+        "Simón looks at me.",
+        "“I have to tell you something too,” he tells me. “Three years ago I went off with your boat because my mother was in the hospital. I never told you. I'm truly sorry.”",
+        "Celia needs another boat, and Simón and I are going to pay for half.",
+        "Now Simón and I talk every day. And when there's a job for two people, we do it together."
+      ]
+    },
+    {
+      "id": "ciudad",
+      "text": [
+        "—No quería la ayuda de Simón —le digo—. Hace tres años perdió mi barco.",
+        "—¡Y yo perdí el mío esta noche! —dice Celia—. ¡Mis hijos estaban en peligro, y tú no querías su ayuda!",
+        "No sé qué decir. Ella tiene razón.",
+        "Celia habla con nuestro jefe. Un mes después, otras dos personas viven en el faro, y Simón y yo tenemos que buscar otro trabajo.",
+        "Ahora Simón vive en una ciudad y yo vivo en otra. Ya no necesito escribir notas. Pero todavía pienso en el faro todos los días."
+      ],
+      "english": [
+        "“I didn't want Simón's help,” I tell her. “Three years ago he lost my boat.”",
+        "“And I lost mine tonight!” says Celia. “My children were in danger, and you didn't want his help!”",
+        "I don't know what to say. She's right.",
+        "Celia talks to our boss. A month later, two other people live in the lighthouse, and Simón and I have to look for another job.",
+        "Now Simón lives in one city and I live in another. I don't need to write notes anymore. But I still think about the lighthouse every day."
+      ]
+    },
+    {
+      "id": "llega",
+      "text": [
+        "Simón viene corriendo.",
+        "—¿Me estás hablando a mí? —dice.",
+        "—¡Sí! Hay un barco muy cerca de la isla, con una mujer y dos niños. ¿Puedes mirar por la ventana y decirme dónde está?",
+        "—¡A la derecha! —dice Simón—. ¡Más! ¡Ahí está!",
+        "Hago lo que él me dice. Ahora la luz va hacia el barco, y Celia puede ver dónde está la isla. Así pasa una hora, y Simón me habla todo el tiempo.",
+        "—¡Ya estamos lejos de la isla! —dice Celia por la radio—. ¡Muchas gracias a los dos!",
+        "Luego vamos a la cocina, y yo hago café para los dos. Es la primera vez en tres años."
+      ],
+      "english": [
+        "Simón comes running.",
+        "“Are you talking to me?” he says.",
+        "“Yes! There's a boat very close to the island, with a woman and two children. Can you look through the window and tell me where it is?”",
+        "“To the right!” says Simón. “More! There it is!”",
+        "I do what he tells me. Now the light goes towards the boat, and Celia can see where the island is. An hour goes by like this, and Simón talks to me the whole time.",
+        "“We're far from the island now!” says Celia over the radio. “Thank you both very much!”",
+        "Then we go to the kitchen, and I make coffee for us both. It's the first time in three years."
+      ],
+      "choices": [
+        {
+          "english": "Ask Simón what happened with your boat three years ago.",
+          "answers": [
+            "¿Qué pasó con mi barco?",
+            "Simón, ¿qué pasó con mi barco?"
+          ],
+          "to": "barco"
+        },
+        {
+          "english": "Say sorry for what you said to him three years ago.",
+          "answers": [
+            "Siento mucho lo que te dije.",
+            "Perdón por lo que te dije."
+          ],
+          "to": "perdon"
+        },
+        {
+          "english": "Just say good night to him.",
+          "answers": [
+            "Buenas noches, Simón.",
+            "Buenas noches."
+          ],
+          "to": "silencio"
+        }
+      ]
+    }
+  ]
+}

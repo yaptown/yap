@@ -1,0 +1,482 @@
+{
+  "language": "deu",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "Zwei auf der Insel",
+  "title_english": "Two on the Island",
+  "genre": "two-hander",
+  "names": [
+    "Ole",
+    "Hinnerk",
+    "Hinnerks"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Leuchtturm"
+      ],
+      "english": "lighthouse"
+    },
+    {
+      "forms": [
+        "Sturm"
+      ],
+      "english": "storm"
+    },
+    {
+      "forms": [
+        "Zettel"
+      ],
+      "english": "note, slip of paper"
+    },
+    {
+      "forms": [
+        "Lampe"
+      ],
+      "english": "lamp"
+    },
+    {
+      "forms": [
+        "auf Grund gelaufen"
+      ],
+      "english": "run aground (of a ship)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Hinnerk und ich leben allein auf einer kleinen Insel. Wir arbeiten hier im Leuchtturm. Jede Nacht bleibt einer von uns wach und passt auf, dass das Licht immer brennt.",
+        "Aber wir reden nicht mehr miteinander. Wenn es etwas zu sagen gibt, schreiben wir einen Zettel. „Der Kaffee ist alle.“ „Mach die Tür zu.“",
+        "Das ist meine Schuld. Im Winter war eine Nacht lang das Licht aus, und ein Schiff ist vor der Insel auf Grund gelaufen. Zum Glück ist niemand gestorben. Es war meine Nacht, und ich bin eingeschlafen. Aber ich hatte Angst um meine Arbeit. Also habe ich dem Chef geschrieben, dass es Hinnerks Nacht war.",
+        "Hinnerk hat dem Chef die Wahrheit gesagt, aber der hat ihm nicht geglaubt. Am Montag kommt das Boot und holt ihn ab. Er hat seine Arbeit verloren.",
+        "Heute Nacht ist Sturm. Plötzlich geht überall das Licht aus, auch im Leuchtturm. Und da draußen ist ein Schiff!",
+        "Allein kann ich nichts tun. Ich brauche Hinnerk."
+      ],
+      "english": [
+        "Hinnerk and I live alone on a small island. We work here in the lighthouse. Every night one of us stays awake and makes sure that the light is always burning.",
+        "But we don't talk to each other any more. When there's something to say, we write a note. “We're out of coffee.” “Close the door.”",
+        "That's my fault. In the winter the light was off for a whole night, and a ship ran aground off the island. Luckily nobody died. It was my night, and I fell asleep. But I was afraid for my job. So I wrote to the boss that it was Hinnerk's night.",
+        "Hinnerk told the boss the truth, but he didn't believe him. On Monday the boat is coming to pick him up. He has lost his job.",
+        "Tonight there's a storm. Suddenly the lights go out everywhere, in the lighthouse too. And there's a ship out there!",
+        "I can't do anything alone. I need Hinnerk."
+      ],
+      "choices": [
+        {
+          "english": "Write him a note.",
+          "answers": [
+            "Ich schreibe ihm einen Zettel.",
+            "Ich schreibe einen Zettel.",
+            "Ich will ihm einen Zettel schreiben."
+          ],
+          "to": "zettel"
+        },
+        {
+          "english": "Shout for him.",
+          "answers": [
+            "Hinnerk!",
+            "Hinnerk, komm schnell!",
+            "Hinnerk, komm her!"
+          ],
+          "to": "rufen"
+        }
+      ]
+    },
+    {
+      "id": "zettel",
+      "text": [
+        "Hinnerk bekommt von mir einen Zettel, auf dem steht: „Das Licht ist kaputt.“",
+        "Er hält ihn sich direkt vor die Augen. Dann gibt er ihn mir zurück.",
+        "„Ole“, sagt er, „ohne Licht kann ich das nicht lesen.“",
+        "Es ist lange her, dass er etwas zu mir gesagt hat.",
+        "„Das Licht ist kaputt“, sage ich also. „Und da draußen ist ein Schiff.“",
+        "„Dann nehmen wir die alte Lampe“, sagt Hinnerk. „Einer muss damit nach oben und aufpassen, dass sie immer brennt. Und einer muss unten bleiben und mit dem Schiff reden.“"
+      ],
+      "english": [
+        "Hinnerk gets a note from me that says: “The light is broken.”",
+        "He holds it right in front of his eyes. Then he gives it back to me.",
+        "“Ole,” he says, “I can't read this without light.”",
+        "It's a long time since he said anything to me.",
+        "“The light is broken,” I say instead. “And there's a ship out there.”",
+        "“Then we'll take the old lamp,” says Hinnerk. “One of us has to go up with it and make sure it keeps burning. And one has to stay down here and talk to the ship.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you'll go up.",
+          "answers": [
+            "Ich gehe nach oben.",
+            "Ich gehe hoch.",
+            "Ich gehe mit der Lampe nach oben."
+          ],
+          "to": "oben"
+        },
+        {
+          "english": "Say that you'll stay down here.",
+          "answers": [
+            "Ich bleibe unten.",
+            "Ich bleibe hier unten.",
+            "Ich bleibe hier."
+          ],
+          "to": "unten"
+        }
+      ]
+    },
+    {
+      "id": "rufen",
+      "text": [
+        "Hinnerk kommt aus seinem Zimmer und sieht mich überrascht an. Es ist lange her, dass ich etwas zu ihm gesagt habe.",
+        "„Das Licht ist kaputt“, sage ich. „Und da draußen ist ein Schiff.“",
+        "Zuerst sagt er nichts. Vielleicht sucht er einen Zettel.",
+        "„Dann nehmen wir die alte Lampe, Ole“, sagt er endlich. „Einer muss damit nach oben und aufpassen, dass sie immer brennt. Und einer muss unten bleiben und mit dem Schiff reden.“"
+      ],
+      "english": [
+        "Hinnerk comes out of his room and looks at me in surprise. It's a long time since I said anything to him.",
+        "“The light is broken,” I say. “And there's a ship out there.”",
+        "At first he says nothing. Maybe he's looking for a note.",
+        "“Then we'll take the old lamp, Ole,” he says finally. “One of us has to go up with it and make sure it keeps burning. And one has to stay down here and talk to the ship.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you'll go up.",
+          "answers": [
+            "Ich gehe nach oben.",
+            "Ich gehe hoch.",
+            "Ich gehe mit der Lampe nach oben."
+          ],
+          "to": "oben"
+        },
+        {
+          "english": "Say that you'll stay down here.",
+          "answers": [
+            "Ich bleibe unten.",
+            "Ich bleibe hier unten.",
+            "Ich bleibe hier."
+          ],
+          "to": "unten"
+        }
+      ]
+    },
+    {
+      "id": "oben",
+      "text": [
+        "Oben hat der Wind ein Fenster kaputt gemacht, und es regnet rein. Ich stelle mich davor, damit die Lampe nicht nass wird. Bald bin ich selbst ganz nass.",
+        "Unten redet Hinnerk mit dem Schiff. Er ruft so laut, dass ich ihn oben hören kann. „Sehen Sie unser Licht? Gut! Dann fahren Sie jetzt links an der Insel vorbei!“",
+        "Dann ruft er zu mir hoch: „Sie sehen uns, Ole! Aber sie brauchen noch eine Stunde, bis sie in Sicherheit sind!“",
+        "Eine Zeit lang höre ich nur den Sturm. Dann ruft Hinnerk wieder: „Ole! Warum hast du dem Chef damals geschrieben, dass es meine Nacht war?“"
+      ],
+      "english": [
+        "At the top, the wind has broken a window, and the rain is coming in. I stand in front of it so that the lamp doesn't get wet. Soon I'm soaking wet myself.",
+        "Below, Hinnerk is talking to the ship. He's shouting so loudly that I can hear him at the top. “Can you see our light? Good! Then go past the island on the left now!”",
+        "Then he calls up to me: “They can see us, Ole! But they need another hour until they're safe!”",
+        "For a while I only hear the storm. Then Hinnerk calls again: “Ole! Why did you write to the boss back then that it was my night?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you were afraid.",
+          "answers": [
+            "Ich hatte Angst.",
+            "Weil ich Angst hatte.",
+            "Ich hatte Angst um meine Arbeit."
+          ],
+          "to": "wahr"
+        },
+        {
+          "english": "Tell him that it was his night.",
+          "answers": [
+            "Es war deine Nacht.",
+            "Es war doch deine Nacht!",
+            "Das war deine Nacht."
+          ],
+          "to": "gelogen"
+        }
+      ]
+    },
+    {
+      "id": "unten",
+      "text": [
+        "Hinnerk geht mit der Lampe nach oben, und ich rufe das Schiff. Eine Frau ist dran. „Wir sind zwölf Leute“, sagt sie, „und wir sehen nichts!“",
+        "„Warten Sie“, sage ich. „Gleich sehen Sie ein Licht.“",
+        "Dann brennt oben die Lampe. „Sie müssen nach links!“, ruft Hinnerk zu mir runter, und ich sage es der Frau.",
+        "„Wir sehen Sie jetzt“, sagt sie. „Aber wir brauchen noch eine Stunde, bis wir in Sicherheit sind.“",
+        "Eine Zeit lang höre ich nur den Sturm. Dann ruft Hinnerk wieder: „Ole! Warum hast du dem Chef damals geschrieben, dass es meine Nacht war?“"
+      ],
+      "english": [
+        "Hinnerk goes up with the lamp, and I call the ship. A woman answers. “There are twelve of us,” she says, “and we can't see anything!”",
+        "“Wait,” I say. “You'll see a light in a moment.”",
+        "Then the lamp is burning at the top. “They have to go left!” Hinnerk calls down to me, and I tell the woman.",
+        "“We can see you now,” she says. “But we need another hour until we're safe.”",
+        "For a while I only hear the storm. Then Hinnerk calls again: “Ole! Why did you write to the boss back then that it was my night?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you were afraid.",
+          "answers": [
+            "Ich hatte Angst.",
+            "Weil ich Angst hatte.",
+            "Ich hatte Angst um meine Arbeit."
+          ],
+          "to": "wahr"
+        },
+        {
+          "english": "Tell him that it was his night.",
+          "answers": [
+            "Es war deine Nacht.",
+            "Es war doch deine Nacht!",
+            "Das war deine Nacht."
+          ],
+          "to": "gelogen"
+        }
+      ]
+    },
+    {
+      "id": "gelogen",
+      "text": [
+        "„Das ist nicht wahr, und das weißt du!“, ruft Hinnerk.",
+        "Danach sagt er nichts mehr. Ich höre nur noch den Wind und den Regen.",
+        "Der Sturm wird immer schlimmer. Und am Montag ist Hinnerk weg."
+      ],
+      "english": [
+        "“That isn't true, and you know it!” calls Hinnerk.",
+        "After that he says nothing more. I can only hear the wind and the rain.",
+        "The storm is getting worse and worse. And on Monday Hinnerk will be gone."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he's right and it was your night.",
+          "answers": [
+            "Du hast recht, es war meine Nacht.",
+            "Du hast recht. Es war meine Nacht.",
+            "Es war meine Nacht."
+          ],
+          "to": "wahr"
+        },
+        {
+          "english": "Tell him that you don't want to talk about it now.",
+          "answers": [
+            "Ich will jetzt nicht darüber reden.",
+            "Ich möchte jetzt nicht darüber reden.",
+            "Ich will nicht darüber reden."
+          ],
+          "to": "still"
+        }
+      ]
+    },
+    {
+      "id": "wahr",
+      "text": [
+        "„Ich bin eingeschlafen“, rufe ich, „und ich wollte meine Arbeit nicht verlieren! Es tut mir leid, Hinnerk!“",
+        "„Na endlich!“, ruft er. „Darauf warte ich schon so lange!“",
+        "Die Lampe brennt die ganze Zeit. Eine Stunde später ist das Schiff in Sicherheit, und am Morgen ist auch der Sturm vorbei.",
+        "Wir sitzen am Tisch und trinken heißen Kaffee. Wir sind beide sehr müde.",
+        "„Und jetzt?“, fragt Hinnerk. „Am Montag kommt das Boot.“"
+      ],
+      "english": [
+        "“I fell asleep,” I call, “and I didn't want to lose my job! I'm sorry, Hinnerk!”",
+        "“At last!” he calls. “I've been waiting for that for so long!”",
+        "The lamp burns the whole time. An hour later the ship is safe, and by morning the storm is over too.",
+        "We're sitting at the table, drinking hot coffee. We're both very tired.",
+        "“And now?” asks Hinnerk. “The boat is coming on Monday.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll tell the boss the truth.",
+          "answers": [
+            "Ich sage dem Chef die Wahrheit.",
+            "Ich werde dem Chef die Wahrheit sagen.",
+            "Ich rufe den Chef an und sage ihm die Wahrheit."
+          ],
+          "to": "chef"
+        },
+        {
+          "english": "Ask him what he wants to do.",
+          "answers": [
+            "Was willst du denn machen?",
+            "Was willst du machen?",
+            "Was willst du tun?",
+            "Was möchtest du denn tun?"
+          ],
+          "to": "wunsch"
+        },
+        {
+          "english": "Tell him that you need your job.",
+          "answers": [
+            "Ich brauche meine Arbeit.",
+            "Ich brauche doch meine Arbeit.",
+            "Aber ich brauche meine Arbeit."
+          ],
+          "to": "end_feige"
+        }
+      ]
+    },
+    {
+      "id": "wunsch",
+      "text": [
+        "Hinnerk sieht aus dem Fenster. „Ich will bleiben“, sagt er. „Ich bin seit zwanzig Jahren auf dieser Insel. Was soll ich denn in der Stadt? Da kenne ich niemanden, und es ist mir zu laut.“",
+        "Er trinkt seinen Kaffee aus. „Aber der Chef glaubt mir ja nicht. Er glaubt nur dir.“"
+      ],
+      "english": [
+        "Hinnerk looks out of the window. “I want to stay,” he says. “I've been on this island for twenty years. What would I do in the city? I don't know anybody there, and it's too loud for me.”",
+        "He finishes his coffee. “But the boss doesn't believe me. He only believes you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll tell the boss the truth.",
+          "answers": [
+            "Ich sage dem Chef die Wahrheit.",
+            "Ich werde dem Chef die Wahrheit sagen.",
+            "Ich rufe den Chef an und sage ihm die Wahrheit."
+          ],
+          "to": "chef"
+        },
+        {
+          "english": "Tell him that you're afraid for your job.",
+          "answers": [
+            "Ich habe Angst um meine Arbeit.",
+            "Aber ich habe Angst um meine Arbeit.",
+            "Ich habe immer noch Angst um meine Arbeit."
+          ],
+          "to": "end_feige"
+        }
+      ]
+    },
+    {
+      "id": "chef",
+      "text": [
+        "Ich rufe den Chef an und sage ihm alles. Hinnerk steht neben mir und hört zu.",
+        "„Sie haben also geschlafen, und dann haben Sie gelogen“, sagt der Chef. „Dann bleibt Hinnerk auf der Insel, und das Boot holt am Montag Sie ab.“",
+        "Hinnerk hat das auch gehört. Er sieht mich an und sagt nichts."
+      ],
+      "english": [
+        "I call the boss and tell him everything. Hinnerk stands next to me and listens.",
+        "“So you were asleep, and then you lied,” says the boss. “Then Hinnerk stays on the island, and on Monday the boat picks you up.”",
+        "Hinnerk heard that too. He looks at me and says nothing."
+      ],
+      "choices": [
+        {
+          "english": "Tell the boss that you understand.",
+          "answers": [
+            "Ich verstehe das.",
+            "Ich verstehe.",
+            "Das kann ich verstehen."
+          ],
+          "to": "end_ole"
+        },
+        {
+          "english": "Ask Hinnerk to help you.",
+          "answers": [
+            "Hinnerk, bitte hilf mir!",
+            "Bitte hilf mir, Hinnerk!",
+            "Hinnerk, kannst du mir helfen?",
+            "Kannst du mir helfen?"
+          ],
+          "to": "end_beide"
+        }
+      ]
+    },
+    {
+      "id": "still",
+      "text": [
+        "Wir arbeiten weiter, aber Hinnerk sagt kein Wort mehr zu mir.",
+        "Eine Stunde später ist das Schiff in Sicherheit. Ich gehe müde ins Bett.",
+        "Am Morgen ist der Sturm vorbei, und auf dem Tisch liegt ein Zettel: „Das Licht geht wieder. Am Montag bin ich weg. Schlaf nachts nicht wieder ein.“"
+      ],
+      "english": [
+        "We go on working, but Hinnerk doesn't say another word to me.",
+        "An hour later the ship is safe. I go to bed, tired.",
+        "In the morning the storm is over, and there's a note on the table: “The light is working again. On Monday I'll be gone. Don't fall asleep at night again.”"
+      ],
+      "choices": [
+        {
+          "english": "Write to him that you're sorry.",
+          "answers": [
+            "Es tut mir leid.",
+            "Es tut mir leid, Hinnerk.",
+            "Hinnerk, es tut mir leid."
+          ],
+          "to": "end_zettel"
+        },
+        {
+          "english": "Decide not to write anything.",
+          "answers": [
+            "Ich schreibe nichts.",
+            "Ich schreibe ihm nichts.",
+            "Ich will nichts schreiben.",
+            "Ich werde nichts schreiben."
+          ],
+          "to": "end_allein"
+        }
+      ]
+    },
+    {
+      "id": "end_ole",
+      "text": [
+        "Am Montag kommt das Boot. Hinnerk kommt mit zum Wasser und gibt mir die Hand.",
+        "Jetzt habe ich eine kleine Wohnung in der Stadt und eine neue Arbeit. Aber jeden Abend um acht ruft Hinnerk mich an.",
+        "Der neue Mann auf der Insel ist sehr jung, und Hinnerk muss ihm alles erklären. „Der redet den ganzen Tag“, sagt er. „Ich habe ihm schon einen Zettel geschrieben.“"
+      ],
+      "english": [
+        "On Monday the boat comes. Hinnerk comes down to the water with me and shakes my hand.",
+        "Now I have a small flat in the city and a new job. But every evening at eight, Hinnerk calls me.",
+        "The new man on the island is very young, and Hinnerk has to explain everything to him. “He talks all day long,” he says. “I've already written him a note.”"
+      ]
+    },
+    {
+      "id": "end_beide",
+      "text": [
+        "Hinnerk nimmt mir das Telefon aus der Hand. „Chef“, sagt er, „heute Nacht war hier Sturm, und das Licht war kaputt. Trotzdem haben wir ein Schiff gerettet. Aber dafür braucht man zwei. Wenn Ole gehen muss, dann gehe ich auch.“",
+        "Der Chef denkt lange nach. „Na gut“, sagt er. „Aber wer schläft, der fliegt!“",
+        "Am Montag kommt das Boot, aber es bringt uns nur Kaffee und Brot.",
+        "Hinnerk und ich reden jetzt wieder miteinander, vor allem über den Wind und das Essen. Und wenn es meine Nacht ist, bringt er mir um zwei einen Kaffee."
+      ],
+      "english": [
+        "Hinnerk takes the phone out of my hand. “Boss,” he says, “there was a storm here last night, and the light was broken. We saved a ship all the same. But you need two people for that. If Ole has to go, then I'm going too.”",
+        "The boss thinks for a long time. “All right,” he says. “But anyone who falls asleep is fired!”",
+        "On Monday the boat comes, but it only brings us coffee and bread.",
+        "Hinnerk and I talk to each other again now, mostly about the wind and the food. And when it's my night, he brings me a coffee at two."
+      ]
+    },
+    {
+      "id": "end_feige",
+      "text": [
+        "Hinnerk steht auf. „Du kannst also bleiben, und ich muss gehen“, sagt er. „Und das ist für dich in Ordnung.“",
+        "Dann geht er in sein Zimmer. Wir reden nicht mehr miteinander, und am Montag holt das Boot ihn ab.",
+        "Meine Arbeit habe ich noch. Aber nachts bin ich allein beim Licht, und dann denke ich an ihn. Manchmal möchte ich ihm einen Zettel schreiben. Aber ich weiß nicht, wo er jetzt wohnt."
+      ],
+      "english": [
+        "Hinnerk gets up. “So you can stay, and I have to go,” he says. “And that's all right with you.”",
+        "Then he goes to his room. We don't talk to each other any more, and on Monday the boat picks him up.",
+        "I still have my job. But at night I'm alone by the light, and then I think of him. Sometimes I'd like to write him a note. But I don't know where he lives now."
+      ]
+    },
+    {
+      "id": "end_zettel",
+      "text": [
+        "Kurz danach liegt mein Zettel wieder auf dem Tisch. Hinnerk hat noch etwas darauf geschrieben: „Dann sag dem Chef die Wahrheit.“",
+        "Er hat recht. Ich rufe den Chef an und sage ihm, wer damals eingeschlafen ist. Am Montag holt das Boot mich ab, und Hinnerk darf bleiben.",
+        "Wir sagen kein Wort. Aber auf dem Boot finde ich in meinem Buch einen Zettel von ihm: „Danke. Komm mal wieder, und bring Kaffee mit.“"
+      ],
+      "english": [
+        "Shortly afterwards my note is lying on the table again. Hinnerk has written something else on it: “Then tell the boss the truth.”",
+        "He's right. I call the boss and tell him who fell asleep back then. On Monday the boat picks me up, and Hinnerk is allowed to stay.",
+        "We don't say a word. But on the boat I find a note from him in my book: “Thank you. Come back some time, and bring coffee.”"
+      ]
+    },
+    {
+      "id": "end_allein",
+      "text": [
+        "Am Montag holt das Boot Hinnerk ab. Er sieht mich nicht mehr an.",
+        "Dann schickt der Chef einen anderen Mann auf die Insel. Er ist sehr nett. Er redet beim Essen, und er redet bei der Arbeit, und er will alles über mich wissen.",
+        "„Warum ist denn der andere gegangen?“, fragt er eines Abends.",
+        "„Er ist bei der Arbeit eingeschlafen“, sage ich.",
+        "Jetzt habe ich schon wieder gelogen. Und Hinnerks alte Zettel liegen immer noch in meinem Schreibtisch."
+      ],
+      "english": [
+        "On Monday the boat picks Hinnerk up. He doesn't look at me any more.",
+        "Then the boss sends another man to the island. He's very nice. He talks while we eat, and he talks while we work, and he wants to know everything about me.",
+        "“So why did the other man leave?” he asks one evening.",
+        "“He fell asleep at work,” I say.",
+        "Now I've lied again. And Hinnerk's old notes are still in my desk."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "language": "fra",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "Tu es où ?",
+  "title_english": "Where Are You?",
+  "genre": "everyday",
+  "names": [
+    "Samir"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "pont"
+      ],
+      "english": "bridge"
+    },
+    {
+      "forms": [
+        "bateau"
+      ],
+      "english": "boat"
+    },
+    {
+      "forms": [
+        "sous"
+      ],
+      "english": "under"
+    },
+    {
+      "forms": [
+        "allô"
+      ],
+      "english": "hello (on the phone)"
+    },
+    {
+      "forms": [
+        "bien"
+      ],
+      "english": "well, comfortable"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Samir a un bateau, et je vais sur le bateau avec lui.",
+        "Je suis sur le pont, mais pas Samir.",
+        "— Allô, Samir ? Tu es où ?",
+        "— Je suis là, au pont ! Mais je sais pas où tu es !"
+      ],
+      "english": [
+        "Samir has a boat, and I'm going on the boat with him.",
+        "I'm on the bridge, but Samir isn't here.",
+        "“Hello, Samir? Where are you?”",
+        "“I'm here, at the bridge! But I don't know where you are!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're here too.",
+          "answers": [
+            "Je suis là aussi.",
+            "Moi aussi, je suis là.",
+            "Je suis ici aussi."
+          ],
+          "to": "here"
+        },
+        {
+          "english": "Tell him that you're on the bridge.",
+          "answers": [
+            "Je suis sur le pont.",
+            "Moi, je suis sur le pont."
+          ],
+          "to": "onbridge"
+        }
+      ]
+    },
+    {
+      "id": "here",
+      "text": [
+        "— Mais non, tu es pas là ! Ici, il y a que moi et le bateau."
+      ],
+      "english": [
+        "“No, you're not here! There's only me and the boat here.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that there's no boat here.",
+          "answers": [
+            "Il y a pas de bateau ici.",
+            "Mais il y a pas de bateau ici !"
+          ],
+          "to": "noboat"
+        },
+        {
+          "english": "Tell him that you're on the bridge.",
+          "answers": [
+            "Je suis sur le pont.",
+            "Moi, je suis sur le pont."
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "onbridge",
+      "text": [
+        "— Moi aussi, je suis au pont ! Mais ici, il y a que moi et le bateau."
+      ],
+      "english": [
+        "“I'm at the bridge too! But there's only me and the boat here.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that there's no boat here.",
+          "answers": [
+            "Il y a pas de bateau ici.",
+            "Mais il y a pas de bateau ici !"
+          ],
+          "to": "coming"
+        },
+        {
+          "english": "Ask him if he's on the bridge too.",
+          "answers": [
+            "Tu es sur le pont aussi ?",
+            "Est-ce que tu es sur le pont aussi ?"
+          ],
+          "to": "ask2"
+        }
+      ]
+    },
+    {
+      "id": "noboat",
+      "text": [
+        "— Mais si ! Le bateau est sous le pont, et moi, je suis dans le bateau. Mais tu es où ?"
+      ],
+      "english": [
+        "“Yes, there is! The boat is under the bridge, and I'm in the boat. But where are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're on the bridge.",
+          "answers": [
+            "Je suis sur le pont.",
+            "Moi, je suis sur le pont."
+          ],
+          "to": "coming2"
+        },
+        {
+          "english": "Tell him that you're going under the bridge too.",
+          "answers": [
+            "Je vais sous le pont aussi.",
+            "Moi aussi, je vais sous le pont."
+          ],
+          "to": "boat"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "— Sur le pont ? Mais moi, je suis sous le pont, dans le bateau ! C'est où : sur le pont, ou sous le pont ?"
+      ],
+      "english": [
+        "“On the bridge? But I'm under the bridge, in the boat! Where is it: on the bridge, or under the bridge?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him: on the bridge.",
+          "answers": [
+            "Sur le pont.",
+            "Sur le pont, ici.",
+            "Sur le pont, avec moi."
+          ],
+          "to": "bridge"
+        },
+        {
+          "english": "Tell him: under the bridge.",
+          "answers": [
+            "Sous le pont.",
+            "Sous le pont, dans le bateau.",
+            "Sous le pont, avec le bateau."
+          ],
+          "to": "boat"
+        }
+      ]
+    },
+    {
+      "id": "ask2",
+      "text": [
+        "— Non, moi, je suis sous le pont, dans le bateau ! C'est où : sur le pont, ou sous le pont ?"
+      ],
+      "english": [
+        "“No, I'm under the bridge, in the boat! Where is it: on the bridge, or under the bridge?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him: on the bridge.",
+          "answers": [
+            "Sur le pont.",
+            "Sur le pont, ici.",
+            "Sur le pont, avec moi."
+          ],
+          "to": "bridge"
+        },
+        {
+          "english": "Tell him: under the bridge.",
+          "answers": [
+            "Sous le pont.",
+            "Sous le pont, dans le bateau.",
+            "Sous le pont, avec le bateau."
+          ],
+          "to": "boat"
+        }
+      ]
+    },
+    {
+      "id": "coming",
+      "text": [
+        "— Mais si ! Le bateau est sous le pont, et moi, je suis dans le bateau. Tu es sur le pont, et pas sous le pont ? Je vais sur le pont !",
+        "— Allô ? Samir ? Allô ?"
+      ],
+      "english": [
+        "“Yes, there is! The boat is under the bridge, and I'm in the boat. You're on the bridge, and not under it? I'll go up on the bridge!”",
+        "“Hello? Samir? Hello?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell yourself that you're here, on the bridge.",
+          "answers": [
+            "Je suis là, sur le pont.",
+            "Je suis ici, sur le pont."
+          ],
+          "to": "bridge"
+        },
+        {
+          "english": "Tell yourself that you're going under the bridge.",
+          "answers": [
+            "Je vais sous le pont.",
+            "Moi, je vais sous le pont."
+          ],
+          "to": "swap"
+        }
+      ]
+    },
+    {
+      "id": "coming2",
+      "text": [
+        "— Sur le pont, et pas sous le pont ? Je vais sur le pont !",
+        "— Allô ? Samir ? Allô ?"
+      ],
+      "english": [
+        "“On the bridge, and not under the bridge? I'll go up on the bridge!”",
+        "“Hello? Samir? Hello?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell yourself that you're here, on the bridge.",
+          "answers": [
+            "Je suis là, sur le pont.",
+            "Je suis ici, sur le pont."
+          ],
+          "to": "bridge"
+        },
+        {
+          "english": "Tell yourself that you're going under the bridge.",
+          "answers": [
+            "Je vais sous le pont.",
+            "Moi, je vais sous le pont."
+          ],
+          "to": "swap"
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "text": [
+        "Maintenant, Samir est sur le pont, avec moi.",
+        "— Je suis là ! Mais sous le pont, maintenant, il y a que le bateau."
+      ],
+      "english": [
+        "Now Samir is on the bridge, with me.",
+        "“Here I am! But now there's only the boat under the bridge.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're getting in the boat.",
+          "answers": [
+            "Je vais dans le bateau.",
+            "Je vais sur le bateau.",
+            "Moi, je vais dans le bateau."
+          ],
+          "to": "boat"
+        },
+        {
+          "english": "Tell him that it's nice here, on the bridge.",
+          "answers": [
+            "On est bien ici, sur le pont.",
+            "On est bien, sur le pont."
+          ],
+          "to": "drift"
+        }
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "Maintenant, je suis sous le pont. Le bateau est là, mais pas Samir !",
+        "— Allô ? Je suis sur le pont, et tu es pas là ! Tu es sous le pont ? Je vais sous le pont !",
+        "— Allô ? Samir ? Allô ?"
+      ],
+      "english": [
+        "Now I'm under the bridge. The boat is here, but Samir isn't!",
+        "“Hello? I'm on the bridge, and you're not here! Are you under the bridge? I'll go under the bridge!”",
+        "“Hello? Samir? Hello?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell yourself that you're here, with the boat.",
+          "answers": [
+            "Je suis là, avec le bateau.",
+            "Je suis ici, avec le bateau."
+          ],
+          "to": "boat"
+        },
+        {
+          "english": "Tell yourself that you're going onto the bridge.",
+          "answers": [
+            "Je vais sur le pont.",
+            "Moi, je vais sur le pont."
+          ],
+          "to": "again"
+        }
+      ]
+    },
+    {
+      "id": "boat",
+      "text": [
+        "Maintenant, Samir est dans le bateau, et moi aussi.",
+        "— C'est ça que je veux, Samir : le bateau !",
+        "— Moi aussi ! Et maintenant, on est là !"
+      ],
+      "english": [
+        "Now Samir is in the boat, and so am I.",
+        "“This is what I want, Samir: the boat!”",
+        "“Me too! And now we're here!”"
+      ],
+      "choices": []
+    },
+    {
+      "id": "drift",
+      "text": [
+        "— Oui, on est bien, ici. Mais… il est où, le bateau ?",
+        "Sous le pont, maintenant, pas de bateau !",
+        "— Samir ! Le bateau est par là !"
+      ],
+      "english": [
+        "“Yes, it's nice here. But… where's the boat?”",
+        "Now there's no boat under the bridge!",
+        "“Samir! The boat is over there!”"
+      ],
+      "choices": []
+    },
+    {
+      "id": "again",
+      "text": [
+        "Maintenant, je suis sur le pont. Mais pas Samir !",
+        "— Allô ? Moi, maintenant, je suis sous le pont, et tu es pas là !",
+        "— Non, non et non !"
+      ],
+      "english": [
+        "Now I'm on the bridge. But Samir isn't here!",
+        "“Hello? Now I'm under the bridge, and you're not here!”",
+        "“No, no, and no!”"
+      ],
+      "choices": []
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "language": "jpn",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "ここにいるよ",
+  "title_english": "I'm Here",
+  "genre": "everyday",
+  "names": [
+    "美咲",
+    "ハチ公"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "電話"
+      ],
+      "english": "telephone, phone call"
+    },
+    {
+      "forms": [
+        "前"
+      ],
+      "english": "front (の前: in front of)"
+    },
+    {
+      "forms": [
+        "どこ"
+      ],
+      "english": "where"
+    },
+    {
+      "forms": [
+        "カフェ"
+      ],
+      "english": "café"
+    },
+    {
+      "forms": [
+        "どうして"
+      ],
+      "english": "why"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "今日は美咲に会う。私はもうハチ公の前にいる。",
+        "でも、美咲はまだだ。",
+        "美咲から電話だ。",
+        "「もうここにいるよ。どこにいるの？」",
+        "「私もここにいるよ」"
+      ],
+      "english": [
+        "Today I'm meeting Misaki. I'm already in front of the Hachiko statue.",
+        "But Misaki isn't here yet.",
+        "There's a phone call from Misaki.",
+        "“I'm already here. Where are you?”",
+        "“I'm here too.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're in front of Hachiko.",
+          "answers": [
+            "私はハチ公の前にいるよ。",
+            "ハチ公の前にいるよ。",
+            "ハチ公の前だよ。"
+          ],
+          "to": "hachi"
+        },
+        {
+          "english": "Ask her where she is.",
+          "answers": [
+            "美咲はどこにいるの？",
+            "どこにいるの？",
+            "美咲はどこ？"
+          ],
+          "to": "where"
+        }
+      ]
+    },
+    {
+      "id": "hachi",
+      "text": [
+        "「ハチ公？　今日はカフェじゃないの？　私はカフェの前にいるよ」",
+        "「今日はカフェじゃないよ。ハチ公の前だよ」"
+      ],
+      "english": [
+        "“Hachiko? Isn't it the café today? I'm in front of the café.”",
+        "“It isn't the café today. It's in front of Hachiko.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll go to the café.",
+          "answers": [
+            "私がカフェに行くよ。",
+            "私がカフェに行く。"
+          ],
+          "to": "igo"
+        },
+        {
+          "english": "Ask her if she'll come to Hachiko.",
+          "answers": [
+            "ハチ公の前に来る？",
+            "美咲がハチ公の前に来る？"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "「カフェの前だよ」",
+        "美咲はカフェの前にいる！　ハチ公の前じゃない！"
+      ],
+      "english": [
+        "“In front of the café.”",
+        "Misaki's in front of the café! Not in front of Hachiko!"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she's in front of the café.",
+          "answers": [
+            "どうしてカフェの前にいるの？",
+            "どうしてカフェの前なの？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that you're in front of Hachiko.",
+          "answers": [
+            "私はハチ公の前にいるよ。",
+            "ハチ公の前にいるよ。",
+            "ハチ公の前だよ。"
+          ],
+          "to": "told"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "「どうしてって、今日はカフェじゃないの？」",
+        "「カフェじゃないよ。今日はハチ公の前だよ。私はもうハチ公の前にいるよ」"
+      ],
+      "english": [
+        "“What do you mean, why? Isn't it the café today?”",
+        "“It isn't the café. Today it's in front of Hachiko. I'm already in front of Hachiko.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll go to the café.",
+          "answers": [
+            "私がカフェに行くよ。",
+            "私がカフェに行く。"
+          ],
+          "to": "igo"
+        },
+        {
+          "english": "Ask her if she'll come to Hachiko.",
+          "answers": [
+            "ハチ公の前に来る？",
+            "美咲がハチ公の前に来る？"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "「ハチ公？　今日はカフェじゃないの？」",
+        "「カフェじゃないよ。今日はハチ公の前だよ」"
+      ],
+      "english": [
+        "“Hachiko? Isn't it the café today?”",
+        "“It isn't the café. Today it's in front of Hachiko.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll go to the café.",
+          "answers": [
+            "私がカフェに行くよ。",
+            "私がカフェに行く。"
+          ],
+          "to": "igo"
+        },
+        {
+          "english": "Ask her if she'll come to Hachiko.",
+          "answers": [
+            "ハチ公の前に来る？",
+            "美咲がハチ公の前に来る？"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "igo",
+      "text": [
+        "「いいよ、いいよ。私がハチ公の前に行くよ」"
+      ],
+      "english": [
+        "“No, no, that's all right. I'll go to Hachiko.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll be here, then.",
+          "answers": [
+            "ここにいるね。",
+            "私はここにいるよ。",
+            "ここにいるよ。"
+          ],
+          "to": "meet"
+        },
+        {
+          "english": "Tell her no, you'll go to the café.",
+          "answers": [
+            "いいよ、私がカフェに行くよ。",
+            "でも、私がカフェに行くよ。",
+            "私がカフェに行くよ。"
+          ],
+          "to": "swap"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "「私が？　私はカフェの方がいいな。とてもいいカフェだよ」"
+      ],
+      "english": [
+        "“Me? I'd rather have the café. It's a very good café.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll go to the café, then.",
+          "answers": [
+            "いいよ、私がカフェに行くよ。",
+            "私がカフェに行くよ。",
+            "私がカフェに行くね。"
+          ],
+          "to": "cafe"
+        },
+        {
+          "english": "Tell her that Hachiko is better.",
+          "answers": [
+            "ハチ公の方がいいよ。",
+            "ハチ公の前の方がいいよ。",
+            "私はハチ公の方がいい。"
+          ],
+          "to": "meet"
+        }
+      ]
+    },
+    {
+      "id": "meet",
+      "text": [
+        "「いいよ。ハチ公の前に行くね！」",
+        "私はハチ公の前にいる。美咲はまだかな。まだかな……。",
+        "「ここにいるよ！」",
+        "電話じゃない。美咲だ！　私の前にいる！"
+      ],
+      "english": [
+        "“OK. I'll go to Hachiko!”",
+        "I'm in front of Hachiko. Isn't Misaki here yet? Not yet…?",
+        "“I'm here!”",
+        "It's not the phone. It's Misaki! She's in front of me!"
+      ]
+    },
+    {
+      "id": "cafe",
+      "text": [
+        "「いいね！　私はカフェの前にいるね」",
+        "私はカフェに行く。カフェの前に美咲がいる！",
+        "「ここにいるよ！」",
+        "「私もここにいるよ！」",
+        "今日は美咲と一緒にカフェにいる。とてもいいカフェだ。"
+      ],
+      "english": [
+        "“Great! I'll be in front of the café.”",
+        "I go to the café. Misaki's in front of it!",
+        "“I'm here!”",
+        "“I'm here too!”",
+        "Today I'm at the café with Misaki. It's a very good café."
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "「いいよ、いいよ。私がハチ公の前に行くよ！」",
+        "美咲はハチ公の前に行く。でも、私は美咲のために、カフェに行く！",
+        "私はもうカフェの前にいる。でも、美咲は？",
+        "美咲から電話だ。",
+        "「もうハチ公の前にいるよ。どこにいるの？」",
+        "「カフェの前にいるよ！」"
+      ],
+      "english": [
+        "“No, no, that's all right. I'll go to Hachiko!”",
+        "Misaki goes to Hachiko. But I go to the café, for her!",
+        "Now I'm in front of the café. But where's Misaki?",
+        "There's a phone call from Misaki.",
+        "“I'm in front of Hachiko now. Where are you?”",
+        "“I'm in front of the café!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll go to Hachiko.",
+          "answers": [
+            "私がハチ公の前に行くよ。",
+            "私がハチ公の前に行くね。"
+          ],
+          "to": "again"
+        },
+        {
+          "english": "Tell her that that's enough for today.",
+          "answers": [
+            "今日はもういいよ。",
+            "今日はもういい。",
+            "もういいよ、今日は。"
+          ],
+          "to": "phone"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "「私はここにいるね。ハチ公の前にいるね！」",
+        "私はハチ公の前に行く。",
+        "ハチ公の前に美咲がいる！",
+        "「もう電話はいいね」と美咲。"
+      ],
+      "english": [
+        "“I'll stay here, then. I'll be in front of Hachiko!”",
+        "I go to Hachiko.",
+        "Misaki's in front of Hachiko!",
+        "“We don't need the phone anymore,” says Misaki."
+      ]
+    },
+    {
+      "id": "phone",
+      "text": [
+        "「私も、今日はもういいかな」",
+        "だから、私は家にいる。美咲も自分の家にいる。",
+        "でも、美咲から電話だ。",
+        "「何をしてるの？」",
+        "「何も」",
+        "今日は、電話で一緒にいる。"
+      ],
+      "english": [
+        "“I think that's enough for me today too.”",
+        "So I'm at home. Misaki's at her own home too.",
+        "But there's a phone call from Misaki.",
+        "“What are you doing?”",
+        "“Nothing.”",
+        "Today we're together on the phone."
+      ]
+    }
+  ]
+}

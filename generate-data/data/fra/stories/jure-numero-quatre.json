@@ -1,0 +1,439 @@
+{
+  "language": "fra",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "Juré numéro quatre",
+  "title_english": "Juror Number Four",
+  "genre": "courtroom drama",
+  "names": [
+    "Belkacem",
+    "Lenoir"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "juré",
+        "jurés"
+      ],
+      "english": "juror (decides, at a trial, whether somebody did it)"
+    },
+    {
+      "forms": [
+        "numéro"
+      ],
+      "english": "number"
+    },
+    {
+      "forms": [
+        "présidente"
+      ],
+      "english": "presiding judge"
+    },
+    {
+      "forms": [
+        "photo"
+      ],
+      "english": "photo"
+    },
+    {
+      "forms": [
+        "démarrer"
+      ],
+      "english": "to start (a car)"
+    },
+    {
+      "forms": [
+        "procureure"
+      ],
+      "english": "prosecutor (woman)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Je suis le juré numéro quatre. Avec les autres jurés et la présidente, je dois dire si un homme a tué quelqu'un.",
+        "Cet homme s'appelle Belkacem. Il y a un an, quelqu'un a tué son chef, Lenoir, pendant la nuit. Belkacem était très en colère contre Lenoir, qui ne voulait pas le payer.",
+        "— Ce n'est pas moi, dit Belkacem. Cette nuit-là, j'étais près de la mer, très loin d'ici. Il y avait un homme tout seul sur la route, avec une voiture qui ne voulait plus démarrer. Je l'ai aidé toute la nuit. Mais je ne connais pas son nom.",
+        "— La police n'a jamais trouvé cet homme, dit la présidente.",
+        "Moi, je sais qui c'est. C'est moi ! J'ai un chien, Capitaine, et Belkacem lui a même donné à manger. Mais personne ne m'a dit que la police voulait me parler. Et Belkacem ne sait pas que je suis là : c'était la nuit, et c'était il y a un an.",
+        "Et il y a un problème. Ce jour-là, j'ai dit à mon chef que j'étais malade. Si je parle, il va savoir que ce n'était pas vrai, et je vais perdre mon travail."
+      ],
+      "english": [
+        "I'm juror number four. With the other jurors and the presiding judge, I have to say whether a man killed somebody.",
+        "This man is called Belkacem. A year ago, somebody killed his boss, Lenoir, during the night. Belkacem was very angry with Lenoir, who didn't want to pay him.",
+        "“It wasn't me,” says Belkacem. “That night, I was by the sea, a very long way from here. There was a man all alone on the road, with a car that wouldn't start. I helped him all night. But I don't know his name.”",
+        "“The police never found that man,” says the judge.",
+        "I know who it is. It's me! I have a dog, Capitaine, and Belkacem even gave him some food. But nobody told me that the police wanted to talk to me. And Belkacem doesn't know that I'm here: it was at night, and it was a year ago.",
+        "And there's a problem. That day, I told my boss that I was ill. If I speak, he'll know it wasn't true, and I'll lose my job."
+      ],
+      "choices": [
+        {
+          "english": "Tell the judge that you're that man.",
+          "answers": [
+            "Cet homme, c'est moi.",
+            "C'est moi, cet homme."
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Ask Belkacem what there was in the car.",
+          "answers": [
+            "Qu'est-ce qu'il y avait dans la voiture ?",
+            "Il y avait quoi dans la voiture ?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Say nothing for now.",
+          "answers": [
+            "Je ne dis rien pour le moment.",
+            "Pour le moment, je ne dis rien."
+          ],
+          "to": "silent"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "Un juré a le droit de parler à Belkacem. Il me regarde, mais il ne comprend pas que c'est moi.",
+        "— Un chien, dit-il. Il était gros, et tout blanc. Il avait peur de la mer, alors je lui ai donné tout ce que j'avais à manger.",
+        "C'est vrai. Capitaine a très bien mangé, cette nuit-là.",
+        "— Tout le monde peut dire ça, dit la procureure. Si c'est vrai, pourquoi cet homme n'est-il pas ici ?"
+      ],
+      "english": [
+        "A juror is allowed to speak to Belkacem. He looks at me, but he doesn't realise that it's me.",
+        "“A dog,” he says. “He was big, and all white. He was afraid of the sea, so I gave him all the food I had.”",
+        "It's true. Capitaine ate very well that night.",
+        "“Anybody can say that,” says the prosecutor. “If it's true, why isn't that man here?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell everyone that you're that man.",
+          "answers": [
+            "Cet homme, c'est moi.",
+            "C'est moi, cet homme."
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Decide to help him without saying that it was you.",
+          "answers": [
+            "Je vais l'aider sans dire que c'est moi."
+          ],
+          "to": "jury"
+        }
+      ]
+    },
+    {
+      "id": "silent",
+      "text": [
+        "On s'arrête une heure pour manger. Dehors, une femme parle avec un ami, et elle est en train de pleurer. C'est la femme de Belkacem.",
+        "— J'ai essayé de trouver cet homme, dit-elle. Là-bas, j'ai parlé à tout le monde. Rien ! Et sans lui, mon mari va rester en prison toute sa vie.",
+        "Puis elle me regarde, et elle s'en va. Elle n'a pas le droit de parler à un juré.",
+        "Une heure après, je suis de retour dans la salle."
+      ],
+      "english": [
+        "We stop for an hour to eat. Outside, a woman is talking with a friend, and she's crying. It's Belkacem's wife.",
+        "“I tried to find that man,” she says. “I talked to everybody there. Nothing! And without him, my husband is going to stay in prison all his life.”",
+        "Then she looks at me, and she goes away. She isn't allowed to talk to a juror.",
+        "An hour later, I'm back in the courtroom."
+      ],
+      "choices": [
+        {
+          "english": "Tell the judge that you're that man.",
+          "answers": [
+            "Cet homme, c'est moi.",
+            "C'est moi, cet homme."
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Decide to help him without saying that it was you.",
+          "answers": [
+            "Je vais l'aider sans dire que c'est moi."
+          ],
+          "to": "jury"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "— Vous ? dit la présidente. Vous étiez avec Belkacem cette nuit-là ?",
+        "— Oui, madame la présidente. C'était ma voiture.",
+        "— Mais oui, c'est lui ! dit Belkacem. Maintenant, je suis sûr que c'est lui !",
+        "— Alors, vous ne pouvez plus être juré, me dit la présidente. Ce sera quelqu'un d'autre. Et vous, venez ici, devant tout le monde.",
+        "La procureure me regarde.",
+        "— Et pourquoi est-ce que vous étiez là-bas, si loin de chez vous ?"
+      ],
+      "english": [
+        "“You?” says the judge. “You were with Belkacem that night?”",
+        "“Yes, Your Honour. It was my car.”",
+        "“Yes, it's him!” says Belkacem. “Now I'm sure it's him!”",
+        "“Then you can't be a juror any more,” the judge says to me. “It'll be somebody else. And you, come here, in front of everybody.”",
+        "The prosecutor looks at me.",
+        "“And why were you there, so far from home?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the truth: you told your boss that you were ill.",
+          "answers": [
+            "J'ai dit à mon chef que j'étais malade."
+          ],
+          "to": "admit"
+        },
+        {
+          "english": "Lie: you were there for work.",
+          "answers": [
+            "J'étais là-bas pour le travail.",
+            "C'était pour le travail."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "admit",
+      "text": [
+        "— Et c'était vrai ?",
+        "— Non. Je voulais juste aller voir la mer avec le chien.",
+        "— Donc, vous ne dites pas toujours la vérité. Et aujourd'hui, il faut vous croire ?",
+        "Un homme écrit tout ce que je dis. C'est pour le journal. Mon chef va tout savoir !",
+        "— Comment savoir si c'est vrai ? me demande la présidente.",
+        "J'ai pris une photo de Belkacem avec le chien, cette nuit-là. Et puis, Belkacem sait comment s'appelle le chien : j'ai dit son nom toute la nuit."
+      ],
+      "english": [
+        "“And was it true?”",
+        "“No. I just wanted to go and see the sea with the dog.”",
+        "“So you don't always tell the truth. And today, we have to believe you?”",
+        "A man is writing down everything I say. It's for the newspaper. My boss is going to know everything!",
+        "“How can we know if it's true?” the judge asks me.",
+        "I took a photo of Belkacem with the dog that night. And besides, Belkacem knows what the dog's called: I said his name all night."
+      ],
+      "choices": [
+        {
+          "english": "Say that you have a photo.",
+          "answers": [
+            "J'ai une photo.",
+            "Regardez, j'ai une photo."
+          ],
+          "to": "end_photo"
+        },
+        {
+          "english": "Say that he knows what the dog's called.",
+          "answers": [
+            "Il sait comment s'appelle le chien."
+          ],
+          "to": "end_dog"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "— Pour le travail ? Très bien. On va appeler votre chef.",
+        "La procureure appelle mon chef devant tout le monde.",
+        "— Votre chef dit que vous étiez malade, chez vous, au lit. Alors, vous étiez où ? Au travail, au lit, ou près de la mer ?",
+        "On commence à rire dans la salle. Mais Belkacem a peur, et c'est à cause de moi.",
+        "— Près de la mer, dis-je. J'étais là-bas avec le chien. C'est la vérité.",
+        "— Et maintenant, comment savoir si c'est vrai ? me demande la présidente.",
+        "J'ai pris une photo de Belkacem avec le chien, cette nuit-là. Et puis, Belkacem sait comment s'appelle le chien : j'ai dit son nom toute la nuit."
+      ],
+      "english": [
+        "“For work? Very well. We're going to call your boss.”",
+        "The prosecutor calls my boss in front of everybody.",
+        "“Your boss says you were ill, at home, in bed. So where were you? At work, in bed, or by the sea?”",
+        "People in the courtroom start to laugh. But Belkacem is scared, and it's because of me.",
+        "“By the sea,” I say. “I was there with the dog. That's the truth.”",
+        "“And now, how can we know if it's true?” the judge asks me.",
+        "I took a photo of Belkacem with the dog that night. And besides, Belkacem knows what the dog's called: I said his name all night."
+      ],
+      "choices": [
+        {
+          "english": "Say that you have a photo.",
+          "answers": [
+            "J'ai une photo.",
+            "Regardez, j'ai une photo."
+          ],
+          "to": "end_photo"
+        },
+        {
+          "english": "Say that he knows what the dog's called.",
+          "answers": [
+            "Il sait comment s'appelle le chien."
+          ],
+          "to": "end_dog"
+        }
+      ]
+    },
+    {
+      "id": "jury",
+      "text": [
+        "Plus tard, c'est à nous, les jurés, de dire si c'est Belkacem ou pas. On parle entre nous, avec la présidente.",
+        "— C'est lui, dit une femme. Il était en colère. Et cette nuit-là, quelqu'un a vu un homme sortir de chez Lenoir. Un grand, comme Belkacem.",
+        "— C'est lui, dit un vieux monsieur. Et l'histoire de la voiture, ce n'est pas vrai du tout.",
+        "Puis c'est à moi de parler. Si j'essaie trop d'aider Belkacem, on va me demander pourquoi."
+      ],
+      "english": [
+        "Later, it's up to us, the jurors, to say whether it was Belkacem or not. We talk among ourselves, with the judge.",
+        "“It was him,” says a woman. “He was angry. And that night, somebody saw a man come out of Lenoir's house. A tall one, like Belkacem.”",
+        "“It was him,” says an old gentleman. “And the story about the car, that isn't true at all.”",
+        "Then it's my turn to speak. If I try to help Belkacem too much, they'll ask me why."
+      ],
+      "choices": [
+        {
+          "english": "Say that people can't see well at night.",
+          "answers": [
+            "La nuit, on ne peut pas bien voir.",
+            "On ne peut pas bien voir la nuit."
+          ],
+          "to": "doubt"
+        },
+        {
+          "english": "Tell the truth: you were with Belkacem.",
+          "answers": [
+            "J'étais avec Belkacem.",
+            "J'étais avec lui."
+          ],
+          "to": "end_again"
+        },
+        {
+          "english": "Say the same as the others: it was him.",
+          "answers": [
+            "C'est lui.",
+            "Je pense que c'est lui."
+          ],
+          "to": "end_prison"
+        }
+      ]
+    },
+    {
+      "id": "doubt",
+      "text": [
+        "— C'est vrai, dit la femme. C'était peut-être quelqu'un d'autre.",
+        "— Et l'homme avec la voiture, où est-il ? dit le vieux monsieur. Pourquoi n'est-il pas ici ? C'est parce que Belkacem ne dit pas la vérité !",
+        "Puis c'est encore à moi de parler."
+      ],
+      "english": [
+        "“That's true,” says the woman. “Maybe it was somebody else.”",
+        "“And the man with the car, where is he?” says the old gentleman. “Why isn't he here? It's because Belkacem isn't telling the truth!”",
+        "Then it's my turn to speak again."
+      ],
+      "choices": [
+        {
+          "english": "Say that maybe that man doesn't know about it.",
+          "answers": [
+            "Il n'est peut-être pas au courant.",
+            "Peut-être qu'il n'est pas au courant."
+          ],
+          "to": "end_doubt"
+        },
+        {
+          "english": "Tell the truth: that man is you.",
+          "answers": [
+            "Cet homme, c'est moi.",
+            "C'est moi, cet homme."
+          ],
+          "to": "end_again"
+        }
+      ]
+    },
+    {
+      "id": "end_photo",
+      "text": [
+        "Sur la photo, on voit très bien Belkacem, avec Capitaine et ma voiture. Et on voit quand j'ai pris la photo : la nuit où Lenoir est mort.",
+        "Alors tout va très vite. Belkacem est libre, et la police cherche quelqu'un d'autre.",
+        "Mais la photo est aussi dans le journal, et mon chef m'appelle.",
+        "— C'est une très belle photo, dit-il. Vous pouvez retourner voir la mer. Je n'ai plus besoin de vous.",
+        "Puis c'est Belkacem qui m'appelle.",
+        "— Venez manger chez nous ce soir ! Ma femme veut vous voir. Et le chien aussi, bien sûr !"
+      ],
+      "english": [
+        "In the photo, you can see Belkacem very clearly, with Capitaine and my car. And you can see when I took the photo: the night that Lenoir died.",
+        "Then everything goes very fast. Belkacem is free, and the police are looking for somebody else.",
+        "But the photo is in the newspaper too, and my boss calls me.",
+        "“It's a very nice photo,” he says. “You can go back and see the sea. I don't need you any more.”",
+        "Then it's Belkacem who calls me.",
+        "“Come and eat at our house this evening! My wife wants to see you. And the dog too, of course!”"
+      ]
+    },
+    {
+      "id": "end_dog",
+      "text": [
+        "— Capitaine ! dit Belkacem tout de suite. Il avait tellement peur ! Il ne voulait pas être si près de la mer.",
+        "La présidente veut voir le chien. Un ami va le chercher chez moi.",
+        "Capitaine entre dans la salle, et il ne me regarde même pas. Il va tout de suite vers Belkacem. Il veut encore manger !",
+        "Même la présidente commence à rire. Belkacem est libre, et la police cherche quelqu'un d'autre.",
+        "Quand je retourne au travail, mon chef est là, avec le journal à la main.",
+        "— Malade, hein ? dit-il. Mais Capitaine est dans le journal, et maintenant, tout le monde l'aime ici. Moi aussi. Vous pouvez rester. Mais la prochaine fois, dites-moi la vérité !"
+      ],
+      "english": [
+        "“Capitaine!” says Belkacem straight away. “He was so scared! He didn't want to be so close to the sea.”",
+        "The judge wants to see the dog. A friend goes to get him from my house.",
+        "Capitaine comes into the courtroom, and he doesn't even look at me. He goes straight to Belkacem. He wants to eat again!",
+        "Even the judge starts to laugh. Belkacem is free, and the police are looking for somebody else.",
+        "When I go back to work, my boss is there, with the newspaper in his hand.",
+        "“Ill, eh?” he says. “But Capitaine is in the newspaper, and now everybody here loves him. So do I. You can stay. But next time, tell me the truth!”"
+      ]
+    },
+    {
+      "id": "end_doubt",
+      "text": [
+        "On parle encore longtemps. Finalement, on ne peut pas être sûr que ce soit lui. Belkacem peut rentrer à la maison.",
+        "Et moi, je garde mon travail. Personne ne sait que c'était moi.",
+        "Un jour, je vois Belkacem dans la rue avec sa femme.",
+        "— C'est lui qui a tué son chef, dit quelqu'un derrière moi.",
+        "Belkacem a entendu, lui aussi. Il est libre, mais pour les gens, c'est toujours lui.",
+        "Je pourrais lui parler, et tout dire à la police. Mais je rentre chez moi."
+      ],
+      "english": [
+        "We talk for a long time more. In the end, we can't be sure that it was him. Belkacem can go home.",
+        "And I keep my job. Nobody knows that it was me.",
+        "One day, I see Belkacem in the street with his wife.",
+        "“He's the one who killed his boss,” says somebody behind me.",
+        "Belkacem heard it too. He's free, but as far as people are concerned, he still did it.",
+        "I could talk to him, and tell the police everything. But I go home."
+      ]
+    },
+    {
+      "id": "end_again",
+      "text": [
+        "— Vous étiez avec lui, et vous êtes juré ? dit la présidente. Mais vous n'avez pas le droit ! Pourquoi ne pas l'avoir dit devant tout le monde ? Maintenant, il faut tout commencer à nouveau, avec d'autres jurés !",
+        "Il faut un an pour ça, et Belkacem doit attendre en prison.",
+        "Un an après, je dis toute la vérité à d'autres jurés. Belkacem est libre. Et moi, je n'ai plus de travail.",
+        "— Pourquoi est-ce que vous n'avez rien dit plus tôt ? me demande-t-il.",
+        "— J'avais peur de perdre mon travail.",
+        "— Et moi, j'ai perdu un an, dit Belkacem."
+      ],
+      "english": [
+        "“You were with him, and you're a juror?” says the judge. “But that isn't allowed! Why didn't you say so in front of everybody? Now everything has to start again, with other jurors!”",
+        "That takes a year, and Belkacem has to wait in prison.",
+        "A year later, I tell other jurors the whole truth. Belkacem is free. And I don't have a job any more.",
+        "“Why didn't you say anything earlier?” he asks me.",
+        "“I was afraid of losing my job.”",
+        "“And I lost a year,” says Belkacem."
+      ]
+    },
+    {
+      "id": "end_prison",
+      "text": [
+        "Tout le monde est d'accord : c'est lui. Belkacem va rester en prison toute sa vie.",
+        "Avant de partir avec la police, il regarde les jurés.",
+        "— Ce n'est pas moi, dit-il. J'ai vraiment aidé cet homme.",
+        "Je ne dis rien.",
+        "Mon chef n'est pas au courant, et je garde mon travail. À la maison, Capitaine est content de me voir. Puis il va dormir.",
+        "Moi, je n'arrive pas à dormir."
+      ],
+      "english": [
+        "Everybody agrees: it was him. Belkacem is going to stay in prison all his life.",
+        "Before he leaves with the police, he looks at the jurors.",
+        "“It wasn't me,” he says. “I really did help that man.”",
+        "I don't say anything.",
+        "My boss doesn't know about it, and I keep my job. At home, Capitaine is happy to see me. Then he goes to sleep.",
+        "I can't sleep."
+      ]
+    }
+  ]
+}

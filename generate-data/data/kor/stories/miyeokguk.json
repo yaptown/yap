@@ -1,0 +1,461 @@
+{
+  "language": "kor",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "미역국이 없어요",
+  "title_english": "No Seaweed Soup",
+  "genre": "family",
+  "names": [
+    "수빈",
+    "재민"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "생일",
+        "생일 축하해"
+      ],
+      "english": "birthday (생일 축하해: happy birthday)"
+    },
+    {
+      "forms": [
+        "미역국"
+      ],
+      "english": "seaweed soup, which Koreans have on their birthday"
+    },
+    {
+      "forms": [
+        "부엌"
+      ],
+      "english": "kitchen"
+    },
+    {
+      "forms": [
+        "먹어",
+        "먹어요",
+        "먹자"
+      ],
+      "english": "eat (먹자: let’s eat)"
+    },
+    {
+      "forms": [
+        "많아"
+      ],
+      "english": "there’s a lot"
+    },
+    {
+      "forms": [
+        "하자"
+      ],
+      "english": "let’s do (it), let’s make (it)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "난 수빈이 엄마예요. 그리고 오늘은 내 생일이에요.",
+        "생일에는 꼭 미역국을 먹어요. 하지만 지금 여기에는 미역국이 없어요.",
+        "수빈이도, 수빈이 아빠 재민 씨도 ‘생일 축하해’라고 안 해요.",
+        "뭐야? 아무도 몰라?"
+      ],
+      "english": [
+        "I’m Subin’s mom. And today is my birthday.",
+        "On your birthday, you always eat seaweed soup. But there’s no seaweed soup here right now.",
+        "Neither Subin nor Jaemin, Subin’s dad, says ‘Happy birthday’.",
+        "What? Does nobody know?"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that today is your birthday.",
+          "answers": [
+            "오늘 내 생일이야.",
+            "오늘은 내 생일이야."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Ask them what’s special about today.",
+          "answers": [
+            "오늘이 무슨 날이야?",
+            "오늘 무슨 날이야?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Ask why there’s no seaweed soup.",
+          "answers": [
+            "왜 미역국이 없어?",
+            "미역국이 왜 없어?",
+            "오늘은 왜 미역국이 없어?"
+          ],
+          "to": "nosoup"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "“아… 그래, 생일 축하해. 그런데 미역국은 아직 없어.”",
+        "“아빠, 왜 그래? 미역국 있어! 부엌에 정말 많이 있어!”",
+        "“수빈아! 아직 그 말을 하지 마!”"
+      ],
+      "english": [
+        "“Oh… Right, happy birthday. But there’s no seaweed soup yet.”",
+        "“Dad, what are you talking about? There is seaweed soup! There’s lots of it in the kitchen!”",
+        "“Subin! Don’t say that yet!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest going to the kitchen together.",
+          "answers": [
+            "같이 부엌에 가자.",
+            "우리 부엌에 가자.",
+            "다 같이 부엌에 가자."
+          ],
+          "to": "kitchen"
+        },
+        {
+          "english": "Ask why there’s so much seaweed soup.",
+          "answers": [
+            "왜 미역국이 그렇게 많아?",
+            "미역국이 왜 그렇게 많아?",
+            "왜 그렇게 많아?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Play along with the surprise: say that you don’t know anything.",
+          "answers": [
+            "난 아무것도 몰라.",
+            "나는 아무것도 몰라.",
+            "엄마는 아무것도 몰라."
+          ],
+          "to": "pretend"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "“오늘? 그냥 오늘이야.”",
+        "“아니야, 아빠! 오늘은 엄마 생일이야! 그래서 부엌에 미역국이 정말 많이 있어!”",
+        "“수빈아! 아직 그 말을 하지 마!”"
+      ],
+      "english": [
+        "“Today? It’s just today.”",
+        "“No, Dad! Today is Mom’s birthday! That’s why there’s lots of seaweed soup in the kitchen!”",
+        "“Subin! Don’t say that yet!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest going to the kitchen together.",
+          "answers": [
+            "같이 부엌에 가자.",
+            "우리 부엌에 가자.",
+            "다 같이 부엌에 가자."
+          ],
+          "to": "kitchen"
+        },
+        {
+          "english": "Ask why there’s so much seaweed soup.",
+          "answers": [
+            "왜 미역국이 그렇게 많아?",
+            "미역국이 왜 그렇게 많아?",
+            "왜 그렇게 많아?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Play along with the surprise: say that you don’t know anything.",
+          "answers": [
+            "난 아무것도 몰라.",
+            "나는 아무것도 몰라.",
+            "엄마는 아무것도 몰라."
+          ],
+          "to": "pretend"
+        }
+      ]
+    },
+    {
+      "id": "nosoup",
+      "text": [
+        "“미역국? 오늘이 무슨 날이야?”",
+        "“아빠, 왜 그래? 오늘은 엄마 생일이야! 그리고 부엌에 미역국이 정말 많이 있어!”",
+        "“수빈아! 아직 그 말을 하지 마!”"
+      ],
+      "english": [
+        "“Seaweed soup? Is today some special day?”",
+        "“Dad, what are you talking about? Today is Mom’s birthday! And there’s lots of seaweed soup in the kitchen!”",
+        "“Subin! Don’t say that yet!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest going to the kitchen together.",
+          "answers": [
+            "같이 부엌에 가자.",
+            "우리 부엌에 가자.",
+            "다 같이 부엌에 가자."
+          ],
+          "to": "kitchen"
+        },
+        {
+          "english": "Ask why there’s so much seaweed soup.",
+          "answers": [
+            "왜 미역국이 그렇게 많아?",
+            "미역국이 왜 그렇게 많아?",
+            "왜 그렇게 많아?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Play along with the surprise: say that you don’t know anything.",
+          "answers": [
+            "난 아무것도 몰라.",
+            "나는 아무것도 몰라.",
+            "엄마는 아무것도 몰라."
+          ],
+          "to": "pretend"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "재민 씨는 이제 말을 다 해요.",
+        "“난 미역국을 잘 못해. ‘이건 아니야!’ ‘이게 아니야!’ 그래서 계속 다시 해. 그래서 그렇게 많아. 그런데 진짜 미역국은 아직 없어.”"
+      ],
+      "english": [
+        "Now Jaemin tells me everything.",
+        "“I’m not good at making seaweed soup. ‘This isn’t right!’ ‘This isn’t it!’ So I keep making it again. That’s why there’s so much. But there’s still no real seaweed soup.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest eating together.",
+          "answers": [
+            "같이 먹자.",
+            "다 같이 먹자.",
+            "우리 같이 먹자."
+          ],
+          "to": "eat"
+        },
+        {
+          "english": "Suggest making it again together.",
+          "answers": [
+            "우리 같이 다시 하자.",
+            "다 같이 다시 하자.",
+            "같이 다시 하자."
+          ],
+          "to": "cook"
+        },
+        {
+          "english": "Suggest going to your mom’s.",
+          "answers": [
+            "우리 엄마 집에 가자.",
+            "우리 엄마한테 가자.",
+            "같이 우리 엄마 집에 가자."
+          ],
+          "to": "mom"
+        }
+      ]
+    },
+    {
+      "id": "kitchen",
+      "text": [
+        "우리는 부엌에 가요. 어? 여기도 미역국, 저기도 미역국! 이게 다 미역국이에요!",
+        "“재민 씨, 이게 다 뭐야?”",
+        "“난 미역국을 잘 못해. ‘이건 아니야!’ ‘이게 아니야!’ 그래서 계속 다시 해. 그래서 이렇게 많아. 그런데 진짜 미역국은 아직 없어.”"
+      ],
+      "english": [
+        "We go to the kitchen. Huh? Seaweed soup here, seaweed soup there! All of this is seaweed soup!",
+        "“Jaemin, what is all this?”",
+        "“I’m not good at making seaweed soup. ‘This isn’t right!’ ‘This isn’t it!’ So I keep making it again. That’s why there’s so much. But there’s still no real seaweed soup.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest eating together.",
+          "answers": [
+            "같이 먹자.",
+            "다 같이 먹자.",
+            "우리 같이 먹자."
+          ],
+          "to": "eat"
+        },
+        {
+          "english": "Suggest making it again together.",
+          "answers": [
+            "우리 같이 다시 하자.",
+            "다 같이 다시 하자.",
+            "같이 다시 하자."
+          ],
+          "to": "cook"
+        },
+        {
+          "english": "Suggest going to your mom’s.",
+          "answers": [
+            "우리 엄마 집에 가자.",
+            "우리 엄마한테 가자.",
+            "같이 우리 엄마 집에 가자."
+          ],
+          "to": "mom"
+        }
+      ]
+    },
+    {
+      "id": "eat",
+      "text": [
+        "우리는 다 같이 미역국을 먹어요.",
+        "어? 이건 정말 미역국이 아니야!",
+        "재민 씨가 나를 보고 있어요.",
+        "“어때? 괜찮아?”"
+      ],
+      "english": [
+        "We all eat seaweed soup together.",
+        "Huh? This really isn’t seaweed soup!",
+        "Jaemin is looking at me.",
+        "“How is it? Is it OK?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it’s fine.",
+          "answers": [
+            "괜찮아.",
+            "응, 괜찮아.",
+            "정말 괜찮아."
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell him that this isn’t seaweed soup.",
+          "answers": [
+            "이건 미역국이 아니야.",
+            "이거 미역국 아니야."
+          ],
+          "to": "bad"
+        }
+      ]
+    },
+    {
+      "id": "pretend",
+      "text": [
+        "“그래! 엄마는 미역국에 대해 아무것도 몰라! 아빠, 빨리 가자!”",
+        "수빈이랑 재민 씨는 부엌에 가요. 그리고 곧 다시 와요.",
+        "“엄마, 생일 축하해! 아빠 미역국이야! 먹자!”",
+        "우리는 다 같이 미역국을 먹어요. 어? 이게 뭐야? 이건 미역국이 아니야!",
+        "“난 미역국을 잘 못해. 그래서 계속 다시 해. 이건 어때? 괜찮아?”"
+      ],
+      "english": [
+        "“Right! Mom doesn’t know anything about the seaweed soup! Dad, come on, quick!”",
+        "Subin and Jaemin go to the kitchen. And soon they come back.",
+        "“Mom, happy birthday! It’s Dad’s seaweed soup! Let’s eat!”",
+        "We all eat seaweed soup together. Huh? What’s this? This isn’t seaweed soup!",
+        "“I’m not good at making seaweed soup. So I keep making it again. How’s this one? Is it OK?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it’s fine.",
+          "answers": [
+            "괜찮아.",
+            "응, 괜찮아.",
+            "정말 괜찮아."
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell him that this isn’t seaweed soup.",
+          "answers": [
+            "이건 미역국이 아니야.",
+            "이거 미역국 아니야."
+          ],
+          "to": "bad"
+        }
+      ]
+    },
+    {
+      "id": "bad",
+      "text": [
+        "“그래… 이게 아니야. 난 정말 못해.”",
+        "“아빠, 괜찮아. 엄마, 이제 어떻게 해?”"
+      ],
+      "english": [
+        "“You’re right… This isn’t it. I really can’t do it.”",
+        "“It’s OK, Dad. Mom, what do we do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest making it again together.",
+          "answers": [
+            "우리 같이 다시 하자.",
+            "다 같이 다시 하자.",
+            "같이 다시 하자."
+          ],
+          "to": "cook"
+        },
+        {
+          "english": "Suggest going to your mom’s.",
+          "answers": [
+            "우리 엄마 집에 가자.",
+            "우리 엄마한테 가자.",
+            "같이 우리 엄마 집에 가자."
+          ],
+          "to": "mom"
+        }
+      ]
+    },
+    {
+      "id": "good",
+      "text": [
+        "“진짜? 그럼 더 먹어! 여기 많이 있어!”",
+        "“응… 수빈아, 너도 더 먹어.”",
+        "“아니, 난 이제 괜찮아! 오늘은 엄마 생일이야. 엄마가 다 먹어!”",
+        "그래서 난 미역국을 먹어요. 오늘도 먹어요. 그리고 내일도 먹어요. 우리 집에는 아직 미역국이 정말 많이 있어요."
+      ],
+      "english": [
+        "“Really? Then have some more! There’s lots here!”",
+        "“Uh-huh… Subin, you have some more too.”",
+        "“No, I’m fine now! Today is Mom’s birthday. Mom, you eat it all!”",
+        "So I eat seaweed soup. I eat it today, and I’ll eat it tomorrow too. There’s still a lot of seaweed soup in our home."
+      ]
+    },
+    {
+      "id": "cook",
+      "text": [
+        "우리는 부엌에서 다 같이 미역국을 해요. 난 미역국을 잘해요.",
+        "“재민 씨, 이건 이렇게 해. 그래, 그렇게.”",
+        "“엄마, 나는? 나는 뭐 해?”",
+        "“수빈이는 이거 해.”",
+        "그리고 우리는 같이 미역국을 먹어요. 이건 진짜 미역국이에요!",
+        "“생일 축하해, 엄마!”"
+      ],
+      "english": [
+        "We all make seaweed soup together in the kitchen. I’m good at making seaweed soup.",
+        "“Jaemin, you do this like this. Yes, like that.”",
+        "“Mom, what about me? What do I do?”",
+        "“You do this, Subin.”",
+        "And then we eat seaweed soup together. This is real seaweed soup!",
+        "“Happy birthday, Mom!”"
+      ]
+    },
+    {
+      "id": "mom",
+      "text": [
+        "이제 우리는 우리 엄마 집에 있어요.",
+        "“엄마, 나야!”",
+        "“어서 와! 오늘 네 생일이지? 자, 미역국 먹어!”",
+        "아, 이게 진짜 미역국이에요! 재민 씨도 아주 많이 먹어요.",
+        "“전 이런 미역국은 정말 못해요.”",
+        "“그래? 그럼 이리 와. 나랑 같이 하자.”",
+        "이제 재민 씨는 우리 엄마랑 부엌에 있어요. 그리고 수빈이랑 난 미역국을 더 먹어요."
+      ],
+      "english": [
+        "Now we’re at my mom’s.",
+        "“Mom, it’s me!”",
+        "“Come in! It’s your birthday today, isn’t it? Here, have some seaweed soup!”",
+        "Ah, now this is real seaweed soup! Jaemin eats a lot of it too.",
+        "“I really can’t make seaweed soup like this.”",
+        "“Is that so? Then come here. Make it with me.”",
+        "Now Jaemin is in the kitchen with my mom. And Subin and I have some more seaweed soup."
+      ]
+    }
+  ]
+}

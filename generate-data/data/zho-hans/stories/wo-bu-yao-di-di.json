@@ -1,0 +1,495 @@
+{
+  "language": "zho-hans",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "我不要弟弟",
+  "title_english": "I Don't Want a Little Brother",
+  "genre": "family comedy",
+  "names": [
+    "果果"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "弟弟"
+      ],
+      "english": "little brother"
+    },
+    {
+      "forms": [
+        "五岁"
+      ],
+      "english": "five years old"
+    },
+    {
+      "forms": [
+        "哭"
+      ],
+      "english": "to cry"
+    },
+    {
+      "forms": [
+        "抱",
+        "抱着",
+        "抱走",
+        "抱回家",
+        "抱回去"
+      ],
+      "english": "to hold, to carry in your arms (抱着: holding; 抱走: carry off; 抱回家: carry home; 抱回去: take back)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "我是果果，我五岁。我有很多车，我喜欢一个人玩。",
+        "今天，爸爸妈妈回家了。妈妈抱着一个孩子。",
+        "“果果，快来看，”妈妈说，“这是你弟弟！”",
+        "弟弟看着我，哭了。"
+      ],
+      "english": [
+        "I'm Guoguo, and I'm five. I have lots of toy cars, and I like playing by myself.",
+        "Today Mom and Dad came home. Mom is holding a baby.",
+        "“Guoguo, come and see,” says Mom. “This is your little brother!”",
+        "My little brother looks at me and starts to cry."
+      ],
+      "choices": [
+        {
+          "english": "Ask why he's crying.",
+          "answers": [
+            "他为什么哭？",
+            "弟弟为什么哭？",
+            "他怎么哭了？"
+          ],
+          "to": "cry"
+        },
+        {
+          "english": "Ask if he can play with you.",
+          "answers": [
+            "他能跟我玩吗？",
+            "弟弟能跟我玩吗？",
+            "他可以跟我玩吗？"
+          ],
+          "to": "play"
+        },
+        {
+          "english": "Say that you don't want a little brother.",
+          "answers": [
+            "我不要弟弟。",
+            "我不想要弟弟。",
+            "我不要他。"
+          ],
+          "to": "nowant"
+        }
+      ]
+    },
+    {
+      "id": "cry",
+      "text": [
+        "“他想睡了。”妈妈说。",
+        "弟弟睡了，然后又哭了。",
+        "“现在他又不想睡了。”爸爸说。"
+      ],
+      "english": [
+        "“He wants to sleep,” says Mom.",
+        "My little brother goes to sleep, and then he cries again.",
+        "“Now he doesn't want to sleep anymore,” says Dad."
+      ],
+      "choices": [
+        {
+          "english": "Ask if he can play with you.",
+          "answers": [
+            "他能跟我玩吗？",
+            "弟弟能跟我玩吗？",
+            "他可以跟我玩吗？"
+          ],
+          "to": "play"
+        },
+        {
+          "english": "Say that you don't want a little brother.",
+          "answers": [
+            "我不要弟弟。",
+            "我不想要弟弟。",
+            "我不要他。"
+          ],
+          "to": "nowant"
+        }
+      ]
+    },
+    {
+      "id": "play",
+      "text": [
+        "“现在还不行，”爸爸说，“他还不会玩。”",
+        "“那他会做什么？”我问。",
+        "“他会吃，会睡，还会哭。”",
+        "这些我也都会！"
+      ],
+      "english": [
+        "“Not yet,” says Dad. “He doesn't know how to play yet.”",
+        "“Then what can he do?” I ask.",
+        "“He can eat, sleep and cry.”",
+        "I can do all that too!"
+      ],
+      "choices": [
+        {
+          "english": "Ask if you can talk to him.",
+          "answers": [
+            "我可以跟他说话吗？",
+            "我能跟他说话吗？",
+            "我可以跟弟弟说话吗？"
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Say that you don't want a little brother.",
+          "answers": [
+            "我不要弟弟。",
+            "我不想要弟弟。",
+            "我不要他。"
+          ],
+          "to": "nowant"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "“当然可以。”妈妈说。",
+        "“弟弟，你好，我是果果，”我说，“你喜欢玩车吗？”",
+        "弟弟又哭了。"
+      ],
+      "english": [
+        "“Of course you can,” says Mom.",
+        "“Hello, little brother. I'm Guoguo,” I say. “Do you like playing with cars?”",
+        "My little brother cries again."
+      ],
+      "choices": [
+        {
+          "english": "Tell him not to cry.",
+          "answers": [
+            "别哭了。",
+            "弟弟，别哭了。",
+            "不要哭了。"
+          ],
+          "to": "calm"
+        },
+        {
+          "english": "Say that you don't want a little brother.",
+          "answers": [
+            "我不要弟弟。",
+            "我不想要弟弟。",
+            "我不要他。"
+          ],
+          "to": "nowant"
+        }
+      ]
+    },
+    {
+      "id": "calm",
+      "text": [
+        "弟弟真的不哭了，他看着我。",
+        "“他听你的！”爸爸说。",
+        "然后，妈妈的朋友来看弟弟了。",
+        "“我真喜欢这个孩子！”她说，“给我吧，我把他抱回家！”"
+      ],
+      "english": [
+        "My little brother really does stop crying. He looks at me.",
+        "“He listens to you!” says Dad.",
+        "Then Mom's friend comes to see my little brother.",
+        "“I really like this baby!” she says. “Give him to me. I'll carry him home!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, she can have him.",
+          "answers": [
+            "好，给你！",
+            "好，给你吧。",
+            "好的，给你。"
+          ],
+          "to": "give"
+        },
+        {
+          "english": "Tell her no, he's your little brother.",
+          "answers": [
+            "不行，他是我弟弟！",
+            "不行！他是我的弟弟。",
+            "不，他是我弟弟。"
+          ],
+          "to": "mine"
+        }
+      ]
+    },
+    {
+      "id": "nowant",
+      "text": [
+        "“可是他已经是你弟弟了，”妈妈说，“他就住在这里。”",
+        "“不行！”我说，“你们把他抱回去吧！”"
+      ],
+      "english": [
+        "“But he's already your little brother,” says Mom. “He lives here.”",
+        "“No!” I say. “Take him back!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask them where they found him.",
+          "answers": [
+            "你们在哪里找到他的？",
+            "你们在哪找到他的？",
+            "你们是在哪里找到他的？"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Tell Dad you'll give him your money.",
+          "answers": [
+            "爸爸，我的钱都给你。",
+            "我把钱都给你。",
+            "我有钱，都给你。"
+          ],
+          "to": "money"
+        },
+        {
+          "english": "Ask them if they don't like you anymore.",
+          "answers": [
+            "你们不喜欢我了吗？",
+            "你们是不是不喜欢我了？",
+            "你们不喜欢我了？"
+          ],
+          "to": "love"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "“在医生那里。”爸爸说。",
+        "“那我们去找医生吧，”我说，“告诉医生，我们不要他了。”",
+        "“医生那里已经有很多孩子了，”爸爸说，“他们都有爸爸妈妈。这个孩子是我们的。”"
+      ],
+      "english": [
+        "“At the doctor's,” says Dad.",
+        "“Then let's go and find the doctor,” I say. “We'll tell the doctor we don't want him anymore.”",
+        "“The doctor already has lots of children there,” says Dad. “They all have their moms and dads. This one is ours.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask who wants a little brother.",
+          "answers": [
+            "谁要弟弟？",
+            "谁想要弟弟？"
+          ],
+          "to": "friend"
+        },
+        {
+          "english": "Ask them if they don't like you anymore.",
+          "answers": [
+            "你们不喜欢我了吗？",
+            "你们是不是不喜欢我了？",
+            "你们不喜欢我了？"
+          ],
+          "to": "love"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "我把我的钱都拿来了。“爸爸，这些都给你。你把弟弟抱回去吧！”",
+        "“这么多钱！”爸爸说，“可是果果，弟弟不是买来的。”"
+      ],
+      "english": [
+        "I bring all my money. “Dad, this is all for you. Take my little brother back!”",
+        "“So much money!” says Dad. “But Guoguo, we didn't buy your little brother.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask who wants a little brother.",
+          "answers": [
+            "谁要弟弟？",
+            "谁想要弟弟？"
+          ],
+          "to": "friend"
+        },
+        {
+          "english": "Ask them if they don't like you anymore.",
+          "answers": [
+            "你们不喜欢我了吗？",
+            "你们是不是不喜欢我了？",
+            "你们不喜欢我了？"
+          ],
+          "to": "love"
+        }
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "“我要！”有人说。是妈妈的朋友，她来看弟弟了。",
+        "“我真喜欢这个孩子！”她说，“给我吧，我把他抱回家！”"
+      ],
+      "english": [
+        "“I do!” says someone. It's Mom's friend, who's come to see my little brother.",
+        "“I really like this baby!” she says. “Give him to me. I'll carry him home!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, she can have him.",
+          "answers": [
+            "好，给你！",
+            "好，给你吧。",
+            "好的，给你。"
+          ],
+          "to": "give"
+        },
+        {
+          "english": "Tell her no, he's your little brother.",
+          "answers": [
+            "不行，他是我弟弟！",
+            "不行！他是我的弟弟。",
+            "不，他是我弟弟。"
+          ],
+          "to": "mine"
+        }
+      ]
+    },
+    {
+      "id": "give",
+      "text": [
+        "“谢谢你，果果！那我们走了。”她说。",
+        "她抱着弟弟，真的要走了！爸爸妈妈也没说不行。弟弟看着我，又哭了。"
+      ],
+      "english": [
+        "“Thank you, Guoguo! We're off, then,” she says.",
+        "She's holding my little brother, and she's really about to leave! Mom and Dad don't say no, either. My little brother looks at me and cries again."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want your little brother.",
+          "answers": [
+            "我要我的弟弟！",
+            "我要弟弟！",
+            "我想要我弟弟。"
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Tell them to go.",
+          "answers": [
+            "你们走吧。",
+            "走吧。",
+            "你们快走吧。"
+          ],
+          "to": "gone"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "“好，他是你的，”妈妈的朋友说，“我只是跟你说着玩的。”",
+        "妈妈抱着弟弟，他不哭了。",
+        "“弟弟，别害怕，”我说，“你就住在这里吧。”",
+        "我想了想，又说：“可是我的车都是我的！”"
+      ],
+      "english": [
+        "“All right, he's yours,” says Mom's friend. “I was only joking with you.”",
+        "Mom holds my little brother, and he isn't crying anymore.",
+        "“Don't be scared, little brother,” I say. “You can live here.”",
+        "I think about it, and then I say, “But my cars are all mine!”"
+      ]
+    },
+    {
+      "id": "gone",
+      "text": [
+        "“我不会把他抱走的，我只是跟你说着玩的。”妈妈的朋友说。",
+        "然后她一个人回家了，弟弟还在这里。",
+        "今晚，弟弟又哭了，大家都没睡。",
+        "“谁要弟弟？”我问。爸爸妈妈都不说话。",
+        "“好吧，”我说，“那明天我再问问别人。”"
+      ],
+      "english": [
+        "“I won't carry him off. I was only joking with you,” says Mom's friend.",
+        "Then she goes home by herself, and my little brother is still here.",
+        "Tonight my little brother is crying again, and nobody is sleeping.",
+        "“Who wants a little brother?” I ask. Mom and Dad don't answer.",
+        "“All right,” I say. “Then tomorrow I'll ask some other people.”"
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "“好吧，他是你的，”妈妈的朋友说，“我只是跟你说着玩的。”",
+        "弟弟看着我，没有哭。我觉得他有点喜欢我。",
+        "“弟弟，你会玩车吗？”我说，“不会？那你先看着我玩吧！”"
+      ],
+      "english": [
+        "“All right, he's yours,” says Mom's friend. “I was only joking with you.”",
+        "My little brother looks at me and doesn't cry. I think he likes me a little.",
+        "“Little brother, do you know how to play with cars?” I say. “No? Then for now you can watch me play!”"
+      ]
+    },
+    {
+      "id": "love",
+      "text": [
+        "“我们当然喜欢你！”妈妈说。",
+        "“可是你们现在只看弟弟，不看我！”",
+        "“因为他什么都不会，”爸爸说，“他需要我们。你已经五岁了，你什么都会。”"
+      ],
+      "english": [
+        "“Of course we like you!” says Mom.",
+        "“But now you only look at him, and not at me!”",
+        "“That's because he can't do anything,” says Dad. “He needs us. You're already five. You can do everything.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Mom you want to play with her.",
+          "answers": [
+            "妈妈，我想跟你玩。",
+            "妈妈，跟我玩吧。",
+            "我要跟妈妈玩。"
+          ],
+          "to": "mom"
+        },
+        {
+          "english": "Tell them you don't want to be five.",
+          "answers": [
+            "我不要五岁。",
+            "我不要五岁了。",
+            "那我不要五岁了。"
+          ],
+          "to": "baby"
+        }
+      ]
+    },
+    {
+      "id": "mom",
+      "text": [
+        "“好啊，”妈妈说，“今晚弟弟跟爸爸在一起，我跟你在一起。”",
+        "我和妈妈一起玩车。弟弟哭了，爸爸抱着他，妈妈没有走。",
+        "可是弟弟一直哭。",
+        "“妈妈，我们也去看看他吧，”我说，“他需要你。”"
+      ],
+      "english": [
+        "“Sure,” says Mom. “Tonight your little brother will be with Dad, and I'll be with you.”",
+        "Mom and I play cars together. My little brother cries. Dad holds him, and Mom doesn't leave.",
+        "But my little brother keeps crying.",
+        "“Mom, let's go and see him too,” I say. “He needs you.”"
+      ]
+    },
+    {
+      "id": "baby",
+      "text": [
+        "“好吧，”爸爸说，“那你不能玩车，也不能出去玩。你跟弟弟一样，吃了睡，睡了吃。”",
+        "不能出去玩？我想了想。",
+        "“那我还是五岁吧。”我说。",
+        "我去告诉弟弟：“你也快点五岁吧。五岁真的很好！”"
+      ],
+      "english": [
+        "“All right,” says Dad. “Then you can't play with your cars, and you can't go out to play. You'll be like your little brother: eat and sleep, sleep and eat.”",
+        "No going out to play? I think about it.",
+        "“Then I'd rather be five,” I say.",
+        "I go and tell my little brother, “Hurry up and be five too. Being five is really good!”"
+      ]
+    }
+  ]
+}

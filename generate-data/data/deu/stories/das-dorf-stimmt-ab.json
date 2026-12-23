@@ -1,0 +1,639 @@
+{
+  "language": "deu",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "Das Dorf stimmt ab",
+  "title_english": "The Village Votes",
+  "genre": "social drama",
+  "names": [
+    "Jutta",
+    "Henning",
+    "Merle"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "abstimmen",
+        "stimmen"
+      ],
+      "english": "to vote"
+    },
+    {
+      "forms": [
+        "Hof"
+      ],
+      "english": "farm"
+    },
+    {
+      "forms": [
+        "Dach"
+      ],
+      "english": "roof"
+    },
+    {
+      "forms": [
+        "Kühe",
+        "Kühen",
+        "Kuh"
+      ],
+      "english": "cows"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Unter dem Dorf, in dem ich lebe, liegt Kohle, sehr viel Kohle, und eine große Firma will sie haben. Sie will jedes Haus kaufen, und sie bezahlt gut. Aber dann müssen wir alle weg, und das Dorf wird es nicht mehr geben.",
+        "Heute Abend stimmen wir in der alten Schule darüber ab. Wenn mehr als die Hälfte Ja sagt, wird das ganze Dorf verkauft.",
+        "Ich komme zu spät, denn ich habe in der Stadt gearbeitet, und der Bus kam nicht.",
+        "„Zwanzig sind dafür, und zwanzig sind dagegen“, sagt Henning. „Jetzt kommt es auf dich an.“",
+        "Henning hat einen großen Hof, und er will verkaufen. Seine Tochter Merle sitzt hinten am Fenster. Sie ist noch zu jung und darf nicht abstimmen. Und da ist die alte Jutta. Sie wohnt im Haus neben mir und kann nicht mehr gut laufen. Darum bringt Henning ihr jeden Morgen Milch und Brot. Aber sie will bleiben.",
+        "Und ich? Ich weiß es nicht. Ich bin hier geboren. Aber das Dach von meinem Haus ist kaputt, und für ein neues habe ich kein Geld.",
+        "„Gebt mir eine halbe Stunde“, sage ich."
+      ],
+      "english": [
+        "Under the village I live in there's coal, a great deal of coal, and a big company wants it. It wants to buy every house, and it pays well. But then we all have to leave, and the village will no longer exist.",
+        "This evening we're voting on it in the old school. If more than half say yes, the whole village will be sold.",
+        "I arrive late, because I was at work in the city, and the bus didn't come.",
+        "“Twenty are for it, and twenty are against,” says Henning. “Now it's up to you.”",
+        "Henning has a big farm, and he wants to sell. His daughter Merle is sitting at the back by the window. She's still too young and isn't allowed to vote. And there's old Jutta. She lives in the house next to mine and can't walk well any more. That's why Henning brings her milk and bread every morning. But she wants to stay.",
+        "And me? I don't know. I was born here. But the roof of my house is broken, and I have no money for a new one.",
+        "“Give me half an hour,” I say."
+      ],
+      "choices": [
+        {
+          "english": "Ask Henning why he wants to sell.",
+          "answers": [
+            "Henning, warum willst du verkaufen?",
+            "Warum willst du verkaufen?",
+            "Warum willst du denn verkaufen, Henning?"
+          ],
+          "to": "henning"
+        },
+        {
+          "english": "Ask Jutta why she wants to stay.",
+          "answers": [
+            "Jutta, warum willst du bleiben?",
+            "Warum willst du bleiben?",
+            "Warum willst du denn bleiben, Jutta?"
+          ],
+          "to": "jutta"
+        }
+      ]
+    },
+    {
+      "id": "henning",
+      "text": [
+        "„Weil das Dorf stirbt“, sagt Henning. „Die Schule ist zu, der Laden ist zu, und der Bus kommt nur noch zweimal am Tag. Und der Hof bringt mir seit Jahren kaum noch Geld.“",
+        "Er zeigt auf seine Tochter. „Für mich allein würde ich trotzdem bleiben. Aber mit dem Geld von der Firma kann Merle studieren. Sie soll es einmal besser haben als ich. Nur deshalb bin ich dafür.“",
+        "Merle sagt nichts. Sie sieht aus dem Fenster."
+      ],
+      "english": [
+        "“Because the village is dying,” says Henning. “The school is closed, the shop is closed, and the bus only comes twice a day now. And for years the farm has hardly brought me any money.”",
+        "He points at his daughter. “If it were only for me, I'd stay all the same. But with the company's money, Merle can go to university. She should have a better life than me one day. That's the only reason I'm for it.”",
+        "Merle says nothing. She's looking out of the window."
+      ],
+      "choices": [
+        {
+          "english": "Ask Henning if Merle wants that too.",
+          "answers": [
+            "Will Merle das auch?",
+            "Will Merle das denn auch?",
+            "Will sie das auch?"
+          ],
+          "to": "gefragt"
+        },
+        {
+          "english": "Ask Jutta what she says to that.",
+          "answers": [
+            "Jutta, was sagst du dazu?",
+            "Was sagst du dazu, Jutta?",
+            "Und was sagst du, Jutta?"
+          ],
+          "to": "jutta_antwort"
+        }
+      ]
+    },
+    {
+      "id": "jutta",
+      "text": [
+        "„Weil ich hier zu Hause bin“, sagt Jutta. „Mein Mann ist hier gestorben, und meine Kinder sind hier geboren. Und hier hilft man sich. Henning ist jeden Morgen bei mir, auch bei Schnee.“",
+        "Sie sieht Henning an. „Wer macht das in der Stadt für mich?“"
+      ],
+      "english": [
+        "“Because I'm at home here,” says Jutta. “My husband died here, and my children were born here. And people here help each other. Henning is at my place every morning, even in the snow.”",
+        "She looks at Henning. “Who will do that for me in the city?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Henning what he says to that.",
+          "answers": [
+            "Henning, was sagst du dazu?",
+            "Was sagst du dazu, Henning?",
+            "Und was sagst du, Henning?"
+          ],
+          "to": "henning_antwort"
+        },
+        {
+          "english": "Ask Jutta what she'll do if you all sell.",
+          "answers": [
+            "Was machst du, wenn wir verkaufen?",
+            "Jutta, was machst du, wenn wir verkaufen?",
+            "Und was machst du, wenn wir verkaufen?",
+            "Was machst du denn, wenn wir verkaufen?"
+          ],
+          "to": "wohin"
+        }
+      ]
+    },
+    {
+      "id": "gefragt",
+      "text": [
+        "„Natürlich will sie das“, sagt Henning. „Welcher junge Mensch will denn hier leben?“",
+        "„Hast du sie gefragt?“",
+        "„Das muss ich nicht. Ich kenne doch meine Tochter.“",
+        "Da steht Merle auf und geht raus, ohne ein Wort zu sagen. Hinter ihr fällt die Tür laut zu.",
+        "„Was hat sie denn?“, fragt Henning."
+      ],
+      "english": [
+        "“Of course she wants it,” says Henning. “What young person wants to live here?”",
+        "“Have you asked her?”",
+        "“I don't have to. I know my own daughter.”",
+        "Then Merle gets up and goes out without saying a word. The door slams shut behind her.",
+        "“What's the matter with her?” asks Henning."
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to talk to Merle.",
+          "answers": [
+            "Ich will mit Merle reden.",
+            "Ich möchte mit Merle reden.",
+            "Ich rede mal mit ihr.",
+            "Ich muss mit Merle reden."
+          ],
+          "to": "draussen"
+        },
+        {
+          "english": "Say that you want to vote now.",
+          "answers": [
+            "Ich will jetzt abstimmen.",
+            "Ich möchte jetzt abstimmen."
+          ],
+          "to": "jetzt"
+        }
+      ]
+    },
+    {
+      "id": "jutta_antwort",
+      "text": [
+        "„Leicht ist es hier nicht, da hat er recht“, sagt Jutta. „Aber hier hilft man sich. Du bist jeden Morgen bei mir, Henning, auch bei Schnee. Wer macht das in der Stadt für mich?“",
+        "„Die Firma gibt dir doch ein anderes Haus“, sagt Henning leise. „In der Stadt ist alles in der Nähe. Und Merle kann endlich studieren.“",
+        "„Ich habe aber schon ein Haus“, sagt Jutta.",
+        "Da steht Merle auf. „Mich fragt ja keiner!“, sagt sie und geht raus. Hinter ihr fällt die Tür laut zu."
+      ],
+      "english": [
+        "“It isn't easy here, he's right about that,” says Jutta. “But people here help each other. You're at my place every morning, Henning, even in the snow. Who will do that for me in the city?”",
+        "“But the company will give you another house,” Henning says quietly. “In the city everything is close by. And Merle can finally go to university.”",
+        "“I already have a house,” says Jutta.",
+        "Then Merle gets up. “Nobody's asking me!” she says and goes out. The door slams shut behind her."
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to talk to Merle.",
+          "answers": [
+            "Ich will mit Merle reden.",
+            "Ich möchte mit Merle reden.",
+            "Ich rede mal mit ihr.",
+            "Ich muss mit Merle reden."
+          ],
+          "to": "draussen"
+        },
+        {
+          "english": "Say that you want to vote now.",
+          "answers": [
+            "Ich will jetzt abstimmen.",
+            "Ich möchte jetzt abstimmen."
+          ],
+          "to": "jetzt"
+        }
+      ]
+    },
+    {
+      "id": "henning_antwort",
+      "text": [
+        "Henning sieht sie nicht an.",
+        "„Es tut mir leid, Jutta“, sagt er dann. „Aber der Hof bringt mir seit Jahren kaum noch Geld. Und ich denke an Merle. Mit dem Geld von der Firma kann sie studieren. Sie soll es einmal besser haben als ich.“",
+        "Da steht Merle auf. „Mich fragt ja keiner!“, sagt sie und geht raus. Hinter ihr fällt die Tür laut zu."
+      ],
+      "english": [
+        "Henning doesn't look at her.",
+        "“I'm sorry, Jutta,” he says then. “But for years the farm has hardly brought me any money. And I'm thinking of Merle. With the company's money she can go to university. She should have a better life than me one day.”",
+        "Then Merle gets up. “Nobody's asking me!” she says and goes out. The door slams shut behind her."
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to talk to Merle.",
+          "answers": [
+            "Ich will mit Merle reden.",
+            "Ich möchte mit Merle reden.",
+            "Ich rede mal mit ihr.",
+            "Ich muss mit Merle reden."
+          ],
+          "to": "draussen"
+        },
+        {
+          "english": "Say that you want to vote now.",
+          "answers": [
+            "Ich will jetzt abstimmen.",
+            "Ich möchte jetzt abstimmen."
+          ],
+          "to": "jetzt"
+        }
+      ]
+    },
+    {
+      "id": "wohin",
+      "text": [
+        "„Dann muss ich in die Stadt“, sagt Jutta. „Die Firma gibt mir da ein Haus. Aber ich kenne da niemanden. Und in meinem Alter findet man nicht mehr so schnell neue Freunde.“",
+        "„Es tut mir leid, Jutta“, sagt Henning. „Aber ich denke an Merle. Mit dem Geld von der Firma kann sie studieren. Sie soll es einmal besser haben als ich.“",
+        "Da steht Merle auf. „Mich fragt ja keiner!“, sagt sie und geht raus. Hinter ihr fällt die Tür laut zu."
+      ],
+      "english": [
+        "“Then I'll have to go to the city,” says Jutta. “The company will give me a house there. But I don't know anybody there. And at my age you don't find new friends so quickly any more.”",
+        "“I'm sorry, Jutta,” says Henning. “But I'm thinking of Merle. With the company's money she can go to university. She should have a better life than me one day.”",
+        "Then Merle gets up. “Nobody's asking me!” she says and goes out. The door slams shut behind her."
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to talk to Merle.",
+          "answers": [
+            "Ich will mit Merle reden.",
+            "Ich möchte mit Merle reden.",
+            "Ich rede mal mit ihr.",
+            "Ich muss mit Merle reden."
+          ],
+          "to": "draussen"
+        },
+        {
+          "english": "Say that you want to vote now.",
+          "answers": [
+            "Ich will jetzt abstimmen.",
+            "Ich möchte jetzt abstimmen."
+          ],
+          "to": "jetzt"
+        }
+      ]
+    },
+    {
+      "id": "draussen",
+      "text": [
+        "Merle steht vor der Schule im Regen.",
+        "„Mein Vater will alles für mich verkaufen“, sagt sie. „Aber ich will gar nicht studieren! Ich will bei den Kühen bleiben und irgendwann den Hof übernehmen.“",
+        "„Weiß er das?“",
+        "„Nein. Er redet schon seit Jahren davon, dass ich studieren soll. Ich habe Angst, dass er enttäuscht ist.“"
+      ],
+      "english": [
+        "Merle is standing in front of the school in the rain.",
+        "“My father wants to sell everything for my sake,” she says. “But I don't even want to go to university! I want to stay with the cows and take over the farm some day.”",
+        "“Does he know that?”",
+        "“No. He's been talking for years about me going to university. I'm afraid he'll be disappointed.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she has to tell him.",
+          "answers": [
+            "Du musst es ihm sagen.",
+            "Das musst du ihm sagen.",
+            "Du musst ihm die Wahrheit sagen."
+          ],
+          "to": "merle_spricht"
+        },
+        {
+          "english": "Tell her that you'll talk to him.",
+          "answers": [
+            "Ich rede mit ihm.",
+            "Ich werde mit ihm reden.",
+            "Ich kann mit ihm reden.",
+            "Ich sage es ihm."
+          ],
+          "to": "ich_spreche"
+        },
+        {
+          "english": "Tell her that her father is right.",
+          "answers": [
+            "Dein Vater hat recht.",
+            "Ich glaube, dein Vater hat recht."
+          ],
+          "to": "vater_recht"
+        }
+      ]
+    },
+    {
+      "id": "vater_recht",
+      "text": [
+        "„Du bist noch so jung“, sage ich. „In ein paar Jahren denkst du vielleicht ganz anders.“",
+        "„Jetzt redest du auch schon so wie er“, sagt Merle. „Alle wissen, was gut für mich ist. Nur ich nicht.“",
+        "Sie will nicht mehr mit mir reden und bleibt draußen. Ich gehe wieder rein.",
+        "„Und?“, fragt Henning. „Ja oder Nein?“"
+      ],
+      "english": [
+        "“You're still so young,” I say. “In a few years you may think quite differently.”",
+        "“Now you're talking just like him,” says Merle. “Everybody knows what's good for me. Except me.”",
+        "She doesn't want to talk to me any more and stays outside. I go back in.",
+        "“Well?” asks Henning. “Yes or no?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes.",
+          "answers": [
+            "Ich sage Ja.",
+            "Ja.",
+            "Ja, ich bin dafür.",
+            "Ich bin dafür."
+          ],
+          "to": "end_ja"
+        },
+        {
+          "english": "Say no.",
+          "answers": [
+            "Ich sage Nein.",
+            "Nein.",
+            "Nein, ich bin nicht dafür.",
+            "Ich bin nicht dafür."
+          ],
+          "to": "end_nein"
+        },
+        {
+          "english": "Tell him that Merle wants to have the farm.",
+          "answers": [
+            "Merle will den Hof haben.",
+            "Merle will deinen Hof haben.",
+            "Merle möchte den Hof haben."
+          ],
+          "to": "ich_spreche"
+        }
+      ]
+    },
+    {
+      "id": "ich_spreche",
+      "text": [
+        "„Merle will nicht studieren“, sage ich leise zu Henning. „Sie will den Hof übernehmen. Sie hat es mir gerade gesagt.“",
+        "„Den Hof?“, sagt Henning. „Und warum erzählt sie dir das und nicht mir?“",
+        "„Weil sie Angst hat, dass du enttäuscht bist.“",
+        "Henning geht sofort raus zu ihr. Durch das Fenster sehe ich, wie die beiden im Regen stehen und reden.",
+        "„Die halbe Stunde ist vorbei“, sagt ein alter Mann zu mir. „Was sagst du? Ja oder Nein?“"
+      ],
+      "english": [
+        "“Merle doesn't want to go to university,” I say quietly to Henning. “She wants to take over the farm. She just told me.”",
+        "“The farm?” says Henning. “And why does she tell you that and not me?”",
+        "“Because she's afraid that you'll be disappointed.”",
+        "Henning goes straight out to her. Through the window I see the two of them standing in the rain and talking.",
+        "“The half hour is over,” an old man says to me. “What do you say? Yes or no?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you all have to wait for Henning.",
+          "answers": [
+            "Wir müssen auf Henning warten.",
+            "Wir müssen noch auf Henning warten.",
+            "Wir warten auf Henning."
+          ],
+          "to": "zurueck"
+        },
+        {
+          "english": "Say yes.",
+          "answers": [
+            "Ich sage Ja.",
+            "Ja.",
+            "Ja, ich bin dafür.",
+            "Ich bin dafür."
+          ],
+          "to": "end_zu_spaet"
+        },
+        {
+          "english": "Say no.",
+          "answers": [
+            "Ich sage Nein.",
+            "Nein.",
+            "Nein, ich bin nicht dafür.",
+            "Ich bin nicht dafür."
+          ],
+          "to": "end_dagegen"
+        }
+      ]
+    },
+    {
+      "id": "merle_spricht",
+      "text": [
+        "Wir gehen zusammen rein. Merle geht zu Henning, und alle hören zu.",
+        "„Papa, ich will nicht studieren“, sagt sie. „Ich will unseren Hof übernehmen.“",
+        "„Den Hof?“, sagt Henning. „Weißt du, was das heißt? Jeden Tag um fünf aufstehen, auch an Weihnachten! Und am Ende bleibt kaum Geld übrig.“",
+        "„Das weiß ich, Papa. Ich stehe doch jeden Tag mit dir auf.“",
+        "Henning sieht sie lange an. Dann sieht er mich an. „Und ich wollte das alles nur für sie verkaufen“, sagt er. „Was soll ich denn jetzt machen?“"
+      ],
+      "english": [
+        "We go in together. Merle goes over to Henning, and everybody listens.",
+        "“Dad, I don't want to go to university,” she says. “I want to take over our farm.”",
+        "“The farm?” says Henning. “Do you know what that means? Getting up at five every day, even at Christmas! And in the end there's hardly any money left.”",
+        "“I know that, Dad. I get up with you every day.”",
+        "Henning looks at her for a long time. Then he looks at me. “And I only wanted to sell all this for her,” he says. “What am I supposed to do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Merle should get the farm.",
+          "answers": [
+            "Gib Merle den Hof.",
+            "Merle soll den Hof bekommen.",
+            "Du musst Merle den Hof geben."
+          ],
+          "to": "end_bleiben"
+        },
+        {
+          "english": "Tell him that they can buy a new farm with the money.",
+          "answers": [
+            "Ihr könnt mit dem Geld einen neuen Hof kaufen.",
+            "Mit dem Geld könnt ihr einen neuen Hof kaufen.",
+            "Du kannst mit dem Geld einen neuen Hof kaufen."
+          ],
+          "to": "end_neu"
+        }
+      ]
+    },
+    {
+      "id": "zurueck",
+      "text": [
+        "Zehn Minuten später kommen Henning und Merle wieder rein. Beide sind ganz nass.",
+        "„Merle steht jeden Tag um fünf mit mir auf“, sagt Henning zu mir. „Ich dachte, sie macht das nur, um mir zu helfen. Und jetzt sagt sie, dass sie nichts lieber macht.“",
+        "„Ist das so schlimm?“, frage ich.",
+        "„Nein. Aber ich wollte das alles nur für sie verkaufen. Was soll ich denn jetzt machen?“"
+      ],
+      "english": [
+        "Ten minutes later, Henning and Merle come back in. They're both soaking wet.",
+        "“Merle gets up with me at five every day,” Henning says to me. “I thought she only did it to help me. And now she says there's nothing she'd rather do.”",
+        "“Is that so bad?” I ask.",
+        "“No. But I only wanted to sell all this for her. What am I supposed to do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Merle should get the farm.",
+          "answers": [
+            "Gib Merle den Hof.",
+            "Merle soll den Hof bekommen.",
+            "Du musst Merle den Hof geben."
+          ],
+          "to": "end_bleiben"
+        },
+        {
+          "english": "Tell him that they can buy a new farm with the money.",
+          "answers": [
+            "Ihr könnt mit dem Geld einen neuen Hof kaufen.",
+            "Mit dem Geld könnt ihr einen neuen Hof kaufen.",
+            "Du kannst mit dem Geld einen neuen Hof kaufen."
+          ],
+          "to": "end_neu"
+        }
+      ]
+    },
+    {
+      "id": "jetzt",
+      "text": [
+        "„Gut“, sagt Henning. „Mit meiner Tochter rede ich später.“",
+        "Alle warten. Es ist so still, dass man den Regen hört.",
+        "Wenn ich Ja sage, habe ich endlich genug Geld für ein Haus mit einem Dach, das nicht kaputt ist. Aber dann verliert Jutta ihr Zuhause.",
+        "„Also?“, fragt Henning. „Ja oder Nein?“"
+      ],
+      "english": [
+        "“All right,” says Henning. “I'll talk to my daughter later.”",
+        "Everybody is waiting. It's so quiet that you can hear the rain.",
+        "If I say yes, I'll finally have enough money for a house with a roof that isn't broken. But then Jutta loses her home.",
+        "“Well?” asks Henning. “Yes or no?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes.",
+          "answers": [
+            "Ich sage Ja.",
+            "Ja.",
+            "Ja, ich bin dafür.",
+            "Ich bin dafür."
+          ],
+          "to": "end_ja"
+        },
+        {
+          "english": "Say no.",
+          "answers": [
+            "Ich sage Nein.",
+            "Nein.",
+            "Nein, ich bin nicht dafür.",
+            "Ich bin nicht dafür."
+          ],
+          "to": "end_nein"
+        }
+      ]
+    },
+    {
+      "id": "end_ja",
+      "text": [
+        "Das Dorf wird verkauft.",
+        "Henning verkauft auch seine Kühe. An dem Tag sagt Merle ihm, dass sie nie studieren wollte. Sie wollte den Hof. Aber dafür ist es jetzt zu spät.",
+        "Heute arbeitet Merle weit weg auf einem anderen Hof, und Henning ist allein.",
+        "Jutta und ich wohnen jetzt beide in der Stadt. Das Dach über mir ist neu, und zur Arbeit brauche ich nur noch fünf Minuten. Manchmal gehe ich zu Jutta, und dann nehme ich Milch und Brot mit.",
+        "„Die Milch von Henning war besser“, sagt sie jedes Mal."
+      ],
+      "english": [
+        "The village is sold.",
+        "Henning sells his cows too. That day, Merle tells him that she never wanted to go to university. She wanted the farm. But now it's too late for that.",
+        "Today Merle works on another farm far away, and Henning is alone.",
+        "Jutta and I both live in the city now. The roof over my head is new, and I only need five minutes to get to work. Sometimes I go to see Jutta, and then I take milk and bread along.",
+        "“Henning's milk was better,” she says every time."
+      ]
+    },
+    {
+      "id": "end_nein",
+      "text": [
+        "Das Dorf bleibt. Jutta nimmt meine Hand. Aber Henning ist wütend.",
+        "„Du hast meiner Tochter die Zukunft kaputt gemacht!“, sagt er und geht.",
+        "Lange Zeit redet er nicht mit mir. Dann steht er eines Morgens mit Merle vor meinem Haus und will das Dach reparieren.",
+        "„Merle will gar nicht studieren“, sagt er. „Sie will den Hof übernehmen. Das hat sie mir gestern erzählt. Mit deinem Ja wäre er jetzt schon verkauft.“",
+        "Bis zum Abend ist das Dach fertig. Geld will er dafür nicht."
+      ],
+      "english": [
+        "The village stays. Jutta takes my hand. But Henning is angry.",
+        "“You've ruined my daughter's future!” he says and leaves.",
+        "For a long time he doesn't talk to me. Then one morning he's standing in front of my house with Merle and wants to repair the roof.",
+        "“Merle doesn't want to go to university at all,” he says. “She wants to take over the farm. She told me yesterday. With a yes from you, it would already be sold by now.”",
+        "By evening the roof is finished. He doesn't want any money for it."
+      ]
+    },
+    {
+      "id": "end_zu_spaet",
+      "text": [
+        "Damit ist das Dorf verkauft.",
+        "Kurz danach kommen Henning und Merle wieder rein. „Ich will doch nicht verkaufen“, sagt Henning. „Ich bin jetzt dagegen.“",
+        "„Zu spät“, sagt Jutta und sieht mich an. „Es ist schon entschieden.“",
+        "Mit dem Geld bekommt Henning einen kleinen Hof, weit weg von hier, und Merle arbeitet da mit ihm. Es geht ihnen gut.",
+        "Jutta verlässt das Dorf als Letzte. Ich will ihren Koffer tragen, aber sie trägt ihn lieber selbst.",
+        "„Es waren nur zehn Minuten“, sagt sie. „Warum hast du nicht auf Henning gewartet?“"
+      ],
+      "english": [
+        "With that, the village is sold.",
+        "Shortly afterwards, Henning and Merle come back in. “I don't want to sell after all,” says Henning. “I'm against it now.”",
+        "“Too late,” says Jutta and looks at me. “It's already decided.”",
+        "With the money, Henning gets a small farm, far away from here, and Merle works there with him. The two of them are doing well.",
+        "Jutta is the last to leave the village. I want to carry her suitcase, but she'd rather carry it herself.",
+        "“It was only ten minutes,” she says. “Why didn't you wait for Henning?”"
+      ]
+    },
+    {
+      "id": "end_dagegen",
+      "text": [
+        "Damit ist es entschieden: Das Dorf bleibt.",
+        "Kurz danach kommen Henning und Merle wieder rein. „Ich habe Nein gesagt“, sage ich zu ihnen.",
+        "„Zum Glück“, sagt Henning. „Ich will nämlich auch nicht mehr verkaufen. Merle soll den Hof bekommen.“",
+        "Merle steht neben ihm, ganz nass vom Regen, und lacht.",
+        "Reich werden die beiden nicht, und ich auch nicht. Aber ein paar Tage später bringt Jutta mir einen Kuchen, und Henning sieht sich das Dach von meinem Haus an. „Das kriegen wir hin“, sagt er."
+      ],
+      "english": [
+        "With that, it's decided: the village stays.",
+        "Shortly afterwards, Henning and Merle come back in. “I said no,” I tell them.",
+        "“Luckily,” says Henning. “You see, I don't want to sell any more either. Merle is going to get the farm.”",
+        "Merle is standing next to him, soaking wet from the rain, and laughs.",
+        "The two of them won't get rich, and neither will I. But a few days later Jutta brings me a cake, and Henning has a look at the roof of my house. “We'll manage that,” he says."
+      ]
+    },
+    {
+      "id": "end_bleiben",
+      "text": [
+        "Henning denkt lange nach. „Dann bin ich jetzt dagegen“, sagt er endlich.",
+        "„Ich auch“, sage ich.",
+        "Die Firma sucht sich ein anderes Dorf, und bei uns bleibt alles, wie es ist. Der Bus kommt nur zweimal am Tag, und reich wird hier niemand.",
+        "Aber Merle hat Ideen. Sie macht jetzt Käse, und ich nehme ihn morgens mit in die Stadt. Meine Kollegen kaufen ihn gern, und einen Teil von dem Geld darf ich behalten.",
+        "Bald reicht es für das Dach."
+      ],
+      "english": [
+        "Henning thinks for a long time. “Then I'm against it now,” he says finally.",
+        "“So am I,” I say.",
+        "The company finds itself another village, and here everything stays as it is. The bus only comes twice a day, and nobody gets rich here.",
+        "But Merle has ideas. She makes cheese now, and in the mornings I take it into the city. My colleagues like buying it, and I'm allowed to keep part of the money.",
+        "Soon it will be enough for the roof."
+      ]
+    },
+    {
+      "id": "end_neu",
+      "text": [
+        "„Einen neuen Hof?“, sagt Merle. „Und die Kühe?“",
+        "„Die kommen natürlich mit“, sagt Henning. Er ist immer noch dafür, und ich bin es auch. Das Dorf wird verkauft.",
+        "Ein Jahr später sehe ich die beiden wieder. Der neue Hof ist groß, und Merle zeigt mir jede Kuh.",
+        "Neben dem Hof steht ein kleines Haus. Da wohnt jetzt Jutta. „In die Stadt wollte ich nicht“, sagt sie, „und hier bringt mir wenigstens jemand Milch.“",
+        "Sie hat ein Foto vom Dorf am Fenster stehen. Jeden Morgen sieht sie es sich an."
+      ],
+      "english": [
+        "“A new farm?” says Merle. “And the cows?”",
+        "“They're coming with us, of course,” says Henning. He's still for it, and so am I. The village is sold.",
+        "A year later I see the two of them again. The new farm is big, and Merle shows me every cow.",
+        "Next to the farm there's a small house. Jutta lives there now. “I didn't want to go to the city,” she says, “and here at least somebody brings me milk.”",
+        "She has a photo of the village by the window. She looks at it every morning."
+      ]
+    }
+  ]
+}

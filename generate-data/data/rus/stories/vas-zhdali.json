@@ -1,0 +1,535 @@
+{
+  "language": "rus",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "Вас ждали",
+  "title_english": "You Were Expected",
+  "genre": "satire",
+  "names": [
+    "Семён",
+    "Ильич",
+    "Ульяна"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "инспектор",
+        "инспектора",
+        "инспектором"
+      ],
+      "english": "inspector"
+    },
+    {
+      "forms": [
+        "мэр",
+        "мэра"
+      ],
+      "english": "mayor"
+    },
+    {
+      "forms": [
+        "столица",
+        "столицы",
+        "столице"
+      ],
+      "english": "capital city"
+    },
+    {
+      "forms": [
+        "ждали"
+      ],
+      "english": "were expecting"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Я живу в столице, но столица не для меня: там слишком много людей. А этот город мне нравится: здесь тихо. Я только что приехал, и я ищу дом.",
+        "На улице люди, и у них цветы.",
+        "— Здравствуйте! — говорит один из них. — Я Семён Ильич, мэр. Вы из столицы?",
+        "— Да, — говорю я.",
+        "— Наконец-то! Инспектор, мы вас ждали! Ужин уже готов!",
+        "Он решил, что я инспектор."
+      ],
+      "english": [
+        "I live in the capital, but the capital isn't for me: there are too many people there. But I like this town: it's quiet here. I've only just arrived, and I'm looking for a house.",
+        "There are people in the street, and they have flowers.",
+        "“Hello!” says one of them. “I'm Semyon Ilyich, the mayor. Are you from the capital?”",
+        "“Yes,” I say.",
+        "“At last! Inspector, we were expecting you! Dinner's ready!”",
+        "He's decided that I'm an inspector."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're not an inspector.",
+          "answers": [
+            "Я не инспектор.",
+            "Но я не инспектор.",
+            "Нет, я не инспектор."
+          ],
+          "to": "deny"
+        },
+        {
+          "english": "Thank him and say that you're very hungry.",
+          "answers": [
+            "Спасибо, я очень хочу есть.",
+            "Спасибо! Я очень хочу есть."
+          ],
+          "to": "dinner"
+        }
+      ]
+    },
+    {
+      "id": "deny",
+      "text": [
+        "— Конечно, конечно! — говорит Семён Ильич. — Я понимаю: вы инспектор, но никто не должен об этом знать.",
+        "— Нет, я правда не инспектор!",
+        "— Хорошо, хорошо! Но ужин-то готов!"
+      ],
+      "english": [
+        "“Of course, of course!” says Semyon Ilyich. “I understand: you're an inspector, but nobody is supposed to know about it.”",
+        "“No, I'm really not an inspector!”",
+        "“Fine, fine! But dinner's ready!”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you're very hungry.",
+          "answers": [
+            "Ладно, я очень хочу есть.",
+            "Хорошо, я очень хочу есть."
+          ],
+          "to": "dinner"
+        },
+        {
+          "english": "Say no, you're looking for a house.",
+          "answers": [
+            "Нет, я ищу дом.",
+            "Я ищу дом."
+          ],
+          "to": "house"
+        }
+      ]
+    },
+    {
+      "id": "dinner",
+      "text": [
+        "Ужин был очень хороший. А потом Семён Ильич говорит мне:",
+        "— Инспектор, вот дом для вас. Вы можете в нём жить, и денег не нужно. Только скажите в столице, что у нас всё хорошо.",
+        "Я остался в доме, а он ушёл. Потом ко мне пришла женщина.",
+        "— Вы инспектор из столицы? Меня зовут Ульяна, я учитель. У нас в школе уже давно нет воды. Деньги на это были, но Семён Ильич купил себе машину. А ведь там дети! Вы можете нам помочь?"
+      ],
+      "english": [
+        "Dinner was very good. And then Semyon Ilyich says to me:",
+        "“Inspector, here's a house for you. You can live in it, and no money is needed. Just tell them in the capital that everything's fine here.”",
+        "I stayed in the house, and he left. Then a woman came to see me.",
+        "“Are you the inspector from the capital? My name's Ulyana, I'm a teacher. There's been no water at our school for a long time now. There was money for it, but Semyon Ilyich bought himself a car. And there are children there! Can you help us?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you can help.",
+          "answers": [
+            "Да, я могу вам помочь.",
+            "Да, я могу помочь.",
+            "Я могу вам помочь."
+          ],
+          "to": "pretend"
+        },
+        {
+          "english": "Tell her that you're not an inspector.",
+          "answers": [
+            "Я не инспектор.",
+            "Но я не инспектор.",
+            "Нет, я не инспектор."
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Say you're sorry, you can't help her.",
+          "answers": [
+            "Простите, я не могу вам помочь.",
+            "Нет, я не могу вам помочь.",
+            "Я не могу вам помочь."
+          ],
+          "to": "keep"
+        }
+      ]
+    },
+    {
+      "id": "house",
+      "text": [
+        "— Так вам нужен дом? — говорит Семён Ильич. — У меня как раз есть дом для вас, инспектор! Вы можете в нём жить, и денег не нужно. Только скажите в столице, что у нас всё хорошо.",
+        "Я остался в доме, а он ушёл. Потом ко мне пришла женщина.",
+        "— Вы инспектор из столицы? Меня зовут Ульяна, я учитель. У нас в школе уже давно нет воды. Деньги на это были, но Семён Ильич купил себе машину. А ведь там дети! Вы можете нам помочь?"
+      ],
+      "english": [
+        "“So you need a house?” says Semyon Ilyich. “I happen to have a house for you, inspector! You can live in it, and no money is needed. Just tell them in the capital that everything's fine here.”",
+        "I stayed in the house, and he left. Then a woman came to see me.",
+        "“Are you the inspector from the capital? My name's Ulyana, I'm a teacher. There's been no water at our school for a long time now. There was money for it, but Semyon Ilyich bought himself a car. And there are children there! Can you help us?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you can help.",
+          "answers": [
+            "Да, я могу вам помочь.",
+            "Да, я могу помочь.",
+            "Я могу вам помочь."
+          ],
+          "to": "pretend"
+        },
+        {
+          "english": "Tell her that you're not an inspector.",
+          "answers": [
+            "Я не инспектор.",
+            "Но я не инспектор.",
+            "Нет, я не инспектор."
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Say you're sorry, you can't help her.",
+          "answers": [
+            "Простите, я не могу вам помочь.",
+            "Нет, я не могу вам помочь.",
+            "Я не могу вам помочь."
+          ],
+          "to": "keep"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "— Не инспектор? — говорит она. — А кто вы?",
+        "— Просто человек из столицы. Я ищу дом.",
+        "— Но Семён Ильич уверен, что вы инспектор! Меня он никогда не слушал, а вас он будет слушать!"
+      ],
+      "english": [
+        "“Not an inspector?” she says. “Then who are you?”",
+        "“Just a person from the capital. I'm looking for a house.”",
+        "“But Semyon Ilyich is sure that you're an inspector! He never listened to me, but he'll listen to you!”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, then you're the inspector.",
+          "answers": [
+            "Хорошо, тогда я инспектор.",
+            "Ладно, тогда я инспектор.",
+            "Хорошо, я инспектор.",
+            "Ладно, я инспектор."
+          ],
+          "to": "pretend"
+        },
+        {
+          "english": "Say no, you have to tell him the truth.",
+          "answers": [
+            "Нет, я должен сказать ему правду.",
+            "Я должен сказать ему правду."
+          ],
+          "to": "confess"
+        }
+      ]
+    },
+    {
+      "id": "pretend",
+      "text": [
+        "На следующий день Семён Ильич опять у меня.",
+        "— Почему в школе нет воды? — говорю я ему. — Где деньги?",
+        "— Инспектор, не надо так говорить! Вот деньги. Их здесь очень много, и они для вас. Только в столице никто не должен знать, что в школе нет воды."
+      ],
+      "english": [
+        "The next day Semyon Ilyich is at my place again.",
+        "“Why is there no water at the school?” I say to him. “Where's the money?”",
+        "“Inspector, don't talk like that! Here's some money. There's a lot of it here, and it's for you. Only nobody in the capital must know that there's no water at the school.”"
+      ],
+      "choices": [
+        {
+          "english": "Say no, you don't want money.",
+          "answers": [
+            "Нет, я не хочу денег.",
+            "Я не хочу денег.",
+            "Нет, мне не надо денег."
+          ],
+          "to": "water"
+        },
+        {
+          "english": "Say OK and thank him for the money.",
+          "answers": [
+            "Хорошо, спасибо за деньги.",
+            "Ладно, спасибо за деньги.",
+            "Спасибо за деньги."
+          ],
+          "to": "bribe"
+        }
+      ]
+    },
+    {
+      "id": "bribe",
+      "text": [
+        "Семён Ильич ушёл, а деньги у меня. Потом ко мне снова пришла Ульяна.",
+        "— Это деньги? — говорит она. — Их дал вам Семён Ильич?",
+        "— Да, — говорю я.",
+        "— А в школе будет вода?"
+      ],
+      "english": [
+        "Semyon Ilyich left, and I have the money. Then Ulyana came to see me again.",
+        "“Is that money?” she says. “Did Semyon Ilyich give it to you?”",
+        "“Yes,” I say.",
+        "“And will there be water at the school?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that this money is for the children.",
+          "answers": [
+            "Эти деньги для детей.",
+            "Вот деньги для детей."
+          ],
+          "to": "end_school"
+        },
+        {
+          "english": "Tell her that it's time for you to leave town.",
+          "answers": [
+            "Мне пора ехать.",
+            "Мне надо ехать.",
+            "Мне нужно ехать.",
+            "Мне пора."
+          ],
+          "to": "end_bus"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "text": [
+        "— А чего вы хотите? — говорит Семён Ильич.",
+        "— Чтобы в школе была вода. И сегодня же!",
+        "Он взял свои деньги и сразу пошёл в школу. И вот сегодня вечером мы все в школе: он, Ульяна и я. Вода есть!",
+        "Вдруг к нам пришла ещё одна женщина.",
+        "— Здравствуйте, — говорит она. — Я инспектор из столицы.",
+        "— Как инспектор? — говорит Семён Ильич.",
+        "А потом он говорит мне:",
+        "— А вы тогда кто?"
+      ],
+      "english": [
+        "“Then what do you want?” says Semyon Ilyich.",
+        "“I want there to be water at the school. And today!”",
+        "He took his money and went straight to the school. And now, this evening, we're all at the school: he, Ulyana and I. There's water!",
+        "Suddenly another woman came to us.",
+        "“Hello,” she says. “I'm the inspector from the capital.”",
+        "“What do you mean, the inspector?” says Semyon Ilyich.",
+        "And then he says to me:",
+        "“Then who are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're looking for a house.",
+          "answers": [
+            "Я ищу дом."
+          ],
+          "to": "end_live"
+        },
+        {
+          "english": "Tell the inspector that the mayor had the money.",
+          "answers": [
+            "У мэра были деньги.",
+            "Деньги были у мэра.",
+            "У него были деньги."
+          ],
+          "to": "end_mayor"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "На следующий день Семён Ильич опять у меня.",
+        "— Семён Ильич, я не инспектор, — говорю я. — Это правда. Мне просто нужен дом.",
+        "— Не инспектор?! Тогда вам здесь не место!",
+        "Вдруг к нам пришла ещё одна женщина.",
+        "— Здравствуйте. Я инспектор из столицы. Ну, как тут у вас?",
+        "Семён Ильич говорит мне очень тихо:",
+        "— Скажите ей, что у нас всё хорошо, и дом будет ваш."
+      ],
+      "english": [
+        "The next day Semyon Ilyich is at my place again.",
+        "“Semyon Ilyich, I'm not an inspector,” I say. “It's the truth. I just need a house.”",
+        "“Not an inspector?! Then this is no place for you!”",
+        "Suddenly another woman came to us.",
+        "“Hello. I'm the inspector from the capital. Well, how are things here?”",
+        "Semyon Ilyich says to me very quietly:",
+        "“Tell her that everything's fine here, and the house will be yours.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that there's no water at the school.",
+          "answers": [
+            "В школе нет воды.",
+            "Здесь в школе нет воды."
+          ],
+          "to": "end_truth"
+        },
+        {
+          "english": "Tell her that everything's fine here.",
+          "answers": [
+            "Здесь всё хорошо.",
+            "Здесь всё в порядке.",
+            "Всё хорошо.",
+            "У нас всё хорошо."
+          ],
+          "to": "end_house"
+        }
+      ]
+    },
+    {
+      "id": "keep",
+      "text": [
+        "— Тогда нам никто не может помочь, — говорит Ульяна.",
+        "Она пошла домой, а я остался. Этот дом мне очень нравится.",
+        "На следующий день Семён Ильич опять у меня.",
+        "Вдруг к нам пришла ещё одна женщина.",
+        "— Здравствуйте. Я инспектор из столицы. Ну, как тут у вас?",
+        "— Так инспектор — не вы?! — говорит мне Семён Ильич. А потом, очень тихо:",
+        "— Скажите ей, что у нас всё хорошо, и дом будет ваш."
+      ],
+      "english": [
+        "“Then nobody can help us,” says Ulyana.",
+        "She went home, and I stayed. I like this house very much.",
+        "The next day Semyon Ilyich is at my place again.",
+        "Suddenly another woman came to us.",
+        "“Hello. I'm the inspector from the capital. Well, how are things here?”",
+        "“So you're not the inspector?!” Semyon Ilyich says to me. And then, very quietly:",
+        "“Tell her that everything's fine here, and the house will be yours.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that there's no water at the school.",
+          "answers": [
+            "В школе нет воды.",
+            "Здесь в школе нет воды."
+          ],
+          "to": "end_truth"
+        },
+        {
+          "english": "Tell her that everything's fine here.",
+          "answers": [
+            "Здесь всё хорошо.",
+            "Здесь всё в порядке.",
+            "Всё хорошо.",
+            "У нас всё хорошо."
+          ],
+          "to": "end_house"
+        }
+      ]
+    },
+    {
+      "id": "end_school",
+      "text": [
+        "— Для детей? — говорит она.",
+        "— Да, их дал мне мэр, чтобы я ничего не сказал в столице. Но теперь они ваши.",
+        "Скоро в школе уже была вода. А потом к нам пришла ещё одна женщина: инспектор из столицы.",
+        "— Семён Ильич, у вас в школе всё прекрасно! — сказала она.",
+        "Теперь Семён Ильич знает, что я не инспектор. Но что он может сказать? Он же сам дал мне эти деньги!",
+        "И дом до сих пор мой."
+      ],
+      "english": [
+        "“For the children?” she says.",
+        "“Yes, the mayor gave it to me so that I wouldn't say anything in the capital. But now it's yours.”",
+        "Soon there was already water at the school. And then another woman came to us: the inspector from the capital.",
+        "“Semyon Ilyich, everything's wonderful at your school!” she said.",
+        "Now Semyon Ilyich knows that I'm not an inspector. But what can he say? He gave me that money himself!",
+        "And the house is still mine."
+      ]
+    },
+    {
+      "id": "end_bus",
+      "text": [
+        "— А как же дети? — говорит она.",
+        "Но я её уже не слушал. На улице стоит автобус, а рядом с ним ещё одна женщина.",
+        "— Здравствуйте, я инспектор из столицы, — говорит она. — А что это у вас? Деньги?",
+        "Но Ульяна пошла за мной.",
+        "— Да, это деньги! — говорит она. — Их дал ему Семён Ильич. А в школе нет воды!",
+        "Теперь Семён Ильич в тюрьме. И я тоже. Каждый день он говорит мне: «А я думал, вы инспектор!»"
+      ],
+      "english": [
+        "“And what about the children?” she says.",
+        "But I wasn't listening to her any more. There's a bus standing in the street, and next to it another woman.",
+        "“Hello, I'm the inspector from the capital,” she says. “And what's that you have there? Money?”",
+        "But Ulyana came after me.",
+        "“Yes, it's money!” she says. “Semyon Ilyich gave it to him. And there's no water at the school!”",
+        "Now Semyon Ilyich is in prison. And so am I. Every day he says to me, “And I thought you were an inspector!”"
+      ]
+    },
+    {
+      "id": "end_live",
+      "text": [
+        "— Дом? — говорит Семён Ильич. — Но тот дом для инспектора, а не для вас!",
+        "— Вода есть, дети в порядке. У вас всё прекрасно! — говорит инспектор.",
+        "— Так вам нужен дом? — говорит мне Ульяна. — Моя мать живёт одна, и ей это не нравится. Вы можете жить у неё. Ведь без вас воды в школе бы не было!",
+        "Там я живу до сих пор. Здесь тихо, и вода в школе есть."
+      ],
+      "english": [
+        "“A house?” says Semyon Ilyich. “But that house is for the inspector, not for you!”",
+        "“There's water, the children are fine. Everything's wonderful here!” says the inspector.",
+        "“So you need a house?” Ulyana says to me. “My mother lives alone, and she doesn't like it. You can live with her. After all, without you there wouldn't be any water at the school!”",
+        "I still live there. It's quiet here, and there's water at the school."
+      ]
+    },
+    {
+      "id": "end_mayor",
+      "text": [
+        "— Да, он попросил у нас деньги, чтобы в школе была вода, — говорит инспектор. — А где они теперь?",
+        "— Он купил себе машину! — говорит Ульяна. — А воды у нас до сих пор не было!",
+        "— А вы кто? — говорит мне инспектор.",
+        "— Просто человек из столицы. Я ищу дом. А мэр решил, что я инспектор.",
+        "Семён Ильич больше не мэр, и машины у него больше нет.",
+        "А ко мне опять пришли люди, и у них цветы.",
+        "— Нам нужен новый мэр, — говорит Ульяна. — Это должны быть вы!",
+        "— Но я просто хотел жить там, где тихо!",
+        "— Я понимаю, — говорит она. — Но ужин уже готов."
+      ],
+      "english": [
+        "“Yes, he asked us for money so that there'd be water at the school,” says the inspector. “And where is it now?”",
+        "“He bought himself a car!” says Ulyana. “And until now we had no water!”",
+        "“And who are you?” the inspector says to me.",
+        "“Just a person from the capital. I'm looking for a house. And the mayor decided that I was the inspector.”",
+        "Semyon Ilyich isn't the mayor any more, and he doesn't have a car any more.",
+        "And people came to me again, and they have flowers.",
+        "“We need a new mayor,” says Ulyana. “It has to be you!”",
+        "“But I just wanted to live where it's quiet!”",
+        "“I understand,” she says. “But dinner's ready.”"
+      ]
+    },
+    {
+      "id": "end_truth",
+      "text": [
+        "— Как это нет? — говорит инспектор. — Но деньги же были!",
+        "Она сразу пошла в школу. Воды там не было. А у мэра была машина, и очень дорогая.",
+        "— Откуда у вас такая машина? — говорит она ему.",
+        "Семён Ильич больше не мэр, и в школе есть вода.",
+        "А дом я у него купил. Люди до сих пор иногда зовут меня инспектором, и мне это даже нравится."
+      ],
+      "english": [
+        "“What do you mean, there isn't any?” says the inspector. “But there was money for it!”",
+        "She went straight to the school. There was no water there. And the mayor had a car, and a very expensive one.",
+        "“Where did you get a car like that?” she says to him.",
+        "Semyon Ilyich isn't the mayor any more, and there's water at the school.",
+        "And I bought the house from him. People still sometimes call me “the inspector”, and I even like it."
+      ]
+    },
+    {
+      "id": "end_house",
+      "text": [
+        "— Вот и хорошо, — говорит инспектор. — Тогда я могу вернуться домой.",
+        "Она пошла на автобус, а дом теперь мой. Он очень хороший.",
+        "Но в школе до сих пор нет воды. Ульяна не хочет со мной разговаривать. И никто не хочет.",
+        "Я хотел жить там, где тихо. Теперь здесь очень тихо."
+      ],
+      "english": [
+        "“That's good,” says the inspector. “Then I can go back home.”",
+        "She went to her bus, and the house is mine now. It's very nice.",
+        "But there's still no water at the school. Ulyana doesn't want to talk to me. And nobody else does either.",
+        "I wanted to live where it's quiet. Now it's very quiet here."
+      ]
+    }
+  ]
+}

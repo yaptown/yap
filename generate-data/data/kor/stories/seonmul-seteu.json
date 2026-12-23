@@ -1,0 +1,574 @@
+{
+  "language": "kor",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "선물 세트",
+  "title_english": "The Gift Set",
+  "genre": "comedy of manners",
+  "names": [
+    "진영"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "선물 세트",
+        "선물"
+      ],
+      "english": "gift set (선물: gift)"
+    },
+    {
+      "forms": [
+        "설날"
+      ],
+      "english": "Lunar New Year"
+    },
+    {
+      "forms": [
+        "작년"
+      ],
+      "english": "last year"
+    },
+    {
+      "forms": [
+        "드렸어요",
+        "드려요",
+        "드린",
+        "드릴게요",
+        "드리고",
+        "드릴까요"
+      ],
+      "english": "gave, give (polite, to an older person)"
+    },
+    {
+      "forms": [
+        "시어머니 댁"
+      ],
+      "english": "mother-in-law’s house"
+    },
+    {
+      "forms": [
+        "옆집"
+      ],
+      "english": "next door"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "나는 진영이에요. 오늘은 설날이에요. 나는 남편이랑 같이 시어머니 댁에 왔어요.",
+        "나는 커피를 안 먹어요. 그런데 사람들이 나한테 커피를 많이 줘요. 그래서 설날에는 항상 어머니한테 커피 선물 세트를 드려요. 작년에도 드렸어요. 오늘도 드렸어요. ‘다음에도 커피를 드릴게요!’라고 했어요.",
+        "이제 집에 갈 시간이에요. 어머니가 말해요. “진영아, 이거 받아. 내 선물이야. 아주 좋은 커피야!”",
+        "나는 선물을 열고 안을 봐요. 커피 옆에 작은 편지가 있어요. ‘어머니, 항상 감사합니다. 다음에 저랑 둘이 영화 봐요. 진영.’",
+        "이건 내 편지예요! 이 커피는 내가 작년에 드린 선물이에요!",
+        "어머니는 작년에 영화 얘기를 한 번도 안 했어요. ‘어머니는 내가 별로인가?’ 나는 그런 생각도 했어요. 그런데 어머니는 이 편지를 못 봤어요!",
+        "“왜? 이 커피는 별로야?” 어머니가 말해요."
+      ],
+      "english": [
+        "I’m Jinyoung. Today is Lunar New Year. I’ve come to my mother-in-law’s house with my husband.",
+        "I don’t drink coffee. But people give me a lot of coffee. So at New Year I always give Mother a coffee gift set. I gave her one last year. I gave her one today too. I said, “I’ll give you coffee next time too!”",
+        "Now it’s time to go home. Mother says, “Jinyoung, take this. It’s a gift from me. It’s very good coffee!”",
+        "I open the gift and look inside. Next to the coffee there’s a little letter. “Mother, thank you for everything. Next time, let’s watch a film, just the two of us. Jinyoung.”",
+        "It’s my letter! This coffee is the gift I gave her last year!",
+        "Last year Mother never said a word about a film. “Does she not like me much?” I even thought that. But she never saw this letter!",
+        "“What is it? Is this coffee no good?” says Mother."
+      ],
+      "choices": [
+        {
+          "english": "Just thank her.",
+          "answers": [
+            "감사합니다.",
+            "정말 감사합니다.",
+            "고마워요, 어머니."
+          ],
+          "to": "thanks"
+        },
+        {
+          "english": "Tell her that this is the gift you gave her last year.",
+          "answers": [
+            "이건 제가 작년에 드린 선물이에요.",
+            "이거 제가 작년에 드린 선물이에요.",
+            "어머니, 이건 제가 작년에 드린 거예요."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Hold out the letter and tell her to look at it.",
+          "answers": [
+            "이거 좀 보세요.",
+            "어머니, 이거 좀 보세요.",
+            "이거 보세요."
+          ],
+          "to": "show"
+        }
+      ]
+    },
+    {
+      "id": "thanks",
+      "text": [
+        "“그래. 집에 가서 많이 먹어!”",
+        "어머니가 잠깐 밖에 나가요. 나는 남편한테 편지를 보여 줘요.",
+        "“여보, 이거 좀 봐. 이 커피는 내가 작년에 드린 선물이야.”",
+        "“아… 사실 엄마는 커피를 안 먹어.”",
+        "“뭐? 그런데 왜 나한테 말 안 했어?”",
+        "“엄마가 작년에 ‘진영이한테 미안해. 진영이는 몰라야 해’라고 했어. 그런데 엄마는 이게 네 선물인 걸 아직 몰라.”",
+        "어머니가 다시 안에 들어와요. “이제 갈 거야?”"
+      ],
+      "english": [
+        "“Good. Go home and drink lots of it!”",
+        "Mother goes outside for a moment. I show my husband the letter.",
+        "“Honey, look at this. This coffee is the gift I gave her last year.”",
+        "“Oh… Actually, Mum doesn’t drink coffee.”",
+        "“What? Then why didn’t you tell me?”",
+        "“Last year Mum said, ‘I feel bad for Jinyoung. She mustn’t know.’ But Mum doesn’t know yet that this one is your gift.”",
+        "Mother comes back in. “Are you going now?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her what gift you should give her.",
+          "answers": [
+            "어떤 선물을 드릴까요?",
+            "다음에는 어떤 선물을 드릴까요?",
+            "어머니, 어떤 선물을 드릴까요?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Hold out the letter and tell her to look at it.",
+          "answers": [
+            "이거 좀 보세요.",
+            "어머니, 이거 좀 보세요.",
+            "이거 보세요."
+          ],
+          "to": "show"
+        },
+        {
+          "english": "Say yes, you’re going now.",
+          "answers": [
+            "네, 이제 갈게요.",
+            "네, 이제 가야 해요.",
+            "이제 갈게요."
+          ],
+          "to": "loop"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“이게 네 선물이라고? 작년 그 선물? 아이고, 어떡해!”",
+        "“괜찮아요, 어머니.”",
+        "“미안해. 사실 난 커피를 안 먹어. 그런데 너한테 말을 못 했어. 너는 항상 아주 좋은 커피를 줘. 그래서 더 미안해.”",
+        "어머니는 오늘 선물도 들고 와요. “그럼 이것도 네가 받아. 커피는 네가 먹어야지.”"
+      ],
+      "english": [
+        "“This is your gift? That gift from last year? Oh dear, what have I done!”",
+        "“It’s all right, Mother.”",
+        "“I’m sorry. The truth is, I don’t drink coffee. But I couldn’t tell you. You always give me very good coffee. So I’m even more sorry.”",
+        "Mother brings today’s gift as well. “Then you take this too. You should be the one to drink the coffee.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: you don’t drink coffee either.",
+          "answers": [
+            "저도 커피를 안 먹어요.",
+            "사실 저도 커피를 안 먹어요.",
+            "사실은 저도 커피 안 먹어요."
+          ],
+          "to": "metoo"
+        },
+        {
+          "english": "Ask her what gift you should give her.",
+          "answers": [
+            "어떤 선물을 드릴까요?",
+            "다음에는 어떤 선물을 드릴까요?",
+            "어머니, 어떤 선물을 드릴까요?"
+          ],
+          "to": "ask2"
+        },
+        {
+          "english": "Hold out the letter and tell her to look at it.",
+          "answers": [
+            "이거 좀 보세요.",
+            "어머니, 이거 좀 보세요.",
+            "이거 보세요."
+          ],
+          "to": "show2"
+        }
+      ]
+    },
+    {
+      "id": "metoo",
+      "text": [
+        "“뭐? 너도 안 먹어? 그럼 이 커피는 어디서 왔어?”",
+        "“원래는 저한테 온 선물이었어요. 그런데 저는 커피를 안 먹어요. 그래서 어머니한테 드렸어요. 죄송해요.”",
+        "“아이고! 그럼 우리 둘 다 같은 일을 했어!”",
+        "어머니는 이제 기분이 아주 좋아요. “그럼 이 커피는 다 누가 먹어? 아, 옆집 아줌마 있잖아. 그 아줌마가 커피를 정말 좋아해!”"
+      ],
+      "english": [
+        "“What? You don’t drink it either? Then where did this coffee come from?”",
+        "“It was originally a gift that came to me. But I don’t drink coffee. So I gave it to you. I’m sorry.”",
+        "“Oh my! Then we both did the same thing!”",
+        "Mother is in a very good mood now. “So who’s going to drink all this coffee? Oh, you know the lady next door. She really loves coffee!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to give it to that lady, then.",
+          "answers": [
+            "그럼 그 아줌마한테 주세요.",
+            "그 아줌마한테 주세요.",
+            "그럼 아줌마한테 주세요."
+          ],
+          "to": "aunt"
+        },
+        {
+          "english": "Ask her what gift you should give her.",
+          "answers": [
+            "어떤 선물을 드릴까요?",
+            "다음에는 어떤 선물을 드릴까요?",
+            "어머니, 어떤 선물을 드릴까요?"
+          ],
+          "to": "ask2"
+        },
+        {
+          "english": "Hold out the letter and tell her to look at it.",
+          "answers": [
+            "이거 좀 보세요.",
+            "어머니, 이거 좀 보세요.",
+            "이거 보세요."
+          ],
+          "to": "show2"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "“나? 갑자기 왜?”",
+        "“다음 설날에는 뭘 드릴까요? 더 좋은 선물을 드리고 싶어요.”",
+        "“음… 솔직히 말해도 돼?”",
+        "“네, 솔직히 말해 주세요.”",
+        "“난 돈이 좋아.”",
+        "“네? 돈이요?”",
+        "“그래. 사실 나는 커피를 안 먹어. 하지만 돈은 항상 있어야 해.”"
+      ],
+      "english": [
+        "“Me? Why do you ask?”",
+        "“What shall I give you next New Year? I’d like to give you a better gift.”",
+        "“Hmm… Can I be honest?”",
+        "“Yes, please be honest.”",
+        "“I’d like money.”",
+        "“What? Money?”",
+        "“Yes. The truth is, I don’t drink coffee. But I always need money.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you’ll give her money next time.",
+          "answers": [
+            "그럼 다음에는 돈을 드릴게요.",
+            "네, 다음에는 돈을 드릴게요.",
+            "다음 설날에는 돈을 드릴게요."
+          ],
+          "to": "money"
+        },
+        {
+          "english": "Suggest that you watch a film together.",
+          "answers": [
+            "저랑 같이 영화 봐요.",
+            "어머니, 저랑 영화 봐요.",
+            "저랑 둘이 영화 봐요."
+          ],
+          "to": "invite"
+        }
+      ]
+    },
+    {
+      "id": "ask2",
+      "text": [
+        "“나? 난 괜찮아.”",
+        "“다음 설날에는 뭘 드릴까요? 더 좋은 선물을 드리고 싶어요.”",
+        "“음… 솔직히 말해도 돼?”",
+        "“네, 솔직히 말해 주세요.”",
+        "“난 돈이 좋아.”",
+        "“네? 돈이요?”",
+        "“그래. 커피는 이제 됐어. 하지만 돈은 항상 있어야 해.”"
+      ],
+      "english": [
+        "“Me? I’m fine.”",
+        "“What shall I give you next New Year? I’d like to give you a better gift.”",
+        "“Hmm… Can I be honest?”",
+        "“Yes, please be honest.”",
+        "“I’d like money.”",
+        "“What? Money?”",
+        "“Yes. I’ve had enough of coffee. But I always need money.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you’ll give her money next time.",
+          "answers": [
+            "그럼 다음에는 돈을 드릴게요.",
+            "네, 다음에는 돈을 드릴게요.",
+            "다음 설날에는 돈을 드릴게요."
+          ],
+          "to": "money"
+        },
+        {
+          "english": "Suggest that you watch a film together.",
+          "answers": [
+            "저랑 같이 영화 봐요.",
+            "어머니, 저랑 영화 봐요.",
+            "저랑 둘이 영화 봐요."
+          ],
+          "to": "invite2"
+        }
+      ]
+    },
+    {
+      "id": "invite",
+      "text": [
+        "“영화? 너랑 나랑?”",
+        "“네. 사실은 작년에도 그 말을 했어요.”",
+        "“나한테? 언제?”",
+        "“편지로 했어요. 여기 보세요. 이건 제가 작년에 드린 커피예요. 그 안에 이 편지가 있었어요.”",
+        "어머니는 편지를 봐요. “뭐? 이게 작년 네 선물이야? 아이고, 어떡해! 이 편지를 이제 봤어! 정말 미안해! 나도 너랑 영화 보고 싶어. 내일 어때?”",
+        "그때 남편이 말해요. “영화? 그럼 나도 같이 갈게!”"
+      ],
+      "english": [
+        "“A film? You and me?”",
+        "“Yes. Actually, I said that last year too.”",
+        "“To me? When?”",
+        "“I said it in a letter. Look here. This is the coffee I gave you last year. This letter was in it.”",
+        "Mother reads the letter. “What? This is your gift from last year? Oh dear, what have I done! I’m only seeing this letter now! I’m so sorry! I want to watch a film with you too. How about tomorrow?”",
+        "Then my husband says, “A film? Then I’ll come too!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, he’s staying home.",
+          "answers": [
+            "안 돼. 당신은 집에 있어.",
+            "안 돼. 여보, 집에 있어.",
+            "아니, 당신은 집에 있어."
+          ],
+          "to": "two"
+        },
+        {
+          "english": "Tell him OK, he can come too.",
+          "answers": [
+            "좋아. 당신도 같이 가.",
+            "그래, 같이 가.",
+            "좋아, 같이 가."
+          ],
+          "to": "three"
+        }
+      ]
+    },
+    {
+      "id": "invite2",
+      "text": [
+        "“영화? 너랑 나랑?”",
+        "“네. 사실은 작년에도 그 말을 했어요.”",
+        "“나한테? 언제?”",
+        "“편지로 했어요. 여기 보세요. 작년 커피 옆에 이 편지가 있었어요.”",
+        "어머니는 편지를 봐요. “아이고, 이걸 이제 봤어! 정말 미안해! 나도 너랑 영화 보고 싶어. 내일 어때?”",
+        "그때 남편이 말해요. “영화? 그럼 나도 같이 갈게!”"
+      ],
+      "english": [
+        "“A film? You and me?”",
+        "“Yes. Actually, I said that last year too.”",
+        "“To me? When?”",
+        "“I said it in a letter. Look here. This letter was next to last year’s coffee.”",
+        "Mother reads the letter. “Oh no, I’m only seeing this now! I’m so sorry! I want to watch a film with you too. How about tomorrow?”",
+        "Then my husband says, “A film? Then I’ll come too!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, he’s staying home.",
+          "answers": [
+            "안 돼. 당신은 집에 있어.",
+            "안 돼. 여보, 집에 있어.",
+            "아니, 당신은 집에 있어."
+          ],
+          "to": "two"
+        },
+        {
+          "english": "Tell him OK, he can come too.",
+          "answers": [
+            "좋아. 당신도 같이 가.",
+            "그래, 같이 가.",
+            "좋아, 같이 가."
+          ],
+          "to": "three"
+        }
+      ]
+    },
+    {
+      "id": "show",
+      "text": [
+        "어머니가 편지를 봐요. “‘다음에 저랑 둘이 영화 봐요.’ 이게 뭐야?”",
+        "“제 편지예요. 이 안에 있었어요. 사실 이 커피는 제가 작년에 드린 선물이에요.”",
+        "“뭐? 아이고, 어떡해! 정말 미안해! 사실 난 커피를 안 먹어. 그래서 안을 안 봤어. 그런데 이런 편지가 있었어?”",
+        "어머니는 편지를 다시 봐요. “나도 너랑 영화 보고 싶어. 내일 어때?”",
+        "그때 남편이 말해요. “영화? 그럼 나도 같이 갈게!”"
+      ],
+      "english": [
+        "Mother reads the letter. “‘Next time, let’s watch a film, just the two of us.’ What’s this?”",
+        "“It’s my letter. It was in here. Actually, this coffee is the gift I gave you last year.”",
+        "“What? Oh dear, what have I done! I’m so sorry! The truth is, I don’t drink coffee. So I didn’t look inside. And there was a letter like this?”",
+        "Mother reads the letter again. “I want to watch a film with you too. How about tomorrow?”",
+        "Then my husband says, “A film? Then I’ll come too!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, he’s staying home.",
+          "answers": [
+            "안 돼. 당신은 집에 있어.",
+            "안 돼. 여보, 집에 있어.",
+            "아니, 당신은 집에 있어."
+          ],
+          "to": "two"
+        },
+        {
+          "english": "Tell him OK, he can come too.",
+          "answers": [
+            "좋아. 당신도 같이 가.",
+            "그래, 같이 가.",
+            "좋아, 같이 가."
+          ],
+          "to": "three"
+        }
+      ]
+    },
+    {
+      "id": "show2",
+      "text": [
+        "“이게 뭐야? 편지야?”",
+        "“네, 제 편지예요. 작년부터 그 커피 옆에 있었어요.”",
+        "어머니가 편지를 봐요. “‘다음에 저랑 둘이 영화 봐요.’ 아이고, 이걸 이제 봤어! 난 커피를 안 먹어. 그래서 안을 안 봤어. 정말 미안해!”",
+        "“괜찮아요.”",
+        "“나도 너랑 영화 보고 싶어. 내일 어때?”",
+        "그때 남편이 말해요. “영화? 그럼 나도 같이 갈게!”"
+      ],
+      "english": [
+        "“What’s this? A letter?”",
+        "“Yes, it’s my letter. It’s been next to that coffee since last year.”",
+        "Mother reads the letter. “‘Next time, let’s watch a film, just the two of us.’ Oh no, I’m only seeing this now! I don’t drink coffee, so I didn’t look inside. I’m so sorry!”",
+        "“It’s all right.”",
+        "“I want to watch a film with you too. How about tomorrow?”",
+        "Then my husband says, “A film? Then I’ll come too!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, he’s staying home.",
+          "answers": [
+            "안 돼. 당신은 집에 있어.",
+            "안 돼. 여보, 집에 있어.",
+            "아니, 당신은 집에 있어."
+          ],
+          "to": "two"
+        },
+        {
+          "english": "Tell him OK, he can come too.",
+          "answers": [
+            "좋아. 당신도 같이 가.",
+            "그래, 같이 가.",
+            "좋아, 같이 가."
+          ],
+          "to": "three"
+        }
+      ]
+    },
+    {
+      "id": "two",
+      "text": [
+        "다음 날, 남편은 집에 있어요. 어머니랑 나는 둘이 영화를 봐요. 영화 전에 어떤 사람이 말해요.",
+        "“커피 있어요! 커피 한 잔 어때요?”",
+        "“아니요!” 어머니랑 내가 같이 말해요.",
+        "이제 영화가 끝났어요. 정말 좋은 영화였어요. 어머니가 나한테 작은 편지를 줘요.",
+        "“진영아, 나처럼 하지 마. 꼭 지금 봐!”",
+        "나는 바로 편지를 봐요. ‘진영아, 오늘 정말 고마워. 다음에도 너랑 영화 보고 싶어. 어머니가.’"
+      ],
+      "english": [
+        "The next day my husband stays home. Mother and I watch a film, just the two of us. Before the film, someone says,",
+        "“We’ve got coffee! How about a cup of coffee?”",
+        "“No!” Mother and I say together.",
+        "The film is over. It was a really good film. Mother gives me a little letter.",
+        "“Jinyoung, don’t do what I did. Read it now!”",
+        "I read the letter right away. “Jinyoung, thank you so much for today. I want to watch a film with you next time too. Mother.”"
+      ]
+    },
+    {
+      "id": "three",
+      "text": [
+        "다음 날, 우리는 다 같이 영화를 봐요. 어머니 옆에는 남편이 앉아요. 그리고 남편 옆에는 내가 앉아요.",
+        "그런데 남편은 계속 말해요. “저 사람은 누구야? 저 여자는 왜 혼자 있어?”",
+        "“조용히 해!” 어머니랑 내가 같이 말해요.",
+        "영화가 끝났어요. “정말 좋은 영화였어!” 남편이 말해요. 그리고 화장실에 가요.",
+        "그때 어머니가 나한테 조용히 말해요. “진영아, 다음에는 우리 둘이 봐야지.”"
+      ],
+      "english": [
+        "The next day we all watch a film together. My husband sits next to Mother. And I sit next to my husband.",
+        "But my husband keeps talking. “Who’s that? Why is that woman alone?”",
+        "“Be quiet!” Mother and I say together.",
+        "The film is over. “That was a really good film!” says my husband. Then he goes to the toilet.",
+        "Then Mother says to me quietly, “Jinyoung, next time it should be just the two of us.”"
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "“그래! 아주 좋아!”",
+        "이제 다시 설날이에요. 오늘은 커피가 없어요. 나는 어머니한테 돈을 드려요.",
+        "“아이고, 고마워! 정말 좋은 선물이야!”",
+        "그리고 집에 갈 시간에 어머니가 말해요. “진영아, 이거 받아. 내 선물이야.”",
+        "나는 안을 봐요. 돈이에요! 내가 드린 돈이 다 여기 있어요.",
+        "“어머니, 이건 제가 오늘 드린 돈이에요!”",
+        "“응. 선물은 정말 고마워. 하지만 너희도 돈이 있어야지.”"
+      ],
+      "english": [
+        "“Yes! I like that!”",
+        "Now it’s New Year again. There’s no coffee today. I give Mother money.",
+        "“Oh, thank you! It’s a really good gift!”",
+        "And when it’s time to go home, Mother says, “Jinyoung, take this. It’s a gift from me.”",
+        "I look inside. It’s money! All the money I gave her is here.",
+        "“Mother, this is the money I gave you today!”",
+        "“Yes. Thank you so much for the gift. But you two need money too.”"
+      ]
+    },
+    {
+      "id": "aunt",
+      "text": [
+        "어머니가 아줌마한테 커피를 다 줘요. 작년 커피도, 오늘 커피도 줘요. 아줌마는 정말 좋아해요.",
+        "이제 우리 집에도, 어머니 집에도 커피가 없어요. 나는 기분이 아주 좋아요.",
+        "그런데 다음 날, 전화가 와요. 어머니예요.",
+        "“진영아, 아줌마가 정말 고마워해. 그래서 방금 선물을 들고 왔어.”",
+        "“정말요? 무슨 선물이에요?”",
+        "“아주 큰 커피 선물 세트야.”"
+      ],
+      "english": [
+        "Mother gives the lady all the coffee: last year’s coffee and today’s coffee too. The lady is delighted.",
+        "Now there’s no coffee at our place or at Mother’s. I feel very good.",
+        "But the next day the phone rings. It’s Mother.",
+        "“Jinyoung, the lady is really grateful. So she just came with a gift.”",
+        "“Really? What gift?”",
+        "“A very big coffee gift set.”"
+      ]
+    },
+    {
+      "id": "loop",
+      "text": [
+        "우리는 그 커피를 들고 집에 가요. 남편도 커피를 안 먹어요. 그래서 커피는 계속 우리 집에 있어요.",
+        "이제 다시 설날이에요. 나는 작년에 ‘다음에도 커피를 드릴게요!’라고 했어요. 그래서 어머니한테 그 커피를 다시 드려요.",
+        "“아이고, 고마워! 아주 좋은 커피야!”",
+        "그리고 집에 갈 시간에 어머니가 말해요. “진영아, 이거 받아. 아주 좋은 커피야!”",
+        "또 그 커피예요! 어머니도 나도 커피를 안 먹어요. 하지만 둘 다 그 말을 못 해요. 그리고 우리는 아직도 같이 영화를 안 봤어요."
+      ],
+      "english": [
+        "We go home with that coffee. My husband doesn’t drink coffee either. So the coffee just stays at our place.",
+        "Now it’s New Year again. Last year I said, “I’ll give you coffee next time too!” So I give Mother that coffee again.",
+        "“Oh, thank you! What good coffee!”",
+        "And when it’s time to go home, Mother says, “Jinyoung, take this. It’s very good coffee!”",
+        "It’s that coffee again! Neither Mother nor I drink coffee. But neither of us can say so. And we still haven’t watched a film together."
+      ]
+    }
+  ]
+}

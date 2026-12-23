@@ -1,0 +1,605 @@
+{
+  "language": "zho-hans",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "狐狸报恩",
+  "title_english": "The Fox Repays a Kindness",
+  "genre": "fairy tale",
+  "names": [
+    "阿狸",
+    "柳"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "狐狸"
+      ],
+      "english": "fox"
+    },
+    {
+      "forms": [
+        "报恩"
+      ],
+      "english": "to repay someone for saving or helping you"
+    },
+    {
+      "forms": [
+        "画",
+        "画画"
+      ],
+      "english": "to paint; a painting"
+    },
+    {
+      "forms": [
+        "尾巴"
+      ],
+      "english": "tail"
+    },
+    {
+      "forms": [
+        "第二天"
+      ],
+      "english": "the next day"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "我一个人住在山上，每天画画。山里的动物我都画过，只有狐狸没画过，因为狐狸看见人就跑。",
+        "今天晚上我回到家，厨房里有一个不认识的女孩。她长着一条狐狸尾巴。",
+        "“你回来了！”她说，“我叫阿狸。去年冬天我的腿受伤了，是你救了我。我是来报恩的。你想要什么，我都给你！”",
+        "我记得那只狐狸。那时候她很疼，我只想着照顾她，没有画她。腿好了以后，她就走了。"
+      ],
+      "english": [
+        "I live alone on the mountain and paint every day. I've painted all the animals here except the fox, because foxes run when they see people.",
+        "When I get home tonight, there's a girl I don't know in the kitchen. She has a fox's tail.",
+        "“You're back!” she says. “My name is Ali. Last winter my leg was hurt, and you saved me. I've come to repay you. Whatever you want, I'll give it to you!”",
+        "I remember that fox. She was in a lot of pain then, and I only thought about looking after her, so I didn't paint her. Once her leg was better, she left."
+      ],
+      "choices": [
+        {
+          "english": "Tell her you don't need anything.",
+          "answers": [
+            "我什么都不需要。",
+            "我什么都不要。",
+            "我不需要什么。"
+          ],
+          "to": "nothing"
+        },
+        {
+          "english": "Ask her what she can do.",
+          "answers": [
+            "你会做什么？",
+            "你能做什么？",
+            "你会什么？"
+          ],
+          "to": "cando"
+        }
+      ]
+    },
+    {
+      "id": "nothing",
+      "text": [
+        "“不行！”阿狸说，“狐狸有狐狸的规矩：有人救了你，你就要报恩。不报恩，就不能回家。三天以后我姐姐结婚，我一定要回去！”",
+        "“那你帮我做晚饭吧。”我说。",
+        "“我已经做了。”她给我看她做的晚饭。我看了很久，也没看出来那是什么。",
+        "“晚饭不算，”她说，“一定要是你心里真的想要的东西。”"
+      ],
+      "english": [
+        "“That won't do!” says Ali. “Foxes have their rules: if someone saves you, you have to repay them. Until you do, you can't go home. My sister is getting married in three days, and I have to be there!”",
+        "“Then make me dinner,” I say.",
+        "“I already did.” She shows me the dinner she made. I look at it for a long time and still can't tell what it is.",
+        "“Dinner doesn't count,” she says. “It has to be something you really want in your heart.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you want a lot of money.",
+          "answers": [
+            "我想要很多钱。",
+            "我要很多钱。",
+            "那我想要很多钱。"
+          ],
+          "to": "gold"
+        },
+        {
+          "english": "Tell her you want to paint her.",
+          "answers": [
+            "我想画你。",
+            "我要画你。",
+            "那我想画你。"
+          ],
+          "to": "paint"
+        },
+        {
+          "english": "Tell her you'll go and talk to her mother.",
+          "answers": [
+            "我去跟你妈妈说。",
+            "我去找你妈妈谈谈。",
+            "我要跟你妈妈谈谈。"
+          ],
+          "to": "mother"
+        }
+      ]
+    },
+    {
+      "id": "cando",
+      "text": [
+        "“我能变成人，能找到黄金，还会做晚饭！”她给我看她做的晚饭。我看了很久，也没看出来那是什么。",
+        "“你不用报恩，”我说，“你的腿好了，我就很高兴了。”",
+        "“不行！狐狸有狐狸的规矩：有人救了你，你就要报恩。不报恩，就不能回家。三天以后我姐姐结婚，我一定要回去！”",
+        "她坐下来，看着我。“所以你好好想想。一定要是你心里真的想要的东西。”"
+      ],
+      "english": [
+        "“I can turn into a person, I can find gold, and I can make dinner!” She shows me the dinner she made. I look at it for a long time and still can't tell what it is.",
+        "“You don't have to repay me,” I say. “I'm happy that your leg is better.”",
+        "“That won't do! Foxes have their rules: if someone saves you, you have to repay them. Until you do, you can't go home. My sister is getting married in three days, and I have to be there!”",
+        "She sits down and looks at me. “So think carefully. It has to be something you really want in your heart.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you want a lot of money.",
+          "answers": [
+            "我想要很多钱。",
+            "我要很多钱。",
+            "那我想要很多钱。"
+          ],
+          "to": "gold"
+        },
+        {
+          "english": "Tell her you want to paint her.",
+          "answers": [
+            "我想画你。",
+            "我要画你。",
+            "那我想画你。"
+          ],
+          "to": "paint"
+        },
+        {
+          "english": "Tell her you want her to stay here.",
+          "answers": [
+            "我想让你留下来。",
+            "我想要你留下来。",
+            "你留下来吧。"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "text": [
+        "“这个容易！”阿狸说完就跑了出去。",
+        "第二天早上我醒来的时候，桌子上有一个大箱子，里面都是黄金。箱子上写着一个名字：柳老板。",
+        "柳老板是我们这里最有钱的人。“你偷了柳老板的黄金？”我问。",
+        "“他有五个这样的箱子，”阿狸说，“他每天都坐在旁边看很久，可是从来不用。给你不是更好吗？”"
+      ],
+      "english": [
+        "“That's easy!” says Ali, and she runs out.",
+        "When I wake up the next morning, there's a big chest on the table, full of gold. A name is written on the chest: Mr. Liu.",
+        "Mr. Liu is the richest man around here. “You stole Mr. Liu's gold?” I ask.",
+        "“He has five chests like this,” says Ali. “Every day he sits next to them and looks at them for a long time, but he never uses any of it. Isn't it better to give it to you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you have to give it back to him.",
+          "answers": [
+            "我们要还给他。",
+            "我们得还给他。",
+            "这是他的，我们要还给他。"
+          ],
+          "to": "giveback"
+        },
+        {
+          "english": "Tell her OK, you want this money.",
+          "answers": [
+            "好，我要这些钱。",
+            "好，这些钱我要了。",
+            "好的，我要这些钱。"
+          ],
+          "to": "e_keep"
+        }
+      ]
+    },
+    {
+      "id": "giveback",
+      "text": [
+        "我们带着箱子去了柳老板家。“柳老板，对不起，”我说，“这是您的黄金。”",
+        "“是我拿的，”阿狸说，“因为你从来不用。”",
+        "柳老板没有看黄金，他一直看着阿狸的尾巴。",
+        "“会说话的狐狸！”他说，“我什么都有，就是没有这个。你把她卖给我，这个箱子就是你的了。”",
+        "阿狸马上站到了我后面。"
+      ],
+      "english": [
+        "We take the chest to Mr. Liu's house. “I'm sorry, Mr. Liu,” I say. “This is your gold.”",
+        "“I took it,” says Ali. “Because you never use it.”",
+        "Mr. Liu doesn't look at the gold. He keeps looking at Ali's tail.",
+        "“A talking fox!” he says. “I have everything except one of these. Sell her to me, and this chest is yours.”",
+        "Ali quickly gets behind me."
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, she's your friend.",
+          "answers": [
+            "不行，她是我的朋友。",
+            "不卖，她是我朋友。",
+            "不，她是我的朋友。"
+          ],
+          "to": "friend"
+        },
+        {
+          "english": "Tell Ali to run.",
+          "answers": [
+            "阿狸，快跑！",
+            "快跑，阿狸！",
+            "阿狸，跑！"
+          ],
+          "to": "run"
+        }
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "“朋友？”柳老板笑了，“那我给你两个箱子。”",
+        "“五个也不行。”我说。我拉着阿狸的手，走了出去。",
+        "“你又救了我一次，”回家的路上，阿狸说，“五个箱子，你都不要！”",
+        "“现在你不用报恩了吧？”我问。",
+        "“更要报恩了！”她说，“过两天我姐姐就要结婚了。你快说，你心里到底想要什么？”"
+      ],
+      "english": [
+        "“Your friend?” Mr. Liu laughs. “Then I'll give you two chests.”",
+        "“Not for five,” I say. I take Ali's hand and we walk out.",
+        "“You've saved me again,” Ali says on the way home. “Not even for five chests!”",
+        "“So now you don't have to repay me, right?” I ask.",
+        "“Now I have to even more!” she says. “My sister's getting married in two days. Quick, tell me, what do you really want in your heart?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you want to paint her.",
+          "answers": [
+            "我想画你。",
+            "我要画你。",
+            "其实我想画你。"
+          ],
+          "to": "e_fox"
+        },
+        {
+          "english": "Tell her you want her to stay with you.",
+          "answers": [
+            "我想让你留下来。",
+            "我想要你留下来。",
+            "你留下来吧。"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "text": [
+        "阿狸跑得像风一样快，可是我跑不快。柳老板的人马上就要追上我了，我赶紧跑到一辆车后面。",
+        "突然，我看见了一个警察。“他们去那边了！”他对那些人说，“快去追！”",
+        "那些人都追过去了。我看了看警察，他后面有一条尾巴。",
+        "“阿狸，谢谢你！”我说，“你救了我，已经报恩了吧？”",
+        "“不算，”阿狸又变成了女孩，“这个麻烦是我带来的。他们怕警察，不会再来了。可是过两天我姐姐就要结婚了。你快说，你心里到底想要什么？”"
+      ],
+      "english": [
+        "Ali runs like the wind, but I can't run fast. Mr. Liu's men are about to catch up with me, so I quickly run behind a car.",
+        "Suddenly I see a policeman. “They went that way!” he tells the men. “Hurry, after them!”",
+        "The men all run off that way. I look at the policeman. There's a tail behind him.",
+        "“Thank you, Ali!” I say. “You saved me, so now you've repaid me, haven't you?”",
+        "“It doesn't count,” says Ali, turning back into a girl. “I'm the one who brought this trouble. They're afraid of the police, so they won't come back. But my sister's getting married in two days. Quick, tell me, what do you really want in your heart?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you want to paint her.",
+          "answers": [
+            "我想画你。",
+            "我要画你。",
+            "其实我想画你。"
+          ],
+          "to": "e_fox"
+        },
+        {
+          "english": "Tell her you want her to stay with you.",
+          "answers": [
+            "我想让你留下来。",
+            "我想要你留下来。",
+            "你留下来吧。"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "paint",
+      "text": [
+        "“画我？”阿狸问，“就这么简单？”",
+        "“我一直想画狐狸，”我说，“可是狐狸都不等我。”",
+        "阿狸很高兴，可是她又有点担心。“别人看到你的画，就会知道这里的森林里有狐狸，”她说，“他们会来抓我们的。”"
+      ],
+      "english": [
+        "“Paint me?” asks Ali. “Is that all?”",
+        "“I've always wanted to paint a fox,” I say. “But foxes never wait for me.”",
+        "Ali is happy, but a little worried too. “If other people see your painting, they'll know there are foxes in the forest here,” she says. “They'll come and catch us.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you won't let anyone see it.",
+          "answers": [
+            "我不会让别人看到的。",
+            "我不给别人看。",
+            "我不会给别人看。"
+          ],
+          "to": "e_fox"
+        },
+        {
+          "english": "Tell her you won't paint the tail, then.",
+          "answers": [
+            "那我不画尾巴。",
+            "那我就不画尾巴。",
+            "我不画你的尾巴。"
+          ],
+          "to": "girl"
+        }
+      ]
+    },
+    {
+      "id": "girl",
+      "text": [
+        "阿狸坐在那里，还是女孩的样子。我画了一个晚上：她的眼睛，她的头发，她的手。我没有画尾巴。",
+        "“真漂亮！”早上，阿狸看着画说，“谁也看不出来她是狐狸。这就是你心里最想要的吗？”",
+        "这张画很好。可是我画过很多女孩，还是没画过狐狸。"
+      ],
+      "english": [
+        "Ali sits there, still in the form of a girl. I paint all night: her eyes, her hair, her hands. I don't paint the tail.",
+        "“It's really beautiful!” Ali says in the morning, looking at the painting. “Nobody could tell she's a fox. Is this what you want most in your heart?”",
+        "It's a good painting. But I've painted plenty of girls, and I still haven't painted a fox."
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, this is what you wanted.",
+          "answers": [
+            "是的，我就想要这个。",
+            "对，这就是我想要的。",
+            "是，我最想要这个。"
+          ],
+          "to": "liar"
+        },
+        {
+          "english": "Tell her no, you still want to paint a fox.",
+          "answers": [
+            "不是，我还是想画狐狸。",
+            "不，我想画狐狸。",
+            "我还是想画狐狸。"
+          ],
+          "to": "e_fox"
+        }
+      ]
+    },
+    {
+      "id": "liar",
+      "text": [
+        "“太好了！”阿狸高兴地跑进了森林。",
+        "可是到了晚上，她又回来了。外面下着雨，她的衣服和尾巴上都是水。",
+        "“我找不到回家的路，”她说，“我走了一天，每次都走回你这里。这是因为我还没报恩。你说谎了，这张画不是你最想要的。”",
+        "她快哭了。“我姐姐马上就要结婚了！”"
+      ],
+      "english": [
+        "“Great!” Ali runs happily into the forest.",
+        "But that night she's back. It's raining outside, and her clothes and her tail are soaked.",
+        "“I can't find the way home,” she says. “I walked all day, and every time I ended up back here. That's because I haven't repaid you yet. You lied. This painting isn't what you want most.”",
+        "She's almost crying. “My sister's getting married very soon!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're sorry, you want to paint a fox.",
+          "answers": [
+            "对不起，我想画狐狸。",
+            "对不起，其实我想画狐狸。",
+            "对不起，我还是想画狐狸。"
+          ],
+          "to": "e_fox"
+        },
+        {
+          "english": "Tell her that now you only want her to go home.",
+          "answers": [
+            "我现在只想让你回家。",
+            "我只想要你回家。",
+            "现在我只希望你能回家。"
+          ],
+          "to": "e_home"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "“你要我留下来？”阿狸问。",
+        "“我一个人住，”我说，“有时候太安静了。”",
+        "“好，”她慢慢地说，“可是我要一直留在这里。我一走，就不算报恩了。除非有一天，你心里想要别的东西。”",
+        "她真的留下来了。她做的晚饭还是没法吃，所以我们吃面包。她给我讲了很多森林里的故事，我很久没有这么开心了。",
+        "可是她姐姐结婚的那天晚上，森林里有音乐。阿狸坐在窗户旁边听，没有做晚饭，也没有说话。"
+      ],
+      "english": [
+        "“You want me to stay?” asks Ali.",
+        "“I live alone,” I say. “Sometimes it's too quiet.”",
+        "“All right,” she says slowly. “But I'll have to stay here for good. If I leave, it won't count as repaying you. Unless one day you want something else in your heart.”",
+        "She really does stay. Her dinners still can't be eaten, so we eat bread. She tells me lots of stories about the forest. I haven't been this happy for a long time.",
+        "But on the night of her sister's wedding, there's music in the forest. Ali sits by the window listening. She hasn't made dinner, and she isn't talking."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want her to go home.",
+          "answers": [
+            "我想让你回家。",
+            "我想要你回家。",
+            "我希望你回家。"
+          ],
+          "to": "e_home"
+        },
+        {
+          "english": "Ask her not to go.",
+          "answers": [
+            "请你别走。",
+            "你别走。",
+            "不要走，好吗？"
+          ],
+          "to": "e_stay"
+        }
+      ]
+    },
+    {
+      "id": "mother",
+      "text": [
+        "“我妈妈？”阿狸说，“好吧，可是我还不能回家，你得自己去跟她说。”她带我走到森林外面，就停了下来。",
+        "我一个人走进了森林。一只很老的狐狸坐在大石头上，旁边还坐着很多狐狸。",
+        "“你是阿狸的妈妈吗？”我问，“我救过她，可是我什么都不需要。请让她回家吧。”",
+        "“原来是你！”老狐狸站了起来，“你救了我的女儿，那我也要报恩！”",
+        "“你救了我的妹妹，我也要报恩！”阿狸的姐姐说。",
+        "“我也要！”“我也要！”别的狐狸都叫了起来。"
+      ],
+      "english": [
+        "“My mother?” says Ali. “All right, but I can't go home yet, so you'll have to talk to her yourself.” She takes me as far as the edge of the forest and stops there.",
+        "I walk into the forest alone. A very old fox is sitting on a big rock, with many other foxes sitting around her.",
+        "“Are you Ali's mother?” I ask. “I saved her once, but I don't need anything. Please let her come home.”",
+        "“So it was you!” The old fox stands up. “You saved my daughter, so I have to repay you too!”",
+        "“You saved my little sister, so I have to repay you too!” says Ali's sister.",
+        "“Me too!” “Me too!” all the other foxes cry."
+      ],
+      "choices": [
+        {
+          "english": "Tell them no thanks, and goodbye.",
+          "answers": [
+            "不用了，再见！",
+            "不用了，谢谢，再见！",
+            "不需要，再见！"
+          ],
+          "to": "e_many"
+        },
+        {
+          "english": "Tell them you want to paint all of them.",
+          "answers": [
+            "我想画你们。",
+            "我想画你们所有人。",
+            "那我要画你们大家。"
+          ],
+          "to": "e_family"
+        }
+      ]
+    },
+    {
+      "id": "e_keep",
+      "text": [
+        "“你心里真的想要？”阿狸问。",
+        "“真的。”我说。这是真的。",
+        "“太好了，我可以回家了！”阿狸变成狐狸，跑进了森林。",
+        "柳老板每天都在找他的黄金，所以我不敢用。我也不敢出门，怕有人进来看到这个箱子。",
+        "以前，我每天都出去画动物。现在，我每天都坐在箱子旁边看着它。柳老板也是这样生活的。"
+      ],
+      "english": [
+        "“You really want it in your heart?” asks Ali.",
+        "“Really,” I say. And it's true.",
+        "“Great, I can go home!” Ali turns into a fox and runs into the forest.",
+        "Every day Mr. Liu is looking for his gold, so I don't dare to use it. I don't dare to go out either, in case someone comes in and sees the chest.",
+        "I used to go out every day and paint animals. Now I sit next to the chest every day and watch it. That's how Mr. Liu lives too."
+      ]
+    },
+    {
+      "id": "e_fox",
+      "text": [
+        "“好，你快画吧！”阿狸高兴地说，“可是别给别人看，我怕他们来抓我们。”然后女孩不见了，桌子上坐着一只狐狸。",
+        "我开始画。她看看窗户，又看看我的茶。",
+        "“别动。”我说。",
+        "“我没动，”狐狸说，“是尾巴在动。”",
+        "我画了很久很久，终于画完了。阿狸看着画，说：“这真的是我。”我看着画，高兴得说不出话来。",
+        "“你报恩了，”我说，“快回去看你姐姐结婚吧！”",
+        "这张画一直放在我的房间里。我没有给别人看过。冬天，我又在外面看到了一只狐狸。她坐在石头上，看着我，没有跑。只有尾巴在动。"
+      ],
+      "english": [
+        "“OK, start painting!” Ali says happily. “But don't show it to anyone. I'm afraid they'll come and catch us.” Then the girl is gone, and there's a fox sitting on the table.",
+        "I start to paint. She looks at the window, then at my tea.",
+        "“Don't move,” I say.",
+        "“I'm not moving,” says the fox. “It's my tail that's moving.”",
+        "I paint for a long, long time, and at last I finish. Ali looks at the painting and says, “It's really me.” I look at it too, too happy to speak.",
+        "“You've repaid me,” I say. “Hurry back and see your sister get married!”",
+        "The painting has stayed in my room. I've never shown it to anyone. In winter, I saw a fox outside again. She sat on a rock and looked at me, and she didn't run. Only her tail was moving."
+      ]
+    },
+    {
+      "id": "e_home",
+      "text": [
+        "“你真的想要这个吗？”阿狸问，“没有说谎？”",
+        "“是真的，”我说，“我希望你开心。你应该跟家人在一起。”",
+        "阿狸打开门，走进了森林。我等了一个晚上，她没有回来。她真的回家了。",
+        "我的家又安静了。可是我一想到她跟家人在一起，就很高兴。",
+        "几天以后的早上，我打开门，看到外面有五个鸡蛋。那里没有人，可是我知道是谁送来的。"
+      ],
+      "english": [
+        "“Is that really what you want?” asks Ali. “You're not lying?”",
+        "“It's true,” I say. “I want you to be happy. You should be with your family.”",
+        "Ali opens the door and walks into the forest. I wait all night, and she doesn't come back. She has really gone home.",
+        "My home is quiet again. But when I think of her with her family, I'm happy.",
+        "One morning a few days later, I open the door and find five eggs outside. There's nobody there, but I know who brought them."
+      ]
+    },
+    {
+      "id": "e_stay",
+      "text": [
+        "“好，”阿狸说，“我不走。”",
+        "音乐一直没有停，她听了一个晚上。",
+        "现在，她的晚饭做得越来越好了。她每天都问我想吃什么，想喝什么。可是她不再讲森林里的故事了。",
+        "晚上，她还是坐在窗户旁边。我问她在看什么，她总是说：“没什么。”",
+        "我知道她在想家。我也知道，只要我真的希望她回家，她就能走。可是我怕安静，所以我一直没有说。"
+      ],
+      "english": [
+        "“OK,” says Ali. “I won't go.”",
+        "The music doesn't stop, and she listens all night.",
+        "Now the dinners she makes are getting better and better. Every day she asks me what I'd like to eat and drink. But she doesn't tell stories about the forest anymore.",
+        "At night she still sits by the window. When I ask what she's looking at, she always says, “Nothing.”",
+        "I know she misses home. I also know that if I truly wish for her to go home, she can leave. But I'm afraid of the quiet, so I've never said it."
+      ]
+    },
+    {
+      "id": "e_many",
+      "text": [
+        "我马上跑回家。可是第二天早上我醒来的时候，家里都是狐狸。有些在洗衣服，有些在开窗户，还有一只在做晚饭。",
+        "“现在是早上。”我说。",
+        "“我们想早点开始。”老狐狸说。",
+        "三天以后，他们还在。阿狸的姐姐就在我的厨房里结婚了，因为她的家人都在这里。",
+        "“你想好了吗？”阿狸问我，“你心里到底想要什么？”",
+        "“我想要安静！”我说，“我真的，真的很想要安静！”",
+        "狐狸们都停了下来。“这是真的！”老狐狸高兴地说。然后，所有的狐狸都不见了。"
+      ],
+      "english": [
+        "I run straight home. But when I wake up the next morning, the house is full of foxes. Some are washing clothes, some are opening the windows, and one is making dinner.",
+        "“It's morning,” I say.",
+        "“We wanted to start early,” says the old fox.",
+        "Three days later they're still there. Ali's sister gets married in my kitchen, because her whole family is here.",
+        "“Have you decided?” Ali asks me. “What do you really want in your heart?”",
+        "“I want some quiet!” I say. “I really, really want some quiet!”",
+        "The foxes all stop. “It's true!” the old fox says happily. And then all the foxes are gone."
+      ]
+    },
+    {
+      "id": "e_family",
+      "text": [
+        "“我画过山里所有的动物，就是没画过狐狸，”我说，“这是我心里最想要的。”",
+        "“那我结婚的时候，你来画吧！”阿狸的姐姐说。",
+        "“好，”老狐狸说，“这就算我们大家报恩了。阿狸也可以回家了。”",
+        "三天以后的晚上，我又去了森林。有音乐，有酒，还有很多很多狐狸。我一直画，可是他们一直在跳舞，没有一只狐狸坐得住。",
+        "“画好了吗？”老狐狸问。她看了看我的画。画上到处都是尾巴，看不出来谁是谁。",
+        "“很像，”她说，“我们家就是这样的。”"
+      ],
+      "english": [
+        "“I've painted every animal on the mountain except the fox,” I say. “It's what I want most in my heart.”",
+        "“Then come and paint us when I get married!” says Ali's sister.",
+        "“Good,” says the old fox. “That will count as repaying you, for all of us. And Ali can come home.”",
+        "Three nights later, I go to the forest again. There's music and wine, and lots and lots of foxes. I keep painting, but they keep dancing. Not one of them can sit still.",
+        "“Is it finished?” asks the old fox. She looks at my painting. There are tails everywhere, and you can't tell who's who.",
+        "“It's a good likeness,” she says. “That's just what our family is like.”"
+      ]
+    }
+  ]
+}

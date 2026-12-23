@@ -1,0 +1,331 @@
+{
+  "language": "kor",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "누구 거야?",
+  "title_english": "Whose Is It?",
+  "genre": "family",
+  "names": [
+    "지우"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "선물"
+      ],
+      "english": "present, gift"
+    },
+    {
+      "forms": [
+        "누구"
+      ],
+      "english": "who (누구 거: whose)"
+    },
+    {
+      "forms": [
+        "엄마"
+      ],
+      "english": "mom"
+    },
+    {
+      "forms": [
+        "모자"
+      ],
+      "english": "hat"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "집에 선물이 있어요. 모자예요. 우리 엄마 거예요.",
+        "엄마는 지금 집에 없어요. 하지만 우리 지우는 있어요.",
+        "“선물이야! 이거 누구 거야?”"
+      ],
+      "english": [
+        "There's a present at home. It's a hat. It's for our mom.",
+        "Mom isn't home right now. But our little Jiu is.",
+        "“A present! Whose is this?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Jiu that it's Mom's.",
+          "answers": [
+            "엄마 거야.",
+            "이건 엄마 거야.",
+            "엄마 선물이야."
+          ],
+          "to": "mom"
+        },
+        {
+          "english": "Tell Jiu that it isn't Jiu's.",
+          "answers": [
+            "네 거 아냐.",
+            "이건 네 거 아냐.",
+            "지우 거 아냐."
+          ],
+          "to": "notyours"
+        }
+      ]
+    },
+    {
+      "id": "mom",
+      "text": [
+        "“엄마 거야? 하지만 엄마는 지금 집에 없어.”",
+        "“그래, 지금은 없어.”",
+        "“하지만 나는 있어. 그럼 내 거야!”"
+      ],
+      "english": [
+        "“It's Mom's? But Mom isn't home right now.”",
+        "“Right, not right now.”",
+        "“But I am. Then it's mine!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Jiu no way, it's Mom's.",
+          "answers": [
+            "안 돼, 엄마 거야.",
+            "안 돼, 이건 엄마 거야."
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Tell Jiu okay, it's Jiu's.",
+          "answers": [
+            "그래, 네 거야.",
+            "그래, 이제 네 거야.",
+            "그래, 지우 거야."
+          ],
+          "to": "yours"
+        }
+      ]
+    },
+    {
+      "id": "notyours",
+      "text": [
+        "“내 거 아냐? 진짜? 그럼 누구 거야?”"
+      ],
+      "english": [
+        "“It isn't mine? Really? Then whose is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Jiu that it's Mom's.",
+          "answers": [
+            "엄마 거야.",
+            "이건 엄마 거야.",
+            "엄마 선물이야."
+          ],
+          "to": "mom"
+        },
+        {
+          "english": "Tell Jiu that it's yours.",
+          "answers": [
+            "내 거야.",
+            "이건 내 거야."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "“이건 내 거야.”",
+        "“하지만 지금 우리 집에 있어. 그럼 우리 거야. 그럼 내 거야!”"
+      ],
+      "english": [
+        "“This is mine.”",
+        "“But it's in our home right now. So it's ours. So it's mine!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Jiu no way, it's Mom's.",
+          "answers": [
+            "안 돼, 엄마 거야.",
+            "안 돼, 이건 엄마 거야."
+          ],
+          "to": "no2"
+        },
+        {
+          "english": "Tell Jiu okay, it's Jiu's.",
+          "answers": [
+            "그래, 네 거야.",
+            "그래, 이제 네 거야.",
+            "그래, 지우 거야."
+          ],
+          "to": "yours"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "“안 돼. 이건 엄마 선물이야.”",
+        "“왜? 그럼 내 선물은 없어?”"
+      ],
+      "english": [
+        "“No way. This is Mom's present.”",
+        "“Why? So there's no present for me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Jiu that it's just a hat.",
+          "answers": [
+            "그냥 모자야.",
+            "이건 그냥 모자야.",
+            "그건 그냥 모자야."
+          ],
+          "to": "hat"
+        },
+        {
+          "english": "Tell Jiu that there's no present for Jiu.",
+          "answers": [
+            "네 선물은 없어.",
+            "네 선물 없어.",
+            "지우 선물은 없어."
+          ],
+          "to": "none"
+        }
+      ]
+    },
+    {
+      "id": "no2",
+      "text": [
+        "“안 돼. 내 거 아냐. 이건 엄마 선물이야.”",
+        "“진짜 엄마 거야? 그럼 내 선물은 없어?”"
+      ],
+      "english": [
+        "“No way. It isn't mine. This is Mom's present.”",
+        "“It's really Mom's? So there's no present for me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Jiu that it's just a hat.",
+          "answers": [
+            "그냥 모자야.",
+            "이건 그냥 모자야.",
+            "그건 그냥 모자야."
+          ],
+          "to": "hat"
+        },
+        {
+          "english": "Tell Jiu that there's no present for Jiu.",
+          "answers": [
+            "네 선물은 없어.",
+            "네 선물 없어.",
+            "지우 선물은 없어."
+          ],
+          "to": "none"
+        }
+      ]
+    },
+    {
+      "id": "hat",
+      "text": [
+        "“모자? 그냥 모자야? 그럼 내 거 아냐. 엄마 거야!”",
+        "이제 엄마도 집에 있어요.",
+        "“엄마! 여기 엄마 선물이 있어! 그냥 모자야!”",
+        "“내 선물? 진짜 내 거야?”",
+        "“정말 엄마 거야!”",
+        "이제 엄마는 모자가 있어요. 그냥 모자예요. 하지만 엄마 거예요."
+      ],
+      "english": [
+        "“A hat? It's just a hat? Then it isn't mine. It's Mom's!”",
+        "Now Mom is home, too.",
+        "“Mom! There's a present for you here! It's just a hat!”",
+        "“A present for me? Is it really mine?”",
+        "“It's really yours, Mom!”",
+        "Now Mom has a hat. It's just a hat. But it's hers."
+      ]
+    },
+    {
+      "id": "none",
+      "text": [
+        "“내 선물은 없어? 왜 엄마 선물만 있어?”",
+        "이제 엄마도 집에 있어요.",
+        "“엄마! 엄마는 선물이 있어. 하지만 나는 없어!”",
+        "“내 선물? 진짜?”",
+        "이제 엄마는 모자가 있어요. 하지만 지우는 모자가 없어요.",
+        "“지우야, 이건 엄마 모자야. 그리고 네 모자야. 이제 우리 거야.”"
+      ],
+      "english": [
+        "“There's no present for me? Why is there only a present for Mom?”",
+        "Now Mom is home, too.",
+        "“Mom! You have a present. But I don't!”",
+        "“A present for me? Really?”",
+        "Now Mom has a hat. But Jiu doesn't.",
+        "“Jiu, this is my hat. And it's your hat. It's ours now.”"
+      ]
+    },
+    {
+      "id": "yours",
+      "text": [
+        "“내 거야? 정말?”",
+        "이제 선물은 지우 거예요.",
+        "“모자야! 내 모자야!”",
+        "하지만 이제 엄마도 집에 있어요.",
+        "“이거 누구 모자야?”"
+      ],
+      "english": [
+        "“It's mine? Really?”",
+        "Now the present is Jiu's.",
+        "“It's a hat! It's my hat!”",
+        "But now Mom is home, too.",
+        "“Whose hat is this?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Mom that it's hers.",
+          "answers": [
+            "엄마 거야.",
+            "엄마 모자야.",
+            "이건 엄마 거야."
+          ],
+          "to": "hers"
+        },
+        {
+          "english": "Tell Mom that it's Jiu's.",
+          "answers": [
+            "지우 거야.",
+            "지우 모자야.",
+            "이건 지우 거야."
+          ],
+          "to": "jius"
+        }
+      ]
+    },
+    {
+      "id": "hers",
+      "text": [
+        "“엄마 거야. 엄마 선물이야.”",
+        "“안 돼! 이제 내 거야!”",
+        "“내 선물이야? 지우야, 엄마는 모자가 없어.”",
+        "“없어? 진짜? 그럼… 엄마 거야. 여기 있어, 엄마.”",
+        "이제 엄마는 모자가 있어요."
+      ],
+      "english": [
+        "“It's yours, Mom. It's your present.”",
+        "“No way! It's mine now!”",
+        "“It's my present? Jiu, I don't have a hat.”",
+        "“You don't? Really? Then… it's yours, Mom. Here you go.”",
+        "Now Mom has a hat."
+      ]
+    },
+    {
+      "id": "jius",
+      "text": [
+        "“지우 거야.”",
+        "“내 거야! 내 선물이야!”",
+        "“정말? 지우 선물이야?”",
+        "이제 지우는 모자가 있어요. 하지만 엄마는 선물이 없어요."
+      ],
+      "english": [
+        "“It's Jiu's.”",
+        "“It's mine! It's my present!”",
+        "“Really? It's Jiu's present?”",
+        "Now Jiu has a hat. But Mom has no present."
+      ]
+    }
+  ]
+}

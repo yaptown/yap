@@ -1,0 +1,540 @@
+{
+  "language": "spa",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "¿Cuál es el trabajo?",
+  "title_english": "What's the Job?",
+  "genre": "satire",
+  "names": [
+    "Paco",
+    "Lola"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "jefa"
+      ],
+      "english": "boss"
+    },
+    {
+      "forms": [
+        "oficina"
+      ],
+      "english": "office"
+    },
+    {
+      "forms": [
+        "sabe"
+      ],
+      "english": "knows"
+    },
+    {
+      "forms": [
+        "dice",
+        "digo"
+      ],
+      "english": "says"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Necesito trabajo. Hoy tengo que hablar con la jefa de la oficina del agua. En la oficina también están Paco y Lola.",
+        "—El trabajo es para usted, si lo quiere —me dice la jefa—. Es mucho dinero.",
+        "—¡Muy bien! ¿Y cuál es el trabajo?",
+        "—No lo sé.",
+        "—¿Usted no lo sabe?",
+        "—No. Aquí nadie lo sabe."
+      ],
+      "english": [
+        "I need a job. Today I have to talk to the boss of the water office. Paco and Lola are in the office too.",
+        "“The job is for you, if you want it,” the boss says to me. “It's a lot of money.”",
+        "“Very good! And what is the job?”",
+        "“I don't know.”",
+        "“You don't know?”",
+        "“No. Nobody here knows.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her who had the job before.",
+          "answers": [
+            "¿Quién tenía el trabajo antes?",
+            "Antes, ¿quién tenía el trabajo?"
+          ],
+          "to": "before"
+        },
+        {
+          "english": "Ask her why she needs somebody.",
+          "answers": [
+            "¿Por qué necesita a alguien?",
+            "Entonces, ¿por qué necesita a alguien?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "before",
+      "text": [
+        "—Un hombre muy bueno. Ayer se fue a vivir con su hijo.",
+        "—¿Y qué tenía que hacer?",
+        "—No lo sé. Siempre estaba en la oficina, y me dijo que tenía mucho trabajo. Pero nunca me dijo qué era.",
+        "—¿Y usted no quería saber qué era?",
+        "—No. Bueno, ¿quiere el trabajo?"
+      ],
+      "english": [
+        "“A very good man. Yesterday he went off to live with his son.”",
+        "“And what did he have to do?”",
+        "“I don't know. He was always in the office, and he told me that he had a lot of work. But he never told me what it was.”",
+        "“And didn't you want to know what it was?”",
+        "“No. Well, do you want the job?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want the job.",
+          "answers": [
+            "Quiero el trabajo.",
+            "Sí, quiero el trabajo."
+          ],
+          "to": "day"
+        },
+        {
+          "english": "Tell her that first you want to talk to the people in the office.",
+          "answers": [
+            "Primero quiero hablar con la gente de la oficina.",
+            "Quiero hablar con la gente de la oficina."
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell her that you don't want the job.",
+          "answers": [
+            "No quiero el trabajo.",
+            "No, no lo quiero."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "—Porque siempre hay alguien en ese trabajo. El último se fue ayer, y hoy necesito a otro.",
+        "—Pero nadie sabe cuál es el trabajo.",
+        "—Es verdad. Pero el dinero está ahí, y es para alguien. ¿Quiere el trabajo?"
+      ],
+      "english": [
+        "“Because there's always somebody in that job. The last one left yesterday, and today I need another.”",
+        "“But nobody knows what the job is.”",
+        "“That's true. But the money is there, and it's for somebody. Do you want the job?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want the job.",
+          "answers": [
+            "Quiero el trabajo.",
+            "Sí, quiero el trabajo."
+          ],
+          "to": "day"
+        },
+        {
+          "english": "Tell her that first you want to talk to the people in the office.",
+          "answers": [
+            "Primero quiero hablar con la gente de la oficina.",
+            "Quiero hablar con la gente de la oficina."
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell her that you don't want the job.",
+          "answers": [
+            "No quiero el trabajo.",
+            "No, no lo quiero."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "Voy a hablar con Paco y Lola.",
+        "—Paco, ¿cuál es el trabajo?",
+        "—Creo que es hablar con la gente —dice Paco.",
+        "—No, no —dice Lola—. Creo que es leer.",
+        "—¿Y cuál es tu trabajo, Paco?",
+        "—Ayudar a Lola.",
+        "—¿Y cuál es tu trabajo, Lola?",
+        "—Ayudar a Paco.",
+        "Entonces viene la jefa.",
+        "—Bueno, ¿quiere el trabajo?"
+      ],
+      "english": [
+        "I go to talk to Paco and Lola.",
+        "“Paco, what is the job?”",
+        "“I think it's talking to people,” says Paco.",
+        "“No, no,” says Lola. “I think it's reading.”",
+        "“And what is your job, Paco?”",
+        "“Helping Lola.”",
+        "“And what is your job, Lola?”",
+        "“Helping Paco.”",
+        "Then the boss comes.",
+        "“Well, do you want the job?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want the job.",
+          "answers": [
+            "Quiero el trabajo.",
+            "Sí, quiero el trabajo."
+          ],
+          "to": "day"
+        },
+        {
+          "english": "Tell her that you're leaving.",
+          "answers": [
+            "Me voy.",
+            "Lo siento, me voy."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "—¡No, por favor! —dice la jefa—. Necesito a alguien hoy. Puede ser más dinero. ¡Mucho más!",
+        "—Pero usted no sabe cuál es el trabajo.",
+        "—No, pero sé que es mucho dinero."
+      ],
+      "english": [
+        "“No, please!” says the boss. “I need somebody today. It can be more money. Much more!”",
+        "“But you don't know what the job is.”",
+        "“No, but I know that it's a lot of money.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want the job.",
+          "answers": [
+            "Quiero el trabajo.",
+            "Sí, quiero el trabajo."
+          ],
+          "to": "day"
+        },
+        {
+          "english": "Tell her that you're leaving.",
+          "answers": [
+            "Me voy.",
+            "Lo siento, me voy."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "day",
+      "text": [
+        "Ya tengo el trabajo. Estoy en la oficina con Paco y Lola, y no sé qué hacer.",
+        "Entonces viene una señora.",
+        "—Por favor, en mi casa no hay agua desde ayer. Y hay más gente sin agua en la ciudad.",
+        "—No es mi trabajo —dice Paco.",
+        "—Yo sé mucho de agua —dice Lola—, pero no es mi trabajo.",
+        "Entonces la señora me mira a mí."
+      ],
+      "english": [
+        "Now I have the job. I'm in the office with Paco and Lola, and I don't know what to do.",
+        "Then a lady comes.",
+        "“Please, there hasn't been any water at my house since yesterday. And there are more people without water in the city.”",
+        "“It's not my job,” says Paco.",
+        "“I know a lot about water,” says Lola, “but it's not my job.”",
+        "Then the lady looks at me."
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to help the lady.",
+          "answers": [
+            "Voy a ayudar a la señora.",
+            "Sí, yo puedo ayudar a la señora."
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Tell her that it's not your job.",
+          "answers": [
+            "No es mi trabajo.",
+            "No, no es mi trabajo."
+          ],
+          "to": "nothelp"
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "text": [
+        "—Lola, ¿puedes venir conmigo? —le digo—. Yo no sé nada de agua.",
+        "—Bueno —dice Lola—. No tengo nada que hacer.",
+        "—Yo tampoco —dice Paco.",
+        "Vamos los tres a la casa de la señora. Lola sabe cuál es el problema. Para ella es fácil.",
+        "Una hora después, hay agua en la casa. La señora está muy feliz.",
+        "Por la noche, la jefa viene a la oficina.",
+        "—¿Cómo va el trabajo? —me dice."
+      ],
+      "english": [
+        "“Lola, can you come with me?” I say to her. “I don't know anything about water.”",
+        "“OK,” says Lola. “I have nothing to do.”",
+        "“Me neither,” says Paco.",
+        "The three of us go to the lady's house. Lola knows what the problem is. For her it's easy.",
+        "An hour later, there's water in the house. The lady is very happy.",
+        "At night, the boss comes to the office.",
+        "“How's the job going?” she says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that now the lady has water.",
+          "answers": [
+            "Ahora la señora tiene agua.",
+            "La señora ya tiene agua."
+          ],
+          "to": "helped"
+        },
+        {
+          "english": "Tell her only that you have a lot of work.",
+          "answers": [
+            "Tengo mucho trabajo.",
+            "Muy bien. Tengo mucho trabajo."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "nothelp",
+      "text": [
+        "La señora se va sin agua.",
+        "Luego viene un hombre. En su casa tampoco hay agua. Y otra vez es lo mismo: «No es mi trabajo».",
+        "Por la noche, la jefa viene a la oficina.",
+        "—¿Cómo va el trabajo? —me dice."
+      ],
+      "english": [
+        "The lady leaves without water.",
+        "Then a man comes. There's no water at his house either. And again it's the same: “It's not my job.”",
+        "At night, the boss comes to the office.",
+        "“How's the job going?” she says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: you have nothing to do.",
+          "answers": [
+            "No tengo nada que hacer.",
+            "La verdad es que no tengo nada que hacer."
+          ],
+          "to": "nothing"
+        },
+        {
+          "english": "Tell her that you have a lot of work.",
+          "answers": [
+            "Tengo mucho trabajo.",
+            "Muy bien. Tengo mucho trabajo."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "helped",
+      "text": [
+        "—¿Qué señora?",
+        "—Una señora que no tenía agua en casa. Pero ahora sí hay, porque Lola sabe mucho de eso.",
+        "—¡Muy bien! —dice la jefa—. ¿Y ayudar a la gente es su trabajo?"
+      ],
+      "english": [
+        "“What lady?”",
+        "“A lady who had no water at home. But now there is some, because Lola knows a lot about that.”",
+        "“Very good!” says the boss. “And is helping people your job?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, that now it is your job.",
+          "answers": [
+            "Sí, ahora es mi trabajo.",
+            "Sí, es mi trabajo."
+          ],
+          "to": "end_help"
+        },
+        {
+          "english": "Ask her what her job is.",
+          "answers": [
+            "¿Y cuál es su trabajo?",
+            "¿Y cuál es su trabajo, jefa?"
+          ],
+          "to": "end_boss"
+        }
+      ]
+    },
+    {
+      "id": "nothing",
+      "text": [
+        "—¿Nada? —dice la jefa—. Bueno, gracias por decir la verdad. ¿Y qué quiere hacer mañana?"
+      ],
+      "english": [
+        "“Nothing?” says the boss. “Well, thank you for telling the truth. And what do you want to do tomorrow?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to help the people who have no water.",
+          "answers": [
+            "Quiero ayudar a la gente sin agua.",
+            "Voy a ayudar a la gente que no tiene agua."
+          ],
+          "to": "end_help"
+        },
+        {
+          "english": "Ask her what her job is.",
+          "answers": [
+            "¿Y cuál es su trabajo?",
+            "¿Y cuál es su trabajo, jefa?"
+          ],
+          "to": "end_boss"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "—¡Muy bien! —dice la jefa—. El último también tenía mucho trabajo. ¿Necesita a alguien más?"
+      ],
+      "english": [
+        "“Very good!” says the boss. “The last one had a lot of work too. Do you need somebody else?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, that you need somebody else.",
+          "answers": [
+            "Sí, necesito a alguien más.",
+            "Sí, necesito a alguien."
+          ],
+          "to": "end_two"
+        },
+        {
+          "english": "Tell her no, that you want to help the people who have no water.",
+          "answers": [
+            "No. Quiero ayudar a la gente sin agua.",
+            "No. Voy a ayudar a la gente que no tiene agua."
+          ],
+          "to": "end_help"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "Ya estoy en la calle. No tengo trabajo, y tampoco tengo dinero.",
+        "Una mujer está en la puerta de la escuela.",
+        "—¡Hola! —me dice—. ¿Quiere trabajar conmigo? Necesito a alguien hoy."
+      ],
+      "english": [
+        "Now I'm in the street. I don't have a job, and I don't have money either.",
+        "A woman is at the door of the school.",
+        "“Hello!” she says to me. “Do you want to work with me? I need somebody today.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her what the job is.",
+          "answers": [
+            "¿Cuál es el trabajo?",
+            "¿Y cuál es el trabajo?"
+          ],
+          "to": "end_food"
+        },
+        {
+          "english": "Tell her yes, that you want the job.",
+          "answers": [
+            "Sí, quiero el trabajo.",
+            "Sí, quiero trabajar con usted."
+          ],
+          "to": "end_again"
+        }
+      ]
+    },
+    {
+      "id": "end_help",
+      "text": [
+        "—De acuerdo —dice la jefa—. Esta es la oficina del agua. ¡Ese puede ser el trabajo!",
+        "Ahora voy a ver a la gente que no tiene agua. Paco y Lola están conmigo, porque no tienen nada que hacer en la oficina. Paco habla con la gente, y Lola siempre sabe cuál es el problema.",
+        "La gente está muy feliz. Y yo también, porque ya sé cuál es mi trabajo."
+      ],
+      "english": [
+        "“All right,” says the boss. “This is the water office. That can be the job!”",
+        "Now I go to see the people who have no water. Paco and Lola are with me, because they have nothing to do in the office. Paco talks to the people, and Lola always knows what the problem is.",
+        "The people are very happy. And so am I, because now I know what my job is."
+      ]
+    },
+    {
+      "id": "end_boss",
+      "text": [
+        "—¿Mi trabajo? —dice la jefa—. No lo sé. Estoy aquí todos los días, y no tengo nada que hacer.",
+        "—Hay gente sin agua en la ciudad —le digo—. ¿Quiere venir a ayudar a esa gente conmigo?",
+        "—¿Puedo? —dice ella.",
+        "Ahora la jefa viene conmigo todos los días.",
+        "—Me gusta mucho este trabajo —me dice hoy."
+      ],
+      "english": [
+        "“My job?” says the boss. “I don't know. I'm here every day, and I have nothing to do.”",
+        "“There are people without water in the city,” I tell her. “Do you want to come and help those people with me?”",
+        "“Can I?” she says.",
+        "Now the boss comes with me every day.",
+        "“I like this job a lot,” she says to me today."
+      ]
+    },
+    {
+      "id": "end_two",
+      "text": [
+        "Ahora somos dos. Un hombre está conmigo en la oficina.",
+        "—¿Cuál es el trabajo? —me dice él.",
+        "—No lo sé —le digo—. Pero es mucho dinero.",
+        "Cuando viene alguien sin agua, siempre es lo mismo: «No es mi trabajo». Pero la jefa está muy feliz con nosotros.",
+        "Y en la ciudad todavía hay gente sin agua."
+      ],
+      "english": [
+        "Now there are two of us. A man is in the office with me.",
+        "“What is the job?” he says to me.",
+        "“I don't know,” I tell him. “But it's a lot of money.”",
+        "When somebody without water comes, it's always the same: “It's not my job.” But the boss is very happy with us.",
+        "And in the city there are still people without water."
+      ]
+    },
+    {
+      "id": "end_food",
+      "text": [
+        "—Hacer la comida para los niños de la escuela —me dice la mujer.",
+        "—Lo siento, pero no sé hacer la comida.",
+        "—Gracias por decir la verdad. También necesito a alguien para comprar la comida. ¿Quiere ese trabajo?",
+        "—¡Sí! ¡Eso sí lo puedo hacer!",
+        "No es mucho dinero. Pero ahora ya sé cuál es mi trabajo."
+      ],
+      "english": [
+        "“Making the food for the children at the school,” the woman says to me.",
+        "“I'm sorry, but I don't know how to make the food.”",
+        "“Thank you for telling the truth. I also need somebody to buy the food. Do you want that job?”",
+        "“Yes! That I can do!”",
+        "It isn't a lot of money. But now I know what my job is."
+      ]
+    },
+    {
+      "id": "end_again",
+      "text": [
+        "—¡Muy bien! —dice la mujer—. Hoy usted va a hacer la comida para los niños. Yo tengo que ir a la ciudad.",
+        "Y se va.",
+        "Una hora después, los niños quieren comer. ¡Pero yo no sé hacer la comida!",
+        "Para el próximo trabajo, primero tengo que saber qué es."
+      ],
+      "english": [
+        "“Very good!” says the woman. “Today you're going to make the food for the children. I have to go to the city.”",
+        "And she leaves.",
+        "An hour later, the children want to eat. But I don't know how to make the food!",
+        "For the next job, first I have to know what it is."
+      ]
+    }
+  ]
+}

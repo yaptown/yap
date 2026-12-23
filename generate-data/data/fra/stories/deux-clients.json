@@ -1,0 +1,493 @@
+{
+  "language": "fra",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "Deux clients",
+  "title_english": "Two Clients",
+  "genre": "noir",
+  "names": [
+    "Marseille",
+    "Ferrand",
+    "Irène",
+    "Frioul"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "détective"
+      ],
+      "english": "detective"
+    },
+    {
+      "forms": [
+        "client",
+        "clients",
+        "cliente"
+      ],
+      "english": "client"
+    },
+    {
+      "forms": [
+        "suit"
+      ],
+      "english": "follows"
+    },
+    {
+      "forms": [
+        "bateau"
+      ],
+      "english": "boat"
+    },
+    {
+      "forms": [
+        "mer"
+      ],
+      "english": "sea"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Je suis détective à Marseille, et je n'ai qu'un client. Il s'appelle Ferrand, et il est très riche.",
+        "Il y a une semaine, il m'a dit : « Irène, ma femme, a disparu. Je veux savoir où elle est, et ce qu'elle fait. Vous avez une semaine. »",
+        "Irène est chez un ami. Depuis une semaine, je suis toujours derrière elle, avec quelque chose à manger. Ce soir, je dois tout dire à Ferrand.",
+        "Mais ce matin, Irène arrive chez moi !",
+        "— Vous êtes détective ? me dit-elle. J'ai besoin de vous. Il y a un homme qui me suit depuis une semaine. Je veux savoir qui c'est.",
+        "Elle ne sait pas que c'est moi."
+      ],
+      "english": [
+        "I'm a detective in Marseille, and I only have one client. His name is Ferrand, and he's very rich.",
+        "A week ago, he told me, “Irène, my wife, has disappeared. I want to know where she is, and what she's doing. You have a week.”",
+        "Irène is at a friend's place. I've been right behind her all week, with something to eat. Tonight, I have to tell Ferrand everything.",
+        "But this morning, Irène arrives at my place!",
+        "“Are you a detective?” she says to me. “I need you. There's a man who's been following me for a week. I want to know who he is.”",
+        "She doesn't know that it's me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's you.",
+          "answers": [
+            "C'est moi."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Ask her why that man is following her.",
+          "answers": [
+            "Pourquoi il vous suit ?",
+            "Pourquoi est-ce qu'il vous suit ?"
+          ],
+          "to": "reason"
+        },
+        {
+          "english": "Say all right, she's your client.",
+          "answers": [
+            "D'accord, vous êtes ma cliente.",
+            "Vous êtes ma cliente."
+          ],
+          "to": "take"
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "text": [
+        "— Merci, me dit Irène, et elle me donne de l'argent.",
+        "Alors, j'ai un client et une cliente. Le client veut savoir où est la cliente, et la cliente veut savoir qui je suis !",
+        "— Vous avez vu cet homme ?",
+        "— Oui, mais de loin. Il est vieux, il est gros, et il n'arrête pas de manger.",
+        "— Vieux ? Pas si vieux !",
+        "— Pourquoi ? me dit-elle. Vous connaissez cet homme ?"
+      ],
+      "english": [
+        "“Thank you,” Irène says to me, and she gives me some money.",
+        "So I have two clients. The first one wants to know where the second one is, and the second one wants to know who I am!",
+        "“Have you seen this man?”",
+        "“Yes, but from a distance. He's old, he's fat, and he never stops eating.”",
+        "“Old? Not that old!”",
+        "“Why?” she says to me. “Do you know this man?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's you.",
+          "answers": [
+            "C'est moi."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Ask her why he's following her.",
+          "answers": [
+            "Pourquoi il vous suit ?",
+            "Pourquoi est-ce qu'il vous suit ?"
+          ],
+          "to": "reason"
+        }
+      ]
+    },
+    {
+      "id": "reason",
+      "text": [
+        "— Je crois que c'est à cause de Ferrand, me dit Irène. Un jour, dans la rue, j'ai vu Ferrand tuer un homme. Et il sait que j'ai tout vu.",
+        "— Mais… vous n'êtes pas la femme de Ferrand ?",
+        "— Moi ? Je ne suis la femme de personne ! Demain, je vois le chef de la police, et je vais tout lui dire. Mais avant ça, Ferrand veut me tuer, moi aussi.",
+        "Donc, Ferrand ne m'a pas dit la vérité.",
+        "— Pourquoi ? me dit Irène. Vous connaissez Ferrand ?"
+      ],
+      "english": [
+        "“I think it's because of Ferrand,” Irène tells me. “One day, in the street, I saw Ferrand kill a man. And he knows that I saw everything.”",
+        "“But… aren't you Ferrand's wife?”",
+        "“Me? I'm nobody's wife! Tomorrow, I'm seeing the chief of police, and I'm going to tell him everything. But before that, Ferrand wants to kill me too.”",
+        "So Ferrand didn't tell me the truth.",
+        "“Why?” Irène says to me. “Do you know Ferrand?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Ferrand is your client.",
+          "answers": [
+            "Ferrand est mon client.",
+            "Monsieur Ferrand est mon client."
+          ],
+          "to": "known"
+        },
+        {
+          "english": "Say yes, and that you're going to talk to him.",
+          "answers": [
+            "Oui, et je vais lui parler.",
+            "Oui, je vais parler à Ferrand."
+          ],
+          "to": "ferrand"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Vous ? me dit Irène. Mais pourquoi ?",
+        "— C'est Ferrand qui me l'a demandé. Vous êtes la femme de Ferrand, non ?",
+        "— Moi ? Je ne suis la femme de personne ! Un jour, dans la rue, j'ai vu Ferrand tuer un homme. Et il sait que j'ai tout vu. Demain, je vois le chef de la police, et je vais tout lui dire. Mais avant ça, Ferrand veut me tuer, moi aussi !",
+        "Donc, Ferrand ne m'a pas dit la vérité.",
+        "— Et il sait où je suis ? me dit Irène.",
+        "— Non, pas encore. Il va m'appeler ce soir."
+      ],
+      "english": [
+        "“You?” Irène says to me. “But why?”",
+        "“Ferrand asked me to. You're Ferrand's wife, aren't you?”",
+        "“Me? I'm nobody's wife! One day, in the street, I saw Ferrand kill a man. And he knows that I saw everything. Tomorrow, I'm seeing the chief of police, and I'm going to tell him everything. But before that, Ferrand wants to kill me too!”",
+        "So Ferrand didn't tell me the truth.",
+        "“And does he know where I am?” Irène says to me.",
+        "“No, not yet. He's going to call me tonight.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she can stay here.",
+          "answers": [
+            "Vous pouvez rester ici.",
+            "Vous pouvez rester chez moi."
+          ],
+          "to": "plan"
+        },
+        {
+          "english": "Tell her that she has to talk to the police today.",
+          "answers": [
+            "Vous devez parler à la police aujourd'hui.",
+            "Il faut parler à la police aujourd'hui."
+          ],
+          "to": "police"
+        }
+      ]
+    },
+    {
+      "id": "known",
+      "text": [
+        "— Votre client ? me dit Irène. Alors, l'homme qui me suit, c'est vous !",
+        "— Oui. Il m'a dit que vous étiez sa femme. Je suis désolé.",
+        "— Et il sait où je suis ?",
+        "— Non, pas encore. Il va m'appeler ce soir."
+      ],
+      "english": [
+        "“Your client?” Irène says to me. “Then the man who's following me is you!”",
+        "“Yes. He told me that you were his wife. I'm sorry.”",
+        "“And does he know where I am?”",
+        "“No, not yet. He's going to call me tonight.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she can stay here.",
+          "answers": [
+            "Vous pouvez rester ici.",
+            "Vous pouvez rester chez moi."
+          ],
+          "to": "plan"
+        },
+        {
+          "english": "Tell her that she has to talk to the police today.",
+          "answers": [
+            "Vous devez parler à la police aujourd'hui.",
+            "Il faut parler à la police aujourd'hui."
+          ],
+          "to": "police"
+        }
+      ]
+    },
+    {
+      "id": "police",
+      "text": [
+        "— Demain, me dit Irène. Le chef de la police n'est pas là aujourd'hui. Et les autres, je ne sais pas si je peux leur faire confiance."
+      ],
+      "english": [
+        "“Tomorrow,” Irène tells me. “The chief of police isn't there today. And the others, I don't know if I can trust them.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she can stay here.",
+          "answers": [
+            "Vous pouvez rester ici.",
+            "Vous pouvez rester chez moi."
+          ],
+          "to": "plan"
+        },
+        {
+          "english": "Tell her that she has to leave Marseille.",
+          "answers": [
+            "Vous devez partir de Marseille.",
+            "Il faut partir de Marseille."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "— Non ! me dit Irène. Un homme est mort, et personne d'autre n'a rien vu. Si je pars, Ferrand reste libre. Demain, je vais parler !",
+        "Mais ce soir, Ferrand va m'appeler."
+      ],
+      "english": [
+        "“No!” Irène says to me. “A man is dead, and nobody else saw anything. If I leave, Ferrand stays free. Tomorrow, I'm going to talk!”",
+        "But tonight, Ferrand is going to call me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she can stay here.",
+          "answers": [
+            "Vous pouvez rester ici.",
+            "Vous pouvez rester chez moi."
+          ],
+          "to": "plan"
+        },
+        {
+          "english": "Say that you're going to tell Ferrand that she isn't in Marseille any more.",
+          "answers": [
+            "Je vais dire à Ferrand que vous n'êtes plus à Marseille."
+          ],
+          "to": "end_paris"
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "text": [
+        "Irène reste donc chez moi. Demain, elle va tout dire au chef de la police. Mais avant ça, Ferrand ne doit pas savoir où elle est.",
+        "Plus tard, je regarde la mer par la fenêtre. Devant Marseille, il y a le Frioul. C'est tout petit, et il faut un bateau pour y aller. Il y a encore un bateau ce soir, mais il n'y a plus de bateau pour rentrer avant demain.",
+        "Et Ferrand appelle.",
+        "— Alors ? me dit-il. Où est Irène ?"
+      ],
+      "english": [
+        "So Irène stays at my place. Tomorrow, she's going to tell the chief of police everything. But before that, Ferrand mustn't know where she is.",
+        "Later, I look at the sea through the window. Off Marseille, there's Le Frioul. It's tiny, and you need a boat to go there. There's one more boat tonight, but there are no more boats to come back until tomorrow.",
+        "And Ferrand calls.",
+        "“Well?” he says to me. “Where's Irène?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that she's on Le Frioul.",
+          "answers": [
+            "Elle est au Frioul.",
+            "Irène est au Frioul."
+          ],
+          "to": "end_frioul"
+        },
+        {
+          "english": "Tell him that she isn't in Marseille any more.",
+          "answers": [
+            "Elle n'est plus à Marseille.",
+            "Irène n'est plus à Marseille."
+          ],
+          "to": "end_paris"
+        },
+        {
+          "english": "Tell him that you don't want to work for him any more.",
+          "answers": [
+            "Je ne veux plus travailler pour vous."
+          ],
+          "to": "quit"
+        }
+      ]
+    },
+    {
+      "id": "quit",
+      "text": [
+        "— Pourquoi ? me dit Ferrand.",
+        "Je ne dis rien.",
+        "— Je vois, me dit-il. Irène vous a tout dit. Donc, elle est chez vous. J'arrive !"
+      ],
+      "english": [
+        "“Why?” Ferrand says to me.",
+        "I don't say anything.",
+        "“I see,” he tells me. “Irène told you everything. So she's at your place. I'm on my way!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Irène that she has to leave right away.",
+          "answers": [
+            "Vous devez partir tout de suite !",
+            "Il faut partir tout de suite !"
+          ],
+          "to": "end_hurt"
+        },
+        {
+          "english": "Tell Ferrand that the police are at your place.",
+          "answers": [
+            "La police est chez moi.",
+            "La police est ici."
+          ],
+          "to": "end_gone"
+        }
+      ]
+    },
+    {
+      "id": "ferrand",
+      "text": [
+        "— Attention, il va vous tuer, vous aussi ! me dit Irène.",
+        "Elle a trop peur pour sortir, alors elle reste chez moi. Et moi, je vais voir Ferrand.",
+        "— Pourquoi est-ce que vous voulez trouver Irène ? lui dis-je.",
+        "— Vous n'avez pas besoin de le savoir.",
+        "Puis il me regarde bien.",
+        "— Vous êtes un bon détective, me dit-il, mais vous n'êtes pas riche. Dites-moi juste où elle est, et vous allez être très riche."
+      ],
+      "english": [
+        "“Be careful, he's going to kill you too!” Irène tells me.",
+        "She's too scared to go out, so she stays at my place. And I go to see Ferrand.",
+        "“Why do you want to find Irène?” I say to him.",
+        "“You don't need to know that.”",
+        "Then he takes a good look at me.",
+        "“You're a good detective,” he tells me, “but you're not rich. Just tell me where she is, and you're going to be very rich.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that she's at your place.",
+          "answers": [
+            "Elle est chez moi.",
+            "Irène est chez moi."
+          ],
+          "to": "end_sold"
+        },
+        {
+          "english": "Tell him that she isn't in Marseille any more.",
+          "answers": [
+            "Elle n'est plus à Marseille.",
+            "Irène n'est plus à Marseille."
+          ],
+          "to": "end_paris"
+        }
+      ]
+    },
+    {
+      "id": "end_frioul",
+      "text": [
+        "— Au Frioul ? me dit Ferrand. J'y vais tout de suite !",
+        "Plus tard, il m'appelle du Frioul.",
+        "— Il n'y a personne, ici ! Et il n'y a plus de bateau !",
+        "— Oh, je suis désolé, lui dis-je.",
+        "Le jour d'après, Irène parle au chef de la police. Et quand Ferrand est enfin de retour du Frioul, la police est là, devant le bateau.",
+        "Irène et moi, on regarde ça par la fenêtre, et je mange un peu.",
+        "— Depuis une semaine, vous êtes toujours en train de manger ! me dit-elle."
+      ],
+      "english": [
+        "“On Le Frioul?” Ferrand says to me. “I'm going there right away!”",
+        "Later, he calls me from Le Frioul.",
+        "“There's nobody here! And there are no more boats!”",
+        "“Oh, I'm sorry,” I tell him.",
+        "The next day, Irène talks to the chief of police. And when Ferrand is finally back from Le Frioul, the police are there, in front of the boat.",
+        "Irène and I watch it through the window, and I eat a little.",
+        "“You've been eating non-stop for a week!” she tells me."
+      ]
+    },
+    {
+      "id": "end_paris",
+      "text": [
+        "Je dis donc à Ferrand qu'Irène a pris le train ce matin. Mais la vérité, c'est qu'elle est chez moi.",
+        "— Alors, vous aussi, vous allez prendre le train, me dit-il. Il faut trouver Irène !",
+        "— Bien sûr, monsieur. Demain.",
+        "Le jour d'après, Irène dit tout au chef de la police, et la police arrive chez Ferrand.",
+        "Une semaine plus tard, il m'appelle. Il est en prison.",
+        "— Dites-moi la vérité, me dit-il. Elle était où, Irène ?",
+        "— Chez moi."
+      ],
+      "english": [
+        "So I tell Ferrand that Irène took the train this morning. But the truth is that she's at my place.",
+        "“Then you're going to take the train too,” he tells me. “We have to find Irène!”",
+        "“Of course, sir. Tomorrow.”",
+        "The next day, Irène tells the chief of police everything, and the police arrive at Ferrand's.",
+        "A week later, he calls me. He's in prison.",
+        "“Tell me the truth,” he says to me. “Where was Irène?”",
+        "“At my place.”"
+      ]
+    },
+    {
+      "id": "end_hurt",
+      "text": [
+        "Irène s'en va très vite. Une minute après, Ferrand arrive avec deux amis.",
+        "— Elle est où ? me dit-il.",
+        "— Je ne sais pas.",
+        "C'est la vérité. Mais ils sont en colère, ils sont trois, et moi, je suis tout seul.",
+        "Le jour d'après, j'ai mal partout, et je ne peux plus marcher. Mais Irène m'appelle.",
+        "— J'ai tout dit, et Ferrand est en prison ! Et vous, ça va ?",
+        "— Oui, oui, lui dis-je. Je suis juste un peu fatigué."
+      ],
+      "english": [
+        "Irène leaves very quickly. A minute later, Ferrand arrives with two friends.",
+        "“Where is she?” he says to me.",
+        "“I don't know.”",
+        "It's the truth. But they're angry, there are three of them, and I'm all alone.",
+        "The next day, I hurt all over, and I can't walk any more. But Irène calls me.",
+        "“I told them everything, and Ferrand is in prison! And you, are you all right?”",
+        "“Yes, yes,” I tell her. “I'm just a little tired.”"
+      ]
+    },
+    {
+      "id": "end_gone",
+      "text": [
+        "— La police ? me dit Ferrand.",
+        "J'attends toute la nuit, mais il n'y a personne à la porte.",
+        "Le jour d'après, Irène dit tout au chef de la police. Mais c'est trop tard : Ferrand a eu peur, et il a disparu dans la nuit.",
+        "— Et s'il veut revenir un jour ? me dit Irène.",
+        "Alors, je reste avec elle. Tous les jours, je suis encore derrière elle. Mais cette fois, elle sait que c'est moi."
+      ],
+      "english": [
+        "“The police?” Ferrand says to me.",
+        "I wait all night, but there's nobody at the door.",
+        "The next day, Irène tells the chief of police everything. But it's too late: Ferrand got scared, and he disappeared in the night.",
+        "“And what if he wants to come back one day?” Irène says to me.",
+        "So I stay with her. Every day, I'm still behind her. But this time, she knows that it's me."
+      ]
+    },
+    {
+      "id": "end_sold",
+      "text": [
+        "Ferrand me donne beaucoup d'argent. Puis il appelle ses amis.",
+        "Quand j'arrive chez moi, il n'y a plus personne. Irène a disparu.",
+        "Le jour d'après, elle ne parle pas au chef de la police. Personne ne sait où elle est.",
+        "Mais moi, je sais que c'est à cause de moi."
+      ],
+      "english": [
+        "Ferrand gives me a lot of money. Then he calls his friends.",
+        "When I get home, there's nobody there any more. Irène has disappeared.",
+        "The next day, she doesn't talk to the chief of police. Nobody knows where she is.",
+        "But I know that it's because of me."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "language": "deu",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "Immer geradeaus",
+  "title_english": "Straight Ahead",
+  "genre": "comedy",
+  "names": [
+    "Heinz"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Bahnhof",
+        "am Bahnhof"
+      ],
+      "english": "train station"
+    },
+    {
+      "forms": [
+        "geradeaus"
+      ],
+      "english": "straight ahead"
+    },
+    {
+      "forms": [
+        "links"
+      ],
+      "english": "left"
+    },
+    {
+      "forms": [
+        "rechts"
+      ],
+      "english": "right"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Mama kommt heute zu mir. Sie ist schon am Bahnhof, und ich muss zu ihr. Aber wo ist der Bahnhof? Ich weiß es nicht mehr!",
+        "Da kommt ein Herr.",
+        "„Hallo! Ich bin Heinz. Kann ich Ihnen helfen?“"
+      ],
+      "english": [
+        "Mama is coming to see me today. She's already at the train station, and I have to get to her. But where is the station? I don't know anymore!",
+        "A gentleman comes along.",
+        "“Hello! I'm Heinz. Can I help you?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him where the train station is.",
+          "answers": [
+            "Wo ist der Bahnhof?",
+            "Wo ist denn der Bahnhof?",
+            "Wo ist hier der Bahnhof?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell him no thanks, you can do it alone.",
+          "answers": [
+            "Nein, danke. Ich kann das allein.",
+            "Nein danke, das kann ich allein."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "Ich gehe nach links. Dann nach rechts. Kein Bahnhof! Und wer ist da? Heinz! Ich bin wieder zurück. Vielleicht kommt Mama ja allein zu mir nach Hause.",
+        "„Kann ich Ihnen jetzt helfen?“"
+      ],
+      "english": [
+        "I go left. Then right. No train station! And who's there? Heinz! I'm back again. Maybe Mama will come to my place by herself.",
+        "“Can I help you now?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him where the train station is.",
+          "answers": [
+            "Wo ist der Bahnhof?",
+            "Wo ist denn der Bahnhof?",
+            "Wo ist hier der Bahnhof?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell him that you're going home.",
+          "answers": [
+            "Ich gehe nach Hause.",
+            "Ich gehe jetzt nach Hause.",
+            "Ich gehe wieder nach Hause."
+          ],
+          "to": "homeask"
+        }
+      ]
+    },
+    {
+      "id": "homeask",
+      "text": [
+        "„Nach Hause? Gut! Wo sind Sie denn zu Hause?“",
+        "„Gleich hier links.“",
+        "„Links? Nein, nein! Das ist geradeaus!“"
+      ],
+      "english": [
+        "“Home? Good! So where do you live?”",
+        "“Right here on the left.”",
+        "“On the left? No, no! That's straight ahead!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, it's on the left.",
+          "answers": [
+            "Nein, das ist links.",
+            "Nein, es ist links.",
+            "Nein, links!"
+          ],
+          "to": "house"
+        },
+        {
+          "english": "Tell him OK, you'll go straight ahead.",
+          "answers": [
+            "Gut, ich gehe geradeaus.",
+            "Gut, dann geradeaus.",
+            "Gut, geradeaus."
+          ],
+          "to": "meet"
+        }
+      ]
+    },
+    {
+      "id": "meet",
+      "text": [
+        "Ich gehe geradeaus. Hier bin ich nicht zu Hause! Aber da kommt … Mama!",
+        "„Mama! Du bist ja schon hier!“",
+        "„Ja, und ich möchte jetzt mit dir nach Hause gehen.“",
+        "Wir gehen zusammen zurück, und da ist wieder Heinz.",
+        "„Hallo! Kann ich Ihnen helfen?“",
+        "„Nein, danke!“"
+      ],
+      "english": [
+        "I go straight ahead. This isn't where I live! But here comes… Mama!",
+        "“Mama! You're already here!”",
+        "“Yes, and now I'd like to go home with you.”",
+        "We go back together, and there's Heinz again.",
+        "“Hello! Can I help you?”",
+        "“No, thank you!”"
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "„Der Bahnhof? Ja, ja! Der ist links. Nein, rechts! Nein, nein … immer geradeaus!“",
+        "Ich glaube, er weiß nicht, wo der Bahnhof ist. Aber das will er mir nicht sagen."
+      ],
+      "english": [
+        "“The train station? Yes, yes! It's on the left. No, on the right! No, no… just keep going straight ahead!”",
+        "I think he doesn't know where the station is. But he doesn't want to tell me that."
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll go straight ahead.",
+          "answers": [
+            "Gut, ich gehe geradeaus.",
+            "Gut, geradeaus."
+          ],
+          "to": "straight"
+        },
+        {
+          "english": "Ask him if he's ever been there.",
+          "answers": [
+            "Waren Sie schon mal da?",
+            "Waren Sie schon mal am Bahnhof?"
+          ],
+          "to": "press"
+        }
+      ]
+    },
+    {
+      "id": "press",
+      "text": [
+        "„Ich? Ich bin hier zu Hause! Ich weiß alles!“",
+        "„Also ist der Bahnhof geradeaus?“",
+        "„Ja. Oder links. Kommen Sie, ich gehe mit Ihnen!“"
+      ],
+      "english": [
+        "“Me? This is my home! I know everything!”",
+        "“So the station is straight ahead?”",
+        "“Yes. Or left. Come on, I'll go with you!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll go together.",
+          "answers": [
+            "Gut, wir gehen zusammen.",
+            "Gut, gehen wir zusammen."
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Call out: can somebody help me?",
+          "answers": [
+            "Kann mir bitte jemand helfen?",
+            "Kann mir jemand helfen?"
+          ],
+          "to": "someone"
+        }
+      ]
+    },
+    {
+      "id": "straight",
+      "text": [
+        "Ich gehe geradeaus, immer geradeaus. Aber hier ist kein Bahnhof! Ich gehe also wieder zurück. Heinz ist noch da.",
+        "„Da ist kein Bahnhof!“",
+        "„Nein? Dann ist er links. Kommen Sie, ich gehe mit Ihnen!“"
+      ],
+      "english": [
+        "I go straight ahead, straight ahead the whole way. But there's no station here! So I go back again. Heinz is still there.",
+        "“There's no station there!”",
+        "“No? Then it's on the left. Come on, I'll go with you!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll go together.",
+          "answers": [
+            "Gut, wir gehen zusammen.",
+            "Gut, gehen wir zusammen."
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Call out: can somebody help me?",
+          "answers": [
+            "Kann mir bitte jemand helfen?",
+            "Kann mir jemand helfen?"
+          ],
+          "to": "someone"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "Wir gehen nach links. Dann nach rechts. Dann wieder nach links. Dann immer geradeaus.",
+        "„Heinz, wo sind wir?“",
+        "„Wir sind … hier! Nur noch ein paar Mal links!“"
+      ],
+      "english": [
+        "We go left. Then right. Then left again. Then straight ahead the whole way.",
+        "“Heinz, where are we?”",
+        "“We're… here! Just left a few more times!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he's never been to the train station.",
+          "answers": [
+            "Sie waren noch nie am Bahnhof!",
+            "Sie waren noch nie da!"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Call out: can somebody help us?",
+          "answers": [
+            "Kann uns jemand helfen?",
+            "Kann uns bitte jemand helfen?"
+          ],
+          "to": "someone"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "„Gut. Ich war noch nie da. Ich weiß nicht, wo der Bahnhof ist.“",
+        "„Warum haben Sie das nicht gleich gesagt?“",
+        "„Ich möchte doch so gern helfen! Und jetzt … Ich weiß auch nicht, wo wir sind.“"
+      ],
+      "english": [
+        "“All right. I've never been there. I don't know where the station is.”",
+        "“Why didn't you say so right away?”",
+        "“But I'd so like to help! And now… I don't know where we are either.”"
+      ],
+      "choices": [
+        {
+          "english": "Call out: can somebody help us?",
+          "answers": [
+            "Kann uns jemand helfen?",
+            "Kann uns bitte jemand helfen?"
+          ],
+          "to": "someone"
+        },
+        {
+          "english": "Tell him that you'll go on together.",
+          "answers": [
+            "Wir gehen zusammen weiter.",
+            "Dann gehen wir zusammen weiter."
+          ],
+          "to": "mama"
+        }
+      ]
+    },
+    {
+      "id": "someone",
+      "text": [
+        "Und wirklich, da kommt noch ein Herr.",
+        "„Wo müssen Sie denn hin?“",
+        "„Zum Bahnhof.“",
+        "„Da muss ich auch hin. Kommen Sie einfach mit!“",
+        "Er geht nach rechts, und Heinz und ich gehen mit. Und da ist der Bahnhof!",
+        "„Rechts!“ Das war Heinz. „Rechts! Das habe ich doch gesagt!“"
+      ],
+      "english": [
+        "And really, another gentleman comes along.",
+        "“Where do you need to go?”",
+        "“To the train station.”",
+        "“I have to go there too. Just come along!”",
+        "He goes right, and Heinz and I go along. And there's the station!",
+        "“On the right!” That was Heinz. “On the right! That's what I said!”"
+      ],
+      "choices": [
+        {
+          "english": "Thank Heinz.",
+          "answers": [
+            "Danke, Heinz.",
+            "Danke, Heinz!"
+          ],
+          "to": "thanks"
+        },
+        {
+          "english": "Tell him that he said straight ahead.",
+          "answers": [
+            "Sie haben geradeaus gesagt!",
+            "Nein, Sie haben geradeaus gesagt.",
+            "Sie haben aber geradeaus gesagt."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "thanks",
+      "text": [
+        "Heinz kommt mit in den Bahnhof. Und da ist Mama!",
+        "„Hallo! Oh, du bist nicht allein. Wer ist denn der Herr?“",
+        "„Das ist Heinz.“",
+        "„Hallo, Heinz! Wo kann ich denn hier etwas essen?“",
+        "Und Heinz? „Das ist einfach! Immer geradeaus!“"
+      ],
+      "english": [
+        "Heinz comes along into the station. And there's Mama!",
+        "“Hello! Oh, you're not alone. So who's the gentleman?”",
+        "“This is Heinz.”",
+        "“Hello, Heinz! So where can I eat something here?”",
+        "And Heinz? “That's easy! Just keep going straight ahead!”"
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "„Ja. Und ich habe auch links gesagt, und rechts. Ich habe alles gesagt!“",
+        "Ich gehe schnell in den Bahnhof. Da ist Mama!",
+        "„Hallo! Was war denn los?“",
+        "„Da war ein Herr. Für ihn ist der Bahnhof links, rechts und geradeaus!“"
+      ],
+      "english": [
+        "“Yes. And I said left too, and right. I said everything!”",
+        "I quickly go into the station. There's Mama!",
+        "“Hello! So what happened?”",
+        "“There was a gentleman. For him, the station is left, right and straight ahead!”"
+      ]
+    },
+    {
+      "id": "mama",
+      "text": [
+        "Wir gehen weiter: links, rechts, geradeaus. Und da kommt … Mama!",
+        "„Da bist du ja!“",
+        "„Mama! Wie hast du mich gefunden?“",
+        "„Das war einfach. Der Bahnhof ist da, und dann immer geradeaus!“",
+        "Und Heinz? „Geradeaus! Das habe ich doch gesagt!“"
+      ],
+      "english": [
+        "We go on: left, right, straight ahead. And here comes… Mama!",
+        "“There you are!”",
+        "“Mama! How did you find me?”",
+        "“That was easy. The station is there, and then just straight ahead!”",
+        "And Heinz? “Straight ahead! That's what I said!”"
+      ]
+    },
+    {
+      "id": "house",
+      "text": [
+        "Dann bin ich wieder zu Hause. Und wer ist schon da? Mama!",
+        "„Mama! Wie hast du das gemacht?“",
+        "„Das war einfach! Links, dann rechts, und dann immer geradeaus. Und ich möchte jetzt etwas essen!“"
+      ],
+      "english": [
+        "Then I'm back home. And who's already there? Mama!",
+        "“Mama! How did you do that?”",
+        "“That was easy! Left, then right, and then just straight ahead. And now I'd like to eat something!”"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,450 @@
+{
+  "language": "jpn",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "動かない電車",
+  "title_english": "The Train That Doesn't Move",
+  "genre": "adventure",
+  "names": [
+    "宮本",
+    "青森"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "電車"
+      ],
+      "english": "train"
+    },
+    {
+      "forms": [
+        "雪",
+        "雪かき"
+      ],
+      "english": "snow (雪かき: clearing snow)"
+    },
+    {
+      "forms": [
+        "病院"
+      ],
+      "english": "hospital"
+    },
+    {
+      "forms": [
+        "動く",
+        "動かない",
+        "動いた",
+        "動きます",
+        "動きません",
+        "動かなくなる"
+      ],
+      "english": "to move, to work (動かなくなる: to stop working)"
+    },
+    {
+      "forms": [
+        "運転士さん"
+      ],
+      "english": "train driver"
+    },
+    {
+      "forms": [
+        "電池が切れる"
+      ],
+      "english": "the battery runs out"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "今日の最後の電車だ。私の仕事は、電車の中の人を守ることだ。",
+        "でも、電車はもう動かない。雪が多いからだ。駅に電話すると、駅の人は「明日まで動かないでしょう」と言った。",
+        "男の人が私の所に来た。「宮本です。次の駅まで、歩いて行ってもいいですか？」",
+        "次の駅は青森だ。歩いて行くことはできる。でも、今夜の雪の中を一人で行くのは、とても危険だ。"
+      ],
+      "english": [
+        "It's the last train of the day. My job is to keep the people on the train safe.",
+        "But the train isn't moving anymore, because there's so much snow. When I phoned the station, they said, “It probably won't move until tomorrow.”",
+        "A man came up to me. “My name is Miyamoto. May I walk to the next station?”",
+        "The next station is Aomori. It's possible to walk there. But going alone through tonight's snow is very dangerous."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he wants to go.",
+          "answers": [
+            "どうして行くんですか？",
+            "どうしてですか？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him he can't do that.",
+          "answers": [
+            "それはできないんです。",
+            "それはできないんですよ。"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "「私は医者です。青森の病院で、小さな女の子が待っているんです」と宮本さんは言った。",
+        "「今夜私が行かないと、その子は死ぬかもしれないんです」"
+      ],
+      "english": [
+        "“I'm a doctor. A little girl is waiting at the hospital in Aomori,” said Dr. Miyamoto.",
+        "“If I don't get there tonight, she may die.”"
+      ],
+      "choices": [
+        {
+          "english": "Go with him.",
+          "answers": [
+            "私も一緒に行く。",
+            "一緒に行く。"
+          ],
+          "to": "walk"
+        },
+        {
+          "english": "Talk to everyone on the train.",
+          "answers": [
+            "みんなに話す。",
+            "電車の中のみんなに話す。"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell him it's better to stay here.",
+          "answers": [
+            "ここにいる方がいいです。",
+            "ここにいた方がいいです。"
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "「そうですか……」と言って、宮本さんは病院に電話する。",
+        "しばらくして、宮本さんは私に言った。",
+        "「女の子には、もう時間がないようです。今、病院にいるのは、若い医者だけです。何をすればいいのか、その人はわからないと言っています」",
+        "電車は、まだ動かない。"
+      ],
+      "english": [
+        "“I see...” says Dr. Miyamoto, and he phones the hospital.",
+        "After a while, Dr. Miyamoto said to me:",
+        "“It seems the girl is running out of time. The only one at the hospital right now is a young doctor. He says he doesn't know what to do.”",
+        "The train still isn't moving."
+      ],
+      "choices": [
+        {
+          "english": "Talk to everyone on the train.",
+          "answers": [
+            "みんなに話す。",
+            "電車の中のみんなに話す。"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Suggest teaching the young doctor everything by phone.",
+          "answers": [
+            "電話で全部を教えるのはどうでしょう。",
+            "宮本さんが電話で全部を教えるのはどうでしょう。"
+          ],
+          "to": "phone"
+        },
+        {
+          "english": "Wait until the train moves.",
+          "answers": [
+            "電車が動くのを待つ。",
+            "電車が動くまで、ここにいる。"
+          ],
+          "to": "late"
+        }
+      ]
+    },
+    {
+      "id": "walk",
+      "text": [
+        "電車のことは、運転士さんに頼んだ。私と宮本さんは、雪の中を歩いて行く。",
+        "雪がひどい。前に何があるのか、全然わからない。",
+        "しばらく行くと、宮本さんが雪の中に座ってしまった。",
+        "「少し疲れているだけです」と宮本さんが言う。",
+        "電車はまだ近くにある。青森までは、もっと時間がかかる。"
+      ],
+      "english": [
+        "I asked the driver to take care of the train. Dr. Miyamoto and I walk through the snow.",
+        "The snow is terrible. We can't tell at all what's in front of us.",
+        "After we've gone a while, Dr. Miyamoto sat down in the snow.",
+        "“I'm just a little tired,” says Dr. Miyamoto.",
+        "The train is still near us. It will take longer to get to Aomori."
+      ],
+      "choices": [
+        {
+          "english": "Go on to Aomori.",
+          "answers": [
+            "青森まで行く。",
+            "一緒に青森まで行く。"
+          ],
+          "to": "arrive"
+        },
+        {
+          "english": "Go back to the train together.",
+          "answers": [
+            "一緒に電車に戻る。",
+            "電車に戻る。"
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "arrive",
+      "text": [
+        "私は宮本さんの前を行く。ゆっくり、ゆっくり、駅の方に行く。",
+        "駅が見える！　もうすぐだ！　駅の前は、もう雪かきがしてある。そこで、病院の車が待っている。宮本さんが病院に頼んだからだ。",
+        "「あなたも、一緒に病院に来てくれませんか？」と宮本さんが言う。",
+        "でも、駅の人は、私が誰なのかよく知っている。「電車の中の人を守るのが、あなたの仕事でしょう？　どうしてここにいるんですか？」"
+      ],
+      "english": [
+        "I go in front of Dr. Miyamoto. Slowly, slowly, we go towards the station.",
+        "We can see the station! Almost there! The snow in front of the station has already been cleared. A car from the hospital is waiting there, because Dr. Miyamoto asked the hospital.",
+        "“Won't you come to the hospital with me?” says Dr. Miyamoto.",
+        "But the station staff know very well who I am. “Isn't it your job to keep the people on the train safe? Why are you here?”"
+      ],
+      "choices": [
+        {
+          "english": "Go to the hospital with him.",
+          "answers": [
+            "一緒に病院に行く。",
+            "私も病院に行く。"
+          ],
+          "to": "hospital"
+        },
+        {
+          "english": "Go back to the train.",
+          "answers": [
+            "電車に戻る。",
+            "私は電車に戻る。"
+          ],
+          "to": "return"
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "text": [
+        "宮本さんは、病院の車に乗る。私は、駅の人達と一緒に、歩いて電車に戻る。駅の人達は、コーヒーを持ってきた。",
+        "「あの男の人は、大丈夫？」と、電車の中の子供が言う。「大丈夫だよ。女の子を助けるために、病院に行ったんだ」と私は言う。",
+        "みんなでコーヒーを飲む。しばらくして、宮本さんが電話してくれた。",
+        "「女の子は大丈夫です。今、どこにいますか？」",
+        "「電車にいます。電車の中の人も、みんな大丈夫です」と私は言った。"
+      ],
+      "english": [
+        "Dr. Miyamoto gets into the hospital's car. I walk back to the train together with the station staff. They've brought coffee.",
+        "“Is that man OK?” says a child on the train. “He's fine. He went to the hospital to help a girl,” I say.",
+        "We all drink coffee. After a while, Dr. Miyamoto phoned me.",
+        "“The girl is all right. Where are you now?”",
+        "“I'm on the train. Everybody on the train is all right too,” I said."
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "私たちは電車に戻る。みんなが、私たちのことを心配している。",
+        "「大丈夫ですか？　座ってください」と、若い女の人が言う。",
+        "でも、宮本さんは、まだ女の子のことを考えている。",
+        "「今、病院にいるのは、若い医者だけなんです。私が行かないと……」"
+      ],
+      "english": [
+        "We go back to the train. Everybody is worried about us.",
+        "“Are you all right? Please sit down,” says a young woman.",
+        "But Dr. Miyamoto is still thinking about the girl.",
+        "“The only one at the hospital right now is a young doctor. If I don't get there...”"
+      ],
+      "choices": [
+        {
+          "english": "Wait until the train moves.",
+          "answers": [
+            "電車が動くのを待つ。",
+            "電車が動くまで、ここにいる。"
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Suggest teaching the young doctor everything by phone.",
+          "answers": [
+            "電話で全部を教えるのはどうでしょう。",
+            "宮本さんが電話で全部を教えるのはどうでしょう。"
+          ],
+          "to": "phone"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "「皆さん、この人は医者です。青森の病院で、小さな女の子が待っています。でも、電車は明日まで動きません。誰か、手伝ってくれませんか？」",
+        "「私の息子が、この近くに住んでいるんです」と、女の人が言った。「息子の車は大きいから、雪の中でも動きますよ」",
+        "女の人は息子に電話した。",
+        "「すぐに来ると言っています。でも、電車の所までは無理だそうです。近くに学校があるから、学校まで歩いて行ってください」",
+        "「私たちも一緒に行っていいですか？　雪なら大丈夫ですよ」と、若い人達が言った。みんな、青森の学生だ。"
+      ],
+      "english": [
+        "“Everyone, this man is a doctor. A little girl is waiting at the hospital in Aomori. But the train won't move until tomorrow. Can anybody help?”",
+        "“My son lives near here,” said a woman. “His car is big, so it moves even in the snow.”",
+        "The woman phoned her son.",
+        "“He says he'll come right away. But he says he can't get as far as the train. There's a school nearby, so please walk to the school.”",
+        "“May we go with you? We're fine with snow,” said some young people. They're all students from Aomori."
+      ],
+      "choices": [
+        {
+          "english": "Go with them too.",
+          "answers": [
+            "私も一緒に行く。",
+            "私も行く。"
+          ],
+          "to": "car"
+        },
+        {
+          "english": "Stay on the train.",
+          "answers": [
+            "私は電車にいる。",
+            "私はここにいる。"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "car",
+      "text": [
+        "電車のことは、運転士さんに頼んだ。学校までは、みんなで歩いて行く。学校の前で、とても大きな車が待っている。",
+        "若い人達は電車に戻る。宮本さんと私は、車に乗る。雪の中でも、本当に動く！",
+        "でも、青森に入ると、車が動かなくなる。とても雪が多いからだ。",
+        "「雪かきをするしかないですね」と女の人の息子が言う。「でも、駅まで歩いて行って、病院の車を待つこともできるでしょう。ここに住んでいる友達を呼ぶから、私は大丈夫です」"
+      ],
+      "english": [
+        "I asked the driver to take care of the train. We all walk to the school together. In front of the school, a very big car is waiting.",
+        "The young people go back to the train. Dr. Miyamoto and I get into the car. It really does move, even in the snow!",
+        "But when we get into Aomori, the car stops moving, because there's so much snow.",
+        "“We'll have to clear the snow,” says the woman's son. “But you could also walk to the station and wait for a car from the hospital. I'll call a friend who lives here, so I'll be fine.”"
+      ],
+      "choices": [
+        {
+          "english": "Clear the snow together.",
+          "answers": [
+            "一緒に雪かきをする。",
+            "みんなで雪かきをする。"
+          ],
+          "to": "dig"
+        },
+        {
+          "english": "Use the hospital's car instead.",
+          "answers": [
+            "病院の車を使う。",
+            "病院の車を待つ。"
+          ],
+          "to": "arrive"
+        }
+      ]
+    },
+    {
+      "id": "dig",
+      "text": [
+        "みんなで雪かきをする。とても大変だ。でも、宮本さんも手伝ってくれた。そして、やっと車がまた動いた！",
+        "病院の中で、女の子のお母さんが待っている。宮本さんは、急いで女の子の部屋に入る。女の人の息子と私は、お母さんと一緒に待っている。",
+        "しばらくして、宮本さんが出て来る。「もう大丈夫ですよ」",
+        "「本当にありがとう！」と、お母さんは私たちにも言う。",
+        "女の人の息子は、電車の中の母親に電話する。「やったよ、お母さん！　女の子は大丈夫だよ！」",
+        "電話から、みんなの「やった！」が聞こえた。"
+      ],
+      "english": [
+        "We clear the snow. It's very hard work. But Dr. Miyamoto helped too. And at last the car moved again!",
+        "Inside the hospital, the girl's mother is waiting. Dr. Miyamoto hurries into the girl's room. The woman's son and I wait together with the mother.",
+        "After a while, Dr. Miyamoto comes out. “She's all right now.”",
+        "“Thank you so much!” the mother says to us too.",
+        "The woman's son phones his mother on the train. “We did it, Mum! The girl is all right!”",
+        "From the phone, we heard everybody's “Hooray!”"
+      ]
+    },
+    {
+      "id": "hospital",
+      "text": [
+        "病院の中で、女の子のお母さんが待っている。宮本さんは、急いで女の子の部屋に入る。私は、お母さんと一緒に待っている。",
+        "しばらくして、宮本さんが出て来る。「もう大丈夫ですよ」",
+        "「本当にありがとう！」と、お母さんは私にも言う。「あなたも、病院の先生ですか？」",
+        "「いいえ。私は電車の仕事をしているだけです」",
+        "電車の中の人を守るのが私の仕事なのに、今、私はここにいる。だから、明日は仕事がないかもしれない。でも、女の子は生きている。"
+      ],
+      "english": [
+        "Inside the hospital, the girl's mother is waiting. Dr. Miyamoto hurries into the girl's room. I wait together with the mother.",
+        "After a while, Dr. Miyamoto comes out. “She's all right now.”",
+        "“Thank you so much!” the mother says to me too. “Are you a doctor here too?”",
+        "“No. I just work on the trains.”",
+        "My job is to keep the people on the train safe, and yet here I am. So tomorrow I may not have a job. But the girl is alive."
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "宮本さんは、若い人達と一緒に行った。私は電車にいる。ここにも、たくさんの人がいるからだ。みんなを守るのが、私の仕事だ。",
+        "しばらくして、若い人達が電車に戻って来る。みんなで、宮本さんの電話を待っている。",
+        "やっと、宮本さんが電話してくれた。",
+        "「女の子は大丈夫です。電車の皆さんに、ありがとうと言ってください」",
+        "私がそれを話すと、みんなは「やった！」と言った。女の人は、息子に電話して、「ありがとう」と言っている。",
+        "電車はまだ動かない。でも、今夜はそれでいい。"
+      ],
+      "english": [
+        "Dr. Miyamoto went with the young people. I'm on the train, because there are a lot of people here too. Keeping them all safe is my job.",
+        "After a while, the young people come back to the train. We all wait for Dr. Miyamoto's phone call.",
+        "At last, Dr. Miyamoto phoned me.",
+        "“The girl is all right. Please say thank you to everyone on the train.”",
+        "When I tell them, everybody said, “Hooray!” The woman phones her son and says, “Thank you.”",
+        "The train still isn't moving. But tonight, that's all right."
+      ]
+    },
+    {
+      "id": "phone",
+      "text": [
+        "宮本さんは病院に電話して、若い医者に話す。「大丈夫です。私と一緒にやってください」",
+        "でも、宮本さんの電話は、もうすぐ電池が切れる。もうずっと話をしているからだ。",
+        "「誰か、電話を貸してください！」と、私は電車の中のみんなに言う。",
+        "みんなが、自分の電話を貸してくれた。子供も、お母さんの電話を持ってきた。",
+        "宮本さんは、たくさんの電話を使うことになる。",
+        "「そう、それでいいです。……女の子は？　……よかった！」",
+        "電車は動かない。宮本さんも、まだここにいる。でも、女の子はもう大丈夫だ。"
+      ],
+      "english": [
+        "Dr. Miyamoto phones the hospital and talks to the young doctor. “It's all right. Please do it together with me.”",
+        "But Dr. Miyamoto's phone battery is going to run out soon, because he's been talking for so long.",
+        "“Somebody, please lend us a phone!” I say to everyone on the train.",
+        "Everybody lent him their own phones. A child brought one too: his mother's.",
+        "Dr. Miyamoto ends up using a lot of phones.",
+        "“Yes, that's right. ...And the girl? ...Thank goodness!”",
+        "The train isn't moving. Dr. Miyamoto is still here too. But the girl is all right now."
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "電車は動かない。宮本さんは、何度も病院に電話する。でも、若い医者は女の子の部屋にいるから、電話で話す時間がないようだ。",
+        "やっと電車が動いた。宮本さんは、急いで病院に行く。",
+        "後で、宮本さんが電話してくれた。",
+        "「女の子は大丈夫です。でも、若い医者が一人でやったから、失敗もあったんです。女の子は、まだしばらく病院にいるでしょう」",
+        "「私の仕事は、あの子を守ることでした。でも、私は電車の中にいました」",
+        "私は、ずっと雪を見ている。"
+      ],
+      "english": [
+        "The train doesn't move. Dr. Miyamoto phones the hospital again and again. But the young doctor is in the girl's room, so it seems he has no time to talk on the phone.",
+        "At last the train moved. Dr. Miyamoto hurries to the hospital.",
+        "Later, Dr. Miyamoto phoned me.",
+        "“The girl's all right. But the young doctor did it alone, so there were some mistakes too. The girl will be in hospital for a while yet.”",
+        "“My job was to keep that girl safe. But I was on a train.”",
+        "I keep looking at the snow."
+      ]
+    }
+  ]
+}

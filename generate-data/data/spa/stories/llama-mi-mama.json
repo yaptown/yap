@@ -1,0 +1,470 @@
+{
+  "language": "spa",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "Llama mi mamá",
+  "title_english": "My Mom Is Calling",
+  "genre": "romantic comedy",
+  "names": [
+    "Javier"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "llama"
+      ],
+      "english": "calls (on the phone)"
+    },
+    {
+      "forms": [
+        "cita"
+      ],
+      "english": "date (with someone)"
+    },
+    {
+      "forms": [
+        "teléfono"
+      ],
+      "english": "phone"
+    },
+    {
+      "forms": [
+        "estás"
+      ],
+      "english": "you are"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Siempre estoy en casa con mi mamá. Pero hoy no: hoy tengo una cita con Javier.",
+        "Me gusta mucho Javier. Pero me llama mi mamá. Llama, y llama, y llama.",
+        "Javier mira mi teléfono.",
+        "—¿Quién es?"
+      ],
+      "english": [
+        "I'm always at home with my mom. But not today: today I have a date with Javier.",
+        "I like Javier a lot. But my mom is calling me. She calls, and calls, and calls.",
+        "Javier looks at my phone.",
+        "“Who is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's your mom.",
+          "answers": [
+            "Es mi mamá."
+          ],
+          "to": "mama"
+        },
+        {
+          "english": "Tell him that it's nobody.",
+          "answers": [
+            "No es nadie.",
+            "Nadie."
+          ],
+          "to": "nobody"
+        }
+      ]
+    },
+    {
+      "id": "mama",
+      "text": [
+        "—¿Tu mamá? ¿Y por qué te llama?",
+        "—Porque no estoy en casa."
+      ],
+      "english": [
+        "“Your mom? Why is she calling you?”",
+        "“Because I'm not at home.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to talk to her.",
+          "answers": [
+            "Voy a hablar con ella.",
+            "Voy a hablar con mi mamá."
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell him that you don't want to talk to her now.",
+          "answers": [
+            "Ahora no quiero hablar con ella.",
+            "No quiero hablar con ella ahora."
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "nobody",
+      "text": [
+        "—¿Nadie? Pero alguien te llama, y te llama mucho.",
+        "Javier me mira.",
+        "—¿Es que hay alguien más?"
+      ],
+      "english": [
+        "“Nobody? But someone is calling you, and calling you a lot.”",
+        "Javier looks at me.",
+        "“Is there someone else?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, it's your mom.",
+          "answers": [
+            "No, es mi mamá.",
+            "No. Es mi mamá."
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Tell him no, there's nobody else.",
+          "answers": [
+            "No, no hay nadie más.",
+            "No hay nadie más."
+          ],
+          "to": "doubt"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "—¡Es tu mamá! Entonces está bien. Hay que hablar con ella.",
+        "—Hola, mamá.",
+        "—¡Hola! No estás en casa. ¿Estás con alguien?"
+      ],
+      "english": [
+        "“It's your mom! Then it's fine. You should talk to her.”",
+        "“Hi, Mom.”",
+        "“Hi! You're not at home. Are you with someone?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're not with anyone.",
+          "answers": [
+            "No estoy con nadie.",
+            "No, no estoy con nadie."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell her that you have a date.",
+          "answers": [
+            "Tengo una cita.",
+            "Sí, tengo una cita."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "doubt",
+      "text": [
+        "Y mi mamá llama, y llama.",
+        "—Entonces, ¿quién es?"
+      ],
+      "english": [
+        "And my mom calls, and calls.",
+        "“Then who is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's your mom, and you're going to talk to her.",
+          "answers": [
+            "Es mi mamá. Voy a hablar con ella.",
+            "Es mi mamá, y voy a hablar con ella."
+          ],
+          "to": "doubtcall"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "No sé.",
+            "No lo sé."
+          ],
+          "to": "leaves"
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "—Hola, mamá.",
+        "—¡Hola! No estás en casa. ¿Estás con alguien?"
+      ],
+      "english": [
+        "“Hi, Mom.”",
+        "“Hi! You're not at home. Are you with someone?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're not with anyone.",
+          "answers": [
+            "No estoy con nadie.",
+            "No, no estoy con nadie."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell her that you have a date.",
+          "answers": [
+            "Tengo una cita.",
+            "Sí, tengo una cita."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "later",
+      "text": [
+        "Y mi mamá llama, y llama.",
+        "—¿Y por qué no?"
+      ],
+      "english": [
+        "And my mom calls, and calls.",
+        "“And why not?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you only want to be here with him.",
+          "answers": [
+            "Solo quiero estar aquí contigo.",
+            "Porque solo quiero estar aquí contigo."
+          ],
+          "to": "nophone"
+        },
+        {
+          "english": "Tell him that you're going to talk to her.",
+          "answers": [
+            "Voy a hablar con ella.",
+            "Voy a hablar con mi mamá."
+          ],
+          "to": "latecall"
+        }
+      ]
+    },
+    {
+      "id": "latecall",
+      "text": [
+        "—Hola, mamá.",
+        "—¡Hola! ¿Por qué no estás en casa?",
+        "—Porque tengo una cita con Javier. Me gusta mucho.",
+        "—¿Una cita? ¡Quiero hablar con él!"
+      ],
+      "english": [
+        "“Hi, Mom.”",
+        "“Hi! Why aren't you at home?”",
+        "“Because I have a date with Javier. I like him a lot.”",
+        "“A date? I want to talk to him!”"
+      ],
+      "choices": [
+        {
+          "english": "Put Javier on: “Here's Javier.”",
+          "answers": [
+            "Aquí está Javier.",
+            "Bueno, aquí está Javier."
+          ],
+          "to": "talks"
+        },
+        {
+          "english": "Tell her no, not today.",
+          "answers": [
+            "No, mamá. Hoy no.",
+            "Hoy no, mamá."
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "doubtcall",
+      "text": [
+        "—¡Es tu mamá! Entonces está bien.",
+        "—Hola, mamá.",
+        "—¡Hola! ¿Por qué no estás en casa?",
+        "—Porque tengo una cita con Javier. Me gusta mucho.",
+        "—¿Una cita? ¡Quiero hablar con él!"
+      ],
+      "english": [
+        "“It's your mom! Then it's fine.”",
+        "“Hi, Mom.”",
+        "“Hi! Why aren't you at home?”",
+        "“Because I have a date with Javier. I like him a lot.”",
+        "“A date? I want to talk to him!”"
+      ],
+      "choices": [
+        {
+          "english": "Put Javier on: “Here's Javier.”",
+          "answers": [
+            "Aquí está Javier.",
+            "Bueno, aquí está Javier."
+          ],
+          "to": "talks"
+        },
+        {
+          "english": "Tell her no, not today.",
+          "answers": [
+            "No, mamá. Hoy no.",
+            "Hoy no, mamá."
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "Javier me mira.",
+        "—¿Con nadie? ¿Y yo?",
+        "Y al teléfono, mi mamá:",
+        "—¡Ahí hay alguien! ¿Quién es?"
+      ],
+      "english": [
+        "Javier looks at me.",
+        "“With no one? What about me?”",
+        "And on the phone, my mom:",
+        "“There's someone there! Who is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you have a date.",
+          "answers": [
+            "Tengo una cita.",
+            "Bueno, tengo una cita."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her not now.",
+          "answers": [
+            "Ahora no, mamá.",
+            "Ahora no."
+          ],
+          "to": "hungup"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "—¿Una cita? ¿Con quién?",
+        "—Con Javier, mamá. Me gusta mucho.",
+        "—¡Entonces quiero hablar con él!"
+      ],
+      "english": [
+        "“A date? Who with?”",
+        "“With Javier, Mom. I like him a lot.”",
+        "“Then I want to talk to him!”"
+      ],
+      "choices": [
+        {
+          "english": "Put Javier on: “Here's Javier.”",
+          "answers": [
+            "Aquí está Javier.",
+            "Bueno, aquí está Javier."
+          ],
+          "to": "talks"
+        },
+        {
+          "english": "Tell her no, not today.",
+          "answers": [
+            "No, mamá. Hoy no.",
+            "Hoy no, mamá."
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "talks",
+      "text": [
+        "—Hola. Soy Javier.",
+        "Javier tiene mi teléfono. ¡Ahora la cita es con mi mamá!",
+        "Y entonces Javier me mira.",
+        "—¡Me gusta mucho tu mamá!",
+        "—¿Y yo?",
+        "—Tú también."
+      ],
+      "english": [
+        "“Hello. I'm Javier.”",
+        "Javier has my phone. Now the date is with my mom!",
+        "And then Javier looks at me.",
+        "“I like your mom a lot!”",
+        "“What about me?”",
+        "“You too.”"
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "—De acuerdo. ¡Pero mañana voy a hablar con él!",
+        "Y mi mamá ya no llama. Ahora estoy con Javier, y solo con él.",
+        "Javier me mira.",
+        "—Estoy muy bien aquí contigo.",
+        "—Yo también, Javier."
+      ],
+      "english": [
+        "“All right. But tomorrow I'm going to talk to him!”",
+        "And my mom doesn't call anymore. Now I'm with Javier, and only with him.",
+        "Javier looks at me.",
+        "“I'm very happy here with you.”",
+        "“Me too, Javier.”"
+      ]
+    },
+    {
+      "id": "nophone",
+      "text": [
+        "No voy a hablar con ella ahora. Pero mi mamá llama, y llama, y llama.",
+        "Javier mira el teléfono.",
+        "—Yo también quiero estar aquí contigo. Pero esto no es una cita. ¡Es tu mamá, y tu mamá, y tu mamá!",
+        "—¿Y mañana, Javier?",
+        "—Mañana sí. ¡Pero sin teléfono!"
+      ],
+      "english": [
+        "I'm not going to talk to her now. But my mom calls, and calls, and calls.",
+        "Javier looks at the phone.",
+        "“I want to be here with you too. But this isn't a date. It's your mom, and your mom, and your mom!”",
+        "“What about tomorrow, Javier?”",
+        "“Tomorrow, yes. But without a phone!”"
+      ]
+    },
+    {
+      "id": "hungup",
+      "text": [
+        "Ya no estoy al teléfono. Pero mi mamá llama, y llama, y llama.",
+        "—Javier, sí estoy con alguien. ¡Estoy contigo!",
+        "—¡Y con tu mamá!",
+        "—¿Y mañana, Javier?",
+        "—Mañana sí. ¡Pero sin teléfono!"
+      ],
+      "english": [
+        "I'm not on the phone anymore. But my mom calls, and calls, and calls.",
+        "“Javier, I am with someone. I'm with you!”",
+        "“And with your mom!”",
+        "“What about tomorrow, Javier?”",
+        "“Tomorrow, yes. But without a phone!”"
+      ]
+    },
+    {
+      "id": "leaves",
+      "text": [
+        "—Eso no es verdad. Creo que hay alguien más.",
+        "Ahora Javier ya no está aquí. Ya no tengo cita.",
+        "Pero mi mamá llama.",
+        "—Hola, mamá.",
+        "—¡Hola! ¿Estás bien?",
+        "—No, mamá. No muy bien."
+      ],
+      "english": [
+        "“That's not true. I think there's someone else.”",
+        "Now Javier isn't here anymore. I don't have a date anymore.",
+        "But my mom is calling.",
+        "“Hi, Mom.”",
+        "“Hi! Are you all right?”",
+        "“No, Mom. Not really.”"
+      ]
+    }
+  ]
+}

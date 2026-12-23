@@ -1,0 +1,451 @@
+{
+  "language": "jpn",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "入りたくない",
+  "title_english": "I Don't Want to Go In",
+  "genre": "family",
+  "names": [
+    "アオイ"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "保育園"
+      ],
+      "english": "nursery school, daycare"
+    },
+    {
+      "forms": [
+        "先生"
+      ],
+      "english": "teacher"
+    },
+    {
+      "forms": [
+        "入る",
+        "入りたくない",
+        "入らない",
+        "入りますよ"
+      ],
+      "english": "to go in (入りたくない: don't want to go in)"
+    },
+    {
+      "forms": [
+        "帰る",
+        "帰れる",
+        "帰れない",
+        "帰りたい",
+        "帰りたくない"
+      ],
+      "english": "to go home (帰れる: can go home)"
+    },
+    {
+      "forms": [
+        "ちゃん"
+      ],
+      "english": "(after a child's name, friendly)"
+    },
+    {
+      "forms": [
+        "迎えに来る"
+      ],
+      "english": "to come and get, to pick up"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "今日から、アオイは保育園に行く。私は仕事に行く。",
+        "みんなは、もう中にいる。「アオイちゃん、さあ、入りますよ！」と先生。でも、アオイは入らない。",
+        "「アオイ、入りたくない！　仕事に行くより、一緒に家にいる方がいい！」",
+        "私もその方がいい。仕事より、アオイと一緒にいる方がいい。"
+      ],
+      "english": [
+        "From today, Aoi goes to nursery school. I go to work.",
+        "Everyone else is already inside. “Come on, Aoi, in we go!” says the teacher. But Aoi won't go in.",
+        "“Aoi doesn't want to go in! Being at home together is better than you going to work!”",
+        "That'd be better for me too. I'd rather be with Aoi than go to work."
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she doesn't want to go in.",
+          "answers": [
+            "どうして入りたくないの？",
+            "なんで入りたくないの？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that being at home is better for you too.",
+          "answers": [
+            "私も家にいる方がいいよ。",
+            "私も家にいる方がいい。",
+            "私も、家にいる方がいいと思うよ。"
+          ],
+          "to": "metoo"
+        },
+        {
+          "english": "Suggest going in together.",
+          "answers": [
+            "一緒に入る？",
+            "私と一緒に入る？",
+            "一緒に中に入る？"
+          ],
+          "to": "with"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "「今日から、アオイは保育園に住むの？」",
+        "「保育園に？」",
+        "「ずっとここにいるの？　もう家に帰れないの？」"
+      ],
+      "english": [
+        "“Is Aoi going to live at nursery school from today?”",
+        "“At nursery school?”",
+        "“Do I stay here forever? Can't I go home any more?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the nursery school isn't her home.",
+          "answers": [
+            "保育園はアオイの家じゃないよ。",
+            "アオイの家は保育園じゃないよ。",
+            "アオイ、保育園はアオイの家じゃないよ。"
+          ],
+          "to": "live"
+        },
+        {
+          "english": "Tell her that you'll come and get her today.",
+          "answers": [
+            "今日、また迎えに来るよ。",
+            "今日、迎えに来るよ。",
+            "今日、迎えに来るからね。"
+          ],
+          "to": "again"
+        },
+        {
+          "english": "Tell her that you'll always be here too.",
+          "answers": [
+            "私もずっとここにいるよ。",
+            "ずっと一緒にここにいるよ。",
+            "私も、ずっとここにいる。"
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "metoo",
+      "text": [
+        "「それなら、帰る！　一緒に家に帰る！」",
+        "アオイは、もう家に帰るつもりだ。"
+      ],
+      "english": [
+        "“Then I'm going home! Let's go home together!”",
+        "Aoi is already set on going home."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll be at home together today.",
+          "answers": [
+            "今日は一緒に家にいるよ。",
+            "今日は、一緒に家にいる。",
+            "今日は家に一緒にいるよ。"
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Tell her that you're going to work, though.",
+          "answers": [
+            "でも、仕事に行くよ。",
+            "でも、私は仕事に行くよ。",
+            "でも、今日は仕事に行くよ。"
+          ],
+          "to": "gowork"
+        }
+      ]
+    },
+    {
+      "id": "gowork",
+      "text": [
+        "「それなら、アオイは？　アオイは保育園に住むの？　もう家に帰れないの？」"
+      ],
+      "english": [
+        "“Then what about Aoi? Is Aoi going to live at nursery school? Can't I go home any more?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the nursery school isn't her home.",
+          "answers": [
+            "保育園はアオイの家じゃないよ。",
+            "アオイの家は保育園じゃないよ。",
+            "アオイ、保育園はアオイの家じゃないよ。"
+          ],
+          "to": "live"
+        },
+        {
+          "english": "Tell her that you'll come and get her today.",
+          "answers": [
+            "今日、また迎えに来るよ。",
+            "今日、迎えに来るよ。",
+            "今日、迎えに来るからね。"
+          ],
+          "to": "again"
+        }
+      ]
+    },
+    {
+      "id": "with",
+      "text": [
+        "「一緒に？　いいよ！」",
+        "私たちは、先生と一緒に中に入る。",
+        "アオイはみんなを見る。",
+        "「みんな、保育園に住んでいるの？　アオイも、今日から保育園に住むの？」"
+      ],
+      "english": [
+        "“Together? OK!”",
+        "We go in with the teacher.",
+        "Aoi looks at everyone.",
+        "“Does everyone live at nursery school? Is Aoi going to live at nursery school too, from today?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the nursery school isn't her home.",
+          "answers": [
+            "保育園はアオイの家じゃないよ。",
+            "アオイの家は保育園じゃないよ。",
+            "アオイ、保育園はアオイの家じゃないよ。"
+          ],
+          "to": "live"
+        },
+        {
+          "english": "Tell her that you'll come and get her today.",
+          "answers": [
+            "今日、また迎えに来るよ。",
+            "今日、迎えに来るよ。",
+            "今日、迎えに来るからね。"
+          ],
+          "to": "again"
+        },
+        {
+          "english": "Tell her that you'll always be here too.",
+          "answers": [
+            "私もずっとここにいるよ。",
+            "ずっと一緒にここにいるよ。",
+            "私も、ずっとここにいる。"
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "live",
+      "text": [
+        "「そうなの？」",
+        "「そうだよ。アオイの家は、私と一緒の家だよ。今日、一緒に家に帰るよ」",
+        "「私も、自分の家に帰るんですよ」と先生。",
+        "「先生も？　それなら、いいよ！」",
+        "アオイは先生の方に行く。"
+      ],
+      "english": [
+        "“Really?”",
+        "“Really. Aoi's home is the same one as mine. We'll go home together today.”",
+        "“I go home to my own house too,” says the teacher.",
+        "“You too? Then OK!”",
+        "Aoi goes over to the teacher."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going to work.",
+          "answers": [
+            "仕事に行くね。",
+            "仕事に行くよ。",
+            "私は仕事に行くね。"
+          ],
+          "to": "bye"
+        },
+        {
+          "english": "Tell her that you'll stay with her a little.",
+          "answers": [
+            "少し一緒にいるよ。",
+            "少しだけ一緒にいるよ。",
+            "私も少しここにいるよ。"
+          ],
+          "to": "bit"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "「今日？　本当に今日？」",
+        "「今日だよ。それから、一緒に家に帰るよ」",
+        "「家に帰れるの？　それなら、いいよ！」",
+        "アオイは先生の方に行く。"
+      ],
+      "english": [
+        "“Today? Really today?”",
+        "“Today. And then we'll go home together.”",
+        "“I can go home? Then OK!”",
+        "Aoi goes over to the teacher."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going to work.",
+          "answers": [
+            "仕事に行くね。",
+            "仕事に行くよ。",
+            "私は仕事に行くね。"
+          ],
+          "to": "bye"
+        },
+        {
+          "english": "Tell her that you'll stay with her a little.",
+          "answers": [
+            "少し一緒にいるよ。",
+            "少しだけ一緒にいるよ。",
+            "私も少しここにいるよ。"
+          ],
+          "to": "bit"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "「ずっと？　それなら、いいよ！」",
+        "アオイは先生の方に行く。",
+        "「あの、今日は仕事に行くんですよね？」と先生。"
+      ],
+      "english": [
+        "“Always? Then OK!”",
+        "Aoi goes over to the teacher.",
+        "“Um, you are going to work today, aren't you?” says the teacher."
+      ],
+      "choices": [
+        {
+          "english": "Tell Aoi that you're going to work.",
+          "answers": [
+            "アオイ、仕事に行くよ。",
+            "アオイ、私は仕事に行くよ。",
+            "アオイ、私は仕事に行くね。"
+          ],
+          "to": "broken"
+        },
+        {
+          "english": "Tell the teacher that you'll be here today.",
+          "answers": [
+            "今日はここにいます。",
+            "今日は、私もここにいます。",
+            "今日は、ここにいるんです。"
+          ],
+          "to": "stayday"
+        }
+      ]
+    },
+    {
+      "id": "broken",
+      "text": [
+        "「ずっとここにいるって言ったのに！　仕事はダメだよ！」",
+        "アオイは、また私の方に来る。"
+      ],
+      "english": [
+        "“But you said you'd always be here! No work!”",
+        "Aoi comes over to me again."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll come and get her today.",
+          "answers": [
+            "今日、また迎えに来るよ。",
+            "今日、迎えに来るよ。",
+            "今日、迎えに来るからね。"
+          ],
+          "to": "again"
+        },
+        {
+          "english": "Tell her that you'll be at home together today.",
+          "answers": [
+            "今日は一緒に家にいるよ。",
+            "今日は、一緒に家にいる。",
+            "今日は家に一緒にいるよ。"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "bye",
+      "text": [
+        "「いいよ！」",
+        "アオイは先生と一緒に行く。もう、みんなと一緒だ。",
+        "私は仕事をして、アオイを迎えに来る。",
+        "「アオイ、一緒に帰るよ」",
+        "「もう？　まだ帰りたくない！」とアオイ。"
+      ],
+      "english": [
+        "“OK!”",
+        "Aoi goes off with the teacher, and is already with everyone else.",
+        "I do my work, and I come to get Aoi.",
+        "“Aoi, let's go home.”",
+        "“Already? I don't want to go home yet!” says Aoi."
+      ]
+    },
+    {
+      "id": "bit",
+      "text": [
+        "私も中にいる。アオイは、もうみんなと一緒だ。",
+        "すると、アオイが私の方に来る。",
+        "「まだいるの？　仕事は？　アオイはみんなと一緒にいるから、もういいよ！」",
+        "私は仕事に行く。今、家に帰りたいのは私だけだ。"
+      ],
+      "english": [
+        "I'm inside too. Aoi is already with everyone else.",
+        "Then Aoi comes over to me.",
+        "“Are you still here? What about work? Aoi's with everyone, so it's OK now!”",
+        "I go to work. Now I'm the only one who wants to go home."
+      ]
+    },
+    {
+      "id": "stayday",
+      "text": [
+        "「仕事は、いいんですか？」と先生。",
+        "「今日はいいんです」",
+        "私はアオイと一緒に中にいる。みんなが私の方に来る。",
+        "「この人は誰？　新しい先生？」",
+        "「そうだよ！　今日だけ、先生だよ！」とアオイ。",
+        "それなら、今日だけ、私は先生だ。明日は、自分の仕事に行くことにする。"
+      ],
+      "english": [
+        "“Is that all right with your work?” says the teacher.",
+        "“It's all right for today.”",
+        "I'm inside with Aoi. Everyone comes over to me.",
+        "“Who's this? A new teacher?”",
+        "“Yes! A teacher just for today!” says Aoi.",
+        "Then just for today, I'm a teacher. Tomorrow I'll go to my own job."
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "「本当に？　仕事はいいの？」とアオイ。",
+        "「今日はいいんだよ」",
+        "私たちはずっと一緒に家にいる。本当に、その方がいい。",
+        "でも、それは昨日のことだ。今日は、また保育園に行く。",
+        "「入りたくない！　今日も一緒に家にいる方がいい！」とアオイ。"
+      ],
+      "english": [
+        "“Really? Is that all right with your work?” says Aoi.",
+        "“It's all right for today.”",
+        "We stay at home together the whole time. It really is better.",
+        "But that was yesterday. Today we go to the nursery school again.",
+        "“Don't want to go in! Being at home together is better today too!” says Aoi."
+      ]
+    }
+  ]
+}

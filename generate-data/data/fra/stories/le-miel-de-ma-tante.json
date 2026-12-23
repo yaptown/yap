@@ -1,0 +1,451 @@
+{
+  "language": "fra",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "Le miel de ma tante",
+  "title_english": "My Aunt's Honey",
+  "genre": "fantasy",
+  "names": [
+    "Odile",
+    "Combe",
+    "Léonie",
+    "Fabien",
+    "1000"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "miel"
+      ],
+      "english": "honey"
+    },
+    {
+      "forms": [
+        "tante"
+      ],
+      "english": "aunt"
+    },
+    {
+      "forms": [
+        "pot",
+        "pots"
+      ],
+      "english": "jar"
+    },
+    {
+      "forms": [
+        "lettre"
+      ],
+      "english": "letter"
+    },
+    {
+      "forms": [
+        "marie"
+      ],
+      "english": "marry (se marier)"
+    },
+    {
+      "forms": [
+        "demander"
+      ],
+      "english": "to ask"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ma tante Odile vient de mourir. Je suis chez elle pour une semaine, loin de la ville.",
+        "Ce matin, j'ai mangé un peu de son miel. Il était très bon. Puis mon chef a appelé.",
+        "— Tu es où ? me dit-il. On a besoin de toi au travail !",
+        "Je veux lui dire que je suis désolé. Mais je lui dis :",
+        "— Je suis très bien ici, et toi, tu es stupide.",
+        "C'est la vérité, mais on ne dit pas ça à son chef !",
+        "— Quoi ? me dit-il. Tu veux encore travailler ici, ou pas ?"
+      ],
+      "english": [
+        "My aunt Odile has just died. I'm at her house for a week, far from the city.",
+        "This morning, I ate a little of her honey. It was very good. Then my boss called.",
+        "“Where are you?” he says to me. “We need you at work!”",
+        "I want to tell him that I'm sorry. But I tell him:",
+        "“I'm very happy here, and you're stupid.”",
+        "It's the truth, but you don't say that to your boss!",
+        "“What?” he says to me. “Do you still want to work here, or not?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: no, not at all.",
+          "answers": [
+            "Non, pas du tout.",
+            "Pas du tout."
+          ],
+          "to": "letter"
+        },
+        {
+          "english": "Tell him the truth: you need the money.",
+          "answers": [
+            "J'ai besoin d'argent.",
+            "J'ai besoin de l'argent."
+          ],
+          "to": "letter"
+        }
+      ]
+    },
+    {
+      "id": "letter",
+      "text": [
+        "Mon chef est très en colère, et il ne veut plus me parler. Mais pourquoi est-ce que je lui ai dit la vérité ?",
+        "Puis je trouve une lettre de ma tante :",
+        "« Attention à mon miel ! Quand on en mange, on dit la vérité pendant une heure. Ici, tout le monde le sait, et tout le monde en veut. Mais il ne reste qu'un pot. Combe en a déjà 1000 chez lui, mais il n'en a jamais mangé. Je l'aime, et je crois qu'il m'aime aussi. J'attends encore un mot de lui. »",
+        "Un vieux monsieur arrive.",
+        "— Je m'appelle Combe, me dit-il. Je voudrais le dernier pot de miel, s'il vous plaît.",
+        "Mais une fille arrive derrière lui.",
+        "— Non, il est pour moi ! dit-elle. Je m'appelle Léonie. Demain, je me marie avec Fabien ! Avec le miel, je vais savoir s'il m'aime vraiment."
+      ],
+      "english": [
+        "My boss is very angry, and he doesn't want to talk to me any more. But why did I tell him the truth?",
+        "Then I find a letter from my aunt:",
+        "“Be careful with my honey! When you eat it, you tell the truth for an hour. Here, everybody knows it, and everybody wants some. But there's only one jar left. Combe already has 1000 of them at his house, but he has never eaten any. I love him, and I think he loves me too. I'm still waiting for a word from him.”",
+        "An old gentleman arrives.",
+        "“My name is Combe,” he tells me. “I'd like the last jar of honey, please.”",
+        "But a young woman arrives behind him.",
+        "“No, it's for me!” she says. “My name is Léonie. Tomorrow, I'm marrying Fabien! With the honey, I'm going to know if he really loves me.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Combe if he's afraid of honey.",
+          "answers": [
+            "Vous avez peur du miel ?",
+            "Est-ce que vous avez peur du miel ?"
+          ],
+          "to": "combe"
+        },
+        {
+          "english": "Ask Léonie if she's going to talk to Fabien about the honey.",
+          "answers": [
+            "Vous allez parler du miel à Fabien ?",
+            "Vous allez parler à Fabien du miel ?"
+          ],
+          "to": "leonie"
+        },
+        {
+          "english": "Give the jar to Léonie.",
+          "answers": [
+            "Le pot est pour Léonie.",
+            "Le pot est pour vous, Léonie."
+          ],
+          "to": "husband"
+        }
+      ]
+    },
+    {
+      "id": "combe",
+      "text": [
+        "— Oui, me dit Combe. Votre tante, c'était l'amour de ma vie, et je n'ai jamais rien dit. Avec le miel, on dit tout !",
+        "— Alors, pourquoi acheter 1000 pots ?",
+        "— Pour voir Odile, bien sûr. Mais c'est fini. Ce pot, c'est le dernier.",
+        "Il ne sait pas ce qu'il y a dans la lettre de ma tante."
+      ],
+      "english": [
+        "“Yes,” Combe says to me. “Your aunt was the love of my life, and I never said anything. With the honey, you say everything!”",
+        "“Then why buy 1000 jars?”",
+        "“To see Odile, of course. But it's over. This jar is the last one.”",
+        "He doesn't know what's in my aunt's letter."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to read the letter.",
+          "answers": [
+            "Vous devez lire la lettre.",
+            "Vous devez lire la lettre de ma tante."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Say nothing about the letter, and tell him the jar is for him.",
+          "answers": [
+            "Le pot est pour vous.",
+            "Le dernier pot est pour vous."
+          ],
+          "to": "given"
+        }
+      ]
+    },
+    {
+      "id": "given",
+      "text": [
+        "— Merci ! me dit Combe, très heureux.",
+        "Et il s'en va avec le dernier pot.",
+        "— Et moi ? me dit Léonie. Il en a déjà 1000 chez lui, et moi, je n'ai rien !"
+      ],
+      "english": [
+        "“Thank you!” Combe says to me, very happy.",
+        "And he leaves with the last jar.",
+        "“And me?” Léonie says to me. “He already has 1000 of them at his house, and I have nothing!”"
+      ],
+      "choices": [
+        {
+          "english": "Call Combe back, and tell him that he has to read the letter.",
+          "answers": [
+            "Monsieur Combe ! Vous devez lire la lettre !",
+            "Vous devez lire la lettre, monsieur Combe !"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell Léonie that she has to talk to Combe.",
+          "answers": [
+            "Vous devez parler à Combe.",
+            "Il faut parler à Combe."
+          ],
+          "to": "end_silent"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "Je lui donne la lettre.",
+        "— Alors, elle aussi ! dit-il. Elle voulait un mot de moi, et je n'ai jamais rien dit. C'est trop tard !",
+        "Puis il regarde Léonie.",
+        "— Il ne faut pas faire comme moi, lui dit-il. Quand on aime quelqu'un, il faut le dire !",
+        "— Je sais, dit Léonie. Mais j'ai peur, moi aussi."
+      ],
+      "english": [
+        "I give him the letter.",
+        "“So she did too!” he says. “She wanted a word from me, and I never said anything. It's too late!”",
+        "Then he looks at Léonie.",
+        "“You mustn't do what I did,” he tells her. “When you love somebody, you have to say so!”",
+        "“I know,” says Léonie. “But I'm scared too.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Léonie that she has to talk to Fabien without honey.",
+          "answers": [
+            "Vous devez parler à Fabien sans miel.",
+            "Il faut parler à Fabien sans miel."
+          ],
+          "to": "end_ask"
+        },
+        {
+          "english": "Tell Léonie that she has to eat some honey herself.",
+          "answers": [
+            "Vous devez manger du miel vous-même.",
+            "Il faut manger du miel vous-même."
+          ],
+          "to": "end_stay"
+        }
+      ]
+    },
+    {
+      "id": "leonie",
+      "text": [
+        "— Non ! me dit Léonie. Il va manger du miel, et après, je vais lui demander : « Tu es amoureux de moi ? » Mais il ne doit pas savoir que c'est du miel !",
+        "— Et s'il dit non ?",
+        "— Alors, demain, je ne me marie pas !"
+      ],
+      "english": [
+        "“No!” Léonie says to me. “He's going to eat some honey, and after that, I'm going to ask him, ‘Are you in love with me?’ But he mustn't know that it's honey!”",
+        "“And if he says no?”",
+        "“Then tomorrow, I'm not getting married!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the jar is for her.",
+          "answers": [
+            "Le pot est pour vous.",
+            "D'accord, le pot est pour vous."
+          ],
+          "to": "husband"
+        },
+        {
+          "english": "Tell her that she has to eat some honey herself.",
+          "answers": [
+            "Vous devez manger du miel vous-même.",
+            "Vous aussi, vous devez manger du miel."
+          ],
+          "to": "end_stay"
+        },
+        {
+          "english": "Tell her that she has to talk to Fabien without honey.",
+          "answers": [
+            "Vous devez parler à Fabien sans miel.",
+            "Il faut parler à Fabien sans miel."
+          ],
+          "to": "without"
+        }
+      ]
+    },
+    {
+      "id": "without",
+      "text": [
+        "— Sans miel ? me dit Léonie. J'ai trop peur !",
+        "— Moi aussi, j'avais peur, lui dit Combe. Odile, c'était l'amour de ma vie, et je n'ai jamais rien dit. Et c'est trop tard !",
+        "Il ne sait pas ce qu'il y a dans la lettre de ma tante."
+      ],
+      "english": [
+        "“Without honey?” Léonie says to me. “I'm too scared!”",
+        "“I was scared too,” Combe tells her. “Odile was the love of my life, and I never said anything. And it's too late!”",
+        "He doesn't know what's in my aunt's letter."
+      ],
+      "choices": [
+        {
+          "english": "Tell Combe that he has to read the letter.",
+          "answers": [
+            "Vous devez lire la lettre.",
+            "Monsieur Combe, vous devez lire la lettre."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell Léonie that the jar is for her.",
+          "answers": [
+            "Léonie, le pot est pour vous.",
+            "Le pot est pour Léonie."
+          ],
+          "to": "husband"
+        }
+      ]
+    },
+    {
+      "id": "husband",
+      "text": [
+        "Léonie s'en va très vite avec le dernier pot. Combe s'en va aussi, très triste.",
+        "Plus tard, elle est de retour avec Fabien.",
+        "— Il a mangé du miel, et il est amoureux de moi ! me dit-elle.",
+        "— C'est vrai, je t'aime, dit Fabien. Mais je n'aime pas ta mère. Et tu devrais arrêter de chanter. Oh ! Pourquoi est-ce que je dis ça ? C'était le miel d'Odile ?",
+        "— Oui, dit Léonie. Je voulais savoir si tu étais vraiment amoureux de moi.",
+        "— Et tu fais ça sans rien me dire ? dit Fabien, en colère.",
+        "Il y a encore un peu de miel dans le pot."
+      ],
+      "english": [
+        "Léonie leaves very quickly with the last jar. Combe leaves too, very sad.",
+        "Later, she's back with Fabien.",
+        "“He ate some honey, and he's in love with me!” she tells me.",
+        "“It's true, I love you,” says Fabien. “But I don't like your mother. And you should stop singing. Oh! Why am I saying that? Was that Odile's honey?”",
+        "“Yes,” says Léonie. “I wanted to know if you were really in love with me.”",
+        "“And you do that without telling me anything?” says Fabien, angry.",
+        "There's still a little honey in the jar."
+      ],
+      "choices": [
+        {
+          "english": "Tell Léonie that she has to eat some honey too.",
+          "answers": [
+            "Vous aussi, vous devez manger du miel.",
+            "Léonie, vous devez manger du miel aussi."
+          ],
+          "to": "end_both"
+        },
+        {
+          "english": "Tell them that they don't need to know everything.",
+          "answers": [
+            "Vous n'avez pas besoin de tout savoir.",
+            "On n'a pas besoin de tout savoir."
+          ],
+          "to": "end_enough"
+        }
+      ]
+    },
+    {
+      "id": "end_both",
+      "text": [
+        "Léonie mange du miel, elle aussi.",
+        "— Je t'aime, dit-elle à Fabien. Et je t'ai dit que le chat était mort, mais ce n'est pas vrai. J'avais peur de lui, alors je l'ai donné à un ami.",
+        "— Quoi ? J'ai été triste pendant une semaine !",
+        "— Je sais. Pardon !",
+        "Fabien ne sait plus quoi dire.",
+        "— Et demain ? lui dit-elle. On se marie, ou pas ?",
+        "— Oui, dit-il. Mais avant, on va aller chercher le chat !"
+      ],
+      "english": [
+        "Léonie eats some honey too.",
+        "“I love you,” she tells Fabien. “And I told you that the cat was dead, but it isn't true. I was scared of him, so I gave him to a friend.”",
+        "“What? I was sad for a week!”",
+        "“I know. Sorry!”",
+        "Fabien doesn't know what to say any more.",
+        "“And tomorrow?” she says to him. “Are we getting married or not?”",
+        "“Yes,” he says. “But first, we're going to go and get the cat!”"
+      ]
+    },
+    {
+      "id": "end_enough",
+      "text": [
+        "— C'est vrai, dit Fabien. Je t'aime, et c'est tout ce que tu dois savoir.",
+        "Le jour d'après, je suis à la fête, moi aussi. C'est la mère de Léonie qui a fait à manger, et c'est très bon.",
+        "— Qu'est-ce que vous avez mis dedans ?",
+        "— Du miel ! me dit-elle. J'en ai trouvé un peu chez ma fille.",
+        "Fabien a déjà tout mangé. Et la mère de Léonie va vers lui.",
+        "— Alors, lui dit-elle, qu'est-ce que tu penses de moi ?"
+      ],
+      "english": [
+        "“That's true,” says Fabien. “I love you, and that's all you need to know.”",
+        "The next day, I'm at the party too. Léonie's mother made the food, and it's very good.",
+        "“What did you put in it?”",
+        "“Honey!” she says to me. “I found a little at my daughter's.”",
+        "Fabien has already eaten everything. And Léonie's mother goes towards him.",
+        "“So,” she says to him, “what do you think of me?”"
+      ]
+    },
+    {
+      "id": "end_ask",
+      "text": [
+        "Léonie appelle Fabien.",
+        "— Fabien, tu es amoureux de moi ?",
+        "— Bien sûr ! Pourquoi ?",
+        "— Pour rien. Je t'aime !",
+        "Et elle s'en va, très heureuse.",
+        "Combe regarde le dernier pot.",
+        "— Vous voulez en manger avec moi ? me dit-il. Je voudrais vous parler d'Odile. Et cette fois, je vais tout dire."
+      ],
+      "english": [
+        "Léonie calls Fabien.",
+        "“Fabien, are you in love with me?”",
+        "“Of course! Why?”",
+        "“No reason. I love you!”",
+        "And she leaves, very happy.",
+        "Combe looks at the last jar.",
+        "“Do you want to eat some with me?” he says to me. “I'd like to talk to you about Odile. And this time, I'm going to say everything.”"
+      ]
+    },
+    {
+      "id": "end_stay",
+      "text": [
+        "Léonie mange un peu de miel.",
+        "— J'aime Fabien, dit-elle. Mais il veut vivre en ville, et moi, je veux rester ici ! Oh… Et je n'ai jamais rien dit !",
+        "Elle appelle Fabien tout de suite, et elle lui dit tout.",
+        "— Mais moi aussi, je veux rester ici ! lui dit-il. La ville, c'était pour toi !",
+        "— Pour moi ? Je déteste la ville !",
+        "— Moi aussi !",
+        "— Et lui, il n'a même pas mangé de miel ! me dit Combe."
+      ],
+      "english": [
+        "Léonie eats a little honey.",
+        "“I love Fabien,” she says. “But he wants to live in the city, and I want to stay here! Oh… And I've never said anything!”",
+        "She calls Fabien right away, and she tells him everything.",
+        "“But I want to stay here too!” he tells her. “The city was for you!”",
+        "“For me? I hate the city!”",
+        "“Me too!”",
+        "“And he hasn't even eaten any honey!” Combe tells me."
+      ]
+    },
+    {
+      "id": "end_silent",
+      "text": [
+        "Combe a donné un autre pot à Léonie. Et Fabien l'aime vraiment.",
+        "Une semaine après, avant de partir, je vais voir Combe. Il a mis le dernier pot devant la fenêtre.",
+        "— Votre tante vous a déjà parlé de moi ? me dit-il.",
+        "Elle voulait un mot de lui. Mais c'est trop tard, et la vérité va lui faire de la peine.",
+        "— Oui, monsieur, lui dis-je. Elle m'a dit : « Combe aime beaucoup le miel. »",
+        "Ce n'est pas vrai. Mais ce matin, je n'ai pas mangé de miel."
+      ],
+      "english": [
+        "Combe gave Léonie another jar. And Fabien really loves her.",
+        "A week later, before leaving, I go to see Combe. He has put the last jar in front of the window.",
+        "“Did your aunt ever talk to you about me?” he says to me.",
+        "She wanted a word from him. But it's too late, and the truth is going to make him sad.",
+        "“Yes, sir,” I tell him. “She told me, ‘Combe really likes honey.’”",
+        "It isn't true. But this morning, I didn't eat any honey."
+      ]
+    }
+  ]
+}

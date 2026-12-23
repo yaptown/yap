@@ -1,0 +1,513 @@
+{
+  "language": "tha",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "ช่างมาแล้ว",
+  "title_english": "The Repairman's Here",
+  "genre": "crime comedy",
+  "names": [
+    "สำลี"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ขโมย"
+      ],
+      "english": "thief; to steal"
+    },
+    {
+      "forms": [
+        "ยาย"
+      ],
+      "english": "grandma (also what you call an old woman, and what she calls herself)"
+    },
+    {
+      "forms": [
+        "ช่างซ่อม",
+        "ช่าง",
+        "ซ่อม"
+      ],
+      "english": "repairman (ช่าง for short; ซ่อม: to repair, to fix)"
+    },
+    {
+      "forms": [
+        "พัดลม"
+      ],
+      "english": "electric fan"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ผมเป็นขโมย วันนี้ผมเห็นบ้านที่เปิดประตูไว้ ก็เลยเข้าไปหาเงิน ผมนึกว่าไม่มีใครอยู่",
+        "แต่มียายคนหนึ่งอยู่บ้าน ยายเห็นผม แล้วก็รีบเดินมาหา",
+        "“ช่างมาแล้ว! ยายสำลีรอมาสามวันแล้วนะ พัดลมยายใช้ไม่ได้ หลานยายเป็นตำรวจ เขาซ่อมพัดลมไม่เป็นเลย”"
+      ],
+      "english": [
+        "I'm a thief. Today I see a house with its door left open, so I go in to look for money. I think there's nobody home.",
+        "But there's an old woman at home. When she sees me, she hurries over.",
+        "“The repairman's here! Grandma Samli has been waiting for you for three days. My fan doesn't work. My grandson's a policeman, and he has no idea how to fix a fan.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you're the repairman.",
+          "answers": [
+            "ครับ ผมเป็นช่าง",
+            "ใช่ครับ ผมเป็นช่างครับ",
+            "ครับ ช่างมาแล้วครับ"
+          ],
+          "to": "room"
+        },
+        {
+          "english": "Tell her the truth: you're a thief.",
+          "answers": [
+            "ผมเป็นขโมยครับ",
+            "ผมไม่ใช่ช่าง ผมเป็นขโมยครับ",
+            "ไม่ใช่ครับ ผมเป็นขโมย"
+          ],
+          "to": "thief"
+        }
+      ]
+    },
+    {
+      "id": "room",
+      "text": [
+        "ยายพาผมเข้าไปในห้อง พัดลมอยู่ในนั้น แล้วก็มีเงินด้วย เงินเยอะมาก",
+        "“เงินนี้ยายเก็บไว้เอง ถ้าพัดลมใช้ได้แล้ว ยายจะจ่ายให้นะ ช่างซ่อมไปก่อน ยายจะไปเอาน้ำมาให้”",
+        "ยายออกไปแล้ว ในห้องไม่มีใครดูผมอยู่เลย"
+      ],
+      "english": [
+        "She takes me into a room. The fan is in there, and there's money too. A lot of money.",
+        "“I saved this money myself. When the fan works, I'll pay you. You get started, and I'll go and get you some water.”",
+        "She goes out. There's nobody in the room watching me."
+      ],
+      "choices": [
+        {
+          "english": "Take the money.",
+          "answers": [
+            "เอาเงินไป",
+            "ผมเอาเงินไป",
+            "ขโมยเงิน"
+          ],
+          "to": "take"
+        },
+        {
+          "english": "Fix the fan.",
+          "answers": [
+            "ซ่อมพัดลม",
+            "ผมซ่อมพัดลม",
+            "ซ่อมพัดลมให้ยาย"
+          ],
+          "to": "fix"
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "text": [
+        "ผมเก็บเงินทั้งหมดไว้กับตัว ไม่ให้ยายเห็น แล้วก็รีบเดินไปที่ประตูบ้าน แต่ยายกลับมาก่อน",
+        "“อ้าว ช่างจะไปไหน ยังไม่ได้ซ่อมพัดลมเลย”"
+      ],
+      "english": [
+        "I hide all the money on me, so she won't see it, and hurry to the front door. But she comes back first.",
+        "“Oh! Where are you going? You haven't fixed the fan yet.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you have to go and buy something.",
+          "answers": [
+            "ผมต้องไปซื้อของครับ",
+            "ไปซื้อของครับ",
+            "ผมจะไปซื้อของครับ"
+          ],
+          "to": "buy"
+        },
+        {
+          "english": "Tell her the truth: you took her money.",
+          "answers": [
+            "ผมเอาเงินของยายไปครับ",
+            "ผมขโมยเงินยายครับ",
+            "ผมเอาเงินยายมาครับ"
+          ],
+          "to": "confess"
+        }
+      ]
+    },
+    {
+      "id": "buy",
+      "text": [
+        "“ซื้อของมาซ่อมพัดลมเหรอ งั้นเอาเงินไปสิ”",
+        "ยายยังไม่รู้ว่าเงินในห้องหายไปแล้ว ยายเอาเงินให้ผมอีก แล้วก็บอกว่า “รีบกลับมานะ ยายรออยู่”",
+        "ผมออกมาจากบ้านยายแล้ว ตอนนี้ผมมีเงินเยอะมาก"
+      ],
+      "english": [
+        "“To buy something for the fan? Then take some money with you.”",
+        "She doesn't know yet that the money in the room is gone. She gives me even more, and says, “Hurry back. I'll be waiting.”",
+        "I'm out of her house. Now I have a lot of money."
+      ],
+      "choices": [
+        {
+          "english": "Go home with the money.",
+          "answers": [
+            "กลับบ้าน",
+            "ผมกลับบ้าน",
+            "เอาเงินกลับบ้าน"
+          ],
+          "to": "end_run"
+        },
+        {
+          "english": "Go back to her.",
+          "answers": [
+            "กลับไปหายาย",
+            "ผมกลับไปหายาย",
+            "กลับไปที่บ้านยาย"
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "ผมกลับไปหายาย ยายนั่งรออยู่ที่ประตู “มาแล้วเหรอ ไม่ได้ซื้ออะไรมาเหรอ”",
+        "“ไม่ต้องซื้อแล้วครับ” ผมตอบ แล้วก็ให้เงินยายกลับไป",
+        "ผมเข้าไปในห้องคนเดียว เอาเงินที่ขโมยมาไปไว้ในนั้น แล้วก็ซ่อมพัดลม พ่อเคยสอนผม ผมก็เลยซ่อมเป็น",
+        "“ใช้ได้แล้ว! เก่งจัง” ยายบอก แล้วก็จ่ายเงินให้ผม ตอนนั้นมีคนโทรมาหายาย",
+        "“ช่างโทรมา” ยายบอกผม “เขาบอกว่าวันนี้มาไม่ได้ แล้วคุณเป็นใครล่ะ”"
+      ],
+      "english": [
+        "I go back to her. She's sitting at the door, waiting. “You're back! Didn't you buy anything?”",
+        "“I don't need to anymore,” I answer, and I give her back the money for the shopping.",
+        "I go into the room alone. I put the money I stole back in there, and then I fix the fan. My father once taught me, so I know how.",
+        "“It works! You're so good at this,” she says, and she pays me. Just then somebody phones her.",
+        "“That was the repairman,” she tells me. “He says he can't come today. So who are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're a repairman too.",
+          "answers": [
+            "ผมก็เป็นช่างครับ",
+            "ผมเป็นช่างเหมือนกันครับ",
+            "ผมเป็นช่างอีกคนครับ"
+          ],
+          "to": "end_busy"
+        },
+        {
+          "english": "Tell her the truth: you're a thief.",
+          "answers": [
+            "ผมเป็นขโมยครับ",
+            "จริงๆ แล้วผมเป็นขโมยครับ"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "fix",
+      "text": [
+        "ผมซ่อมพัดลมเป็น เพราะพ่อเคยสอนผม ตอนที่ยายเอาน้ำมาให้ พัดลมก็ใช้ได้แล้ว",
+        "“ใช้ได้แล้ว! เก่งจัง” ยายบอก แล้วก็จ่ายเงินให้ผม ตอนนั้นมีคนโทรมาหายาย",
+        "“ช่างโทรมา” ยายบอกผม “เขาบอกว่าวันนี้มาไม่ได้ แล้วคุณเป็นใครล่ะ”"
+      ],
+      "english": [
+        "I know how to fix fans, because my father once taught me. By the time she brings me the water, the fan is working.",
+        "“It works! You're so good at this,” she says, and she pays me. Just then somebody phones her.",
+        "“That was the repairman,” she tells me. “He says he can't come today. So who are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're a repairman too.",
+          "answers": [
+            "ผมก็เป็นช่างครับ",
+            "ผมเป็นช่างเหมือนกันครับ",
+            "ผมเป็นช่างอีกคนครับ"
+          ],
+          "to": "end_busy"
+        },
+        {
+          "english": "Tell her the truth: you're a thief.",
+          "answers": [
+            "ผมเป็นขโมยครับ",
+            "จริงๆ แล้วผมเป็นขโมยครับ"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“ขโมยเหรอ” ยายรีบไปดูเงินในห้อง แต่เงินไม่ได้หายไปไหน",
+        "“ซ่อมพัดลมเก่งขนาดนี้ แล้วเป็นขโมยทำไม”"
+      ],
+      "english": [
+        "“A thief?” She hurries to check the money in the room. But it hasn't gone anywhere.",
+        "“You're this good at fixing fans. So why are you a thief?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her it's because you don't have a job.",
+          "answers": [
+            "เพราะผมไม่มีงานครับ",
+            "ผมไม่มีงานทำครับ",
+            "เพราะไม่มีงานทำครับ"
+          ],
+          "to": "end_busy"
+        },
+        {
+          "english": "Tell her it's because you want a lot of money.",
+          "answers": [
+            "เพราะผมอยากได้เงินเยอะๆ ครับ",
+            "ผมอยากมีเงินเยอะๆ ครับ",
+            "อยากได้เงินเยอะครับ"
+          ],
+          "to": "end_police"
+        }
+      ]
+    },
+    {
+      "id": "thief",
+      "text": [
+        "“ขโมยเหรอ” ยายมองผม ยายไม่กลัวเลย “แล้วซ่อมพัดลมเป็นไหม”"
+      ],
+      "english": [
+        "“A thief?” She looks at me. She isn't afraid at all. “And do you know how to fix a fan?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you do.",
+          "answers": [
+            "เป็นครับ",
+            "ซ่อมเป็นครับ",
+            "ผมซ่อมพัดลมเป็นครับ"
+          ],
+          "to": "deal"
+        },
+        {
+          "english": "Tell her no, you don't.",
+          "answers": [
+            "ไม่เป็นครับ",
+            "ซ่อมไม่เป็นครับ",
+            "ผมซ่อมพัดลมไม่เป็นครับ"
+          ],
+          "to": "nofan"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "“นี่ครับ เงินของยาย” ผมเอาเงินให้ยาย “ผมไม่ใช่ช่าง ผมเป็นขโมยครับ”",
+        "ยายเก็บเงิน แล้วก็มองผม “งั้นช่างก็ยังไม่มาสิ แล้วพัดลมยายล่ะ ซ่อมเป็นหรือเปล่า”"
+      ],
+      "english": [
+        "“Here. It's your money.” I give it to her. “I'm not a repairman. I'm a thief.”",
+        "She puts the money away and looks at me. “So the repairman still hasn't come. Then what about my fan? Do you know how to fix it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you do.",
+          "answers": [
+            "เป็นครับ",
+            "ซ่อมเป็นครับ",
+            "ผมซ่อมพัดลมเป็นครับ"
+          ],
+          "to": "deal"
+        },
+        {
+          "english": "Tell her no, but you'll go and get the repairman.",
+          "answers": [
+            "ไม่เป็นครับ แต่ผมจะไปหาช่างให้",
+            "ซ่อมไม่เป็นครับ ผมจะไปตามช่างมาให้ครับ",
+            "ไม่เป็นครับ ผมไปหาช่างให้ครับ"
+          ],
+          "to": "fetch"
+        }
+      ]
+    },
+    {
+      "id": "deal",
+      "text": [
+        "“งั้นก็ซ่อมสิ ถ้าใช้ได้ ยายจ่ายให้” ยายนั่งดูผมซ่อมพัดลมอยู่ในห้อง",
+        "พ่อเคยสอนผม ผมก็เลยซ่อมเสร็จเร็วมาก พัดลมใช้ได้แล้ว",
+        "“เก่งจัง เร็วด้วย” ยายบอก แล้วก็จ่ายเงินให้ผม “ซ่อมพัดลมเป็น แล้วเป็นขโมยทำไม”"
+      ],
+      "english": [
+        "“Then get to work. If it works, I'll pay you.” She sits in the room and watches me fix the fan.",
+        "My father once taught me how, so I finish very quickly. The fan works.",
+        "“You're so good at this! And fast, too,” she says, and she pays me. “If you can fix fans, why are you a thief?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her it's because you don't have a job.",
+          "answers": [
+            "เพราะผมไม่มีงานครับ",
+            "ผมไม่มีงานทำครับ",
+            "เพราะไม่มีงานทำครับ"
+          ],
+          "to": "end_busy"
+        },
+        {
+          "english": "Tell her it's because you want a lot of money.",
+          "answers": [
+            "เพราะผมอยากได้เงินเยอะๆ ครับ",
+            "ผมอยากมีเงินเยอะๆ ครับ",
+            "อยากได้เงินเยอะครับ"
+          ],
+          "to": "end_police"
+        }
+      ]
+    },
+    {
+      "id": "nofan",
+      "text": [
+        "“ไม่เป็นเหรอ งั้นไปตามช่างมาให้ยายหน่อย ยายโทรหาแล้ว แต่เขาไม่มา ร้านเขาอยู่หน้าโรงเรียน ยายเดินไปเองไม่ได้”",
+        "ยายบอกอีกว่า “ยายมีเงินจ่ายเขานะ เก็บไว้ในห้องแล้ว”"
+      ],
+      "english": [
+        "“You don't? Then go and get the repairman for me. I've phoned him, but he hasn't come. His shop's in front of the school. I can't walk there myself.”",
+        "She also says, “I've got the money to pay him. It's in the room.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her all right, you'll go.",
+          "answers": [
+            "ได้ครับ ผมจะไป",
+            "ได้ครับ ผมไปให้ครับ",
+            "ครับ ผมจะไปหาช่างให้"
+          ],
+          "to": "fetch"
+        },
+        {
+          "english": "Tell her no, you want money.",
+          "answers": [
+            "ไม่ไปครับ ผมอยากได้เงิน",
+            "ไม่ครับ ผมจะเอาเงิน",
+            "ไม่ไปครับ ผมมาเอาเงิน"
+          ],
+          "to": "end_caught"
+        }
+      ]
+    },
+    {
+      "id": "fetch",
+      "text": [
+        "ยายบอกว่าร้านช่างอยู่หน้าโรงเรียน ผมก็เลยเดินไปที่นั่น ช่างนั่งดื่มน้ำอยู่ เขาไม่ได้ทำงานเลย",
+        "“ยายสำลีรอมาสามวันแล้วนะครับ” ผมบอก",
+        "“สามวันแล้วเหรอ! ผมลืมไปเลย” ช่างบอก “แต่วันนี้ไม่อยากไปแล้ว พรุ่งนี้ได้ไหม”"
+      ],
+      "english": [
+        "She's told me that the repairman's shop is in front of the school, so I walk there. The repairman is sitting there drinking water. He isn't working at all.",
+        "“Grandma Samli has been waiting for three days,” I tell him.",
+        "“Three days already? I forgot all about it,” he says. “But I don't feel like going today. Is tomorrow OK?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him he has to go right now.",
+          "answers": [
+            "ไม่ได้ครับ ต้องไปเดี๋ยวนี้",
+            "ต้องไปเดี๋ยวนี้ครับ",
+            "ไปเดี๋ยวนี้เลยครับ"
+          ],
+          "to": "end_fetch"
+        },
+        {
+          "english": "Ask him to teach you to fix fans.",
+          "answers": [
+            "สอนผมซ่อมพัดลมหน่อยครับ",
+            "สอนผมซ่อมพัดลมได้ไหมครับ",
+            "ช่วยสอนผมซ่อมพัดลมหน่อยครับ"
+          ],
+          "to": "end_teach"
+        }
+      ]
+    },
+    {
+      "id": "end_run",
+      "text": [
+        "ผมกลับบ้าน ผมได้เงินเยอะกว่าที่คิด แต่คืนนี้ผมไม่ได้นอนเลย ผมเอาแต่คิดเรื่องยาย",
+        "ยายคงยังนั่งรอผมอยู่ พัดลมก็ยังใช้ไม่ได้ แล้วตอนนี้ยายก็ไม่มีเงินจ่ายช่างแล้ว"
+      ],
+      "english": [
+        "I go home. I got more money than I expected. But tonight I don't sleep at all. I keep thinking about her.",
+        "She's probably still sitting there, waiting for me. Her fan still doesn't work, and now she has no money to pay the repairman."
+      ]
+    },
+    {
+      "id": "end_busy",
+      "text": [
+        "“งั้นดีเลย! เพื่อนยายมีพัดลมที่ใช้ไม่ได้เยอะมาก ไปซ่อมให้หน่อยสิ”",
+        "ยายโทรหาเพื่อนทุกคน แล้วเพื่อนของยายก็บอกเพื่อนอีก ทุกคนโทรมาหาผม",
+        "ตอนนี้ผมเป็นช่างจริงๆ แล้ว ผมซ่อมพัดลมทุกวัน ไม่มีเวลาไปขโมยของใครเลย"
+      ],
+      "english": [
+        "“Well, that's perfect! My friends have lots of fans that don't work. Go and fix them, will you?”",
+        "She phones all her friends, and her friends tell their friends. Everybody phones me.",
+        "Now I really am a repairman. I fix fans every day. I don't have any time to go and steal."
+      ]
+    },
+    {
+      "id": "end_police",
+      "text": [
+        "“อยากได้เงินก็ต้องทำงานสิ” ยายบอก แล้วหลานยายก็กลับมาบ้าน เขามองผม “คนนี้ใครครับ”",
+        "ผมกลัวมาก แต่ยายตอบว่า “ช่างไง เขาซ่อมพัดลมให้ยาย”",
+        "“ช่างเหรอ ดีเลยครับ ที่ทำงานผมก็มีพัดลมที่ใช้ไม่ได้ พรุ่งนี้ไปดูให้หน่อยได้ไหมครับ”",
+        "พรุ่งนี้ผมต้องไปหาตำรวจ แต่ไปซ่อมพัดลมนะ"
+      ],
+      "english": [
+        "“If you want money, you have to work,” she says. Just then her grandson comes home. He looks at me. “Who's this?”",
+        "I'm very scared. But she answers, “The repairman, of course. He fixed my fan.”",
+        "“A repairman? Great! There's a fan that doesn't work at my work, too. Could you come and look at it tomorrow?”",
+        "Tomorrow I have to go to the police. But I'm going there to fix a fan."
+      ]
+    },
+    {
+      "id": "end_caught",
+      "text": [
+        "“ไม่ได้ เงินนี้ยายจะเอาไว้จ่ายช่าง” ยายบอก",
+        "ผมก็เลยไปหาเงินเอง ผมหาอยู่ในห้อง แล้วหลานยายก็กลับมา เขาเป็นตำรวจจริงๆ",
+        "“ช่างเหรอครับ” เขาถามยาย",
+        "“ไม่ใช่ คนนี้เป็นขโมย ช่างยังไม่มาเลย”",
+        "ผมต้องไปกับตำรวจ ส่วนยายก็ยังต้องรอช่างต่อไป"
+      ],
+      "english": [
+        "“No. I'm keeping that money to pay the repairman,” she says.",
+        "So I go and look for the money myself. While I'm looking in her room, her grandson comes home. He really is a policeman.",
+        "“Is that the repairman?” he asks her.",
+        "“No, this one's a thief. The repairman still hasn't come.”",
+        "I have to go with the policeman. And she still has to wait for the repairman."
+      ]
+    },
+    {
+      "id": "end_fetch",
+      "text": [
+        "“ไปก็ได้ครับ” ช่างบอก ผมก็เลยพาเขาไปหายาย เขาซ่อมพัดลมเสร็จเร็วมาก ยายก็เลยจ่ายเงินให้เขา",
+        "“แล้วนี่ใครครับ” ช่างถามยาย",
+        "“ขโมย” ยายตอบ “แต่ขโมยคนนี้ดีกว่าช่างนะ ช่างให้ยายรอสามวัน แต่คนนี้รีบไปรีบกลับ”",
+        "แล้วยายก็จ่ายเงินให้ผมด้วย เพราะผมไปตามช่างมาให้"
+      ],
+      "english": [
+        "“All right, I'll go,” says the repairman. So I take him to her. He fixes the fan very quickly, so she pays him.",
+        "“And who's this?” the repairman asks her.",
+        "“A thief,” she answers. “But this thief's better than you. You made me wait three days. But this one hurried there and hurried back.”",
+        "Then she pays me too, because I went and got the repairman for her."
+      ]
+    },
+    {
+      "id": "end_teach",
+      "text": [
+        "ช่างไม่อยากไปหายาย เขาก็เลยสอนผม พัดลมที่ร้านมีเยอะ ผมลองซ่อมจนซ่อมเป็น",
+        "แล้วผมก็กลับไปซ่อมพัดลมให้ยาย ตอนนี้พัดลมใช้ได้แล้ว ยายก็จ่ายเงินให้ผม",
+        "“ช่างไม่มา แต่ขโมยมา” ยายบอก “ดีจริงๆ”",
+        "ตอนนี้ถ้ามีอะไรใช้ไม่ได้ ยายไม่โทรหาช่างแล้ว ยายโทรหาผม"
+      ],
+      "english": [
+        "The repairman doesn't want to go to her house, so he teaches me. There are lots of fans in his shop, and I practise until I know how.",
+        "Then I go back and fix her fan. When it works, she pays me.",
+        "“The repairman didn't come, but the thief did,” she says. “How nice!”",
+        "Now, when something doesn't work, she doesn't phone the repairman anymore. She phones me."
+      ]
+    }
+  ]
+}

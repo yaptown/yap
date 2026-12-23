@@ -1,0 +1,454 @@
+{
+  "language": "fra",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "Le GPS",
+  "title_english": "The GPS",
+  "genre": "absurd comedy",
+  "names": [
+    "Sandrine",
+    "Victor"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "GPS"
+      ],
+      "english": "GPS"
+    },
+    {
+      "forms": [
+        "demi-tour"
+      ],
+      "english": "U-turn"
+    },
+    {
+      "forms": [
+        "mer"
+      ],
+      "english": "sea"
+    },
+    {
+      "forms": [
+        "pleuré"
+      ],
+      "english": "cried"
+    },
+    {
+      "forms": [
+        "commissariat"
+      ],
+      "english": "police station"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Avant, Victor et moi, on était ensemble. Un jour, il m'a dit : « Je ne veux plus être avec toi. » Et il est parti.",
+        "Mais hier, il m'a dit : « J'ai besoin de toi. Viens chez moi demain. »",
+        "Alors, me voilà dans la voiture. Et dans la voiture, il y a Sandrine. Sandrine, c'est mon GPS.",
+        "— Où est-ce qu'on va ? me dit Sandrine.",
+        "— Chez Victor.",
+        "— Il faut faire demi-tour."
+      ],
+      "english": [
+        "Victor and I used to be together. One day, he told me: “I don't want to be with you anymore.” And he left.",
+        "But yesterday, he told me: “I need you. Come to my place tomorrow.”",
+        "So here I am in the car. And in the car, there's Sandrine. Sandrine is my GPS.",
+        "“Where are we going?” Sandrine says to me.",
+        "“To Victor's.”",
+        "“You need to make a U-turn.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why.",
+          "answers": [
+            "Pourquoi ?",
+            "Pourquoi faire demi-tour ?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her no, you're going to Victor's.",
+          "answers": [
+            "Non, je vais chez Victor.",
+            "Non ! Je vais chez Victor."
+          ],
+          "to": "trick"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Parce que c'est Victor, me dit Sandrine.",
+        "— Mais un GPS ne dit pas ça !",
+        "— J'étais là, moi. Après Victor, vous avez pleuré dans la voiture. Vous avez pleuré sur moi ! Alors, chez Victor, c'est non."
+      ],
+      "english": [
+        "“Because it's Victor,” Sandrine says to me.",
+        "“But a GPS doesn't say that!”",
+        "“I was there. After Victor, you cried in the car. You cried on me! So Victor's place is a no.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Victor needs you.",
+          "answers": [
+            "Victor a besoin de moi.",
+            "Mais Victor a besoin de moi !"
+          ],
+          "to": "needs"
+        },
+        {
+          "english": "Ask her where you're going, then.",
+          "answers": [
+            "Alors, on va où ?",
+            "Alors, où est-ce qu'on va ?"
+          ],
+          "to": "dream"
+        }
+      ]
+    },
+    {
+      "id": "trick",
+      "text": [
+        "— Très bien. Alors, c'est par là.",
+        "Je vais par là, et je ne regarde pas trop où on est. Un peu plus tard, voilà la maison. Mais ce n'est pas chez Victor. C'est chez moi !",
+        "— Sandrine ! Je vous ai dit : « Chez Victor » !",
+        "— Je sais, me dit Sandrine. Mais j'étais là, moi. Après Victor, vous avez pleuré dans la voiture. Vous avez pleuré sur moi ! Alors, chez Victor, c'est non."
+      ],
+      "english": [
+        "“Very well. Then it's that way.”",
+        "I go that way, and I don't really look where we are. A little later, there's the house. But it isn't Victor's place. It's my place!",
+        "“Sandrine! I told you: 'To Victor's'!”",
+        "“I know,” Sandrine says to me. “But I was there. After Victor, you cried in the car. You cried on me! So Victor's place is a no.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Victor needs you.",
+          "answers": [
+            "Victor a besoin de moi.",
+            "Mais Victor a besoin de moi !"
+          ],
+          "to": "needs"
+        },
+        {
+          "english": "Ask her where you're going, then.",
+          "answers": [
+            "Alors, on va où ?",
+            "Alors, où est-ce qu'on va ?"
+          ],
+          "to": "dream"
+        }
+      ]
+    },
+    {
+      "id": "dream",
+      "text": [
+        "— À la mer ! me dit Sandrine.",
+        "— À la mer ? Pourquoi ?",
+        "— Je sais très bien où elle est. Mais je n'ai jamais vu la mer, moi."
+      ],
+      "english": [
+        "“To the sea!” Sandrine says to me.",
+        "“To the sea? Why?”",
+        "“I know very well where it is. But I've never seen the sea.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her: let's go to the sea.",
+          "answers": [
+            "On va à la mer !",
+            "D'accord, on va à la mer."
+          ],
+          "to": "beach"
+        },
+        {
+          "english": "Tell her that Victor needs you.",
+          "answers": [
+            "Victor a besoin de moi.",
+            "Mais Victor a besoin de moi !"
+          ],
+          "to": "needs"
+        }
+      ]
+    },
+    {
+      "id": "needs",
+      "text": [
+        "— Il a besoin de vous ? Non, me dit Sandrine. Il a besoin de la voiture.",
+        "— Mais non !",
+        "— Avec Victor, c'est toujours pour la voiture."
+      ],
+      "english": [
+        "“He needs you? No,” Sandrine says to me. “He needs the car.”",
+        "“No, he doesn't!”",
+        "“With Victor, it's always about the car.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're not listening to her anymore.",
+          "answers": [
+            "Je ne vous écoute plus.",
+            "Moi, je ne vous écoute plus."
+          ],
+          "to": "off"
+        },
+        {
+          "english": "Tell her you want to talk to Victor.",
+          "answers": [
+            "Je veux parler à Victor.",
+            "Je veux lui parler."
+          ],
+          "to": "call"
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "— D'accord, me dit Sandrine. Voici Victor.",
+        "— Ah, c'est toi ! me dit-il. Tu es où ? Je t'attends !",
+        "— Victor, pourquoi est-ce que tu as besoin de moi ?",
+        "— C'est pour la voiture. Je dois partir à la mer.",
+        "— Voilà, me dit Sandrine. C'est pour la voiture."
+      ],
+      "english": [
+        "“All right,” Sandrine says to me. “Here's Victor.”",
+        "“Ah, it's you!” he says to me. “Where are you? I'm waiting for you!”",
+        "“Victor, why do you need me?”",
+        "“It's for the car. I have to go to the seaside.”",
+        "“There you go,” Sandrine says to me. “It's for the car.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Victor that you don't want to see him anymore.",
+          "answers": [
+            "Je ne veux plus te voir.",
+            "Alors, je ne veux plus te voir."
+          ],
+          "to": "end_home"
+        },
+        {
+          "english": "Tell Victor that you want to see him.",
+          "answers": [
+            "Je veux te voir.",
+            "Victor, je veux te voir."
+          ],
+          "to": "arrive"
+        }
+      ]
+    },
+    {
+      "id": "beach",
+      "text": [
+        "On est à la mer, Sandrine et moi.",
+        "— Alors, c'est ça, la mer ! me dit-elle. On est bien, ici.",
+        "Mais un peu plus tard, elle me dit : « C'est Victor. Il veut vous parler. »",
+        "— Tu es où ? me dit Victor. Je t'attends !",
+        "— Je suis à la mer.",
+        "— À la mer ? Avec la voiture ? Et moi, alors ? Je dois partir à la mer, moi aussi, et j'ai besoin de la voiture !"
+      ],
+      "english": [
+        "We're at the sea, Sandrine and I.",
+        "“So this is the sea!” she says to me. “It's nice here.”",
+        "But a little later, she says to me: “It's Victor. He wants to talk to you.”",
+        "“Where are you?” Victor says to me. “I'm waiting for you!”",
+        "“I'm at the sea.”",
+        "“At the sea? With the car? What about me, then? I have to go to the seaside too, and I need the car!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the car is yours.",
+          "answers": [
+            "La voiture est à moi.",
+            "Mais la voiture est à moi !"
+          ],
+          "to": "end_sea"
+        },
+        {
+          "english": "Tell him that you're going to come to his place.",
+          "answers": [
+            "Je vais venir chez toi.",
+            "D'accord, je vais venir chez toi."
+          ],
+          "to": "arrive"
+        }
+      ]
+    },
+    {
+      "id": "off",
+      "text": [
+        "Sandrine ne dit plus rien, et je vais chez Victor.",
+        "Victor est à la porte. Il ne me regarde pas. Il regarde la voiture.",
+        "— Ah, voilà la voiture ! me dit-il. C'est bien, je dois partir à la mer.",
+        "— Mais… tu m'as dit : « J'ai besoin de toi. »",
+        "— Oui, pour la voiture !"
+      ],
+      "english": [
+        "Sandrine doesn't say anything anymore, and I go to Victor's.",
+        "Victor is at the door. He isn't looking at me. He's looking at the car.",
+        "“Ah, there's the car!” he says to me. “Good, I have to go to the seaside.”",
+        "“But... you told me: 'I need you.'”",
+        "“Yes, for the car!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can leave with the car.",
+          "answers": [
+            "Tu peux partir avec la voiture.",
+            "D'accord, tu peux partir avec la voiture."
+          ],
+          "to": "end_lend"
+        },
+        {
+          "english": "Tell him that the car is yours.",
+          "answers": [
+            "La voiture est à moi.",
+            "Mais la voiture est à moi !"
+          ],
+          "to": "end_keep"
+        },
+        {
+          "english": "Tell him that you want to be with him.",
+          "answers": [
+            "Je veux être avec toi.",
+            "Mais moi, je veux être avec toi."
+          ],
+          "to": "end_victor"
+        }
+      ]
+    },
+    {
+      "id": "arrive",
+      "text": [
+        "Sandrine n'est pas d'accord, mais un peu plus tard, on est chez Victor. Il est à la porte. Il ne me regarde pas. Il regarde la voiture.",
+        "— Ah, la voiture est là ! me dit-il. Je peux partir à la mer, alors ?",
+        "— C'est tout ce que tu as à me dire ?",
+        "— Oh… Et toi, ça va ?"
+      ],
+      "english": [
+        "Sandrine doesn't agree, but a little later, we're at Victor's. He's at the door. He isn't looking at me. He's looking at the car.",
+        "“Ah, the car is here!” he says to me. “So can I go to the seaside?”",
+        "“Is that all you have to say to me?”",
+        "“Oh... And you, how are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can leave with the car.",
+          "answers": [
+            "Tu peux partir avec la voiture.",
+            "D'accord, tu peux partir avec la voiture."
+          ],
+          "to": "end_lend"
+        },
+        {
+          "english": "Tell him that the car is yours.",
+          "answers": [
+            "La voiture est à moi.",
+            "Mais la voiture est à moi !"
+          ],
+          "to": "end_keep"
+        },
+        {
+          "english": "Tell him that you want to be with him.",
+          "answers": [
+            "Je veux être avec toi.",
+            "Mais moi, je veux être avec toi."
+          ],
+          "to": "end_victor"
+        }
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "— Quoi ? me dit Victor. Mais je vais y aller comment, moi, à la mer ?",
+        "— Avec un bon GPS, lui dit Sandrine.",
+        "Après ça, Victor ne dit plus rien.",
+        "— Alors, où est-ce qu'on va ? me dit Sandrine.",
+        "— À la mer, vous et moi. Sans Victor !",
+        "— Très bien, me dit-elle. C'est par là."
+      ],
+      "english": [
+        "“What?” Victor says to me. “But how am I going to get to the sea?”",
+        "“With a good GPS,” Sandrine tells him.",
+        "After that, Victor doesn't say anything more.",
+        "“So, where are we going?” Sandrine says to me.",
+        "“To the sea, you and I. Without Victor!”",
+        "“Very well,” she says to me. “It's that way.”"
+      ]
+    },
+    {
+      "id": "end_sea",
+      "text": [
+        "— Mais comment est-ce que je vais faire, moi ? me dit Victor.",
+        "— Je ne sais pas. Tu ne veux pas me voir, moi. Tu veux juste la voiture.",
+        "Après ça, Victor ne dit plus rien.",
+        "— Il faut faire demi-tour ? me dit Sandrine.",
+        "— Non. On est très bien ici."
+      ],
+      "english": [
+        "“But what am I going to do?” Victor says to me.",
+        "“I don't know. You don't want to see me. You just want the car.”",
+        "After that, Victor doesn't say anything more.",
+        "“Do we need to make a U-turn?” Sandrine says to me.",
+        "“No. It's very nice here.”"
+      ]
+    },
+    {
+      "id": "end_keep",
+      "text": [
+        "— Mais comment est-ce que je vais faire, moi ? me dit Victor.",
+        "— Je ne sais pas. Moi, je vais à la maison.",
+        "Et me voilà dans la voiture, avec Sandrine.",
+        "— Alors ? me dit-elle.",
+        "— C'était pour la voiture. Alors maintenant, Sandrine, je vous écoute.",
+        "— Je vois, me dit Sandrine. Alors, la maison, c'est par là. Et là, c'est sans demi-tour !"
+      ],
+      "english": [
+        "“But what am I going to do?” Victor says to me.",
+        "“I don't know. I'm going home.”",
+        "And here I am in the car, with Sandrine.",
+        "“So?” she says to me.",
+        "“It was about the car. So now, Sandrine, I'm listening to you.”",
+        "“I see,” Sandrine says to me. “So, home is that way. And this time, it's without a U-turn!”"
+      ]
+    },
+    {
+      "id": "end_lend",
+      "text": [
+        "— Merci ! me dit Victor.",
+        "Il s'en va avec la voiture. Et avec Sandrine.",
+        "Un peu plus tard, il veut me parler.",
+        "— Je suis au commissariat ! Moi, je voulais aller à la mer, mais Sandrine m'a dit : « C'est par là. » Et c'était le commissariat ! Et la police me dit que la voiture n'est pas à moi ! Viens vite !",
+        "— Je ne peux pas, Victor. Je n'ai plus la voiture."
+      ],
+      "english": [
+        "“Thanks!” Victor says to me.",
+        "He goes away with the car. And with Sandrine.",
+        "A little later, he wants to talk to me.",
+        "“I'm at the police station! I wanted to go to the sea, but Sandrine told me: 'It's that way.' And it was the police station! And the police are telling me that the car isn't mine! Come quickly!”",
+        "“I can't, Victor. I don't have the car anymore.”"
+      ]
+    },
+    {
+      "id": "end_victor",
+      "text": [
+        "— Avec moi ? D'accord ! me dit Victor. Et avec la voiture ?",
+        "— Oui, avec la voiture aussi.",
+        "Victor et moi, on est ensemble. Mais il est toujours dans la voiture, et moi, je suis toujours à la maison.",
+        "Un jour, la voiture n'est plus là. Victor non plus.",
+        "C'était pour la voiture, et pas pour moi."
+      ],
+      "english": [
+        "“With me? All right!” Victor says to me. “And with the car?”",
+        "“Yes, with the car too.”",
+        "Victor and I are together. But he's always in the car, and I'm always at home.",
+        "One day, the car isn't there anymore. Neither is Victor.",
+        "It was for the car, and not for me."
+      ]
+    }
+  ]
+}

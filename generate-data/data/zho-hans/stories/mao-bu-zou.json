@@ -1,0 +1,310 @@
+{
+  "language": "zho-hans",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "猫不走",
+  "title_english": "The Cat Won't Leave",
+  "genre": "everyday",
+  "names": [
+    "咪咪"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "猫"
+      ],
+      "english": "cat"
+    },
+    {
+      "forms": [
+        "床",
+        "床上"
+      ],
+      "english": "bed (床上: on the bed)"
+    },
+    {
+      "forms": [
+        "睡觉",
+        "睡"
+      ],
+      "english": "to sleep"
+    },
+    {
+      "forms": [
+        "走"
+      ],
+      "english": "to leave, to go"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "我要睡觉了。但是咪咪在我的床上。",
+        "咪咪是我们的猫。它有自己的床，但是它不睡。"
+      ],
+      "english": [
+        "I'm going to sleep now. But Mimi is on my bed.",
+        "Mimi is our cat. She has her own bed, but she won't sleep in it."
+      ],
+      "choices": [
+        {
+          "english": "Tell the cat that this is your bed.",
+          "answers": [
+            "这是我的床。",
+            "这是我的床，不是你的。"
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Tell the cat to go.",
+          "answers": [
+            "走吧。",
+            "咪咪，走吧。",
+            "你走吧。"
+          ],
+          "to": "go"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "“这是我的床，不是你的床。”",
+        "咪咪什么也不说。它不走。"
+      ],
+      "english": [
+        "“This is my bed, not your bed.”",
+        "Mimi says nothing. She doesn't leave."
+      ],
+      "choices": [
+        {
+          "english": "Tell the cat: you're not leaving, so I'm leaving.",
+          "answers": [
+            "你不走，我走。",
+            "你不走，我走了。"
+          ],
+          "to": "leave"
+        },
+        {
+          "english": "Shout to Mom that the cat won't leave.",
+          "answers": [
+            "妈妈，猫不走！",
+            "妈妈，咪咪不走！"
+          ],
+          "to": "mum"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "“走吧，咪咪！我要睡觉了。”",
+        "它不走。它不想走。"
+      ],
+      "english": [
+        "“Go, Mimi! I'm going to sleep now.”",
+        "She doesn't leave. She doesn't want to."
+      ],
+      "choices": [
+        {
+          "english": "Tell the cat: you're not leaving, so I'm leaving.",
+          "answers": [
+            "你不走，我走。",
+            "你不走，我走了。"
+          ],
+          "to": "leave"
+        },
+        {
+          "english": "Shout to Mom that the cat won't leave.",
+          "answers": [
+            "妈妈，猫不走！",
+            "妈妈，咪咪不走！"
+          ],
+          "to": "mum"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "今天爸爸不在，我去妈妈的床上睡。",
+        "但是现在咪咪也来了！",
+        "“它不想自己睡。”妈妈说，“你来，它就来。”"
+      ],
+      "english": [
+        "Dad isn't here today, so I go to sleep on Mom's bed.",
+        "But now Mimi has come too!",
+        "“She doesn't want to sleep by herself,” says Mom. “When you come, she comes.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the cat to sleep here too.",
+          "answers": [
+            "你也在这里睡吧。",
+            "你也睡这里吧。",
+            "咪咪，你也在这里睡吧。"
+          ],
+          "to": "three"
+        },
+        {
+          "english": "Say that you're going to sleep on your own bed.",
+          "answers": [
+            "我去我的床上睡。",
+            "我去我自己的床上睡。",
+            "我去睡我的床。"
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "mum",
+      "text": [
+        "妈妈来了。",
+        "“它不想自己睡。”她说，“你在这里睡，它就不走。”"
+      ],
+      "english": [
+        "Mom comes.",
+        "“She doesn't want to sleep by herself,” she says. “If you sleep here, she won't leave.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the cat to sleep here.",
+          "answers": [
+            "你在这里睡吧。",
+            "你睡这里吧。",
+            "咪咪，在这里睡吧。"
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Say that you want to sleep by yourself.",
+          "answers": [
+            "我想自己睡。",
+            "我要自己睡。"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "现在我在我自己的床上。这里没有猫了。",
+        "但是谁来了？是咪咪！"
+      ],
+      "english": [
+        "Now I'm on my own bed. There's no cat here any more.",
+        "But who's this coming? It's Mimi!"
+      ],
+      "choices": [
+        {
+          "english": "Tell the cat to sleep here.",
+          "answers": [
+            "你在这里睡吧。",
+            "你睡这里吧。",
+            "咪咪，在这里睡吧。"
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Say that you're not going to sleep any more.",
+          "answers": [
+            "我不睡了。",
+            "我不睡觉了。"
+          ],
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "“咪咪，来我这里睡吧。”妈妈说，“有我在，你不是自己睡。”",
+        "妈妈走了，咪咪也走了。现在床上就我自己了。"
+      ],
+      "english": [
+        "“Mimi, come and sleep with me,” says Mom. “I'll be there, so you won't be sleeping by yourself.”",
+        "Mom leaves, and Mimi leaves too. Now it's just me on the bed."
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to sleep now.",
+          "answers": [
+            "我要睡觉了。",
+            "现在我要睡觉了。",
+            "我要睡了。"
+          ],
+          "to": "sleep"
+        },
+        {
+          "english": "Call the cat: Mimi, come here!",
+          "answers": [
+            "咪咪，来吧！",
+            "咪咪，你来吧！",
+            "咪咪，来这里！"
+          ],
+          "to": "call"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "咪咪在这里睡，我也在这里睡。",
+        "现在这是我们的床。"
+      ],
+      "english": [
+        "Mimi sleeps here, and I sleep here too.",
+        "Now this is our bed."
+      ]
+    },
+    {
+      "id": "three",
+      "text": [
+        "妈妈睡了，我睡了，咪咪也睡了。我们都在妈妈的床上。",
+        "我的床上没有人，也没有猫。"
+      ],
+      "english": [
+        "Mom's asleep, I'm asleep, and Mimi's asleep too. We're all on Mom's bed.",
+        "On my bed there's nobody, and no cat either."
+      ]
+    },
+    {
+      "id": "awake",
+      "text": [
+        "我不睡，咪咪也不睡。",
+        "“妈妈，我们不睡觉了！”",
+        "“你们不睡，我要睡！”妈妈说。"
+      ],
+      "english": [
+        "I don't sleep, and Mimi doesn't sleep either.",
+        "“Mom, we're not going to sleep any more!”",
+        "“You two may not be sleeping, but I want to sleep!” says Mom."
+      ]
+    },
+    {
+      "id": "sleep",
+      "text": [
+        "这里没有猫了，床是我的了。",
+        "我在我的床上睡，咪咪在妈妈的床上睡。"
+      ],
+      "english": [
+        "There's no cat here any more, and the bed is mine now.",
+        "I sleep on my bed, and Mimi sleeps on Mom's bed."
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "咪咪来了。",
+        "“在这里睡吧，咪咪。现在我也不想自己睡了。”"
+      ],
+      "english": [
+        "Mimi comes.",
+        "“Sleep here, Mimi. Now I don't want to sleep by myself either.”"
+      ]
+    }
+  ]
+}

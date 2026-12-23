@@ -1,0 +1,478 @@
+{
+  "language": "spa",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "La sopa de mi madre",
+  "title_english": "My Mother's Soup",
+  "genre": "workplace comedy",
+  "names": [
+    "Ramiro",
+    "Prado"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "plato",
+        "platos"
+      ],
+      "english": "plate"
+    },
+    {
+      "forms": [
+        "crítica"
+      ],
+      "english": "critic"
+    },
+    {
+      "forms": [
+        "sopa"
+      ],
+      "english": "soup"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "cocina",
+      "text": [
+        "Trabajo en la cocina, con los platos. La comida la hace Ramiro. Yo también quiero hacer la comida, pero el jefe siempre me dice que no.",
+        "Esta noche Ramiro no está. Trabaja todos los días, y hoy le dijo al jefe que quería un día libre a la semana. El jefe le dijo que no. Así que Ramiro se fue.",
+        "Ahora el jefe viene a la cocina.",
+        "—¡Tenemos un problema! La señora Prado está aquí. Es crítica de comida, y va a escribir sobre nosotros. Si no le gusta la comida, nadie va a venir aquí nunca más. ¿Tú sabes hacer algo?",
+        "—Sé hacer la sopa de mi madre.",
+        "—¿Y está buena?",
+        "—A mí me encanta."
+      ],
+      "english": [
+        "I work in the kitchen, with the plates. Ramiro is the one who makes the food. I want to make the food too, but the boss always tells me no.",
+        "Tonight Ramiro isn't here. He works every day, and today he told the boss that he wanted one day off a week. The boss told him no. So Ramiro left.",
+        "Now the boss comes to the kitchen.",
+        "“We have a problem! Señora Prado is here. She's a food critic, and she's going to write about us. If she doesn't like the food, nobody will ever come here again. Do you know how to make anything?”",
+        "“I know how to make my mother's soup.”",
+        "“And is it good?”",
+        "“I love it.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you're going to make the soup.",
+          "answers": [
+            "Voy a hacer la sopa.",
+            "Está bien, voy a hacer la sopa."
+          ],
+          "to": "sopa"
+        },
+        {
+          "english": "Say you're going to look for Ramiro.",
+          "answers": [
+            "Voy a buscar a Ramiro.",
+            "Primero voy a buscar a Ramiro."
+          ],
+          "to": "calle"
+        }
+      ]
+    },
+    {
+      "id": "calle",
+      "text": [
+        "Ramiro todavía está en la calle, cerca de la puerta. Está muy mal. No quiere perder su trabajo.",
+        "—Ramiro, hay una crítica de comida en la mesa, y todavía no hay nada para comer. ¿Vas a volver?",
+        "—No —me dice—. Trabajo todos los días, y no puedo estar con mi hijo. Sin un día libre, no voy a volver."
+      ],
+      "english": [
+        "Ramiro is still in the street, near the door. He's feeling awful. He doesn't want to lose his job.",
+        "“Ramiro, there's a food critic at the table, and there's still nothing to eat. Are you going to come back?”",
+        "“No,” he tells me. “I work every day, and I can't be with my son. Without a day off, I'm not coming back.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you're going to talk to the boss.",
+          "answers": [
+            "Voy a hablar con él.",
+            "Yo voy a hablar con él."
+          ],
+          "to": "jefe"
+        },
+        {
+          "english": "Say all right, you're going to make the food yourself.",
+          "answers": [
+            "Está bien, voy a hacer la comida yo.",
+            "Entonces voy a hacer la comida yo."
+          ],
+          "to": "sopa"
+        }
+      ]
+    },
+    {
+      "id": "jefe",
+      "text": [
+        "—Jefe, Ramiro necesita un día libre a la semana, para estar con su hijo. Sin eso, no va a volver.",
+        "Desde la puerta, el jefe mira a la señora Prado. Ella quiere comer ya.",
+        "—Está bien —dice—. Puede tener un día libre a la semana. ¡Pero lo necesito aquí ahora mismo!",
+        "Un minuto después, Ramiro está otra vez en la cocina.",
+        "—Gracias, amigo —me dice—. ¿Qué le puedo hacer? ¿Mi comida de siempre?",
+        "—O la sopa de mi madre. Yo la sé hacer.",
+        "—Está bien, puede ser tu sopa. ¿Qué crees que es mejor?"
+      ],
+      "english": [
+        "“Boss, Ramiro needs one day off a week, to be with his son. Without that, he isn't coming back.”",
+        "From the door, the boss looks at Señora Prado. She wants to eat now.",
+        "“All right,” he says. “He can have one day off a week. But I need him here right now!”",
+        "A minute later, Ramiro is in the kitchen again.",
+        "“Thanks, my friend,” he tells me. “What can I make her? My usual food?”",
+        "“Or my mother's soup. I know how to make it.”",
+        "“All right, it can be your soup. What do you think is best?”"
+      ],
+      "choices": [
+        {
+          "english": "Say you want to make the soup with him.",
+          "answers": [
+            "Quiero hacer la sopa contigo.",
+            "Quiero hacer la sopa de mi madre contigo."
+          ],
+          "to": "dos"
+        },
+        {
+          "english": "Say his food is better.",
+          "answers": [
+            "Tu comida es mejor.",
+            "Es mejor tu comida."
+          ],
+          "to": "cena"
+        }
+      ]
+    },
+    {
+      "id": "sopa",
+      "text": [
+        "Mi madre siempre dice que esta sopa necesita una hora. Antes de eso, es como agua.",
+        "Pero el jefe no quiere esperar.",
+        "—¿Ya está la sopa? ¡La señora Prado quiere comer ahora!"
+      ],
+      "english": [
+        "My mother always says that this soup needs an hour. Before that, it's like water.",
+        "But the boss doesn't want to wait.",
+        "“Is the soup ready? Señora Prado wants to eat now!”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, the soup is ready.",
+          "answers": [
+            "Sí, ya está.",
+            "Sí, la sopa ya está."
+          ],
+          "to": "mala"
+        },
+        {
+          "english": "Say no, the soup needs more time.",
+          "answers": [
+            "No, la sopa necesita más tiempo.",
+            "Todavía no. Necesito más tiempo."
+          ],
+          "to": "buena"
+        }
+      ]
+    },
+    {
+      "id": "mala",
+      "text": [
+        "Voy a la mesa con el plato. La señora Prado toma un poco de sopa.",
+        "—Esto no es sopa —dice—. Es agua.",
+        "Es verdad. La sopa todavía necesita más tiempo.",
+        "—¿No hay nada mejor para comer? —me dice ella."
+      ],
+      "english": [
+        "I go to the table with the plate. Señora Prado has a little soup.",
+        "“This isn't soup,” she says. “It's water.”",
+        "It's true. The soup still needs more time.",
+        "“Isn't there anything better to eat?” she says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the soup needs one more hour.",
+          "answers": [
+            "La sopa necesita una hora más.",
+            "Necesito una hora más, por favor."
+          ],
+          "to": "buena"
+        },
+        {
+          "english": "Say you're sorry, there's nothing else.",
+          "answers": [
+            "Lo siento, no hay nada más.",
+            "Lo siento, no tenemos nada más."
+          ],
+          "to": "fin_mala"
+        }
+      ]
+    },
+    {
+      "id": "buena",
+      "text": [
+        "La señora Prado no está feliz, pero va a esperar.",
+        "Una hora después, la sopa ya está. Ella toma un poco. Luego toma un poco más. Al final, en su plato no hay nada.",
+        "Entonces viene a la cocina con el jefe.",
+        "—¡Está muy buena! —dice—. ¿De quién es esta sopa?"
+      ],
+      "english": [
+        "Señora Prado isn't happy, but she's going to wait.",
+        "An hour later, the soup is ready. She has a little. Then she has a little more. In the end, there's nothing on her plate.",
+        "Then she comes to the kitchen with the boss.",
+        "“It's very good!” she says. “Whose soup is this?”"
+      ],
+      "choices": [
+        {
+          "english": "Say it's your soup.",
+          "answers": [
+            "Es mi sopa.",
+            "Es mi sopa, la de mi madre."
+          ],
+          "to": "oferta"
+        },
+        {
+          "english": "Say it's Ramiro's soup.",
+          "answers": [
+            "Es de Ramiro.",
+            "Es la sopa de Ramiro."
+          ],
+          "to": "fin_mentira"
+        }
+      ]
+    },
+    {
+      "id": "oferta",
+      "text": [
+        "—Es la sopa de mi madre, y esta noche la hice yo. Trabajo aquí con los platos, pero me gusta más hacer la comida.",
+        "—¿Con los platos? ¡No puede ser! Escucha. Mi hermano tiene un lugar como este, pero más grande, y necesita a alguien para la cocina. ¿Quieres trabajar con él?",
+        "—¡No, no! —dice el jefe—. ¡Quédate aquí! Desde mañana, puedes hacer la comida."
+      ],
+      "english": [
+        "“It's my mother's soup, and tonight I made it. I work here with the plates, but I like making the food more.”",
+        "“With the plates? That can't be! Listen. My brother has a place like this one, but bigger, and he needs somebody for the kitchen. Do you want to work with him?”",
+        "“No, no!” says the boss. “Stay here! From tomorrow, you can make the food.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you want to work here.",
+          "answers": [
+            "Quiero trabajar aquí.",
+            "Aquí está bien. Quiero trabajar aquí."
+          ],
+          "to": "fin_aqui"
+        },
+        {
+          "english": "Say you want to work with her brother.",
+          "answers": [
+            "Quiero trabajar con su hermano.",
+            "Quiero trabajar con él."
+          ],
+          "to": "fin_otro"
+        }
+      ]
+    },
+    {
+      "id": "dos",
+      "text": [
+        "Ramiro y yo vamos a hacer la sopa juntos. La sopa necesita una hora, y la señora Prado tiene que esperar.",
+        "Al final, en su plato no hay nada. Entonces viene a la cocina con el jefe.",
+        "—¡Está muy buena! —nos dice—. ¿De quién es esta sopa?"
+      ],
+      "english": [
+        "Ramiro and I are going to make the soup together. The soup needs an hour, and Señora Prado has to wait.",
+        "In the end, there's nothing on her plate. Then she comes to the kitchen with the boss.",
+        "“It's very good!” she says to us. “Whose soup is this?”"
+      ],
+      "choices": [
+        {
+          "english": "Say it belongs to both of you, Ramiro and you.",
+          "answers": [
+            "Es nuestra sopa.",
+            "Es de Ramiro, y también es mi sopa."
+          ],
+          "to": "fin_dos"
+        },
+        {
+          "english": "Say it's yours, and not Ramiro's.",
+          "answers": [
+            "Es mi sopa, no la de Ramiro.",
+            "Es sólo mi sopa."
+          ],
+          "to": "fin_solo"
+        }
+      ]
+    },
+    {
+      "id": "cena",
+      "text": [
+        "Ramiro hace la comida de siempre. Al final, en el plato de la señora Prado no hay nada.",
+        "—¡Está muy buena! —dice ella. El jefe está feliz.",
+        "Luego Ramiro habla conmigo.",
+        "—Gracias a ti puedo estar con mi hijo un día a la semana. Pero si yo no estoy, alguien tiene que hacer la comida. ¿Quieres ser tú? Puedo hablar con el jefe."
+      ],
+      "english": [
+        "Ramiro makes his usual food. In the end, there's nothing on Señora Prado's plate.",
+        "“It's very good!” she says. The boss is happy.",
+        "Then Ramiro talks to me.",
+        "“Thanks to you I can be with my son one day a week. But if I'm not here, somebody has to make the food. Do you want it to be you? I can talk to the boss.”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you want to make the food.",
+          "answers": [
+            "Sí, quiero hacer la comida.",
+            "Sí, quiero ser yo."
+          ],
+          "to": "fin_dia"
+        },
+        {
+          "english": "Say no, you want to work with the plates.",
+          "answers": [
+            "No, quiero trabajar con los platos.",
+            "No, me gusta trabajar con los platos."
+          ],
+          "to": "fin_platos"
+        }
+      ]
+    },
+    {
+      "id": "fin_mala",
+      "text": [
+        "La señora Prado se va. Después, todo el mundo puede leer lo que dice de nosotros: «No vayas a comer allí. La sopa es agua».",
+        "Durante una semana, no viene nadie.",
+        "Al final, el jefe tiene que hablar con Ramiro. Le dice que puede tener un día libre a la semana, y ahora Ramiro está de vuelta.",
+        "Yo estoy otra vez con los platos.",
+        "—¿Puedo hacer la sopa otra vez, jefe? Esta vez voy a esperar una hora.",
+        "—¡No! —dice el jefe."
+      ],
+      "english": [
+        "Señora Prado leaves. Afterwards, everybody can read what she says about us: “Don't go and eat there. The soup is water.”",
+        "For a week, nobody comes.",
+        "In the end, the boss has to talk to Ramiro. He tells him he can have one day off a week, and now Ramiro is back.",
+        "I'm with the plates again.",
+        "“Can I make the soup again, boss? This time I'm going to wait an hour.”",
+        "“No!” says the boss."
+      ],
+      "choices": []
+    },
+    {
+      "id": "fin_mentira",
+      "text": [
+        "—Entonces Ramiro es muy bueno —dice la señora Prado, y se va.",
+        "Después, todo el mundo puede leer lo que dice: «La sopa de Ramiro es la mejor de la ciudad».",
+        "Ahora todos quieren la sopa de Ramiro. El jefe tiene que hablar con él. Le dice que puede tener un día libre a la semana, y ahora Ramiro está de vuelta.",
+        "Pero Ramiro no sabe hacer esa sopa, así que la tengo que hacer yo.",
+        "Todos los días, la gente le dice a Ramiro: «¡Gracias por la sopa!». Y a mí, nada."
+      ],
+      "english": [
+        "“Then Ramiro is very good,” says Señora Prado, and she leaves.",
+        "Afterwards, everybody can read what she says: “Ramiro's soup is the best in the city.”",
+        "Now everybody wants Ramiro's soup. The boss has to talk to him. He tells him he can have one day off a week, and now Ramiro is back.",
+        "But Ramiro doesn't know how to make that soup, so I have to make it.",
+        "Every day, the people tell Ramiro: “Thank you for the soup!” And to me, nothing."
+      ],
+      "choices": []
+    },
+    {
+      "id": "fin_aqui",
+      "text": [
+        "Después, todo el mundo puede leer lo que dice la señora Prado: «La mejor sopa de la ciudad es la del chico de los platos».",
+        "Ahora viene gente todos los días, y yo soy el de la comida. Ramiro también está de vuelta. Como somos dos, él puede tener un día libre a la semana.",
+        "¿Y los platos? Nadie quiere ese trabajo, así que lo tiene que hacer el jefe.",
+        "Un día, mi madre viene a comer.",
+        "—¿Te gusta la sopa, mamá?",
+        "—Me encanta, hijo —dice ella—. Es la mejor sopa del mundo."
+      ],
+      "english": [
+        "Afterwards, everybody can read what Señora Prado says: “The best soup in the city is the one made by the guy who does the plates.”",
+        "Now people come every day, and I'm the one who makes the food. Ramiro is back too. Since there are two of us, he can have one day off a week.",
+        "And the plates? Nobody wants that job, so the boss has to do it.",
+        "One day, my mother comes to eat.",
+        "“Do you like the soup, Mom?”",
+        "“I love it, son,” she says. “It's the best soup in the world.”"
+      ],
+      "choices": []
+    },
+    {
+      "id": "fin_otro",
+      "text": [
+        "Ahora trabajo con el hermano de la señora Prado. La cocina es muy grande, y tengo mucho que aprender. Pero ya no soy el de los platos. Ahora soy el de la comida.",
+        "Un día, mi jefe de antes viene a comer. Toma un poco de la sopa de mi madre.",
+        "—Está muy buena —me dice—. ¿Cuándo vas a volver con nosotros?",
+        "—No voy a volver, jefe. Aquí soy feliz."
+      ],
+      "english": [
+        "Now I work with Señora Prado's brother. The kitchen is very big, and I have a lot to learn. But I'm not the one who does the plates anymore. Now I'm the one who makes the food.",
+        "One day, my old boss comes to eat. He has a little of my mother's soup.",
+        "“It's very good,” he tells me. “When are you coming back to us?”",
+        "“I'm not coming back, boss. I'm happy here.”"
+      ],
+      "choices": []
+    },
+    {
+      "id": "fin_dos",
+      "text": [
+        "Después, todo el mundo puede leer lo que dice la señora Prado: «Dos amigos tienen la mejor sopa de la ciudad».",
+        "Ahora viene gente todos los días, y el jefe está feliz. Me dice que yo también puedo hacer la comida.",
+        "Un día a la semana, Ramiro está en casa con su hijo, y yo estoy solo en la cocina. El resto de la semana, estamos los dos.",
+        "—¿Y quién va a trabajar con los platos? —dice el jefe.",
+        "—Los dos —dice Ramiro—. También juntos."
+      ],
+      "english": [
+        "Afterwards, everybody can read what Señora Prado says: “Two friends have the best soup in the city.”",
+        "Now people come every day, and the boss is happy. He tells me that I can make the food too.",
+        "One day a week, Ramiro is at home with his son, and I'm alone in the kitchen. The rest of the week, we're both there.",
+        "“And who's going to work with the plates?” says the boss.",
+        "“Both of us,” says Ramiro. “Together too.”"
+      ],
+      "choices": []
+    },
+    {
+      "id": "fin_solo",
+      "text": [
+        "—¡Eso no es verdad! —me dice Ramiro—. La hice contigo. Pensé que era tu amigo.",
+        "Y se va. Esta vez no va a volver.",
+        "La señora Prado sólo habla de mí y de mi sopa, y ahora viene gente todos los días. Ahora tengo el trabajo de Ramiro.",
+        "Es el trabajo que yo quería. Pero ya no tengo a mi amigo, y estoy solo en la cocina."
+      ],
+      "english": [
+        "“That's not true!” Ramiro says to me. “I made it with you. I thought I was your friend.”",
+        "And he leaves. This time he isn't coming back.",
+        "Señora Prado only talks about me and my soup, and now people come every day. Now I have Ramiro's job.",
+        "It's the job I wanted. But I don't have my friend anymore, and I'm alone in the kitchen."
+      ],
+      "choices": []
+    },
+    {
+      "id": "fin_dia",
+      "text": [
+        "Ramiro habla con el jefe, y el jefe dice que sí.",
+        "Así que un día a la semana hay sopa de mi madre para todos. Hoy Ramiro no trabaja, pero viene a comer con su hijo.",
+        "—¿Te gusta la sopa? —le dice al niño.",
+        "—Sí. ¡Es mejor que tu comida, papá!",
+        "—Es verdad —dice Ramiro—. Está muy buena."
+      ],
+      "english": [
+        "Ramiro talks to the boss, and the boss says yes.",
+        "So one day a week there's my mother's soup for everybody. Today Ramiro isn't working, but he comes to eat with his son.",
+        "“Do you like the soup?” he says to the boy.",
+        "“Yes. It's better than your food, Dad!”",
+        "“It's true,” says Ramiro. “It's very good.”"
+      ],
+      "choices": []
+    },
+    {
+      "id": "fin_platos",
+      "text": [
+        "—¿De verdad? —dice Ramiro—. Siempre quieres hacer la comida.",
+        "—Ya no. Si a la gente no le gusta la comida, no viene nadie. Con los platos estoy más tranquilo.",
+        "Así que el jefe tiene que aprender a hacer la comida. Un día a la semana, él está en la cocina. Su comida todavía no está muy buena, y no viene casi nadie.",
+        "Para mí, está muy bien así: casi no hay platos."
+      ],
+      "english": [
+        "“Really?” says Ramiro. “You always want to make the food.”",
+        "“Not anymore. If people don't like the food, nobody comes. With the plates I'm calmer.”",
+        "So the boss has to learn how to make the food. One day a week, he's in the kitchen. His food isn't very good yet, and almost nobody comes.",
+        "For me, that's just fine: there are almost no plates."
+      ],
+      "choices": []
+    }
+  ]
+}

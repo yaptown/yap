@@ -1,0 +1,483 @@
+{
+  "language": "hin",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "मैंने हाँ कह दिया",
+  "title_english": "I Said Yes",
+  "genre": "comedy",
+  "names": [
+    "धनीराम",
+    "लाजवंती",
+    "राम",
+    "रावण"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "रामलीला"
+      ],
+      "english": "the Ramlila, a village play about Ram and the demon king Ravan"
+    },
+    {
+      "forms": [
+        "बनना",
+        "बनते",
+        "बनिए"
+      ],
+      "english": "to become, to play (a part)"
+    },
+    {
+      "forms": [
+        "कुर्सी"
+      ],
+      "english": "chair"
+    },
+    {
+      "forms": [
+        "खड़ा",
+        "खड़े",
+        "खड़ी"
+      ],
+      "english": "standing"
+    },
+    {
+      "forms": [
+        "लगता"
+      ],
+      "english": "feels (मुझसे डर लगता था: were afraid of me)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "मैं इस गाँव की नई डॉक्टर हूँ। मुझे यहाँ आए अभी पाँच दिन हुए हैं।",
+        "यहाँ लोग बहुत जल्दी-जल्दी बोलते हैं, और कभी-कभी मुझे कुछ समझ नहीं आता। लेकिन यह कहना मेरे लिए मुश्किल है। और गाँव के बच्चों को मुझसे डर लगता है!",
+        "आज सुबह अस्पताल के सामने बहुत सारे लोग थे। लाजवंती जी ने मुझसे एक सवाल पूछा। मुझे सिर्फ़ दो शब्द समझ आए: ‘आज रात’।",
+        "मैंने कहा, “जी हाँ।”",
+        "“डॉक्टर मैडम ने हाँ कह दिया!” लाजवंती जी ने सबको बताया। सब लोग बहुत खुश हो गए। एक आदमी ने मुझे फूल दिया, और एक औरत ने दूध दिया।",
+        "लेकिन मैंने किस बात के लिए हाँ कहा था?"
+      ],
+      "english": [
+        "I'm this village's new doctor. It's only been five days since I came here.",
+        "People here talk very fast, and sometimes I don't understand anything. But it's difficult for me to say so. And the village children are afraid of me!",
+        "This morning there were a lot of people in front of the hospital. Lajwanti ji asked me a question. I understood only two words: “aaj raat,” tonight.",
+        "I said, “Yes.”",
+        "“The doctor said yes!” Lajwanti ji told everyone. They were all very happy. A man gave me a flower, and a woman gave me milk.",
+        "But what had I said yes to?"
+      ],
+      "choices": [
+        {
+          "english": "Ask what you have to do tonight.",
+          "answers": [
+            "आज रात मुझे क्या करना है?",
+            "मुझे आज रात क्या करना है?"
+          ],
+          "to": "what"
+        },
+        {
+          "english": "Say thank you and get back to work.",
+          "answers": [
+            "शुक्रिया। अब मुझे काम करना है।",
+            "शुक्रिया, अब मुझे अपना काम करना है।"
+          ],
+          "to": "work"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": [
+        "“आज रात गाँव में रामलीला है,” लाजवंती जी ने कहा। इस बार वे धीरे-धीरे बोल रही थीं। “और आपको रावण बनना है!”",
+        "“रावण?” मैंने पूछा। “दस सिर वाला राजा? राम का दुश्मन? मैं?”",
+        "“हाँ! मेरे पति धनीराम सालों से रावण बनते हैं। लेकिन कल वे गिर गए, और अब उनके पैर में दर्द है। आपने ही तो उनसे कहा था, ‘आप पाँच दिन तक खड़े नहीं हो सकते।’ और रावण के बिना रामलीला नहीं हो सकती।”"
+      ],
+      "english": [
+        "“Tonight there's the Ramlila in the village,” said Lajwanti ji. This time she was speaking slowly. “And you have to play Ravan!”",
+        "“Ravan?” I asked. “The king with ten heads? Ram's enemy? Me?”",
+        "“Yes! My husband Dhaniram has been playing Ravan for years. But yesterday he fell, and now his foot hurts. It was you who told him, ‘You can't stand for five days.’ And there can't be a Ramlila without Ravan.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask why it can't be somebody else.",
+          "answers": [
+            "कोई और क्यों नहीं?",
+            "मैं क्यों? कोई और क्यों नहीं?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her you hadn't understood what she said.",
+          "answers": [
+            "मुझे आपकी बात समझ में नहीं आई थी।",
+            "मुझे आपका सवाल समझ में नहीं आया था।"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "text": [
+        "थोड़ी देर बाद लाजवंती जी फिर से मेरे सामने थीं। उनके हाथ में दस सिर थे!",
+        "“ये आपके लिए हैं,” उन्होंने कहा। इस बार वे धीरे-धीरे बोल रही थीं। “आज रात गाँव में रामलीला है, और आपको रावण बनना है!”",
+        "“रावण?” मैंने पूछा। “दस सिर वाला राजा? राम का दुश्मन? मैं?”",
+        "“हाँ! मेरे पति धनीराम सालों से रावण बनते हैं। लेकिन कल वे गिर गए, और अब उनके पैर में दर्द है। आपने ही तो उनसे कहा था, ‘आप पाँच दिन तक खड़े नहीं हो सकते।’ और रावण के बिना रामलीला नहीं हो सकती।”"
+      ],
+      "english": [
+        "A little later Lajwanti ji was in front of me again. In her hands were ten heads!",
+        "“These are for you,” she said. This time she was speaking slowly. “Tonight there's the Ramlila in the village, and you have to play Ravan!”",
+        "“Ravan?” I asked. “The king with ten heads? Ram's enemy? Me?”",
+        "“Yes! My husband Dhaniram has been playing Ravan for years. But yesterday he fell, and now his foot hurts. It was you who told him, ‘You can't stand for five days.’ And there can't be a Ramlila without Ravan.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask why it can't be somebody else.",
+          "answers": [
+            "कोई और क्यों नहीं?",
+            "मैं क्यों? कोई और क्यों नहीं?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her you hadn't understood what she said.",
+          "answers": [
+            "मुझे आपकी बात समझ में नहीं आई थी।",
+            "मुझे आपका सवाल समझ में नहीं आया था।"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“मैंने सबसे पूछा था,” लाजवंती जी ने कहा। “कोई तैयार नहीं है, बच्चों की वजह से! मेरे पति दुकान पर चाय पीते हैं, तो बच्चे कहते हैं, ‘देखो, रावण चाय पी रहा है!’ पूरे साल यही होता है। मेरे पति को यह बहुत पसंद है, लेकिन बाकी लोगों को नहीं।”",
+        "“और रावण को बहुत कुछ बोलना होता है,” उन्होंने कहा। “मेरे पति को सब याद है। और मुझे भी, क्योंकि वे घर पर भी रावण की तरह बोलते हैं!”"
+      ],
+      "english": [
+        "“I asked everyone,” said Lajwanti ji. “Nobody is willing, because of the children! When my husband has tea at the shop, the children say, ‘Look, Ravan is drinking tea!’ It's like that all year. My husband likes it a lot, but other people don't.”",
+        "“And Ravan has to say a lot,” she said. “My husband remembers it all. And so do I, because he talks like Ravan at home too!”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, and ask what you have to say.",
+          "answers": [
+            "ठीक है, मुझे क्या कहना है?",
+            "ठीक है। बताइए, मुझे क्या कहना है?"
+          ],
+          "to": "dhaniram"
+        },
+        {
+          "english": "Tell her you hadn't understood what she said.",
+          "answers": [
+            "मुझे आपकी बात समझ में नहीं आई थी।",
+            "मुझे आपका सवाल समझ में नहीं आया था।"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“मुझे आपका सवाल समझ नहीं आया था,” मैंने कहा। “फिर भी मैंने हाँ कह दिया। यह मेरी गलती है।”",
+        "अब लाजवंती जी खुश नहीं थीं। “लेकिन आज रात पूरा गाँव रामलीला के लिए आएगा,” उन्होंने कहा। “सिर्फ़ आपने हाँ कहा था।”",
+        "“मुझे और मेरे पति को रावण की सारी बातें याद हैं,” उन्होंने कहा। “लेकिन वे तो खड़े नहीं हो सकते। अब हम क्या करें?”"
+      ],
+      "english": [
+        "“I hadn't understood your question,” I said. “I said yes anyway. That's my mistake.”",
+        "Now Lajwanti ji wasn't happy. “But tonight the whole village will come for the Ramlila,” she said. “You were the only one who said yes.”",
+        "“My husband and I remember all of Ravan's words,” she said. “But he can't stand. What do we do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to play Ravan herself.",
+          "answers": [
+            "आप ही रावण बनिए।",
+            "आपको सब याद है। आप रावण बनिए।"
+          ],
+          "to": "laj"
+        },
+        {
+          "english": "Say all right, and ask what you have to say.",
+          "answers": [
+            "ठीक है, मुझे क्या कहना है?",
+            "ठीक है। बताइए, मुझे क्या कहना है?"
+          ],
+          "to": "dhaniram"
+        }
+      ]
+    },
+    {
+      "id": "laj",
+      "text": [
+        "“मैं?” लाजवंती जी ने कहा। “सब मुझे जानते हैं! लोग क्या कहेंगे?”",
+        "“आप यह कर सकती हैं,” मैंने कहा।",
+        "“और मेरे पति क्या कहेंगे?” उन्होंने पूछा। “वे घर पर हैं। उन्हें अभी कुछ पता नहीं है।”"
+      ],
+      "english": [
+        "“Me?” said Lajwanti ji. “Everybody knows me! What will people say?”",
+        "“You can do it,” I said.",
+        "“And what will my husband say?” she asked. “He's at home. He doesn't know anything yet.”"
+      ],
+      "choices": [
+        {
+          "english": "Remind her that she remembers everything.",
+          "answers": [
+            "आपको सब कुछ याद है।",
+            "आपको तो सब याद है!"
+          ],
+          "to": "end_laj"
+        },
+        {
+          "english": "Go and talk to Dhaniram.",
+          "answers": [
+            "चलिए, धनीराम जी से बात करते हैं।",
+            "मुझे धनीराम जी से मिलना है।"
+          ],
+          "to": "dhaniram2"
+        }
+      ]
+    },
+    {
+      "id": "dhaniram",
+      "text": [
+        "मैं लाजवंती जी के साथ उनके घर गई। वहाँ धनीराम जी कुर्सी पर बैठ कर चाय पी रहे थे।",
+        "“आइए, मैडम, रावण बनिए!” उन्होंने कहा। “मेरे साथ बोलिए: ‘मैं रावण हूँ! मुझे किसी का डर नहीं है!’”",
+        "“मैं रावण हूँ,” मैंने कहा। “मुझे किसी का डर नहीं है।”",
+        "“नहीं, नहीं! यह तो डॉक्टर की आवाज़ है! रावण की आवाज़ तो पूरा गाँव सुन सकता है!”",
+        "हमने बहुत देर तक कोशिश की, और मुझे थोड़ा-थोड़ा याद हो गया। लेकिन धनीराम जी खुश नहीं थे।",
+        "“आज मैं पहली बार रावण नहीं हूँ,” उन्होंने कहा। “दर्द तो सिर्फ़ मेरे पैर में है। मेरी आवाज़ बिलकुल ठीक है!”"
+      ],
+      "english": [
+        "I went with Lajwanti ji to her home. Dhaniram ji was sitting on a chair there, drinking tea.",
+        "“Come, madam, become Ravan!” he said. “Say it with me: ‘I am Ravan! I'm not afraid of anyone!’”",
+        "“I am Ravan,” I said. “I'm not afraid of anyone.”",
+        "“No, no! That's a doctor's voice! The whole village can hear Ravan's voice!”",
+        "We tried for a very long time, and I managed to remember a little of it. But Dhaniram ji wasn't happy.",
+        "“Today, for the first time, I'm not Ravan,” he said. “It's only my foot that hurts. My voice is perfectly fine!”"
+      ],
+      "choices": [
+        {
+          "english": "Say you're ready to play Ravan.",
+          "answers": [
+            "मैं तैयार हूँ।",
+            "अब मैं तैयार हूँ।"
+          ],
+          "to": "stage"
+        },
+        {
+          "english": "Tell him to play Ravan himself, sitting on a chair.",
+          "answers": [
+            "आप कुर्सी पर बैठ कर रावण बनिए।",
+            "रावण कुर्सी पर भी बैठ सकता है। आप ही रावण बनिए।"
+          ],
+          "to": "chair"
+        }
+      ]
+    },
+    {
+      "id": "stage",
+      "text": [
+        "रात को पूरा गाँव रामलीला के लिए आया। अब रावण के दस सिर मेरे सिर पर थे। धनीराम जी और लाजवंती जी सबसे आगे थे।",
+        "तब राम मेरे सामने आया। वह इसी गाँव का एक लड़का था।",
+        "“रावण!” उसने कहा। “मैं आ गया हूँ!”",
+        "“मैं रावण हूँ!” मैंने कहा। और फिर मैं सब कुछ भूल गई।",
+        "राम मुझे देख रहा था। पूरा गाँव मुझे देख रहा था।"
+      ],
+      "english": [
+        "At night the whole village came for the Ramlila. Now Ravan's ten heads were on my head. Dhaniram ji and Lajwanti ji were right at the front.",
+        "Then Ram came before me. He was a boy from this same village.",
+        "“Ravan!” he said. “I have come!”",
+        "“I am Ravan!” I said. And then I forgot everything.",
+        "Ram was looking at me. The whole village was looking at me."
+      ],
+      "choices": [
+        {
+          "english": "Admit that you don't remember anything.",
+          "answers": [
+            "मुझे कुछ याद नहीं है।",
+            "मुझे कुछ भी याद नहीं है।"
+          ],
+          "to": "end_village"
+        },
+        {
+          "english": "Ask Ram what you ask everybody at the hospital: is he all right?",
+          "answers": [
+            "क्या आप ठीक हैं?",
+            "आप ठीक हैं?",
+            "क्या तुम ठीक हो?"
+          ],
+          "to": "end_doctor"
+        }
+      ]
+    },
+    {
+      "id": "chair",
+      "text": [
+        "“कुर्सी पर?” धनीराम जी ने पूछा।",
+        "“हाँ। रावण राजा है, और राजा तो बैठ सकता है,” मैंने कहा।",
+        "“आप सच में बहुत अच्छी डॉक्टर हैं!” उन्होंने कहा।",
+        "रात को पूरा गाँव रामलीला के लिए आया। धनीराम जी एक बड़ी कुर्सी पर बैठ गए, और मैं उनके पीछे खड़ी थी, क्योंकि उनका पैर ठीक नहीं था। “मैं रावण हूँ!” उन्होंने कहा, और पूरे गाँव ने उनकी आवाज़ सुनी।",
+        "फिर राम आया। वह इसी गाँव का एक लड़का था। “रावण!” उसने कहा। “मैं आ गया हूँ! खड़े हो जाओ!”",
+        "धनीराम जी ने मुझे देखा। “मैडम, सिर्फ़ एक मिनट?” उन्होंने धीरे से पूछा।"
+      ],
+      "english": [
+        "“On a chair?” asked Dhaniram ji.",
+        "“Yes. Ravan is a king, and a king can sit,” I said.",
+        "“You really are a very good doctor!” he said.",
+        "At night the whole village came for the Ramlila. Dhaniram ji sat down on a big chair, and I was standing behind him, because his foot wasn't well. “I am Ravan!” he said, and the whole village heard his voice.",
+        "Then Ram came. He was a boy from this same village. “Ravan!” he said. “I have come! Stand up!”",
+        "Dhaniram ji looked at me. “Madam, just one minute?” he asked softly."
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, he can't stand.",
+          "answers": [
+            "नहीं, आप खड़े नहीं हो सकते।",
+            "नहीं, नहीं! आप खड़े नहीं हो सकते।"
+          ],
+          "to": "end_sit"
+        },
+        {
+          "english": "Let him stand for one minute.",
+          "answers": [
+            "ठीक है, सिर्फ़ एक मिनट।",
+            "ठीक है, लेकिन सिर्फ़ एक मिनट के लिए।"
+          ],
+          "to": "end_stand"
+        }
+      ]
+    },
+    {
+      "id": "end_laj",
+      "text": [
+        "“ठीक है, तो मैं ही रावण हूँ!” लाजवंती जी ने कहा।",
+        "रात को दस सिर लाजवंती जी के सिर पर थे। “मैं रावण हूँ!” उन्होंने कहा। “मुझे किसी का डर नहीं है!” उनकी आवाज़ दूसरे गाँव तक गई।",
+        "धनीराम जी और मैं सबसे आगे थे।",
+        "“यह रावण तो मुझसे भी अच्छा है!” उन्होंने कहा।",
+        "अगले दिन लाजवंती जी दुकान पर दूध ले रही थीं। “देखो, रावण दूध ले रहा है!” बच्चों ने कहा।",
+        "“हाँ!” उन्होंने रावण की आवाज़ में कहा। “रावण को बहुत सारा दूध चाहिए!”"
+      ],
+      "english": [
+        "“All right, then I'm Ravan!” said Lajwanti ji.",
+        "At night the ten heads were on Lajwanti ji's head. “I am Ravan!” she said. “I'm not afraid of anyone!” Her voice carried to the next village.",
+        "Dhaniram ji and I were right at the front.",
+        "“This Ravan is even better than me!” he said.",
+        "The next day Lajwanti ji was buying milk at the shop. “Look, Ravan is buying milk!” said the children.",
+        "“Yes!” she said in Ravan's voice. “Ravan needs a lot of milk!”"
+      ]
+    },
+    {
+      "id": "end_village",
+      "text": [
+        "पहले सब चुप थे। फिर धनीराम जी ने अपनी कुर्सी से कहा, “मुझे किसी का डर नहीं है!”",
+        "फिर लाजवंती जी ने भी यही कहा। और फिर पूरे गाँव ने! वे सब यह रामलीला सालों से देख रहे थे, और उन्हें रावण की हर बात याद थी।",
+        "मैं बस वहाँ खड़ी थी। उस रात पूरा गाँव रावण था।",
+        "फिर राम ने मुझे मार दिया, और मैं गिर गई। बच्चे बहुत खुश थे।",
+        "अगले दिन लाजवंती जी ने मुझसे फिर से कुछ पूछा, बहुत जल्दी-जल्दी। लेकिन इस बार मैंने कहा, “मुझे समझ नहीं आया। ज़रा धीरे बोलिए।”",
+        "“मैंने पूछा, आपको चाय चाहिए?” उन्होंने धीरे-धीरे कहा।",
+        "“जी हाँ!” मैंने कहा। और इस बार मुझे पता था कि मैंने किस बात के लिए हाँ कहा।"
+      ],
+      "english": [
+        "At first everyone was silent. Then Dhaniram ji said from his chair, “I'm not afraid of anyone!”",
+        "Then Lajwanti ji said it too. And then the whole village did! They had all been watching this Ramlila for years, and they remembered every one of Ravan's words.",
+        "I just stood there. That night the whole village was Ravan.",
+        "Then Ram killed me, and I fell down. The children were very happy.",
+        "The next day Lajwanti ji asked me something again, very fast. But this time I said, “I didn't understand. Speak a little slowly, please.”",
+        "“I asked, do you want tea?” she said slowly.",
+        "“Yes!” I said. And this time I knew what I had said yes to."
+      ]
+    },
+    {
+      "id": "end_doctor",
+      "text": [
+        "“मैं?” राम ने पूछा। अब वह भी सब कुछ भूल गया। “जी, डॉक्टर मैडम, मैं ठीक हूँ।”",
+        "“मुँह खोल कर दिखाओ,” मैंने कहा। “तुम्हारी आवाज़ ठीक नहीं है। घर जाओ और आराम करो।”",
+        "“लेकिन मुझे तो आपको मारना है!” राम ने कहा।",
+        "बच्चे इतने खुश थे कि रामलीला थोड़ी देर के लिए रुक गई। फिर राम ने मुझे मार दिया, और मैं गिर गई।",
+        "पहले बच्चों को मुझसे डर लगता था। लेकिन अगले दिन दस बच्चे खुद अस्पताल आ गए।",
+        "“रावण मैडम,” एक बच्चे ने कहा, “मेरा मुँह भी देखिए!”"
+      ],
+      "english": [
+        "“Me?” asked Ram. Now he forgot everything too. “Yes, doctor, I'm fine.”",
+        "“Open your mouth and show me,” I said. “Your voice isn't right. Go home and rest.”",
+        "“But I'm supposed to kill you!” said Ram.",
+        "The children were so happy that the Ramlila stopped for a little while. Then Ram killed me, and I fell down.",
+        "Before, the children were afraid of me. But the next day ten children came to the hospital on their own.",
+        "“Ravan madam,” said one child, “look at my mouth too!”"
+      ]
+    },
+    {
+      "id": "end_sit",
+      "text": [
+        "“राजा किसी के लिए खड़ा नहीं होता!” धनीराम जी ने राम से कहा। लोगों को यह बहुत पसंद आया।",
+        "राम को पता नहीं था कि अब क्या करना है। “ठीक है,” उसने कहा, और वह भी एक कुर्सी पर बैठ गया।",
+        "बच्चे बहुत खुश थे। थोड़ी देर बाद राम ने रावण को मार दिया, और रामलीला खत्म हो गई।",
+        "पाँच दिन बाद धनीराम जी अस्पताल आए। उनका पैर अब बिलकुल ठीक था।",
+        "“अब आप खड़े हो सकते हैं,” मैंने कहा। “और अगले साल रामलीला में भी।”",
+        "“नहीं, मैडम,” उन्होंने कहा। “मुझे वह कुर्सी बहुत पसंद है!”"
+      ],
+      "english": [
+        "“A king doesn't stand up for anyone!” Dhaniram ji said to Ram. People liked that a lot.",
+        "Ram didn't know what to do now. “All right,” he said, and he sat down on a chair too.",
+        "The children were very happy. A little later Ram killed Ravan, and the Ramlila was over.",
+        "Five days later Dhaniram ji came to the hospital. His foot was perfectly fine now.",
+        "“You can stand now,” I said. “And next year in the Ramlila too.”",
+        "“No, madam,” he said. “I like that chair very much!”"
+      ]
+    },
+    {
+      "id": "end_stand",
+      "text": [
+        "धनीराम जी खड़े हो गए। “मुझे किसी का डर नहीं है!” उन्होंने कहा। और फिर वे गिर गए।",
+        "राम ने तो अभी कुछ किया ही नहीं था! लेकिन लोगों को लगा कि रावण मर गया। “वाह! कितना अच्छा रावण है!” उन्होंने कहा।",
+        "मैं जल्दी से धनीराम जी के पास गई। “दर्द हो रहा है?” मैंने पूछा।",
+        "“बहुत,” उन्होंने धीरे से कहा। “लेकिन अभी किसी को मत बताइए। रावण तो मर गया है!”",
+        "अब धनीराम जी दस दिन और खड़े नहीं हो सकते। यह मेरी गलती थी। लेकिन वे सबसे कहते हैं, “वह मेरी सबसे अच्छी रामलीला थी!”"
+      ],
+      "english": [
+        "Dhaniram ji stood up. “I'm not afraid of anyone!” he said. And then he fell.",
+        "Ram hadn't even done anything yet! But people thought that Ravan had died. “Wow! What a good Ravan!” they said.",
+        "I quickly went to Dhaniram ji. “Does it hurt?” I asked.",
+        "“A lot,” he said softly. “But don't tell anyone yet. Ravan is dead!”",
+        "Now Dhaniram ji can't stand for ten more days. That was my mistake. But he tells everyone, “That was my best Ramlila!”"
+      ]
+    },
+    {
+      "id": "dhaniram2",
+      "text": [
+        "मैं लाजवंती जी के साथ उनके घर गई। वहाँ धनीराम जी कुर्सी पर बैठ कर चाय पी रहे थे।",
+        "“आज लाजवंती जी रावण बन सकती हैं,” मैंने उनसे कहा।",
+        "“यह तो बहुत अच्छा है!” धनीराम जी ने कहा। “उसे सब याद है!”",
+        "“लेकिन आज आप पहली बार रावण नहीं हैं,” लाजवंती जी ने कहा। “आप खुश नहीं हैं।”",
+        "“हाँ,” उन्होंने कहा। “दर्द तो सिर्फ़ मेरे पैर में है। मेरी आवाज़ बिलकुल ठीक है!”"
+      ],
+      "english": [
+        "I went with Lajwanti ji to her home. Dhaniram ji was sitting on a chair there, drinking tea.",
+        "“Today Lajwanti ji can play Ravan,” I told him.",
+        "“That's very good!” said Dhaniram ji. “She remembers everything!”",
+        "“But today, for the first time, you're not Ravan,” said Lajwanti ji. “You're not happy.”",
+        "“Yes,” he said. “It's only my foot that hurts. My voice is perfectly fine!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Lajwanti that she should play Ravan.",
+          "answers": [
+            "लाजवंती जी, आप ही रावण बनिए।",
+            "लाजवंती जी, रावण आप ही बनिए।"
+          ],
+          "to": "end_laj"
+        },
+        {
+          "english": "Tell Dhaniram to play Ravan himself, sitting on a chair.",
+          "answers": [
+            "धनीराम जी, आप कुर्सी पर बैठ कर रावण बनिए।"
+          ],
+          "to": "chair"
+        }
+      ]
+    }
+  ]
+}

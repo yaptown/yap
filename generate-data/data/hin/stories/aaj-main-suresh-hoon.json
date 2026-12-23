@@ -1,0 +1,441 @@
+{
+  "language": "hin",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "आज मैं सुरेश हूँ",
+  "title_english": "Today I'm Suresh",
+  "genre": "family drama",
+  "names": [
+    "सुरेश",
+    "सावित्री"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "पोता"
+      ],
+      "english": "grandson"
+    },
+    {
+      "forms": [
+        "छोड़"
+      ],
+      "english": "leave, give up (छोड़ दिया: left)"
+    },
+    {
+      "forms": [
+        "गईं"
+      ],
+      "english": "went; became (respectful, about a woman: खुश हो गईं)"
+    },
+    {
+      "forms": [
+        "भूल"
+      ],
+      "english": "forget (भूल गईं: forgot)"
+    },
+    {
+      "forms": [
+        "पूछा"
+      ],
+      "english": "asked"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "मम्मी और पापा काम पर थे, और मैं घर पर अपनी दादी सावित्री के साथ था। दादी को कभी सब कुछ याद होता है, और कभी कुछ भी नहीं।",
+        "उस दिन दादी ने मुझे देखा, और वे बहुत खुश हो गईं।",
+        "“सुरेश!” उन्होंने कहा। “मेरा भाई आ गया!”",
+        "लेकिन मैं सुरेश नहीं हूँ। मैं दादी का पोता हूँ। सुरेश जी दादी के भाई थे। पापा ने मुझे बताया था कि वे स्कूल में टीचर थे, और अपने काम से बहुत खुश थे। वे दो साल पहले नहीं रहे, लेकिन दादी को यह याद नहीं था।",
+        "“बैठ, सुरेश,” दादी ने कहा। “मुझे तुझे कुछ बताना है।”"
+      ],
+      "english": [
+        "Mum and Dad were at work, and I was at home with my grandmother, Savitri. Sometimes Grandma remembers everything, and sometimes nothing at all.",
+        "That day Grandma saw me, and she became very happy.",
+        "“Suresh!” she said. “My brother has come!”",
+        "But I'm not Suresh. I'm Grandma's grandson. Suresh-ji was Grandma's brother. Dad had told me that he was a teacher in a school, and that he was very happy with his work. He passed away two years ago, but Grandma didn't remember that.",
+        "“Sit down, Suresh,” said Grandma. “I have to tell you something.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you're Suresh.",
+          "answers": [
+            "हाँ, दीदी, मैं सुरेश हूँ।",
+            "हाँ, मैं सुरेश हूँ।"
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Tell her that you're not Suresh.",
+          "answers": [
+            "दादी, मैं सुरेश नहीं हूँ।",
+            "मैं सुरेश नहीं हूँ।"
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "“तुझे मेरी शादी याद है?” दादी ने पूछा। “घर में शादी के लिए पैसे नहीं थे। तो तूने स्कूल छोड़ दिया और काम शुरू कर दिया। मेरी शादी तेरे पैसे से हुई। और मैंने तुझे कभी शुक्रिया भी नहीं कहा।”",
+        "यह बात मुझे पता नहीं थी।",
+        "“तूने मेरे लिए स्कूल छोड़ दिया,” दादी ने कहा। “सच बता, उसके बाद तू खुश था?”"
+      ],
+      "english": [
+        "“Do you remember my wedding?” asked Grandma. “There was no money at home for the wedding. So you left school and started working. My wedding happened with your money. And I never even said thank you to you.”",
+        "I didn't know about this.",
+        "“You left school for me,” said Grandma. “Tell me the truth, were you happy after that?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you were very happy.",
+          "answers": [
+            "हाँ, दीदी, मैं बहुत खुश था।",
+            "हाँ, मैं खुश था।"
+          ],
+          "to": "happy"
+        },
+        {
+          "english": "Tell her that you became a teacher later.",
+          "answers": [
+            "मैं बाद में टीचर बन गया।",
+            "दीदी, मैं टीचर बन गया।"
+          ],
+          "to": "teacher"
+        },
+        {
+          "english": "Tell her the truth: you're not Suresh.",
+          "answers": [
+            "दादी, मैं सुरेश नहीं हूँ।",
+            "सच यह है कि मैं सुरेश नहीं हूँ।"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "happy",
+      "text": [
+        "“यह तो बहुत अच्छी बात है!” दादी ने कहा।",
+        "दादी के पास एक किताब थी। किताब में बहुत सारे पैसे थे।",
+        "“यह तेरी स्कूल की किताब है,” उन्होंने कहा। “शादी के बाद मैंने भी काम किया। ये मेरे काम के पैसे हैं, लेकिन अब ये तेरे हैं, सुरेश। यह ले!”"
+      ],
+      "english": [
+        "“That's very good to hear!” said Grandma.",
+        "Grandma had a book with her. There was a lot of money in it.",
+        "“This is your school book,” she said. “After the wedding I worked too. This is the money from my work, but now it's yours, Suresh. Here, take it!”"
+      ],
+      "choices": [
+        {
+          "english": "Take the money.",
+          "answers": [
+            "ठीक है, दीदी। शुक्रिया।",
+            "शुक्रिया, दीदी।"
+          ],
+          "to": "take"
+        },
+        {
+          "english": "Tell her that the money is hers.",
+          "answers": [
+            "नहीं, दीदी, ये पैसे आपके हैं।",
+            "ये पैसे आपके हैं।"
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "teacher",
+      "text": [
+        "“टीचर? मेरा भाई टीचर बन गया!” दादी ने कहा। “तो तू वापस स्कूल गया! यह तो बहुत अच्छी बात है!” उन्हें यह भी याद नहीं था।",
+        "दादी के पास एक किताब थी। किताब में बहुत सारे पैसे थे।",
+        "“यह तेरी स्कूल की किताब है,” उन्होंने कहा। “शादी के बाद मैंने भी काम किया। ये मेरे काम के पैसे हैं, लेकिन अब ये तेरे हैं, सुरेश। यह ले!”"
+      ],
+      "english": [
+        "“A teacher? My brother became a teacher!” said Grandma. “So you went back to school! That's very good to hear!” She hadn't remembered this either.",
+        "Grandma had a book with her. There was a lot of money in it.",
+        "“This is your school book,” she said. “After the wedding I worked too. This is the money from my work, but now it's yours, Suresh. Here, take it!”"
+      ],
+      "choices": [
+        {
+          "english": "Take the money.",
+          "answers": [
+            "ठीक है, दीदी। शुक्रिया।",
+            "शुक्रिया, दीदी।"
+          ],
+          "to": "take"
+        },
+        {
+          "english": "Tell her that the money is hers.",
+          "answers": [
+            "नहीं, दीदी, ये पैसे आपके हैं।",
+            "ये पैसे आपके हैं।"
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "“तुझे पैसे नहीं चाहिए?” दादी ने पूछा। अब वे खुश नहीं थीं। “लेकिन तूने मेरी इतनी मदद की! तुझे क्या चाहिए, सुरेश?”"
+      ],
+      "english": [
+        "“You don't want money?” asked Grandma. She wasn't happy now. “But you helped me so much! What do you want, Suresh?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want her tea.",
+          "answers": [
+            "मुझे आपकी चाय चाहिए।",
+            "दीदी, मुझे आपकी चाय चाहिए।"
+          ],
+          "to": "end_tea"
+        },
+        {
+          "english": "Say all right, you'll take the money.",
+          "answers": [
+            "ठीक है, दीदी, मैं पैसे ले रहा हूँ।",
+            "ठीक है, मैं ये पैसे ले रहा हूँ।"
+          ],
+          "to": "take"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“तू सुरेश नहीं है?” दादी ने पूछा। “तो सुरेश कहाँ है? मुझे उसे शुक्रिया कहना है। और मुझे यह भी नहीं पता कि वह खुश था या नहीं।”"
+      ],
+      "english": [
+        "“You're not Suresh?” asked Grandma. “Then where is Suresh? I have to say thank you to him. And I don't even know if he was happy or not.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Suresh is no longer alive.",
+          "answers": [
+            "दादी, सुरेश जी अब नहीं रहे।",
+            "सुरेश जी नहीं रहे।"
+          ],
+          "to": "dead"
+        },
+        {
+          "english": "Tell her that Suresh was very happy.",
+          "answers": [
+            "सुरेश जी बहुत खुश थे, दादी।",
+            "सुरेश जी बहुत खुश थे।"
+          ],
+          "to": "end_story"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "“तू सुरेश नहीं है?” दादी ने पूछा। “तो सुरेश कहाँ है? मुझे उसे कुछ बताना है।”"
+      ],
+      "english": [
+        "“You're not Suresh?” asked Grandma. “Then where is Suresh? I have to tell him something.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Suresh is no longer alive.",
+          "answers": [
+            "दादी, सुरेश जी अब नहीं रहे।",
+            "सुरेश जी नहीं रहे।"
+          ],
+          "to": "dead"
+        },
+        {
+          "english": "Ask her what she has to tell him.",
+          "answers": [
+            "आपको उन्हें क्या बताना है?",
+            "क्या बताना है, दादी?"
+          ],
+          "to": "tell"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "“मेरी शादी के लिए घर में पैसे नहीं थे,” दादी ने कहा। “तो सुरेश ने स्कूल छोड़ दिया और काम शुरू कर दिया। मेरी शादी उसके पैसे से हुई। और मैंने उसे कभी शुक्रिया भी नहीं कहा।”",
+        "यह बात मुझे पता नहीं थी।",
+        "“उसने मेरे लिए स्कूल छोड़ दिया,” दादी ने कहा। “पता नहीं, उसके बाद वह खुश था या नहीं।”"
+      ],
+      "english": [
+        "“There was no money at home for my wedding,” said Grandma. “So Suresh left school and started working. My wedding happened with his money. And I never even said thank you to him.”",
+        "I didn't know about this.",
+        "“He left school for me,” said Grandma. “I don't know if he was happy after that or not.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Suresh was very happy.",
+          "answers": [
+            "सुरेश जी बहुत खुश थे, दादी।",
+            "सुरेश जी बहुत खुश थे।"
+          ],
+          "to": "end_story"
+        },
+        {
+          "english": "Tell her that Suresh is no longer alive.",
+          "answers": [
+            "दादी, सुरेश जी अब नहीं रहे।",
+            "सुरेश जी नहीं रहे।"
+          ],
+          "to": "dead"
+        }
+      ]
+    },
+    {
+      "id": "dead",
+      "text": [
+        "“मेरा भाई नहीं रहा?” दादी ने कहा। “कब?”",
+        "“दो साल पहले, दादी।”",
+        "“जब वह बच्चा था, उसने मेरी शादी के पैसे के लिए स्कूल छोड़ दिया और काम किया,” दादी ने कहा। “और मैंने उसे कभी शुक्रिया भी नहीं कहा!”",
+        "उस दिन दादी ने किसी से बात नहीं की। फिर रात को उन्होंने मुझसे कहा, “सुरेश कहाँ है? उसने मेरे लिए स्कूल छोड़ दिया। पता नहीं, उसके बाद वह खुश था या नहीं।”",
+        "वे फिर से भूल गईं कि सुरेश जी नहीं रहे।"
+      ],
+      "english": [
+        "“My brother is no longer alive?” said Grandma. “When?”",
+        "“Two years ago, Grandma.”",
+        "“When he was a child, he left school and worked, to get the money for my wedding,” said Grandma. “And I never even said thank you to him!”",
+        "That day Grandma didn't talk to anyone. Then at night she said to me, “Where is Suresh? He left school for me. I don't know if he was happy after that or not.”",
+        "Again she had forgotten that Suresh-ji was no longer alive."
+      ],
+      "choices": [
+        {
+          "english": "Tell her again that Suresh is no longer alive.",
+          "answers": [
+            "दादी, सुरेश जी अब नहीं रहे।",
+            "सुरेश जी नहीं रहे।"
+          ],
+          "to": "end_sad"
+        },
+        {
+          "english": "Tell her that Suresh was very happy.",
+          "answers": [
+            "सुरेश जी बहुत खुश थे, दादी।",
+            "सुरेश जी बहुत खुश थे।"
+          ],
+          "to": "end_story"
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "text": [
+        "“आज मैं बहुत खुश हूँ, सुरेश,” दादी ने कहा।",
+        "रात को पापा घर आए, और मैंने उन्हें सब कुछ बताया।",
+        "“दादी को लगता है कि ये पैसे सुरेश जी के हैं,” पापा ने कहा। “लेकिन सुरेश जी अब नहीं रहे। तो अब हम क्या करें?”"
+      ],
+      "english": [
+        "“I'm very happy today, Suresh,” said Grandma.",
+        "At night Dad came home, and I told him everything.",
+        "“Grandma thinks this money is Suresh-ji's,” said Dad. “But Suresh-ji is no longer alive. So what should we do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that this money is for Suresh's school.",
+          "answers": [
+            "ये पैसे सुरेश जी के स्कूल के लिए हैं।",
+            "ये पैसे उनके स्कूल के लिए हैं।"
+          ],
+          "to": "end_school"
+        },
+        {
+          "english": "Say that this money is Grandma's.",
+          "answers": [
+            "ये पैसे दादी के हैं।",
+            "नहीं, ये पैसे दादी के हैं।"
+          ],
+          "to": "end_again"
+        }
+      ]
+    },
+    {
+      "id": "end_school",
+      "text": [
+        "पापा ने दादी से भी बात की। “सुरेश के स्कूल के लिए?” दादी ने कहा। “हाँ, यह बहुत अच्छा है!”",
+        "तो पापा और मैं सुरेश जी के स्कूल गए। वे वहीं टीचर थे। वहाँ एक बच्चा था जो स्कूल छोड़ रहा था, क्योंकि उसके घर में पैसे नहीं थे।",
+        "अब सुरेश जी के वे पैसे उस बच्चे के लिए हैं, और वह फिर से स्कूल में है।",
+        "“शुक्रिया,” उस बच्चे ने मुझसे कहा।",
+        "“मुझे नहीं,” मैंने कहा। “सुरेश जी को, और मेरी दादी को।”"
+      ],
+      "english": [
+        "Dad talked to Grandma too. “For Suresh's school?” said Grandma. “Yes, that's very good!”",
+        "So Dad and I went to Suresh-ji's school. That was where he had been a teacher. There was a child there who was leaving school, because there was no money at home.",
+        "Now Suresh-ji's money is for that child, and he's in school again.",
+        "“Thank you,” that child said to me.",
+        "“Not to me,” I said. “To Suresh-ji, and to my grandmother.”"
+      ]
+    },
+    {
+      "id": "end_again",
+      "text": [
+        "पैसे वापस दादी की किताब में हैं।",
+        "फिर एक दिन दादी ने मुझे देखा और कहा, “सुरेश! मेरा भाई आ गया!”",
+        "उन्होंने मुझे फिर से शादी के बारे में बताया, और उनके हाथ में वही किताब थी। “ये पैसे तेरे हैं, सुरेश।”",
+        "दादी को याद नहीं था कि यह पहले भी हुआ है। लेकिन वे फिर से बहुत खुश थीं। और मैंने कहा, “शुक्रिया, दीदी।”"
+      ],
+      "english": [
+        "The money is back in Grandma's book.",
+        "Then one day Grandma saw me and said, “Suresh! My brother has come!”",
+        "She told me about the wedding again, and the same book was in her hand. “This money is yours, Suresh.”",
+        "Grandma didn't remember that this had happened before. But she was very happy again. And I said, “Thank you, big sister.”"
+      ]
+    },
+    {
+      "id": "end_tea",
+      "text": [
+        "“चाय? सिर्फ़ चाय?” दादी ने कहा।",
+        "जल्दी ही मेरे सामने चाय थी। “शादी से पहले भी तुझे मेरी चाय बहुत पसंद थी,” दादी ने कहा।",
+        "“अब भी बहुत पसंद है, दीदी,” मैंने कहा।",
+        "उस दिन से हम हर दिन साथ में चाय पर बात करते हैं। कभी दादी के लिए मैं सुरेश हूँ, और कभी मैं उनका पोता हूँ।"
+      ],
+      "english": [
+        "“Tea? Only tea?” said Grandma.",
+        "Soon there was tea in front of me. “Before the wedding, too, you liked my tea a lot,” said Grandma.",
+        "“I still like it a lot, big sister,” I said.",
+        "Since that day we talk over tea together every day. Sometimes for Grandma I am Suresh, and sometimes I am her grandson."
+      ]
+    },
+    {
+      "id": "end_story",
+      "text": [
+        "“तुझे कैसे पता?” दादी ने पूछा।",
+        "“पापा ने मुझे बताया था। सुरेश जी स्कूल में टीचर थे, और अपने काम से बहुत खुश थे।”",
+        "“टीचर? तो वह वापस स्कूल गया!” दादी ने कहा। “यह तो बहुत अच्छी बात है!” उन्हें यह भी याद नहीं था।",
+        "फिर उन्होंने मुझे ध्यान से देखा। “और तू मेरा पोता है ना?”",
+        "“हाँ, दादी।”",
+        "“तो यहाँ बैठ, बेटा। मुझे तुझे अपने भाई के बारे में सब कुछ बताना है।”"
+      ],
+      "english": [
+        "“How do you know?” asked Grandma.",
+        "“Dad told me. Suresh-ji was a teacher in a school, and he was very happy with his work.”",
+        "“A teacher? So he went back to school!” said Grandma. “That's very good to hear!” She hadn't remembered this either.",
+        "Then she looked at me carefully. “And you're my grandson, aren't you?”",
+        "“Yes, Grandma.”",
+        "“Then sit here, my boy. I have to tell you everything about my brother.”"
+      ]
+    },
+    {
+      "id": "end_sad",
+      "text": [
+        "“नहीं रहा?” दादी ने कहा। “मेरा भाई? कब?”",
+        "मुझे सब याद था, लेकिन दादी के लिए यह पहली बार था।",
+        "उस रात दादी बहुत परेशान थीं, और मैं पूरी रात उनके साथ था।",
+        "उसके बाद मैंने दादी को यह फिर कभी नहीं बताया।"
+      ],
+      "english": [
+        "“No longer alive?” said Grandma. “My brother? When?”",
+        "I remembered everything, but for Grandma it was the first time.",
+        "That night Grandma was very upset, and I was with her the whole night.",
+        "After that I never told Grandma this again."
+      ]
+    }
+  ]
+}

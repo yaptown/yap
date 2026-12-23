@@ -1,0 +1,339 @@
+{
+  "language": "spa",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "Este soy yo",
+  "title_english": "This Is Me",
+  "genre": "family",
+  "names": [
+    "Mía"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "dibujo"
+      ],
+      "english": "drawing"
+    },
+    {
+      "forms": [
+        "nariz"
+      ],
+      "english": "nose"
+    },
+    {
+      "forms": [
+        "grande"
+      ],
+      "english": "big"
+    },
+    {
+      "forms": [
+        "gusta"
+      ],
+      "english": "is pleasing (te gusta: you like it)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Soy el papá de Mía. Hoy ella tiene un dibujo.",
+        "—¡Mira! ¡Es para papá!",
+        "En el dibujo hay un señor. Tiene una nariz muy, muy grande."
+      ],
+      "english": [
+        "I'm Mía's dad. Today she has a drawing.",
+        "“Look! It's for Dad!”",
+        "In the drawing there's a man. He has a very, very big nose."
+      ],
+      "choices": [
+        {
+          "english": "Ask her who it is.",
+          "answers": [
+            "¿Quién es?",
+            "¿Quién es este señor?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Ask her if it's you.",
+          "answers": [
+            "¿Soy yo?",
+            "¿Este soy yo?"
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "—¡Papá! ¡Eres tú!",
+        "—¿Yo?",
+        "—¡Sí, tú! ¿Te gusta?"
+      ],
+      "english": [
+        "“Dad! It's you!”",
+        "“Me?”",
+        "“Yes, you! Do you like it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like it a lot.",
+          "answers": [
+            "Me gusta mucho.",
+            "Sí, me gusta mucho."
+          ],
+          "to": "liked"
+        },
+        {
+          "english": "Tell her that your nose isn't like that.",
+          "answers": [
+            "Mi nariz no es así.",
+            "Pero mi nariz no es así."
+          ],
+          "to": "nose"
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "—¡Sí! ¡Eres tú! ¿Te gusta?"
+      ],
+      "english": [
+        "“Yes! It's you! Do you like it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like it a lot.",
+          "answers": [
+            "Me gusta mucho.",
+            "Sí, me gusta mucho."
+          ],
+          "to": "liked"
+        },
+        {
+          "english": "Tell her that your nose isn't like that.",
+          "answers": [
+            "Mi nariz no es así.",
+            "Pero mi nariz no es así."
+          ],
+          "to": "nose"
+        }
+      ]
+    },
+    {
+      "id": "liked",
+      "text": [
+        "—¡Bien! ¡Mamá, mira mi dibujo!",
+        "Mamá mira el dibujo.",
+        "—Es muy bueno, Mía. ¿Y quién es este señor?"
+      ],
+      "english": [
+        "“Great! Mom, look at my drawing!”",
+        "Mom looks at the drawing.",
+        "“It's very good, Mía. And who is this man?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's you.",
+          "answers": [
+            "Soy yo.",
+            "Este soy yo."
+          ],
+          "to": "accept"
+        },
+        {
+          "english": "Tell her that you don't know.",
+          "answers": [
+            "No sé.",
+            "No lo sé."
+          ],
+          "to": "dunno"
+        }
+      ]
+    },
+    {
+      "id": "dunno",
+      "text": [
+        "—¡Papá! ¡Eres tú!",
+        "Mamá mira mi nariz, y mira el dibujo.",
+        "—Es verdad. ¡Es papá!"
+      ],
+      "english": [
+        "“Dad! It's you!”",
+        "Mom looks at my nose, and looks at the drawing.",
+        "“It's true. It's Dad!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them yes, it's you.",
+          "answers": [
+            "Sí, soy yo.",
+            "Sí, este soy yo."
+          ],
+          "to": "accept"
+        },
+        {
+          "english": "Ask Mía if she can make a drawing of Mom.",
+          "answers": [
+            "¿Puedes hacer un dibujo de mamá?",
+            "Mía, ¿puedes hacer un dibujo de mamá?"
+          ],
+          "to": "another"
+        }
+      ]
+    },
+    {
+      "id": "nose",
+      "text": [
+        "Mía mira mi nariz.",
+        "—¡Sí es así, papá! ¡Es muy grande!"
+      ],
+      "english": [
+        "Mía looks at my nose.",
+        "“It is like that, Dad! It's very big!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Mía if she can make a drawing of Mom.",
+          "answers": [
+            "¿Puedes hacer un dibujo de mamá?",
+            "Mía, ¿puedes hacer un dibujo de mamá?"
+          ],
+          "to": "another"
+        },
+        {
+          "english": "Suggest talking to Mom.",
+          "answers": [
+            "Vamos a hablar con mamá."
+          ],
+          "to": "mom"
+        }
+      ]
+    },
+    {
+      "id": "another",
+      "text": [
+        "—¡Sí! A ver… ¡Ya está!",
+        "Ahora hay un dibujo de mamá. ¡Y ella también tiene una nariz muy grande!",
+        "—¿Te gusta?"
+      ],
+      "english": [
+        "“Yes! Let's see… Done!”",
+        "Now there's a drawing of Mom. And she has a very big nose too!",
+        "“Do you like it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you like it.",
+          "answers": [
+            "Sí, me gusta.",
+            "Sí, me gusta mucho."
+          ],
+          "to": "many"
+        },
+        {
+          "english": "Tell her that Mom isn't like that.",
+          "answers": [
+            "Mamá no es así.",
+            "Pero mamá no es así."
+          ],
+          "to": "momlikes"
+        }
+      ]
+    },
+    {
+      "id": "mom",
+      "text": [
+        "—Mamá, ¿la nariz de papá es así?",
+        "Mamá mira el dibujo, y mira mi nariz.",
+        "—Bueno… Sí. Un poco grande sí es."
+      ],
+      "english": [
+        "“Mom, is Dad's nose like this?”",
+        "Mom looks at the drawing, and looks at my nose.",
+        "“Well… Yes. It is a little big.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that it's you, then.",
+          "answers": [
+            "Entonces soy yo.",
+            "Entonces sí, soy yo.",
+            "Entonces este soy yo."
+          ],
+          "to": "accept"
+        },
+        {
+          "english": "Tell them that you don't like this drawing.",
+          "answers": [
+            "No me gusta este dibujo.",
+            "Este dibujo no me gusta."
+          ],
+          "to": "moms"
+        }
+      ]
+    },
+    {
+      "id": "accept",
+      "text": [
+        "—¡Sí! ¡Este es mi papá!",
+        "Ahora todo el mundo mira el dibujo, y todos dicen que soy yo.",
+        "—Es por la nariz, papá.",
+        "Bueno, así es mi nariz. ¡Y así me gusta!"
+      ],
+      "english": [
+        "“Yes! This is my dad!”",
+        "Now everyone looks at the drawing, and they all say it's me.",
+        "“It's because of the nose, Dad.”",
+        "Well, that's how my nose is. And I like it like that!"
+      ]
+    },
+    {
+      "id": "many",
+      "text": [
+        "—¡Bien! ¡Entonces, más!",
+        "Ahora en casa hay un dibujo de papá, un dibujo de mamá y un dibujo de Mía.",
+        "¡Y en todos hay una nariz muy, muy grande!"
+      ],
+      "english": [
+        "“Great! More, then!”",
+        "Now at home there's a drawing of Dad, a drawing of Mom and a drawing of Mía.",
+        "And in all of them there's a very, very big nose!"
+      ]
+    },
+    {
+      "id": "momlikes",
+      "text": [
+        "—¡Sí es así! ¡Mira, mamá!",
+        "Mamá mira su dibujo.",
+        "—¡Soy yo! ¡Me gusta mucho, Mía!",
+        "A ella le gusta su nariz así. Entonces está bien."
+      ],
+      "english": [
+        "“She is like that! Look, Mom!”",
+        "Mom looks at the drawing of her.",
+        "“It's me! I like it a lot, Mía!”",
+        "She likes her nose like that. So it's fine."
+      ]
+    },
+    {
+      "id": "moms",
+      "text": [
+        "Mía me mira.",
+        "—¿No? Entonces no es para papá. ¡Es para mamá!",
+        "—¡Sí! Me gusta mucho, Mía.",
+        "Ahora el dibujo es de mamá."
+      ],
+      "english": [
+        "Mía looks at me.",
+        "“No? Then it isn't for Dad. It's for Mom!”",
+        "“Yes! I like it a lot, Mía.”",
+        "Now the drawing is Mom's."
+      ]
+    }
+  ]
+}

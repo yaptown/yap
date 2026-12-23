@@ -1,0 +1,549 @@
+{
+  "language": "spa",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "A nadie le gusta perder",
+  "title_english": "Nobody Likes to Lose",
+  "genre": "sport",
+  "names": [
+    "Eva",
+    "Marcos"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "pulso",
+        "pulsos"
+      ],
+      "english": "arm-wrestling match"
+    },
+    {
+      "forms": [
+        "campeón"
+      ],
+      "english": "champion"
+    },
+    {
+      "forms": [
+        "ganar",
+        "gana",
+        "gané"
+      ],
+      "english": "to win"
+    },
+    {
+      "forms": [
+        "perder"
+      ],
+      "english": "to lose"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Mi trabajo son los pulsos. En un pulso, un hombre me toma la mano sobre la mesa, y gana el más fuerte.",
+        "Esta noche tengo un pulso contra Marcos, un chico muy fuerte. Uno de los dos va a ser el campeón del mundo.",
+        "Yo ya soy viejo. Este pulso es el último, y mañana ya no tengo trabajo. Y mi hija Eva sólo me tiene a mí.",
+        "Una hora antes del pulso, un señor viene a hablar conmigo. Tiene mucho dinero en la mano.",
+        "—Soy el padre de Marcos —me dice—. Mi hijo tiene que ser el campeón. Usted tiene que perder el pulso, y todo este dinero es para usted. Pero Marcos no puede saber nada."
+      ],
+      "english": [
+        "My job is arm wrestling. In an arm-wrestling match, a man takes my hand on the table, and the stronger one wins.",
+        "Tonight I have a match against Marcos, a very strong young man. One of the two of us is going to be the champion of the world.",
+        "I'm old now. This match is the last one, and tomorrow I won't have a job anymore. And my daughter Eva only has me.",
+        "An hour before the match, a man comes to talk to me. He has a lot of money in his hand.",
+        "“I'm Marcos's father,” he tells me. “My son has to be the champion. You have to lose the match, and all this money is for you. But Marcos can't know anything.”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes: you're not going to win.",
+          "answers": [
+            "Está bien. No voy a ganar.",
+            "De acuerdo, no voy a ganar."
+          ],
+          "to": "acepta"
+        },
+        {
+          "english": "Say you don't want his money.",
+          "answers": [
+            "No quiero su dinero.",
+            "No quiero el dinero."
+          ],
+          "to": "rechaza"
+        }
+      ]
+    },
+    {
+      "id": "acepta",
+      "text": [
+        "—Gracias —dice el padre de Marcos, y se va. Ahora yo tengo el dinero.",
+        "Luego viene Eva.",
+        "—¡Papá, hoy vas a ser el campeón del mundo! —dice. Entonces ve el dinero—. ¿De quién es todo ese dinero?",
+        "—Es nuestro.",
+        "—¿Por qué?"
+      ],
+      "english": [
+        "“Thank you,” says Marcos's father, and he leaves. Now I have the money.",
+        "Then Eva comes.",
+        "“Dad, today you're going to be the champion of the world!” she says. Then she sees the money. “Whose is all that money?”",
+        "“It's ours.”",
+        "“Why?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's for your work.",
+          "answers": [
+            "Es por mi trabajo.",
+            "Es por el trabajo.",
+            "Es dinero del trabajo."
+          ],
+          "to": "pulso_d"
+        },
+        {
+          "english": "Tell her the truth: it's for losing.",
+          "answers": [
+            "Es por perder.",
+            "Es dinero por perder."
+          ],
+          "to": "eva_sabe"
+        }
+      ]
+    },
+    {
+      "id": "eva_sabe",
+      "text": [
+        "—¿Por perder? —dice Eva—. ¡Pero tú quieres ganar!",
+        "—Sí. Pero mañana ya no tengo trabajo, y necesitamos dinero para vivir.",
+        "—Podemos vivir sin ese dinero, papá. Yo quiero ver ganar a mi padre.",
+        "A mí no me gusta perder. Pero es mucho dinero."
+      ],
+      "english": [
+        "“For losing?” says Eva. “But you want to win!”",
+        "“Yes. But tomorrow I won't have a job anymore, and we need money to live.”",
+        "“We can live without that money, Dad. I want to see my father win.”",
+        "I don't like losing. But it's a lot of money."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you don't want the money anymore.",
+          "answers": [
+            "Ya no quiero el dinero.",
+            "No quiero este dinero."
+          ],
+          "to": "devuelve"
+        },
+        {
+          "english": "Tell her you're sorry, but you're not going to win.",
+          "answers": [
+            "Lo siento, pero no voy a ganar.",
+            "Lo siento, Eva. No voy a ganar."
+          ],
+          "to": "pulso_d"
+        }
+      ]
+    },
+    {
+      "id": "rechaza",
+      "text": [
+        "—¡Pero usted es mejor que mi hijo! —me dice—. Marcos va a perder.",
+        "—No lo sé. Pero yo quiero un pulso de verdad.",
+        "El padre de Marcos se va con su dinero. Marcos no sabe nada de esto."
+      ],
+      "english": [
+        "“But you're better than my son!” he says to me. “Marcos is going to lose.”",
+        "“I don't know. But I want a real match.”",
+        "Marcos's father leaves with his money. Marcos doesn't know anything about this."
+      ],
+      "choices": [
+        {
+          "english": "Go and talk to Marcos.",
+          "answers": [
+            "Voy a hablar con Marcos.",
+            "Tengo que hablar con Marcos."
+          ],
+          "to": "marcos"
+        },
+        {
+          "english": "Go and talk to your daughter.",
+          "answers": [
+            "Voy a hablar con Eva.",
+            "Voy a hablar con mi hija."
+          ],
+          "to": "eva"
+        }
+      ]
+    },
+    {
+      "id": "devuelve",
+      "text": [
+        "Voy a buscar al padre de Marcos.",
+        "—Aquí tiene su dinero. Quiero un pulso de verdad.",
+        "—¡Pero usted es mejor que mi hijo! —me dice—. Marcos va a perder.",
+        "—No lo sé. Marcos es muy fuerte.",
+        "El padre de Marcos se va con su dinero. Marcos no sabe nada de esto."
+      ],
+      "english": [
+        "I go to find Marcos's father.",
+        "“Here's your money. I want a real match.”",
+        "“But you're better than my son!” he says to me. “Marcos is going to lose.”",
+        "“I don't know. Marcos is very strong.”",
+        "Marcos's father leaves with his money. Marcos doesn't know anything about this."
+      ],
+      "choices": [
+        {
+          "english": "Go and talk to Marcos.",
+          "answers": [
+            "Voy a hablar con Marcos.",
+            "Tengo que hablar con Marcos."
+          ],
+          "to": "marcos"
+        },
+        {
+          "english": "Go to the match: you want to win.",
+          "answers": [
+            "Quiero ganar.",
+            "Voy a ganar."
+          ],
+          "to": "pulso_h"
+        }
+      ]
+    },
+    {
+      "id": "eva",
+      "text": [
+        "—¿Quién era ese señor, papá? —me dice Eva.",
+        "—El padre de Marcos. Tenía mucho dinero para mí, pero yo tenía que perder. Le dije que no.",
+        "—¡Muy bien! ¿Y Marcos lo sabe?",
+        "—No, todavía no.",
+        "—¿Y tú puedes ganar?",
+        "—No lo sé, Eva. Marcos es muy fuerte."
+      ],
+      "english": [
+        "“Who was that man, Dad?” Eva says to me.",
+        "“Marcos's father. He had a lot of money for me, but I had to lose. I told him no.”",
+        "“Very good! And does Marcos know?”",
+        "“No, not yet.”",
+        "“And can you win?”",
+        "“I don't know, Eva. Marcos is very strong.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to win.",
+          "answers": [
+            "Quiero ganar.",
+            "Hoy quiero ganar."
+          ],
+          "to": "pulso_h"
+        },
+        {
+          "english": "Tell her that first you have to talk to Marcos.",
+          "answers": [
+            "Primero tengo que hablar con Marcos.",
+            "Tengo que hablar con Marcos."
+          ],
+          "to": "marcos"
+        }
+      ]
+    },
+    {
+      "id": "marcos",
+      "text": [
+        "Marcos está solo.",
+        "—Marcos, tu padre vino a hablar conmigo. Tenía mucho dinero para mí.",
+        "—¿Mi padre? ¿Dinero por qué?",
+        "—Por perder el pulso. Pero no lo voy a hacer.",
+        "A Marcos no le gusta nada eso.",
+        "—Entonces, para mi padre, yo no puedo ganar sin su dinero —dice."
+      ],
+      "english": [
+        "Marcos is alone.",
+        "“Marcos, your father came to talk to me. He had a lot of money for me.”",
+        "“My father? Money for what?”",
+        "“For losing the match. But I'm not going to do it.”",
+        "Marcos doesn't like that at all.",
+        "“Then to my father, I can't win without his money,” he says."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can win.",
+          "answers": [
+            "Tú puedes ganar.",
+            "Sí, puedes ganar."
+          ],
+          "to": "pulso_h"
+        },
+        {
+          "english": "Tell him that he has to talk to his father.",
+          "answers": [
+            "Tienes que hablar con tu padre.",
+            "Tienes que hablar con él."
+          ],
+          "to": "padre"
+        }
+      ]
+    },
+    {
+      "id": "padre",
+      "text": [
+        "Marcos va a buscar a su padre.",
+        "—Papá, no necesito tu dinero. Quiero ganar de verdad.",
+        "—Está bien, hijo. Lo siento mucho.",
+        "Luego viene todo el mundo. Marcos me toma la mano sobre la mesa. Es un pulso de verdad: él quiere ganar, y yo también.",
+        "Marcos es más fuerte que yo, pero sólo durante un minuto. Después, ya no es tan fuerte. Lo sé porque siempre voy a ver sus pulsos.",
+        "Ahora mismo es muy, muy fuerte."
+      ],
+      "english": [
+        "Marcos goes to get his father.",
+        "“Dad, I don't need your money. I want to win for real.”",
+        "“All right, son. I'm very sorry.”",
+        "Then everybody comes. Marcos takes my hand on the table. It's a real match: he wants to win, and so do I.",
+        "Marcos is stronger than me, but only for a minute. Afterwards, he isn't so strong anymore. I know because I always go to see his matches.",
+        "Right now he's very, very strong."
+      ],
+      "choices": [
+        {
+          "english": "Don't try to win yet: later.",
+          "answers": [
+            "Todavía no. Después.",
+            "Ahora no. Después.",
+            "Voy a ganar después."
+          ],
+          "to": "end_gano"
+        },
+        {
+          "english": "Try to win right now.",
+          "answers": [
+            "Quiero ganar ahora mismo.",
+            "Voy a ganar ahora."
+          ],
+          "to": "end_pierdo"
+        }
+      ]
+    },
+    {
+      "id": "pulso_h",
+      "text": [
+        "Todo el mundo está aquí. Marcos me toma la mano sobre la mesa. Es un pulso de verdad: él quiere ganar, y yo también.",
+        "Marcos es más fuerte que yo, pero sólo durante un minuto. Después, ya no es tan fuerte. Lo sé porque siempre voy a ver sus pulsos.",
+        "Ahora mismo es muy, muy fuerte."
+      ],
+      "english": [
+        "Everybody is here. Marcos takes my hand on the table. It's a real match: he wants to win, and so do I.",
+        "Marcos is stronger than me, but only for a minute. Afterwards, he isn't so strong anymore. I know because I always go to see his matches.",
+        "Right now he's very, very strong."
+      ],
+      "choices": [
+        {
+          "english": "Don't try to win yet: later.",
+          "answers": [
+            "Todavía no. Después.",
+            "Ahora no. Después.",
+            "Voy a ganar después."
+          ],
+          "to": "end_gano"
+        },
+        {
+          "english": "Try to win right now.",
+          "answers": [
+            "Quiero ganar ahora mismo.",
+            "Voy a ganar ahora."
+          ],
+          "to": "end_pierdo"
+        }
+      ]
+    },
+    {
+      "id": "pulso_d",
+      "text": [
+        "Todo el mundo está aquí. Marcos me toma la mano sobre la mesa. Él no sabe que yo tengo el dinero de su padre.",
+        "Marcos es muy fuerte durante un minuto. Después, ya no es tan fuerte. ¡Ahora yo puedo ganar!",
+        "Su padre me mira. Eva también."
+      ],
+      "english": [
+        "Everybody is here. Marcos takes my hand on the table. He doesn't know that I have his father's money.",
+        "Marcos is very strong for a minute. Afterwards, he isn't so strong anymore. Now I can win!",
+        "His father looks at me. So does Eva."
+      ],
+      "choices": [
+        {
+          "english": "Don't win.",
+          "answers": [
+            "No voy a ganar.",
+            "No quiero ganar."
+          ],
+          "to": "perdi"
+        },
+        {
+          "english": "Try to win.",
+          "answers": [
+            "Voy a ganar.",
+            "Quiero ganar."
+          ],
+          "to": "gane"
+        }
+      ]
+    },
+    {
+      "id": "perdi",
+      "text": [
+        "Así que gana Marcos. Ahora él es el campeón del mundo.",
+        "Está muy feliz, y viene a hablar conmigo.",
+        "—¡Gané! —dice—. Pero usted es muy bueno. ¿De verdad quería ganar?"
+      ],
+      "english": [
+        "So Marcos wins. Now he's the champion of the world.",
+        "He's very happy, and he comes to talk to me.",
+        "“I won!” he says. “But you're very good. Did you really want to win?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes: you wanted to win.",
+          "answers": [
+            "Sí, quería ganar.",
+            "Sí, yo quería ganar."
+          ],
+          "to": "end_secreto"
+        },
+        {
+          "english": "Tell him the truth: his father gave you money.",
+          "answers": [
+            "No. Tu padre me dio dinero.",
+            "Tu padre me dio dinero."
+          ],
+          "to": "end_verdad"
+        }
+      ]
+    },
+    {
+      "id": "gane",
+      "text": [
+        "La mano de Marcos ya está sobre la mesa. Se acabó. ¡Soy el campeón del mundo!",
+        "Eva está muy feliz. El padre de Marcos, no.",
+        "—¡Usted tenía que perder! —me dice—. ¿Dónde está mi dinero?"
+      ],
+      "english": [
+        "Marcos's hand is on the table now. It's over. I'm the champion of the world!",
+        "Eva is very happy. Marcos's father isn't.",
+        "“You were supposed to lose!” he says to me. “Where's my money?”"
+      ],
+      "choices": [
+        {
+          "english": "Give him his money.",
+          "answers": [
+            "Aquí está su dinero.",
+            "Aquí tiene su dinero."
+          ],
+          "to": "end_gano"
+        },
+        {
+          "english": "Tell him that the money is for you now.",
+          "answers": [
+            "El dinero es para mí.",
+            "Ahora el dinero es para mí."
+          ],
+          "to": "end_mio"
+        }
+      ]
+    },
+    {
+      "id": "end_gano",
+      "text": [
+        "Marcos fue muy fuerte durante un minuto. Después ya no, y por eso gané.",
+        "Ahora soy el campeón del mundo. No tengo el dinero de su padre, y tampoco lo necesito: todo el mundo quiere ver al campeón, así que todavía tengo trabajo.",
+        "—Usted es el mejor —me dice Marcos—. Pero quiero otro pulso.",
+        "—¡Claro que sí!",
+        "En casa, Eva también quiere un pulso contra el campeón del mundo. Y gana ella, claro."
+      ],
+      "english": [
+        "Marcos was very strong for a minute. Afterwards he wasn't, and that's why I won.",
+        "Now I'm the champion of the world. I don't have his father's money, and I don't need it either: everybody wants to see the champion, so I still have a job.",
+        "“You're the best,” Marcos tells me. “But I want another match.”",
+        "“Of course!”",
+        "At home, Eva also wants a match against the champion of the world. And she wins, of course."
+      ]
+    },
+    {
+      "id": "end_pierdo",
+      "text": [
+        "Quiero ganar ahora mismo, pero no puedo. Marcos es más fuerte que yo, y gana él.",
+        "Marcos es el campeón del mundo, y fue un pulso de verdad. Su padre está muy feliz.",
+        "—Mi hijo no necesita mi dinero —me dice.",
+        "Luego Marcos viene a hablar conmigo.",
+        "—Usted sabe mucho de pulsos —dice—. ¿Quiere trabajar conmigo?",
+        "—¡Sí! ¡Sí quiere! —dice Eva.",
+        "No me gusta perder. Pero ahora tengo trabajo, y mi hija está feliz."
+      ],
+      "english": [
+        "I want to win right now, but I can't. Marcos is stronger than me, and he wins.",
+        "Marcos is the champion of the world, and it was a real match. His father is very happy.",
+        "“My son doesn't need my money,” he tells me.",
+        "Then Marcos comes to talk to me.",
+        "“You know a lot about arm wrestling,” he says. “Do you want to work with me?”",
+        "“Yes! Yes, he does!” says Eva.",
+        "I don't like losing. But now I have a job, and my daughter is happy."
+      ]
+    },
+    {
+      "id": "end_secreto",
+      "text": [
+        "Marcos se va muy feliz. No sabe nada del dinero.",
+        "Ahora tengo mucho dinero. Pero en casa, Eva no quiere comer.",
+        "—Tú eres mejor que Marcos, papá —me dice.",
+        "—Tal vez. Pero necesitamos el dinero, Eva.",
+        "—Yo quería ver ganar a mi padre —dice ella.",
+        "Yo también quería ganar. Pero ya no puedo, porque este pulso era el último."
+      ],
+      "english": [
+        "Marcos leaves very happy. He doesn't know anything about the money.",
+        "Now I have a lot of money. But at home, Eva doesn't want to eat.",
+        "“You're better than Marcos, Dad,” she tells me.",
+        "“Maybe. But we need the money, Eva.”",
+        "“I wanted to see my father win,” she says.",
+        "I wanted to win too. But now I can't, because this match was the last one."
+      ]
+    },
+    {
+      "id": "end_verdad",
+      "text": [
+        "—¿Mi padre? ¿Dinero por perder? —dice Marcos—. Entonces no soy el campeón.",
+        "—Lo siento mucho. Aquí está el dinero. Ya no lo quiero.",
+        "Marcos lo toma y va a buscar a su padre.",
+        "—Papá, aquí tienes tu dinero —le dice—. No lo necesito. Quiero ganar de verdad.",
+        "Luego me toma la mano sobre la mesa.",
+        "—Otro pulso, ahora mismo —me dice—. Y esta vez, de verdad.",
+        "—De acuerdo.",
+        "—¡Vamos, papá! —dice Eva.",
+        "No sé quién va a ganar. Pero esta vez yo también quiero ganar."
+      ],
+      "english": [
+        "“My father? Money for losing?” says Marcos. “Then I'm not the champion.”",
+        "“I'm very sorry. Here's the money. I don't want it anymore.”",
+        "Marcos takes it and goes to get his father.",
+        "“Dad, here's your money,” he says to him. “I don't need it. I want to win for real.”",
+        "Then he takes my hand on the table.",
+        "“Another match, right now,” he tells me. “And this time, for real.”",
+        "“All right.”",
+        "“Come on, Dad!” says Eva.",
+        "I don't know who's going to win. But this time I want to win too."
+      ]
+    },
+    {
+      "id": "end_mio",
+      "text": [
+        "—¿Dinero? ¿Qué dinero? —dice Marcos. Él también está ahí.",
+        "Su padre tiene que decir la verdad. Luego lo sabe todo el mundo: él me dio dinero por perder.",
+        "Un campeón no puede hacer eso. Así que ya no soy el campeón.",
+        "Marcos no quiere hablar con su padre, y Eva no quiere hablar conmigo.",
+        "Tengo mucho dinero, pero no estoy feliz. Quería ser el campeón del mundo."
+      ],
+      "english": [
+        "“Money? What money?” says Marcos. He's there too.",
+        "His father has to tell the truth. Then everybody knows: he gave me money for losing.",
+        "A champion can't do that. So I'm not the champion anymore.",
+        "Marcos doesn't want to talk to his father, and Eva doesn't want to talk to me.",
+        "I have a lot of money, but I'm not happy. I wanted to be the champion of the world."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,411 @@
+{
+  "language": "deu",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "Das bin ich",
+  "title_english": "That's Me",
+  "genre": "family",
+  "names": [
+    "Ida"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Bild",
+        "auf dem Bild"
+      ],
+      "english": "picture"
+    },
+    {
+      "forms": [
+        "gefällt"
+      ],
+      "english": "(someone) likes"
+    },
+    {
+      "forms": [
+        "Nase"
+      ],
+      "english": "nose"
+    },
+    {
+      "forms": [
+        "groß",
+        "große"
+      ],
+      "english": "big"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ida ist noch nicht sehr groß. Heute hat sie ein Bild für mich.",
+        "„Hier! Das ist für dich! Das ist von mir!“",
+        "Aber was ist das? Ich weiß es nicht."
+      ],
+      "english": [
+        "Ida isn't very big yet. Today she has a picture for me.",
+        "“Here! This is for you! It's from me!”",
+        "But what is it? I don't know."
+      ],
+      "choices": [
+        {
+          "english": "Ask her what it is.",
+          "answers": [
+            "Was ist das?",
+            "Und was ist das?",
+            "Ida, was ist das?"
+          ],
+          "to": "what"
+        },
+        {
+          "english": "Ask her if that's her.",
+          "answers": [
+            "Bist du das?",
+            "Ida, bist du das?"
+          ],
+          "to": "you"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": [
+        "„Das bist du!“",
+        "Das bin ich? Das kann nicht sein! Die Nase ist sehr groß.",
+        "„Gefällt es dir?“"
+      ],
+      "english": [
+        "“That's you!”",
+        "That's me? That can't be! The nose is very big.",
+        "“Do you like it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you like it.",
+          "answers": [
+            "Ja, es gefällt mir.",
+            "Ja, das Bild gefällt mir."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell her no, you don't like it.",
+          "answers": [
+            "Nein, es gefällt mir nicht.",
+            "Nein, das Bild gefällt mir nicht."
+          ],
+          "to": "dislike"
+        },
+        {
+          "english": "Ask her why the nose is so big.",
+          "answers": [
+            "Warum ist die Nase so groß?",
+            "Und warum ist die Nase so groß?"
+          ],
+          "to": "nose"
+        }
+      ]
+    },
+    {
+      "id": "you",
+      "text": [
+        "„Nein, das bin ich nicht. Das bist du!“",
+        "Das bin ich? Das kann nicht sein! Die Nase ist sehr groß.",
+        "„Gefällt es dir?“"
+      ],
+      "english": [
+        "“No, that's not me. That's you!”",
+        "That's me? That can't be! The nose is very big.",
+        "“Do you like it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you like it.",
+          "answers": [
+            "Ja, es gefällt mir.",
+            "Ja, das Bild gefällt mir."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell her no, you don't like it.",
+          "answers": [
+            "Nein, es gefällt mir nicht.",
+            "Nein, das Bild gefällt mir nicht."
+          ],
+          "to": "dislike"
+        },
+        {
+          "english": "Ask her why the nose is so big.",
+          "answers": [
+            "Warum ist die Nase so groß?",
+            "Und warum ist die Nase so groß?"
+          ],
+          "to": "nose"
+        }
+      ]
+    },
+    {
+      "id": "nose",
+      "text": [
+        "„Du hast doch so eine Nase!“",
+        "„Ich? So groß ist sie nicht!“",
+        "„Doch! Und jetzt? Gefällt es dir oder nicht?“"
+      ],
+      "english": [
+        "“But you have a nose like that!”",
+        "“Me? It's not that big!”",
+        "“Yes, it is! So? Do you like it or not?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you like it.",
+          "answers": [
+            "Ja, es gefällt mir.",
+            "Ja, das Bild gefällt mir."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell her no, you don't like it.",
+          "answers": [
+            "Nein, es gefällt mir nicht.",
+            "Nein, das Bild gefällt mir nicht."
+          ],
+          "to": "dislike"
+        }
+      ]
+    },
+    {
+      "id": "like",
+      "text": [
+        "„Wirklich?“",
+        "„Ja, wirklich.“",
+        "Das Bild ist von Ida, und es ist für mich. Aber Ida ist nicht auf dem Bild, nur ich."
+      ],
+      "english": [
+        "“Really?”",
+        "“Yes, really.”",
+        "The picture is from Ida, and it's for me. But Ida isn't in the picture, only me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to have her in the picture too.",
+          "answers": [
+            "Ich möchte dich auch auf dem Bild haben.",
+            "Ich will dich auch auf dem Bild haben."
+          ],
+          "to": "ida"
+        },
+        {
+          "english": "Tell her that the nose is very big, though.",
+          "answers": [
+            "Aber die Nase ist sehr groß.",
+            "Die Nase ist aber sehr groß.",
+            "Aber die Nase ist so groß."
+          ],
+          "to": "nonose2"
+        }
+      ]
+    },
+    {
+      "id": "dislike",
+      "text": [
+        "„Nicht? Warum nicht?“"
+      ],
+      "english": [
+        "“You don't? Why not?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the nose is very big.",
+          "answers": [
+            "Die Nase ist sehr groß.",
+            "Die Nase ist so groß."
+          ],
+          "to": "nonose"
+        },
+        {
+          "english": "Tell her that that's not you.",
+          "answers": [
+            "Das bin ich nicht.",
+            "Das bin ich doch nicht."
+          ],
+          "to": "mine"
+        }
+      ]
+    },
+    {
+      "id": "nonose",
+      "text": [
+        "Jetzt hat Ida das Bild wieder. Und dann:",
+        "„Hier! Und jetzt?“",
+        "Jetzt ist die Nase nicht mehr groß. Sie ist nicht mehr da!"
+      ],
+      "english": [
+        "Now Ida has the picture again. And then:",
+        "“Here! And now?”",
+        "Now the nose isn't big anymore. It's gone!"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like it now.",
+          "answers": [
+            "Jetzt gefällt es mir.",
+            "Ja, jetzt gefällt es mir."
+          ],
+          "to": "gone"
+        },
+        {
+          "english": "Tell her that you do have a nose.",
+          "answers": [
+            "Ich habe doch eine Nase!",
+            "Aber ich habe eine Nase!",
+            "Ich habe eine Nase."
+          ],
+          "to": "noseback"
+        }
+      ]
+    },
+    {
+      "id": "nonose2",
+      "text": [
+        "Jetzt hat Ida das Bild wieder. Und dann:",
+        "„Hier! Und jetzt?“",
+        "Jetzt ist die Nase nicht mehr groß. Sie ist nicht mehr da!"
+      ],
+      "english": [
+        "Now Ida has the picture again. And then:",
+        "“Here! And now?”",
+        "Now the nose isn't big anymore. It's gone!"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you still like it.",
+          "answers": [
+            "Es gefällt mir immer noch.",
+            "Ja, es gefällt mir immer noch."
+          ],
+          "to": "gone"
+        },
+        {
+          "english": "Tell her that you do have a nose.",
+          "answers": [
+            "Ich habe doch eine Nase!",
+            "Aber ich habe eine Nase!",
+            "Ich habe eine Nase."
+          ],
+          "to": "noseback"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "„Doch, das bist du! Aber jetzt ist es nicht mehr für dich. Jetzt ist es für mich!“",
+        "Ida hat das Bild wieder, und ich habe nichts."
+      ],
+      "english": [
+        "“Yes, it is you! But now it isn't for you anymore. Now it's for me!”",
+        "Ida has the picture again, and I have nothing."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to have it.",
+          "answers": [
+            "Ich möchte es haben.",
+            "Ich will es haben.",
+            "Aber ich möchte das Bild haben."
+          ],
+          "to": "warm"
+        },
+        {
+          "english": "Ask her if she likes it.",
+          "answers": [
+            "Gefällt es dir?",
+            "Und gefällt es dir?",
+            "Gefällt dir das Bild?"
+          ],
+          "to": "keep"
+        }
+      ]
+    },
+    {
+      "id": "ida",
+      "text": [
+        "„Mich? Ja!“",
+        "Jetzt hat Ida das Bild wieder. Und dann:",
+        "„Hier! Das bist du, und das bin ich!“",
+        "Ja, da ist Ida. Und sie ist sehr groß!",
+        "„Ida, warum bist du da so groß?“",
+        "„Ich werde noch sehr groß!“",
+        "Ich bin auf dem Bild nicht so groß. Aber die Nase ist immer noch sehr groß."
+      ],
+      "english": [
+        "“Me? Yes!”",
+        "Now Ida has the picture again. And then:",
+        "“Here! That's you, and that's me!”",
+        "Yes, there's Ida. And she's very big!",
+        "“Ida, why are you so big there?”",
+        "“I'm going to be very big!”",
+        "I'm not that big in the picture. But the nose is still very big."
+      ]
+    },
+    {
+      "id": "gone",
+      "text": [
+        "„Aber mir nicht!“",
+        "„Warum nicht?“",
+        "„Das bist du nicht mehr. Du hast doch eine Nase!“"
+      ],
+      "english": [
+        "“But I don't!”",
+        "“Why not?”",
+        "“That's not you anymore. You have a nose!”"
+      ]
+    },
+    {
+      "id": "noseback",
+      "text": [
+        "„Ja, eine große! Willst du sie zurück?“",
+        "„Ja, bitte.“",
+        "Jetzt ist die Nase wieder da. Sie ist sehr groß. Aber das bin ich, und das Bild gefällt mir."
+      ],
+      "english": [
+        "“Yes, a big one! Do you want it back?”",
+        "“Yes, please.”",
+        "Now the nose is back. It's very big. But that's me, and I like the picture."
+      ]
+    },
+    {
+      "id": "warm",
+      "text": [
+        "„Warum? Es gefällt dir doch nicht!“",
+        "„Aber es ist von dir.“",
+        "„Dann ist es wieder für dich!“",
+        "Jetzt habe ich das Bild wieder. Ich glaube, jetzt gefällt es mir."
+      ],
+      "english": [
+        "“Why? You don't like it!”",
+        "“But it's from you.”",
+        "“Then it's for you again!”",
+        "Now I have the picture again. I think I like it now."
+      ]
+    },
+    {
+      "id": "keep",
+      "text": [
+        "„Ja, sehr!“",
+        "„Und warum?“",
+        "„Das bist du!“"
+      ],
+      "english": [
+        "“Yes, a lot!”",
+        "“And why?”",
+        "“It's you!”"
+      ]
+    }
+  ]
+}

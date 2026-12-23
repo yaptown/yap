@@ -1,0 +1,289 @@
+{
+  "language": "fra",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "C'est moi, ça ?",
+  "title_english": "Is That Me?",
+  "genre": "everyday",
+  "names": [
+    "Lila"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "dessin",
+        "dessins"
+      ],
+      "english": "drawing"
+    },
+    {
+      "forms": [
+        "oreilles"
+      ],
+      "english": "ears"
+    },
+    {
+      "forms": [
+        "grandes"
+      ],
+      "english": "big"
+    },
+    {
+      "forms": [
+        "lapin"
+      ],
+      "english": "rabbit"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Aujourd'hui, Lila a un dessin pour moi. Je suis sa mère.",
+        "— C'est pour toi !",
+        "Sur le dessin, il y a de grandes oreilles. De très, très grandes oreilles !",
+        "— Tu sais qui c'est ?"
+      ],
+      "english": [
+        "Today, Lila has a drawing for me. I'm her mother.",
+        "“It's for you!”",
+        "In the drawing, there are big ears. Very, very big ears!",
+        "“Do you know who it is?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if it's a rabbit.",
+          "answers": [
+            "C'est un lapin ?",
+            "Est-ce que c'est un lapin ?"
+          ],
+          "to": "rabbit"
+        },
+        {
+          "english": "Ask her if it's you.",
+          "answers": [
+            "C'est moi ?",
+            "Est-ce que c'est moi ?",
+            "C'est moi, ça ?"
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "rabbit",
+      "text": [
+        "— Un lapin ? Mais non, c'est pas un lapin ! C'est toi !",
+        "— C'est moi, ça ?",
+        "— Oui ! Il est bien, mon dessin ?"
+      ],
+      "english": [
+        "“A rabbit? No, it's not a rabbit! It's you!”",
+        "“That's me?”",
+        "“Yes! Is my drawing good?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that her drawing is very good.",
+          "answers": [
+            "Ton dessin est très bien.",
+            "Oui, ton dessin est très bien.",
+            "Il est très bien, ton dessin."
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell her that you don't have big ears.",
+          "answers": [
+            "Je n'ai pas de grandes oreilles.",
+            "J'ai pas de grandes oreilles.",
+            "Mais je n'ai pas de grandes oreilles !"
+          ],
+          "to": "ears"
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "— Oui, c'est toi ! Il est bien, mon dessin ?"
+      ],
+      "english": [
+        "“Yes, it's you! Is my drawing good?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that her drawing is very good.",
+          "answers": [
+            "Ton dessin est très bien.",
+            "Oui, ton dessin est très bien.",
+            "Il est très bien, ton dessin."
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell her that you don't have big ears.",
+          "answers": [
+            "Je n'ai pas de grandes oreilles.",
+            "J'ai pas de grandes oreilles.",
+            "Mais je n'ai pas de grandes oreilles !"
+          ],
+          "to": "ears"
+        }
+      ]
+    },
+    {
+      "id": "good",
+      "text": [
+        "— Je vais faire des dessins de toi pour tout le monde !",
+        "— Pour tout le monde ? Avec les grandes oreilles ?",
+        "— Oui ! Tu veux bien ?"
+      ],
+      "english": [
+        "“I'm going to make drawings of you for everybody!”",
+        "“For everybody? With the big ears?”",
+        "“Yes! Is that OK with you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, for everybody.",
+          "answers": [
+            "Oui, pour tout le monde.",
+            "Oui, pour tout le monde !"
+          ],
+          "to": "end_all"
+        },
+        {
+          "english": "Tell her no, only for you.",
+          "answers": [
+            "Non, rien que pour moi.",
+            "Non, que pour moi."
+          ],
+          "to": "end_mine"
+        }
+      ]
+    },
+    {
+      "id": "ears",
+      "text": [
+        "— Mais si ! Tu as de très grandes oreilles. Et moi, j'aime bien ça !"
+      ],
+      "english": [
+        "“Yes, you do! You have very big ears. And I like that!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want a drawing without ears.",
+          "answers": [
+            "Je veux un dessin sans oreilles.",
+            "Moi, je veux un dessin sans oreilles."
+          ],
+          "to": "noears"
+        },
+        {
+          "english": "Ask her if she has big ears too.",
+          "answers": [
+            "Tu as de grandes oreilles aussi ?",
+            "Et toi, tu as de grandes oreilles ?",
+            "Tu as de grandes oreilles, toi aussi ?"
+          ],
+          "to": "end_two"
+        }
+      ]
+    },
+    {
+      "id": "noears",
+      "text": [
+        "— Sans oreilles ? Oui, je peux le faire !",
+        "Maintenant, Lila a un dessin de moi sans oreilles.",
+        "— C'est bien, ça ?"
+      ],
+      "english": [
+        "“Without ears? Yes, I can do it!”",
+        "Now Lila has a drawing of me without ears.",
+        "“Is this one good?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, it's very good.",
+          "answers": [
+            "Oui, c'est très bien.",
+            "C'est très bien."
+          ],
+          "to": "end_none"
+        },
+        {
+          "english": "Tell her no, you want the big ears.",
+          "answers": [
+            "Non, je veux les grandes oreilles.",
+            "Je veux les grandes oreilles."
+          ],
+          "to": "end_back"
+        }
+      ]
+    },
+    {
+      "id": "end_all",
+      "text": [
+        "Maintenant, tout le monde a un dessin de moi, avec de très grandes oreilles.",
+        "Et tout le monde a dit : « Oui, c'est elle ! »"
+      ],
+      "english": [
+        "Now everybody has a drawing of me, with very big ears.",
+        "And everybody said, “Yes, that's her!”"
+      ]
+    },
+    {
+      "id": "end_mine",
+      "text": [
+        "— Rien que pour toi ? Oui ! Et maintenant, je vais faire un dessin de moi.",
+        "— Avec de grandes oreilles ?",
+        "— Mais non ! Moi, je n'ai pas de grandes oreilles !"
+      ],
+      "english": [
+        "“Just for you? Yes! And now I'm going to make a drawing of me.”",
+        "“With big ears?”",
+        "“Of course not! I don't have big ears!”"
+      ]
+    },
+    {
+      "id": "end_two",
+      "text": [
+        "— Moi aussi, oui ! Je vais faire un dessin de toi et moi !",
+        "Maintenant, on est sur le dessin, Lila et moi. Et on a de très grandes oreilles !",
+        "Lila a les oreilles de sa mère. Et j'aime bien ça."
+      ],
+      "english": [
+        "“Me too, yes! I'm going to make a drawing of you and me!”",
+        "Now we're in the drawing, Lila and I. And we have very big ears!",
+        "Lila has her mother's ears. And I like that."
+      ]
+    },
+    {
+      "id": "end_none",
+      "text": [
+        "— Oui, mais c'est pas vraiment toi, ça. Moi, je veux le dessin avec les oreilles !",
+        "Maintenant, j'ai un dessin de moi sans oreilles.",
+        "Et Lila a un dessin de moi avec de très grandes oreilles."
+      ],
+      "english": [
+        "“Yes, but that's not really you. I want the drawing with the ears!”",
+        "Now I have a drawing of me without ears.",
+        "And Lila has a drawing of me with very big ears."
+      ]
+    },
+    {
+      "id": "end_back",
+      "text": [
+        "— Les très, très grandes oreilles ?",
+        "— Oui, Lila. J'aime bien les grandes oreilles, maintenant.",
+        "— Moi aussi ! Ça, c'est vraiment toi !"
+      ],
+      "english": [
+        "“The very, very big ears?”",
+        "“Yes, Lila. I like the big ears now.”",
+        "“Me too! That's really you!”"
+      ]
+    }
+  ]
+}

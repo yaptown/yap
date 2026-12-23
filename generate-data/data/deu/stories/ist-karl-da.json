@@ -1,0 +1,443 @@
+{
+  "language": "deu",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "Ist Karl da?",
+  "title_english": "Is Karl There?",
+  "genre": "romance",
+  "names": [
+    "Karl",
+    "Anton"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Nummer"
+      ],
+      "english": "number"
+    },
+    {
+      "forms": [
+        "ruft",
+        "rufe",
+        "rufen",
+        "rufst",
+        "anrufen"
+      ],
+      "english": "calls (on the phone)"
+    },
+    {
+      "forms": [
+        "sagt",
+        "sage"
+      ],
+      "english": "says"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Er ruft schon wieder an. Seine Nummer kann ich nie sehen, aber ich weiß, dass er es ist.",
+        "„Hallo. Ist Karl da?“",
+        "Er will immer mit Karl reden. Aber das hier ist nicht die Nummer von Karl. Es ist meine Nummer, und ich kenne keinen Karl.",
+        "Das habe ich ihm noch nie gesagt. Ich sage immer nur: „Karl ist nicht da.“ Und dann reden wir. Ich weiß nicht, wer er ist, aber mit ihm kann ich sehr gut reden."
+      ],
+      "english": [
+        "He's calling again. I can never see his number, but I know that it's him.",
+        "“Hello. Is Karl there?”",
+        "He always wants to talk to Karl. But this isn't Karl's number. It's my number, and I don't know any Karl.",
+        "I've never told him that. I always just say, “Karl isn't here.” And then we talk. I don't know who he is, but he's really good to talk to."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Karl isn't here.",
+          "answers": [
+            "Karl ist nicht da.",
+            "Nein, Karl ist nicht da.",
+            "Karl ist nicht hier."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell him the truth: this isn't Karl's number.",
+          "answers": [
+            "Das ist nicht die Nummer von Karl.",
+            "Das hier ist nicht die Nummer von Karl."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "„Schon wieder nicht? Und wie geht es Ihnen heute?“",
+        "So ist es immer: Karl ist nicht da, und dann reden wir zwei."
+      ],
+      "english": [
+        "“Not there again? And how are you today?”",
+        "It's always like this: Karl isn't here, and then the two of us talk."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're fine.",
+          "answers": [
+            "Mir geht es gut.",
+            "Es geht mir gut.",
+            "Mir geht's gut."
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell him you're not doing so well.",
+          "answers": [
+            "Mir geht es nicht so gut.",
+            "Es geht mir nicht so gut.",
+            "Mir geht's nicht so gut."
+          ],
+          "to": "bad"
+        }
+      ]
+    },
+    {
+      "id": "good",
+      "text": [
+        "„Das ist gut. Und was haben Sie heute gemacht?“",
+        "„Nicht viel. Ich war zu Hause. Und Sie?“",
+        "„Ich auch. Ich war allein. Aber jetzt habe ich ja Sie.“",
+        "Ich mag ihn wirklich. Aber das mit der Nummer habe ich ihm immer noch nicht gesagt."
+      ],
+      "english": [
+        "“That's good. And what did you do today?”",
+        "“Not much. I was at home. And you?”",
+        "“Me too. I was alone. But now I have you.”",
+        "I really like him. But I still haven't told him about the number."
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: this isn't Karl's number.",
+          "answers": [
+            "Das ist nicht die Nummer von Karl.",
+            "Das hier ist nicht die Nummer von Karl."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Ask him what he wants from Karl.",
+          "answers": [
+            "Was wollen Sie von Karl?",
+            "Was wollen Sie denn von Karl?"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "bad",
+      "text": [
+        "„Nein? Was ist denn los?“",
+        "„Ich bin so oft allein.“",
+        "„Ich auch. Aber jetzt haben Sie ja mich.“",
+        "Ich mag ihn wirklich. Aber das mit der Nummer habe ich ihm immer noch nicht gesagt."
+      ],
+      "english": [
+        "“No? What's the matter?”",
+        "“I'm alone so often.”",
+        "“Me too. But now you have me.”",
+        "I really like him. But I still haven't told him about the number."
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: this isn't Karl's number.",
+          "answers": [
+            "Das ist nicht die Nummer von Karl.",
+            "Das hier ist nicht die Nummer von Karl."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Ask him what he wants from Karl.",
+          "answers": [
+            "Was wollen Sie von Karl?",
+            "Was wollen Sie denn von Karl?"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "„Karl hat noch Geld von mir. Er hat gesagt: ‚Morgen hast du es zurück. Hier ist meine Nummer.‘ Und dann hat er mir diese Nummer gesagt.“",
+        "Aber das ist ja meine Nummer! Ich glaube, Karl will ihm das Geld gar nicht geben."
+      ],
+      "english": [
+        "“Karl still has money of mine. He said, ‘You'll have it back tomorrow. Here's my number.’ And then he told me this number.”",
+        "But that's my number! I don't think Karl wants to give him the money at all."
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: this isn't Karl's number.",
+          "answers": [
+            "Das ist nicht die Nummer von Karl.",
+            "Das hier ist nicht die Nummer von Karl."
+          ],
+          "to": "truth2"
+        },
+        {
+          "english": "Tell him that Karl isn't coming back.",
+          "answers": [
+            "Karl kommt nicht zurück.",
+            "Karl kommt nicht mehr zurück.",
+            "Karl kommt nicht wieder."
+          ],
+          "to": "gone"
+        }
+      ]
+    },
+    {
+      "id": "gone",
+      "text": [
+        "„Er kommt nicht zurück? Wo ist er denn jetzt?“",
+        "„Ich weiß es nicht.“",
+        "„Dann ist mein Geld wohl verloren. Und wenn Karl nicht mehr da ist, muss ich hier auch nicht mehr anrufen.“",
+        "Oh nein. Das wollte ich nicht!"
+      ],
+      "english": [
+        "“He isn't coming back? Then where is he now?”",
+        "“I don't know.”",
+        "“Then I guess my money is lost. And if Karl isn't there any more, I don't have to call here any more either.”",
+        "Oh no. I didn't want that!"
+      ],
+      "choices": [
+        {
+          "english": "Ask him to please call again.",
+          "answers": [
+            "Bitte rufen Sie wieder an!",
+            "Rufen Sie bitte wieder an!",
+            "Bitte rufen Sie noch mal an!"
+          ],
+          "to": "again"
+        },
+        {
+          "english": "Tell him that you have to go now.",
+          "answers": [
+            "Ich muss jetzt gehen.",
+            "Ich muss jetzt los."
+          ],
+          "to": "bye"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "„Auch wenn Karl nicht da ist?“",
+        "„Ja. Ich möchte mit Ihnen reden, nicht mit Karl.“",
+        "„Oh! Dann rufe ich gern wieder an.“",
+        "Und er ruft wirklich wieder an. Jetzt will er nur noch mit mir reden.",
+        "Aber das mit der Nummer habe ich ihm nie gesagt. Und was ich über Karl gesagt habe, war auch nicht wahr. Das war nicht gut von mir."
+      ],
+      "english": [
+        "“Even if Karl isn't there?”",
+        "“Yes. I want to talk to you, not to Karl.”",
+        "“Oh! Then I'll be glad to call again.”",
+        "And he really does call again. Now he only wants to talk to me.",
+        "But I never told him about the number. And what I said about Karl wasn't true either. That wasn't good of me."
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "„Nicht die Nummer von Karl? Aber Karl hat sie mir doch selbst gesagt! Er hat noch Geld von mir.“",
+        "„Das ist meine Nummer. Ich kenne keinen Karl.“",
+        "„Dann will er mir das Geld wohl gar nicht geben. Aber Sie haben immer gesagt: ‚Karl ist nicht da.‘ Warum denn?“"
+      ],
+      "english": [
+        "“Not Karl's number? But Karl gave it to me himself! He still has money of mine.”",
+        "“It's my number. I don't know any Karl.”",
+        "“Then I guess he doesn't want to give me the money at all. But you always said, ‘Karl isn't here.’ Why?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you wanted to talk to him.",
+          "answers": [
+            "Ich wollte mit Ihnen reden.",
+            "Ich wollte gern mit Ihnen reden."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell him you don't know.",
+          "answers": [
+            "Ich weiß es nicht.",
+            "Ich weiß nicht."
+          ],
+          "to": "shy"
+        }
+      ]
+    },
+    {
+      "id": "truth2",
+      "text": [
+        "„Nicht die Nummer von Karl? Wer sind Sie denn dann?“",
+        "„Das ist meine Nummer. Ich kenne keinen Karl.“",
+        "„Dann will er mir das Geld wohl gar nicht geben. Aber Sie haben immer gesagt: ‚Karl ist nicht da.‘ Warum denn?“"
+      ],
+      "english": [
+        "“Not Karl's number? Then who are you?”",
+        "“It's my number. I don't know any Karl.”",
+        "“Then I guess he doesn't want to give me the money at all. But you always said, ‘Karl isn't here.’ Why?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you wanted to talk to him.",
+          "answers": [
+            "Ich wollte mit Ihnen reden.",
+            "Ich wollte gern mit Ihnen reden."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell him you don't know.",
+          "answers": [
+            "Ich weiß es nicht.",
+            "Ich weiß nicht."
+          ],
+          "to": "shy"
+        }
+      ]
+    },
+    {
+      "id": "shy",
+      "text": [
+        "„Ist das alles? Dann muss ich hier ja nicht mehr anrufen. Aber ich möchte mein Geld zurück, und ich weiß nicht, wo Karl ist.“",
+        "Oh nein. Er will nicht mehr anrufen!"
+      ],
+      "english": [
+        "“Is that all? Then I don't have to call here any more. But I want my money back, and I don't know where Karl is.”",
+        "Oh no. He doesn't want to call any more!"
+      ],
+      "choices": [
+        {
+          "english": "Offer to help him.",
+          "answers": [
+            "Ich kann Ihnen helfen.",
+            "Ich möchte Ihnen helfen."
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Tell him you wanted to talk to him.",
+          "answers": [
+            "Ich wollte mit Ihnen reden.",
+            "Ich wollte gern mit Ihnen reden."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell him that you have to go now.",
+          "answers": [
+            "Ich muss jetzt gehen.",
+            "Ich muss jetzt los."
+          ],
+          "to": "bye"
+        }
+      ]
+    },
+    {
+      "id": "like",
+      "text": [
+        "„Mit mir?“",
+        "„Ja. Sie rufen an, und dann bin ich nicht mehr so allein.“",
+        "„Mir geht es auch so. Ich wollte mein Geld, aber ich wollte auch mit Ihnen reden.“",
+        "Dann sagt er: „Ich bin Anton. Können wir ‚du‘ sagen?“"
+      ],
+      "english": [
+        "“With me?”",
+        "“Yes. You call, and then I'm not so alone any more.”",
+        "“It's the same for me. I wanted my money, but I wanted to talk to you too.”",
+        "Then he says, “I'm Anton. Can we call each other ‘du’?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, and ask if he wants to go out to eat together tomorrow.",
+          "answers": [
+            "Ja. Gehen wir morgen zusammen essen?",
+            "Gern. Gehen wir morgen zusammen essen?"
+          ],
+          "to": "meet"
+        },
+        {
+          "english": "Say yes, and ask if he'll call again tomorrow.",
+          "answers": [
+            "Ja. Rufst du morgen wieder an?",
+            "Gern. Rufst du morgen wieder an?"
+          ],
+          "to": "call"
+        }
+      ]
+    },
+    {
+      "id": "meet",
+      "text": [
+        "„Sehr gern!“",
+        "Und jetzt sind wir hier und essen zusammen, Anton und ich.",
+        "„Weißt du was?“, sagt er. „Karl kann das Geld haben.“",
+        "„Wirklich? Warum?“",
+        "„Von ihm habe ich deine Nummer bekommen. Und das ist viel mehr als Geld!“"
+      ],
+      "english": [
+        "“I'd love to!”",
+        "And now we're here, eating together, Anton and I.",
+        "“You know what?” he says. “Karl can have the money.”",
+        "“Really? Why?”",
+        "“I got your number from him. And that's much more than money!”"
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "„Ja, natürlich! Und hier ist meine Nummer. Dann rufst du mich auch mal an.“",
+        "Und Anton ruft wirklich wieder an.",
+        "„Hallo, ich bin's. Wie geht es dir?“",
+        "Er will nicht mehr mit Karl reden. Er will mit mir reden. Und ich kann jetzt „Hallo, Anton!“ sagen."
+      ],
+      "english": [
+        "“Yes, of course! And here's my number. Then you can call me sometime too.”",
+        "And Anton really does call again.",
+        "“Hello, it's me. How are you?”",
+        "He doesn't want to talk to Karl any more. He wants to talk to me. And now I can say, “Hello, Anton!”"
+      ]
+    },
+    {
+      "id": "help",
+      "text": [
+        "„Wirklich? Das wäre sehr gut! Ich bin Anton. Können wir uns morgen sehen?“",
+        "„Ja, gern!“",
+        "Jetzt sehen wir uns oft, Anton und ich. Karl haben wir noch nicht gefunden, und das Geld auch nicht.",
+        "Aber wir gehen zusammen essen, und wir reden über alles. Nur über Karl reden wir nicht mehr so oft."
+      ],
+      "english": [
+        "“Really? That would be very good! I'm Anton. Can we see each other tomorrow?”",
+        "“Yes, gladly!”",
+        "Now we see each other often, Anton and I. We haven't found Karl yet, and we haven't found the money either.",
+        "But we go out to eat together, and we talk about everything. We just don't talk about Karl so often any more."
+      ]
+    },
+    {
+      "id": "bye",
+      "text": [
+        "„Gut. Ich muss jetzt auch gehen.“",
+        "Und dann ruft er nie wieder an.",
+        "Ich hätte ihm sagen sollen, dass ich mit ihm reden will. Jetzt geht das nicht mehr. Ich habe seine Nummer nicht."
+      ],
+      "english": [
+        "“All right. I have to go now too.”",
+        "And then he never calls again.",
+        "I should have told him that I want to talk to him. Now that's not possible any more. I don't have his number."
+      ]
+    }
+  ]
+}

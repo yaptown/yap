@@ -1,0 +1,399 @@
+{
+  "language": "deu",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "Tante Friedas Haus",
+  "title_english": "Aunt Frieda's House",
+  "genre": "black comedy",
+  "names": [
+    "Frieda",
+    "Friedas",
+    "Gustav"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "geerbt"
+      ],
+      "english": "inherited"
+    },
+    {
+      "forms": [
+        "verkaufen",
+        "verkaufe"
+      ],
+      "english": "to sell"
+    },
+    {
+      "forms": [
+        "hundert"
+      ],
+      "english": "hundred"
+    },
+    {
+      "forms": [
+        "Kuchen"
+      ],
+      "english": "cake"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Meine Tante Frieda ist gestorben, und ich habe ihr Haus geerbt. Ich kann meine Wohnung nicht mehr bezahlen, also will ich das Haus schnell verkaufen.",
+        "Heute bin ich zum ersten Mal hier. Aber das Licht ist an, und da sitzt ein sehr alter Mann. Er isst Kuchen und trinkt Bier.",
+        "„Mach die Tür zu, es ist kalt“, sagt er. „Ich bin Gustav, und ich wohne hier. Du kannst auch du zu mir sagen.“",
+        "„Aber das ist jetzt mein Haus!“",
+        "„Ja, ja“, sagt er. „Hier ist ein Brief von Frieda.“ Da steht: „Gustav darf in dem Haus wohnen, bis er tot ist.“",
+        "„Ich bin fast hundert“, sagt Gustav, „aber ich bin gesund. Das hat mein Arzt auch immer gesagt. Jetzt ist er tot, der Arzt.“"
+      ],
+      "english": [
+        "My Aunt Frieda has died, and I've inherited her house. I can't pay for my flat any more, so I want to sell the house quickly.",
+        "Today I'm here for the first time. But the light is on, and a very old man is sitting there. He's eating cake and drinking beer.",
+        "“Shut the door, it's cold,” he says. “I'm Gustav, and I live here. You can call me by my first name.”",
+        "“But this is my house now!”",
+        "“Yes, yes,” he says. “Here's a letter from Frieda.” It says: “Gustav may live in the house until he's dead.”",
+        "“I'm almost a hundred,” says Gustav, “but I'm healthy. My doctor always said so too. He's dead now, the doctor.”"
+      ],
+      "choices": [
+        {
+          "english": "Decide to wait until he's dead.",
+          "answers": [
+            "Ich warte, bis er tot ist.",
+            "Ich kann warten, bis er tot ist."
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Tell him you're going to sell the house anyway.",
+          "answers": [
+            "Ich verkaufe das Haus trotzdem.",
+            "Ich will das Haus trotzdem verkaufen."
+          ],
+          "to": "sell"
+        },
+        {
+          "english": "Ask him if he was married to Frieda.",
+          "answers": [
+            "Warst du mit Frieda verheiratet?",
+            "Bist du mit Frieda verheiratet gewesen?"
+          ],
+          "to": "frieda"
+        }
+      ]
+    },
+    {
+      "id": "frieda",
+      "text": [
+        "„Nein“, sagt Gustav. „Frieda hat das Haus auch geerbt, von einem Onkel. Und ich war schon da.“",
+        "„Und dann?“",
+        "„Dann wollte sie nur noch warten, bis ich tot bin“, sagt er. „Damals war sie noch ganz jung. Und jetzt ist sie tot, und ich bin immer noch da. Möchtest du auch Kuchen?“"
+      ],
+      "english": [
+        "“No,” says Gustav. “Frieda inherited the house too, from an uncle. And I was already here.”",
+        "“And then?”",
+        "“Then she just wanted to wait until I was dead,” he says. “She was still very young back then. And now she's dead, and I'm still here. Would you like some cake too?”"
+      ],
+      "choices": [
+        {
+          "english": "Decide to wait until he's dead.",
+          "answers": [
+            "Ich warte, bis er tot ist.",
+            "Ich kann warten, bis er tot ist."
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Tell him you're going to sell the house anyway.",
+          "answers": [
+            "Ich verkaufe das Haus trotzdem.",
+            "Ich will das Haus trotzdem verkaufen."
+          ],
+          "to": "sell"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "Also wohnen wir jetzt zusammen in Friedas Haus. Gustav ist fast hundert. Lange kann das ja nicht so bleiben.",
+        "Aber es geht ihm sehr gut. Er isst nur Fleisch und Kuchen, und schon am Morgen trinkt er Bier. Wenn es kalt ist, sitzt er ohne Schuhe im Garten. Er wird nie krank. Ich schon.",
+        "„Du willst das Haus für dich allein, nicht wahr?“, sagt er eines Tages. „Das wollte Frieda früher auch. Aber jetzt ist sie tot, und ich bin noch da.“",
+        "Dann sieht er plötzlich sehr traurig aus. „Ich war immer in sie verliebt“, sagt er. „Aber ich habe es ihr nie gesagt.“"
+      ],
+      "english": [
+        "So now we live together in Frieda's house. Gustav is almost a hundred. It can't stay like this for long.",
+        "But he's doing very well. He only eats meat and cake, and he's already drinking beer in the morning. When it's cold, he sits in the garden without shoes. He never gets ill. I do.",
+        "“You want the house to yourself, don't you?” he says one day. “Frieda used to want that too. But now she's dead, and I'm still here.”",
+        "Then he suddenly looks very sad. “I was always in love with her,” he says. “But I never told her.”"
+      ],
+      "choices": [
+        {
+          "english": "Decide to pretend to be Frieda, so that he goes.",
+          "answers": [
+            "Ich werde Frieda spielen.",
+            "Ich will Frieda spielen."
+          ],
+          "to": "ghost"
+        },
+        {
+          "english": "Tell him that you're going to sell the house now.",
+          "answers": [
+            "Ich verkaufe jetzt das Haus.",
+            "Ich will das Haus jetzt verkaufen."
+          ],
+          "to": "sell"
+        }
+      ]
+    },
+    {
+      "id": "sell",
+      "text": [
+        "„Mach das“, sagt Gustav. „Aber ich bleibe hier.“",
+        "Ich bleibe auch, bis jemand das Haus kaufen will. Eine Woche später kommt eine Frau und sieht sich das Haus an. Sie findet es sehr schön, und sie hat genug Geld.",
+        "Dann kommen wir in das Zimmer von Gustav. Er liegt im Bett und hat den Mund offen. Ich weiß, dass er nur schläft. Aber man hört nichts.",
+        "„Ist der Mann tot?“, sagt die Frau."
+      ],
+      "english": [
+        "“You do that,” says Gustav. “But I'm staying here.”",
+        "I'm staying too, until somebody wants to buy the house. A week later, a woman comes and looks at the house. She thinks it's very nice, and she has enough money.",
+        "Then we come to Gustav's room. He's lying in bed with his mouth open. I know that he's only asleep. But you can't hear a thing.",
+        "“Is that man dead?” says the woman."
+      ],
+      "choices": [
+        {
+          "english": "Say that he isn't dead.",
+          "answers": [
+            "Nein, er ist nicht tot.",
+            "Nein, der ist nicht tot."
+          ],
+          "to": "asleep"
+        },
+        {
+          "english": "Say that he's dead.",
+          "answers": [
+            "Ja, er ist tot.",
+            "Ja, er ist leider tot."
+          ],
+          "to": "dead"
+        }
+      ]
+    },
+    {
+      "id": "asleep",
+      "text": [
+        "„Das ist Gustav. Er darf hier wohnen, bis er tot ist. Aber er ist schon fast hundert.“",
+        "Die Frau sieht ihn lange an. „Fast hundert?“, sagt sie. „Gut, dann nehme ich das Haus auch mit ihm. Aber dann kann ich Ihnen nicht so viel dafür geben.“",
+        "Gustav macht die Augen auf. „Können Sie Kuchen machen?“, sagt er zu ihr."
+      ],
+      "english": [
+        "“That's Gustav. He's allowed to live here until he's dead. But he's already almost a hundred.”",
+        "The woman looks at him for a long time. “Almost a hundred?” she says. “All right, then I'll buy the house even with him in it. But then I can't give you as much for it.”",
+        "Gustav opens his eyes. “Can you make cake?” he says to her."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the house is hers.",
+          "answers": [
+            "Gut, das Haus gehört Ihnen.",
+            "Das Haus gehört Ihnen."
+          ],
+          "to": "end_sold"
+        },
+        {
+          "english": "Tell her that you need more money.",
+          "answers": [
+            "Ich brauche mehr Geld.",
+            "Aber ich brauche mehr Geld."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "„Dann nicht“, sagt die Frau und geht.",
+        "„Zuerst wollte Frieda das Haus auch verkaufen“, sagt Gustav. „Aber für ein Haus mit mir wollte ihr niemand genug Geld geben. Was hatte ich für ein Glück!“",
+        "„Glück?“",
+        "„Natürlich! So konnte ich bei ihr bleiben. Weißt du, ich liebe sie immer noch. Ich hätte es ihr wenigstens einmal sagen sollen.“"
+      ],
+      "english": [
+        "“In that case, no,” says the woman, and leaves.",
+        "“At first, Frieda wanted to sell the house too,” says Gustav. “But nobody wanted to give her enough money for a house with me in it. How lucky I was!”",
+        "“Lucky?”",
+        "“Of course! That way I could stay with her. You know, I still love her. I should have told her at least once.”"
+      ],
+      "choices": [
+        {
+          "english": "Decide to pretend to be Frieda, so that he goes.",
+          "answers": [
+            "Ich werde Frieda spielen.",
+            "Ich will Frieda spielen."
+          ],
+          "to": "ghost"
+        },
+        {
+          "english": "Tell him that you want to stay here with him.",
+          "answers": [
+            "Ich möchte hier bei dir bleiben.",
+            "Ich will hier bei dir bleiben."
+          ],
+          "to": "end_stay"
+        }
+      ]
+    },
+    {
+      "id": "dead",
+      "text": [
+        "„Oh, das tut mir leid“, sagt die Frau. Dann sieht sie sich noch einmal das Zimmer an. „Und wann ist er hier raus?“",
+        "„Noch lange nicht!“, sagt Gustav und macht die Augen auf.",
+        "So schnell habe ich noch nie jemanden laufen sehen. Die Frau kommt nicht wieder.",
+        "„Das habe ich früher auch oft gemacht“, sagt Gustav. „Da musste Frieda immer so lachen! Weißt du, ich liebe sie immer noch. Ich hätte es ihr wenigstens einmal sagen sollen.“"
+      ],
+      "english": [
+        "“Oh, I'm sorry,” says the woman. Then she looks at the room once more. “And when will he be out of here?”",
+        "“Not for a long time!” says Gustav, and opens his eyes.",
+        "I've never seen anybody run so fast. The woman doesn't come back.",
+        "“I often used to do that,” says Gustav. “It always made Frieda laugh so much! You know, I still love her. I should have told her at least once.”"
+      ],
+      "choices": [
+        {
+          "english": "Decide to pretend to be Frieda, so that he goes.",
+          "answers": [
+            "Ich werde Frieda spielen.",
+            "Ich will Frieda spielen."
+          ],
+          "to": "ghost"
+        },
+        {
+          "english": "Tell him that you want to stay here with him.",
+          "answers": [
+            "Ich möchte hier bei dir bleiben.",
+            "Ich will hier bei dir bleiben."
+          ],
+          "to": "end_stay"
+        }
+      ]
+    },
+    {
+      "id": "ghost",
+      "text": [
+        "Friedas Sachen sind noch alle im Haus. Heute Nacht habe ich ihre Schuhe an, und auch alles andere ist von ihr. Ich sehe fast aus wie sie. So gehe ich in das Zimmer von Gustav. Es ist sehr dunkel.",
+        "„Gustav! Ich bin's, Frieda!“",
+        "Ich will ihm sagen, dass er gehen muss. Aber er sieht mich an und ist so glücklich!",
+        "„Frieda!“, sagt er. „Endlich bist du wieder da! Ich muss dir etwas sagen. Ich liebe dich, und ich habe dich immer geliebt. Liebst du mich auch?“"
+      ],
+      "english": [
+        "Frieda's things are all still in the house. Tonight I'm wearing her shoes, and everything else I have on is hers too. I look almost like her. Like that, I go into Gustav's room. It's very dark.",
+        "“Gustav! It's me, Frieda!”",
+        "I want to tell him that he has to go. But he looks at me and is so happy!",
+        "“Frieda!” he says. “You're back at last! I have to tell you something. I love you, and I've always loved you. Do you love me too?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you love him too.",
+          "answers": [
+            "Ja, ich liebe dich auch.",
+            "Ich liebe dich auch."
+          ],
+          "to": "end_love"
+        },
+        {
+          "english": "Tell him that he has to leave the house.",
+          "answers": [
+            "Du musst das Haus verlassen.",
+            "Du musst jetzt gehen."
+          ],
+          "to": "end_leave"
+        },
+        {
+          "english": "Tell him that you're not Frieda.",
+          "answers": [
+            "Ich bin nicht Frieda.",
+            "Nein, ich bin nicht Frieda."
+          ],
+          "to": "end_honest"
+        }
+      ]
+    },
+    {
+      "id": "end_love",
+      "text": [
+        "„Dann ist ja alles gut“, sagt Gustav. Gleich danach schläft er wieder.",
+        "Am Morgen steht er nicht auf. Er liegt im Bett, und er ist tot. Er sieht sehr glücklich aus.",
+        "Eine Woche später kommen alle seine Freunde noch einmal in das Haus. Sie erzählen von Gustav, und es gibt Bier und sehr viel Kuchen.",
+        "Endlich habe ich das Haus für mich allein. Ich könnte es jetzt verkaufen. Aber es ist so still hier, und der Kuchen schmeckt mir nicht."
+      ],
+      "english": [
+        "“Then everything's all right,” says Gustav. Right after that, he's asleep again.",
+        "In the morning, he doesn't get up. He's lying in bed, and he's dead. He looks very happy.",
+        "A week later, all his friends come to the house one more time. They tell stories about Gustav, and there's beer and a great deal of cake.",
+        "At last I have the house to myself. I could sell it now. But it's so quiet here, and the cake doesn't taste good to me."
+      ]
+    },
+    {
+      "id": "end_leave",
+      "text": [
+        "„Du willst, dass ich gehe?“, sagt Gustav. „Gut. Für dich mache ich alles.“",
+        "Am Morgen ist er weg. Er wohnt jetzt bei seiner Schwester. Die ist schon über hundert, und ihr Kuchen schmeckt ihm sehr gut.",
+        "Ich verkaufe das Haus, und endlich habe ich Geld. Jetzt wohnt dort eine Familie.",
+        "Eine Woche später wollen die Leute mit mir reden. „Nachts läuft eine alte Frau durch das Haus“, sagen sie. „Sie sucht jemanden. Kennen Sie einen Gustav?“"
+      ],
+      "english": [
+        "“You want me to go?” says Gustav. “All right. I'll do anything for you.”",
+        "In the morning, he's gone. He lives with his sister now. She's already over a hundred, and he likes her cake very much.",
+        "I sell the house, and at last I have money. A family lives there now.",
+        "A week later, the people want to talk to me. “At night, an old woman walks through the house,” they say. “She's looking for somebody. Do you know a Gustav?”"
+      ]
+    },
+    {
+      "id": "end_honest",
+      "text": [
+        "„Das weiß ich doch“, sagt Gustav. „Du siehst nicht aus wie Frieda. Aber es war schön, das einmal zu sagen.“",
+        "„Es tut mir leid. Aber ich brauche wirklich Geld.“",
+        "„Das ist doch nicht schwer“, sagt er. „Oben sind drei Zimmer, und da wohnt niemand. Da können doch Leute wohnen, die dafür bezahlen!“",
+        "Jetzt wohnen oben drei Leute, und sie bezahlen mir genug zum Leben. Das Haus muss ich nicht mehr verkaufen.",
+        "Einer von ihnen ist Arzt. „Sie sind wirklich sehr gesund“, sagt er zu Gustav. „Ja, ja“, sagt Gustav. „Das hat mein alter Arzt auch immer gesagt.“"
+      ],
+      "english": [
+        "“I know that,” says Gustav. “You don't look like Frieda. But it was nice to say it, just once.”",
+        "“I'm sorry. But I really do need money.”",
+        "“That's not difficult,” he says. “There are three rooms upstairs, and nobody lives there. People can live there and pay for it!”",
+        "Now three people live upstairs, and they pay me enough to live on. I don't have to sell the house any more.",
+        "One of them is a doctor. “You really are very healthy,” he says to Gustav. “Yes, yes,” says Gustav. “My old doctor always said that too.”"
+      ]
+    },
+    {
+      "id": "end_stay",
+      "text": [
+        "„Das hat Frieda am Ende auch gesagt“, sagt Gustav und gibt mir Kuchen.",
+        "Hier muss ich nichts bezahlen, also brauche ich auch nicht mehr so viel Geld. Und mit Gustav ist es nie langweilig.",
+        "Drei Jahre später bin ich immer noch da, und Gustav auch. Er ist jetzt über hundert, und es geht ihm sehr gut.",
+        "Heute war der Arzt da. Aber nicht für ihn, sondern für mich.",
+        "Gustav bringt mir Tee ins Bett. „Ich habe da mal eine Frage“, sagt er. „Hast du eigentlich Kinder? Bring sie doch mal mit! Das Haus gehört ja irgendwann ihnen.“"
+      ],
+      "english": [
+        "“Frieda said that too in the end,” says Gustav, and gives me some cake.",
+        "I don't have to pay anything here, so I don't need so much money any more either. And with Gustav it's never boring.",
+        "Three years later, I'm still here, and so is Gustav. He's over a hundred now, and he's doing very well.",
+        "The doctor was here today. Not for him, though, but for me.",
+        "Gustav brings me tea in bed. “I have a question,” he says. “Do you have any children, actually? Do bring them along some time! After all, the house will be theirs one day.”"
+      ]
+    },
+    {
+      "id": "end_sold",
+      "text": [
+        "Jetzt habe ich endlich Geld. Es ist nicht viel, aber es ist genug. Und Gustav wohnt jetzt mit der Frau zusammen.",
+        "„Er trinkt mein Bier!“, sagt sie zu mir, als ich mal wieder da bin. „Wie lange geht das denn noch?“",
+        "Drei Jahre später kommt ein Brief von Gustav. „Die Frau ist leider gestorben“, schreibt er. „Aber der Kuchen war sehr gut. Jetzt hat ihr Sohn das Haus geerbt. Er ist nett, aber er sieht nicht gesund aus.“"
+      ],
+      "english": [
+        "Now I finally have money. It isn't much, but it's enough. And Gustav lives with the woman now.",
+        "“He drinks my beer!” she says to me when I'm there again one day. “How much longer is this going to go on?”",
+        "Three years later, a letter comes from Gustav. “Unfortunately, the woman has died,” he writes. “But the cake was very good. Now her son has inherited the house. He's nice, but he doesn't look healthy.”"
+      ]
+    }
+  ]
+}

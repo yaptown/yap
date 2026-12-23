@@ -1,0 +1,533 @@
+{
+  "language": "spa",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "El próximo",
+  "title_english": "The Next One",
+  "genre": "western",
+  "names": [
+    "Vega",
+    "Damián",
+    "Nando"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "pistola"
+      ],
+      "english": "pistol"
+    },
+    {
+      "forms": [
+        "sombrero"
+      ],
+      "english": "hat"
+    },
+    {
+      "forms": [
+        "enfermo"
+      ],
+      "english": "sick"
+    },
+    {
+      "forms": [
+        "pueblo"
+      ],
+      "english": "town"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "estacion",
+      "text": [
+        "Yo era doctor, y tenía un nuevo trabajo en un lugar muy pequeño.",
+        "Cuando llegué en el tren, era muy temprano. En la estación sólo había un niño.",
+        "—¿Usted es el hombre que va a matar a mi padre? —me dijo.",
+        "Yo no quería matar a nadie. Yo quería ayudar a la gente."
+      ],
+      "english": [
+        "I was a doctor, and I had a new job in a very small place.",
+        "When I arrived on the train, it was very early. At the station there was only a boy.",
+        "“Are you the man who's going to kill my father?” he said to me.",
+        "I didn't want to kill anybody. I wanted to help people."
+      ],
+      "choices": [
+        {
+          "english": "Say no, you're the doctor.",
+          "answers": [
+            "No, soy el doctor.",
+            "No, yo soy doctor."
+          ],
+          "to": "doctor"
+        },
+        {
+          "english": "Ask him who wants to kill his father.",
+          "answers": [
+            "¿Quién quiere matar a tu padre?",
+            "¿Quién va a matar a tu padre?"
+          ],
+          "to": "quien"
+        }
+      ]
+    },
+    {
+      "id": "doctor",
+      "text": [
+        "—¡El doctor! ¡Qué bien! —dijo—. Me llamo Nando. Mi padre es Vega. Hay un hombre que quiere matar a mi padre. Se llama Damián.",
+        "—¿Por qué? —le dije.",
+        "—Mire, esta es la carta de Damián.",
+        "En la carta sólo había esto: «Necesito mi dinero. Voy a estar allí el lunes. Sin ese dinero, voy a matar a Vega».",
+        "—El lunes es hoy —dijo Nando—. Damián no estaba en el tren con usted. Entonces viene en el próximo, a las cinco."
+      ],
+      "english": [
+        "“The doctor! Great!” he said. “My name is Nando. My father is Vega. There's a man who wants to kill my father. His name is Damián.”",
+        "“Why?” I said to him.",
+        "“Look, this is Damián's letter.”",
+        "In the letter there was only this: “I need my money. I'm going to be there on Monday. Without that money, I'm going to kill Vega.”",
+        "“Monday is today,” said Nando. “Damián wasn't on the train with you. So he's coming on the next one, at five.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you want to talk to his father.",
+          "answers": [
+            "Quiero hablar con tu padre.",
+            "Tengo que hablar con tu padre."
+          ],
+          "to": "vega"
+        },
+        {
+          "english": "Say you want to see the town first.",
+          "answers": [
+            "Primero quiero ver el pueblo.",
+            "Quiero ver el pueblo."
+          ],
+          "to": "calle"
+        }
+      ]
+    },
+    {
+      "id": "quien",
+      "text": [
+        "—Un hombre que se llama Damián. ¿No es usted?",
+        "—No —le dije—. Soy el doctor.",
+        "—¡Qué bien! Yo soy Nando, y mi padre es Vega. Mire, esta es la carta de Damián.",
+        "En la carta sólo había esto: «Necesito mi dinero. Voy a estar allí el lunes. Sin ese dinero, voy a matar a Vega».",
+        "—El lunes es hoy —dijo Nando—. Damián no estaba en el tren con usted. Entonces viene en el próximo, a las cinco."
+      ],
+      "english": [
+        "“A man called Damián. Isn't that you?”",
+        "“No,” I told him. “I'm the doctor.”",
+        "“Great! I'm Nando, and my father is Vega. Look, this is Damián's letter.”",
+        "In the letter there was only this: “I need my money. I'm going to be there on Monday. Without that money, I'm going to kill Vega.”",
+        "“Monday is today,” said Nando. “Damián wasn't on the train with you. So he's coming on the next one, at five.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you want to talk to his father.",
+          "answers": [
+            "Quiero hablar con tu padre.",
+            "Tengo que hablar con tu padre."
+          ],
+          "to": "vega"
+        },
+        {
+          "english": "Say you want to see the town first.",
+          "answers": [
+            "Primero quiero ver el pueblo.",
+            "Quiero ver el pueblo."
+          ],
+          "to": "calle"
+        }
+      ]
+    },
+    {
+      "id": "calle",
+      "text": [
+        "En la calle no había casi nadie. Sólo había una mujer, con un sombrero en la mano. En el sombrero había mucho dinero.",
+        "—Usted debe de ser Damián —me dijo—. Aquí todo el mundo sabe lo de la carta. Vega ya no tiene su dinero, pero este dinero es de todos nosotros. Aquí tiene. Ya puede ir a casa. Por favor, no vaya a matar a Vega."
+      ],
+      "english": [
+        "There was almost nobody in the street. There was only a woman, with a hat in her hand. In the hat there was a lot of money.",
+        "“You must be Damián,” she told me. “Everybody here knows about the letter. Vega doesn't have your money anymore, but this money is from all of us. Here you are. Now you can go home. Please, don't go and kill Vega.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're not Damián, you're the doctor.",
+          "answers": [
+            "No soy Damián. Soy el doctor.",
+            "Yo no soy Damián, soy doctor."
+          ],
+          "to": "mujer"
+        },
+        {
+          "english": "Say all right, and take the money.",
+          "answers": [
+            "Está bien, me voy con el dinero.",
+            "Gracias por el dinero. Me voy."
+          ],
+          "to": "robo"
+        }
+      ]
+    },
+    {
+      "id": "mujer",
+      "text": [
+        "—¿El doctor? ¡Lo siento! —dijo la mujer—. Entonces Damián viene en el próximo, a las cinco.",
+        "—¿Y por qué Vega le debe dinero?",
+        "—Vega y Damián eran amigos. Hace mucho tiempo, Vega se quedó con el dinero de Damián. Hizo la escuela y la estación con ese dinero. Eso estuvo mal, pero Vega es nuestro amigo, y lo queremos ayudar. ¿Quién le puede dar el dinero a Damián?"
+      ],
+      "english": [
+        "“The doctor? I'm sorry!” said the woman. “Then Damián is coming on the next one, at five.”",
+        "“And why does Vega owe him money?”",
+        "“Vega and Damián were friends. A long time ago, Vega kept Damián's money. He built the school and the station with that money. That was wrong, but Vega is our friend, and we want to help him. Who can give Damián the money?”"
+      ],
+      "choices": [
+        {
+          "english": "Say you can do it.",
+          "answers": [
+            "Yo puedo hacerlo.",
+            "Lo puedo hacer yo."
+          ],
+          "to": "tren_yo"
+        },
+        {
+          "english": "Say that Vega has to do it.",
+          "answers": [
+            "Vega tiene que hacerlo.",
+            "Lo tiene que hacer Vega."
+          ],
+          "to": "tren_con"
+        }
+      ]
+    },
+    {
+      "id": "vega",
+      "text": [
+        "Nando vino conmigo a su casa. Vega estaba en la cocina.",
+        "—Papá, este es el doctor —dijo Nando.",
+        "—¿Es verdad lo de la carta? —le dije a Vega—. ¿Usted tiene el dinero de Damián?",
+        "—Ya no —dijo Vega—. Damián era mi amigo, y yo me quedé con su dinero. Eso estuvo muy mal. Con ese dinero hice la escuela y la estación. Ahora no tengo nada para él.",
+        "—¿Y la gente lo sabe?",
+        "—Sí. Ahora lo sabe todo el mundo."
+      ],
+      "english": [
+        "Nando came with me to his house. Vega was in the kitchen.",
+        "“Dad, this is the doctor,” said Nando.",
+        "“Is it true, what the letter says?” I said to Vega. “Do you have Damián's money?”",
+        "“Not anymore,” said Vega. “Damián was my friend, and I kept his money. That was very wrong. With that money I built the school and the station. Now I have nothing for him.”",
+        "“And do the people know?”",
+        "“Yes. Now everybody knows.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he needs the people's money.",
+          "answers": [
+            "Necesita el dinero de la gente.",
+            "Usted necesita el dinero de la gente."
+          ],
+          "to": "tren_con"
+        },
+        {
+          "english": "Tell him to talk to Damián.",
+          "answers": [
+            "Tiene que hablar con Damián.",
+            "Usted tiene que hablar con él."
+          ],
+          "to": "tren_sin"
+        }
+      ]
+    },
+    {
+      "id": "robo",
+      "text": [
+        "Me quedé cerca de la estación todo el día, con el sombrero y el dinero. A las cinco llegó el tren.",
+        "El primero en salir fue un hombre con una pistola en la mano.",
+        "—Soy Damián —me dijo—. ¿Dónde está Vega? Quiero mi dinero.",
+        "El dinero de la gente era para él. Pero lo tenía yo."
+      ],
+      "english": [
+        "I stayed near the station all day, with the hat and the money. At five the train came.",
+        "The first one off was a man with a pistol in his hand.",
+        "“I'm Damián,” he said to me. “Where's Vega? I want my money.”",
+        "The people's money was for him. But I had it."
+      ],
+      "choices": [
+        {
+          "english": "Give him the money.",
+          "answers": [
+            "Aquí está el dinero.",
+            "Este es su dinero."
+          ],
+          "to": "fin_pagado"
+        },
+        {
+          "english": "Say you don't know, and get on the train.",
+          "answers": [
+            "No lo sé. Me voy en el tren.",
+            "No sé dónde está. Me tengo que ir."
+          ],
+          "to": "fin_robo"
+        }
+      ]
+    },
+    {
+      "id": "tren_yo",
+      "text": [
+        "A las cinco llegó el tren. Yo estaba en la estación, con el sombrero y el dinero.",
+        "El primero en salir fue un hombre con una pistola en la mano.",
+        "—Soy Damián —me dijo—. ¿Dónde está Vega?",
+        "—En su casa —le dije—. Pero aquí está el dinero. Es de toda la gente de aquí.",
+        "—Gracias —dijo Damián—. Me tengo que ir ahora mismo. Necesito este dinero hoy."
+      ],
+      "english": [
+        "At five the train came. I was at the station, with the hat and the money.",
+        "The first one off was a man with a pistol in his hand.",
+        "“I'm Damián,” he said to me. “Where's Vega?”",
+        "“At his house,” I told him. “But here's the money. It's from all the people here.”",
+        "“Thank you,” said Damián. “I have to go right now. I need this money today.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he needs the money.",
+          "answers": [
+            "¿Por qué necesita el dinero?",
+            "¿Para qué necesita el dinero?"
+          ],
+          "to": "hijo_con"
+        },
+        {
+          "english": "Tell him he can go.",
+          "answers": [
+            "Está bien. Puede ir a casa.",
+            "Muy bien. Hasta luego."
+          ],
+          "to": "fin_pagado"
+        }
+      ]
+    },
+    {
+      "id": "tren_con",
+      "text": [
+        "A las cinco llegó el tren. Vega estaba conmigo en la estación. En la mano tenía un sombrero con el dinero de la gente.",
+        "El primero en salir fue Damián, con una pistola en la mano.",
+        "—Hola, Damián —dijo Vega—. Aquí está tu dinero. Lo siento mucho.",
+        "—Gracias —dijo Damián—. Me tengo que ir ahora mismo. Necesito este dinero hoy."
+      ],
+      "english": [
+        "At five the train came. Vega was with me at the station. In his hand he had a hat with the people's money.",
+        "The first one off was Damián, with a pistol in his hand.",
+        "“Hello, Damián,” said Vega. “Here's your money. I'm very sorry.”",
+        "“Thank you,” said Damián. “I have to go right now. I need this money today.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he needs the money.",
+          "answers": [
+            "¿Por qué necesita el dinero?",
+            "¿Para qué necesita el dinero?"
+          ],
+          "to": "hijo_con"
+        },
+        {
+          "english": "Tell him he can go.",
+          "answers": [
+            "Está bien. Puede ir a casa.",
+            "Muy bien. Hasta luego."
+          ],
+          "to": "fin_pagado"
+        }
+      ]
+    },
+    {
+      "id": "tren_sin",
+      "text": [
+        "A las cinco llegó el tren. Vega y Nando estaban conmigo en la estación.",
+        "El primero en salir fue Damián, con una pistola en la mano.",
+        "—Hola, Vega. ¿Dónde está mi dinero?",
+        "—No lo tengo —dijo Vega—. Hice la escuela y la estación con ese dinero. Lo siento mucho.",
+        "—¡Pero yo lo necesito!",
+        "—¡Papá! —dijo Nando."
+      ],
+      "english": [
+        "At five the train came. Vega and Nando were with me at the station.",
+        "The first one off was Damián, with a pistol in his hand.",
+        "“Hello, Vega. Where's my money?”",
+        "“I don't have it,” said Vega. “I built the school and the station with that money. I'm very sorry.”",
+        "“But I need it!”",
+        "“Dad!” said Nando."
+      ],
+      "choices": [
+        {
+          "english": "Ask Damián why he needs the money.",
+          "answers": [
+            "¿Por qué necesita el dinero?",
+            "¿Para qué necesita el dinero?"
+          ],
+          "to": "hijo_sin"
+        },
+        {
+          "english": "Tell him he can't kill Vega, because Vega has a son.",
+          "answers": [
+            "No puede matar a Vega. Tiene un hijo.",
+            "Por favor, no. Vega tiene un hijo."
+          ],
+          "to": "fin_hijo"
+        }
+      ]
+    },
+    {
+      "id": "hijo_con",
+      "text": [
+        "—Es para mi hijo —dijo Damián—. Está muy enfermo, y yo no tenía dinero para un doctor. Ahora voy a buscar uno.",
+        "Damián no era un hombre malo. Sólo quería ayudar a su hijo."
+      ],
+      "english": [
+        "“It's for my son,” said Damián. “He's very sick, and I didn't have money for a doctor. Now I'm going to look for one.”",
+        "Damián wasn't a bad man. He only wanted to help his son."
+      ],
+      "choices": [
+        {
+          "english": "Say you're a doctor, and you're going with him.",
+          "answers": [
+            "Yo soy doctor. Voy con usted.",
+            "Soy doctor. Quiero ir con usted."
+          ],
+          "to": "fin_doctor"
+        },
+        {
+          "english": "Say you're a doctor, and his son can come here.",
+          "answers": [
+            "Soy doctor. Su hijo puede venir aquí.",
+            "Aquí hay un doctor. Puede venir con su hijo."
+          ],
+          "to": "fin_aqui"
+        }
+      ]
+    },
+    {
+      "id": "hijo_sin",
+      "text": [
+        "—Es para mi hijo —dijo Damián—. Está muy enfermo, y no tengo dinero para un doctor.",
+        "Damián no era un hombre malo. Sólo quería ayudar a su hijo."
+      ],
+      "english": [
+        "“It's for my son,” said Damián. “He's very sick, and I don't have money for a doctor.”",
+        "Damián wasn't a bad man. He only wanted to help his son."
+      ],
+      "choices": [
+        {
+          "english": "Say you're a doctor, and you're going with him.",
+          "answers": [
+            "Yo soy doctor. Voy con usted.",
+            "Soy doctor. Quiero ir con usted."
+          ],
+          "to": "fin_doctor"
+        },
+        {
+          "english": "Say you're a doctor, and his son can come here.",
+          "answers": [
+            "Soy doctor. Su hijo puede venir aquí.",
+            "Aquí hay un doctor. Puede venir con su hijo."
+          ],
+          "to": "fin_aqui"
+        }
+      ]
+    },
+    {
+      "id": "fin_doctor",
+      "text": [
+        "Me quedé una semana en casa de Damián. El lunes, su hijo estaba muy mal. Al final de la semana, ya quería comer y jugar.",
+        "—¿Qué le debo, doctor? —me dijo Damián.",
+        "—Nada —le dije.",
+        "—Entonces ya no necesito el dinero. Es para la escuela. Vega no me debe nada.",
+        "Luego le dije eso a Vega.",
+        "—¿Damián quiere ser mi amigo otra vez? —me dijo.",
+        "—Creo que sí. El lunes va a venir a comer con ustedes, y su hijo también."
+      ],
+      "english": [
+        "I stayed at Damián's house for a week. On Monday, his son was in a very bad way. By the end of the week, he already wanted to eat and play.",
+        "“What do I owe you, doctor?” Damián said to me.",
+        "“Nothing,” I told him.",
+        "“Then I don't need the money anymore. It's for the school. Vega doesn't owe me anything.”",
+        "Then I told Vega that.",
+        "“Does Damián want to be my friend again?” he said to me.",
+        "“I think so. On Monday he's going to come and eat with you all, and his son is too.”"
+      ],
+      "choices": []
+    },
+    {
+      "id": "fin_aqui",
+      "text": [
+        "Por la mañana, Damián ya estaba de vuelta con su hijo, y sin la pistola.",
+        "El niño se quedó una semana en mi casa. Al final, ya no estaba enfermo.",
+        "—¿Qué le debo, doctor? —me dijo Damián.",
+        "—Nada —le dije.",
+        "—Entonces Vega ya no me debe nada. El dinero es para la escuela. Mi hijo también quiere ir allí.",
+        "Ahora Damián vive aquí. Su hijo y Nando están juntos en la escuela, y Vega y Damián son amigos otra vez."
+      ],
+      "english": [
+        "In the morning, Damián was already back with his son, and without the pistol.",
+        "The boy stayed at my house for a week. In the end, he wasn't sick anymore.",
+        "“What do I owe you, doctor?” Damián said to me.",
+        "“Nothing,” I told him.",
+        "“Then Vega doesn't owe me anything anymore. The money is for the school. My son wants to go there too.”",
+        "Now Damián lives here. His son and Nando are together at school, and Vega and Damián are friends again."
+      ],
+      "choices": []
+    },
+    {
+      "id": "fin_hijo",
+      "text": [
+        "—¿Este es tu hijo? —le dijo Damián a Vega.",
+        "—Sí. Se llama Nando.",
+        "—Yo también tengo un hijo —dijo Damián—. Está muy enfermo, y el dinero era para un doctor. Pero no puedo matar a tu padre, Nando.",
+        "Y se fue muy rápido, porque el tren no espera.",
+        "—¡Yo soy doctor! —le dije. Pero el tren ya no estaba en la estación.",
+        "Vega está bien, y Nando todavía tiene a su padre. Pero el hijo de Damián todavía necesita un doctor, y yo no sé dónde vive."
+      ],
+      "english": [
+        "“Is this your son?” Damián said to Vega.",
+        "“Yes. His name is Nando.”",
+        "“I have a son too,” said Damián. “He's very sick, and the money was for a doctor. But I can't kill your father, Nando.”",
+        "And he left very fast, because the train doesn't wait.",
+        "“I'm a doctor!” I told him. But the train was no longer at the station.",
+        "Vega is fine, and Nando still has his father. But Damián's son still needs a doctor, and I don't know where he lives."
+      ],
+      "choices": []
+    },
+    {
+      "id": "fin_robo",
+      "text": [
+        "Desde el tren vi a Damián. Estaba en la calle, con la pistola en la mano. Quería encontrar a Vega.",
+        "El dinero era para ayudar a Vega, y ahora lo tengo yo.",
+        "No puedo volver allí nunca más. La gente no tiene doctor, y quizá Nando no tiene padre. Eso lo hice yo."
+      ],
+      "english": [
+        "From the train I saw Damián. He was in the street, with the pistol in his hand. He wanted to find Vega.",
+        "The money was to help Vega, and now I have it.",
+        "I can never go back there. The people have no doctor, and maybe Nando has no father. I did that."
+      ],
+      "choices": []
+    },
+    {
+      "id": "fin_pagado",
+      "text": [
+        "Damián se fue en el tren, con su dinero. No sé para qué era. Pero ya no quería matar a nadie.",
+        "Toda la gente estaba en la calle.",
+        "—Soy el doctor —le dije a la gente—. Damián ya tiene su dinero, y no va a volver.",
+        "Un poco más tarde había comida para todos en casa de Vega.",
+        "—¿Usted va a vivir aquí? —me dijo Nando.",
+        "—Sí —le dije—. Me gusta el pueblo."
+      ],
+      "english": [
+        "Damián left on the train, with his money. I don't know what it was for. But he didn't want to kill anybody anymore.",
+        "All the people were in the street.",
+        "“I'm the doctor,” I told the people. “Damián has his money now, and he isn't coming back.”",
+        "A little later there was food for everybody at Vega's house.",
+        "“Are you going to live here?” Nando said to me.",
+        "“Yes,” I told him. “I like the town.”"
+      ],
+      "choices": []
+    }
+  ]
+}

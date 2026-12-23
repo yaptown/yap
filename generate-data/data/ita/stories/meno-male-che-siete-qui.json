@@ -1,0 +1,499 @@
+{
+  "language": "ita",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "Meno male che siete qui",
+  "title_english": "Thank Goodness You're Here",
+  "genre": "crime comedy",
+  "names": [
+    "Gino",
+    "Ernesto"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ladri"
+      ],
+      "english": "thieves"
+    },
+    {
+      "forms": [
+        "meno male"
+      ],
+      "english": "thank goodness"
+    },
+    {
+      "forms": [
+        "camion"
+      ],
+      "english": "lorry"
+    },
+    {
+      "forms": [
+        "dice",
+        "dico"
+      ],
+      "english": "says, say"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Io e Gino siamo ladri. Abbiamo un camion, e oggi siamo a casa di una signora. Lei non c'è.",
+        "«Dove sono i soldi?» dice Gino. «Qui non c'è niente!»",
+        "Ma ecco la signora! È già qui dentro con noi. E sembra felice!",
+        "«Ah, meno male che siete qui!» dice. «Vi ha chiamato mio figlio Ernesto, vero? Siete i due del camion! Siete qui per il lavoro!»"
+      ],
+      "english": [
+        "Gino and I are thieves. We have a lorry, and today we're at a lady's house. She isn't here.",
+        "“Where's the money?” says Gino. “There's nothing here!”",
+        "But here's the lady! She's already in here with us. And she looks happy!",
+        "“Ah, thank goodness you're here!” she says. “My son Ernesto called you, didn't he? You're the two from the lorry! You're here for the job!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you're here for the job.",
+          "answers": [
+            "Sì, siamo qui per il lavoro.",
+            "Sì, siamo i due del camion."
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Tell her the truth: you're thieves.",
+          "answers": [
+            "No, siamo ladri.",
+            "Signora, siamo ladri."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her that you have to go.",
+          "answers": [
+            "Dobbiamo andare.",
+            "Dobbiamo andare via.",
+            "Adesso dobbiamo andare."
+          ],
+          "to": "go"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "«Andare? No, no! E il lavoro? Oggi tutto deve andare via! Ernesto ha già i soldi per voi».",
+        "«I soldi?» mi dice Gino. «Allora aspetta…»"
+      ],
+      "english": [
+        "“Go? No, no! And the job? Today everything has to go! Ernesto already has the money for you.”",
+        "“The money?” Gino says to me. “Then wait…”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her all right, you'll do the job.",
+          "answers": [
+            "Va bene, facciamo il lavoro.",
+            "D'accordo, facciamo il lavoro."
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Tell her the truth: you're thieves.",
+          "answers": [
+            "Signora, siamo ladri.",
+            "Siamo ladri."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "«Bene! Oggi devo andare a casa di mio figlio, per sempre. E tutto quello che c'è qui deve venire con me. Tutto!»",
+        "«Tutto?» dice Gino, molto felice. «Questo è proprio il lavoro per me!»"
+      ],
+      "english": [
+        "“Good! Today I have to go to my son's house, for good. And everything that's here has to come with me. Everything!”",
+        "“Everything?” says Gino, very happy. “This is just the job for me!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she has to go away.",
+          "answers": [
+            "Perché deve andare via?",
+            "E perché deve andare via?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask her about the money.",
+          "answers": [
+            "E i soldi?",
+            "Dove sono i soldi?"
+          ],
+          "to": "money"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "«I soldi per il lavoro? Sono a casa, da Ernesto. Prima il lavoro, poi i soldi!»",
+        "Ma io volevo sapere dove sono i soldi della signora!"
+      ],
+      "english": [
+        "“The money for the job? It's at home, at Ernesto's. First the work, then the money!”",
+        "But I wanted to know where the lady's money is!"
+      ],
+      "choices": [
+        {
+          "english": "Tell her all right, first the work.",
+          "answers": [
+            "Va bene, prima il lavoro.",
+            "D'accordo, prima il lavoro."
+          ],
+          "to": "loaded"
+        },
+        {
+          "english": "Ask her why she has to go away.",
+          "answers": [
+            "Perché deve andare via?",
+            "E perché deve andare via?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "«Per mio figlio. Dice che sono sempre da sola, e che qui ci sono i ladri».",
+        "Gino non dice niente.",
+        "«E lei? Vuole andare via?»",
+        "«Io? No! Io sono felice qui. Ma Ernesto vuole così»."
+      ],
+      "english": [
+        "“Because of my son. He says that I'm always alone, and that there are thieves here.”",
+        "Gino says nothing.",
+        "“And you? Do you want to go away?”",
+        "“Me? No! I'm happy here. But that's how Ernesto wants it.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she can say no to her son.",
+          "answers": [
+            "Può dire di no a Ernesto.",
+            "Può dire di no.",
+            "Lei può dire di no."
+          ],
+          "to": "son_no"
+        },
+        {
+          "english": "Tell her all right, you'll do the job.",
+          "answers": [
+            "Va bene, facciamo il lavoro.",
+            "D'accordo, facciamo il lavoro."
+          ],
+          "to": "loaded"
+        }
+      ]
+    },
+    {
+      "id": "son_no",
+      "text": [
+        "«Dire di no a Ernesto? Sì… Sì! E se voi due siete qui con me ogni giorno, niente ladri!»",
+        "Più tardi Ernesto è qui con noi.",
+        "«Io non voglio andare via» gli dice la signora.",
+        "«Ma mamma, e i ladri?»",
+        "«Con loro due qui, niente ladri!»",
+        "«I due del camion?» dice Ernesto. E poi, a noi: «Va bene. Se siete qui ogni giorno, ho dei soldi per voi. D'accordo?»"
+      ],
+      "english": [
+        "“Say no to Ernesto? Yes… Yes! And if you two are here with me every day, no thieves!”",
+        "Later, Ernesto is here with us.",
+        "“I don't want to go away,” the lady tells him.",
+        "“But Mum, what about the thieves?”",
+        "“With these two here, no thieves!”",
+        "“The two from the lorry?” says Ernesto. And then, to us: “All right. If you're here every day, I have some money for you. OK?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you can come every day.",
+          "answers": [
+            "Sì, possiamo venire ogni giorno.",
+            "Sì, possiamo."
+          ],
+          "to": "end_guard"
+        },
+        {
+          "english": "Tell him no, you have to go.",
+          "answers": [
+            "No, dobbiamo andare.",
+            "No, dobbiamo andare via."
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "loaded",
+      "text": [
+        "C'è molto da fare. Ma più tardi è tutto nel camion.",
+        "«Andiamo via!» mi dice Gino. «Abbiamo tutto, e lei non sa chi siamo!»",
+        "Ma la signora è qui fuori con noi.",
+        "«Posso venire con voi nel camion? Così vi dico dove andare»."
+      ],
+      "english": [
+        "There's a lot to do. But later it's all in the lorry.",
+        "“Let's get away!” Gino says to me. “We have everything, and she doesn't know who we are!”",
+        "But the lady is out here with us.",
+        "“Can I come with you in the lorry? That way I'll tell you where to go.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, she can come with you.",
+          "answers": [
+            "Sì, può venire con noi.",
+            "Va bene, può venire con noi."
+          ],
+          "to": "ride"
+        },
+        {
+          "english": "Tell her no, she can't come.",
+          "answers": [
+            "No, non può venire.",
+            "No, non può venire con noi."
+          ],
+          "to": "away"
+        }
+      ]
+    },
+    {
+      "id": "away",
+      "text": [
+        "«Va bene. Allora devo aspettare Ernesto qui. Grazie di tutto, ragazzi!» E ci dice dove andare.",
+        "Così siamo nel camion, io e Gino, con tutto quello che aveva la signora.",
+        "«E adesso?» dice Gino. «A casa con tutto, o da Ernesto?»"
+      ],
+      "english": [
+        "“All right. Then I have to wait for Ernesto here. Thanks for everything, guys!” And she tells us where to go.",
+        "So we're in the lorry, Gino and I, with everything the lady had.",
+        "“And now?” says Gino. “Home with everything, or to Ernesto's?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him: home.",
+          "answers": [
+            "A casa!",
+            "Andiamo a casa."
+          ],
+          "to": "end_run"
+        },
+        {
+          "english": "Tell him: to Ernesto's house.",
+          "answers": [
+            "Andiamo da Ernesto.",
+            "Andiamo a casa di Ernesto.",
+            "Da Ernesto."
+          ],
+          "to": "end_son"
+        }
+      ]
+    },
+    {
+      "id": "ride",
+      "text": [
+        "Adesso la signora è nel camion, tra me e Gino.",
+        "«Con voi due mi sento davvero bene» dice. «Qui i ladri non ci sono!»",
+        "Gino non riesce a dire niente.",
+        "Quando siamo da Ernesto, lui è fuori con due ragazzi e un camion.",
+        "«Mamma! E loro chi sono?» dice. «I due del camion sono qui con me. Erano in ritardo, e volevo venire da te con loro!»"
+      ],
+      "english": [
+        "Now the lady is in the lorry, between me and Gino.",
+        "“With you two I feel really good,” she says. “There are no thieves here!”",
+        "Gino can't manage to say anything.",
+        "When we get to Ernesto's, he's outside with two guys and a lorry.",
+        "“Mum! And who are they?” he says. “The two from the lorry are here with me. They were late, and I wanted to come to you with them!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: you're thieves.",
+          "answers": [
+            "Siamo ladri.",
+            "La verità è che siamo ladri."
+          ],
+          "to": "end_truth"
+        },
+        {
+          "english": "Tell him that you're friends of the lady.",
+          "answers": [
+            "Siamo amici della signora.",
+            "Noi siamo amici della signora."
+          ],
+          "to": "end_friends"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "«Ladri?» dice la signora. «Non siete i due del camion? E loro dove sono?»",
+        "«Non lo so, signora».",
+        "«Sono in ritardo! E io stasera devo essere da mio figlio, con tutto quello che c'è qui. Voi avete un camion?»",
+        "«Sì» dice Gino. «È qui fuori».",
+        "«Allora il lavoro è per voi! Ernesto ha i soldi»."
+      ],
+      "english": [
+        "“Thieves?” says the lady. “You're not the two from the lorry? And where are they?”",
+        "“I don't know, madam.”",
+        "“They're late! And tonight I have to be at my son's, with everything that's here. Do you have a lorry?”",
+        "“Yes,” says Gino. “It's just outside.”",
+        "“Then the job is for you! Ernesto has the money.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her all right, you'll do the job.",
+          "answers": [
+            "Va bene, facciamo il lavoro.",
+            "D'accordo, facciamo il lavoro."
+          ],
+          "to": "end_job"
+        },
+        {
+          "english": "Tell her no, you have to go.",
+          "answers": [
+            "No, dobbiamo andare.",
+            "No, dobbiamo andare via."
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "end_guard",
+      "text": [
+        "Adesso siamo dalla signora ogni giorno. Lei è felice, ed Ernesto anche. E c'è sempre qualcosa da mangiare.",
+        "«Ma i ladri dove sono?» dice Gino un giorno. «Non ci sono mai!»",
+        "«Gino, i ladri siamo noi».",
+        "«Ah, già» dice lui."
+      ],
+      "english": [
+        "Now we're at the lady's every day. She's happy, and Ernesto is too. And there's always something to eat.",
+        "“But where are the thieves?” says Gino one day. “They're never here!”",
+        "“Gino, we're the thieves.”",
+        "“Oh, right,” he says."
+      ]
+    },
+    {
+      "id": "end_leave",
+      "text": [
+        "Così siamo di nuovo fuori, senza soldi.",
+        "«Ha detto: “Meno male che siete qui!”» dice Gino.",
+        "«Sì, l'ho sentito».",
+        "«A me non lo dice mai nessuno».",
+        "«Siamo ladri, Gino».",
+        "«Lo so. Ma è bello lo stesso»."
+      ],
+      "english": [
+        "So we're outside again, without any money.",
+        "“She said, 'Thank goodness you're here!'” says Gino.",
+        "“Yes, I heard.”",
+        "“Nobody ever says that to me.”",
+        "“We're thieves, Gino.”",
+        "“I know. But it's nice all the same.”"
+      ]
+    },
+    {
+      "id": "end_run",
+      "text": [
+        "Adesso siamo a casa. Ma nel camion non ci sono soldi. Ci sono solo le cose di una signora.",
+        "«Era così felice!» dice Gino. «E mi ha detto grazie!»",
+        "«Lo so».",
+        "«E adesso non ha più niente».",
+        "«Lo so, Gino!»",
+        "Abbiamo tutto quello che aveva. E io non sono felice."
+      ],
+      "english": [
+        "Now we're home. But there's no money in the lorry. There are only a lady's things.",
+        "“She was so happy!” says Gino. “And she said thank you to me!”",
+        "“I know.”",
+        "“And now she has nothing left.”",
+        "“I know, Gino!”",
+        "We have everything she had. And I'm not happy."
+      ]
+    },
+    {
+      "id": "end_son",
+      "text": [
+        "Quando siamo lì, Ernesto è già fuori.",
+        "«Meno male che siete qui!» dice anche lui. «E la mamma?»",
+        "«La signora è ancora a casa».",
+        "Più tardi è tutto a casa di Ernesto.",
+        "«Ernesto ci ha dato i soldi!» mi dice Gino. «Per il lavoro!»",
+        "«È così che si fa, Gino».",
+        "«Mi piace! Possiamo farlo di nuovo?»"
+      ],
+      "english": [
+        "When we get there, Ernesto is already outside.",
+        "“Thank goodness you're here!” he says too. “And Mum?”",
+        "“The lady is still at home.”",
+        "Later everything is at Ernesto's house.",
+        "“Ernesto gave us the money!” Gino says to me. “For the job!”",
+        "“That's how it's done, Gino.”",
+        "“I like it! Can we do it again?”"
+      ]
+    },
+    {
+      "id": "end_truth",
+      "text": [
+        "«Ladri? Mamma, che ci fai con due ladri?»",
+        "«Davvero? Ladri?» dice la signora. «Ma è tutto qui!»",
+        "E poi: «Ernesto, è tutto qui grazie a loro. I soldi sono per loro».",
+        "«Grazie» gli dice Gino. «Lavorare è bello!»"
+      ],
+      "english": [
+        "“Thieves? Mum, what are you doing with two thieves?”",
+        "“Really? Thieves?” says the lady. “But everything's here!”",
+        "And then: “Ernesto, everything's here thanks to them. The money is for them.”",
+        "“Thank you,” Gino says to him. “Working is great!”"
+      ]
+    },
+    {
+      "id": "end_friends",
+      "text": [
+        "«Amici?» dice Ernesto. «Mamma, chi sono?»",
+        "«Amici» dice la signora. «È tutto qui grazie a loro».",
+        "Più tardi Ernesto non c'è, e lei parla con noi.",
+        "«Voi non siete i due del camion. Allora chi siete?»",
+        "Non so cosa dire.",
+        "«Va bene, non lo voglio sapere» dice lei. «Forza, tutti a mangiare!»"
+      ],
+      "english": [
+        "“Friends?” says Ernesto. “Mum, who are they?”",
+        "“Friends,” says the lady. “Everything's here thanks to them.”",
+        "Later Ernesto isn't there, and she talks to us.",
+        "“You're not the two from the lorry. So who are you?”",
+        "I don't know what to say.",
+        "“All right, I don't want to know,” she says. “Come on, everyone, let's eat!”"
+      ]
+    },
+    {
+      "id": "end_job",
+      "text": [
+        "Più tardi è tutto a casa di Ernesto. «Ecco i soldi per il lavoro» ci dice.",
+        "«Lo sai che sono ladri?» gli dice la signora, felice.",
+        "«Ladri?» dice Ernesto.",
+        "«Ieri sì» dice Gino. «Oggi siamo i due del camion»."
+      ],
+      "english": [
+        "Later everything is at Ernesto's house. “Here's the money for the job,” he says to us.",
+        "“Do you know they're thieves?” the lady says to him, happily.",
+        "“Thieves?” says Ernesto.",
+        "“Yesterday, yes,” says Gino. “Today we're the two from the lorry.”"
+      ]
+    }
+  ]
+}

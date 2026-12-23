@@ -1,0 +1,354 @@
+{
+  "language": "ita",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "È per lui",
+  "title_english": "It's for Him",
+  "genre": "family",
+  "names": [
+    "Nico"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "mamma"
+      ],
+      "english": "mum"
+    },
+    {
+      "forms": [
+        "papà"
+      ],
+      "english": "Dad"
+    },
+    {
+      "forms": [
+        "regalo"
+      ],
+      "english": "present"
+    },
+    {
+      "forms": [
+        "compleanno"
+      ],
+      "english": "birthday"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Io sono la mamma di Nico. Oggi è il compleanno di papà.",
+        "Ho fatto un regalo per papà, ma a lui non ho detto niente.",
+        "«Mamma, e questo? È un regalo? È il mio?»"
+      ],
+      "english": [
+        "I'm Nico's mum. Today is Dad's birthday.",
+        "I've made a present for Dad, but I haven't told him anything.",
+        "“Mum, what about this? Is it a present? Is it mine?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's for Dad.",
+          "answers": [
+            "È per papà.",
+            "Il regalo è per papà.",
+            "Questo è per papà."
+          ],
+          "to": "dad"
+        },
+        {
+          "english": "Ask him if today is his birthday.",
+          "answers": [
+            "Oggi è il tuo compleanno?",
+            "È il tuo compleanno oggi?"
+          ],
+          "to": "bday"
+        }
+      ]
+    },
+    {
+      "id": "dad",
+      "text": [
+        "«Perché è per lui?»",
+        "«Perché oggi è il compleanno di papà».",
+        "«E io? Io non ho niente!»"
+      ],
+      "english": [
+        "“Why is it for him?”",
+        "“Because today is Dad's birthday.”",
+        "“What about me? I don't have anything!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's his present for Dad.",
+          "answers": [
+            "È il tuo regalo per papà.",
+            "Questo è il tuo regalo per papà."
+          ],
+          "to": "ours"
+        },
+        {
+          "english": "Tell him that today everything is for Dad.",
+          "answers": [
+            "Oggi è tutto per papà."
+          ],
+          "to": "alldad"
+        }
+      ]
+    },
+    {
+      "id": "bday",
+      "text": [
+        "«Sì!»",
+        "«Non è vero, Nico. È il compleanno di papà. Il regalo è per lui».",
+        "«E io? Io non ho niente!»"
+      ],
+      "english": [
+        "“Yes!”",
+        "“That's not true, Nico. It's Dad's birthday. The present is for him.”",
+        "“What about me? I don't have anything!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's his present for Dad.",
+          "answers": [
+            "È il tuo regalo per papà.",
+            "Questo è il tuo regalo per papà."
+          ],
+          "to": "ours"
+        },
+        {
+          "english": "Tell him that today everything is for Dad.",
+          "answers": [
+            "Oggi è tutto per papà."
+          ],
+          "to": "alldad"
+        }
+      ]
+    },
+    {
+      "id": "ours",
+      "text": [
+        "«Il mio regalo per papà? Sì!»",
+        "E adesso papà è a casa.",
+        "«Papà, papà! Ti ho fatto un regalo!»",
+        "«Un regalo? È per il mio compleanno?»"
+      ],
+      "english": [
+        "“My present for Dad? Yes!”",
+        "And now Dad is home.",
+        "“Dad, Dad! I made you a present!”",
+        "“A present? Is it for my birthday?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Dad yes, it's for his birthday.",
+          "answers": [
+            "Sì, è per il tuo compleanno.",
+            "Sì, papà, è per il tuo compleanno."
+          ],
+          "to": "gift"
+        },
+        {
+          "english": "Tell Dad that it's nothing.",
+          "answers": [
+            "Non è niente.",
+            "Non è niente, papà."
+          ],
+          "to": "nothing"
+        }
+      ]
+    },
+    {
+      "id": "nothing",
+      "text": [
+        "«Non è vero, papà! È il tuo regalo! È qui!»",
+        "E così adesso papà ha il regalo.",
+        "Per Nico, un regalo non è «niente»!"
+      ],
+      "english": [
+        "“That's not true, Dad! It's your present! It's here!”",
+        "And so now Dad has the present.",
+        "To Nico, a present isn't “nothing”!"
+      ]
+    },
+    {
+      "id": "gift",
+      "text": [
+        "Adesso papà ha il regalo.",
+        "«Ho fatto tutto io, papà! Tutto da solo!»"
+      ],
+      "english": [
+        "Now Dad has the present.",
+        "“I did it all, Dad! All by myself!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Dad that it's a present from Nico.",
+          "answers": [
+            "È il regalo di Nico.",
+            "Sì, è il regalo di Nico.",
+            "Papà, è il regalo di Nico."
+          ],
+          "to": "credit"
+        },
+        {
+          "english": "Tell Nico that it's not true.",
+          "answers": [
+            "Non è vero, Nico.",
+            "Nico, non è vero.",
+            "Non è vero."
+          ],
+          "to": "honest"
+        }
+      ]
+    },
+    {
+      "id": "credit",
+      "text": [
+        "«Tutto da solo, Nico?»",
+        "«Sì, papà!»",
+        "Da solo? Non è vero. Ma per oggi è così."
+      ],
+      "english": [
+        "“All by yourself, Nico?”",
+        "“Yes, Dad!”",
+        "By himself? It isn't true. But for today, that's how it is."
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "«Ma è il mio regalo per papà! Questo è vero?»",
+        "«Sì, Nico, questo è vero».",
+        "Ho fatto tutto io. Ma il regalo è di Nico."
+      ],
+      "english": [
+        "“But it's my present for Dad! Is that true?”",
+        "“Yes, Nico, that's true.”",
+        "I did it all. But the present is Nico's."
+      ]
+    },
+    {
+      "id": "alldad",
+      "text": [
+        "«Ma io non ho niente per papà!»",
+        "E per un'ora, niente Nico. Ma adesso è qui.",
+        "«Mamma, il mio regalo per papà è qui!»"
+      ],
+      "english": [
+        "“But I don't have anything for Dad!”",
+        "And for an hour, no Nico. But now he's here.",
+        "“Mum, my present for Dad is here!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what present it is.",
+          "answers": [
+            "Che regalo è?",
+            "E che regalo è?",
+            "Ma che regalo è?"
+          ],
+          "to": "what"
+        },
+        {
+          "english": "Tell him that it isn't true.",
+          "answers": [
+            "Non è vero.",
+            "Non è vero, Nico."
+          ],
+          "to": "nottrue"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": [
+        "«Sono io! Il regalo sono io!»",
+        "E adesso papà è a casa.",
+        "«Papà, il tuo regalo è qui!»"
+      ],
+      "english": [
+        "“It's me! The present is me!”",
+        "And now Dad is home.",
+        "“Dad, your present is here!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Dad that his present is Nico.",
+          "answers": [
+            "Il tuo regalo è Nico.",
+            "Papà, il tuo regalo è Nico."
+          ],
+          "to": "nico"
+        },
+        {
+          "english": "Tell Dad that this is the present you made.",
+          "answers": [
+            "Questo è il regalo che ho fatto io.",
+            "Papà, questo è il regalo che ho fatto io.",
+            "Questo è il regalo che ho fatto."
+          ],
+          "to": "mypresent"
+        }
+      ]
+    },
+    {
+      "id": "nottrue",
+      "text": [
+        "«Sì che è vero! Sono io! Il regalo sono io!»",
+        "E adesso papà è a casa.",
+        "«Papà, il tuo regalo è qui!»"
+      ],
+      "english": [
+        "“Yes, it is! It's me! The present is me!”",
+        "And now Dad is home.",
+        "“Dad, your present is here!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Dad that his present is Nico.",
+          "answers": [
+            "Il tuo regalo è Nico.",
+            "Papà, il tuo regalo è Nico."
+          ],
+          "to": "nico"
+        },
+        {
+          "english": "Tell Dad that this is the present you made.",
+          "answers": [
+            "Questo è il regalo che ho fatto io.",
+            "Papà, questo è il regalo che ho fatto io.",
+            "Questo è il regalo che ho fatto."
+          ],
+          "to": "mypresent"
+        }
+      ]
+    },
+    {
+      "id": "nico",
+      "text": [
+        "«Nico è il mio regalo?»",
+        "«Sì, papà! Il regalo sono io!»",
+        "E il regalo che ho fatto io? Non ora. Adesso papà ha Nico."
+      ],
+      "english": [
+        "“Nico is my present?”",
+        "“Yes, Dad! The present is me!”",
+        "And the present I made? Not now. Right now Dad has Nico."
+      ]
+    },
+    {
+      "id": "mypresent",
+      "text": [
+        "«Ma il tuo regalo sono io, papà! Questo è il mio!»",
+        "E così adesso papà ha Nico, e Nico ha il regalo di papà."
+      ],
+      "english": [
+        "“But your present is me, Dad! This one is mine!”",
+        "And so now Dad has Nico, and Nico has Dad's present."
+      ]
+    }
+  ]
+}

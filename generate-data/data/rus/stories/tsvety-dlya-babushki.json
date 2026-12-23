@@ -1,0 +1,610 @@
+{
+  "language": "rus",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "Цветы для бабушки",
+  "title_english": "Flowers for Grandma",
+  "genre": "gentle mystery",
+  "names": [
+    "Антонина",
+    "Антонины",
+    "Антонину",
+    "Лев",
+    "Льва",
+    "Льву",
+    "Николай",
+    "Николая"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "цветы",
+        "цветов"
+      ],
+      "english": "flowers"
+    },
+    {
+      "forms": [
+        "бабушка",
+        "бабушки"
+      ],
+      "english": "grandmother"
+    },
+    {
+      "forms": [
+        "дедушка",
+        "дедушки",
+        "дедушку"
+      ],
+      "english": "grandfather"
+    },
+    {
+      "forms": [
+        "пятница",
+        "пятницу",
+        "пятницам"
+      ],
+      "english": "Friday"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Сегодня пятница, и я у бабушки Антонины.",
+        "Раньше по пятницам у неё всегда были цветы от дедушки Николая. Год назад дедушка умер. Но по пятницам у дома всё ещё есть цветы! Кто-то их купил, но кто?",
+        "— Мне это очень нравится, но от кого они? — говорит бабушка. — Я не знаю. Лев тоже говорит, что ничего не видел. А я так хочу знать! Ты можешь мне помочь?",
+        "Лев — это друг дедушки. Его дом рядом."
+      ],
+      "english": [
+        "Today is Friday, and I'm at my grandmother Antonina's.",
+        "She always used to have flowers from Grandpa Nikolai on Fridays. A year ago Grandpa died. But on Fridays there are still flowers outside the house! Somebody bought them, but who?",
+        "“I like it very much, but who are they from?” says Grandma. “I don't know. Lev says he didn't see anything either. And I want to know so much! Can you help me?”",
+        "Lev is Grandpa's friend. His house is next door."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll wait outside the house.",
+          "answers": [
+            "Я буду ждать у дома.",
+            "Хорошо, я буду ждать у дома."
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Tell her that you want to see Lev.",
+          "answers": [
+            "Я хочу увидеть Льва.",
+            "Мне надо увидеть Льва.",
+            "Сначала я хочу увидеть Льва."
+          ],
+          "to": "atlev"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "Я жду в машине очень долго.",
+        "Наконец у дома человек, и у него цветы. Это Лев! Он не знает, что я здесь."
+      ],
+      "english": [
+        "I wait in the car for a very long time.",
+        "At last there's someone outside the house, and he has flowers. It's Lev! He doesn't know I'm here."
+      ],
+      "choices": [
+        {
+          "english": "Ask Lev if the flowers are from him.",
+          "answers": [
+            "Лев, эти цветы от вас?",
+            "Лев, цветы от вас?",
+            "Это цветы от вас?"
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Go to Grandma and tell her that it's Lev.",
+          "answers": [
+            "Бабушка, это Лев!",
+            "Это Лев.",
+            "Бабушка, цветы от Льва."
+          ],
+          "to": "tell_seen"
+        }
+      ]
+    },
+    {
+      "id": "atlev",
+      "text": [
+        "Лев дома.",
+        "— Лев, вы знаете, от кого цветы у дома бабушки?",
+        "— Нет, — говорит он. — Я ничего не видел.",
+        "Но в комнате у него цветы! Значит, это он."
+      ],
+      "english": [
+        "Lev is at home.",
+        "“Lev, do you know who the flowers outside Grandma's house are from?”",
+        "“No,” he says. “I didn't see anything.”",
+        "But there are flowers in his room! So it's him."
+      ],
+      "choices": [
+        {
+          "english": "Ask him who these flowers are for.",
+          "answers": [
+            "А эти цветы для кого?",
+            "Для кого эти цветы?",
+            "Кому эти цветы?"
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Go to Grandma and tell her that it's Lev.",
+          "answers": [
+            "Бабушка, это Лев!",
+            "Это Лев.",
+            "Бабушка, цветы от Льва."
+          ],
+          "to": "tell_seen"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "— Да, эти цветы от меня, — говорит Лев. — Они для Антонины. Год назад твой дедушка сказал мне: «Меня скоро не будет. Но я хочу, чтобы по пятницам у Антонины всегда были цветы. Ты можешь сделать это для меня?» Конечно, я сказал «да». Он был мой друг.",
+        "— А почему бабушка этого не знает?",
+        "— Потому что теперь они не только от него. Я люблю Антонину. А она любит Николая. Не надо ей этого знать."
+      ],
+      "english": [
+        "“Yes, these flowers are from me,” says Lev. “They're for Antonina. A year ago your grandpa told me, ‘Soon I won't be here. But I want Antonina to always have flowers on Fridays. Can you do that for me?’ Of course I said yes. He was my friend.”",
+        "“And why doesn't Grandma know that?”",
+        "“Because now they're not only from him. I love Antonina. And she loves Nikolai. She doesn't need to know.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to tell her the truth.",
+          "answers": [
+            "Вы должны сказать ей правду.",
+            "Надо сказать ей правду.",
+            "Лев, вы должны сказать ей правду."
+          ],
+          "to": "self"
+        },
+        {
+          "english": "Say all right, if that's what he wants.",
+          "answers": [
+            "Хорошо, если вы так хотите.",
+            "Хорошо, как хотите.",
+            "Ладно, если вы так хотите."
+          ],
+          "to": "promise"
+        }
+      ]
+    },
+    {
+      "id": "promise",
+      "text": [
+        "Я снова у бабушки. И цветы уже у дома: Лев всё сделал быстро.",
+        "— Ну что? — говорит бабушка. — Ты знаешь, от кого они?"
+      ],
+      "english": [
+        "I'm back at Grandma's. And the flowers are already outside the house: Lev did it all quickly.",
+        "“Well?” says Grandma. “Do you know who they're from?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you don't know.",
+          "answers": [
+            "Нет, не знаю.",
+            "Нет, я не знаю.",
+            "Я не знаю, от кого они."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell her that you know, but you can't say.",
+          "answers": [
+            "Знаю, но не могу сказать.",
+            "Я знаю, но не могу сказать.",
+            "Да, но я не могу сказать."
+          ],
+          "to": "letter"
+        },
+        {
+          "english": "Tell her that it's Lev, and that he loves her.",
+          "answers": [
+            "Это Лев. Он тебя любит.",
+            "Они от Льва. Он тебя любит.",
+            "Это Лев, он тебя любит."
+          ],
+          "to": "love"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "— И ты не знаешь? — говорит бабушка. — Тогда мне это уже не нравится. Кто-то часто здесь, у дома, а я тут одна. Кто он? Что ему нужно? Я боюсь!"
+      ],
+      "english": [
+        "“You don't know either?” says Grandma. “Then I don't like it any more. Somebody is often here, by the house, and I'm all alone here. Who is he? What does he want? I'm scared!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her not to be afraid: he's a good person.",
+          "answers": [
+            "Не бойся, это хороший человек.",
+            "Не бойся, он хороший человек.",
+            "Не бойся. Это хороший человек."
+          ],
+          "to": "letter"
+        },
+        {
+          "english": "Tell her that it's what Grandpa wanted.",
+          "answers": [
+            "Этого хотел дедушка.",
+            "Дедушка этого хотел.",
+            "Так хотел дедушка."
+          ],
+          "to": "reason"
+        }
+      ]
+    },
+    {
+      "id": "love",
+      "text": [
+        "— Любит? Меня? — говорит бабушка. — Но я всё ещё люблю дедушку. Нет, не надо мне цветов от Льва. Скажи ему это, пожалуйста."
+      ],
+      "english": [
+        "“Loves me?” says Grandma. “But I still love Grandpa. No, I don't need any flowers from Lev. Please tell him that.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Grandpa wanted these flowers.",
+          "answers": [
+            "Но дедушка хотел, чтобы у тебя были цветы.",
+            "Этого хотел дедушка.",
+            "Но этого хотел дедушка."
+          ],
+          "to": "reason"
+        },
+        {
+          "english": "Say all right, you'll go and tell him.",
+          "answers": [
+            "Хорошо, я пойду.",
+            "Ладно, я пойду.",
+            "Хорошо, сейчас я пойду туда."
+          ],
+          "to": "end_none"
+        }
+      ]
+    },
+    {
+      "id": "reason",
+      "text": [
+        "— Дедушка? — говорит она. — Расскажи мне всё!",
+        "— Год назад он сказал Льву: «Меня скоро не будет. Но я хочу, чтобы по пятницам у Антонины всегда были цветы». Лев не забыл.",
+        "— Значит, они всё ещё от него, — говорит бабушка. — Как хорошо! А Лев мне ничего не сказал."
+      ],
+      "english": [
+        "“Grandpa?” she says. “Tell me everything!”",
+        "“A year ago he told Lev, ‘Soon I won't be here. But I want Antonina to always have flowers on Fridays.’ Lev didn't forget.”",
+        "“So they're still from him,” says Grandma. “How lovely! And Lev never told me anything.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she should say thank you to him.",
+          "answers": [
+            "Тебе надо сказать ему спасибо.",
+            "Надо сказать ему спасибо.",
+            "Тебе нужно сказать ему спасибо."
+          ],
+          "to": "end_talk"
+        },
+        {
+          "english": "Tell her that Lev mustn't know that she knows.",
+          "answers": [
+            "Лев не должен знать, что ты знаешь.",
+            "Лев не должен знать, что ты всё знаешь.",
+            "Он не должен знать, что ты знаешь."
+          ],
+          "to": "end_secret"
+        }
+      ]
+    },
+    {
+      "id": "self",
+      "text": [
+        "— Хорошо, — говорит Лев. — Но один я не могу. Пошли вместе.",
+        "Мы вместе у бабушки.",
+        "— Антонина, цветы от меня, — говорит Лев. — Так хотел Николай. Он сам сказал мне это год назад. А теперь и я этого хочу, потому что я люблю тебя.",
+        "— Так они и от Николая! Как хорошо! — говорит бабушка. А потом говорит мне: — Но что мне сказать Льву? Он хороший человек, но я всё ещё люблю дедушку."
+      ],
+      "english": [
+        "“All right,” says Lev. “But I can't do it alone. Let's go together.”",
+        "We're at Grandma's together.",
+        "“Antonina, the flowers are from me,” says Lev. “It's what Nikolai wanted. He told me so himself a year ago. And now I want it too, because I love you.”",
+        "“So they're from Nikolai too! How lovely!” says Grandma. And then she says to me, “But what should I say to Lev? He's a good man, but I still love Grandpa.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to say exactly that to him.",
+          "answers": [
+            "Скажи ему это.",
+            "Так и скажи.",
+            "Скажи ему правду."
+          ],
+          "to": "end_friends"
+        },
+        {
+          "english": "Tell her that she's always alone.",
+          "answers": [
+            "Но ты всегда одна.",
+            "Ты всегда одна.",
+            "Но ты всё время одна."
+          ],
+          "to": "end_together"
+        }
+      ]
+    },
+    {
+      "id": "self2",
+      "text": [
+        "— Хорошо, — говорит Лев. — Но один я не могу. Пошли вместе.",
+        "Мы вместе у бабушки.",
+        "— Антонина, я понял, тебе не надо цветов от меня, — говорит Лев. — Но сначала этого хотел Николай. Год назад он сам сказал мне: «Я хочу, чтобы у Антонины всегда были цветы». А теперь и я этого хочу, потому что я люблю тебя.",
+        "— Так они и от Николая! Как хорошо! — говорит бабушка. А потом говорит мне: — Но что мне сказать Льву? Он хороший человек, но я всё ещё люблю дедушку."
+      ],
+      "english": [
+        "“All right,” says Lev. “But I can't do it alone. Let's go together.”",
+        "We're at Grandma's together.",
+        "“Antonina, I understand, you don't need flowers from me,” says Lev. “But at first it was Nikolai who wanted this. A year ago he told me himself, ‘I want Antonina to always have flowers.’ And now I want it too, because I love you.”",
+        "“So they're from Nikolai too! How lovely!” says Grandma. And then she says to me, “But what should I say to Lev? He's a good man, but I still love Grandpa.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to say exactly that to him.",
+          "answers": [
+            "Скажи ему это.",
+            "Так и скажи.",
+            "Скажи ему правду."
+          ],
+          "to": "end_friends"
+        },
+        {
+          "english": "Tell her that she's always alone.",
+          "answers": [
+            "Но ты всегда одна.",
+            "Ты всегда одна.",
+            "Но ты всё время одна."
+          ],
+          "to": "end_together"
+        }
+      ]
+    },
+    {
+      "id": "tell_seen",
+      "text": [
+        "— Лев? — говорит бабушка. — Но он сказал, что ничего не видел! Зачем ему это?",
+        "— Я не знаю. Он уже дома, здесь рядом."
+      ],
+      "english": [
+        "“Lev?” says Grandma. “But he said he hadn't seen anything! Why would he do this?”",
+        "“I don't know. He's at home now, right next door.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you should go to his house together.",
+          "answers": [
+            "Пошли туда вместе.",
+            "Пошли вместе.",
+            "Надо пойти туда вместе."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Say that maybe he loves her.",
+          "answers": [
+            "Может быть, он тебя любит.",
+            "Может, он тебя любит.",
+            "Может быть, он любит тебя."
+          ],
+          "to": "love_seen"
+        }
+      ]
+    },
+    {
+      "id": "love_seen",
+      "text": [
+        "— Любит? Меня? — говорит бабушка. — Но я всё ещё люблю дедушку. Нет, не надо мне цветов от Льва. Скажи ему это, пожалуйста."
+      ],
+      "english": [
+        "“Loves me?” says Grandma. “But I still love Grandpa. No, I don't need any flowers from Lev. Please tell him that.”"
+      ],
+      "choices": [
+        {
+          "english": "Say no, you should go to his house together.",
+          "answers": [
+            "Нет, пошли туда вместе.",
+            "Нет, пошли вместе.",
+            "Нет, надо пойти туда вместе."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Say all right, you'll go and tell him.",
+          "answers": [
+            "Хорошо, я пойду.",
+            "Ладно, я пойду.",
+            "Хорошо, сейчас я пойду туда."
+          ],
+          "to": "refuse_lev"
+        }
+      ]
+    },
+    {
+      "id": "refuse_lev",
+      "text": [
+        "— Лев, бабушка знает, что цветы от вас. Она говорит, что больше не надо.",
+        "— Больше не надо? Я понял, — говорит Лев. — Но они не только от меня. Год назад твой дедушка сказал мне: «Меня скоро не будет. Но я хочу, чтобы по пятницам у Антонины всегда были цветы». Она этого не знает."
+      ],
+      "english": [
+        "“Lev, Grandma knows that the flowers are from you. She says no more, please.”",
+        "“No more? I understand,” says Lev. “But they're not only from me. A year ago your grandpa told me, ‘Soon I won't be here. But I want Antonina to always have flowers on Fridays.’ She doesn't know that.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to tell her the truth.",
+          "answers": [
+            "Вы должны сказать ей правду.",
+            "Надо сказать ей правду.",
+            "Лев, вы должны сказать ей правду."
+          ],
+          "to": "self2"
+        },
+        {
+          "english": "Tell him that it's better for her not to know.",
+          "answers": [
+            "Лучше ей этого не знать.",
+            "Ей лучше этого не знать.",
+            "Ей лучше не знать."
+          ],
+          "to": "end_none"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "Лев дома.",
+        "— Лев, это правда ты? — говорит бабушка. — Почему ты мне ничего не сказал?",
+        "— Да, мне надо было сказать, — говорит Лев. — Год назад Николай сказал мне: «Меня скоро не будет. Но я хочу, чтобы по пятницам у Антонины всегда были цветы». И я сказал «да». А теперь и я сам этого хочу, потому что я люблю тебя.",
+        "— Так они и от Николая! Как хорошо! — говорит бабушка. А потом говорит мне: — Но что мне сказать Льву? Он хороший человек, но я всё ещё люблю дедушку."
+      ],
+      "english": [
+        "Lev is at home.",
+        "“Lev, is it really you?” says Grandma. “Why didn't you tell me anything?”",
+        "“Yes, I should have told you,” says Lev. “A year ago Nikolai told me, ‘Soon I won't be here. But I want Antonina to always have flowers on Fridays.’ And I said yes. And now I want it myself too, because I love you.”",
+        "“So they're from Nikolai too! How lovely!” says Grandma. And then she says to me, “But what should I say to Lev? He's a good man, but I still love Grandpa.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to say exactly that to him.",
+          "answers": [
+            "Скажи ему это.",
+            "Так и скажи.",
+            "Скажи ему правду."
+          ],
+          "to": "end_friends"
+        },
+        {
+          "english": "Tell her that she's always alone.",
+          "answers": [
+            "Но ты всегда одна.",
+            "Ты всегда одна.",
+            "Но ты всё время одна."
+          ],
+          "to": "end_together"
+        }
+      ]
+    },
+    {
+      "id": "letter",
+      "text": [
+        "— Значит, ты знаешь, кто это, — говорит бабушка. — Но сказать мне не хочешь. Ну хорошо. У меня уже есть письмо. Ты можешь дать ему это письмо?",
+        "Теперь письмо у Льва: «Спасибо за цветы! Я хочу знать, кто вы. В пятницу я весь день дома. Я буду вас ждать».",
+        "— Я боюсь, — говорит Лев. — Но она сама хочет знать. Ладно, пора!",
+        "И вот снова пятница. Лев у бабушки, и у него цветы.",
+        "— Лев! Так это ты! — говорит она. — Спасибо! Иди сюда и расскажи мне всё."
+      ],
+      "english": [
+        "“So you know who it is,” says Grandma. “But you don't want to tell me. Well, all right. I already have a letter. Can you give him this letter?”",
+        "Now Lev has the letter: “Thank you for the flowers! I want to know who you are. On Friday I'll be at home all day. I'll be waiting for you.”",
+        "“I'm scared,” says Lev. “But she wants to know herself. All right, it's time!”",
+        "And it's Friday again. Lev is at Grandma's, and he has flowers.",
+        "“Lev! So it's you!” she says. “Thank you! Come here and tell me everything.”"
+      ]
+    },
+    {
+      "id": "end_talk",
+      "text": [
+        "— Да, надо, — говорит бабушка. — Прямо сейчас!",
+        "Теперь мы у Льва.",
+        "— Я знаю, что цветы от Николая и от тебя, — говорит ему бабушка. — Спасибо! А теперь расскажи мне всё. Что ещё он тебе сказал?",
+        "Весь день мы были у Льва. Он так много знает!"
+      ],
+      "english": [
+        "“Yes, I should,” says Grandma. “Right now!”",
+        "Now we're at Lev's.",
+        "“I know the flowers are from Nikolai and from you,” Grandma tells him. “Thank you! And now tell me everything. What else did he say to you?”",
+        "We were at Lev's all day. He knows so much!"
+      ]
+    },
+    {
+      "id": "end_secret",
+      "text": [
+        "— Хорошо, если он так хочет, — говорит бабушка. — Но я тоже хочу купить ему подарок.",
+        "Снова пятница. У дома бабушки — цветы. А у дома Льва — подарок.",
+        "— Ты знаешь, от кого это? — говорит мне Лев.",
+        "— Нет, не знаю.",
+        "Но я, конечно, знаю."
+      ],
+      "english": [
+        "“All right, if that's what he wants,” says Grandma. “But I want to buy him a present too.”",
+        "It's Friday again. Outside Grandma's house there are flowers. And outside Lev's house there's a present.",
+        "“Do you know who this is from?” Lev says to me.",
+        "“No, I don't.”",
+        "But of course I do."
+      ]
+    },
+    {
+      "id": "end_none",
+      "text": [
+        "Лев всё понял.",
+        "— Хорошо, — говорит он. — Цветов больше не будет.",
+        "А потом снова пятница. У дома ничего нет.",
+        "— Нет цветов, — говорит бабушка. — Ну и хорошо.",
+        "Но я чувствую, что ей плохо. А она до сих пор не знает, что цветы были и от дедушки."
+      ],
+      "english": [
+        "Lev has understood everything.",
+        "“All right,” he says. “There won't be any more flowers.”",
+        "And then it's Friday again. There's nothing outside the house.",
+        "“No flowers,” says Grandma. “Well, good.”",
+        "But I can feel that she's unhappy. And she still doesn't know that those flowers were from Grandpa too."
+      ]
+    },
+    {
+      "id": "end_friends",
+      "text": [
+        "— Лев, я всё ещё люблю Николая, — говорит бабушка.",
+        "— Я знаю, — говорит Лев. — И я его люблю. Он мой друг.",
+        "— И ты мой друг. По пятницам я всегда дома. Сначала цветы от Николая, а потом кофе. Хорошо?",
+        "— Очень хорошо, — говорит Лев."
+      ],
+      "english": [
+        "“Lev, I still love Nikolai,” says Grandma.",
+        "“I know,” says Lev. “And I love him. He's my friend.”",
+        "“And you're my friend. On Fridays I'm always at home. First flowers from Nikolai, and then coffee. All right?”",
+        "“Very much all right,” says Lev."
+      ]
+    },
+    {
+      "id": "end_together",
+      "text": [
+        "— Это правда, — говорит бабушка. — И Лев тоже всегда один.",
+        "Лев ничего не говорит.",
+        "— Лев, я не знаю, что будет дальше, — говорит она. — Но сегодня я хочу пойти в город. Ты со мной?",
+        "— Конечно! — говорит Лев.",
+        "Они уже на улице, вместе. А я пойду домой."
+      ],
+      "english": [
+        "“That's true,” says Grandma. “And Lev is always alone too.”",
+        "Lev doesn't say anything.",
+        "“Lev, I don't know what will happen next,” she says. “But today I want to go into town. Are you coming with me?”",
+        "“Of course!” says Lev.",
+        "They're already out in the street, together. And I'll go home."
+      ]
+    }
+  ]
+}

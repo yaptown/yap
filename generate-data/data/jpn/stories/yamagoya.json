@@ -1,0 +1,404 @@
+{
+  "language": "jpn",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "山小屋のライト",
+  "title_english": "The Light at the Mountain Hut",
+  "genre": "adventure",
+  "names": [
+    "剛",
+    "春奈"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "山小屋",
+        "小屋",
+        "山"
+      ],
+      "english": "mountain hut (山: mountain, 小屋: hut)"
+    },
+    {
+      "forms": [
+        "雪"
+      ],
+      "english": "snow"
+    },
+    {
+      "forms": [
+        "ライト",
+        "ライトを持っていて"
+      ],
+      "english": "light (ライトを持っていて: hold the light)"
+    },
+    {
+      "forms": [
+        "わからない",
+        "わからなくなった"
+      ],
+      "english": "can't tell, don't know (わからなくなった: couldn't tell any more)"
+    },
+    {
+      "forms": [
+        "とおり"
+      ],
+      "english": "exactly as (言うとおりにする: to do exactly as someone says)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "「ねえ、剛は？　まだなの？」と春奈が言う。",
+        "俺と春奈は、もう山小屋にいる。剛は俺の友達で、春奈の彼だ。「少し一人で山を見るよ。後で行く」と言ったのに、まだ雪の中だ。",
+        "「電話は？」「ダメだ。山の中だから」",
+        "小屋には大きなライトがある。『雪がひどい時は、必ず誰かが、小屋の前でこれを持つこと』",
+        "小屋の電話もある。『何かがあった時は、山小屋の人に電話してください』",
+        "今日の雪は、本当にひどい。"
+      ],
+      "english": [
+        "“Hey, what about Tsuyoshi? Still not here?” says Haruna.",
+        "Haruna and I are already at the mountain hut. Tsuyoshi is my friend, and Haruna's boyfriend. He said, “I'm going to look at the mountains by myself for a bit. I'll come later,” but he's still out in the snow.",
+        "“What about phoning him?” “No good. We're in the mountains.”",
+        "In the hut there's a big light. “When the snow is terrible, somebody must always hold this in front of the hut.”",
+        "There's the hut's telephone, too. “If anything happens, please phone the hut keeper.”",
+        "Today's snow really is terrible."
+      ],
+      "choices": [
+        {
+          "english": "Look for Tsuyoshi right now.",
+          "answers": [
+            "今すぐ剛を探す。",
+            "すぐに剛を探す。"
+          ],
+          "to": "search"
+        },
+        {
+          "english": "Phone the hut keeper.",
+          "answers": [
+            "山小屋の人に電話する。",
+            "山小屋の人に電話をする。"
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Hold the light in front of the hut.",
+          "answers": [
+            "小屋の前でライトを持つ。",
+            "小屋の前でライトを持っている。"
+          ],
+          "to": "light"
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "俺は山小屋の人に電話して、剛の話をする。",
+        "「ひどい雪ですからね……。私が行くのは、明日になるでしょう」と山小屋の人が言う。",
+        "「小屋の前で、ライトを持っていてください。その人にも、ライトが見えるでしょう。必ず、誰かが小屋にいるようにしてください」"
+      ],
+      "english": [
+        "I phone the hut keeper and tell him about Tsuyoshi.",
+        "“Well, in terrible snow like this… It'll probably be tomorrow before I get there,” says the hut keeper.",
+        "“Please hold the light in front of the hut. He'll probably be able to see it. Please make sure there's always somebody at the hut.”"
+      ],
+      "choices": [
+        {
+          "english": "Hold the light in front of the hut.",
+          "answers": [
+            "小屋の前でライトを持つ。",
+            "小屋の前でライトを持っている。"
+          ],
+          "to": "light"
+        },
+        {
+          "english": "Look for Tsuyoshi right now.",
+          "answers": [
+            "今すぐ剛を探す。",
+            "すぐに剛を探す。"
+          ],
+          "to": "search"
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "text": [
+        "俺と春奈は小屋の前にいる。俺がライトを持つ。でも、剛はまだだ。",
+        "「これだけ？　もういい、私が剛を探す！　一人でも行く！」と春奈が言う。",
+        "でも、春奈は山のことをあまり知らない。"
+      ],
+      "english": [
+        "Haruna and I are in front of the hut. I hold the light. But still no Tsuyoshi.",
+        "“Is this all we're doing? That's it, I'm going to look for Tsuyoshi! I'll go even if I have to go alone!” says Haruna.",
+        "But Haruna doesn't know much about mountains."
+      ],
+      "choices": [
+        {
+          "english": "Tell Haruna that you'll go, and that she should hold the light.",
+          "answers": [
+            "俺が行く。春奈はライトを持っていて。",
+            "俺が剛を探すから、ライトを持っていて。"
+          ],
+          "to": "solo"
+        },
+        {
+          "english": "Tell Haruna that it's better to stay here a little longer.",
+          "answers": [
+            "もう少しここにいる方がいいよ。",
+            "もう少しだけ、ここにいる方がいい。"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "text": [
+        "「俺が剛を探す」と俺は春奈に言う。",
+        "「じゃあ、私も！　一緒に行く！」",
+        "でも、それなら、小屋の前でライトを持つのは誰だ？"
+      ],
+      "english": [
+        "“I'm going to look for Tsuyoshi,” I tell Haruna.",
+        "“Then so am I! I'm going with you!”",
+        "But then who's going to hold the light in front of the hut?"
+      ],
+      "choices": [
+        {
+          "english": "Tell Haruna to stay here and hold the light.",
+          "answers": [
+            "春奈はここでライトを持っていて。",
+            "春奈は小屋の前で、ライトを持っていて。"
+          ],
+          "to": "solo"
+        },
+        {
+          "english": "Tell Haruna all right, she can come with you.",
+          "answers": [
+            "いいよ、一緒に来て。",
+            "じゃあ、一緒に来て。"
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "solo",
+      "text": [
+        "俺は一人で雪の中を行く。小屋の方には、まだ春奈のライトが見える。",
+        "「剛！　何をしてるんだ！」",
+        "剛は、何もしていない。雪の上にいるだけだ。",
+        "「雪がひどいから、小屋がどこにあるのか、わからなくなったんだ」と剛が言う。「だから、もうここでいいよ」"
+      ],
+      "english": [
+        "I go through the snow alone. Back towards the hut, I can still see Haruna's light.",
+        "“Tsuyoshi! What are you doing!”",
+        "Tsuyoshi isn't doing anything. He's just there on the snow.",
+        "“The snow is so bad that I couldn't tell where the hut was any more,” says Tsuyoshi. “So here will do.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you can see the light of the hut.",
+          "answers": [
+            "ほら、小屋のライトが見えるよ。",
+            "小屋のライトが見えるよ。"
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Tell him that you'll stay here with him, then.",
+          "answers": [
+            "じゃあ、俺もここにいるよ。",
+            "じゃあ、俺も一緒にここにいるよ。"
+          ],
+          "to": "sit"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "俺と春奈は、一緒に雪の中を行く。",
+        "「剛！」「春奈！」　すぐに剛を見つけた！",
+        "でも、小屋はどこだ？　ライトを持つ人がいないから、わからない。",
+        "「ここで、雪の部屋を作るんだ」と剛が言う。「小屋を探すよりいい。それなら、明日まで大丈夫だ」"
+      ],
+      "english": [
+        "Haruna and I go through the snow together.",
+        "“Tsuyoshi!” “Haruna!” We soon found Tsuyoshi!",
+        "But where's the hut? There's nobody holding the light, so I can't tell.",
+        "“We should make a snow room here,” says Tsuyoshi. “It's better than looking for the hut. That way, we'll be all right until tomorrow.”"
+      ],
+      "choices": [
+        {
+          "english": "Make a snow room.",
+          "answers": [
+            "雪の部屋を作る。",
+            "ここで雪の部屋を作る。"
+          ],
+          "to": "cave"
+        },
+        {
+          "english": "Look for the hut.",
+          "answers": [
+            "小屋を探す。",
+            "俺は小屋を探す。"
+          ],
+          "to": "lost"
+        }
+      ]
+    },
+    {
+      "id": "lost",
+      "text": [
+        "俺達は小屋を探す。でも、あるのは雪だけだ。",
+        "「ねえ、ここ、もう来た所だよ」と春奈が言う。",
+        "「だから言っただろ！」と剛が言う。「早く雪の部屋を作るんだ！」"
+      ],
+      "english": [
+        "We look for the hut. But all there is is snow.",
+        "“Hey, we've already been here,” says Haruna.",
+        "“I told you so!” says Tsuyoshi. “We should make a snow room, quickly!”"
+      ],
+      "choices": [
+        {
+          "english": "Do as Tsuyoshi says.",
+          "answers": [
+            "剛の言うとおりにする。",
+            "俺は剛の言うとおりにする。"
+          ],
+          "to": "cave"
+        },
+        {
+          "english": "Look for the hut once more.",
+          "answers": [
+            "もう一度小屋を探す。",
+            "もう一度、小屋を探す。"
+          ],
+          "to": "late"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "「じゃあ、もう少しだけだよ」と春奈は言う。そして、小屋の中に入る。俺は一人で、小屋の前にいる。",
+        "剛は、まだだ。雪は、とてもひどい。俺ももうダメだ。小屋の中に入る方がいいのか？"
+      ],
+      "english": [
+        "“Just a little longer, then,” says Haruna. And she goes into the hut. I'm in front of the hut on my own.",
+        "Still no Tsuyoshi. The snow is really terrible. I can't take much more either. Would it be better to go into the hut?"
+      ],
+      "choices": [
+        {
+          "english": "Hold the light a little longer.",
+          "answers": [
+            "もう少しライトを持つ。",
+            "もう少しだけ、ライトを持っている。"
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Go into the hut.",
+          "answers": [
+            "小屋の中に入る。",
+            "俺も小屋の中に入る。"
+          ],
+          "to": "inside"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "もう少しだけ。もう少しだけだ。",
+        "その時、雪の中に人が見える。剛だ！",
+        "「小屋がどこにあるのか、わからなくなったんだ。でも、このライトを見つけた！　ありがとう！」と剛が言う。",
+        "春奈もすぐに来た。「もう、一人で山を見るのはダメだからね！」"
+      ],
+      "english": [
+        "Just a little longer. Just a little longer.",
+        "Just then, I can see a person in the snow. It's Tsuyoshi!",
+        "“I couldn't tell where the hut was any more. But I found this light! Thank you!” says Tsuyoshi.",
+        "Haruna came right away too. “No more looking at mountains by yourself!”"
+      ]
+    },
+    {
+      "id": "inside",
+      "text": [
+        "俺も小屋の中に入る。小屋の前には、もうライトがない。",
+        "俺と春奈は、中でずっと剛を待つ。",
+        "ずっと後で、山小屋の人が、剛と一緒に来た。剛は大丈夫だ。でも、剛は俺に言った。",
+        "「小屋の前にライトがないから、小屋がどこにあるのか、わからなくなったんだよ」",
+        "俺のせいだ。"
+      ],
+      "english": [
+        "I go into the hut too. There's no light in front of the hut any more.",
+        "Haruna and I wait and wait for Tsuyoshi inside.",
+        "Much later, the hut keeper came, together with Tsuyoshi. Tsuyoshi is all right. But Tsuyoshi said to me,",
+        "“There was no light in front of the hut, so I couldn't tell where the hut was any more.”",
+        "It's my fault."
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "「ライト？　……ああ！　なんだ、小屋はすぐそこにあるのか！」と剛が言う。",
+        "小屋の前で、春奈がまだライトを持っている。",
+        "「剛！　今日からは、みんなで山を見るの！　いい？」",
+        "「……はい」と剛が言う。"
+      ],
+      "english": [
+        "“The light? …Oh! What, the hut is right there!” says Tsuyoshi.",
+        "In front of the hut, Haruna is still holding the light.",
+        "“Tsuyoshi! From today, we look at the mountains all together! All right?”",
+        "“…Yes,” says Tsuyoshi."
+      ]
+    },
+    {
+      "id": "sit",
+      "text": [
+        "俺も剛と一緒に、雪の上にいることにする。ずっとそこにいる。",
+        "すると、大きなライトが俺達の方に来る！　俺達を探す春奈だ！",
+        "「ねえ、何をしてるの？　小屋はすぐそこにあるんだよ！」と春奈が言う。",
+        "俺達は、春奈と一緒に小屋に戻る。小屋は、本当にすぐそこにある。"
+      ],
+      "english": [
+        "I decide to stay on the snow with Tsuyoshi, too. We stay there for ages.",
+        "And then a big light comes towards us! It's Haruna, looking for us!",
+        "“Hey, what are you doing? The hut is right there!” says Haruna.",
+        "We go back to the hut with Haruna. The hut really is right there."
+      ]
+    },
+    {
+      "id": "cave",
+      "text": [
+        "俺達は雪の部屋を作る。そして、みんなで雪の部屋に入る。ここは、とてもいい所だ。",
+        "剛は、ずっと山の話をする。「また山の話？」と春奈が言う。",
+        "ずっと後で、俺は雪を見る。もう、あのひどい雪じゃない。",
+        "すると、小屋が見える！　すぐそこに！"
+      ],
+      "english": [
+        "We make a snow room. And we all go into it. It's a very good place to be.",
+        "Tsuyoshi talks about mountains the whole time. “Mountains again?” says Haruna.",
+        "Much later, I look at the snow. It isn't that terrible snow anymore.",
+        "And we can see the hut! Right there!"
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "俺達は、また小屋を探す。そして、ずっと後で、小屋を見つけた。",
+        "みんな大丈夫だ。でも、春奈は「もう、山なんて嫌いだよ」と言った。",
+        "きっと、俺のことも嫌いだ。俺は、剛の言うとおりにしなかったから。"
+      ],
+      "english": [
+        "We look for the hut again. And much later, we found it.",
+        "We're all right. But Haruna said, “I hate mountains now.”",
+        "She surely hates me too. Because I didn't do as Tsuyoshi said."
+      ]
+    }
+  ]
+}

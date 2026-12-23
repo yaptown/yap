@@ -1,0 +1,390 @@
+{
+  "language": "zho-hans",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "导航说不",
+  "title_english": "The Navigation Says No",
+  "genre": "absurd comedy",
+  "names": [
+    "薇薇"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "导航"
+      ],
+      "english": "navigation, the car's GPS"
+    },
+    {
+      "forms": [
+        "公司"
+      ],
+      "english": "company, office"
+    },
+    {
+      "forms": [
+        "女儿"
+      ],
+      "english": "daughter"
+    },
+    {
+      "forms": [
+        "唱歌",
+        "唱",
+        "唱得",
+        "唱完"
+      ],
+      "english": "to sing (唱完: to finish singing)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "晚上，我开车去公司。老板打电话给我，让我马上去。",
+        "“请去学校。”导航说。",
+        "“什么学校？”我说，“我要去公司。”",
+        "“我知道，”导航说，“可是我觉得你应该去学校。今晚薇薇要唱歌。”",
+        "薇薇是我女儿。她说过今晚要在学校唱歌，可是老板一打电话，我就忘了。"
+      ],
+      "english": [
+        "It's evening, and I'm driving to the office. My boss phoned and told me to come right away.",
+        "“Please go to the school,” says the navigation.",
+        "“What school?” I say. “I'm going to the office.”",
+        "“I know,” says the navigation. “But I think you should go to the school. Weiwei is singing tonight.”",
+        "Weiwei is my daughter. She did say she was singing at school tonight, but as soon as my boss phoned, I forgot."
+      ],
+      "choices": [
+        {
+          "english": "Ask it how it knows that.",
+          "answers": [
+            "你怎么知道？",
+            "你怎么会知道？",
+            "你是怎么知道的？"
+          ],
+          "to": "how"
+        },
+        {
+          "english": "Tell it that your boss is waiting for you.",
+          "answers": [
+            "老板在等我。",
+            "我老板在等我。",
+            "我的老板在等我。"
+          ],
+          "to": "waiting"
+        }
+      ]
+    },
+    {
+      "id": "how",
+      "text": [
+        "“昨天薇薇坐在车里等你，”导航说，“她跟我说：‘我爸爸总是说会来听我唱歌，可是他一次都没来过。明天你让他来，好不好？’我说好。”",
+        "我女儿找导航帮忙，没有找我。"
+      ],
+      "english": [
+        "“Yesterday Weiwei was sitting in the car waiting for you,” says the navigation. “She said to me, ‘My dad always says he'll come and hear me sing, but he's never come, not once. Tomorrow, make him come, OK?’ I said OK.”",
+        "My daughter asked the navigation for help. She didn't ask me."
+      ],
+      "choices": [
+        {
+          "english": "Tell it OK, let's go to the school.",
+          "answers": [
+            "好，去学校吧。",
+            "好吧，我们去学校。",
+            "那我们去学校吧。"
+          ],
+          "to": "phone"
+        },
+        {
+          "english": "Tell it that you have to work.",
+          "answers": [
+            "我得工作。",
+            "我得去工作。",
+            "我必须工作。"
+          ],
+          "to": "insist"
+        }
+      ]
+    },
+    {
+      "id": "waiting",
+      "text": [
+        "“薇薇也在等你，”导航说，“昨天她坐在车里，跟我说：‘我爸爸总是说会来听我唱歌，可是他一次都没来过。明天你让他来，好不好？’我说好。”",
+        "“可是我得工作，”我说，“我不工作，我们就没有钱，也没有车。”",
+        "“没有我，你连公司都找不到。”导航说。"
+      ],
+      "english": [
+        "“Weiwei is waiting for you too,” says the navigation. “Yesterday she was sitting in the car, and she said to me, ‘My dad always says he'll come and hear me sing, but he's never come, not once. Tomorrow, make him come, OK?’ I said OK.”",
+        "“But I have to work,” I say. “If I don't work, we have no money, and no car either.”",
+        "“Without me, you couldn't even find the office,” says the navigation."
+      ],
+      "choices": [
+        {
+          "english": "Tell it OK, let's go to the school.",
+          "answers": [
+            "好，去学校吧。",
+            "好吧，我们去学校。",
+            "那我们去学校吧。"
+          ],
+          "to": "phone"
+        },
+        {
+          "english": "Tell it to stop talking.",
+          "answers": [
+            "别说了。",
+            "你别说了。",
+            "别说话了。"
+          ],
+          "to": "off"
+        }
+      ]
+    },
+    {
+      "id": "insist",
+      "text": [
+        "“你昨天晚上也在工作，”导航说，“明天还可以工作。可是薇薇今晚唱歌，明天不唱。”",
+        "“我不工作，我们就没有钱，”我说，“也没有车。”",
+        "“没有我，你连公司都找不到。”导航说。"
+      ],
+      "english": [
+        "“You were working last night too,” says the navigation. “And you can work tomorrow. But Weiwei is singing tonight, not tomorrow.”",
+        "“If I don't work, we have no money,” I say. “And no car either.”",
+        "“Without me, you couldn't even find the office,” says the navigation."
+      ],
+      "choices": [
+        {
+          "english": "Tell it OK, let's go to the school.",
+          "answers": [
+            "好，去学校吧。",
+            "好吧，我们去学校。",
+            "那我们去学校吧。"
+          ],
+          "to": "phone"
+        },
+        {
+          "english": "Tell it to stop talking.",
+          "answers": [
+            "别说了。",
+            "你别说了。",
+            "别说话了。"
+          ],
+          "to": "off"
+        }
+      ]
+    },
+    {
+      "id": "off",
+      "text": [
+        "“好，我不说了。”导航说。它真的不说话了。",
+        "我自己开。可是我总是听导航的，现在我不知道公司在哪里。我开来开去，还是找不到。",
+        "“好吧，我们到哪里了？”我问。",
+        "“现在我可以说话了吗？”导航问。",
+        "“可以，可以。”",
+        "“我们已经过了公司，”它说，“学校马上就到。”"
+      ],
+      "english": [
+        "“Fine, I'll stop,” says the navigation. And it really does stop talking.",
+        "I drive by myself. But I always do what the navigation tells me, and now I don't know where the office is. I drive this way and that way, and I still can't find it.",
+        "“All right, where are we?” I ask.",
+        "“Am I allowed to talk now?” asks the navigation.",
+        "“Yes, yes.”",
+        "“We've already passed the office,” it says. “We're almost at the school.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell it OK, let's go to the school.",
+          "answers": [
+            "好，去学校吧。",
+            "好吧，我们去学校。",
+            "那我们去学校吧。"
+          ],
+          "to": "phone"
+        },
+        {
+          "english": "Tell it you still want to go to the office.",
+          "answers": [
+            "我还是要去公司。",
+            "还是去公司吧。",
+            "我还是想去公司。"
+          ],
+          "to": "office"
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "text": [
+        "“太好了！”导航说，“薇薇一定会很高兴。”",
+        "可是，老板又打电话来了。“你在哪里？”他问，“我还在公司等你呢！”"
+      ],
+      "english": [
+        "“Wonderful!” says the navigation. “Weiwei will be so happy.”",
+        "But then my boss phones again. “Where are you?” he asks. “I'm still at the office waiting for you!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're going to hear your daughter sing.",
+          "answers": [
+            "我要去听女儿唱歌。",
+            "我去听我女儿唱歌。",
+            "我要去学校听女儿唱歌。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him you'll be there right away.",
+          "answers": [
+            "我马上就到。",
+            "我马上来。",
+            "我马上就来。"
+          ],
+          "to": "office"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“唱歌？”老板问，“在哪里唱？”",
+        "“在学校。今晚有很多孩子唱歌。”",
+        "“等一下，”他说，“我儿子跟你女儿在一个学校。他好像也跟我说过，今晚他要唱歌。我怎么忘了呢？”"
+      ],
+      "english": [
+        "“Sing?” asks my boss. “Where?”",
+        "“At school. A lot of children are singing tonight.”",
+        "“Wait a second,” he says. “My son goes to the same school as your daughter. I think he told me too that he's singing tonight. How could I forget?”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest going together.",
+          "answers": [
+            "我们一起去吧。",
+            "一起去吧。",
+            "那我们一起去吧。"
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell him you'll talk about work tomorrow.",
+          "answers": [
+            "我们明天谈工作吧。",
+            "工作的事情明天谈吧。",
+            "明天谈工作吧。"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "我开车去公司找老板。他一上车就说：“快点，快点！”",
+        "“老板，请不要说话，”导航说，“我在工作。”",
+        "我们到了学校，孩子们还没开始唱。薇薇看到了我，老板的儿子也看到了他爸爸。",
+        "他们两个唱得最好。老板也这么觉得。",
+        "“你的导航真不错，”他对我说，“在哪里买的？我也需要一个。”"
+      ],
+      "english": [
+        "I drive to the office to get my boss. As soon as he's in the car, he says, “Hurry up, hurry up!”",
+        "“Boss, please don't talk,” says the navigation. “I'm working.”",
+        "When we get to the school, the children haven't started singing yet. Weiwei sees me, and my boss's son sees his dad.",
+        "The two of them sing the best. My boss thinks so too.",
+        "“That's a really good navigation you have,” he says to me. “Where did you buy it? I need one too.”"
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "“我也想去，”老板说，“可是我还有工作。你去吧。”",
+        "我到学校的时候，孩子们就要开始唱了。薇薇看到我很高兴，唱得非常好。",
+        "有个孩子很像老板，一定是他儿子。他一直看着大家，在找他爸爸。",
+        "我给老板打电话。“你听，”我说，“这是你儿子在唱。”",
+        "“真的是他！”老板说。然后他不说话了，一直听着。",
+        "回家的时候，薇薇对导航说：“谢谢你让我爸爸来。”",
+        "“我只是说了一下，”导航说，“是他自己想来的。”"
+      ],
+      "english": [
+        "“I'd like to go too,” says my boss, “but I still have work to do. You go.”",
+        "When I get to the school, the children are about to start singing. Weiwei is very happy to see me, and she sings really well.",
+        "One of the children looks a lot like my boss. He must be his son. He keeps looking at all the people, trying to find his dad.",
+        "I phone my boss. “Listen,” I say. “That's your son singing.”",
+        "“It really is him!” says my boss. Then he stops talking and just keeps listening.",
+        "On the way home, Weiwei says to the navigation, “Thank you for making my dad come.”",
+        "“All I did was talk,” says the navigation. “He's the one who wanted to come.”"
+      ]
+    },
+    {
+      "id": "office",
+      "text": [
+        "“那就去公司，”导航说，“可是薇薇还在等你。”",
+        "我到了公司。“你看看这个，”老板说，“有点问题。”",
+        "我看了看。问题不大，明天再做也可以。"
+      ],
+      "english": [
+        "“To the office, then,” says the navigation. “But Weiwei is still waiting for you.”",
+        "I get to the office. “Take a look at this,” says my boss. “There's a bit of a problem.”",
+        "I take a look. It isn't a big problem. It could just as well be done tomorrow."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll do it tomorrow.",
+          "answers": [
+            "我明天做。",
+            "我明天再做吧。",
+            "明天再做吧。"
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Tell him OK, you'll do it now.",
+          "answers": [
+            "好，我现在做。",
+            "好，我现在就做。",
+            "好的，我马上做。"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "“明天？可以。”老板说。",
+        "我马上开车去学校。可是孩子们已经唱完了，大家也都回家了，只有薇薇和老师还在等我。",
+        "“对不起。”我说。薇薇上了车，不想跟我说话。",
+        "“薇薇，我也没听过你唱歌，”导航说，“你能再唱一次吗？”",
+        "薇薇想了想，就在车里唱了。她唱得真好，我怎么现在才知道？",
+        "“我们怎么还没到家？”我问导航。",
+        "“我不想那么快到家，”它说，“她还在唱呢。”"
+      ],
+      "english": [
+        "“Tomorrow? Sure,” says my boss.",
+        "I drive straight to the school. But the children have already finished singing, and everybody has gone home. Only Weiwei and her teacher are still there, waiting for me.",
+        "“I'm sorry,” I say. Weiwei gets into the car. She doesn't want to talk to me.",
+        "“Weiwei, I've never heard you sing either,” says the navigation. “Could you sing one more time?”",
+        "Weiwei thinks about it, and then she sings, right there in the car. She sings so well. How am I only finding out now?",
+        "“Why aren't we home yet?” I ask the navigation.",
+        "“I don't want to get home so soon,” it says. “She's still singing.”"
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "工作都做好了，我才回家。薇薇是跟老师一起回来的，她已经睡了。",
+        "我看到她写的：“爸爸，今晚我唱得很好，老师也这么说。”",
+        "昨天，她还让导航帮忙。今天她等我，我又没去。",
+        "过了一个月，导航已经不跟我说话了。我开车去公司，它只说：“公司到了。”",
+        "“薇薇跟你说过什么吗？”我问它。",
+        "“说过，”导航说，“她说，不用再叫你去听她唱歌了。”"
+      ],
+      "english": [
+        "I don't go home until the work is all done. Weiwei's teacher brought her home, and she's already asleep.",
+        "I see what she wrote: “Dad, I sang very well tonight. My teacher says so too.”",
+        "Yesterday she even asked the navigation for help. Today she was waiting for me, and once again I didn't come.",
+        "A month goes by, and the navigation doesn't talk to me anymore. When I drive to the office, it only says, “You have arrived at the office.”",
+        "“Has Weiwei said anything to you?” I ask it.",
+        "“Yes,” says the navigation. “She said I don't need to ask you to come and hear her sing anymore.”"
+      ]
+    }
+  ]
+}

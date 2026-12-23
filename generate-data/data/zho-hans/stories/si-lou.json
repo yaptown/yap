@@ -1,0 +1,350 @@
+{
+  "language": "zho-hans",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "四楼到了",
+  "title_english": "Fourth Floor",
+  "genre": "horror",
+  "names": [],
+  "extra_words": [
+    {
+      "forms": [
+        "电梯"
+      ],
+      "english": "elevator"
+    },
+    {
+      "forms": [
+        "四楼",
+        "三楼",
+        "五楼",
+        "四",
+        "楼"
+      ],
+      "english": "fourth floor (三楼: third floor; 五楼: fifth floor; 四, \"four\", sounds like 死, \"to die\")"
+    },
+    {
+      "forms": [
+        "门",
+        "门开了",
+        "门开着"
+      ],
+      "english": "door (门开了: the door opens; 门开着: the door is open)"
+    },
+    {
+      "forms": [
+        "我家"
+      ],
+      "english": "my home"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "我住在五楼。我们这里有三楼，有五楼，可是没有四楼，因为大家都害怕“四”。",
+        "今晚我一个人回家。电梯里没有别人。",
+        "过了三楼，电梯说：“四楼到了。”",
+        "门开了。"
+      ],
+      "english": [
+        "I live on the fifth floor. We have a third floor and a fifth floor here, but no fourth, because everyone is afraid of “four.”",
+        "Tonight I'm coming home alone. There's nobody else in the elevator.",
+        "After the third floor, the elevator says, “Fourth floor.”",
+        "The door opens."
+      ],
+      "choices": [
+        {
+          "english": "Say that you'll go out and take a look.",
+          "answers": [
+            "我出去看看。",
+            "我想出去看看。",
+            "出去看看吧。"
+          ],
+          "to": "out"
+        },
+        {
+          "english": "Ask if anyone is there.",
+          "answers": [
+            "有人吗？",
+            "这里有人吗？",
+            "有没有人？"
+          ],
+          "to": "in"
+        },
+        {
+          "english": "Tell the elevator you want to go to the fifth floor.",
+          "answers": [
+            "我要去五楼。",
+            "我想去五楼。",
+            "去五楼。"
+          ],
+          "to": "five"
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "四楼跟五楼一样，也有我家的门，门开着。",
+        "有个女人从我家出来了。我很害怕，又回电梯里了。",
+        "她过来了，可是没有进来。“你来了！”她说，“太好了。你住在这里，我就能走了。”"
+      ],
+      "english": [
+        "The fourth floor is the same as the fifth. The door of my home is here too. It's open.",
+        "A woman comes out of my home. I'm scared, and I go back into the elevator.",
+        "She comes over, but she doesn't come in. “You're here!” she says. “Wonderful. If you live here, I can leave.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her who she is.",
+          "answers": [
+            "你是谁？",
+            "你是什么人？"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Tell her you don't want to live here.",
+          "answers": [
+            "我不想住在这里。",
+            "我不要住在这里。"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "in",
+      "text": [
+        "“有。”有个女人说。",
+        "她过来了，可是她没进来，只是看着我。",
+        "“你出来吧，”她说，“你住在这里，我就能走了。”"
+      ],
+      "english": [
+        "“Yes,” says a woman.",
+        "She comes over, but she doesn't come in. She just looks at me.",
+        "“Come out,” she says. “If you live here, I can leave.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her who she is.",
+          "answers": [
+            "你是谁？",
+            "你是什么人？"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Tell her you don't want to live here.",
+          "answers": [
+            "我不想住在这里。",
+            "我不要住在这里。"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "five",
+      "text": [
+        "电梯没走，还是在四楼。门开着。",
+        "有个女人过来了。“别去五楼了，”她说，“你住在这里吧。你来了，我就能走了。”"
+      ],
+      "english": [
+        "The elevator doesn't move. It's still on the fourth floor, with the door open.",
+        "A woman comes over. “Don't go to the fifth floor,” she says. “Live here. Now that you've come, I can leave.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her who she is.",
+          "answers": [
+            "你是谁？",
+            "你是什么人？"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Tell her you don't want to live here.",
+          "answers": [
+            "我不想住在这里。",
+            "我不要住在这里。"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "“我已经死了，”她说，“死了，就一直在这里。”",
+        "“那我呢？我也死了吗？”我问。",
+        "“你没有，”她说，“可是我想走。四楼一定要有一个人。有人来了，我才能走。”"
+      ],
+      "english": [
+        "“I'm already dead,” she says. “I died, and I've been here ever since.”",
+        "“What about me? Am I dead too?” I ask.",
+        "“You're not,” she says. “But I want to leave. There must always be one person on the fourth floor. I can only go if someone comes.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she wants to leave.",
+          "answers": [
+            "你为什么想走？",
+            "你为什么要走？",
+            "你为什么想离开？"
+          ],
+          "to": "mom"
+        },
+        {
+          "english": "Tell her you're sorry, you have to go home.",
+          "answers": [
+            "对不起，我得回家了。",
+            "对不起，我要回家。",
+            "对不起，我要回家了。"
+          ],
+          "to": "run"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "“可是四楼一定要有一个人，”她说，“我已经死了，我一直一个人在这里。没有人跟我说话，我很害怕。”"
+      ],
+      "english": [
+        "“But there must always be one person on the fourth floor,” she says. “I'm already dead, and I've been here alone all this time. Nobody talks to me, and I'm scared.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her who she wants to go and see.",
+          "answers": [
+            "你想去找谁？",
+            "你要去找谁？",
+            "你想去看谁？"
+          ],
+          "to": "mom"
+        },
+        {
+          "english": "Tell her you're sorry, you have to go home.",
+          "answers": [
+            "对不起，我得回家了。",
+            "对不起，我要回家。",
+            "对不起，我要回家了。"
+          ],
+          "to": "run"
+        }
+      ]
+    },
+    {
+      "id": "mom",
+      "text": [
+        "“我想回家看看我妈妈，”她说，“她就住在三楼。”",
+        "我知道她妈妈是谁。有个女人住在三楼。她的孩子死了，她总是一个人。"
+      ],
+      "english": [
+        "“I want to go home and see my mother,” she says. “She lives on the third floor.”",
+        "I know who her mother is. A woman lives on the third floor. Her child died, and she's always alone."
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll go and tell her mother.",
+          "answers": [
+            "我去告诉你妈妈。",
+            "我帮你告诉她。",
+            "我会告诉你妈妈。"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Tell her to go there together with you.",
+          "answers": [
+            "我们一起去吧。",
+            "跟我一起去吧。",
+            "你跟我一起去吧。"
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell her to go, and that you're not leaving.",
+          "answers": [
+            "你走吧，我不走了。",
+            "你去吧，我不走了。",
+            "你走吧，我住在这里。"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "text": [
+        "“好吧，”她说，“你不想来，我就再找别人。”",
+        "她一直看着我，然后电梯走了。",
+        "“五楼到了。”电梯说。我回家了。",
+        "现在我不用电梯了，我自己走上五楼。可是一过三楼，就有人问我：“你要不要住在四楼？”"
+      ],
+      "english": [
+        "“All right,” she says. “If you don't want to come, I'll look for someone else.”",
+        "She keeps looking at me, and then the elevator moves.",
+        "“Fifth floor,” says the elevator. I go home.",
+        "Now I don't use the elevator. I walk up to the fifth floor by myself. But as soon as I pass the third floor, somebody asks me, “Do you want to live on the fourth floor?”"
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "我一个人去了三楼。",
+        "“你的孩子在四楼，”我说，“她很想你。”",
+        "“真的？”她妈妈说，“那我也要去四楼！我要跟她在一起。”",
+        "电梯来了，她走了。“四楼到了。”电梯说。然后有人说：“妈妈，你来了！”",
+        "她们都没有回来。现在，三楼没有人了。四楼有两个人，她们在一起，不想走了。"
+      ],
+      "english": [
+        "I go to the third floor alone.",
+        "“Your child is on the fourth floor,” I say. “She misses you very much.”",
+        "“Really?” says her mother. “Then I'm going to the fourth floor too! I want to be with her.”",
+        "The elevator comes, and off she goes. “Fourth floor,” says the elevator. Then someone says, “Mom, you're here!”",
+        "Neither of them comes back. Now there's nobody on the third floor. There are two people on the fourth. They're together, and they don't want to leave anymore."
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "“那四楼呢？”她问，“四楼一定要有一个人。”",
+        "“谁说的？”我问。",
+        "“没有人说过，”她说，“是我自己这么想的。”",
+        "“大家都知道，我们这里没有四楼！”我说，“没有四楼，就不需要有人。来吧！”",
+        "她进来了，电梯真的走了。",
+        "“三楼到了。”电梯说。门开了，她妈妈就在那里。",
+        "“妈妈，是我，”她说，“我回来了。”",
+        "现在，电梯不去四楼了。三楼的女人也不是一个人了。"
+      ],
+      "english": [
+        "“What about the fourth floor?” she asks. “There must always be one person on the fourth floor.”",
+        "“Who says so?” I ask.",
+        "“Nobody ever said it,” she says. “It's just what I thought.”",
+        "“Everybody knows we don't have a fourth floor here!” I say. “If there's no fourth floor, nobody needs to be there. Come on!”",
+        "She comes in, and the elevator really does move.",
+        "“Third floor,” says the elevator. The door opens, and her mother is there.",
+        "“Mom, it's me,” she says. “I'm back.”",
+        "Now the elevator doesn't go to the fourth floor anymore. And the woman on the third floor isn't alone anymore."
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "我从电梯里出来了。“谢谢你。”她说。然后，她和电梯都走了。",
+        "四楼跟五楼一样，也有我家。可是这里没有别人，只有我。",
+        "现在，我是住在四楼的人。我也想回家，可是要有人来，我才能走。",
+        "我一直听着电梯。你什么时候来？"
+      ],
+      "english": [
+        "I come out of the elevator. “Thank you,” she says. Then she and the elevator are gone.",
+        "The fourth floor is the same as the fifth, and my home is here too. But there's nobody else here, only me.",
+        "Now I'm the one who lives on the fourth floor. I want to go home too, but I can only leave if someone comes.",
+        "I'm always listening for the elevator. When are you coming?"
+      ]
+    }
+  ]
+}

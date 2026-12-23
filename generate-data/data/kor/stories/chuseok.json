@@ -1,0 +1,737 @@
+{
+  "language": "kor",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "추석",
+  "title_english": "Chuseok",
+  "genre": "family drama",
+  "names": [
+    "경아",
+    "영호"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "추석"
+      ],
+      "english": "Chuseok, the big family holiday in autumn"
+    },
+    {
+      "forms": [
+        "회사"
+      ],
+      "english": "company"
+    },
+    {
+      "forms": [
+        "그만뒀어",
+        "그만뒀어요"
+      ],
+      "english": "quit (a job)"
+    },
+    {
+      "forms": [
+        "이모"
+      ],
+      "english": "aunt (your mum's sister)"
+    },
+    {
+      "forms": [
+        "다녀",
+        "다니잖아"
+      ],
+      "english": "works at, goes to (a company, a school)"
+    },
+    {
+      "forms": [
+        "마셔요",
+        "마셔",
+        "마시고"
+      ],
+      "english": "drinks"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "오늘은 추석이에요. 우리 가족은 다 할머니 집에 왔어요. 할머니, 엄마, 경아 이모, 그리고 이모 아들 영호가 있어요. 우리는 다 같이 밥을 먹고 있어요.",
+        "“우리 애는 아주 큰 회사에 다녀. 정말 좋은 회사야!” 엄마가 말해요. 엄마는 항상 이 말을 해요.",
+        "그런데 사실 나는 그 회사를 그만뒀어요. 거기서는 밤에도 계속 일만 했어요. 나는 그런 일은 싫어요. 이제 나는 일이 없어요. 우리 가족은 아직 아무도 몰라요.",
+        "경아 이모가 나를 봐요. “우리 영호도 일을 찾아야 해. 네가 그 회사 사람들한테 우리 영호 얘기 좀 해 줘. 응?”"
+      ],
+      "english": [
+        "Today is Chuseok. My whole family has come to Grandma’s house. There’s Grandma, Mum, Aunt Gyeong-a, and my aunt’s son Yeongho. We’re all eating together.",
+        "“My child works at a very big company. It’s a really good company!” says Mum. Mum always says this.",
+        "But the truth is, I quit that company. There I was always working, even at night. I don’t like work like that. Now I have no job. Nobody in my family knows yet.",
+        "Aunt Gyeong-a looks at me. “Our Yeongho has to find a job, too. Tell the people at that company about our Yeongho. OK?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell everyone that you quit that company.",
+          "answers": [
+            "저 그 회사 그만뒀어요.",
+            "사실 저 회사 그만뒀어요.",
+            "저는 그 회사를 그만뒀어요."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell your aunt OK, you’ll talk to them.",
+          "answers": [
+            "네, 제가 얘기할게요.",
+            "네, 제가 말할게요.",
+            "네, 회사 사람들한테 얘기할게요."
+          ],
+          "to": "promise"
+        },
+        {
+          "english": "Ask Yeongho if he likes that company.",
+          "answers": [
+            "영호야, 너는 그 회사가 좋아?",
+            "영호야, 넌 그 회사 좋아해?",
+            "영호야, 그 회사가 좋아?"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "“응… 좋아.” 영호가 말해요. 그런데 영호는 이모만 봐요.",
+        "“당연히 좋아해!” 이모가 말해요.",
+        "그런데 곧 영호가 나한테 와서 말해요. “나랑 잠깐 얘기 좀 해.”",
+        "이제 우리 둘이 집 앞에 있어요. “사실 난 큰 회사는 싫어. 난 커피집 일이 정말 좋아. 지금 작은 커피집에서 일하고 있어. 우리 엄마는 그걸 몰라. 오늘도 가방에 그 집 커피가 있어. 물만 있으면 돼. 그런데 엄마한테 말을 못 했어.”"
+      ],
+      "english": [
+        "“Yeah… I do,” says Yeongho. But he only looks at my aunt.",
+        "“Of course he does!” says my aunt.",
+        "But soon Yeongho comes to me and says, “I need to talk to you for a moment.”",
+        "Now the two of us are in front of the house. “The truth is, I don’t like big companies. I really like coffee shop work. I’m working at a small one now. My mum doesn’t know. I have some of that shop’s coffee in my bag today, too. All it needs is water. But I couldn’t tell her.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: you quit that company.",
+          "answers": [
+            "나 그 회사 그만뒀어.",
+            "사실 나 회사 그만뒀어.",
+            "나는 그 회사를 그만뒀어."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell him that he should talk to his mum himself.",
+          "answers": [
+            "네가 엄마한테 직접 말해.",
+            "엄마한테 직접 말해.",
+            "네가 직접 엄마한테 말해야 해."
+          ],
+          "to": "push"
+        }
+      ]
+    },
+    {
+      "id": "push",
+      "text": [
+        "“못 해. 엄마는 매일 ‘큰 회사, 큰 회사’ 이 말만 해. 그리고 매일 네 얘기를 해. ‘걔 좀 봐. 걔는 큰 회사에 다니잖아!’”",
+        "매일 내 얘기를요? 그럼 영호는 나 때문에 엄마한테 말을 못 해요."
+      ],
+      "english": [
+        "“I can’t. Every day all Mum says is ‘big company, big company’. And every day she talks about you. ‘Look at your cousin. Your cousin works at a big company!’”",
+        "She talks about me every day? Then it’s because of me that Yeongho can’t tell his mum."
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: you quit that company.",
+          "answers": [
+            "나 그 회사 그만뒀어.",
+            "사실 나 회사 그만뒀어.",
+            "나는 그 회사를 그만뒀어."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell him that you’ll go with him.",
+          "answers": [
+            "내가 같이 갈게.",
+            "나도 같이 갈게.",
+            "내가 너랑 같이 갈게."
+          ],
+          "to": "help"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "“뭐? 그 큰 회사를? 너희 엄마는 알아?”",
+        "“아니, 아무도 몰라. 지금은 너만 알아.”",
+        "“그럼 우리는 둘 다 엄마한테 말을 못 했어!”",
+        "“응. 어떡해?”",
+        "“난 혼자는 못 해. 그래서 너랑 같이 하고 싶어.”"
+      ],
+      "english": [
+        "“What? That big company? Does your mum know?”",
+        "“No, nobody knows. Only you know, for now.”",
+        "“So neither of us could tell our mum!”",
+        "“Yeah. What do we do?”",
+        "“I can’t do it on my own. So I want to do it with you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have to tell them together.",
+          "answers": [
+            "우리가 같이 말해야 해.",
+            "그래, 우리가 같이 말해야 해.",
+            "우리 같이 말해야 해."
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell him not today: it’s Chuseok.",
+          "answers": [
+            "오늘은 안 돼. 추석이잖아.",
+            "오늘은 추석이잖아. 오늘은 안 돼.",
+            "오늘은 말 안 해. 추석이잖아."
+          ],
+          "to": "notyet"
+        }
+      ]
+    },
+    {
+      "id": "notyet",
+      "text": [
+        "“알았어. 그럼 오늘은 말 안 할게.”",
+        "우리는 다시 들어가요. 이모가 바로 우리한테 와요. “둘이 무슨 얘기를 했어? 회사 얘기지? 어때? 우리 영호도 그 회사에 갈 수 있어?”",
+        "영호가 나를 봐요."
+      ],
+      "english": [
+        "“OK. Then I won’t say anything today.”",
+        "We go back in. My aunt comes straight to us. “What did you two talk about? The company, right? So? Can our Yeongho go to that company, too?”",
+        "Yeongho looks at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell your aunt that you both have something to say.",
+          "answers": [
+            "이모, 우리 둘 다 할 말이 있어요.",
+            "우리 둘 다 할 말이 있어요.",
+            "사실 우리는 할 말이 있어요."
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell your aunt yes, he can go there.",
+          "answers": [
+            "네, 갈 수 있어요.",
+            "네, 영호도 갈 수 있어요.",
+            "네, 영호도 그 회사에 갈 수 있어요."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "이제 엄마랑 이모가 우리 앞에 앉아 있어요.",
+        "“나는 그 회사를 그만뒀어.” 내가 말해요. “이제 나는 일이 없어.”",
+        "“나는 큰 회사가 싫어.” 영호가 말해요. “난 지금 커피집에서 일하고 있어. 그 일이 정말 좋아.”",
+        "“뭐라고? 너희 둘 다 왜 그래?” 엄마가 말해요.",
+        "“커피집? 그게 무슨 회사야?” 이모도 말해요."
+      ],
+      "english": [
+        "Now Mum and my aunt are sitting in front of us.",
+        "“I quit that company,” I say. “I have no job now.”",
+        "“I don’t like big companies,” says Yeongho. “I’m working at a coffee shop now. I really like that job.”",
+        "“What? What’s the matter with you two?” says Mum.",
+        "“A coffee shop? What kind of company is that?” says my aunt."
+      ],
+      "choices": [
+        {
+          "english": "Tell Yeongho to give us some of his coffee.",
+          "answers": [
+            "영호야, 우리한테 네 커피 좀 줘.",
+            "영호야, 네 커피 좀 줘.",
+            "영호야, 우리한테 커피 좀 줘."
+          ],
+          "to": "coffee"
+        },
+        {
+          "english": "Tell Mum why: you were always working, even at night.",
+          "answers": [
+            "밤에도 계속 일만 했어.",
+            "나는 밤에도 계속 일만 했어.",
+            "밤에도 계속 일을 했어."
+          ],
+          "to": "reason2"
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "text": [
+        "우리는 같이 들어가요. 영호가 이모한테 말해요. “엄마, 난 큰 회사가 싫어. 난 지금 커피집에서 일하고 있어.”",
+        "“커피집? 안 돼! 너도 큰 회사에 가야지!”",
+        "“그래, 우리 애처럼!” 엄마가 말해요.",
+        "영호는 할 말이 없어요. 그냥 나를 봐요."
+      ],
+      "english": [
+        "We go in together. Yeongho says to my aunt, “Mum, I don’t like big companies. I’m working at a coffee shop now.”",
+        "“A coffee shop? No! You should go to a big company, too!”",
+        "“That’s right, like my child!” says Mum.",
+        "Yeongho doesn’t know what to say. He just looks at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell everyone that you quit that company.",
+          "answers": [
+            "저 그 회사 그만뒀어요.",
+            "사실 저 회사 그만뒀어요.",
+            "저는 그 회사를 그만뒀어요."
+          ],
+          "to": "me2"
+        },
+        {
+          "english": "Tell Yeongho to give us some of his coffee.",
+          "answers": [
+            "영호야, 우리한테 네 커피 좀 줘.",
+            "영호야, 네 커피 좀 줘.",
+            "영호야, 우리한테 커피 좀 줘."
+          ],
+          "to": "coffee2"
+        }
+      ]
+    },
+    {
+      "id": "me2",
+      "text": [
+        "“뭐라고? 너도?” 엄마가 말해요. “그 좋은 회사를 왜?”",
+        "“세상에, 둘 다 왜 그래?” 이모가 말해요.",
+        "영호가 나를 봐요. 영호는 이제 혼자가 아니에요."
+      ],
+      "english": [
+        "“What? You too?” says Mum. “That good company? Why?”",
+        "“My goodness, what’s the matter with you both?” says my aunt.",
+        "Yeongho looks at me. He isn’t on his own any more."
+      ],
+      "choices": [
+        {
+          "english": "Tell Yeongho to give us some of his coffee.",
+          "answers": [
+            "영호야, 우리한테 네 커피 좀 줘.",
+            "영호야, 네 커피 좀 줘.",
+            "영호야, 우리한테 커피 좀 줘."
+          ],
+          "to": "coffee"
+        },
+        {
+          "english": "Tell Mum why: you were always working, even at night.",
+          "answers": [
+            "밤에도 계속 일만 했어.",
+            "나는 밤에도 계속 일만 했어.",
+            "밤에도 계속 일을 했어."
+          ],
+          "to": "reason2"
+        }
+      ]
+    },
+    {
+      "id": "promise",
+      "text": [
+        "“고마워! 정말 고마워!” 이모는 정말 좋아해요. “그럼 지금 바로 전화해 봐!”",
+        "“지금요? 오늘은 추석이잖아요. 회사에 아무도 없어요.”",
+        "“그럼 회사 친구한테 전화해 봐! 회사에 친구도 있지?”",
+        "이제 다들 나를 보고 있어요."
+      ],
+      "english": [
+        "“Thank you! Thank you so much!” My aunt is delighted. “Then call them right now!”",
+        "“Now? But it’s Chuseok today. There’s nobody at the company.”",
+        "“Then call a friend from work! You have friends at the company, right?”",
+        "Now everyone is looking at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, you’ll call now.",
+          "answers": [
+            "네, 지금 전화를 할게요.",
+            "네, 지금 할게요.",
+            "네, 지금 바로 할게요."
+          ],
+          "to": "fake"
+        },
+        {
+          "english": "Tell everyone the truth: you quit that company.",
+          "answers": [
+            "저 그 회사 그만뒀어요.",
+            "사실 저 회사 그만뒀어요.",
+            "저는 그 회사를 그만뒀어요."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "fake",
+      "text": [
+        "나는 전화를 하고 있어요. 그런데 사실 이건 진짜 전화가 아니에요. 나 혼자 말하고 있어요.",
+        "“네, 안녕하세요. 저예요. 우리 이모 아들이 지금 일이 없어요. 네, 이름은 영호예요. 정말 좋은 사람이에요…”",
+        "그때 갑자기 진짜 전화가 와요! 이건 다른 친구 전화예요.",
+        "할머니가 나를 봐요. “너 지금 전화하고 있잖아. 그런데 왜 또 전화가 와?”"
+      ],
+      "english": [
+        "I’m on the phone. But the truth is, this isn’t a real call. I’m talking all by myself.",
+        "“Yes, hello. It’s me. My aunt’s son has no job right now. Yes, his name is Yeongho. He’s a really good person…”",
+        "Just then, suddenly, the phone really rings! It’s another friend of mine.",
+        "Grandma looks at me. “You’re on the phone right now. So why is another call coming in?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell everyone the truth: you quit that company.",
+          "answers": [
+            "저 그 회사 그만뒀어요.",
+            "사실 저 회사 그만뒀어요.",
+            "저는 그 회사를 그만뒀어요."
+          ],
+          "to": "truthf"
+        },
+        {
+          "english": "Tell her that you don’t know either.",
+          "answers": [
+            "저도 모르겠어요.",
+            "저도 잘 모르겠어요.",
+            "저도 몰라요."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "“그래? 그럼 회사 사람은 뭐라고 했어?” 이모가 말해요.",
+        "나는 또 거짓말을 해요. “회사 사람이 ‘좋아요. 제가 곧 영호 씨한테 전화할게요’라고 했어요.”",
+        "이제 나는 우리 집에 있어요. 이모가 매일 나한테 전화를 해요. “회사에서 왜 전화가 안 와? 우리 영호가 계속 기다려.”",
+        "오늘은 엄마도 전화를 해요. “영호를 위해 전화도 하고, 정말 잘했어! 역시 우리 애야!”",
+        "영호는 전화를 기다려요. 이모도 기다려요. 그리고 나는 아직도 말을 못 했어요."
+      ],
+      "english": [
+        "“Oh? So what did the person at the company say?” says my aunt.",
+        "I lie again. “The person at the company said, ‘OK. I’ll call Yeongho soon.’”",
+        "Now I’m at my own place. My aunt calls me every day. “Why doesn’t the company call? Our Yeongho keeps waiting.”",
+        "Today Mum calls, too. “You even called them for Yeongho. Well done! That’s my child!”",
+        "Yeongho is waiting for a call. My aunt is waiting, too. And I still haven’t told them."
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“뭐라고?” 엄마가 말해요. “그 좋은 회사를? 왜?”",
+        "“그럼 우리 영호는?” 이모가 말해요.",
+        "“죄송해요, 이모. 저는 이제 그 회사 사람이 아니에요.”",
+        "엄마가 나를 봐요. “왜 나한테 말을 안 했어? 난 오늘도 네 회사 얘기를 했어!”"
+      ],
+      "english": [
+        "“What?” says Mum. “That good company? Why?”",
+        "“Then what about our Yeongho?” says my aunt.",
+        "“I’m sorry, Auntie. I don’t belong to that company any more.”",
+        "Mum looks at me. “Why didn’t you tell me? I talked about your company again today!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her why you quit: you were always working, even at night.",
+          "answers": [
+            "밤에도 계속 일만 했어.",
+            "나는 밤에도 계속 일만 했어.",
+            "밤에도 계속 일을 했어."
+          ],
+          "to": "reason"
+        },
+        {
+          "english": "Tell her that you’re sorry.",
+          "answers": [
+            "엄마, 미안해.",
+            "미안해, 엄마.",
+            "정말 미안해, 엄마."
+          ],
+          "to": "sorry"
+        }
+      ]
+    },
+    {
+      "id": "truthf",
+      "text": [
+        "“뭐라고?” 엄마가 말해요. “그 좋은 회사를? 왜?”",
+        "“그럼 방금 누구랑 얘기했어?” 이모가 말해요.",
+        "“아무도 없었어요. 죄송해요, 이모.”",
+        "엄마가 나를 봐요. “왜 나한테 말을 안 했어? 난 오늘도 네 회사 얘기를 했어!”"
+      ],
+      "english": [
+        "“What?” says Mum. “That good company? Why?”",
+        "“Then who were you talking to just now?” says my aunt.",
+        "“There was nobody there. I’m sorry, Auntie.”",
+        "Mum looks at me. “Why didn’t you tell me? I talked about your company again today!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her why you quit: you were always working, even at night.",
+          "answers": [
+            "밤에도 계속 일만 했어.",
+            "나는 밤에도 계속 일만 했어.",
+            "밤에도 계속 일을 했어."
+          ],
+          "to": "reason"
+        },
+        {
+          "english": "Tell her that you’re sorry.",
+          "answers": [
+            "엄마, 미안해.",
+            "미안해, 엄마.",
+            "정말 미안해, 엄마."
+          ],
+          "to": "sorry"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "내가 엄마한테 말해요. “엄마는 항상 그 회사 얘기를 해. 그럴 때 엄마는 정말 기분이 좋아 보여. 그래서 말을 못 했어.”",
+        "“나 때문에 말을 못 했어?”",
+        "“세상에, 그래도 그런 회사를 왜 그만뒀어?” 이모가 말해요."
+      ],
+      "english": [
+        "I say to Mum, “You always talk about that company. You look really happy when you do. That’s why I couldn’t tell you.”",
+        "“You couldn’t tell me because of me?”",
+        "“My goodness, but why did you quit a company like that?” says my aunt."
+      ],
+      "choices": [
+        {
+          "english": "Tell them why: you were always working, even at night.",
+          "answers": [
+            "밤에도 계속 일만 했어요.",
+            "저는 밤에도 계속 일만 했어요.",
+            "밤에도 계속 일을 했어요."
+          ],
+          "to": "reason"
+        },
+        {
+          "english": "Tell them that you don’t want to talk about it today.",
+          "answers": [
+            "오늘은 그 얘기를 안 하고 싶어요.",
+            "오늘은 그 얘기 안 하고 싶어요.",
+            "그 얘기는 오늘 안 하고 싶어요."
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "reason",
+      "text": [
+        "“밤에도?” 엄마가 말해요.",
+        "“응. 난 거기서 항상 일만 했어. 밥도 혼자 먹고, 친구도 못 보고, 할머니 집에도 못 왔어. 난 그런 일은 싫어.”",
+        "“그럼 잘했어!” 할머니가 말해요. “이제 회사 얘기는 그만해. 추석이잖아. 자, 밥 먹어!”",
+        "우리는 다시 밥을 먹어요. 하지만 엄마는 밥을 안 먹어요. 혼자 집 앞으로 나가요."
+      ],
+      "english": [
+        "“At night, too?” says Mum.",
+        "“Yes. I was always just working there. I ate alone, I couldn’t see my friends, and I couldn’t come to Grandma’s house. I don’t like work like that.”",
+        "“Then you did the right thing!” says Grandma. “Now stop talking about the company. It’s Chuseok. Come on, eat!”",
+        "We go back to eating. But Mum doesn’t eat. She goes out in front of the house on her own."
+      ],
+      "choices": [
+        {
+          "english": "Go out to Mum.",
+          "answers": [
+            "나도 나가요.",
+            "나도 집 앞으로 나가요.",
+            "나도 엄마한테 가요."
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Stay here and eat.",
+          "answers": [
+            "그냥 밥을 먹어요.",
+            "여기서 밥을 먹어요.",
+            "나는 그냥 밥을 먹어요."
+          ],
+          "to": "grandma"
+        }
+      ]
+    },
+    {
+      "id": "reason2",
+      "text": [
+        "“밤에도?” 엄마가 말해요.",
+        "“응. 난 거기서 항상 일만 했어. 밥도 혼자 먹고, 친구도 못 보고, 할머니 집에도 못 왔어. 난 그런 일은 싫어.”",
+        "“그럼 잘했어!” 할머니가 말해요. “영호도 잘했어. 커피가 그렇게 좋아? 그럼 그 일을 해!”",
+        "“그래…” 이모가 말해요. “나도 나중에 그 커피집에 한번 가야지.”",
+        "“자, 이제 다들 밥 먹어! 추석이잖아!” 할머니가 말해요.",
+        "우리는 다시 밥을 먹어요. 하지만 엄마는 밥을 안 먹어요. 혼자 집 앞으로 나가요."
+      ],
+      "english": [
+        "“At night, too?” says Mum.",
+        "“Yes. I was always just working there. I ate alone, I couldn’t see my friends, and I couldn’t come to Grandma’s house. I don’t like work like that.”",
+        "“Then you did the right thing!” says Grandma. “So did Yeongho. You like coffee that much? Then do that job!”",
+        "“All right…” says my aunt. “I should go to that coffee shop sometime, too.”",
+        "“Now come on, everybody eat! It’s Chuseok!” says Grandma.",
+        "We go back to eating. But Mum doesn’t eat. She goes out in front of the house on her own."
+      ],
+      "choices": [
+        {
+          "english": "Go out to Mum.",
+          "answers": [
+            "나도 나가요.",
+            "나도 집 앞으로 나가요.",
+            "나도 엄마한테 가요."
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Stay here and eat.",
+          "answers": [
+            "그냥 밥을 먹어요.",
+            "여기서 밥을 먹어요.",
+            "나는 그냥 밥을 먹어요."
+          ],
+          "to": "grandma"
+        }
+      ]
+    },
+    {
+      "id": "later",
+      "text": [
+        "“그래, 말 안 해도 돼.” 할머니가 말해요. “추석이잖아. 자, 밥 먹어!”",
+        "우리는 다시 밥을 먹어요. 그런데 엄마는 밥을 안 먹어요. 그냥 나를 보고 있어요."
+      ],
+      "english": [
+        "“OK, you don’t have to,” says Grandma. “It’s Chuseok. Come on, eat!”",
+        "We go back to eating. But Mum doesn’t eat. She just looks at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell Mum that you want to talk with her for a moment.",
+          "answers": [
+            "엄마, 나랑 잠깐 얘기 좀 해.",
+            "엄마, 잠깐 얘기 좀 해.",
+            "엄마랑 잠깐 얘기하고 싶어."
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Tell Mum why you quit after all: you were always working, even at night.",
+          "answers": [
+            "밤에도 계속 일만 했어.",
+            "나는 밤에도 계속 일만 했어.",
+            "밤에도 계속 일을 했어."
+          ],
+          "to": "reason"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "엄마랑 나는 같이 집 앞에 앉아 있어요.",
+        "“엄마, 미안해. 엄마한테 먼저 말을 했어야 했어. 회사에서는 밤에도 계속 일만 했어. 엄마랑 얘기할 시간도 없었어.”",
+        "“아니야. 내가 미안해. 난 항상 그 회사 얘기만 했어. 사실 난 그 회사가 뭘 하는 회사인지도 몰라!”",
+        "“진짜? 그런데 왜 매일 그 얘기를 했어?”",
+        "“난 네 얘기를 하는 게 좋아. 그래서 계속 그 얘기를 했어. 하지만 회사 얘기는 이제 안 해도 돼.”",
+        "우리는 다시 들어가요. 이모가 엄마한테 말해요. “그럼 걔는 이제 뭐 해?”",
+        "“우리 애? 지금은 밥 먹어. 봐, 정말 잘 먹고 있어!” 엄마가 말해요."
+      ],
+      "english": [
+        "Mum and I are sitting together in front of the house.",
+        "“Mum, I’m sorry. I should have told you first. At the company I was always working, even at night. I didn’t even have time to talk with you.”",
+        "“No. I’m sorry. I only ever talked about that company. The truth is, I don’t even know what that company does!”",
+        "“Really? Then why did you talk about it every day?”",
+        "“I like talking about you. That’s why I went on about it. But I don’t need to talk about the company any more.”",
+        "We go back in. My aunt says to Mum, “So what does your child do now?”",
+        "“My child? Eating, right now. Look, what a good eater!” says Mum."
+      ]
+    },
+    {
+      "id": "grandma",
+      "text": [
+        "나는 할머니 밥을 아주 많이 먹어요. 할머니가 나한테 와서 돈을 줘요.",
+        "“할머니, 나 돈 있어. 괜찮아.”",
+        "“그래도 줄게. 천천히 일을 찾아. 그리고 엄마는 걱정 마. 내가 얘기할게.”",
+        "할머니도 집 앞으로 나가요. 거기서 엄마랑 오래 얘기를 해요.",
+        "밤에 엄마가 친구랑 전화를 하고 있어요. 엄마는 이렇게 말해요.",
+        "“우리 애? 그 회사 그만뒀어. 응, 그 큰 회사. 밤에도 계속 일만 했어. 그런 회사는 필요 없어! 우리 애는 정말 잘했어!”"
+      ],
+      "english": [
+        "I eat a whole lot of Grandma’s food. Grandma comes to me and gives me some money.",
+        "“Grandma, I have money. It’s OK.”",
+        "“I’m giving it to you anyway. Take your time finding a job. And don’t worry about your mum. I’ll talk to her.”",
+        "Grandma goes out in front of the house, too. She talks with Mum there for a long time.",
+        "At night Mum is on the phone with a friend. This is what she says:",
+        "“My child? Quit that company. Yes, that big company. Always working, even at night. Who needs a company like that! My child did the right thing!”"
+      ]
+    },
+    {
+      "id": "coffee",
+      "text": [
+        "영호가 커피랑 물을 가져와요. 곧 커피가 다 됐어요. 할머니가 먼저 마셔 봐요.",
+        "“아이고, 이게 커피야? 정말 좋은 커피네! 더 줘!” 할머니가 말해요.",
+        "이제 엄마도 마시고, 이모도 마셔요. 이모는 커피를 다 마시고 말해요.",
+        "“영호야, 너 이 일이 그렇게 좋아?”",
+        "“응, 엄마. 정말 좋아.”",
+        "“…그럼 나도 좀 더 줘.”",
+        "엄마도 나를 봐요. “그럼 너는? 회사를 왜 그만뒀어?”",
+        "“밤에도 계속 일만 했어. 난 그런 일은 싫어.”",
+        "“그래? 그럼 잘했어.” 엄마가 말해요.",
+        "이제 이모는 사람들한테 항상 영호 커피 얘기를 해요. 우리 엄마도 이제 회사 얘기는 안 해요. “우리 애는 오늘도 나한테 전화를 했어!” 항상 이 말을 해요."
+      ],
+      "english": [
+        "Yeongho gets the coffee and some water. Soon the coffee is ready. Grandma tries it first.",
+        "“My goodness, this is coffee? It’s really good! Give me more!” says Grandma.",
+        "Now Mum has some, and my aunt has some, too. My aunt drinks it all up and says:",
+        "“Yeongho, do you like this job that much?”",
+        "“Yes, Mum. I really like it.”",
+        "“…Then give me some more, too.”",
+        "Mum looks at me, too. “And you? Why did you quit the company?”",
+        "“I was always working, even at night. I don’t like work like that.”",
+        "“Is that so? Then you did the right thing,” says Mum.",
+        "Now my aunt always talks to people about Yeongho’s coffee. And my mum doesn’t talk about the company any more. What she always says is, “My child called me again today!”"
+      ]
+    },
+    {
+      "id": "coffee2",
+      "text": [
+        "영호가 커피랑 물을 가져와요. 곧 커피가 다 됐어요. 할머니가 먼저 마셔 봐요.",
+        "“아이고, 이게 커피야? 정말 좋은 커피네! 더 줘!” 할머니가 말해요.",
+        "이모도 커피를 마셔요. 다 마시고 말해요. “그래, 영호야. 그 일을 해. 그런데 나 이 커피 좀 더 줘.”",
+        "이제 영호는 기분이 정말 좋아 보여요. 엄마는 나를 봐요. “그래도 난 네 회사가 좋아. 거기는 정말 좋은 회사야!”",
+        "영호는 엄마한테 다 말을 했어요. 그런데 나는 오늘도 말을 못 했어요."
+      ],
+      "english": [
+        "Yeongho gets the coffee and some water. Soon the coffee is ready. Grandma tries it first.",
+        "“My goodness, this is coffee? It’s really good! Give me more!” says Grandma.",
+        "My aunt has some coffee, too. She drinks it all up and says, “All right, Yeongho. Do that job. But give me some more of this coffee.”",
+        "Now Yeongho looks really happy. Mum looks at me. “But I still like your company. That’s a really good company!”",
+        "Yeongho told his mum everything. But today, again, I couldn’t tell mine."
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "“정말? 언제부터?” 이모가 말해요.",
+        "“내일부터!” 영호가 얼른 말해요. 물론 그건 거짓말이에요. 하지만 이모는 정말 좋아해요.",
+        "이제 영호는 매일 ‘회사’에 가요. 사실은 커피집에 가요. 나도 매일 거기 가요. 나는 거기서 커피를 마시고, 일을 찾아요.",
+        "엄마랑 이모는 아무것도 몰라요. 둘이 항상 사람들한테 이렇게 말해요.",
+        "“우리 애들은 둘 다 아주 큰 회사에 다녀!”"
+      ],
+      "english": [
+        "“Really? From when?” says my aunt.",
+        "“From tomorrow!” Yeongho says quickly. Of course, it’s a lie. But my aunt is delighted.",
+        "Now Yeongho goes to ‘the company’ every day. In fact, he goes to the coffee shop. I go there every day, too. I drink coffee there, and look for a job.",
+        "Mum and my aunt have no idea. The two of them always tell people:",
+        "“Our children both work at a very big company!”"
+      ]
+    }
+  ]
+}

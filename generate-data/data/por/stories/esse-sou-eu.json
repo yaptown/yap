@@ -1,0 +1,451 @@
+{
+  "language": "por",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "Esse sou eu",
+  "title_english": "That's Me",
+  "genre": "family",
+  "names": [
+    "Alice"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "desenho"
+      ],
+      "english": "drawing"
+    },
+    {
+      "forms": [
+        "batata",
+        "batatas"
+      ],
+      "english": "potato"
+    },
+    {
+      "forms": [
+        "gosta",
+        "gosto",
+        "gostou",
+        "gostei"
+      ],
+      "english": "likes (você gostou?: do you like it?)"
+    },
+    {
+      "forms": [
+        "filha"
+      ],
+      "english": "daughter"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "A Alice é minha filha. Hoje ela tem um desenho para mim.",
+        "— É para você! Você gostou?",
+        "No desenho só tem batatas. Eu acho que são batatas."
+      ],
+      "english": [
+        "Alice is my daughter. Today she has a drawing for me.",
+        "“It's for you! Do you like it?”",
+        "In the drawing there are only potatoes. I think they're potatoes."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like it a lot.",
+          "answers": [
+            "Gostei muito.",
+            "Eu gostei muito.",
+            "Sim, gostei muito."
+          ],
+          "to": "liked"
+        },
+        {
+          "english": "Ask her what it is.",
+          "answers": [
+            "O que é isso?",
+            "O que é?"
+          ],
+          "to": "what"
+        },
+        {
+          "english": "Ask her if they're potatoes.",
+          "answers": [
+            "São batatas?",
+            "Isso são batatas?"
+          ],
+          "to": "potato"
+        }
+      ]
+    },
+    {
+      "id": "liked",
+      "text": [
+        "— Eu sei! E quem é esse aqui?"
+      ],
+      "english": [
+        "“I know! And who's this one here?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if it's you.",
+          "answers": [
+            "Sou eu?",
+            "Esse sou eu?"
+          ],
+          "to": "me"
+        },
+        {
+          "english": "Tell her that it's a potato.",
+          "answers": [
+            "É uma batata.",
+            "Isso é uma batata."
+          ],
+          "to": "potato"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": [
+        "— Esse aqui é você! Você é assim!",
+        "Eu? Mas isso é uma batata!"
+      ],
+      "english": [
+        "“This one here is you! You're like that!”",
+        "Me? But that's a potato!"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, that's you.",
+          "answers": [
+            "Sim, esse sou eu.",
+            "Esse sou eu, sim.",
+            "Sim, sou eu.",
+            "Sou eu, sim."
+          ],
+          "to": "accept"
+        },
+        {
+          "english": "Tell her that you're not like that.",
+          "answers": [
+            "Eu não sou assim.",
+            "Mas eu não sou assim.",
+            "Não sou assim."
+          ],
+          "to": "notme"
+        }
+      ]
+    },
+    {
+      "id": "potato",
+      "text": [
+        "— Batata? Não! Esse aqui é você! Então você não gostou do meu desenho. E não gosta de mim!"
+      ],
+      "english": [
+        "“A potato? No! This one here is you! So you don't like my drawing. And you don't like me!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you do like it, and that's you.",
+          "answers": [
+            "Gostei, sim. Esse sou eu.",
+            "Eu gostei, e esse sou eu.",
+            "Gostei, sim, e sou eu.",
+            "Gosto, sim. Esse sou eu."
+          ],
+          "to": "accept"
+        },
+        {
+          "english": "Tell her that you're not like that.",
+          "answers": [
+            "Eu não sou assim.",
+            "Mas eu não sou assim.",
+            "Não sou assim."
+          ],
+          "to": "notme"
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "— É! É você!",
+        "Então, para a Alice, eu sou uma batata.",
+        "E no desenho tem mais uma batata."
+      ],
+      "english": [
+        "“Yes! It's you!”",
+        "So, to Alice, I'm a potato.",
+        "And in the drawing there's one more potato."
+      ],
+      "choices": [
+        {
+          "english": "Ask her who this one here is.",
+          "answers": [
+            "E quem é essa aqui?",
+            "Quem é essa aqui?",
+            "E essa aqui, quem é?",
+            "Quem é essa?"
+          ],
+          "to": "two"
+        },
+        {
+          "english": "Tell her you're going to make a drawing of her.",
+          "answers": [
+            "Vou fazer um desenho de você.",
+            "Eu vou fazer um desenho de você.",
+            "Agora eu vou fazer um desenho de você."
+          ],
+          "to": "draw"
+        }
+      ]
+    },
+    {
+      "id": "accept",
+      "text": [
+        "— É, sim! Você é assim mesmo!",
+        "Então, para a Alice, eu sou uma batata.",
+        "E no desenho tem mais uma batata."
+      ],
+      "english": [
+        "“Yes, it is! That's just how you are!”",
+        "So, to Alice, I'm a potato.",
+        "And in the drawing there's one more potato."
+      ],
+      "choices": [
+        {
+          "english": "Ask her who this one here is.",
+          "answers": [
+            "E quem é essa aqui?",
+            "Quem é essa aqui?",
+            "E essa aqui, quem é?",
+            "Quem é essa?"
+          ],
+          "to": "two"
+        },
+        {
+          "english": "Tell her you're going to make a drawing of her.",
+          "answers": [
+            "Vou fazer um desenho de você.",
+            "Eu vou fazer um desenho de você.",
+            "Agora eu vou fazer um desenho de você."
+          ],
+          "to": "draw"
+        }
+      ]
+    },
+    {
+      "id": "notme",
+      "text": [
+        "— Não? Então o desenho não é para você. É meu!",
+        "Agora ela não quer mais me dar o desenho."
+      ],
+      "english": [
+        "“No? Then the drawing isn't for you. It's mine!”",
+        "Now she doesn't want to give me the drawing any more."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want the drawing.",
+          "answers": [
+            "Eu quero o desenho.",
+            "Quero o desenho, por favor.",
+            "Eu quero o desenho, por favor."
+          ],
+          "to": "want"
+        },
+        {
+          "english": "Tell her all right, it's hers.",
+          "answers": [
+            "Está bem, é seu.",
+            "Tudo bem, é seu.",
+            "Está bem, o desenho é seu."
+          ],
+          "to": "lost"
+        }
+      ]
+    },
+    {
+      "id": "lost",
+      "text": [
+        "— É meu, sim!",
+        "Depois, ela está lá com o meu pai.",
+        "— É para você! Esse é você!",
+        "— Sou eu mesmo! Gostei muito!",
+        "Agora o meu pai tem o desenho, e eu não tenho nada."
+      ],
+      "english": [
+        "“Yes, it's mine!”",
+        "Later, she's over there with my father.",
+        "“It's for you! That's you!”",
+        "“It really is me! I like it a lot!”",
+        "Now my father has the drawing, and I don't have anything."
+      ]
+    },
+    {
+      "id": "want",
+      "text": [
+        "— Mas você não é assim!",
+        "— Para você, eu sou assim. Então esse sou eu.",
+        "— Então é para você.",
+        "Agora o desenho é meu. E no desenho tem mais uma batata."
+      ],
+      "english": [
+        "“But you're not like that!”",
+        "“To you, I'm like that. So that's me.”",
+        "“Then it's for you.”",
+        "Now the drawing is mine. And in the drawing there's one more potato."
+      ],
+      "choices": [
+        {
+          "english": "Ask her who this one here is.",
+          "answers": [
+            "E quem é essa aqui?",
+            "Quem é essa aqui?",
+            "E essa aqui, quem é?",
+            "Quem é essa?"
+          ],
+          "to": "two"
+        },
+        {
+          "english": "Tell her you're going to make a drawing of her.",
+          "answers": [
+            "Vou fazer um desenho de você.",
+            "Eu vou fazer um desenho de você.",
+            "Agora eu vou fazer um desenho de você."
+          ],
+          "to": "draw"
+        }
+      ]
+    },
+    {
+      "id": "two",
+      "text": [
+        "— Essa sou eu! Eu estou com você.",
+        "— E por que você está aí comigo?",
+        "— Porque eu gosto de você."
+      ],
+      "english": [
+        "“That's me! I'm with you.”",
+        "“And why are you there with me?”",
+        "“Because I like you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like her too.",
+          "answers": [
+            "Eu também gosto de você.",
+            "Também gosto de você."
+          ],
+          "to": "keep"
+        },
+        {
+          "english": "Suggest making one more drawing.",
+          "answers": [
+            "Vamos fazer mais um desenho?",
+            "Vamos fazer mais um desenho.",
+            "Vamos fazer mais um?"
+          ],
+          "to": "everyone"
+        }
+      ]
+    },
+    {
+      "id": "keep",
+      "text": [
+        "Agora o desenho está sempre comigo.",
+        "Hoje o meu pai está aqui.",
+        "— Por que você tem um desenho de batatas?",
+        "— Não são batatas! Esse sou eu, e essa é a minha filha."
+      ],
+      "english": [
+        "Now I always have the drawing with me.",
+        "Today my father is here.",
+        "“Why do you have a drawing of potatoes?”",
+        "“They're not potatoes! That's me, and that's my daughter.”"
+      ]
+    },
+    {
+      "id": "everyone",
+      "text": [
+        "— Vamos! Vou fazer um desenho de todo mundo!",
+        "Agora tem um desenho de todo mundo. Mas quem é quem?",
+        "— Esse aqui é o meu pai?",
+        "— É, sim! Ele é como você!",
+        "Então o meu pai também é uma batata. Todo mundo é uma batata!"
+      ],
+      "english": [
+        "“Let's! I'm going to make a drawing of everybody!”",
+        "Now there's a drawing of everybody. But who's who?",
+        "“Is this one here my father?”",
+        "“Yes, it is! He's like you!”",
+        "So my father is a potato too. Everybody is a potato!"
+      ]
+    },
+    {
+      "id": "draw",
+      "text": [
+        "— De mim? Eu quero!",
+        "Agora eu também tenho um desenho para ela.",
+        "— É para mim? Mas isso é uma batata!"
+      ],
+      "english": [
+        "“Of me? I want one!”",
+        "Now I have a drawing for her too.",
+        "“Is it for me? But that's a potato!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it isn't a potato, it's her.",
+          "answers": [
+            "Não é uma batata. É você!",
+            "Não é uma batata, é você!"
+          ],
+          "to": "alike"
+        },
+        {
+          "english": "Tell her you're going to do it again.",
+          "answers": [
+            "Vou fazer de novo.",
+            "Eu vou fazer de novo."
+          ],
+          "to": "again"
+        }
+      ]
+    },
+    {
+      "id": "alike",
+      "text": [
+        "— Eu? Eu sou assim?",
+        "— É, sim. Você é como eu.",
+        "— É! No meu desenho eu também sou assim!",
+        "A gente é assim: eu sou uma batata, e ela também."
+      ],
+      "english": [
+        "“Me? I'm like that?”",
+        "“Yes, you are. You're like me.”",
+        "“Yes! In my drawing I'm like that too!”",
+        "That's how we are: I'm a potato, and so is she."
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "Mas, de novo, é uma batata.",
+        "— Não é assim! Agora quem vai fazer sou eu. Eu sei fazer!",
+        "Agora tem mais um desenho.",
+        "— Essa sou eu, e esse é você!",
+        "São batatas de novo. Mas ela gostou, e eu também."
+      ],
+      "english": [
+        "But, again, it's a potato.",
+        "“Not like that! Now I'm the one who's going to do it. I know how!”",
+        "Now there's one more drawing.",
+        "“That's me, and that's you!”",
+        "They're potatoes again. But she likes it, and so do I."
+      ]
+    }
+  ]
+}

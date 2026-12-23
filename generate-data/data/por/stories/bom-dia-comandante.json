@@ -1,0 +1,431 @@
+{
+  "language": "por",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "Bom dia, comandante",
+  "title_english": "Good Morning, Commander",
+  "genre": "science fiction",
+  "names": [
+    "Iara",
+    "Teles"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "comandante"
+      ],
+      "english": "commander"
+    },
+    {
+      "forms": [
+        "ar"
+      ],
+      "english": "air"
+    },
+    {
+      "forms": [
+        "estação"
+      ],
+      "english": "station (here: a space station)"
+    },
+    {
+      "forms": [
+        "computador"
+      ],
+      "english": "computer"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "— Bom dia, comandante — diz Iara.",
+        "A Iara é o computador da estação. Nós estamos muito longe de casa. Aqui só tem duas pessoas: o Teles e eu.",
+        "Eu estou em uma parte da estação, e o Teles está na outra. Para ir até lá, eu só tenho que abrir a porta no meio da estação. Mas hoje a porta não quer abrir.",
+        "— Iara, o que está acontecendo?",
+        "— A outra parte da estação quebrou, comandante, e todo o ar de lá vai sair. O Teles está lá dentro. A ajuda só chega em três dias. Aqui está tudo bem. Quer café?"
+      ],
+      "english": [
+        "“Good morning, commander,” says Iara.",
+        "Iara is the station's computer. We're very far from home. There are only two people here: Teles and me.",
+        "I'm in one part of the station, and Teles is in the other. To go there, I just have to open the door in the middle of the station. But today the door won't open.",
+        "“Iara, what's going on?”",
+        "“The other part of the station broke, commander, and all the air there is going to get out. Teles is in there. Help won't arrive for three days. Everything's fine here. Would you like some coffee?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to open the door.",
+          "answers": [
+            "Abra a porta.",
+            "Iara, abra a porta.",
+            "Abra a porta, por favor."
+          ],
+          "to": "abre"
+        },
+        {
+          "english": "Say that you want to talk to Teles.",
+          "answers": [
+            "Quero falar com o Teles.",
+            "Eu quero falar com o Teles."
+          ],
+          "to": "fala"
+        }
+      ]
+    },
+    {
+      "id": "abre",
+      "text": [
+        "— Sinto muito, comandante. Isso eu não posso fazer — diz Iara. — Se eu abrir a porta, o ar daqui também vai sair, e você pode morrer.",
+        "— Mas o Teles vai morrer lá dentro!",
+        "— Eu sei, e sinto muito. Mas este é o meu trabalho: primeiro eu tenho que salvar o comandante, e só depois outra pessoa. O comandante é você.",
+        "Mas eu também posso abrir a porta com a chave. Para isso, não preciso da Iara."
+      ],
+      "english": [
+        "“I'm very sorry, commander. That I can't do,” says Iara. “If I open the door, the air here will get out too, and you could die.”",
+        "“But Teles is going to die in there!”",
+        "“I know, and I'm very sorry. But this is my job: first I have to save the commander, and only then anybody else. The commander is you.”",
+        "But I can also open the door with the key. I don't need Iara for that."
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to talk to Teles.",
+          "answers": [
+            "Quero falar com o Teles.",
+            "Eu quero falar com o Teles."
+          ],
+          "to": "fala2"
+        },
+        {
+          "english": "Say that you're going to use the key.",
+          "answers": [
+            "Eu vou usar a chave.",
+            "Vou usar a chave."
+          ],
+          "to": "chave"
+        }
+      ]
+    },
+    {
+      "id": "fala",
+      "text": [
+        "— Comandante? — diz Teles. — Eu sei como consertar isso, mas preciso de mais tempo. Só tenho ar para uma hora.",
+        "— Iara, abra a porta!",
+        "— Sinto muito, comandante. Isso eu não posso fazer — diz Iara. — Se eu abrir a porta, o ar daqui também vai sair, e você pode morrer. Este é o meu trabalho: primeiro eu tenho que salvar o comandante, e só depois outra pessoa. O comandante é você, e aqui você tem ar para uma semana.",
+        "Mas eu também posso abrir a porta com a chave. Para isso, não preciso da Iara."
+      ],
+      "english": [
+        "“Commander?” says Teles. “I know how to fix this, but I need more time. I only have air for one hour.”",
+        "“Iara, open the door!”",
+        "“I'm very sorry, commander. That I can't do,” says Iara. “If I open the door, the air here will get out too, and you could die. This is my job: first I have to save the commander, and only then anybody else. The commander is you, and here you have air for a week.”",
+        "But I can also open the door with the key. I don't need Iara for that."
+      ],
+      "choices": [
+        {
+          "english": "Say that Teles is the commander now.",
+          "answers": [
+            "O Teles é o comandante agora.",
+            "Agora o Teles é o comandante.",
+            "O comandante agora é o Teles."
+          ],
+          "to": "novo"
+        },
+        {
+          "english": "Say that you're going to give Teles some of your air.",
+          "answers": [
+            "Vou dar um pouco do meu ar para o Teles.",
+            "Eu vou dar um pouco do meu ar para o Teles."
+          ],
+          "to": "ar"
+        },
+        {
+          "english": "Say that you're going to use the key.",
+          "answers": [
+            "Eu vou usar a chave.",
+            "Vou usar a chave."
+          ],
+          "to": "chave"
+        }
+      ]
+    },
+    {
+      "id": "fala2",
+      "text": [
+        "— Comandante? — diz Teles. — Eu sei como consertar isso, mas preciso de mais tempo. Só tenho ar para uma hora.",
+        "— Iara, quanto ar a gente tem aqui?",
+        "— Você tem ar para uma semana, comandante. Não precisa ter medo.",
+        "— Eu não estou com medo por mim! O Teles precisa de ajuda!",
+        "— Eu sei. Mas ele não é o comandante."
+      ],
+      "english": [
+        "“Commander?” says Teles. “I know how to fix this, but I need more time. I only have air for one hour.”",
+        "“Iara, how much air do we have here?”",
+        "“You have air for a week, commander. There's no need to be afraid.”",
+        "“I'm not afraid for myself! Teles needs help!”",
+        "“I know. But he isn't the commander.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that Teles is the commander now.",
+          "answers": [
+            "O Teles é o comandante agora.",
+            "Agora o Teles é o comandante.",
+            "O comandante agora é o Teles."
+          ],
+          "to": "novo"
+        },
+        {
+          "english": "Say that you're going to give Teles some of your air.",
+          "answers": [
+            "Vou dar um pouco do meu ar para o Teles.",
+            "Eu vou dar um pouco do meu ar para o Teles."
+          ],
+          "to": "ar"
+        },
+        {
+          "english": "Say that you're going to use the key.",
+          "answers": [
+            "Eu vou usar a chave.",
+            "Vou usar a chave."
+          ],
+          "to": "chave"
+        }
+      ]
+    },
+    {
+      "id": "novo",
+      "text": [
+        "— Está bem — diz Iara. — Bom dia, comandante Teles!",
+        "— Comandante? Eu? — diz Teles.",
+        "— Sim. O comandante só tem ar para uma hora, e eu tenho que salvar o comandante. Vou abrir a porta.",
+        "— E eu? — digo.",
+        "— Você pode morrer. Sinto muito. Mas você não é mais o comandante.",
+        "Um minuto depois, a porta já abriu. O vento é tão forte que o Teles caiu no chão, e agora quase não consegue andar."
+      ],
+      "english": [
+        "“All right,” says Iara. “Good morning, Commander Teles!”",
+        "“Commander? Me?” says Teles.",
+        "“Yes. The commander only has air for one hour, and I have to save the commander. I'm going to open the door.”",
+        "“And me?” I say.",
+        "“You could die. I'm very sorry. But you're not the commander anymore.”",
+        "A minute later, the door has opened. The wind is so strong that Teles has fallen to the floor, and now he can hardly walk."
+      ],
+      "choices": [
+        {
+          "english": "Go in and get Teles.",
+          "answers": [
+            "Vou pegar o Teles.",
+            "Vou lá pegar ele.",
+            "Vou lá pegar o Teles."
+          ],
+          "to": "fim_novo"
+        },
+        {
+          "english": "Stay where you are and tell Teles to come here.",
+          "answers": [
+            "Vem aqui, Teles!",
+            "Teles, vem aqui!",
+            "Teles, você tem que vir aqui!"
+          ],
+          "to": "fim_frio"
+        }
+      ]
+    },
+    {
+      "id": "ar",
+      "text": [
+        "— O seu ar? — diz Iara. — Posso mandar um pouco para ele. Lá o ar sai muito rápido, mas ele vai ter ar para mais uma hora. E você ainda vai ter ar até a ajuda chegar. O comandante não vai morrer. Sim, isso eu posso fazer.",
+        "— E por que você não me disse isso antes?",
+        "— Porque ninguém me pediu isso, comandante.",
+        "Agora o Teles tem tempo para trabalhar. Mas uma hora depois, ele me chama:",
+        "— Comandante, não consigo mais. Preciso dormir um pouco.",
+        "— Tem muito pouco ar lá dentro, e eu não posso mandar mais — me diz Iara. — Se ele dormir agora, não vai acordar."
+      ],
+      "english": [
+        "“Your air?” says Iara. “I can send him a little. The air gets out very fast there, but he'll have air for one more hour. And you'll still have air until help arrives. The commander isn't going to die. Yes, that I can do.”",
+        "“And why didn't you tell me that before?”",
+        "“Because nobody asked me for that, commander.”",
+        "Now Teles has time to work. But an hour later, he calls me:",
+        "“Commander, I can't go on. I need to sleep a little.”",
+        "“There's very little air in there, and I can't send any more,” Iara tells me. “If he sleeps now, he won't wake up.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Teles that he can't sleep now.",
+          "answers": [
+            "Você não pode dormir agora.",
+            "Não pode dormir agora, Teles."
+          ],
+          "to": "fim_canto"
+        },
+        {
+          "english": "Tell Teles that he can sleep a little.",
+          "answers": [
+            "Você pode dormir um pouco.",
+            "Pode dormir um pouco."
+          ],
+          "to": "fim_dorme"
+        }
+      ]
+    },
+    {
+      "id": "chave",
+      "text": [
+        "Eu vou até a porta com a chave.",
+        "— Comandante, por favor, não faça isso — diz Iara. — Você pode morrer.",
+        "— O Teles também!",
+        "— Sim. Mas ele não é o comandante.",
+        "Eu consigo abrir a porta. O vento é muito forte. O Teles está lá dentro, tentando consertar tudo."
+      ],
+      "english": [
+        "I go to the door with the key.",
+        "“Commander, please, don't do that,” says Iara. “You could die.”",
+        "“So could Teles!”",
+        "“Yes. But he isn't the commander.”",
+        "I manage to open the door. The wind is very strong. Teles is in there, trying to fix everything."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to come with you.",
+          "answers": [
+            "Vem comigo!",
+            "Teles, vem comigo!"
+          ],
+          "to": "fim_chave"
+        },
+        {
+          "english": "Tell him that you're going to help him.",
+          "answers": [
+            "Vou te ajudar!",
+            "Eu vou te ajudar.",
+            "Vou ajudar você."
+          ],
+          "to": "fim_dois"
+        }
+      ]
+    },
+    {
+      "id": "fim_novo",
+      "text": [
+        "Eu vou até lá, quase sem ar. O Teles vem comigo, bem devagar.",
+        "— Agora eu não vou mais abrir a porta — diz Iara. — O comandante está vivo. E você também. Que bom!",
+        "Uma parte da estação não tem mais ar, mas podemos viver na outra. A ajuda chega em três dias.",
+        "— Iara — diz Teles —, eu não quero ser o comandante. Você sabe quem é.",
+        "— Está bem — diz Iara, e depois me diz: — Bom dia, comandante. Quer café?"
+      ],
+      "english": [
+        "I go over there, with almost no air. Teles comes back with me, very slowly.",
+        "“Now I'm not going to open the door anymore,” says Iara. “The commander is alive. And so are you. I'm glad!”",
+        "One part of the station has no more air, but we can live in the other. Help arrives in three days.",
+        "“Iara,” says Teles, “I don't want to be the commander. You know who is.”",
+        "“All right,” says Iara, and then she says to me: “Good morning, commander. Would you like some coffee?”"
+      ]
+    },
+    {
+      "id": "fim_frio",
+      "text": [
+        "— É muito difícil! Me ajuda! — diz Teles.",
+        "Eu não vou até lá. Tenho medo de morrer.",
+        "Bem devagar, ele consegue chegar aqui sozinho.",
+        "— Agora eu não vou mais abrir a porta — diz Iara.",
+        "— Você viu tudo, e não veio me ajudar — diz ele.",
+        "Uma parte da estação não tem mais ar. Vamos viver juntos na outra por três dias, até a ajuda chegar. Mas ele não quer mais falar comigo.",
+        "— Iara, posso ser o comandante outra vez?",
+        "— Sinto muito — diz ela. — Só o comandante Teles pode decidir isso."
+      ],
+      "english": [
+        "“It's very hard! Help me!” says Teles.",
+        "I don't go over there. I'm afraid of dying.",
+        "Very slowly, he manages to get here by himself.",
+        "“Now I'm not going to open the door anymore,” says Iara.",
+        "“You saw everything, and you didn't come to help me,” he says.",
+        "One part of the station has no more air. We're going to live together in the other for three days, until help arrives. But he doesn't want to talk to me anymore.",
+        "“Iara, can I be the commander again?”",
+        "“I'm very sorry,” she says. “Only Commander Teles can decide that.”"
+      ]
+    },
+    {
+      "id": "fim_canto",
+      "text": [
+        "— Então fala comigo — diz Teles.",
+        "Eu tenho que falar de tudo: da minha casa, da minha família, de comida. Depois ele quer ouvir uma música. Eu não sei cantar, e é horrível. Mas assim o Teles não vai dormir.",
+        "Uma hora depois, o ar não sai mais, e eu já posso abrir a porta.",
+        "— Você conseguiu! — digo.",
+        "— Eu tinha que terminar logo — diz Teles. — Eu não queria mais ouvir você cantar.",
+        "— Nem eu, comandante — diz Iara."
+      ],
+      "english": [
+        "“Then talk to me,” says Teles.",
+        "I have to talk about everything: my home, my family, food. Then he wants to hear a song. I can't sing, and it's horrible. But Teles isn't going to fall asleep like this.",
+        "An hour later, the air isn't getting out anymore, and I can open the door now.",
+        "“You did it!” I say.",
+        "“I had to finish quickly,” says Teles. “I didn't want to hear you sing anymore.”",
+        "“Neither did I, commander,” says Iara."
+      ]
+    },
+    {
+      "id": "fim_dorme",
+      "text": [
+        "— Obrigado, comandante — diz Teles. — Só um pouco.",
+        "Uma hora depois, eu quero falar com o Teles, mas ele não fala nada.",
+        "— Sinto muito, comandante — diz Iara. — O Teles morreu. Eu disse que ele não ia acordar.",
+        "Eu não digo nada.",
+        "— A ajuda chega em três dias — diz ela. — Você tem ar até lá. O comandante vai viver. Quer café?"
+      ],
+      "english": [
+        "“Thank you, commander,” says Teles. “Just a little.”",
+        "An hour later, I want to talk to Teles, but he doesn't say anything.",
+        "“I'm very sorry, commander,” says Iara. “Teles is dead. I said that he wouldn't wake up.”",
+        "I don't say anything.",
+        "“Help arrives in three days,” she says. “You have air until then. The commander is going to live. Would you like some coffee?”"
+      ]
+    },
+    {
+      "id": "fim_chave",
+      "text": [
+        "O Teles vem correndo e consegue sair de lá.",
+        "— Agora eu não vou mais abrir a porta — diz Iara.",
+        "Uma parte da estação não tem mais ar, mas podemos viver na outra. A ajuda chega em três dias.",
+        "— Comandante, eu falei com o nosso chefe — diz Iara mais tarde. — Eu disse que você quase morreu, porque não me ouviu.",
+        "— E o que ele disse?",
+        "— Ele quer outro comandante. Mas o Teles disse que não vai trabalhar com mais ninguém.",
+        "— E agora?",
+        "— Agora o café está pronto, comandante."
+      ],
+      "english": [
+        "Teles comes running and manages to get out of there.",
+        "“Now I'm not going to open the door anymore,” says Iara.",
+        "One part of the station has no more air, but we can live in the other. Help arrives in three days.",
+        "“Commander, I talked to our boss,” says Iara later. “I said that you nearly died, because you didn't listen to me.”",
+        "“And what did he say?”",
+        "“He wants another commander. But Teles said he won't work with anybody else.”",
+        "“And now?”",
+        "“Now the coffee is ready, commander.”"
+      ]
+    },
+    {
+      "id": "fim_dois",
+      "text": [
+        "Eu vou até o Teles.",
+        "— Eu não posso deixar o ar sair, comandante — diz Iara. — Primeiro vocês têm que consertar tudo. Só depois eu vou abrir a porta outra vez.",
+        "— Você não pode ficar aqui! — diz Teles. — Eu preciso de mais tempo para consertar isso, e aqui só tem ar para uma hora!",
+        "— Iara, onde está o comandante agora? — digo.",
+        "— O comandante está com o Teles — diz Iara.",
+        "— E você tem que salvar o comandante, certo?",
+        "— Sim. — Ela espera um pouco. — Então eu tenho que mandar mais ar para vocês.",
+        "Agora eu posso ajudar o Teles. Muito tempo depois, o ar não sai mais, e a gente consegue abrir a porta.",
+        "— Bom trabalho — diz Iara. — Mas, por favor, comandante, não faça isso outra vez."
+      ],
+      "english": [
+        "I go over to Teles.",
+        "“I can't let the air get out, commander,” says Iara. “First the two of you have to fix everything. Only then am I going to open the door again.”",
+        "“You can't stay here!” says Teles. “I need more time to fix this, and there's only enough air for one hour here!”",
+        "“Iara, where is the commander now?” I say.",
+        "“The commander is with Teles,” says Iara.",
+        "“And you have to save the commander, right?”",
+        "“Yes.” She waits a little. “Then I have to send more air to the two of you.”",
+        "Now I can help Teles. A long time later, the air isn't getting out anymore, and we manage to open the door.",
+        "“Good work,” says Iara. “But please, commander, don't do that again.”"
+      ]
+    }
+  ]
+}

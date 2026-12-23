@@ -1,0 +1,597 @@
+{
+  "language": "fra",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "Ne raccroche pas",
+  "title_english": "Don't Hang Up",
+  "genre": "hospital drama",
+  "names": [
+    "Louise"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "raccrocher",
+        "raccroche"
+      ],
+      "english": "to hang up"
+    },
+    {
+      "forms": [
+        "respire"
+      ],
+      "english": "breathes"
+    },
+    {
+      "forms": [
+        "réveille",
+        "réveillée"
+      ],
+      "english": "wakes up (se réveiller)"
+    },
+    {
+      "forms": [
+        "lettre"
+      ],
+      "english": "letter"
+    },
+    {
+      "forms": [
+        "rappelle"
+      ],
+      "english": "calls back"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Je travaille à l'hôpital, au téléphone. Quand quelqu'un a besoin d'un docteur tout de suite, c'est moi qu'il appelle.",
+        "— Bonjour ! Maman ne se réveille pas.",
+        "C'est une petite fille.",
+        "— Bonjour. C'est quoi, ton nom ?",
+        "— Louise.",
+        "— Qu'est-ce qui s'est passé, Louise ?",
+        "— Maman a voulu prendre un truc, tout en haut, dans la cuisine. Et ça lui est tombé sur la tête.",
+        "Un docteur est prêt à partir. Mais au téléphone, je ne peux pas savoir où est Louise."
+      ],
+      "english": [
+        "I work at the hospital, on the phone. When someone needs a doctor right away, I'm the one they call.",
+        "“Hello! Mummy isn't waking up.”",
+        "It's a little girl.",
+        "“Hello. What's your name?”",
+        "“Louise.”",
+        "“What happened, Louise?”",
+        "“Mummy tried to get a thing, right at the top, in the kitchen. And it fell on her head.”",
+        "A doctor is ready to leave. But on the phone, I can't know where Louise is."
+      ],
+      "choices": [
+        {
+          "english": "Ask her if her mother is breathing.",
+          "answers": [
+            "Est-ce que ta mère respire ?",
+            "Est-ce que maman respire ?"
+          ],
+          "to": "breathe"
+        },
+        {
+          "english": "Ask her where she is.",
+          "answers": [
+            "Tu es où ?",
+            "Où es-tu ?"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Ask her if there's someone with her.",
+          "answers": [
+            "Il y a quelqu'un avec toi ?",
+            "Est-ce qu'il y a quelqu'un avec toi ?"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "— Chez moi, dit Louise.",
+        "— Et c'est où, chez toi ?",
+        "— Ici !",
+        "— Tu connais le nom de la ville ?",
+        "— Oui ! dit Louise, et elle me le dit.",
+        "— Et le nom de la rue ?",
+        "— Non. Mais je connais le chemin !"
+      ],
+      "english": [
+        "“At home,” says Louise.",
+        "“And where's home?”",
+        "“Here!”",
+        "“Do you know the name of the town?”",
+        "“Yes!” says Louise, and she tells me.",
+        "“And the name of the street?”",
+        "“No. But I know the way!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if her mother is breathing.",
+          "answers": [
+            "Est-ce que ta mère respire ?",
+            "Est-ce que maman respire ?"
+          ],
+          "to": "breathe"
+        },
+        {
+          "english": "Tell her to go outside.",
+          "answers": [
+            "Va dehors.",
+            "Tu peux aller dehors ?"
+          ],
+          "to": "outside"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "— Non. Papa est au travail.",
+        "Puis elle a une idée :",
+        "— Je peux raccrocher et appeler papa ? Je sais le faire toute seule !"
+      ],
+      "english": [
+        "“No. Daddy's at work.”",
+        "Then she has an idea:",
+        "“Can I hang up and call Daddy? I know how to do it all by myself!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, she can call her father.",
+          "answers": [
+            "Oui, appelle ton père.",
+            "D'accord, appelle ton père."
+          ],
+          "to": "called"
+        },
+        {
+          "english": "Tell her not to hang up.",
+          "answers": [
+            "Non, ne raccroche pas.",
+            "Ne raccroche pas, s'il te plaît."
+          ],
+          "to": "breathe"
+        }
+      ]
+    },
+    {
+      "id": "called",
+      "text": [
+        "Louise raccroche. J'attends longtemps, et le docteur aussi.",
+        "Enfin, elle me rappelle.",
+        "— Papa n'est pas là. Il n'y a que de la musique.",
+        "— Et maman ? Est-ce qu'elle respire ?",
+        "— Oui. Mais elle ne se réveille toujours pas.",
+        "On a perdu beaucoup de temps. Maintenant, je dois dire au docteur où aller. Louise me dit le nom de la ville, mais elle ne connaît pas le nom de la rue."
+      ],
+      "english": [
+        "Louise hangs up. I wait a long time, and so does the doctor.",
+        "At last, she calls me back.",
+        "“Daddy isn't there. There's only music.”",
+        "“And Mummy? Is she breathing?”",
+        "“Yes. But she still isn't waking up.”",
+        "We've lost a lot of time. Now I have to tell the doctor where to go. Louise tells me the name of the town, but she doesn't know the name of the street."
+      ],
+      "choices": [
+        {
+          "english": "Ask her if there's a letter at her house.",
+          "answers": [
+            "Il y a une lettre chez toi ?",
+            "Est-ce que tu as une lettre chez toi ?"
+          ],
+          "to": "letter"
+        },
+        {
+          "english": "Ask her what she can see outside.",
+          "answers": [
+            "Qu'est-ce que tu vois dehors ?",
+            "Tu vois quoi dehors ?"
+          ],
+          "to": "window"
+        },
+        {
+          "english": "Tell her to go outside.",
+          "answers": [
+            "Va dehors.",
+            "Tu peux aller dehors ?"
+          ],
+          "to": "outside"
+        }
+      ]
+    },
+    {
+      "id": "breathe",
+      "text": [
+        "Je dois d'abord savoir si sa mère respire.",
+        "— Louise, va juste à côté de maman, et écoute-la bien.",
+        "J'attends.",
+        "— C'est comme le vent, dit Louise. Mais tout petit.",
+        "— Très bien, Louise ! Ça veut dire qu'elle respire.",
+        "— Mais elle ne se réveille pas. Elle va mourir ?"
+      ],
+      "english": [
+        "First I have to know if her mother is breathing.",
+        "“Louise, go right next to Mummy, and listen to her carefully.”",
+        "I wait.",
+        "“It's like the wind,” says Louise. “But tiny.”",
+        "“Very good, Louise! That means she's breathing.”",
+        "“But she isn't waking up. Is she going to die?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you don't know, but you're going to help her mother.",
+          "answers": [
+            "Je ne sais pas, mais on va l'aider.",
+            "Je ne sais pas, mais je vais l'aider."
+          ],
+          "to": "search"
+        },
+        {
+          "english": "Tell her no, her mother is only sleeping.",
+          "answers": [
+            "Non, elle est juste en train de dormir.",
+            "Non, maman est juste en train de dormir."
+          ],
+          "to": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "text": [
+        "— Ah, d'accord, dit Louise. Alors je vais regarder la télé.",
+        "— Attends, Louise !",
+        "— Papa dit toujours que maman est trop fatiguée. Il sera content, ce soir, après le travail. Au revoir !"
+      ],
+      "english": [
+        "“Oh, OK,” says Louise. “Then I'm going to watch TV.”",
+        "“Wait, Louise!”",
+        "“Daddy always says that Mummy is too tired. He'll be happy tonight after work. Goodbye!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her not to hang up, because her mother needs her.",
+          "answers": [
+            "Ne raccroche pas ! Maman a besoin de toi.",
+            "Ne raccroche pas, ta mère a besoin de toi."
+          ],
+          "to": "search"
+        },
+        {
+          "english": "Tell her to call her father.",
+          "answers": [
+            "Appelle ton père.",
+            "Alors, appelle ton père."
+          ],
+          "to": "end_father"
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "text": [
+        "— Je reste avec toi, Louise. On va aider maman ensemble.",
+        "— D'accord.",
+        "Mais je dois dire au docteur où aller. J'ai le nom de la ville, maintenant, mais Louise ne connaît pas le nom de la rue.",
+        "— Comment est ta maison ? dis-je.",
+        "— Elle est jolie, dit Louise.",
+        "Ça ne va pas aider le docteur."
+      ],
+      "english": [
+        "“I'm staying with you, Louise. We're going to help Mummy together.”",
+        "“OK.”",
+        "But I have to tell the doctor where to go. I have the name of the town now, but Louise doesn't know the name of the street.",
+        "“What's your house like?” I say.",
+        "“It's pretty,” says Louise.",
+        "That isn't going to help the doctor."
+      ],
+      "choices": [
+        {
+          "english": "Ask her if there's a letter at her house.",
+          "answers": [
+            "Il y a une lettre chez toi ?",
+            "Est-ce que tu as une lettre chez toi ?"
+          ],
+          "to": "letter"
+        },
+        {
+          "english": "Ask her what she can see outside.",
+          "answers": [
+            "Qu'est-ce que tu vois dehors ?",
+            "Tu vois quoi dehors ?"
+          ],
+          "to": "window"
+        },
+        {
+          "english": "Tell her to go outside.",
+          "answers": [
+            "Va dehors.",
+            "Tu peux aller dehors ?"
+          ],
+          "to": "outside"
+        }
+      ]
+    },
+    {
+      "id": "letter",
+      "text": [
+        "— Oui, il y en a une sur la table !",
+        "— Tu sais lire ?",
+        "— Un peu. On fait ça à l'école. La… rue… de… la… Paix ! Et il y a un dix.",
+        "— Bravo, Louise ! La rue de la Paix !",
+        "— C'est maman qui a écrit cette lettre, dit Louise. C'est pour ma grand-mère. Il y a son nom dessus."
+      ],
+      "english": [
+        "“Yes, there's one on the table!”",
+        "“Can you read?”",
+        "“A little. We do that at school. Peace... Street! And there's a ten.”",
+        "“Well done, Louise! Peace Street!”",
+        "“Mummy wrote this letter,” says Louise. “It's for my grandma. It has her name on it.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the doctor is going to go there.",
+          "answers": [
+            "Le docteur va aller là-bas.",
+            "Le docteur va y aller."
+          ],
+          "to": "end_grandma"
+        },
+        {
+          "english": "Ask her if there's a letter for her mother.",
+          "answers": [
+            "Il y a une lettre pour ta mère ?",
+            "Est-ce qu'il y a une lettre pour ta mère ?"
+          ],
+          "to": "letter2"
+        }
+      ]
+    },
+    {
+      "id": "letter2",
+      "text": [
+        "Louise cherche partout.",
+        "— J'en ai une avec le nom de maman ! La rue… de… l'École. L'école, je sais où c'est ! Et il y a un six.",
+        "— Bravo, Louise ! Le docteur arrive.",
+        "Le docteur est déjà dans la voiture, et je peux lui parler. Louise me parle de l'école et de sa grand-mère. Puis elle ne dit plus rien.",
+        "— Il y a quelqu'un derrière la porte, dit-elle enfin.",
+        "— C'est le docteur. Ouvre la porte, Louise !",
+        "— Non ! Maman ne veut pas. Quand je ne connais pas les gens, je n'ai pas le droit !"
+      ],
+      "english": [
+        "Louise looks everywhere.",
+        "“I've got one with Mummy's name! School... Street. School, I know where that is! And there's a six.”",
+        "“Well done, Louise! The doctor is coming.”",
+        "The doctor is already in the car, and I can talk to him. Louise talks to me about school and her grandma. Then she stops talking.",
+        "“There's someone behind the door,” she says at last.",
+        "“It's the doctor. Open the door, Louise!”",
+        "“No! Mummy doesn't want me to. When I don't know the people, I'm not allowed!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that he's there to help her mother.",
+          "answers": [
+            "Il est là pour aider maman.",
+            "Il est là pour aider ta mère."
+          ],
+          "to": "end_open"
+        },
+        {
+          "english": "Tell the doctor to go in right away.",
+          "answers": [
+            "Docteur, vous devez entrer tout de suite.",
+            "Il faut entrer tout de suite, docteur."
+          ],
+          "to": "end_broken"
+        }
+      ]
+    },
+    {
+      "id": "window",
+      "text": [
+        "— Je vois la gare, dit Louise. Et l'école, juste en face !",
+        "Je connais bien la ville, et je sais où c'est.",
+        "— Bravo, Louise ! Le docteur arrive.",
+        "Le docteur est déjà dans la voiture, et je peux lui parler.",
+        "— Je suis devant l'école, dit-il un peu plus tard. Mais c'est quelle maison ? Il y en a au moins dix !",
+        "Je demande à Louise de se mettre à la fenêtre.",
+        "— Je vois une petite fille ! dit le docteur.",
+        "— Je vois un monsieur ! dit Louise. Il est devant la porte !",
+        "— C'est le docteur ! Ouvre la porte, Louise !",
+        "— Non ! Maman ne veut pas. Quand je ne connais pas les gens, je n'ai pas le droit !"
+      ],
+      "english": [
+        "“I can see the station,” says Louise. “And the school, just opposite!”",
+        "I know the town well, and I know where that is.",
+        "“Well done, Louise! The doctor is coming.”",
+        "The doctor is already in the car, and I can talk to him.",
+        "“I'm in front of the school,” he says a little later. “But which house is it? There are at least ten of them!”",
+        "I ask Louise to stand at the window.",
+        "“I can see a little girl!” says the doctor.",
+        "“I can see a man!” says Louise. “He's in front of the door!”",
+        "“It's the doctor! Open the door, Louise!”",
+        "“No! Mummy doesn't want me to. When I don't know the people, I'm not allowed!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that he's there to help her mother.",
+          "answers": [
+            "Il est là pour aider maman.",
+            "Il est là pour aider ta mère."
+          ],
+          "to": "end_open"
+        },
+        {
+          "english": "Tell the doctor to go in right away.",
+          "answers": [
+            "Docteur, vous devez entrer tout de suite.",
+            "Il faut entrer tout de suite, docteur."
+          ],
+          "to": "end_broken"
+        }
+      ]
+    },
+    {
+      "id": "outside",
+      "text": [
+        "— D'accord, dit Louise. Je prends le téléphone avec moi.",
+        "Puis j'entends la porte.",
+        "— Oh non ! dit Louise. Je ne peux plus rentrer ! Je n'ai pas la clé !",
+        "Sa mère est toute seule à l'intérieur.",
+        "— Louise, tu vois le nom de la rue ?",
+        "— Oui ! La rue… de… l'École !",
+        "Un peu plus tard, le docteur est là, à côté d'elle, mais lui non plus, il n'a pas la clé.",
+        "— Il y a la fenêtre de la cuisine, dit Louise. Elle ne ferme pas bien. Elle est trop petite pour lui, mais pas pour moi !"
+      ],
+      "english": [
+        "“OK,” says Louise. “I'm taking the phone with me.”",
+        "Then I hear the door.",
+        "“Oh no!” says Louise. “I can't get back in! I don't have the key!”",
+        "Her mother is all alone inside.",
+        "“Louise, can you see the name of the street?”",
+        "“Yes! School... Street!”",
+        "A little later, the doctor is there, next to her, but he doesn't have the key either.",
+        "“There's the kitchen window,” says Louise. “It doesn't close properly. It's too small for him, but not for me!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Louise yes, she can go.",
+          "answers": [
+            "Oui, vas-y, Louise !",
+            "D'accord, tu peux y aller."
+          ],
+          "to": "end_window"
+        },
+        {
+          "english": "Tell the doctor to go in right away.",
+          "answers": [
+            "Docteur, vous devez entrer tout de suite.",
+            "Il faut entrer tout de suite, docteur."
+          ],
+          "to": "end_broken"
+        }
+      ]
+    },
+    {
+      "id": "end_open",
+      "text": [
+        "— Il est vraiment docteur ?",
+        "— Oui, Louise. Écoute-le.",
+        "Je dis au docteur ce qu'il doit faire.",
+        "— Bonjour, Louise, dit-il derrière la porte. Je viens aider ta maman.",
+        "— Il connaît mon nom ! me dit Louise.",
+        "Et elle ouvre la porte. J'entends le docteur entrer, et il parle à la mère de Louise. J'attends encore.",
+        "— Maman ! dit Louise. Maman, tu es réveillée !",
+        "Elle m'a complètement oublié. Puis elle est de retour.",
+        "— Je peux raccrocher, maintenant ?",
+        "— Oui, Louise. Tu peux raccrocher."
+      ],
+      "english": [
+        "“Is he really a doctor?”",
+        "“Yes, Louise. Listen to him.”",
+        "I tell the doctor what he has to do.",
+        "“Hello, Louise,” he says behind the door. “I've come to help your mummy.”",
+        "“He knows my name!” Louise says to me.",
+        "And she opens the door. I hear the doctor go in, and he talks to Louise's mother. I wait some more.",
+        "“Mummy!” says Louise. “Mummy, you're awake!”",
+        "She's completely forgotten me. Then she's back.",
+        "“Can I hang up now?”",
+        "“Yes, Louise. You can hang up.”"
+      ]
+    },
+    {
+      "id": "end_broken",
+      "text": [
+        "Le docteur donne un coup dans la porte, puis un autre, et il est dans la maison.",
+        "— Il a tué la porte ! dit Louise.",
+        "Elle a eu très peur, et elle commence à pleurer. Mais elle ne raccroche pas.",
+        "— Sa mère respire, me dit enfin le docteur. Et elle est réveillée. On va à l'hôpital.",
+        "Deux jours après, je vais voir Louise et sa mère à l'hôpital.",
+        "— Alors, c'est vous ! me dit sa mère. Merci pour tout.",
+        "— Je suis désolé pour la porte, madame.",
+        "— Ce n'est pas grave, dit Louise. Maintenant, tout le monde peut entrer !"
+      ],
+      "english": [
+        "The doctor gives the door a blow, then another, and he's in the house.",
+        "“He killed the door!” says Louise.",
+        "She got very scared, and she starts to cry. But she doesn't hang up.",
+        "“Her mother's breathing,” the doctor tells me at last. “And she's awake. We're going to the hospital.”",
+        "Two days later, I go to see Louise and her mother at the hospital.",
+        "“So it's you!” her mother says to me. “Thank you for everything.”",
+        "“I'm sorry about the door, madam.”",
+        "“It doesn't matter,” says Louise. “Now everyone can come in!”"
+      ]
+    },
+    {
+      "id": "end_window",
+      "text": [
+        "— Tu es sûre ? dit le docteur.",
+        "— Oui. Je l'ai déjà fait.",
+        "Le docteur aide Louise à monter, et elle entre par la fenêtre. Puis elle va vite ouvrir la porte.",
+        "Elle a laissé le téléphone dehors. Moi, je ne peux plus entendre que le vent.",
+        "Une heure après, le docteur est de retour à l'hôpital avec Louise et sa mère. Sa mère est réveillée, mais elle a mal à la tête.",
+        "— Par la fenêtre ? dit-elle. Louise ! Je t'ai déjà dit de ne plus jamais faire ça !"
+      ],
+      "english": [
+        "“Are you sure?” says the doctor.",
+        "“Yes. I've done it before.”",
+        "The doctor helps Louise climb up, and she goes in through the window. Then she quickly goes and opens the door.",
+        "She has left the phone outside. All I can hear now is the wind.",
+        "An hour later, the doctor is back at the hospital with Louise and her mother. Her mother is awake, but her head hurts.",
+        "“Through the window?” she says. “Louise! I've already told you never to do that again!”"
+      ]
+    },
+    {
+      "id": "end_grandma",
+      "text": [
+        "Le docteur y va tout de suite. Un peu après, il m'appelle.",
+        "— Il n'y a personne de malade, ici, dit-il. Il n'y a qu'une femme toute seule, et elle va très bien.",
+        "C'est la maison de la grand-mère ! Louise me l'avait bien dit : la lettre était pour elle. On a perdu beaucoup de temps à cause de moi.",
+        "Mais la grand-mère sait où est la maison de Louise, et elle a la clé. Elle monte dans la voiture avec le docteur.",
+        "— Louise, dis-je, ta grand-mère arrive avec un docteur.",
+        "— Super ! Je vais lui donner la lettre.",
+        "Quand ils sont enfin là, sa mère est déjà réveillée. Elle a mal à la tête, et elle ne comprend pas pourquoi il y a tant de gens chez elle."
+      ],
+      "english": [
+        "The doctor goes there right away. A little later, he calls me.",
+        "“There's nobody ill here,” he says. “There's only a woman on her own, and she's fine.”",
+        "It's the grandma's house! Louise did tell me: the letter was for her. We've lost a lot of time because of me.",
+        "But the grandma knows where Louise's house is, and she has the key. She gets into the car with the doctor.",
+        "“Louise,” I say, “your grandma is coming with a doctor.”",
+        "“Great! I'll give her the letter.”",
+        "When they're finally there, her mother is already awake. Her head hurts, and she doesn't understand why there are so many people at her place."
+      ]
+    },
+    {
+      "id": "end_father",
+      "text": [
+        "Louise raccroche, et maintenant, je ne peux plus rien faire.",
+        "J'attends longtemps. Enfin, un homme m'appelle. C'est son père.",
+        "— Vite, un docteur ! La rue, c'est la rue de l'École ! Louise a appelé toute la famille avant de me trouver !",
+        "Le docteur y va tout de suite, mais on a perdu une heure.",
+        "Le soir, le père de Louise est à l'hôpital, et il me cherche.",
+        "— Ma femme ne va pas mourir, me dit-il. Mais elle doit rester ici longtemps.",
+        "Louise est derrière lui.",
+        "— Tu m'as dit que maman était en train de dormir, me dit-elle. Et ce n'était pas vrai."
+      ],
+      "english": [
+        "Louise hangs up, and now I can't do anything any more.",
+        "I wait a long time. At last, a man calls me. It's her father.",
+        "“Quick, a doctor! The street is School Street! Louise called the whole family before she found me!”",
+        "The doctor goes there right away, but we've lost an hour.",
+        "In the evening, Louise's father is at the hospital, and he's looking for me.",
+        "“My wife isn't going to die,” he tells me. “But she has to stay here for a long time.”",
+        "Louise is behind him.",
+        "“You told me Mummy was sleeping,” she says to me. “And it wasn't true.”"
+      ]
+    }
+  ]
+}

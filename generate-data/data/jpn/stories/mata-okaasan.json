@@ -1,0 +1,326 @@
+{
+  "language": "jpn",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "またお母さん",
+  "title_english": "Mom Again",
+  "genre": "comedy",
+  "names": [
+    "翔太"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "お母さん",
+        "母"
+      ],
+      "english": "mother, mom (母: my mother, when I talk about her)"
+    },
+    {
+      "forms": [
+        "電話",
+        "電話に出る",
+        "電話に出ます",
+        "電話に出なかった"
+      ],
+      "english": "phone, phone call (電話に出る: to answer the phone)"
+    },
+    {
+      "forms": [
+        "デート"
+      ],
+      "english": "date (with someone)"
+    },
+    {
+      "forms": [
+        "みかん"
+      ],
+      "english": "mandarin orange"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "私はいつも母と一緒に家にいる。でも、今日は翔太さんとデートだ。",
+        "私は翔太さんが好きだ。とても好きだ。",
+        "でも、母から電話だ。また母から電話だ。また、また母から電話だ！",
+        "「また電話ですね。電話は誰からですか？」"
+      ],
+      "english": [
+        "I'm always at home with my mother. But today I have a date with Shota.",
+        "I like Shota. I like him a lot.",
+        "But there's a call from my mother. Another call from my mother. And another, and another!",
+        "“Your phone again. Who is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's your mother.",
+          "answers": [
+            "母です。",
+            "母からです。"
+          ],
+          "to": "mom"
+        },
+        {
+          "english": "Tell him that it's nothing.",
+          "answers": [
+            "何でもないです。",
+            "何でもないんです。"
+          ],
+          "to": "nothing"
+        }
+      ]
+    },
+    {
+      "id": "mom",
+      "text": [
+        "「お母さんですか。電話に出ますか？」"
+      ],
+      "english": [
+        "“Your mom? Are you going to answer it?”"
+      ],
+      "choices": [
+        {
+          "english": "Answer the phone.",
+          "answers": [
+            "電話に出る。",
+            "電話に出ます。"
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell him that being with him is better.",
+          "answers": [
+            "翔太さんと一緒にいる方がいいです。",
+            "翔太さんと一緒にいるのがいいんです。"
+          ],
+          "to": "ignore"
+        }
+      ]
+    },
+    {
+      "id": "nothing",
+      "text": [
+        "「そうですか」",
+        "でも、また電話だ。翔太さんは私を見る。",
+        "「本当に何でもないんですか？　彼がいるんですか？」"
+      ],
+      "english": [
+        "“I see.”",
+        "But there's the phone again. Shota looks at me.",
+        "“Is it really nothing? Do you have a boyfriend?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's your mother, and that you'll answer it.",
+          "answers": [
+            "母です。電話に出ます。",
+            "母からです。電話に出ます。"
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell him that it really is nothing.",
+          "answers": [
+            "本当に何でもないです。",
+            "本当に何でもないんです。"
+          ],
+          "to": "leaves"
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "「お母さん、何？」",
+        "「みかん！　家にみかんがないの！」",
+        "母はみかんがとても好きだ。",
+        "「今、どこにいるの？」"
+      ],
+      "english": [
+        "“What is it, Mom?”",
+        "“Mandarins! There are no mandarins in the house!”",
+        "My mother likes mandarins a lot.",
+        "“Where are you now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're on a date.",
+          "answers": [
+            "今日はデートだよ。",
+            "デートだよ。",
+            "デートなの。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her that you're at home.",
+          "answers": [
+            "家にいるよ。",
+            "今、家にいるよ。"
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "「家に？　私も今、家にいるよ。でも、家には私だけだよ。今、どこにいるの？」",
+        "翔太さんは私を見る。「家に……？」"
+      ],
+      "english": [
+        "“At home? I'm at home now too. But there's only me here. Where are you now?”",
+        "Shota looks at me. “At home…?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're on a date.",
+          "answers": [
+            "今日はデートだよ。",
+            "デートだよ。",
+            "デートなの。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her that you'll buy mandarins now.",
+          "answers": [
+            "今からみかんを買うよ。",
+            "今、みかんを買うよ。"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "「デート？　いいね！　デートは誰と？」",
+        "「翔太さんと」",
+        "「そうなの！　でも、家にはみかんがないの……」"
+      ],
+      "english": [
+        "“A date? Nice! A date with who?”",
+        "“With Shota.”",
+        "“I see! But there are no mandarins in the house…”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll buy mandarins tomorrow.",
+          "answers": [
+            "明日、みかんを買うよ。",
+            "明日みかんを買うね。"
+          ],
+          "to": "tomorrow"
+        },
+        {
+          "english": "Suggest to Shota that you buy mandarins together.",
+          "answers": [
+            "一緒にみかんを買うのはどうですか？",
+            "私と一緒にみかんを買うのはどうですか？"
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell her that you'll buy mandarins now.",
+          "answers": [
+            "今からみかんを買うよ。",
+            "今、みかんを買うよ。"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "「明日ね。そうだね、今日はデートだからね」",
+        "「明日、みかんを買うんですか？」と翔太さん。",
+        "「そうです。母のために」",
+        "「私も一緒にいいですか？」",
+        "明日もデートだ！"
+      ],
+      "english": [
+        "“Tomorrow. That's right, today you have a date.”",
+        "“You're buying mandarins tomorrow?” says Shota.",
+        "“That's right. For my mother.”",
+        "“Can I come too?”",
+        "Tomorrow is a date too!"
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "「みかんですか？」",
+        "「そうです。母のために」",
+        "「いいですね！　私もみかんが好きなんです」",
+        "今、翔太さんは私と一緒に家にいる。母もいる。",
+        "「とてもいいみかんだね！　翔太さん、明日もデートしていいよ！」と母。",
+        "母はみかんが好きだ。今は、翔太さんのことも好きだ。"
+      ],
+      "english": [
+        "“Mandarins?”",
+        "“That's right. For my mother.”",
+        "“Great! I like mandarins too.”",
+        "Now Shota is at home with me. My mother is here too.",
+        "“These are very good mandarins! Shota, you can have a date tomorrow too!” says my mother.",
+        "My mother likes mandarins. Now she likes Shota too."
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "「翔太さん、母のために、みかんを買うんです。デートは、また明日でもいいですか？」",
+        "「いいですよ」",
+        "今、私は母と一緒に家にいる。みかんがある。",
+        "また電話だ。でも、母じゃない。母はここにいる。",
+        "翔太さんだ！",
+        "「明日のデートですけど……。明日は、電話がない方がいいかもしれないですね」"
+      ],
+      "english": [
+        "“Shota, I'm buying mandarins for my mother. Can we do our date tomorrow instead?”",
+        "“That's fine.”",
+        "Now I'm at home with my mother. There are mandarins.",
+        "The phone again. But it isn't my mother. My mother is here.",
+        "It's Shota!",
+        "“About tomorrow's date… Maybe it would be better without phone calls tomorrow.”"
+      ]
+    },
+    {
+      "id": "ignore",
+      "text": [
+        "「そうですか！　私も、その方がいいです」",
+        "とてもいいデートだった。",
+        "今、私は家にいる。",
+        "「どうして電話に出なかったの？　家にみかんがないの！」と母。",
+        "明日は、母と一緒にみかんを買うつもりだ。"
+      ],
+      "english": [
+        "“Really? I'd like that better too.”",
+        "It was a very good date.",
+        "Now I'm at home.",
+        "“Why didn't you answer your phone? There are no mandarins in the house!” says my mother.",
+        "Tomorrow I'm going to buy mandarins with my mother."
+      ]
+    },
+    {
+      "id": "leaves",
+      "text": [
+        "「そうですか……。でも、彼がいるんですね。では、私はこれで」",
+        "今、ここには私だけだ。また電話だ。",
+        "私は電話に出る。",
+        "「お母さん、何？」",
+        "「みかん！　家にみかんがないの！」"
+      ],
+      "english": [
+        "“I see… But you have a boyfriend, don't you. Well, I'll be going.”",
+        "Now there's only me here. The phone again.",
+        "I answer the phone.",
+        "“What is it, Mom?”",
+        "“Mandarins! There are no mandarins in the house!”"
+      ]
+    }
+  ]
+}

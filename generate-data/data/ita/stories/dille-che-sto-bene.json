@@ -1,0 +1,591 @@
+{
+  "language": "ita",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "Dille che sto bene",
+  "title_english": "Tell Her I'm Fine",
+  "genre": "hospital drama",
+  "names": [
+    "Aldo",
+    "Silvia"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "dille"
+      ],
+      "english": "tell her"
+    },
+    {
+      "forms": [
+        "infermiere"
+      ],
+      "english": "nurse"
+    },
+    {
+      "forms": [
+        "rene",
+        "reni"
+      ],
+      "english": "kidney"
+    },
+    {
+      "forms": [
+        "operazione"
+      ],
+      "english": "operation"
+    },
+    {
+      "forms": [
+        "peggio"
+      ],
+      "english": "worse"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Sono infermiere, e lavoro in ospedale, di notte. Aldo è qui da una settimana. La notte non riesce a dormire, e allora parla con me. Gli piace andare a pescare, e parla quasi sempre di quello.",
+        "«Quando sto meglio, ragazzo, andiamo a pescare insieme» mi dice ogni notte.",
+        "Ma stanotte è diverso.",
+        "«Oggi è venuto il dottore» mi dice. «Ho un problema ai reni, ed è molto grave. Senza un rene nuovo non posso vivere a lungo».",
+        "Poi guarda la porta. «Sta arrivando mia figlia Silvia. Lei pensa che non sia niente di grave. Dille che sto bene»."
+      ],
+      "english": [
+        "I'm a nurse, and I work in a hospital, at night. Aldo has been here for a week. At night he can't sleep, so he talks to me. He likes going fishing, and he nearly always talks about that.",
+        "“When I'm better, kid, we'll go fishing together,” he tells me every night.",
+        "But tonight is different.",
+        "“The doctor came today,” he tells me. “I have a problem with my kidneys, and it's very serious. Without a new kidney I can't live for long.”",
+        "Then he looks at the door. “My daughter Silvia is on her way. She thinks it's nothing serious. Tell her I'm fine.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he doesn't want to tell the truth.",
+          "answers": [
+            "Perché non vuole dire la verità?",
+            "Perché non le vuole dire la verità?",
+            "E perché non vuole dire la verità?"
+          ],
+          "to": "perche"
+        },
+        {
+          "english": "Tell him that you can't, because it isn't true.",
+          "answers": [
+            "Non posso, perché non è vero.",
+            "Non lo posso dire. Non è vero.",
+            "Non posso, non è vero."
+          ],
+          "to": "nonposso"
+        }
+      ]
+    },
+    {
+      "id": "perche",
+      "text": [
+        "«Perché il rene me lo può dare lei» dice Aldo. «Di reni ne abbiamo due, e con uno solo si vive lo stesso. Se Silvia lo sa, mi vuole dare il suo».",
+        "«Ma è una cosa bella!»",
+        "«No. Ci vuole un'operazione, ed è pericoloso anche per lei. Silvia ha due bambini piccoli, e hanno bisogno della mamma. Io sono vecchio. Ho già avuto una bella vita»."
+      ],
+      "english": [
+        "“Because she can give me the kidney,” says Aldo. “We have two kidneys, and with only one you can live all the same. If Silvia finds out, she'll want to give me hers.”",
+        "“But that's a lovely thing!”",
+        "“No. It takes an operation, and it's dangerous for her too. Silvia has two small children, and they need their mum. I'm old. I've already had a good life.”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you'll do it.",
+          "answers": [
+            "Va bene, lo faccio.",
+            "D'accordo, lo faccio."
+          ],
+          "to": "corridoio"
+        },
+        {
+          "english": "Tell him that Silvia has to know the truth.",
+          "answers": [
+            "Silvia deve sapere la verità.",
+            "Ma Silvia deve sapere la verità."
+          ],
+          "to": "stanza"
+        }
+      ]
+    },
+    {
+      "id": "nonposso",
+      "text": [
+        "«Ascoltami, ragazzo» dice Aldo. «Il rene me lo può dare Silvia. Di reni ne abbiamo due, e con uno solo si vive lo stesso. Se lei lo sa, mi vuole dare il suo. Ma ci vuole un'operazione, ed è pericoloso anche per lei. Silvia ha due bambini piccoli, e hanno bisogno della mamma. Io sono vecchio. Ho già avuto una bella vita».",
+        "Adesso capisco perché me l'ha chiesto. Ma non so se è giusto."
+      ],
+      "english": [
+        "“Listen to me, kid,” says Aldo. “Silvia can give me the kidney. We have two kidneys, and with only one you can live all the same. If she finds out, she'll want to give me hers. But it takes an operation, and it's dangerous for her too. Silvia has two small children, and they need their mum. I'm old. I've already had a good life.”",
+        "Now I understand why he asked me. But I don't know if it's right."
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you'll do it.",
+          "answers": [
+            "Va bene, lo faccio.",
+            "D'accordo, lo faccio."
+          ],
+          "to": "corridoio"
+        },
+        {
+          "english": "Tell him that Silvia has to know the truth.",
+          "answers": [
+            "Silvia deve sapere la verità.",
+            "Ma Silvia deve sapere la verità."
+          ],
+          "to": "stanza"
+        }
+      ]
+    },
+    {
+      "id": "corridoio",
+      "text": [
+        "Silvia arriva con le foto dei bambini.",
+        "«Come stai, papà?»",
+        "«Benissimo! Domani vado a casa».",
+        "Stanno insieme un'ora. Poi Silvia viene da me.",
+        "«Mio padre dice sempre che sta bene» mi dice. «Anche quando non è vero. Ma lei è qui ogni notte. Come sta davvero?»"
+      ],
+      "english": [
+        "Silvia arrives with photos of the children.",
+        "“How are you, Dad?”",
+        "“Really well! I'm going home tomorrow.”",
+        "They spend an hour together. Then Silvia comes to me.",
+        "“My father always says he's fine,” she tells me. “Even when it isn't true. But you're here every night. How is he really?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that he's fine.",
+          "answers": [
+            "Sta bene.",
+            "Suo padre sta bene.",
+            "Sta bene davvero."
+          ],
+          "to": "bugia"
+        },
+        {
+          "english": "Tell her that her father needs a kidney.",
+          "answers": [
+            "Suo padre ha bisogno di un rene.",
+            "Ha bisogno di un rene.",
+            "Ha bisogno di un rene nuovo."
+          ],
+          "to": "detto"
+        },
+        {
+          "english": "Say that she has to ask him for the truth.",
+          "answers": [
+            "Deve chiedere a lui la verità.",
+            "Deve chiedere la verità a suo padre.",
+            "Deve chiedere la verità a lui."
+          ],
+          "to": "chiesto"
+        }
+      ]
+    },
+    {
+      "id": "stanza",
+      "text": [
+        "«Se lo sa, non ci pensa neanche un minuto. Dice: “Ti do il mio rene”, e basta. La conosco» dice Aldo.",
+        "Un attimo dopo arriva Silvia.",
+        "«Ciao, papà! Di che cosa parlate?»",
+        "«Di andare a pescare» dice Aldo. «Vero, ragazzo?»",
+        "Silvia non ci crede. «Papà, come stai?»",
+        "«Benissimo!»",
+        "Allora lei guarda me. «E lei che cosa dice? Mio padre sta bene?»"
+      ],
+      "english": [
+        "“If she finds out, she won't think about it for even a minute. She'll just say, ‘I'll give you my kidney.’ I know her,” says Aldo.",
+        "A moment later Silvia arrives.",
+        "“Hi, Dad! What are you two talking about?”",
+        "“Going fishing,” says Aldo. “Right, kid?”",
+        "Silvia doesn't believe it. “Dad, how are you?”",
+        "“Really well!”",
+        "Then she looks at me. “And what do you say? Is my father all right?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that he's fine.",
+          "answers": [
+            "Sì, sta bene.",
+            "Suo padre sta bene.",
+            "Sta bene."
+          ],
+          "to": "bugia"
+        },
+        {
+          "english": "Tell Aldo that he has to tell the truth.",
+          "answers": [
+            "Aldo, deve dire la verità.",
+            "Aldo, lei deve dire la verità."
+          ],
+          "to": "verita"
+        }
+      ]
+    },
+    {
+      "id": "verita",
+      "text": [
+        "«La verità?» dice Silvia. «Papà, che succede?»",
+        "Aldo mi guarda, arrabbiato. Poi guarda sua figlia, e le dice tutto: i reni, il dottore, la paura.",
+        "«Ti do il mio» dice subito lei.",
+        "«No! Tu hai due bambini».",
+        "«E io ho solo un padre!»",
+        "Nessuno dei due vuole ascoltare. Alla fine Silvia mi dice: «E lei che cosa ne pensa?»"
+      ],
+      "english": [
+        "“The truth?” says Silvia. “Dad, what's going on?”",
+        "Aldo looks at me, angry. Then he looks at his daughter, and tells her everything: the kidneys, the doctor, the fear.",
+        "“I'll give you mine,” she says at once.",
+        "“No! You have two children.”",
+        "“And I have only one father!”",
+        "Neither of them wants to listen. In the end Silvia says to me, “And what do you think?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Aldo that he has to say yes.",
+          "answers": [
+            "Aldo, deve dire di sì.",
+            "Aldo, lei deve dire di sì."
+          ],
+          "to": "si"
+        },
+        {
+          "english": "Tell Silvia that she doesn't have to do it right away.",
+          "answers": [
+            "Silvia, non lo deve fare subito.",
+            "Silvia, non deve farlo subito."
+          ],
+          "to": "pensa"
+        }
+      ]
+    },
+    {
+      "id": "chiesto",
+      "text": [
+        "Silvia ha capito che c'è qualcosa che non va, e torna subito da suo padre. Vado anch'io.",
+        "«Papà, voglio la verità».",
+        "Aldo mi guarda, ma io non dico niente. Allora le dice tutto: i reni, il dottore, la paura.",
+        "«Ti do il mio» dice subito lei.",
+        "«No! Tu hai due bambini».",
+        "«E io ho solo un padre!»",
+        "Nessuno dei due vuole ascoltare. Alla fine Silvia mi dice: «E lei che cosa ne pensa?»"
+      ],
+      "english": [
+        "Silvia has understood that something is wrong, and goes straight back to her father. I go too.",
+        "“Dad, I want the truth.”",
+        "Aldo looks at me, but I don't say anything. So he tells her everything: the kidneys, the doctor, the fear.",
+        "“I'll give you mine,” she says at once.",
+        "“No! You have two children.”",
+        "“And I have only one father!”",
+        "Neither of them wants to listen. In the end Silvia says to me, “And what do you think?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Aldo that he has to say yes.",
+          "answers": [
+            "Aldo, deve dire di sì.",
+            "Aldo, lei deve dire di sì."
+          ],
+          "to": "si"
+        },
+        {
+          "english": "Tell Silvia that she doesn't have to do it right away.",
+          "answers": [
+            "Silvia, non lo deve fare subito.",
+            "Silvia, non deve farlo subito."
+          ],
+          "to": "pensa"
+        }
+      ]
+    },
+    {
+      "id": "detto",
+      "text": [
+        "«Un rene? Può avere il mio!» dice Silvia, e torna subito da suo padre. Vado anch'io.",
+        "Aldo è molto arrabbiato con me. «Ti ho chiesto una cosa sola, ragazzo!»",
+        "«Mi dispiace, Aldo. Ma sua figlia voleva la verità».",
+        "«E io ti do il mio rene, papà» dice lei.",
+        "«No! Tu hai due bambini».",
+        "«E io ho solo un padre!»",
+        "Nessuno dei due vuole ascoltare. Alla fine Silvia mi dice: «E lei che cosa ne pensa?»"
+      ],
+      "english": [
+        "“A kidney? He can have mine!” says Silvia, and she goes straight back to her father. I go too.",
+        "Aldo is very angry with me. “I asked you for just one thing, kid!”",
+        "“I'm sorry, Aldo. But your daughter wanted the truth.”",
+        "“And I'm giving you my kidney, Dad,” she says.",
+        "“No! You have two children.”",
+        "“And I have only one father!”",
+        "Neither of them wants to listen. In the end Silvia says to me, “And what do you think?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Aldo that he has to say yes.",
+          "answers": [
+            "Aldo, deve dire di sì.",
+            "Aldo, lei deve dire di sì."
+          ],
+          "to": "si"
+        },
+        {
+          "english": "Tell Silvia that she doesn't have to do it right away.",
+          "answers": [
+            "Silvia, non lo deve fare subito.",
+            "Silvia, non deve farlo subito."
+          ],
+          "to": "pensa"
+        }
+      ]
+    },
+    {
+      "id": "bugia",
+      "text": [
+        "«Meno male» dice Silvia. Più tardi va a casa dai bambini.",
+        "Il giorno dopo va a casa anche Aldo, ma non sta bene. Ogni due giorni, di notte, deve tornare in ospedale. Qui c'è una macchina che fa il lavoro dei suoi reni. A Silvia dice che va a pescare.",
+        "Una notte, mentre Aldo è nella stanza con la macchina, arriva Silvia.",
+        "«Mio padre dice che va a pescare» mi dice. «E dopo torna sempre a casa con il pesce. Ma ieri c'era ancora il prezzo! Lei lo conosce bene. Sa dove va?»"
+      ],
+      "english": [
+        "“Thank goodness,” says Silvia. Later she goes home to the children.",
+        "The next day Aldo goes home too, but he isn't well. Every two days, at night, he has to come back to the hospital. Here there's a machine that does the work of his kidneys. He tells Silvia that he's going fishing.",
+        "One night, while Aldo is in the room with the machine, Silvia arrives.",
+        "“My father says he goes fishing,” she tells me. “And afterwards he always comes home with fish. But yesterday the price was still on it! You know him well. Do you know where he goes?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that he's here.",
+          "answers": [
+            "È qui.",
+            "Suo padre è qui."
+          ],
+          "to": "scoperta"
+        },
+        {
+          "english": "Tell her that you don't know.",
+          "answers": [
+            "Non lo so.",
+            "Mi dispiace, non lo so."
+          ],
+          "to": "fine_inverno"
+        }
+      ]
+    },
+    {
+      "id": "scoperta",
+      "text": [
+        "Andiamo insieme nella stanza. Silvia vede suo padre, e vede la macchina.",
+        "«Papà! Che cos'è questa macchina?»",
+        "«Fa il lavoro dei reni» dice Aldo. «Ho un problema grave, e ho bisogno di un rene nuovo».",
+        "«Ti do il mio! Perché non me l'hai chiesto?»",
+        "«Perché tu hai due bambini».",
+        "Silvia guarda me. «E lei mi ha detto che stava bene!» dice. «Voi due non mi avete chiesto niente. Ma il rene è mio!»",
+        "Ha ragione. Questa volta devo dire quello che penso."
+      ],
+      "english": [
+        "We go into the room together. Silvia sees her father, and she sees the machine.",
+        "“Dad! What's this machine?”",
+        "“It does the work of the kidneys,” says Aldo. “I have a serious problem, and I need a new kidney.”",
+        "“I'll give you mine! Why didn't you ask me?”",
+        "“Because you have two children.”",
+        "Silvia looks at me. “And you told me he was fine!” she says. “You two didn't ask me anything. But it's my kidney!”",
+        "She's right. This time I have to say what I think."
+      ],
+      "choices": [
+        {
+          "english": "Tell Aldo that he has to say yes.",
+          "answers": [
+            "Aldo, deve dire di sì.",
+            "Aldo, lei deve dire di sì."
+          ],
+          "to": "si"
+        },
+        {
+          "english": "Tell Silvia that she doesn't have to do it right away.",
+          "answers": [
+            "Silvia, non lo deve fare subito.",
+            "Silvia, non deve farlo subito."
+          ],
+          "to": "pensa"
+        }
+      ]
+    },
+    {
+      "id": "si",
+      "text": [
+        "«E i bambini?» dice Aldo.",
+        "«Hanno bisogno di me, ma anche di te» dice Silvia. «Vogliono andare a pescare con te».",
+        "E gli fa vedere una foto dei bambini. Aldo la guarda. «E va bene» dice alla fine.",
+        "Un giorno, finalmente, è tutto pronto. L'operazione è domani, e adesso sono in ospedale tutti e due. È molto tardi, ma Silvia non riesce a dormire, e viene da me.",
+        "«Ho paura» mi dice. «Ma mio padre non lo deve sapere. Se lo sa, dice di no».",
+        "Poi vado da Aldo. Non dorme neanche lui. «Come sta mia figlia?» mi dice. «Ha paura?»"
+      ],
+      "english": [
+        "“And the children?” says Aldo.",
+        "“They need me, but they need you too,” says Silvia. “They want to go fishing with you.”",
+        "And she shows him a photo of the children. Aldo looks at it. “All right, then,” he says in the end.",
+        "One day, at last, everything is ready. The operation is tomorrow, and now they're both in hospital. It's very late, but Silvia can't sleep, and she comes to me.",
+        "“I'm scared,” she tells me. “But my father mustn't know. If he finds out, he'll say no.”",
+        "Then I go to Aldo. He isn't asleep either. “How's my daughter?” he says to me. “Is she scared?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that she's fine.",
+          "answers": [
+            "Sta bene.",
+            "Silvia sta bene."
+          ],
+          "to": "fine_bene"
+        },
+        {
+          "english": "Tell him that yes, she's scared.",
+          "answers": [
+            "Sì, ha paura.",
+            "Sì, Silvia ha paura."
+          ],
+          "to": "fine_paura"
+        }
+      ]
+    },
+    {
+      "id": "pensa",
+      "text": [
+        "«Ma è mio padre!» dice Silvia.",
+        "«E i bambini sono i suoi figli. Non deve decidere stasera».",
+        "«Il ragazzo ha ragione» dice Aldo.",
+        "Per una settimana nessuno ne parla più. Poi, una notte, Silvia viene da me.",
+        "«Ci ho pensato ogni notte» mi dice. «Voglio aiutare mio padre. Ma i bambini sono così piccoli, e ho paura. Lei che cosa ne pensa?»"
+      ],
+      "english": [
+        "“But he's my father!” says Silvia.",
+        "“And the children are your kids. You don't have to decide tonight.”",
+        "“The kid's right,” says Aldo.",
+        "For a week nobody talks about it any more. Then, one night, Silvia comes to me.",
+        "“I've thought about it every night,” she tells me. “I want to help my father. But the children are so small, and I'm scared. What do you think?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she can say no.",
+          "answers": [
+            "Può dire di no.",
+            "Lei può dire di no.",
+            "Può anche dire di no."
+          ],
+          "to": "fine_no"
+        },
+        {
+          "english": "Tell her that her father needs her.",
+          "answers": [
+            "Suo padre ha bisogno di lei.",
+            "Aldo ha bisogno di lei."
+          ],
+          "to": "aiuto"
+        }
+      ]
+    },
+    {
+      "id": "aiuto",
+      "text": [
+        "«Lo so» dice Silvia. E va da suo padre. «Ci ho pensato per una settimana, papà. Voglio farlo. I bambini hanno ancora bisogno di te. E anch'io».",
+        "Aldo la guarda. E questa volta dice di sì.",
+        "Un giorno, finalmente, è tutto pronto. L'operazione è domani, e adesso sono in ospedale tutti e due. È molto tardi, ma Silvia non riesce a dormire, e viene da me.",
+        "«Ho ancora paura» mi dice. «Ma mio padre non lo deve sapere. Se lo sa, dice di no».",
+        "Poi vado da Aldo. Non dorme neanche lui. «Come sta mia figlia?» mi dice. «Ha paura?»"
+      ],
+      "english": [
+        "“I know,” says Silvia. And she goes to her father. “I've thought about it for a week, Dad. I want to do it. The children still need you. And so do I.”",
+        "Aldo looks at her. And this time he says yes.",
+        "One day, at last, everything is ready. The operation is tomorrow, and now they're both in hospital. It's very late, but Silvia can't sleep, and she comes to me.",
+        "“I'm still scared,” she tells me. “But my father mustn't know. If he finds out, he'll say no.”",
+        "Then I go to Aldo. He isn't asleep either. “How's my daughter?” he says to me. “Is she scared?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that she's fine.",
+          "answers": [
+            "Sta bene.",
+            "Silvia sta bene."
+          ],
+          "to": "fine_bene"
+        },
+        {
+          "english": "Tell him that yes, she's scared.",
+          "answers": [
+            "Sì, ha paura.",
+            "Sì, Silvia ha paura."
+          ],
+          "to": "fine_paura"
+        }
+      ]
+    },
+    {
+      "id": "fine_bene",
+      "text": [
+        "«Meno male» dice Aldo, e finalmente dorme. Silvia invece non dorme. Io sto con lei tutta la notte, e parliamo dei bambini.",
+        "L'operazione va bene. Il giorno dopo vado da Aldo e Silvia.",
+        "«Papà, io avevo paura» dice lei. «Molto».",
+        "«Ma il ragazzo mi ha detto: “Sta bene”!» Aldo mi guarda. «La prossima volta voglio la verità».",
+        "«Anch'io, papà» dice Silvia."
+      ],
+      "english": [
+        "“Thank goodness,” says Aldo, and at last he sleeps. But Silvia doesn't sleep. I stay with her all night, and we talk about the children.",
+        "The operation goes well. The next day I go to see Aldo and Silvia.",
+        "“Dad, I was scared,” she says. “Very.”",
+        "“But the kid told me, ‘She's fine’!” Aldo looks at me. “Next time I want the truth.”",
+        "“So do I, Dad,” says Silvia."
+      ]
+    },
+    {
+      "id": "fine_paura",
+      "text": [
+        "Aldo va subito da lei. Forse adesso dice di no a tutto. Ma non è così.",
+        "«Ho paura anch'io» le dice. «Posso stare qui con te?»",
+        "Stanno insieme tutta la notte. Aldo le dice come si fa a pescare: dove, quando, con che cosa. E alla fine Silvia dorme.",
+        "L'operazione va bene. E un giorno andiamo a pescare tutti insieme: Aldo, Silvia, i bambini e io. Alla fine il pesce lo dobbiamo comprare, ma non importa a nessuno."
+      ],
+      "english": [
+        "Aldo goes straight to her. Maybe now he'll say no to everything. But he doesn't.",
+        "“I'm scared too,” he tells her. “Can I stay here with you?”",
+        "They spend the whole night together. Aldo tells her how to fish: where, when, with what. And in the end Silvia sleeps.",
+        "The operation goes well. And one day we go fishing all together: Aldo, Silvia, the children and I. In the end we have to buy the fish, but nobody minds."
+      ]
+    },
+    {
+      "id": "fine_no",
+      "text": [
+        "Silvia va da suo padre. «Non ce la faccio, papà» gli dice. «Mi dispiace».",
+        "«Va bene così, tesoro» dice Aldo. «E adesso almeno sai tutto».",
+        "Così Aldo aspetta il rene di qualcun altro. Forse arriva, forse no. Ogni due giorni, di notte, viene in ospedale, e una macchina fa il lavoro dei suoi reni. Silvia viene sempre con lui.",
+        "Gli altri giorni vanno a pescare insieme."
+      ],
+      "english": [
+        "Silvia goes to her father. “I can't do it, Dad,” she tells him. “I'm sorry.”",
+        "“It's all right, darling,” says Aldo. “And at least now you know everything.”",
+        "So Aldo waits for someone else's kidney. Maybe it'll come, maybe not. Every two days, at night, he comes to the hospital, and a machine does the work of his kidneys. Silvia always comes with him.",
+        "On the other days they go fishing together."
+      ]
+    },
+    {
+      "id": "fine_inverno",
+      "text": [
+        "«Se lo vede, gli dica che gli voglio bene» dice Silvia, e va via.",
+        "Ma Aldo non sta bene. Sta sempre peggio. Non mi dice più che andiamo a pescare insieme. E una notte il dottore non può fare più niente per lui.",
+        "Silvia arriva in ospedale, ma suo padre è già morto. Il dottore le dice tutto.",
+        "«Io ho due reni» mi dice. «Perché nessuno mi ha chiesto niente? E lei? Lei mi ha detto: “Sta bene”. Era vero?»",
+        "«No» dico.",
+        "Lei va via senza dire una parola."
+      ],
+      "english": [
+        "“If you see him, tell him I love him,” says Silvia, and she leaves.",
+        "But Aldo isn't well. He gets worse and worse. He doesn't tell me any more that we'll go fishing together. And one night the doctor can't do anything more for him.",
+        "Silvia arrives at the hospital, but her father is already dead. The doctor tells her everything.",
+        "“I have two kidneys,” she tells me. “Why didn't anyone ask me anything? And you? You told me, ‘He's fine.’ Was that true?”",
+        "“No,” I say.",
+        "She leaves without saying a word."
+      ]
+    }
+  ]
+}

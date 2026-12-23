@@ -1,0 +1,648 @@
+{
+  "language": "fra",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "Un enfant de plus",
+  "title_english": "One More Child",
+  "genre": "social drama",
+  "names": [
+    "Saint-Aubin",
+    "Brigitte",
+    "Malik"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "café"
+      ],
+      "english": "café"
+    },
+    {
+      "forms": [
+        "classe"
+      ],
+      "english": "class"
+    },
+    {
+      "forms": [
+        "compter",
+        "compte"
+      ],
+      "english": "to count"
+    },
+    {
+      "forms": [
+        "camion"
+      ],
+      "english": "truck"
+    },
+    {
+      "forms": [
+        "lendemain matin"
+      ],
+      "english": "next morning"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "L'école de Saint-Aubin a neuf élèves, et il en faut dix. Demain matin, une dame vient de la ville pour les compter. S'il en manque un, l'école ferme cet été.",
+        "Alors ce soir, tout le village est dans mon café. Ma fille fait partie des neuf.",
+        "— Et après l'été, tous nos enfants vont aller à l'école en ville, dit Brigitte, qui leur fait la classe. Il faut prendre le bus pendant une heure, deux fois par jour.",
+        "Puis elle dit :",
+        "— Mon fils vit en ville, et il a un petit garçon. Demain, le petit peut venir en classe. On va dire qu'il habite chez moi.",
+        "Moi, je pense à un autre enfant. Il s'appelle Malik, et il a dix ans. Il vit avec son père dans un camion, près de la rivière. Chaque jour, il m'achète du pain pendant que les autres sont en classe."
+      ],
+      "english": [
+        "The school in Saint-Aubin has nine pupils, and it needs ten. Tomorrow morning, a lady is coming from the city to count them. If there's one missing, the school closes this summer.",
+        "So tonight, the whole village is in my café. My daughter is one of the nine.",
+        "“And after the summer, all our children will go to school in the city,” says Brigitte, their teacher. “They'll have to take the bus for an hour, twice a day.”",
+        "Then she says:",
+        "“My son lives in the city, and he has a little boy. Tomorrow, the little one can come to class. We'll say that he lives with me.”",
+        "I'm thinking of another child. His name is Malik, and he's ten. He lives with his father in a truck, near the river. Every day he buys bread from me while the others are in class."
+      ],
+      "choices": [
+        {
+          "english": "Agree with Brigitte.",
+          "answers": [
+            "D'accord, Brigitte.",
+            "Je suis d'accord."
+          ],
+          "to": "grandson"
+        },
+        {
+          "english": "Say that you know another child.",
+          "answers": [
+            "Je connais un autre enfant.",
+            "Il y a un autre enfant."
+          ],
+          "to": "river"
+        }
+      ]
+    },
+    {
+      "id": "river",
+      "text": [
+        "Je parle de Malik à Brigitte.",
+        "— Il vit dans un camion, et il ne va pas à l'école ? dit Brigitte. Va lui parler, vite !",
+        "Il fait déjà nuit quand j'arrive à la rivière. Malik est assis devant le camion. Son père arrive tout de suite.",
+        "— Vous êtes de la police ?",
+        "— Non, papa, dit Malik. C'est la dame du café.",
+        "— On ne fait rien de mal, me dit son père. J'ai du travail ici jusqu'à dimanche. Après, on s'en va."
+      ],
+      "english": [
+        "I tell Brigitte about Malik.",
+        "“He lives in a truck, and he doesn't go to school?” says Brigitte. “Go and talk to him, quick!”",
+        "It's already dark when I get to the river. Malik is sitting in front of the truck. His father comes right away.",
+        "“Are you from the police?”",
+        "“No, Dad,” says Malik. “It's the lady from the café.”",
+        "“We're not doing anything wrong,” his father tells me. “I have work here until Sunday. After that, we're leaving.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the school needs one more child.",
+          "answers": [
+            "L'école a besoin d'un enfant de plus.",
+            "Il faut un enfant de plus à l'école."
+          ],
+          "to": "need"
+        },
+        {
+          "english": "Ask why Malik doesn't go to school.",
+          "answers": [
+            "Pourquoi Malik ne va pas à l'école ?",
+            "Pourquoi est-ce que Malik ne va pas à l'école ?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Parce que j'ai peur, dit son père. Si la police sait qu'on vit dans un camion, elle va me prendre mon fils.",
+        "— Mais moi, je veux y aller ! dit Malik. À l'école, il y a des livres. Ici, je n'en ai qu'un, et je l'ai lu dix fois.",
+        "Son père le regarde, et je vois qu'il a honte."
+      ],
+      "english": [
+        "“Because I'm afraid,” says his father. “If the police know that we live in a truck, they'll take my son away from me.”",
+        "“But I want to go!” says Malik. “At school, there are books. Here, I only have one, and I've read it ten times.”",
+        "His father looks at him, and I can see that he's ashamed."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the school needs one more child.",
+          "answers": [
+            "L'école a besoin d'un enfant de plus.",
+            "Il faut un enfant de plus à l'école."
+          ],
+          "to": "need"
+        },
+        {
+          "english": "Say that Malik can come tomorrow, just to see. Don't say why.",
+          "answers": [
+            "Il peut venir demain, juste pour voir.",
+            "Malik peut venir demain, juste pour voir."
+          ],
+          "to": "hide"
+        }
+      ]
+    },
+    {
+      "id": "need",
+      "text": [
+        "— Une dame vient compter les élèves demain matin, dis-je. Ils sont neuf, et il en faut dix. Sinon, l'école ferme.",
+        "— Alors, vous n'avez pas besoin de Malik, dit son père. Vous avez besoin d'un numéro.",
+        "— Moi, je veux bien être un numéro, dit Malik, si on me donne des livres.",
+        "Son père ne trouve pas ça drôle.",
+        "— Et après dimanche, je n'ai plus de travail, dit-il, et on n'a pas de maison ici.",
+        "Moi, au-dessus du café, j'ai une chambre vide."
+      ],
+      "english": [
+        "“A lady is coming to count the pupils tomorrow morning,” I say. “There are nine of them, and there have to be ten. Otherwise, the school closes.”",
+        "“So you don't need Malik,” says his father. “You need a number.”",
+        "“I don't mind being a number,” says Malik, “if they give me books.”",
+        "His father doesn't find that funny.",
+        "“And after Sunday, I'm out of work,” he says, “and we don't have a house here.”",
+        "As for me, above the café, I have an empty room."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that they can live at your place.",
+          "answers": [
+            "Vous pouvez vivre chez moi.",
+            "Venez vivre chez moi."
+          ],
+          "to": "room"
+        },
+        {
+          "english": "Ask him for just one day.",
+          "answers": [
+            "Je vous demande juste un jour.",
+            "Juste un jour, s'il vous plaît."
+          ],
+          "to": "day"
+        }
+      ]
+    },
+    {
+      "id": "hide",
+      "text": [
+        "— S'il te plaît, papa ! dit Malik.",
+        "Son père n'est pas tranquille, mais il ne peut pas lui dire non.",
+        "— Juste demain, alors, dit-il.",
+        "Je ne lui dis pas que l'école va fermer.",
+        "Le lendemain matin, il vient à l'école avec Malik. Malik prend tout de suite un livre. Ma fille est très contente.",
+        "— Avec toi, on est dix ! dit-elle à Malik. L'école ne va pas fermer !",
+        "Le père de Malik me regarde.",
+        "— C'est pour ça que vous êtes venue hier soir ? me demande-t-il."
+      ],
+      "english": [
+        "“Please, Dad!” says Malik.",
+        "His father is uneasy, but he can't say no to him.",
+        "“Just tomorrow, then,” he says.",
+        "I don't tell him that the school is going to close.",
+        "The next morning, he comes to the school with Malik. Malik takes a book right away. My daughter is very happy.",
+        "“With you, there are ten of us!” she says to Malik. “The school isn't going to close!”",
+        "Malik's father looks at me.",
+        "“Is that why you came last night?” he asks me."
+      ],
+      "choices": [
+        {
+          "english": "Say yes, and that you should have told him.",
+          "answers": [
+            "Oui, j'aurais dû vous le dire.",
+            "Oui. J'aurais dû vous dire la vérité."
+          ],
+          "to": "day_late"
+        },
+        {
+          "english": "Say no, that you came for Malik.",
+          "answers": [
+            "Non, c'était pour Malik."
+          ],
+          "to": "end_gone"
+        }
+      ]
+    },
+    {
+      "id": "day",
+      "text": [
+        "— Un jour, dit son père. Pas plus.",
+        "Le lendemain matin, Malik arrive en classe avant tout le monde, et il prend un livre. Son père reste près de la porte, avec moi.",
+        "— Ne dites à personne où on vit, me dit-il à l'oreille. Si la police le sait, elle va me prendre mon fils.",
+        "La dame de la ville entre, et elle compte les enfants.",
+        "— Dix ! La dernière fois, il y en avait neuf. Et toi, tu es nouveau ? demande-t-elle à Malik. Où est ta maison ?",
+        "Malik ne sait pas quoi répondre."
+      ],
+      "english": [
+        "“One day,” says his father. “No more.”",
+        "The next morning, Malik arrives in class before everybody else, and he takes a book. His father stays near the door, with me.",
+        "“Don't tell anybody where we live,” he says in my ear. “If the police know, they'll take my son away from me.”",
+        "The lady from the city comes in, and she counts the children.",
+        "“Ten! Last time, there were nine. And you, are you new?” she asks Malik. “Where's your house?”",
+        "Malik doesn't know what to answer."
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: he lives in a truck.",
+          "answers": [
+            "Il vit dans un camion.",
+            "Il vit dans un camion avec son père."
+          ],
+          "to": "right"
+        },
+        {
+          "english": "Say that he's at your place, with his father.",
+          "answers": [
+            "Il est chez moi, avec son père.",
+            "Avec son père, chez moi."
+          ],
+          "to": "end_paper"
+        }
+      ]
+    },
+    {
+      "id": "day_late",
+      "text": [
+        "— Oui, dit-il, vous auriez dû.",
+        "Il veut partir. Mais Malik est déjà assis à côté de ma fille, avec un livre dans les mains, et son père n'a pas le cœur de lui dire non.",
+        "— Un jour, me dit-il à l'oreille. Mais ne dites à personne où on vit. Si la police le sait, elle va me prendre mon fils.",
+        "La dame de la ville arrive, et elle compte les enfants.",
+        "— Dix ! La dernière fois, il y en avait neuf. Et toi, tu es nouveau ? demande-t-elle à Malik. Où est ta maison ?",
+        "Malik ne sait pas quoi répondre."
+      ],
+      "english": [
+        "“Yes,” he says, “you should have.”",
+        "He wants to leave. But Malik is already sitting next to my daughter with a book in his hands, and his father doesn't have the heart to say no to him.",
+        "“One day,” he says in my ear. “But don't tell anybody where we live. If the police know, they'll take my son away from me.”",
+        "The lady from the city arrives, and she counts the children.",
+        "“Ten! Last time, there were nine. And you, are you new?” she asks Malik. “Where's your house?”",
+        "Malik doesn't know what to answer."
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: he lives in a truck.",
+          "answers": [
+            "Il vit dans un camion.",
+            "Il vit dans un camion avec son père."
+          ],
+          "to": "right"
+        },
+        {
+          "english": "Say that he's at your place, with his father.",
+          "answers": [
+            "Il est chez moi, avec son père.",
+            "Avec son père, chez moi."
+          ],
+          "to": "end_paper"
+        }
+      ]
+    },
+    {
+      "id": "right",
+      "text": [
+        "— Je vous ai demandé de ne rien dire ! me dit le père de Malik.",
+        "Puis il va vers la dame.",
+        "— Vous allez me prendre mon fils ? lui demande-t-il.",
+        "— Mais non, monsieur ! Tous les enfants ont le droit d'aller à l'école. Dans une maison ou dans un camion, c'est pareil. Il compte comme les autres.",
+        "— Mais on part dimanche, dit-il. Après, je n'ai plus de travail ici.",
+        "— Alors, ça fait neuf, dit la dame. Je suis désolée. Je dois donner ma réponse lundi.",
+        "Moi, au-dessus du café, j'ai une chambre vide, et beaucoup de choses à réparer."
+      ],
+      "english": [
+        "“I asked you not to say anything!” Malik's father says to me.",
+        "Then he goes up to the lady.",
+        "“Are you going to take my son away from me?” he asks her.",
+        "“Of course not, sir! All children have the right to go to school. In a house or in a truck, it's the same. He counts like the others.”",
+        "“But we're leaving on Sunday,” he says. “After that, I don't have any more work here.”",
+        "“Then that makes nine,” says the lady. “I'm sorry. I have to give my answer on Monday.”",
+        "As for me, above the café, I have an empty room, and a lot of things that need fixing."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can live and work at your place.",
+          "answers": [
+            "Vous pouvez vivre et travailler chez moi.",
+            "Venez vivre et travailler chez moi."
+          ],
+          "to": "end_home"
+        },
+        {
+          "english": "Tell him that he's free to leave.",
+          "answers": [
+            "Vous êtes libre de partir.",
+            "Vous pouvez partir."
+          ],
+          "to": "end_letter"
+        }
+      ]
+    },
+    {
+      "id": "room",
+      "text": [
+        "— Je ne veux pas de cadeau, dit son père.",
+        "— Ce n'est pas un cadeau. Chez moi, il y a beaucoup de choses à réparer. Vous savez faire ça ?",
+        "— Je sais tout réparer, dit-il.",
+        "Cette nuit-là, ils viennent dormir au-dessus du café. Le lendemain matin, Malik est en classe avec un livre, à côté de ma fille, et son père est à la porte, avec moi. La dame de la ville compte les enfants.",
+        "— Dix ! dit-elle. La dernière fois, il y en avait neuf. Mais ce garçon, je ne le connais pas.",
+        "— Il vit chez moi avec son père, dis-je.",
+        "— Ah bon ? Depuis longtemps ?"
+      ],
+      "english": [
+        "“I don't want a gift,” says his father.",
+        "“It isn't a gift. At my place, there are a lot of things to fix. Do you know how to do that?”",
+        "“I can fix anything,” he says.",
+        "That night, they come and sleep above the café. The next morning, Malik is in class with a book, next to my daughter, and his father is at the door with me. The lady from the city counts the children.",
+        "“Ten!” she says. “Last time, there were nine. But I don't know this boy.”",
+        "“He lives at my place with his father,” I say.",
+        "“Oh really? Have they been there long?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the truth: since last night.",
+          "answers": [
+            "Depuis hier soir.",
+            "Non, depuis hier soir."
+          ],
+          "to": "end_home"
+        },
+        {
+          "english": "Say yes, for a long time.",
+          "answers": [
+            "Oui, depuis longtemps.",
+            "Oui, depuis très longtemps."
+          ],
+          "to": "caught"
+        }
+      ]
+    },
+    {
+      "id": "caught",
+      "text": [
+        "— Mais non ! dit Malik. On est là depuis hier soir !",
+        "Tout le monde trouve ça drôle, mais pas la dame.",
+        "— L'un de vous deux ne dit pas la vérité, dit-elle.",
+        "Le père de Malik attend ma réponse, lui aussi."
+      ],
+      "english": [
+        "“No!” says Malik. “We've been there since last night!”",
+        "Everybody finds that funny, but not the lady.",
+        "“One of you two isn't telling the truth,” she says.",
+        "Malik's father is waiting for my answer too."
+      ],
+      "choices": [
+        {
+          "english": "Say that Malik is right.",
+          "answers": [
+            "Malik a raison.",
+            "C'est vrai, Malik a raison."
+          ],
+          "to": "end_home"
+        },
+        {
+          "english": "Tell Malik that it isn't true.",
+          "answers": [
+            "Malik, ce n'est pas vrai.",
+            "Ce n'est pas vrai, Malik."
+          ],
+          "to": "end_gone"
+        }
+      ]
+    },
+    {
+      "id": "grandson",
+      "text": [
+        "Le lendemain matin, le petit garçon de la ville est là, au milieu des autres. Il est très jeune. La dame entre et compte les enfants.",
+        "— Dix ! La dernière fois, il y en avait neuf. Et toi, mon petit, où est ta maison ?",
+        "— Ici, chez mamie, dit-il.",
+        "Puis il regarde Brigitte.",
+        "— C'est bien ce que je dois dire, mamie ?",
+        "Brigitte devient toute rouge. La dame, elle, n'a pas l'air contente."
+      ],
+      "english": [
+        "The next morning, the little boy from the city is there, in the middle of the others. He's very young. The lady comes in and counts the children.",
+        "“Ten! Last time, there were nine. And you, little one, where's your house?”",
+        "“Here, at Grandma's,” he says.",
+        "Then he looks at Brigitte.",
+        "“Is that what I'm supposed to say, Grandma?”",
+        "Brigitte turns bright red. The lady doesn't look happy."
+      ],
+      "choices": [
+        {
+          "english": "Admit that you didn't tell the truth.",
+          "answers": [
+            "On n'a pas dit la vérité.",
+            "Pardon, ce n'est pas la vérité."
+          ],
+          "to": "sorry"
+        },
+        {
+          "english": "Say that it's true, he's from here.",
+          "answers": [
+            "C'est vrai, il est d'ici.",
+            "Mais oui, c'est vrai."
+          ],
+          "to": "insist"
+        }
+      ]
+    },
+    {
+      "id": "insist",
+      "text": [
+        "— Ah bon ? dit la dame au petit. Alors, montre-moi ta maison.",
+        "— On ne peut pas, dit-il. Il faut prendre le bus !",
+        "Je ne dis plus rien. J'ai trop honte.",
+        "— Donc, il y a neuf enfants, dit la dame, pas dix. Est-ce qu'il y a un autre enfant à Saint-Aubin ? Un vrai, cette fois ?"
+      ],
+      "english": [
+        "“Oh really?” the lady says to the little boy. “Then show me your house.”",
+        "“We can't,” he says. “You have to take the bus!”",
+        "I don't say anything more. I'm too ashamed.",
+        "“So there are nine children,” says the lady, “and not ten. Is there another child in Saint-Aubin? A real one, this time?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her about the boy in the truck.",
+          "answers": [
+            "Il y a un garçon dans un camion.",
+            "Oui, il y a un garçon dans un camion."
+          ],
+          "to": "lady"
+        },
+        {
+          "english": "Say no, there's nobody else.",
+          "answers": [
+            "Non, il n'y a personne d'autre.",
+            "Non, personne d'autre."
+          ],
+          "to": "end_bus"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "— On a eu peur de perdre l'école, dit Brigitte. C'était mon idée.",
+        "— Je vous comprends, dit la dame. Mais il y a neuf enfants, pas dix. Est-ce qu'il y a un autre enfant à Saint-Aubin ? Un vrai, cette fois ?"
+      ],
+      "english": [
+        "“We were afraid of losing the school,” says Brigitte. “It was my idea.”",
+        "“I understand,” says the lady. “But there are nine children, and not ten. Is there another child in Saint-Aubin? A real one, this time?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her about the boy in the truck.",
+          "answers": [
+            "Il y a un garçon dans un camion.",
+            "Oui, il y a un garçon dans un camion."
+          ],
+          "to": "lady"
+        },
+        {
+          "english": "Say no, there's nobody else.",
+          "answers": [
+            "Non, il n'y a personne d'autre.",
+            "Non, personne d'autre."
+          ],
+          "to": "end_bus"
+        }
+      ]
+    },
+    {
+      "id": "lady",
+      "text": [
+        "Je vais à la rivière avec la dame. Quand Malik nous voit, il appelle son père.",
+        "— Vous venez me prendre mon fils ? demande son père. C'est parce qu'on vit dans un camion ?",
+        "— Mais non, monsieur, dit la dame. Mais il a le droit d'aller à l'école, comme tous les enfants.",
+        "— Il y a des livres, là-bas ? demande Malik.",
+        "— Mais on part dimanche, dit son père. Après, je n'ai plus de travail ici, et on n'a pas de maison.",
+        "— S'il est en classe lundi, me dit la dame, l'école reste ouverte.",
+        "Moi, au-dessus du café, j'ai une chambre vide, et beaucoup de choses à réparer."
+      ],
+      "english": [
+        "I go to the river with the lady. When Malik sees us, he calls his father.",
+        "“Have you come to take my son away from me?” asks his father. “Is it because we live in a truck?”",
+        "“Of course not, sir,” says the lady. “But he has the right to go to school, like all children.”",
+        "“Are there books there?” asks Malik.",
+        "“But we're leaving on Sunday,” says his father. “After that, I don't have any more work here, and we don't have a house.”",
+        "“If he's in class on Monday,” the lady tells me, “the school stays open.”",
+        "As for me, above the café, I have an empty room, and a lot of things that need fixing."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can live and work at your place.",
+          "answers": [
+            "Vous pouvez vivre et travailler chez moi.",
+            "Venez vivre et travailler chez moi."
+          ],
+          "to": "end_home"
+        },
+        {
+          "english": "Tell him that he's free to leave.",
+          "answers": [
+            "Vous êtes libre de partir.",
+            "Vous pouvez partir."
+          ],
+          "to": "end_letter"
+        }
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "La dame me regarde, puis elle regarde Malik.",
+        "— Il va rester ici ? demande-t-elle.",
+        "— Oui, dit son père. On va rester.",
+        "Alors, elle écrit « dix ».",
+        "Le dimanche, le camion est devant mon café, et il ne part pas. Le père de Malik a déjà réussi à réparer la porte et la lumière de l'escalier. Il me demande ce qu'il y a d'autre à faire.",
+        "— Le toit, dis-je. Mais ça va prendre des mois.",
+        "— Très bien, dit-il.",
+        "En haut, Malik est en train de lire un gros livre à ma fille. Il ne veut pas aller au lit avant la fin."
+      ],
+      "english": [
+        "The lady looks at me, then she looks at Malik.",
+        "“Is he going to stay here?” she asks.",
+        "“Yes,” says his father. “We're going to stay.”",
+        "So she writes “ten”.",
+        "On Sunday, the truck is in front of my café, and it isn't leaving. Malik's father has already managed to fix the door and the light on the stairs. He asks me what else there is to do.",
+        "“The roof,” I say. “But that's going to take months.”",
+        "“All right,” he says.",
+        "Upstairs, Malik is reading my daughter a big book. He doesn't want to go to bed before the end."
+      ]
+    },
+    {
+      "id": "end_letter",
+      "text": [
+        "— Merci, dit le père de Malik. Maintenant, je n'ai plus peur. Mon fils peut aller à l'école, même si on vit dans un camion.",
+        "Le dimanche, le camion s'en va. Le lundi, la dame écrit « neuf », et cet été-là, l'école ferme.",
+        "Après l'été, Malik m'envoie une lettre.",
+        "« Je vais à l'école tous les jours. Dans ma classe, il y a tellement de livres que je n'ai pas encore tout lu. »",
+        "Le matin, j'attends le bus avec ma fille, et je lui lis la lettre."
+      ],
+      "english": [
+        "“Thank you,” says Malik's father. “Now I'm not afraid anymore. My son can go to school, even if we live in a truck.”",
+        "On Sunday, the truck leaves. On Monday, the lady writes “nine”, and that summer, the school closes.",
+        "After the summer, Malik sends me a letter.",
+        "“I go to school every day. In my class, there are so many books that I haven't read them all yet.”",
+        "In the morning, I wait for the bus with my daughter, and I read her the letter."
+      ]
+    },
+    {
+      "id": "end_paper",
+      "text": [
+        "— Très bien, dit la dame, et elle écrit « dix ».",
+        "On a sauvé l'école ! Le soir, tout le village fait la fête dans mon café.",
+        "Malik et son père ne sont pas là. Le dimanche, je vais à la rivière, mais le camion n'est plus là.",
+        "Pour la dame de la ville, il y a dix enfants dans la classe. Mais le lundi, il n'y en a que neuf, et à côté de ma fille, il n'y a personne.",
+        "— Il est où, Malik ? me demande-t-elle. Il n'a pas fini son livre."
+      ],
+      "english": [
+        "“Very good,” says the lady, and she writes “ten”.",
+        "We've saved the school! In the evening, the whole village has a party in my café.",
+        "Malik and his father aren't there. On Sunday, I go to the river, but the truck isn't there anymore.",
+        "For the lady from the city, there are ten children in the class. But on Monday, there are only nine, and next to my daughter, there's nobody.",
+        "“Where's Malik?” she asks me. “He hasn't finished his book.”"
+      ]
+    },
+    {
+      "id": "end_gone",
+      "text": [
+        "— Ce n'est pas la vérité, dit le père de Malik, et vous le savez bien. Comment est-ce que je peux avoir confiance en vous ?",
+        "Il prend son fils par la main.",
+        "— Viens, Malik. On s'en va.",
+        "— Mais papa, je n'ai pas fini mon livre !",
+        "Ils s'en vont. Dans la classe, il n'y a plus que neuf enfants, et la dame de la ville écrit « neuf ». Cet été, l'école va fermer.",
+        "Je trouve le livre de Malik par terre, et je cours dehors pour le lui donner. Mais le camion est déjà sur la route, et il ne s'arrête pas."
+      ],
+      "english": [
+        "“That isn't the truth,” says Malik's father, “and you know it. How can I trust you?”",
+        "He takes his son by the hand.",
+        "“Come on, Malik. We're leaving.”",
+        "“But Dad, I haven't finished my book!”",
+        "They leave. In the class, there are only nine children left, and the lady from the city writes “nine”. This summer, the school is going to close.",
+        "I find Malik's book on the floor, and I run outside to give it to him. But the truck is already on the road, and it doesn't stop."
+      ]
+    },
+    {
+      "id": "end_bus",
+      "text": [
+        "La dame écrit « neuf », et elle s'en va.",
+        "Quelques jours plus tard, je dis à Brigitte qu'il y a un garçon dans un camion, près de la rivière.",
+        "— Et tu n'as rien dit ? Pourquoi ?",
+        "— Je voulais d'abord parler à son père, dis-je. Mais je ne l'ai pas fait.",
+        "On y va tout de suite, mais il est trop tard. Son père n'avait plus de travail ici, et le camion n'est plus là.",
+        "Après l'été, ma fille prend le bus à six heures. Il fait encore nuit, et elle dort contre la fenêtre. Quand le bus passe devant l'école, elle ne la voit même pas."
+      ],
+      "english": [
+        "The lady writes “nine”, and she leaves.",
+        "A few days later, I tell Brigitte that there's a boy in a truck, near the river.",
+        "“And you didn't say anything? Why?”",
+        "“I wanted to talk to his father first,” I say. “But I didn't do it.”",
+        "We go there right away, but it's too late. His father had no more work here, and the truck is gone.",
+        "After the summer, my daughter takes the bus at six. It's still dark, and she sleeps against the window. When the bus goes past the school, she doesn't even see it."
+      ]
+    }
+  ]
+}

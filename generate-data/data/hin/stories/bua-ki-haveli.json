@@ -1,0 +1,376 @@
+{
+  "language": "hin",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "बुआ की हवेली",
+  "title_english": "My Aunt's Mansion",
+  "genre": "black comedy",
+  "names": [
+    "कमला",
+    "घोष"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "बुआ"
+      ],
+      "english": "aunt (father's sister)"
+    },
+    {
+      "forms": [
+        "हवेली"
+      ],
+      "english": "old mansion"
+    },
+    {
+      "forms": [
+        "सीढ़ी",
+        "सीढ़ियाँ"
+      ],
+      "english": "stair"
+    },
+    {
+      "forms": [
+        "बेचना",
+        "बेचनी"
+      ],
+      "english": "to sell"
+    },
+    {
+      "forms": [
+        "लिखा"
+      ],
+      "english": "written"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "मेरी बुआ कमला की मौत हो गई, और उनकी पुरानी हवेली मुझे मिल गई। मुझे पैसों की बहुत ज़रूरत थी, इसलिए मैं हवेली बेचना चाहता था। एक अमीर आदमी उसे लेने के लिए तैयार था। वह अगले दिन आने वाला था।",
+        "लेकिन जब मैं अंदर गया, तो वहाँ कोई मछली बना रहा था। वे मेरे दादा की उम्र के थे।",
+        "“आइए, बैठिए!” उन्होंने कहा। “मैं घोष हूँ, आपकी बुआ का दोस्त। मैं कई सालों से यहाँ हूँ। और यह लीजिए, आपकी बुआ की चिट्ठी।”",
+        "चिट्ठी में लिखा था: “बेटा, हवेली तुम्हारी है। लेकिन जब तक घोष साहब ज़िंदा हैं, यह उनका भी घर है।”",
+        "“चिंता मत कीजिए,” घोष साहब ने कहा। “मेरा दिल बहुत कमज़ोर है। डॉक्टर ने कहा है कि मेरे पास सिर्फ़ एक साल है।”",
+        "“यह तो बहुत बुरी बात है,” मैंने कहा। “नहीं, नहीं,” उन्होंने कहा। “यह उन्होंने दस साल पहले कहा था।”"
+      ],
+      "english": [
+        "My aunt Kamla died, and I got her old mansion. I needed money badly, so I wanted to sell the mansion. A rich man was ready to buy it. He was going to come the next day.",
+        "But when I went in, somebody was cooking fish there. He was as old as my grandfather.",
+        "“Come in, sit down!” he said. “I'm Ghosh, your aunt's friend. I've been here for many years. And here, a letter from your aunt.”",
+        "The letter said: “My boy, the mansion is yours. But as long as Mr Ghosh is alive, it's his home too.”",
+        "“Don't worry,” said Mr Ghosh. “My heart is very weak. The doctor has said that I have only one year.”",
+        "“That's very bad,” I said. “No, no,” he said. “He said that ten years ago.”"
+      ],
+      "choices": [
+        {
+          "english": "Offer him money to go somewhere else.",
+          "answers": [
+            "मैं आपको पैसे दूँगा, आप कहीं और जाइए।",
+            "मैं पैसे दूँगा, आप कहीं और जाइए।"
+          ],
+          "to": "money"
+        },
+        {
+          "english": "Ask him if there's room for you here too.",
+          "answers": [
+            "क्या यहाँ मेरे लिए भी जगह है?",
+            "क्या मेरे लिए भी जगह है?"
+          ],
+          "to": "live"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "“मैं पैसे का क्या करूँगा?” घोष साहब ने पूछा। “मैं तो मरने वाला हूँ! और मुझे यहीं मरना है, बाहर उस पेड़ के नीचे। वहाँ की हवा बहुत अच्छी है।”",
+        "फिर उन्होंने मुझे खाना दिया। मछली बहुत अच्छी थी।"
+      ],
+      "english": [
+        "“What would I do with money?” asked Mr Ghosh. “I'm about to die! And I want to die right here, outside under that tree. The air there is very good.”",
+        "Then he gave me some food. The fish was very good."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he lives in your aunt's house.",
+          "answers": [
+            "आप मेरी बुआ के घर में क्यों हैं?",
+            "आप बुआ के घर में क्यों हैं?"
+          ],
+          "to": "aunt"
+        },
+        {
+          "english": "Tell him that you have to sell the mansion.",
+          "answers": [
+            "मुझे हवेली बेचनी है।",
+            "मुझे यह हवेली बेचनी है।"
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "live",
+      "text": [
+        "“ज़रूर!” घोष साहब ने कहा। “हवेली बहुत बड़ी है, और मैं अकेला हूँ। अब जब मैं मर जाऊँगा, तो सबको बताने के लिए भी कोई होगा।”",
+        "फिर उन्होंने मुझे खाना दिया। मछली बहुत अच्छी थी।"
+      ],
+      "english": [
+        "“Of course!” said Mr Ghosh. “The mansion is very big, and I'm alone. Now when I die, there'll be someone to tell everybody, too.”",
+        "Then he gave me some food. The fish was very good."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he lives in your aunt's house.",
+          "answers": [
+            "आप मेरी बुआ के घर में क्यों हैं?",
+            "आप बुआ के घर में क्यों हैं?"
+          ],
+          "to": "aunt"
+        },
+        {
+          "english": "Tell him that you have to sell the mansion.",
+          "answers": [
+            "मुझे हवेली बेचनी है।",
+            "मुझे यह हवेली बेचनी है।"
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "aunt",
+      "text": [
+        "“मैं आपकी बुआ से प्यार करता था,” घोष साहब ने कहा। “हर साल मैं उनसे शादी की बात करता था, और हर साल उनका जवाब था, ‘नहीं, लेकिन पहले खाना खा लीजिए।’ तो मैं यहीं रह गया।”",
+        "रात को मैं ऊपर सोने गया। एक सीढ़ी बहुत खराब थी, और मैं लगभग गिर ही गया था।",
+        "सुबह मैं नीचे था, और घोष साहब ऊपर। “क्या सीढ़ियाँ ठीक हैं?” उन्होंने पूछा। “मेरी आँखें खराब हैं।” मैंने सोचा: अगर वे गिर गए और मर गए, तो आज ही पूरी हवेली मेरी हो जाएगी।"
+      ],
+      "english": [
+        "“I loved your aunt,” said Mr Ghosh. “Every year I talked to her about marriage, and every year her answer was, ‘No, but have some food first.’ So I just stayed.”",
+        "At night I went upstairs to sleep. One stair was in a very bad state, and I almost fell.",
+        "In the morning I was downstairs, and Mr Ghosh was upstairs. “Are the stairs all right?” he asked. “My eyes are bad.” I thought: if he falls and dies, then the whole mansion will be mine this very day."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to be careful, one stair is bad.",
+          "answers": [
+            "ध्यान से आइए, एक सीढ़ी खराब है।",
+            "एक सीढ़ी खराब है।"
+          ],
+          "to": "warn"
+        },
+        {
+          "english": "Tell him that the stairs are fine.",
+          "answers": [
+            "हाँ, सीढ़ियाँ ठीक हैं।",
+            "सीढ़ियाँ ठीक हैं, आ जाइए।"
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "“आपको हवेली बेचनी है?” घोष साहब ने पूछा। “ठीक है, बेच दीजिए। लेकिन मैं कहीं नहीं जा रहा हूँ। यह तो चिट्ठी में भी लिखा है।”",
+        "रात को मैं ऊपर सोने गया। एक सीढ़ी बहुत खराब थी, और मैं लगभग गिर ही गया था।",
+        "सुबह मैं नीचे था, और घोष साहब ऊपर। “क्या सीढ़ियाँ ठीक हैं?” उन्होंने पूछा। “मेरी आँखें खराब हैं।” मैंने सोचा: अगर वे गिर गए और मर गए, तो आज ही पूरी हवेली मेरी हो जाएगी।"
+      ],
+      "english": [
+        "“You have to sell the mansion?” asked Mr Ghosh. “All right, sell it. But I'm not going anywhere. It says so in the letter too.”",
+        "At night I went upstairs to sleep. One stair was in a very bad state, and I almost fell.",
+        "In the morning I was downstairs, and Mr Ghosh was upstairs. “Are the stairs all right?” he asked. “My eyes are bad.” I thought: if he falls and dies, then the whole mansion will be mine this very day."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to be careful, one stair is bad.",
+          "answers": [
+            "ध्यान से आइए, एक सीढ़ी खराब है।",
+            "एक सीढ़ी खराब है।"
+          ],
+          "to": "warn"
+        },
+        {
+          "english": "Tell him that the stairs are fine.",
+          "answers": [
+            "हाँ, सीढ़ियाँ ठीक हैं।",
+            "सीढ़ियाँ ठीक हैं, आ जाइए।"
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "warn",
+      "text": [
+        "“मुझे पता है,” घोष साहब ने कहा, और आराम से नीचे आ गए। “जब से मैं यहाँ हूँ, वह सीढ़ी खराब है। मैं बस देखना चाहता था कि आप सच बोलेंगे या नहीं। आप अच्छे आदमी हैं।”",
+        "हमने चाय पी। मैंने उन्हें बताया कि मुझे पैसे चाहिए, और आज एक अमीर आदमी हवेली लेने आएगा। “मेरे पास एक और प्लान है,” उन्होंने कहा। “हम यहाँ एक होटल खोल सकते हैं। खाने का काम मेरा, और बाकी काम आपका।”"
+      ],
+      "english": [
+        "“I know,” said Mr Ghosh, and came down without any trouble. “That stair has been bad for as long as I've been here. I just wanted to see whether you'd tell the truth. You're a good man.”",
+        "We had tea. I told him that I needed money, and that a rich man would come today to buy the mansion. “I have another plan,” he said. “We can open a hotel here. The cooking is my job, and the rest of the work is yours.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's a good plan.",
+          "answers": [
+            "यह प्लान बहुत अच्छा है।",
+            "मुझे यह प्लान पसंद है।"
+          ],
+          "to": "end_hotel"
+        },
+        {
+          "english": "Say that first you have to meet the rich man.",
+          "answers": [
+            "पहले मुझे उस अमीर आदमी से मिलना है।",
+            "पहले मुझे उस आदमी से मिलना है।"
+          ],
+          "to": "buyer"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "घोष साहब आराम से नीचे आ गए। उन्हें कुछ नहीं हुआ।",
+        "“जब से मैं यहाँ हूँ, वह सीढ़ी खराब है,” उन्होंने कहा। “और रात को मैंने आपकी आवाज़ सुनी थी, तो आपको भी पता था। मैं बस देखना चाहता था कि आप सच बोलेंगे या नहीं। आपने तो मुझे मारने की कोशिश की!”"
+      ],
+      "english": [
+        "Mr Ghosh came down without any trouble. Nothing happened to him.",
+        "“That stair has been bad for as long as I've been here,” he said. “And I heard you in the night, so you knew too. I just wanted to see whether you'd tell the truth. You tried to kill me!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you made a mistake.",
+          "answers": [
+            "मुझसे गलती हो गई।",
+            "मुझसे बहुत बड़ी गलती हो गई।",
+            "सॉरी, मुझसे गलती हो गई।"
+          ],
+          "to": "sorry"
+        },
+        {
+          "english": "Say that you're going upstairs.",
+          "answers": [
+            "मैं ऊपर जा रहा हूँ।",
+            "मुझे ऊपर जाना है।"
+          ],
+          "to": "end_leg"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "“कोई बात नहीं,” घोष साहब ने कहा। “पहले साल मैंने आपकी बुआ से भी यही पूछा था, और उनका जवाब भी यही था: ‘सीढ़ियाँ ठीक हैं।’ बाद में हम बहुत अच्छे दोस्त बन गए।”",
+        "हमने चाय पी। मैंने उन्हें बताया कि मुझे पैसे चाहिए, और आज एक अमीर आदमी हवेली लेने आएगा। “मेरे पास एक और प्लान है,” उन्होंने कहा। “हम यहाँ एक होटल खोल सकते हैं। खाने का काम मेरा, और बाकी काम आपका।”"
+      ],
+      "english": [
+        "“Never mind,” said Mr Ghosh. “In the first year I asked your aunt the same thing, and her answer was the same too: ‘The stairs are fine.’ Later we became very good friends.”",
+        "We had tea. I told him that I needed money, and that a rich man would come today to buy the mansion. “I have another plan,” he said. “We can open a hotel here. The cooking is my job, and the rest of the work is yours.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's a good plan.",
+          "answers": [
+            "यह प्लान बहुत अच्छा है।",
+            "मुझे यह प्लान पसंद है।"
+          ],
+          "to": "end_hotel"
+        },
+        {
+          "english": "Say that first you have to meet the rich man.",
+          "answers": [
+            "पहले मुझे उस अमीर आदमी से मिलना है।",
+            "पहले मुझे उस आदमी से मिलना है।"
+          ],
+          "to": "buyer"
+        }
+      ]
+    },
+    {
+      "id": "buyer",
+      "text": [
+        "थोड़ी देर बाद वह अमीर आदमी आ गया। उसे हवेली बहुत पसंद आई। फिर उसने घोष साहब को देखा। “ये कौन हैं?” उसने पूछा।",
+        "“जब तक मैं ज़िंदा हूँ, यह मेरा भी घर है,” घोष साहब ने कहा। “लेकिन मेरा दिल कमज़ोर है। डॉक्टर ने कहा है कि मेरे पास सिर्फ़ एक साल है।”",
+        "“सिर्फ़ एक साल?” उस आदमी ने मुझसे पूछा। “तो मैं इंतज़ार कर सकता हूँ। मैं आपको आज ही पूरे पैसे दूँगा। लेकिन क्या यह सच है?”"
+      ],
+      "english": [
+        "A little later the rich man arrived. He liked the mansion very much. Then he saw Mr Ghosh. “Who's this?” he asked.",
+        "“As long as I'm alive, this is my home too,” said Mr Ghosh. “But my heart is weak. The doctor has said that I have only one year.”",
+        "“Only one year?” the man asked me. “Then I can wait. I'll give you all the money today. But is it true?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the doctor said that ten years ago.",
+          "answers": [
+            "डॉक्टर ने यह दस साल पहले कहा था।",
+            "यह दस साल पहले की बात है।"
+          ],
+          "to": "end_honest"
+        },
+        {
+          "english": "Tell him yes, it's true.",
+          "answers": [
+            "हाँ, यह सच है।",
+            "जी हाँ, यह बिल्कुल सच है।"
+          ],
+          "to": "end_sold"
+        }
+      ]
+    },
+    {
+      "id": "end_hotel",
+      "text": [
+        "मैंने उस अमीर आदमी को फ़ोन किया और कहा कि मैं हवेली नहीं बेच रहा हूँ। अब बुआ की हवेली एक होटल है। लोग दूर-दूर से घोष साहब की मछली खाने आते हैं, और अब मेरे पास काफ़ी पैसे हैं।",
+        "घोष साहब हर मेहमान से कहते हैं, “अच्छे से खा लीजिए। शायद यह मेरा आखिरी दिन है।”",
+        "वे तीन साल से यही कह रहे हैं।"
+      ],
+      "english": [
+        "I phoned the rich man and said that I wasn't selling the mansion. Now my aunt's mansion is a hotel. People come from far away to eat Mr Ghosh's fish, and now I have plenty of money.",
+        "Mr Ghosh says to every guest, “Eat well. Maybe this is my last day.”",
+        "He's been saying that for three years."
+      ]
+    },
+    {
+      "id": "end_leg",
+      "text": [
+        "मुझे बहुत बुरा लग रहा था, इसलिए मैं जल्दी से ऊपर गया। मैं उस खराब सीढ़ी के बारे में भूल गया, और नीचे गिर गया।",
+        "वह अमीर आदमी आया, लेकिन तब मैं अस्पताल में था। घोष साहब ने उसे बताया कि वे कहीं नहीं जा रहे हैं, और वह वापस चला गया।",
+        "अब मैं हवेली में हूँ, और मैं चल नहीं सकता। घोष साहब रोज़ मेरे लिए मछली लेकर आते हैं। “डॉक्टर ने कहा है कि मुझे एक साल आराम करना है,” मैंने उन्हें बताया। “एक साल?” उन्होंने कहा। “डॉक्टर तो कुछ भी कहते हैं।”"
+      ],
+      "english": [
+        "I felt very bad, so I hurried upstairs. I forgot about that bad stair, and I fell down.",
+        "The rich man came, but by then I was in hospital. Mr Ghosh told him that he wasn't going anywhere, and he went away again.",
+        "Now I'm in the mansion, and I can't walk. Mr Ghosh brings me fish every day. “The doctor has said that I have to rest for a year,” I told him. “A year?” he said. “Doctors say all sorts of things.”"
+      ]
+    },
+    {
+      "id": "end_honest",
+      "text": [
+        "“दस साल पहले?” उस आदमी ने कहा। “तो ये मरने वाले नहीं हैं!” और वह चला गया।",
+        "“तो अब हम होटल खोल सकते हैं,” घोष साहब ने कहा। लेकिन मुझे घर में मेहमान नहीं चाहिए थे। मैंने शहर में एक नौकरी ढूँढ ली, और मैं हवेली में ही रहने लगा। हर सुबह मेरा एक ही सवाल होता है: “आप कैसे हैं?” और घोष साहब का एक ही जवाब: “सॉरी, आज भी ज़िंदा हूँ।”",
+        "और हर सुबह मुझे बहुत खुशी होती है।"
+      ],
+      "english": [
+        "“Ten years ago?” said the man. “Then he isn't going to die!” And he left.",
+        "“Then we can open the hotel now,” said Mr Ghosh. But I didn't want guests in the house. I found a job in the city, and I started living in the mansion. Every morning I have the same question: “How are you?” And Mr Ghosh has the same answer: “Sorry, I'm still alive today.”",
+        "And every morning I'm very happy about it."
+      ]
+    },
+    {
+      "id": "end_sold",
+      "text": [
+        "मुझे पूरे पैसे मिल गए, और मैं शहर वापस चला गया।",
+        "पाँच साल बाद मुझे घोष साहब की चिट्ठी मिली:",
+        "“वह अमीर आदमी पिछले साल मर गया। अब उसका बेटा मेरे मरने का इंतज़ार कर रहा है। लेकिन उसका दिल भी कमज़ोर है। आप कब आ रहे हैं? मैं आज मछली बना रहा हूँ।”"
+      ],
+      "english": [
+        "I got all the money, and I went back to the city.",
+        "Five years later I got a letter from Mr Ghosh:",
+        "“That rich man died last year. Now his son is waiting for me to die. But his heart is weak too. When are you coming? I'm cooking fish today.”"
+      ]
+    }
+  ]
+}

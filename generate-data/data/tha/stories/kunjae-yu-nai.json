@@ -1,0 +1,321 @@
+{
+  "language": "tha",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "กุญแจอยู่ไหน",
+  "title_english": "Where's My Key?",
+  "genre": "everyday",
+  "names": [
+    "วิน"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "กุญแจ"
+      ],
+      "english": "key"
+    },
+    {
+      "forms": [
+        "ไหน"
+      ],
+      "english": "where"
+    },
+    {
+      "forms": [
+        "หา",
+        "เจอ"
+      ],
+      "english": "to look for (เจอ: to find)"
+    },
+    {
+      "forms": [
+        "ตู้เย็น"
+      ],
+      "english": "fridge"
+    },
+    {
+      "forms": [
+        "กลับเข้าบ้าน"
+      ],
+      "english": "to get back into the house"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "นี่คือบ้านของฉันกับวิน ตอนนี้ฉันต้องไปทำงานแล้ว แต่ไม่รู้ว่ากุญแจอยู่ไหน",
+        "“วิน เห็นกุญแจบ้านของฉันไหม”",
+        "“เห็นสิ ฉันช่วยเอาไปไว้ให้แล้ว”"
+      ],
+      "english": [
+        "This is my and Win's home. I have to go to work now, but I don't know where my key is.",
+        "“Win, have you seen my house key?”",
+        "“Sure. I put it somewhere for you, to help.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Win where it is.",
+          "answers": [
+            "อยู่ไหน",
+            "กุญแจอยู่ไหน",
+            "เอาไปไว้ไหน"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Tell Win to bring it to you.",
+          "answers": [
+            "เอามาสิ",
+            "เอามาให้ฉันสิ",
+            "เอากุญแจมาให้ฉันนะ"
+          ],
+          "to": "bring"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "“ไม่รู้สิ”",
+        "“ไม่รู้เหรอ! เธอเป็นคนเอาไปนะ”",
+        "“แต่อยู่ในบ้านแน่ๆ เดี๋ยวฉันช่วยหานะ”"
+      ],
+      "english": [
+        "“I don't know.”",
+        "“You don't know? You're the one who took it!”",
+        "“But it's in the house for sure. I'll help you look.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Win OK, help you look.",
+          "answers": [
+            "ได้ ช่วยหาด้วยนะ",
+            "ช่วยฉันหาด้วยนะ",
+            "ได้ ช่วยฉันหานะ"
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Tell Win there's no need to help.",
+          "answers": [
+            "ไม่ต้องช่วย",
+            "ไม่ต้องช่วยหรอก",
+            "ไม่ต้องหรอก"
+          ],
+          "to": "nohelp"
+        }
+      ]
+    },
+    {
+      "id": "bring",
+      "text": [
+        "“นี่ไง”",
+        "“ไม่ใช่ นี่กุญแจของเธอ”",
+        "“เหรอ งั้นฉันก็ไม่รู้ว่าเอาของเธอไปไว้ไหน เดี๋ยวฉันช่วยหานะ”"
+      ],
+      "english": [
+        "“Here.”",
+        "“No. This is your key.”",
+        "“Is it? Then I don't know where I put yours. I'll help you look.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Win OK, help you look.",
+          "answers": [
+            "ได้ ช่วยหาด้วยนะ",
+            "ช่วยฉันหาด้วยนะ",
+            "ได้ ช่วยฉันหานะ"
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Tell Win there's no need to help.",
+          "answers": [
+            "ไม่ต้องช่วย",
+            "ไม่ต้องช่วยหรอก",
+            "ไม่ต้องหรอก"
+          ],
+          "to": "nohelp"
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "text": [
+        "“เจอแล้ว! นี่ไง”",
+        "“ไม่ใช่ นี่กุญแจบ้านแม่”",
+        "“แล้วนี่ล่ะ”",
+        "“นี่ก็ไม่ใช่! วิน ฉันต้องไปแล้วนะ”",
+        "“งั้นเอากุญแจของฉันไปสิ”"
+      ],
+      "english": [
+        "“Found it! Here.”",
+        "“No. This is the key to Mum's house.”",
+        "“And this one?”",
+        "“Not this one either! Win, I have to go.”",
+        "“Then take my key.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Win OK, you'll take it.",
+          "answers": [
+            "ได้ ฉันเอาไปนะ",
+            "ก็ได้ ฉันจะเอาไป",
+            "ฉันเอาของเธอไปนะ"
+          ],
+          "to": "take"
+        },
+        {
+          "english": "Ask, “And what about you?”",
+          "answers": [
+            "แล้วเธอล่ะ"
+          ],
+          "to": "you"
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "text": [
+        "ฉันเอากุญแจของวินไปทำงาน แล้วก็กลับมาบ้าน วินยังอยู่ที่บ้าน",
+        "“ฉันก็ต้องไปทำงาน แต่ไม่ได้ไป ไม่มีกุญแจ ออกไปแล้วก็กลับเข้าบ้านไม่ได้”",
+        "“แล้วกุญแจของฉันล่ะ”",
+        "“ยังหาไม่เจอเลย แต่เดี๋ยวฉันช่วยหานะ”"
+      ],
+      "english": [
+        "I take Win's key to work, and then I come home. Win is still at home.",
+        "“I had to go to work too, but I didn't go. Without a key, once I'm out I can't get back into the house.”",
+        "“And my key?”",
+        "“I still haven't found it. But I'll help you look.”"
+      ]
+    },
+    {
+      "id": "you",
+      "text": [
+        "“นั่นสิ ฉันก็ต้องไปทำงาน แต่ถ้าไม่มีกุญแจ ออกไปแล้วก็กลับเข้าบ้านไม่ได้”"
+      ],
+      "english": [
+        "“Oh, right. I have to go to work too. But without a key, once I'm out I can't get back into the house.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest going out together.",
+          "answers": [
+            "ไปด้วยกันสิ",
+            "เราไปด้วยกันเถอะ",
+            "งั้นเราไปด้วยกันนะ"
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell Win to stay at home.",
+          "answers": [
+            "เธออยู่บ้านสิ",
+            "งั้นเธออยู่บ้านนะ",
+            "อยู่บ้านเถอะ"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "“ได้ ไปกันเถอะ!”",
+        "เราออกไปทำงานกัน เรามีแค่กุญแจของวิน กุญแจของฉันยังอยู่ในบ้าน",
+        "“เดี๋ยวกลับมาแล้วฉันจะช่วยหานะ” วินบอก",
+        "“ไม่ต้อง!”"
+      ],
+      "english": [
+        "“OK, let's go!”",
+        "We go out to work together. We only have Win's key. My key is still in the house.",
+        "“When we get back, I'll help you look,” Win says.",
+        "“No need!”"
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "“ได้เลย! งั้นฉันทำงานที่บ้านนะ”",
+        "ฉันเอากุญแจของวินไปทำงาน แล้วก็กลับมาบ้าน",
+        "“เจอกุญแจของเธอแล้ว อยู่ในตู้เย็น”",
+        "“ใครเอาไปไว้ในตู้เย็น”",
+        "“ฉันไง ฉันเอาของกินไปไว้ในตู้เย็น แล้วก็เอากุญแจไปไว้ในนั้นด้วย”"
+      ],
+      "english": [
+        "“Sure! Then I'll work at home.”",
+        "I take Win's key to work, and then I come home.",
+        "“I found your key. It was in the fridge.”",
+        "“Who put it in the fridge?”",
+        "“Me. I put some food in the fridge, and I put the key in there too.”"
+      ]
+    },
+    {
+      "id": "nohelp",
+      "text": [
+        "“งั้นฉันไปหาอะไรกินนะ”",
+        "วินไปที่ตู้เย็น",
+        "“เจอแล้ว! กุญแจของเธออยู่ในตู้เย็น”",
+        "“ทำไมอยู่ในตู้เย็นล่ะ”",
+        "“ฉันเอาของกินไปไว้ในตู้เย็น แล้วก็เอากุญแจไปไว้ในนั้นด้วย”"
+      ],
+      "english": [
+        "“Then I'll go and find something to eat.”",
+        "Win goes to the fridge.",
+        "“Found it! Your key is in the fridge.”",
+        "“Why is it in the fridge?”",
+        "“I put some food in the fridge, and I put the key in there too.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Win not to take your things.",
+          "answers": [
+            "อย่าเอาของของฉันไปนะ",
+            "อย่าเอาของฉันไปนะ",
+            "อย่าเอาของฉันไปไหนนะ"
+          ],
+          "to": "rule"
+        },
+        {
+          "english": "Tell Win you're going to work now.",
+          "answers": [
+            "ฉันไปทำงานแล้วนะ",
+            "ฉันไปทำงานนะ",
+            "ฉันต้องไปทำงานแล้ว"
+          ],
+          "to": "go"
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "text": [
+        "“ก็ได้ ฉันจะไม่เอาของของเธอไป”",
+        "ฉันไปทำงาน แล้วก็กลับมาบ้าน",
+        "วินบอกว่า “ตอนนี้ฉันหากุญแจของฉันไม่เจอ”",
+        "“อยู่ในตู้เย็นไหม”"
+      ],
+      "english": [
+        "“All right. I won't take your things.”",
+        "I go to work, and then I come home.",
+        "Win says, “Now I can't find my own key.”",
+        "“Is it in the fridge?”"
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "“เดี๋ยว! เอานี่ไปกินด้วยสิ”",
+        "วินเอาของกินมาให้ฉัน",
+        "ฉันมีกุญแจแล้ว แล้วก็มีของกินด้วย วินช่วยฉันจริงๆ ด้วย"
+      ],
+      "english": [
+        "“Wait! Take this to eat, too.”",
+        "Win gives me some food.",
+        "I have my key now, and I have food too. Win did help me after all."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,489 @@
+{
+  "language": "hin",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "वह आवाज़ मेरी नहीं थी",
+  "title_english": "That Voice Wasn't Mine",
+  "genre": "con story",
+  "names": [
+    "शंभू",
+    "रजनी"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "बाबा"
+      ],
+      "english": "holy man"
+    },
+    {
+      "forms": [
+        "मैसेज"
+      ],
+      "english": "message"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "लोग मुझे बाबा कहते थे। उन्हें लगता था कि मैं मरे हुए लोगों से बात कर सकता हूँ। यह झूठ था।",
+        "शंभू मेरे साथ काम करता था। वह पहले जाकर ग्राहक के घर के आसपास लोगों से बात करता था और मुझे सब कुछ बता देता था। फिर मैं अपनी आँखें बंद करके वही बातें बोल देता था, और लोग मुझे पैसे देते थे।",
+        "एक रात एक औरत बाहर बैठी थी। “उसका नाम रजनी है,” शंभू ने मुझसे कहा। “उसका बड़ा भाई ट्रक ड्राइवर था। दो महीने पहले सड़क पर उसकी मौत हो गई। बाबा, मुझे बस इतना ही पता है।”"
+      ],
+      "english": [
+        "People called me Baba. They thought that I could talk to dead people. It was a lie.",
+        "Shambhu worked with me. First he went and talked to people around the customer's house, and he told me everything. Then I closed my eyes and said those same things, and people gave me money.",
+        "One night a woman was sitting outside. “Her name is Rajni,” Shambhu told me. “Her older brother was a truck driver. Two months ago he died on the road. That's all I know, Baba.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Shambhu to call her in.",
+          "answers": [
+            "उसे अंदर बुला।",
+            "ठीक है, उसे अंदर बुला।"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell Shambhu to find out more first.",
+          "answers": [
+            "पहले और पता कर।",
+            "पहले उसके बारे में और पता कर।"
+          ],
+          "to": "more"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "शंभू ने उसे अंदर बुलाया।",
+        "रजनी ने मेरे सामने एक हज़ार रुपए रखे। “बाबा, मुझे भैया से बस एक सवाल पूछना है,” उसने कहा। “क्या वे मुझसे नाराज़ हैं?”"
+      ],
+      "english": [
+        "Shambhu called her in.",
+        "Rajni put a thousand rupees in front of me. “Baba, I have just one question to ask my brother,” she said. “Is he angry with me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that her brother isn't angry.",
+          "answers": [
+            "नहीं, वे नाराज़ नहीं हैं।",
+            "वे तुमसे नाराज़ नहीं हैं।"
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Ask her why he would be angry.",
+          "answers": [
+            "वे तुमसे नाराज़ क्यों होंगे?",
+            "वे नाराज़ क्यों होंगे?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "थोड़ी देर बाद शंभू वापस आया। “मैंने उसके पड़ोसी से बात की,” उसने कहा। “भाई और बहन में बहुत प्यार था। और कुछ नहीं पता चला।” मैंने कहा, “ठीक है, उसे अंदर बुला।”",
+        "रजनी ने मेरे सामने एक हज़ार रुपए रखे। “बाबा, मुझे भैया से बस एक सवाल पूछना है,” उसने कहा। “क्या वे मुझसे नाराज़ हैं?”"
+      ],
+      "english": [
+        "A little later Shambhu came back. “I talked to her neighbour,” he said. “The brother and sister loved each other very much. I didn't find out anything else.” I said, “All right, call her in.”",
+        "Rajni put a thousand rupees in front of me. “Baba, I have just one question to ask my brother,” she said. “Is he angry with me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that her brother isn't angry.",
+          "answers": [
+            "नहीं, वे नाराज़ नहीं हैं।",
+            "वे तुमसे नाराज़ नहीं हैं।"
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Ask her why he would be angry.",
+          "answers": [
+            "वे तुमसे नाराज़ क्यों होंगे?",
+            "वे नाराज़ क्यों होंगे?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“उनकी मौत से एक दिन पहले हमारी लड़ाई हुई थी,” रजनी ने कहा। “मैंने उनसे कहा था, ‘मुझे फिर कभी फ़ोन मत कीजिए।’”",
+        "यह सुनकर मैं खुश हुआ, क्योंकि अब मुझे पता था कि क्या बोलना है। मैं आँखें बंद करके बैठ गया।",
+        "लेकिन तभी मेरे मुँह से एक और आवाज़ निकली। वह मेरी आवाज़ नहीं थी, और मैं उसे रोक नहीं सकता था। “रजनी, मैं तुझसे नाराज़ नहीं हूँ। मैंने उसी रात तेरे फ़ोन पर एक मैसेज छोड़ा था। तूने उसे आज तक नहीं सुना। डर मत, सुन ले।”",
+        "रजनी डर गई। “यह तो भैया की आवाज़ है! और मेरे फ़ोन पर सच में उनका एक मैसेज है। मुझे लगा कि वे बहुत नाराज़ होंगे, इसलिए मैंने उसे कभी नहीं सुना। लेकिन यह तो किसी को नहीं पता! आपको कैसे पता चला?”",
+        "मैंने शंभू की तरफ़ देखा। वह भी डर गया था। उसे भी यह नहीं पता था।"
+      ],
+      "english": [
+        "“We had a fight the day before he died,” said Rajni. “I told him, ‘Never phone me again.’”",
+        "I was glad to hear that, because now I knew what to say. I sat there with my eyes closed.",
+        "But just then another voice came out of my mouth. It wasn't my voice, and I couldn't stop it. “Rajni, I'm not angry with you. That same night I left a message on your phone. You still haven't listened to it. Don't be afraid, listen to it.”",
+        "Rajni was frightened. “That's my brother's voice! And there really is a message from him on my phone. I thought he'd be very angry, so I never listened to it. But nobody knows that! How did you find out?”",
+        "I looked at Shambhu. He had got scared too. He hadn't known it either."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to listen to the message now.",
+          "answers": [
+            "अभी वह मैसेज सुनो।",
+            "अभी मैसेज सुन लो।"
+          ],
+          "to": "listen"
+        },
+        {
+          "english": "Ask her for more money.",
+          "answers": [
+            "मुझे और पैसे दो।",
+            "मुझे और पैसे चाहिए।",
+            "और पैसे दो।"
+          ],
+          "to": "money"
+        },
+        {
+          "english": "Tell her the truth: you're not a real holy man.",
+          "answers": [
+            "मैं असली बाबा नहीं हूँ।",
+            "सच यह है कि मैं बाबा नहीं हूँ।"
+          ],
+          "to": "honest"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "“वे नाराज़ नहीं हैं,” मैंने कहा। मेरा जवाब हमेशा यही होता था।",
+        "“सच में?” रजनी ने पूछा। “उनकी मौत से एक दिन पहले हमारी लड़ाई हुई थी। मैंने उनसे कहा था, ‘मुझे फिर कभी फ़ोन मत कीजिए।’ तो फिर वे नाराज़ क्यों नहीं हैं?” मैं आँखें बंद करके एक अच्छा जवाब सोचने लगा।",
+        "लेकिन तभी मेरे मुँह से एक और आवाज़ निकली। वह मेरी आवाज़ नहीं थी, और मैं उसे रोक नहीं सकता था। “रजनी, मैं तुझसे नाराज़ नहीं हूँ। मैंने उसी रात तेरे फ़ोन पर एक मैसेज छोड़ा था। तूने उसे आज तक नहीं सुना। डर मत, सुन ले।”",
+        "रजनी डर गई। “यह तो भैया की आवाज़ है! और मेरे फ़ोन पर सच में उनका एक मैसेज है। मुझे लगा कि वे बहुत नाराज़ होंगे, इसलिए मैंने उसे कभी नहीं सुना। लेकिन यह तो किसी को नहीं पता! आपको कैसे पता चला?”",
+        "मैंने शंभू की तरफ़ देखा। वह भी डर गया था। उसे भी यह नहीं पता था।"
+      ],
+      "english": [
+        "“He isn't angry,” I said. That was always my answer.",
+        "“Really?” asked Rajni. “We had a fight the day before he died. I told him, ‘Never phone me again.’ So why isn't he angry?” I closed my eyes and started thinking of a good answer.",
+        "But just then another voice came out of my mouth. It wasn't my voice, and I couldn't stop it. “Rajni, I'm not angry with you. That same night I left a message on your phone. You still haven't listened to it. Don't be afraid, listen to it.”",
+        "Rajni was frightened. “That's my brother's voice! And there really is a message from him on my phone. I thought he'd be very angry, so I never listened to it. But nobody knows that! How did you find out?”",
+        "I looked at Shambhu. He had got scared too. He hadn't known it either."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to listen to the message now.",
+          "answers": [
+            "अभी वह मैसेज सुनो।",
+            "अभी मैसेज सुन लो।"
+          ],
+          "to": "listen"
+        },
+        {
+          "english": "Ask her for more money.",
+          "answers": [
+            "मुझे और पैसे दो।",
+            "मुझे और पैसे चाहिए।",
+            "और पैसे दो।"
+          ],
+          "to": "money"
+        },
+        {
+          "english": "Tell her the truth: you're not a real holy man.",
+          "answers": [
+            "मैं असली बाबा नहीं हूँ।",
+            "सच यह है कि मैं बाबा नहीं हूँ।"
+          ],
+          "to": "honest"
+        }
+      ]
+    },
+    {
+      "id": "listen",
+      "text": [
+        "रजनी ने अपना फ़ोन निकाला, और हम तीनों ने मैसेज सुना। यह वही आवाज़ थी जो मेरे मुँह से निकली थी।",
+        "“रजनी, गलती मेरी थी। जब मैं वापस आऊँगा, तो तेरे घर आऊँगा। मेरे लिए खाना बनाना। लेकिन चावल मत बनाना, तेरे चावल बहुत खराब होते हैं।”",
+        "रजनी को हँसी आ गई। “वे हमेशा यही कहते थे,” उसने कहा। “बाबा, उनसे एक सवाल और पूछ लीजिए। वे अब जहाँ हैं, क्या वहाँ वे खुश हैं?”",
+        "मैंने फिर से आँखें बंद करके इंतज़ार किया। लेकिन इस बार कोई आवाज़ नहीं आई।"
+      ],
+      "english": [
+        "Rajni took out her phone, and the three of us listened to the message. It was the same voice that had come out of my mouth.",
+        "“Rajni, it was my fault. When I get back, I'll come to your house. Make me something to eat. But don't make rice, your rice is always terrible.”",
+        "Rajni had to laugh. “He always said that,” she said. “Baba, ask him one more question. Where he is now, is he happy there?”",
+        "I closed my eyes again and waited. But this time no voice came."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that he's happy.",
+          "answers": [
+            "हाँ, वे बहुत खुश हैं।",
+            "हाँ, वे खुश हैं।"
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell her that you can't hear him now.",
+          "answers": [
+            "अब उनकी आवाज़ नहीं आ रही है।",
+            "अब मुझे तुम्हारे भैया की आवाज़ नहीं आ रही है।"
+          ],
+          "to": "silence"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "“मैं तुम्हारे भैया से और भी सवाल पूछ सकता हूँ,” मैंने कहा। “लेकिन मुझे पाँच हज़ार रुपए और दो।” रजनी ने तुरंत अपने बैग से और पैसे निकाल लिए।",
+        "तभी मेरे मुँह से फिर वही आवाज़ निकली: “रजनी, इसे पैसे मत दे। यह असली बाबा नहीं है।”",
+        "रजनी ने पैसे वापस बैग में रख दिए। अब वह और शंभू दोनों मुझे देख रहे थे।"
+      ],
+      "english": [
+        "“I can ask your brother more questions,” I said. “But give me five thousand rupees more.” Rajni took more money out of her bag right away.",
+        "Just then that same voice came out of my mouth again: “Rajni, don't give him any money. He isn't a real holy man.”",
+        "Rajni put the money back in her bag. Now she and Shambhu were both looking at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that her brother is right.",
+          "answers": [
+            "तुम्हारे भैया सही कह रहे हैं।",
+            "तुम्हारे भैया सच बोल रहे हैं।"
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Tell her that that wasn't her brother.",
+          "answers": [
+            "वह तुम्हारे भैया नहीं थे।",
+            "यह तुम्हारे भैया नहीं थे।"
+          ],
+          "to": "deny2"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "“मैं मरे हुए लोगों से बात नहीं कर सकता,” मैंने रजनी से कहा। “शंभू पहले लोगों से बात करता है, और मैं वही बातें बोल देता हूँ। आज से पहले किसी मरे हुए आदमी ने मुझसे बात नहीं की थी।”",
+        "“तो फिर मेरे भैया की आवाज़ कहाँ से आई?” उसने पूछा। “और मैसेज के बारे में आपको किसने बताया?”",
+        "“मुझे नहीं पता,” मैंने कहा। “मुझे भी डर लग रहा है।” मैंने उसे उसके एक हज़ार रुपए वापस दे दिए। वह अपना फ़ोन हाथ में लेकर बैठी रही।"
+      ],
+      "english": [
+        "“I can't talk to dead people,” I told Rajni. “Shambhu talks to people first, and I just say those same things. Before today, no dead person had ever talked to me.”",
+        "“Then where did my brother's voice come from?” she asked. “And who told you about the message?”",
+        "“I don't know,” I said. “I'm scared too.” I gave her back her thousand rupees. She sat there with her phone in her hand."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you can listen to the message together.",
+          "answers": [
+            "हम साथ में वह मैसेज सुन सकते हैं।",
+            "हम तीनों साथ में सुन सकते हैं।"
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Tell her to go home and listen to it.",
+          "answers": [
+            "घर जाओ और वह मैसेज सुनो।",
+            "घर जाकर मैसेज सुनना।"
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "“हाँ, वे बहुत खुश हैं,” मैंने कहा। “वे तुम्हारे पिताजी के साथ हैं।”",
+        "“मेरे पिताजी?” रजनी ने कहा। “वे तो घर पर टीवी देख रहे हैं!”",
+        "फिर उसने धीरे से कहा, “पहले जो आवाज़ आई थी, वह भैया की थी। लेकिन यह सिर्फ़ आपकी आवाज़ है। आप झूठ बोल रहे हैं।”"
+      ],
+      "english": [
+        "“Yes, he's very happy,” I said. “He's with your father.”",
+        "“My father?” said Rajni. “He's at home watching TV!”",
+        "Then she said quietly, “The voice that came before was my brother's. But this is only your voice. You're lying.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that yes, you lied.",
+          "answers": [
+            "हाँ, मैंने झूठ बोला।",
+            "हाँ, यह झूठ था।"
+          ],
+          "to": "end_truth"
+        },
+        {
+          "english": "Tell her that you're not lying.",
+          "answers": [
+            "मैं झूठ नहीं बोल रहा हूँ।",
+            "यह झूठ नहीं है।"
+          ],
+          "to": "deny"
+        }
+      ]
+    },
+    {
+      "id": "silence",
+      "text": [
+        "“अब उनकी आवाज़ नहीं आ रही है,” मैंने कहा।",
+        "“कोई बात नहीं, बाबा,” रजनी ने कहा। “मुझे मेरा जवाब मिल गया।” उसने मेरे सामने पाँच हज़ार रुपए और रखे। “आप असली बाबा हैं। पूरे शहर को आपके बारे में पता होना चाहिए।”",
+        "शंभू बहुत खुश था। वह पैसे देख रहा था।"
+      ],
+      "english": [
+        "“His voice isn't coming now,” I said.",
+        "“It doesn't matter, Baba,” said Rajni. “I've got my answer.” She put five thousand rupees more in front of me. “You're a real holy man. The whole city should know about you.”",
+        "Shambhu was very happy. He was looking at the money."
+      ],
+      "choices": [
+        {
+          "english": "Tell her: yes, tell everybody.",
+          "answers": [
+            "हाँ, सबको बता दो।",
+            "ठीक है, सबको बताओ।"
+          ],
+          "to": "end_famous"
+        },
+        {
+          "english": "Tell her the truth: you're not a real holy man.",
+          "answers": [
+            "मैं असली बाबा नहीं हूँ।",
+            "सच यह है कि मैं बाबा नहीं हूँ।"
+          ],
+          "to": "end_truth"
+        }
+      ]
+    },
+    {
+      "id": "deny",
+      "text": [
+        "“सिर्फ़ भैया मुझे ‘तू’ कहते थे,” रजनी ने कहा। “आप मुझे ‘तुम’ कहते हैं। मुझे पता है कि कब भैया बोल रहे थे और कब आप।”",
+        "वह खड़ी हो गई। “मेरे पैसे वापस दीजिए,” उसने कहा।"
+      ],
+      "english": [
+        "“Only my brother called me ‘tu’,” said Rajni. “You call me ‘tum’. I know when it was my brother talking and when it was you.”",
+        "She stood up. “Give me my money back,” she said."
+      ],
+      "choices": [
+        {
+          "english": "Give her the money and tell her you're sorry.",
+          "answers": [
+            "ये लो पैसे, मुझे माफ़ कर दो।",
+            "ये लो अपने पैसे। माफ़ करना।"
+          ],
+          "to": "end_truth"
+        },
+        {
+          "english": "Tell her that you won't give it back.",
+          "answers": [
+            "मैं पैसे वापस नहीं दूँगा।",
+            "पैसे वापस नहीं मिलेंगे।"
+          ],
+          "to": "end_voice"
+        }
+      ]
+    },
+    {
+      "id": "deny2",
+      "text": [
+        "“सिर्फ़ भैया मुझे ‘तू’ कहते थे,” रजनी ने कहा। “आप मुझे ‘तुम’ कहते हैं।”",
+        "फिर उसने अपना फ़ोन निकाला, और हम तीनों ने मैसेज सुना: “रजनी, गलती मेरी थी। जब मैं वापस आऊँगा, तो तेरे घर आऊँगा।” यह वही आवाज़ थी जो मेरे मुँह से निकली थी।",
+        "“अब मेरे एक हज़ार रुपए वापस दीजिए,” रजनी ने कहा।"
+      ],
+      "english": [
+        "“Only my brother called me ‘tu’,” said Rajni. “You call me ‘tum’.”",
+        "Then she took out her phone, and the three of us listened to the message: “Rajni, it was my fault. When I get back, I'll come to your house.” It was the same voice that had come out of my mouth.",
+        "“Now give me my thousand rupees back,” said Rajni."
+      ],
+      "choices": [
+        {
+          "english": "Give her the money and tell her you're sorry.",
+          "answers": [
+            "ये लो पैसे, मुझे माफ़ कर दो।",
+            "ये लो अपने पैसे। माफ़ करना।"
+          ],
+          "to": "end_truth"
+        },
+        {
+          "english": "Tell her that you won't give it back.",
+          "answers": [
+            "मैं पैसे वापस नहीं दूँगा।",
+            "पैसे वापस नहीं मिलेंगे।"
+          ],
+          "to": "end_voice"
+        }
+      ]
+    },
+    {
+      "id": "end_together",
+      "text": [
+        "हमने साथ में मैसेज सुना: “रजनी, गलती मेरी थी। जब मैं वापस आऊँगा, तो तेरे घर आऊँगा। मेरे लिए खाना बनाना। लेकिन चावल मत बनाना, तेरे चावल बहुत खराब होते हैं।”",
+        "रजनी को हँसी आ गई, और फिर मुझे और शंभू को भी। उसने वह मैसेज पाँच बार सुना।",
+        "उस रात के बाद मैंने बाबा का काम छोड़ दिया। अब मैं और शंभू पुराने फ़ोन ठीक करते हैं। कई लोग पुराना फ़ोन लेकर आते हैं और कहते हैं, “इसमें मेरी माँ की आवाज़ है।” मैं उनसे पैसे नहीं लेता।"
+      ],
+      "english": [
+        "We listened to the message together: “Rajni, it was my fault. When I get back, I'll come to your house. Make me something to eat. But don't make rice, your rice is always terrible.”",
+        "Rajni had to laugh, and then Shambhu and I did too. She listened to that message five times.",
+        "After that night I gave up being a holy man. Now Shambhu and I repair old phones. Many people come with an old phone and say, “My mother's voice is in it.” I don't take money from them."
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "रजनी चली गई। अगले दिन उसने मुझे फ़ोन किया।",
+        "“मैंने मैसेज सुन लिया,” उसने कहा। “भैया ने कहा कि गलती उनकी थी, और वे मेरे घर आना चाहते थे। आप झूठ बोलते हैं, लेकिन मेरे भैया ने सच बोला। शुक्रिया।”",
+        "अब शंभू टैक्सी ड्राइवर है, और मैं एक दुकान में काम करता हूँ। रात को मैं कभी-कभी अपनी आँखें बंद करके सुनता हूँ। आज तक कोई और आवाज़ नहीं आई, और मुझे इससे कोई परेशानी नहीं है।"
+      ],
+      "english": [
+        "Rajni left. The next day she phoned me.",
+        "“I've listened to the message,” she said. “My brother said that it was his fault, and he wanted to come to my house. You tell lies, but my brother told the truth. Thank you.”",
+        "Now Shambhu is a taxi driver, and I work in a shop. At night I sometimes close my eyes and listen. No other voice has ever come, and that's fine with me."
+      ]
+    },
+    {
+      "id": "end_truth",
+      "text": [
+        "मैंने रजनी को अपने और शंभू के काम के बारे में सब कुछ बता दिया। मैंने उसे उसके सारे पैसे वापस दे दिए।",
+        "“लेकिन तुम्हारे भैया की आवाज़ झूठ नहीं थी,” मैंने कहा। “वह कहाँ से आई, मुझे नहीं पता।”",
+        "“मुझे पता है,” रजनी ने कहा। “वह भैया थे।” और वह चली गई।",
+        "अगले दिन मैंने दरवाज़े पर लिख दिया: “बाबा अब यहाँ नहीं हैं।” लोग आज भी आते हैं। मेरा जवाब हमेशा यही होता है: “क्या घर में कोई आपसे नाराज़ है? तो आज ही उसे फ़ोन कीजिए।”"
+      ],
+      "english": [
+        "I told Rajni everything about my work and Shambhu's. I gave her back all her money.",
+        "“But your brother's voice wasn't a lie,” I said. “I don't know where it came from.”",
+        "“I know,” said Rajni. “It was my brother.” And she left.",
+        "The next day I wrote on the door: “The holy man isn't here any more.” People still come. My answer is always this: “Is someone in your family angry with you? Then phone them today.”"
+      ]
+    },
+    {
+      "id": "end_famous",
+      "text": [
+        "रजनी ने सबको बता दिया। अगले दिन मेरे घर के सामने सौ लोग थे।",
+        "मैंने आँखें बंद करके इंतज़ार किया, लेकिन वह आवाज़ नहीं आई। तो मैंने वही किया जो मैं हमेशा करता था। मैंने झूठ बोला।",
+        "अब मेरे पास बड़ा घर और बहुत सारे पैसे हैं। लेकिन हर रात, जब सब चले जाते हैं, मैं अपनी आँखें बंद करके उस आवाज़ का इंतज़ार करता हूँ। मैं चाहता हूँ कि वह एक बार फिर बोले।"
+      ],
+      "english": [
+        "Rajni told everybody. The next day there were a hundred people in front of my house.",
+        "I closed my eyes and waited, but that voice didn't come. So I did what I always did. I lied.",
+        "Now I have a big house and a lot of money. But every night, when everybody has gone, I close my eyes and wait for that voice. I want it to speak just once more."
+      ]
+    },
+    {
+      "id": "end_voice",
+      "text": [
+        "रजनी बिना पैसे लिए चली गई। “मैं भी जा रहा हूँ, बाबा,” शंभू ने कहा। “मुझे यह काम नहीं करना।”",
+        "अगले दिन एक आदमी आया। उसने मेरे सामने पैसे रखे और अपनी माँ के बारे में पूछा। मैंने आँखें बंद करके झूठ बोलना शुरू किया। लेकिन मेरे मुँह से वही आवाज़ निकली: “भाई साहब, इसे पैसे मत दीजिए। इसने मेरी बहन के पैसे वापस नहीं दिए।”",
+        "रजनी का भाई मुझसे नाराज़ है, और अब हर बार यही होता है। सच बोलने पर आवाज़ मेरी होती है, और झूठ बोलने पर रजनी के भाई की। अब मेरे पास कोई ग्राहक नहीं आता।"
+      ],
+      "english": [
+        "Rajni left without the money. “I'm going too, Baba,” said Shambhu. “I don't want to do this work.”",
+        "The next day a man came. He put money in front of me and asked about his mother. I closed my eyes and began to lie. But that same voice came out of my mouth: “Sir, don't give him any money. He didn't give my sister's money back.”",
+        "Rajni's brother is angry with me, and now this happens every time. When I tell the truth, the voice is mine. When I lie, the voice is Rajni's brother's. No customers come to me any more."
+      ]
+    }
+  ]
+}

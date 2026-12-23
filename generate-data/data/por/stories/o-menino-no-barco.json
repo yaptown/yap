@@ -1,0 +1,576 @@
+{
+  "language": "por",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "O menino no barco",
+  "title_english": "The Boy on the Boat",
+  "genre": "adventure",
+  "names": [
+    "Cauã",
+    "Damião",
+    "Raimundo",
+    "Manaus",
+    "Tefé",
+    "Coari"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "barco"
+      ],
+      "english": "boat"
+    },
+    {
+      "forms": [
+        "rede",
+        "redes"
+      ],
+      "english": "hammock"
+    },
+    {
+      "forms": [
+        "rio"
+      ],
+      "english": "river"
+    },
+    {
+      "forms": [
+        "canoa"
+      ],
+      "english": "canoe"
+    },
+    {
+      "forms": [
+        "contar",
+        "conta"
+      ],
+      "english": "to tell (contar tudo: to tell everything)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "O barco saiu de Manaus ontem, e vai pelo rio até Coari e Tefé. Aqui tem muitas pessoas, muitas redes e até um carro.",
+        "O capitão é o Damião, e o barco é dele.",
+        "À noite, todo mundo vai dormir na rede. Mas tem alguém no carro.",
+        "Vou até lá para ver. É um garoto, e ele está com a minha comida.",
+        "— Por favor, não fala para ninguém!"
+      ],
+      "english": [
+        "The boat left Manaus yesterday, and it’s going up the river to Coari and Tefé. Here there are a lot of people, a lot of hammocks and even a car.",
+        "The captain is Damião, and the boat is his.",
+        "At night, everybody goes to sleep in their hammocks. But there’s somebody in the car.",
+        "I go over there to see. It’s a boy, and he has my food.",
+        "“Please, don’t tell anybody!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him who he is.",
+          "answers": [
+            "Quem é você?",
+            "E quem é você?"
+          ],
+          "to": "quem"
+        },
+        {
+          "english": "Tell him that you're going to talk to Damião.",
+          "answers": [
+            "Vou falar com o Damião.",
+            "Eu vou falar com o Damião."
+          ],
+          "to": "capitao"
+        }
+      ]
+    },
+    {
+      "id": "quem",
+      "text": [
+        "— Meu nome é Cauã. Minha mãe mora em Tefé, e eu quero voltar para casa.",
+        "— E por que você não está com ela?",
+        "— Um homem, o Raimundo, disse para a minha mãe que eu ia estudar em Manaus. Mas eu nunca vi a escola. Eu tinha que trabalhar na casa dele o dia todo, sem falar com a minha mãe. Ontem ele saiu de casa, e eu também."
+      ],
+      "english": [
+        "“My name’s Cauã. My mother lives in Tefé, and I want to go back home.”",
+        "“And why aren’t you with her?”",
+        "“A man, Raimundo, told my mother that I was going to study in Manaus. But I never saw the school. I had to work in his house all day, without talking to my mother. Yesterday he went out, and so did I.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him he can sleep in your hammock.",
+          "answers": [
+            "Você pode dormir na minha rede.",
+            "Pode dormir na minha rede."
+          ],
+          "to": "rede"
+        },
+        {
+          "english": "Tell him that Damião can help.",
+          "answers": [
+            "O Damião pode ajudar.",
+            "O Damião pode te ajudar."
+          ],
+          "to": "capitao2"
+        }
+      ]
+    },
+    {
+      "id": "capitao",
+      "text": [
+        "O Damião vem comigo até o carro.",
+        "— Quem é você? — diz ele para o menino.",
+        "— Meu nome é Cauã. Minha mãe mora em Tefé. Um homem, o Raimundo, disse para ela que eu ia estudar em Manaus. Mas eu nunca vi a escola. Eu tinha que trabalhar na casa dele o dia todo. Eu quero voltar para casa.",
+        "— Uma criança sozinha no meu barco é um problema — diz Damião para mim. — Eu posso perder o meu barco. Amanhã, em Coari, ele tem que sair do barco."
+      ],
+      "english": [
+        "Damião comes to the car with me.",
+        "“Who are you?” he says to the boy.",
+        "“My name’s Cauã. My mother lives in Tefé. A man, Raimundo, told her that I was going to study in Manaus. But I never saw the school. I had to work in his house all day. I want to go back home.”",
+        "“A child alone on my boat is a problem,” Damião says to me. “I could lose my boat. Tomorrow, in Coari, he has to get off.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the boy can stay with you.",
+          "answers": [
+            "Ele pode ficar comigo.",
+            "O garoto pode ficar comigo.",
+            "O Cauã pode ficar comigo."
+          ],
+          "to": "fica"
+        },
+        {
+          "english": "Tell him: let's talk to the police in Coari.",
+          "answers": [
+            "Vamos falar com a polícia em Coari.",
+            "Temos que falar com a polícia em Coari."
+          ],
+          "to": "policia"
+        }
+      ]
+    },
+    {
+      "id": "capitao2",
+      "text": [
+        "O Cauã conta tudo para o Damião: a mãe em Tefé, o trabalho em Manaus, o Raimundo.",
+        "— Uma criança sozinha no meu barco é um problema — diz Damião para mim. — Eu posso perder o meu barco. Amanhã, em Coari, ele tem que sair do barco."
+      ],
+      "english": [
+        "Cauã tells Damião everything: his mother in Tefé, the work in Manaus, Raimundo.",
+        "“A child alone on my boat is a problem,” Damião says to me. “I could lose my boat. Tomorrow, in Coari, he has to get off.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the boy can stay with you.",
+          "answers": [
+            "Ele pode ficar comigo.",
+            "O garoto pode ficar comigo.",
+            "O Cauã pode ficar comigo."
+          ],
+          "to": "fica"
+        },
+        {
+          "english": "Tell him: let's talk to the police in Coari.",
+          "answers": [
+            "Vamos falar com a polícia em Coari.",
+            "Temos que falar com a polícia em Coari."
+          ],
+          "to": "policia"
+        }
+      ]
+    },
+    {
+      "id": "fica",
+      "text": [
+        "— Com você? Está bem. Mas o problema é seu.",
+        "O Cauã vai dormir na minha rede. Mas, uma hora depois, outro barco vem, muito rápido.",
+        "— É o Raimundo! — diz Cauã. — Ele sabe que eu quero ir para casa!",
+        "— Estou procurando o meu filho — diz Raimundo para o Damião. — O nome dele é Cauã. Ele tem que voltar comigo para Manaus.",
+        "— Ele não é meu pai! — diz Cauã."
+      ],
+      "english": [
+        "“With you? All right. But he’s your problem.”",
+        "Cauã goes to sleep in my hammock. But an hour later another boat comes, very fast.",
+        "“It’s Raimundo!” says Cauã. “He knows I want to go home!”",
+        "“I’m looking for my son,” Raimundo says to Damião. “His name is Cauã. He has to go back to Manaus with me.”",
+        "“He isn’t my father!” says Cauã."
+      ],
+      "choices": [
+        {
+          "english": "Ask Raimundo the name of the boy's mother.",
+          "answers": [
+            "Qual é o nome da mãe dele?",
+            "Como é o nome da mãe dele?",
+            "Raimundo, qual é o nome da mãe dele?"
+          ],
+          "to": "fim_mae"
+        },
+        {
+          "english": "Say: let's talk to the police.",
+          "answers": [
+            "Vamos falar com a polícia.",
+            "Temos que falar com a polícia.",
+            "A gente tem que falar com a polícia."
+          ],
+          "to": "fim_policia"
+        }
+      ]
+    },
+    {
+      "id": "policia",
+      "text": [
+        "— Está bem — diz Damião. — A polícia sabe o que fazer.",
+        "Mas, uma hora depois, outro barco vem, muito rápido.",
+        "— É o Raimundo! — diz Cauã. — Ele sabe que eu quero ir para casa!",
+        "— Capitão, esse garoto é meu filho — diz Raimundo. — Ele tem que voltar comigo para Manaus. E este dinheiro é para você.",
+        "— Ele não é meu pai! — diz Cauã.",
+        "O Damião olha para o dinheiro. É muito dinheiro.",
+        "— Não quero isso — diz ele. — Quero saber a verdade."
+      ],
+      "english": [
+        "“All right,” says Damião. “The police know what to do.”",
+        "But an hour later another boat comes, very fast.",
+        "“It’s Raimundo!” says Cauã. “He knows I want to go home!”",
+        "“Captain, this boy is my son,” says Raimundo. “He has to go back to Manaus with me. And this money is for you.”",
+        "“He isn’t my father!” says Cauã.",
+        "Damião looks at the money. It’s a lot of money.",
+        "“I don’t want that,” he says. “I want to know the truth.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Raimundo the name of the boy's mother.",
+          "answers": [
+            "Qual é o nome da mãe dele?",
+            "Como é o nome da mãe dele?",
+            "Raimundo, qual é o nome da mãe dele?"
+          ],
+          "to": "fim_mae"
+        },
+        {
+          "english": "Say the boy isn't leaving here without the police.",
+          "answers": [
+            "Ele não vai sair daqui sem a polícia.",
+            "O Cauã não vai sair daqui sem a polícia.",
+            "O garoto não vai sair daqui sem a polícia."
+          ],
+          "to": "fim_policia"
+        }
+      ]
+    },
+    {
+      "id": "rede",
+      "text": [
+        "O Cauã vai dormir na minha rede. Mas, uma hora depois, ele diz:",
+        "— Olha! Tem outro barco no rio! Eu conheço aquele barco, é do Raimundo! Ele sabe que eu quero ir para casa!",
+        "O barco dele é muito rápido. O nosso não é, mas tem uma canoa."
+      ],
+      "english": [
+        "Cauã goes to sleep in my hammock. But an hour later he says:",
+        "“Look! There’s another boat on the river! I know that boat, it’s Raimundo’s! He knows I want to go home!”",
+        "His boat is very fast. Ours isn’t, but it has a canoe."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to stay in the hammock.",
+          "answers": [
+            "Você tem que ficar na rede.",
+            "Você precisa ficar na rede.",
+            "Tem que ficar na rede."
+          ],
+          "to": "chega"
+        },
+        {
+          "english": "Tell him: let's leave in the canoe.",
+          "answers": [
+            "Vamos sair daqui na canoa.",
+            "Vamos sair na canoa."
+          ],
+          "to": "canoa"
+        }
+      ]
+    },
+    {
+      "id": "chega",
+      "text": [
+        "O Raimundo já está no nosso barco. Ele olha todas as redes, uma por uma. Agora ele olha para a minha.",
+        "— Quem está aí? — diz ele. — Estou procurando um garoto."
+      ],
+      "english": [
+        "Raimundo is already on our boat. He looks at all the hammocks, one by one. Now he’s looking at mine.",
+        "“Who’s in there?” he says. “I’m looking for a boy.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's your son.",
+          "answers": [
+            "É o meu filho.",
+            "É meu filho.",
+            "Esse é o meu filho."
+          ],
+          "to": "filho"
+        },
+        {
+          "english": "Tell him you don't know.",
+          "answers": [
+            "Não sei.",
+            "Eu não sei.",
+            "Eu não sei quem é."
+          ],
+          "to": "naosei"
+        }
+      ]
+    },
+    {
+      "id": "filho",
+      "text": [
+        "O Raimundo olha de novo.",
+        "— Seu filho? — diz ele. — Não. É o meu! Cauã, você vai voltar comigo agora!",
+        "— Ele não é meu pai! — diz Cauã.",
+        "Então o Damião vem ver.",
+        "— O que está acontecendo aqui? De quem é esse garoto?"
+      ],
+      "english": [
+        "Raimundo looks again.",
+        "“Your son?” he says. “No. He’s mine! Cauã, you’re going back with me now!”",
+        "“He isn’t my father!” says Cauã.",
+        "Then Damião comes to see.",
+        "“What’s going on here? Whose boy is this?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Raimundo the name of the boy's mother.",
+          "answers": [
+            "Qual é o nome da mãe dele?",
+            "Como é o nome da mãe dele?",
+            "Raimundo, qual é o nome da mãe dele?"
+          ],
+          "to": "fim_mae"
+        },
+        {
+          "english": "Say: let's talk to the police.",
+          "answers": [
+            "Vamos falar com a polícia.",
+            "Temos que falar com a polícia.",
+            "A gente tem que falar com a polícia."
+          ],
+          "to": "fim_policia"
+        }
+      ]
+    },
+    {
+      "id": "naosei",
+      "text": [
+        "O Raimundo olha de novo.",
+        "— Cauã! Você vai voltar comigo agora!",
+        "O Cauã não quer ir. Ele está com medo."
+      ],
+      "english": [
+        "Raimundo looks again.",
+        "“Cauã! You’re going back with me now!”",
+        "Cauã doesn’t want to go. He’s afraid."
+      ],
+      "choices": [
+        {
+          "english": "Call Damião.",
+          "answers": [
+            "Damião, vem aqui!",
+            "Damião, venha aqui!",
+            "Damião, por favor, vem aqui!"
+          ],
+          "to": "grito"
+        },
+        {
+          "english": "Say that it isn't your problem.",
+          "answers": [
+            "O problema não é meu.",
+            "Isso não é comigo."
+          ],
+          "to": "fim_levou"
+        }
+      ]
+    },
+    {
+      "id": "grito",
+      "text": [
+        "O Damião vem ver.",
+        "— O que está acontecendo aqui? — diz ele.",
+        "— Esse garoto é meu filho — diz Raimundo. — Ele vai voltar comigo.",
+        "— Ele não é meu pai! — diz Cauã."
+      ],
+      "english": [
+        "Damião comes to see.",
+        "“What’s going on here?” he says.",
+        "“This boy is my son,” says Raimundo. “He’s going back with me.”",
+        "“He isn’t my father!” says Cauã."
+      ],
+      "choices": [
+        {
+          "english": "Ask Raimundo the name of the boy's mother.",
+          "answers": [
+            "Qual é o nome da mãe dele?",
+            "Como é o nome da mãe dele?",
+            "Raimundo, qual é o nome da mãe dele?"
+          ],
+          "to": "fim_mae"
+        },
+        {
+          "english": "Say: let's talk to the police.",
+          "answers": [
+            "Vamos falar com a polícia.",
+            "Temos que falar com a polícia.",
+            "A gente tem que falar com a polícia."
+          ],
+          "to": "fim_policia"
+        }
+      ]
+    },
+    {
+      "id": "canoa",
+      "text": [
+        "O Cauã e eu já estamos no rio, na canoa. É difícil ver a água.",
+        "Da canoa, eu posso ouvir tudo. O Raimundo já está no nosso barco, e alguém diz para ele que o menino saiu na canoa. Então ele vem atrás de nós, no barco dele.",
+        "— Ele está vindo! — diz Cauã."
+      ],
+      "english": [
+        "Cauã and I are already on the river, in the canoe. It’s hard to see the water.",
+        "From the canoe, I can hear everything. Raimundo is already on our boat, and somebody tells him that the boy left in the canoe. So he comes after us, in his boat.",
+        "“He’s coming!” says Cauã."
+      ],
+      "choices": [
+        {
+          "english": "Tell Cauã: let's stay here and not talk.",
+          "answers": [
+            "Vamos ficar aqui sem falar.",
+            "Vamos ficar aqui, sem falar nada."
+          ],
+          "to": "fim_canoa"
+        },
+        {
+          "english": "Tell Cauã that you have to go faster.",
+          "answers": [
+            "Temos que ir mais rápido.",
+            "Mais rápido!",
+            "Vamos mais rápido!"
+          ],
+          "to": "pego"
+        }
+      ]
+    },
+    {
+      "id": "pego",
+      "text": [
+        "Mas o barco do Raimundo é muito mais rápido que uma canoa.",
+        "— Cauã, você vai voltar comigo! — diz ele.",
+        "Então o nosso barco também vem, com o Damião. Ele não está feliz.",
+        "— Essa canoa é minha! — diz ele para mim. — E quem é esse garoto?",
+        "— É meu filho — diz Raimundo.",
+        "— Ele não é meu pai! — diz Cauã."
+      ],
+      "english": [
+        "But Raimundo’s boat is much faster than a canoe.",
+        "“Cauã, you’re going back with me!” he says.",
+        "Then our boat comes too, with Damião. He isn’t happy.",
+        "“That canoe is mine!” he says to me. “And who’s this boy?”",
+        "“He’s my son,” says Raimundo.",
+        "“He isn’t my father!” says Cauã."
+      ],
+      "choices": [
+        {
+          "english": "Ask Raimundo the name of the boy's mother.",
+          "answers": [
+            "Qual é o nome da mãe dele?",
+            "Como é o nome da mãe dele?",
+            "Raimundo, qual é o nome da mãe dele?"
+          ],
+          "to": "fim_mae"
+        },
+        {
+          "english": "Say: let's talk to the police.",
+          "answers": [
+            "Vamos falar com a polícia.",
+            "Temos que falar com a polícia.",
+            "A gente tem que falar com a polícia."
+          ],
+          "to": "fim_policia"
+        }
+      ]
+    },
+    {
+      "id": "fim_mae",
+      "text": [
+        "O Raimundo não diz nada.",
+        "— Ele não sabe! — diz Cauã. — Tem muitas crianças na casa dele, e ele não sabe o nome de nenhuma mãe!",
+        "— Muitas crianças? — diz Damião para o Raimundo. — Você não é o pai dele. Saia daqui! Eu vou falar com a polícia sobre essas crianças.",
+        "O Raimundo sai no barco dele, e o Cauã fica com a gente.",
+        "Finalmente estamos em Tefé. Eu vou com o Cauã até a casa dele.",
+        "— Mãe! — diz Cauã.",
+        "— Meu filho! Você não estava em Manaus?",
+        "O Cauã está em casa. E, em Manaus, a polícia já está na casa do Raimundo."
+      ],
+      "english": [
+        "Raimundo doesn’t say anything.",
+        "“He doesn’t know!” says Cauã. “There are a lot of children in his house, and he doesn’t know any of the mothers’ names!”",
+        "“A lot of children?” Damião says to Raimundo. “You aren’t his father. Get out of here! I’m going to talk to the police about those children.”",
+        "Raimundo leaves in his boat, and Cauã stays with us.",
+        "At last we’re in Tefé. I go with Cauã to his house.",
+        "“Mom!” says Cauã.",
+        "“My son! Weren’t you in Manaus?”",
+        "Cauã is home. And in Manaus, the police are already at Raimundo’s house."
+      ]
+    },
+    {
+      "id": "fim_policia",
+      "text": [
+        "— Muito bem — diz Damião. — Em Coari, todo mundo vai falar com a polícia.",
+        "Ele vai até o barco do Raimundo e fica com a chave. Agora o Raimundo não pode fugir.",
+        "Em Coari, a polícia fala com o Raimundo, com o Cauã e comigo.",
+        "— Agora eles vão ligar para a sua mãe — diz Damião para o Cauã.",
+        "— Meu filho? — diz ela. — Mas ele foi estudar em Manaus!",
+        "— Não, mãe — diz Cauã. — Estou em Coari.",
+        "Agora o Raimundo tem que explicar tudo para a polícia. E a mãe do Cauã está vindo para Coari.",
+        "O nosso barco vai para Tefé, mas eu não vou. Quero ficar com o Cauã até a mãe dele chegar."
+      ],
+      "english": [
+        "“Very well,” says Damião. “In Coari, everybody’s going to talk to the police.”",
+        "He goes to Raimundo’s boat and takes the key. Now Raimundo can’t run away.",
+        "In Coari, the police talk to Raimundo, to Cauã and to me.",
+        "“Now they’re going to phone your mother,” Damião says to Cauã.",
+        "“My son?” she says. “But he went to study in Manaus!”",
+        "“No, Mom,” says Cauã. “I’m in Coari.”",
+        "Now Raimundo has to explain everything to the police. And Cauã’s mother is on her way to Coari.",
+        "Our boat goes to Tefé, but I don’t. I want to stay with Cauã until his mother arrives."
+      ]
+    },
+    {
+      "id": "fim_levou",
+      "text": [
+        "O Raimundo sai com o menino, e o barco dele vai para Manaus.",
+        "Finalmente estamos em Tefé. Uma mulher vem falar comigo.",
+        "— Você veio de Manaus? O meu filho foi estudar lá. O nome dele é Cauã. Você conhece ele?",
+        "— Não. Não conheço.",
+        "Não é verdade. Eu sei onde o filho dela está, e não fiz nada."
+      ],
+      "english": [
+        "Raimundo leaves with the boy, and his boat goes to Manaus.",
+        "At last we’re in Tefé. A woman comes to talk to me.",
+        "“Have you come from Manaus? My son went to study there. His name is Cauã. Do you know him?”",
+        "“No. I don’t know him.”",
+        "It isn’t true. I know where her son is, and I did nothing."
+      ]
+    },
+    {
+      "id": "fim_canoa",
+      "text": [
+        "A gente fica ali, sem falar nada. Já posso ouvir o barco do Raimundo. Mas à noite é difícil ver uma canoa, e ele vai para longe.",
+        "De manhã, tem outro barco no rio. É de um homem de Tefé, e a gente vai com ele.",
+        "Mais tarde, em Tefé, o Cauã está em casa com a mãe dele. Ele quer contar tudo para ela, e fala muito rápido.",
+        "Eu tenho que esperar o nosso barco, porque a canoa do Damião está comigo. Depois vou falar com a polícia sobre o Raimundo."
+      ],
+      "english": [
+        "We stay there without talking. I can already hear Raimundo’s boat. But at night it’s hard to see a canoe, and he goes far away.",
+        "In the morning, there’s another boat on the river. It belongs to a man from Tefé, and we go with him.",
+        "Later, in Tefé, Cauã is home with his mother. He wants to tell her everything, and he talks very fast.",
+        "I have to wait for our boat, because I have Damião’s canoe. Then I’m going to talk to the police about Raimundo."
+      ]
+    }
+  ]
+}

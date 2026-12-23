@@ -1,0 +1,381 @@
+{
+  "language": "ita",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "Chiama la mamma",
+  "title_english": "Mom's Calling",
+  "genre": "romantic comedy",
+  "names": [
+    "Fabio"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "mamma",
+        "mia mamma",
+        "tua mamma"
+      ],
+      "english": "mom"
+    },
+    {
+      "forms": [
+        "appuntamento"
+      ],
+      "english": "date"
+    },
+    {
+      "forms": [
+        "chiama"
+      ],
+      "english": "calls (on the phone)"
+    },
+    {
+      "forms": [
+        "dice"
+      ],
+      "english": "says"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Oggi ho un appuntamento con Fabio. Adesso siamo qui, io e lui.",
+        "Ma qualcuno mi chiama. È la mamma.",
+        "«Chi è?» dice Fabio."
+      ],
+      "english": [
+        "Today I have a date with Fabio. Now we're here, he and I.",
+        "But somebody's calling me. It's Mom.",
+        "“Who is it?” says Fabio."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's your mother.",
+          "answers": [
+            "È la mamma.",
+            "È mia mamma."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell him that it's nobody.",
+          "answers": [
+            "Non è nessuno.",
+            "Nessuno."
+          ],
+          "to": "nobody"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "«Ha bisogno di qualcosa?» dice Fabio.",
+        "«Non lo so. Chiama sempre».",
+        "E la mamma chiama ancora."
+      ],
+      "english": [
+        "“Does she need something?” says Fabio.",
+        "“I don't know. She's always calling.”",
+        "And Mom calls again."
+      ],
+      "choices": [
+        {
+          "english": "Ask your mother what's going on.",
+          "answers": [
+            "Mamma, che c'è?",
+            "Mamma, cosa c'è?",
+            "Che c'è, mamma?"
+          ],
+          "to": "answer"
+        },
+        {
+          "english": "Tell him you don't want to talk to her now.",
+          "answers": [
+            "Non voglio parlare con lei adesso.",
+            "Non voglio parlare con lei ora.",
+            "Adesso non voglio parlare con lei."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "nobody",
+      "text": [
+        "«Nessuno? Ma c'è qualcuno che chiama ancora!» dice Fabio.",
+        "«È la mamma. Chiama sempre».",
+        "«Forse ha bisogno di qualcosa» dice Fabio."
+      ],
+      "english": [
+        "“Nobody? But there's somebody still calling!” says Fabio.",
+        "“It's Mom. She's always calling.”",
+        "“Maybe she needs something,” says Fabio."
+      ],
+      "choices": [
+        {
+          "english": "Ask your mother what's going on.",
+          "answers": [
+            "Mamma, che c'è?",
+            "Mamma, cosa c'è?",
+            "Che c'è, mamma?"
+          ],
+          "to": "answer"
+        },
+        {
+          "english": "Tell him you don't want to talk to her now.",
+          "answers": [
+            "Non voglio parlare con lei adesso.",
+            "Non voglio parlare con lei ora.",
+            "Adesso non voglio parlare con lei."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "«No?» dice Fabio.",
+        "«No. Adesso ci siamo solo noi».",
+        "Ma la mamma chiama, chiama e chiama. E ora chiama anche papà!"
+      ],
+      "english": [
+        "“No?” says Fabio.",
+        "“No. Right now it's just us.”",
+        "But Mom calls, and calls, and calls. And now Dad's calling too!"
+      ],
+      "choices": [
+        {
+          "english": "Ask your father what's going on.",
+          "answers": [
+            "Papà, che c'è?",
+            "Papà, cosa c'è?",
+            "Che c'è, papà?"
+          ],
+          "to": "dad"
+        },
+        {
+          "english": "Tell Fabio you don't want to talk to anybody now.",
+          "answers": [
+            "Adesso non voglio parlare con nessuno.",
+            "Non voglio parlare con nessuno.",
+            "Non voglio parlare con nessuno adesso."
+          ],
+          "to": "end_quiet"
+        }
+      ]
+    },
+    {
+      "id": "dad",
+      "text": [
+        "«Niente» dice papà. «Ma c'è la mamma qui con me».",
+        "«Dove sei?» dice la mamma. «Qui a casa ci siamo solo io e papà!»"
+      ],
+      "english": [
+        "“Nothing,” says Dad. “But Mom's here with me.”",
+        "“Where are you?” says Mom. “It's just me and Dad here at home!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're with Fabio.",
+          "answers": [
+            "Sono con Fabio.",
+            "Sono qui con Fabio."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Ask her if she needs something.",
+          "answers": [
+            "Hai bisogno di qualcosa?",
+            "Hai bisogno di qualcosa, mamma?"
+          ],
+          "to": "cant"
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "text": [
+        "«Dove sei?» dice la mamma. «Qui a casa ci siamo solo io e papà!»"
+      ],
+      "english": [
+        "“Where are you?” says Mom. “It's just me and Dad here at home!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're with Fabio.",
+          "answers": [
+            "Sono con Fabio.",
+            "Sono qui con Fabio."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Ask her if she needs something.",
+          "answers": [
+            "Hai bisogno di qualcosa?",
+            "Hai bisogno di qualcosa, mamma?"
+          ],
+          "to": "cant"
+        }
+      ]
+    },
+    {
+      "id": "cant",
+      "text": [
+        "«Io? No, niente!» dice la mamma. «Ma dove sei? Con chi sei?»"
+      ],
+      "english": [
+        "“Me? No, nothing!” says Mom. “But where are you? Who are you with?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're with Fabio.",
+          "answers": [
+            "Sono con Fabio.",
+            "Sono qui con Fabio."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her you're not with anybody.",
+          "answers": [
+            "Non sono con nessuno.",
+            "Con nessuno."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "«Nessuno?» dice Fabio. «E io chi sono?»"
+      ],
+      "english": [
+        "“Nobody?” says Fabio. “And who am I?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell your mother the truth: you're with Fabio.",
+          "answers": [
+            "Mamma, sono con Fabio.",
+            "Non è vero, mamma. Sono con Fabio."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell Fabio you have to talk to your mother.",
+          "answers": [
+            "Devo parlare con la mamma.",
+            "Devo parlare con mia mamma.",
+            "Adesso devo parlare con la mamma."
+          ],
+          "to": "end_alone"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "«Fabio? E chi è Fabio?» dice la mamma.",
+        "«Sono a un appuntamento con lui, mamma».",
+        "«Un appuntamento? E lui è lì? Allora voglio parlare con lui!»"
+      ],
+      "english": [
+        "“Fabio? And who's Fabio?” says Mom.",
+        "“I'm on a date with him, Mom.”",
+        "“A date? And he's there? Then I want to talk to him!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Fabio that it's for him.",
+          "answers": [
+            "Fabio, è per te.",
+            "È per te, Fabio.",
+            "È per te."
+          ],
+          "to": "end_fabio"
+        },
+        {
+          "english": "Tell your mother no, not today.",
+          "answers": [
+            "No, mamma, non oggi.",
+            "No, non oggi.",
+            "Non oggi, mamma."
+          ],
+          "to": "end_no"
+        }
+      ]
+    },
+    {
+      "id": "end_fabio",
+      "text": [
+        "«Per me?» dice Fabio.",
+        "«Sì… Sì… No! Domani? Sì!» dice Fabio alla mamma.",
+        "«Domani? Che cosa c'è domani?»",
+        "«Domani ho un appuntamento con tua mamma» dice Fabio. «E ci sei anche tu!»"
+      ],
+      "english": [
+        "“For me?” says Fabio.",
+        "“Yes… Yes… No! Tomorrow? Yes!” Fabio says to Mom.",
+        "“Tomorrow? What's tomorrow?”",
+        "“Tomorrow I have a date with your mom,” says Fabio. “And you'll be there too!”"
+      ]
+    },
+    {
+      "id": "end_no",
+      "text": [
+        "«Non oggi? Allora domani!» dice la mamma.",
+        "«Sì, domani. Ti voglio bene, mamma».",
+        "E la mamma non chiama più.",
+        "«Anche mia mamma è così» dice Fabio. «Chiama sempre!»"
+      ],
+      "english": [
+        "“Not today? Then tomorrow!” says Mom.",
+        "“Yes, tomorrow. I love you, Mom.”",
+        "And Mom doesn't call anymore.",
+        "“My mom's like that too,” says Fabio. “She's always calling!”"
+      ]
+    },
+    {
+      "id": "end_quiet",
+      "text": [
+        "«Con nessuno?» dice Fabio. «E io?»",
+        "«Ma tu non sei “nessuno”, Fabio!»",
+        "E ora non chiama più nessuno. Ci siamo solo io e lui.",
+        "Adesso sono a casa, e qui c'è la mamma.",
+        "«La mamma chiama, e tu niente!» dice la mamma.",
+        "«Lo so, mamma. Ma ho trovato qualcuno!»",
+        "«Davvero? E chi è?»"
+      ],
+      "english": [
+        "“With nobody?” says Fabio. “What about me?”",
+        "“But you're not ‘nobody’, Fabio!”",
+        "And now nobody's calling anymore. It's just him and me.",
+        "Now I'm at home, and Mom's here.",
+        "“Mom calls, and from you, nothing!” says Mom.",
+        "“I know, Mom. But I've found somebody!”",
+        "“Really? And who is it?”"
+      ]
+    },
+    {
+      "id": "end_alone",
+      "text": [
+        "«Allora per te non sono nessuno» dice Fabio.",
+        "E ora Fabio non è più qui. È andato a casa.",
+        "«Con chi sei?» dice ancora la mamma.",
+        "«Con nessuno, mamma. Adesso è vero»."
+      ],
+      "english": [
+        "“So I'm nobody to you,” says Fabio.",
+        "And now Fabio isn't here anymore. He went home.",
+        "“Who are you with?” says Mom again.",
+        "“With nobody, Mom. Now it's true.”"
+      ]
+    }
+  ]
+}

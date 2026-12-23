@@ -1,0 +1,268 @@
+{
+  "language": "spa",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "Es hoy",
+  "title_english": "It's Today",
+  "genre": "everyday",
+  "names": [
+    "Alicia",
+    "Samuel"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "cumpleaños"
+      ],
+      "english": "birthday"
+    },
+    {
+      "forms": [
+        "cocina"
+      ],
+      "english": "kitchen"
+    },
+    {
+      "forms": [
+        "pastel"
+      ],
+      "english": "cake"
+    },
+    {
+      "forms": [
+        "dice"
+      ],
+      "english": "says"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Hoy es mi cumpleaños. Estoy en casa con Alicia y con Samuel.",
+        "—¡Hola, papá! —dice Samuel.",
+        "—Hola —dice Alicia.",
+        "Y eso es todo. De mi cumpleaños, nada."
+      ],
+      "english": [
+        "Today is my birthday. I'm at home with Alicia and Samuel.",
+        "“Hi, Dad!” says Samuel.",
+        "“Hi,” says Alicia.",
+        "And that's it. About my birthday, nothing."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that today is your birthday.",
+          "answers": [
+            "Hoy es mi cumpleaños."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Ask if there's something for you.",
+          "answers": [
+            "¿Hay algo para mí?",
+            "¿No hay nada para mí?"
+          ],
+          "to": "hint"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "—¿Hoy? Sí, es verdad —dice Alicia—. Pero no hay nada para ti.",
+        "—¡Pero mamá! —dice Samuel—. ¡Sí hay algo! ¡Hay un pastel en la cocina!",
+        "—¡Samuel, no! —dice Alicia."
+      ],
+      "english": [
+        "“Today? Yes, that's true,” says Alicia. “But there's nothing for you.”",
+        "“But Mom!” says Samuel. “There is something! There's a cake in the kitchen!”",
+        "“Samuel, no!” says Alicia."
+      ],
+      "choices": [
+        {
+          "english": "Ask if the cake is for you.",
+          "answers": [
+            "¿El pastel es para mí?",
+            "¿Es para mí el pastel?"
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Pretend that you don't know: “What cake?”",
+          "answers": [
+            "¿Qué pastel?"
+          ],
+          "to": "what"
+        }
+      ]
+    },
+    {
+      "id": "hint",
+      "text": [
+        "—¿Para ti? No, no hay nada —dice Alicia.",
+        "—¡Pero mamá! —dice Samuel—. ¡Sí hay algo! ¡Hay un pastel en la cocina!",
+        "—¡Samuel, no! —dice Alicia."
+      ],
+      "english": [
+        "“For you? No, there's nothing,” says Alicia.",
+        "“But Mom!” says Samuel. “There is something! There's a cake in the kitchen!”",
+        "“Samuel, no!” says Alicia."
+      ],
+      "choices": [
+        {
+          "english": "Ask if the cake is for you.",
+          "answers": [
+            "¿El pastel es para mí?",
+            "¿Es para mí el pastel?"
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Pretend that you don't know: “What cake?”",
+          "answers": [
+            "¿Qué pastel?"
+          ],
+          "to": "what"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "—Sí, es para ti —dice Alicia—. Pero es para esta noche. Quiero que esté aquí también tu papá.",
+        "—¡Yo quiero pastel ahora! —dice Samuel—. ¿Y tú, papá?"
+      ],
+      "english": [
+        "“Yes, it's for you,” says Alicia. “But it's for tonight. I want your dad to be here too.”",
+        "“I want cake now!” says Samuel. “And you, Dad?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you want cake now.",
+          "answers": [
+            "Quiero pastel ahora.",
+            "Yo quiero pastel ahora."
+          ],
+          "to": "early"
+        },
+        {
+          "english": "Tell them that tonight is better.",
+          "answers": [
+            "Mejor esta noche.",
+            "Esta noche es mejor.",
+            "Es mejor esta noche."
+          ],
+          "to": "night"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": [
+        "—No hay pastel —dice Alicia.",
+        "Samuel mira a su mamá.",
+        "—No, papá. En la cocina no hay nada."
+      ],
+      "english": [
+        "“There's no cake,” says Alicia.",
+        "Samuel looks at his mom.",
+        "“No, Dad. There's nothing in the kitchen.”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, there's no cake.",
+          "answers": [
+            "Está bien, no hay pastel.",
+            "De acuerdo, no hay pastel."
+          ],
+          "to": "along"
+        },
+        {
+          "english": "Say that you're going to the kitchen.",
+          "answers": [
+            "Voy a la cocina.",
+            "Yo voy a la cocina."
+          ],
+          "to": "see"
+        }
+      ]
+    },
+    {
+      "id": "see",
+      "text": [
+        "¡Sí hay un pastel en la cocina!",
+        "—Es para ti —dice Alicia—. Pero es para esta noche. Quiero que esté aquí también tu papá.",
+        "—¡Yo quiero pastel ahora! —dice Samuel—. ¿Y tú, papá?"
+      ],
+      "english": [
+        "There is a cake in the kitchen!",
+        "“It's for you,” says Alicia. “But it's for tonight. I want your dad to be here too.”",
+        "“I want cake now!” says Samuel. “And you, Dad?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you want cake now.",
+          "answers": [
+            "Quiero pastel ahora.",
+            "Yo quiero pastel ahora."
+          ],
+          "to": "early"
+        },
+        {
+          "english": "Tell them that tonight is better.",
+          "answers": [
+            "Mejor esta noche.",
+            "Esta noche es mejor.",
+            "Es mejor esta noche."
+          ],
+          "to": "night"
+        }
+      ]
+    },
+    {
+      "id": "early",
+      "text": [
+        "—Está bien —dice Alicia—. Pero solo un poco.",
+        "El pastel está muy bueno. Un poco para mí, un poco para Samuel. Un poco más para mí, un poco más para Samuel…",
+        "Esta noche mi papá también está en casa. ¡Pero ya no hay pastel para él!"
+      ],
+      "english": [
+        "“All right,” says Alicia. “But only a little.”",
+        "The cake is very good. A little for me, a little for Samuel. A little more for me, a little more for Samuel…",
+        "Tonight my dad is at the house too. But there's no cake left for him!"
+      ]
+    },
+    {
+      "id": "along",
+      "text": [
+        "—Eso es —dice Alicia—. No hay pastel.",
+        "Y esta noche todos están en casa: Alicia, Samuel y mi papá. Samuel está en la puerta de la cocina con el pastel.",
+        "—¡Mira, papá! ¡Sí hay un pastel! ¡Y es para ti!",
+        "—¿Para mí? ¡Gracias, Samuel!"
+      ],
+      "english": [
+        "“That's right,” says Alicia. “There's no cake.”",
+        "And tonight everyone is at the house: Alicia, Samuel and my dad. Samuel is at the kitchen door with the cake.",
+        "“Look, Dad! There is a cake! And it's for you!”",
+        "“For me? Thank you, Samuel!”"
+      ]
+    },
+    {
+      "id": "night",
+      "text": [
+        "—Muy bien —dice Alicia—. Esta noche, entonces.",
+        "Y esta noche todos están en casa. Mi papá también está.",
+        "—¿Ahora sí hay pastel? —dice Samuel.",
+        "—Sí, Samuel. ¡Ahora hay pastel para todos!"
+      ],
+      "english": [
+        "“Very good,” says Alicia. “Tonight, then.”",
+        "And tonight everyone is at the house. My dad is here too.",
+        "“So is there cake now?” says Samuel.",
+        "“Yes, Samuel. Now there's cake for everyone!”"
+      ]
+    }
+  ]
+}

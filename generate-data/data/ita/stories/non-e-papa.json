@@ -1,0 +1,439 @@
+{
+  "language": "ita",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "Non è papà",
+  "title_english": "It Isn't Dad",
+  "genre": "horror",
+  "names": [
+    "Teo"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "apri",
+        "apre",
+        "apro",
+        "aprire",
+        "aprite"
+      ],
+      "english": "opens, open"
+    },
+    {
+      "forms": [
+        "voce"
+      ],
+      "english": "voice"
+    },
+    {
+      "forms": [
+        "mio fratello"
+      ],
+      "english": "my brother"
+    },
+    {
+      "forms": [
+        "dice"
+      ],
+      "english": "says"
+    },
+    {
+      "forms": [
+        "sembrare"
+      ],
+      "english": "to seem, to look like"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Stasera siamo a casa in tre: papà, mio fratello Teo e io. La mamma è ancora fuori.",
+        "Teo vuole sempre aprire a tutti.",
+        "Ho qui il libro che la mamma mi ha comprato ieri.",
+        "E adesso fuori c'è qualcuno.",
+        "«Sono papà. Apri, per favore!»",
+        "È la voce di papà. Ma papà è qui con me!"
+      ],
+      "english": [
+        "Tonight there are three of us at home: Dad, my brother Teo and me. Mom is still out.",
+        "Teo always wants to open up for everybody.",
+        "I have here the book that Mom bought me yesterday.",
+        "And now there's somebody outside.",
+        "“It's Dad. Open up, please!”",
+        "It's Dad's voice. But Dad is here with me!"
+      ],
+      "choices": [
+        {
+          "english": "Ask Dad who that is.",
+          "answers": [
+            "Papà, chi è?",
+            "Chi è, papà?",
+            "Papà, chi c'è fuori?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Tell the voice that it isn't Dad.",
+          "answers": [
+            "Tu non sei papà.",
+            "Non sei papà.",
+            "Non è vero, tu non sei papà."
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "«Non è un uomo» dice papà. «L'ho sentito anche io una volta, quando ero ancora a scuola, come te. Aveva la voce di mia madre, ma non era lei. Può sembrare uno di noi».",
+        "«E che cosa vuole?»",
+        "«Vuole essere qui dentro con noi. Ma da solo non può aprire: deve aprire uno di noi»."
+      ],
+      "english": [
+        "“It isn't a man,” says Dad. “I heard it once too, when I was still in school, like you. It had my mother's voice, but it wasn't her. It can seem to be one of us.”",
+        "“And what does it want?”",
+        "“It wants to be in here with us. But it can't open the door by itself: one of us has to do it.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Dad where Mom is.",
+          "answers": [
+            "Dov'è la mamma?",
+            "E la mamma dov'è?",
+            "Papà, dov'è la mamma?"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Tell Dad that Teo mustn't open the door.",
+          "answers": [
+            "Teo non deve aprire.",
+            "Teo non deve aprire!"
+          ],
+          "to": "teo"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "«Sì che lo sono!» dice la voce. «Quello lì con te non è papà! Apri!»",
+        "«Non aprire!» dice papà. «Quello non è un uomo. L'ho sentito anche io una volta, quando ero ancora a scuola, come te. Aveva la voce di mia madre, ma non era lei. Può sembrare uno di noi. Vuole essere qui dentro con noi, ma da solo non può aprire: deve aprire uno di noi»."
+      ],
+      "english": [
+        "“Yes I am!” says the voice. “The one there with you isn't Dad! Open up!”",
+        "“Don't open the door!” says Dad. “That isn't a man. I heard it once too, when I was still in school, like you. It had my mother's voice, but it wasn't her. It can seem to be one of us. It wants to be in here with us, but it can't open the door by itself: one of us has to do it.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Dad where Mom is.",
+          "answers": [
+            "Dov'è la mamma?",
+            "E la mamma dov'è?",
+            "Papà, dov'è la mamma?"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Tell Dad that Teo mustn't open the door.",
+          "answers": [
+            "Teo non deve aprire.",
+            "Teo non deve aprire!"
+          ],
+          "to": "teo"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "«È ancora fuori, ma sarà qui presto» dice papà. «Se c'è la sua voce, deve dire qualcosa che solo la mamma può dire. Lui non può, e allora deve andare via».",
+        "E adesso, fuori, c'è la voce della mamma!",
+        "«Ragazzi, sono io! Aprite!»",
+        "«È la mamma!» dice Teo, e vuole aprire."
+      ],
+      "english": [
+        "“She's still out, but she'll be here soon,” says Dad. “If her voice is there, it has to say something that only Mom can say. It can't, and then it has to go away.”",
+        "And now, outside, there's Mom's voice!",
+        "“Kids, it's me! Open up!”",
+        "“It's Mom!” says Teo, and he wants to open the door."
+      ],
+      "choices": [
+        {
+          "english": "Tell Teo not to open the door.",
+          "answers": [
+            "Teo, non aprire!",
+            "Non aprire, Teo!"
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Ask the voice what Mom bought you yesterday.",
+          "answers": [
+            "Che cosa mi ha comprato la mamma ieri?",
+            "Cosa mi ha comprato la mamma ieri?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell Teo yes, open the door.",
+          "answers": [
+            "Sì, Teo, apri.",
+            "Sì, apri!",
+            "Apri, Teo."
+          ],
+          "to": "open"
+        }
+      ]
+    },
+    {
+      "id": "teo",
+      "text": [
+        "«No, non deve aprire» dice papà. «E se c'è la voce della mamma, deve dire qualcosa che solo lei può dire. Lui non può, e allora deve andare via».",
+        "E adesso, fuori, c'è la voce della mamma!",
+        "«Ragazzi, sono io! Aprite!»",
+        "«È la mamma!» dice Teo, e vuole aprire."
+      ],
+      "english": [
+        "“No, he mustn't,” says Dad. “And if Mom's voice is there, it has to say something that only she can say. It can't, and then it has to go away.”",
+        "And now, outside, there's Mom's voice!",
+        "“Kids, it's me! Open up!”",
+        "“It's Mom!” says Teo, and he wants to open the door."
+      ],
+      "choices": [
+        {
+          "english": "Tell Teo not to open the door.",
+          "answers": [
+            "Teo, non aprire!",
+            "Non aprire, Teo!"
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Ask the voice what Mom bought you yesterday.",
+          "answers": [
+            "Che cosa mi ha comprato la mamma ieri?",
+            "Cosa mi ha comprato la mamma ieri?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell Teo yes, open the door.",
+          "answers": [
+            "Sì, Teo, apri.",
+            "Sì, apri!",
+            "Apri, Teo."
+          ],
+          "to": "open"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "«Ma è la mamma!» dice Teo.",
+        "«Sì, Teo, sono la mamma!» dice la voce. «Apri, per favore! Sono qui fuori da un'ora!»"
+      ],
+      "english": [
+        "“But it's Mom!” says Teo.",
+        "“Yes, Teo, I'm Mom!” says the voice. “Open up, please! I've been out here for an hour!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask the voice what Mom bought you yesterday.",
+          "answers": [
+            "Che cosa mi ha comprato la mamma ieri?",
+            "Cosa mi ha comprato la mamma ieri?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell Teo all right, open the door.",
+          "answers": [
+            "Va bene, Teo, apri.",
+            "Va bene, apri.",
+            "Apri, Teo."
+          ],
+          "to": "open"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "«Ieri? Non lo so» dice la voce. «Ma sono la mamma! Aprite!»",
+        "La mamma mi ha comprato il libro, ma la voce non dice “il libro”. Allora non è lei!",
+        "«Qui non apre nessuno!» dice papà. «Devi andare via!»",
+        "E poi, fuori, non c'è più nessuno.",
+        "Ma dopo un'ora c'è di nuovo la voce della mamma.",
+        "«Ragazzi, sono io! Aprite, per favore!»"
+      ],
+      "english": [
+        "“Yesterday? I don't know,” says the voice. “But I'm Mom! Open up!”",
+        "Mom bought me the book, but the voice doesn't say “the book.” Then it isn't her!",
+        "“Nobody here is opening the door!” says Dad. “You have to go away!”",
+        "And then there's nobody outside any more.",
+        "But an hour later there's Mom's voice again.",
+        "“Kids, it's me! Open up, please!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask the voice what Mom bought you yesterday.",
+          "answers": [
+            "Che cosa mi ha comprato la mamma ieri?",
+            "Cosa mi ha comprato la mamma ieri?"
+          ],
+          "to": "end_mom"
+        },
+        {
+          "english": "Say that you want to open the door.",
+          "answers": [
+            "Voglio aprire.",
+            "Apro io.",
+            "Voglio aprire io."
+          ],
+          "to": "end_open"
+        },
+        {
+          "english": "Tell the voice that it isn't Mom.",
+          "answers": [
+            "Tu non sei la mamma.",
+            "Non sei la mamma."
+          ],
+          "to": "end_away"
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "text": [
+        "«No!» dice papà. Ma Teo apre.",
+        "Fuori non c'è la mamma. Non c'è nessuno! E adesso lui è qui dentro con noi: ci sono due papà!",
+        "«Sono io papà!»",
+        "«No, sono io papà!»",
+        "Tutti e due hanno la voce di papà, e io non so più chi è papà."
+      ],
+      "english": [
+        "“No!” says Dad. But Teo opens the door.",
+        "Mom isn't outside. There's nobody! And now it's in here with us: there are two Dads!",
+        "“I'm Dad!”",
+        "“No, I'm Dad!”",
+        "They both have Dad's voice, and I don't know any more who Dad is."
+      ],
+      "choices": [
+        {
+          "english": "Ask them what Mom bought you yesterday.",
+          "answers": [
+            "Che cosa mi ha comprato la mamma ieri?",
+            "Cosa mi ha comprato la mamma ieri?"
+          ],
+          "to": "end_two"
+        },
+        {
+          "english": "Tell Teo that you should both get out.",
+          "answers": [
+            "Teo, andiamo fuori!",
+            "Andiamo fuori, Teo!",
+            "Teo, andiamo via!"
+          ],
+          "to": "end_flee"
+        }
+      ]
+    },
+    {
+      "id": "end_mom",
+      "text": [
+        "«Il libro!» dice la voce.",
+        "È lei! Papà apre, e adesso siamo tutti a casa.",
+        "Ma dopo un'ora c'è di nuovo una voce, fuori. È la mia!",
+        "«Il libro! La mamma mi ha comprato il libro! Aprite!»",
+        "Adesso lo può dire anche lui."
+      ],
+      "english": [
+        "“The book!” says the voice.",
+        "It's her! Dad opens the door, and now we're all home.",
+        "But an hour later there's a voice outside again. It's mine!",
+        "“The book! Mom bought me the book! Open up!”",
+        "Now it can say it too."
+      ]
+    },
+    {
+      "id": "end_away",
+      "text": [
+        "«Ma come? Sono io! Qui fuori c'è qualcuno! Aprite!»",
+        "E poi, più niente.",
+        "Papà mi guarda.",
+        "«Forse era davvero la mamma» dice.",
+        "Papà guarda fuori, ma non c'è più nessuno. E io non so dov'è la mamma."
+      ],
+      "english": [
+        "“What? It's me! There's somebody out here! Open up!”",
+        "And then, nothing more.",
+        "Dad looks at me.",
+        "“Maybe it really was Mom,” he says.",
+        "Dad looks outside, but there's nobody there any more. And I don't know where Mom is."
+      ]
+    },
+    {
+      "id": "end_two",
+      "text": [
+        "«Il libro!» dice uno.",
+        "E quello che non dice niente non è papà!",
+        "«Fuori di qui!» dice papà. E adesso c'è solo un papà, quello vero.",
+        "Poi, da fuori: «Ragazzi, sono la mamma! Aprite!»",
+        "Ma adesso Teo non vuole più aprire a nessuno."
+      ],
+      "english": [
+        "“The book!” says one.",
+        "And the one who says nothing isn't Dad!",
+        "“Get out of here!” says Dad. And now there's only one Dad, the real one.",
+        "Then, from outside: “Kids, it's Mom! Open up!”",
+        "But now Teo doesn't want to open the door to anybody any more."
+      ]
+    },
+    {
+      "id": "end_flee",
+      "text": [
+        "Siamo fuori, io e Teo. Adesso qui fuori c'è la mamma! Ma è davvero lei?",
+        "«Che cosa mi ha comprato la mamma ieri?»",
+        "«Il libro! Ma che cosa è successo?»",
+        "È lei!",
+        "«Mamma, dentro ci sono due papà!»",
+        "La mamma guarda dentro.",
+        "«Ma no, c'è solo papà».",
+        "È vero: adesso dentro c'è solo un papà, e ci guarda. Ma è quello vero? Io non lo so."
+      ],
+      "english": [
+        "We're outside, Teo and I. Now Mom is out here! But is it really her?",
+        "“What did Mom buy me yesterday?”",
+        "“The book! But what's happened?”",
+        "It's her!",
+        "“Mom, there are two Dads inside!”",
+        "Mom looks inside.",
+        "“No, there's only Dad.”",
+        "It's true: now there's only one Dad inside, and he's looking at us. But is it the real one? I don't know."
+      ]
+    },
+    {
+      "id": "end_open",
+      "text": [
+        "«No, aspetta!» dice papà. Ma io apro.",
+        "È la mamma, e adesso siamo tutti a casa.",
+        "Ma dopo un'ora, fuori, c'è di nuovo la voce della mamma!",
+        "«Ragazzi, sono io! Aprite!»",
+        "La mamma è qui con noi, e mi guarda.",
+        "Chi è davvero la mamma, lei o la voce? Devo chiedere a lei che cosa mi ha comprato ieri, ma non voglio."
+      ],
+      "english": [
+        "“No, wait!” says Dad. But I open the door.",
+        "It's Mom, and now we're all home.",
+        "But an hour later, outside, there's Mom's voice again!",
+        "“Kids, it's me! Open up!”",
+        "Mom is here with us, looking at me.",
+        "Who is really Mom, her or the voice? I have to ask her what she bought me yesterday, but I don't want to."
+      ]
+    }
+  ]
+}

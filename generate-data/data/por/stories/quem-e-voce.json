@@ -1,0 +1,586 @@
+{
+  "language": "por",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "Quem é você?",
+  "title_english": "Who Are You?",
+  "genre": "psychological",
+  "names": [
+    "Daniel"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "marido"
+      ],
+      "english": "husband"
+    },
+    {
+      "forms": [
+        "acidente",
+        "acidente de carro"
+      ],
+      "english": "accident (acidente de carro: car accident)"
+    },
+    {
+      "forms": [
+        "vídeo"
+      ],
+      "english": "video"
+    },
+    {
+      "forms": [
+        "música"
+      ],
+      "english": "song"
+    },
+    {
+      "forms": [
+        "acorda",
+        "acordar",
+        "acordo"
+      ],
+      "english": "wakes up (quando você acorda: when you wake up)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Eu só queria dormir um pouco. Agora eu não sei onde estou.",
+        "Tem um homem aqui comigo.",
+        "— Oi, meu amor. Está tudo bem?",
+        "Parece que ele sabe quem eu sou. Mas eu não sei quem ele é."
+      ],
+      "english": [
+        "I only wanted to sleep a little. Now I don't know where I am.",
+        "There's a man here with me.",
+        "“Hi, my love. Is everything OK?”",
+        "It seems that he knows who I am. But I don't know who he is."
+      ],
+      "choices": [
+        {
+          "english": "Ask him who he is.",
+          "answers": [
+            "Quem é você?",
+            "E quem é você?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Ask him where you are.",
+          "answers": [
+            "Onde eu estou?",
+            "Onde estou?",
+            "Onde é que eu estou?"
+          ],
+          "to": "where"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "— Eu sou o Daniel, o seu marido.",
+        "— Eu não tenho marido! Eu não sei quem você é!",
+        "— Eu sei, meu amor. Foi o acidente que fez isso. Você sabe quem é a sua mãe e tudo o que aconteceu antes de mim. Mas não sabe quem eu sou, e não sabe onde está.",
+        "— Que acidente?",
+        "— Um acidente de carro. Agora é sempre assim. Todos os dias, quando você acorda, não sabe mais quem eu sou, e eu tenho que dizer tudo de novo."
+      ],
+      "english": [
+        "“I'm Daniel, your husband.”",
+        "“I don't have a husband! I don't know who you are!”",
+        "“I know, my love. The accident did that. You know who your mother is and everything that happened before me. But you don't know who I am, and you don't know where you are.”",
+        "“What accident?”",
+        "“A car accident. Now it's always like this. Every day, when you wake up, you don't know who I am anymore, and I have to tell you everything again.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it isn't true.",
+          "answers": [
+            "Isso não é verdade.",
+            "Não é verdade.",
+            "Não é verdade!"
+          ],
+          "to": "proof"
+        },
+        {
+          "english": "Tell him that you want to talk to your mother.",
+          "answers": [
+            "Eu quero falar com a minha mãe.",
+            "Quero falar com a minha mãe."
+          ],
+          "to": "mother"
+        },
+        {
+          "english": "Tell him that you want to leave.",
+          "answers": [
+            "Eu quero ir embora.",
+            "Quero ir embora.",
+            "Eu quero sair daqui."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "— Você está em casa. A casa é nossa. Eu sou o Daniel, o seu marido.",
+        "— Eu não tenho marido! Eu não sei quem você é!",
+        "— Eu sei, meu amor. Foi o acidente que fez isso. Você sabe quem é a sua mãe e tudo o que aconteceu antes de mim. Mas não sabe quem eu sou, e não sabe onde está.",
+        "— Que acidente?",
+        "— Um acidente de carro. Agora é sempre assim. Todos os dias, quando você acorda, não sabe mais quem eu sou, e eu tenho que dizer tudo de novo."
+      ],
+      "english": [
+        "“You're at home. The house is ours. I'm Daniel, your husband.”",
+        "“I don't have a husband! I don't know who you are!”",
+        "“I know, my love. The accident did that. You know who your mother is and everything that happened before me. But you don't know who I am, and you don't know where you are.”",
+        "“What accident?”",
+        "“A car accident. Now it's always like this. Every day, when you wake up, you don't know who I am anymore, and I have to tell you everything again.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it isn't true.",
+          "answers": [
+            "Isso não é verdade.",
+            "Não é verdade.",
+            "Não é verdade!"
+          ],
+          "to": "proof"
+        },
+        {
+          "english": "Tell him that you want to talk to your mother.",
+          "answers": [
+            "Eu quero falar com a minha mãe.",
+            "Quero falar com a minha mãe."
+          ],
+          "to": "mother"
+        },
+        {
+          "english": "Tell him that you want to leave.",
+          "answers": [
+            "Eu quero ir embora.",
+            "Quero ir embora.",
+            "Eu quero sair daqui."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "text": [
+        "— É verdade. Olha, eu sei tudo sobre você. Você não gosta de comer o que a sua mãe faz, mas nunca disse isso para ela.",
+        "Ele está certo! Mas eu nunca disse isso para ninguém.",
+        "— Quem te disse isso?",
+        "— Foi você, meu amor. Só para mim. E você também fez um vídeo. É para você ver quando acordar."
+      ],
+      "english": [
+        "“It is true. Look, I know everything about you. You don't like eating what your mother makes, but you never told her that.”",
+        "He's right! But I never told anybody that.",
+        "“Who told you that?”",
+        "“You did, my love. Only me. And you also made a video. It's for you to watch when you wake up.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to see the video.",
+          "answers": [
+            "Eu quero ver o vídeo.",
+            "Quero ver o vídeo.",
+            "Quero ver esse vídeo."
+          ],
+          "to": "video"
+        },
+        {
+          "english": "Tell him that you want to leave.",
+          "answers": [
+            "Eu quero ir embora.",
+            "Quero ir embora.",
+            "Eu quero sair daqui."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "mother",
+      "text": [
+        "— Você não pode, meu amor. Ela estava com você no acidente, e ela morreu. Eu sinto muito.",
+        "— A minha mãe? Não! Não pode ser!",
+        "— Eu não queria te dizer isso. Mas foi você que me disse para dizer sempre a verdade. Olha, você fez um vídeo. É para você ver quando acordar."
+      ],
+      "english": [
+        "“You can't, my love. She was with you in the accident, and she died. I'm so sorry.”",
+        "“My mother? No! It can't be!”",
+        "“I didn't want to tell you that. But it was you who told me to always tell the truth. Look, you made a video. It's for you to watch when you wake up.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to see the video.",
+          "answers": [
+            "Eu quero ver o vídeo.",
+            "Quero ver o vídeo.",
+            "Quero ver esse vídeo."
+          ],
+          "to": "video"
+        },
+        {
+          "english": "Tell him that you want to talk to the police.",
+          "answers": [
+            "Eu quero falar com a polícia.",
+            "Quero falar com a polícia."
+          ],
+          "to": "end_police"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "— Não, por favor! Você não pode ir lá fora assim!",
+        "— Por que não?",
+        "— Porque você não vai saber voltar para casa. Ontem foi assim. Foi a polícia que me disse onde você estava.",
+        "Será que é verdade? Ou ele só não quer me deixar sair?",
+        "— Primeiro você tem que ver o seu vídeo, por favor. Você fez esse vídeo para ver quando acordar."
+      ],
+      "english": [
+        "“No, please! You can't go out there like this!”",
+        "“Why not?”",
+        "“Because you won't know how to get back home. It was like that yesterday. It was the police who told me where you were.”",
+        "Is it true? Or does he just not want to let me leave?",
+        "“First you have to watch your video, please. You made that video to watch when you wake up.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you're going to see the video.",
+          "answers": [
+            "Está bem, eu vou ver o vídeo.",
+            "Eu vou ver o vídeo.",
+            "Está bem, vou ver o vídeo."
+          ],
+          "to": "video"
+        },
+        {
+          "english": "Tell him that you want to talk to the police.",
+          "answers": [
+            "Eu quero falar com a polícia.",
+            "Quero falar com a polícia."
+          ],
+          "to": "end_police2"
+        }
+      ]
+    },
+    {
+      "id": "video",
+      "text": [
+        "Quem está no vídeo sou eu!",
+        "“Oi. Eu sou você. O homem que está aí é o Daniel, o seu marido. Ele é muito bom para você. Você não precisa ter medo dele.”",
+        "“Tem mais uma coisa. A mamãe estava com você no acidente, e ela morreu. Você não quer ouvir isso, eu sei. Mas é a verdade.”",
+        "A minha mãe morreu. Eu não sei o que dizer. Sou eu no vídeo, então é verdade.",
+        "O Daniel está aqui comigo. Eu ainda não sei quem ele é, mas não preciso ter medo dele.",
+        "— Eu sinto muito, meu amor."
+      ],
+      "english": [
+        "The one in the video is me!",
+        "“Hi. I'm you. The man who is there is Daniel, your husband. He's very good to you. You don't need to be afraid of him.”",
+        "“There's one more thing. Mom was with you in the accident, and she died. You don't want to hear that, I know. But it's the truth.”",
+        "My mother died. I don't know what to say. It's me in the video, so it's true.",
+        "Daniel is here with me. I still don't know who he is, but I don't need to be afraid of him.",
+        "“I'm so sorry, my love.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Daniel that you want to know more about him.",
+          "answers": [
+            "Eu quero saber mais sobre você.",
+            "Quero saber mais de você.",
+            "Quero saber mais sobre você."
+          ],
+          "to": "him"
+        },
+        {
+          "english": "Ask Daniel if you always have to hear that.",
+          "answers": [
+            "Eu sempre tenho que ouvir isso?",
+            "Eu tenho que ouvir isso sempre?",
+            "Sempre tenho que ouvir isso?"
+          ],
+          "to": "always"
+        }
+      ]
+    },
+    {
+      "id": "him",
+      "text": [
+        "— Bem, eu gosto de fazer música. Um dia, você me disse: “Quem fez essa música? Eu não gosto nem um pouco dela!”",
+        "— E foi você que fez?",
+        "— Foi! Então eu fiz uma música só para você. A sua mãe sempre queria ouvir.",
+        "— E por que isso não está no vídeo?",
+        "— Não sei, meu amor. Mas você pode fazer outro."
+      ],
+      "english": [
+        "“Well, I like making music. One day, you said to me: ‘Who made this song? I don't like it at all!’”",
+        "“And was it you who made it?”",
+        "“It was! So I made a song just for you. Your mother always wanted to hear it.”",
+        "“And why isn't that in the video?”",
+        "“I don't know, my love. But you can make another one.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to hear the song.",
+          "answers": [
+            "Eu quero ouvir a música.",
+            "Quero ouvir essa música.",
+            "Quero ouvir a sua música."
+          ],
+          "to": "end_music"
+        },
+        {
+          "english": "Tell him that you want to make another video.",
+          "answers": [
+            "Eu quero fazer outro vídeo.",
+            "Quero fazer outro vídeo."
+          ],
+          "to": "newvideo2"
+        }
+      ]
+    },
+    {
+      "id": "always",
+      "text": [
+        "— Sempre. Um dia, eu não queria te dizer a verdade, e você só queria falar com a sua mãe. À noite, eu disse que ela morreu. Depois disso, você fez o vídeo.",
+        "— E para você, também é difícil?",
+        "— Às vezes é. É difícil ouvir “Quem é você?” todos os dias."
+      ],
+      "english": [
+        "“Always. One day I didn't want to tell you the truth, and all you wanted was to talk to your mother. At night, I told you that she died. After that, you made the video.”",
+        "“And for you, is it hard too?”",
+        "“Sometimes it is. It's hard to hear ‘Who are you?’ every day.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you don't want to hear anymore that your mother died.",
+          "answers": [
+            "Eu não quero mais ouvir que a minha mãe morreu.",
+            "Não quero mais ouvir que a minha mãe morreu.",
+            "Não quero mais ouvir que a mamãe morreu."
+          ],
+          "to": "end_never"
+        },
+        {
+          "english": "Tell him that you want to make another video.",
+          "answers": [
+            "Eu quero fazer outro vídeo.",
+            "Quero fazer outro vídeo."
+          ],
+          "to": "newvideo"
+        }
+      ]
+    },
+    {
+      "id": "newvideo",
+      "text": [
+        "— Outro? Está bem. Eu vou te ajudar.",
+        "O meu vídeo é assim:",
+        "— Oi. Eu sou você. O homem que está aí é o Daniel, o seu marido. Ele é muito bom para você, e é difícil para ele ouvir “Quem é você?” todos os dias.",
+        "E a mamãe? O que eu vou dizer sobre ela?"
+      ],
+      "english": [
+        "“Another one? All right. I'm going to help you.”",
+        "My video goes like this:",
+        "“Hi. I'm you. The man who is there is Daniel, your husband. He's very good to you, and it's hard for him to hear ‘Who are you?’ every day.”",
+        "And Mom? What am I going to say about her?"
+      ],
+      "choices": [
+        {
+          "english": "Say that Mom died.",
+          "answers": [
+            "A mamãe morreu.",
+            "A mamãe morreu no acidente.",
+            "A mamãe estava no acidente, e ela morreu."
+          ],
+          "to": "end_tell"
+        },
+        {
+          "english": "Say that Daniel is going to talk to you about Mom.",
+          "answers": [
+            "O Daniel vai falar da mamãe com você.",
+            "O Daniel vai te falar da mamãe.",
+            "O Daniel vai falar com você sobre a mamãe."
+          ],
+          "to": "end_soft"
+        }
+      ]
+    },
+    {
+      "id": "newvideo2",
+      "text": [
+        "— Muito bem! Eu vou te ajudar.",
+        "O meu vídeo é assim:",
+        "— Oi. Eu sou você. O homem que está aí é o Daniel, o seu marido. Ele é muito bom para você. Ele fez uma música para você, e a mamãe sempre queria ouvir.",
+        "E o que mais eu vou dizer sobre a mamãe?"
+      ],
+      "english": [
+        "“Very good! I'm going to help you.”",
+        "My video goes like this:",
+        "“Hi. I'm you. The man who is there is Daniel, your husband. He's very good to you. He made a song for you, and Mom always wanted to hear it.”",
+        "And what else am I going to say about Mom?"
+      ],
+      "choices": [
+        {
+          "english": "Say that Mom died.",
+          "answers": [
+            "A mamãe morreu.",
+            "A mamãe morreu no acidente.",
+            "A mamãe estava no acidente, e ela morreu."
+          ],
+          "to": "end_tell"
+        },
+        {
+          "english": "Say that Daniel is going to talk to you about Mom.",
+          "answers": [
+            "O Daniel vai falar da mamãe com você.",
+            "O Daniel vai te falar da mamãe.",
+            "O Daniel vai falar com você sobre a mamãe."
+          ],
+          "to": "end_soft"
+        }
+      ]
+    },
+    {
+      "id": "end_music",
+      "text": [
+        "A música é para mim, e eu gosto dela.",
+        "Eu não sei quem é o Daniel. Mas eu sei o que vem depois!",
+        "— Daniel, eu sei essa música!",
+        "— De verdade?",
+        "— De verdade! Eu ainda não sei quem você é. Mas a música, eu sei!",
+        "O Daniel está muito feliz.",
+        "— Então vamos ouvir de novo."
+      ],
+      "english": [
+        "The song is for me, and I like it.",
+        "I don't know who Daniel is. But I know what comes next!",
+        "“Daniel, I know this song!”",
+        "“Really?”",
+        "“Really! I still don't know who you are. But the song, I know!”",
+        "Daniel is very happy.",
+        "“Then let's listen to it again.”"
+      ]
+    },
+    {
+      "id": "end_tell",
+      "text": [
+        "— É isso mesmo que você quer?",
+        "— É. Eu não gosto de ouvir isso, mas eu quero saber a verdade.",
+        "De novo, eu acordo e não sei onde estou. Tem um homem aqui comigo, e um vídeo para mim.",
+        "Depois do vídeo, eu não estou nada bem. Mas o homem ainda está aqui.",
+        "— Você é o Daniel, não é?",
+        "— Sou. E eu vou ficar aqui com você."
+      ],
+      "english": [
+        "“Is that really what you want?”",
+        "“Yes. I don't like hearing it, but I want to know the truth.”",
+        "Once again, I wake up and don't know where I am. There's a man here with me, and a video for me.",
+        "After the video, I'm not at all well. But the man is still here.",
+        "“You're Daniel, aren't you?”",
+        "“I am. And I'm going to stay here with you.”"
+      ]
+    },
+    {
+      "id": "end_soft",
+      "text": [
+        "— É melhor assim. Eu vou falar dela com você.",
+        "De novo, eu acordo e não sei onde estou. Tem um homem aqui comigo. É o Daniel: eu vi no vídeo.",
+        "— Daniel, o que aconteceu com a minha mãe?",
+        "— Ela morreu, meu amor. Eu sinto muito.",
+        "Eu não quero ouvir isso. Mas eu não preciso ficar só. O Daniel está aqui comigo.",
+        "— Você gosta de falar dela?",
+        "— Muito! Ela sempre queria falar com todo mundo.",
+        "— É verdade! Ela era assim.",
+        "E a gente não para mais de falar dela."
+      ],
+      "english": [
+        "“It's better like this. I'm going to talk to you about her.”",
+        "Once again, I wake up and don't know where I am. There's a man here with me. He's Daniel: I saw it in the video.",
+        "“Daniel, what happened to my mother?”",
+        "“She died, my love. I'm so sorry.”",
+        "I don't want to hear that. But I don't have to be alone. Daniel is here with me.",
+        "“Do you like talking about her?”",
+        "“Very much! She always wanted to talk to everybody.”",
+        "“That's true! She was like that.”",
+        "And after that we don't stop talking about her."
+      ]
+    },
+    {
+      "id": "end_police",
+      "text": [
+        "Depois de um tempo, a polícia está aqui.",
+        "— Você de novo?",
+        "— Quem é ele? E onde está a minha mãe?",
+        "— Ele é o Daniel, o seu marido. E a sua mãe morreu no acidente. Sinto muito. Ontem você também queria saber isso.",
+        "Então é verdade. Eu não tenho mais a minha mãe, e não sei quem é o meu marido.",
+        "O Daniel ainda está aqui.",
+        "— Se você não me quer em casa, eu posso ficar lá fora.",
+        "— Não, lá fora não. Você pode ficar. Mas eu quero saber mais sobre você."
+      ],
+      "english": [
+        "After a while, the police are here.",
+        "“You again?”",
+        "“Who is he? And where is my mother?”",
+        "“He's Daniel, your husband. And your mother died in the accident. I'm sorry. Yesterday you wanted to know that too.”",
+        "So it's true. I don't have my mother anymore, and I don't know who my husband is.",
+        "Daniel is still here.",
+        "“If you don't want me in the house, I can stay outside.”",
+        "“No, not outside. You can stay. But I want to know more about you.”"
+      ]
+    },
+    {
+      "id": "end_never",
+      "text": [
+        "— Está bem. Então você não vai mais ver esse vídeo, e eu não vou dizer nada.",
+        "De novo, eu acordo e não sei onde estou. Tem um homem aqui comigo. Ele diz que é o meu marido.",
+        "— Eu quero falar com a minha mãe!",
+        "— Hoje não, meu amor.",
+        "— Por que não?",
+        "Mas ele não quer dizer. E eu só quero falar com ela."
+      ],
+      "english": [
+        "“All right. Then you won't see that video anymore, and I won't say anything.”",
+        "Once again, I wake up and don't know where I am. There's a man here with me. He says that he's my husband.",
+        "“I want to talk to my mother!”",
+        "“Not today, my love.”",
+        "“Why not?”",
+        "But he doesn't want to say. And all I want is to talk to her."
+      ]
+    },
+    {
+      "id": "end_police2",
+      "text": [
+        "Depois de um tempo, a polícia está aqui.",
+        "— Você de novo?",
+        "— Quem é ele?",
+        "— É o Daniel, o seu marido. Ontem você também queria saber isso.",
+        "— Então eu quero falar com a minha mãe!",
+        "— Você não pode. Ela morreu no acidente. Sinto muito.",
+        "Eu não sei o que dizer. A minha mãe morreu, e eu não sei quem é o meu marido.",
+        "O Daniel ainda está aqui.",
+        "— Eu posso ficar com você?",
+        "— Pode. Eu não quero ficar só."
+      ],
+      "english": [
+        "After a while, the police are here.",
+        "“You again?”",
+        "“Who is he?”",
+        "“He's Daniel, your husband. Yesterday you wanted to know that too.”",
+        "“Then I want to talk to my mother!”",
+        "“You can't. She died in the accident. I'm sorry.”",
+        "I don't know what to say. My mother died, and I don't know who my husband is.",
+        "Daniel is still here.",
+        "“Can I stay with you?”",
+        "“You can. I don't want to be alone.”"
+      ]
+    }
+  ]
+}

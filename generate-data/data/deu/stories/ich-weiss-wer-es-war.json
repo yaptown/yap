@@ -1,0 +1,557 @@
+{
+  "language": "deu",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "Ich weiß, wer es war",
+  "title_english": "I Know Who It Was",
+  "genre": "family comedy",
+  "names": [
+    "Greta",
+    "Max"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Handy"
+      ],
+      "english": "cell phone"
+    },
+    {
+      "forms": [
+        "Klo"
+      ],
+      "english": "toilet"
+    },
+    {
+      "forms": [
+        "sagt",
+        "sage",
+        "sagst"
+      ],
+      "english": "says"
+    },
+    {
+      "forms": [
+        "Entschuldigung"
+      ],
+      "english": "sorry"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Das Handy von Papa ist im Klo! Papa hat es gerade gefunden.",
+        "„Wer war das?“, sagt Papa.",
+        "Wir sind drei Kinder: Greta, Max und ich. Max kann noch nicht gehen, und er sagt immer nur „Da da“.",
+        "Ich weiß, wer es war. Ich war es! Papa ist immer am Handy, und für mich hat er keine Zeit."
+      ],
+      "english": [
+        "Dad's cell phone is in the toilet! Dad just found it.",
+        "“Who did this?” says Dad.",
+        "We're three kids: Greta, Max and me. Max can't walk yet, and he only ever says “Da da.”",
+        "I know who it was. It was me! Dad is always on his phone, and he has no time for me."
+      ],
+      "choices": [
+        {
+          "english": "Say that it was you.",
+          "answers": [
+            "Ich war das.",
+            "Ich war es.",
+            "Das war ich."
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Say that it was Greta.",
+          "answers": [
+            "Greta war das.",
+            "Greta war es.",
+            "Das war Greta."
+          ],
+          "to": "greta"
+        },
+        {
+          "english": "Say that it was Max.",
+          "answers": [
+            "Max war das.",
+            "Max war es.",
+            "Das war Max."
+          ],
+          "to": "max"
+        }
+      ]
+    },
+    {
+      "id": "max",
+      "text": [
+        "„Max?“, sagt Papa. „Aber Max kann doch noch gar nicht gehen! Wie will er denn zum Klo kommen?“",
+        "„Da da“, sagt Max."
+      ],
+      "english": [
+        "“Max?” says Dad. “But Max can't even walk yet! How is he supposed to get to the toilet?”",
+        "“Da da,” says Max."
+      ],
+      "choices": [
+        {
+          "english": "Say that Max is very fast.",
+          "answers": [
+            "Max ist sehr schnell.",
+            "Er ist sehr schnell."
+          ],
+          "to": "fast"
+        },
+        {
+          "english": "Say that it was Greta.",
+          "answers": [
+            "Greta war das.",
+            "Greta war es.",
+            "Das war Greta."
+          ],
+          "to": "greta2"
+        },
+        {
+          "english": "Say that it was you.",
+          "answers": [
+            "Ich war das.",
+            "Ich war es.",
+            "Das war ich."
+          ],
+          "to": "confess"
+        }
+      ]
+    },
+    {
+      "id": "fast",
+      "text": [
+        "„Schnell?“, sagt Papa. „Gut, das will ich sehen. Komm, Max! Komm zu Papa!“",
+        "Und dann geht Max! Er geht allein zu Papa. Das hat er noch nie gemacht.",
+        "„Max kann gehen!“, sagt Papa. „Max kann gehen!“",
+        "Das Handy hat er vergessen."
+      ],
+      "english": [
+        "“Fast?” says Dad. “All right, I want to see that. Come on, Max! Come to Dad!”",
+        "And then Max walks! He walks to Dad on his own. He's never done that before.",
+        "“Max can walk!” says Dad. “Max can walk!”",
+        "He's forgotten about the phone."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the thing with the phone was you.",
+          "answers": [
+            "Das mit dem Handy war ich.",
+            "Ich war das mit dem Handy."
+          ],
+          "to": "forgive"
+        },
+        {
+          "english": "Say it was Max, then.",
+          "answers": [
+            "Dann war es Max.",
+            "Also war es Max.",
+            "Dann war das Max."
+          ],
+          "to": "blame"
+        }
+      ]
+    },
+    {
+      "id": "forgive",
+      "text": [
+        "„Ach, das Handy“, sagt Papa. „Ich bin immer am Handy, und ich sehe euch gar nicht mehr. Heute war ich nicht am Handy, und da habe ich alles gesehen!“",
+        "„Da da“, sagt Max und geht zu Greta. Dann kommt er zu mir.",
+        "Heute hat Papa Zeit: für Max, für Greta und auch für mich."
+      ],
+      "english": [
+        "“Oh, the phone,” says Dad. “I'm always on my phone, and I don't even see you kids any more. Today I wasn't on my phone, and I saw everything!”",
+        "“Da da,” says Max, and walks to Greta. Then he comes to me.",
+        "Today Dad has time: for Max, for Greta and for me too."
+      ]
+    },
+    {
+      "id": "blame",
+      "text": [
+        "„Ja“, sagt Papa. „Dann war es wohl Max. Er ist ja wirklich schnell!“",
+        "„Da da!“, sagt Max. Ich glaube, er will sagen: „Das ist nicht wahr!“",
+        "Aber Max kann noch nicht reden. Und wenn er dann reden kann, hat er das hier vergessen. Ich hoffe es!"
+      ],
+      "english": [
+        "“Yes,” says Dad. “Then I guess it was Max. He really is fast!”",
+        "“Da da!” says Max. I think he's trying to say, “That's not true!”",
+        "But Max can't talk yet. And by the time he can talk, he'll have forgotten this. I hope so!"
+      ]
+    },
+    {
+      "id": "greta",
+      "text": [
+        "„Ich?“, sagt Greta. „Das ist nicht wahr! Ich war das nicht!“",
+        "„Du musst morgen zu Hause bleiben, Greta“, sagt Papa.",
+        "„Aber ich will doch morgen mit Mama essen gehen!“"
+      ],
+      "english": [
+        "“Me?” says Greta. “That's not true! It wasn't me!”",
+        "“You have to stay home tomorrow, Greta,” says Dad.",
+        "“But I want to go out to eat with Mom tomorrow!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, it was you.",
+          "answers": [
+            "Nein, ich war es.",
+            "Nein, ich war das.",
+            "Nein, das war ich."
+          ],
+          "to": "confessG"
+        },
+        {
+          "english": "Ask if you can go out to eat with Mom, then.",
+          "answers": [
+            "Kann ich dann mit Mama essen gehen?",
+            "Kann ich mit Mama essen gehen?"
+          ],
+          "to": "dinner"
+        }
+      ]
+    },
+    {
+      "id": "greta2",
+      "text": [
+        "„Ich?“, sagt Greta. „Das ist nicht wahr! Ich war das nicht!“",
+        "„Max kann nicht gehen, also war es wohl Greta“, sagt Papa. „Greta, du musst morgen zu Hause bleiben.“",
+        "„Aber ich will doch morgen mit Mama essen gehen!“"
+      ],
+      "english": [
+        "“Me?” says Greta. “That's not true! It wasn't me!”",
+        "“Max can't walk, so I guess it was Greta,” says Dad. “Greta, you have to stay home tomorrow.”",
+        "“But I want to go out to eat with Mom tomorrow!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, it was you.",
+          "answers": [
+            "Nein, ich war es.",
+            "Nein, ich war das.",
+            "Nein, das war ich."
+          ],
+          "to": "confessG"
+        },
+        {
+          "english": "Ask if you can go out to eat with Mom, then.",
+          "answers": [
+            "Kann ich dann mit Mama essen gehen?",
+            "Kann ich mit Mama essen gehen?"
+          ],
+          "to": "dinner"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "„Du?“, sagt Papa. „Warum hast du das denn gemacht?“"
+      ],
+      "english": [
+        "“You?” says Dad. “Why did you do that?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him he's always on his phone.",
+          "answers": [
+            "Du bist immer am Handy.",
+            "Du bist ja immer am Handy."
+          ],
+          "to": "reason"
+        },
+        {
+          "english": "Tell him you don't know.",
+          "answers": [
+            "Ich weiß es nicht.",
+            "Ich weiß nicht."
+          ],
+          "to": "dunno"
+        }
+      ]
+    },
+    {
+      "id": "confessG",
+      "text": [
+        "„Du?“, sagt Papa. „Und warum hast du gesagt, dass es Greta war? Das ist nicht gut! Was sagst du jetzt zu Greta?“"
+      ],
+      "english": [
+        "“You?” says Dad. “And why did you say that it was Greta? That's not good! What do you say to Greta now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Greta you're sorry.",
+          "answers": [
+            "Entschuldigung, Greta.",
+            "Entschuldigung!"
+          ],
+          "to": "sorryG"
+        },
+        {
+          "english": "Ask if you have to stay home tomorrow.",
+          "answers": [
+            "Muss ich dann morgen zu Hause bleiben?",
+            "Muss ich morgen zu Hause bleiben?"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "sorryG",
+      "text": [
+        "„Gut“, sagt Greta. „Dann kann ich also doch mit Mama essen gehen!“",
+        "„Ja“, sagt Papa. Und dann sagt er zu mir: „Aber warum hast du das mit dem Handy gemacht?“"
+      ],
+      "english": [
+        "“OK,” says Greta. “So I can go out to eat with Mom after all!”",
+        "“Yes,” says Dad. And then he says to me, “But why did you do that with the phone?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him he's always on his phone.",
+          "answers": [
+            "Du bist immer am Handy.",
+            "Du bist ja immer am Handy."
+          ],
+          "to": "reason"
+        },
+        {
+          "english": "Tell him you don't know.",
+          "answers": [
+            "Ich weiß es nicht.",
+            "Ich weiß nicht."
+          ],
+          "to": "dunno"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "„Ja“, sagt Papa. „Du musst morgen zu Hause bleiben, und Greta kann mit Mama essen gehen.“",
+        "„Aber warum hast du das mit dem Handy gemacht?“, sagt Papa."
+      ],
+      "english": [
+        "“Yes,” says Dad. “You have to stay home tomorrow, and Greta can go out to eat with Mom.”",
+        "“But why did you do that with the phone?” says Dad."
+      ],
+      "choices": [
+        {
+          "english": "Tell him he's always on his phone.",
+          "answers": [
+            "Du bist immer am Handy.",
+            "Du bist ja immer am Handy."
+          ],
+          "to": "reason"
+        },
+        {
+          "english": "Tell him you don't know.",
+          "answers": [
+            "Ich weiß es nicht.",
+            "Ich weiß nicht."
+          ],
+          "to": "dunno"
+        }
+      ]
+    },
+    {
+      "id": "dinner",
+      "text": [
+        "„Ja, dann geht Mama mit dir essen“, sagt Papa.",
+        "Und so ist es dann. Mama und ich essen zusammen, und das Essen ist sehr gut.",
+        "„Greta wollte auch so gern mit“, sagt Mama. „Und sie hat gesagt, dass sie es nicht war. Weißt du, wer es war?“"
+      ],
+      "english": [
+        "“Yes, then Mom will go out to eat with you,” says Dad.",
+        "And that's how it goes. Mom and I eat together, and the food is very good.",
+        "“Greta really wanted to come along too,” says Mom. “And she said that it wasn't her. Do you know who it was?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it was you.",
+          "answers": [
+            "Ja, ich war es.",
+            "Ich war es.",
+            "Ich war das.",
+            "Das war ich."
+          ],
+          "to": "mamaknows"
+        },
+        {
+          "english": "Tell her no, you don't know.",
+          "answers": [
+            "Nein, ich weiß es nicht.",
+            "Ich weiß es nicht."
+          ],
+          "to": "guilt"
+        }
+      ]
+    },
+    {
+      "id": "mamaknows",
+      "text": [
+        "„Du?“, sagt Mama. „Dann gehen wir jetzt nach Hause, und da sagst du es Papa und Greta.“",
+        "Und das mache ich.",
+        "„Entschuldigung, Greta“, sage ich. „Ich war es. Papa ist immer am Handy, und für mich hat er keine Zeit.“",
+        "„Ich gehe morgen mit Mama essen“, sagt Greta. „Und du musst zu Hause bleiben!“",
+        "„Ja, bei mir“, sagt Papa. „Und ich habe jetzt kein Handy mehr.“"
+      ],
+      "english": [
+        "“You?” says Mom. “Then we're going home now, and there you'll tell Dad and Greta.”",
+        "And I do.",
+        "“Sorry, Greta,” I say. “It was me. Dad is always on his phone, and he has no time for me.”",
+        "“Tomorrow I'm going out to eat with Mom,” says Greta. “And you have to stay home!”",
+        "“Yes, with me,” says Dad. “And I don't have a phone any more.”"
+      ]
+    },
+    {
+      "id": "guilt",
+      "text": [
+        "Mama sagt nichts mehr. Das Essen ist sehr gut, aber jetzt will ich nichts mehr essen.",
+        "Zu Hause sagt Greta zu mir: „Max kann nicht gehen, und ich war es nicht. Wer war es dann?“",
+        "Ich sage nichts. Und Greta will heute nicht mehr mit mir reden."
+      ],
+      "english": [
+        "Mom doesn't say anything more. The food is very good, but now I don't want to eat any more.",
+        "At home, Greta says to me, “Max can't walk, and it wasn't me. Who was it, then?”",
+        "I don't say anything. And Greta doesn't want to talk to me any more today."
+      ]
+    },
+    {
+      "id": "reason",
+      "text": [
+        "„Ich?“, sagt Papa. „Greta, ist das so?“",
+        "„Ja“, sagt Greta. „Immer.“",
+        "„Oh“, sagt Papa. „Jetzt habe ich kein Handy mehr. Also habe ich Zeit! Was möchtest du machen?“"
+      ],
+      "english": [
+        "“Me?” says Dad. “Greta, is that true?”",
+        "“Yes,” says Greta. “Always.”",
+        "“Oh,” says Dad. “Now I don't have a phone any more. So I have time! What would you like to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he can make you all something to eat.",
+          "answers": [
+            "Kannst du uns etwas zu essen machen?",
+            "Kannst du uns Essen machen?"
+          ],
+          "to": "cook"
+        },
+        {
+          "english": "Tell him you don't want him to have a phone any more.",
+          "answers": [
+            "Ich möchte, dass du kein Handy mehr hast.",
+            "Ich will, dass du kein Handy mehr hast."
+          ],
+          "to": "nophone"
+        }
+      ]
+    },
+    {
+      "id": "reason2",
+      "text": [
+        "„Ich?“, sagt Papa. „Greta, ist das so?“",
+        "„Ja“, sagt Greta. „Immer.“",
+        "„Oh“, sagt Papa. „Dann muss ich jetzt doch nicht los. Ich habe Zeit für dich! Was möchtest du machen?“"
+      ],
+      "english": [
+        "“Me?” says Dad. “Greta, is that true?”",
+        "“Yes,” says Greta. “Always.”",
+        "“Oh,” says Dad. “Then I don't have to go now after all. I have time for you! What would you like to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he can make you all something to eat.",
+          "answers": [
+            "Kannst du uns etwas zu essen machen?",
+            "Kannst du uns Essen machen?"
+          ],
+          "to": "cook"
+        },
+        {
+          "english": "Tell him you don't want him to have a phone any more.",
+          "answers": [
+            "Ich möchte, dass du kein Handy mehr hast.",
+            "Ich will, dass du kein Handy mehr hast."
+          ],
+          "to": "nophone"
+        }
+      ]
+    },
+    {
+      "id": "cook",
+      "text": [
+        "„Ich?“, sagt Papa. „Gut, ich mache euch etwas.“",
+        "Papa hat noch nie Essen für uns gemacht. Es ist nicht sehr gut, und Max will nichts davon.",
+        "Aber Papa ist hier bei uns, und er hat Zeit. Ich mag das!"
+      ],
+      "english": [
+        "“Me?” says Dad. “All right, I'll make you something.”",
+        "Dad has never made food for us before. It isn't very good, and Max doesn't want any of it.",
+        "But Dad is here with us, and he has time. I like that!"
+      ]
+    },
+    {
+      "id": "nophone",
+      "text": [
+        "„Nie mehr ein Handy? Das geht nicht“, sagt Papa. „Ich brauche ja ein Handy. Aber wir können es so machen: Wenn wir essen, bin ich nicht am Handy.“",
+        "Und so machen wir es. Wir essen, und Papa hat Zeit für uns.",
+        "Aber wo ist denn Mama? Oh nein. Jetzt ist Mama am Handy!"
+      ],
+      "english": [
+        "“Never a phone again? That won't work,” says Dad. “I do need a phone. But we can do it like this: when we're eating, I'm not on my phone.”",
+        "And that's how we do it. We eat, and Dad has time for us.",
+        "But where's Mom? Oh no. Now Mom is on her phone!"
+      ]
+    },
+    {
+      "id": "dunno",
+      "text": [
+        "„Du weißt es nicht?“, sagt Papa. „Ein Handy im Klo, das will ich nie wieder sehen! Und jetzt muss ich los. Ich brauche ein Handy.“"
+      ],
+      "english": [
+        "“You don't know?” says Dad. “A phone in the toilet, I never want to see that again! And now I have to go. I need a phone.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if you can come along.",
+          "answers": [
+            "Kann ich mit dir kommen?",
+            "Kann ich mit?",
+            "Kann ich auch mit?"
+          ],
+          "to": "shop"
+        },
+        {
+          "english": "Tell him he's always on his phone.",
+          "answers": [
+            "Du bist immer am Handy.",
+            "Du bist ja immer am Handy."
+          ],
+          "to": "reason2"
+        }
+      ]
+    },
+    {
+      "id": "shop",
+      "text": [
+        "„Gut, komm mit!“, sagt Papa.",
+        "Dann gehen wir los, nur Papa und ich. Wir reden sehr viel. Papa hat ja gerade kein Handy!",
+        "Aber dann hat er wieder ein Handy, und jetzt ist er nur noch am Handy. Für mich hat er keine Zeit mehr.",
+        "„Papa, gehen wir jetzt nach Hause?“, sage ich.",
+        "„Ja, gleich“, sagt Papa. Und er ist immer noch am Handy."
+      ],
+      "english": [
+        "“All right, come along!” says Dad.",
+        "Then we set off, just Dad and me. We talk a lot. After all, Dad doesn't have a phone right now!",
+        "But then he has a phone again, and now he's always on it. He has no time for me any more.",
+        "“Dad, are we going home now?” I say.",
+        "“Yes, in a minute,” says Dad. And he's still on his phone."
+      ]
+    }
+  ]
+}

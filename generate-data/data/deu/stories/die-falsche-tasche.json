@@ -1,0 +1,503 @@
+{
+  "language": "deu",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "Die Tasche ist nicht für mich",
+  "title_english": "The Bag Isn't for Me",
+  "genre": "spy thriller",
+  "names": [
+    "Falk",
+    "Nadja"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Tasche"
+      ],
+      "english": "bag"
+    },
+    {
+      "forms": [
+        "Buch"
+      ],
+      "english": "book"
+    },
+    {
+      "forms": [
+        "Liste"
+      ],
+      "english": "list"
+    },
+    {
+      "forms": [
+        "läuft",
+        "laufe",
+        "laufen"
+      ],
+      "english": "runs"
+    },
+    {
+      "forms": [
+        "stehen",
+        "steht"
+      ],
+      "english": "to be written (on a list)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Heute muss ich nicht arbeiten. Ich bin draußen in der Stadt und habe alles, was ich brauche: einen Kaffee und ein Buch.",
+        "Plötzlich kommt eine Frau zu mir und gibt mir ihre Tasche.",
+        "„Ein Kaffee und ein Buch. Sie sind Falk!“, sagt sie. „Ich habe Angst! Ein Mann will diese Tasche haben, und er ist gleich hier. Um vier bin ich am Wasser. Bringen Sie mir die Tasche dann zurück!“",
+        "„Aber ich bin nicht …“",
+        "Aber sie läuft schon weg, so schnell sie kann. Ein Mann läuft ihr nach. Ich kann ihn nicht gut sehen.",
+        "Ich bin nicht Falk. Und jetzt habe ich diese Tasche."
+      ],
+      "english": [
+        "I don't have to work today. I'm outside in the city and I have everything I need: a coffee and a book.",
+        "Suddenly a woman comes up to me and gives me her bag.",
+        "“A coffee and a book. You're Falk!” she says. “I'm afraid. A man wants to have this bag, and he'll be here in a moment. At four I'll be by the water. Bring the bag back to me then!”",
+        "“But I'm not …”",
+        "But she's already running away, as fast as she can. A man runs after her. I can't see him well.",
+        "I'm not Falk. And now I have this bag."
+      ],
+      "choices": [
+        {
+          "english": "See what's in the bag.",
+          "answers": [
+            "Was ist in der Tasche?",
+            "Ich will sehen, was in der Tasche ist."
+          ],
+          "to": "look"
+        },
+        {
+          "english": "Find the woman.",
+          "answers": [
+            "Ich muss die Frau finden.",
+            "Ich will die Frau finden."
+          ],
+          "to": "follow"
+        }
+      ]
+    },
+    {
+      "id": "look",
+      "text": [
+        "In der Tasche liegt eine Liste. Und die Frau hat etwas für Falk geschrieben:",
+        "„Falk, wir haben uns noch nie gesehen, aber Sie müssen uns helfen. Auf der Liste stehen alle Leute, die für uns arbeiten. Da ist ein Mann, der die Liste haben will. Wenn er sie hat, müssen alle sterben. Nadja.“",
+        "Da kommt ein Mann zu mir. Er hat keinen Kaffee und kein Buch.",
+        "„Hallo. Ich bin Falk“, sagt er. „Sie haben meine Tasche.“"
+      ],
+      "english": [
+        "In the bag there's a list. And the woman has written something for Falk:",
+        "“Falk, we've never seen each other, but you have to help us. On the list are all the people who work for us. There's a man who wants to have the list. If he has it, they'll all have to die. Nadja.”",
+        "Then a man comes up to me. He has no coffee and no book.",
+        "“Hello. I'm Falk,” he says. “You have my bag.”"
+      ],
+      "choices": [
+        {
+          "english": "Give him the bag.",
+          "answers": [
+            "Hier ist Ihre Tasche.",
+            "Hier, bitte."
+          ],
+          "to": "gave"
+        },
+        {
+          "english": "Ask him who the woman is.",
+          "answers": [
+            "Wer ist die Frau?",
+            "Wer ist die Frau mit der Tasche?"
+          ],
+          "to": "test"
+        },
+        {
+          "english": "Tell him that you are Falk.",
+          "answers": [
+            "Nein, ich bin Falk.",
+            "Ich bin Falk."
+          ],
+          "to": "iam"
+        }
+      ]
+    },
+    {
+      "id": "follow",
+      "text": [
+        "Ich laufe auch los. Bald habe ich die Frau gefunden. Der Mann ist nicht da.",
+        "„Falk! Was machen Sie denn hier?“",
+        "„Ich bin nicht Falk.“",
+        "„Nicht? Aber der Kaffee und das Buch! Ich habe Falk ja noch nie gesehen.“ Jetzt hat sie Angst. „Ich bin Nadja. In der Tasche ist eine Liste. Auf der stehen alle Leute, die für uns arbeiten. Wenn der Mann die Liste hat, müssen sie sterben.“",
+        "„Und was wollen Sie jetzt von mir?“",
+        "„Der Mann weiß, wer ich bin. Aber er weiß nicht, wer Sie sind. Bitte bringen Sie die Tasche um vier zum Wasser!“"
+      ],
+      "english": [
+        "I start running too. Soon I've found the woman. The man isn't there.",
+        "“Falk! What are you doing here?”",
+        "“I'm not Falk.”",
+        "“You're not? But the coffee and the book! I've never seen Falk, you see.” Now she's afraid. “I'm Nadja. There's a list in the bag. On it are all the people who work for us. If the man gets the list, they'll have to die.”",
+        "“And what do you want from me now?”",
+        "“The man knows who I am. But he doesn't know who you are. Please bring the bag to the water at four!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll do it.",
+          "answers": [
+            "Ja, das mache ich.",
+            "Gut, ich mache es."
+          ],
+          "to": "carry"
+        },
+        {
+          "english": "Tell her no, and give the bag back.",
+          "answers": [
+            "Nein, das ist Ihre Tasche.",
+            "Nein. Hier ist Ihre Tasche."
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "carry",
+      "text": [
+        "„Danke!“, sagt Nadja, und dann ist sie weg.",
+        "Ich gehe allein weiter. Da kommt ein Mann zu mir. Er hat keinen Kaffee und kein Buch.",
+        "„Hallo. Ich bin Falk“, sagt er. „Sie haben meine Tasche.“"
+      ],
+      "english": [
+        "“Thank you!” says Nadja, and then she's gone.",
+        "I go on alone. Then a man comes up to me. He has no coffee and no book.",
+        "“Hello. I'm Falk,” he says. “You have my bag.”"
+      ],
+      "choices": [
+        {
+          "english": "Give him the bag.",
+          "answers": [
+            "Hier ist Ihre Tasche.",
+            "Hier, bitte."
+          ],
+          "to": "gave"
+        },
+        {
+          "english": "Ask him who the woman is.",
+          "answers": [
+            "Wer ist die Frau?",
+            "Wer ist die Frau mit der Tasche?"
+          ],
+          "to": "test"
+        },
+        {
+          "english": "Tell him that you are Falk.",
+          "answers": [
+            "Nein, ich bin Falk.",
+            "Ich bin Falk."
+          ],
+          "to": "iam"
+        }
+      ]
+    },
+    {
+      "id": "test",
+      "text": [
+        "„Die Frau mit der Tasche? Das ist meine Frau“, sagt er.",
+        "Seine Frau? Das kann nicht sein. Nadja hat Falk noch nie gesehen!",
+        "Dieser Mann ist nicht Falk. Er ist der Mann, der die Liste haben will. Er weiß, dass die Tasche für Falk ist."
+      ],
+      "english": [
+        "“The woman with the bag? That's my wife,” he says.",
+        "His wife? That can't be. Nadja has never seen Falk!",
+        "This man isn't Falk. He's the man who wants to have the list. He knows that the bag is for Falk."
+      ],
+      "choices": [
+        {
+          "english": "Give him the bag, but without the list.",
+          "answers": [
+            "Ich gebe ihm die Tasche ohne die Liste.",
+            "Er kann die Tasche haben, aber nicht die Liste."
+          ],
+          "to": "empty"
+        },
+        {
+          "english": "Run away with the bag.",
+          "answers": [
+            "Ich muss schnell weg!",
+            "Ich laufe weg."
+          ],
+          "to": "run"
+        }
+      ]
+    },
+    {
+      "id": "iam",
+      "text": [
+        "„Sie?“ Der Mann sieht meinen Kaffee und mein Buch. „Ach so. Sie sind also Falk. Dann geben Sie mir sofort Ihre Tasche!“",
+        "Jetzt weiß ich es: Er ist nicht Falk. Er ist der Mann, der die Liste haben will. Er weiß, dass die Tasche für Falk ist."
+      ],
+      "english": [
+        "“You?” The man sees my coffee and my book. “I see. So you're Falk. Then give me your bag, right now!”",
+        "Now I know: he isn't Falk. He's the man who wants to have the list. He knows that the bag is for Falk."
+      ],
+      "choices": [
+        {
+          "english": "Give him the bag, but without the list.",
+          "answers": [
+            "Ich gebe ihm die Tasche ohne die Liste.",
+            "Er kann die Tasche haben, aber nicht die Liste."
+          ],
+          "to": "empty"
+        },
+        {
+          "english": "Run away with the bag.",
+          "answers": [
+            "Ich muss schnell weg!",
+            "Ich laufe weg."
+          ],
+          "to": "run"
+        }
+      ]
+    },
+    {
+      "id": "empty",
+      "text": [
+        "Der Mann sieht kurz weg. Schnell! Schon ist die Liste in meinem Buch.",
+        "„Hier, bitte.“",
+        "Dann ist er mit der Tasche weg. Ich gehe auch schnell weg.",
+        "Um vier bin ich am Wasser. Nadja ist schon da. Bei ihr ist ein Mann mit Kaffee und Buch.",
+        "„Sie sind nicht Falk, das weiß ich jetzt“, sagt sie. „Das hier ist er. Aber wo ist meine Tasche?“",
+        "„Die Tasche hat der Mann. Aber hier ist die Liste.“",
+        "„Das war sehr gut!“, sagt Nadja. „Wir brauchen Leute wie Sie. Wollen Sie für uns arbeiten?“"
+      ],
+      "english": [
+        "The man looks away for a moment. Quick! Just like that, the list is in my book.",
+        "“Here you are.”",
+        "Then he's gone with the bag. I leave quickly too.",
+        "At four I'm by the water. Nadja is already there. With her is a man with a coffee and a book.",
+        "“You're not Falk, I know that now,” she says. “This is him. But where is my bag?”",
+        "“The man has the bag. But here's the list.”",
+        "“That was very good!” says Nadja. “We need people like you. Do you want to work for us?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, gladly.",
+          "answers": [
+            "Ja, gern.",
+            "Ja, das möchte ich."
+          ],
+          "to": "end_spy"
+        },
+        {
+          "english": "Tell her no, you just want to read your book.",
+          "answers": [
+            "Nein, ich will nur mein Buch lesen.",
+            "Nein danke, ich möchte nur lesen."
+          ],
+          "to": "end_book"
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "text": [
+        "Ich laufe, und der Mann läuft mir nach. Ich laufe in ein Haus und warte. Endlich ist er weg. Aber mein Kaffee ist auch weg.",
+        "Um vier bin ich am Wasser. Nadja ist schon da. Bei ihr ist ein Mann mit Kaffee und Buch.",
+        "„Sie sind nicht Falk, das weiß ich jetzt“, sagt sie. „Das hier ist er.“",
+        "„Hier ist Ihre Tasche. Der Mann wollte sie haben, aber ich war zu schnell für ihn.“",
+        "„Sie sind schnell!“, sagt Nadja. „Wir brauchen Leute wie Sie. Wollen Sie für uns arbeiten?“"
+      ],
+      "english": [
+        "I run, and the man runs after me. I run into a building and wait. At last he's gone. But my coffee is gone too.",
+        "At four I'm by the water. Nadja is already there. With her is a man with a coffee and a book.",
+        "“You're not Falk, I know that now,” she says. “This is him.”",
+        "“Here's your bag. The man wanted to have it, but I was too fast for him.”",
+        "“You're fast!” says Nadja. “We need people like you. Do you want to work for us?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, gladly.",
+          "answers": [
+            "Ja, gern.",
+            "Ja, das möchte ich."
+          ],
+          "to": "end_spy"
+        },
+        {
+          "english": "Tell her no, you just want to read your book.",
+          "answers": [
+            "Nein, ich will nur mein Buch lesen.",
+            "Nein danke, ich möchte nur lesen."
+          ],
+          "to": "end_book"
+        }
+      ]
+    },
+    {
+      "id": "gave",
+      "text": [
+        "„Danke“, sagt er und läuft schnell weg.",
+        "Kurz danach kommt noch ein Mann. Er hat einen Kaffee und ein Buch.",
+        "„Ich bin Falk“, sagt er. „Haben Sie hier eine Frau mit einer Tasche gesehen?“",
+        "Der erste Mann war also nicht Falk! Und jetzt hat er die Liste. Ich muss es Falk sagen, und dann weiß er alles.",
+        "„Dann haben wir nicht viel Zeit“, sagt Falk. „Was machen wir jetzt?“"
+      ],
+      "english": [
+        "“Thank you,” he says, and quickly runs away.",
+        "Shortly after that another man comes. He has a coffee and a book.",
+        "“I'm Falk,” he says. “Have you seen a woman with a bag here?”",
+        "So the first man wasn't Falk! And now he has the list. I have to tell Falk, and then he knows everything.",
+        "“Then we don't have much time,” says Falk. “What do we do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to go to Nadja.",
+          "answers": [
+            "Wir müssen zu Nadja gehen.",
+            "Wir müssen zu Nadja!"
+          ],
+          "to": "end_warn"
+        },
+        {
+          "english": "Say that you have to find the man.",
+          "answers": [
+            "Wir müssen den Mann finden.",
+            "Wir müssen diesen Mann finden."
+          ],
+          "to": "end_chase"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "„Na gut“, sagt Nadja. „Dann gehe ich jetzt allein zum Wasser. Falk weiß, dass ich um vier da bin.“",
+        "Sie läuft weg. Gleich danach kommt der Mann.",
+        "„Ich muss die Frau mit der Tasche finden!“, sagt er zu mir. „Wo ist sie?“"
+      ],
+      "english": [
+        "“All right,” says Nadja. “Then I'll go to the water alone now. Falk knows that I'll be there at four.”",
+        "She runs off. Right after that the man comes.",
+        "“I have to find the woman with the bag!” he says to me. “Where is she?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that she went home.",
+          "answers": [
+            "Sie ist nach Hause gegangen."
+          ],
+          "to": "end_helped"
+        },
+        {
+          "english": "Tell him that she went to the water.",
+          "answers": [
+            "Sie ist zum Wasser gegangen."
+          ],
+          "to": "end_told"
+        }
+      ]
+    },
+    {
+      "id": "end_spy",
+      "text": [
+        "Eines Tages bin ich wieder draußen in der Stadt. Aber jetzt muss ich arbeiten.",
+        "Ich habe eine Tasche. Ich warte auf einen Mann, den ich noch nie gesehen habe.",
+        "Da kommt ein Mann mit Kaffee und Buch.",
+        "Aber viele Leute haben einen Kaffee und ein Buch. Das weiß ich genau. Also muss ich ihn zuerst etwas fragen: „Haben Sie Nadja schon einmal gesehen?“"
+      ],
+      "english": [
+        "One day I'm outside in the city again. But now I have to work.",
+        "I have a bag. I'm waiting for a man I've never seen.",
+        "Here comes a man with a coffee and a book.",
+        "But lots of people have a coffee and a book. I know that very well. So first I have to ask him something: “Have you ever seen Nadja before?”"
+      ]
+    },
+    {
+      "id": "end_book",
+      "text": [
+        "„Ich verstehe“, sagt Nadja. „Danke für alles.“",
+        "Dann geht sie mit Falk weg. Jetzt bin ich allein am Wasser und kann endlich lesen.",
+        "Das Buch ist gut. Aber so viel wie heute passiert da nicht."
+      ],
+      "english": [
+        "“I understand,” says Nadja. “Thank you for everything.”",
+        "Then she leaves with Falk. Now I'm alone by the water, and at last I can read.",
+        "The book is good. But not as much happens in it as happened today."
+      ]
+    },
+    {
+      "id": "end_warn",
+      "text": [
+        "Wir laufen zum Wasser. Nadja ist schon da.",
+        "„Der Mann hat die Liste“, sagt Falk. „Aber Sie wissen doch, wer auf der Liste steht?“",
+        "„Ja“, sagt Nadja. „Ich kenne sie alle.“",
+        "Sofort fahren wir los, von Haus zu Haus. Alle müssen schnell weg.",
+        "Der Mann mit der Liste kommt erst nach uns, und da ist niemand mehr zu Hause. Alle leben. Aber sie können nie wieder nach Hause zurück, weil ich dem Mann die Tasche gegeben habe."
+      ],
+      "english": [
+        "We run to the water. Nadja is already there.",
+        "“The man has the list,” says Falk. “But you know who's on the list, don't you?”",
+        "“Yes,” says Nadja. “I know them all.”",
+        "We set off at once, from house to house. Everybody has to get away quickly.",
+        "The man with the list only comes after us, and by then nobody is at home any more. They're all alive. But they can never go back home again, because I gave the man the bag."
+      ]
+    },
+    {
+      "id": "end_chase",
+      "text": [
+        "Bald haben wir ihn gefunden. Er ist noch in der Stadt, und er ist allein. Er will gerade die Liste lesen.",
+        "Falk läuft zu ihm hin, und dann ist der ganze Kaffee auf dem Mann. „Oh! Tut mir leid!“, sagt Falk.",
+        "Der Mann sieht nur noch den Kaffee. Und schon habe ich die Tasche und die Liste. Wir laufen zum Wasser.",
+        "„Meine Tasche! Danke!“, sagt Nadja um vier. Sie ist sehr glücklich.",
+        "„Ich bin nicht Falk. Das hier ist Falk.“",
+        "Nadja sieht ihn an. „Sie sind es jetzt wirklich?“",
+        "„Ja“, sagt Falk. „Aber jetzt habe ich keinen Kaffee mehr.“"
+      ],
+      "english": [
+        "Soon we've found him. He's still in the city, and he's alone. He's just about to read the list.",
+        "Falk runs up to him, and then all the coffee is on the man. “Oh! I'm sorry!” says Falk.",
+        "The man sees nothing but the coffee. And just like that I have the bag and the list. We run to the water.",
+        "“My bag! Thank you!” says Nadja at four. She's very happy.",
+        "“I'm not Falk. This is Falk.”",
+        "Nadja looks at him. “It's really you this time?”",
+        "“Yes,” says Falk. “But now I don't have any coffee left.”"
+      ]
+    },
+    {
+      "id": "end_helped",
+      "text": [
+        "„Danke“, sagt er und läuft weg.",
+        "Um vier gehe ich zum Wasser. Ich möchte wissen, wie es Nadja geht.",
+        "Nadja ist da, mit der Tasche. Ein Mann mit Kaffee und Buch kommt zu ihr. Das muss Falk sein.",
+        "„Ich habe dem Mann gesagt, dass Sie zu Hause sind.“",
+        "„Danke!“, sagt sie. „Das war sehr gut.“",
+        "Dann geht sie mit Falk weg, und ich habe endlich Zeit für mein Buch."
+      ],
+      "english": [
+        "“Thank you,” he says, and runs off.",
+        "At four I go to the water. I'd like to know how Nadja is.",
+        "Nadja is there, with the bag. A man with a coffee and a book comes up to her. That must be Falk.",
+        "“I told the man that you're at home.”",
+        "“Thank you!” she says. “That was very good.”",
+        "Then she leaves with Falk, and at last I have time for my book."
+      ]
+    },
+    {
+      "id": "end_told",
+      "text": [
+        "Der Mann läuft zum Wasser. Und ich denke an Nadja und an die Leute auf der Liste. Was habe ich getan?",
+        "Ich laufe auch zum Wasser. Aber ich bin nicht schnell genug. Da ist niemand mehr. Nur die Tasche liegt noch da, ohne die Liste.",
+        "Um vier kommt ein Mann mit Kaffee und Buch.",
+        "„Ich bin Falk“, sagt er. „Wo ist Nadja?“",
+        "Und ich muss ihm die Wahrheit sagen."
+      ],
+      "english": [
+        "The man runs to the water. And I think of Nadja and of the people on the list. What have I done?",
+        "I run to the water too. But I'm not fast enough. There's nobody there any more. Only the bag is still lying there, without the list.",
+        "At four a man comes with a coffee and a book.",
+        "“I'm Falk,” he says. “Where is Nadja?”",
+        "And I have to tell him the truth."
+      ]
+    }
+  ]
+}

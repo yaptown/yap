@@ -1,0 +1,627 @@
+{
+  "language": "deu",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "Sagen Sie es ihr",
+  "title_english": "Tell Her",
+  "genre": "hospital drama",
+  "names": [
+    "Lorenz",
+    "Marlene"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Unfall"
+      ],
+      "english": "accident"
+    },
+    {
+      "forms": [
+        "Fahrer"
+      ],
+      "english": "driver"
+    },
+    {
+      "forms": [
+        "Bein"
+      ],
+      "english": "leg"
+    },
+    {
+      "forms": [
+        "leise"
+      ],
+      "english": "quietly"
+    },
+    {
+      "forms": [
+        "angefahren"
+      ],
+      "english": "hit (by a car)"
+    },
+    {
+      "forms": [
+        "Schulbus"
+      ],
+      "english": "school bus"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ich arbeite nachts im Krankenhaus. Es ist spät, und fast alle schlafen. Nur in Zimmer fünf ist noch Licht. Dort liegt Herr Lorenz.",
+        "Gestern Abend wurde eine junge Frau von einem Auto angefahren, und ihr Bein ist schwer verletzt. Herr Lorenz hat allen erzählt, dass er sie auf der Straße gefunden hat. Danach ging es ihm selbst nicht gut. Jetzt liegen sie beide hier.",
+        "„Können Sie der Frau etwas von mir sagen?“, fragt er leise. „Ich habe sie nicht nur gefunden. Ich war der Fahrer. Und es tut mir leid.“",
+        "Die Polizei sucht den Fahrer noch. Aber mein Chef will, dass wir hier mit niemandem über so etwas reden: nicht mit der Polizei und auch nicht mit der Frau."
+      ],
+      "english": [
+        "I work nights in the hospital. It's late, and almost everyone is asleep. Only in room five is there still a light on. Herr Lorenz is in there.",
+        "Yesterday evening a young woman was hit by a car, and her leg is badly hurt. Herr Lorenz told everyone that he found her in the street. After that he wasn't well himself. Now they're both in here.",
+        "“Can you tell the woman something from me?” he asks quietly. “I didn't just find her. I was the driver. And I'm sorry.”",
+        "The police are still looking for the driver. But my boss wants us not to talk to anybody here about things like that: not to the police, and not to the woman either."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're not allowed to do that.",
+          "answers": [
+            "Das darf ich nicht.",
+            "Das darf ich ihr nicht sagen."
+          ],
+          "to": "rule"
+        },
+        {
+          "english": "Ask him why he didn't tell the police.",
+          "answers": [
+            "Warum haben Sie das nicht der Polizei gesagt?",
+            "Warum weiß die Polizei das nicht?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "text": [
+        "„Aber morgen früh muss ich in eine andere Stadt, zu einem Arzt für mein Herz“, sagt Herr Lorenz. „Dann sehe ich sie nie wieder.“",
+        "„Was ist denn gestern passiert?“",
+        "„Es war dunkel, und dann noch der Regen. Ich habe sie nicht gesehen. Ich habe sofort Hilfe gerufen und bin bei ihr geblieben. Aber dann ist die Polizei gekommen, und ich habe gesagt, dass ich sie nur gefunden habe. Mein Auto war ein Stück weiter, und niemand hat danach gefragt. Wissen Sie, ich fahre den Schulbus. Wenn die Schule davon hört, darf ich nie wieder fahren.“"
+      ],
+      "english": [
+        "“But tomorrow morning I have to go to another city, to a doctor for my heart,” says Herr Lorenz. “Then I'll never see her again.”",
+        "“What happened yesterday?”",
+        "“It was dark, and then there was the rain as well. I didn't see her. I called for help at once and stayed with her. But then the police came, and I said that I'd only found her. My car was a little further on, and nobody asked about it. You see, I drive the school bus. If the school hears about it, I'll never be allowed to drive again.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to tell her himself.",
+          "answers": [
+            "Das müssen Sie ihr selbst sagen.",
+            "Sie müssen es ihr selbst sagen."
+          ],
+          "to": "self"
+        },
+        {
+          "english": "Suggest that he write to her.",
+          "answers": [
+            "Sie können ihr doch schreiben.",
+            "Wollen Sie ihr nicht schreiben?"
+          ],
+          "to": "letter"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "„Weil ich Angst hatte“, sagt Herr Lorenz. „Es war dunkel, und dann noch der Regen. Ich habe sie nicht gesehen. Ich habe sofort Hilfe gerufen und bin bei ihr geblieben. Aber dann ist die Polizei gekommen, und ich habe gesagt, dass ich sie nur gefunden habe. Mein Auto war ein Stück weiter, und niemand hat danach gefragt.“",
+        "„Angst vor der Polizei?“",
+        "„Angst um meine Arbeit. Ich fahre den Schulbus. Wenn die Schule davon hört, darf ich nie wieder fahren. Aber die Frau soll die Wahrheit wissen. Und morgen früh muss ich in eine andere Stadt, zu einem Arzt für mein Herz. Dann sehe ich sie nie wieder.“"
+      ],
+      "english": [
+        "“Because I was afraid,” says Herr Lorenz. “It was dark, and then there was the rain as well. I didn't see her. I called for help at once and stayed with her. But then the police came, and I said that I'd only found her. My car was a little further on, and nobody asked about it.”",
+        "“Afraid of the police?”",
+        "“Afraid for my job. I drive the school bus. If the school hears about it, I'll never be allowed to drive again. But the woman should know the truth. And tomorrow morning I have to go to another city, to a doctor for my heart. Then I'll never see her again.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to tell her himself.",
+          "answers": [
+            "Das müssen Sie ihr selbst sagen.",
+            "Sie müssen es ihr selbst sagen."
+          ],
+          "to": "self"
+        },
+        {
+          "english": "Suggest that he write to her.",
+          "answers": [
+            "Sie können ihr doch schreiben.",
+            "Wollen Sie ihr nicht schreiben?"
+          ],
+          "to": "letter"
+        }
+      ]
+    },
+    {
+      "id": "self",
+      "text": [
+        "„Ich weiß nicht, ob ich das kann“, sagt Herr Lorenz. „Gehen Sie bitte zuerst zu ihr. Ich muss wissen, wie es ihr geht.“",
+        "Die Frau heißt Marlene und liegt in Zimmer acht. Sie kann nicht schlafen, denn ihr Bein tut weh.",
+        "„Gestern nach dem Unfall war das Auto einfach weg“, sagt sie. „Aber dann war da ein Mann. Er hat Hilfe gerufen, und er hat die ganze Zeit mit mir geredet, bis der Arzt da war. Ohne ihn wäre ich vielleicht tot. Aber niemand sagt mir, wer das war. Wissen Sie es? Ich möchte ihm so gern Danke sagen.“",
+        "Sie weiß nicht, dass dieser Mann auch der Fahrer war."
+      ],
+      "english": [
+        "“I don't know if I can,” says Herr Lorenz. “Please go to her first. I have to know how she is.”",
+        "The woman is called Marlene and is in room eight. She can't sleep, because her leg hurts.",
+        "“Yesterday, after the accident, the car was just gone,” she says. “But then there was a man. He called for help, and he talked to me the whole time, until the doctor was there. Without him I might be dead. But nobody will tell me who it was. Do you know? I'd so like to say thank you to him.”",
+        "She doesn't know that this man was also the driver."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the man is in room five.",
+          "answers": [
+            "Der Mann liegt in Zimmer fünf.",
+            "Er ist in Zimmer fünf."
+          ],
+          "to": "visit"
+        },
+        {
+          "english": "Ask her what she knows about the driver.",
+          "answers": [
+            "Was wissen Sie über den Fahrer?",
+            "Und was wissen Sie über den Fahrer?"
+          ],
+          "to": "driver"
+        },
+        {
+          "english": "Tell her you're not allowed to say.",
+          "answers": [
+            "Das darf ich Ihnen nicht sagen.",
+            "Das darf ich nicht sagen."
+          ],
+          "to": "nosay"
+        }
+      ]
+    },
+    {
+      "id": "visit",
+      "text": [
+        "„Er ist hier? Dann will ich sofort zu ihm!“",
+        "Mit dem Bein kann sie nicht gehen, aber ich fahre sie hin. Als Herr Lorenz sie sieht, hat er sofort Angst.",
+        "Marlene gibt ihm die Hand. „Sie haben mir das Leben gerettet“, sagt sie. „Danke! Der Fahrer war sofort weg, aber Sie sind bei mir geblieben.“",
+        "Herr Lorenz sieht mich an. Er weiß nicht, was er sagen soll."
+      ],
+      "english": [
+        "“He's here? Then I want to go to him right now!”",
+        "She can't walk with that leg, but I wheel her there. When Herr Lorenz sees her, he's afraid at once.",
+        "Marlene shakes his hand. “You saved my life,” she says. “Thank you! The driver was gone at once, but you stayed with me.”",
+        "Herr Lorenz looks at me. He doesn't know what to say."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Herr Lorenz has something to tell her.",
+          "answers": [
+            "Herr Lorenz möchte Ihnen etwas sagen.",
+            "Herr Lorenz muss Ihnen etwas sagen."
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Tell her that Herr Lorenz has to sleep now.",
+          "answers": [
+            "Herr Lorenz muss jetzt schlafen.",
+            "Er muss jetzt schlafen."
+          ],
+          "to": "end_silent"
+        }
+      ]
+    },
+    {
+      "id": "driver",
+      "text": [
+        "„Nichts“, sagt Marlene. „Er war sofort weg und hat mir nicht geholfen. Ich hasse ihn. Was für ein Mensch tut so etwas? Hoffentlich findet ihn die Polizei bald.“",
+        "Aber das stimmt nicht. Der Fahrer hat ihr geholfen, und sie weiß es nicht."
+      ],
+      "english": [
+        "“Nothing,” says Marlene. “He was gone at once and didn't help me. I hate him. What kind of person does a thing like that? I hope the police find him soon.”",
+        "But that isn't true. The driver did help her, and she doesn't know it."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the driver helped her.",
+          "answers": [
+            "Der Fahrer hat Ihnen geholfen.",
+            "Das stimmt nicht. Er hat Ihnen geholfen."
+          ],
+          "to": "end_told"
+        },
+        {
+          "english": "Tell her that you'll be right back.",
+          "answers": [
+            "Ich komme gleich wieder.",
+            "Ich bin gleich wieder da."
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "nosay",
+      "text": [
+        "„Dann kennen Sie ihn also!“, sagt Marlene. „Sagen Sie ihm bitte Danke von mir. Er hat mir das Leben gerettet. Der Fahrer war sofort weg, aber er ist bei mir geblieben.“",
+        "Ich gehe wieder zu Herrn Lorenz und sage ihm Danke von ihr.",
+        "„Danke? Mir?“, fragt er leise. „Dann ist es vielleicht besser, wenn sie die Wahrheit nicht weiß. Sie glaubt, dass ihr ein guter Mensch geholfen hat.“"
+      ],
+      "english": [
+        "“So you do know him!” says Marlene. “Please thank him for me. He saved my life. The driver was gone at once, but he stayed with me.”",
+        "I go back to Herr Lorenz and thank him for her.",
+        "“Thank you? To me?” he asks quietly. “Then maybe it's better if she doesn't know the truth. She believes that a good person helped her.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that she has to know the truth.",
+          "answers": [
+            "Sie muss die Wahrheit wissen.",
+            "Marlene muss die Wahrheit wissen."
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Tell him that he's right.",
+          "answers": [
+            "Sie haben recht.",
+            "Ja, das ist besser."
+          ],
+          "to": "end_silent"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "Ich gehe wieder zu Herrn Lorenz und sage ihm, wie es ihr geht. Marlene ist sehr wütend auf den Fahrer. Aber dem Mann, der bei ihr geblieben ist, möchte sie Danke sagen.",
+        "„Sie will mir Danke sagen?“, fragt er leise. „Dann ist es vielleicht besser, wenn sie die Wahrheit nicht weiß. Sie glaubt, dass ihr ein guter Mensch geholfen hat.“"
+      ],
+      "english": [
+        "I go back to Herr Lorenz and tell him how she is. Marlene is very angry with the driver. But she'd like to say thank you to the man who stayed with her.",
+        "“She wants to say thank you to me?” he asks quietly. “Then maybe it's better if she doesn't know the truth. She believes that a good person helped her.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that she has to know the truth.",
+          "answers": [
+            "Sie muss die Wahrheit wissen.",
+            "Marlene muss die Wahrheit wissen."
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Tell him that he's right.",
+          "answers": [
+            "Sie haben recht.",
+            "Ja, das ist besser."
+          ],
+          "to": "end_silent"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "Herr Lorenz denkt lange nach. Dann steht er langsam auf, und wir gehen zusammen zu ihr.",
+        "„Das ist er!“, ruft Marlene. „Das ist der Mann, der mich gerettet hat!“",
+        "„Ich habe Ihnen geholfen“, sagt Herr Lorenz. „Aber ich war auch der Fahrer.“",
+        "Marlene sieht ihn lange an. „Und das haben Sie gestern niemandem gesagt?“",
+        "„Nein. Ich hatte Angst um meine Arbeit. Ich fahre den Schulbus. Es tut mir leid.“"
+      ],
+      "english": [
+        "Herr Lorenz thinks for a long time. Then he slowly gets up, and we go to her together.",
+        "“That's him!” cries Marlene. “That's the man who saved me!”",
+        "“I did help you,” says Herr Lorenz. “But I was also the driver.”",
+        "Marlene looks at him for a long time. “And you didn't tell anybody that yesterday?”",
+        "“No. I was afraid for my job. I drive the school bus. I'm sorry.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Herr Lorenz that he has to call the police now.",
+          "answers": [
+            "Sie müssen jetzt die Polizei anrufen.",
+            "Sagen Sie es jetzt der Polizei."
+          ],
+          "to": "end_police"
+        },
+        {
+          "english": "Ask Marlene if she needs time.",
+          "answers": [
+            "Brauchen Sie Zeit?",
+            "Brauchen Sie jetzt etwas Zeit?"
+          ],
+          "to": "end_alone"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "„Ich habe Ihnen geholfen“, sagt Herr Lorenz. „Aber ich war auch der Fahrer.“",
+        "Marlene sieht ihn lange an. „Und das haben Sie gestern niemandem gesagt?“",
+        "„Nein. Ich hatte Angst um meine Arbeit. Ich fahre den Schulbus. Es tut mir leid.“"
+      ],
+      "english": [
+        "“I did help you,” says Herr Lorenz. “But I was also the driver.”",
+        "Marlene looks at him for a long time. “And you didn't tell anybody that yesterday?”",
+        "“No. I was afraid for my job. I drive the school bus. I'm sorry.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Herr Lorenz that he has to call the police now.",
+          "answers": [
+            "Sie müssen jetzt die Polizei anrufen.",
+            "Sagen Sie es jetzt der Polizei."
+          ],
+          "to": "end_police"
+        },
+        {
+          "english": "Ask Marlene if she needs time.",
+          "answers": [
+            "Brauchen Sie Zeit?",
+            "Brauchen Sie jetzt etwas Zeit?"
+          ],
+          "to": "end_alone"
+        }
+      ]
+    },
+    {
+      "id": "letter",
+      "text": [
+        "Herr Lorenz schreibt eine Stunde lang. Dann gibt er mir den Brief. „Den soll sie erst bekommen, wenn ich weg bin“, sagt er.",
+        "Kurz danach ruft mich die Frau aus Zimmer acht. Sie heißt Marlene. Sie kann nicht schlafen, denn ihr Bein tut weh.",
+        "„Gestern nach dem Unfall war das Auto einfach weg“, sagt sie. „Aber dann war da ein Mann. Er hat Hilfe gerufen, und er hat die ganze Zeit mit mir geredet, bis der Arzt da war. Ohne ihn wäre ich vielleicht tot. Aber niemand sagt mir, wer das war. Wissen Sie es? Ich möchte ihm so gern Danke sagen.“",
+        "Sie weiß nicht, dass dieser Mann auch der Fahrer war."
+      ],
+      "english": [
+        "Herr Lorenz writes for an hour. Then he gives me the letter. “She's not to get it until I'm gone,” he says.",
+        "Soon afterwards the woman in room eight calls me. Her name is Marlene. She can't sleep, because her leg hurts.",
+        "“Yesterday, after the accident, the car was just gone,” she says. “But then there was a man. He called for help, and he talked to me the whole time, until the doctor was there. Without him I might be dead. But nobody will tell me who it was. Do you know? I'd so like to say thank you to him.”",
+        "She doesn't know that this man was also the driver."
+      ],
+      "choices": [
+        {
+          "english": "Give her the letter now: tell her that he wrote this for her.",
+          "answers": [
+            "Das hier hat er Ihnen geschrieben.",
+            "Er hat das hier für Sie geschrieben."
+          ],
+          "to": "read"
+        },
+        {
+          "english": "Tell her you're not allowed to say.",
+          "answers": [
+            "Das darf ich Ihnen nicht sagen.",
+            "Das darf ich nicht sagen."
+          ],
+          "to": "morning"
+        }
+      ]
+    },
+    {
+      "id": "read",
+      "text": [
+        "Ich gebe ihr den Brief und warte, bis sie ihn gelesen hat.",
+        "„Er war der Fahrer?“, fragt sie. Sie ist wütend. „Er hat die ganze Zeit mit mir geredet, und das hat er mir nicht gesagt? Wo ist er jetzt?“",
+        "„In Zimmer fünf. Aber morgen früh ist er weg.“"
+      ],
+      "english": [
+        "I give her the letter and wait until she has read it.",
+        "“He was the driver?” she asks. She's angry. “He talked to me the whole time, and he didn't tell me that? Where is he now?”",
+        "“In room five. But tomorrow morning he'll be gone.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she wants to talk to him.",
+          "answers": [
+            "Wollen Sie mit ihm sprechen?",
+            "Wollen Sie mit ihm reden?"
+          ],
+          "to": "door"
+        },
+        {
+          "english": "Ask her if she wants to call the police.",
+          "answers": [
+            "Wollen Sie die Polizei anrufen?",
+            "Wollen Sie jetzt die Polizei anrufen?"
+          ],
+          "to": "end_call"
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "text": [
+        "„Ja“, sagt sie. „Er soll es mir selbst sagen.“",
+        "Kurz danach steht Herr Lorenz in Zimmer acht. Er sieht den Brief und versteht sofort.",
+        "„Warum haben Sie mir gestern nichts gesagt?“, fragt Marlene.",
+        "„Ich hatte Angst um meine Arbeit“, sagt er. „Das war ein Fehler. Es tut mir leid.“"
+      ],
+      "english": [
+        "“Yes,” she says. “I want him to tell me himself.”",
+        "Soon afterwards Herr Lorenz is standing in room eight. He sees the letter and understands at once.",
+        "“Why didn't you tell me anything yesterday?” asks Marlene.",
+        "“I was afraid for my job,” he says. “That was a mistake. I'm sorry.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Herr Lorenz that he has to call the police now.",
+          "answers": [
+            "Sie müssen jetzt die Polizei anrufen.",
+            "Sagen Sie es jetzt der Polizei."
+          ],
+          "to": "end_police"
+        },
+        {
+          "english": "Ask Marlene if she needs time.",
+          "answers": [
+            "Brauchen Sie Zeit?",
+            "Brauchen Sie jetzt etwas Zeit?"
+          ],
+          "to": "end_alone"
+        }
+      ]
+    },
+    {
+      "id": "morning",
+      "text": [
+        "„Dann kennen Sie ihn also!“, sagt Marlene. „Bitte sagen Sie ihm, dass er mich besuchen soll.“",
+        "Am Morgen kommt der Wagen, der Herrn Lorenz in die andere Stadt bringen soll. Der Brief liegt immer noch bei mir.",
+        "„Wie geht es ihr?“, fragt er mich.",
+        "„Ihr Bein tut weh. Und Sie sollen sie besuchen. Sie möchte Ihnen Danke sagen.“",
+        "„Danke? Mir?“, fragt er leise. „Das sagt sie bestimmt nicht mehr, wenn sie meinen Brief gelesen hat.“"
+      ],
+      "english": [
+        "“So you do know him!” says Marlene. “Please tell him to come and visit me.”",
+        "In the morning the car comes that's going to take Herr Lorenz to the other city. I still have the letter.",
+        "“How is she?” he asks me.",
+        "“Her leg hurts. And she wants you to visit her. She'd like to say thank you to you.”",
+        "“Thank you? To me?” he asks quietly. “I'm sure she won't say that any more once she's read my letter.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to give it to her himself.",
+          "answers": [
+            "Geben Sie ihn ihr selbst.",
+            "Sie müssen ihn ihr selbst geben."
+          ],
+          "to": "bring"
+        },
+        {
+          "english": "Tell him that you'll give it to her.",
+          "answers": [
+            "Ich gebe ihn ihr.",
+            "Ich werde ihn ihr geben."
+          ],
+          "to": "end_late"
+        }
+      ]
+    },
+    {
+      "id": "bring",
+      "text": [
+        "Der Wagen muss warten. Herr Lorenz geht zu Marlene und gibt ihr den Brief.",
+        "„Sie sind das!“, ruft sie glücklich. Aber als sie den Brief gelesen hat, ist sie nicht mehr glücklich. „Sie waren der Fahrer?“",
+        "„Ja“, sagt er. „Ich hatte Angst um meine Arbeit. Das war ein Fehler. Es tut mir leid.“"
+      ],
+      "english": [
+        "The car has to wait. Herr Lorenz goes to Marlene and gives her the letter.",
+        "“It's you!” she cries happily. But when she has read the letter, she isn't happy any more. “You were the driver?”",
+        "“Yes,” he says. “I was afraid for my job. That was a mistake. I'm sorry.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Herr Lorenz that he has to call the police now.",
+          "answers": [
+            "Sie müssen jetzt die Polizei anrufen.",
+            "Sagen Sie es jetzt der Polizei."
+          ],
+          "to": "end_police"
+        },
+        {
+          "english": "Ask Marlene if she needs time.",
+          "answers": [
+            "Brauchen Sie Zeit?",
+            "Brauchen Sie jetzt etwas Zeit?"
+          ],
+          "to": "end_alone"
+        }
+      ]
+    },
+    {
+      "id": "end_police",
+      "text": [
+        "Herr Lorenz ruft die Polizei an und erzählt alles. Marlene hört zu.",
+        "„Den Bus darf ich jetzt nicht mehr fahren“, sagt er danach. „Aber wenigstens muss ich keine Angst mehr haben.“",
+        "„Ich bin noch wütend auf Sie“, sagt Marlene. „Aber Sie sind bei mir geblieben. Das werde ich auch nicht vergessen.“",
+        "Bevor er in die andere Stadt fährt, gibt sie ihm die Hand."
+      ],
+      "english": [
+        "Herr Lorenz calls the police and tells them everything. Marlene listens.",
+        "“I won't be allowed to drive the bus any more now,” he says afterwards. “But at least I don't have to be afraid any more.”",
+        "“I'm still angry with you,” says Marlene. “But you stayed with me. I won't forget that either.”",
+        "Before he leaves for the other city, she shakes his hand."
+      ]
+    },
+    {
+      "id": "end_alone",
+      "text": [
+        "„Ja“, sagt Marlene. „Viel Zeit.“",
+        "Mehr will sie nicht sagen. Herr Lorenz geht, und bald ist er in der anderen Stadt.",
+        "Eine Woche später spricht sie mich an. Das Bein tut ihr kaum noch weh.",
+        "„Er hat selbst die Polizei angerufen“, sagt sie. „Und jeden Tag schreibt er mir. Ich lese alles, aber ich weiß noch nicht, was ich ihm sagen will.“"
+      ],
+      "english": [
+        "“Yes,” says Marlene. “A lot of time.”",
+        "She doesn't want to say any more. Herr Lorenz leaves, and soon he's in the other city.",
+        "A week later she speaks to me. Her leg hardly hurts any more.",
+        "“He called the police himself,” she says. “And he writes to me every day. I read all of it, but I don't know yet what I want to say to him.”"
+      ]
+    },
+    {
+      "id": "end_silent",
+      "text": [
+        "In dieser Nacht schläft Herr Lorenz nicht. Am Morgen kommt der Wagen, der ihn in die andere Stadt bringen soll. „Sie weiß es immer noch nicht“, sagt er zu mir.",
+        "Später gehe ich noch einmal zu Marlene. „Es gibt also doch noch gute Menschen“, sagt sie. „Und den Fahrer findet die Polizei bestimmt auch noch.“",
+        "Ich weiß, wo der Fahrer ist. Aber ich darf es ihr nicht sagen."
+      ],
+      "english": [
+        "That night Herr Lorenz doesn't sleep. In the morning the car comes that's going to take him to the other city. “She still doesn't know,” he says to me.",
+        "Later I go to Marlene once more. “So there are still good people after all,” she says. “And I'm sure the police will find the driver too.”",
+        "I know where the driver is. But I'm not allowed to tell her."
+      ]
+    },
+    {
+      "id": "end_told",
+      "text": [
+        "Marlene sieht mich lange an. „Aber mir hat nur ein Mann geholfen“, sagt sie. „Dann war er also der Fahrer!“",
+        "Ich habe schon zu viel gesagt. Marlene ruft sofort die Polizei an.",
+        "Am Morgen sitzen zwei Männer von der Polizei bei Herrn Lorenz. Er erzählt ihnen alles. „Es ist besser so“, sagt er zu mir.",
+        "Aber mein Chef ist wütend. Wir sollten doch mit niemandem darüber reden. Jetzt habe ich vielleicht bald keine Arbeit mehr."
+      ],
+      "english": [
+        "Marlene looks at me for a long time. “But only one man helped me,” she says. “So he was the driver!”",
+        "I've already said too much. Marlene calls the police at once.",
+        "In the morning two men from the police are sitting with Herr Lorenz. He tells them everything. “It's better this way,” he says to me.",
+        "But my boss is angry. We weren't supposed to talk to anybody about it. Now I may soon not have a job any more."
+      ]
+    },
+    {
+      "id": "end_call",
+      "text": [
+        "„Ja“, sagt Marlene. „Er hatte genug Zeit, es selbst zu tun.“",
+        "Eine Stunde später sitzen zwei Männer von der Polizei bei Herrn Lorenz. Er erzählt ihnen alles.",
+        "„Sie sollte den Brief doch erst später bekommen“, sagt er zu mir. Aber er ist nicht wütend, nur müde. Mein Chef ist wütend, denn wir sollten ja mit niemandem darüber reden.",
+        "Am Morgen fährt Herr Lorenz zu dem Arzt in der anderen Stadt. Marlene wollte nicht mehr mit ihm reden. Aber den Brief hat sie noch."
+      ],
+      "english": [
+        "“Yes,” says Marlene. “He had enough time to do it himself.”",
+        "An hour later two men from the police are sitting with Herr Lorenz. He tells them everything.",
+        "“She wasn't supposed to get the letter until later,” he says to me. But he isn't angry, only tired. My boss is angry, because we weren't supposed to talk to anybody about it.",
+        "In the morning Herr Lorenz leaves for the doctor in the other city. Marlene didn't want to talk to him any more. But she still has the letter."
+      ]
+    },
+    {
+      "id": "end_late",
+      "text": [
+        "Der Wagen fährt los. Ich gebe Marlene den Brief. In dem Brief steht alles, und ich warte, bis sie ihn gelesen hat.",
+        "„Er war der Fahrer?“, fragt sie. „Und er war die ganze Nacht hier im Krankenhaus? Warum haben Sie mir das nicht gesagt?“",
+        "„Ich darf so etwas nicht sagen. Und Sie sollten den Brief erst bekommen, wenn er weg ist.“",
+        "„Dann hat er also immer noch Angst“, sagt Marlene. Dann ruft sie die Polizei an. Einen Tag später hat die Polizei ihn gefunden."
+      ],
+      "english": [
+        "The car drives off. I give Marlene the letter. It's all in the letter, and I wait until she has read it.",
+        "“He was the driver?” she asks. “And he was here in the hospital all night? Why didn't you tell me?”",
+        "“I'm not allowed to say things like that. And you weren't supposed to get the letter until he was gone.”",
+        "“So he's still afraid,” says Marlene. Then she calls the police. A day later the police have found him."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,556 @@
+{
+  "language": "jpn",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "名前のない手紙",
+  "title_english": "The Letter with No Name",
+  "genre": "school",
+  "names": [
+    "美月",
+    "陸"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "答え"
+      ],
+      "english": "answer"
+    },
+    {
+      "forms": [
+        "紙",
+        "手紙"
+      ],
+      "english": "paper (手紙: letter)"
+    },
+    {
+      "forms": [
+        "試験"
+      ],
+      "english": "exam"
+    },
+    {
+      "forms": [
+        "ごめん",
+        "ごめんなさい",
+        "ごめんね"
+      ],
+      "english": "sorry"
+    },
+    {
+      "forms": [
+        "答案"
+      ],
+      "english": "exam paper (with the answers written on it)"
+    },
+    {
+      "forms": [
+        "見てしまいました"
+      ],
+      "english": "I looked (and I shouldn't have)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "私は学校の先生だ。昨日、英語の試験があった。今夜は家で、みんなの答案を見ている。",
+        "すると、紙の間に手紙があった。",
+        "『先生、ごめんなさい。この試験で、友達の答えを見てしまいました』",
+        "とても小さな手紙で、名前はない。誰が書いたのか、見てもわからない。",
+        "私は全部の試験をもう一度見る。二人の答えが、全く同じだ。間違いも同じだ。美月と陸だ。二人は、いつも近くに座っている。",
+        "美月は、とてもよく勉強する子だ。陸は勉強が嫌いで、いつもは間違いばかりだ。でも、この試験では、間違いがほとんどない。",
+        "友達の答えを見たのは、美月か、陸だ。"
+      ],
+      "english": [
+        "I'm a teacher at a school. Yesterday there was an English exam. Tonight I'm at home, looking through everybody's papers.",
+        "Then, between the papers, there was a letter.",
+        "“I'm sorry, Teacher. In this exam, I looked at a friend's answers.”",
+        "It's a very small letter, and there's no name. Looking at it, I can't tell who wrote it.",
+        "I look at all the exams again. Two people's answers are exactly the same. Even the mistakes are the same. It's Mizuki and Riku. They always sit close to each other.",
+        "Mizuki is a girl who studies very hard. Riku hates studying, and usually he gets almost everything wrong. But in this exam there are hardly any mistakes.",
+        "The one who looked at a friend's answers is either Mizuki or Riku."
+      ],
+      "choices": [
+        {
+          "english": "Talk to Riku.",
+          "answers": [
+            "陸と話す。",
+            "陸と話をする。"
+          ],
+          "to": "riku"
+        },
+        {
+          "english": "Talk to Mizuki.",
+          "answers": [
+            "美月と話す。",
+            "美月と話をする。"
+          ],
+          "to": "mizuki"
+        },
+        {
+          "english": "Tell everyone about the letter.",
+          "answers": [
+            "みんなに手紙の話をする。",
+            "みんなに手紙のことを言う。"
+          ],
+          "to": "class"
+        }
+      ]
+    },
+    {
+      "id": "riku",
+      "text": [
+        "次の朝、私は陸を呼ぶ。",
+        "「陸、あの試験、間違いがほとんどなかったね」",
+        "「はい！　俺、たくさん勉強しました！　船長になりたいんです。船長には、英語が必要だから」",
+        "私は陸に手紙を見せる。陸は読んで、驚いた。",
+        "「これは俺じゃないです！　俺は、誰の答えも見ていません」",
+        "「じゃあ、誰が書いたのか、知っている？」",
+        "「はい。試験の時、俺の紙を見ていた人がいるんです。でも、それが誰なのかは、俺が言うことじゃないと思います」"
+      ],
+      "english": [
+        "The next morning, I call Riku over.",
+        "“Riku, there were hardly any mistakes in that exam of yours.”",
+        "“Yes! I studied a lot! I want to be a ship's captain. And a captain needs English.”",
+        "I show Riku the letter. He read it, and he was surprised.",
+        "“This isn't from me! I didn't look at anybody's answers.”",
+        "“Then do you know who wrote it?”",
+        "“Yes. There was someone looking at my paper during the exam. But I don't think it's for me to say who.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Riku that you believe him.",
+          "answers": [
+            "陸を信じる。",
+            "陸を信じるよ。",
+            "陸の言うことを信じるよ。"
+          ],
+          "to": "believe"
+        },
+        {
+          "english": "Tell Riku to take the exam again, on his own.",
+          "answers": [
+            "もう一度、一人で試験を受けるんだよ。",
+            "もう一度、一人で試験を受けること。"
+          ],
+          "to": "again"
+        }
+      ]
+    },
+    {
+      "id": "believe",
+      "text": [
+        "「よかった！」と陸は言った。でも、まだ何か心配しているようだ。",
+        "「先生、手紙を書いた人のことですけど……みんなの前で名前を言うのは、やめてください。きっと、何か理由があると思います」",
+        "陸じゃないなら、美月だ。"
+      ],
+      "english": [
+        "“Oh, good!” said Riku. But something still seems to be worrying him.",
+        "“Teacher, about the person who wrote the letter… please don't say the name in front of everybody. I think there must be some reason.”",
+        "If it isn't Riku, it's Mizuki."
+      ],
+      "choices": [
+        {
+          "english": "Talk to Mizuki.",
+          "answers": [
+            "美月と話す。",
+            "美月と話をする。"
+          ],
+          "to": "mizuki"
+        },
+        {
+          "english": "Wait for Mizuki to come to you.",
+          "answers": [
+            "美月を待つ。",
+            "美月が来るのを待つ。"
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "陸は一人で、もう一度試験を受ける。間違いは、ひとつだけだ。陸は、本当に勉強したのだ。",
+        "「先生は、見たのは俺だと思ったんですね」",
+        "「ごめんね、陸。先生の間違いだった」",
+        "「いいんです。いつもは、間違いばかりだから」",
+        "でも、陸はまだ何か心配しているようだ。",
+        "「先生、手紙を書いた人のことですけど……みんなの前で名前を言うのは、やめてください。きっと、何か理由があると思います」",
+        "陸じゃないなら、美月だ。"
+      ],
+      "english": [
+        "Riku takes the exam again, on his own. There's only one mistake. He really did study.",
+        "“So you thought it was me who looked, Teacher.”",
+        "“I'm sorry, Riku. I was wrong.”",
+        "“It's all right. I usually get almost everything wrong, after all.”",
+        "But something still seems to be worrying Riku.",
+        "“Teacher, about the person who wrote the letter… please don't say the name in front of everybody. I think there must be some reason.”",
+        "If it isn't Riku, it's Mizuki."
+      ],
+      "choices": [
+        {
+          "english": "Talk to Mizuki.",
+          "answers": [
+            "美月と話す。",
+            "美月と話をする。"
+          ],
+          "to": "mizuki"
+        },
+        {
+          "english": "Wait for Mizuki to come to you.",
+          "answers": [
+            "美月を待つ。",
+            "美月が来るのを待つ。"
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "mizuki",
+      "text": [
+        "授業の後で、私は美月を呼ぶ。部屋には、私と美月だけだ。",
+        "美月は、とても疲れているようだ。",
+        "「先生、何ですか？」"
+      ],
+      "english": [
+        "After class, I call Mizuki over. There's only me and Mizuki in the room.",
+        "Mizuki looks very tired.",
+        "“What is it, Teacher?”"
+      ],
+      "choices": [
+        {
+          "english": "Show Mizuki the letter.",
+          "answers": [
+            "手紙を見せる。",
+            "美月に手紙を見せる。"
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Ask her if she's all right.",
+          "answers": [
+            "大丈夫？",
+            "美月、大丈夫？",
+            "大丈夫なの？"
+          ],
+          "to": "confess"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "私は待つことにした。全部の授業が終わると、学校にはもうほとんど誰もいない。",
+        "すると、私の部屋の前に、美月が立っていた。とても疲れているようだ。",
+        "「先生、ちょっといいですか？」"
+      ],
+      "english": [
+        "I decided to wait. When all the classes are over, there's hardly anybody left in the school.",
+        "Then I saw Mizuki, standing in front of my room. She looks very tired.",
+        "“Teacher, do you have a moment?”"
+      ],
+      "choices": [
+        {
+          "english": "Show Mizuki the letter.",
+          "answers": [
+            "手紙を見せる。",
+            "美月に手紙を見せる。"
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Ask her if she's all right.",
+          "answers": [
+            "大丈夫？",
+            "美月、大丈夫？",
+            "大丈夫なの？"
+          ],
+          "to": "confess"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "「先生、手紙を書いたのは、私です。陸の答えを見たんです。ごめんなさい」",
+        "「どうして見たの？」",
+        "「母が病気で、毎日病院に行っていたから、勉強する時間がなかったんです。でも、陸はいつも図書館で勉強していたから、陸の答えは正しいと思ったんです」",
+        "「それは大変だったね。でも、どうして、手紙に名前がないの？」",
+        "「みんな、私は失敗しないと思っているんです。母も、先生も。だから、みんなが本当のことを知るのが怖いんです」"
+      ],
+      "english": [
+        "“Teacher, I'm the one who wrote that letter. I looked at Riku's answers. I'm sorry.”",
+        "“Why did you look?”",
+        "“My mother is ill, and I've been going to the hospital every day, so I had no time to study. But Riku was always studying in the library, so I thought his answers would be right.”",
+        "“That must have been hard. But why is there no name on the letter?”",
+        "“Everybody thinks I never fail. My mother does, and so do you. So I'm afraid of everybody finding out the truth.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to take the exam again.",
+          "answers": [
+            "もう一度試験を受けるんだよ。",
+            "もう一度試験を受けること。"
+          ],
+          "to": "end_again"
+        },
+        {
+          "english": "Tell her to tell Riku the truth.",
+          "answers": [
+            "陸に本当のことを言って。",
+            "陸に本当のことを言うんだよ。"
+          ],
+          "to": "end_riku"
+        },
+        {
+          "english": "Tell her you won't talk about the letter anymore.",
+          "answers": [
+            "もう、手紙の話はしないよ。",
+            "もう、この手紙の話はしないよ。"
+          ],
+          "to": "end_forget"
+        }
+      ]
+    },
+    {
+      "id": "class",
+      "text": [
+        "次の朝、私はみんなに手紙を見せる。",
+        "「友達の答えを見た人がいます。これを書いた人は、後で先生のところに来てください」",
+        "「陸だよ」と誰かが言った。「絶対に陸だ。いつもは間違いばかりなのに、今日は『英語は簡単だ』と言っていたから」",
+        "陸は何も言わない。そして、部屋を出て行く。",
+        "美月も何も言わない。ずっと机を見ている。"
+      ],
+      "english": [
+        "The next morning, I show everyone the letter.",
+        "“Somebody looked at a friend's answers. Whoever wrote this, please come and see me later.”",
+        "“It's Riku,” somebody said. “It has to be Riku. He always gets everything wrong, but today he was saying, ‘English is easy’.”",
+        "Riku says nothing. And he walks out of the room.",
+        "Mizuki says nothing either. She keeps looking at her desk."
+      ],
+      "choices": [
+        {
+          "english": "Look for Riku.",
+          "answers": [
+            "陸を探す。",
+            "陸を探すよ。"
+          ],
+          "to": "outside"
+        },
+        {
+          "english": "Talk to Mizuki.",
+          "answers": [
+            "美月と話す。",
+            "美月と話をする。"
+          ],
+          "to": "confess_c"
+        }
+      ]
+    },
+    {
+      "id": "outside",
+      "text": [
+        "陸は、学校の近くで、一人で海を見ていた。",
+        "「みんな、俺だと思っているんです。でも、俺は勉強しました。船長になりたいから。船長には、英語が必要です」"
+      ],
+      "english": [
+        "Riku was near the school, looking at the sea on his own.",
+        "“Everybody thinks it was me. But I studied. Because I want to be a ship's captain. A captain needs English.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Riku that you believe him.",
+          "answers": [
+            "陸を信じる。",
+            "陸を信じるよ。",
+            "陸の言うことを信じるよ。"
+          ],
+          "to": "end_all"
+        },
+        {
+          "english": "Ask Riku if he wrote the letter.",
+          "answers": [
+            "手紙を書いたのは陸？",
+            "陸が手紙を書いたの？",
+            "手紙を書いたのは陸なの？"
+          ],
+          "to": "end_lost"
+        }
+      ]
+    },
+    {
+      "id": "confess_c",
+      "text": [
+        "私は、部屋の外で美月と話す。",
+        "「先生、手紙を書いたのは、私です。陸の答えを見たんです。陸は何もしていません」",
+        "「どうして見たの？」",
+        "「母が病気で、毎日病院に行っていたから、勉強する時間がなかったんです。でも、陸はいつも図書館で勉強していたから、陸の答えは正しいと思ったんです」",
+        "「それは大変だったね。でも、どうして、手紙に名前がないの？」",
+        "「みんな、私は失敗しないと思っているんです。母も、先生も。だから、みんなが本当のことを知るのが怖いんです」"
+      ],
+      "english": [
+        "I talk to Mizuki outside the room.",
+        "“Teacher, I'm the one who wrote that letter. I looked at Riku's answers. Riku didn't do anything wrong.”",
+        "“Why did you look?”",
+        "“My mother is ill, and I've been going to the hospital every day, so I had no time to study. But Riku was always studying in the library, so I thought his answers would be right.”",
+        "“That must have been hard. But why is there no name on the letter?”",
+        "“Everybody thinks I never fail. My mother does, and so do you. So I'm afraid of everybody finding out the truth.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to tell everybody the truth.",
+          "answers": [
+            "みんなに本当のことを言って。",
+            "みんなに本当のことを言うんだよ。"
+          ],
+          "to": "end_all2"
+        },
+        {
+          "english": "Tell her you won't talk about the letter anymore.",
+          "answers": [
+            "もう、手紙の話はしないよ。",
+            "もう、この手紙の話はしないよ。"
+          ],
+          "to": "end_forget"
+        }
+      ]
+    },
+    {
+      "id": "end_again",
+      "text": [
+        "美月は一人で、もう一度試験を受ける。いつもの美月とは違う。間違いがたくさんある。",
+        "「間違いばかりですね」と美月は言った。",
+        "「うん。でも、これは全部、美月の答えだよ」",
+        "その夜、美月は病院に行って、お母さんと話をした。",
+        "次の朝、美月が私のところに来た。",
+        "「母に、全部話したんです。陸の答えを見たことも。すると、母は『失敗してもいいよ。毎日ありがとう。でも、明日の夜は、家でゆっくりするのよ』と言ってくれたんです」",
+        "今日の美月は、少し元気だ。"
+      ],
+      "english": [
+        "Mizuki takes the exam again, on her own. It isn't like her. There are a lot of mistakes.",
+        "“It's full of mistakes, isn't it?” said Mizuki.",
+        "“Yes. But these are all your own answers.”",
+        "That night, Mizuki went to the hospital and had a talk with her mother.",
+        "The next morning, Mizuki came to see me.",
+        "“I told my mother everything. About looking at Riku's answers, too. And she said, ‘It's all right to fail. Thank you for coming every day. But tomorrow night, take it easy at home.’”",
+        "Mizuki is a little brighter today."
+      ]
+    },
+    {
+      "id": "end_riku",
+      "text": [
+        "美月は、すぐに陸のところに行った。陸は図書館で、英語の本を読んでいた。私は、少し後で部屋に入る。",
+        "「陸、ごめん。私、試験で陸の答えを見たの」",
+        "「どうして俺の答えを見たの？　俺、いつもは間違いばかりだよ」",
+        "「陸が毎日ここで勉強していたから。絶対に正しいと思ったの」",
+        "陸は、少し考えているようだった。そして、美月に自分の本を見せる。",
+        "「じゃあ、俺が英語を教えるよ。いつがいい？」",
+        "「陸が、私に？」",
+        "「うん。俺、今は、英語がとても好きなんだ」"
+      ],
+      "english": [
+        "Mizuki went to see Riku right away. He was in the library, reading an English book. I go in a little after her.",
+        "“Riku, I'm sorry. I looked at your answers in the exam.”",
+        "“Why did you look at my answers? I usually get almost everything wrong.”",
+        "“Because you were studying here every day. I thought they had to be right.”",
+        "Riku seemed to think for a little. Then he shows Mizuki his book.",
+        "“Then I'll teach you English. When would be good?”",
+        "“You, teach me?”",
+        "“Yes. I really like English now.”"
+      ]
+    },
+    {
+      "id": "end_forget",
+      "text": [
+        "「いいんですか？」と美月は言った。",
+        "次の朝、私はみんなの机に答案を置く。みんなは、自分の答案と友達の答案を見る。すると、美月と陸の答えが同じだと、みんなにもわかった。",
+        "「陸が美月の答えを見たんだ」とみんなが言う。陸は「俺は勉強したんだ」と言った。でも、陸を信じる人はいない。美月は何も言わない。私が「陸じゃない」と言うと、みんなは「じゃあ、美月だ」と思うだろう。だから、私も何も言わない。",
+        "次の朝、私の机の上に、また手紙があった。",
+        "『先生、ごめんなさい。陸は何もしていません。今日、みんなに本当のことを言うつもりです。私と一緒にいてください』",
+        "この手紙には、名前がある。"
+      ],
+      "english": [
+        "“Is that really all right?” said Mizuki.",
+        "The next morning, I put the exam papers on everybody's desks. They look at their own papers and their friends' papers. And then they could tell too: Mizuki's and Riku's answers are the same.",
+        "“Riku looked at Mizuki's answers,” everybody says. “I studied,” said Riku. But nobody believes him. Mizuki says nothing. If I say, “It wasn't Riku,” they'll all think, “Then it was Mizuki.” So I don't say anything either.",
+        "The next morning, there was another letter on my desk.",
+        "“I'm sorry, Teacher. Riku didn't do anything wrong. Today I'm going to tell everybody the truth. Please be there with me.”",
+        "This letter has a name on it."
+      ]
+    },
+    {
+      "id": "end_all",
+      "text": [
+        "「よかった！」と陸は言った。",
+        "その時、美月が来た。とても急いで来たようだ。",
+        "「陸、ごめん！　先生、手紙を書いたのは私です。母が病気で、勉強する時間がなかったんです。だから、陸の答えを見たんです」",
+        "陸は驚いた。",
+        "「美月が、俺の答えを見たの？　学校で一番の美月が？」",
+        "「陸が毎日、図書館で勉強しているのを見たから。陸の答えは正しいと思ったの」と美月が言った。",
+        "「俺の答えが正しい？　やった！」と陸は言った。陸は、もう元気だ。",
+        "「私、みんなに本当のことを言うね」と美月が言った。",
+        "「うん。じゃあ、一緒に行こう」と陸が言った。",
+        "私たちは、みんなで学校に戻る。"
+      ],
+      "english": [
+        "“Oh, good!” said Riku.",
+        "Just then, Mizuki came. She seems to have hurried here.",
+        "“Riku, I'm sorry! Teacher, I'm the one who wrote the letter. My mother is ill, and I had no time to study. So I looked at Riku's answers.”",
+        "Riku was surprised.",
+        "“You looked at my answers? You, the best student in the school?”",
+        "“Because I saw you studying in the library every day. I thought your answers would be right,” said Mizuki.",
+        "“My answers are right? Yes!” said Riku. He's cheered up already.",
+        "“I'm going to tell everybody the truth,” said Mizuki.",
+        "“OK. Let's go together, then,” said Riku.",
+        "We all go back to the school together."
+      ]
+    },
+    {
+      "id": "end_all2",
+      "text": [
+        "美月は、みんなに言った。",
+        "「友達の答えを見たのは、私です。手紙を書いたのも、私です。陸は何もしていません」",
+        "みんなはとても驚いた。その時、陸が部屋に戻って来る。",
+        "「陸、ごめんね。陸の答えを見たのは、私なの」と美月が言った。",
+        "「陸だ」と言った子も、「ごめん。俺の間違いだった」と言った。",
+        "「いいよ」と陸。「でも、俺、本当に勉強したんだよ。船長になりたいんだ。船長には、英語が必要だからね」",
+        "次の試験の前に、みんなは陸のところに行った。",
+        "「ねえ、陸。英語を教えて！」"
+      ],
+      "english": [
+        "Mizuki spoke to everybody.",
+        "“I'm the one who looked at a friend's answers. I wrote the letter, too. Riku didn't do anything wrong.”",
+        "Everybody was very surprised. Just then, Riku comes back into the room.",
+        "“I'm sorry, Riku. I'm the one who looked at your answers,” said Mizuki.",
+        "The boy who had said it was Riku said, “Sorry. I was wrong,” too.",
+        "“It's OK,” says Riku. “But I really did study, you know. I want to be a ship's captain. And a captain needs English.”",
+        "Before the next exam, everybody went to see Riku.",
+        "“Hey, Riku. Teach us English!”"
+      ]
+    },
+    {
+      "id": "end_lost",
+      "text": [
+        "「先生も、俺だと思うんですか？」",
+        "陸は、もう何も言わない。そして、一人で家に帰る。",
+        "授業が終わると、美月が私のところに来た。",
+        "「先生、手紙を書いたのは、私です。母が病気で、勉強する時間がなかったんです。でも、陸は毎日勉強していたから、陸の答えを見たんです」",
+        "次の朝、美月はみんなに本当のことを言った。私も、陸に「ごめんね」と言った。",
+        "「もういいんです」と陸は言った。",
+        "次の英語の試験で、陸の紙には、答えがひとつもなかった。"
+      ],
+      "english": [
+        "“You think it was me too, Teacher?”",
+        "Riku doesn't say anything more. And he goes home on his own.",
+        "When classes were over, Mizuki came to see me.",
+        "“Teacher, I'm the one who wrote the letter. My mother is ill, and I had no time to study. But Riku was studying every day, so I looked at his answers.”",
+        "The next morning, Mizuki told everybody the truth. And I said sorry to Riku.",
+        "“It doesn't matter anymore,” said Riku.",
+        "In the next English exam, there wasn't a single answer on Riku's paper."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,608 @@
+{
+  "language": "jpn",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "戻って来るお菓子",
+  "title_english": "The Sweets That Come Back",
+  "genre": "comedy of manners",
+  "names": [
+    "節子",
+    "香織"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "夫"
+      ],
+      "english": "husband"
+    },
+    {
+      "forms": [
+        "お菓子"
+      ],
+      "english": "sweets"
+    },
+    {
+      "forms": [
+        "箱",
+        "一箱"
+      ],
+      "english": "box (一箱: one box)"
+    },
+    {
+      "forms": [
+        "あげた",
+        "あげて",
+        "あげない"
+      ],
+      "english": "to give (あげた: gave)"
+    },
+    {
+      "forms": [
+        "ありがとうございます"
+      ],
+      "english": "thank you very much"
+    },
+    {
+      "forms": [
+        "言いにくい"
+      ],
+      "english": "hard to say, hard to tell"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "節子さんは、夫のお母さんだ。最近、私は節子さんに、とてもいいお菓子を一箱あげた。",
+        "今日は、香織さんがうちに来た。近くに住んでいる人だ。いつも節子さんと一緒にテニスをしている。",
+        "「これ、どうぞ。とてもいいお菓子ですよ」と香織さんは言った。「うちの家族は、お菓子が嫌いなんです」",
+        "同じお菓子だ！　箱を開けると、中に手紙がある。『お母さん、いつもありがとう』。これは、私が書いた手紙だ！　香織さんは、まだ手紙を見ていない。",
+        "節子さんは、私のお菓子が好きじゃないの？　今夜、節子さんはうちに来て、一緒に食事をする。"
+      ],
+      "english": [
+        "Setsuko is my husband's mother. Recently I gave her a box of very good sweets.",
+        "Today Kaori came to our place. She lives nearby. She always plays tennis with Setsuko.",
+        "“This is for you. They're very good sweets,” said Kaori. “My family hates sweets.”",
+        "They're the same sweets! When I open the box, there's a note inside. “Thank you for everything, Mother.” This is the note I wrote! Kaori hasn't seen it yet.",
+        "Doesn't Setsuko like my sweets? Tonight Setsuko is coming to our place to have dinner with us."
+      ],
+      "choices": [
+        {
+          "english": "Ask Kaori if these sweets are from Setsuko.",
+          "answers": [
+            "節子さんからのお菓子ですか？",
+            "これは節子さんからのお菓子ですか？"
+          ],
+          "to": "asked"
+        },
+        {
+          "english": "Just say thank you.",
+          "answers": [
+            "ありがとうございます。",
+            "お菓子をありがとうございます。"
+          ],
+          "to": "husband"
+        }
+      ]
+    },
+    {
+      "id": "asked",
+      "text": [
+        "「はい、そうです。どうして知っているんですか？」と香織さんは言った。",
+        "私は香織さんに手紙を見せる。「これは、私が書いた手紙です」",
+        "「そんな！　私、何も知らないで……」と香織さんは言った。「でも、節子さんは、お菓子が大好きですよ。ただ、病気なんです。先生が、『お菓子はダメだ』と言うんですよ」",
+        "「節子さんが、病気なんですか？」",
+        "「はい。でも、心配しないでください。毎日テニスをしているんですよ。家族にはまだ何も言っていないようです。あ、これは、私が言ってはいけないことでした！」"
+      ],
+      "english": [
+        "“Yes, they are. How do you know?” said Kaori.",
+        "I show Kaori the note. “This is a note I wrote.”",
+        "“Oh no! I had no idea...” said Kaori. “But Setsuko loves sweets, you know. It's just that she's ill. Her doctor says, ‘No sweets.’”",
+        "“Setsuko is ill?”",
+        "“Yes. But please don't worry. She plays tennis every day. It seems she hasn't said anything to her family yet. Oh, I wasn't supposed to say that!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell your husband everything.",
+          "answers": [
+            "夫に全部言う。",
+            "夫に、病気のことを全部言う。"
+          ],
+          "to": "tell_h"
+        },
+        {
+          "english": "Decide that you can't tell your husband.",
+          "answers": [
+            "夫に言うことはできない。",
+            "夫にそれを言うことはできない。"
+          ],
+          "to": "dinner_k"
+        }
+      ]
+    },
+    {
+      "id": "tell_h",
+      "text": [
+        "夫が仕事から帰って来ると、私は節子さんの病気のことを言う。",
+        "「お母さんが病気？　本当に？」夫は、すぐに節子さんに電話した。「お母さん、病気なの？　あのお菓子も、全部うちにあるよ！　今夜は、早く来て！」",
+        "節子さんは、すぐに来た。そして、私の前に座って、静かに言った。",
+        "「いいお菓子なのに、香織さんにあげてしまって……。息子は、すぐに心配するでしょう？　だから、病気のことは言いにくいんです。でも、明日も香織さんと一緒にテニスをするんですよ」"
+      ],
+      "english": [
+        "When my husband comes home from work, I tell him about Setsuko's illness.",
+        "“Mom's ill? Really?” My husband phoned Setsuko right away. “Mom, are you ill? And those sweets are all here at our place! Come early tonight!”",
+        "Setsuko came right away. She sat down in front of me and said quietly:",
+        "“They were such good sweets, and I went and gave them to Kaori... My son worries so easily, doesn't he? So it's hard to tell him I'm ill. But I'm playing tennis with Kaori again tomorrow, you know.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her to tell you things sooner.",
+          "answers": [
+            "もっと早く言ってください。",
+            "もっと早く私に言ってください。"
+          ],
+          "to": "end_worry"
+        },
+        {
+          "english": "Say you want to play tennis with her too.",
+          "answers": [
+            "私も一緒にしたいです。",
+            "私も、お母さんと一緒にしたいです。"
+          ],
+          "to": "end_tennis"
+        }
+      ]
+    },
+    {
+      "id": "husband",
+      "text": [
+        "香織さんは家に帰る。後で、夫が仕事から帰って来る。",
+        "「いいお菓子だね」と夫は言った。それから、手紙を見る。「あれ？　これは、お母さんにあげたお菓子じゃないの？」",
+        "「そうなの。お母さんが香織さんにあげて、香織さんが私にくれたの」",
+        "「変だな。お母さんは、お菓子が大好きなのに」"
+      ],
+      "english": [
+        "Kaori goes home. Later, my husband comes home from work.",
+        "“Nice sweets,” said my husband. Then he looks at the note. “Huh? Aren't these the sweets you gave Mom?”",
+        "“Yes. She gave them to Kaori, and Kaori gave them to me.”",
+        "“That's strange. Mom loves sweets.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him to phone his mother.",
+          "answers": [
+            "お母さんに電話して。",
+            "今すぐお母さんに電話して。"
+          ],
+          "to": "phone"
+        },
+        {
+          "english": "Say you'll put these sweets out tonight.",
+          "answers": [
+            "今夜、このお菓子を出すよ。",
+            "今夜、お母さんにこのお菓子を出すよ。"
+          ],
+          "to": "table"
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "text": [
+        "夫は節子さんに電話する。「お母さん、あのお菓子、どうだった？　……毎日？　……そうか。じゃあ、今夜ね」",
+        "「何だって？」と私は言った。",
+        "「『とてもいいお菓子だから、毎日、少しだけ食べるの』って」と夫は言った。",
+        "でも、お菓子は全部ここにある。どうして節子さんは、本当のことを言ってくれないの？"
+      ],
+      "english": [
+        "My husband phones Setsuko. “Mom, how were those sweets? ...Every day? ...I see. Well, see you tonight.”",
+        "“What did she say?” I said.",
+        "“She said, ‘They're very good sweets, so I eat just a few every day,’” said my husband.",
+        "But all the sweets are here. Why isn't Setsuko telling the truth?"
+      ],
+      "choices": [
+        {
+          "english": "Put the sweets out tonight.",
+          "answers": [
+            "今夜、お菓子を出す。",
+            "今夜、このお菓子を出す。"
+          ],
+          "to": "table_p"
+        },
+        {
+          "english": "Tell your husband not to show her the box.",
+          "answers": [
+            "お母さんに箱を見せるのはダメだよ。",
+            "この箱を見せるのはダメだよ。"
+          ],
+          "to": "hide"
+        }
+      ]
+    },
+    {
+      "id": "table",
+      "text": [
+        "節子さんが来た。みんなで一緒に食事をする。それから、私はお菓子の箱を出す。",
+        "節子さんは、ずっと箱を見ている。",
+        "「いいお菓子ですね」と節子さんは言った。「でも、私は水だけでいいです」"
+      ],
+      "english": [
+        "Setsuko came. We all have dinner together. Then I put out the box of sweets.",
+        "Setsuko keeps looking at the box.",
+        "“Those are nice sweets,” said Setsuko. “But just water is fine for me.”"
+      ],
+      "choices": [
+        {
+          "english": "Show her the note.",
+          "answers": [
+            "お母さんに手紙を見せる。",
+            "節子さんに手紙を見せる。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Offer her the sweets one more time.",
+          "answers": [
+            "お母さん、お菓子をどうぞ。",
+            "お母さんもどうぞ。"
+          ],
+          "to": "truth2"
+        }
+      ]
+    },
+    {
+      "id": "table_p",
+      "text": [
+        "節子さんが来た。みんなで一緒に食事をする。それから、私はお菓子の箱を出す。",
+        "節子さんは、ずっと箱を見ている。",
+        "「いいお菓子ですね」と節子さんは言った。「でも、私は水だけでいいです」",
+        "「あれ？　お母さん、『毎日、少しだけ食べる』と言ったよね？」と夫は言った。節子さんは、静かに水を飲む。"
+      ],
+      "english": [
+        "Setsuko came. We all have dinner together. Then I put out the box of sweets.",
+        "Setsuko keeps looking at the box.",
+        "“Those are nice sweets,” said Setsuko. “But just water is fine for me.”",
+        "“Huh? Mom, didn't you say, ‘I eat just a few every day’?” said my husband. Setsuko quietly drinks her water."
+      ],
+      "choices": [
+        {
+          "english": "Show her the note.",
+          "answers": [
+            "お母さんに手紙を見せる。",
+            "節子さんに手紙を見せる。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Offer her the sweets one more time.",
+          "answers": [
+            "お母さん、お菓子をどうぞ。",
+            "お母さんもどうぞ。"
+          ],
+          "to": "truth2"
+        }
+      ]
+    },
+    {
+      "id": "hide",
+      "text": [
+        "節子さんが来た。箱は別の部屋にある。みんなで一緒に食事をする。",
+        "「お菓子をありがとうございます」と節子さんは私に言った。「とてもいいお菓子だから、毎日、少しだけ食べるんですよ」",
+        "夫が私の顔を見ている。"
+      ],
+      "english": [
+        "Setsuko came. The box is in another room. We all have dinner together.",
+        "“Thank you for the sweets,” Setsuko said to me. “They're very good, so I eat just a few every day.”",
+        "My husband is looking at my face."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that those sweets are here.",
+          "answers": [
+            "あのお菓子は、ここにあるんです。",
+            "あのお菓子は、うちにあるんですよ。"
+          ],
+          "to": "truth3"
+        },
+        {
+          "english": "Say you'll buy her those sweets again.",
+          "answers": [
+            "また、あのお菓子を買うことにします。",
+            "じゃあ、またあのお菓子を買うことにします。"
+          ],
+          "to": "end_loop"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "節子さんは手紙を見る。そして、静かに言った。「これは、私が香織さんにあげたお菓子ですね……」",
+        "「はい。香織さんがくれたんです。どうして香織さんにあげたんですか？」と私は言った。",
+        "「お菓子は大好きなんですよ。でも、病気だから、先生が『ダメだ』と言うので……」",
+        "「病気？　お母さんが？」と夫は言った。",
+        "「そんな顔をしないで。悪い病気じゃないよ。昨日も、香織さんとテニスをしたんだから」"
+      ],
+      "english": [
+        "Setsuko looks at the note. And she said quietly, “These are the sweets I gave Kaori, aren't they...”",
+        "“Yes. Kaori gave them to me. Why did you give them to her?” I said.",
+        "“I love sweets. But I'm ill, so my doctor says, ‘No’...”",
+        "“Ill? You, Mom?” said my husband.",
+        "“Don't make that face. It's not a bad illness. I played tennis with Kaori just yesterday.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her to tell you things sooner.",
+          "answers": [
+            "もっと早く言ってください。",
+            "もっと早く私に言ってください。"
+          ],
+          "to": "end_worry"
+        },
+        {
+          "english": "Say you want to play tennis with her too.",
+          "answers": [
+            "私も一緒にしたいです。",
+            "私も、お母さんと一緒にしたいです。"
+          ],
+          "to": "end_tennis"
+        }
+      ]
+    },
+    {
+      "id": "truth2",
+      "text": [
+        "節子さんは、お菓子を取る。でも、食べるのをやめた。",
+        "「やっぱりダメです」と節子さんは言った。「私は病気だから、先生が『お菓子はダメだ』と言うんです。それで、この箱は香織さんにあげたんですよ」",
+        "「それを、香織さんが私にくれたんです」と私は言った。",
+        "「お母さんが病気？　じゃあ、香織さんとテニスをするのもダメでしょう？」と夫は言った。",
+        "「それはいいの。先生も『毎日しなさい』って」"
+      ],
+      "english": [
+        "Setsuko takes a sweet. But she decided not to eat it.",
+        "“No, I mustn't,” said Setsuko. “I'm ill, so my doctor says, ‘No sweets.’ That's why I gave this box to Kaori.”",
+        "“And Kaori gave it to me,” I said.",
+        "“You're ill, Mom? Then you shouldn't be playing tennis with Kaori either, should you?” said my husband.",
+        "“That's fine. The doctor even says, ‘Do it every day.’”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her to tell you things sooner.",
+          "answers": [
+            "もっと早く言ってください。",
+            "もっと早く私に言ってください。"
+          ],
+          "to": "end_worry"
+        },
+        {
+          "english": "Say you want to play tennis with her too.",
+          "answers": [
+            "私も一緒にしたいです。",
+            "私も、お母さんと一緒にしたいです。"
+          ],
+          "to": "end_tennis"
+        }
+      ]
+    },
+    {
+      "id": "truth3",
+      "text": [
+        "私は節子さんに、箱と手紙を見せる。「香織さんがくれたんです」",
+        "「そうですか……。私が香織さんにあげたんです」と節子さんは静かに言った。「病気だから、お菓子はダメなんですよ」",
+        "「病気？　どうして言ってくれなかったの？」と夫は言った。",
+        "「すぐに心配するからだよ。でも、毎日、香織さんとテニスをしているの。香織さんより、私の方が上手だよ」"
+      ],
+      "english": [
+        "I show Setsuko the box and the note. “Kaori gave them to me.”",
+        "“I see... I gave them to Kaori,” Setsuko said quietly. “I'm ill, so I can't have sweets.”",
+        "“Ill? Why didn't you tell us?” said my husband.",
+        "“Because you worry so easily. But I play tennis with Kaori every day. I'm better than she is.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her to tell you things sooner.",
+          "answers": [
+            "もっと早く言ってください。",
+            "もっと早く私に言ってください。"
+          ],
+          "to": "end_worry"
+        },
+        {
+          "english": "Say you want to play tennis with her too.",
+          "answers": [
+            "私も一緒にしたいです。",
+            "私も、お母さんと一緒にしたいです。"
+          ],
+          "to": "end_tennis"
+        }
+      ]
+    },
+    {
+      "id": "dinner_k",
+      "text": [
+        "夫が仕事から帰って来る。それから、節子さんも来た。みんなで一緒に食事をする。",
+        "お菓子の箱は、まだこの部屋にある。",
+        "「あ、いいお菓子がある！」と夫は言った。「お母さん、お菓子が大好きだよね？　どうぞ！」",
+        "夫は、病気のことを何も知らない。節子さんは箱を見ている。それから、私の顔を見た。"
+      ],
+      "english": [
+        "My husband comes home from work. Then Setsuko came too. We all have dinner together.",
+        "The box of sweets is still in this room.",
+        "“Oh, there are some nice sweets!” said my husband. “Mom, you love sweets, right? Here!”",
+        "My husband knows nothing about the illness. Setsuko is looking at the box. Then she looked at my face."
+      ],
+      "choices": [
+        {
+          "english": "Say that those are all your sweets.",
+          "answers": [
+            "それは全部、私のお菓子だよ。",
+            "それは全部、私のだよ。"
+          ],
+          "to": "secret"
+        },
+        {
+          "english": "Ask Setsuko to talk about her illness.",
+          "answers": [
+            "お母さん、病気の話をしてください。",
+            "病気の話をしてください。"
+          ],
+          "to": "truth_k"
+        }
+      ]
+    },
+    {
+      "id": "secret",
+      "text": [
+        "「全部？」と夫は言った。",
+        "「全部だよ。誰にもあげない！」と言って、私は箱を取る。",
+        "後で、夫がいない時に、節子さんは静かに言った。「香織さんが言ったんですね？」",
+        "「はい」",
+        "「ありがとう。息子は、すぐに心配するから」"
+      ],
+      "english": [
+        "“All of them?” said my husband.",
+        "“All of them. I'm not giving any to anyone!” I say, and I take the box.",
+        "Later, when my husband wasn't there, Setsuko said quietly, “Kaori told you, didn't she?”",
+        "“Yes.”",
+        "“Thank you. My son worries so easily.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her to tell him too.",
+          "answers": [
+            "夫にも言ってください。",
+            "夫にも病気のことを言ってください。"
+          ],
+          "to": "end_told"
+        },
+        {
+          "english": "Tell her not to worry: he doesn't know anything.",
+          "answers": [
+            "心配しないでください。夫は何も知らないです。",
+            "心配しないでください。夫は、まだ何も知らないです。"
+          ],
+          "to": "end_secret"
+        }
+      ]
+    },
+    {
+      "id": "truth_k",
+      "text": [
+        "「病気？　お母さんが？」と夫は言った。",
+        "「香織さんが言ったんですね」と節子さんは私に言った。それから、夫の顔を見る。「そうなの。だから、先生が『お菓子はダメだ』って」",
+        "夫は、すぐにお菓子の箱を取る。",
+        "「でも、テニスをするのはいいんだよ。明日も香織さんとするつもり」と節子さんは言った。"
+      ],
+      "english": [
+        "“Ill? You, Mom?” said my husband.",
+        "“Kaori told you, didn't she?” Setsuko said to me. Then she looks at my husband's face. “It's true. So my doctor says, ‘No sweets.’”",
+        "My husband takes the box of sweets away at once.",
+        "“But I'm allowed to play tennis. I'm going to play with Kaori tomorrow, too,” said Setsuko."
+      ],
+      "choices": [
+        {
+          "english": "Ask her to tell you things sooner.",
+          "answers": [
+            "もっと早く言ってください。",
+            "もっと早く私に言ってください。"
+          ],
+          "to": "end_worry"
+        },
+        {
+          "english": "Say you want to play tennis with her too.",
+          "answers": [
+            "私も一緒にしたいです。",
+            "私も、お母さんと一緒にしたいです。"
+          ],
+          "to": "end_tennis"
+        }
+      ]
+    },
+    {
+      "id": "end_worry",
+      "text": [
+        "「でも、みんな、すぐに心配するでしょう？」と節子さんは言った。",
+        "「家族だから、心配するのは私たちの仕事です」と私は言った。",
+        "今は毎日、節子さんから電話が来る。",
+        "「今日は先生に会うんです。それから、香織さんと一緒にテニスをして、テレビを見て……」",
+        "「お母さん、全部言うことはないよ」と夫は言った。でも、節子さんの話は、とても面白い。"
+      ],
+      "english": [
+        "“But you'd all start worrying right away, wouldn't you?” said Setsuko.",
+        "“We're family, so worrying is our job,” I said.",
+        "Now Setsuko phones every day.",
+        "“Today I'm seeing the doctor. After that I'll play tennis with Kaori, watch television...”",
+        "“Mom, you don't have to tell us everything,” said my husband. But what Setsuko has to say is very interesting."
+      ]
+    },
+    {
+      "id": "end_tennis",
+      "text": [
+        "「いいですね！　明日はどうですか？」と節子さんは言った。",
+        "今、私は節子さんと香織さんと一緒に、毎日テニスをしている。節子さんは、私よりずっと上手だ。",
+        "「早く！　もっと早く！」と節子さんが言う。これが病気の人なのか？",
+        "あのお菓子は、夫が全部食べることになった。"
+      ],
+      "english": [
+        "“That sounds nice! How about tomorrow?” said Setsuko.",
+        "Now I play tennis with Setsuko and Kaori every day. Setsuko is much better than me.",
+        "“Quick! Quicker!” says Setsuko. Is this really someone who's ill?",
+        "As for those sweets, my husband ended up eating them all."
+      ]
+    },
+    {
+      "id": "end_loop",
+      "text": [
+        "「……ありがとう」と節子さんは言った。",
+        "私はまた、節子さんに同じお菓子をあげた。もちろん、新しい手紙も書いた。",
+        "そして今日、また香織さんがうちに来た。「また、お菓子です。どうぞ」",
+        "同じ箱だ！　中には、私の新しい手紙がある。「これは、私が節子さんにあげたお菓子ですね？」と私は言った。",
+        "「そんな！」と香織さんは言った。「節子さんは病気だから、お菓子はダメなんです」",
+        "「病気？　本当に？」",
+        "「あ、これは、私が言ってはいけないことでした！」",
+        "私は、すぐに節子さんに電話した。"
+      ],
+      "english": [
+        "“...Thank you,” said Setsuko.",
+        "I gave Setsuko the same sweets again. Of course, I wrote a new note too.",
+        "And today, Kaori came to our place again. “Sweets again. Here you are.”",
+        "It's the same box! Inside is my new note. “These are the sweets I gave Setsuko, aren't they?” I said.",
+        "“Oh no!” said Kaori. “Setsuko is ill, so she can't have sweets.”",
+        "“Ill? Really?”",
+        "“Oh, I wasn't supposed to say that!”",
+        "I phoned Setsuko right away."
+      ]
+    },
+    {
+      "id": "end_told",
+      "text": [
+        "節子さんは、夫に全部言うことにした。",
+        "「病気？　お母さんが？　本当に？」と夫は言った。",
+        "今は毎日、夫が節子さんに電話する。「お母さん、今日はどう？　何を食べるの？　お菓子はダメだよ！」",
+        "「だから、息子には言いにくいんですよ」と節子さんは私に言う。でも、その電話が大好きなようだ。"
+      ],
+      "english": [
+        "Setsuko decided to tell my husband everything.",
+        "“Ill? You, Mom? Really?” said my husband.",
+        "Now my husband phones Setsuko every day. “Mom, how are you today? What are you eating? No sweets!”",
+        "“This is why it's hard to tell my son,” Setsuko says to me. But she seems to love those phone calls."
+      ]
+    },
+    {
+      "id": "end_secret",
+      "text": [
+        "私は、病気の話を誰にもしない。だから、夫はまだ何も知らない。",
+        "でも、私はお菓子が大好きな人だと、夫は思っているようだ。仕事から帰って来ると、よくお菓子をくれる。",
+        "節子さんには、もうお菓子をあげない。最近は、音楽の本をあげた。もちろん、手紙も書いた。",
+        "今日も、香織さんがうちに来た。でも、本はない。よかった！"
+      ],
+      "english": [
+        "I don't talk about the illness to anyone. So my husband still doesn't know anything.",
+        "But he seems to think I love sweets. When he comes home from work, he often gives me some.",
+        "I don't give Setsuko sweets anymore. Recently I gave her a music book. Of course, I wrote a note too.",
+        "Today, too, Kaori came to our place. But there's no book. Good!"
+      ]
+    }
+  ]
+}

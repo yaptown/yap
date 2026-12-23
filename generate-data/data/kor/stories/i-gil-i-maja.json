@@ -1,0 +1,309 @@
+{
+  "language": "kor",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "이 길이 맞아!",
+  "title_english": "This Is the Right Way!",
+  "genre": "comedy",
+  "names": [
+    "봉수"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "길"
+      ],
+      "english": "way, road"
+    },
+    {
+      "forms": [
+        "역"
+      ],
+      "english": "station"
+    },
+    {
+      "forms": [
+        "맞아",
+        "맞아요"
+      ],
+      "english": "it’s right, that’s right"
+    },
+    {
+      "forms": [
+        "알아",
+        "아세요"
+      ],
+      "english": "know (아세요: do you know? to an older person)"
+    },
+    {
+      "forms": [
+        "물어봐요"
+      ],
+      "english": "ask"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "친구가 역에 있어요. 난 지금 역에 가요. 그런데 길을 몰라요.",
+        "저기 어떤 아저씨가 있어요. 난 그 아저씨한테 물어봐요.",
+        "“아저씨, 역이 어디예요? 길을 아세요?”",
+        "“역? 나 봉수야! 난 길을 다 알아! 이 길이 맞아. 아니, 저 길! 아니, 이 길!”",
+        "뭐야? 이 아저씨도 길을 몰라!"
+      ],
+      "english": [
+        "My friend is at the station. I’m going to the station now. But I don’t know the way.",
+        "There’s a man over there. I ask him.",
+        "“Excuse me, sir, where’s the station? Do you know the way?”",
+        "“The station? I’m Bongsu! I know all the roads! This way is right. No, that way! No, this way!”",
+        "What? This man doesn’t know the way either!"
+      ],
+      "choices": [
+        {
+          "english": "Agree to go this way.",
+          "answers": [
+            "네, 이 길로 가요.",
+            "그럼 이 길로 가요.",
+            "좋아요, 이 길로 가요."
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Ask him if this way is really right.",
+          "answers": [
+            "정말 이 길이 맞아요?",
+            "이 길이 정말 맞아요?",
+            "진짜 이 길이 맞아요?"
+          ],
+          "to": "doubt"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "아저씨는 안 가요. 난 혼자 이 길로 가요. 하지만 여기에는 역이 없어요. 아무것도 없어요.",
+        "그래서 난 다시 봉수 아저씨한테 가요. 아저씨는 아직 거기 있어요.",
+        "“아저씨, 이 길에는 역이 없어요!”",
+        "“없어? 그럼 저 길이 맞아! 난 다 알아!”"
+      ],
+      "english": [
+        "The man doesn’t come. I go this way on my own. But there’s no station here. There’s nothing.",
+        "So I go back to Bongsu. He’s still there.",
+        "“Sir, there’s no station this way!”",
+        "“There isn’t? Then that way is right! I know everything!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him to go with you.",
+          "answers": [
+            "아저씨, 같이 가요.",
+            "같이 가요.",
+            "저랑 같이 가요."
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Ask him if he really knows the way.",
+          "answers": [
+            "아저씨, 정말 길을 아세요?",
+            "정말 길을 아세요?"
+          ],
+          "to": "confess"
+        }
+      ]
+    },
+    {
+      "id": "doubt",
+      "text": [
+        "“그래, 맞아! 이 길이 맞아. 그리고… 저 길도 맞아!”",
+        "“이 길도 맞아요? 저 길도 맞아요?”",
+        "“그래! 길은 다 맞아!”"
+      ],
+      "english": [
+        "“Yes, it’s right! This way is right. And… that way is right too!”",
+        "“This way is right? And that way is right too?”",
+        "“Yes! All roads are right!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him to go with you.",
+          "answers": [
+            "아저씨, 같이 가요.",
+            "같이 가요.",
+            "저랑 같이 가요."
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Ask him if he really knows the way.",
+          "answers": [
+            "아저씨, 정말 길을 아세요?",
+            "정말 길을 아세요?"
+          ],
+          "to": "confess"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "“좋아, 나랑 같이 가자!”",
+        "우리는 저 길로 가요. 그리고 다른 길로 가요. 그리고 또 다른 길로 가요. 하지만 역은 없어요.",
+        "그런데 다른 사람이 우리한테 와요.",
+        "“저, 역이 어디예요?”",
+        "“역? 난 다 알아! 이 길이 맞아!”"
+      ],
+      "english": [
+        "“All right, come with me!”",
+        "We go that way. Then we go another way. And then another. But there’s no station.",
+        "But then someone else comes up to us.",
+        "“Um, where’s the station?”",
+        "“The station? I know everything! This way is right!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the person that this man doesn’t know the way.",
+          "answers": [
+            "이 아저씨는 길을 몰라요.",
+            "이 아저씨는 몰라요."
+          ],
+          "to": "exposed"
+        },
+        {
+          "english": "Invite the person to come with you both.",
+          "answers": [
+            "우리랑 같이 가요.",
+            "같이 가요.",
+            "다 같이 가요."
+          ],
+          "to": "parade"
+        }
+      ]
+    },
+    {
+      "id": "exposed",
+      "text": [
+        "“네? 정말요? 아저씨, 정말 길을 아세요?”",
+        "봉수 아저씨는 이제 말을 잘 못해요.",
+        "“그게… 그래, 난 몰라. 나도 역에 가. 그런데 길을 몰라.”",
+        "“괜찮아요, 아저씨. 우리도 길을 몰라요.”"
+      ],
+      "english": [
+        "“Huh? Really? Sir, do you really know the way?”",
+        "Now Bongsu can hardly get a word out.",
+        "“Well… All right, I don’t know. I’m going to the station too. But I don’t know the way.”",
+        "“That’s OK, sir. We don’t know the way either.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest asking someone else.",
+          "answers": [
+            "다른 사람한테 물어봐요.",
+            "우리 다른 사람한테 물어봐요."
+          ],
+          "to": "found"
+        },
+        {
+          "english": "Suggest just keeping going.",
+          "answers": [
+            "그냥 계속 가요.",
+            "우리 그냥 계속 가요."
+          ],
+          "to": "lost"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "“나? 난… 그래, 나도 몰라. 나도 역에 가. 그런데 길을 몰라. 그래서 계속 여기 있어.”",
+        "“그럼 왜 계속 ‘맞아!’ 그래요?”",
+        "“난 ‘몰라’, 그 말이 정말 싫어.”",
+        "“괜찮아요. 저도 몰라요.”"
+      ],
+      "english": [
+        "“Me? I… All right, I don’t know either. I’m going to the station too. But I don’t know the way. So I’ve just been standing here.”",
+        "“Then why do you keep saying ‘That’s right!’?”",
+        "“I really hate saying ‘I don’t know.’”",
+        "“It’s OK. I don’t know either.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest asking someone else.",
+          "answers": [
+            "다른 사람한테 물어봐요.",
+            "우리 다른 사람한테 물어봐요."
+          ],
+          "to": "found"
+        },
+        {
+          "english": "Suggest just going that way.",
+          "answers": [
+            "그냥 저 길로 가요.",
+            "우리 그냥 저 길로 가요."
+          ],
+          "to": "lost"
+        }
+      ]
+    },
+    {
+      "id": "found",
+      "text": [
+        "저기 다른 아저씨가 있어요. 우리는 그 사람한테 물어봐요.",
+        "“저, 역이 어디예요? 우리는 길을 몰라요.”",
+        "“역이요? 저기예요. 저 길이에요.”",
+        "우리는 저 길로 가요. 아, 역이에요! 내 친구도 여기 있어요.",
+        "“봐! 이 길이 맞아! 나 봉수는 길을 다 알아!”"
+      ],
+      "english": [
+        "There’s another man over there. We ask him.",
+        "“Um, where’s the station? We don’t know the way.”",
+        "“The station? It’s over there. It’s that road.”",
+        "We go that way. Ah, the station! My friend is here too.",
+        "“See! This way is right! I, Bongsu, know all the roads!”"
+      ]
+    },
+    {
+      "id": "lost",
+      "text": [
+        "우리는 그냥 가요. 계속, 계속 가요. 하지만 역은 없어요.",
+        "“아저씨, 여기가 어디예요?”",
+        "“몰라!”",
+        "봉수 아저씨는 이제 ‘난 다 알아!’ 그런 말을 안 해요. 하지만 내 친구는 아직 역에 혼자 있어요."
+      ],
+      "english": [
+        "We just go. We keep going and going. But there’s no station.",
+        "“Sir, where are we?”",
+        "“I don’t know!”",
+        "Bongsu doesn’t say things like ‘I know everything!’ any more. But my friend is still alone at the station."
+      ]
+    },
+    {
+      "id": "parade",
+      "text": [
+        "그래서 우리는 다 같이 가요. 그리고 또 다른 사람이 와요. 또 다른 사람도 와요.",
+        "“저도 역에 가요!”",
+        "“저도요!”",
+        "이제 다들 우리랑 같이 가요. 하지만 아무도 길을 몰라요.",
+        "어? 저기 내 친구가 있어요!",
+        "“너 왜 이제 와? 그리고 다들 누구야?”",
+        "“우리는 다 역에 가.”",
+        "“역에 가? 여기가 역이야!”",
+        "“봐! 이 길이 맞아! 나 봉수는 길을 다 알아!”"
+      ],
+      "english": [
+        "So we all go together. And then another person comes. And another.",
+        "“I’m going to the station too!”",
+        "“Me too!”",
+        "Now everybody is coming with us. But nobody knows the way.",
+        "Huh? There’s my friend!",
+        "“What took you so long? And who is everybody?”",
+        "“We’re all going to the station.”",
+        "“To the station? This is the station!”",
+        "“See! This way is right! I, Bongsu, know all the roads!”"
+      ]
+    }
+  ]
+}

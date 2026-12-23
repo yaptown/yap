@@ -1,0 +1,529 @@
+{
+  "language": "hin",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "सबको डाकू चाहिए",
+  "title_english": "Everybody Wants a Bandit",
+  "genre": "western",
+  "names": [
+    "रामगढ़",
+    "भवानी"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "डाकू"
+      ],
+      "english": "bandit"
+    },
+    {
+      "forms": [
+        "कुआँ",
+        "कुएँ"
+      ],
+      "english": "well (for water)"
+    },
+    {
+      "forms": [
+        "सेठ"
+      ],
+      "english": "rich man (in a village)"
+    },
+    {
+      "forms": [
+        "पढ़ना",
+        "पढ़ी"
+      ],
+      "english": "to read (पढ़ी: read, in the past)"
+    },
+    {
+      "forms": [
+        "सुनते"
+      ],
+      "english": "listen (सब सुनते हैं: everybody listens)"
+    },
+    {
+      "forms": [
+        "उम्र"
+      ],
+      "english": "age"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "मैं टीचर हूँ, और रामगढ़ के स्कूल में मेरी नई नौकरी थी।",
+        "गाँव बहुत दूर था। मेरा पानी खत्म हो गया था, और सारा दिन मैंने किसी को नहीं देखा था।",
+        "तभी एक लड़का मेरे पास आया। “आप आ गए!” उसने कहा। “आप ही डाकू भवानी हैं ना? पूरा गाँव आपके इंतज़ार में है!”"
+      ],
+      "english": [
+        "I'm a teacher, and I had a new job at the school in Ramgarh.",
+        "The village was very far. My water had run out, and I hadn't seen anybody all day.",
+        "Then a boy came up to me. “You've come!” he said. “You're Bhavani the bandit, aren't you? The whole village is waiting for you!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're a teacher.",
+          "answers": [
+            "नहीं, मैं टीचर हूँ।",
+            "मैं टीचर हूँ।",
+            "मैं टीचर हूँ, डाकू नहीं।"
+          ],
+          "to": "teacher"
+        },
+        {
+          "english": "Ask him why the village wants a bandit.",
+          "answers": [
+            "गाँव को डाकू क्यों चाहिए?",
+            "तुम्हारे गाँव को डाकू क्यों चाहिए?",
+            "तुम लोगों को डाकू क्यों चाहिए?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "teacher",
+      "text": [
+        "“टीचर?” लड़के ने कहा। वह खुश नहीं था। “हमें टीचर नहीं, डाकू चाहिए!”",
+        "“क्यों?” मैंने पूछा।",
+        "“गाँव में एक ही कुआँ है, और सेठ ने उसे बंद कर दिया है। अब पानी सिर्फ़ पैसे से मिलता है, और हमारे पास पैसे नहीं हैं। सेठ हमारी बात नहीं सुन रहा है। लेकिन भवानी के पास बंदूक है, और उसकी बात सब सुनते हैं। हमने उसे चिट्ठी में सब कुछ बताया है।”"
+      ],
+      "english": [
+        "“A teacher?” said the boy. He wasn't happy. “We don't need a teacher, we need a bandit!”",
+        "“Why?” I asked.",
+        "“There's only one well in the village, and the Seth has closed it. Now you only get water for money, and we don't have money. The Seth isn't listening to us. But Bhavani has a gun, and everybody listens to him. We've told him everything in a letter.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you want to meet the Seth.",
+          "answers": [
+            "मुझे सेठ से मिलना है।",
+            "मुझे सेठ के पास जाना है।"
+          ],
+          "to": "seth_t"
+        },
+        {
+          "english": "Say you want to see the village first.",
+          "answers": [
+            "पहले मुझे गाँव देखना है।",
+            "मुझे पहले गाँव देखना है।"
+          ],
+          "to": "v_truth"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“गाँव में एक ही कुआँ है, और सेठ ने उसे बंद कर दिया है,” लड़के ने कहा। “अब पानी सिर्फ़ पैसे से मिलता है, और हमारे पास पैसे नहीं हैं।”",
+        "“सेठ हमारी बात नहीं सुन रहा है। लेकिन आपके पास बंदूक है, और आपकी बात सब सुनते हैं। हमने आपको चिट्ठी में सब कुछ बताया था।”",
+        "मेरे पास बंदूक नहीं थी। मेरे बैग में सिर्फ़ किताबें थीं।"
+      ],
+      "english": [
+        "“There's only one well in the village, and the Seth has closed it,” said the boy. “Now you only get water for money, and we don't have money.”",
+        "“The Seth isn't listening to us. But you have a gun, and everybody listens to you. We told you everything in a letter.”",
+        "I didn't have a gun. In my bag there were only books."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're a teacher.",
+          "answers": [
+            "मैं टीचर हूँ।",
+            "मैं डाकू नहीं, टीचर हूँ।",
+            "मैं भवानी नहीं हूँ, मैं टीचर हूँ।"
+          ],
+          "to": "v_truth"
+        },
+        {
+          "english": "Say all right, you're Bhavani.",
+          "answers": [
+            "ठीक है, मैं भवानी हूँ।",
+            "हाँ, मैं भवानी हूँ।"
+          ],
+          "to": "v_lie"
+        }
+      ]
+    },
+    {
+      "id": "v_truth",
+      "text": [
+        "हम गाँव पहुँच गए। सब लोग बाहर आ गए।",
+        "“ये भवानी नहीं हैं,” लड़के ने सबको बताया। “ये टीचर हैं।”",
+        "“टीचर जी, सेठ ने भवानी को कभी नहीं देखा,” लड़के की दादी ने मुझसे कहा। “और उसने आपको भी नहीं देखा। तो आज आप ही भवानी बन जाइए! आपको बस सेठ से कहना है कि कुआँ खोल दो।”"
+      ],
+      "english": [
+        "We reached the village. Everybody came out.",
+        "“This isn't Bhavani,” the boy told everybody. “This is a teacher.”",
+        "“Teacher, the Seth has never seen Bhavani,” the boy's grandmother said to me. “And he hasn't seen you either. So today you become Bhavani! You just have to tell the Seth: open the well.”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, today you're Bhavani.",
+          "answers": [
+            "ठीक है, आज मैं भवानी हूँ।",
+            "ठीक है, मैं भवानी हूँ।"
+          ],
+          "to": "seth_b"
+        },
+        {
+          "english": "Say you want to tell the Seth the truth.",
+          "answers": [
+            "मुझे सेठ को सच बताना है।",
+            "नहीं, मुझे सेठ को सच बताना है।"
+          ],
+          "to": "seth_t"
+        }
+      ]
+    },
+    {
+      "id": "v_lie",
+      "text": [
+        "हम गाँव पहुँच गए। “भवानी जी आ गए!” लड़के ने सबको बताया। लोग बहुत खुश हो गए।",
+        "उसकी दादी ने मुझे थोड़ा पानी दिया। “आज घर में बस इतना ही पानी है,” उन्होंने कहा। “लेकिन आप हमारे मेहमान हैं।”"
+      ],
+      "english": [
+        "We reached the village. “Bhavani is here!” the boy told everybody. The people became very happy.",
+        "His grandmother gave me a little water. “This is all the water there is at home today,” she said. “But you are our guest.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to the Seth now.",
+          "answers": [
+            "मुझे अभी सेठ के पास जाना है।",
+            "अब मुझे सेठ के पास जाना है।",
+            "अब मैं सेठ के पास जा रहा हूँ।"
+          ],
+          "to": "seth_b"
+        },
+        {
+          "english": "Tell them the truth: you're a teacher.",
+          "answers": [
+            "सच यह है कि मैं टीचर हूँ।",
+            "मैं भवानी नहीं हूँ। मैं टीचर हूँ।",
+            "सॉरी, मैं टीचर हूँ।"
+          ],
+          "to": "v_truth2"
+        }
+      ]
+    },
+    {
+      "id": "v_truth2",
+      "text": [
+        "“टीचर?” दादी ने कहा। “तो भवानी नहीं आया।”",
+        "“नहीं,” मैंने कहा। “सॉरी। यह पानी आपका है।”",
+        "“अब हमारी मदद कौन करेगा?” उन्होंने पूछा। “सेठ बंदूक के बिना किसी की बात नहीं सुन रहा है।”"
+      ],
+      "english": [
+        "“A teacher?” said the grandmother. “So Bhavani hasn't come.”",
+        "“No,” I said. “Sorry. This water is yours.”",
+        "“Now who will help us?” she asked. “Without a gun, the Seth isn't listening to anybody.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that we all have to wait for Bhavani.",
+          "answers": [
+            "हमें भवानी का इंतज़ार करना है।",
+            "हमें भवानी का इंतज़ार करना चाहिए।",
+            "हमें भवानी का इंतज़ार करना होगा।"
+          ],
+          "to": "bh_well"
+        },
+        {
+          "english": "Tell her that the whole village has to go to the Seth.",
+          "answers": [
+            "पूरे गाँव को सेठ के पास जाना होगा।",
+            "हम सबको सेठ के पास जाना होगा।",
+            "पूरे गाँव को सेठ के पास जाना है।"
+          ],
+          "to": "end_all"
+        }
+      ]
+    },
+    {
+      "id": "seth_b",
+      "text": [
+        "सेठ के घर के सामने दो आदमी थे, और दोनों के पास बंदूक थी। “मैं भवानी हूँ,” मैंने कहा, और वे तुरंत मुझे अंदर ले गए।",
+        "“भवानी जी! आइए, बैठिए!” सेठ ने कहा। “मुझे पता है कि गाँव को आपकी मदद चाहिए। लेकिन उनके पास पैसे नहीं हैं, और मेरे पास हैं! आप मेरे साथ काम कीजिए। आप कुएँ के पास बैठ जाइए। किसी को पानी नहीं देना है। ये पैसे आपके हैं।”",
+        "पैसे बहुत ज़्यादा थे। मुझे स्कूल में दस साल काम करके भी इतना पैसा नहीं मिलेगा।"
+      ],
+      "english": [
+        "In front of the Seth's house there were two men, and both had guns. “I'm Bhavani,” I said, and they took me inside at once.",
+        "“Bhavani! Come in, sit down!” said the Seth. “I know that the village wants your help. But they don't have money, and I do! Work with me. Sit by the well. Nobody is to be given any water. This money is yours.”",
+        "It was a great deal of money. Even if I work at the school for ten years, I won't get that much."
+      ],
+      "choices": [
+        {
+          "english": "Say all right, and take the money.",
+          "answers": [
+            "ठीक है, मुझे पैसे चाहिए।",
+            "ठीक है, पैसे दो।"
+          ],
+          "to": "end_seth"
+        },
+        {
+          "english": "Tell him that the village needs water.",
+          "answers": [
+            "गाँव को पानी चाहिए।",
+            "लोगों को पानी चाहिए।",
+            "मुझे पैसे नहीं चाहिए। गाँव को पानी चाहिए।"
+          ],
+          "to": "open_b"
+        }
+      ]
+    },
+    {
+      "id": "open_b",
+      "text": [
+        "“नहीं,” मैंने कहा। “कुआँ खोल दो, सेठ। वह पानी पूरे गाँव का है।”",
+        "सेठ ने मुझे ध्यान से देखा। “भवानी जी,” उसने कहा, “आपकी बंदूक कहाँ है?”",
+        "मेरे पास सिर्फ़ किताबें थीं।"
+      ],
+      "english": [
+        "“No,” I said. “Open the well, Seth. That water belongs to the whole village.”",
+        "The Seth looked at me carefully. “Bhavani,” he said, “where is your gun?”",
+        "I only had books."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you don't need a gun today.",
+          "answers": [
+            "आज मुझे बंदूक की ज़रूरत नहीं है।",
+            "आज भवानी को बंदूक की ज़रूरत नहीं है।"
+          ],
+          "to": "end_bluff"
+        },
+        {
+          "english": "Tell him the truth: you're a teacher.",
+          "answers": [
+            "मैं भवानी नहीं, टीचर हूँ।",
+            "सच यह है कि मैं टीचर हूँ।",
+            "मैं टीचर हूँ।"
+          ],
+          "to": "bh_in"
+        }
+      ]
+    },
+    {
+      "id": "seth_t",
+      "text": [
+        "सेठ के घर के सामने दो आदमी थे, और दोनों के पास बंदूक थी। तभी सेठ बाहर आया।",
+        "“मैं गाँव का नया टीचर हूँ,” मैंने कहा। “बच्चों को पानी चाहिए। आपको कुआँ खोल देना चाहिए।”",
+        "“टीचर? मुझे टीचर की ज़रूरत नहीं है,” सेठ ने कहा। “मुझे पता है कि गाँव के लोग भवानी के इंतज़ार में हैं। लेकिन मुझे भी भवानी चाहिए! मेरे पास पैसे हैं, तो वह मेरे साथ काम करेगा। अब जाइए यहाँ से।”"
+      ],
+      "english": [
+        "In front of the Seth's house there were two men, and both had guns. Then the Seth came out.",
+        "“I'm the new village teacher,” I said. “The children need water. You should open the well.”",
+        "“A teacher? I don't need a teacher,” said the Seth. “I know that the village people are waiting for Bhavani. But I want Bhavani too! I have money, so he'll work with me. Now go away from here.”"
+      ],
+      "choices": [
+        {
+          "english": "Decide that the whole village has to come here.",
+          "answers": [
+            "पूरे गाँव को यहाँ आना होगा।",
+            "सब लोगों को यहाँ आना होगा।",
+            "पूरे गाँव को यहाँ आना चाहिए।"
+          ],
+          "to": "village_t"
+        },
+        {
+          "english": "Decide to wait for Bhavani.",
+          "answers": [
+            "मुझे भवानी का इंतज़ार करना है।",
+            "मुझे भवानी का इंतज़ार करना चाहिए।"
+          ],
+          "to": "bh_well"
+        }
+      ]
+    },
+    {
+      "id": "village_t",
+      "text": [
+        "मैं गाँव में गया। “हम सबको सेठ के पास जाना चाहिए,” मैंने सबसे कहा। “बच्चे भी।”",
+        "“लेकिन सेठ के दो आदमी हैं, और दोनों के पास बंदूक है!” लड़के की दादी ने कहा। “वे भी इसी गाँव के हैं, लेकिन अब सेठ के साथ हैं।”"
+      ],
+      "english": [
+        "I went into the village. “All of us should go to the Seth,” I told everybody. “The children too.”",
+        "“But the Seth has two men, and both have guns!” said the boy's grandmother. “They're from this village too, but now they're with the Seth.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that we all have to go together.",
+          "answers": [
+            "हम सबको साथ जाना होगा।",
+            "हमें साथ जाना होगा।",
+            "सबको साथ जाना होगा।"
+          ],
+          "to": "end_all"
+        },
+        {
+          "english": "Say all right, you'll all wait for Bhavani.",
+          "answers": [
+            "ठीक है, हमें भवानी का इंतज़ार करना है।",
+            "ठीक है, हमें भवानी का इंतज़ार करना चाहिए।",
+            "ठीक है, हमें भवानी का इंतज़ार करना होगा।"
+          ],
+          "to": "bh_well"
+        }
+      ]
+    },
+    {
+      "id": "bh_well",
+      "text": [
+        "मैं कुएँ के पास बैठ गया। रात को एक आदमी वहाँ आया। वह मेरे दादा की उम्र का था, लेकिन उसके पास एक बड़ी बंदूक थी।",
+        "“मैं भवानी हूँ,” उसने कहा। “रामगढ़ के एक आदमी ने मुझे यह चिट्ठी दी थी, लेकिन मैं पढ़ नहीं सकता।”",
+        "“मैं पढ़ सकता हूँ,” मैंने कहा। “मैं टीचर हूँ।”",
+        "मैंने चिट्ठी पढ़ी: “सेठ ने हमारा कुआँ बंद कर दिया है। हमारे बच्चों के लिए पानी नहीं है। हमारी मदद कीजिए।”",
+        "भवानी को बहुत गुस्सा आया। “मैं आज रात ही सेठ को मार दूँगा,” उसने कहा।"
+      ],
+      "english": [
+        "I sat down by the well. At night a man came there. He was my grandfather's age, but he had a big gun.",
+        "“I'm Bhavani,” he said. “A man from Ramgarh gave me this letter, but I can't read.”",
+        "“I can,” I said. “I'm a teacher.”",
+        "I read the letter: “The Seth has closed our well. There is no water for our children. Help us.”",
+        "Bhavani got very angry. “I'll kill the Seth this very night,” he said."
+      ],
+      "choices": [
+        {
+          "english": "Agree that the Seth should be killed.",
+          "answers": [
+            "हाँ, सेठ को मार देना चाहिए।",
+            "ठीक है, उसे मार देना चाहिए।",
+            "हाँ, आपको उसे मार देना चाहिए।"
+          ],
+          "to": "end_dead"
+        },
+        {
+          "english": "Ask him to talk to the Seth first.",
+          "answers": [
+            "नहीं, पहले सेठ से बात कीजिए।",
+            "पहले उससे बात कीजिए।",
+            "पहले सेठ से बात करना ठीक होगा।"
+          ],
+          "to": "end_together"
+        }
+      ]
+    },
+    {
+      "id": "bh_in",
+      "text": [
+        "“टीचर?” सेठ ने कहा। “तो असली भवानी कहाँ है?”",
+        "“मैं यहाँ हूँ,” किसी ने पीछे से कहा। एक आदमी अंदर आ गया था। वह मेरे दादा की उम्र का था, लेकिन उसके पास एक बड़ी बंदूक थी। “सेठ जी, आपके दोनों आदमी मुझे देखकर भाग गए।”",
+        "फिर भवानी ने मुझे देखा। “आप टीचर हैं? बहुत अच्छा! रामगढ़ के एक आदमी ने मुझे यह चिट्ठी दी थी, लेकिन मैं पढ़ नहीं सकता।”",
+        "मैंने चिट्ठी पढ़ी: “सेठ ने हमारा कुआँ बंद कर दिया है। हमारे बच्चों के लिए पानी नहीं है। हमारी मदद कीजिए।”",
+        "भवानी को बहुत गुस्सा आया। “मैं इस सेठ को अभी मार दूँगा,” उसने कहा।"
+      ],
+      "english": [
+        "“A teacher?” said the Seth. “Then where is the real Bhavani?”",
+        "“I'm here,” said somebody from behind. A man had come in. He was my grandfather's age, but he had a big gun. “Seth, both your men saw me and ran away.”",
+        "Then Bhavani looked at me. “You're a teacher? Very good! A man from Ramgarh gave me this letter, but I can't read.”",
+        "I read the letter: “The Seth has closed our well. There is no water for our children. Help us.”",
+        "Bhavani got very angry. “I'll kill this Seth right now,” he said."
+      ],
+      "choices": [
+        {
+          "english": "Agree that the Seth should be killed.",
+          "answers": [
+            "हाँ, सेठ को मार देना चाहिए।",
+            "ठीक है, उसे मार देना चाहिए।",
+            "हाँ, आपको उसे मार देना चाहिए।"
+          ],
+          "to": "end_dead"
+        },
+        {
+          "english": "Ask him to talk to the Seth first.",
+          "answers": [
+            "नहीं, पहले सेठ से बात कीजिए।",
+            "पहले उससे बात कीजिए।",
+            "पहले सेठ से बात करना ठीक होगा।"
+          ],
+          "to": "end_together"
+        }
+      ]
+    },
+    {
+      "id": "end_together",
+      "text": [
+        "सेठ के दोनों आदमी भवानी को देखकर भाग गए थे। “कुआँ खोल दो,” भवानी ने सेठ से कहा। “और उसे कभी बंद मत करना।” सेठ ने बंदूक को देखा, और तुरंत कुआँ खोल दिया।",
+        "उस रात सबको पानी मिल गया।",
+        "“मुझे भी पढ़ना है,” भवानी ने मुझसे कहा।",
+        "“कल सुबह स्कूल आ जाइए,” मैंने कहा।",
+        "अब भवानी हर सुबह बच्चों के साथ स्कूल में होता है। उसकी बंदूक घर पर ही है।"
+      ],
+      "english": [
+        "Both the Seth's men had seen Bhavani and run away. “Open the well,” Bhavani told the Seth. “And never close it.” The Seth looked at the gun, and opened the well at once.",
+        "That night everybody got water.",
+        "“I want to read too,” Bhavani said to me.",
+        "“Come to school tomorrow morning,” I said.",
+        "Now Bhavani is in school with the children every morning. His gun stays at home."
+      ]
+    },
+    {
+      "id": "end_dead",
+      "text": [
+        "सेठ के दोनों आदमी भवानी को देखकर भाग गए थे। भवानी सेठ को कुएँ के पास ले गया, और वहाँ उसे मार दिया। फिर वह गाँव से चला गया।",
+        "सुबह पुलिस आ गई। “सेठ को यहाँ मारा गया, तो यह कुआँ अब केस का हिस्सा है,” पुलिस ने कहा। “पहले हमें भवानी चाहिए। तब तक कुआँ बंद है।”",
+        "उन्हें भवानी कभी नहीं मिला। सेठ मर गया, लेकिन कुआँ आज भी बंद है।",
+        "लोग गाँव छोड़ रहे हैं, और मेरे स्कूल में सिर्फ़ तीन बच्चे हैं।"
+      ],
+      "english": [
+        "Both the Seth's men had seen Bhavani and run away. Bhavani took the Seth to the well, and killed him there. Then he left the village.",
+        "In the morning the police came. “The Seth was killed here, so this well is now part of the case,” said the police. “First we want Bhavani. Until then the well is closed.”",
+        "They never found Bhavani. The Seth is dead, but the well is still closed today.",
+        "People are leaving the village, and in my school there are only three children."
+      ]
+    },
+    {
+      "id": "end_all",
+      "text": [
+        "उस रात पूरा गाँव सेठ के घर के सामने आ गया। बच्चे भी आए, और दादी भी।",
+        "सेठ बाहर आया। उसके साथ दो आदमी थे, और दोनों के पास बंदूक थी। “इन सबको गोली मार दो!” सेठ ने उनसे कहा।",
+        "लेकिन वे दोनों भी इसी गाँव के थे। “सेठ जी, वह मेरी माँ हैं,” एक ने कहा। और दोनों ने अपनी बंदूक नीचे रख दी।",
+        "अब सेठ अकेला था। उसने कुआँ खोल दिया।",
+        "दो दिन बाद भवानी आया। “आप लोगों को मेरी ज़रूरत है?” उसने पूछा।",
+        "“अब नहीं,” दादी ने कहा। “लेकिन थोड़ा पानी तो ले लो।”"
+      ],
+      "english": [
+        "That night the whole village came to the front of the Seth's house. The children came too, and so did the grandmother.",
+        "The Seth came out. There were two men with him, and both had guns. “Shoot them all!” the Seth told them.",
+        "But they were from this village too. “Seth, that's my mother,” said one. And both of them put down their guns.",
+        "Now the Seth was alone. He opened the well.",
+        "Two days later Bhavani came. “Do you people need me?” he asked.",
+        "“Not anymore,” said the grandmother. “But do have a little water.”"
+      ]
+    },
+    {
+      "id": "end_bluff",
+      "text": [
+        "“आज मैं बंदूक के बिना आया हूँ,” मैंने कहा। “लेकिन अगर कल भी कुआँ बंद रहा, तो मैं बंदूक लेकर आ जाऊँगा।”",
+        "सेठ को मुझ पर विश्वास हो गया, और उसने तुरंत कुआँ खोल दिया।",
+        "अब मैं स्कूल में काम कर रहा हूँ, और पूरे गाँव को पता है कि मैं टीचर हूँ। लेकिन जब सेठ सामने होता है, तब सब मुझे “भवानी जी” कहते हैं।",
+        "एक दिन असली भवानी भी आया। “गाँव में तो पहले से एक भवानी है,” लड़के ने उसे बताया।"
+      ],
+      "english": [
+        "“Today I've come without a gun,” I said. “But if the well is closed tomorrow too, I'll come with a gun.”",
+        "The Seth believed me, and he opened the well at once.",
+        "Now I'm working at the school, and the whole village knows that I'm a teacher. But when the Seth is around, everybody calls me “Bhavani”.",
+        "One day the real Bhavani came too. “There's already one Bhavani in the village,” the boy told him."
+      ]
+    },
+    {
+      "id": "end_seth",
+      "text": [
+        "अब मेरी नौकरी कुएँ के पास है। सेठ ने मुझे एक बंदूक भी दी है।",
+        "एक दिन वह लड़का मेरे पास आया। “मेरी दादी को पानी चाहिए,” उसने कहा।",
+        "“पैसे हैं?” मैंने पूछा।",
+        "“नहीं,” उसने कहा। “मुझे लगा था कि आप हमारी मदद करने आए हैं।”",
+        "मैंने उसे पानी नहीं दिया। मैं अब अमीर हूँ, लेकिन गाँव में कोई मुझसे बात नहीं करता।"
+      ],
+      "english": [
+        "Now my job is by the well. The Seth has given me a gun too.",
+        "One day that boy came to me. “My grandmother needs water,” he said.",
+        "“Do you have money?” I asked.",
+        "“No,” he said. “I thought that you had come to help us.”",
+        "I didn't give him water. I'm rich now, but nobody in the village talks to me."
+      ]
+    }
+  ]
+}

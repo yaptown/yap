@@ -1,0 +1,461 @@
+{
+  "language": "kor",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "우리 아빠 배 아니에요?",
+  "title_english": "Isn’t This My Dad’s Boat?",
+  "genre": "adventure",
+  "names": [
+    "은호",
+    "용식"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "배"
+      ],
+      "english": "boat"
+    },
+    {
+      "forms": [
+        "바다",
+        "바닷가"
+      ],
+      "english": "sea (바닷가: the shore)"
+    },
+    {
+      "forms": [
+        "물고기"
+      ],
+      "english": "fish"
+    },
+    {
+      "forms": [
+        "바람",
+        "불어",
+        "불어요"
+      ],
+      "english": "wind (바람이 불어요 = the wind is blowing)"
+    },
+    {
+      "forms": [
+        "어린"
+      ],
+      "english": "young"
+    },
+    {
+      "forms": [
+        "없어졌습니다"
+      ],
+      "english": "went missing"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "나는 용식 아저씨의 배에서 일을 해요. 우리는 물고기를 잡아요. 밤에 바다로 왔어요. 아침에는 이제 집이 안 보여요. 바다만 보여요.",
+        "그런데 물고기가 아직 하나도 없어요. “물고기가 없으면 돈도 없어.” 용식 아저씨가 말해요. “돈이 없으면 이 배도 없어. 우리 일도 없어.”",
+        "나는 배 안에 들어가요. 어? 안에 누가 있어요. 어린 남자아이예요!",
+        "“저는 은호예요. 여기 우리 아빠 배 아니에요?”",
+        "“아니야. 이건 용식 아저씨 배야. 너 여기서 뭐 해? 엄마는 알아?”",
+        "“아니요, 아무도 몰라요. 우리 아빠는 매일 바다에 가요. 그리고 저한테는 늘 ‘다음에 같이 가자’라고만 해요. 그래서 밤에 저 혼자 아빠 배에 왔어요. 그런데 밤에는 배가 다 같아 보여요! 제발 아무한테도 말하지 마요.”"
+      ],
+      "english": [
+        "I work on Yongsik’s boat. We catch fish. We came out to sea during the night. In the morning we can’t see home anymore. We can only see the sea.",
+        "But there still isn’t a single fish. “With no fish, there’s no money,” says Yongsik. “With no money, there’s no boat. And no work for us.”",
+        "I go inside the boat. Huh? There’s somebody in there. It’s a young boy!",
+        "“I’m Eunho. Isn’t this my dad’s boat?”",
+        "“No. This is Yongsik’s boat. What are you doing here? Does your mom know?”",
+        "“No, nobody knows. My dad goes to sea every day. And to me he only ever says, ‘Let’s go together next time.’ So I came to my dad’s boat by myself, at night. But at night all the boats look the same! Please don’t tell anybody.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you have to tell Yongsik.",
+          "answers": [
+            "용식 아저씨한테 말해야 해.",
+            "아저씨한테 말해야 해.",
+            "나는 용식 아저씨한테 말해야 해."
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Tell him not to worry, you won’t tell.",
+          "answers": [
+            "걱정 마. 말 안 해.",
+            "걱정 마. 나는 말 안 해.",
+            "알았어. 말 안 해."
+          ],
+          "to": "hide"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "“뭐? 내 배에 아이가 있어?” 용식 아저씨가 은호를 봐요. “너 은호지? 난 네 아빠를 잘 알아!”",
+        "아저씨가 바로 은호 엄마한테 전화를 해요. 그리고 은호 아빠한테도 해요. “은호가 제 배에 있어요! 네, 괜찮아요. 지금 어디 있어요?”",
+        "이제 아저씨가 나한테 말해요. “은호 아빠 배도 지금 바다에 있어. 여기서 두 시간이야. 거기는 물고기가 많아. 그런데 바람도 많이 불어. 아니면 그냥 집으로 가도 돼. 그럼 오늘 물고기는 없어. 넌 어떻게 생각해?”"
+      ],
+      "english": [
+        "“What? There’s a child on my boat?” Yongsik looks at Eunho. “You’re Eunho, aren’t you? I know your dad well!”",
+        "He phones Eunho’s mom right away. And then his dad too. “Eunho is on my boat! Yes, he’s fine. Where are you now?”",
+        "Now he says to me, “Eunho’s dad’s boat is out at sea right now too. It’s two hours from here. There are a lot of fish there. But there’s a lot of wind too. Or we can just go home. Then there’ll be no fish today. What do you think?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him: let’s go home.",
+          "answers": [
+            "집으로 가요.",
+            "이제 집으로 가요.",
+            "우리 이제 집으로 가요."
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Tell him: let’s go to Eunho’s dad.",
+          "answers": [
+            "은호 아빠한테 가요.",
+            "우리 은호 아빠한테 가요.",
+            "은호 아빠 배로 가요."
+          ],
+          "to": "dad"
+        }
+      ]
+    },
+    {
+      "id": "hide",
+      "text": [
+        "“고마워요!” 나는 은호한테 밥을 줘요. 은호는 정말 빨리 먹어요.",
+        "그때 용식 아저씨가 나를 불러요. “빨리 와! 물고기야! 엄청 많아!” 나는 얼른 나가요.",
+        "그런데 전화가 와요. 아저씨가 전화를 받아요.",
+        "“경찰입니다. 어린 남자아이가 없어졌습니다. 밤에 나가서 아직 집에 안 왔습니다. 이름은 은호입니다. 은호가 그 배에 있으면 바로 전화해 주세요.”",
+        "아저씨가 바로 나한테 와요. “은호? 은호 아빠는 내 친구야! 너 혹시 은호를 봤어?”"
+      ],
+      "english": [
+        "“Thank you!” I give Eunho some food. He eats really fast.",
+        "Just then Yongsik calls me. “Come quick! Fish! Loads of them!” I hurry out.",
+        "But then the phone rings. Yongsik answers it.",
+        "“This is the police. A young boy is missing. He went out during the night and still hasn’t come home. His name is Eunho. If Eunho is on your boat, please call right away.”",
+        "Yongsik comes straight over to me. “Eunho? Eunho’s dad is my friend! Have you seen Eunho, by any chance?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him Eunho is here.",
+          "answers": [
+            "은호는 여기 있어요.",
+            "아저씨, 은호는 여기 있어요.",
+            "은호가 우리 배에 있어요."
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Tell him you don’t know anything.",
+          "answers": [
+            "저는 아무것도 몰라요.",
+            "아무것도 몰라요."
+          ],
+          "to": "silent"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "“뭐? 은호가 우리 배에 있어? 넌 알고 있었어?”",
+        "은호가 나와요. “죄송해요, 아저씨.”",
+        "용식 아저씨가 바로 경찰한테 전화를 해요. “은호가 여기 있어요! 네, 괜찮아요. 은호 엄마, 아빠한테 빨리 말해 주세요.”",
+        "“아저씨, 죄송해요.” 나도 말해요.",
+        "“다음에는 바로 말해! 자, 지금은 시간이 없어. 여기 물고기가 엄청 많아. 그런데 바람도 많이 불어. 집으로 가면 물고기는 없어. 빨리 말해 봐. 물고기야, 집이야?”"
+      ],
+      "english": [
+        "“What? Eunho is on our boat? You knew?”",
+        "Eunho comes out. “I’m sorry.”",
+        "Yongsik phones the police right away. “Eunho is here! Yes, he’s fine. Please tell his mom and dad quickly.”",
+        "“I’m sorry,” I say too.",
+        "“Next time, tell me right away! Now, there’s no time. There are loads of fish here. But there’s a lot of wind too. If we go home, there’ll be no fish. Come on, tell me quickly. The fish, or home?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the fish come first.",
+          "answers": [
+            "물고기가 먼저예요.",
+            "물고기가 먼저죠."
+          ],
+          "to": "fish"
+        },
+        {
+          "english": "Tell him: let’s go home.",
+          "answers": [
+            "집으로 가요.",
+            "이제 집으로 가요.",
+            "우리 이제 집으로 가요."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "silent",
+      "text": [
+        "“그래, 여기는 바다야. 은호가 왜 여기 있어?” 아저씨가 말해요. 우리는 물고기가 많은 쪽으로 가요.",
+        "그때 갑자기 바람이 불어요. 배가 많이 움직여요.",
+        "“아빠! 아빠!” 안에서 은호가 아빠를 불러요.",
+        "“이게 무슨 소리야?” 아저씨가 말해요. “안에 누가 있어?”"
+      ],
+      "english": [
+        "“Right, this is the sea. Why would Eunho be here?” says Yongsik. We head to where all the fish are.",
+        "Then suddenly the wind blows. The boat moves a lot.",
+        "“Dad! Dad!” Inside, Eunho is calling for his dad.",
+        "“What’s that sound?” says Yongsik. “Is there somebody in there?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him Eunho is in there.",
+          "answers": [
+            "안에 은호가 있어요.",
+            "은호가 있어요.",
+            "은호가 안에 있어요."
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Tell him there’s nobody there.",
+          "answers": [
+            "아무도 없어요.",
+            "안에 아무도 없어요.",
+            "거기 아무도 없어요."
+          ],
+          "to": "end_lie"
+        }
+      ]
+    },
+    {
+      "id": "end_lie",
+      "text": [
+        "“아무도 없다고? 그럼 이건 누구야?” 아저씨가 은호를 데리고 나와요.",
+        "“저는 은호예요. 죄송해요…”",
+        "“은호? 아까 경찰이 은호 얘기를 했잖아! 너는 알고 있었어? 왜 나한테 거짓말을 했어?”",
+        "아저씨는 경찰한테 전화를 해요. 우리는 바로 집으로 가요. 물고기는 하나도 없어요. 바닷가에 은호 엄마가 있어요. 경찰도 많이 있어요.",
+        "“은호야!” 엄마가 은호 손을 잡아요. “엄마는 네가 죽은 줄 알았어!”",
+        "나는 은호 엄마한테 할 말이 없어요.",
+        "용식 아저씨가 나한테 말해요. “바다에서 거짓말은 안 돼. 난 이제 너랑 같이 일을 못 해.”"
+      ],
+      "english": [
+        "“Nobody? Then who’s this?” Yongsik brings Eunho out.",
+        "“I’m Eunho. I’m sorry…”",
+        "“Eunho? The police were talking about Eunho before! You knew? Why did you lie to me?”",
+        "Yongsik phones the police. We go home at once. We don’t have a single fish. Eunho’s mom is on the shore. There are a lot of police too.",
+        "“Eunho!” His mom takes his hand. “I thought you were dead!”",
+        "I have nothing I can say to Eunho’s mom.",
+        "Yongsik says to me, “You can’t lie at sea. I can’t work with you anymore.”"
+      ]
+    },
+    {
+      "id": "dad",
+      "text": [
+        "우리는 은호 아빠한테 가요. 은호는 내 옆에 앉아 있어요.",
+        "“아빠도 바다에서 제 생각을 해요?” 은호가 말해요.",
+        "“그럼! 네 아빠는 나를 보면 늘 네 얘기만 해.” 용식 아저씨가 말해요.",
+        "한 시간 뒤에 아저씨가 갑자기 일어나요. “물고기야! 엄청 많아! 저게 다 돈이야! 은호 아빠한테는 나중에 가자.”",
+        "하지만 바람이 더 많이 불어요. 은호는 이제 아무 말도 안 해요."
+      ],
+      "english": [
+        "We head for Eunho’s dad. Eunho is sitting next to me.",
+        "“Does my dad think about me at sea too?” says Eunho.",
+        "“Of course! Whenever your dad sees me, he only talks about you,” says Yongsik.",
+        "An hour later he suddenly gets up. “Fish! Loads of them! That’s all money! Let’s go to Eunho’s dad later.”",
+        "But the wind is blowing harder. Eunho isn’t saying anything now."
+      ],
+      "choices": [
+        {
+          "english": "Tell him Eunho comes first.",
+          "answers": [
+            "은호가 먼저예요.",
+            "은호가 먼저죠."
+          ],
+          "to": "end_dad"
+        },
+        {
+          "english": "Tell him the fish come first.",
+          "answers": [
+            "물고기가 먼저예요.",
+            "물고기가 먼저죠."
+          ],
+          "to": "fish"
+        }
+      ]
+    },
+    {
+      "id": "end_dad",
+      "text": [
+        "“그래, 네 말이 맞아.” 용식 아저씨가 말해요. 우리는 물고기를 그냥 두고 가요. 바람이 많이 불어요. 그래도 계속 가요.",
+        "드디어 다른 배가 보여요. “아빠! 아빠!”",
+        "“은호야!” 은호 아빠가 우리 배로 와요. “왜 혼자 왔어? 아빠가 ‘다음에 같이 가자’라고 했잖아!”",
+        "“다음이 언제야? 아빠는 늘 다음이라고 해!”",
+        "“미안해, 은호야. 그럼 오늘이야. 오늘 아빠랑 같이 가자!”",
+        "은호 아빠는 바다를 잘 알아요. “저쪽은 바람이 안 불어요. 그리고 물고기도 많아요. 다 같이 가요!”",
+        "이제 용식 아저씨 배에도 물고기가 많아요. 은호는 아빠 배에서 말해요. “여기 봐요! 이건 진짜 우리 아빠 배예요!”"
+      ],
+      "english": [
+        "“Yeah, you’re right,” says Yongsik. We leave the fish and go. The wind is blowing hard. But we keep going.",
+        "At last we see another boat. “Dad! Dad!”",
+        "“Eunho!” Eunho’s dad comes over to our boat. “Why did you come alone? I told you, ‘Let’s go together next time’!”",
+        "“When is next time? You always say next time!”",
+        "“I’m sorry, Eunho. Then it’s today. Come with me today!”",
+        "Eunho’s dad knows the sea well. “There’s no wind over there. And there are a lot of fish too. Let’s all go together!”",
+        "Now there’s a lot of fish on Yongsik’s boat too. Eunho says from his dad’s boat, “Look here! This really is my dad’s boat!”"
+      ]
+    },
+    {
+      "id": "fish",
+      "text": [
+        "우리는 물고기를 잡아요. 은호도 우리를 도와줘요. 배 위에 물고기가 정말 많아요!",
+        "그런데 바람이 너무 많이 불어요. 이제 물이 배 안으로 들어와요.",
+        "“조금만 더!” 용식 아저씨가 말해요. “이게 다 돈이야!”"
+      ],
+      "english": [
+        "We catch fish. Eunho helps us too. There’s really a lot of fish on the boat!",
+        "But the wind is blowing too hard. Now water is coming into the boat.",
+        "“Just a little more!” says Yongsik. “This is all money!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to stop.",
+          "answers": [
+            "이제 그만해요!",
+            "그만해요, 아저씨!",
+            "아저씨, 이제 그만해요!"
+          ],
+          "to": "end_stop"
+        },
+        {
+          "english": "Tell him yes, a little more.",
+          "answers": [
+            "네, 조금만 더 해요.",
+            "네, 조금만 더요.",
+            "좋아요, 조금만 더 해요."
+          ],
+          "to": "end_more"
+        }
+      ]
+    },
+    {
+      "id": "end_stop",
+      "text": [
+        "“…그래, 그만! 다 안으로 들어가!” 아저씨가 말해요.",
+        "우리는 배 안에서 라면을 먹어요. 은호는 두 개 먹어요. 아저씨는 은호 아빠한테 전화를 해요. “은호는 괜찮아요. 우리는 여기서 기다려요!”",
+        "밤에는 바람이 안 불어요. 드디어 다른 배가 와요. “은호야! 은호야!” 은호 아빠예요!",
+        "“아빠, 이거 봐! 나도 오늘 일을 했어!”",
+        "“은호가 오늘 일을 정말 잘했어요.” 용식 아저씨가 말해요. 그리고 제일 큰 물고기를 은호한테 줘요.",
+        "은호는 그 물고기를 들고 아빠 배로 가요. 이번엔 진짜 아빠 배예요."
+      ],
+      "english": [
+        "“…OK, stop! Everybody inside!” says Yongsik.",
+        "We eat ramen inside the boat. Eunho eats two. Yongsik phones Eunho’s dad. “Eunho is fine. We’re waiting here!”",
+        "At night the wind isn’t blowing. At last another boat comes. “Eunho! Eunho!” It’s Eunho’s dad!",
+        "“Dad, look at this! I worked today too!”",
+        "“Eunho did a really good job today,” says Yongsik. And he gives Eunho the biggest fish.",
+        "Eunho goes over to his dad’s boat with that fish in his hands. This time it really is his dad’s boat."
+      ]
+    },
+    {
+      "id": "end_more",
+      "text": [
+        "갑자기 엄청 많은 물이 배 안으로 들어와요. “은호야!” 나는 은호 손을 잡아요.",
+        "이제 물이 다시 바다로 가요. 은호는 내 옆에 있어요. 하지만 배 위에는 물고기가 하나도 없어요. 다 바다로 갔어요.",
+        "용식 아저씨가 빨리 와요. “은호야, 괜찮아? 넌? 너도 괜찮아?”",
+        "“네, 우리는 괜찮아요. 그런데 물고기가 없어요.”",
+        "“괜찮아. 물고기는 바다에 또 있어. 은호는 하나밖에 없어. 내가 바보였어. 집으로 가자.” 아저씨는 은호 아빠한테도 전화를 해요.",
+        "바닷가에 은호 엄마랑 아빠가 있어요. 은호가 아빠한테 말해요. “나는 이제 바다가 싫어. 아빠도 바다에 가지 마!”"
+      ],
+      "english": [
+        "Suddenly a huge amount of water comes into the boat. “Eunho!” I grab Eunho’s hand.",
+        "Now the water goes back to the sea. Eunho is next to me. But there isn’t a single fish on the boat. They’ve all gone into the sea.",
+        "Yongsik comes quickly. “Eunho, are you OK? And you? Are you OK too?”",
+        "“Yes, we’re OK. But the fish are gone.”",
+        "“That’s OK. There are more fish in the sea. There’s only one Eunho. I was an idiot. Let’s go home.” He phones Eunho’s dad too.",
+        "Eunho’s mom and dad are on the shore. Eunho says to his dad, “I don’t like the sea anymore. Don’t you go to sea either, Dad!”"
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "우리는 집으로 가요. 물고기는 하나도 없어요.",
+        "“저 때문에 물고기가 없죠? 죄송해요.” 은호가 말해요.",
+        "“괜찮아. 물고기는 나중에도 있어.” 용식 아저씨가 말해요. 하지만 기분이 안 좋아 보여요.",
+        "드디어 집이 보여요. 여기는 바람이 안 불어요. 은호 엄마가 바닷가에 있어요. 그 옆에 은호 아빠도 있어요! 은호 얘기를 들었어요. 그래서 아빠도 바로 왔어요.",
+        "“은호야!” “아빠!”",
+        "은호 아빠가 우리한테 말해요. “정말 고마워요. 제가 뭐든 할게요. 말만 해 주세요.”"
+      ],
+      "english": [
+        "We head home. We don’t have a single fish.",
+        "“There’s no fish because of me, right? I’m sorry,” says Eunho.",
+        "“It’s OK. There’ll be fish later too,” says Yongsik. But he doesn’t look happy.",
+        "At last we see home. There’s no wind here. Eunho’s mom is on the shore. Next to her is Eunho’s dad too! He heard about Eunho. So he came right away as well.",
+        "“Eunho!” “Dad!”",
+        "Eunho’s dad says to us, “Thank you so much. I’ll do anything. Just tell me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him Yongsik doesn’t have any fish.",
+          "answers": [
+            "용식 아저씨는 물고기가 없어요.",
+            "용식 아저씨 배에는 물고기가 없어요.",
+            "용식 아저씨는 물고기가 하나도 없어요."
+          ],
+          "to": "end_half"
+        },
+        {
+          "english": "Tell him to take Eunho along next time.",
+          "answers": [
+            "다음에는 은호도 데리고 가세요.",
+            "다음에 은호도 데리고 가세요.",
+            "다음에는 은호랑 같이 가세요."
+          ],
+          "to": "end_take"
+        }
+      ]
+    },
+    {
+      "id": "end_half",
+      "text": [
+        "“물고기요? 제 배에는 엄청 많아요! 자, 이거 다 가지고 가세요.”",
+        "“이건 너무 많아요!” 용식 아저씨가 말해요.",
+        "“아니에요. 저한테 제일 중요한 건 은호예요.”",
+        "이제 우리는 돈이 있어요. 용식 아저씨의 배도, 내 일도 그대로 있어요.",
+        "“아저씨, 저 다음에 또 와도 돼요?” 은호가 말해요.",
+        "“안 돼!” 우리 모두가 말해요."
+      ],
+      "english": [
+        "“Fish? There’s loads on my boat! Here, take all of this.”",
+        "“That’s too much!” says Yongsik.",
+        "“No, it isn’t. The most important thing to me is Eunho.”",
+        "Now we have money. Yongsik still has his boat, and I still have my job.",
+        "“Can I come again next time?” says Eunho.",
+        "“No!” we all say."
+      ]
+    },
+    {
+      "id": "end_take",
+      "text": [
+        "“은호랑 같이요? 네, 그럼 다음에 꼭 같이 갈게요.”",
+        "“아빠는 늘 다음이라고 해!” 은호가 말해요. “다음이 언제야?”",
+        "은호 아빠가 은호를 봐요. “…지금이야. 지금 가자!”",
+        "은호랑 아빠가 배로 가요. 엄마도 같이 가요. 집 앞에 있는 바다만 보고 다시 올 거예요.",
+        "“여기 봐요! 이건 진짜 우리 아빠 배예요!” 은호가 아빠 배에서 말해요.",
+        "“이제 바다에도 바람이 안 불어. 우리도 다시 가자.” 용식 아저씨가 말해요. “물고기를 찾아야 해!”",
+        "이번엔 내가 먼저 배 안을 봐요. 아무도 없어요."
+      ],
+      "english": [
+        "“With Eunho? OK, then next time we’ll go together for sure.”",
+        "“You always say next time!” says Eunho. “When is next time?”",
+        "Eunho’s dad looks at him. “…It’s now. Let’s go now!”",
+        "Eunho and his dad go to the boat. His mom goes with them. They’ll just see the sea in front of home, and come back.",
+        "“Look here! This really is my dad’s boat!” says Eunho from his dad’s boat.",
+        "“There’s no wind at sea now either. Let’s head out again too,” says Yongsik. “We have to find some fish!”",
+        "This time I look inside the boat first. There’s nobody there."
+      ]
+    }
+  ]
+}

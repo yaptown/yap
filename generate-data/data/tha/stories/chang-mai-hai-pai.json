@@ -1,0 +1,532 @@
+{
+  "language": "tha",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "ช้างไม่ให้ไป",
+  "title_english": "The Elephant Won't Let Me Pass",
+  "genre": "adventure",
+  "names": [
+    "หล้า",
+    "พลายงาม"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ช้าง"
+      ],
+      "english": "elephant"
+    },
+    {
+      "forms": [
+        "ป่า"
+      ],
+      "english": "forest"
+    },
+    {
+      "forms": [
+        "หลุม",
+        "ตกหลุม"
+      ],
+      "english": "hole in the ground (ตกหลุม: to fall into a hole)"
+    },
+    {
+      "forms": [
+        "มืด"
+      ],
+      "english": "dark"
+    },
+    {
+      "forms": [
+        "ลึก"
+      ],
+      "english": "deep"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ฉันกำลังขับรถกลับบ้าน แม่ทำอาหารรออยู่ ถนนนี้อยู่ในป่า ไม่มีบ้านคนเลย โทรหาใครก็ไม่ได้ แล้วอีกไม่นานก็จะมืด",
+        "แล้วฉันก็ต้องหยุดรถ มีช้างตัวใหญ่ยืนอยู่บนถนน ฉันกลัวนิดหน่อย",
+        "มันมีเชือกยาวๆ อยู่บนตัว แปลว่ามีคนเลี้ยงมัน แต่ฉันไม่เห็นใครเลย ช้างมองฉัน แล้วก็ไม่ยอมไปไหน"
+      ],
+      "english": [
+        "I'm driving home. My mother has made dinner and is waiting. This road is in the forest. There are no houses, I can't call anyone from here, and it'll be dark soon.",
+        "Then I have to stop the car. A big elephant is standing on the road. I'm a little afraid.",
+        "It has a long rope on it, which means that somebody looks after it. But I can't see anyone. The elephant looks at me and won't move."
+      ],
+      "choices": [
+        {
+          "english": "Get out of the car and go up to the elephant.",
+          "answers": [
+            "ฉันจะลงไปหาช้าง",
+            "ฉันลงจากรถไปหาช้าง",
+            "ลงไปหาช้าง"
+          ],
+          "to": "shoe"
+        },
+        {
+          "english": "Wait in the car.",
+          "answers": [
+            "ฉันจะรอในรถ",
+            "ฉันรออยู่ในรถ",
+            "รอในรถ"
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "ฉันนั่งรอในรถ แต่ช้างไม่ไป มันเดินมาหาฉัน! แล้วมันก็วางของอย่างหนึ่งลงบนรถของฉัน",
+        "ฉันเปิดประตูไปเก็บมา เป็นรองเท้าผู้ชายเก่าๆ",
+        "ช้างเดินเข้าไปในป่านิดหน่อย แล้วก็หยุดรอ มันอยากให้ฉันตามไป คนที่ใส่รองเท้านี้คงอยู่ในป่า",
+        "แต่ตอนนี้ฉันก็ขับรถต่อไปได้แล้ว"
+      ],
+      "english": [
+        "I sit and wait in the car, but the elephant doesn't leave. It comes toward me! And it puts something down on my car.",
+        "I open the door and pick it up. It's a man's old shoe.",
+        "The elephant walks a little way into the forest, stops and waits. It wants me to follow. The person who wears this shoe must be in the forest.",
+        "But now I could drive on, too."
+      ],
+      "choices": [
+        {
+          "english": "Follow the elephant.",
+          "answers": [
+            "ฉันจะตามช้างไป",
+            "ฉันตามช้างไป",
+            "ตามช้างไป"
+          ],
+          "to": "hole"
+        },
+        {
+          "english": "Drive on.",
+          "answers": [
+            "ฉันจะขับรถต่อไป",
+            "ฉันขับรถต่อ",
+            "ขับรถต่อไป"
+          ],
+          "to": "shop"
+        }
+      ]
+    },
+    {
+      "id": "shoe",
+      "text": [
+        "ฉันลงจากรถ แล้วเดินไปหาช้าง มันตัวใหญ่มาก แต่มันไม่ทำอะไรฉัน มันแค่วางของอย่างหนึ่งลง แล้วก็มองฉัน",
+        "เป็นรองเท้าผู้ชายเก่าๆ ฉันเก็บขึ้นมา",
+        "ช้างเดินเข้าไปในป่านิดหน่อย แล้วก็หยุดรอ มันอยากให้ฉันตามไป คนที่ใส่รองเท้านี้คงอยู่ในป่า",
+        "แต่ตอนนี้ฉันก็ขับรถต่อไปได้แล้ว"
+      ],
+      "english": [
+        "I get out of the car and walk up to the elephant. It's very big, but it doesn't hurt me. It just puts something down and looks at me.",
+        "It's a man's old shoe. I pick it up.",
+        "The elephant walks a little way into the forest, stops and waits. It wants me to follow. The person who wears this shoe must be in the forest.",
+        "But now I could drive on, too."
+      ],
+      "choices": [
+        {
+          "english": "Follow the elephant.",
+          "answers": [
+            "ฉันจะตามช้างไป",
+            "ฉันตามช้างไป",
+            "ตามช้างไป"
+          ],
+          "to": "hole"
+        },
+        {
+          "english": "Drive on.",
+          "answers": [
+            "ฉันจะขับรถต่อไป",
+            "ฉันขับรถต่อ",
+            "ขับรถต่อไป"
+          ],
+          "to": "shop"
+        }
+      ]
+    },
+    {
+      "id": "shop",
+      "text": [
+        "ฉันขับรถไปไม่นานก็เจอร้านเล็กๆ มีหลายคนอยู่ที่นั่น ฉันเล่าเรื่องช้างให้พวกเขาฟัง แล้วก็เอารองเท้าให้ดู",
+        "“นี่รองเท้าลุงหล้านี่!” ผู้หญิงคนหนึ่งบอก “ช้างตัวนั้นชื่อพลายงาม ลุงหล้าเลี้ยงมันมาตั้งแต่เล็กๆ”",
+        "“ลุงไม่กลับบ้านมาหนึ่งคืนแล้ว วันนี้ทุกคนไปตามหาลุงในป่า แต่ก็ไม่เจอ ช้างอยู่ตรงไหนคะ”"
+      ],
+      "english": [
+        "Before long I come to a small shop. There are several people there. I tell them about the elephant and show them the shoe.",
+        "“That's Uncle La's shoe!” says a woman. “That elephant is called Phlai Ngam. Uncle La has looked after him since he was little.”",
+        "“He's been gone for a night already. Today everybody went looking for him in the forest, but we couldn't find him. Where is the elephant?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll take them to the elephant.",
+          "answers": [
+            "ฉันจะพาไปหาช้างค่ะ",
+            "ผมจะพาไปหาช้างครับ",
+            "เดี๋ยวพาไปหาช้างครับ",
+            "เดี๋ยวพาไปหาช้างค่ะ"
+          ],
+          "to": "end_many"
+        },
+        {
+          "english": "Tell her it's in the forest, but you have to go home.",
+          "answers": [
+            "ช้างอยู่ในป่าค่ะ แต่ฉันต้องกลับบ้านแล้ว",
+            "ช้างอยู่ในป่าครับ แต่ผมต้องกลับบ้านแล้ว",
+            "อยู่ในป่าครับ แต่ผมต้องกลับบ้าน",
+            "อยู่ในป่าค่ะ แต่ฉันต้องกลับบ้าน"
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "hole",
+      "text": [
+        "ฉันตามช้างเข้าไปในป่า ป่ามืดมาก ฉันก็เลยใช้ไฟจากโทรศัพท์ แล้วฉันก็ได้ยินเสียงคน “พลายงาม! กลับมาแล้วเหรอ”",
+        "มีลุงคนหนึ่งอยู่ในหลุม หลุมนั้นลึกมาก",
+        "“ลุงชื่อหล้า” เขาบอก “ลุงตกหลุม อยู่ในนี้มาหนึ่งคืนแล้ว ขาเจ็บ ขึ้นไปเองไม่ได้ ลุงก็เลยโยนรองเท้าให้มัน บอกให้มันไปหาคนมาช่วย มันเก่งใช่ไหมล่ะ”",
+        "ฉันโยนรองเท้าคืนให้ลุง “พลายงามมีเชือก” ลุงบอก “แต่ต้องมีคนโยนลงมาให้”"
+      ],
+      "english": [
+        "I follow the elephant into the forest. It's very dark, so I use the light on my phone. Then I hear a voice. “Phlai Ngam! Are you back?”",
+        "There's an old man in a hole. It's a very deep hole.",
+        "“My name is La,” he says. “I fell into this hole, and I've been here for a night already. My leg is hurt, and I can't get out on my own. So I threw him my shoe and told him to go and find someone to help. Isn't he clever?”",
+        "I throw the shoe back to him. “Phlai Ngam has a rope,” he says, “but somebody has to throw it down to me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to let Phlai Ngam help him out.",
+          "answers": [
+            "ให้พลายงามช่วยลุงขึ้นมาครับ",
+            "ให้พลายงามช่วยลุงขึ้นมาค่ะ",
+            "ให้ช้างช่วยลุงขึ้นมาครับ",
+            "ให้ช้างช่วยลุงขึ้นมาค่ะ"
+          ],
+          "to": "pull"
+        },
+        {
+          "english": "Tell him you're coming down to him.",
+          "answers": [
+            "ฉันจะลงไปหาลุงค่ะ",
+            "ผมจะลงไปหาลุงครับ",
+            "เดี๋ยวฉันลงไปหาลุงค่ะ",
+            "เดี๋ยวผมลงไปหาลุงครับ"
+          ],
+          "to": "down"
+        }
+      ]
+    },
+    {
+      "id": "down",
+      "text": [
+        "ฉันลงไปในหลุม ลุงหล้ามองฉัน “ขอบคุณนะ แต่ตอนนี้เราอยู่ในหลุมกันสองคนแล้ว ใครจะโยนเชือกลงมาล่ะ”",
+        "“พลายงาม! มานี่” ลุงเรียก ช้างเดินมาใกล้หลุม ฉันยกลุงขึ้น ลุงก็ดึงเชือกลงมาได้ แต่ต้องมีคนหนึ่งขึ้นไปก่อน"
+      ],
+      "english": [
+        "I climb down into the hole. Uncle La looks at me. “Thank you. But now there are two of us in the hole. Who's going to throw us the rope?”",
+        "“Phlai Ngam! Come here!” he calls. The elephant comes up to the hole. I lift Uncle La up, and he manages to pull the rope down. But one of us has to go up first."
+      ],
+      "choices": [
+        {
+          "english": "Tell uncle to go up first.",
+          "answers": [
+            "ลุงขึ้นก่อนเลยครับ",
+            "ลุงขึ้นไปก่อนค่ะ",
+            "ลุงขึ้นก่อนเลยค่ะ",
+            "ให้ลุงขึ้นก่อนครับ"
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell him that you'll go up first.",
+          "answers": [
+            "ฉันขึ้นก่อนนะคะ",
+            "ผมขึ้นก่อนนะครับ",
+            "ฉันจะขึ้นไปก่อนค่ะ",
+            "ผมจะขึ้นไปก่อนครับ"
+          ],
+          "to": "pull_after"
+        }
+      ]
+    },
+    {
+      "id": "pull",
+      "text": [
+        "ฉันโยนเชือกลงไปให้ลุงหล้า",
+        "“ฟังนะ” ลุงบอก “อยู่ในนี้ลุงมองไม่เห็น ไม่รู้ว่าต้องให้มันหยุดตอนไหน ช่วยบอกมันให้ลุงหน่อย ถ้าอยากให้มันเดิน พูดว่า ‘ไป’ ถ้าอยากให้หยุด พูดว่า ‘พอแล้ว’ แต่อย่าพูดว่า ‘เร็ว’ นะ มันจะวิ่ง”"
+      ],
+      "english": [
+        "I throw the rope down to Uncle La.",
+        "“Listen,” he says. “From in here I can't see when he has to stop, so please tell him what to do for me. If you want him to walk, say ‘go’. If you want him to stop, say ‘enough’. But don't say ‘quick’, or he'll run.”"
+      ],
+      "choices": [
+        {
+          "english": "Say “go” to Phlai Ngam.",
+          "answers": [
+            "ไป",
+            "ไป พลายงาม",
+            "พลายงาม ไป"
+          ],
+          "to": "up"
+        },
+        {
+          "english": "Say “quick” to Phlai Ngam.",
+          "answers": [
+            "เร็ว",
+            "เร็ว พลายงาม",
+            "พลายงาม เร็ว"
+          ],
+          "to": "fast"
+        }
+      ]
+    },
+    {
+      "id": "pull_after",
+      "text": [
+        "ลุงบอกให้พลายงามดึงฉันขึ้นไปก่อน ตอนนี้ฉันยืนอยู่กับช้าง แต่ลุงหล้ายังอยู่ในหลุม ฉันโยนเชือกลงไปให้เขา",
+        "“ฟังนะ” ลุงบอก “อยู่ในนี้ลุงมองไม่เห็น ไม่รู้ว่าต้องให้มันหยุดตอนไหน ช่วยบอกมันให้ลุงหน่อย ถ้าอยากให้มันเดิน พูดว่า ‘ไป’ ถ้าอยากให้หยุด พูดว่า ‘พอแล้ว’ แต่อย่าพูดว่า ‘เร็ว’ นะ มันจะวิ่ง”"
+      ],
+      "english": [
+        "Uncle La tells Phlai Ngam to pull me up first. Now I'm standing with the elephant, but Uncle La is still in the hole. I throw the rope down to him.",
+        "“Listen,” he says. “From in here I can't see when he has to stop, so please tell him what to do for me. If you want him to walk, say ‘go’. If you want him to stop, say ‘enough’. But don't say ‘quick’, or he'll run.”"
+      ],
+      "choices": [
+        {
+          "english": "Say “go” to Phlai Ngam.",
+          "answers": [
+            "ไป",
+            "ไป พลายงาม",
+            "พลายงาม ไป"
+          ],
+          "to": "up"
+        },
+        {
+          "english": "Say “quick” to Phlai Ngam.",
+          "answers": [
+            "เร็ว",
+            "เร็ว พลายงาม",
+            "พลายงาม เร็ว"
+          ],
+          "to": "fast"
+        }
+      ]
+    },
+    {
+      "id": "up",
+      "text": [
+        "“ไป” พลายงามเดินไป มันเดินไม่เร็วเลย ลุงหล้าค่อยๆ ขึ้นมาจากหลุม ฉันเห็นหัวของลุง แล้วก็เห็นขา “พอแล้ว!” ฉันบอก พลายงามก็หยุดทันที",
+        "“เก่งมาก” ลุงบอก ฉันไม่รู้ว่าลุงพูดกับฉัน หรือพูดกับช้าง",
+        "แต่ลุงเดินไม่ได้ ขาของเขาเจ็บมาก"
+      ],
+      "english": [
+        "“Go.” Phlai Ngam walks, not fast at all. Uncle La comes up out of the hole little by little. I see his head, and then his legs. “Enough!” I say, and Phlai Ngam stops at once.",
+        "“Well done,” says Uncle La. I don't know if he's talking to me or to the elephant.",
+        "But he can't walk. His leg hurts a lot."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll take him to a doctor.",
+          "answers": [
+            "ฉันจะพาลุงไปหาหมอค่ะ",
+            "ผมจะพาลุงไปหาหมอครับ",
+            "เดี๋ยวพาลุงไปหาหมอครับ",
+            "เดี๋ยวพาลุงไปหาหมอค่ะ"
+          ],
+          "to": "doctor"
+        },
+        {
+          "english": "Tell him you'll take him home.",
+          "answers": [
+            "ฉันจะพาลุงกลับบ้านค่ะ",
+            "ผมจะพาลุงกลับบ้านครับ",
+            "ฉันจะไปส่งลุงที่บ้านค่ะ",
+            "ผมจะไปส่งลุงที่บ้านครับ"
+          ],
+          "to": "end_ride"
+        }
+      ]
+    },
+    {
+      "id": "fast",
+      "text": [
+        "“เร็ว!” พลายงามก็วิ่งเลย! ลุงหล้าขึ้นมาจากหลุมแล้ว แต่ช้างไม่หยุด มันดึงลุงไปด้วย!",
+        "“พอแล้ว! พอแล้ว!” ลุงร้อง พลายงามถึงได้หยุด",
+        "“ก็บอกแล้วว่าอย่าพูดว่า ‘เร็ว’” ลุงบอก “เมื่อกี้ลุงเจ็บขาเดียว ตอนนี้เจ็บสองขาแล้ว”",
+        "ฉันขอโทษลุง ลุงเดินไม่ได้เลย"
+      ],
+      "english": [
+        "“Quick!” And Phlai Ngam runs! Uncle La is out of the hole now, but the elephant doesn't stop. He pulls uncle along with him!",
+        "“Enough! Enough!” cries Uncle La. Only then does Phlai Ngam stop.",
+        "“I told you not to say ‘quick’,” he says. “Before, one of my legs hurt. Now they both do.”",
+        "I tell him I'm sorry. He can't walk at all."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll take him to a doctor.",
+          "answers": [
+            "ฉันจะพาลุงไปหาหมอค่ะ",
+            "ผมจะพาลุงไปหาหมอครับ",
+            "เดี๋ยวพาลุงไปหาหมอครับ",
+            "เดี๋ยวพาลุงไปหาหมอค่ะ"
+          ],
+          "to": "doctor"
+        },
+        {
+          "english": "Tell him you'll take him home.",
+          "answers": [
+            "ฉันจะพาลุงกลับบ้านค่ะ",
+            "ผมจะพาลุงกลับบ้านครับ",
+            "ฉันจะไปส่งลุงที่บ้านค่ะ",
+            "ผมจะไปส่งลุงที่บ้านครับ"
+          ],
+          "to": "end_ride"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "พลายงามดึงลุงหล้าขึ้นไป แล้วลุงก็บอกให้มันดึงฉันขึ้นไปด้วย",
+        "“ลุงเลี้ยงมันมาตั้งแต่มันยังเล็ก” ลุงบอก “มันรู้ว่าลุงคิดอะไร ลุงก็รู้ว่ามันคิดอะไร”",
+        "แต่ลุงเดินไม่ได้ ขาของเขาเจ็บมาก"
+      ],
+      "english": [
+        "Phlai Ngam pulls Uncle La up. Then uncle tells him to pull me up too.",
+        "“I've looked after him since he was little,” says Uncle La. “He knows what I'm thinking, and I know what he's thinking.”",
+        "But he can't walk. His leg hurts a lot."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll take him to a doctor.",
+          "answers": [
+            "ฉันจะพาลุงไปหาหมอค่ะ",
+            "ผมจะพาลุงไปหาหมอครับ",
+            "เดี๋ยวพาลุงไปหาหมอครับ",
+            "เดี๋ยวพาลุงไปหาหมอค่ะ"
+          ],
+          "to": "doctor"
+        },
+        {
+          "english": "Tell him you'll take him home.",
+          "answers": [
+            "ฉันจะพาลุงกลับบ้านค่ะ",
+            "ผมจะพาลุงกลับบ้านครับ",
+            "ฉันจะไปส่งลุงที่บ้านค่ะ",
+            "ผมจะไปส่งลุงที่บ้านครับ"
+          ],
+          "to": "end_ride"
+        }
+      ]
+    },
+    {
+      "id": "doctor",
+      "text": [
+        "ลุงนั่งช้างไปจนถึงรถของฉัน หมออยู่ในเมือง",
+        "ลุงนั่งในรถ แต่ยังไม่ให้ฉันไป “แล้วพลายงามล่ะ” ลุงถาม “ลุงไม่เคยทิ้งมันไว้ตัวเดียวเลย”"
+      ],
+      "english": [
+        "Uncle La rides on Phlai Ngam all the way to my car. The doctor is in town.",
+        "He sits in the car, but he won't let me go yet. “What about Phlai Ngam?” he asks. “I've never left him alone.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Phlai Ngam can walk behind the car.",
+          "answers": [
+            "ให้พลายงามเดินตามรถมาครับ",
+            "ให้พลายงามเดินตามรถมาค่ะ",
+            "ให้มันเดินตามเรามาครับ",
+            "ให้มันเดินตามเรามาค่ะ"
+          ],
+          "to": "end_slow"
+        },
+        {
+          "english": "Tell him he has to see a doctor first.",
+          "answers": [
+            "ลุงต้องไปหาหมอก่อนครับ",
+            "ลุงต้องไปหาหมอก่อนค่ะ",
+            "ไปหาหมอก่อนนะครับ",
+            "ไปหาหมอก่อนนะคะ"
+          ],
+          "to": "end_doctor"
+        }
+      ]
+    },
+    {
+      "id": "end_many",
+      "text": [
+        "ฉันพาทุกคนกลับไป พลายงามยังรออยู่ที่เดิม มันเห็นเรา แล้วก็เดินเข้าป่าไป พวกเราก็ตามมันไป",
+        "ลุงหล้าอยู่ในหลุมลึก ขาเจ็บ เราช่วยกันพาลุงขึ้นมา พลายงามไม่ยอมไปไหนเลย มันยืนอยู่กับลุง",
+        "“ใครเจอพลายงามเป็นคนแรก” ลุงถาม ทุกคนมองฉัน",
+        "ฉันบอกลุงว่าฉันเจอมันก่อน แต่ฉันไม่ได้ตามมันมา ฉันขอโทษลุง",
+        "“แต่ก็กลับมา แล้วยังพาคนมาเยอะขนาดนี้ด้วย” ลุงบอก แล้วก็จับมือฉันไว้"
+      ],
+      "english": [
+        "I take everyone back there. Phlai Ngam is still waiting in the same place. He sees us and walks into the forest, and we follow him.",
+        "Uncle La is in a deep hole, with a hurt leg. Together we get him out. Phlai Ngam won't go anywhere. He stands there with him.",
+        "“Who was the first to meet Phlai Ngam?” he asks. Everyone looks at me.",
+        "I tell him that I met him first, but I didn't follow him. I say I'm sorry.",
+        "“But you came back, and you brought all these people,” he says, and he takes my hand."
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "ฉันกลับถึงบ้าน กินอาหารที่แม่ทำ แต่ฉันนอนไม่หลับทั้งคืน",
+        "ฉันก็เลยขับรถกลับไปที่ร้านนั้นอีกครั้ง “เจอลุงแล้วค่ะ” ผู้หญิงคนนั้นบอก “ลุงตกหลุม ขาเจ็บมาก เราหากันนานมาก เพราะป่าใหญ่มาก แล้วช้างก็ไม่ได้อยู่บนถนนแล้ว”",
+        "ฉันรู้ว่ามันเดินเข้าป่าไปตรงไหน แต่ฉันไม่ได้พาพวกเขาไป"
+      ],
+      "english": [
+        "I get home and eat the dinner my mother made. But I can't sleep all night.",
+        "So I drive back to the shop again. “We found him,” says the woman. “He'd fallen into a hole, and his leg is badly hurt. It took us a very long time, because the forest is so big, and the elephant wasn't on the road anymore.”",
+        "I knew where it had walked into the forest. But I didn't take them there."
+      ]
+    },
+    {
+      "id": "end_ride",
+      "text": [
+        "“บ้านลุงอยู่ในป่านี่แหละ” ลุงหล้าบอก “รถไปไม่ได้หรอก ต้องนั่งช้างไป”",
+        "ฉันไม่เคยนั่งช้างเลย มันเหมือนนั่งเรืออยู่ในทะเล ป่ายังมืดอยู่ แต่ฉันไม่กลัวแล้ว",
+        "ที่บ้าน เมียของลุงรออยู่ เขาวิ่งออกมา แล้วก็ร้องไห้ บ้านนี้มีโทรศัพท์ เขาโทรหาหมอ พรุ่งนี้หมอจะนั่งช้างมา ฉันก็โทรบอกแม่ว่าไม่ต้องรอ แล้วเมียของลุงก็เอาข้าวมาให้ฉันกินเยอะมาก",
+        "“กินเยอะๆ นะ” ลุงบอก “เดี๋ยวพลายงามไปส่งที่รถ” ฉันกินจนหมดเลย"
+      ],
+      "english": [
+        "“My house is right here in the forest,” says Uncle La. “You can't get there by car. We'll have to ride the elephant.”",
+        "I've never ridden an elephant before. It's like being on a boat at sea. The forest is still dark, but I'm not afraid anymore.",
+        "At the house, Uncle La's wife is waiting. She runs out, and she's crying. There's a phone here, and she calls a doctor, who will come by elephant tomorrow. I call my mother and tell her not to wait for me. Then Uncle La's wife brings me a lot of food.",
+        "“Eat plenty,” says Uncle La. “Phlai Ngam will take you back to your car.” I eat it all."
+      ]
+    },
+    {
+      "id": "end_slow",
+      "text": [
+        "ฉันขับรถไป พลายงามก็เดินตามมา ฉันก็เลยขับเร็วไม่ได้",
+        "ในเมือง ตำรวจเรียกให้ฉันหยุดรถ “ทำไมไม่ขับเร็วกว่านี้ครับ” เขาถาม แล้วเขาก็เห็นช้าง",
+        "หมอตรวจลุงหล้า ลุงต้องพักหลายวัน พลายงามยืนรออยู่ข้างนอก",
+        "ในเมืองโทรได้แล้ว ฉันก็เลยโทรหาแม่ “แม่ ข้าวยังเหลือไหม ขอพาเพื่อนใหม่ไปพักที่บ้านเราสักสองสามวันได้ไหม ลุงคนหนึ่ง กับช้างตัวหนึ่ง”"
+      ],
+      "english": [
+        "I drive, and Phlai Ngam walks behind us. So I can't drive fast.",
+        "In town, a policeman stops me. “Why don't you drive faster?” he asks. Then he sees the elephant.",
+        "The doctor examines Uncle La. He'll have to rest for several days. Phlai Ngam stands waiting outside.",
+        "My phone works in town, so I call my mother. “Mom, is there any food left? Can some new friends stay with us for a few days? One old man, and one elephant.”"
+      ]
+    },
+    {
+      "id": "end_doctor",
+      "text": [
+        "ฉันขับรถเร็วมาก ลุงหล้าไม่พูดเลย เขาคิดแต่เรื่องพลายงาม",
+        "“ขาหักนะครับ” หมอบอก “โชคดีที่รีบมา”",
+        "หมอเพิ่งรักษาขาลุงเสร็จ ก็มีผู้หญิงคนหนึ่งวิ่งเข้ามา “หมอคะ มีช้างยืนอยู่บนถนน มันไม่ยอมไปไหนเลยค่ะ!”",
+        "ลุงหล้ายิ้มเป็นครั้งแรกในคืนนั้น “มันมารอลุง”"
+      ],
+      "english": [
+        "I drive very fast. Uncle La doesn't talk. All he can think about is Phlai Ngam.",
+        "“You have a broken leg,” says the doctor. “It's lucky you came quickly.”",
+        "The doctor has only just finished with his leg when a woman runs in. “Doctor, there's an elephant standing on the road, and it won't move!”",
+        "Uncle La smiles for the first time that night. “He's come to wait for me.”"
+      ]
+    }
+  ]
+}

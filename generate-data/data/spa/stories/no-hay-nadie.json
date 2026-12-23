@@ -1,0 +1,352 @@
+{
+  "language": "spa",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "No hay nadie",
+  "title_english": "There's Nobody Here",
+  "genre": "everyday",
+  "names": [
+    "Valentina"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "nadie"
+      ],
+      "english": "nobody"
+    },
+    {
+      "forms": [
+        "hija"
+      ],
+      "english": "daughter"
+    },
+    {
+      "forms": [
+        "cama"
+      ],
+      "english": "bed"
+    },
+    {
+      "forms": [
+        "esconderse",
+        "esconderme"
+      ],
+      "english": "to hide (esconderme: to hide myself)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Valentina es mi hija. Le gusta mucho esconderse.",
+        "Ahora no está. Pero hay algo en mi cama, y creo que es ella."
+      ],
+      "english": [
+        "Valentina is my daughter. She really likes to hide.",
+        "She's not here now. But there's something in my bed, and I think it's her."
+      ],
+      "choices": [
+        {
+          "english": "Ask where Valentina is.",
+          "answers": [
+            "¿Dónde está Valentina?"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Ask Valentina if it's her.",
+          "answers": [
+            "Valentina, ¿eres tú?",
+            "¿Eres tú, Valentina?"
+          ],
+          "to": "you"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "—¡No sé! ¡Aquí no!",
+        "¡Es ella!",
+        "—¿En la cama no?",
+        "—¡No! ¡En la cama no hay nadie!"
+      ],
+      "english": [
+        "“I don't know! Not here!”",
+        "It's her!",
+        "“Not in the bed?”",
+        "“No! There's nobody in the bed!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that then you're going to bed.",
+          "answers": [
+            "Entonces voy a la cama."
+          ],
+          "to": "bed"
+        },
+        {
+          "english": "Tell her that you think it's her.",
+          "answers": [
+            "Creo que eres tú.",
+            "Yo creo que eres tú."
+          ],
+          "to": "her"
+        }
+      ]
+    },
+    {
+      "id": "you",
+      "text": [
+        "—¡No! ¡No soy yo!",
+        "—¿No? ¿Y qué hay en la cama?",
+        "—¡Nada! ¡No hay nadie!"
+      ],
+      "english": [
+        "“No! It's not me!”",
+        "“No? Then what's in the bed?”",
+        "“Nothing! There's nobody!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that then you're going to bed.",
+          "answers": [
+            "Entonces voy a la cama."
+          ],
+          "to": "bed"
+        },
+        {
+          "english": "Tell her that you think it's her.",
+          "answers": [
+            "Creo que eres tú.",
+            "Yo creo que eres tú."
+          ],
+          "to": "her"
+        }
+      ]
+    },
+    {
+      "id": "bed",
+      "text": [
+        "—¡No, no! ¡A la cama no!",
+        "—¿Por qué no?",
+        "—Porque aquí hay un señor. ¡El señor soy yo!"
+      ],
+      "english": [
+        "“No, no! Not to bed!”",
+        "“Why not?”",
+        "“Because there's a man here. The man is me!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask the man where Valentina is.",
+          "answers": [
+            "Señor, ¿dónde está Valentina?",
+            "¿Dónde está Valentina, señor?",
+            "¿Y dónde está Valentina?"
+          ],
+          "to": "man"
+        },
+        {
+          "english": "Tell the man that it's your bed.",
+          "answers": [
+            "Señor, es mi cama.",
+            "Es mi cama, señor.",
+            "Es mi cama."
+          ],
+          "to": "hers"
+        }
+      ]
+    },
+    {
+      "id": "her",
+      "text": [
+        "—¡No, no! ¡Yo no soy Valentina!",
+        "—¿No? Entonces, ¿qué eres?",
+        "—Soy… ¡Soy un señor!"
+      ],
+      "english": [
+        "“No, no! I'm not Valentina!”",
+        "“No? Then what are you?”",
+        "“I'm… I'm a man!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask the man where Valentina is.",
+          "answers": [
+            "Señor, ¿dónde está Valentina?",
+            "¿Dónde está Valentina, señor?",
+            "¿Y dónde está Valentina?"
+          ],
+          "to": "man"
+        },
+        {
+          "english": "Tell the man that it's your bed.",
+          "answers": [
+            "Señor, es mi cama.",
+            "Es mi cama, señor.",
+            "Es mi cama."
+          ],
+          "to": "hers"
+        }
+      ]
+    },
+    {
+      "id": "man",
+      "text": [
+        "—No sé. Valentina se fue.",
+        "—¿Mi hija se fue?",
+        "—Sí. Ya no está aquí."
+      ],
+      "english": [
+        "“I don't know. Valentina left.”",
+        "“My daughter left?”",
+        "“Yes. She's not here anymore.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're nothing without Valentina.",
+          "answers": [
+            "Sin Valentina no soy nada.",
+            "No soy nada sin Valentina."
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Tell the man that then the bed is for him.",
+          "answers": [
+            "Entonces la cama es para usted.",
+            "Entonces, señor, la cama es para usted."
+          ],
+          "to": "his"
+        }
+      ]
+    },
+    {
+      "id": "hers",
+      "text": [
+        "—¡No, no! ¡También es mi cama!",
+        "—¿Por qué, señor?",
+        "—¡Porque soy tu hija! ¡Soy Valentina!",
+        "—¡Eres tú!",
+        "—¡Sí! ¡Más, más! ¡Ahora tú!",
+        "Ahora tengo que esconderme yo."
+      ],
+      "english": [
+        "“No, no! It's my bed too!”",
+        "“Why, sir?”",
+        "“Because I'm your daughter! I'm Valentina!”",
+        "“It's you!”",
+        "“Yes! More, more! Now you!”",
+        "Now it's my turn to hide."
+      ],
+      "choices": [
+        {
+          "english": "Say OK, you're going to hide.",
+          "answers": [
+            "Está bien, voy a esconderme.",
+            "Bien, voy a esconderme.",
+            "Sí, voy a esconderme."
+          ],
+          "to": "hide"
+        },
+        {
+          "english": "Say that you can't do any more today.",
+          "answers": [
+            "Hoy ya no puedo más.",
+            "Hoy no puedo más.",
+            "Ya no puedo más hoy."
+          ],
+          "to": "tired"
+        }
+      ]
+    },
+    {
+      "id": "his",
+      "text": [
+        "—¿La cama es para el señor? ¿Y yo?",
+        "—¿Usted? Usted es el señor, ¿no?",
+        "—¡No! ¡Ya no hay señor! ¡Soy Valentina!",
+        "—¡Eres tú!",
+        "—¡Sí! ¡Más, más! ¡Ahora tú!",
+        "Ahora tengo que esconderme yo."
+      ],
+      "english": [
+        "“The bed is for the man? What about me?”",
+        "“You? You're the man, aren't you?”",
+        "“No! There's no man anymore! I'm Valentina!”",
+        "“It's you!”",
+        "“Yes! More, more! Now you!”",
+        "Now it's my turn to hide."
+      ],
+      "choices": [
+        {
+          "english": "Say OK, you're going to hide.",
+          "answers": [
+            "Está bien, voy a esconderme.",
+            "Bien, voy a esconderme.",
+            "Sí, voy a esconderme."
+          ],
+          "to": "hide"
+        },
+        {
+          "english": "Say that you can't do any more today.",
+          "answers": [
+            "Hoy ya no puedo más.",
+            "Hoy no puedo más.",
+            "Ya no puedo más hoy."
+          ],
+          "to": "tired"
+        }
+      ]
+    },
+    {
+      "id": "love",
+      "text": [
+        "—¡No, no! ¡Valentina no se fue! ¡Soy yo!",
+        "—¿Eres tú? ¿Y el señor?",
+        "—Ya no hay señor. Solo soy yo.",
+        "—¡Qué bien! Entonces lo tengo todo."
+      ],
+      "english": [
+        "“No, no! Valentina didn't leave! It's me!”",
+        "“It's you? What about the man?”",
+        "“There's no man anymore. It's only me.”",
+        "“How nice! Then I have everything.”"
+      ]
+    },
+    {
+      "id": "hide",
+      "text": [
+        "Ahora hay algo en la cama, ¡y soy yo!",
+        "—¿Eres tú?",
+        "—No. Soy un señor.",
+        "—¡No, no! ¡Eres tú! ¡Eres tú!"
+      ],
+      "english": [
+        "Now there's something in the bed, and it's me!",
+        "“Is it you?”",
+        "“No. I'm a man.”",
+        "“No, no! It's you! It's you!”"
+      ]
+    },
+    {
+      "id": "tired",
+      "text": [
+        "—¿Y mañana?",
+        "—Mañana sí. Mañana voy a esconderme yo.",
+        "—¡Qué bien! ¿Y ahora?",
+        "—Ahora, a la cama.",
+        "—¿A la cama? ¡No! ¡Ahora no!"
+      ],
+      "english": [
+        "“What about tomorrow?”",
+        "“Tomorrow, yes. Tomorrow I'll be the one who hides.”",
+        "“Great! And now?”",
+        "“Now, to bed.”",
+        "“To bed? No! Not now!”"
+      ]
+    }
+  ]
+}

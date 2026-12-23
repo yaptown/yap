@@ -1,0 +1,244 @@
+{
+  "language": "rus",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "Кот не хочет",
+  "title_english": "The Cat Doesn't Want To",
+  "genre": "everyday",
+  "names": [
+    "Барсик"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "кот"
+      ],
+      "english": "cat"
+    },
+    {
+      "forms": [
+        "спать",
+        "спит"
+      ],
+      "english": "to sleep"
+    },
+    {
+      "forms": [
+        "кровать",
+        "кровати"
+      ],
+      "english": "bed"
+    },
+    {
+      "forms": [
+        "рыба",
+        "рыбой"
+      ],
+      "english": "fish"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "У меня есть кот, Барсик.",
+        "Сейчас я хочу спать. Но я не могу: на кровати Барсик, и он уже спит."
+      ],
+      "english": [
+        "I have a cat, Barsik.",
+        "Right now I want to sleep. But I can't: Barsik is on the bed, and he's already asleep."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to sleep.",
+          "answers": [
+            "Я хочу спать.",
+            "Барсик, я хочу спать!"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Ask him why he's here.",
+          "answers": [
+            "Почему ты здесь?",
+            "Барсик, почему ты тут?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "Барсик уже не спит. Теперь он просто на кровати.",
+        "— Барсик, пожалуйста, не на кровати!",
+        "Но он не хочет."
+      ],
+      "english": [
+        "Barsik isn't asleep anymore. Now he's just on the bed.",
+        "“Barsik, please, not on the bed!”",
+        "But he doesn't want to."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have fish.",
+          "answers": [
+            "У меня есть рыба.",
+            "Барсик, у меня есть рыба!"
+          ],
+          "to": "fish"
+        },
+        {
+          "english": "Tell him that you can sleep here with him.",
+          "answers": [
+            "Я могу спать здесь, с тобой.",
+            "Я могу спать тут, с тобой."
+          ],
+          "to": "share"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "Барсик уже не спит. Теперь он просто на кровати.",
+        "Я знаю, почему он здесь. Он кот, а это кровать. Всё очень просто."
+      ],
+      "english": [
+        "Barsik isn't asleep anymore. Now he's just on the bed.",
+        "I know why he's here. He's a cat, and this is a bed. It's all very simple."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have fish.",
+          "answers": [
+            "У меня есть рыба.",
+            "Барсик, у меня есть рыба!"
+          ],
+          "to": "fish"
+        },
+        {
+          "english": "Tell him that you can sleep here with him.",
+          "answers": [
+            "Я могу спать здесь, с тобой.",
+            "Я могу спать тут, с тобой."
+          ],
+          "to": "share"
+        }
+      ]
+    },
+    {
+      "id": "fish",
+      "text": [
+        "Барсик уже не на кровати. Он там, где рыба.",
+        "Теперь на кровати я!",
+        "Но что это? Барсик уже здесь, на кровати. И он с рыбой!"
+      ],
+      "english": [
+        "Barsik isn't on the bed anymore. He's over where the fish is.",
+        "Now I'm on the bed!",
+        "But what's this? Barsik is already back, on the bed. And he has the fish with him!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him: not here, please.",
+          "answers": [
+            "Не здесь, пожалуйста!",
+            "Пожалуйста, не здесь.",
+            "Пожалуйста, только не здесь!"
+          ],
+          "to": "nothere"
+        },
+        {
+          "english": "Ask him if the fish is for you.",
+          "answers": [
+            "Рыба мне?",
+            "Это мне?"
+          ],
+          "to": "forme"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "text": [
+        "Теперь и я на кровати. И он здесь, и я здесь.",
+        "Но что это? Теперь Барсик на мне!"
+      ],
+      "english": [
+        "Now I'm on the bed too. He's here, and I'm here.",
+        "But what's this? Now Barsik is on me!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him: not on you!",
+          "answers": [
+            "Не на мне!",
+            "Только не на мне!"
+          ],
+          "to": "notme"
+        },
+        {
+          "english": "Tell him: and now, sleep!",
+          "answers": [
+            "А теперь спать!",
+            "Теперь спать!"
+          ],
+          "to": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "nothere",
+      "text": [
+        "Барсик уже не здесь. Он там, с рыбой.",
+        "У него рыба, а у меня — кровать.",
+        "Теперь я могу спать!"
+      ],
+      "english": [
+        "Barsik isn't here anymore. He's over there, with the fish.",
+        "He has the fish, and I have the bed.",
+        "Now I can sleep!"
+      ]
+    },
+    {
+      "id": "forme",
+      "text": [
+        "Нет, это не мне. Это ему.",
+        "Теперь на кровати я, кот и рыба.",
+        "И как мне теперь спать?"
+      ],
+      "english": [
+        "No, it isn't for me. It's for him.",
+        "Now the cat, the fish and I are on the bed.",
+        "And how am I supposed to sleep now?"
+      ]
+    },
+    {
+      "id": "notme",
+      "text": [
+        "Барсик уже не на мне. И не на кровати.",
+        "— Барсик, ты где?",
+        "Его здесь нет. Теперь на кровати только я.",
+        "Но я не могу спать, когда его нет!"
+      ],
+      "english": [
+        "Barsik isn't on me anymore. And he isn't on the bed.",
+        "“Barsik, where are you?”",
+        "He isn't here. Now it's only me on the bed.",
+        "But I can't sleep when he isn't here!"
+      ]
+    },
+    {
+      "id": "sleep",
+      "text": [
+        "Барсик уже спит. Он спит на мне.",
+        "А я? Теперь и я могу спать."
+      ],
+      "english": [
+        "Barsik is already asleep. He's sleeping on me.",
+        "And me? Now I can sleep too."
+      ]
+    }
+  ]
+}

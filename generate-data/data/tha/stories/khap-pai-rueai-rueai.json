@@ -1,0 +1,403 @@
+{
+  "language": "tha",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "ขับไปเรื่อยๆ",
+  "title_english": "Just Keep Driving",
+  "genre": "noir",
+  "names": [
+    "อรุณ",
+    "บางแสน"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "แท็กซี่"
+      ],
+      "english": "taxi"
+    },
+    {
+      "forms": [
+        "โรงพัก"
+      ],
+      "english": "police station"
+    },
+    {
+      "forms": [
+        "ติดคุก"
+      ],
+      "english": "to go to prison, to be in prison"
+    },
+    {
+      "forms": [
+        "รถเข็น"
+      ],
+      "english": "wheelchair"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ผมขับแท็กซี่ทุกคืน คืนนี้ฝนตก ไม่ค่อยมีคน แล้วก็มีผู้ชายคนหนึ่งถือกระเป๋าเข้ามานั่งในรถ “ไปโรงพักที่บางแสนครับ”",
+        "บางแสนเป็นเมืองเล็กๆ ใกล้ทะเล ต้องขับรถนาน แต่ผมต้องการเงิน ผมก็เลยไป",
+        "ตอนที่ใกล้จะถึงบางแสน เขาก็พูดว่า “ผมยังไม่อยากถึงครับ ขับไปเรื่อยๆ ก่อนได้ไหม ผมจ่ายให้”"
+      ],
+      "english": [
+        "I drive a taxi every night. Tonight it's raining, and there aren't many people about. Then a man with a bag gets in. “To the police station in Bang Saen, please.”",
+        "Bang Saen is a small town by the sea. It's a long drive, but I need the money, so I go.",
+        "When we're nearly in Bang Saen, he says, “I don't want to get there yet. Could you just keep driving for a while? I'll pay.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he doesn't want to get there.",
+          "answers": [
+            "ทำไมยังไม่อยากถึงครับ",
+            "ทำไมไม่อยากถึงครับ",
+            "ทำไมคุณยังไม่อยากถึงครับ"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell him OK, and keep driving.",
+          "answers": [
+            "ได้ครับ ผมจะขับรถต่อ",
+            "ได้ครับ ผมขับรถต่อก็ได้",
+            "โอเคครับ ผมจะขับรถไปก่อน"
+          ],
+          "to": "drive"
+        }
+      ]
+    },
+    {
+      "id": "drive",
+      "text": [
+        "ผมขับไปเรื่อยๆ ผ่านทะเล ผ่านร้านที่ปิดหมดแล้ว แล้วก็กลับมาที่ทะเลอีกครั้ง เขามองออกไปข้างนอก ไม่พูดอะไรเลย",
+        "แล้วก็มีรถตำรวจผ่านมา เขารีบเอามือปิดหน้า แปลกมาก เขาบอกให้ผมพาไปโรงพัก แต่เขากลัวตำรวจ"
+      ],
+      "english": [
+        "I just keep driving: past the sea, past the shops, all of them closed, and back to the sea again. He looks out of the window and doesn't say a word.",
+        "Then a police car goes by. He quickly covers his face with his hands. It's very strange. He told me to take him to the police station, but he's afraid of the police."
+      ],
+      "choices": [
+        {
+          "english": "Ask him what he did.",
+          "answers": [
+            "คุณทำอะไรมาครับ",
+            "คุณไปทำอะไรมาครับ",
+            "คุณทำอะไรผิดครับ"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell him that you'll stop the car if he doesn't tell you.",
+          "answers": [
+            "ถ้าไม่บอก ผมจะหยุดรถ",
+            "ถ้าคุณไม่บอกผม ผมจะหยุดรถครับ",
+            "บอกผมมา ไม่งั้นผมหยุดรถ"
+          ],
+          "to": "told"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "“ผมชื่ออรุณครับ” เขาบอก “สองปีก่อน ผมขับรถชนผู้ชายคนหนึ่งที่บางแสน ผมกลัวมาก ผมก็เลยขับหนีไป ในข่าวบอกว่าเขาไม่ตาย แต่เขาเดินไม่ได้อีกแล้ว”",
+        "“แล้วมีใครรู้ไหมครับ” ผมถาม",
+        "“มีแค่ภรรยาผมครับ ผมเพิ่งบอกเขาวันนี้ เขาบอกว่าผมต้องเลิกหนี แล้วไปบอกตำรวจ ผมนอนไม่หลับมาสองปี ผมก็เลยตัดสินใจมา แต่ตอนนี้ใกล้ถึงแล้ว ผมก็กลัว ผมคงต้องติดคุก ในกระเป๋านี้มีเงิน ผมอยากเอาไปให้ผู้ชายคนนั้นด้วย”"
+      ],
+      "english": [
+        "“My name is Arun,” he says. “Two years ago, in Bang Saen, I hit a man with my car. I was very frightened, so I drove away. The news said that he didn't die, but he'll never walk again.”",
+        "“Does anybody know?” I ask.",
+        "“Only my wife. I told her today. She said I have to stop running and tell the police. I haven't been able to sleep for two years, so I decided to come. But now that we're nearly there, I'm afraid. I'll probably have to go to prison. There's money in this bag. I want to give it to that man too.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to go to the police.",
+          "answers": [
+            "คุณต้องไปหาตำรวจครับ",
+            "คุณต้องไปบอกตำรวจครับ",
+            "ยังไงคุณก็ต้องไปหาตำรวจ"
+          ],
+          "to": "refuse"
+        },
+        {
+          "english": "Ask him about the man he hit.",
+          "answers": [
+            "ผู้ชายคนนั้นเป็นใครครับ",
+            "ตอนนี้ผู้ชายคนนั้นเป็นยังไงบ้างครับ",
+            "ผู้ชายคนนั้นอยู่ที่ไหนครับ"
+          ],
+          "to": "man"
+        }
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "“ผมรู้ครับ แต่ลูกสาวผมยังเด็กมาก ถ้าผมติดคุก ลูกก็จะไม่มีพ่อ”",
+        "อรุณเปิดกระเป๋าให้ผมดู ข้างในมีเงินเยอะมาก “ถ้าคุณพาผมหนีไปเมืองอื่น เงินนี้ผมให้คุณหมดเลย แล้วก็อย่าบอกใครนะครับ”",
+        "ผมมองเงิน ผมขับรถทั้งปียังได้ไม่ถึงครึ่งเลย"
+      ],
+      "english": [
+        "“I know. But my daughter is still very small. If I go to prison, she'll have no father.”",
+        "Arun opens his bag and shows me. There's a lot of money inside. “If you take me away to another town, all this money is yours. And please don't tell anyone.”",
+        "I look at the money. I don't make half as much driving for a whole year."
+      ],
+      "choices": [
+        {
+          "english": "Take the money, and help him get away.",
+          "answers": [
+            "ตกลงครับ ผมจะพาคุณหนี",
+            "ได้ครับ ผมจะพาคุณหนีไป",
+            "ผมเอาเงิน แล้วจะพาคุณหนี"
+          ],
+          "to": "far"
+        },
+        {
+          "english": "Turn down the money, and ask him about the man he hit.",
+          "answers": [
+            "ผมไม่เอาเงิน ผู้ชายคนนั้นเป็นใครครับ",
+            "ผมไม่เอาครับ ตอนนี้ผู้ชายคนนั้นเป็นยังไงบ้าง",
+            "ไม่เอาครับ ผู้ชายคนนั้นอยู่ที่ไหน"
+          ],
+          "to": "man2"
+        }
+      ]
+    },
+    {
+      "id": "man",
+      "text": [
+        "“ในข่าวบอกว่าเขาขายกาแฟอยู่ใกล้ทะเล” อรุณบอก “ผมเคยไปที่ร้านครั้งหนึ่ง เขานั่งรถเข็นทำกาแฟให้ผม แล้วก็ยิ้มให้ผมด้วย ผมอยากบอกความจริง แต่ผมไม่กล้า ผมจ่ายเงิน แล้วก็หนีอีก”",
+        "เราคุยกันจนใกล้เช้า “ร้านเขาเปิดเช้ามากครับ” อรุณพูด แล้วก็มองหน้าผม “คุณว่าผมควรไปที่ไหนก่อน”"
+      ],
+      "english": [
+        "“The news said that he sells coffee near the sea,” says Arun. “I went to his shop once. He made me a coffee, sitting in his wheelchair, and he even smiled at me. I wanted to tell him the truth, but I didn't dare. I paid, and I ran away again.”",
+        "We talk until it's nearly morning. “His shop opens very early,” says Arun, and he looks at me. “Where do you think I should go first?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to go to the man's shop first.",
+          "answers": [
+            "ไปที่ร้านของเขาก่อนครับ",
+            "ไปหาผู้ชายคนนั้นก่อนครับ",
+            "ไปหาเขาก่อนครับ"
+          ],
+          "to": "shop"
+        },
+        {
+          "english": "Tell him to go to the police station first.",
+          "answers": [
+            "ไปโรงพักก่อนครับ",
+            "ไปหาตำรวจก่อนครับ"
+          ],
+          "to": "station"
+        }
+      ]
+    },
+    {
+      "id": "man2",
+      "text": [
+        "อรุณปิดกระเป๋า แล้วก็เงียบไปนาน “ขอโทษครับ ผมหนีมานานพอแล้ว”",
+        "“ในข่าวบอกว่าเขาขายกาแฟอยู่ใกล้ทะเล ผมเคยไปที่ร้านครั้งหนึ่ง เขานั่งรถเข็นทำกาแฟให้ผม แล้วก็ยิ้มให้ผมด้วย ผมอยากบอกความจริง แต่ผมไม่กล้า ผมจ่ายเงิน แล้วก็หนีอีก”",
+        "เราคุยกันจนใกล้เช้า “ร้านเขาเปิดเช้ามากครับ” อรุณพูด แล้วก็มองหน้าผม “คุณว่าผมควรไปที่ไหนก่อน”"
+      ],
+      "english": [
+        "Arun closes the bag and says nothing for a long time. “I'm sorry. I've been running for long enough.”",
+        "“The news said that he sells coffee near the sea. I went to his shop once. He made me a coffee, sitting in his wheelchair, and he even smiled at me. I wanted to tell him the truth, but I didn't dare. I paid, and I ran away again.”",
+        "We talk until it's nearly morning. “His shop opens very early,” says Arun, and he looks at me. “Where do you think I should go first?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to go to the man's shop first.",
+          "answers": [
+            "ไปที่ร้านของเขาก่อนครับ",
+            "ไปหาผู้ชายคนนั้นก่อนครับ",
+            "ไปหาเขาก่อนครับ"
+          ],
+          "to": "shop"
+        },
+        {
+          "english": "Tell him to go to the police station first.",
+          "answers": [
+            "ไปโรงพักก่อนครับ",
+            "ไปหาตำรวจก่อนครับ"
+          ],
+          "to": "station"
+        }
+      ]
+    },
+    {
+      "id": "station",
+      "text": [
+        "ผมจอดรถหน้าโรงพัก แต่อรุณไม่ยอมลงจากรถ มือของเขาจับประตูอยู่ แต่เขาไม่เปิด",
+        "“ถ้าผมเข้าไป ผมก็คงไม่ได้ออกมาอีกนาน”"
+      ],
+      "english": [
+        "I park in front of the police station, but Arun won't get out of the car. His hand is on the door, but he doesn't open it.",
+        "“If I go in, I probably won't come out for a long time.”"
+      ],
+      "choices": [
+        {
+          "english": "Offer to go in with him.",
+          "answers": [
+            "ผมไปด้วยครับ",
+            "ผมจะเข้าไปกับคุณครับ",
+            "เดี๋ยวผมเข้าไปด้วยครับ",
+            "ให้ผมไปด้วยไหมครับ"
+          ],
+          "to": "end_in"
+        },
+        {
+          "english": "Suggest going to the man's shop first.",
+          "answers": [
+            "งั้นไปที่ร้านของเขาก่อนไหมครับ",
+            "ไปที่ร้านก่อนดีไหมครับ",
+            "งั้นไปหาผู้ชายคนนั้นก่อนครับ"
+          ],
+          "to": "shop"
+        }
+      ]
+    },
+    {
+      "id": "shop",
+      "text": [
+        "ร้านกาแฟเพิ่งเปิด ผู้ชายคนหนึ่งนั่งรถเข็นอยู่หน้าร้าน กำลังจัดเก้าอี้ให้ลูกค้า",
+        "“คนนั้นแหละครับ” อรุณพูด แต่เขาไม่ยอมลงจากรถ “ผมจะพูดยังไงดี ผมพูดไม่ออก”"
+      ],
+      "english": [
+        "The coffee shop has just opened. A man in a wheelchair is out in front, setting out chairs for his customers.",
+        "“That's him,” says Arun. But he won't get out of the car. “What do I say? I can't get the words out.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll go with him.",
+          "answers": [
+            "ผมไปด้วยครับ",
+            "ผมจะไปกับคุณครับ",
+            "เดี๋ยวผมไปด้วยครับ",
+            "ไปด้วยกันครับ"
+          ],
+          "to": "end_shop"
+        },
+        {
+          "english": "Tell him that you'll go and tell the man for him.",
+          "answers": [
+            "เดี๋ยวผมไปบอกเขาเองครับ",
+            "ผมจะไปบอกเขาให้ครับ",
+            "ผมไปบอกให้เองครับ"
+          ],
+          "to": "end_run"
+        }
+      ]
+    },
+    {
+      "id": "far",
+      "text": [
+        "ผมเอาเงิน แล้วก็ขับไปอีกทางหนึ่ง ฝนตกหนักกว่าตอนแรก บนถนนมีแต่รถของเรา",
+        "แล้วผมก็เห็นรถชนต้นไม้อยู่ รถพังหมดเลย มีผู้หญิงคนหนึ่งนอนอยู่บนถนน แขนของเขายังขยับอยู่",
+        "“ถ้าเราหยุด เราก็ต้องรอตำรวจมา” อรุณพูด “ผมไม่กล้าเจอตำรวจครับ”"
+      ],
+      "english": [
+        "I take the money and drive off another way, away from Bang Saen. It's raining harder than before. Ours is the only car on the road.",
+        "Then I see a car that has crashed into a tree. It's completely wrecked. A woman is lying on the road. Her arm is still moving.",
+        "“If we stop, we'll have to wait for the police to come,” says Arun. “I don't dare to face the police.”"
+      ],
+      "choices": [
+        {
+          "english": "Stop the car and help her.",
+          "answers": [
+            "หยุดรถแล้วไปช่วยเขา",
+            "หยุดรถ แล้วช่วยผู้หญิงคนนั้น",
+            "ผมจะหยุดรถไปช่วยเขา",
+            "เราต้องหยุดช่วยเขา"
+          ],
+          "to": "end_stop"
+        },
+        {
+          "english": "Keep driving.",
+          "answers": [
+            "ขับรถต่อไป",
+            "ผมจะขับรถต่อไป",
+            "ไม่หยุด ขับรถต่อ"
+          ],
+          "to": "end_far"
+        }
+      ]
+    },
+    {
+      "id": "end_in",
+      "text": [
+        "เราเดินเข้าไปด้วยกัน ตำรวจถามว่ามีเรื่องอะไร อรุณมองหน้าผม แล้วก็พูดว่า “สองปีก่อน ผมขับรถชนคนแล้วหนีครับ”",
+        "เขาเล่าทุกอย่าง แล้วก็ฝากเงินในกระเป๋าไว้ให้ผู้ชายที่เขาชน ผมนั่งอยู่กับเขาจนเล่าจบ แล้วเขาก็จ่ายค่าแท็กซี่ให้ผม “ช่วยโทรหาภรรยาผมหน่อยได้ไหมครับ บอกเขาว่าผมไม่หนีแล้ว”",
+        "ข้างนอกเช้าแล้ว ผมนั่งในรถ แล้วก็โทรหาภรรยาของอรุณ"
+      ],
+      "english": [
+        "We walk in together. The policeman asks what the matter is. Arun looks at me, and then says, “Two years ago I hit someone with my car and drove away.”",
+        "He tells them everything, and leaves the money in the bag with them for the man he hit. I sit with him until he has finished. Then he pays me for the taxi. “Could you call my wife for me? Tell her I'm not running any more.”",
+        "Outside it's morning. I sit in my car and call Arun's wife."
+      ]
+    },
+    {
+      "id": "end_shop",
+      "text": [
+        "เราเดินไปที่ร้านด้วยกัน “สองปีก่อน คนที่ขับรถชนคุณคือผมเองครับ” อรุณพูด “ผมขอโทษ” แล้วเขาก็วางกระเป๋าลงบนโต๊ะ",
+        "ผู้ชายคนนั้นหยุดจัดเก้าอี้ เขาไม่มองเงินเลย “ผมโกรธคุณทุกวันมาสองปี” เขาบอก “วันนี้ผมก็ยังโกรธอยู่”",
+        "“ครับ ผมเข้าใจ ผมกำลังจะไปโรงพัก แต่ผมอยากบอกคุณก่อน”",
+        "ผู้ชายคนนั้นหยิบโทรศัพท์ขึ้นมา “ไม่ต้องไป ผมจะโทรให้ตำรวจมาที่นี่ คุณนั่งรอตรงนี้” อรุณนั่งลงบนเก้าอี้ แล้วเขาก็นั่งรอ เขาไม่หนีอีกแล้ว"
+      ],
+      "english": [
+        "We walk over to the shop together. “Two years ago, the man who hit you with his car was me,” says Arun. “I'm sorry.” And he puts the bag with the money down on a table.",
+        "The man stops setting out his chairs. He doesn't even look at the money. “I've been angry with you every day for two years,” he says. “I'm still angry today.”",
+        "“Yes. I understand. I'm going to the police station. But I wanted to tell you first.”",
+        "The man picks up his phone. “You don't need to go. I'll call the police to come here. You sit and wait here.” Arun sits down on a chair, and he waits. He isn't running any more."
+      ]
+    },
+    {
+      "id": "end_run",
+      "text": [
+        "ผมเดินไปหาผู้ชายคนนั้นคนเดียว “คนที่ขับรถชนคุณเมื่อสองปีก่อน เขานั่งอยู่ในแท็กซี่ของผมครับ เขาอยากขอโทษ แต่เขาไม่กล้า”",
+        "เรามองไปที่รถ ประตูเปิดอยู่ แต่ในรถไม่มีใครแล้ว อรุณหนีไปอีกครั้ง เขาทิ้งกระเป๋าไว้ ในนั้นมีเงินเยอะมาก กับกระดาษที่เขียนว่า “ขอโทษ”",
+        "“ผมไม่อยากได้เงินของเขา” ผู้ชายคนนั้นบอก “เขาชื่ออะไร”",
+        "ผมมองรถเข็นของเขา แล้วผมก็บอกชื่อของอรุณไป"
+      ],
+      "english": [
+        "I walk over to the man on my own. “The man who hit you with his car two years ago is sitting in my taxi. He wants to say sorry, but he doesn't dare.”",
+        "We look over at the car. The door is open, but there's nobody inside. Arun has run away again. He's left his bag behind, and in it there's a lot of money, and a piece of paper that says “Sorry.”",
+        "“I don't want his money,” says the man. “What's his name?”",
+        "I look at his wheelchair, and I tell him Arun's name."
+      ]
+    },
+    {
+      "id": "end_stop",
+      "text": [
+        "ผมหยุดรถ แล้ววิ่งไปหาผู้หญิงคนนั้น อรุณนั่งอยู่ในรถ แล้วเขาก็เปิดประตู วิ่งตามผมมา",
+        "“ไม่ต้องกลัวนะครับ” อรุณจับมือเขาไว้ “ผมอยู่นี่ ผมไม่ไปไหน” ผมก็รีบโทรเรียกหมอกับตำรวจ",
+        "หมอมารับผู้หญิงคนนั้นไป หมอบอกว่าเขาไม่เป็นอะไรมาก แล้วตำรวจก็ถามว่าเราชื่ออะไร",
+        "“ผมชื่ออรุณครับ แล้วผมก็มีเรื่องจะบอกด้วย” เขาพูด ผมเดินไปหยิบเงินในรถ แล้วก็คืนให้เขาทั้งหมด"
+      ],
+      "english": [
+        "I stop the car and run to the woman. Arun stays sitting in the car. Then he opens the door and comes running after me.",
+        "“Don't be afraid,” says Arun, holding her hand. “I'm here. I'm not going anywhere.” I quickly call for a doctor and the police.",
+        "The doctor comes and takes the woman away. He says she isn't badly hurt. Then the police ask us our names.",
+        "“My name is Arun. And there's something I have to tell you,” he says. I go and get the money from the car, and give all of it back to him."
+      ]
+    },
+    {
+      "id": "end_far",
+      "text": [
+        "ผมไม่หยุด อรุณปิดตา ผมก็มองแต่ถนน เราไม่ได้พูดกันอีกเลย",
+        "ตอนเช้า อรุณลงจากรถที่อีกเมืองหนึ่ง แล้วก็เดินหายไป เงินของเขาอยู่กับผม",
+        "ผมขับกลับมาทางเดิม ตรงนั้นไม่มีใครแล้ว ผมไม่รู้ว่ามีคนมาช่วยผู้หญิงคนนั้นหรือเปล่า ผมไม่กล้าถามใคร",
+        "ตอนนี้ผมก็นอนไม่หลับเหมือนอรุณ"
+      ],
+      "english": [
+        "I don't stop. Arun shuts his eyes. I look only at the road. We don't speak again.",
+        "In the morning Arun gets out in another town, walks off and is gone. I have his money.",
+        "I drive back the same way. There's nobody there now. I don't know if anyone came to help the woman. I don't dare to ask anyone.",
+        "Now I can't sleep either, just like Arun."
+      ]
+    }
+  ]
+}

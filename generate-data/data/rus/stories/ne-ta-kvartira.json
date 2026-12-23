@@ -1,0 +1,530 @@
+{
+  "language": "rus",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "Это не моя квартира",
+  "title_english": "This Isn't My Flat",
+  "genre": "comedy",
+  "names": [
+    "Тимур",
+    "Тимура",
+    "Тимуру",
+    "Тимуром"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "квартира",
+        "квартиру"
+      ],
+      "english": "flat"
+    },
+    {
+      "forms": [
+        "ключ"
+      ],
+      "english": "key"
+    },
+    {
+      "forms": [
+        "жить",
+        "живу",
+        "живёт"
+      ],
+      "english": "to live"
+    },
+    {
+      "forms": [
+        "полиция",
+        "полицией"
+      ],
+      "english": "police"
+    },
+    {
+      "forms": [
+        "подходит"
+      ],
+      "english": "fits"
+    },
+    {
+      "forms": [
+        "приходить",
+        "приходите",
+        "приходил"
+      ],
+      "english": "to come, to visit"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Вчера я купил квартиру, и сегодня я наконец дома! Вот дверь, вот мой ключ. Ключ подходит.",
+        "Но вчера здесь ничего не было, а сегодня здесь кофе, телефон и деньги. Откуда?",
+        "И вот здесь ещё один человек, и у него тоже есть ключ.",
+        "— Вы кто? — говорит он. — Почему вы здесь?"
+      ],
+      "english": [
+        "Yesterday I bought a flat, and today I'm home at last! Here's the door, here's my key. The key fits.",
+        "But yesterday there was nothing here, and today there's coffee, a phone and money. Where did it all come from?",
+        "And now there's somebody else here, and he has a key too.",
+        "“Who are you?” he says. “Why are you here?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you live here.",
+          "answers": [
+            "Я здесь живу.",
+            "Я тут живу.",
+            "Я живу здесь."
+          ],
+          "to": "live"
+        },
+        {
+          "english": "Say sorry, you've come to the wrong place.",
+          "answers": [
+            "Простите, я не туда пришёл.",
+            "Я не туда пришёл.",
+            "Простите, я пришёл не туда."
+          ],
+          "to": "sorry"
+        }
+      ]
+    },
+    {
+      "id": "live",
+      "text": [
+        "— Нет, это я здесь живу! — говорит он. — Меня зовут Тимур. Это мой телефон, мой кофе и мои деньги.",
+        "— Но у меня есть ключ! Я купил эту квартиру вчера.",
+        "— А я живу здесь уже три года. И у меня тоже есть ключ."
+      ],
+      "english": [
+        "“No, I'm the one who lives here!” he says. “My name is Timur. This is my phone, my coffee and my money.”",
+        "“But I have a key! I bought this flat yesterday.”",
+        "“And I've lived here for three years. And I have a key too.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him which building this is.",
+          "answers": [
+            "Какой это дом?",
+            "А какой это дом?",
+            "Это какой дом?"
+          ],
+          "to": "house"
+        },
+        {
+          "english": "Tell him that he has to leave.",
+          "answers": [
+            "Вы должны уйти.",
+            "Вам надо уйти.",
+            "Вам нужно уйти.",
+            "Вы должны уйти отсюда."
+          ],
+          "to": "police"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "— Не туда? — говорит он. — А откуда у вас мой ключ? Что вам здесь нужно?",
+        "— Это мой ключ! Вчера я купил квартиру.",
+        "— Но не эту! — говорит он. — Меня зовут Тимур, и я живу здесь уже три года."
+      ],
+      "english": [
+        "“The wrong place?” he says. “Then where did you get my key? What do you want here?”",
+        "“It's my key! I bought a flat yesterday.”",
+        "“Not this one!” he says. “My name is Timur, and I've lived here for three years.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him which building this is.",
+          "answers": [
+            "Какой это дом?",
+            "А какой это дом?",
+            "Это какой дом?"
+          ],
+          "to": "house"
+        },
+        {
+          "english": "Tell him that you're going home.",
+          "answers": [
+            "Я пойду домой.",
+            "Хорошо, я пойду домой.",
+            "Простите, я пойду домой."
+          ],
+          "to": "keys"
+        }
+      ]
+    },
+    {
+      "id": "keys",
+      "text": [
+        "— Нет, — говорит Тимур. — Сначала я хочу знать, почему ваш ключ сюда подходит.",
+        "Вот его ключ, а вот мой. Мой точно такой же, как его!",
+        "— А какой у вас дом? — говорит Тимур.",
+        "— Дом один.",
+        "— А это дом два! Ну, теперь я понял. Ваш дом точно такой же, как мой, и ключ тоже. Хотите кофе?"
+      ],
+      "english": [
+        "“No,” says Timur. “First I want to know why your key fits here.”",
+        "Here's his key, and here's mine. Mine is exactly the same as his!",
+        "“And what's your building?” says Timur.",
+        "“Building one.”",
+        "“And this is building two! Well, now I understand. Your building is exactly like mine, and so is the key. Would you like some coffee?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes to the coffee.",
+          "answers": [
+            "Да, спасибо.",
+            "Да, хочу.",
+            "Да, пожалуйста."
+          ],
+          "to": "coffee"
+        },
+        {
+          "english": "Say no thanks, you want to go home.",
+          "answers": [
+            "Нет, спасибо. Я хочу домой.",
+            "Нет, спасибо, я пойду домой.",
+            "Спасибо, но я пойду домой."
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Ask him if his key fits at your place.",
+          "answers": [
+            "А ваш ключ у меня подходит?",
+            "Ваш ключ у меня подходит?",
+            "А у меня дома ваш ключ подходит?",
+            "А у меня ваш ключ подходит?"
+          ],
+          "to": "test"
+        }
+      ]
+    },
+    {
+      "id": "house",
+      "text": [
+        "— Дом два, — говорит Тимур.",
+        "— Два? А мой дом — один. Простите!",
+        "— Ничего, — говорит Тимур. — Ваш дом точно такой же, как мой. И ключ, похоже, такой же. Хотите кофе?"
+      ],
+      "english": [
+        "“Building two,” says Timur.",
+        "“Two? But mine is building one. I'm sorry!”",
+        "“It's all right,” says Timur. “Your building is exactly like mine. And the key is the same too, it seems. Would you like some coffee?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes to the coffee.",
+          "answers": [
+            "Да, спасибо.",
+            "Да, хочу.",
+            "Да, пожалуйста."
+          ],
+          "to": "coffee"
+        },
+        {
+          "english": "Say no thanks, you want to go home.",
+          "answers": [
+            "Нет, спасибо. Я хочу домой.",
+            "Нет, спасибо, я пойду домой.",
+            "Спасибо, но я пойду домой."
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Ask him if his key fits at your place.",
+          "answers": [
+            "А ваш ключ у меня подходит?",
+            "Ваш ключ у меня подходит?",
+            "А у меня дома ваш ключ подходит?",
+            "А у меня ваш ключ подходит?"
+          ],
+          "to": "test"
+        }
+      ]
+    },
+    {
+      "id": "house2",
+      "text": [
+        "— Два! — говорит Тимур.",
+        "— Два? Но мой дом — один! Простите меня, пожалуйста! Я не туда пришёл.",
+        "— Ладно, — говорит Тимур. — Тогда не надо говорить с полицией. Ваш дом точно такой же, как мой. И ключ, похоже, такой же. Хотите кофе?"
+      ],
+      "english": [
+        "“Two!” says Timur.",
+        "“Two? But mine is building one! Please forgive me! I've come to the wrong place.”",
+        "“All right,” says Timur. “Then there's no need to talk to the police. Your building is exactly like mine. And the key is the same too, it seems. Would you like some coffee?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes to the coffee.",
+          "answers": [
+            "Да, спасибо.",
+            "Да, хочу.",
+            "Да, пожалуйста."
+          ],
+          "to": "coffee"
+        },
+        {
+          "english": "Say no thanks, you want to go home.",
+          "answers": [
+            "Нет, спасибо. Я хочу домой.",
+            "Нет, спасибо, я пойду домой.",
+            "Спасибо, но я пойду домой."
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Ask him if his key fits at your place.",
+          "answers": [
+            "А ваш ключ у меня подходит?",
+            "Ваш ключ у меня подходит?",
+            "А у меня дома ваш ключ подходит?",
+            "А у меня ваш ключ подходит?"
+          ],
+          "to": "test"
+        }
+      ]
+    },
+    {
+      "id": "police",
+      "text": [
+        "— Мне уйти? Но это мой дом! — говорит Тимур. — Всё, сейчас здесь будет полиция! Где мой телефон? А, вот!"
+      ],
+      "english": [
+        "“Me, leave? But this is my home!” says Timur. “That's it, the police will be here in a minute! Where's my phone? Ah, here!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to talk to the police too.",
+          "answers": [
+            "Я тоже хочу поговорить с полицией.",
+            "Я тоже хочу говорить с полицией.",
+            "И я хочу поговорить с полицией."
+          ],
+          "to": "cops"
+        },
+        {
+          "english": "Ask him which building this is.",
+          "answers": [
+            "Какой это дом?",
+            "А какой это дом?",
+            "Это какой дом?"
+          ],
+          "to": "house2"
+        }
+      ]
+    },
+    {
+      "id": "cops",
+      "text": [
+        "И вот полиция здесь. Она хочет знать, кто здесь живёт.",
+        "— Я! — говорит Тимур.",
+        "— Нет, я! Вчера я купил квартиру. Дом один.",
+        "— Но это дом два! — говорит Тимур.",
+        "— Простите! Значит, я не туда пришёл.",
+        "Теперь Тимур всем говорит: «Это человек, который хотел жить у меня дома!»"
+      ],
+      "english": [
+        "And here are the police. They want to know who lives here.",
+        "“I do!” says Timur.",
+        "“No, I do! I bought a flat yesterday. Building one.”",
+        "“But this is building two!” says Timur.",
+        "“I'm sorry! So I've come to the wrong place.”",
+        "Now Timur tells everybody: “That's the man who wanted to live in my home!”"
+      ]
+    },
+    {
+      "id": "coffee",
+      "text": [
+        "Мне нравится Тимур, и его кофе тоже.",
+        "— Я живу здесь давно, — говорит он, — но ко мне никто не приходил. Только вы.",
+        "— Но я не туда пришёл!",
+        "— Вот и хорошо!"
+      ],
+      "english": [
+        "I like Timur, and his coffee too.",
+        "“I've lived here for a long time,” he says, “but nobody has come to see me. Only you.”",
+        "“But I came to the wrong place!”",
+        "“And that's good!”"
+      ],
+      "choices": [
+        {
+          "english": "Invite him to come to your place for coffee tomorrow.",
+          "answers": [
+            "Приходите завтра ко мне на кофе.",
+            "Приходите ко мне завтра на кофе.",
+            "Завтра приходите ко мне на кофе.",
+            "Приходите завтра на кофе ко мне."
+          ],
+          "to": "friends"
+        },
+        {
+          "english": "Ask him if his key fits at your place.",
+          "answers": [
+            "А ваш ключ у меня подходит?",
+            "Ваш ключ у меня подходит?",
+            "А у меня дома ваш ключ подходит?",
+            "А у меня ваш ключ подходит?"
+          ],
+          "to": "test"
+        }
+      ]
+    },
+    {
+      "id": "friends",
+      "text": [
+        "— К вам? Хорошо! — говорит Тимур. — А какой у вас телефон? До завтра!",
+        "Сегодня я весь день дома. У меня есть кофе, а Тимура всё ещё нет. Телефон. Это он!",
+        "— Я уже у вас! — говорит Тимур. — Но здесь какая-то женщина. Она говорит, что это не дом один!",
+        "— Тимур, это не мой дом!",
+        "— Да, я уже понял."
+      ],
+      "english": [
+        "“To your place? All right!” says Timur. “And what's your phone number? See you tomorrow!”",
+        "Today I'm home all day. I have coffee, and Timur still isn't here. The phone. It's him!",
+        "“I'm already at your place!” says Timur. “But there's some woman here. She says that this isn't building one!”",
+        "“Timur, that isn't my building!”",
+        "“Yes, I've already realised.”"
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "Вот дом один. Вот моя дверь. Ключ подходит, и здесь ничего нет. Отлично, это моя квартира!",
+        "Но сразу после меня сюда пришёл ещё один человек. У него тоже есть ключ.",
+        "— Это моя квартира! — говорит он. — Но где мой кофе? Где мой телефон? Где всё? И кто вы?"
+      ],
+      "english": [
+        "Here's building one. Here's my door. The key fits, and there's nothing here. Great, this is my flat!",
+        "But right after me somebody else came here. He has a key too.",
+        "“This is my flat!” he says. “But where's my coffee? Where's my phone? Where is everything? And who are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that this is building one.",
+          "answers": [
+            "Это дом один.",
+            "Это же дом один."
+          ],
+          "to": "one"
+        },
+        {
+          "english": "Tell him that Timur has coffee.",
+          "answers": [
+            "Кофе есть у Тимура.",
+            "У Тимура есть кофе.",
+            "Кофе у Тимура."
+          ],
+          "to": "three"
+        }
+      ]
+    },
+    {
+      "id": "one",
+      "text": [
+        "— Один? — говорит он. — А мой дом — дальше. Простите, я не туда пришёл!",
+        "— Ничего. Сегодня я тоже пришёл не туда.",
+        "И теперь так каждый день. Кто-то хочет домой, а здесь я.",
+        "— Это дом один. Хотите кофе?"
+      ],
+      "english": [
+        "“One?” he says. “But my building is further on. I'm sorry, I've come to the wrong place!”",
+        "“It's all right. Today I came to the wrong place too.”",
+        "And now it's like that every day. Somebody wants to go home, and I'm here.",
+        "“This is building one. Would you like some coffee?”"
+      ]
+    },
+    {
+      "id": "three",
+      "text": [
+        "— Кто такой Тимур? — говорит он.",
+        "— Он живёт вот там. Дом два.",
+        "— Дом два? А это какой?",
+        "— Один.",
+        "— Ну вот! А мой дом — дальше. Я не туда пришёл!",
+        "— Ничего. Пошли к Тимуру!",
+        "И вот мы все вместе у Тимура, и у него есть кофе для всех.",
+        "— За три года ко мне никто не приходил, — говорит Тимур, — а сегодня у меня так много людей!"
+      ],
+      "english": [
+        "“Who's Timur?” he says.",
+        "“He lives over there. Building two.”",
+        "“Building two? And which one is this?”",
+        "“One.”",
+        "“There you go! And my building is further on. I've come to the wrong place!”",
+        "“It's all right. Let's go to Timur's!”",
+        "And here we all are at Timur's, and he has coffee for everybody.",
+        "“In three years nobody came to see me,” says Timur, “and today I have so many people here!”"
+      ]
+    },
+    {
+      "id": "test",
+      "text": [
+        "— Наверное, да, — говорит Тимур. — Пошли!",
+        "Вот дом один. Вот моя дверь. Вот ключ Тимура. Он подходит!",
+        "— Значит, я могу приходить к вам каждый день, — говорит Тимур."
+      ],
+      "english": [
+        "“Probably, yes,” says Timur. “Let's go!”",
+        "Here's building one. Here's my door. Here's Timur's key. It fits!",
+        "“So I can come to your place every day,” says Timur."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's good.",
+          "answers": [
+            "Это хорошо.",
+            "Хорошо!",
+            "Это очень хорошо."
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Ask him to give you his key.",
+          "answers": [
+            "Можно мне ваш ключ?",
+            "Можно ваш ключ?",
+            "Я хочу ваш ключ."
+          ],
+          "to": "swap"
+        }
+      ]
+    },
+    {
+      "id": "good",
+      "text": [
+        "— Хорошо? Почему?",
+        "— Если у меня нет кофе, я могу пойти к вам. А вы приходите ко мне.",
+        "Теперь мы с Тимуром друзья. Иногда я хочу кофе, а Тимура нет дома. Но это ничего: ключ подходит!"
+      ],
+      "english": [
+        "“Good? Why?”",
+        "“If I have no coffee, I can go to you. And you come to me.”",
+        "Now Timur and I are friends. Sometimes I want coffee and he isn't home. But that's all right: the key fits!"
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "— Можно, — говорит Тимур. — Но тогда мне нельзя домой!",
+        "— Вот вам мой ключ.",
+        "Теперь у меня его ключ, а у него — мой.",
+        "— Спасибо, — говорит Тимур. — Но ведь ваш ключ такой же, как мой. Значит, я могу прийти к вам и завтра.",
+        "Это правда. Ну и ладно. Завтра надо купить кофе."
+      ],
+      "english": [
+        "“You can,” says Timur. “But then I can't go home!”",
+        "“Here's my key for you.”",
+        "Now I have his key, and he has mine.",
+        "“Thank you,” says Timur. “But your key is the same as mine. So I can come to your place tomorrow too.”",
+        "It's true. Oh well. Tomorrow I have to buy some coffee."
+      ]
+    }
+  ]
+}

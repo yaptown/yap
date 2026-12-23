@@ -1,0 +1,521 @@
+{
+  "language": "ita",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "La principessa non torna",
+  "title_english": "The Princess Isn't Coming Back",
+  "genre": "fairy tale",
+  "names": [
+    "Bianca",
+    "Acquafredda"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "drago"
+      ],
+      "english": "dragon"
+    },
+    {
+      "forms": [
+        "principessa"
+      ],
+      "english": "princess"
+    },
+    {
+      "forms": [
+        "re"
+      ],
+      "english": "king"
+    },
+    {
+      "forms": [
+        "montagna"
+      ],
+      "english": "mountain"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Tra la mia città e Acquafredda c'è una montagna. La gente di qui ha sempre qualcosa per la gente di Acquafredda: il pane, i vestiti, i libri. E chi porta tutto? Io, a piedi. Ci vogliono tre giorni. È il mio lavoro da cinque anni, e adesso sono stanca.",
+        "Oggi il re mi vuole parlare.",
+        "«Un drago ha portato via mia figlia, la principessa Bianca» mi dice. «Adesso è sulla montagna con lui. Tu conosci la montagna meglio di tutti. Se Bianca torna a casa con te, ti do una casa e un sacco di soldi. Così non devi più lavorare»."
+      ],
+      "english": [
+        "Between my city and Acquafredda there's a mountain. The people here always have something for the people of Acquafredda: bread, clothes, books. And who carries it all? I do, on foot. It takes three days. It's been my job for five years, and now I'm tired.",
+        "Today the king wants to talk to me.",
+        "“A dragon has taken away my daughter, Princess Bianca,” he tells me. “Now she's on the mountain with him. You know the mountain better than anyone. If Bianca comes home with you, I'll give you a house and loads of money. Then you won't have to work any more.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if the princess was happy here.",
+          "answers": [
+            "La principessa era felice qui?",
+            "Ma la principessa era felice qui?",
+            "Era felice qui la principessa?"
+          ],
+          "to": "felice"
+        },
+        {
+          "english": "Tell him that you're scared of the dragon.",
+          "answers": [
+            "Ho paura del drago.",
+            "Ma io ho paura del drago."
+          ],
+          "to": "capitano"
+        }
+      ]
+    },
+    {
+      "id": "felice",
+      "text": [
+        "«Certo!» dice il re. «Qui ha tutto. Non deve lavorare, non deve cucinare, non deve neanche uscire».",
+        "«E se vuole uscire?»",
+        "«No, no. Fuori è pericoloso».",
+        "Il giorno dopo sono sulla montagna. Il drago è lì. È blu, è grande come una casa e sta dormendo. Vicino a lui c'è una ragazza con un libro tra le mani.",
+        "«Ciao, sono Bianca» mi dice. «Non avere paura. Il drago è un mio amico»."
+      ],
+      "english": [
+        "“Of course!” says the king. “She has everything here. She doesn't have to work, she doesn't have to cook, she doesn't even have to go out.”",
+        "“And if she wants to go out?”",
+        "“No, no. It's dangerous outside.”",
+        "The next day I'm on the mountain. The dragon is there. He's blue, he's as big as a house and he's asleep. Near him there's a girl with a book in her hands.",
+        "“Hi, I'm Bianca,” she tells me. “Don't be afraid. The dragon is a friend of mine.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she's here.",
+          "answers": [
+            "Perché sei qui?",
+            "E perché sei qui?",
+            "Ma perché sei qui?"
+          ],
+          "to": "perche"
+        },
+        {
+          "english": "Tell her that she has to come home with you.",
+          "answers": [
+            "Devi venire a casa con me.",
+            "Devi tornare a casa con me."
+          ],
+          "to": "casa"
+        }
+      ]
+    },
+    {
+      "id": "capitano",
+      "text": [
+        "«Anche il mio capitano» dice il re. «È andato sulla montagna, ha visto il drago, è tornato senza le scarpe, e adesso è a letto. Per questo ho bisogno di te».",
+        "Adesso ho ancora più paura. Ma ho bisogno di quella casa e di quei soldi.",
+        "Il giorno dopo sono sulla montagna. Il drago è lì. È blu, è grande come una casa e sta dormendo. Vicino a lui c'è una ragazza con un libro tra le mani.",
+        "«Ciao, sono Bianca» mi dice. «Non avere paura. Il drago è un mio amico»."
+      ],
+      "english": [
+        "“So is my captain,” says the king. “He went up the mountain, he saw the dragon, he came back without his shoes, and now he's in bed. That's why I need you.”",
+        "Now I'm even more scared. But I need that house and that money.",
+        "The next day I'm on the mountain. The dragon is there. He's blue, he's as big as a house and he's asleep. Near him there's a girl with a book in her hands.",
+        "“Hi, I'm Bianca,” she tells me. “Don't be afraid. The dragon is a friend of mine.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she's here.",
+          "answers": [
+            "Perché sei qui?",
+            "E perché sei qui?",
+            "Ma perché sei qui?"
+          ],
+          "to": "perche"
+        },
+        {
+          "english": "Tell her that she has to come home with you.",
+          "answers": [
+            "Devi venire a casa con me.",
+            "Devi tornare a casa con me."
+          ],
+          "to": "casa"
+        }
+      ]
+    },
+    {
+      "id": "perche",
+      "text": [
+        "«Perché a casa non potevo fare niente» dice Bianca. «Non potevo neanche uscire. Un giorno ho visto il drago davanti a casa. Gli ho detto: “Mi puoi portare via?” E lui ha detto di sì».",
+        "«E che cosa fate tutto il giorno, qui?»",
+        "«Vogliamo lavorare. Vogliamo portare le cose della gente ad Acquafredda».",
+        "«Ma quello è il mio lavoro!»",
+        "«Lo so, in città la gente parla sempre di te. Tu ci metti tre giorni, e il drago un'ora. Però abbiamo un problema: quando arriva lui, la gente ha paura, e nessuno vuole aprire la porta. Tu invece conosci tutti, e di te la gente non ha paura. Vuoi lavorare con noi?»",
+        "«Ma il re vuole che tu torni a casa. Se vieni con me, avrò una casa e un sacco di soldi».",
+        "«Io non voglio tornare» dice Bianca."
+      ],
+      "english": [
+        "“Because at home I couldn't do anything,” says Bianca. “I couldn't even go out. One day I saw the dragon in front of the house. I said to him, ‘Can you take me away?’ And he said yes.”",
+        "“And what do you two do all day here?”",
+        "“We want to work. We want to carry people's things to Acquafredda.”",
+        "“But that's my job!”",
+        "“I know, people in the city always talk about you. It takes you three days, and the dragon an hour. But we have a problem: when he arrives, people are scared, and nobody wants to open the door. But you know everyone, and people aren't scared of you. Do you want to work with us?”",
+        "“But the king wants you to come home. If you come with me, I'll have a house and loads of money.”",
+        "“I don't want to go back,” says Bianca."
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to try.",
+          "answers": [
+            "Voglio provare.",
+            "Va bene, voglio provare.",
+            "Voglio provare con voi."
+          ],
+          "to": "volo"
+        },
+        {
+          "english": "Say that first she has to talk to her father.",
+          "answers": [
+            "Prima devi parlare con tuo padre.",
+            "Prima devi parlare con il re."
+          ],
+          "to": "padre"
+        },
+        {
+          "english": "Say no: you want the king's money.",
+          "answers": [
+            "No, voglio i soldi del re.",
+            "No, io voglio i soldi."
+          ],
+          "to": "soldi"
+        }
+      ]
+    },
+    {
+      "id": "casa",
+      "text": [
+        "«No, non voglio tornare» dice Bianca. «A casa non potevo fare niente. Non potevo neanche uscire. Un giorno ho visto il drago davanti a casa. Gli ho detto: “Mi puoi portare via?” E lui ha detto di sì».",
+        "«Ma il re ti aspetta. Se torni con me, avrò una casa e un sacco di soldi. Il mio lavoro è portare le cose della gente ad Acquafredda, a piedi, e sono stanca!»",
+        "«Anche noi vogliamo fare quel lavoro!» dice Bianca. «In città la gente parla sempre di te. Tu ci metti tre giorni, e il drago un'ora. Però abbiamo un problema: quando arriva lui, la gente ha paura, e nessuno vuole aprire la porta. Tu invece conosci tutti, e di te la gente non ha paura. Vuoi lavorare con noi?»"
+      ],
+      "english": [
+        "“No, I don't want to go back,” says Bianca. “At home I couldn't do anything. I couldn't even go out. One day I saw the dragon in front of the house. I said to him, ‘Can you take me away?’ And he said yes.”",
+        "“But the king is waiting for you. If you come back with me, I'll have a house and loads of money. My job is carrying people's things to Acquafredda, on foot, and I'm tired!”",
+        "“We want to do that job too!” says Bianca. “People in the city always talk about you. It takes you three days, and the dragon an hour. But we have a problem: when he arrives, people are scared, and nobody wants to open the door. But you know everyone, and people aren't scared of you. Do you want to work with us?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to try.",
+          "answers": [
+            "Voglio provare.",
+            "Va bene, voglio provare.",
+            "Voglio provare con voi."
+          ],
+          "to": "volo"
+        },
+        {
+          "english": "Say that first she has to talk to her father.",
+          "answers": [
+            "Prima devi parlare con tuo padre.",
+            "Prima devi parlare con il re."
+          ],
+          "to": "padre"
+        },
+        {
+          "english": "Say no: you want the king's money.",
+          "answers": [
+            "No, voglio i soldi del re.",
+            "No, io voglio i soldi."
+          ],
+          "to": "soldi"
+        }
+      ]
+    },
+    {
+      "id": "volo",
+      "text": [
+        "«Allora andiamo!» dice Bianca.",
+        "Prima andiamo da un ragazzo che fa il pane, fuori città. Ha paura del drago, ma mi conosce. Sua madre vive ad Acquafredda, e tra le cose da portare c'è sempre il pane per lei. Ma dopo tre giorni non è più buono.",
+        "Poi il drago ci porta su, sempre più su. Io ho paura, e non voglio guardare giù. Bianca invece è molto felice.",
+        "Dopo un'ora siamo ad Acquafredda. La gente vede il drago e va via in fretta. Per strada non c'è più nessuno. Io vado alla porta della signora.",
+        "«Signora, sono io! Ho il pane di suo figlio!»",
+        "Lei mi conosce, e alla fine viene alla porta. «Ma questo pane è ancora caldo!» dice. «Non l'ho mai mangiato così!»",
+        "Adesso voglio questo lavoro. Ma il re sta aspettando sua figlia."
+      ],
+      "english": [
+        "“Let's go, then!” says Bianca.",
+        "First we go to a boy who makes bread, outside the city. He's scared of the dragon, but he knows me. His mother lives in Acquafredda, and among the things to carry there's always bread for her. But after three days it isn't good any more.",
+        "Then the dragon carries us up, higher and higher. I'm scared, and I don't want to look down. Bianca, though, is very happy.",
+        "After an hour we're in Acquafredda. People see the dragon and hurry away. There's nobody left in the street. I go to the lady's door.",
+        "“Madam, it's me! I have your son's bread!”",
+        "She knows me, and in the end she comes to the door. “But this bread is still warm!” she says. “I've never eaten it like this!”",
+        "Now I want this job. But the king is waiting for his daughter."
+      ],
+      "choices": [
+        {
+          "english": "Say: let's all go to the king together.",
+          "answers": [
+            "Andiamo tutti insieme dal re.",
+            "Andiamo dal re tutti insieme.",
+            "Andiamo insieme dal re."
+          ],
+          "to": "tutti"
+        },
+        {
+          "english": "Say that you'll go alone to talk to the king.",
+          "answers": [
+            "Vado da sola a parlare con il re.",
+            "Vado da sola dal re."
+          ],
+          "to": "sola"
+        }
+      ]
+    },
+    {
+      "id": "padre",
+      "text": [
+        "«Se vado da lui, non mi fa più uscire» dice Bianca.",
+        "«Ma tuo padre non sa che il drago è un tuo amico. Gli devi dire la verità. E io vengo con te».",
+        "«Va bene. Ma viene anche il drago».",
+        "E così il drago ci porta giù in città. Gli uomini del re hanno paura e vanno via tutti. Alla porta resta solo il re. Ha paura anche lui, ma resta lì.",
+        "«Bianca! Vieni dentro, subito!»",
+        "«No, papà. Sto bene con il drago. Vogliamo lavorare insieme, e portare le cose della gente ad Acquafredda».",
+        "«Ma fuori è pericoloso!» dice il re. «E io ho solo te». Poi mi guarda. «Tu che ne dici?»"
+      ],
+      "english": [
+        "“If I go to him, he won't let me out again,” says Bianca.",
+        "“But your father doesn't know that the dragon is a friend of yours. You have to tell him the truth. And I'm coming with you.”",
+        "“All right. But the dragon's coming too.”",
+        "And so the dragon carries us down to the city. The king's men are scared and they all leave. Only the king stays at the door. He's scared too, but he stays there.",
+        "“Bianca! Come inside, right now!”",
+        "“No, Dad. I'm happy with the dragon. We want to work together, and carry people's things to Acquafredda.”",
+        "“But it's dangerous outside!” says the king. “And you're all I have.” Then he looks at me. “What do you say?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that Bianca can come home to sleep.",
+          "answers": [
+            "Bianca può tornare a casa a dormire.",
+            "Può venire a dormire a casa.",
+            "Bianca può dormire a casa."
+          ],
+          "to": "fine_sera"
+        },
+        {
+          "english": "Ask the king if he wants to come with you all.",
+          "answers": [
+            "Vuole venire con noi?",
+            "Lei vuole venire con noi?"
+          ],
+          "to": "fine_vola"
+        },
+        {
+          "english": "Ask Bianca what she wants.",
+          "answers": [
+            "Bianca, che cosa vuoi?",
+            "E tu che cosa vuoi, Bianca?",
+            "Tu cosa vuoi, Bianca?"
+          ],
+          "to": "fine_torta"
+        }
+      ]
+    },
+    {
+      "id": "tutti",
+      "text": [
+        "Il drago ci porta giù, davanti alla casa del re. I suoi uomini hanno paura e vanno via tutti. Alla porta resta solo il re. Ha paura anche lui, ma resta lì.",
+        "«Bianca! Vieni dentro, subito!»",
+        "«No, papà. Il drago è un mio amico, e adesso noi tre abbiamo un lavoro. Oggi una signora di Acquafredda ha mangiato il pane di suo figlio, ed era ancora caldo!»",
+        "«Ma fuori è pericoloso!» dice il re. «E io ho solo te». Poi mi guarda. «Tu che ne dici?»"
+      ],
+      "english": [
+        "The dragon carries us down, in front of the king's house. His men are scared and they all leave. Only the king stays at the door. He's scared too, but he stays there.",
+        "“Bianca! Come inside, right now!”",
+        "“No, Dad. The dragon is a friend of mine, and now the three of us have a job. Today a lady in Acquafredda ate her son's bread, and it was still warm!”",
+        "“But it's dangerous outside!” says the king. “And you're all I have.” Then he looks at me. “What do you say?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that Bianca can come home to sleep.",
+          "answers": [
+            "Bianca può tornare a casa a dormire.",
+            "Può venire a dormire a casa.",
+            "Bianca può dormire a casa."
+          ],
+          "to": "fine_sera"
+        },
+        {
+          "english": "Ask the king if he wants to come with you all.",
+          "answers": [
+            "Vuole venire con noi?",
+            "Lei vuole venire con noi?"
+          ],
+          "to": "fine_vola"
+        },
+        {
+          "english": "Ask Bianca what she wants.",
+          "answers": [
+            "Bianca, che cosa vuoi?",
+            "E tu che cosa vuoi, Bianca?",
+            "Tu cosa vuoi, Bianca?"
+          ],
+          "to": "fine_torta"
+        }
+      ]
+    },
+    {
+      "id": "sola",
+      "text": [
+        "Il drago ci porta indietro, e il giorno dopo vado dal re. «Dov'è mia figlia?» mi dice.",
+        "«È sulla montagna, e sta bene. Il drago è suo amico. Vogliamo lavorare insieme, noi tre. Una signora ha mangiato il pane ancora caldo!»",
+        "Il re non mi ascolta. «Tu conosci la strada» dice. «Porta lì i miei uomini. Loro devono uccidere il drago. Così Bianca torna a casa, e tu puoi avere i soldi»."
+      ],
+      "english": [
+        "The dragon carries us back, and the next day I go to the king. “Where's my daughter?” he says to me.",
+        "“She's on the mountain, and she's fine. The dragon is her friend. We want to work together, the three of us. A lady ate her bread while it was still warm!”",
+        "The king doesn't listen to me. “You know the way,” he says. “Take my men there. They have to kill the dragon. Then Bianca will come home, and you can have the money.”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you'll go with his men.",
+          "answers": [
+            "Va bene, vado con i suoi uomini.",
+            "Va bene, vado con loro."
+          ],
+          "to": "fine_uomini"
+        },
+        {
+          "english": "Say no: he has to go to her himself.",
+          "answers": [
+            "No, deve andare lei da Bianca.",
+            "No, ci deve andare lei."
+          ],
+          "to": "fine_piedi"
+        }
+      ]
+    },
+    {
+      "id": "soldi",
+      "text": [
+        "«Mi dispiace» dice Bianca. «Ma io voglio restare qui».",
+        "Adesso il drago non dorme più, e mi guarda. È troppo grande per me. Così vado via da sola, e il giorno dopo sono dal re.",
+        "«Dov'è mia figlia?» dice il re.",
+        "«È sulla montagna, e sta bene. Il drago è suo amico. Non vuole tornare. Vuole uscire, e vuole lavorare».",
+        "Il re non mi ascolta. «Tu conosci la strada» dice. «Porta lì i miei uomini. Loro devono uccidere il drago. Così Bianca torna a casa, e tu puoi avere i soldi»."
+      ],
+      "english": [
+        "“I'm sorry,” says Bianca. “But I want to stay here.”",
+        "The dragon isn't asleep any more, and he looks at me. He's too big for me. So I leave alone, and the next day I'm at the king's.",
+        "“Where's my daughter?” says the king.",
+        "“She's on the mountain, and she's fine. The dragon is her friend. She doesn't want to come back. She wants to go out, and she wants to work.”",
+        "The king doesn't listen to me. “You know the way,” he says. “Take my men there. They have to kill the dragon. Then Bianca will come home, and you can have the money.”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you'll go with his men.",
+          "answers": [
+            "Va bene, vado con i suoi uomini.",
+            "Va bene, vado con loro."
+          ],
+          "to": "fine_uomini"
+        },
+        {
+          "english": "Say no: he has to go to her himself.",
+          "answers": [
+            "No, deve andare lei da Bianca.",
+            "No, ci deve andare lei."
+          ],
+          "to": "fine_piedi"
+        }
+      ]
+    },
+    {
+      "id": "fine_sera",
+      "text": [
+        "«Ogni notte?» dice il re.",
+        "«Ogni notte, papà» dice Bianca.",
+        "Il re è felice, e così io ho la mia casa. Ma non voglio stare lì a non fare niente. Tutti i giorni vado ad Acquafredda con Bianca e il drago. La gente mi conosce, e vede che io non ho paura di lui. E alla fine non ha più paura nessuno.",
+        "Di notte Bianca dorme a casa, e il drago dorme davanti alla porta del re.",
+        "«Ha ancora paura di lui?» dico al re.",
+        "«No» dice lui. «Con un drago davanti alla porta, sto più tranquillo»."
+      ],
+      "english": [
+        "“Every night?” says the king.",
+        "“Every night, Dad,” says Bianca.",
+        "The king is happy, and so I have my house. But I don't want to sit there doing nothing. Every day I go to Acquafredda with Bianca and the dragon. People know me, and they see that I'm not scared of him. And in the end nobody is scared any more.",
+        "At night Bianca sleeps at home, and the dragon sleeps in front of the king's door.",
+        "“Are you still scared of him?” I say to the king.",
+        "“No,” he says. “With a dragon in front of the door, I feel safer.”"
+      ]
+    },
+    {
+      "id": "fine_vola",
+      "text": [
+        "«Io? Con quello?» dice il re. «Ma io non sono mai stato fuori da questa città!»",
+        "«Neanche io, papà, prima del drago» dice Bianca.",
+        "Alla fine il re viene con noi. Prima non vuole guardare giù. Poi guarda, e vede la montagna, la strada, la sua città piccola piccola. «Che bello!» dice.",
+        "Ad Acquafredda la gente vede il drago e vuole scappare. Allora il padre di Bianca dice a tutti: «Sono il re, e questo drago è un mio amico!» E così nessuno va via. «Se il re non ha paura, voglio provare anch'io!» dice un ragazzo.",
+        "Adesso lavoro con Bianca e il drago. Con noi ci sono sempre il pane, i vestiti e i libri. Ma soprattutto c'è la gente: adesso vogliono venire tutti."
+      ],
+      "english": [
+        "“Me? With that?” says the king. “But I've never been outside this city!”",
+        "“Neither had I, Dad, before the dragon,” says Bianca.",
+        "In the end the king comes with us. At first he doesn't want to look down. Then he looks, and sees the mountain, the road, his tiny little city. “How beautiful!” he says.",
+        "In Acquafredda people see the dragon and want to run away. So Bianca's father tells everyone, “I'm the king, and this dragon is a friend of mine!” And so nobody leaves. “If the king isn't scared, I want to try too!” says a boy.",
+        "Now I work with Bianca and the dragon. We always have bread, clothes and books with us. But above all there are people: now everyone wants to come."
+      ]
+    },
+    {
+      "id": "fine_torta",
+      "text": [
+        "«Voglio vivere sulla montagna, e lavorare con voi due» dice Bianca.",
+        "Il re è triste, ma dice di sì.",
+        "Così adesso io lavoro con Bianca e il drago. Un giorno il re ci fa chiamare. Ha un libro da portare ad Acquafredda. Il giorno dopo ha un altro libro, e poi un altro ancora.",
+        "«Ma tuo padre conosce qualcuno ad Acquafredda?» dico a Bianca.",
+        "«Nessuno» dice lei. «Vuole solo vedere me»."
+      ],
+      "english": [
+        "“I want to live on the mountain and work with you two,” says Bianca.",
+        "The king is sad, but he says yes.",
+        "So now I work with Bianca and the dragon. One day the king sends for us. He has a book to be taken to Acquafredda. The day after he has another book, and then yet another.",
+        "“But does your father know anyone in Acquafredda?” I say to Bianca.",
+        "“Nobody,” she says. “He just wants to see me.”"
+      ]
+    },
+    {
+      "id": "fine_uomini",
+      "text": [
+        "Il giorno dopo sono sulla montagna con dieci uomini del re. Il drago sta dormendo.",
+        "«No!» dice Bianca. «Non lo dovete uccidere! Vengo a casa con voi».",
+        "Poi parla con il drago. «Devi andare via» gli dice. «Molto lontano». E il drago va via.",
+        "Adesso ho la casa e i soldi. La casa è bella e grande, e non devo più lavorare.",
+        "Bianca invece vive di nuovo con suo padre, e non può uscire. La vedo ogni giorno, perché la mia casa è davanti alla sua. Ma lei non mi guarda mai. Guarda sempre il cielo."
+      ],
+      "english": [
+        "The next day I'm on the mountain with ten of the king's men. The dragon is asleep.",
+        "“No!” says Bianca. “You mustn't kill him! I'll come home with you.”",
+        "Then she talks to the dragon. “You have to go away,” she tells him. “Very far away.” And the dragon goes away.",
+        "Now I have the house and the money. The house is beautiful and big, and I don't have to work any more.",
+        "But Bianca lives with her father again, and she can't go out. I see her every day, because my house is opposite hers. But she never looks at me. She always looks at the sky."
+      ]
+    },
+    {
+      "id": "fine_piedi",
+      "text": [
+        "«Io?» dice il re. «Ma io non sono mai stato fuori da questa città!»",
+        "«È sua figlia. Io le faccio vedere la strada».",
+        "Così andiamo a piedi, il re e io. Lui è vecchio, e ci vogliono due giorni. Alla fine non riesce più a camminare. Bianca ci vede arrivare.",
+        "«Papà! Hai fatto tutta la strada a piedi? Per me?»",
+        "Il re parla con Bianca tutta la notte. «Va bene, puoi vivere qui e lavorare con il drago» dice lui alla fine. «Ma a volte vieni a trovare tuo padre?»",
+        "«Certo, papà». Poi Bianca mi guarda. «E tu lavori con noi, vero?»",
+        "«Sì» dico.",
+        "Poi il drago porta a casa il re, in un attimo. Non ho avuto né la casa né i soldi. Ma adesso lavoro con loro, e non devo più fare la strada a piedi."
+      ],
+      "english": [
+        "“Me?” says the king. “But I've never been outside this city!”",
+        "“She's your daughter. I'll show you the way.”",
+        "So we go on foot, the king and I. He's old, and it takes two days. In the end he can't walk any more. Bianca sees us coming.",
+        "“Dad! You came all the way on foot? For me?”",
+        "The king talks with Bianca all night. “All right, you can live here and work with the dragon,” he says in the end. “But will you come and see your father sometimes?”",
+        "“Of course, Dad.” Then Bianca looks at me. “And you're going to work with us, right?”",
+        "“Yes,” I say.",
+        "Then the dragon takes the king home, in no time. I didn't get the house or the money. But now I work with them, and I don't have to do the journey on foot any more."
+      ]
+    }
+  ]
+}

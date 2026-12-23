@@ -1,0 +1,404 @@
+{
+  "language": "tha",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "วันนี้วันอะไร",
+  "title_english": "What Day Is It Today?",
+  "genre": "family",
+  "names": [
+    "ฟิล์ม",
+    "แพร"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "น้อง"
+      ],
+      "english": "younger brother or sister"
+    },
+    {
+      "forms": [
+        "วันเกิด",
+        "วัน"
+      ],
+      "english": "birthday (วัน: day)"
+    },
+    {
+      "forms": [
+        "เค้ก"
+      ],
+      "english": "cake"
+    },
+    {
+      "forms": [
+        "ไข่เจียว"
+      ],
+      "english": "Thai omelette"
+    },
+    {
+      "forms": [
+        "ทำเป็น"
+      ],
+      "english": "to know how to make (ทำเค้กไม่เป็น: doesn't know how to make cake)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "วันนี้วันเกิดฉัน พ่อกับแม่ไปทำงาน ฉันอยู่บ้านกับน้อง ฟิล์มกับแพร",
+        "ฟิล์มกำลังเล่นอยู่ แพรกำลังกินอยู่ ไม่มีใครพูดเรื่องวันเกิดฉันเลย",
+        "ฉันคิดว่าน้องไม่รู้ว่าวันนี้วันอะไร"
+      ],
+      "english": [
+        "Today is my birthday. Mum and Dad are at work. I'm at home with my little brother and sister, Film and Phrae.",
+        "Film is playing. Phrae is eating. Nobody says anything about my birthday.",
+        "I don't think they know what day it is today."
+      ],
+      "choices": [
+        {
+          "english": "Ask them what day it is today.",
+          "answers": [
+            "วันนี้วันอะไร",
+            "รู้ไหมว่าวันนี้วันอะไร",
+            "วันนี้เป็นวันอะไร"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell them you're going to your room.",
+          "answers": [
+            "พี่ไปอยู่ในห้องนะ",
+            "พี่จะไปอยู่ในห้อง",
+            "พี่ไปที่ห้องนะ"
+          ],
+          "to": "room"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "“วันนี้เหรอ วันนี้พ่อกับแม่ไปทำงาน” แพรบอก",
+        "“วันนี้ฟิล์มไม่ต้องทำอะไรเลย!” ฟิล์มบอก",
+        "“แล้ววันนี้วันอะไรล่ะพี่” แพรถาม"
+      ],
+      "english": [
+        "“Today? Today Mum and Dad are at work,” Phrae says.",
+        "“Today I don't have to do anything at all!” Film says.",
+        "“So what day is it today?” Phrae asks."
+      ],
+      "choices": [
+        {
+          "english": "Tell them it's your birthday today.",
+          "answers": [
+            "วันนี้วันเกิดพี่",
+            "วันนี้เป็นวันเกิดพี่",
+            "วันนี้วันเกิดของพี่"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell them it's nothing, you're going to your room.",
+          "answers": [
+            "ไม่มีอะไร พี่ไปอยู่ในห้องนะ",
+            "ไม่มีอะไรหรอก พี่จะไปอยู่ในห้อง",
+            "ไม่มีอะไร พี่ไปที่ห้องนะ"
+          ],
+          "to": "room"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "“วันเกิดพี่! แพรไม่รู้เลย”",
+        "“ฟิล์มก็ไม่รู้ ทำไมพี่ไม่บอกก่อนล่ะ”",
+        "“ทำยังไงดี เราไม่มีอะไรให้พี่เลย” แพรบอก"
+      ],
+      "english": [
+        "“Your birthday! I had no idea.”",
+        "“I didn't know either. Why didn't you tell us before?”",
+        "“What do we do? We don't have anything to give you,” Phrae says."
+      ],
+      "choices": [
+        {
+          "english": "Tell them they don't have to give you anything.",
+          "answers": [
+            "ไม่ต้องให้อะไรพี่หรอก",
+            "ไม่ต้องให้อะไรพี่",
+            "ไม่ต้องให้อะไรหรอก"
+          ],
+          "to": "nothing"
+        },
+        {
+          "english": "Tell them you want to eat cake.",
+          "answers": [
+            "พี่อยากกินเค้ก",
+            "อยากกินเค้ก"
+          ],
+          "to": "cake"
+        }
+      ]
+    },
+    {
+      "id": "room",
+      "text": [
+        "ฉันเข้ามาอยู่ในห้อง แล้วก็ฟังน้องพูดกัน",
+        "“แพร ดูนี่สิ แม่ถามมาว่า ‘วันนี้วันเกิดพี่ ทำอะไรให้พี่หรือยัง’”",
+        "“วันเกิดพี่! แพรไม่รู้เลย ทำยังไงดี”",
+        "“ฟิล์มก็ไม่รู้ เราต้องทำอะไรให้พี่แล้ว เร็ว!”"
+      ],
+      "english": [
+        "I'm in my room now, and I listen to the two of them talking.",
+        "“Phrae, look at this. Mum's asking, ‘It's your big sibling's birthday today. Have you two done anything for them yet?’”",
+        "“The birthday's today! I had no idea. What do we do?”",
+        "“I didn't know either. We have to do something for them. Quick!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you're listening to them.",
+          "answers": [
+            "พี่ฟังอยู่นะ",
+            "พี่ฟังอยู่",
+            "พี่กำลังฟังอยู่นะ"
+          ],
+          "to": "out"
+        },
+        {
+          "english": "Decide to wait in your room.",
+          "answers": [
+            "ฉันจะรอในห้อง",
+            "รออยู่ในห้อง",
+            "ฉันจะรออยู่ในห้อง"
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "ฉันออกมาจากห้อง",
+        "“พี่ฟังเราอยู่เหรอ!” ฟิล์มบอก",
+        "“แพรไม่รู้จริงๆ ว่าวันนี้วันเกิดพี่ เราไม่มีอะไรให้พี่เลย” แพรบอก"
+      ],
+      "english": [
+        "I come out of my room.",
+        "“You were listening to us!” Film says.",
+        "“I really didn't know it was your birthday today. We don't have anything to give you,” Phrae says."
+      ],
+      "choices": [
+        {
+          "english": "Tell them they don't have to give you anything.",
+          "answers": [
+            "ไม่ต้องให้อะไรพี่หรอก",
+            "ไม่ต้องให้อะไรพี่",
+            "ไม่ต้องให้อะไรหรอก"
+          ],
+          "to": "nothing"
+        },
+        {
+          "english": "Tell them you want to eat cake.",
+          "answers": [
+            "พี่อยากกินเค้ก",
+            "อยากกินเค้ก"
+          ],
+          "to": "cake"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "ฉันรออยู่ในห้อง แล้วแพรก็เข้ามา",
+        "“พี่ อย่าออกไปจากห้องนะ!”",
+        "“ทำไมล่ะ”",
+        "“ไม่มีอะไร! แต่อย่าออกไปนะ”",
+        "ฉันรู้ว่าน้องกำลังทำอะไรให้ฉันอยู่ แต่ไม่รู้ว่าทำอะไร"
+      ],
+      "english": [
+        "I wait in my room. Then Phrae comes in.",
+        "“Don't leave your room!”",
+        "“Why not?”",
+        "“It's nothing! But don't go out.”",
+        "I know that they're doing something for me, but I don't know what."
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, you'll wait.",
+          "answers": [
+            "ได้ พี่จะรอ",
+            "ก็ได้ พี่จะรอนะ",
+            "ได้ พี่รออยู่ในห้องนะ"
+          ],
+          "to": "surprise"
+        },
+        {
+          "english": "Tell her that you want to help.",
+          "answers": [
+            "พี่อยากช่วย",
+            "พี่อยากช่วยด้วย",
+            "ให้พี่ช่วยนะ"
+          ],
+          "to": "help"
+        }
+      ]
+    },
+    {
+      "id": "surprise",
+      "text": [
+        "“พี่ ออกมาได้แล้ว!” แพรบอก",
+        "ฉันออกมาจากห้อง",
+        "“นี่เค้กวันเกิดของพี่!” ฟิล์มบอก",
+        "“เค้กเหรอ นี่ไข่เจียวนะ”",
+        "“เราทำเค้กไม่เป็น ทำเป็นแค่ไข่เจียว” แพรบอก",
+        "ฉันไม่เคยมีเค้กวันเกิดแบบนี้ แต่ฉันชอบมาก"
+      ],
+      "english": [
+        "“You can come out now!” Phrae says.",
+        "I come out of my room.",
+        "“Here's your birthday cake!” Film says.",
+        "“Cake? This is an omelette.”",
+        "“We can't make cake. We can only make omelette,” Phrae says.",
+        "I've never had a birthday cake like this, but I like it a lot."
+      ]
+    },
+    {
+      "id": "help",
+      "text": [
+        "“ช่วยเหรอ พี่รู้แล้วเหรอ!”",
+        "“รู้สิ พี่ฟังอยู่”",
+        "แล้วฟิล์มก็เข้ามา “แพร มาเร็ว! ไม่มีแพร ฟิล์มทำไข่เจียวไม่ได้!”",
+        "“งั้นเรามาช่วยกันเถอะ”",
+        "เราช่วยกันทำไข่เจียว แล้วก็กินด้วยกัน",
+        "วันเกิดฉันไม่มีเค้ก แต่มีไข่เจียว แล้วก็มีน้องอยู่ด้วย"
+      ],
+      "english": [
+        "“Help? So you know?”",
+        "“Of course I know. I was listening.”",
+        "Then Film comes in. “Phrae, come quick! I can't make the omelette without you!”",
+        "“Then let's all do it together.”",
+        "We make the omelette together, and then we eat it together.",
+        "There's no cake on my birthday. But there's an omelette, and Film and Phrae are here with me."
+      ]
+    },
+    {
+      "id": "cake",
+      "text": [
+        "“เค้กเหรอ แต่เราทำเค้กไม่เป็นนะพี่” แพรบอก",
+        "“เราทำเป็นแค่ไข่เจียว” ฟิล์มบอก"
+      ],
+      "english": [
+        "“Cake? But we can't make cake,” Phrae says.",
+        "“We can only make omelette,” Film says."
+      ],
+      "choices": [
+        {
+          "english": "Tell them omelette is fine too.",
+          "answers": [
+            "ไข่เจียวก็ได้",
+            "กินไข่เจียวก็ได้",
+            "พี่กินไข่เจียวก็ได้"
+          ],
+          "to": "omelette"
+        },
+        {
+          "english": "Suggest going out to eat cake.",
+          "answers": [
+            "ออกไปกินเค้กกันเถอะ",
+            "เราออกไปกินเค้กกันเถอะ",
+            "ไปกินเค้กกันเถอะ"
+          ],
+          "to": "goout"
+        }
+      ]
+    },
+    {
+      "id": "nothing",
+      "text": [
+        "“ไม่ได้หรอก วันนี้วันเกิดพี่นะ” แพรบอก",
+        "“พี่อยากให้เราทำอะไร บอกมาเลย เราทำให้ทุกอย่าง!” ฟิล์มบอก"
+      ],
+      "english": [
+        "“No way. It's your birthday today,” Phrae says.",
+        "“What do you want us to do? Just say it. We'll do anything!” Film says."
+      ],
+      "choices": [
+        {
+          "english": "Ask them to make you an omelette.",
+          "answers": [
+            "ทำไข่เจียวให้พี่หน่อย",
+            "ทำไข่เจียวให้พี่กินหน่อย",
+            "ช่วยทำไข่เจียวให้พี่หน่อย"
+          ],
+          "to": "omelette"
+        },
+        {
+          "english": "Tell them you want them to play with you.",
+          "answers": [
+            "พี่อยากให้มาเล่นกับพี่",
+            "มาเล่นกับพี่สิ",
+            "เล่นกับพี่หน่อย"
+          ],
+          "to": "play"
+        }
+      ]
+    },
+    {
+      "id": "omelette",
+      "text": [
+        "“ได้เลย! พี่รออยู่นี่นะ”",
+        "ฟิล์มกับแพรไปทำไข่เจียว แล้วก็เอามาให้ฉัน",
+        "“วันเกิดพี่ พี่กินก่อนเลย” แพรบอก",
+        "ฉันกิน น้องก็ดูฉันกิน",
+        "“เป็นไงพี่” ฟิล์มถาม",
+        "“พี่ชอบมาก ทำอีกได้ไหม”"
+      ],
+      "english": [
+        "“Sure! You wait here.”",
+        "Film and Phrae go and make an omelette, and then they bring it to me.",
+        "“It's your birthday, so you eat first,” Phrae says.",
+        "I eat, and they watch me eat.",
+        "“How is it?” Film asks.",
+        "“I like it a lot. Can you make another one?”"
+      ]
+    },
+    {
+      "id": "goout",
+      "text": [
+        "“ไปสิ! แต่แพรไม่มีเงินนะ”",
+        "“ฟิล์มก็ไม่มี”",
+        "“พี่มี ไปกันเถอะ”",
+        "เราออกไปกินเค้กกัน",
+        "“พี่ ฟิล์มขออีก!”",
+        "“แพรก็ขออีก!”",
+        "เค้กก็ของฉัน เงินก็ของฉัน แต่ฉันชอบวันเกิดแบบนี้"
+      ],
+      "english": [
+        "“Yes, let's! But I don't have any money.”",
+        "“Me neither.”",
+        "“I do. Let's go.”",
+        "We go out and eat cake.",
+        "“Can I have some more?” says Film.",
+        "“Me too!” says Phrae.",
+        "The cake is mine, and the money is mine too. But I like this kind of birthday."
+      ]
+    },
+    {
+      "id": "play",
+      "text": [
+        "“แค่นั้นเหรอ ได้สิ!” ฟิล์มบอก",
+        "เราเล่นด้วยกันจนพ่อกับแม่กลับมาบ้าน",
+        "“ลูก นี่เค้กวันเกิดของลูก” แม่บอก",
+        "“เค้ก!” ฟิล์มกับแพรมาเอาเค้กก่อนฉันอีก"
+      ],
+      "english": [
+        "“Is that all? Of course!” Film says.",
+        "We play together until Mum and Dad come home.",
+        "“Here's your birthday cake, sweetheart,” Mum says.",
+        "“Cake!” Film and Phrae come for the cake even before I do."
+      ]
+    }
+  ]
+}

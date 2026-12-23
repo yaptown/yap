@@ -1,0 +1,530 @@
+{
+  "language": "ita",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "La voce",
+  "title_english": "The Voice",
+  "genre": "music",
+  "names": [
+    "Corrado",
+    "Ricci"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "teatro"
+      ],
+      "english": "theatre"
+    },
+    {
+      "forms": [
+        "palco"
+      ],
+      "english": "stage"
+    },
+    {
+      "forms": [
+        "sole"
+      ],
+      "english": "sun"
+    },
+    {
+      "forms": [
+        "canta",
+        "canto",
+        "cantato"
+      ],
+      "english": "sings"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Lavoro in un teatro. Il mio lavoro è portare le cose sul palco: la casa, la porta, il treno, il sole. Il sole è più grande di me. La gente non mi vede mai, ma io vedo tutto, e so tutte le parole di quello che si canta qui. Quando non c'è più nessuno, canto anch'io.",
+        "Stasera il teatro è pieno di gente. Sono tutti qui per il grande Corrado, e tra poco lui deve cantare.",
+        "Ma ecco Ricci, il capo del teatro. È molto nervoso.",
+        "«Corrado ha perso la voce!» mi dice. «Non riesce più neanche a parlare, e il dottore dice che ci vuole una settimana. Se stasera non canta nessuno, devo dare indietro i soldi a tutti. E io quei soldi non li ho più!»"
+      ],
+      "english": [
+        "I work in a theatre. My job is carrying the things onto the stage: the house, the door, the train, the sun. The sun is bigger than me. People never see me, but I see everything, and I know all the words of what gets sung here. When there's nobody left, I sing too.",
+        "Tonight the theatre is full of people. They're all here for the great Corrado, and soon he has to sing.",
+        "But here's Ricci, the boss of the theatre. He's very nervous.",
+        "“Corrado has lost his voice!” he tells me. “He can't even speak any more, and the doctor says it'll take a week. If nobody sings tonight, I have to give everyone their money back. And I don't have that money any more!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you can sing.",
+          "answers": [
+            "Posso cantare io.",
+            "Io so cantare.",
+            "So cantare.",
+            "Io posso cantare."
+          ],
+          "to": "parole"
+        },
+        {
+          "english": "Tell him that you want to talk to Corrado.",
+          "answers": [
+            "Voglio parlare con Corrado.",
+            "Vorrei parlare con Corrado."
+          ],
+          "to": "corrado"
+        }
+      ]
+    },
+    {
+      "id": "parole",
+      "text": [
+        "«Tu?» dice Ricci. «Ma tu porti il sole!»",
+        "Allora canto. Ricci mi ascolta, e non dice più niente. Quando ho finito, alla porta c'è Corrado.",
+        "Lui non può parlare, e allora scrive: “Lei canta molto bene. Ho un'idea. Io sto sul palco, ma non canto. Lei canta da dietro, dove nessuno la vede, e la gente pensa che sia io”."
+      ],
+      "english": [
+        "“You?” says Ricci. “But you carry the sun!”",
+        "So I sing. Ricci listens to me, and says nothing more. When I've finished, Corrado is at the door.",
+        "He can't speak, so he writes: “You sing very well. I have an idea. I stand on the stage, but I don't sing. You sing from behind, where nobody sees you, and people think it's me.”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, let's do it like that.",
+          "answers": [
+            "Va bene, facciamo così.",
+            "D'accordo, facciamo così."
+          ],
+          "to": "dietro"
+        },
+        {
+          "english": "Ask why you can't be the one on the stage.",
+          "answers": [
+            "Perché non posso stare io sul palco?",
+            "E perché sul palco non ci sono io?",
+            "Perché non posso cantare io sul palco?"
+          ],
+          "to": "perche"
+        },
+        {
+          "english": "Say no, you're scared.",
+          "answers": [
+            "No, ho paura.",
+            "Non posso, ho paura."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "corrado",
+      "text": [
+        "Vado da Corrado con Ricci. Corrado è molto triste. Non può parlare, e allora scrive: “Sono tutti qui per me, e io non posso cantare. E se la voce non torna mai più?”",
+        "«Io so tutte le parole» dico, e canto per lui.",
+        "Corrado mi ascolta. Poi scrive: “Lei canta molto bene. Ho un'idea. Io sto sul palco, ma non canto. Lei canta da dietro, dove nessuno la vede, e la gente pensa che sia io”."
+      ],
+      "english": [
+        "I go to Corrado with Ricci. Corrado is very sad. He can't speak, so he writes: “They're all here for me, and I can't sing. And what if my voice never comes back?”",
+        "“I know all the words,” I say, and I sing for him.",
+        "Corrado listens to me. Then he writes: “You sing very well. I have an idea. I stand on the stage, but I don't sing. You sing from behind, where nobody sees you, and people think it's me.”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, let's do it like that.",
+          "answers": [
+            "Va bene, facciamo così.",
+            "D'accordo, facciamo così."
+          ],
+          "to": "dietro"
+        },
+        {
+          "english": "Ask why you can't be the one on the stage.",
+          "answers": [
+            "Perché non posso stare io sul palco?",
+            "E perché sul palco non ci sono io?",
+            "Perché non posso cantare io sul palco?"
+          ],
+          "to": "perche"
+        },
+        {
+          "english": "Say no, you're scared.",
+          "answers": [
+            "No, ho paura.",
+            "Non posso, ho paura."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "perche",
+      "text": [
+        "“Perché la gente vuole me” scrive Corrado. “Non è facile stare lì da solo, davanti a tutti. Se canta da dietro, invece, non la guarda nessuno”.",
+        "«Però stasera può cantare solo lui» dice Ricci a Corrado. Poi mi guarda. «Allora, tu che cosa vuoi fare?»"
+      ],
+      "english": [
+        "“Because people want me,” writes Corrado. “It isn't easy to stand there alone, in front of everyone. If you sing from behind, though, nobody looks at you.”",
+        "“But tonight only he can sing,” says Ricci to Corrado. Then he looks at me. “So, what do you want to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to sing on the stage.",
+          "answers": [
+            "Voglio cantare sul palco.",
+            "Io voglio cantare sul palco."
+          ],
+          "to": "palco"
+        },
+        {
+          "english": "Say that you want to sing, but nobody must see you.",
+          "answers": [
+            "Canto, ma nessuno mi deve vedere.",
+            "Voglio cantare, ma nessuno mi deve vedere."
+          ],
+          "to": "dietro"
+        }
+      ]
+    },
+    {
+      "id": "dietro",
+      "text": [
+        "Adesso Corrado è sul palco, e io canto da dietro. Funziona! La gente pensa che sia lui.",
+        "Ma dopo un'ora c'è un problema. Adesso sul palco deve essere notte. E invece c'è ancora il sole! Di solito lo porto via io. Ma adesso devo anche cantare."
+      ],
+      "english": [
+        "Now Corrado is on the stage, and I'm singing from behind. It works! People think it's him.",
+        "But after an hour there's a problem. Now it has to be night on the stage. But the sun is still there! Usually I take it away. But now I have to sing too."
+      ],
+      "choices": [
+        {
+          "english": "Decide to take the sun away.",
+          "answers": [
+            "Devo portare via il sole.",
+            "Voglio portare via il sole."
+          ],
+          "to": "sole"
+        },
+        {
+          "english": "Decide just to keep singing.",
+          "answers": [
+            "Devo cantare e basta.",
+            "Canto e basta.",
+            "Voglio solo cantare.",
+            "Canto ancora."
+          ],
+          "to": "giorno"
+        }
+      ]
+    },
+    {
+      "id": "sole",
+      "text": [
+        "Vado sul palco, dietro al sole. È così grande che nessuno mi può vedere. Lo porto via, e canto.",
+        "Ma non è facile fare due cose insieme. Un attimo dopo il sole è a terra, e tutta la gente mi guarda. Quello che canta sono io, e non Corrado!",
+        "Qualcuno è arrabbiato, e va via. Corrado mi guarda. Poi viene da me, e mi porta davanti a tutti. «Ancora!» dice una signora. E io canto ancora.",
+        "Più tardi Ricci è molto felice. «Corrado non può cantare per una settimana» mi dice. «Vuoi cantare tu, sul palco? Il sole lo può portare lui»."
+      ],
+      "english": [
+        "I go onto the stage, behind the sun. It's so big that nobody can see me. I take it away, and I sing.",
+        "But it isn't easy to do two things at once. A moment later the sun is on the ground, and all the people are looking at me. The one who's singing is me, and not Corrado!",
+        "Some people are angry, and they leave. Corrado looks at me. Then he comes to me, and leads me out in front of everyone. “More!” says a lady. And I sing some more.",
+        "Later Ricci is very happy. “Corrado can't sing for a week,” he tells me. “Do you want to sing, on the stage? He can carry the sun.”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you want to sing.",
+          "answers": [
+            "Sì, voglio cantare.",
+            "Sì, voglio cantare io.",
+            "Sì, canto io."
+          ],
+          "to": "fine_canto"
+        },
+        {
+          "english": "Say no, you want to carry the sun.",
+          "answers": [
+            "No, voglio portare il sole.",
+            "No, io voglio portare il sole."
+          ],
+          "to": "fine_sole"
+        }
+      ]
+    },
+    {
+      "id": "giorno",
+      "text": [
+        "«Che bella notte!» canto io. Ma sul palco c'è il sole.",
+        "«Ma è giorno!» dice un bambino, e giù tutti a ridere. Allora Corrado guarda il sole, e lo porta via lui.",
+        "Alla fine sono tutti in piedi per Corrado. Nessuno sa che la voce era la mia.",
+        "Più tardi lui viene da me e scrive: “Possiamo fare così per tutta la settimana? Lei canta, e i miei soldi li può avere lei”."
+      ],
+      "english": [
+        "“What a beautiful night!” I sing. But on the stage there's the sun.",
+        "“But it's daytime!” says a child, and everyone bursts out laughing. So Corrado looks at the sun, and takes it away himself.",
+        "At the end everyone is on their feet for Corrado. Nobody knows that the voice was mine.",
+        "Later he comes to me and writes: “Can we do it like this for the whole week? You sing, and you can have my money.”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, let's do it like that.",
+          "answers": [
+            "Sì, facciamo così.",
+            "Va bene, facciamo così.",
+            "D'accordo, facciamo così."
+          ],
+          "to": "fine_voce"
+        },
+        {
+          "english": "Say no, you want to be on the stage.",
+          "answers": [
+            "No, voglio stare sul palco.",
+            "No, voglio cantare sul palco.",
+            "No, voglio stare io sul palco."
+          ],
+          "to": "chi"
+        }
+      ]
+    },
+    {
+      "id": "chi",
+      "text": [
+        "Corrado mi guarda a lungo. Poi scrive: “Va bene. Ma allora dobbiamo dire la verità a tutti. E chi porta il sole?”"
+      ],
+      "english": [
+        "Corrado looks at me for a long time. Then he writes: “All right. But then we have to tell everyone the truth. And who's going to carry the sun?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can carry the sun.",
+          "answers": [
+            "Lo può portare lei.",
+            "Il sole lo può portare lei.",
+            "Può portare lei il sole."
+          ],
+          "to": "fine_canto"
+        },
+        {
+          "english": "Say no, then tomorrow the same as tonight.",
+          "answers": [
+            "Allora no, facciamo così anche domani.",
+            "No, facciamo come stasera.",
+            "Allora facciamo come stasera."
+          ],
+          "to": "fine_voce"
+        }
+      ]
+    },
+    {
+      "id": "palco",
+      "text": [
+        "“E va bene” scrive Corrado. “Io posso portare le cose sul palco. Non è difficile”.",
+        "Ricci va davanti a tutti. «Corrado sta male» dice. «Stasera canta un altro». Qualcuno va via subito.",
+        "E adesso sul palco ci sono io. Ho una paura terribile. Io sono un uomo che ama una donna, e devo cantare davanti alla sua porta.",
+        "Ma la porta non c'è. Corrado ha portato il treno!"
+      ],
+      "english": [
+        "“All right, then,” writes Corrado. “I can carry the things onto the stage. It isn't difficult.”",
+        "Ricci goes out in front of everyone. “Corrado is ill,” he says. “Tonight somebody else is singing.” Some people leave right away.",
+        "And now I'm the one on the stage. I'm terribly scared. I'm a man who loves a woman, and I have to sing in front of her door.",
+        "But the door isn't there. Corrado has brought the train!"
+      ],
+      "choices": [
+        {
+          "english": "Tell Corrado that you need the door.",
+          "answers": [
+            "Corrado, la porta!",
+            "Corrado, ho bisogno della porta!",
+            "Corrado, voglio la porta!"
+          ],
+          "to": "porta"
+        },
+        {
+          "english": "Decide to sing anyway.",
+          "answers": [
+            "Canto lo stesso.",
+            "Voglio cantare lo stesso.",
+            "Devo cantare lo stesso."
+          ],
+          "to": "treno"
+        }
+      ]
+    },
+    {
+      "id": "porta",
+      "text": [
+        "Corrado arriva subito, con la porta tra le mani.",
+        "«Ma quello è Corrado!» dice una signora. «Adesso porta le cose!»",
+        "E giù tutti a ridere, anche Corrado, anch'io. Adesso non ho più paura. Canto per la donna dietro la porta, e poi canto tutto il resto. Alla fine sono tutti in piedi.",
+        "Più tardi Ricci è molto felice. «Corrado non può cantare per una settimana» mi dice. «Vuoi cantare tu, sul palco? Il sole lo può portare lui»."
+      ],
+      "english": [
+        "Corrado comes right away, with the door in his hands.",
+        "“But that's Corrado!” says a lady. “Now he's carrying the things!”",
+        "And everyone bursts out laughing, even Corrado, even me. Now I'm not scared any more. I sing for the woman behind the door, and then I sing all the rest. At the end everyone is on their feet.",
+        "Later Ricci is very happy. “Corrado can't sing for a week,” he tells me. “Do you want to sing, on the stage? He can carry the sun.”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you want to sing.",
+          "answers": [
+            "Sì, voglio cantare.",
+            "Sì, voglio cantare io.",
+            "Sì, canto io."
+          ],
+          "to": "fine_canto"
+        },
+        {
+          "english": "Say no, you want to carry the sun.",
+          "answers": [
+            "No, voglio portare il sole.",
+            "No, io voglio portare il sole."
+          ],
+          "to": "fine_sole"
+        }
+      ]
+    },
+    {
+      "id": "treno",
+      "text": [
+        "Io canto lo stesso. Ma con il treno è un'altra cosa: adesso la donna è andata via, e io canto per lei, da solo. È molto più triste.",
+        "Quando ho finito, nessuno dice niente. Ho sbagliato tutto? Ma poi vedo una signora che non riesce a smettere di piangere. E alla fine sono tutti in piedi.",
+        "“Il treno è stato un errore” scrive Corrado più tardi. “Ma è molto meglio così”.",
+        "Ricci è molto felice. «Corrado non può cantare per una settimana» mi dice. «Vuoi cantare tu, sul palco? Il sole lo può portare lui»."
+      ],
+      "english": [
+        "I sing anyway. But with the train it's something else: now the woman has left, and I'm singing for her, alone. It's much sadder.",
+        "When I've finished, nobody says anything. Did I get it all wrong? But then I see a lady who can't stop crying. And at the end everyone is on their feet.",
+        "“The train was a mistake,” writes Corrado later. “But it's much better like that.”",
+        "Ricci is very happy. “Corrado can't sing for a week,” he tells me. “Do you want to sing, on the stage? He can carry the sun.”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you want to sing.",
+          "answers": [
+            "Sì, voglio cantare.",
+            "Sì, voglio cantare io.",
+            "Sì, canto io."
+          ],
+          "to": "fine_canto"
+        },
+        {
+          "english": "Say no, you want to carry the sun.",
+          "answers": [
+            "No, voglio portare il sole.",
+            "No, io voglio portare il sole."
+          ],
+          "to": "fine_sole"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "«Ma non ti vede nessuno!» dice Ricci.",
+        "«Ho paura lo stesso. Non ho mai cantato davanti alla gente».",
+        "«E va bene» dice lui, molto triste. Va davanti a tutti e dice la verità: Corrado ha perso la voce, e stasera non canta nessuno. «I soldi li potete avere tra una settimana» dice. La gente è arrabbiata, e va via.",
+        "Io vado sul palco, perché devo portare via il sole. Lì c'è Corrado, da solo.",
+        "“Anch'io ho sempre paura, prima di cantare” scrive. “Ma dopo un minuto sto bene. Adesso qui non c'è nessuno. Vuole provare?”"
+      ],
+      "english": [
+        "“But nobody will see you!” says Ricci.",
+        "“I'm scared all the same. I've never sung in front of people.”",
+        "“All right, then,” he says, very sad. He goes out in front of everyone and tells the truth: Corrado has lost his voice, and nobody's singing tonight. “You can have your money in a week,” he says. People are angry, and they leave.",
+        "I go onto the stage, because I have to take the sun away. Corrado is there, alone.",
+        "“I'm always scared too, before I sing,” he writes. “But after a minute I'm fine. There's nobody here now. Do you want to try?”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you want to try.",
+          "answers": [
+            "Va bene, voglio provare.",
+            "Sì, voglio provare."
+          ],
+          "to": "fine_vuoto"
+        },
+        {
+          "english": "Say no, you have to work.",
+          "answers": [
+            "No, devo lavorare.",
+            "Mi dispiace, devo lavorare."
+          ],
+          "to": "fine_lavoro"
+        }
+      ]
+    },
+    {
+      "id": "fine_canto",
+      "text": [
+        "Così per una settimana canto io, sul palco. Corrado porta la casa, la porta, il treno e il sole. Adesso sa anche lui che non è facile.",
+        "Dopo una settimana viene da me, e finalmente può parlare.",
+        "«Domani canto io» mi dice. «E il giorno dopo canta di nuovo lei».",
+        "«E chi porta il sole?»",
+        "«Chi non canta»."
+      ],
+      "english": [
+        "So for a week I sing, on the stage. Corrado carries the house, the door, the train and the sun. Now he knows too that it isn't easy.",
+        "After a week he comes to me, and at last he can speak.",
+        "“Tomorrow I'm singing,” he tells me. “And the day after, you're singing again.”",
+        "“And who's going to carry the sun?”",
+        "“Whoever isn't singing.”"
+      ]
+    },
+    {
+      "id": "fine_sole",
+      "text": [
+        "«Ma perché?» dice Ricci. «Adesso vogliono tutti te!»",
+        "«Perché il mio lavoro mi piace. Cantare davanti a tutti è bello, ma una volta basta».",
+        "Dopo una settimana Corrado può cantare di nuovo, e il sole lo porto io. Ma quando la gente va a casa, Corrado resta in teatro. Allora canto io, e lui mi ascolta."
+      ],
+      "english": [
+        "“But why?” says Ricci. “Everyone wants you now!”",
+        "“Because I like my job. Singing in front of everyone is lovely, but once is enough.”",
+        "After a week Corrado can sing again, and I carry the sun. But when people go home, Corrado stays in the theatre. Then I sing, and he listens to me."
+      ]
+    },
+    {
+      "id": "fine_voce",
+      "text": [
+        "Così per una settimana io canto da dietro, e tutti dicono che Corrado è più bravo che mai.",
+        "Poi lui può cantare di nuovo, e il sole lo porto io. «È bravo» dice una signora alla fine. «Ma prima era più bravo».",
+        "Corrado viene da me, molto triste. «Lei come fa?» mi dice. «Mi può aiutare?»",
+        "Io ho un sacco di soldi, adesso. Ma la gente non sa neanche chi sono."
+      ],
+      "english": [
+        "So for a week I sing from behind, and everyone says that Corrado is better than ever.",
+        "Then he can sing again, and I carry the sun. “He's good,” says a lady at the end. “But he was better before.”",
+        "Corrado comes to me, very sad. “How do you do it?” he says to me. “Can you help me?”",
+        "I have loads of money now. But people don't even know who I am."
+      ]
+    },
+    {
+      "id": "fine_vuoto",
+      "text": [
+        "Canto per Corrado. Con lui non ho paura. Canto tutto, e non penso più a niente.",
+        "Quando ho finito, non siamo più da soli. Molti erano ancora in strada, davanti al teatro. La voce arriva fino a lì, e adesso sono tutti di nuovo qui.",
+        "«Ancora!» dice una signora.",
+        "Ho paura, ma canto ancora, davanti a tutti. E dopo un minuto sto bene davvero.",
+        "«Nessuno vuole più indietro i soldi!» mi dice Ricci più tardi."
+      ],
+      "english": [
+        "I sing for Corrado. I'm not scared with him. I sing everything, and I don't think about anything any more.",
+        "When I've finished, we're not alone any more. Many of them were still in the street, outside the theatre. The voice reaches all the way there, and now they're all here again.",
+        "“More!” says a lady.",
+        "I'm scared, but I sing some more, in front of everyone. And after a minute I really am fine.",
+        "“Nobody wants their money back any more!” Ricci tells me later."
+      ]
+    },
+    {
+      "id": "fine_lavoro",
+      "text": [
+        "Così Corrado va a casa, e io faccio il mio lavoro.",
+        "Dopo una settimana lui può cantare di nuovo. La gente torna, e così Ricci non deve dare indietro i soldi a nessuno.",
+        "Quando non c'è più nessuno, io canto ancora, da solo. Ma adesso a volte dietro la porta c'è Corrado. «Allora, quando canta davanti a tutti?» mi dice sempre.",
+        "«Non lo so» dico io. «Un giorno»."
+      ],
+      "english": [
+        "So Corrado goes home, and I do my work.",
+        "After a week he can sing again. People come back, and so Ricci doesn't have to give anybody their money back.",
+        "When there's nobody left, I still sing, alone. But now sometimes Corrado is behind the door. “So, when are you going to sing in front of everyone?” he always says to me.",
+        "“I don't know,” I say. “One day.”"
+      ]
+    }
+  ]
+}

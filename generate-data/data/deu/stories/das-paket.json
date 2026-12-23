@@ -1,0 +1,511 @@
+{
+  "language": "deu",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "Das Paket",
+  "title_english": "The Package",
+  "genre": "everyday",
+  "names": [
+    "Schulze"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Paket",
+        "Pakete"
+      ],
+      "english": "package"
+    },
+    {
+      "forms": [
+        "Nachbar"
+      ],
+      "english": "neighbour"
+    },
+    {
+      "forms": [
+        "Schildkröte"
+      ],
+      "english": "tortoise"
+    },
+    {
+      "forms": [
+        "aufmachen",
+        "aufgemacht",
+        "auf"
+      ],
+      "english": "open"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Herr Schulze ist mein Nachbar. Er hat immer viel zu tun und ist nie zu Hause. Also kommen seine Pakete zu mir, und dann kommt er auch zu mir. Heute ist wieder ein Paket für ihn da.",
+        "Aber was ist das? Gerade war das Paket noch hier, und jetzt ist es dort! Und ich habe nichts gemacht.",
+        "Da ist etwas im Paket, und es will nicht im Paket sein!"
+      ],
+      "english": [
+        "Mr. Schulze is my neighbour. He always has a lot to do and is never at home. So his packages come to me, and then he comes to me too. Today there's a package for him again.",
+        "But what's this? Just now the package was here, and now it's over there! And I didn't do anything.",
+        "There's something in the package, and it doesn't want to be in the package!"
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to open the package.",
+          "answers": [
+            "Ich muss das Paket aufmachen.",
+            "Ich muss es aufmachen."
+          ],
+          "to": "open"
+        },
+        {
+          "english": "Say that you have to tell him.",
+          "answers": [
+            "Ich muss es ihm sagen.",
+            "Das muss ich ihm sagen."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "Aber Herr Schulze ist nicht zu Hause. Ich gehe also wieder zurück.",
+        "Und das Paket? Jetzt ist es wieder hier! Es geht hin und her, hin und her."
+      ],
+      "english": [
+        "But Mr. Schulze isn't at home. So I go back again.",
+        "And the package? Now it's here again! It goes back and forth, back and forth."
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to open the package.",
+          "answers": [
+            "Ich muss das Paket aufmachen.",
+            "Ich muss es aufmachen."
+          ],
+          "to": "open"
+        },
+        {
+          "english": "Say that he'll be here soon.",
+          "answers": [
+            "Er wird bald hier sein.",
+            "Er wird bald da sein.",
+            "Er kommt bald."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "Und da kommt er auch schon.",
+        "„Hallo! Haben Sie ein Paket für mich?“",
+        "„Ja, Herr Schulze. Aber da ist etwas im Paket!“",
+        "„Ich weiß. Können wir es gleich hier aufmachen?“",
+        "Jetzt ist das Paket auf, und wir sehen eine Schildkröte.",
+        "„Da bist du ja!“"
+      ],
+      "english": [
+        "And here he comes.",
+        "“Hello! Do you have a package for me?”",
+        "“Yes, Mr. Schulze. But there's something in the package!”",
+        "“I know. Can we open it right here?”",
+        "Now the package is open, and we see a tortoise.",
+        "“There you are!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he has a tortoise.",
+          "answers": [
+            "Warum haben Sie eine Schildkröte?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that he's never at home.",
+          "answers": [
+            "Aber Sie sind nie zu Hause!",
+            "Sie sind nie zu Hause.",
+            "Sie sind doch nie zu Hause!"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "text": [
+        "Jetzt ist das Paket auf, und da ist … eine Schildkröte!",
+        "Sie kommt zu mir. Sie ist nicht sehr schnell, aber sie kommt.",
+        "Ich glaube, sie will etwas essen."
+      ],
+      "english": [
+        "Now the package is open, and there is… a tortoise!",
+        "She comes to me. She isn't very fast, but she comes.",
+        "I think she wants to eat something."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you have something to eat for her.",
+          "answers": [
+            "Ich habe etwas zu essen für dich.",
+            "Ich habe was zu essen für dich."
+          ],
+          "to": "eat"
+        },
+        {
+          "english": "Tell her that she has to go back in the package.",
+          "answers": [
+            "Du musst zurück in das Paket.",
+            "Du musst wieder in das Paket."
+          ],
+          "to": "packed"
+        }
+      ]
+    },
+    {
+      "id": "packed",
+      "text": [
+        "Jetzt ist die Schildkröte wieder im Paket. Und da kommt auch schon Herr Schulze.",
+        "„Hallo! Haben Sie ein Paket für mich?“",
+        "„Ja, hier ist es.“",
+        "„Danke! Aber es ist ja auf! Haben Sie das Paket aufgemacht?“"
+      ],
+      "english": [
+        "Now the tortoise is back in the package. And here comes Mr. Schulze.",
+        "“Hello! Do you have a package for me?”",
+        "“Yes, here it is.”",
+        "“Thank you! But it's open! Did you open the package?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you opened it.",
+          "answers": [
+            "Ja, ich habe es aufgemacht.",
+            "Ja, ich habe das Paket aufgemacht."
+          ],
+          "to": "seen"
+        },
+        {
+          "english": "Tell him no, that wasn't you.",
+          "answers": [
+            "Nein, das war ich nicht.",
+            "Nein, ich war das nicht.",
+            "Nein, ich war es nicht."
+          ],
+          "to": "denied"
+        }
+      ]
+    },
+    {
+      "id": "seen",
+      "text": [
+        "„Warum haben Sie das gemacht?“",
+        "„Da war etwas im Paket. Es war nicht gern da.“",
+        "„Ja, das ist meine Schildkröte! Hallo, du!“",
+        "Und schon kommt sie zu ihm."
+      ],
+      "english": [
+        "“Why did you do that?”",
+        "“There was something in the package. It didn't like being there.”",
+        "“Yes, that's my tortoise! Hello, you!”",
+        "And she's already coming to him."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he has a tortoise.",
+          "answers": [
+            "Warum haben Sie eine Schildkröte?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that he's never at home.",
+          "answers": [
+            "Aber Sie sind nie zu Hause!",
+            "Sie sind nie zu Hause.",
+            "Sie sind doch nie zu Hause!"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "denied",
+      "text": [
+        "„Nein? Dann war es die Schildkröte!“",
+        "„Die Schildkröte?“",
+        "„Ja, im Paket ist eine Schildkröte. Und sie will zu uns! Hallo, du! Hast du das allein gemacht?“"
+      ],
+      "english": [
+        "“No? Then it was the tortoise!”",
+        "“The tortoise?”",
+        "“Yes, there's a tortoise in the package. And she wants to come to us! Hello, you! Did you do that all by yourself?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he has a tortoise.",
+          "answers": [
+            "Warum haben Sie eine Schildkröte?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that he's never at home.",
+          "answers": [
+            "Aber Sie sind nie zu Hause!",
+            "Sie sind nie zu Hause.",
+            "Sie sind doch nie zu Hause!"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "eat",
+      "text": [
+        "Das Essen ist gut, und sie will immer mehr. Dann kommt Herr Schulze. Er kann die Schildkröte nicht sehen.",
+        "„Hallo! Haben Sie ein Paket für mich?“"
+      ],
+      "english": [
+        "The food is good, and she wants more and more. Then Mr. Schulze comes. He can't see the tortoise.",
+        "“Hello! Do you have a package for me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, but you opened it.",
+          "answers": [
+            "Ja, aber ich habe es aufgemacht.",
+            "Ja, aber ich habe das Paket aufgemacht."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him no, you don't have a package.",
+          "answers": [
+            "Nein, ich habe kein Paket."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "„Warum haben Sie das gemacht?“",
+        "„Da war etwas im Paket, und es war nicht gern da. Also habe ich es aufgemacht.“",
+        "„Das war sehr gut von Ihnen! Das ist meine Schildkröte. Geht es ihr gut?“",
+        "„Ja. Sie ist hier bei mir. Sehen Sie?“",
+        "„Oh ja, da ist sie! Danke!“"
+      ],
+      "english": [
+        "“Why did you do that?”",
+        "“There was something in the package, and it didn't like being there. So I opened it.”",
+        "“That was very good of you! That's my tortoise. Is she all right?”",
+        "“Yes. She's here with me. Do you see?”",
+        "“Oh yes, there she is! Thank you!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he has a tortoise.",
+          "answers": [
+            "Warum haben Sie eine Schildkröte?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that he's never at home.",
+          "answers": [
+            "Aber Sie sind nie zu Hause!",
+            "Sie sind nie zu Hause.",
+            "Sie sind doch nie zu Hause!"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "„Nein? Aber wo ist sie denn dann?“",
+        "„Wer ist ‚sie‘?“",
+        "„Meine Schildkröte! Sie ist doch im Paket! Ich bin oft allein, und mit ihr bin ich nicht mehr allein. Wo ist denn nur das Paket?“"
+      ],
+      "english": [
+        "“No? But then where is she?”",
+        "“Who is ‘she’?”",
+        "“My tortoise! She's in the package! I'm often alone, and with her I'm not alone anymore. Where on earth is the package?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that she's here with you.",
+          "answers": [
+            "Sie ist hier bei mir.",
+            "Sie ist bei mir.",
+            "Die Schildkröte ist hier bei mir."
+          ],
+          "to": "sorry"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "Ich weiß es nicht.",
+            "Ich weiß nicht."
+          ],
+          "to": "kept"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "„Bei Ihnen? Warum haben Sie das nicht gleich gesagt?“",
+        "„Ich mag sie so sehr. Das war nicht gut von mir.“",
+        "„Nein. Aber jetzt haben Sie es ja gesagt.“",
+        "Und da ist sie auch schon. „Hallo, du! Komm her zu mir!“"
+      ],
+      "english": [
+        "“With you? Why didn't you say so right away?”",
+        "“I like her so much. That wasn't good of me.”",
+        "“No. But now you've said it.”",
+        "And there she is. “Hello, you! Come here to me!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he's never at home.",
+          "answers": [
+            "Aber Sie sind nie zu Hause!",
+            "Sie sind nie zu Hause.",
+            "Sie sind doch nie zu Hause!"
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Tell him that the tortoise is his.",
+          "answers": [
+            "Das ist Ihre Schildkröte.",
+            "Es ist Ihre Schildkröte.",
+            "Sie ist Ihre Schildkröte."
+          ],
+          "to": "his"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "„Ich bin oft allein. Wenn ich mal zu Hause bin, ist sonst niemand da. Aber jetzt habe ich sie!“"
+      ],
+      "english": [
+        "“I'm often alone. When I am at home for once, there's nobody else there. But now I have her!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that when he isn't there, the tortoise is alone.",
+          "answers": [
+            "Wenn Sie nicht da sind, ist die Schildkröte allein.",
+            "Wenn Sie nicht da sind, ist sie allein.",
+            "Aber wenn Sie nicht da sind, ist sie allein."
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Tell him that's good.",
+          "answers": [
+            "Das ist gut.",
+            "Das ist sehr gut."
+          ],
+          "to": "his"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "„Ja, so ist es. Ich habe immer so viel zu tun, und die Schildkröte ist dann allein.“",
+        "„Das ist nicht gut für sie.“",
+        "„Nein. Was soll ich denn jetzt machen?“"
+      ],
+      "english": [
+        "“Yes, that's how it is. I always have so much to do, and then the tortoise is alone.”",
+        "“That isn't good for her.”",
+        "“No. So what should I do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that she can be with you.",
+          "answers": [
+            "Sie kann bei mir sein.",
+            "Die Schildkröte kann bei mir sein."
+          ],
+          "to": "shared"
+        },
+        {
+          "english": "Tell him that he has to be at home more.",
+          "answers": [
+            "Sie müssen mehr zu Hause sein."
+          ],
+          "to": "more"
+        }
+      ]
+    },
+    {
+      "id": "shared",
+      "text": [
+        "„Bei Ihnen? Wirklich? Danke!“",
+        "Jetzt ist die Schildkröte bei mir, wenn Herr Schulze nicht zu Hause ist. Und wenn er wieder da ist, kommt er gleich zu uns.",
+        "Dann essen wir alle zusammen: er, ich und die Schildkröte."
+      ],
+      "english": [
+        "“With you? Really? Thank you!”",
+        "Now the tortoise is with me when Mr. Schulze isn't at home. And when he's back, he comes straight to us.",
+        "Then we all eat together: him, me and the tortoise."
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "„Mehr zu Hause? Gut. Für sie werde ich das tun!“",
+        "Und so ist es auch. Herr Schulze ist jetzt sehr oft zu Hause.",
+        "„Herr Schulze, ich gehe jetzt essen. Kommen Sie mit?“",
+        "„Heute nicht, danke. Ich muss schnell nach Hause. Die Schildkröte ist allein!“"
+      ],
+      "english": [
+        "“At home more? All right. For her I'll do it!”",
+        "And so it is. Mr. Schulze is at home very often now.",
+        "“Mr. Schulze, I'm going out to eat. Are you coming?”",
+        "“Not today, thank you. I have to get home quickly. The tortoise is alone!”"
+      ]
+    },
+    {
+      "id": "his",
+      "text": [
+        "„Danke!“ Und dann gehen Herr Schulze und die Schildkröte nach Hause.",
+        "Aber morgen hat er wieder viel zu tun. Dann ist er nicht da, und die Schildkröte ist allein.",
+        "Das ist nicht gut für sie, und ich habe es ihm nicht gesagt."
+      ],
+      "english": [
+        "“Thank you!” And then Mr. Schulze and the tortoise go home.",
+        "But tomorrow he has a lot to do again. Then he won't be there, and the tortoise will be alone.",
+        "That isn't good for her, and I didn't tell him."
+      ]
+    },
+    {
+      "id": "kept",
+      "text": [
+        "„Dann kommt es vielleicht morgen. Wenn es da ist, sagen Sie es mir bitte sofort!“",
+        "Dann geht er nach Hause, und da ist niemand.",
+        "Jetzt habe ich eine Schildkröte. Ich mag sie sehr. Aber sie ist nicht meine Schildkröte, und ich habe es ihm nicht gesagt."
+      ],
+      "english": [
+        "“Then maybe it'll come tomorrow. When it's here, please tell me right away!”",
+        "Then he goes home, and there's nobody there.",
+        "Now I have a tortoise. I like her a lot. But she isn't my tortoise, and I didn't tell him."
+      ]
+    }
+  ]
+}

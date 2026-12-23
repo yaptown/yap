@@ -1,0 +1,647 @@
+{
+  "language": "rus",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "До операции",
+  "title_english": "Before the Operation",
+  "genre": "hospital drama",
+  "names": [
+    "Леонид",
+    "Леонида",
+    "Леониду",
+    "Маргарита",
+    "Леонидовна"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "операция",
+        "операции",
+        "операцию"
+      ],
+      "english": "operation, surgery"
+    },
+    {
+      "forms": [
+        "медсестра"
+      ],
+      "english": "nurse"
+    },
+    {
+      "forms": [
+        "умрёт",
+        "умру"
+      ],
+      "english": "will die"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Я медсестра. Сегодня я работаю всю ночь. Сейчас два часа, и в больнице очень тихо.",
+        "Только один человек не спит. Это Леонид. Сердце у него работает очень плохо, и утром ему будут делать операцию.",
+        "— Можно вас попросить? — говорит он. — Операцию будет делать Маргарита Леонидовна. Она тоже сейчас здесь, я слышал её голос. Скажите ей, пожалуйста, что я её отец.",
+        "— Вы? И она этого не знает?",
+        "— Нет. Я ушёл из дома, когда ей было пять лет. Я долго искал её и вот нашёл: она работает здесь. Вчера она меня видела, но не поняла, кто я. Скажите ей это сейчас, до операции! А если я умру?",
+        "Я хочу ему помочь. Но утром Маргарита должна думать только о его сердце. Если она будет знать правду, ей будет очень трудно."
+      ],
+      "english": [
+        "I'm a nurse. Tonight I'm working all night. It's two o'clock now, and it's very quiet in the hospital.",
+        "Only one person isn't asleep. It's Leonid. His heart is working very badly, and in the morning he's having an operation.",
+        "“Can I ask you something?” he says. “Margarita Leonidovna is doing the operation. She's here now too, I heard her voice. Please tell her that I'm her father.”",
+        "“You? And she doesn't know?”",
+        "“No. I left home when she was five. I looked for her for a long time, and now I've found her: she works here. Yesterday she saw me, but she didn't realize who I am. Tell her now, before the operation! What if I die?”",
+        "I want to help him. But in the morning Margarita has to think only about his heart. If she knows the truth, it will be very hard for her."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he doesn't want to tell her himself.",
+          "answers": [
+            "Почему вы не хотите сказать ей сами?",
+            "Почему вы сами не хотите это сказать?",
+            "А почему вы сами не хотите ей сказать?"
+          ],
+          "to": "self"
+        },
+        {
+          "english": "Say that it's better to tell her after the operation.",
+          "answers": [
+            "Лучше сказать ей после операции.",
+            "Лучше после операции.",
+            "Лучше сделать это после операции."
+          ],
+          "to": "after"
+        }
+      ]
+    },
+    {
+      "id": "self",
+      "text": [
+        "— Я хотел сказать, — говорит Леонид. — Вчера она была здесь. «Всё будет хорошо», — сказала она, а я не смог сказать ни слова. Она такой хороший врач! Зачем ей такой отец, как я?",
+        "— Тогда зачем ей это знать?",
+        "— Я каждый день думаю о ней. Она должна это знать, даже если я умру."
+      ],
+      "english": [
+        "“I wanted to,” says Leonid. “Yesterday she was here. ‘Everything will be all right,’ she said, and I couldn't say a word. She's such a good doctor! What does she need a father like me for?”",
+        "“Then why does she need to know?”",
+        "“I think about her every day. She has to know that, even if I die.”"
+      ],
+      "choices": [
+        {
+          "english": "Promise to tell her now.",
+          "answers": [
+            "Хорошо, я скажу ей.",
+            "Хорошо, я скажу ей сейчас.",
+            "Я скажу ей сейчас."
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Say that first you want to talk to her a little.",
+          "answers": [
+            "Сначала я хочу поговорить с ней.",
+            "Сначала я хочу немного поговорить с ней.",
+            "Сначала мне надо поговорить с ней."
+          ],
+          "to": "see"
+        },
+        {
+          "english": "Say that you can't do it.",
+          "answers": [
+            "Простите, я не могу это сделать.",
+            "Нет, я не могу.",
+            "Я не могу ей это сказать."
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "text": [
+        "— А если «после» не будет? — говорит Леонид. — Операция может мне не помочь. Маргарита сама мне это сказала.",
+        "— Она очень хороший врач.",
+        "— Я знаю. Но я каждый день думаю о ней, и она должна это знать. Если я умру, кто ей это скажет?"
+      ],
+      "english": [
+        "“And what if there is no ‘after’?” says Leonid. “The operation may not help me. Margarita told me that herself.”",
+        "“She's a very good doctor.”",
+        "“I know. But I think about her every day, and she has to know that. If I die, who will tell her?”"
+      ],
+      "choices": [
+        {
+          "english": "Promise to tell her now.",
+          "answers": [
+            "Хорошо, я скажу ей.",
+            "Хорошо, я скажу ей сейчас.",
+            "Я скажу ей сейчас."
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Say that first you want to talk to her a little.",
+          "answers": [
+            "Сначала я хочу поговорить с ней.",
+            "Сначала я хочу немного поговорить с ней.",
+            "Сначала мне надо поговорить с ней."
+          ],
+          "to": "see"
+        },
+        {
+          "english": "Say that you can't do it.",
+          "answers": [
+            "Простите, я не могу это сделать.",
+            "Нет, я не могу.",
+            "Я не могу ей это сказать."
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "see",
+      "text": [
+        "Маргарита сидит у себя. На столе у неё чай и книга о сердце.",
+        "— Почему вы ещё не дома? — говорю я. — Уже так поздно!",
+        "— Я всё равно не могу спать. Утром операция, и я всё время думаю о том, что надо делать.",
+        "— А у вас есть семья?",
+        "— Мать умерла. А отец ушёл, когда мне было пять лет. Я помню только его песню про кота. Я бы очень хотела его найти. Но сейчас не время об этом думать."
+      ],
+      "english": [
+        "Margarita is sitting in her office. On the table she has tea and a book about the heart.",
+        "“Why aren't you home yet?” I say. “It's so late already!”",
+        "“I can't sleep anyway. There's the operation in the morning, and I keep thinking about what I have to do.”",
+        "“And do you have a family?”",
+        "“My mother died. And my father left when I was five. I remember only his song about a cat. I'd really like to find him. But now isn't the time to think about that.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Leonid is her father.",
+          "answers": [
+            "Леонид ваш отец.",
+            "Леонид — это ваш отец.",
+            "Ваш отец здесь. Это Леонид."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Don't tell her: say that she needs to sleep.",
+          "answers": [
+            "Вам надо спать.",
+            "Вам нужно спать.",
+            "Вам надо идти спать."
+          ],
+          "to": "quiet"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "Маргарита сидит у себя. На столе у неё чай и книга о сердце.",
+        "— Леонид попросил меня поговорить с вами, — говорю я. — Он ваш отец.",
+        "— Мой отец? — говорит она. — Он ушёл, когда мне было пять лет! Я же видела его имя и ничего не поняла... И что мне теперь делать? Я врач, но это мой отец! А если он умрёт у меня на столе?",
+        "— А кто ещё может сделать операцию?",
+        "— Есть ещё один врач, но он далеко. Он может быть здесь только после обеда. А сердце может остановиться раньше."
+      ],
+      "english": [
+        "Margarita is sitting in her office. On the table she has tea and a book about the heart.",
+        "“Leonid asked me to talk to you,” I say. “He's your father.”",
+        "“My father?” she says. “He left when I was five! I even saw his name, and I didn't realize a thing... And what do I do now? I'm a doctor, but this is my father! What if he dies on my table?”",
+        "“Who else can do the operation?”",
+        "“There is one other doctor, but he's far away. He can only be here in the afternoon. And the heart may stop before then.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that she needs to call that doctor.",
+          "answers": [
+            "Вам надо ему позвонить.",
+            "Вам нужно ему позвонить.",
+            "Надо ему позвонить."
+          ],
+          "to": "end_other"
+        },
+        {
+          "english": "Say that she needs to talk to her father.",
+          "answers": [
+            "Вам надо поговорить с ним.",
+            "Вам нужно поговорить с ним."
+          ],
+          "to": "meet"
+        },
+        {
+          "english": "Say that she can do the operation herself.",
+          "answers": [
+            "Вы можете сделать операцию сами.",
+            "Вы можете сделать это сами.",
+            "Вы можете это сделать."
+          ],
+          "to": "end_she"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "— Леонид? — говорит Маргарита. — Мой отец? Я же видела его имя и ничего не поняла...",
+        "— Он сам попросил меня поговорить с вами.",
+        "— И что мне теперь делать? — говорит она. — Я врач, но это мой отец! А если он умрёт у меня на столе?",
+        "— А кто ещё может сделать операцию?",
+        "— Есть ещё один врач, но он далеко. Он может быть здесь только после обеда. А сердце может остановиться раньше."
+      ],
+      "english": [
+        "“Leonid?” says Margarita. “My father? I even saw his name, and I didn't realize a thing...”",
+        "“He asked me himself to talk to you.”",
+        "“And what do I do now?” she says. “I'm a doctor, but this is my father! What if he dies on my table?”",
+        "“Who else can do the operation?”",
+        "“There is one other doctor, but he's far away. He can only be here in the afternoon. And the heart may stop before then.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that she needs to call that doctor.",
+          "answers": [
+            "Вам надо ему позвонить.",
+            "Вам нужно ему позвонить.",
+            "Надо ему позвонить."
+          ],
+          "to": "end_other"
+        },
+        {
+          "english": "Say that she needs to talk to her father.",
+          "answers": [
+            "Вам надо поговорить с ним.",
+            "Вам нужно поговорить с ним."
+          ],
+          "to": "meet"
+        },
+        {
+          "english": "Say that she can do the operation herself.",
+          "answers": [
+            "Вы можете сделать операцию сами.",
+            "Вы можете сделать это сами.",
+            "Вы можете это сделать."
+          ],
+          "to": "end_she"
+        }
+      ]
+    },
+    {
+      "id": "quiet",
+      "text": [
+        "— Да, надо спать, — говорит она. — Спокойной ночи!",
+        "Я иду назад к Леониду.",
+        "— Я ей ничего не сказала, — говорю я. — Утром ей надо думать только о том, что она делает. Но она не забыла вас! И песню про кота тоже. Она хочет вас найти.",
+        "Леонид плачет.",
+        "— Я хочу написать ей письмо, — говорит он. — Если я умру, это письмо для неё. А если нет, я сам всё ей скажу."
+      ],
+      "english": [
+        "“Yes, I need to sleep,” she says. “Good night!”",
+        "I go back to Leonid.",
+        "“I didn't tell her anything,” I say. “In the morning she has to think only about what she's doing. But she hasn't forgotten you! Or the song about the cat. She wants to find you.”",
+        "Leonid is crying.",
+        "“I want to write her a letter,” he says. “If I die, this letter is for her. And if I don't, I'll tell her everything myself.”"
+      ],
+      "choices": [
+        {
+          "english": "Agree to take the letter.",
+          "answers": [
+            "Хорошо, я возьму письмо.",
+            "Я возьму письмо.",
+            "Хорошо, я возьму его."
+          ],
+          "to": "op"
+        },
+        {
+          "english": "Say no letter is needed: he has to tell her himself.",
+          "answers": [
+            "Письмо не нужно. Вы должны сказать ей сами.",
+            "Нет, вы должны сказать ей сами.",
+            "Не надо писать. Вы должны сами ей сказать."
+          ],
+          "to": "week"
+        }
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "— Почему? — говорит Леонид.",
+        "— Потому что утром ваша жизнь будет у неё в руках. Ей надо думать о том, что она делает, а не о том, кто вы.",
+        "— Это правда, — тихо говорит он. — Тогда я хочу написать ей письмо. Если я умру, это письмо для неё. А если нет, я сам всё ей скажу."
+      ],
+      "english": [
+        "“Why?” says Leonid.",
+        "“Because in the morning your life will be in her hands. She has to think about what she's doing, and not about who you are.”",
+        "“That's true,” he says quietly. “Then I want to write her a letter. If I die, this letter is for her. And if I don't, I'll tell her everything myself.”"
+      ],
+      "choices": [
+        {
+          "english": "Agree to take the letter.",
+          "answers": [
+            "Хорошо, я возьму письмо.",
+            "Я возьму письмо.",
+            "Хорошо, я возьму его."
+          ],
+          "to": "op"
+        },
+        {
+          "english": "Say no letter is needed: he has to tell her himself.",
+          "answers": [
+            "Письмо не нужно. Вы должны сказать ей сами.",
+            "Нет, вы должны сказать ей сами.",
+            "Не надо писать. Вы должны сами ей сказать."
+          ],
+          "to": "week"
+        }
+      ]
+    },
+    {
+      "id": "op",
+      "text": [
+        "Утром я жду. Операция идёт очень долго. Наконец Маргарита говорит мне:",
+        "— Всё хорошо! Он будет жить.",
+        "Письмо Леонида всё ещё у меня в кармане. Он не умер и теперь должен сказать ей всё сам. Но вчера он видел её и не сказал, кто он. Что, если так будет опять?"
+      ],
+      "english": [
+        "In the morning I wait. The operation takes a very long time. At last Margarita says to me:",
+        "“Everything's fine! He's going to live.”",
+        "Leonid's letter is still in my pocket. He didn't die, and now he has to tell her everything himself. But yesterday he saw her and didn't say who he is. What if it's like that again?"
+      ],
+      "choices": [
+        {
+          "english": "Give the letter to Margarita.",
+          "answers": [
+            "Это письмо для вас.",
+            "Вот письмо для вас.",
+            "Вот письмо от Леонида."
+          ],
+          "to": "end_letter"
+        },
+        {
+          "english": "Decide to wait: he has to tell her himself.",
+          "answers": [
+            "Он должен сам ей сказать.",
+            "Он сам должен это сказать.",
+            "Я буду ждать."
+          ],
+          "to": "weekl"
+        }
+      ]
+    },
+    {
+      "id": "week",
+      "text": [
+        "— Хорошо, — говорит Леонид. — Если я буду жить, я сам ей скажу.",
+        "Утром Маргарита сделала операцию, и теперь его сердце работает хорошо. Прошло несколько дней, и он уже ходит. Маргарита слушает его сердце каждое утро, а он всё ещё не сказал ей, кто он.",
+        "— Всё отлично, — говорит она сегодня. — Завтра вы можете ехать домой.",
+        "— Спасибо, доктор, — тихо говорит Леонид.",
+        "Я тоже здесь и всё вижу. Кажется, Леонид опять ничего ей не скажет."
+      ],
+      "english": [
+        "“All right,” says Leonid. “If I live, I'll tell her myself.”",
+        "In the morning Margarita did the operation, and now his heart is working well. A few days have passed, and he's already walking. Margarita listens to his heart every morning, but he still hasn't told her who he is.",
+        "“Everything's excellent,” she says today. “Tomorrow you can go home.”",
+        "“Thank you, doctor,” Leonid says quietly.",
+        "I'm here too, and I see it all. Once again, it looks like Leonid won't tell her anything."
+      ],
+      "choices": [
+        {
+          "english": "Tell Margarita that Leonid is her father.",
+          "answers": [
+            "Маргарита Леонидовна, это ваш отец.",
+            "Леонид ваш отец.",
+            "Это ваш отец."
+          ],
+          "to": "end_nurse"
+        },
+        {
+          "english": "Say that you have to go, and leave them alone together.",
+          "answers": [
+            "Простите, мне надо идти.",
+            "Мне надо идти.",
+            "Мне пора идти."
+          ],
+          "to": "end_alone"
+        }
+      ]
+    },
+    {
+      "id": "weekl",
+      "text": [
+        "Письмо теперь опять у Леонида. «Вы должны сказать ей сами», — сказала я ему.",
+        "Прошло несколько дней, и он уже ходит. Маргарита слушает его сердце каждое утро, а он всё ещё не сказал ей, кто он.",
+        "— Всё отлично, — говорит она сегодня. — Завтра вы можете ехать домой.",
+        "— Спасибо, доктор, — тихо говорит Леонид.",
+        "Я тоже здесь и всё вижу. Кажется, Леонид опять ничего ей не скажет."
+      ],
+      "english": [
+        "Leonid has the letter back now. “You have to tell her yourself,” I told him.",
+        "A few days have passed, and he's already walking. Margarita listens to his heart every morning, but he still hasn't told her who he is.",
+        "“Everything's excellent,” she says today. “Tomorrow you can go home.”",
+        "“Thank you, doctor,” Leonid says quietly.",
+        "I'm here too, and I see it all. Once again, it looks like Leonid won't tell her anything."
+      ],
+      "choices": [
+        {
+          "english": "Tell Margarita that Leonid is her father.",
+          "answers": [
+            "Маргарита Леонидовна, это ваш отец.",
+            "Леонид ваш отец.",
+            "Это ваш отец."
+          ],
+          "to": "end_nurse"
+        },
+        {
+          "english": "Say that you have to go, and leave them alone together.",
+          "answers": [
+            "Простите, мне надо идти.",
+            "Мне надо идти.",
+            "Мне пора идти."
+          ],
+          "to": "end_alone"
+        }
+      ]
+    },
+    {
+      "id": "meet",
+      "text": [
+        "Леонид не спит, он ждёт. Маргарита стоит рядом с ним.",
+        "— Почему ты ушёл? — говорит она.",
+        "— Я любил вино больше, чем тебя и маму, — говорит он. — И твоя мать сказала: «Уходи». Я ушёл. Теперь я уже давно не пью. Но я думал, что такой отец тебе не нужен.",
+        "— А я всю жизнь хотела тебя найти!",
+        "И вдруг Леонид больше не может говорить.",
+        "— Сердце! — говорит Маргарита. — Операция нужна прямо сейчас! А второй врач так далеко..."
+      ],
+      "english": [
+        "Leonid isn't asleep, he's waiting. Margarita is standing next to him.",
+        "“Why did you leave?” she says.",
+        "“I loved wine more than you and your mum,” he says. “And your mother said, ‘Leave.’ I left. I haven't drunk for a long time now. But I thought that you didn't need a father like that.”",
+        "“And all my life I've wanted to find you!”",
+        "And suddenly Leonid can't talk any more.",
+        "“It's his heart!” says Margarita. “He needs the operation right now! And the second doctor is so far away...”"
+      ],
+      "choices": [
+        {
+          "english": "Say that she has to do the operation.",
+          "answers": [
+            "Вы должны сделать операцию.",
+            "Вы должны это сделать.",
+            "Операцию должны сделать вы."
+          ],
+          "to": "end_now"
+        },
+        {
+          "english": "Say that the other doctor has to be called.",
+          "answers": [
+            "Надо ему позвонить.",
+            "Нужно ему позвонить.",
+            "Мы должны ему позвонить."
+          ],
+          "to": "end_late"
+        }
+      ]
+    },
+    {
+      "id": "end_other",
+      "text": [
+        "Маргарита звонит ему, и он говорит: «Конечно, я буду у вас после обеда».",
+        "Потом она идёт к Леониду, и я вижу их только утром. Он тихо поёт ей песню про кота.",
+        "— Я слышала её каждый вечер, когда была маленькая, — говорит она мне.",
+        "Наконец врач здесь, и операция начинается. Маргарита ждёт вместе со мной. Сегодня она не врач, а просто дочь.",
+        "— Я каждый день говорю людям: «Подождите, пожалуйста», — говорит она. — А это так трудно!",
+        "Уже вечер. И вот врач говорит:",
+        "— Всё хорошо. Ваш отец будет жить."
+      ],
+      "english": [
+        "Margarita phones him, and he says, “Of course, I'll be with you in the afternoon.”",
+        "Then she goes to Leonid, and I don't see them until the morning. He's quietly singing her a song about a cat.",
+        "“I heard it every evening when I was little,” she tells me.",
+        "At last the doctor is here, and the operation begins. Margarita waits together with me. Today she isn't a doctor, just a daughter.",
+        "“Every day I tell people, ‘Please wait,’” she says. “And it's so hard!”",
+        "It's evening already. And then the doctor says:",
+        "“Everything's fine. Your father is going to live.”"
+      ]
+    },
+    {
+      "id": "end_she",
+      "text": [
+        "— Хорошо, — говорит она. — Но пока не говорите ему, что я всё знаю. Сначала операция.",
+        "Я иду к Леониду и говорю ему, что Маргарита уже спит.",
+        "Утром она говорит Леониду только: «Всё будет хорошо». И он не знает, что она уже всё знает.",
+        "Вечером Леонид уже не спит. Рядом сидит Маргарита.",
+        "— Доктор, это вы? — говорит он.",
+        "— Нет, папа, — говорит она. — Доктор ушла домой. А я твоя дочь, и я останусь здесь."
+      ],
+      "english": [
+        "“All right,” she says. “But don't tell him yet that I know everything. The operation comes first.”",
+        "I go to Leonid and tell him that Margarita is already asleep.",
+        "In the morning she says to Leonid only, “Everything will be all right.” And he doesn't know that she already knows everything.",
+        "In the evening Leonid is awake. Margarita is sitting next to him.",
+        "“Doctor, is that you?” he says.",
+        "“No, Dad,” she says. “The doctor has gone home. I'm your daughter, and I'm staying here.”"
+      ]
+    },
+    {
+      "id": "end_now",
+      "text": [
+        "— Да, я должна! — говорит Маргарита. — Быстрее!",
+        "Операция идёт очень долго. Я рядом с ней и вижу её руки. Она всё делает быстро и правильно.",
+        "Утром Леонид уже может говорить, но очень тихо.",
+        "— Маргарита, ты всё ещё здесь? — говорит он.",
+        "— Конечно. Твоё сердце опять хорошо работает, папа. Теперь тебе надо спать.",
+        "— Можно я буду тебе иногда звонить?",
+        "— Не иногда, — говорит Маргарита. — Каждый день!"
+      ],
+      "english": [
+        "“Yes, I have to!” says Margarita. “Quick!”",
+        "The operation takes a very long time. I'm next to her, and I see her hands. She does everything quickly and correctly.",
+        "In the morning Leonid can talk again, but very quietly.",
+        "“Margarita, you're still here?” he says.",
+        "“Of course. Your heart is working well again, Dad. Now you need to sleep.”",
+        "“May I phone you sometimes?”",
+        "“Not sometimes,” says Margarita. “Every day!”"
+      ]
+    },
+    {
+      "id": "end_late",
+      "text": [
+        "Я звоню ему. «Я очень далеко, — говорит он. — Быстрее я не могу».",
+        "Маргарита делает всё, что может. Но когда второй врач наконец здесь, уже поздно. Леонид умер.",
+        "Вечером Маргарита сидит у себя.",
+        "— Почему я не сделала это сама? — говорит она.",
+        "— Но вы его нашли, — говорю я. — И он это знал.",
+        "— Да, — говорит она. — У меня был отец. Только одну ночь, но был."
+      ],
+      "english": [
+        "I phone him. “I'm very far away,” he says. “I can't get there any faster.”",
+        "Margarita does everything she can. But when the second doctor is finally here, it's too late already. Leonid has died.",
+        "In the evening Margarita is sitting in her office.",
+        "“Why didn't I do it myself?” she says.",
+        "“But you found him,” I say. “And he knew it.”",
+        "“Yes,” she says. “I had a father. Only for one night, but I did.”"
+      ]
+    },
+    {
+      "id": "end_letter",
+      "text": [
+        "Маргарита долго сидит у себя, и письмо Леонида у неё в руках.",
+        "— Он мой отец! — говорит она. — Почему вы мне сразу не сказали?",
+        "— Он попросил меня сказать вам. Но вам надо было думать о его сердце.",
+        "— Вы всё сделали правильно, — говорит она наконец. — Спасибо.",
+        "Вечером Леонид уже не спит. Рядом сидит дочь, и письмо у неё в руках.",
+        "— Я хотел сказать тебе сам, — говорит он.",
+        "— Так скажи, — говорит Маргарита. — У нас есть время."
+      ],
+      "english": [
+        "Margarita sits in her office for a long time, with Leonid's letter in her hands.",
+        "“He's my father!” she says. “Why didn't you tell me straight away?”",
+        "“He asked me to tell you. But you needed to think about his heart.”",
+        "“You did everything right,” she says finally. “Thank you.”",
+        "In the evening Leonid is awake. His daughter is sitting next to him, and the letter is in her hands.",
+        "“I wanted to tell you myself,” he says.",
+        "“So tell me,” says Margarita. “We have time.”"
+      ]
+    },
+    {
+      "id": "end_nurse",
+      "text": [
+        "— Мой отец? — говорит Маргарита. — Это правда?",
+        "Леонид не может ответить. Он только плачет.",
+        "— И вы всё это время ничего мне не говорили! — говорит она нам и уходит.",
+        "Вечером Леонид ничего не ест.",
+        "— Она не вернётся, — говорит он.",
+        "Но утром Маргарита опять здесь.",
+        "— Я на машине, — говорит она ему. — Мы едем ко мне домой, папа. И там ты должен рассказать мне всё."
+      ],
+      "english": [
+        "“My father?” says Margarita. “Is it true?”",
+        "Leonid can't answer. He just cries.",
+        "“And all this time you didn't tell me anything!” she says to us, and she leaves.",
+        "In the evening Leonid doesn't eat anything.",
+        "“She won't come back,” he says.",
+        "But in the morning Margarita is here again.",
+        "“I've got the car here,” she tells him. “We're going to my place, Dad. And there you have to tell me everything.”"
+      ]
+    },
+    {
+      "id": "end_alone",
+      "text": [
+        "Теперь в комнате только они, а я жду у двери. Сначала там очень тихо.",
+        "— Маргарита, — говорит наконец Леонид, — я давно должен был это сказать. Я твой отец.",
+        "Опять тихо. А потом:",
+        "— Папа?",
+        "Вечером Маргарита уже не работает, но она всё ещё сидит у него. А я пришла посмотреть, как у них дела.",
+        "— Она сказала «папа», — говорит мне Леонид. — Вы это слышали?"
+      ],
+      "english": [
+        "Now it's just the two of them in the room, and I'm waiting by the door. At first it's very quiet in there.",
+        "“Margarita,” Leonid says at last, “I should have said this long ago. I'm your father.”",
+        "It's quiet again. And then:",
+        "“Dad?”",
+        "In the evening Margarita isn't working any more, but she's still sitting with him. And I've come to see how they're doing.",
+        "“She said ‘Dad’,” Leonid tells me. “Did you hear it?”"
+      ]
+    }
+  ]
+}

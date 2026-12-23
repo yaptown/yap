@@ -1,0 +1,327 @@
+{
+  "language": "rus",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "Кому подарок?",
+  "title_english": "Who Is the Present For?",
+  "genre": "everyday",
+  "names": [
+    "Тёма",
+    "Тёмы",
+    "Тёмой"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "подарок"
+      ],
+      "english": "present"
+    },
+    {
+      "forms": [
+        "кому"
+      ],
+      "english": "for whom"
+    },
+    {
+      "forms": [
+        "мама",
+        "маме",
+        "мамы"
+      ],
+      "english": "mum"
+    },
+    {
+      "forms": [
+        "книга",
+        "книгу"
+      ],
+      "english": "book"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Здесь только мы с Тёмой. Мамы сейчас нет.",
+        "У меня подарок маме.",
+        "— Подарок! Кому? Мне?"
+      ],
+      "english": [
+        "It's only Tyoma and me here. Mum isn't here right now.",
+        "I have a present for Mum.",
+        "“A present! Who for? Me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's for Mum.",
+          "answers": [
+            "Это маме.",
+            "Подарок маме."
+          ],
+          "to": "mum"
+        },
+        {
+          "english": "Tell him that it's not for him.",
+          "answers": [
+            "Это не тебе.",
+            "Нет, не тебе.",
+            "Подарок не тебе."
+          ],
+          "to": "notyou"
+        }
+      ]
+    },
+    {
+      "id": "notyou",
+      "text": [
+        "— Не мне? А кому? Тебе?",
+        "— Нет, и не мне.",
+        "— Тогда кому?"
+      ],
+      "english": [
+        "“Not for me? Then who for? You?”",
+        "“No, not for me either.”",
+        "“Then who for?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's for Mum.",
+          "answers": [
+            "Это маме.",
+            "Подарок маме.",
+            "Маме."
+          ],
+          "to": "mum"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "Не знаю.",
+            "Я не знаю."
+          ],
+          "to": "dunno"
+        }
+      ]
+    },
+    {
+      "id": "dunno",
+      "text": [
+        "— Тогда это мне!",
+        "И теперь подарок у него."
+      ],
+      "english": [
+        "“Then it's for me!”",
+        "And now he has the present."
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, it's for Mum.",
+          "answers": [
+            "Нет, это маме.",
+            "Нет, подарок маме."
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Tell him yes, it's for him.",
+          "answers": [
+            "Да, это тебе.",
+            "Да, подарок тебе."
+          ],
+          "to": "his"
+        }
+      ]
+    },
+    {
+      "id": "mum",
+      "text": [
+        "— Маме? Почему маме?",
+        "— Просто так.",
+        "— А что там?"
+      ],
+      "english": [
+        "“For Mum? Why for Mum?”",
+        "“Just because.”",
+        "“And what's in there?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's a book.",
+          "answers": [
+            "Это книга.",
+            "Там книга."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell him that you know, and he doesn't.",
+          "answers": [
+            "Я знаю, а ты нет."
+          ],
+          "to": "secret"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "— Маме? А-а-а…",
+        "Теперь подарок не у него, а у меня.",
+        "— А что там?"
+      ],
+      "english": [
+        "“For Mum? Ohhh…”",
+        "Now he doesn't have the present. I do.",
+        "“And what's in there?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's a book.",
+          "answers": [
+            "Это книга.",
+            "Там книга."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell him that you know, and he doesn't.",
+          "answers": [
+            "Я знаю, а ты нет."
+          ],
+          "to": "secret"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "— Книга!",
+        "А мама уже здесь.",
+        "— Мама, мама! А у нас…"
+      ],
+      "english": [
+        "“A book!”",
+        "And Mum is already here.",
+        "“Mum, Mum! We have a…”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Tyoma: not now!",
+          "answers": [
+            "Тёма, не сейчас!",
+            "Не сейчас, Тёма!",
+            "Не сейчас!"
+          ],
+          "to": "hush"
+        },
+        {
+          "english": "Tell Mum that this is for her.",
+          "answers": [
+            "Мама, это тебе.",
+            "Это тебе, мама!",
+            "Мама, подарок тебе!"
+          ],
+          "to": "give"
+        }
+      ]
+    },
+    {
+      "id": "secret",
+      "text": [
+        "— Пожалуйста! Пожалуйста! Что там?"
+      ],
+      "english": [
+        "“Please! Please! What's in there?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's a book.",
+          "answers": [
+            "Это книга.",
+            "Там книга."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell him: not now.",
+          "answers": [
+            "Не сейчас.",
+            "Нет, не сейчас."
+          ],
+          "to": "call"
+        }
+      ]
+    },
+    {
+      "id": "hush",
+      "text": [
+        "— Да, да. Мама, это не книга!",
+        "— Что — не книга?",
+        "— Подарок!",
+        "— Подарок? Мне?",
+        "— Да, мама, это тебе.",
+        "— Мама, но это не книга!"
+      ],
+      "english": [
+        "“Yes, yes. Mum, it isn't a book!”",
+        "“What isn't a book?”",
+        "“The present!”",
+        "“A present? For me?”",
+        "“Yes, Mum, it's for you.”",
+        "“But Mum, it isn't a book!”"
+      ]
+    },
+    {
+      "id": "give",
+      "text": [
+        "— Мне? А что там?",
+        "— Там книга, мама! Книга!",
+        "Теперь книга у мамы.",
+        "— А когда мне подарок?"
+      ],
+      "english": [
+        "“For me? And what's in there?”",
+        "“It's a book, Mum! A book!”",
+        "Now Mum has the book.",
+        "“And when do I get a present?”"
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "А мама уже здесь. А где подарок? Он уже у Тёмы!",
+        "— Мама, мама! Подарок! Это тебе!",
+        "Теперь подарок у мамы.",
+        "— Мама, что там? Что там?",
+        "Там книга.",
+        "— Книга? Мама, и это всё?"
+      ],
+      "english": [
+        "And Mum is already here. And where's the present? Tyoma already has it!",
+        "“Mum, Mum! A present! It's for you!”",
+        "Now Mum has the present.",
+        "“Mum, what's in there? What's in there?”",
+        "It's a book.",
+        "“A book? Mum, is that all?”"
+      ]
+    },
+    {
+      "id": "his",
+      "text": [
+        "— Мне! Мне! А что там?",
+        "— Книга.",
+        "Тёма не хочет книгу.",
+        "— Тогда это не мне. Это тебе!",
+        "— Нет, Тёма. Это маме."
+      ],
+      "english": [
+        "“For me! For me! And what's in there?”",
+        "“A book.”",
+        "Tyoma doesn't want a book.",
+        "“Then it's not for me. It's for you!”",
+        "“No, Tyoma. It's for Mum.”"
+      ]
+    }
+  ]
+}

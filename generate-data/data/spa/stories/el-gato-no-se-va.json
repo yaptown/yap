@@ -1,0 +1,275 @@
+{
+  "language": "spa",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "El gato no se va",
+  "title_english": "The Cat Won't Leave",
+  "genre": "everyday",
+  "names": [
+    "Milo"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "gato"
+      ],
+      "english": "cat"
+    },
+    {
+      "forms": [
+        "cama"
+      ],
+      "english": "bed"
+    },
+    {
+      "forms": [
+        "leche"
+      ],
+      "english": "milk"
+    },
+    {
+      "forms": [
+        "va"
+      ],
+      "english": "goes (se va: leaves)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Es la una. Tengo que ir a la cama.",
+        "Pero en mi cama hay un gato. Es Milo.",
+        "Hay una cama para él, pero Milo no está en su cama."
+      ],
+      "english": [
+        "It's one o'clock. I have to go to bed.",
+        "But there's a cat in my bed. It's Milo.",
+        "There's a bed for him, but Milo isn't in his bed."
+      ],
+      "choices": [
+        {
+          "english": "Say please.",
+          "answers": [
+            "Por favor.",
+            "Por favor, Milo."
+          ],
+          "to": "please"
+        },
+        {
+          "english": "Tell him that it isn't his bed.",
+          "answers": [
+            "No es tu cama.",
+            "Milo, no es tu cama."
+          ],
+          "to": "notyours"
+        }
+      ]
+    },
+    {
+      "id": "please",
+      "text": [
+        "—Por favor, Milo. ¡Por favor!",
+        "Nada. El gato no se va."
+      ],
+      "english": [
+        "“Please, Milo. Please!”",
+        "Nothing. The cat doesn't leave."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to give him something.",
+          "answers": [
+            "Te voy a dar algo.",
+            "Milo, te voy a dar algo."
+          ],
+          "to": "milk"
+        },
+        {
+          "english": "Tell him that you're going to his bed.",
+          "answers": [
+            "Voy a tu cama.",
+            "Me voy a tu cama."
+          ],
+          "to": "his"
+        }
+      ]
+    },
+    {
+      "id": "notyours",
+      "text": [
+        "—No es tu cama, Milo. ¡Es mi cama!",
+        "Nada. El gato no se va."
+      ],
+      "english": [
+        "“It isn't your bed, Milo. It's my bed!”",
+        "Nothing. The cat doesn't leave."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to give him something.",
+          "answers": [
+            "Te voy a dar algo.",
+            "Milo, te voy a dar algo."
+          ],
+          "to": "milk"
+        },
+        {
+          "english": "Tell him that you're going to his bed.",
+          "answers": [
+            "Voy a tu cama.",
+            "Me voy a tu cama."
+          ],
+          "to": "his"
+        }
+      ]
+    },
+    {
+      "id": "milk",
+      "text": [
+        "—Es leche, Milo.",
+        "¡Sí! Milo va por la leche.",
+        "Ahora no está en mi cama."
+      ],
+      "english": [
+        "“It's milk, Milo.”",
+        "Yes! Milo goes for the milk.",
+        "Now he isn't in my bed."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to your bed.",
+          "answers": [
+            "Voy a mi cama.",
+            "Me voy a mi cama."
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Tell him that there's more milk.",
+          "answers": [
+            "Hay más leche.",
+            "Milo, hay más leche."
+          ],
+          "to": "more"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "Así que yo voy a mi cama.",
+        "Pero ahora ya no hay leche. ¡Y hay un gato en mi cama!"
+      ],
+      "english": [
+        "So I go to my bed.",
+        "But now there's no milk left. And there's a cat in my bed!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him: you here, and me here.",
+          "answers": [
+            "Tú aquí y yo aquí.",
+            "Tú aquí, yo aquí."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell him: to your bed!",
+          "answers": [
+            "A tu cama.",
+            "¡A tu cama, Milo!",
+            "Milo, a tu cama."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "his",
+      "text": [
+        "Así que voy a la cama de Milo.",
+        "¡Pero ahora hay un gato aquí! Es Milo. Ya no está en mi cama."
+      ],
+      "english": [
+        "So I go to Milo's bed.",
+        "But now there's a cat here! It's Milo. He isn't in my bed anymore."
+      ],
+      "choices": [
+        {
+          "english": "Tell him: you here, and me here.",
+          "answers": [
+            "Tú aquí y yo aquí.",
+            "Tú aquí, yo aquí."
+          ],
+          "to": "bothhis"
+        },
+        {
+          "english": "Tell him that you're going to your bed.",
+          "answers": [
+            "Voy a mi cama.",
+            "Me voy a mi cama."
+          ],
+          "to": "swap"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "Así que Milo aquí, y yo aquí.",
+        "Hay un gato en mi cama. ¡Y me gusta!"
+      ],
+      "english": [
+        "So Milo is here, and I'm here.",
+        "There's a cat in my bed. And I like it!"
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "Ahora sí. ¡Milo va a su cama!",
+        "Él en su cama, y yo en mi cama. ¡Así me gusta!"
+      ],
+      "english": [
+        "This time, yes. Milo goes to his bed!",
+        "Him in his bed, and me in my bed. That's how I like it!"
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "Más leche para Milo. Y más, y más.",
+        "Ahora ya no hay leche. ¡Y Milo va a mi cama!",
+        "Así que hoy mi cama es para Milo. Y yo voy a la cama del gato."
+      ],
+      "english": [
+        "More milk for Milo. And more, and more.",
+        "Now there's no milk left. And Milo goes to my bed!",
+        "So today my bed is for Milo. And I go to the cat's bed."
+      ]
+    },
+    {
+      "id": "bothhis",
+      "text": [
+        "Así que Milo aquí, y yo aquí, en la cama de Milo.",
+        "Me gusta. ¡Me gusta más que mi cama!"
+      ],
+      "english": [
+        "So Milo is here, and I'm here, in Milo's bed.",
+        "I like it. I like it more than my bed!"
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "Milo no se va de su cama.",
+        "Él en su cama, y yo en mi cama. ¡Así me gusta!"
+      ],
+      "english": [
+        "Milo doesn't leave his bed.",
+        "Him in his bed, and me in my bed. That's how I like it!"
+      ]
+    }
+  ]
+}

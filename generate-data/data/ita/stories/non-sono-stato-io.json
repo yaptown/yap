@@ -1,0 +1,430 @@
+{
+  "language": "ita",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "Non sono stato io",
+  "title_english": "It Wasn't Me",
+  "genre": "family comedy",
+  "names": [
+    "Pippo"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "nonna"
+      ],
+      "english": "grandma"
+    },
+    {
+      "forms": [
+        "vaso rotto",
+        "vaso",
+        "vasi",
+        "rotto"
+      ],
+      "english": "broken vase"
+    },
+    {
+      "forms": [
+        "palla"
+      ],
+      "english": "ball"
+    },
+    {
+      "forms": [
+        "sono stato io"
+      ],
+      "english": "it was me"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Io sono Pippo. Oggi io e papà siamo dalla nonna. La nonna è la mamma di papà.",
+        "Adesso lei è fuori, e papà vuole giocare a palla con me.",
+        "«No, papà! La nonna ha detto che qui dentro non si può!»",
+        "«Dai, Pippo! Solo una volta!»",
+        "E adesso c'è un vaso rotto! È stato papà, con la mia palla. E il vaso è della nonna!",
+        "Ecco la nonna.",
+        "«Il mio vaso! Chi è stato?»",
+        "Papà non vuole parlare. È la mia palla, e la nonna guarda me."
+      ],
+      "english": [
+        "I'm Pippo. Today Dad and I are at Grandma's. Grandma is Dad's mom.",
+        "Right now she's outside, and Dad wants to play ball with me.",
+        "“No, Dad! Grandma said you can't in here!”",
+        "“Come on, Pippo! Just once!”",
+        "And now there's a broken vase! It was Dad, with my ball. And it's Grandma's vase!",
+        "Here's Grandma.",
+        "“My vase! Who did it?”",
+        "Dad doesn't want to speak. It's my ball, and Grandma is looking at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell Grandma that it was Dad.",
+          "answers": [
+            "È stato papà.",
+            "L'ha rotto papà.",
+            "Papà ha rotto il vaso."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell Grandma that it wasn't you.",
+          "answers": [
+            "Non sono stato io.",
+            "Non l'ho rotto io."
+          ],
+          "to": "notme"
+        },
+        {
+          "english": "Tell Grandma that it was you.",
+          "answers": [
+            "Sono stato io.",
+            "L'ho rotto io.",
+            "Ho rotto io il vaso."
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "notme",
+      "text": [
+        "«No? Allora chi è stato? Qui ci siete solo tu e papà!»",
+        "Anche papà mi guarda. Che cosa devo fare?"
+      ],
+      "english": [
+        "“No? Then who was it? There's only you and Dad here!”",
+        "Dad is looking at me too. What should I do?"
+      ],
+      "choices": [
+        {
+          "english": "Tell Grandma that it was Dad.",
+          "answers": [
+            "È stato papà.",
+            "L'ha rotto papà.",
+            "Papà ha rotto il vaso."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell Grandma that you don't know.",
+          "answers": [
+            "Non lo so.",
+            "Non so chi è stato."
+          ],
+          "to": "dunno"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "La nonna guarda papà.",
+        "«È vero?»",
+        "«Beh… La palla è di Pippo, mamma!»",
+        "Adesso la nonna guarda di nuovo me."
+      ],
+      "english": [
+        "Grandma looks at Dad.",
+        "“Is it true?”",
+        "“Well… It's Pippo's ball, Mom!”",
+        "Now Grandma is looking at me again."
+      ],
+      "choices": [
+        {
+          "english": "Tell Grandma that it's your ball, but it was Dad.",
+          "answers": [
+            "È la mia palla, ma è stato papà.",
+            "La palla è la mia, ma è stato papà."
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Tell Grandma that it was you.",
+          "answers": [
+            "Sono stato io.",
+            "L'ho rotto io.",
+            "Ho rotto io il vaso."
+          ],
+          "to": "me2"
+        }
+      ]
+    },
+    {
+      "id": "dunno",
+      "text": [
+        "«Ah, no? Va bene. Allora oggi niente palla!»",
+        "La nonna è di là con la palla, e qui ci siamo solo io e papà.",
+        "«Grazie, Pippo! La nonna aveva due vasi, e il primo l'ho rotto io quando ero ancora a scuola, come te. Questo era l'ultimo! Non posso dire alla nonna che ho rotto anche questo»."
+      ],
+      "english": [
+        "“Oh, no? All right. Then no ball today!”",
+        "Grandma is in the other room with the ball, and it's just me and Dad here.",
+        "“Thank you, Pippo! Grandma had two vases, and I broke the first one when I was still in school, like you. This was the last one! I can't tell Grandma that I broke this one too.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Dad that he has to talk to Grandma.",
+          "answers": [
+            "Papà, devi parlare con la nonna.",
+            "Devi parlare con lei.",
+            "Devi parlare con la nonna."
+          ],
+          "to": "dadtalk"
+        },
+        {
+          "english": "Tell Dad that you want your ball.",
+          "answers": [
+            "Voglio la mia palla.",
+            "Ma io voglio la mia palla.",
+            "Papà, voglio la palla."
+          ],
+          "to": "ball"
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "«Tu, Pippo? E con la palla? Ho detto che qui dentro non si può! Oggi niente palla per te».",
+        "La nonna è di là con la palla, e qui ci siamo solo io e papà.",
+        "«Grazie, Pippo! La nonna aveva due vasi, e il primo l'ho rotto io quando ero ancora a scuola, come te. Questo era l'ultimo! Non posso dire alla nonna che ho rotto anche questo»."
+      ],
+      "english": [
+        "“You, Pippo? And with the ball? I said you can't in here! No ball for you today.”",
+        "Grandma is in the other room with the ball, and it's just me and Dad here.",
+        "“Thank you, Pippo! Grandma had two vases, and I broke the first one when I was still in school, like you. This was the last one! I can't tell Grandma that I broke this one too.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Dad that he has to talk to Grandma.",
+          "answers": [
+            "Papà, devi parlare con la nonna.",
+            "Devi parlare con lei.",
+            "Devi parlare con la nonna."
+          ],
+          "to": "dadtalk"
+        },
+        {
+          "english": "Tell Dad that you want your ball.",
+          "answers": [
+            "Voglio la mia palla.",
+            "Ma io voglio la mia palla.",
+            "Papà, voglio la palla."
+          ],
+          "to": "ball"
+        }
+      ]
+    },
+    {
+      "id": "dadtalk",
+      "text": [
+        "«Lo so, Pippo. Lo so».",
+        "E adesso siamo di là con la nonna.",
+        "Papà guarda la nonna.",
+        "«Mamma, non è stato Pippo. Sono stato io. Mi dispiace».",
+        "«Di nuovo tu! Prima il primo vaso, e adesso anche l'ultimo!»"
+      ],
+      "english": [
+        "“I know, Pippo. I know.”",
+        "And now we're in the other room with Grandma.",
+        "Dad looks at Grandma.",
+        "“Mom, it wasn't Pippo. It was me. I'm sorry.”",
+        "“You again! First the first vase, and now the last one too!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Grandma if she wants to play ball outside with you and Dad.",
+          "answers": [
+            "Vuoi giocare a palla fuori con noi?",
+            "Nonna, vuoi giocare a palla con noi fuori?"
+          ],
+          "to": "end_play"
+        },
+        {
+          "english": "Tell Dad that Grandma needs another vase.",
+          "answers": [
+            "La nonna ha bisogno di un altro vaso.",
+            "Papà, la nonna ha bisogno di un altro vaso."
+          ],
+          "to": "end_vase"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "Adesso papà deve dire qualcosa.",
+        "«Va bene, mamma. Sono stato io. Mi dispiace».",
+        "«Di nuovo tu! Una volta i vasi erano due, Pippo. Il primo l'ha rotto papà quando era ancora a scuola, come te, e adesso anche l'ultimo!»"
+      ],
+      "english": [
+        "Now Dad has to say something.",
+        "“All right, Mom. It was me. I'm sorry.”",
+        "“You again! There used to be two vases, Pippo. Dad broke the first one when he was still in school, like you, and now the last one too!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Grandma if she wants to play ball outside with you and Dad.",
+          "answers": [
+            "Vuoi giocare a palla fuori con noi?",
+            "Nonna, vuoi giocare a palla con noi fuori?"
+          ],
+          "to": "end_play"
+        },
+        {
+          "english": "Tell Dad that Grandma needs another vase.",
+          "answers": [
+            "La nonna ha bisogno di un altro vaso.",
+            "Papà, la nonna ha bisogno di un altro vaso."
+          ],
+          "to": "end_vase"
+        }
+      ]
+    },
+    {
+      "id": "ball",
+      "text": [
+        "«La palla? Va bene, aspetta qui».",
+        "E poi, ecco papà con la palla!",
+        "«La nonna è di nuovo fuori. Dai, Pippo, ancora una volta!»",
+        "Papà vuole giocare a palla qui dentro. Di nuovo!"
+      ],
+      "english": [
+        "“The ball? All right, wait here.”",
+        "And then, here's Dad with the ball!",
+        "“Grandma is outside again. Come on, Pippo, one more time!”",
+        "Dad wants to play ball in here. Again!"
+      ],
+      "choices": [
+        {
+          "english": "Tell Dad that you should both go outside.",
+          "answers": [
+            "Dobbiamo andare fuori.",
+            "Andiamo fuori, papà.",
+            "Andiamo a giocare a palla fuori."
+          ],
+          "to": "end_outside"
+        },
+        {
+          "english": "Tell Dad all right, but only once.",
+          "answers": [
+            "Va bene, ma solo una volta.",
+            "Va bene, solo una volta."
+          ],
+          "to": "end_again"
+        }
+      ]
+    },
+    {
+      "id": "end_play",
+      "text": [
+        "«A palla? Fuori, sì!»",
+        "E adesso siamo fuori tutti e tre: io, papà e la nonna.",
+        "Dopo un'ora papà non vuole più giocare a palla.",
+        "«Mamma, io e Pippo dobbiamo andare a casa!»",
+        "Ma la nonna non è d'accordo.",
+        "«Dai! Ancora una volta!»"
+      ],
+      "english": [
+        "“Play ball? Outside, yes!”",
+        "And now all three of us are outside: me, Dad and Grandma.",
+        "After an hour Dad doesn't want to play ball any more.",
+        "“Mom, Pippo and I have to go home!”",
+        "But Grandma doesn't agree.",
+        "“Come on! One more time!”"
+      ]
+    },
+    {
+      "id": "end_vase",
+      "text": [
+        "Oggi io e papà siamo di nuovo dalla nonna. Papà ha comprato un altro vaso per lei.",
+        "«Grazie, è bello!»",
+        "La nonna ha preso il vaso, e poi ha preso la mia palla. E adesso la palla è dentro il vaso!",
+        "«Quando siete qui, la palla sta lì dentro. D'accordo?»"
+      ],
+      "english": [
+        "Today Dad and I are at Grandma's again. Dad has bought another vase for her.",
+        "“Thank you, it's lovely!”",
+        "Grandma has taken the vase, and then she has taken my ball. And now the ball is inside the vase!",
+        "“When you're here, the ball stays in there. Agreed?”"
+      ]
+    },
+    {
+      "id": "end_outside",
+      "text": [
+        "Adesso siamo fuori con la palla. E qui fuori c'è la nonna.",
+        "«Pippo! Ho detto niente palla!»",
+        "Papà guarda me, poi guarda la nonna.",
+        "«Mamma, Pippo non ha rotto il vaso. Sono stato io. Mi dispiace».",
+        "«Di nuovo tu! Allora mi dispiace, Pippo. La palla va bene, ma sempre fuori. D'accordo?»",
+        "«D'accordo, nonna!»",
+        "«E io?»",
+        "È papà. Anche lui vuole la palla!"
+      ],
+      "english": [
+        "Now we're outside with the ball. And Grandma is out here.",
+        "“Pippo! I said no ball!”",
+        "Dad looks at me, then he looks at Grandma.",
+        "“Mom, Pippo didn't break the vase. It was me. I'm sorry.”",
+        "“You again! Then I'm sorry, Pippo. The ball is fine, but always outside. Agreed?”",
+        "“Agreed, Grandma!”",
+        "“And me?”",
+        "It's Dad. He wants the ball too!"
+      ]
+    },
+    {
+      "id": "end_again",
+      "text": [
+        "Papà ha la palla. Ma la nonna è già qui, e ci guarda!",
+        "«Con la palla, qui dentro! Allora il vaso l'ha rotto papà!»",
+        "«Mi dispiace, mamma».",
+        "«Pippo, vieni fuori a giocare a palla con me. E papà no!»",
+        "Adesso io e la nonna siamo fuori con la palla, e papà ci guarda da dentro."
+      ],
+      "english": [
+        "Dad has the ball. But Grandma is already here, and she's looking at us!",
+        "“With the ball, in here! So it was Dad who broke the vase!”",
+        "“I'm sorry, Mom.”",
+        "“Pippo, come outside and play ball with me. And not Dad!”",
+        "Now Grandma and I are outside with the ball, and Dad is watching us from inside."
+      ]
+    },
+    {
+      "id": "me2",
+      "text": [
+        "«Papà o tu? Non lo so più! Allora oggi niente palla per nessuno!»",
+        "La nonna è di là con la palla, e qui ci siamo solo io e papà.",
+        "«Grazie, Pippo. E mi dispiace. La nonna aveva due vasi, e il primo l'ho rotto io quando ero ancora a scuola, come te. Questo era l'ultimo! Non posso dire alla nonna che ho rotto anche questo»."
+      ],
+      "english": [
+        "“Dad or you? I don't know any more! Then no ball for anybody today!”",
+        "Grandma is in the other room with the ball, and it's just me and Dad here.",
+        "“Thank you, Pippo. And I'm sorry. Grandma had two vases, and I broke the first one when I was still in school, like you. This was the last one! I can't tell Grandma that I broke this one too.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Dad that he has to talk to Grandma.",
+          "answers": [
+            "Papà, devi parlare con la nonna.",
+            "Devi parlare con lei.",
+            "Devi parlare con la nonna."
+          ],
+          "to": "dadtalk"
+        },
+        {
+          "english": "Tell Dad that you want your ball.",
+          "answers": [
+            "Voglio la mia palla.",
+            "Ma io voglio la mia palla.",
+            "Papà, voglio la palla."
+          ],
+          "to": "ball"
+        }
+      ]
+    }
+  ]
+}

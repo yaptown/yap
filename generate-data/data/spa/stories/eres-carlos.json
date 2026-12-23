@@ -1,0 +1,318 @@
+{
+  "language": "spa",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "¿Eres Carlos?",
+  "title_english": "Are You Carlos?",
+  "genre": "everyday",
+  "names": [
+    "Laura",
+    "Sara",
+    "Carlos"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "café"
+      ],
+      "english": "café"
+    },
+    {
+      "forms": [
+        "hombre"
+      ],
+      "english": "man"
+    },
+    {
+      "forms": [
+        "mujer"
+      ],
+      "english": "woman"
+    },
+    {
+      "forms": [
+        "va"
+      ],
+      "english": "goes (se va: leaves)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Soy Laura. Hoy voy a un café. Tengo que hablar con Carlos.",
+        "No sé cómo es.",
+        "En el café hay un hombre. Está solo."
+      ],
+      "english": [
+        "I'm Laura. Today I'm going to a café. I have to talk to Carlos.",
+        "I don't know what he looks like.",
+        "In the café there's a man. He's alone."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he's Carlos.",
+          "answers": [
+            "¿Eres Carlos?",
+            "¿Tú eres Carlos?"
+          ],
+          "to": "carlos"
+        },
+        {
+          "english": "Tell him that you're Laura.",
+          "answers": [
+            "Soy Laura.",
+            "Yo soy Laura."
+          ],
+          "to": "ana"
+        }
+      ]
+    },
+    {
+      "id": "carlos",
+      "text": [
+        "—Sí, soy yo. ¿Y tú eres Sara?"
+      ],
+      "english": [
+        "“Yes, that's me. And are you Sara?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, you're Laura.",
+          "answers": [
+            "No, soy Laura.",
+            "No, yo soy Laura."
+          ],
+          "to": "noteva"
+        },
+        {
+          "english": "Tell him yes, you're Sara.",
+          "answers": [
+            "Sí, soy Sara.",
+            "Sí, yo soy Sara."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "ana",
+      "text": [
+        "—¿Laura? Yo soy Carlos. Pero no sé quién es Laura. Tengo que hablar con Sara."
+      ],
+      "english": [
+        "“Laura? I'm Carlos. But I don't know who Laura is. I have to talk to Sara.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have to talk to a Carlos.",
+          "answers": [
+            "Tengo que hablar con un Carlos.",
+            "Tengo que hablar con Carlos.",
+            "Yo tengo que hablar con Carlos."
+          ],
+          "to": "two"
+        },
+        {
+          "english": "Ask him where Sara is.",
+          "answers": [
+            "¿Dónde está Sara?",
+            "¿Y dónde está Sara?"
+          ],
+          "to": "where"
+        }
+      ]
+    },
+    {
+      "id": "noteva",
+      "text": [
+        "—¿Laura? No, no. Yo tengo que hablar con Sara. No sé quién es Laura."
+      ],
+      "english": [
+        "“Laura? No, no. I have to talk to Sara. I don't know who Laura is.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have to talk to a Carlos.",
+          "answers": [
+            "Tengo que hablar con un Carlos.",
+            "Tengo que hablar con Carlos.",
+            "Yo tengo que hablar con Carlos."
+          ],
+          "to": "two"
+        },
+        {
+          "english": "Ask him where Sara is.",
+          "answers": [
+            "¿Dónde está Sara?",
+            "¿Y dónde está Sara?"
+          ],
+          "to": "where"
+        }
+      ]
+    },
+    {
+      "id": "two",
+      "text": [
+        "—¿Con un Carlos? Pero yo no soy tu Carlos.",
+        "—Entonces, ¿dónde está mi Carlos?",
+        "—Ahí hay un hombre con una mujer. ¿Es él?"
+      ],
+      "english": [
+        "“To a Carlos? But I'm not your Carlos.”",
+        "“Then where is my Carlos?”",
+        "“There's a man there with a woman. Is it him?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to talk to that man.",
+          "answers": [
+            "Voy a hablar con él."
+          ],
+          "to": "swap"
+        },
+        {
+          "english": "Tell him that you're fine here.",
+          "answers": [
+            "Estoy bien aquí.",
+            "Yo estoy bien aquí."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "—No lo sé. No está aquí.",
+        "—Yo tengo que hablar con un Carlos. Pero no eres tú, y no sé dónde está.",
+        "—Entonces, ¿ahora qué?"
+      ],
+      "english": [
+        "“I don't know. She isn't here.”",
+        "“I have to talk to a Carlos. But it isn't you, and I don't know where he is.”",
+        "“Then what now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to talk to your Carlos tomorrow.",
+          "answers": [
+            "Mañana voy a hablar con mi Carlos.",
+            "Voy a hablar con Carlos mañana."
+          ],
+          "to": "tomorrow"
+        },
+        {
+          "english": "Tell him that you're fine here.",
+          "answers": [
+            "Estoy bien aquí.",
+            "Yo estoy bien aquí."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "—¡Qué bien! Tengo que hablar con Sara.",
+        "Pero ahora hay una mujer aquí.",
+        "—¿Carlos? Yo soy Sara.",
+        "—¿Tú eres Sara? Entonces, ¿quién es ella?"
+      ],
+      "english": [
+        "“Great! I have to talk to Sara.”",
+        "But now there's a woman here.",
+        "“Carlos? I'm Sara.”",
+        "“You're Sara? Then who is she?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: you're Laura.",
+          "answers": [
+            "La verdad es que soy Laura.",
+            "Soy Laura.",
+            "Yo soy Laura."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him that you're Sara too.",
+          "answers": [
+            "Yo también soy Sara."
+          ],
+          "to": "alsoeva"
+        }
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "—¿Eres Carlos? Soy Laura.",
+        "—Sí, soy Carlos. ¿Tú eres Laura? ¡Yo tengo que hablar con Laura! Pero ella es Sara.",
+        "—Entonces, ella tiene que hablar con el Carlos que está ahí.",
+        "Ahora Sara está con su Carlos, y yo estoy con mi Carlos. Todo está bien."
+      ],
+      "english": [
+        "“Are you Carlos? I'm Laura.”",
+        "“Yes, I'm Carlos. You're Laura? I have to talk to Laura! But she's Sara.”",
+        "“Then she has to talk to the Carlos who is over there.”",
+        "Now Sara is with her Carlos, and I'm with my Carlos. Everything is fine."
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "—¿Aquí? ¡Pero yo no soy tu Carlos!",
+        "—Lo sé. Pero me gusta estar aquí. Ya no quiero hablar con él.",
+        "—Está bien. Yo también estoy bien aquí.",
+        "Y ahora él ya no está solo."
+      ],
+      "english": [
+        "“Here? But I'm not your Carlos!”",
+        "“I know. But I like being here. I don't want to talk to him anymore.”",
+        "“All right. I'm fine here too.”",
+        "And now he isn't alone anymore."
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "—Está bien. Y yo voy a hablar con Sara mañana.",
+        "Y él se va.",
+        "Así que hoy no, pero mañana sí."
+      ],
+      "english": [
+        "“All right. And I'm going to talk to Sara tomorrow.”",
+        "And he leaves.",
+        "So not today, but tomorrow, yes."
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "—¿Laura? ¡Pero eso no está bien! ¡Yo tengo que hablar con Sara!",
+        "Entonces, él no es mi Carlos. Es el Carlos de Sara.",
+        "Y yo no sé dónde está mi Carlos."
+      ],
+      "english": [
+        "“Laura? But that's not right! I have to talk to Sara!”",
+        "Then he isn't my Carlos. He's Sara's Carlos.",
+        "And I don't know where my Carlos is."
+      ]
+    },
+    {
+      "id": "alsoeva",
+      "text": [
+        "—¿Tú también eres Sara? ¡No puedo más!",
+        "Y Carlos se va.",
+        "Ahora estoy con Sara en el café. Me gusta mucho hablar con ella."
+      ],
+      "english": [
+        "“You're Sara too? I can't take any more!”",
+        "And Carlos leaves.",
+        "Now I'm with Sara in the café. I really like talking to her."
+      ]
+    }
+  ]
+}

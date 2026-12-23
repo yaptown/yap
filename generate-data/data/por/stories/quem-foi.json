@@ -1,0 +1,563 @@
+{
+  "language": "por",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "Quem foi?",
+  "title_english": "Who Was It?",
+  "genre": "family comedy",
+  "names": [
+    "Lara"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "vaso"
+      ],
+      "english": "vase"
+    },
+    {
+      "forms": [
+        "vovó"
+      ],
+      "english": "grandma"
+    },
+    {
+      "forms": [
+        "quebrou",
+        "quebrei",
+        "quebrar"
+      ],
+      "english": "broke (ela quebrou: she broke)"
+    },
+    {
+      "forms": [
+        "dançar",
+        "dançando",
+        "dança"
+      ],
+      "english": "to dance"
+    },
+    {
+      "forms": [
+        "dia seguinte"
+      ],
+      "english": "next day (no dia seguinte: the next day)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Eu sou a Lara. Hoje eu estou em casa com a vovó.",
+        "A vovó é mãe da minha mãe, e ela sempre quer dançar. Mas a minha mãe não quer ninguém dançando aqui em casa.",
+        "Hoje a vovó estava dançando, e quebrou o vaso da minha mãe!",
+        "— Lara, por favor, você não sabe de nada, está bem?",
+        "Mas a minha mãe já está em casa!",
+        "— O meu vaso! Quem foi?"
+      ],
+      "english": [
+        "I'm Lara. Today I'm at home with Grandma.",
+        "Grandma is my mom's mother, and she always wants to dance. But Mom doesn't want anyone dancing here at home.",
+        "Today Grandma was dancing, and she broke Mom's vase!",
+        "“Lara, please, you don't know anything, OK?”",
+        "But Mom is already home!",
+        "“My vase! Who was it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her it was Grandma.",
+          "answers": [
+            "Foi a vovó.",
+            "A vovó quebrou o vaso.",
+            "Quem quebrou foi a vovó."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell her that you don't know.",
+          "answers": [
+            "Eu não sei.",
+            "Não sei."
+          ],
+          "to": "dunno"
+        },
+        {
+          "english": "Tell her that you broke the vase.",
+          "answers": [
+            "Eu quebrei o vaso.",
+            "Eu quebrei."
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "Agora ela quer falar com a vovó.",
+        "— Foi você, mãe?",
+        "— Eu? Não! Foi um homem! Ele estava aqui em casa!",
+        "Um homem? Mas aqui só tem a gente!",
+        "— Lara, e agora? Foi a vovó ou foi um homem?"
+      ],
+      "english": [
+        "Now she wants to talk to Grandma.",
+        "“Was it you, Mom?”",
+        "“Me? No! It was a man! He was here in the house!”",
+        "A man? But there's nobody here but us!",
+        "“Now what, Lara? Was it Grandma or was it a man?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her it was Grandma: she was dancing.",
+          "answers": [
+            "Foi a vovó. Ela estava dançando.",
+            "Foi a vovó, ela estava dançando.",
+            "A vovó estava dançando."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her it was a man.",
+          "answers": [
+            "Foi um homem.",
+            "Foi um homem, mãe.",
+            "Era um homem."
+          ],
+          "to": "man"
+        }
+      ]
+    },
+    {
+      "id": "dunno",
+      "text": [
+        "— Você não sabe? Mas você estava aqui! E você, mãe?",
+        "— Foi um homem! Ele estava aqui em casa!",
+        "Um homem? Mas aqui só tem a gente!",
+        "— E agora você sabe, Lara? Foi um homem?"
+      ],
+      "english": [
+        "“You don't know? But you were here! And you, Mom?”",
+        "“It was a man! He was here in the house!”",
+        "A man? But there's nobody here but us!",
+        "“And now do you know, Lara? Was it a man?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her no, Grandma was dancing.",
+          "answers": [
+            "Não, a vovó estava dançando.",
+            "Não. A vovó estava dançando.",
+            "A vovó estava dançando."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her yes, it was a man.",
+          "answers": [
+            "Sim, foi um homem.",
+            "Foi um homem, sim.",
+            "Sim, era um homem."
+          ],
+          "to": "man"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Dançando? Mãe!",
+        "— Está bem, está bem! Não era um homem. Eu estava dançando, e quebrei o vaso. Eu não queria fazer isso.",
+        "— Ah, mãe! E agora? O que eu vou fazer com você?"
+      ],
+      "english": [
+        "“Dancing? Mom!”",
+        "“All right, all right! It wasn't a man. I was dancing, and I broke the vase. I didn't mean to do it.”",
+        "“Oh, Mom! Now what? What am I going to do with you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Mom to dance with the two of you.",
+          "answers": [
+            "Dança com a gente!",
+            "Mãe, dança com a gente!",
+            "Dança com a gente, mãe!"
+          ],
+          "to": "dance"
+        },
+        {
+          "english": "Tell Mom that Grandma can't dance anymore.",
+          "answers": [
+            "A vovó não pode mais dançar.",
+            "Ela não pode mais dançar."
+          ],
+          "to": "nodance"
+        }
+      ]
+    },
+    {
+      "id": "man",
+      "text": [
+        "— Um homem mesmo? Eu quero a polícia aqui agora!",
+        "A vovó não queria isso. Mas agora a polícia está aqui. É um senhor, e ele quer falar comigo.",
+        "— Lara, você estava aqui. Como ele era?"
+      ],
+      "english": [
+        "“Really a man? I want the police here right now!”",
+        "Grandma didn't want that. But now the police are here. It's an older man, and he wants to talk to me.",
+        "“Lara, you were here. What was he like?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he was like Grandma.",
+          "answers": [
+            "Ele era como a vovó.",
+            "Era como a vovó."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell him the truth: it was Grandma.",
+          "answers": [
+            "Foi a vovó.",
+            "Não era um homem. Foi a vovó.",
+            "Não foi um homem. Foi a vovó."
+          ],
+          "to": "police"
+        }
+      ]
+    },
+    {
+      "id": "like",
+      "text": [
+        "— Como a vovó? E o que mais?",
+        "— Ele estava dançando.",
+        "— Mãe! Aqui em casa, só você quer dançar!",
+        "— Está bem, está bem! Não era um homem. Eu estava dançando, e quebrei o vaso.",
+        "Agora a polícia não tem mais nada para fazer aqui, e o senhor quer ir embora."
+      ],
+      "english": [
+        "“Like Grandma? And what else?”",
+        "“He was dancing.”",
+        "“Mom! In this house, you're the only one who wants to dance!”",
+        "“All right, all right! It wasn't a man. I was dancing, and I broke the vase.”",
+        "Now there's nothing left here for the police to do, and the man wants to leave."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he wants to dance.",
+          "answers": [
+            "O senhor quer dançar?",
+            "O senhor quer dançar com a gente?",
+            "Quer dançar com a gente?"
+          ],
+          "to": "policedance"
+        },
+        {
+          "english": "Tell him that he can go now.",
+          "answers": [
+            "O senhor já pode ir.",
+            "O senhor já pode ir embora.",
+            "O senhor pode ir."
+          ],
+          "to": "policebye"
+        }
+      ]
+    },
+    {
+      "id": "police",
+      "text": [
+        "— Mãe! A verdade, por favor!",
+        "— Está bem, está bem! Não era um homem. Eu estava dançando, e quebrei o vaso.",
+        "Agora a polícia não tem mais nada para fazer aqui, e o senhor quer ir embora."
+      ],
+      "english": [
+        "“Mom! The truth, please!”",
+        "“All right, all right! It wasn't a man. I was dancing, and I broke the vase.”",
+        "Now there's nothing left here for the police to do, and the man wants to leave."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he wants to dance.",
+          "answers": [
+            "O senhor quer dançar?",
+            "O senhor quer dançar com a gente?",
+            "Quer dançar com a gente?"
+          ],
+          "to": "policedance"
+        },
+        {
+          "english": "Tell him that he can go now.",
+          "answers": [
+            "O senhor já pode ir.",
+            "O senhor já pode ir embora.",
+            "O senhor pode ir."
+          ],
+          "to": "policebye"
+        }
+      ]
+    },
+    {
+      "id": "policedance",
+      "text": [
+        "— Eu? Está bem, mas só um pouco.",
+        "Agora a vovó está dançando com ele. E ele dança muito bem!",
+        "— Lara, o que eu vou fazer com a minha mãe?",
+        "— Nada, mãe. Ela está feliz!",
+        "No dia seguinte, ele está aqui de novo. Ele tem um vaso para a minha mãe, e quer dançar mais com a vovó."
+      ],
+      "english": [
+        "“Me? All right, but just a little.”",
+        "Now Grandma is dancing with him. And he dances very well!",
+        "“Lara, what am I going to do with my mother?”",
+        "“Nothing, Mom. She's happy!”",
+        "The next day, he's here again. He has a vase for Mom, and he wants to dance some more with Grandma."
+      ]
+    },
+    {
+      "id": "policebye",
+      "text": [
+        "— Eu vou, sim. Mas a polícia não é para isso!",
+        "Depois, a minha mãe quer falar com a gente.",
+        "— Mãe, hoje você não vai sair! Nem você, Lara!",
+        "Então a gente vai ficar aqui em casa. E a vovó já quer dançar de novo."
+      ],
+      "english": [
+        "“I'm going. But that's not what the police are for!”",
+        "Afterwards, Mom wants to talk to us.",
+        "“Mom, you're not going out today! And you're not either, Lara!”",
+        "So we're going to stay here at home. And Grandma already wants to dance again."
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "— Você, Lara? Então hoje você não vai sair!",
+        "Agora a minha mãe não quer falar comigo. Mas a vovó quer.",
+        "— Lara, não foi você! Por que você disse que foi?"
+      ],
+      "english": [
+        "“You, Lara? Then you're not going out today!”",
+        "Now Mom doesn't want to talk to me. But Grandma does.",
+        "“Lara, it wasn't you! Why did you say it was?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that now you want something.",
+          "answers": [
+            "Agora eu quero uma coisa.",
+            "Eu quero uma coisa."
+          ],
+          "to": "deal"
+        },
+        {
+          "english": "Tell her that she has to tell Mom the truth.",
+          "answers": [
+            "Você tem que dizer a verdade para a minha mãe.",
+            "Você tem que dizer a verdade."
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Tell her: because you're my grandma.",
+          "answers": [
+            "Porque você é a minha vovó.",
+            "Porque você é minha vovó."
+          ],
+          "to": "love"
+        }
+      ]
+    },
+    {
+      "id": "love",
+      "text": [
+        "— Ah, Lara! Mas isso não está certo. Eu quebrei o vaso, e é você que não pode sair!"
+      ],
+      "english": [
+        "“Oh, Lara! But this isn't right. I broke the vase, and you're the one who can't go out!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that then she has to tell Mom the truth.",
+          "answers": [
+            "Então você tem que dizer a verdade para a minha mãe.",
+            "Você tem que dizer a verdade para a minha mãe.",
+            "Então você tem que dizer a verdade."
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Tell her that everything's OK.",
+          "answers": [
+            "Está tudo bem.",
+            "Tudo bem.",
+            "Está tudo bem, vovó."
+          ],
+          "to": "deal2"
+        }
+      ]
+    },
+    {
+      "id": "deal2",
+      "text": [
+        "— Não está, não. Eu quero fazer alguma coisa para você. O que você quer?"
+      ],
+      "english": [
+        "“No, it isn't. I want to do something for you. What do you want?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to dance with her.",
+          "answers": [
+            "Quero dançar com você.",
+            "Eu quero dançar com você.",
+            "Eu quero dançar!"
+          ],
+          "to": "secret"
+        },
+        {
+          "english": "Tell her that you want a vase for Mom.",
+          "answers": [
+            "Quero um vaso para a minha mãe.",
+            "Eu quero um vaso para a minha mãe."
+          ],
+          "to": "vase"
+        }
+      ]
+    },
+    {
+      "id": "deal",
+      "text": [
+        "— Ah, é assim? Está bem. O que você quer?"
+      ],
+      "english": [
+        "“Oh, it's like that, is it? All right. What do you want?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to dance with her.",
+          "answers": [
+            "Quero dançar com você.",
+            "Eu quero dançar com você.",
+            "Eu quero dançar!"
+          ],
+          "to": "secret"
+        },
+        {
+          "english": "Tell her that you want a vase for Mom.",
+          "answers": [
+            "Quero um vaso para a minha mãe.",
+            "Eu quero um vaso para a minha mãe."
+          ],
+          "to": "vase"
+        }
+      ]
+    },
+    {
+      "id": "secret",
+      "text": [
+        "— É só isso? Então vamos dançar!",
+        "Depois, a minha mãe tem que sair, e a gente está dançando.",
+        "— E se a gente quebrar alguma coisa, vovó?",
+        "— Tudo bem! A gente não tem mais vaso!",
+        "À noite, a minha mãe está em casa de novo.",
+        "— Está tudo bem, Lara?",
+        "— Está tudo muito bem, mãe!"
+      ],
+      "english": [
+        "“Is that all? Then let's dance!”",
+        "Afterwards, Mom has to go out, and we're dancing.",
+        "“And what if we break something, Grandma?”",
+        "“That's OK! We don't have a vase anymore!”",
+        "At night, Mom is home again.",
+        "“Is everything OK, Lara?”",
+        "“Everything's very good, Mom!”"
+      ]
+    },
+    {
+      "id": "vase",
+      "text": [
+        "Então a vovó tem que sair. À noite, ela está de volta com um vaso!",
+        "— Para mim?",
+        "— É da Lara para você.",
+        "— Ah, Lara! Agora está tudo bem.",
+        "Ela está muito feliz.",
+        "Ela ainda não sabe a verdade. Mas eu e a vovó não vamos dizer nada!"
+      ],
+      "english": [
+        "So Grandma has to go out. At night, she's back with a vase!",
+        "“For me?”",
+        "“It's from Lara to you.”",
+        "“Oh, Lara! Everything's all right now.”",
+        "She's very happy.",
+        "She still doesn't know the truth. But Grandma and I aren't going to say anything!"
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "A vovó vai comigo falar com a minha mãe.",
+        "— Não foi a Lara. Eu estava dançando, e quebrei o vaso. Eu não queria fazer isso.",
+        "— Ah, mãe! E a Lara disse que foi ela! O que eu vou fazer com vocês?"
+      ],
+      "english": [
+        "Grandma goes with me to talk to Mom.",
+        "“It wasn't Lara. I was dancing, and I broke the vase. I didn't mean to do it.”",
+        "“Oh, Mom! And Lara said it was her! What am I going to do with you two?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Mom to dance with the two of you.",
+          "answers": [
+            "Dança com a gente!",
+            "Mãe, dança com a gente!",
+            "Dança com a gente, mãe!"
+          ],
+          "to": "dance"
+        },
+        {
+          "english": "Tell Mom that Grandma can't dance anymore.",
+          "answers": [
+            "A vovó não pode mais dançar.",
+            "Ela não pode mais dançar."
+          ],
+          "to": "nodance"
+        }
+      ]
+    },
+    {
+      "id": "dance",
+      "text": [
+        "— Eu? Dançar? Não, não!",
+        "— Só um pouco! Você vai gostar de dançar com a gente, mãe!",
+        "Então ela dança com a gente. E ela dança muito bem!",
+        "— Mas é só hoje, está bem?",
+        "No dia seguinte, quem quer dançar é a minha mãe."
+      ],
+      "english": [
+        "“Me? Dance? No, no!”",
+        "“Just a little! You're going to like dancing with us, Mom!”",
+        "So she dances with us. And she dances very well!",
+        "“But it's just today, OK?”",
+        "The next day, the one who wants to dance is Mom."
+      ]
+    },
+    {
+      "id": "nodance",
+      "text": [
+        "— É isso mesmo! Mãe, você não pode mais dançar aqui em casa.",
+        "— Aqui em casa, não? Está bem.",
+        "No dia seguinte, a vovó está dançando lá fora, e todo mundo quer dançar com ela.",
+        "— Mãe! O que é isso?",
+        "— O quê? Eu não estou em casa!"
+      ],
+      "english": [
+        "“That's right! Mom, you can't dance here at home anymore.”",
+        "“Not here at home? All right.”",
+        "The next day, Grandma is dancing outside, and everyone wants to dance with her.",
+        "“Mom! What's this?”",
+        "“What? I'm not at home!”"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "language": "kor",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "이름 없는 편지",
+  "title_english": "A Letter with No Name",
+  "genre": "school",
+  "names": [
+    "지민",
+    "지민이",
+    "한솔",
+    "한솔이"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "시험",
+        "시험지"
+      ],
+      "english": "exam (시험지: exam paper)"
+    },
+    {
+      "forms": [
+        "그림",
+        "그려",
+        "그려요",
+        "그리고",
+        "그리는",
+        "그린"
+      ],
+      "english": "drawing, picture (그려: draw)"
+    },
+    {
+      "forms": [
+        "썼어요",
+        "썼어",
+        "쓴"
+      ],
+      "english": "wrote"
+    },
+    {
+      "forms": [
+        "편지"
+      ],
+      "english": "letter"
+    },
+    {
+      "forms": [
+        "화가"
+      ],
+      "english": "painter, artist"
+    },
+    {
+      "forms": [
+        "하셨어요",
+        "하셨잖아요",
+        "하신다고"
+      ],
+      "english": "did (하셨잖아요: you did, you know; 하신다고: that you do) — polite, about a teacher"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "나는 학교 선생님이에요. 어제 우리 학교 애들이 시험을 봤어요. 나는 지금 혼자 학교에 앉아 있어요. 그리고 시험지를 하나하나 보고 있어요.",
+        "어? 시험지 밑에 편지가 하나 있어요. 그런데 편지에 이름이 없어요.",
+        "‘선생님, 사실 저는 다 알아요. 그런데 이번에는 시험지에 일부러 아무것도 안 썼어요. 엄마는 항상 시험 얘기만 해요. 저는 그림을 그리고 싶어요. 선생님, 저 좀 도와주세요.’",
+        "이건 누가 쓴 거지?",
+        "나는 시험지를 다시 봐요. 아무것도 안 쓴 아이는 둘이에요. 지민이하고 한솔이예요.",
+        "지민이는 항상 시험을 제일 잘 봐요. 한솔이는 항상 제일 못 봐요. 한솔이는 정말 하나도 모르는 건지, 일부러 안 쓴 건지, 잘 모르겠어요. 편지를 쓴 아이를 찾아야 해요."
+      ],
+      "english": [
+        "I’m a schoolteacher. Yesterday the kids at my school took an exam. Now I’m sitting alone at school, looking at the exam papers one by one.",
+        "Huh? There’s a letter under the pile of exam papers. But there’s no name on it.",
+        "‘Teacher, actually I know everything. But this time I wrote nothing on the exam, on purpose. My mom only ever talks about exams. I want to draw. Teacher, please help me.’",
+        "Who wrote this?",
+        "I look at the exam papers again. There are two kids who wrote nothing: Jimin and Hansol.",
+        "Jimin always does best on exams. Hansol always does worst. Does Hansol really know nothing, or did he write nothing on purpose? I don’t know. I have to find the child who wrote the letter."
+      ],
+      "choices": [
+        {
+          "english": "Go to see Jimin first.",
+          "answers": [
+            "먼저 지민이한테 가요.",
+            "지민이한테 먼저 가요.",
+            "지민이한테 가요."
+          ],
+          "to": "jimin"
+        },
+        {
+          "english": "Go to see Hansol first.",
+          "answers": [
+            "먼저 한솔이한테 가요.",
+            "한솔이한테 먼저 가요.",
+            "한솔이한테 가요."
+          ],
+          "to": "hansol"
+        }
+      ]
+    },
+    {
+      "id": "hansol",
+      "text": [
+        "아침에 나는 한솔이한테 편지를 보여 줘요.",
+        "“한솔아, 이 편지 네가 썼어?”",
+        "“아니요. 저는 그림을 못 그려요.”",
+        "“그럼 왜 시험지에 아무것도 안 썼어?”",
+        "“저는 하나도 몰라요. 그래서 그냥 자고 있었어요.”",
+        "“그래… 그럼 이 편지는 누가 썼어?”",
+        "“지민이요! 지민이는 매일 그림을 그려요. 정말 잘 그려요. 그런데 엄마가 싫어해요. 그래서 엄마 앞에서는 안 그려요. 선생님, 지민이 좀 도와주세요.”",
+        "이제 알았어요. 이건 지민이가 쓴 편지예요."
+      ],
+      "english": [
+        "In the morning I show Hansol the letter.",
+        "“Hansol, did you write this letter?”",
+        "“No. I can’t draw.”",
+        "“Then why didn’t you write anything on the exam?”",
+        "“I don’t know any of it. So I was just asleep.”",
+        "“I see… Then who wrote this letter?”",
+        "“Jimin! Jimin draws every day. She’s really good. But her mom doesn’t like it. So she doesn’t draw in front of her mom. Teacher, please help Jimin.”",
+        "Now I know. Jimin wrote this letter."
+      ],
+      "choices": [
+        {
+          "english": "Go to see Jimin.",
+          "answers": [
+            "지민이한테 가요.",
+            "지민이를 만나요.",
+            "이제 지민이한테 가요."
+          ],
+          "to": "jimin"
+        },
+        {
+          "english": "Phone Jimin’s mom.",
+          "answers": [
+            "지민이 엄마한테 전화를 해요.",
+            "지민이 엄마한테 전화해요."
+          ],
+          "to": "mom_angry"
+        }
+      ]
+    },
+    {
+      "id": "jimin",
+      "text": [
+        "학교에서 지민이는 혼자 앉아 있어요. 나는 지민이한테 편지를 보여 줘요.",
+        "“지민아, 이거 네가 쓴 편지야?”",
+        "“네… 제가 썼어요. 선생님, 정말 죄송해요.”",
+        "“괜찮아. 그런데 왜 시험지에는 아무것도 안 썼어?”",
+        "“제가 시험을 잘 보면, 엄마는 바로 다음 시험 얘기를 해요. 항상 그래요. 저는 화가가 되고 싶어요. 그런데 엄마한테는 말 못 했어요.”",
+        "지민이가 그림을 하나 보여 줘요. 학교 그림이에요. 애들이 다 있어요. 나도 있어요. 정말 잘 그린 그림이에요!",
+        "“선생님, 오늘 엄마가 학교에 와요. 제 시험지를 보고 싶어 해요. 저는 어떻게 해야 해요?”"
+      ],
+      "english": [
+        "At school, Jimin is sitting alone. I show her the letter.",
+        "“Jimin, did you write this letter?”",
+        "“Yes… I wrote it. I’m really sorry, teacher.”",
+        "“It’s all right. But why didn’t you write anything on the exam?”",
+        "“When I do well on an exam, my mom starts talking about the next one right away. It’s always like that. I want to be a painter. But I haven’t been able to tell my mom.”",
+        "Jimin shows me a picture. It’s a picture of the school. All the kids are in it. I’m in it too. It’s a really good drawing!",
+        "“Teacher, my mom is coming to school today. She wants to see my exam paper. What should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she has to tell her mom herself.",
+          "answers": [
+            "네가 엄마한테 말해야 해.",
+            "네가 직접 엄마한테 말해.",
+            "엄마한테 네가 말해."
+          ],
+          "to": "self"
+        },
+        {
+          "english": "Tell her to take the exam again now.",
+          "answers": [
+            "지금 시험을 다시 봐.",
+            "시험을 다시 봐.",
+            "지민아, 시험을 다시 봐."
+          ],
+          "to": "e_again"
+        },
+        {
+          "english": "Tell her not to worry: you won’t tell her mom.",
+          "answers": [
+            "걱정 마. 엄마한테 말 안 해.",
+            "엄마한테는 말 안 해.",
+            "걱정 마. 나는 엄마한테 말 안 해."
+          ],
+          "to": "secret"
+        }
+      ]
+    },
+    {
+      "id": "mom_angry",
+      "text": [
+        "“네?” 지민이 엄마가 말해요. “우리 지민이가 시험지에 아무것도 안 썼어요? 왜요?”",
+        "“지민이는 그림을 그리고 싶어 해요. 저한테 편지를 썼어요. 그런데 어머니는 항상 시험 얘기만…”",
+        "“그림이요? 그림은 안 돼요! 지금 바로 학교에 갈게요!”",
+        "지민이 엄마는 금방 왔어요. 그리고 지민이한테 편지 얘기를 했어요. 지민이가 나를 봐요.",
+        "“선생님, 그 편지는 선생님한테만 쓴 거예요. 왜 저한테 먼저 말씀 안 하셨어요? 왜 바로 엄마한테 말씀하셨어요?”",
+        "지민이 말이 맞아요. 나는 정말 미안해요."
+      ],
+      "english": [
+        "“What?” says Jimin’s mom. “Our Jimin didn’t write anything on the exam? Why?”",
+        "“Jimin wants to draw. She wrote me a letter. But you always only talk about exams…”",
+        "“Draw? No drawing! I’m coming to the school right now!”",
+        "Her mom is here in no time. And she has told Jimin about the letter. Jimin looks at me.",
+        "“Teacher, I wrote that letter only to you. Why didn’t you talk to me first? Why did you go straight to my mom?”",
+        "Jimin is right. I’m really sorry."
+      ],
+      "choices": [
+        {
+          "english": "Tell Jimin to show her mom a drawing.",
+          "answers": [
+            "엄마한테 그림을 보여 줘.",
+            "지민아, 엄마한테 그림을 보여 줘.",
+            "엄마한테 네 그림을 보여 줘."
+          ],
+          "to": "e_show"
+        },
+        {
+          "english": "Tell Jimin to show her mom the letter.",
+          "answers": [
+            "엄마한테 편지를 보여 줘.",
+            "지민아, 엄마한테 편지를 보여 줘.",
+            "엄마한테 이 편지를 보여 줘."
+          ],
+          "to": "e_letter"
+        }
+      ]
+    },
+    {
+      "id": "self",
+      "text": [
+        "“네… 제가 할게요.” 지민이가 말해요.",
+        "지민이 엄마가 왔어요. 다 같이 앉아요.",
+        "“선생님, 우리 지민이 시험지 좀 보여 주세요.”",
+        "나는 시험지를 보여 줘요. 지민이 엄마는 시험지를 보고 또 봐요. “지민아, 이게 뭐야? 왜 아무것도 안 썼어?”",
+        "“엄마, 나는… 나는…”",
+        "지민이는 더 말을 못 해요. 그냥 나를 봐요."
+      ],
+      "english": [
+        "“All right… I’ll do it,” says Jimin.",
+        "Jimin’s mom is here. We all sit down together.",
+        "“Teacher, please show me our Jimin’s exam paper.”",
+        "I show her the paper. Her mom looks at it, and looks again. “Jimin, what is this? Why didn’t you write anything?”",
+        "“Mom, I… I…”",
+        "Jimin can’t say any more. She just looks at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell Jimin to show her mom a drawing.",
+          "answers": [
+            "엄마한테 그림을 보여 줘.",
+            "지민아, 엄마한테 그림을 보여 줘.",
+            "엄마한테 네 그림을 보여 줘."
+          ],
+          "to": "e_show"
+        },
+        {
+          "english": "Tell Jimin to show her mom the letter.",
+          "answers": [
+            "엄마한테 편지를 보여 줘.",
+            "지민아, 엄마한테 편지를 보여 줘.",
+            "엄마한테 이 편지를 보여 줘."
+          ],
+          "to": "e_letter"
+        }
+      ]
+    },
+    {
+      "id": "secret",
+      "text": [
+        "“정말요? 고맙습니다, 선생님!”",
+        "지민이 엄마가 왔어요. 지민이는 아무 말도 안 해요.",
+        "“선생님, 우리 지민이 이번에도 시험 잘 봤어요?”"
+      ],
+      "english": [
+        "“Really? Thank you, teacher!”",
+        "Jimin’s mom is here. Jimin doesn’t say a word.",
+        "“Teacher, did our Jimin do well on the exam this time too?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: Jimin didn’t write anything.",
+          "answers": [
+            "아니요, 아무것도 안 썼어요.",
+            "지민이는 아무것도 안 썼어요.",
+            "사실은 아무것도 안 썼어요."
+          ],
+          "to": "broke"
+        },
+        {
+          "english": "Tell her yes, Jimin did very well.",
+          "answers": [
+            "네, 아주 잘 봤어요.",
+            "네, 정말 잘했어요.",
+            "네, 시험을 아주 잘 봤어요."
+          ],
+          "to": "e_lie"
+        }
+      ]
+    },
+    {
+      "id": "broke",
+      "text": [
+        "“네? 아무것도요?” 지민이 엄마가 지민이를 봐요. “지민아, 왜 안 썼어?”",
+        "지민이는 엄마를 안 봐요. 나를 봐요. “선생님, 엄마한테 말씀 안 하신다고 하셨잖아요…”",
+        "“미안해, 지민아. 그런데 거짓말은 할 수 없었어.”",
+        "“무슨 얘기예요?” 지민이 엄마가 말해요. “선생님, 저도 알고 싶어요.”"
+      ],
+      "english": [
+        "“What? Nothing at all?” Her mom looks at Jimin. “Jimin, why didn’t you write anything?”",
+        "Jimin doesn’t look at her mom. She looks at me. “Teacher, you said you wouldn’t tell my mom…”",
+        "“I’m sorry, Jimin. But I couldn’t tell a lie.”",
+        "“What are you talking about?” says her mom. “Teacher, I want to know too.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Jimin to show her mom a drawing.",
+          "answers": [
+            "엄마한테 그림을 보여 줘.",
+            "지민아, 엄마한테 그림을 보여 줘.",
+            "엄마한테 네 그림을 보여 줘."
+          ],
+          "to": "e_show"
+        },
+        {
+          "english": "Tell Jimin to show her mom the letter.",
+          "answers": [
+            "엄마한테 편지를 보여 줘.",
+            "지민아, 엄마한테 편지를 보여 줘.",
+            "엄마한테 이 편지를 보여 줘."
+          ],
+          "to": "e_letter"
+        }
+      ]
+    },
+    {
+      "id": "e_show",
+      "text": [
+        "지민이가 엄마한테 그림을 하나 줘요. 엄마를 그린 그림이에요. 그림에서 엄마는 밤에 혼자 밥을 먹고 있어요.",
+        "“이거… 나야?”",
+        "“응. 엄마는 일이 많아서 밤에 항상 혼자 밥을 먹어. 그걸 보면 마음이 아파. 그래서 그린 거야. 엄마, 나는 화가가 되고 싶어. 그런데 엄마는 항상 시험 얘기만 해. 그래서 이번에는 시험지에 일부러 아무것도 안 썼어.”",
+        "지민이 엄마는 그림을 오래 봐요.",
+        "“네가 이렇게 잘 그리는 줄 몰랐어. 미안해, 지민아. 하지만 시험도 중요해.”",
+        "“알아, 엄마. 시험도 열심히 할게. 그런데 나는 그림도 그리고 싶어.”",
+        "“그래, 그렇게 하자.”",
+        "지금 그 그림은 지민이 집에 있어요. 그리고 지민이가 그린 그림이 우리 학교에도 하나 있어요. 학교 애들이 다 있는 그림이에요. 다들 그 그림을 좋아해요. 한솔이가 제일 좋아해요. 한솔이는 학교에서 항상 자고 있어요. 그래서 그림에서도 자고 있어요. “선생님, 저 여기 있어요!”"
+      ],
+      "english": [
+        "Jimin gives her mom a picture. It’s a picture of her mom. In the picture her mom is eating alone at night.",
+        "“Is this… me?”",
+        "“Yes. You have so much work that you eat alone every night. It makes me sad to see it. So I drew it. Mom, I want to be a painter. But you only ever talk about exams. So this time I wrote nothing on the paper, on purpose.”",
+        "Her mom looks at the picture for a long time.",
+        "“I didn’t know you could draw this well. I’m sorry, Jimin. But exams matter too.”",
+        "“I know, Mom. I’ll work hard on my exams too. But I want to draw as well.”",
+        "“All right, let’s do that.”",
+        "Now that picture is at Jimin’s home. And there’s one of Jimin’s pictures at our school too. All the kids at the school are in it. Everyone likes it. Hansol likes it most. Hansol is always asleep at school. So he’s asleep in the picture too. “Teacher, here I am!”"
+      ]
+    },
+    {
+      "id": "e_letter",
+      "text": [
+        "나는 지민이한테 편지를 줘요. 지민이는 그 편지를 엄마한테 줘요. 지민이 엄마는 편지를 보고 또 봐요.",
+        "“‘엄마는 항상 시험 얘기만 해요’… 지민아, 왜 엄마한테 말 안 했어?”",
+        "“엄마는 그림을 싫어해. 그래서 말 못 했어.”",
+        "“엄마는 옛날에 시험을 항상 못 봤어. 그래서 지금 이렇게 밤에도 일해야 해. 엄마는 네가 걱정이야. 그래서 시험 얘기를 많이 했어.”",
+        "“엄마, 나는 엄마가 좋아. 그런데 시험 얘기는 싫어.”",
+        "“알았어. 이제 저녁에는 시험 얘기 안 할게. 네 그림 얘기를 하자.”",
+        "다음 시험은 지민이가 아주 잘 봤어요. 그리고 시험지 뒤에 또 편지가 있어요. 이번에는 이름도 있어요.",
+        "‘선생님, 어제도 엄마하고 같이 밥을 먹고 얘기를 했어요. 엄마는 시험 얘기를 한 번도 안 했어요. 고맙습니다. 지민.’"
+      ],
+      "english": [
+        "I give Jimin the letter. Jimin gives it to her mom. Her mom looks at the letter, again and again.",
+        "“‘My mom only ever talks about exams’… Jimin, why didn’t you tell me?”",
+        "“You don’t like me drawing. So I couldn’t tell you.”",
+        "“In the old days I always did badly on exams. That’s why I have to work like this now, even at night. I worry about you. So I talked about exams a lot.”",
+        "“Mom, I like you. But I don’t like the exam talk.”",
+        "“All right. From now on I won’t talk about exams in the evening. Let’s talk about your drawings.”",
+        "Jimin does very well on the next exam. And behind her exam paper there’s another letter. This time there’s a name on it too.",
+        "‘Teacher, yesterday I ate and talked with my mom again. She didn’t talk about exams even once. Thank you. Jimin.’"
+      ]
+    },
+    {
+      "id": "e_again",
+      "text": [
+        "지민이는 시험을 다시 봐요. 금방 다 썼어요. 지민이는 정말 다 알아요.",
+        "그리고 지민이 엄마가 왔어요. 나는 시험지를 보여 줘요.",
+        "“역시 우리 지민이가 최고야!” 지민이 엄마는 아주 좋아해요. “자, 이제 다음 시험 준비를 하자!”",
+        "“네…” 지민이가 말해요. 그림 얘기는 아무도 안 해요. 나도 안 했어요.",
+        "다음 시험이 끝났어요. 나는 또 혼자 앉아 있어요. 그리고 시험지를 보고 있어요. 지민이는 이번에도 제일 잘했어요. 그런데 시험지 뒤에 또 편지가 있어요.",
+        "‘선생님, 저는 아직도 그림을 그리고 싶어요.’",
+        "이번에는 이름도 있어요. ‘지민.’ 나는 이제 지민이 엄마한테 꼭 말해야 해요."
+      ],
+      "english": [
+        "Jimin takes the exam again. She’s written everything in no time. She really does know it all.",
+        "Then Jimin’s mom arrives. I show her the exam paper.",
+        "“I knew it, our Jimin is the best!” Her mom is delighted. “Now, let’s get ready for the next exam!”",
+        "“Okay…” says Jimin. Nobody talks about drawing. I didn’t either.",
+        "The next exam is over. Again I’m sitting alone. And I’m looking at the exam papers. Jimin did best this time too. But behind her paper there’s another letter.",
+        "‘Teacher, I still want to draw.’",
+        "This time there’s a name too. ‘Jimin.’ Now I really have to talk to her mom."
+      ]
+    },
+    {
+      "id": "e_lie",
+      "text": [
+        "“정말요? 역시 우리 지민이!” 지민이 엄마는 아주 좋아해요. “시험지 좀 보여 주세요.”",
+        "“죄송해요. 시험지는… 지금 여기 없어요.”",
+        "하지만 다음 날 지민이 엄마가 또 학교에 왔어요. 그때 나는 없었어요. 그래서 다른 선생님하고 같이 시험지를 봤어요. 지민이 시험지에는 아무것도 없었어요. 이제 지민이 엄마가 나한테 전화를 해요.",
+        "“선생님, 왜 저한테 거짓말을 하셨어요? 저는 이제 선생님을 못 믿어요.”",
+        "나는 할 말이 없어요.",
+        "이제 지민이는 매일 학교가 끝나고 바로 집에 가야 해요. 그리고 시험 준비만 해요. 이제 그림은 못 그려요.",
+        "지민이는 나한테 ‘도와주세요’라고 했어요. 그런데 나는 지민이한테 도움이 안 됐어요. 그냥 거짓말만 했어요."
+      ],
+      "english": [
+        "“Really? That’s our Jimin!” Her mom is delighted. “Please show me her exam paper.”",
+        "“I’m sorry. Her paper… isn’t here right now.”",
+        "But the next day Jimin’s mom came to the school again. I wasn’t there then. So she looked at the paper with another teacher. There was nothing on Jimin’s paper. Now Jimin’s mom phones me.",
+        "“Teacher, why did you lie to me? I can’t trust you any more.”",
+        "I have nothing to say.",
+        "Now Jimin has to go straight home after school every day. And all she does is prepare for exams. Now she can’t draw.",
+        "Jimin asked me, ‘Please help me.’ But I was no help to her. All I did was lie."
+      ]
+    }
+  ]
+}

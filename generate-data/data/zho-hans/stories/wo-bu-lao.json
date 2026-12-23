@@ -1,0 +1,345 @@
+{
+  "language": "zho-hans",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "我不老",
+  "title_english": "I'm Not Old",
+  "genre": "everyday",
+  "names": [],
+  "extra_words": [
+    {
+      "forms": [
+        "公交车",
+        "下车"
+      ],
+      "english": "bus (下车: to get off)"
+    },
+    {
+      "forms": [
+        "奶奶"
+      ],
+      "english": "grandma; old lady"
+    },
+    {
+      "forms": [
+        "坐",
+        "坐下",
+        "没地方坐"
+      ],
+      "english": "to sit (坐下: to sit down; 没地方坐: to have nowhere to sit)"
+    },
+    {
+      "forms": [
+        "老"
+      ],
+      "english": "old"
+    },
+    {
+      "forms": [
+        "站起来",
+        "站着"
+      ],
+      "english": "to stand up (站着: standing)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "公交车上都是人。我坐着，有个奶奶没地方坐。",
+        "“奶奶，您坐这里吧，我不坐了。”",
+        "“我不坐，”她说，“我不老！”"
+      ],
+      "english": [
+        "The bus is full of people. I'm sitting, and there's an old lady who has nowhere to sit.",
+        "“Grandma, sit here. I'm done sitting.”",
+        "“I won't sit,” she says. “I'm not old!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that this is your stop.",
+          "answers": [
+            "我到了。",
+            "我到了，您坐吧。"
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell her she isn't old, but ask her to sit.",
+          "answers": [
+            "您不老，但是您坐吧。",
+            "您不老，可是您坐吧。",
+            "您不老，您坐吧。"
+          ],
+          "to": "polite"
+        },
+        {
+          "english": "Tell her that you'll sit, then.",
+          "answers": [
+            "那我坐。",
+            "那我坐吧。",
+            "好吧，那我坐。"
+          ],
+          "to": "sit"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "“你到了？那好吧。”她坐下了。",
+        "可是我没下车，她也看到了。",
+        "“你怎么还在这里？”"
+      ],
+      "english": [
+        "“It's your stop? All right, then.” She sits down.",
+        "But I don't get off, and she sees that.",
+        "“Why are you still here?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that this isn't really your stop.",
+          "answers": [
+            "我不在这里下车。",
+            "我不是在这里下车。"
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Tell her that you forgot.",
+          "answers": [
+            "我忘了。",
+            "啊，我忘了。"
+          ],
+          "to": "older"
+        }
+      ]
+    },
+    {
+      "id": "older",
+      "text": [
+        "“忘了？那你比我还老！”她站起来说，“你坐吧！”"
+      ],
+      "english": [
+        "“Forgot? Then you're even older than me!” She gets up. “You sit!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, you'll sit.",
+          "answers": [
+            "好，我坐。",
+            "好吧，我坐。",
+            "好的，我坐。"
+          ],
+          "to": "seated"
+        },
+        {
+          "english": "Tell her that you won't sit either.",
+          "answers": [
+            "我也不坐。",
+            "那我也不坐。"
+          ],
+          "to": "child"
+        }
+      ]
+    },
+    {
+      "id": "seated",
+      "text": [
+        "所以我又坐下了。大家都看着我：我坐着，奶奶站着。",
+        "“别看了！”她说，“这孩子比我还老！”"
+      ],
+      "english": [
+        "So I'm sitting again. Everybody's looking at me: I'm sitting, and the old lady is standing.",
+        "“Stop looking!” she says. “This kid is even older than me!”"
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "“我就知道！你真是个好孩子。”她站起来说，“可是我真的不老。老的是我妈妈！我现在就是要去看她。”"
+      ],
+      "english": [
+        "“I knew it! You're such a good kid.” She gets up. “But I'm really not old. My mother is the old one! I'm on my way to see her right now.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her how her mother is.",
+          "answers": [
+            "您妈妈好吗？",
+            "您妈妈还好吗？",
+            "她好吗？"
+          ],
+          "to": "mom"
+        },
+        {
+          "english": "Tell her that you won't sit either.",
+          "answers": [
+            "我也不坐。",
+            "那我也不坐。"
+          ],
+          "to": "child"
+        }
+      ]
+    },
+    {
+      "id": "polite",
+      "text": [
+        "“是啊，我不老！”她说，“所以我不坐。”"
+      ],
+      "english": [
+        "“That's right, I'm not old!” she says. “So I won't sit.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her what she's going to do today.",
+          "answers": [
+            "您今天去做什么？",
+            "您今天要去做什么？",
+            "您今天要做什么？"
+          ],
+          "to": "visit"
+        },
+        {
+          "english": "Tell her that this is your stop.",
+          "answers": [
+            "我到了。",
+            "我到了，您坐吧。"
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "sit",
+      "text": [
+        "我又坐下了。但是大家都看着我，也看着她。这样不好，我站起来了。",
+        "“我不老！”她又说。"
+      ],
+      "english": [
+        "I sit down again. But everyone's looking at me, and at her. This isn't good. I get up.",
+        "“I'm not old!” she says again."
+      ],
+      "choices": [
+        {
+          "english": "Ask her what she's going to do today.",
+          "answers": [
+            "您今天去做什么？",
+            "您今天要去做什么？",
+            "您今天要做什么？"
+          ],
+          "to": "visit"
+        },
+        {
+          "english": "Tell her that this is your stop.",
+          "answers": [
+            "我到了。",
+            "我到了，您坐吧。"
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "visit",
+      "text": [
+        "“我去看我妈妈。她老了。我不老，我不坐！”"
+      ],
+      "english": [
+        "“I'm going to see my mother. She's old. I'm not old, and I won't sit!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her how her mother is.",
+          "answers": [
+            "您妈妈好吗？",
+            "您妈妈还好吗？",
+            "她好吗？"
+          ],
+          "to": "mom"
+        },
+        {
+          "english": "Tell her that you won't sit either.",
+          "answers": [
+            "我也不坐。",
+            "那我也不坐。"
+          ],
+          "to": "child"
+        }
+      ]
+    },
+    {
+      "id": "mom",
+      "text": [
+        "“很好，非常好！她也不喜欢坐。”",
+        "然后又来了一个奶奶。这是她妈妈！",
+        "“妈妈，你怎么在这里？快坐！”",
+        "“我去看朋友啊！”她妈妈说，“我不坐，我不老！”"
+      ],
+      "english": [
+        "“Good, very good! She doesn't like to sit either.”",
+        "Then another old lady gets on. It's her mother!",
+        "“Mom, what are you doing here? Sit down, quick!”",
+        "“I'm going to see a friend!” says her mother. “I won't sit. I'm not old!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her mother that this is your stop.",
+          "answers": [
+            "我到了。",
+            "我到了，您坐吧。"
+          ],
+          "to": "trick"
+        },
+        {
+          "english": "Tell the daughter to sit, since her mother won't.",
+          "answers": [
+            "您妈妈不坐，您坐吧。",
+            "您妈妈不坐，那您坐吧。",
+            "她不坐，那您坐吧。"
+          ],
+          "to": "first"
+        }
+      ]
+    },
+    {
+      "id": "trick",
+      "text": [
+        "“你到了？那我坐吧。”她妈妈坐下了。",
+        "奶奶过来跟我说：“你不在这里下车吧？谢谢你。我什么都不会说的！”"
+      ],
+      "english": [
+        "“It's your stop? Then I'll sit.” Her mother sits down.",
+        "The old lady comes over and says to me, “This isn't really your stop, is it? Thank you. I won't say a thing!”"
+      ]
+    },
+    {
+      "id": "first",
+      "text": [
+        "“好吧，那我坐。”奶奶坐下了，“妈妈，你真的不坐吗？”",
+        "“你坐吧，孩子。”她妈妈说，“你老了，我还不老呢！”"
+      ],
+      "english": [
+        "“All right, I'll sit, then.” The old lady sits down. “Mom, you really won't sit?”",
+        "“You sit, child,” says her mother. “You're old now. I'm not!”"
+      ]
+    },
+    {
+      "id": "child",
+      "text": [
+        "“好，都不坐！”",
+        "有个孩子看到了，就过来坐下了。“奶奶，你为什么不坐？”",
+        "“因为我不老！”",
+        "“我也不老！”孩子说，“那我也不坐了！”",
+        "大家都看着我们，没有人过来坐。"
+      ],
+      "english": [
+        "“OK, nobody sits!”",
+        "A child sees this, comes over and sits down. “Grandma, why aren't you sitting?”",
+        "“Because I'm not old!”",
+        "“I'm not old either!” says the child. “Then I'm not sitting either!”",
+        "Everybody looks at us, and nobody comes over to sit."
+      ]
+    }
+  ]
+}

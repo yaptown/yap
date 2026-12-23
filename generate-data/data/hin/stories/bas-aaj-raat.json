@@ -1,0 +1,556 @@
+{
+  "language": "hin",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "बस आज रात",
+  "title_english": "Just Tonight",
+  "genre": "drama",
+  "names": [
+    "फ़रहान",
+    "पुणे"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "रात"
+      ],
+      "english": "night"
+    },
+    {
+      "forms": [
+        "सोना",
+        "सो",
+        "सोया"
+      ],
+      "english": "to sleep"
+    },
+    {
+      "forms": [
+        "शर्म"
+      ],
+      "english": "shame"
+    },
+    {
+      "forms": [
+        "सुबह"
+      ],
+      "english": "morning"
+    },
+    {
+      "forms": [
+        "चला गया"
+      ],
+      "english": "went away"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "रात थी। मैं काम से घर आया। फ़रहान मेरे घर के बाहर था।",
+        "वह स्कूल में मेरा बहुत अच्छा दोस्त था। बाद में उसे अपने काम के लिए पैसे चाहिए थे, और मैंने उसकी मदद की। वह मेरे पैसे लेकर चला गया, और फिर कभी वापस नहीं आया। उसने फ़ोन भी नहीं किया।",
+        "“भाई,” फ़रहान ने कहा, “मुझे कहीं सोना है। बस आज रात।”"
+      ],
+      "english": [
+        "It was night. I came home from work. Farhan was outside my house.",
+        "He was my very good friend at school. Later he needed money for his business, and I helped him. He went off with my money, and never came back again. He didn't even phone.",
+        "“Brother,” said Farhan, “I need somewhere to sleep. Just tonight.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to come in.",
+          "answers": [
+            "अंदर आओ।",
+            "ठीक है, अंदर आओ।",
+            "अंदर आ जाओ।"
+          ],
+          "to": "in"
+        },
+        {
+          "english": "Ask him where your money is.",
+          "answers": [
+            "मेरे पैसे कहाँ हैं?"
+          ],
+          "to": "money"
+        },
+        {
+          "english": "Tell him no, he should go away.",
+          "answers": [
+            "नहीं, यहाँ से जाओ।",
+            "यहाँ से जाओ।"
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "“मेरे पास अभी पैसे नहीं हैं, भाई,” फ़रहान ने कहा। “मेरे पास कुछ नहीं है। घर भी नहीं है।”"
+      ],
+      "english": [
+        "“I don't have the money right now, brother,” said Farhan. “I have nothing. I don't even have a home.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to come in.",
+          "answers": [
+            "अंदर आओ।",
+            "ठीक है, अंदर आओ।",
+            "अंदर आ जाओ।"
+          ],
+          "to": "in"
+        },
+        {
+          "english": "Tell him to go away.",
+          "answers": [
+            "यहाँ से जाओ।",
+            "जाओ यहाँ से।"
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "“ठीक है,” फ़रहान ने कहा। “मुझे माफ़ करना, भाई।”",
+        "लेकिन वह कहीं नहीं गया। वह अभी भी मेरे घर के बाहर था।"
+      ],
+      "english": [
+        "“All right,” said Farhan. “I'm sorry, brother.”",
+        "But he didn't go anywhere. He was still outside my house."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to come in.",
+          "answers": [
+            "अंदर आओ।",
+            "ठीक है, अंदर आओ।",
+            "अंदर आ जाओ।"
+          ],
+          "to": "in"
+        },
+        {
+          "english": "Tell him to take some money.",
+          "answers": [
+            "कुछ पैसे ले जाओ।",
+            "ये पैसे ले जाओ।"
+          ],
+          "to": "cash"
+        },
+        {
+          "english": "Decide that you have to sleep.",
+          "answers": [
+            "मुझे सोना है।",
+            "अब मुझे सोना है।"
+          ],
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "id": "cash",
+      "text": [
+        "“नहीं, भाई,” फ़रहान ने कहा। “पहले मैं तुम्हारे पैसे लेकर चला गया था, और वह गलत था। आज मुझे पैसे नहीं, दोस्त चाहिए।”"
+      ],
+      "english": [
+        "“No, brother,” said Farhan. “I went off with your money before, and that was wrong. Today I don't need money, I need a friend.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to come in.",
+          "answers": [
+            "अंदर आओ।",
+            "ठीक है, अंदर आओ।",
+            "अंदर आ जाओ।"
+          ],
+          "to": "in"
+        },
+        {
+          "english": "Tell him that you aren't his friend.",
+          "answers": [
+            "मैं तुम्हारा दोस्त नहीं हूँ।",
+            "अब मैं तुम्हारा दोस्त नहीं हूँ।"
+          ],
+          "to": "end_cash"
+        }
+      ]
+    },
+    {
+      "id": "awake",
+      "text": [
+        "मैं अंदर गया। लेकिन मैं नहीं सोया। फ़रहान पहले मेरा दोस्त था, और अब वह रात में बाहर था।"
+      ],
+      "english": [
+        "I went in. But I didn't sleep. Farhan used to be my friend, and now he was outside in the night."
+      ],
+      "choices": [
+        {
+          "english": "Decide that you have to go outside.",
+          "answers": [
+            "मुझे बाहर जाना है।"
+          ],
+          "to": "found"
+        },
+        {
+          "english": "Decide not to do anything.",
+          "answers": [
+            "मुझे कुछ नहीं करना है।",
+            "कुछ नहीं करना है।"
+          ],
+          "to": "end_alone"
+        }
+      ]
+    },
+    {
+      "id": "found",
+      "text": [
+        "फ़रहान अभी भी मेरे घर के बाहर था। “मुझे नहीं पता कि आज रात कहाँ जाना है,” उसने कहा।"
+      ],
+      "english": [
+        "Farhan was still outside my house. “I don't know where to go tonight,” he said."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to come in.",
+          "answers": [
+            "अंदर आओ।",
+            "ठीक है, अंदर आओ।",
+            "अंदर आ जाओ।"
+          ],
+          "to": "in"
+        },
+        {
+          "english": "Tell him to take some money.",
+          "answers": [
+            "कुछ पैसे ले जाओ।",
+            "ये पैसे ले जाओ।"
+          ],
+          "to": "cash"
+        }
+      ]
+    },
+    {
+      "id": "in",
+      "text": [
+        "फ़रहान अंदर आया। मैं चाय लेकर आया।",
+        "“चाय बहुत अच्छी है, भाई,” उसने कहा। फिर उसने कुछ नहीं कहा।"
+      ],
+      "english": [
+        "Farhan came in. I brought tea.",
+        "“The tea is very good, brother,” he said. Then he didn't say anything."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he never phoned.",
+          "answers": [
+            "तुमने कभी फ़ोन क्यों नहीं किया?",
+            "तुमने फ़ोन क्यों नहीं किया?"
+          ],
+          "to": "phone"
+        },
+        {
+          "english": "Ask him why he came today.",
+          "answers": [
+            "तुम आज क्यों आए?",
+            "आज क्यों आए?"
+          ],
+          "to": "today"
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "text": [
+        "“काम में सब कुछ गलत हो गया, और तुम्हारे पैसे भी मेरे पास नहीं थे,” उसने कहा। “यह मेरे लिए बहुत शर्म की बात थी। इसलिए मैंने फ़ोन नहीं किया।”"
+      ],
+      "english": [
+        "“Everything went wrong with the business, and I didn't have your money either,” he said. “I was very ashamed of it. That's why I didn't phone.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he came today.",
+          "answers": [
+            "तो आज क्यों आए?",
+            "तुम आज क्यों आए?",
+            "आज क्यों आए?"
+          ],
+          "to": "today"
+        },
+        {
+          "english": "Tell him that you wanted a friend, not money.",
+          "answers": [
+            "मुझे पैसे नहीं, दोस्त चाहिए था।"
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "“मुझे पता है,” फ़रहान ने कहा। “मुझे माफ़ करना, भाई।”",
+        "“कल सुबह मुझे पुणे जाना है,” उसने कहा। “वहाँ मुझे काम मिल गया है। लेकिन पहले मैं तुम्हारे घर आया, क्योंकि तुम मेरे दोस्त हो।”"
+      ],
+      "english": [
+        "“I know,” said Farhan. “I'm sorry, brother.”",
+        "“Tomorrow morning I have to go to Pune,” he said. “I've found work there. But first I came to your house, because you're my friend.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you don't want the money.",
+          "answers": [
+            "मुझे पैसे नहीं चाहिए।",
+            "अब मुझे पैसे नहीं चाहिए।"
+          ],
+          "to": "forgive"
+        },
+        {
+          "english": "Tell him that he's still your friend.",
+          "answers": [
+            "तुम अभी भी मेरे दोस्त हो।",
+            "तुम अब भी मेरे दोस्त हो।"
+          ],
+          "to": "still"
+        }
+      ]
+    },
+    {
+      "id": "today",
+      "text": [
+        "“कल सुबह मुझे पुणे जाना है,” उसने कहा। “वहाँ मुझे काम मिल गया है। लेकिन आज रात मुझे कहीं सोना है, और यहाँ तुम ही मेरे दोस्त हो।”"
+      ],
+      "english": [
+        "“Tomorrow morning I have to go to Pune,” he said. “I've found work there. But tonight I need somewhere to sleep, and you're the only friend I have here.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you don't want the money.",
+          "answers": [
+            "मुझे पैसे नहीं चाहिए।",
+            "अब मुझे पैसे नहीं चाहिए।"
+          ],
+          "to": "forgive"
+        },
+        {
+          "english": "Tell him that you want your money back.",
+          "answers": [
+            "मुझे मेरे पैसे वापस चाहिए।",
+            "मुझे अपने पैसे वापस चाहिए।"
+          ],
+          "to": "insist"
+        },
+        {
+          "english": "Just tell him to go to sleep.",
+          "answers": [
+            "अब सो जाओ।",
+            "सो जाओ।"
+          ],
+          "to": "asleep"
+        }
+      ]
+    },
+    {
+      "id": "asleep",
+      "text": [
+        "फ़रहान ने मुझे देखा। “और तुम्हारे पैसे?”"
+      ],
+      "english": [
+        "Farhan looked at me. “And your money?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you don't want the money.",
+          "answers": [
+            "मुझे पैसे नहीं चाहिए।",
+            "अब मुझे पैसे नहीं चाहिए।"
+          ],
+          "to": "forgive"
+        },
+        {
+          "english": "Tell him that you want your money back.",
+          "answers": [
+            "मुझे मेरे पैसे वापस चाहिए।",
+            "मुझे अपने पैसे वापस चाहिए।"
+          ],
+          "to": "insist"
+        },
+        {
+          "english": "Tell him that you don't want to talk to him.",
+          "answers": [
+            "मुझसे बात मत करो।",
+            "अब मुझसे बात मत करो।"
+          ],
+          "to": "end_gone"
+        }
+      ]
+    },
+    {
+      "id": "forgive",
+      "text": [
+        "“नहीं, भाई,” फ़रहान ने कहा। “मुझे तुम्हारे पैसे वापस करने हैं। लेकिन पहले मुझे पुणे में काम करना है।”",
+        "फिर वह सो गया। सुबह वह मेरे पास आया। “अब मुझे जाना है,” उसने कहा।"
+      ],
+      "english": [
+        "“No, brother,” said Farhan. “I have to pay your money back. But first I have to work in Pune.”",
+        "Then he fell asleep. In the morning he came to me. “I have to go now,” he said."
+      ],
+      "choices": [
+        {
+          "english": "Ask him to phone you.",
+          "answers": [
+            "मुझे फ़ोन करना।",
+            "मुझे फ़ोन करो।"
+          ],
+          "to": "end_phone"
+        },
+        {
+          "english": "Offer to take him in your car.",
+          "answers": [
+            "मेरी गाड़ी में चलो।",
+            "चलो, मेरी गाड़ी में चलो।"
+          ],
+          "to": "end_ride"
+        }
+      ]
+    },
+    {
+      "id": "still",
+      "text": [
+        "“और तुम मेरे,” फ़रहान ने कहा। वह बहुत खुश था। “तुम्हारे पैसे मुझे वापस करने हैं। लेकिन पहले मुझे पुणे में काम करना है।”",
+        "फिर वह सो गया। सुबह वह मेरे पास आया। “अब मुझे जाना है,” उसने कहा।"
+      ],
+      "english": [
+        "“And you're mine,” said Farhan. He was very happy. “I have to pay your money back. But first I have to work in Pune.”",
+        "Then he fell asleep. In the morning he came to me. “I have to go now,” he said."
+      ],
+      "choices": [
+        {
+          "english": "Ask him to phone you.",
+          "answers": [
+            "मुझे फ़ोन करना।",
+            "मुझे फ़ोन करो।"
+          ],
+          "to": "end_phone"
+        },
+        {
+          "english": "Offer to take him in your car.",
+          "answers": [
+            "मेरी गाड़ी में चलो।",
+            "चलो, मेरी गाड़ी में चलो।"
+          ],
+          "to": "end_ride"
+        }
+      ]
+    },
+    {
+      "id": "insist",
+      "text": [
+        "“तुम सही हो, भाई,” फ़रहान ने कहा। “मुझे तुम्हारे पैसे वापस करने हैं। लेकिन पहले मुझे पुणे में काम करना है।”",
+        "फिर वह सो गया। सुबह वह मेरे पास आया। “अब मुझे जाना है,” उसने कहा।"
+      ],
+      "english": [
+        "“You're right, brother,” said Farhan. “I have to pay your money back. But first I have to work in Pune.”",
+        "Then he fell asleep. In the morning he came to me. “I have to go now,” he said."
+      ],
+      "choices": [
+        {
+          "english": "Ask him to phone you.",
+          "answers": [
+            "मुझे फ़ोन करना।",
+            "मुझे फ़ोन करो।"
+          ],
+          "to": "end_phone"
+        },
+        {
+          "english": "Tell him to come back with the money.",
+          "answers": [
+            "पैसे लेकर वापस आ जाना।",
+            "पैसे लेकर वापस आओ।",
+            "पैसे लेकर आ जाना।"
+          ],
+          "to": "end_money"
+        }
+      ]
+    },
+    {
+      "id": "end_gone",
+      "text": [
+        "फ़रहान ने फिर कुछ नहीं कहा, और वह सो गया।",
+        "सुबह वह घर में नहीं था। जाने से पहले उसने मुझसे कुछ नहीं कहा। शायद उसे लगता है कि अब मैं उसका दोस्त नहीं हूँ।",
+        "फिर उसका फ़ोन कभी नहीं आया।"
+      ],
+      "english": [
+        "Farhan didn't say anything after that, and he fell asleep.",
+        "In the morning he wasn't in the house. He didn't say anything to me before he left. Maybe he thinks that I'm not his friend any more.",
+        "He never phoned after that."
+      ]
+    },
+    {
+      "id": "end_phone",
+      "text": [
+        "बाद में उसका फ़ोन आया। “भाई, मैं हूँ, फ़रहान! मैं पुणे में हूँ, और यहाँ काम बहुत अच्छा है! और तुम्हारे पैसे…”",
+        "“पैसे की बात बाद में,” मैंने कहा। “तुम कैसे हो?”",
+        "हमने स्कूल के बारे में बहुत बात की। मेरे पैसे अभी वापस नहीं आए थे। लेकिन मेरा दोस्त वापस आ गया था।"
+      ],
+      "english": [
+        "Later he phoned. “Brother, it's me, Farhan! I'm in Pune, and the work here is very good! And your money…”",
+        "“We'll talk about the money later,” I said. “How are you?”",
+        "We talked a lot about school. My money hadn't come back yet. But my friend had come back."
+      ]
+    },
+    {
+      "id": "end_ride",
+      "text": [
+        "गाड़ी में हमारे पास बहुत समय था। “देखो, हमारा स्कूल!” फ़रहान ने कहा।",
+        "हमने स्कूल के बारे में बहुत बात की। हम बहुत खुश थे।",
+        "पुणे में फ़रहान ने कहा, “भाई, तुमने मेरी बहुत मदद की।”",
+        "“फिर से मेरे घर आ जाना,” मैंने कहा। “और बस एक रात के लिए नहीं।”"
+      ],
+      "english": [
+        "We had a lot of time in the car. “Look, our school!” said Farhan.",
+        "We talked a lot about school. We were very happy.",
+        "In Pune Farhan said, “Brother, you've helped me a lot.”",
+        "“Come to my house again,” I said. “And not just for one night.”"
+      ]
+    },
+    {
+      "id": "end_money",
+      "text": [
+        "बाद में एक आदमी मेरे घर आया। “फ़रहान ने मुझसे कहा, ‘ये पैसे मेरे दोस्त को दे देना,’” उसने कहा। उसके हाथ में मेरे पैसे थे।",
+        "“और फ़रहान कहाँ है?”",
+        "“वह पुणे में काम कर रहा है,” आदमी ने कहा।",
+        "अब मेरे पैसे मेरे पास थे। लेकिन फ़रहान नहीं आया, और उसका फ़ोन भी नहीं आया।"
+      ],
+      "english": [
+        "Later a man came to my house. “Farhan told me, ‘Give this money to my friend,’” he said. He had my money in his hand.",
+        "“And where's Farhan?”",
+        "“He's working in Pune,” said the man.",
+        "Now I had my money. But Farhan didn't come, and he didn't phone either."
+      ]
+    },
+    {
+      "id": "end_cash",
+      "text": [
+        "“ठीक है, भाई,” फ़रहान ने कहा। मैं वापस अंदर गया। पैसे अभी भी मेरे हाथ में थे।",
+        "सुबह फ़रहान वहाँ नहीं था। और अब मुझे नहीं पता कि वह कहाँ है।"
+      ],
+      "english": [
+        "“All right, brother,” said Farhan. I went back inside. The money was still in my hand.",
+        "In the morning Farhan wasn't there. And now I don't know where he is."
+      ]
+    },
+    {
+      "id": "end_alone",
+      "text": [
+        "सुबह मैंने बाहर देखा। फ़रहान वहाँ नहीं था।",
+        "मुझे नहीं पता कि वह उस रात कहाँ सोया। और आज भी मुझे नहीं पता कि वह कहाँ है।"
+      ],
+      "english": [
+        "In the morning I looked outside. Farhan wasn't there.",
+        "I don't know where he slept that night. And even today I don't know where he is."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "language": "deu",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "Der Gartenzwerg",
+  "title_english": "The Garden Gnome",
+  "genre": "comedy of manners",
+  "names": [
+    "Pohl",
+    "Ilse"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Gartenzwerg",
+        "Zwerg",
+        "Zwerge"
+      ],
+      "english": "garden gnome"
+    },
+    {
+      "forms": [
+        "Garten"
+      ],
+      "english": "garden"
+    },
+    {
+      "forms": [
+        "Schuppen"
+      ],
+      "english": "shed"
+    },
+    {
+      "forms": [
+        "nackt"
+      ],
+      "english": "naked"
+    },
+    {
+      "forms": [
+        "schauen"
+      ],
+      "english": "to look"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Meine Mutter hat einen Garten. Viele Leute aus der Stadt haben hier einen Garten, und fast alle haben auch einen Gartenzwerg.",
+        "Aber jetzt sind die Zwerge weg, alle! Und niemand weiß, wer das war.",
+        "„Ich werde sie finden!“, sagt Herr Pohl. Sein Garten ist gleich hier bei uns, und was er sagt, das wird gemacht. Heute will er in alle Schuppen schauen.",
+        "Ich bin heute bei Mama im Garten und will nur schnell etwas aus dem Schuppen holen. Ich mache die Tür auf, und da sind sie: die Zwerge. Alle Zwerge!",
+        "„Oh“, sagt Mama. „Das solltest du nicht sehen.“"
+      ],
+      "english": [
+        "My mother has a garden. Many people from the city have a garden here, and almost all of them have a garden gnome too.",
+        "But now the gnomes are gone, all of them! And nobody knows who did it.",
+        "“I'm going to find them!” says Mr. Pohl. His garden is right next to ours, and what he says gets done. Today he wants to look in all the sheds.",
+        "Today I'm with Mom in her garden, and I just want to get something from the shed. I open the door, and there they are: the gnomes. All of them!",
+        "“Oh,” says Mom. “You weren't supposed to see that.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she did that.",
+          "answers": [
+            "Warum hast du das gemacht?",
+            "Mama, warum hast du das gemacht?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that the gnomes have to go back.",
+          "answers": [
+            "Die Zwerge müssen zurück.",
+            "Die Zwerge müssen wieder zurück.",
+            "Mama, die Zwerge müssen zurück!"
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "„Wegen Pohl!“, sagt Mama. „Ich hatte doch auch einen Zwerg. Weißt du noch?“",
+        "Ja, das weiß ich noch gut. Der Zwerg von Mama war nackt.",
+        "„Pohl hat gesagt: ‚Das geht nicht, Ilse. Ein Gartenzwerg ist nicht nackt!‘ Und dann ist er mit meinem Zwerg nach Hause gegangen! Die Leute haben nichts gesagt. Niemand wollte mir helfen.“",
+        "„Und deshalb hast du jetzt ihre Zwerge?“",
+        "„Ja“, sagt Mama. „Wenn ich keinen Zwerg haben kann, dann soll niemand einen haben!“",
+        "Und da kommt Herr Pohl. „Ilse!“, sagt er. „Ich muss mal in deinen Schuppen schauen.“"
+      ],
+      "english": [
+        "“Because of Pohl!” says Mom. “I had a gnome too, you know. Do you remember?”",
+        "Yes, I remember well. Mom's gnome was naked.",
+        "“Pohl said, ‘That won't do, Ilse. A garden gnome isn't naked!’ And then he went home with my gnome! The people said nothing. Nobody wanted to help me.”",
+        "“And that's why you have their gnomes now?”",
+        "“Yes,” says Mom. “If I can't have a gnome, then nobody should have one!”",
+        "And there comes Mr. Pohl. “Ilse!” he says. “I need to take a look in your shed.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that there are no gnomes here.",
+          "answers": [
+            "Hier sind keine Zwerge.",
+            "Herr Pohl, hier sind keine Zwerge."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell him that the gnomes are here.",
+          "answers": [
+            "Die Zwerge sind hier.",
+            "Herr Pohl, die Zwerge sind hier."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Ask Pohl where Mom's gnome is.",
+          "answers": [
+            "Und wo ist der Zwerg von Mama?",
+            "Wo ist der Zwerg von Mama?",
+            "Und wo ist ihr Zwerg?"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "„Nein!“, sagt Mama. „Zuerst will ich meinen Zwerg zurück! Ich hatte doch auch einen. Weißt du noch?“",
+        "Ja, das weiß ich noch gut. Der Zwerg von Mama war nackt.",
+        "„Pohl hat gesagt: ‚Das geht nicht, Ilse. Ein Gartenzwerg ist nicht nackt!‘ Und dann ist er mit meinem Zwerg nach Hause gegangen! Die Leute haben nichts gesagt. Niemand wollte mir helfen.“",
+        "„Und deshalb hast du jetzt ihre Zwerge?“",
+        "„Ja“, sagt Mama. „Wenn ich keinen Zwerg haben kann, dann soll niemand einen haben!“",
+        "Und da kommt Herr Pohl. „Ilse!“, sagt er. „Ich muss mal in deinen Schuppen schauen.“"
+      ],
+      "english": [
+        "“No!” says Mom. “First I want my gnome back! I had one too, you know. Do you remember?”",
+        "Yes, I remember well. Mom's gnome was naked.",
+        "“Pohl said, ‘That won't do, Ilse. A garden gnome isn't naked!’ And then he went home with my gnome! The people said nothing. Nobody wanted to help me.”",
+        "“And that's why you have their gnomes now?”",
+        "“Yes,” says Mom. “If I can't have a gnome, then nobody should have one!”",
+        "And there comes Mr. Pohl. “Ilse!” he says. “I need to take a look in your shed.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that there are no gnomes here.",
+          "answers": [
+            "Hier sind keine Zwerge.",
+            "Herr Pohl, hier sind keine Zwerge."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell him that the gnomes are here.",
+          "answers": [
+            "Die Zwerge sind hier.",
+            "Herr Pohl, die Zwerge sind hier."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Ask Pohl where Mom's gnome is.",
+          "answers": [
+            "Und wo ist der Zwerg von Mama?",
+            "Wo ist der Zwerg von Mama?",
+            "Und wo ist ihr Zwerg?"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "„Dann kann ich ja schnell mal in den Schuppen schauen“, sagt Pohl.",
+        "„Nein!“, sagt Mama. „Da ist unser Hund. Er will schlafen.“",
+        "„Ihr habt doch keinen Hund, Ilse!“",
+        "Mama sieht mich an. Ich soll ihr helfen."
+      ],
+      "english": [
+        "“Then I can just take a quick look in the shed,” says Pohl.",
+        "“No!” says Mom. “Our dog is in there. He wants to sleep.”",
+        "“But you don't have a dog, Ilse!”",
+        "Mom looks at me. I'm supposed to help her."
+      ],
+      "choices": [
+        {
+          "english": "Say that you got him yesterday.",
+          "answers": [
+            "Wir haben ihn gestern bekommen.",
+            "Wir haben ihn erst gestern bekommen."
+          ],
+          "to": "dog"
+        },
+        {
+          "english": "Tell him the truth: the gnomes are here.",
+          "answers": [
+            "Die Zwerge sind hier.",
+            "Herr Pohl, die Zwerge sind hier."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "dog",
+      "text": [
+        "Pohl bleibt draußen. Er hat Angst, wenn irgendwo ein Hund ist.",
+        "„Na gut“, sagt er. „Aber morgen ist der Hund nicht mehr da, und dann will ich in den Schuppen schauen!“ Dann geht er.",
+        "„Und was machen wir morgen?“, sagt Mama. „Wir haben doch keinen Hund!“"
+      ],
+      "english": [
+        "Pohl stays outside. He's scared whenever there's a dog somewhere.",
+        "“All right,” he says. “But tomorrow the dog won't be here anymore, and then I want to look in the shed!” Then he leaves.",
+        "“And what do we do tomorrow?” says Mom. “We don't have a dog!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you'll have to buy one.",
+          "answers": [
+            "Dann müssen wir einen kaufen.",
+            "Wir müssen einen kaufen.",
+            "Dann kaufen wir einen."
+          ],
+          "to": "end_dog"
+        },
+        {
+          "english": "Suggest bringing the gnomes back this evening.",
+          "answers": [
+            "Wir bringen die Zwerge heute Abend zurück.",
+            "Heute Abend bringen wir die Zwerge zurück."
+          ],
+          "to": "end_pohl"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "Pohl geht in den Schuppen. Da sind sie, alle Zwerge.",
+        "„Ilse! Du warst das?“, sagt er. „Das werde ich der Polizei sagen!“",
+        "„Gern!“, sagt Mama. „Dann reden wir auch über meinen Zwerg! Wo ist der denn jetzt? Bei dir!“"
+      ],
+      "english": [
+        "Pohl goes into the shed. There they are, all the gnomes.",
+        "“Ilse! It was you?” he says. “I'm going to tell the police!”",
+        "“Gladly!” says Mom. “Then we'll talk about my gnome too! And where is he now? At your place!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to give Mom her gnome back.",
+          "answers": [
+            "Geben Sie ihr den Zwerg zurück!",
+            "Geben Sie Mama den Zwerg zurück!",
+            "Geben Sie Mama ihren Zwerg zurück!"
+          ],
+          "to": "end_trade"
+        },
+        {
+          "english": "Tell him that you're sorry.",
+          "answers": [
+            "Es tut mir leid.",
+            "Es tut mir leid, Herr Pohl.",
+            "Tut mir leid."
+          ],
+          "to": "end_sorry"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "„Bei mir, und da bleibt er auch“, sagt Pohl. „Er ist nackt! Was sollen denn die Kinder denken?“",
+        "„Die Kinder waren immer so glücklich, wenn sie ihn gesehen haben!“, sagt Mama. „Und die Leute haben nur Angst, dir das zu sagen.“"
+      ],
+      "english": [
+        "“At my place, and that's where he's staying,” says Pohl. “He's naked! What are the children supposed to think?”",
+        "“The children were always so happy when they saw him!” says Mom. “And the people are just afraid to tell you that.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest asking the people.",
+          "answers": [
+            "Fragen wir die Leute!",
+            "Dann fragen wir die Leute!",
+            "Wir können die Leute fragen."
+          ],
+          "to": "end_vote"
+        },
+        {
+          "english": "Tell him to give Mom her gnome back.",
+          "answers": [
+            "Geben Sie ihr den Zwerg zurück!",
+            "Geben Sie Mama den Zwerg zurück!",
+            "Geben Sie Mama ihren Zwerg zurück!"
+          ],
+          "to": "end_deal"
+        }
+      ]
+    },
+    {
+      "id": "end_dog",
+      "text": [
+        "Am Tag danach ist wirklich ein Hund im Schuppen. Und da kommt auch Pohl.",
+        "Der Hund ist sehr glücklich, dass Pohl da ist. Pohl ist nicht glücklich.",
+        "„Und wie lange wird er da bleiben?“, will Pohl wissen.",
+        "„Für immer“, sagt Mama. „Er ist so gern im Schuppen.“",
+        "Da geht Pohl wieder. In den Schuppen will er jetzt nicht mehr schauen.",
+        "Die Leute werden ihre Zwerge wohl nie finden. Mama hat auch keinen Zwerg im Garten, aber sie hat jetzt einen Hund.",
+        "„Der ist auch nackt“, sagt sie. „Und niemand hat etwas gesagt!“"
+      ],
+      "english": [
+        "The next day there really is a dog in the shed. And here comes Pohl too.",
+        "The dog is very happy that Pohl is here. Pohl isn't happy.",
+        "“And how long is he going to stay there?” Pohl wants to know.",
+        "“Forever,” says Mom. “He likes being in the shed so much.”",
+        "So Pohl leaves again. He doesn't want to look in the shed anymore.",
+        "The people will probably never find their gnomes. Mom has no gnome in her garden either, but now she has a dog.",
+        "“He's naked too,” she says. “And nobody has said anything!”"
+      ]
+    },
+    {
+      "id": "end_pohl",
+      "text": [
+        "„Gut“, sagt Mama. „Aber wir bringen sie alle zu Pohl!“ Und das machen wir.",
+        "Am Tag danach sind alle Zwerge wieder da. Aber sie sind alle im Garten von Pohl!",
+        "„Herr Pohl, Sie waren das?“, sagen die Leute.",
+        "„Nein!“, sagt er. „Das war ich nicht!“",
+        "„Doch!“, sagt eine Frau. „Den Zwerg von Ilse haben Sie ja auch!“",
+        "Was soll Pohl da noch sagen? Alle bekommen ihren Zwerg zurück, und Mama auch.",
+        "„Er ist wieder da!“, sagt sie. „Und er ist immer noch nackt!“"
+      ],
+      "english": [
+        "“All right,” says Mom. “But we'll bring them all to Pohl!” And that's what we do.",
+        "The next day all the gnomes are back. But they're all in Pohl's garden!",
+        "“Mr. Pohl, it was you?” the people say.",
+        "“No!” he says. “It wasn't me!”",
+        "“Yes, it was!” says a woman. “You have Ilse's gnome too, after all!”",
+        "What can Pohl say to that? Everyone gets their gnome back, and so does Mom.",
+        "“He's back!” she says. “And he's still naked!”"
+      ]
+    },
+    {
+      "id": "end_trade",
+      "text": [
+        "„Aber er ist nackt!“, sagt Pohl.",
+        "„Und er ist mein Zwerg“, sagt Mama. „Du hast ihn nicht gekauft. Willst du das wirklich der Polizei sagen?“",
+        "Das will Pohl nicht. „Na gut“, sagt er. „Dann bekommen alle ihren Zwerg zurück, du auch. Aber die Leute auf der Straße sollen ihn nicht sehen!“",
+        "„Keine Sorge“, sagt Mama.",
+        "Jetzt sind alle Zwerge wieder da. Und der Zwerg von Mama ist dort, wo ihn die Leute auf der Straße nicht sehen können.",
+        "Nur Pohl kann ihn sehen, den ganzen Tag."
+      ],
+      "english": [
+        "“But he's naked!” says Pohl.",
+        "“And he's my gnome,” says Mom. “You didn't buy him. Do you really want to tell the police that?”",
+        "Pohl doesn't. “All right,” he says. “Then everyone gets their gnome back, you too. But the people on the street mustn't see him!”",
+        "“Don't worry,” says Mom.",
+        "Now all the gnomes are back. And Mom's gnome is where the people on the street can't see him.",
+        "Only Pohl can see him, all day long."
+      ]
+    },
+    {
+      "id": "end_deal",
+      "text": [
+        "„Nein!“, sagt Pohl. „Zuerst will ich die Zwerge finden.“",
+        "„Gib mir meinen Zwerg“, sagt Mama. „Dann sind morgen vielleicht alle wieder da.“",
+        "Pohl sieht sie an. Dann sieht er zum Schuppen. Jetzt weiß er es.",
+        "Aber er sagt nichts. Er geht nach Hause und kommt mit dem Zwerg von Mama zurück.",
+        "Am Tag danach sind alle Zwerge wieder da. „Wer war das denn nun?“, wollen die Leute wissen.",
+        "„Keine Ahnung“, sagt Pohl.",
+        "„Keine Ahnung“, sagt Mama."
+      ],
+      "english": [
+        "“No!” says Pohl. “First I want to find the gnomes.”",
+        "“Give me my gnome,” says Mom. “Then maybe they'll all be back tomorrow.”",
+        "Pohl looks at her. Then he looks at the shed. Now he knows.",
+        "But he says nothing. He goes home and comes back with Mom's gnome.",
+        "The next day all the gnomes are back. “So who was it?” the people want to know.",
+        "“No idea,” says Pohl.",
+        "“No idea,” says Mom."
+      ]
+    },
+    {
+      "id": "end_sorry",
+      "text": [
+        "„Mir nicht!“, sagt Mama.",
+        "„Bringen Sie die Zwerge zurück“, sagt Pohl zu mir. „Dann muss ich der Polizei nichts sagen.“",
+        "„Und mein Zwerg?“, will Mama wissen.",
+        "„Der bleibt bei mir“, sagt Pohl.",
+        "Ich will keine Probleme. Also bringe ich die Zwerge zurück, ganz allein.",
+        "Jetzt haben alle ihren Zwerg wieder. Nur Mama hat keinen.",
+        "„Du hättest mir helfen sollen, nicht ihm“, sagt sie.",
+        "Heute will sie nicht mehr mit mir reden."
+      ],
+      "english": [
+        "“I'm not!” says Mom.",
+        "“Bring the gnomes back,” Pohl says to me. “Then I don't have to tell the police anything.”",
+        "“And my gnome?” Mom wants to know.",
+        "“He's staying with me,” says Pohl.",
+        "I don't want any trouble. So I bring the gnomes back, all alone.",
+        "Now everyone has their gnome back. Only Mom doesn't have one.",
+        "“You should have helped me, not him,” she says.",
+        "Today she doesn't want to talk to me anymore."
+      ]
+    },
+    {
+      "id": "end_vote",
+      "text": [
+        "Also kommen alle Leute zu uns. „Soll der Zwerg von Mama wieder in den Garten?“, will ich wissen.",
+        "„Ja!“, sagt ein Mädchen. „Ich mag ihn!“",
+        "„Ich auch“, sagt eine Frau.",
+        "Und dann sagen es alle. Jetzt muss Pohl den Zwerg holen.",
+        "„Warum sagt ihr das erst jetzt?“, will Mama wissen. Aber sie ist glücklich.",
+        "Dann macht sie den Schuppen auf: „Hier sind eure Zwerge.“",
+        "„Ilse, du warst das?“, sagen die Leute.",
+        "„Ja. Und? Ist es schön, so ganz ohne Zwerg?“"
+      ],
+      "english": [
+        "So all the people come to us. “Should Mom's gnome go back in the garden?” I want to know.",
+        "“Yes!” says a girl. “I like him!”",
+        "“Me too,” says a woman.",
+        "And then everyone says it. Now Pohl has to go and get the gnome.",
+        "“Why are you only saying that now?” Mom wants to know. But she's happy.",
+        "Then she opens the shed. “Here are your gnomes.”",
+        "“Ilse, it was you?” the people say.",
+        "“Yes. Well? Is it nice, with no gnome at all?”"
+      ]
+    }
+  ]
+}

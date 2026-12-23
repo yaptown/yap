@@ -1,0 +1,470 @@
+{
+  "language": "tha",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "พระเอกไม่มา",
+  "title_english": "The Leading Man Won't Come",
+  "genre": "workplace comedy",
+  "names": [
+    "ยอดชาย",
+    "จันทร์แรม"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ลิเก"
+      ],
+      "english": "likay (Thai folk theatre, with a lot of singing)"
+    },
+    {
+      "forms": [
+        "พระเอก"
+      ],
+      "english": "leading man, hero"
+    },
+    {
+      "forms": [
+        "เวที"
+      ],
+      "english": "stage"
+    },
+    {
+      "forms": [
+        "ชุด"
+      ],
+      "english": "costume, outfit"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ผมทำงานกับลิเกของพี่จันทร์แรมมาสองปีแล้ว ผมแค่ยกของ แต่ผมดูทุกคืน ก็เลยจำได้ทุกคำ",
+        "คืนนี้คนมาดูเยอะมาก แต่พี่ยอดชาย พระเอกของเรา ไม่ยอมขึ้นเวที",
+        "“เขานั่งอยู่ในรถ ไม่ยอมออกมา” พี่จันทร์แรมบอก “แม่เขามาดูลิเก คนที่ถือดอกไม้อยู่หน้าเวทีนั่นไง แม่ไม่อยากให้เขาเล่นลิเก เขาก็เลยโกหกแม่ว่าเขาทำงานบริษัท”",
+        "“ถ้าไม่มีพระเอก เราก็เล่นไม่ได้ ต้องคืนเงินให้ทุกคน ทำยังไงดี”"
+      ],
+      "english": [
+        "I've worked with Chanraem's likay troupe for two years. I only carry things, but I watch every night, so I know every word.",
+        "A lot of people have come tonight. But Yotchai, our leading man, won't go on stage.",
+        "“He's sitting in his car and won't come out,” says Chanraem. “His mother has come to see the show. That's her, in front of the stage, holding flowers. She doesn't want him to do likay, so he lied to her and said he works for a company.”",
+        "“Without a leading man we can't do the show. We'll have to give everyone their money back. What should we do?”"
+      ],
+      "choices": [
+        {
+          "english": "Offer to be the leading man yourself.",
+          "answers": [
+            "ให้ผมเล่นเป็นพระเอกไหมครับ",
+            "ผมเล่นเป็นพระเอกเองครับ",
+            "ผมเล่นเองครับ"
+          ],
+          "to": "try"
+        },
+        {
+          "english": "Say you'll go and talk to Yotchai.",
+          "answers": [
+            "ผมจะไปคุยกับพี่ยอดชายครับ",
+            "ผมไปคุยกับเขาเองครับ",
+            "เดี๋ยวผมไปคุยกับพี่ยอดชายครับ"
+          ],
+          "to": "car"
+        }
+      ]
+    },
+    {
+      "id": "try",
+      "text": [
+        "“เธอเหรอ เธอไม่เคยเล่นลิเกเลยนะ”",
+        "“แต่ผมจำได้หมดครับ”",
+        "“งั้นร้องเพลงสุดท้ายให้พี่ฟังหน่อย”",
+        "ในเรื่องนี้ พระเอกโกหกเจ้าหญิงว่าเขามีเงินมาก ในเพลงสุดท้าย เขาบอกความจริงว่าเขาเป็นแค่คนเลี้ยงม้า",
+        "ผมร้องจนจบ พี่จันทร์แรมยิ้ม “ร้องดีนี่! แต่คืนนี้คนเยอะมากนะ กลัวหรือเปล่า”"
+      ],
+      "english": [
+        "“You? You've never been in a show.”",
+        "“But I remember all of it.”",
+        "“Then sing me the last song.”",
+        "In this show, the hero lies to the princess and says he's rich. In the last song, he tells her the truth: he's only a man who looks after horses.",
+        "I sing it to the end. Chanraem smiles. “You sing well! But there are a lot of people tonight. Are you afraid?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're not afraid.",
+          "answers": [
+            "ไม่กลัวครับ",
+            "ผมไม่กลัวครับ",
+            "ไม่กลัวเลยครับ"
+          ],
+          "to": "stage"
+        },
+        {
+          "english": "Say you're afraid, and you'll go and talk to Yotchai first.",
+          "answers": [
+            "กลัวครับ ผมไปคุยกับพี่ยอดชายก่อนนะครับ",
+            "กลัวครับ ผมจะไปคุยกับพี่ยอดชายก่อน",
+            "ผมกลัวครับ ขอไปคุยกับพี่ยอดชายก่อน"
+          ],
+          "to": "car"
+        }
+      ]
+    },
+    {
+      "id": "car",
+      "text": [
+        "พี่ยอดชายนั่งอยู่ในรถคนเดียว ชุดพระเอกก็อยู่ในรถ แต่เขายังไม่ได้ใส่",
+        "“แม่บอกว่าเล่นลิเกแล้วจะไม่มีเงินกินข้าว” เขาบอกผม “พี่ก็เลยโกหกแม่ โกหกมาห้าปีแล้ว”",
+        "“ถ้าแม่เห็นพี่บนเวที แม่จะเสียใจมาก”"
+      ],
+      "english": [
+        "Yotchai is sitting alone in his car. The hero's costume is in the car too, but he hasn't put it on.",
+        "“My mother says that if I do likay, I won't have money to eat,” he tells me. “So I lied to her. I've been lying for five years.”",
+        "“If my mother sees me on stage, she'll be very sad.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to tell his mother.",
+          "answers": [
+            "พี่ต้องบอกแม่นะครับ",
+            "บอกแม่เถอะครับ",
+            "พี่บอกแม่เถอะครับ"
+          ],
+          "to": "afraid"
+        },
+        {
+          "english": "Tell him to give you the costume: you'll play.",
+          "answers": [
+            "ขอชุดหน่อยครับ ผมจะเล่นเอง",
+            "เอาชุดให้ผมเถอะครับ ผมจะเล่นเอง",
+            "ขอชุดครับ ผมเล่นเอง"
+          ],
+          "to": "stage"
+        },
+        {
+          "english": "Offer to go and talk to his mother.",
+          "answers": [
+            "ผมไปคุยกับแม่พี่ให้ไหมครับ",
+            "ผมจะไปคุยกับแม่พี่ให้ครับ",
+            "ให้ผมไปคุยกับแม่พี่ไหมครับ"
+          ],
+          "to": "mother"
+        }
+      ]
+    },
+    {
+      "id": "afraid",
+      "text": [
+        "“พี่ก็อยากบอก แต่พี่กลัว แม่ขายปลาทุกวันเพื่อให้พี่ได้เรียนหนังสือ แม่อยากให้พี่มีงานดีๆ”",
+        "“แล้วพี่ชอบเล่นลิเกไหมครับ”",
+        "“ชอบสิ ชอบที่สุดในโลกเลย”"
+      ],
+      "english": [
+        "“I want to tell her, but I'm afraid. My mother sold fish every day so that I could go to school. She wants me to have a good job.”",
+        "“And do you like doing likay?”",
+        "“Of course. More than anything in the world.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to give you the costume: you'll play.",
+          "answers": [
+            "ขอชุดหน่อยครับ ผมจะเล่นเอง",
+            "เอาชุดให้ผมเถอะครับ ผมจะเล่นเอง",
+            "ขอชุดครับ ผมเล่นเอง"
+          ],
+          "to": "stage"
+        },
+        {
+          "english": "Offer to go and talk to his mother.",
+          "answers": [
+            "ผมไปคุยกับแม่พี่ให้ไหมครับ",
+            "ผมจะไปคุยกับแม่พี่ให้ครับ",
+            "ให้ผมไปคุยกับแม่พี่ไหมครับ"
+          ],
+          "to": "mother"
+        }
+      ]
+    },
+    {
+      "id": "stage",
+      "text": [
+        "ไม่มีเวลาแล้ว พี่จันทร์แรมก็เลยให้ผมลอง ผมไปเอาชุดจากพี่ยอดชายมาใส่ แล้วก็ขึ้นเวทีไปกับพี่จันทร์แรม พี่เขาเล่นเป็นเจ้าหญิง",
+        "คนดูเงียบกันหมด แล้วเด็กคนหนึ่งก็พูดว่า “แม่ นั่นคนยกของนี่!”",
+        "ทุกคนหัวเราะ"
+      ],
+      "english": [
+        "There's no time left, so Chanraem lets me try. I get the costume from Yotchai, put it on, and go on stage with Chanraem. She plays the princess.",
+        "The audience goes quiet. Then a child says, “Mom, that's the man who carries things!”",
+        "Everyone laughs."
+      ],
+      "choices": [
+        {
+          "english": "Tell everyone that the leading man hasn't come, so you'll play.",
+          "answers": [
+            "พระเอกไม่มาครับ ผมจะเล่นเอง",
+            "พระเอกไม่มา ผมก็เลยเล่นเองครับ",
+            "คืนนี้พระเอกไม่มาครับ ผมเล่นเอง"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Just start singing.",
+          "answers": [
+            "ผมเริ่มร้องเพลงเลย",
+            "ผมจะร้องเพลงเลย",
+            "เริ่มร้องเพลงเลย"
+          ],
+          "to": "sing"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "“พระเอกไม่มาครับ” ผมบอกคนดู “ผมเป็นคนยกของจริงๆ แต่ผมจำลิเกเรื่องนี้ได้ทุกคำ”",
+        "คนดูหัวเราะอีก แต่คราวนี้ไม่เหมือนเดิม “งั้นก็เล่นเลย!”",
+        "ผมร้อง ผมเล่น คนดูสนุกกันมาก จนถึงเพลงสุดท้าย เพลงที่พระเอกบอกความจริงกับเจ้าหญิงว่าเขาไม่มีเงิน",
+        "แล้วผมก็เห็นพี่ยอดชาย เขาออกมาจากรถแล้ว เขาหลบอยู่ใกล้เวที ไม่ให้แม่เห็น แต่เขาร้องเพลงนี้ไปกับผม เขาคงอยากขึ้นมาบนนี้มาก"
+      ],
+      "english": [
+        "“The leading man hasn't come,” I tell the audience. “I really am the man who carries things. But I know every word of this show.”",
+        "The audience laughs again, but it's different this time. “Go on, then!”",
+        "I sing and I act, and everyone has a great time, until we get to the last song. It's the one where the hero tells the princess the truth: he has no money.",
+        "Then I see Yotchai. He's come out of his car. He's hiding near the stage so that his mother won't see him, but he's singing this song along with me. He must really want to be up here."
+      ],
+      "choices": [
+        {
+          "english": "Sing the last song yourself.",
+          "answers": [
+            "ผมจะร้องเอง",
+            "ผมร้องเพลงสุดท้ายเอง",
+            "ผมจะร้องเพลงสุดท้ายเอง"
+          ],
+          "to": "end_self"
+        },
+        {
+          "english": "Call Yotchai up onto the stage.",
+          "answers": [
+            "พี่ยอดชาย ขึ้นมาบนเวทีครับ",
+            "พี่ยอดชาย ขึ้นมาเลยครับ",
+            "ผมเรียกพี่ยอดชายขึ้นเวที"
+          ],
+          "to": "end_up"
+        }
+      ]
+    },
+    {
+      "id": "sing",
+      "text": [
+        "ผมร้องเพลงแรก ร้องไปนิดหน่อย คนดูก็หยุดหัวเราะ แล้วก็เริ่มฟัง",
+        "“คนยกของร้องดีนะเนี่ย” ผมได้ยินใครคนหนึ่งพูด ผมดีใจมาก ก็เลยร้องต่อ",
+        "เราเล่นไปจนถึงเพลงสุดท้าย เพลงที่พระเอกบอกความจริงกับเจ้าหญิงว่าเขาไม่มีเงิน",
+        "แล้วผมก็เห็นพี่ยอดชาย เขาออกมาจากรถแล้ว เขาหลบอยู่ใกล้เวที ไม่ให้แม่เห็น แต่เขาร้องเพลงนี้ไปกับผม เขาคงอยากขึ้นมาบนนี้มาก"
+      ],
+      "english": [
+        "I sing the first song. After a little while the audience stops laughing and starts to listen.",
+        "“The man who carries things sings well!” I hear someone say. That makes me so happy that I keep singing.",
+        "We go on until the last song. It's the one where the hero tells the princess the truth: he has no money.",
+        "Then I see Yotchai. He's come out of his car. He's hiding near the stage so that his mother won't see him, but he's singing this song along with me. He must really want to be up here."
+      ],
+      "choices": [
+        {
+          "english": "Sing the last song yourself.",
+          "answers": [
+            "ผมจะร้องเอง",
+            "ผมร้องเพลงสุดท้ายเอง",
+            "ผมจะร้องเพลงสุดท้ายเอง"
+          ],
+          "to": "end_self"
+        },
+        {
+          "english": "Call Yotchai up onto the stage.",
+          "answers": [
+            "พี่ยอดชาย ขึ้นมาบนเวทีครับ",
+            "พี่ยอดชาย ขึ้นมาเลยครับ",
+            "ผมเรียกพี่ยอดชายขึ้นเวที"
+          ],
+          "to": "end_up"
+        }
+      ]
+    },
+    {
+      "id": "mother",
+      "text": [
+        "พี่ยอดชายไม่ห้ามผม ผมก็เลยไปหาแม่ของเขาที่หน้าเวที “สวัสดีครับแม่ ผมทำงานกับพี่ยอดชายครับ”",
+        "“อยู่บริษัทเดียวกันเหรอลูก” แม่ดีใจมาก",
+        "“ดอกไม้นี่แม่เอามาให้พระเอก แม่ชอบลิเกมากเลย ยอดชายก็ชอบนะ ตอนเป็นเด็ก เขาร้องทุกวันเลย”"
+      ],
+      "english": [
+        "Yotchai doesn't stop me, so I go to his mother in front of the stage. “Hello, ma'am. I work with Yotchai.”",
+        "“You're at the same company?” She's delighted.",
+        "“I brought these flowers for the leading man. I love likay. Yotchai loves it too, you know. When he was a child, he sang it every day.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: her son is the leading man.",
+          "answers": [
+            "พี่ยอดชายเป็นพระเอกครับ",
+            "ลูกแม่เป็นพระเอกครับ",
+            "พระเอกคือพี่ยอดชายครับ"
+          ],
+          "to": "known"
+        },
+        {
+          "english": "Let her believe it: say yes, you work together.",
+          "answers": [
+            "ใช่ครับ เราทำงานด้วยกัน",
+            "ครับ เราทำงานด้วยกันครับ",
+            "ใช่ครับ ผมทำงานกับเขา"
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "“แล้วเขาทำงานเป็นยังไงบ้างลูก เขาไม่ค่อยเล่าให้แม่ฟังเลย”",
+        "“เขาเก่งมากครับ ทุกคนชอบเขา” ผมตอบ เรื่องนี้ผมไม่ได้โกหก",
+        "“ดีแล้ว” แม่บอก แต่แม่ไม่ยิ้ม “เขาอยากเล่นลิเกมาตั้งแต่เด็ก แต่แม่ไม่ให้เล่น แม่กลัวเขาไม่มีเงิน ตอนนี้แม่คิดว่าแม่ผิด แม่อยากฟังเขาร้องอีก”"
+      ],
+      "english": [
+        "“And how is he doing at work? He hardly tells me anything.”",
+        "“He's very good. Everybody likes him,” I answer. That part isn't a lie.",
+        "“That's good,” she says, but she isn't smiling. “He's wanted to do likay ever since he was a child, but I wouldn't let him. I was afraid he'd have no money. Now I think I was wrong. I'd love to hear him sing again.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: her son is the leading man.",
+          "answers": [
+            "พี่ยอดชายเป็นพระเอกครับ",
+            "ลูกแม่เป็นพระเอกครับ",
+            "พระเอกคือพี่ยอดชายครับ"
+          ],
+          "to": "known"
+        },
+        {
+          "english": "Go and tell Yotchai what she said.",
+          "answers": [
+            "ผมจะไปบอกพี่ยอดชาย",
+            "ผมไปบอกพี่ยอดชาย",
+            "ผมจะไปเล่าให้พี่ยอดชายฟัง"
+          ],
+          "to": "end_told"
+        }
+      ]
+    },
+    {
+      "id": "known",
+      "text": [
+        "“ยอดชายเหรอ เป็นพระเอก” แม่ตกใจมาก “แล้วบริษัทล่ะ”",
+        "“ไม่มีครับ ผมขอโทษครับแม่ เขากลัวแม่เสียใจ ก็เลยไม่ได้บอก ตอนนี้เขานั่งอยู่ในรถ ไม่ยอมขึ้นเวที เพราะกลัวแม่เห็นครับ”",
+        "“โกหกแม่มาตั้งห้าปี!” แม่โกรธ แล้วแม่ก็มองคนที่นั่งรออยู่ “คนเยอะขนาดนี้ มาดูลูกแม่กันหมดเลยเหรอ”"
+      ],
+      "english": [
+        "“Yotchai? The leading man?” She's shocked. “And the company?”",
+        "“There isn't one. I'm sorry, ma'am. He was afraid you'd be sad, so he didn't tell you. Right now he's sitting in his car. He won't go on stage, because he's afraid you'll see him.”",
+        "“He's been lying to me for five whole years!” She's angry. Then she looks at the people sitting and waiting. “Have all these people come to see my son?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to come to the car with you.",
+          "answers": [
+            "ไปหาเขาที่รถกันครับ",
+            "ไปที่รถกับผมนะครับ",
+            "แม่ไปที่รถกับผมเถอะครับ"
+          ],
+          "to": "end_car"
+        },
+        {
+          "english": "Tell her to wait here while you go and get him.",
+          "answers": [
+            "แม่รอที่นี่นะครับ ผมจะไปเรียกเขา",
+            "แม่รอตรงนี้นะครับ ผมไปเรียกเขาเอง",
+            "รอที่นี่นะครับ ผมจะไปพาเขามา"
+          ],
+          "to": "end_wait"
+        }
+      ]
+    },
+    {
+      "id": "end_self",
+      "text": [
+        "ผมร้องเพลงสุดท้ายเอง “ข้าไม่มีเงินหรอก ข้าเป็นแค่คนเลี้ยงม้า แต่ข้ารักเจ้าจริงๆ” ผมร้องจบ คนดูก็ลุกขึ้นยืนกันหมด",
+        "แม่ของพี่ยอดชายเอาดอกไม้มาให้ผม “เล่นดีมากเลยลูก ลูกชายแม่ก็เคยอยากเป็นพระเอกนะ แต่แม่ไม่ให้เป็น เสียใจมาจนถึงวันนี้เลย”",
+        "แม่กลับบ้านไป ไม่เห็นลูกชายเลย แต่พี่ยอดชายได้ยินทุกคำ",
+        "ผมเอาดอกไม้ให้เขา “ของพี่ครับ”",
+        "เขาถือดอกไม้ไว้นานมาก “พรุ่งนี้พี่จะกลับบ้าน ไปบอกแม่เอง”"
+      ],
+      "english": [
+        "I sing the last song myself. “I have no money. I'm only a man who looks after horses. But I truly love you.” When I finish, the whole audience stands up.",
+        "Yotchai's mother brings me the flowers. “You were very good. My son once wanted to be a leading man too, but I wouldn't let him. I'm still sorry about it today.”",
+        "She goes home without ever seeing her son. But Yotchai has heard every word.",
+        "I give him the flowers. “These are yours.”",
+        "He holds them for a very long time. “Tomorrow I'm going home to tell her myself.”"
+      ]
+    },
+    {
+      "id": "end_up",
+      "text": [
+        "“พี่ยอดชาย ขึ้นมาครับ!” คนดูดีใจมาก “พระเอกตัวจริงมาแล้ว!”",
+        "แม่ของเขาลุกขึ้นยืน “ยอดชาย…”",
+        "พี่ยอดชายขึ้นมาบนเวที เขากลัวมาก แต่เขาก็ร้องเพลงสุดท้าย “ข้าโกหกมานานแล้ว เพราะข้ากลัวเจ้าเสียใจ” เขาร้องให้เจ้าหญิง แต่เขามองแม่",
+        "เขาร้องจบ แม่ก็เดินมาเอาดอกไม้ให้เขา “ร้องดีกว่าตอนเป็นเด็กอีก แม่ผิดเองที่ไม่ให้ลูกเล่นลิเก” แม่บอก “แต่เรื่องบริษัท พรุ่งนี้เราต้องคุยกันนะ”"
+      ],
+      "english": [
+        "“Yotchai, come up!” The audience is delighted. “The real leading man is here!”",
+        "His mother stands up. “Yotchai…”",
+        "Yotchai comes up on stage. He's very afraid, but he sings the last song. “I have lied for so long, because I was afraid you'd be sad.” He's singing to the princess, but he's looking at his mother.",
+        "When he finishes, his mother walks up and gives him the flowers. “You sing even better than when you were a child. It was wrong of me not to let you do likay,” she says. “But about that company: tomorrow we need to talk.”"
+      ]
+    },
+    {
+      "id": "end_told",
+      "text": [
+        "ผมวิ่งไปที่รถ “แม่พี่บอกว่าแม่ผิดเองที่ไม่ให้พี่เล่นลิเก แม่อยากฟังพี่ร้องอีกครับ”",
+        "“แม่พูดแบบนั้นจริงๆ เหรอ” พี่ยอดชายรีบใส่ชุด แล้วก็วิ่งขึ้นเวทีไปเลย",
+        "เขาเริ่มร้องเพลงแรก แม่ของเขาลุกขึ้นยืน “นั่นลูกชายฉัน!” แม่บอกทุกคน “ลูกชายฉันเอง!” แล้วแม่ก็ร้องไห้ไปด้วย หัวเราะไปด้วย",
+        "ผมดูลิเกเรื่องนี้ทุกคืน แต่คืนนี้ผมไม่ได้ดูพระเอก ผมดูแม่ของพระเอก"
+      ],
+      "english": [
+        "I run to the car. “Your mother says it was wrong of her not to let you do likay. She'd love to hear you sing again.”",
+        "“She really said that?” Yotchai hurries into his costume and runs straight up on stage.",
+        "He starts the first song. His mother stands up. “That's my son!” she tells everyone. “My own son!” And she cries and laughs at the same time.",
+        "I watch this show every night. But tonight I don't watch the leading man. I watch his mother."
+      ]
+    },
+    {
+      "id": "end_car",
+      "text": [
+        "แม่เปิดประตูรถ “ยอดชาย! คนมารอลูกเยอะขนาดนี้ มานั่งอยู่ในรถทำไม”",
+        "“แม่… ผมขอโทษครับ ผมกลัวแม่เสียใจ”",
+        "“แม่เสียใจที่ลูกโกหก แต่เรื่องลิเก คนมารอดูลูกเยอะขนาดนี้ แม่จะไม่ให้เล่นได้ยังไง รีบใส่ชุดเร็วเข้า” แม่ช่วยเขาใส่ชุดเอง",
+        "คืนนั้นพี่ยอดชายร้องดีกว่าทุกคืน แม่ยืนดูอยู่กับผม แล้วก็ถามผมว่า “เขามีเงินกินข้าวใช่ไหมลูก”",
+        "“มีครับแม่” ผมตอบ แม่ก็ยิ้ม"
+      ],
+      "english": [
+        "She opens the car door. “Yotchai! So many people are waiting for you. What are you doing sitting in the car?”",
+        "“Mom… I'm sorry. I was afraid you'd be sad.”",
+        "“I'm sad that you lied. But as for the likay, with so many people waiting to see you, how could I not let you do it? Now hurry up and get dressed.” She helps him into the costume herself.",
+        "That night Yotchai sings better than ever. His mother stands and watches with me. Then she asks me, “He does have money to eat, doesn't he?”",
+        "“He does,” I answer, and she smiles."
+      ]
+    },
+    {
+      "id": "end_wait",
+      "text": [
+        "ผมไปบอกพี่ยอดชายว่าแม่รู้ทุกอย่างแล้ว “แม่โกรธไหม” เขาถาม",
+        "“โกรธครับ แต่แม่ยังนั่งรอดูพี่อยู่”",
+        "เขาใส่ชุด แล้วก็ขึ้นเวที แต่เขาเห็นหน้าแม่ แล้วก็ลืมหมดเลย เขายืนเฉยๆ คนดูเริ่มคุยกัน",
+        "“ร้องเลยลูก!” แม่บอก “ร้องเหมือนตอนเป็นเด็กไง!”",
+        "พี่ยอดชายยิ้ม แล้วเขาก็เริ่มร้อง คืนนั้นเราไม่ต้องคืนเงินให้ใครเลย"
+      ],
+      "english": [
+        "I go and tell Yotchai that his mother knows everything. “Is she angry?” he asks.",
+        "“Yes. But she's still sitting there, waiting to see you.”",
+        "He puts on the costume and goes on stage. But when he sees his mother's face, he forgets everything. He just stands there. People in the audience start talking.",
+        "“Sing, son!” his mother calls. “Sing like you did when you were a child!”",
+        "Yotchai smiles, and he begins to sing. That night we don't have to give anyone their money back."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,553 @@
+{
+  "language": "spa",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "Todo de ti",
+  "title_english": "Everything About You",
+  "genre": "psychological",
+  "names": [
+    "Daniel",
+    "Elena"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "accidente"
+      ],
+      "english": "accident"
+    },
+    {
+      "forms": [
+        "nadar"
+      ],
+      "english": "to swim"
+    },
+    {
+      "forms": [
+        "escribir",
+        "escribo",
+        "escribí",
+        "escribiste"
+      ],
+      "english": "to write"
+    },
+    {
+      "forms": [
+        "dice",
+        "digo"
+      ],
+      "english": "says"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ya es de mañana. Estoy en la cama, y hay una mujer conmigo. No sé quién es.",
+        "Me llamo Daniel, y tengo un hermano. Eso lo sé. Pero no sé dónde estoy. Esta no es mi casa.",
+        "—Hola, Daniel. ¿Cómo estás, cariño?"
+      ],
+      "english": [
+        "It's morning. I'm in bed, and there's a woman with me. I don't know who she is.",
+        "My name is Daniel, and I have a brother. That much I know. But I don't know where I am. This isn't my house.",
+        "“Hello, Daniel. How are you, darling?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her who she is.",
+          "answers": [
+            "¿Quién eres?",
+            "¿Quién eres tú?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Ask her where you are.",
+          "answers": [
+            "¿Dónde estoy?",
+            "¿Dónde estamos?"
+          ],
+          "to": "where"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "—Soy Elena. Tú y yo estamos juntos, y esta es la casa de los dos.",
+        "—No sé quién eres.",
+        "—Lo sé, cariño. Es por el accidente.",
+        "—¿Qué accidente?",
+        "—Fue en el agua. Desde entonces, todos los días es lo mismo: por la mañana sólo tienes en la cabeza las cosas de antes. Tu hermano, sí. Yo, no. Todos los días te digo quién soy."
+      ],
+      "english": [
+        "“I'm Elena. You and I are together, and this house belongs to us both.”",
+        "“I don't know who you are.”",
+        "“I know, darling. It's because of the accident.”",
+        "“What accident?”",
+        "“It was in the water. Since then, it's the same every day: in the morning, all you have in your head is things from before. Your brother, yes. Me, no. Every day I tell you who I am.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it isn't true.",
+          "answers": [
+            "Eso no es verdad.",
+            "No es verdad."
+          ],
+          "to": "proof"
+        },
+        {
+          "english": "Say you want to talk to your brother.",
+          "answers": [
+            "Quiero hablar con mi hermano.",
+            "Tengo que hablar con mi hermano."
+          ],
+          "to": "brother"
+        },
+        {
+          "english": "Say you're leaving.",
+          "answers": [
+            "Me voy.",
+            "Me voy de aquí."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "—Estás en casa. Esta es la casa de los dos. Yo soy Elena, y tú y yo estamos juntos.",
+        "—No sé quién eres.",
+        "—Lo sé, cariño. Es por el accidente.",
+        "—¿Qué accidente?",
+        "—Fue en el agua. Desde entonces, todos los días es lo mismo: por la mañana sólo tienes en la cabeza las cosas de antes. Tu hermano, sí. Yo, no. Todos los días te digo quién soy."
+      ],
+      "english": [
+        "“You're at home. This house belongs to us both. I'm Elena, and you and I are together.”",
+        "“I don't know who you are.”",
+        "“I know, darling. It's because of the accident.”",
+        "“What accident?”",
+        "“It was in the water. Since then, it's the same every day: in the morning, all you have in your head is things from before. Your brother, yes. Me, no. Every day I tell you who I am.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it isn't true.",
+          "answers": [
+            "Eso no es verdad.",
+            "No es verdad."
+          ],
+          "to": "proof"
+        },
+        {
+          "english": "Say you want to talk to your brother.",
+          "answers": [
+            "Quiero hablar con mi hermano.",
+            "Tengo que hablar con mi hermano."
+          ],
+          "to": "brother"
+        },
+        {
+          "english": "Say you're leaving.",
+          "answers": [
+            "Me voy.",
+            "Me voy de aquí."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "text": [
+        "—Sí, es verdad. Mira: te gusta comer en la cama. No te gusta hablar por la mañana. Y ya no quieres nadar, por el accidente.",
+        "Es verdad. No quiero nadar, y no me gusta hablar por la mañana.",
+        "—¿Quién te lo dijo?",
+        "—Tú, Daniel.",
+        "Ella puede hablar de mí todo el día. Pero yo no sé nada de ella."
+      ],
+      "english": [
+        "“Yes, it's true. Look: you like eating in bed. You don't like talking in the morning. And you don't want to swim anymore, because of the accident.”",
+        "It's true. I don't want to swim, and I don't like talking in the morning.",
+        "“Who told you that?”",
+        "“You did, Daniel.”",
+        "She can talk about me all day. But I don't know anything about her."
+      ],
+      "choices": [
+        {
+          "english": "Say you want to know something about her.",
+          "answers": [
+            "Quiero saber algo de ti.",
+            "Quiero saber más de ti."
+          ],
+          "to": "her"
+        },
+        {
+          "english": "Say you want to talk to your brother.",
+          "answers": [
+            "Quiero hablar con mi hermano.",
+            "Tengo que hablar con mi hermano."
+          ],
+          "to": "brother"
+        },
+        {
+          "english": "Say you're leaving.",
+          "answers": [
+            "Me voy.",
+            "Me voy de aquí."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "brother",
+      "text": [
+        "—Muy bien. Vamos a llamar a tu hermano.",
+        "Luego le digo a mi hermano:",
+        "—Hermano, hay una mujer aquí. Dice que se llama Elena, y que estamos juntos.",
+        "—Es verdad, Daniel. Es por tu accidente. Por la mañana nunca estás seguro de quién es. Pero puedes confiar en ella.",
+        "Siempre puedo confiar en mi hermano. Entonces, Elena me dijo la verdad.",
+        "Pero ella no parece muy feliz."
+      ],
+      "english": [
+        "“Very well. Let's call your brother.”",
+        "Then I say to my brother:",
+        "“Brother, there's a woman here. She says that her name is Elena, and that we're together.”",
+        "“It's true, Daniel. It's because of your accident. In the morning you're never sure who she is. But you can trust her.”",
+        "I can always trust my brother. So Elena told me the truth.",
+        "But she doesn't seem very happy."
+      ],
+      "choices": [
+        {
+          "english": "Say you want to know something about her.",
+          "answers": [
+            "Quiero saber algo de ti.",
+            "Quiero saber más de ti."
+          ],
+          "to": "her"
+        },
+        {
+          "english": "Ask her if she's all right.",
+          "answers": [
+            "¿Estás bien?",
+            "Elena, ¿estás bien?"
+          ],
+          "to": "tired"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "—¡Espera, Daniel! ¿A dónde quieres ir?",
+        "—A mi casa.",
+        "—Pero ya estás en casa. Por favor, no vayas solo."
+      ],
+      "english": [
+        "“Wait, Daniel! Where do you want to go?”",
+        "“To my house.”",
+        "“But you're already home. Please, don't go alone.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her she can come with you.",
+          "answers": [
+            "Puedes ir conmigo.",
+            "Ven conmigo."
+          ],
+          "to": "walk"
+        },
+        {
+          "english": "Tell her you want to go alone.",
+          "answers": [
+            "Quiero ir solo.",
+            "Voy solo."
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "walk",
+      "text": [
+        "Afuera ya puedo ver dónde estoy: mi casa está por aquí. Elena y yo vamos juntos. En la puerta hay una señora.",
+        "—¡Hola, Elena! ¡Hola, Daniel! ¿Cómo están?",
+        "—Señora, esta es mi casa, ¿no?",
+        "—Antes del accidente, sí. Pero ahora es mi casa, Daniel. Tú estás en casa de Elena, con ella.",
+        "Entonces, Elena me dijo la verdad. Pero yo todavía no sé quién es ella."
+      ],
+      "english": [
+        "Outside, now I can see where I am: my house is around here. Elena and I go together. There's a lady at the door.",
+        "“Hello, Elena! Hello, Daniel! How are you?”",
+        "“Ma'am, this is my house, isn't it?”",
+        "“Before the accident, yes. But now it's my house, Daniel. You're at Elena's, with her.”",
+        "So Elena told me the truth. But I still don't know who she is."
+      ],
+      "choices": [
+        {
+          "english": "Say you want to know something about her.",
+          "answers": [
+            "Quiero saber algo de ti.",
+            "Quiero saber más de ti."
+          ],
+          "to": "her"
+        },
+        {
+          "english": "Say you want to go to your brother's.",
+          "answers": [
+            "Quiero ir con mi hermano.",
+            "Quiero ir a casa de mi hermano."
+          ],
+          "to": "end_brother"
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "Afuera ya puedo ver dónde estoy: mi casa está por aquí. Voy solo. En la puerta hay una señora.",
+        "—¡Hola, Daniel! ¿Y dónde está Elena?",
+        "—Señora, esta es mi casa, ¿no?",
+        "—Antes del accidente, sí. Pero ahora es mi casa, Daniel. Tú estás en casa de Elena, con ella.",
+        "Entonces, Elena me dijo la verdad. Pero yo todavía no sé quién es ella."
+      ],
+      "english": [
+        "Outside, now I can see where I am: my house is around here. I go alone. There's a lady at the door.",
+        "“Hello, Daniel! And where's Elena?”",
+        "“Ma'am, this is my house, isn't it?”",
+        "“Before the accident, yes. But now it's my house, Daniel. You're at Elena's, with her.”",
+        "So Elena told me the truth. But I still don't know who she is."
+      ],
+      "choices": [
+        {
+          "english": "Say you want to go home with Elena.",
+          "answers": [
+            "Quiero ir a casa con Elena.",
+            "Tengo que ir a casa con Elena."
+          ],
+          "to": "end_back"
+        },
+        {
+          "english": "Say you want to go to your brother's.",
+          "answers": [
+            "Quiero ir con mi hermano.",
+            "Quiero ir a casa de mi hermano."
+          ],
+          "to": "end_brother"
+        }
+      ]
+    },
+    {
+      "id": "tired",
+      "text": [
+        "—No, no estoy bien. Todos los días te digo lo mismo, y todos los días es otra vez: «¿Quién eres?». A veces ya no puedo más.",
+        "—Lo siento mucho, Elena.",
+        "—Yo quiero estar contigo. Pero también quiero ir a casa de mi madre, sólo un día. Y si me voy, ¿quién está contigo?"
+      ],
+      "english": [
+        "“No, I'm not all right. Every day I tell you the same thing, and every day it's ‘Who are you?’ all over again. Sometimes I can't take any more.”",
+        "“I'm very sorry, Elena.”",
+        "“I want to be with you. But I also want to go to my mother's, just for a day. And if I go, who's with you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you want to write down who she is.",
+          "answers": [
+            "Quiero escribir quién eres.",
+            "Voy a escribir quién eres."
+          ],
+          "to": "write"
+        },
+        {
+          "english": "Tell her she can go to her mother's.",
+          "answers": [
+            "Puedes ir a casa de tu madre.",
+            "Puedes ir con tu madre."
+          ],
+          "to": "end_rest"
+        }
+      ]
+    },
+    {
+      "id": "her",
+      "text": [
+        "—¿De mí? ¡Muy bien! —Ahora Elena parece feliz—. Me encanta nadar. Me gusta mucho hablar. Y tengo un hermano, como tú.",
+        "—¿Y te gusta vivir conmigo?",
+        "—Sí, Daniel. A veces es difícil, pero eres muy bueno conmigo. Te quiero mucho.",
+        "Me gusta Elena. Pero mañana voy a decir otra vez: «¿Quién eres?»."
+      ],
+      "english": [
+        "“About me? Great!” Now Elena seems happy. “I love swimming. I really like talking. And I have a brother, like you.”",
+        "“And do you like living with me?”",
+        "“Yes, Daniel. Sometimes it's hard, but you're very good to me. I love you very much.”",
+        "I like Elena. But tomorrow I'm going to say once again, “Who are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you want to write down who she is.",
+          "answers": [
+            "Quiero escribir quién eres.",
+            "Voy a escribir quién eres."
+          ],
+          "to": "write"
+        },
+        {
+          "english": "Ask her if she wants to go swimming with you.",
+          "answers": [
+            "¿Quieres ir a nadar conmigo?",
+            "¿Vamos a nadar?"
+          ],
+          "to": "end_water"
+        }
+      ]
+    },
+    {
+      "id": "write",
+      "text": [
+        "—¿Dónde? —me dice Elena.",
+        "—En la mano. Por la mañana, es lo primero que voy a ver.",
+        "Entonces escribo en la mano: «Ella es Elena».",
+        "Y quiero escribir una cosa más."
+      ],
+      "english": [
+        "“Where?” Elena says to me.",
+        "“On my hand. In the morning, it's the first thing I'll see.”",
+        "So I write on my hand: “She is Elena.”",
+        "And I want to write one more thing."
+      ],
+      "choices": [
+        {
+          "english": "Write on your hand that you can trust her.",
+          "answers": [
+            "Puedes confiar en ella.",
+            "Puedo confiar en ella."
+          ],
+          "to": "end_trust"
+        },
+        {
+          "english": "Write on Elena's hand: thank you for everything.",
+          "answers": [
+            "Gracias por todo, Elena.",
+            "Elena, gracias por todo."
+          ],
+          "to": "end_thanks"
+        }
+      ]
+    },
+    {
+      "id": "end_trust",
+      "text": [
+        "Ya es de mañana. Estoy en la cama, y hay una mujer conmigo. No sé quién es.",
+        "Pero tengo algo en la mano. Parece que lo escribí yo: «Ella es Elena. Puedes confiar en ella».",
+        "—Hola, Elena.",
+        "—¡Daniel! ¿Ya sabes quién soy?",
+        "—Un poco. Y quiero saber más.",
+        "Hoy no tengo que tener miedo, y Elena está muy feliz."
+      ],
+      "english": [
+        "It's morning. I'm in bed, and there's a woman with me. I don't know who she is.",
+        "But there's something on my hand. It looks like I wrote it: “She is Elena. You can trust her.”",
+        "“Hello, Elena.”",
+        "“Daniel! You already know who I am?”",
+        "“A little. And I want to know more.”",
+        "Today I don't have to be afraid, and Elena is very happy."
+      ]
+    },
+    {
+      "id": "end_thanks",
+      "text": [
+        "Ya es de mañana. Estoy en la cama, y hay una mujer conmigo. No sé quién es.",
+        "Pero en la mano tengo esto: «Ella es Elena».",
+        "—Hola. ¿Tú eres Elena?",
+        "—¡Sí! Y mira lo que tengo yo en la mano. Esto lo escribiste ayer, para mí: «Gracias por todo, Elena».",
+        "Ella parece muy feliz. Y creo que ayer yo también era feliz con ella."
+      ],
+      "english": [
+        "It's morning. I'm in bed, and there's a woman with me. I don't know who she is.",
+        "But on my hand I have this: “She is Elena.”",
+        "“Hello. Are you Elena?”",
+        "“Yes! And look what I have on my hand. You wrote this yesterday, for me: ‘Thank you for everything, Elena.’”",
+        "She seems very happy. And I think that yesterday I was happy with her too."
+      ]
+    },
+    {
+      "id": "end_water",
+      "text": [
+        "—¿Tú quieres nadar? ¿Después del accidente?",
+        "—Sí. Ya no quiero tener miedo del agua.",
+        "Ya estamos los dos en el agua. No me gusta nada. Pero Elena está conmigo, y luego ya estoy mejor.",
+        "—¡Mira, Elena! ¡Puedo nadar!",
+        "Por la noche, en la cama, le digo:",
+        "—Hoy fue un día muy feliz. Pero mañana voy a decir otra vez: «¿Quién eres?».",
+        "—Lo sé. Pero yo te lo voy a decir todo."
+      ],
+      "english": [
+        "“You want to swim? After the accident?”",
+        "“Yes. I don't want to be afraid of the water anymore.”",
+        "Now we're both in the water. I don't like it at all. But Elena is with me, and then I feel better.",
+        "“Look, Elena! I can swim!”",
+        "At night, in bed, I tell her:",
+        "“Today was a very happy day. But tomorrow I'm going to say once again, ‘Who are you?’”",
+        "“I know. But I'm going to tell you everything.”"
+      ]
+    },
+    {
+      "id": "end_back",
+      "text": [
+        "Elena está en la puerta de la casa.",
+        "—¡Daniel! ¡Ya estás aquí!",
+        "—Lo siento, Elena. Todo era verdad.",
+        "—Está bien. ¿Quieres comer algo?",
+        "—Sí, contigo. Y quiero saber más de ti.",
+        "Mañana voy a decir otra vez: «¿Quién eres?». Pero hoy sé que puedo confiar en ella."
+      ],
+      "english": [
+        "Elena is at the door of the house.",
+        "“Daniel! You're here!”",
+        "“I'm sorry, Elena. It was all true.”",
+        "“It's all right. Do you want to eat something?”",
+        "“Yes, with you. And I want to know more about you.”",
+        "Tomorrow I'm going to say once again, “Who are you?” But today I know that I can trust her."
+      ]
+    },
+    {
+      "id": "end_brother",
+      "text": [
+        "Ahora estoy en casa de mi hermano. Es mejor para mí: siempre sé que él es mi hermano, y no tengo que tener miedo.",
+        "Hoy hay una mujer en la puerta.",
+        "—Hola, Daniel. Soy Elena.",
+        "—Hola, señora.",
+        "Mi hermano dice que ella está aquí todos los días. Dice que antes yo estaba con ella, y que me quiere mucho. Pero yo no sé quién es."
+      ],
+      "english": [
+        "Now I'm at my brother's. It's better for me: I always know that he's my brother, and I don't have to be afraid.",
+        "Today there's a woman at the door.",
+        "“Hello, Daniel. I'm Elena.”",
+        "“Hello, ma'am.”",
+        "My brother says that she's here every day. He says that I used to be with her, and that she loves me very much. But I don't know who she is."
+      ]
+    },
+    {
+      "id": "end_rest",
+      "text": [
+        "—¿Y tú?",
+        "—Mi hermano puede estar aquí conmigo.",
+        "—¡Gracias, Daniel!",
+        "Por la mañana, estoy en casa con mi hermano. Hay una mujer en la puerta. No sé quién es, pero parece muy feliz.",
+        "—Es Elena —me dice mi hermano—. Está contigo todos los días. Puedes confiar en ella.",
+        "—Hola, Elena. ¿Cómo estás?",
+        "—Mucho mejor, Daniel."
+      ],
+      "english": [
+        "“And you?”",
+        "“My brother can be here with me.”",
+        "“Thank you, Daniel!”",
+        "In the morning, I'm at home with my brother. There's a woman at the door. I don't know who she is, but she seems very happy.",
+        "“It's Elena,” my brother tells me. “She's with you every day. You can trust her.”",
+        "“Hello, Elena. How are you?”",
+        "“Much better, Daniel.”"
+      ]
+    }
+  ]
+}

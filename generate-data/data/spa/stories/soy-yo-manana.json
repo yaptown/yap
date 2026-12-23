@@ -1,0 +1,464 @@
+{
+  "language": "spa",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "Soy yo, mañana",
+  "title_english": "It's Me, Tomorrow",
+  "genre": "science fiction",
+  "names": [
+    "Sofía"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "canción"
+      ],
+      "english": "song"
+    },
+    {
+      "forms": [
+        "accidente"
+      ],
+      "english": "accident"
+    },
+    {
+      "forms": [
+        "tren"
+      ],
+      "english": "train"
+    },
+    {
+      "forms": [
+        "teléfono"
+      ],
+      "english": "phone"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Son las cuatro. Estoy en casa, y tengo mucho trabajo sobre la mesa.",
+        "Sofía, mi esposa, está en la habitación. Esta noche va a cantar en la ciudad por primera vez.",
+        "Va a ir sola, en el coche. Yo no puedo ir con ella, porque tengo que trabajar.",
+        "Entonces, el teléfono.",
+        "—¿Quién es?",
+        "—Soy yo. Soy tú, mañana.",
+        "El hombre habla como yo. Exactamente como yo.",
+        "—Escucha, por favor —me dice—. Esta noche Sofía va a tener un accidente en el coche. Va a morir."
+      ],
+      "english": [
+        "It's four o'clock. I'm at home, and I have a lot of work on the table.",
+        "Sofía, my wife, is in the bedroom. Tonight she's going to sing in the city for the first time.",
+        "She's going to go alone, in the car. I can't go with her, because I have to work.",
+        "Then, the phone.",
+        "“Who is it?”",
+        "“It's me. I'm you, tomorrow.”",
+        "The man talks like me. Exactly like me.",
+        "“Listen, please,” he tells me. “Tonight Sofía is going to have an accident in the car. She's going to die.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it can't be true.",
+          "answers": [
+            "Eso no es verdad.",
+            "Eso no puede ser.",
+            "No es verdad."
+          ],
+          "to": "no_creo"
+        },
+        {
+          "english": "Ask him what you have to do.",
+          "answers": [
+            "¿Qué tengo que hacer?",
+            "¿Qué puedo hacer?"
+          ],
+          "to": "hacer"
+        }
+      ]
+    },
+    {
+      "id": "no_creo",
+      "text": [
+        "—Escucha —dice el hombre—. En el coche hay un libro. Es para Sofía, porque esta noche va a cantar en la ciudad. Sólo lo sabes tú.",
+        "Es verdad. Nadie más lo sabe.",
+        "—¿Y cómo lo sabes tú?",
+        "—Porque yo soy tú. Para ti es hoy. Para mí ya es mañana, y Sofía murió anoche."
+      ],
+      "english": [
+        "“Listen,” says the man. “In the car there's a book. It's for Sofía, because tonight she's going to sing in the city. Only you know.”",
+        "It's true. Nobody else knows.",
+        "“And how do you know?”",
+        "“Because I'm you. For you it's today. For me it's already tomorrow, and Sofía died last night.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what you have to do.",
+          "answers": [
+            "¿Qué tengo que hacer?",
+            "¿Qué puedo hacer?"
+          ],
+          "to": "hacer"
+        },
+        {
+          "english": "Tell him that you don't want to talk to him.",
+          "answers": [
+            "No quiero hablar contigo.",
+            "No quiero hablar más contigo."
+          ],
+          "to": "trabajo"
+        }
+      ]
+    },
+    {
+      "id": "hacer",
+      "text": [
+        "—Sofía no puede ir en el coche —dice el hombre—. Eso es todo. Yo tenía mucho trabajo, y ella se fue sola. Luego vino la policía.",
+        "—¿Y cómo puedes hablar conmigo, si para ti ya es mañana?",
+        "—No lo sé. Ahora sólo quiero ayudar a Sofía.",
+        "Luego, nada. El hombre ya no está. Sofía viene de la habitación.",
+        "—¿Quién era? —me dice."
+      ],
+      "english": [
+        "“Sofía can't go in the car,” says the man. “That's all. I had a lot of work, and she left alone. Then the police came.”",
+        "“And how can you talk to me, if for you it's already tomorrow?”",
+        "“I don't know. Now I only want to help Sofía.”",
+        "Then, nothing. The man is gone. Sofía comes from the bedroom.",
+        "“Who was it?” she says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it was someone from work.",
+          "answers": [
+            "Era alguien del trabajo.",
+            "Era del trabajo."
+          ],
+          "to": "mentira"
+        },
+        {
+          "english": "Tell her the truth: it was you, tomorrow.",
+          "answers": [
+            "Era yo, mañana."
+          ],
+          "to": "verdad"
+        }
+      ]
+    },
+    {
+      "id": "mentira",
+      "text": [
+        "—Siempre es el trabajo —dice Sofía—. Bueno, ya me voy. ¿Dónde está la llave?",
+        "La llave está sobre la mesa, con mi trabajo. Pero no se lo voy a decir.",
+        "Ella todavía no sabe nada del accidente."
+      ],
+      "english": [
+        "“It's always work,” says Sofía. “Well, I'm leaving now. Where's the key?”",
+        "The key is on the table, with my work. But I'm not going to tell her.",
+        "She still doesn't know anything about the accident."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going to go with her on the train.",
+          "answers": [
+            "Voy contigo en tren.",
+            "Vamos juntos en tren."
+          ],
+          "to": "tren"
+        },
+        {
+          "english": "Tell her the truth: she's going to have an accident.",
+          "answers": [
+            "Vas a tener un accidente.",
+            "Vas a tener un accidente en el coche."
+          ],
+          "to": "verdad"
+        },
+        {
+          "english": "Ask her not to go tonight.",
+          "answers": [
+            "Por favor, no vayas.",
+            "No vayas esta noche."
+          ],
+          "to": "no_vayas"
+        }
+      ]
+    },
+    {
+      "id": "verdad",
+      "text": [
+        "Ahora Sofía lo sabe todo: al teléfono había un hombre, y era yo, mañana. Dice que esta noche ella va a morir en un accidente.",
+        "—¿Eres tú? ¿Mañana? —dice Sofía—. Eso no puede ser.",
+        "—Tal vez no. Pero, por favor, no vayas en el coche.",
+        "—Está bien —dice—. Si es tan importante para ti, no voy en el coche. Pero quiero cantar esta noche. ¿Qué podemos hacer?"
+      ],
+      "english": [
+        "Now Sofía knows everything: there was a man on the phone, and it was me, tomorrow. He says that tonight she's going to die in an accident.",
+        "“It's you? Tomorrow?” says Sofía. “That can't be.”",
+        "“Maybe not. But, please, don't go in the car.”",
+        "“All right,” she says. “If it's so important to you, I won't go in the car. But I want to sing tonight. What can we do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going to go with her on the train.",
+          "answers": [
+            "Voy contigo en tren.",
+            "Vamos juntos en tren."
+          ],
+          "to": "tren"
+        },
+        {
+          "english": "Tell her that she can go alone on the train.",
+          "answers": [
+            "Puedes ir sola en tren.",
+            "Tienes que ir sola en tren."
+          ],
+          "to": "end_sola"
+        },
+        {
+          "english": "Ask her not to go tonight.",
+          "answers": [
+            "Por favor, no vayas.",
+            "No vayas esta noche."
+          ],
+          "to": "no_vayas"
+        }
+      ]
+    },
+    {
+      "id": "trabajo",
+      "text": [
+        "No quiero escuchar más. Tengo mucho trabajo.",
+        "Una hora después, Sofía ya está en el coche. La puedo ver desde la ventana.",
+        "Otra vez el teléfono. Es él, el hombre de antes.",
+        "—¿Dónde está Sofía? —me dice.",
+        "—En el coche.",
+        "—¡Tienes que hacer algo ahora mismo! ¡Si se va en el coche, va a morir!"
+      ],
+      "english": [
+        "I don't want to listen anymore. I have a lot of work.",
+        "An hour later, Sofía is already in the car. I can see her from the window.",
+        "The phone again. It's him, the man from before.",
+        "“Where's Sofía?” he says to me.",
+        "“In the car.”",
+        "“You have to do something right now! If she leaves in the car, she's going to die!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Sofía to wait.",
+          "answers": [
+            "¡Espera, Sofía!",
+            "¡Sofía, espera!"
+          ],
+          "to": "espera"
+        },
+        {
+          "english": "Tell the man that you have to work.",
+          "answers": [
+            "Tengo que trabajar.",
+            "Tengo mucho trabajo."
+          ],
+          "to": "end_accidente"
+        }
+      ]
+    },
+    {
+      "id": "espera",
+      "text": [
+        "Sofía ya no está en el coche. Viene a hablar conmigo.",
+        "—¿Qué pasa? —dice—. Tengo que ir a la ciudad ahora mismo.",
+        "—No puedes ir en el coche.",
+        "—¿Por qué no?"
+      ],
+      "english": [
+        "Sofía isn't in the car anymore. She comes to talk to me.",
+        "“What's wrong?” she says. “I have to go to the city right now.”",
+        "“You can't go in the car.”",
+        "“Why not?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to go with her on the train.",
+          "answers": [
+            "Quiero ir contigo en tren.",
+            "Voy contigo en tren.",
+            "Vamos juntos en tren."
+          ],
+          "to": "tren"
+        },
+        {
+          "english": "Tell her the truth: she's going to have an accident.",
+          "answers": [
+            "Vas a tener un accidente.",
+            "Vas a tener un accidente en el coche."
+          ],
+          "to": "verdad"
+        }
+      ]
+    },
+    {
+      "id": "no_vayas",
+      "text": [
+        "—¿Por qué no? —dice Sofía—. ¡Es la noche más importante de mi vida!",
+        "—Lo sé. Pero en casa vas a estar bien.",
+        "—No quiero estar en casa. Quiero cantar. ¿Por qué no vamos juntos?"
+      ],
+      "english": [
+        "“Why not?” says Sofía. “It's the most important night of my life!”",
+        "“I know. But at home you're going to be fine.”",
+        "“I don't want to be at home. I want to sing. Why don't we go together?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes: you're going with her, but on the train.",
+          "answers": [
+            "Sí, pero vamos en tren.",
+            "Está bien, pero en tren."
+          ],
+          "to": "tren"
+        },
+        {
+          "english": "Tell her no: tonight you both have to stay home.",
+          "answers": [
+            "No. Esta noche tenemos que estar en casa.",
+            "No, tenemos que estar en casa."
+          ],
+          "to": "end_casa"
+        }
+      ]
+    },
+    {
+      "id": "tren",
+      "text": [
+        "Vamos juntos en tren. Mi trabajo está en casa, y puede esperar.",
+        "En el tren, Sofía ya lo sabe todo: el hombre, el coche y el accidente. No sabe si es verdad, pero está muy feliz porque estoy con ella.",
+        "En la ciudad, otra vez el teléfono. Es el hombre. Soy yo, mañana.",
+        "—¿Cómo está Sofía? —me dice.",
+        "—Muy bien. Está aquí conmigo.",
+        "—¡Gracias! —dice él—. Tu Sofía va a vivir. Mi Sofía murió, y yo nunca la vi cantar en la ciudad.",
+        "Dentro de un minuto, Sofía va a cantar su canción."
+      ],
+      "english": [
+        "We go together on the train. My work is at home, and it can wait.",
+        "On the train, Sofía now knows everything: the man, the car and the accident. She doesn't know if it's true, but she's very happy because I'm with her.",
+        "In the city, the phone again. It's the man. It's me, tomorrow.",
+        "“How is Sofía?” he says to me.",
+        "“Very well. She's here with me.”",
+        "“Thank you!” he says. “Your Sofía is going to live. My Sofía died, and I never saw her sing in the city.”",
+        "In a minute, Sofía is going to sing her song."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to listen to the song.",
+          "answers": [
+            "Escucha la canción.",
+            "Escucha su canción."
+          ],
+          "to": "end_cancion"
+        },
+        {
+          "english": "Tell him that he can talk to Sofía.",
+          "answers": [
+            "Puedes hablar con Sofía.",
+            "Puedes hablar con ella."
+          ],
+          "to": "end_hablar"
+        }
+      ]
+    },
+    {
+      "id": "end_cancion",
+      "text": [
+        "Yo tengo el teléfono en la mano, y el hombre escucha toda la canción.",
+        "—Es muy buena —me dice después—. Gracias por esto.",
+        "Luego, nada. El hombre ya no está.",
+        "Un día después, a las cuatro, tengo mucho trabajo. Pero Sofía quiere cantar para mí.",
+        "Y el trabajo puede esperar."
+      ],
+      "english": [
+        "I have the phone in my hand, and the man listens to the whole song.",
+        "“It's very good,” he tells me afterwards. “Thank you for this.”",
+        "Then, nothing. The man is gone.",
+        "A day later, at four, I have a lot of work. But Sofía wants to sing for me.",
+        "And the work can wait."
+      ]
+    },
+    {
+      "id": "end_hablar",
+      "text": [
+        "—Sofía, es el hombre. Soy yo, mañana.",
+        "Sofía toma el teléfono y escucha durante un minuto.",
+        "—Yo también te quiero —le dice.",
+        "Luego, nada. El hombre ya no está.",
+        "—¡Habla exactamente como tú! —me dice Sofía—. Es verdad: eres tú, y me quieres mucho.",
+        "—Claro que sí.",
+        "—Entonces, escucha mi canción —dice ella, muy feliz—. ¡Es para ti!"
+      ],
+      "english": [
+        "“Sofía, it's the man. It's me, tomorrow.”",
+        "Sofía takes the phone and listens for a minute.",
+        "“I love you too,” she says to him.",
+        "Then, nothing. The man is gone.",
+        "“He talks exactly like you!” Sofía says to me. “It's true: it's you, and you love me very much.”",
+        "“Of course I do.”",
+        "“Then listen to my song,” she says, very happy. “It's for you!”"
+      ]
+    },
+    {
+      "id": "end_sola",
+      "text": [
+        "Sofía va sola en tren, y yo trabajo en casa.",
+        "Después viene a casa. Está bien, y está muy feliz.",
+        "—¡Todo el mundo quería escuchar mi canción otra vez! —me dice—. Pero yo quería cantar para ti.",
+        "—Lo siento. Tenía que trabajar.",
+        "—Siempre tienes que trabajar.",
+        "Sofía está bien, y eso es lo más importante. Pero yo no la vi cantar, y era su primera vez en la ciudad."
+      ],
+      "english": [
+        "Sofía goes alone on the train, and I work at home.",
+        "Afterwards she comes home. She's fine, and she's very happy.",
+        "“Everybody wanted to hear my song again!” she says to me. “But I wanted to sing for you.”",
+        "“I'm sorry. I had to work.”",
+        "“You always have to work.”",
+        "Sofía is fine, and that's the most important thing. But I didn't see her sing, and it was her first time in the city."
+      ]
+    },
+    {
+      "id": "end_casa",
+      "text": [
+        "Sofía no va a la ciudad. No tiene ningún accidente, y no va a morir.",
+        "Pero no está feliz. No quiere comer, y no quiere hablar conmigo.",
+        "—Ya no puedo cantar en la ciudad —me dice un día después—. Ahora tienen a otra.",
+        "—Lo siento mucho.",
+        "—Yo quería ir contigo —dice ella.",
+        "Sofía está bien, y eso es lo más importante para mí. Pero era la noche más importante de su vida, y yo le dije que no."
+      ],
+      "english": [
+        "Sofía doesn't go to the city. She doesn't have any accident, and she isn't going to die.",
+        "But she isn't happy. She doesn't want to eat, and she doesn't want to talk to me.",
+        "“I can't sing in the city anymore,” she tells me a day later. “Now they have someone else.”",
+        "“I'm very sorry.”",
+        "“I wanted to go with you,” she says.",
+        "Sofía is fine, and that's the most important thing to me. But it was the most important night of her life, and I told her no."
+      ]
+    },
+    {
+      "id": "end_accidente",
+      "text": [
+        "Sofía se va en el coche, y yo trabajo.",
+        "Por la noche viene la policía. Sofía murió en un accidente. El hombre dijo la verdad, y yo no lo quería escuchar.",
+        "Un día después, a las cuatro, quiero llamar a mi madre. Pero al teléfono hay un hombre.",
+        "—¿Quién es? —dice. Habla exactamente como yo.",
+        "¡Soy yo, ayer! Para él, Sofía todavía está en casa.",
+        "—Soy yo. Soy tú, mañana. Escucha, por favor: Sofía no puede ir en el coche."
+      ],
+      "english": [
+        "Sofía leaves in the car, and I work.",
+        "At night the police come. Sofía died in an accident. The man told the truth, and I didn't want to listen to him.",
+        "A day later, at four, I want to call my mother. But there's a man on the phone.",
+        "“Who is it?” he says. He talks exactly like me.",
+        "It's me, yesterday! For him, Sofía is still at home.",
+        "“It's me. I'm you, tomorrow. Listen, please: Sofía can't go in the car.”"
+      ]
+    }
+  ]
+}

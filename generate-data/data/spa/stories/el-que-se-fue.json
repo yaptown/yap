@@ -1,0 +1,341 @@
+{
+  "language": "spa",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "No es papá",
+  "title_english": "It's Not Dad",
+  "genre": "horror",
+  "names": [
+    "Leo"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "monstruo",
+        "monstruos"
+      ],
+      "english": "monster"
+    },
+    {
+      "forms": [
+        "decir"
+      ],
+      "english": "to say"
+    },
+    {
+      "forms": [
+        "abrir",
+        "abro",
+        "abre",
+        "abras"
+      ],
+      "english": "to open"
+    },
+    {
+      "forms": [
+        "dice",
+        "digo"
+      ],
+      "english": "says"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Me llamo Leo. Esta noche estoy en casa con papá. Mamá está en la ciudad.",
+        "Hay alguien en la puerta.",
+        "—Hola. Soy papá. Abre la puerta, por favor.",
+        "¿Papá? Parece que es él. ¡Pero papá está aquí, conmigo!"
+      ],
+      "english": [
+        "My name is Leo. Tonight I'm at home with Dad. Mom is in the city.",
+        "There's someone at the door.",
+        "“Hello. It's Dad. Open the door, please.”",
+        "Dad? It sounds like him. But Dad is here, with me!"
+      ],
+      "choices": [
+        {
+          "english": "Ask Dad who it is.",
+          "answers": [
+            "Papá, ¿quién es?",
+            "¿Quién es, papá?"
+          ],
+          "to": "explain"
+        },
+        {
+          "english": "Say that you're going to open the door.",
+          "answers": [
+            "Voy a abrir la puerta.",
+            "Voy a abrir."
+          ],
+          "to": "stop"
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "text": [
+        "—Es un monstruo —me dice papá—. Lo sé porque antes estaba en la puerta de mi padre. Puede hablar como yo, y como todo el mundo.",
+        "—¿Y qué quiere? —le digo.",
+        "—Quiere estar aquí, con nosotros. No abras la puerta, Leo."
+      ],
+      "english": [
+        "“It's a monster,” Dad tells me. “I know because it used to be at my father's door. It can talk like me, and like anyone.”",
+        "“And what does it want?” I say to him.",
+        "“It wants to be in here, with us. Don't open the door, Leo.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Dad where Mom is.",
+          "answers": [
+            "¿Dónde está mamá?",
+            "¿Y dónde está mamá?",
+            "¿Y mamá?"
+          ],
+          "to": "mom"
+        },
+        {
+          "english": "Tell Dad that you're not going to open the door.",
+          "answers": [
+            "No voy a abrir la puerta.",
+            "No voy a abrir."
+          ],
+          "to": "mom"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "—¡No, Leo! —me dice papá—. ¡No abras la puerta! ¡Es un monstruo!",
+        "—¿Un monstruo? —le digo.",
+        "—Sí. Lo sé porque antes estaba en la puerta de mi padre. Puede hablar como yo, y como todo el mundo. Y quiere estar aquí, con nosotros."
+      ],
+      "english": [
+        "“No, Leo!” Dad says to me. “Don't open the door! It's a monster!”",
+        "“A monster?” I say to him.",
+        "“Yes. I know because it used to be at my father's door. It can talk like me, and like anyone. And it wants to be in here, with us.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Dad where Mom is.",
+          "answers": [
+            "¿Dónde está mamá?",
+            "¿Y dónde está mamá?",
+            "¿Y mamá?"
+          ],
+          "to": "mom"
+        },
+        {
+          "english": "Tell Dad that you're not going to open the door.",
+          "answers": [
+            "No voy a abrir la puerta.",
+            "No voy a abrir."
+          ],
+          "to": "mom"
+        }
+      ]
+    },
+    {
+      "id": "mom",
+      "text": [
+        "—Mamá todavía está en la ciudad —me dice papá—. Pero esta noche quiere estar aquí, con nosotros.",
+        "—Y si hay alguien en la puerta, ¿es mamá o es el monstruo? —le digo.",
+        "—El monstruo puede hablar como mamá, pero no puede decir «Leo». Los monstruos son así.",
+        "Ahora hay alguien en la puerta otra vez.",
+        "—Hola. Soy mamá. Abre la puerta, por favor."
+      ],
+      "english": [
+        "“Mom is still in the city,” Dad tells me. “But she wants to be here with us tonight.”",
+        "“And if there's someone at the door, is it Mom or is it the monster?” I say to him.",
+        "“The monster can talk like Mom, but it can't say ‘Leo.’ That's how monsters are.”",
+        "Now there's someone at the door again.",
+        "“Hello. It's Mom. Open the door, please.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask what your name is.",
+          "answers": [
+            "¿Cómo me llamo?",
+            "¿Cómo me llamo yo?"
+          ],
+          "to": "test"
+        },
+        {
+          "english": "Say that you're going to open the door.",
+          "answers": [
+            "Voy a abrir la puerta.",
+            "Voy a abrir."
+          ],
+          "to": "in"
+        },
+        {
+          "english": "Say that it isn't your mom.",
+          "answers": [
+            "No eres mi mamá.",
+            "Tú no eres mi mamá."
+          ],
+          "to": "test"
+        }
+      ]
+    },
+    {
+      "id": "test",
+      "text": [
+        "—Soy tu mamá, y tú eres mi hijo. Te quiero mucho. ¡Abre la puerta!",
+        "Pero no me dijo «Leo»."
+      ],
+      "english": [
+        "“I'm your mom, and you're my son. I love you very much. Open the door!”",
+        "But she didn't say “Leo” to me."
+      ],
+      "choices": [
+        {
+          "english": "Say that you're not going to open the door.",
+          "answers": [
+            "No voy a abrir la puerta.",
+            "No voy a abrir."
+          ],
+          "to": "gone"
+        },
+        {
+          "english": "Say that you're going to open the door.",
+          "answers": [
+            "Voy a abrir la puerta.",
+            "Voy a abrir."
+          ],
+          "to": "in"
+        }
+      ]
+    },
+    {
+      "id": "gone",
+      "text": [
+        "Ahora no se oye nada. El monstruo se fue.",
+        "Pero después hay alguien en la puerta otra vez.",
+        "—¡Leo! ¡Leo, soy mamá! ¡Abre, por favor!"
+      ],
+      "english": [
+        "Now there isn't a sound. The monster left.",
+        "But later there's someone at the door again.",
+        "“Leo! Leo, it's Mom! Open up, please!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to open the door.",
+          "answers": [
+            "Voy a abrir la puerta.",
+            "Voy a abrir."
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Say that you're not going to open the door.",
+          "answers": [
+            "No voy a abrir la puerta.",
+            "No voy a abrir."
+          ],
+          "to": "out"
+        },
+        {
+          "english": "Ask Dad if it's Mom.",
+          "answers": [
+            "Papá, ¿es mamá?",
+            "¿Es mamá?",
+            "Papá, ¿es ella?"
+          ],
+          "to": "dad"
+        }
+      ]
+    },
+    {
+      "id": "dad",
+      "text": [
+        "—El monstruo no puede decir «Leo» —me dice papá.",
+        "—¡Leo! ¡Leo, por favor!"
+      ],
+      "english": [
+        "“The monster can't say ‘Leo,’” Dad tells me.",
+        "“Leo! Leo, please!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to open the door.",
+          "answers": [
+            "Voy a abrir la puerta.",
+            "Voy a abrir."
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Say that you're not going to open the door.",
+          "answers": [
+            "No voy a abrir la puerta.",
+            "No voy a abrir."
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "in",
+      "text": [
+        "—¡No, Leo! —me dice papá—. ¡No es mamá!",
+        "Pero ya abro la puerta. Es el monstruo.",
+        "El monstruo mira a papá, y papá ya no está. Después me mira, y ya no puedo hablar.",
+        "Ahora hay alguien en la puerta. Es mamá, la de verdad.",
+        "—¡Hola, Leo! ¡Ya estoy aquí!",
+        "—Hola, mamá. Ya abro.",
+        "Pero no soy yo. Es el monstruo. Ahora puede hablar como yo."
+      ],
+      "english": [
+        "“No, Leo!” Dad says to me. “It isn't Mom!”",
+        "But I'm already opening the door. It's the monster.",
+        "The monster looks at Dad, and Dad is gone. Then it looks at me, and I can't talk anymore.",
+        "Now there's someone at the door. It's Mom, the real one.",
+        "“Hello, Leo! I'm here!”",
+        "“Hello, Mom. I'm opening the door.”",
+        "But it isn't me. It's the monster. Now it can talk like me."
+      ]
+    },
+    {
+      "id": "good",
+      "text": [
+        "Abro la puerta. ¡Es mamá! ¡Es ella de verdad!",
+        "Ahora estamos los tres juntos en casa.",
+        "Después hay alguien en la puerta otra vez.",
+        "—Hola, mamá. Soy yo. Abre la puerta, por favor.",
+        "Es el monstruo. Ahora puede hablar como yo.",
+        "Pero mamá me mira y no quiere abrir. Yo estoy aquí, con ella."
+      ],
+      "english": [
+        "I open the door. It's Mom! It's really her!",
+        "Now the three of us are at home together.",
+        "Later there's someone at the door again.",
+        "“Hello, Mom. It's me. Open the door, please.”",
+        "It's the monster. Now it can talk like me.",
+        "But Mom looks at me and doesn't want to open it. I'm here, with her."
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "—¡Leo! ¡No!",
+        "—¡Es mamá! —me dice papá—. ¡El monstruo no puede decir «Leo»!",
+        "Papá abre la puerta, pero ya no hay nadie. Ahora el monstruo tiene a mamá.",
+        "Después hay alguien en la puerta otra vez.",
+        "—Hola. Soy mamá. Abre la puerta, por favor.",
+        "No puede decir «Leo». Es el monstruo."
+      ],
+      "english": [
+        "“Leo! No!”",
+        "“It's Mom!” Dad says to me. “The monster can't say ‘Leo’!”",
+        "Dad opens the door, but there's nobody there anymore. Now the monster has Mom.",
+        "Later there's someone at the door again.",
+        "“Hello. It's Mom. Open the door, please.”",
+        "It can't say “Leo.” It's the monster."
+      ]
+    }
+  ]
+}

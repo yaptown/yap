@@ -1,0 +1,567 @@
+{
+  "language": "kor",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "삼각김밥 하나 주세요",
+  "title_english": "One Rice Triangle, Please",
+  "genre": "romance",
+  "names": [
+    "지훈"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "삼각김밥"
+      ],
+      "english": "rice triangle (rice in seaweed)"
+    },
+    {
+      "forms": [
+        "편의점"
+      ],
+      "english": "convenience store"
+    },
+    {
+      "forms": [
+        "먹어요",
+        "먹고",
+        "먹었어요"
+      ],
+      "english": "eat"
+    },
+    {
+      "forms": [
+        "좋아해요",
+        "좋아했어요"
+      ],
+      "english": "like"
+    },
+    {
+      "forms": [
+        "밥"
+      ],
+      "english": "meal, rice"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "나는 항상 이 편의점에 와요. 그리고 항상 이렇게 말해요.",
+        "“삼각김밥 하나 주세요.”",
+        "하지만 나는 삼각김밥을 안 먹어요. 안 좋아해요. 그래서 우리 집에는 삼각김밥이 아주 많이 있어요. 나는 지훈 씨를 좋아해요!",
+        "지훈 씨는 이 편의점에서 일을 해요. 그래서 나는 항상 여기에 와요. 지훈 씨는 그걸 몰라요.",
+        "“네, 삼각김밥 여기 있어요.”"
+      ],
+      "english": [
+        "I always come to this convenience store. And I always say this:",
+        "“One rice triangle, please.”",
+        "But I don't eat the rice triangles. I don't like them. So there are a great many rice triangles at my home. I like Jihun!",
+        "Jihun works at this convenience store. That's why I always come here. Jihun doesn't know that.",
+        "“Yes, here's your rice triangle.”"
+      ],
+      "choices": [
+        {
+          "english": "Say thank you.",
+          "answers": [
+            "감사합니다.",
+            "고마워요."
+          ],
+          "to": "thanks"
+        },
+        {
+          "english": "Ask Jihun how he is today.",
+          "answers": [
+            "오늘은 어때요?",
+            "지훈 씨, 오늘은 어때요?",
+            "오늘 어때요?"
+          ],
+          "to": "how"
+        },
+        {
+          "english": "Ask him if he likes rice triangles too.",
+          "answers": [
+            "지훈 씨도 삼각김밥 좋아해요?",
+            "삼각김밥 좋아해요?",
+            "지훈 씨도 삼각김밥을 좋아해요?"
+          ],
+          "to": "you"
+        }
+      ]
+    },
+    {
+      "id": "thanks",
+      "text": [
+        "“잠깐만요. 여기 하나 더 있어요. 돈은 괜찮아요. 저는 오늘까지만 여기서 일을 해요.”",
+        "이제 나한테는 삼각김밥이 하나 더 있어요.",
+        "나는 지훈 씨를 정말 좋아해요. 하지만 내일은 지훈 씨가 여기 없어요. 지금 말해야 해요!"
+      ],
+      "english": [
+        "“Wait a moment. Here's one more. Don't worry about the money. Today is my last day working here.”",
+        "Now I have one more rice triangle.",
+        "I really like Jihun. But tomorrow Jihun won't be here. I have to say it now!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you don't eat the rice triangles.",
+          "answers": [
+            "저는 삼각김밥 안 먹어요.",
+            "저는 삼각김밥을 안 먹어요.",
+            "전 삼각김밥 안 먹어요."
+          ],
+          "to": "noeat"
+        },
+        {
+          "english": "Suggest eating together now.",
+          "answers": [
+            "지금 같이 먹어요.",
+            "우리 지금 같이 먹어요."
+          ],
+          "to": "eat"
+        },
+        {
+          "english": "Ask him what work he'll do from tomorrow.",
+          "answers": [
+            "내일부터 무슨 일을 해요?",
+            "내일부터는 무슨 일을 해요?"
+          ],
+          "to": "job"
+        }
+      ]
+    },
+    {
+      "id": "how",
+      "text": [
+        "“좋아요. 그런데 저는 오늘까지만 여기서 일을 해요. 내일부터는 다른 일을 해요.”",
+        "나는 지훈 씨를 정말 좋아해요. 하지만 내일은 지훈 씨가 여기 없어요. 지금 말해야 해요!"
+      ],
+      "english": [
+        "“Good. By the way, today is my last day working here. From tomorrow I'm doing other work.”",
+        "I really like Jihun. But tomorrow Jihun won't be here. I have to say it now!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you don't eat the rice triangles.",
+          "answers": [
+            "저는 삼각김밥 안 먹어요.",
+            "저는 삼각김밥을 안 먹어요.",
+            "전 삼각김밥 안 먹어요."
+          ],
+          "to": "noeat"
+        },
+        {
+          "english": "Suggest eating together now.",
+          "answers": [
+            "지금 같이 먹어요.",
+            "우리 지금 같이 먹어요."
+          ],
+          "to": "eat"
+        },
+        {
+          "english": "Ask him what work he'll do from tomorrow.",
+          "answers": [
+            "내일부터 무슨 일을 해요?",
+            "내일부터는 무슨 일을 해요?"
+          ],
+          "to": "job"
+        }
+      ]
+    },
+    {
+      "id": "you",
+      "text": [
+        "“네, 좋아해요. 여기서도 항상 삼각김밥을 먹어요. 하지만 오늘까지만 여기서 일을 해요.”",
+        "나는 지훈 씨를 정말 좋아해요. 하지만 내일은 지훈 씨가 여기 없어요. 지금 말해야 해요!"
+      ],
+      "english": [
+        "“Yes, I do. I always eat rice triangles here too. But today is my last day working here.”",
+        "I really like Jihun. But tomorrow Jihun won't be here. I have to say it now!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you don't eat the rice triangles.",
+          "answers": [
+            "저는 삼각김밥 안 먹어요.",
+            "저는 삼각김밥을 안 먹어요.",
+            "전 삼각김밥 안 먹어요."
+          ],
+          "to": "noeat"
+        },
+        {
+          "english": "Suggest eating together now.",
+          "answers": [
+            "지금 같이 먹어요.",
+            "우리 지금 같이 먹어요."
+          ],
+          "to": "eat"
+        },
+        {
+          "english": "Ask him what work he'll do from tomorrow.",
+          "answers": [
+            "내일부터 무슨 일을 해요?",
+            "내일부터는 무슨 일을 해요?"
+          ],
+          "to": "job"
+        }
+      ]
+    },
+    {
+      "id": "noeat",
+      "text": [
+        "“안 먹어요? 그럼 왜 항상 ‘삼각김밥 하나 주세요’ 해요?”"
+      ],
+      "english": [
+        "“You don't eat them? Then why do you always say ‘One rice triangle, please’?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like him.",
+          "answers": [
+            "지훈 씨를 좋아해요.",
+            "저는 지훈 씨를 좋아해요.",
+            "저 지훈 씨 좋아해요."
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Tell him that your friend eats them.",
+          "answers": [
+            "제 친구가 먹어요.",
+            "친구가 먹어요."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "“아, 그럼 그 친구가 삼각김밥을 정말 좋아해요?”",
+        "하지만 그런 친구는 없어요. 삼각김밥은 다 우리 집에 있어요."
+      ],
+      "english": [
+        "“Ah, so it's your friend who really likes rice triangles?”",
+        "But there's no such friend. The rice triangles are all at my home."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like him.",
+          "answers": [
+            "지훈 씨를 좋아해요.",
+            "저는 지훈 씨를 좋아해요.",
+            "저 지훈 씨 좋아해요."
+          ],
+          "to": "love3"
+        },
+        {
+          "english": "Tell him that you have to go home.",
+          "answers": [
+            "집에 가야 해요.",
+            "저는 집에 가야 해요.",
+            "저 이제 집에 가야 해요."
+          ],
+          "to": "bye"
+        }
+      ]
+    },
+    {
+      "id": "job",
+      "text": [
+        "“저는 내일부터 선생님이에요!”",
+        "“정말요? 멋진 선생님이 될 거예요!”",
+        "“고마워요. 하지만 이제 우리는 여기서 못 봐요.”"
+      ],
+      "english": [
+        "“From tomorrow I'm a teacher!”",
+        "“Really? You'll be a great teacher!”",
+        "“Thank you. But now we won't see each other here any more.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like him.",
+          "answers": [
+            "지훈 씨를 좋아해요.",
+            "저는 지훈 씨를 좋아해요.",
+            "저 지훈 씨 좋아해요."
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Suggest eating together tomorrow.",
+          "answers": [
+            "내일 같이 밥 먹어요.",
+            "우리 내일 같이 밥 먹어요."
+          ],
+          "to": "friends"
+        },
+        {
+          "english": "Tell him that you have to go home.",
+          "answers": [
+            "집에 가야 해요.",
+            "저는 집에 가야 해요.",
+            "저 이제 집에 가야 해요."
+          ],
+          "to": "bye"
+        }
+      ]
+    },
+    {
+      "id": "eat",
+      "text": [
+        "“좋아요! 저도 아직 안 먹었어요.”",
+        "우리는 편의점에서 같이 삼각김밥을 먹어요. 지훈 씨는 빨리 먹어요. 하지만 나는 못 먹어요. 정말 싫어요!",
+        "“왜 안 먹어요? 삼각김밥 안 좋아해요?”"
+      ],
+      "english": [
+        "“Sure! I haven't eaten yet either.”",
+        "We eat rice triangles together in the store. Jihun eats fast. But I can't eat mine. I really hate it!",
+        "“Why aren't you eating? Don't you like rice triangles?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, you don't like them.",
+          "answers": [
+            "네, 안 좋아해요.",
+            "네, 삼각김밥은 안 좋아해요.",
+            "안 좋아해요."
+          ],
+          "to": "nolike"
+        },
+        {
+          "english": "Tell him that you like them a lot.",
+          "answers": [
+            "정말 좋아해요.",
+            "아니에요. 정말 좋아해요.",
+            "아뇨, 정말 좋아해요."
+          ],
+          "to": "yeslike"
+        }
+      ]
+    },
+    {
+      "id": "nolike",
+      "text": [
+        "“그럼 왜 항상 ‘삼각김밥 하나 주세요’ 해요?”"
+      ],
+      "english": [
+        "“Then why do you always say ‘One rice triangle, please’?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like him.",
+          "answers": [
+            "지훈 씨를 좋아해요.",
+            "저는 지훈 씨를 좋아해요.",
+            "저 지훈 씨 좋아해요."
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Tell him that your friend eats them.",
+          "answers": [
+            "제 친구가 먹어요.",
+            "친구가 먹어요."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "yeslike",
+      "text": [
+        "“그럼 빨리 먹어요! 여기 하나 더 있어요.”",
+        "아, 안 돼요! 하지만 지훈 씨가 나를 보고 있어요. 그래서 나는 다 먹어요. 하나 먹고, 또 하나 먹어요."
+      ],
+      "english": [
+        "“Then eat up! There's one more here.”",
+        "Oh no! But Jihun is looking at me. So I eat it all. I eat one, and then another one."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like him.",
+          "answers": [
+            "지훈 씨를 좋아해요.",
+            "저는 지훈 씨를 좋아해요.",
+            "저 지훈 씨 좋아해요."
+          ],
+          "to": "love2"
+        },
+        {
+          "english": "Suggest eating together tomorrow too.",
+          "answers": [
+            "내일도 같이 밥 먹어요.",
+            "우리 내일도 같이 밥 먹어요."
+          ],
+          "to": "friends"
+        },
+        {
+          "english": "Tell him that you have to go home.",
+          "answers": [
+            "집에 가야 해요.",
+            "저는 집에 가야 해요.",
+            "저 이제 집에 가야 해요."
+          ],
+          "to": "bye"
+        }
+      ]
+    },
+    {
+      "id": "love",
+      "text": [
+        "“네? 저를요?”",
+        "“네. 삼각김밥은 안 좋아해요. 지훈 씨 때문에 항상 여기 왔어요.”",
+        "“저도 좋아했어요. 하지만 말을 못 했어요.”"
+      ],
+      "english": [
+        "“What? Me?”",
+        "“Yes. I don't like rice triangles. I always came here because of you.”",
+        "“I liked you too. But I couldn't say it.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest eating together tomorrow.",
+          "answers": [
+            "내일 같이 밥 먹어요.",
+            "우리 내일 같이 밥 먹어요."
+          ],
+          "to": "date"
+        },
+        {
+          "english": "Ask him to phone you.",
+          "answers": [
+            "전화 주세요.",
+            "저한테 전화 주세요.",
+            "나중에 전화 주세요."
+          ],
+          "to": "call"
+        }
+      ]
+    },
+    {
+      "id": "love2",
+      "text": [
+        "“네? 저를요? 그럼 삼각김밥은요?”",
+        "“미안해요. 삼각김밥은 정말 싫어요. 지훈 씨 때문에 다 먹었어요!”",
+        "“저도 좋아했어요. 하지만 말을 못 했어요.”"
+      ],
+      "english": [
+        "“What? Me? Then what about the rice triangles?”",
+        "“I'm sorry. I really hate rice triangles. I ate them all because of you!”",
+        "“I liked you too. But I couldn't say it.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest eating together tomorrow.",
+          "answers": [
+            "내일 같이 밥 먹어요.",
+            "우리 내일 같이 밥 먹어요."
+          ],
+          "to": "date"
+        },
+        {
+          "english": "Ask him to phone you.",
+          "answers": [
+            "전화 주세요.",
+            "저한테 전화 주세요.",
+            "나중에 전화 주세요."
+          ],
+          "to": "call"
+        }
+      ]
+    },
+    {
+      "id": "love3",
+      "text": [
+        "“네? 저를요? 그럼 그 친구는요?”",
+        "“미안해요. 그런 친구는 없어요. 지훈 씨 때문에 항상 여기 왔어요.”",
+        "“저도 좋아했어요. 하지만 말을 못 했어요.”"
+      ],
+      "english": [
+        "“What? Me? Then what about that friend?”",
+        "“I'm sorry. There's no such friend. I always came here because of you.”",
+        "“I liked you too. But I couldn't say it.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest eating together tomorrow.",
+          "answers": [
+            "내일 같이 밥 먹어요.",
+            "우리 내일 같이 밥 먹어요."
+          ],
+          "to": "date"
+        },
+        {
+          "english": "Ask him to phone you.",
+          "answers": [
+            "전화 주세요.",
+            "저한테 전화 주세요.",
+            "나중에 전화 주세요."
+          ],
+          "to": "call"
+        }
+      ]
+    },
+    {
+      "id": "date",
+      "text": [
+        "“좋아요! 그런데 삼각김밥은 안 돼요!”",
+        "이제 우리는 같이 다른 것을 먹고 있어요. 여기는 편의점이 아니에요.",
+        "“어때요? 삼각김밥이 더 좋아요?”",
+        "“아뇨! 이게 더 좋아요!”"
+      ],
+      "english": [
+        "“Sure! But no rice triangles!”",
+        "Now we're eating something else together. This isn't the convenience store.",
+        "“How is it? Are rice triangles better?”",
+        "“No! This is better!”"
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "“네, 좋아요! 제 전화 여기 있어요.”",
+        "나는 지훈 씨 전화로 나한테 전화를 해요. 이제 지훈 씨도 나한테 전화를 할 수 있어요.",
+        "나는 집에 왔어요. 그런데 벌써 전화가 왔어요! 지훈 씨예요.",
+        "“지금 뭐 해요?”",
+        "“삼각김밥을 보고 있어요. 우리 집에 정말 많이 있어요.”",
+        "“안 돼요! 오늘 것만 먹어요!”",
+        "“괜찮아요. 저는 이제 삼각김밥을 안 먹어요!”"
+      ],
+      "english": [
+        "“Yes, sure! Here's my phone.”",
+        "I phone myself with Jihun's phone. Now Jihun can phone me too.",
+        "I've come home. But there's a call already! It's Jihun.",
+        "“What are you doing now?”",
+        "“I'm looking at the rice triangles. There are so many at my home.”",
+        "“No! Only eat today's!”",
+        "“It's OK. I don't eat rice triangles any more!”"
+      ]
+    },
+    {
+      "id": "friends",
+      "text": [
+        "“좋아요! 이제 우리는 친구예요!”",
+        "친구요? 나는 아직 그 말을 못 했어요. 지훈 씨는 아직도 몰라요.",
+        "하지만 괜찮아요. 내일도 지훈 씨를 봐요. 내일은 꼭 말을 할 거예요."
+      ],
+      "english": [
+        "“Sure! We're friends now!”",
+        "Friends? I still haven't said it. Jihun still doesn't know.",
+        "But that's OK. I'll see Jihun tomorrow too. Tomorrow I'll say it for sure."
+      ]
+    },
+    {
+      "id": "bye",
+      "text": [
+        "“네… 감사합니다.”",
+        "이제 편의점에는 다른 사람이 있어요. 지훈 씨는 없어요.",
+        "그래서 나도 이제 거기에 안 가요. 나는 집에 혼자 있어요. 그리고 삼각김밥을 봐요. 나는 그 말을 못 했어요."
+      ],
+      "english": [
+        "“OK… Thank you.”",
+        "Now there's somebody else in the store. Jihun isn't there.",
+        "So I don't go there any more either. I'm alone at home. And I look at the rice triangles. I couldn't say it to him."
+      ]
+    }
+  ]
+}

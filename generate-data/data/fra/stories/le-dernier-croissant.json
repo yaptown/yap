@@ -1,0 +1,276 @@
+{
+  "language": "fra",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "Le dernier croissant",
+  "title_english": "The Last Croissant",
+  "genre": "everyday",
+  "names": [
+    "Juliette"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "croissant",
+        "croissants"
+      ],
+      "english": "croissant"
+    },
+    {
+      "forms": [
+        "dernier"
+      ],
+      "english": "last"
+    },
+    {
+      "forms": [
+        "moitié"
+      ],
+      "english": "half"
+    },
+    {
+      "forms": [
+        "pigeon",
+        "pigeons"
+      ],
+      "english": "pigeon"
+    },
+    {
+      "forms": [
+        "veut"
+      ],
+      "english": "wants"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Je suis avec Juliette. J'aime les croissants, et elle aussi.",
+        "Mais ici, il y a un croissant, et c'est tout. Il y a aussi un pigeon. Il est là pour le croissant.",
+        "— Juliette, c'est le dernier croissant.",
+        "— Le dernier ? Il est pour moi ?"
+      ],
+      "english": [
+        "I'm with Juliette. I like croissants, and so does she.",
+        "But there's one croissant here, and that's all. There's also a pigeon. He's here for the croissant.",
+        "“Juliette, it's the last croissant.”",
+        "“The last one? Is it for me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, if she wants.",
+          "answers": [
+            "Oui, si tu veux.",
+            "Si tu veux."
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Tell her no, it's for you.",
+          "answers": [
+            "Non, il est pour moi.",
+            "Non, c'est pour moi.",
+            "Non, le croissant est pour moi."
+          ],
+          "to": "want"
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "— Pour moi ? J'aime ça, moi ! Mais c'est le dernier. Tu veux pas de croissant ?"
+      ],
+      "english": [
+        "“For me? I love those! But it's the last one. Don't you want a croissant?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you do want half.",
+          "answers": [
+            "Si, je veux la moitié.",
+            "Je veux la moitié.",
+            "Je veux la moitié du croissant."
+          ],
+          "to": "half"
+        },
+        {
+          "english": "Tell her no, you don't want a croissant.",
+          "answers": [
+            "Non, je veux pas de croissant."
+          ],
+          "to": "hers"
+        }
+      ]
+    },
+    {
+      "id": "hers",
+      "text": [
+        "— Tout le croissant est pour moi ? Tu veux pas la moitié ?"
+      ],
+      "english": [
+        "“The whole croissant is for me? Don't you want half?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you do want half.",
+          "answers": [
+            "Si, je veux la moitié.",
+            "Si, je veux la moitié du croissant."
+          ],
+          "to": "half"
+        },
+        {
+          "english": "Tell her no, you have everything you want.",
+          "answers": [
+            "Non, j'ai tout ce que je veux."
+          ],
+          "to": "given"
+        }
+      ]
+    },
+    {
+      "id": "want",
+      "text": [
+        "— Mais moi aussi, je veux le croissant ! Pourquoi il est pas pour moi ?"
+      ],
+      "english": [
+        "“But I want it too! Why isn't it for me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want half.",
+          "answers": [
+            "Je veux la moitié.",
+            "Je veux la moitié du croissant."
+          ],
+          "to": "half"
+        },
+        {
+          "english": "Tell her that all of it is yours.",
+          "answers": [
+            "Tout le croissant est à moi.",
+            "Il est tout à moi."
+          ],
+          "to": "quarrel"
+        }
+      ]
+    },
+    {
+      "id": "quarrel",
+      "text": [
+        "— Non, il est à moi !",
+        "Mais le pigeon est là. Lui aussi, il est là pour le croissant !"
+      ],
+      "english": [
+        "“No, it's mine!”",
+        "But the pigeon is here. He's here for the croissant too!"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she wants half.",
+          "answers": [
+            "Tu veux la moitié ?",
+            "Est-ce que tu veux la moitié ?",
+            "Tu veux la moitié du croissant ?"
+          ],
+          "to": "half"
+        },
+        {
+          "english": "Tell her no, the croissant is yours.",
+          "answers": [
+            "Non, le croissant est à moi !",
+            "Non, il est à moi !",
+            "Non, c'est à moi !"
+          ],
+          "to": "stolen"
+        }
+      ]
+    },
+    {
+      "id": "half",
+      "text": [
+        "Maintenant, j'ai la moitié du croissant, et Juliette aussi.",
+        "— Et le pigeon ? Il n'a pas de croissant, lui."
+      ],
+      "english": [
+        "Now I have half of the croissant, and so does Juliette.",
+        "“What about the pigeon? He doesn't have any croissant.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's not for him.",
+          "answers": [
+            "C'est pas pour lui.",
+            "Le croissant est pas pour lui.",
+            "Il est pas pour lui."
+          ],
+          "to": "calm"
+        },
+        {
+          "english": "Tell her that you have something for him.",
+          "answers": [
+            "J'ai quelque chose pour lui.",
+            "Moi, j'ai quelque chose pour lui."
+          ],
+          "to": "flock"
+        }
+      ]
+    },
+    {
+      "id": "given",
+      "text": [
+        "Maintenant, le dernier croissant est à Juliette.",
+        "Le pigeon et moi, on n'a pas de croissant. Mais je suis avec Juliette, et c'est tout ce que je veux."
+      ],
+      "english": [
+        "Now the last croissant is Juliette's.",
+        "The pigeon and I have no croissant. But I'm with Juliette, and that's all I want."
+      ],
+      "choices": []
+    },
+    {
+      "id": "stolen",
+      "text": [
+        "— Non, à moi !",
+        "— Mais… il est où, le croissant, Juliette ?",
+        "— Il est par là, avec le pigeon !",
+        "C'était le dernier. Et maintenant, il est à lui."
+      ],
+      "english": [
+        "“No, mine!”",
+        "“But… where's the croissant, Juliette?”",
+        "“It's over there, with the pigeon!”",
+        "It was the last one. And now it's his."
+      ],
+      "choices": []
+    },
+    {
+      "id": "calm",
+      "text": [
+        "— Non, c'est pour nous !",
+        "Maintenant, le pigeon est sur moi. Il veut mon croissant ! Mais c'est le dernier croissant, et il est à nous."
+      ],
+      "english": [
+        "“No, it's for us!”",
+        "Now the pigeon is on me. He wants my croissant! But it's the last croissant, and it's ours."
+      ],
+      "choices": []
+    },
+    {
+      "id": "flock",
+      "text": [
+        "Maintenant, il y a du croissant pour le pigeon aussi.",
+        "Mais il y a un pigeon par ici, un pigeon par là, et un pigeon sur Juliette !",
+        "— Juliette, il y a que des pigeons, ici !"
+      ],
+      "english": [
+        "Now there's some croissant for the pigeon too.",
+        "But there's a pigeon over here, a pigeon over there, and a pigeon on Juliette!",
+        "“Juliette, there's nothing but pigeons here!”"
+      ],
+      "choices": []
+    }
+  ]
+}

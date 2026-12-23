@@ -1,0 +1,390 @@
+{
+  "language": "por",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "Eu disse que sim",
+  "title_english": "I Said Yes",
+  "genre": "comedy",
+  "names": [
+    "Nonato",
+    "Socorro",
+    "Catolé"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "bode"
+      ],
+      "english": "goat"
+    },
+    {
+      "forms": [
+        "mato"
+      ],
+      "english": "weeds, tall grass"
+    },
+    {
+      "forms": [
+        "campo"
+      ],
+      "english": "field (here: for football)"
+    },
+    {
+      "forms": [
+        "levar"
+      ],
+      "english": "to take (someone or something somewhere)"
+    },
+    {
+      "forms": [
+        "festa"
+      ],
+      "english": "party"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Estou em Catolé, um lugar pequeno, muito longe da cidade. Vim ver um amigo, e hoje vou voltar para casa.",
+        "Antes de ir, quero um café. No café tem música e muita gente falando. Uma senhora, a Socorro, vem falar comigo. Ela fala muito rápido, e eu não entendo quase nada. Só três coisas: “um carro”, “a cidade” e “ele”.",
+        "Eu tenho um carro, e vou para a cidade. Então eu digo que sim.",
+        "A música para. O homem do café me dá um peixe. O padre quer pagar o meu café.",
+        "— Que bom! — diz Socorro. — Você é uma pessoa muito boa!"
+      ],
+      "english": [
+        "I'm in Catolé, a small place, very far from the city. I came to see a friend, and today I'm going back home.",
+        "Before I go, I want a coffee. In the café there's music and a lot of people talking. A lady, Socorro, comes to talk to me. She talks very fast, and I understand almost nothing. Just three things: “a car,” “the city” and “him.”",
+        "I have a car, and I'm going to the city. So I say yes.",
+        "The music stops. The man from the café gives me a fish. The priest wants to pay for my coffee.",
+        "“Great!” says Socorro. “You're a very good person!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask what you have to do.",
+          "answers": [
+            "O que eu tenho que fazer?",
+            "O que é que eu tenho que fazer?",
+            "E o que eu tenho que fazer?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Say it was nothing, and that you're going to the car.",
+          "answers": [
+            "Não foi nada. Vou para o carro.",
+            "Não foi nada. Eu vou para o carro."
+          ],
+          "to": "car"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "— Você vai levar o Nonato para a cidade — diz o padre.",
+        "— Quem é o Nonato?",
+        "— É o bode da Socorro. Ele come tudo. Ontem ele comeu um livro meu, e hoje ele comeu a comida da escola. Ninguém aqui quer mais esse bode.",
+        "— Eu amo o Nonato — diz Socorro. Sem a música, ela não fala tão rápido. — Mas ele é muito rápido, e eu não posso mais correr atrás dele. Com você, ele vai ter uma vida boa. Vem, ele já está no seu carro!",
+        "Eu vou com ela até o carro. O homem do café trouxe o Nonato, que já está comendo um livro meu.",
+        "Perto do carro fica o campo. As crianças estão lá com a bola, mas não dá para jogar: tem mato demais."
+      ],
+      "english": [
+        "“You're going to take Nonato to the city,” says the priest.",
+        "“Who's Nonato?”",
+        "“He's Socorro's goat. He eats everything. Yesterday he ate a book of mine, and today he ate the school's food. Nobody here wants that goat anymore.”",
+        "“I love Nonato,” says Socorro. Without the music, she doesn't talk so fast. “But he's very fast, and I can't run after him anymore. With you, he's going to have a good life. Come on, he's already in your car!”",
+        "I go with her to the car. The man from the café has brought Nonato, who's already eating a book of mine.",
+        "Near the car is the field. The children are there with the ball, but they can't play: there are too many weeds."
+      ],
+      "choices": [
+        {
+          "english": "Say all right, he can come with you.",
+          "answers": [
+            "Está bem, ele pode vir comigo.",
+            "Tudo bem, ele pode ir comigo.",
+            "Está bem, vou levar o Nonato."
+          ],
+          "to": "road"
+        },
+        {
+          "english": "Tell Socorro that you can't take Nonato.",
+          "answers": [
+            "Eu não posso levar o Nonato.",
+            "Não posso levar o Nonato.",
+            "Desculpe, não posso levar o Nonato."
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "car",
+      "text": [
+        "O homem do café está no meu carro, com um bode. O bode está comendo um livro meu.",
+        "A Socorro veio atrás de mim. Aqui não tem música, e ela não fala tão rápido.",
+        "— Esse é o Nonato — diz ela. — Ele come tudo. Ontem ele comeu o livro do padre, e hoje ele comeu a comida da escola. Ninguém aqui quer mais o meu bode.",
+        "— E por que ele está no meu carro?",
+        "— Porque você vai levar ele para a cidade! Você disse que sim, no café. Eu amo o Nonato, mas ele é muito rápido, e eu não posso mais correr atrás dele. Com você, ele vai ter uma vida boa.",
+        "Perto do carro fica o campo. As crianças estão lá com a bola, mas não dá para jogar: tem mato demais."
+      ],
+      "english": [
+        "The man from the café is in my car, with a goat. The goat is eating a book of mine.",
+        "Socorro has come after me. There's no music here, and she doesn't talk so fast.",
+        "“That's Nonato,” she says. “He eats everything. Yesterday he ate the priest's book, and today he ate the school's food. Nobody here wants my goat anymore.”",
+        "“And why is he in my car?”",
+        "“Because you're going to take him to the city! You said yes, in the café. I love Nonato, but he's very fast, and I can't run after him anymore. With you, he's going to have a good life.”",
+        "Near the car is the field. The children are there with the ball, but they can't play: there are too many weeds."
+      ],
+      "choices": [
+        {
+          "english": "Say all right, he can come with you.",
+          "answers": [
+            "Está bem, ele pode vir comigo.",
+            "Tudo bem, ele pode ir comigo.",
+            "Está bem, vou levar o Nonato."
+          ],
+          "to": "road"
+        },
+        {
+          "english": "Tell Socorro that you can't take Nonato.",
+          "answers": [
+            "Eu não posso levar o Nonato.",
+            "Não posso levar o Nonato.",
+            "Desculpe, não posso levar o Nonato."
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "— Mas você disse que sim! — diz Socorro.",
+        "— Desculpe. A senhora fala muito rápido, e no café tinha muita música. Eu disse que sim, mas não sabia que era isso.",
+        "— Mas se ele ficar aqui, ninguém mais vai falar comigo. Ele está sempre com fome, e aqui não tem comida para um bode como ele!",
+        "O homem do café também não está feliz. Ele quer o peixe de volta."
+      ],
+      "english": [
+        "“But you said yes!” says Socorro.",
+        "“I'm sorry. You talk very fast, and there was a lot of music in the café. I said yes, but I didn't know it was this.”",
+        "“But if he stays here, nobody will talk to me anymore. He's always hungry, and there isn't any food here for a goat like him!”",
+        "The man from the café isn't happy either. He wants the fish back."
+      ],
+      "choices": [
+        {
+          "english": "Say that Nonato can eat the weeds in the field.",
+          "answers": [
+            "O Nonato pode comer o mato do campo.",
+            "Ele pode comer o mato do campo.",
+            "No campo tem muito mato para ele comer."
+          ],
+          "to": "end_field"
+        },
+        {
+          "english": "Say you're sorry, but you have to go.",
+          "answers": [
+            "Desculpe, mas tenho que ir.",
+            "Sinto muito, mas eu tenho que ir.",
+            "Sinto muito, tenho que ir embora."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "Eu tenho que tirar o Nonato do carro. Depois eu vou para casa. Ninguém fala comigo.",
+        "Uma hora depois, já estou longe de Catolé. Mas tem alguma coisa atrás de mim, dentro do carro.",
+        "É o Nonato! Eu não sei como, mas ele voltou para o carro."
+      ],
+      "english": [
+        "I have to take Nonato out of the car. Then I head for home. Nobody talks to me.",
+        "An hour later, I'm already far from Catolé. But there's something behind me, inside the car.",
+        "It's Nonato! I don't know how, but he got back in the car."
+      ],
+      "choices": [
+        {
+          "english": "Tell Nonato that he's going back home.",
+          "answers": [
+            "Nonato, você vai voltar para casa.",
+            "Você vai voltar para casa.",
+            "Você tem que voltar para casa."
+          ],
+          "to": "back2"
+        },
+        {
+          "english": "Tell Nonato all right, he can stay with you.",
+          "answers": [
+            "Está bem, você pode ficar comigo.",
+            "Tudo bem, pode ficar comigo."
+          ],
+          "to": "end_city"
+        }
+      ]
+    },
+    {
+      "id": "road",
+      "text": [
+        "— Ele gosta de música — diz Socorro. — E não gosta de dormir sozinho.",
+        "Ela fala com o Nonato por muito tempo. Depois ela vai para casa, muito triste.",
+        "Uma hora depois, já estou longe de Catolé. O Nonato comeu o livro, o peixe e uma parte do carro.",
+        "A minha casa é muito pequena, e eu tenho que trabalhar o dia todo. O que eu vou fazer com um bode?"
+      ],
+      "english": [
+        "“He likes music,” says Socorro. “And he doesn't like to sleep alone.”",
+        "She talks to Nonato for a long time. Then she goes home, very sad.",
+        "An hour later, I'm already far from Catolé. Nonato has eaten the book, the fish and a part of the car.",
+        "My house is very small, and I have to work all day. What am I going to do with a goat?"
+      ],
+      "choices": [
+        {
+          "english": "Tell Nonato that he's going back home.",
+          "answers": [
+            "Nonato, você vai voltar para casa.",
+            "Você vai voltar para casa.",
+            "Você tem que voltar para casa."
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Tell Nonato that he can stay with you.",
+          "answers": [
+            "Tudo bem, você pode ficar comigo.",
+            "Nonato, você pode ficar comigo.",
+            "Você pode ficar comigo."
+          ],
+          "to": "end_city"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "À noite, estou em Catolé de novo. O pessoal está no café, com música e muita comida. Só a Socorro está triste.",
+        "— Voltou para comer com a gente? — diz o padre, muito feliz. — Essa festa é porque o Nonato não está mais aqui!",
+        "Então o Nonato sai do carro. A música para. Ele começa a comer a comida, e a Socorro vai até ele.",
+        "— Meu amor! — diz ela. — Você voltou!",
+        "Ela está muito feliz. Mas só ela.",
+        "— Esse bode está sempre com fome — diz o padre para mim. — E agora, o que a gente vai fazer?"
+      ],
+      "english": [
+        "In the evening, I'm in Catolé again. Everybody is at the café, with music and a lot of food. Only Socorro is sad.",
+        "“Did you come back to eat with us?” says the priest, very happy. “This party is because Nonato isn't here anymore!”",
+        "Then Nonato gets out of the car. The music stops. He starts to eat the food, and Socorro goes to him.",
+        "“My love!” she says. “You came back!”",
+        "She's very happy. But only her.",
+        "“That goat is always hungry,” the priest says to me. “And now what are we going to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that Nonato can eat the weeds in the field.",
+          "answers": [
+            "O Nonato pode comer o mato do campo.",
+            "Ele pode comer o mato do campo.",
+            "No campo tem muito mato para ele comer."
+          ],
+          "to": "end_field"
+        },
+        {
+          "english": "Say that it isn't your problem.",
+          "answers": [
+            "Não tenho nada com isso.",
+            "Isso não é comigo.",
+            "O problema não é meu."
+          ],
+          "to": "end_run"
+        }
+      ]
+    },
+    {
+      "id": "back2",
+      "text": [
+        "À noite, estou em Catolé de novo. O pessoal está no café, com música e muita comida. Só a Socorro está triste.",
+        "— É você! — diz o padre, muito feliz. — Você disse que não, mas depois o Nonato não estava mais aqui! Então ele foi com você! Muito obrigado! Vem comer com a gente!",
+        "Então o Nonato sai do carro. A música para. Ele começa a comer a comida, e a Socorro vai até ele.",
+        "— Meu amor! — diz ela. — Você voltou!",
+        "Ela está muito feliz. Mas só ela.",
+        "— Esse bode está sempre com fome — diz o padre para mim. — E agora, o que a gente vai fazer?"
+      ],
+      "english": [
+        "In the evening, I'm in Catolé again. Everybody is at the café, with music and a lot of food. Only Socorro is sad.",
+        "“It's you!” says the priest, very happy. “You said no, but afterwards Nonato wasn't here anymore! So he went with you! Thank you so much! Come and eat with us!”",
+        "Then Nonato gets out of the car. The music stops. He starts to eat the food, and Socorro goes to him.",
+        "“My love!” she says. “You came back!”",
+        "She's very happy. But only her.",
+        "“That goat is always hungry,” the priest says to me. “And now what are we going to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that Nonato can eat the weeds in the field.",
+          "answers": [
+            "O Nonato pode comer o mato do campo.",
+            "Ele pode comer o mato do campo.",
+            "No campo tem muito mato para ele comer."
+          ],
+          "to": "end_field"
+        },
+        {
+          "english": "Say that it isn't your problem.",
+          "answers": [
+            "Não tenho nada com isso.",
+            "Isso não é comigo.",
+            "O problema não é meu."
+          ],
+          "to": "end_run"
+        }
+      ]
+    },
+    {
+      "id": "end_field",
+      "text": [
+        "— O mato? — diz Socorro.",
+        "— É. Ele quer comer o dia todo, e as crianças querem jogar no campo.",
+        "Eu vou com o Nonato até lá. Ele come, come e come. Depois, ele só quer dormir.",
+        "— Então ele pode ficar! — diz Socorro, e ninguém diz que não.",
+        "Eu vou para casa sem bode. Uma semana depois, estou em Catolé de novo. O campo está lindo, sem mato, e as crianças já podem jogar.",
+        "O Nonato também está lá. Ele está comendo a bola."
+      ],
+      "english": [
+        "“The weeds?” says Socorro.",
+        "“Yes. He wants to eat all day, and the children want to play on the field.”",
+        "I go there with Nonato. He eats and eats and eats. After that, he only wants to sleep.",
+        "“Then he can stay!” says Socorro, and nobody says no.",
+        "I go home without a goat. A week later, I'm in Catolé again. The field is beautiful, with no weeds, and the children can play now.",
+        "Nonato is there too. He's eating the ball."
+      ]
+    },
+    {
+      "id": "end_city",
+      "text": [
+        "O Nonato agora mora na minha casa. Ele já comeu os meus livros, e um dia ele comeu o meu dinheiro.",
+        "Ele tem medo de dormir sozinho, então fica comigo. À noite sempre tem música em casa, porque ele não gosta de dormir sem música.",
+        "Eu falei com a Socorro, e ela sabe que ele está aqui. Todos os dias ela tem que me ligar, só para falar com ele. Ela fala muito rápido, e eu não entendo nada.",
+        "Mas o Nonato entende tudo."
+      ],
+      "english": [
+        "Nonato now lives in my house. He has already eaten my books, and one day he ate my money.",
+        "He's afraid of sleeping alone, so he stays with me. At night there's always music at home, because he doesn't like to sleep without music.",
+        "I talked to Socorro, and she knows that he's here. Every day she has to call me, just to talk to him. She talks very fast, and I don't understand anything.",
+        "But Nonato understands everything."
+      ]
+    },
+    {
+      "id": "end_run",
+      "text": [
+        "— Como não? — diz o padre. — Ele estava no seu carro!",
+        "Mas eu já estou no carro, e agora estou sem o bode.",
+        "No outro dia, eu tenho que ligar para o meu amigo de Catolé. Quero saber o que aconteceu.",
+        "— O Nonato comeu a comida de todo mundo — diz ele. — A Socorro está feliz, mas o pessoal não quer mais te ver aqui. Quando você voltar, traz comida. Muita comida."
+      ],
+      "english": [
+        "“What do you mean, it isn't?” says the priest. “He was in your car!”",
+        "But I'm already in the car, and now I'm without the goat.",
+        "The next day, I have to call my friend from Catolé. I want to know what happened.",
+        "“Nonato ate everybody's food,” he says. “Socorro is happy, but the people here don't want to see you here anymore. When you come back, bring food. A lot of food.”"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,647 @@
+{
+  "language": "por",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "O recado",
+  "title_english": "The Message",
+  "genre": "hospital drama",
+  "names": [
+    "Lourdes",
+    "Cássio"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "recado",
+        "recados"
+      ],
+      "english": "message"
+    },
+    {
+      "forms": [
+        "morre"
+      ],
+      "english": "dies (morrer: to die)"
+    },
+    {
+      "forms": [
+        "coração"
+      ],
+      "english": "heart"
+    },
+    {
+      "forms": [
+        "gravar",
+        "gravando",
+        "gravou",
+        "grava"
+      ],
+      "english": "to record"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Eu trabalho no hospital, à noite. Hoje tem uma senhora no quarto dois, a Lourdes. Ontem ela estava no carro com o Cássio, e teve um acidente.",
+        "O Cássio está no quarto dez, lá em cima. Ele ainda não sabe, mas a Lourdes vai morrer. Talvez hoje mesmo. Ela sabe.",
+        "— Você pode dar um recado para o meu marido? — diz ela. — Fala que a culpa não foi dele. Um cachorro apareceu na rua, e ele não conseguiu parar o carro. Ele não podia fazer nada.",
+        "Mas o Cássio tem um problema no coração. O médico disse que hoje ninguém pode falar com ele sobre a Lourdes. Ela também não pode ligar para ele."
+      ],
+      "english": [
+        "I work at the hospital, at night. Today there's a lady in room two, Lourdes. Yesterday she was in the car with Cássio, and there was an accident.",
+        "Cássio is in room ten, upstairs. He doesn't know it yet, but Lourdes is going to die. Maybe this very day. She knows.",
+        "“Can you give my husband a message?” she says. “Tell him it wasn't his fault. A dog appeared in the street, and he couldn't stop the car. There was nothing he could do.”",
+        "But Cássio has a heart problem. The doctor said that today nobody can talk to him about Lourdes. She can't call him either."
+      ],
+      "choices": [
+        {
+          "english": "Say that you'll give him the message.",
+          "answers": [
+            "Vou dar o recado.",
+            "Eu vou dar o recado para ele.",
+            "Vou dar o recado para o Cássio."
+          ],
+          "to": "subir"
+        },
+        {
+          "english": "Tell her that today nobody can talk to him.",
+          "answers": [
+            "Hoje ninguém pode falar com ele.",
+            "Ninguém pode falar com ele hoje."
+          ],
+          "to": "proibido"
+        }
+      ]
+    },
+    {
+      "id": "proibido",
+      "text": [
+        "— Eu sei — diz Lourdes. — O médico quer esperar até amanhã. Mas eu posso morrer antes de amanhã.",
+        "Ela diz isso com muita calma.",
+        "— Eu conheço o meu marido. Ele vai pensar que me matou. Vai pensar nisso todos os dias, até morrer."
+      ],
+      "english": [
+        "“I know,” says Lourdes. “The doctor wants to wait until tomorrow. But I may die before tomorrow.”",
+        "She says this very calmly.",
+        "“I know my husband. He's going to think that he killed me. He's going to think about it every day, until he dies.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to talk to the doctor.",
+          "answers": [
+            "Vou falar com o médico.",
+            "Eu vou falar com o médico."
+          ],
+          "to": "medico"
+        },
+        {
+          "english": "Say that you'll give Cássio the message now.",
+          "answers": [
+            "Vou dar o recado agora.",
+            "Eu vou dar o recado para ele agora.",
+            "Vou falar com o Cássio agora."
+          ],
+          "to": "subir"
+        }
+      ]
+    },
+    {
+      "id": "medico",
+      "text": [
+        "O médico tem muito trabalho hoje, mas me escuta.",
+        "— Não — diz ele. — Com esse coração, o Cássio pode morrer se ficar muito nervoso.",
+        "— Mas a Lourdes pode morrer hoje, e ela tem um recado para ele.",
+        "— Eu não posso mais salvar a Lourdes. Mas ainda posso salvar o Cássio."
+      ],
+      "english": [
+        "The doctor has a lot of work today, but he listens to me.",
+        "“No,” he says. “With that heart, Cássio could die if he gets very upset.”",
+        "“But Lourdes may die today, and she has a message for him.”",
+        "“I can't save Lourdes anymore. But I can still save Cássio.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask the doctor to come with you to talk to Cássio.",
+          "answers": [
+            "Você pode vir comigo?",
+            "O senhor pode vir comigo?",
+            "O senhor pode falar com ele comigo?"
+          ],
+          "to": "juntos"
+        },
+        {
+          "english": "Agree to wait until tomorrow.",
+          "answers": [
+            "Está bem, vou esperar até amanhã.",
+            "Tudo bem, vou esperar até amanhã.",
+            "Vou esperar até amanhã."
+          ],
+          "to": "espera"
+        }
+      ]
+    },
+    {
+      "id": "subir",
+      "text": [
+        "Vou até o quarto dez. O Cássio não está dormindo.",
+        "— Onde está a minha mulher? — diz ele. — Ela está bem? Já perguntei para todo mundo, e ninguém me diz nada!",
+        "Ele já está muito nervoso. Isso também é perigoso para o coração dele."
+      ],
+      "english": [
+        "I go to room ten. Cássio isn't asleep.",
+        "“Where's my wife?” he says. “Is she all right? I've already asked everybody, and nobody tells me anything!”",
+        "He's already very upset. That's dangerous for his heart too."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have a message from Lourdes.",
+          "answers": [
+            "Tenho um recado da Lourdes.",
+            "Eu tenho um recado dela.",
+            "Tenho um recado da sua mulher."
+          ],
+          "to": "recado"
+        },
+        {
+          "english": "Say that he can call Lourdes.",
+          "answers": [
+            "O senhor pode ligar para ela.",
+            "Você pode ligar para ela.",
+            "Pode ligar para a Lourdes."
+          ],
+          "to": "telefone"
+        }
+      ]
+    },
+    {
+      "id": "recado",
+      "text": [
+        "— Ela disse que a culpa não foi sua. Um cachorro apareceu na rua, e o senhor não podia fazer nada.",
+        "O Cássio começa a chorar. Eu fico com medo, mas o coração dele está bem. Depois de um tempo, ele para de chorar.",
+        "— Ela vai morrer, não vai? — diz ele.",
+        "— Vai. Talvez hoje.",
+        "— Eu preciso falar com ela. Mas não consigo andar."
+      ],
+      "english": [
+        "“She said it wasn't your fault. A dog appeared in the street, and there was nothing you could do.”",
+        "Cássio starts to cry. I'm scared, but his heart is all right. After a while, he stops crying.",
+        "“She's going to die, isn't she?” he says.",
+        "“Yes. Maybe today.”",
+        "“I need to talk to her. But I can't walk.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you'll take him to Lourdes.",
+          "answers": [
+            "Vou levar o senhor até ela.",
+            "Eu vou levar o senhor até a Lourdes.",
+            "Vou te levar até ela."
+          ],
+          "to": "levar"
+        },
+        {
+          "english": "Say that you can take her a message.",
+          "answers": [
+            "Posso levar um recado para ela.",
+            "Eu posso levar um recado.",
+            "Posso dar um recado para ela."
+          ],
+          "to": "recados"
+        }
+      ]
+    },
+    {
+      "id": "levar",
+      "text": [
+        "O Cássio não pode andar, então ele vai na cama mesmo. No quarto dois, ele pega a mão da Lourdes.",
+        "— Cadê o meu café? — diz ela.",
+        "— Todos os dias eu faço café para ela — me diz Cássio. — Desculpa, meu amor. Hoje não deu.",
+        "Ela começa a rir, e ele também. Então o médico entra.",
+        "— O que ele está fazendo aqui? — diz o médico. — Ele tem que voltar para o quarto dele, agora!"
+      ],
+      "english": [
+        "Cássio can't walk, so he goes bed and all. In room two, he takes Lourdes's hand.",
+        "“Where's my coffee?” she says.",
+        "“Every day I make coffee for her,” Cássio tells me. “Sorry, my love. Today I couldn't.”",
+        "She starts to laugh, and so does he. Then the doctor comes in.",
+        "“What is he doing here?” says the doctor. “He has to go back to his room, now!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the doctor that Cássio has to stay with her.",
+          "answers": [
+            "Ele tem que ficar com ela.",
+            "O Cássio tem que ficar aqui com ela.",
+            "Ele precisa ficar aqui."
+          ],
+          "to": "fim_ficar"
+        },
+        {
+          "english": "Say that you'll take Cássio back.",
+          "answers": [
+            "Vou levar ele de volta.",
+            "Está bem, vou levar ele de volta.",
+            "Vou levar o Cássio de volta."
+          ],
+          "to": "fim_adeus"
+        }
+      ]
+    },
+    {
+      "id": "recados",
+      "text": [
+        "— Todos os dias eu faço café para ela — diz ele. — Fala que amanhã também vou fazer. Eu sei que não vai dar, mas ela vai gostar de ouvir isso.",
+        "A Lourdes gosta muito do recado.",
+        "— Que bom! — diz ela. — Porque o café daqui é horrível. Fala isso para ele.",
+        "O Cássio não pode usar o telefone hoje. Então eu vou de um para o outro a noite toda, com os recados deles.",
+        "— Fala que ela é linda.",
+        "— Fala que ele precisa dormir.",
+        "Às cinco da manhã, a Lourdes já quase não consegue falar.",
+        "— Quero ver o Cássio — diz ela.",
+        "Posso trazer o Cássio aqui, mas trazer a cama leva tempo. A Lourdes pode morrer sozinha."
+      ],
+      "english": [
+        "“Every day I make coffee for her,” he says. “Tell her that I'm going to make it tomorrow too. I know I won't be able to, but she'll like hearing that.”",
+        "Lourdes likes the message a lot.",
+        "“Good!” she says. “Because the coffee here is horrible. Tell him that.”",
+        "Cássio isn't allowed to use the telephone today. So I go from one to the other all night, with their messages.",
+        "“Tell her that she's beautiful.”",
+        "“Tell him that he needs to sleep.”",
+        "At five in the morning, Lourdes can hardly speak anymore.",
+        "“I want to see Cássio,” she says.",
+        "I can bring Cássio here, but bringing the bed takes time. Lourdes may die alone."
+      ],
+      "choices": [
+        {
+          "english": "Say that Cássio has to come here.",
+          "answers": [
+            "O Cássio tem que vir aqui.",
+            "Ele tem que vir aqui.",
+            "O Cássio precisa vir aqui."
+          ],
+          "to": "fim_trazer"
+        },
+        {
+          "english": "Say that you'll stay here with her.",
+          "answers": [
+            "Vou ficar aqui com a senhora.",
+            "Eu vou ficar aqui.",
+            "Vou ficar com você."
+          ],
+          "to": "fim_mao"
+        }
+      ]
+    },
+    {
+      "id": "telefone",
+      "text": [
+        "— Posso mesmo? — diz Cássio. — O médico disse que hoje eu não posso usar o telefone.",
+        "— Pode — digo eu. — O telefone está aqui.",
+        "— Quem é? — diz Lourdes.",
+        "— Sou eu — diz ele, e começa a chorar. — A culpa foi minha!",
+        "— Não foi, não. Um cachorro apareceu na rua, e você não podia fazer nada. Eu vou morrer, Cássio, e quero morrer em paz. Não quero que você pense nisso nunca mais. Entendeu?",
+        "O Cássio fica um tempo sem falar. Ele está chorando muito.",
+        "— Entendi — diz ele.",
+        "Eles falam por muito tempo. O Cássio até começa a rir, e o coração dele fica melhor. Então o médico entra no quarto.",
+        "— Ele está falando com a Lourdes? — diz o médico para mim. — Eu disse que hoje não! Ele tem que dormir!"
+      ],
+      "english": [
+        "“Can I really?” says Cássio. “The doctor said I can't use the telephone today.”",
+        "“You can,” I say. “Here's the telephone.”",
+        "“Who is it?” says Lourdes.",
+        "“It's me,” he says, and he starts to cry. “It was my fault!”",
+        "“No, it wasn't. A dog appeared in the street, and there was nothing you could do. I'm going to die, Cássio, and I want to die in peace. I don't want you to think about that ever again. Do you understand?”",
+        "Cássio goes a while without speaking. He's crying a lot.",
+        "“I understand,” he says.",
+        "They talk for a long time. Cássio even starts to laugh, and his heart gets better. Then the doctor comes into the room.",
+        "“Is he talking to Lourdes?” the doctor says to me. “I said not today! He has to sleep!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the doctor that Cássio's heart is better.",
+          "answers": [
+            "O coração dele está melhor.",
+            "O coração do Cássio está melhor.",
+            "Mas o coração dele está melhor."
+          ],
+          "to": "fim_telefone"
+        },
+        {
+          "english": "Tell Cássio that he has to sleep now.",
+          "answers": [
+            "O senhor tem que dormir agora.",
+            "Agora o senhor precisa dormir.",
+            "Cássio, agora você tem que dormir."
+          ],
+          "to": "fim_adeus"
+        }
+      ]
+    },
+    {
+      "id": "juntos",
+      "text": [
+        "O médico pensa um pouco.",
+        "— Está bem — diz ele. — Mas eu fico ao lado dele.",
+        "A gente vai até o quarto dez. O Cássio não está dormindo.",
+        "— Tenho um recado da Lourdes — digo eu. — Ela disse que a culpa não foi sua. Um cachorro apareceu na rua, e o senhor não podia fazer nada.",
+        "O Cássio começa a chorar. O médico escuta o coração dele.",
+        "— Está melhor do que hoje de manhã! — diz o médico.",
+        "— Ela vai morrer, não vai? — diz Cássio.",
+        "— Vai — diz o médico. — Talvez hoje.",
+        "— Eu preciso falar com ela. Mas não consigo andar."
+      ],
+      "english": [
+        "The doctor thinks for a bit.",
+        "“All right,” he says. “But I'll stay beside him.”",
+        "We go to room ten. Cássio isn't asleep.",
+        "“I have a message from Lourdes,” I say. “She said it wasn't your fault. A dog appeared in the street, and there was nothing you could do.”",
+        "Cássio starts to cry. The doctor listens to his heart.",
+        "“It's better than this morning!” says the doctor.",
+        "“She's going to die, isn't she?” says Cássio.",
+        "“Yes,” says the doctor. “Maybe today.”",
+        "“I need to talk to her. But I can't walk.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask the doctor if Cássio can go and see her.",
+          "answers": [
+            "Ele pode ir ver a Lourdes?",
+            "Ele pode ver a Lourdes?",
+            "O Cássio pode ver a Lourdes?"
+          ],
+          "to": "fim_cafe"
+        },
+        {
+          "english": "Say that you can take her a message.",
+          "answers": [
+            "Posso levar um recado para ela.",
+            "Eu posso levar um recado.",
+            "Posso dar um recado para ela."
+          ],
+          "to": "recados"
+        }
+      ]
+    },
+    {
+      "id": "espera",
+      "text": [
+        "Vou até o quarto dois.",
+        "— Hoje não dá — digo eu. — O médico tem medo de perder o Cássio também.",
+        "— Então amanhã você dá o recado — diz Lourdes. — Mas eu queria tanto falar com ele!"
+      ],
+      "english": [
+        "I go to room two.",
+        "“It can't be today,” I say. “The doctor is afraid of losing Cássio too.”",
+        "“Then you'll give him the message tomorrow,” says Lourdes. “But I wanted so much to talk to him!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you can record her message.",
+          "answers": [
+            "Posso gravar o seu recado.",
+            "Eu posso gravar o recado.",
+            "Vamos gravar o recado."
+          ],
+          "to": "gravar"
+        },
+        {
+          "english": "Say that you'll give Cássio the message now.",
+          "answers": [
+            "Vou dar o recado agora.",
+            "Eu vou dar o recado para ele agora.",
+            "Vou falar com o Cássio agora."
+          ],
+          "to": "subir"
+        }
+      ]
+    },
+    {
+      "id": "gravar",
+      "text": [
+        "— Pode falar — digo eu. — O telefone vai gravar tudo.",
+        "— Já está gravando? — diz Lourdes. — Cássio, sou eu. A culpa não foi sua. Um cachorro apareceu na rua, e você não podia fazer nada. Não quero que você pense nisso nunca mais. E come alguma coisa! Eu sei que você não quer comer. Eu te amo. É só isso. E agora, como é que para?"
+      ],
+      "english": [
+        "“Go ahead and talk,” I say. “The phone will record everything.”",
+        "“Is it recording yet?” says Lourdes. “Cássio, it's me. It wasn't your fault. A dog appeared in the street, and there was nothing you could do. I don't want you to think about that ever again. And eat something! I know you don't want to eat. I love you. That's all. And now, how does it stop?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you'll stay here with her.",
+          "answers": [
+            "Vou ficar aqui com a senhora.",
+            "Eu vou ficar aqui.",
+            "Vou ficar com você."
+          ],
+          "to": "fim_ouvir"
+        },
+        {
+          "english": "Say that you're going to take the message to Cássio now.",
+          "answers": [
+            "Vou levar o recado para ele agora.",
+            "Vou levar o recado para o Cássio agora.",
+            "Vou levar o recado agora."
+          ],
+          "to": "ouvir"
+        }
+      ]
+    },
+    {
+      "id": "ouvir",
+      "text": [
+        "O Cássio não está dormindo. Ele escuta o recado da Lourdes e começa a chorar. Depois começa a rir.",
+        "— Ela sempre quer que eu coma — diz ele. — Ela vai morrer, não vai?",
+        "— Vai. Talvez hoje.",
+        "— Eu preciso falar com ela. Mas não consigo andar."
+      ],
+      "english": [
+        "Cássio isn't asleep. He listens to Lourdes's message and starts to cry. Then he starts to laugh.",
+        "“She always wants me to eat,” he says. “She's going to die, isn't she?”",
+        "“Yes. Maybe today.”",
+        "“I need to talk to her. But I can't walk.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you'll take him to Lourdes.",
+          "answers": [
+            "Vou levar o senhor até ela.",
+            "Eu vou levar o senhor até a Lourdes.",
+            "Vou te levar até ela."
+          ],
+          "to": "levar"
+        },
+        {
+          "english": "Say that you can record a message from him too.",
+          "answers": [
+            "Posso gravar um recado do senhor também.",
+            "Posso gravar o seu recado também."
+          ],
+          "to": "fim_resposta"
+        }
+      ]
+    },
+    {
+      "id": "fim_ficar",
+      "text": [
+        "O médico escuta o coração do Cássio.",
+        "— Está melhor do que hoje de manhã! — diz ele. — Está bem. Ele pode ficar.",
+        "Os dois têm a noite toda para conversar.",
+        "A Lourdes morre de manhã, dormindo. O Cássio está ao lado dela.",
+        "— Eu estava aqui — diz ele para mim. — Obrigado."
+      ],
+      "english": [
+        "The doctor listens to Cássio's heart.",
+        "“It's better than this morning!” he says. “All right. He can stay.”",
+        "The two of them have all night to talk.",
+        "Lourdes dies in the morning, in her sleep. Cássio is beside her.",
+        "“I was here,” he says to me. “Thank you.”"
+      ]
+    },
+    {
+      "id": "fim_adeus",
+      "text": [
+        "— Só mais um pouco! — diz Cássio.",
+        "— Não, meu amor. Você precisa descansar — diz Lourdes. — Adeus. E come alguma coisa!",
+        "Eu fico com ela a noite toda. Ela morre às cinco da manhã. O Cássio está dormindo no quarto dez.",
+        "Depois eu vou falar com ele.",
+        "— A Lourdes morreu — digo eu.",
+        "— Ela disse “adeus” — diz ele. — Toda noite ela diz “até amanhã”.",
+        "Ele começa a chorar.",
+        "— Ela estava sozinha?",
+        "— Não. Eu estava com ela.",
+        "— Obrigado — diz ele. — Mas eu também queria estar lá."
+      ],
+      "english": [
+        "“Just a little longer!” says Cássio.",
+        "“No, my love. You need to rest,” says Lourdes. “Goodbye. And eat something!”",
+        "I stay with her all night. She dies at five in the morning. Cássio is asleep in room ten.",
+        "Afterwards I go and talk to him.",
+        "“Lourdes has died,” I say.",
+        "“She said ‘goodbye’,” he says. “Every night she says ‘see you tomorrow’.”",
+        "He starts to cry.",
+        "“Was she alone?”",
+        "“No. I was with her.”",
+        "“Thank you,” he says. “But I wanted to be there too.”"
+      ]
+    },
+    {
+      "id": "fim_trazer",
+      "text": [
+        "Eu vou correndo buscar o Cássio. Ele vem na cama mesmo.",
+        "A Lourdes abre os olhos.",
+        "— Cadê o meu café? — diz ela.",
+        "— Hoje não deu, meu amor — diz ele, e pega a mão dela.",
+        "Ela morre um pouco depois. O Cássio está com ela."
+      ],
+      "english": [
+        "I run to get Cássio. He comes bed and all.",
+        "Lourdes opens her eyes.",
+        "“Where's my coffee?” she says.",
+        "“Today I couldn't, my love,” he says, and he takes her hand.",
+        "She dies a little later. Cássio is with her."
+      ]
+    },
+    {
+      "id": "fim_mao",
+      "text": [
+        "Eu fico, com a mão dela na minha.",
+        "— Então leva só mais um recado — diz ela. — Fala que foi uma vida muito boa.",
+        "Ela morre um pouco depois.",
+        "Depois eu vou até o quarto dez. O Cássio olha para mim e entende tudo.",
+        "— Tenho mais um recado — digo eu. — Ela disse que foi uma vida muito boa.",
+        "— Foi mesmo — diz ele."
+      ],
+      "english": [
+        "I stay, with her hand in mine.",
+        "“Then take just one more message,” she says. “Tell him that it was a very good life.”",
+        "She dies a little later.",
+        "Then I go to room ten. Cássio looks at me and understands everything.",
+        "“I have one more message,” I say. “She said that it was a very good life.”",
+        "“It really was,” he says."
+      ]
+    },
+    {
+      "id": "fim_telefone",
+      "text": [
+        "O médico escuta o coração do Cássio.",
+        "— É verdade — diz ele. — Está bem, eles podem conversar.",
+        "Eles falam a noite toda. Às cinco da manhã, o Cássio me chama.",
+        "— Ela não está falando mais nada — diz ele. — Será que ela dormiu?",
+        "Vou até o quarto dois. A Lourdes está com o telefone nas mãos. Ela morreu.",
+        "Depois eu vou falar com ele, e ele entende tudo.",
+        "— Ela não estava sozinha — digo eu. — Ela estava com o senhor."
+      ],
+      "english": [
+        "The doctor listens to Cássio's heart.",
+        "“It's true,” he says. “All right, they can talk.”",
+        "They talk all night. At five in the morning, Cássio calls me.",
+        "“She isn't saying anything anymore,” he says. “Could she have fallen asleep?”",
+        "I go to room two. Lourdes has the telephone in her hands. She has died.",
+        "Then I go and talk to him, and he understands everything.",
+        "“She wasn't alone,” I say. “She was with you.”"
+      ]
+    },
+    {
+      "id": "fim_cafe",
+      "text": [
+        "— Pode — diz o médico. — Mas eu vou com vocês.",
+        "O Cássio não pode andar, então ele vai na cama mesmo.",
+        "— Todos os dias ele me traz café na cama — me diz Lourdes. — Hoje foi o primeiro dia sem café.",
+        "Eu vou buscar um café, e o Cássio dá o café para ela.",
+        "— É horrível — diz Lourdes, muito feliz. — Obrigada, meu amor.",
+        "Ela morre de manhã, com o Cássio ao lado dela. O médico também está lá.",
+        "— Eu queria esperar até amanhã — ele me diz. — Eu estava errado."
+      ],
+      "english": [
+        "“Yes, he can,” says the doctor. “But I'm going with you.”",
+        "Cássio can't walk, so he goes bed and all.",
+        "“Every day he brings me coffee in bed,” Lourdes tells me. “Today was the first day without coffee.”",
+        "I go and get a coffee, and Cássio gives it to her.",
+        "“It's horrible,” says Lourdes, very happy. “Thank you, my love.”",
+        "She dies in the morning, with Cássio beside her. The doctor is there too.",
+        "“I wanted to wait until tomorrow,” he tells me. “I was wrong.”"
+      ]
+    },
+    {
+      "id": "fim_ouvir",
+      "text": [
+        "Eu fico com ela a noite toda. Ela me fala do Cássio, da casa deles, da vida deles. Às cinco da manhã, ela morre.",
+        "Mais tarde, o médico vai comigo falar com o Cássio. O Cássio começa a chorar. Depois ele quer ouvir o recado da Lourdes.",
+        "— Quando ela gravou isso? — diz ele.",
+        "— Ontem à noite.",
+        "— Eu estava aqui! Por que ninguém me chamou?",
+        "Eu não sei o que dizer.",
+        "— Quero ouvir de novo — diz ele."
+      ],
+      "english": [
+        "I stay with her all night. She talks to me about Cássio, their house, their life. At five in the morning, she dies.",
+        "Later, the doctor goes with me to talk to Cássio. Cássio starts to cry. Then he wants to hear Lourdes's message.",
+        "“When did she record this?” he says.",
+        "“Last night.”",
+        "“I was here! Why didn't anybody call me?”",
+        "I don't know what to say.",
+        "“I want to hear it again,” he says."
+      ]
+    },
+    {
+      "id": "fim_resposta",
+      "text": [
+        "— Grava, por favor — diz ele.",
+        "A Lourdes escuta o recado dele a noite toda: “Meu amor, sou eu. Vou comer, sim. Eu também te amo. Muito obrigado por tudo”.",
+        "Às cinco da manhã, ela morre, com o telefone nas mãos.",
+        "Depois eu vou falar com o Cássio.",
+        "— Ela ouviu o meu recado? — diz ele.",
+        "— Ouviu. A noite toda."
+      ],
+      "english": [
+        "“Record it, please,” he says.",
+        "Lourdes listens to his message all night: “My love, it's me. I will eat. I love you too. Thank you so much for everything.”",
+        "At five in the morning, she dies, with the telephone in her hands.",
+        "Then I go and talk to Cássio.",
+        "“Did she hear my message?” he says.",
+        "“She did. All night.”"
+      ]
+    }
+  ]
+}

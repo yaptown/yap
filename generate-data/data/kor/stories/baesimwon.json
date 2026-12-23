@@ -1,0 +1,552 @@
+{
+  "language": "kor",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "내가 본 사람",
+  "title_english": "The Person I Saw",
+  "genre": "courtroom",
+  "names": [
+    "승기",
+    "문정"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "배심원",
+        "배심원들"
+      ],
+      "english": "juror (in court)"
+    },
+    {
+      "forms": [
+        "판사님"
+      ],
+      "english": "judge"
+    },
+    {
+      "forms": [
+        "검사님"
+      ],
+      "english": "prosecutor"
+    },
+    {
+      "forms": [
+        "훔쳤어요",
+        "훔쳤어",
+        "훔쳤을까요"
+      ],
+      "english": "stole"
+    },
+    {
+      "forms": [
+        "했습니까",
+        "갔습니까",
+        "없었습니까",
+        "이었습니다",
+        "말합니까",
+        "아닙니까"
+      ],
+      "english": "did (갔습니까: went, 없었습니까: wasn’t there, 이었습니다: was, 말합니까: say, 아닙니까: isn’t it) — very polite, used in court"
+    },
+    {
+      "forms": [
+        "꺼져"
+      ],
+      "english": "off (불이 꺼져 있어요: the light is off)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "나는 오늘 배심원이에요. 승기 씨가 정말 돈을 훔쳤을까요? 우리 배심원들은 사람들 얘기를 다 듣고, 판사님한테 우리 생각을 말해야 해요.",
+        "먼저 문정 씨가 말해요. “저는 작은 가게를 하고 있어요. 그날 밤에 어떤 남자가 우리 가게 돈을 다 훔쳤어요. 가게 불은 꺼져 있었어요. 하지만 저는 봤어요. 바로 저 사람이에요! 우리 가게에 자주 오는 사람이에요!”",
+        "다음은 승기 씨예요. “저는 아니에요! 그날은 제 생일이었어요. 저는 요즘 일이 없어요. 그래서 혼자 바다에 갔어요. 여기서 바다까지는 다섯 시간이에요. 거기서 어떤 사람이 저한테 와서 얘기를 했어요. 하지만 이름은 몰라요.”",
+        "나는 승기 씨 얼굴을 봐요. 아는 얼굴이에요! 그날 밤에 나도 그 바다에 있었어요. 승기 씨는 혼자 생일 노래를 하고 있었어요. 그래서 나는 승기 씨한테 “이 빵 드세요”라고 했어요. 그 사람이 바로 나예요! 승기 씨도 나를 봐요. 하지만 내가 그 사람인 줄 몰라요.",
+        "그런데 그건 비밀이에요. 그날 나는 사장님한테 전화를 해서 “아파요. 오늘은 못 가요”라고 했어요. 거짓말이었어요. 그냥 바다를 보고 싶었어요.",
+        "그때 판사님이 우리한테 물어봐요. “배심원들은 할 말이 있습니까?”"
+      ],
+      "english": [
+        "I’m a juror today. Did Seunggi really steal the money? We jurors have to listen to everybody and then tell the judge what we think.",
+        "First Munjeong speaks. “I have a small shop. That night a man stole all our shop’s money. The light in the shop was off. But I saw him. It’s that man! He’s a person who often comes to our shop!”",
+        "Next is Seunggi. “It wasn’t me! That day was my birthday. I have no work these days. So I went to the sea alone. It’s five hours from here to the sea. There, a person came and spoke to me. But I don’t know their name.”",
+        "I look at Seunggi’s face. It’s a face I know! That night I was at that sea too. Seunggi was singing the birthday song all alone. So I said to him, “Have this bread.” That person is me! Seunggi looks at me too. But he doesn’t know that I’m that person.",
+        "But that’s a secret. That day I called my boss and said, “I’m sick. I can’t come today.” It was a lie. I just wanted to see the sea.",
+        "Then the judge asks us, “Do the jurors have anything to say?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you saw Seunggi that night.",
+          "answers": [
+            "그날 밤에 승기 씨를 봤어요.",
+            "제가 그날 밤에 승기 씨를 봤어요.",
+            "저는 그날 밤에 승기 씨를 봤어요."
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Ask Seunggi what he did there.",
+          "answers": [
+            "거기서 뭐 했어요?",
+            "승기 씨, 거기서 뭐 했어요?",
+            "거기서 뭘 했어요?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Say no, you have nothing to say.",
+          "answers": [
+            "아니요, 없어요.",
+            "아니요, 할 말 없어요.",
+            "할 말이 없어요."
+          ],
+          "to": "room"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "사람들이 다 나를 봐요. 승기 씨도 나를 봐요. 나는 말해요. “바다에 저도 있었어요. 승기 씨하고 얘기한 사람이 저예요.”",
+        "“그 사람이 배심원입니까?” 판사님이 말해요. “그럼 이제 배심원은 할 수 없습니다. 대신 그날 얘기를 해 주세요. 먼저, 두 사람 다 여기에 써 주세요. 바다에서 그 사람이 승기 씨한테 뭐라고 했습니까?”",
+        "우리는 둘 다 써요. 판사님이 그걸 읽어요. “승기 씨는 ‘이 빵 드세요’. 그리고 이쪽도… ‘이 빵 드세요’!”",
+        "“맞아요! 바로 그 사람이에요!” 승기 씨가 말해요.",
+        "하지만 검사님은 아직 우리 말을 안 믿어요. “그날은 다들 회사에 가는 날이었습니다. 그런데 왜 회사에 안 가고 바다에 갔습니까?”"
+      ],
+      "english": [
+        "Everybody looks at me. Seunggi looks at me too. I say, “I was at the sea too. The person who talked with Seunggi is me.”",
+        "“That person is a juror?” says the judge. “Then you can’t be a juror anymore. Instead, please tell us about that day. First, both of you, please write here: at the sea, what did that person say to Seunggi?”",
+        "We both write. The judge reads it. “Seunggi: ‘Have this bread.’ And over here too… ‘Have this bread’!”",
+        "“That’s right! That’s the person!” says Seunggi.",
+        "But the prosecutor still doesn’t believe us. “That was a day when everybody goes to work. So why did you go to the sea and not to work?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the truth: you lied to your boss.",
+          "answers": [
+            "사장님한테 거짓말을 했어요.",
+            "사실은 사장님한테 거짓말을 했어요.",
+            "제가 사장님한테 거짓말을 했어요."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Say there was no work that day.",
+          "answers": [
+            "그날은 일이 없었어요.",
+            "그날 일이 없었어요.",
+            "그날은 일이 없는 날이었어요."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "“생일 노래를 했어요. 혼자서요. 그때 그 사람이 저한테 왔어요. 그 사람 덕분에 좋은 생일이었어요.”",
+        "“잠깐만요.” 판사님이 말해요. “그 사람이 한 말은 아직 우리한테 말하지 마세요. 그 사람이 여기 오면, 제가 직접 물어봐야 합니다.”",
+        "“하지만 그 사람은 안 올 거예요.” 승기 씨가 말해요. “제 이름도 모르는 사람이에요. 그리고 저도 그 사람 얼굴을 잘 못 봤어요.”",
+        "승기 씨는 바로 내 앞에서 그 말을 해요. 아직도 내가 그 사람인 줄 몰라요.",
+        "“배심원들은 할 말이 더 있습니까?” 판사님이 물어봐요."
+      ],
+      "english": [
+        "“I sang the birthday song. On my own. Then that person came to me. Thanks to that person, it was a good birthday.”",
+        "“Wait a moment,” says the judge. “Don’t tell us yet what that person said. If that person comes here, I have to ask them myself.”",
+        "“But they won’t come,” says Seunggi. “That person doesn’t even know my name. And I didn’t see their face well either.”",
+        "Seunggi says that right in front of me. He still doesn’t know that I’m that person.",
+        "“Do the jurors have anything more to say?” asks the judge."
+      ],
+      "choices": [
+        {
+          "english": "Say that you saw Seunggi that night.",
+          "answers": [
+            "그날 밤에 승기 씨를 봤어요.",
+            "제가 그날 밤에 승기 씨를 봤어요.",
+            "저는 그날 밤에 승기 씨를 봤어요."
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Say no, you have nothing more to say.",
+          "answers": [
+            "아니요, 없어요.",
+            "아니요, 할 말 없어요.",
+            "더 할 말이 없어요."
+          ],
+          "to": "room"
+        }
+      ]
+    },
+    {
+      "id": "room",
+      "text": [
+        "이제 배심원들만 다른 방에 있어요. 우리는 다 같은 말을 해야 해요. 그때까지는 아무도 집에 못 가요.",
+        "“바다에서 어떤 사람이 말을 했다고요? 거짓말이에요.” 한 아저씨가 말해요. “그 사람은 왜 여기 안 와요? 승기 씨가 범인이에요. 자, 빨리 하고 집에 갑시다!”",
+        "다른 사람들도 그렇게 생각해요. 할머니 한 명만 아직 아무 말도 안 했어요. 할머니가 나한테 물어봐요.",
+        "“선생님은 어떻게 생각해요?”"
+      ],
+      "english": [
+        "Now only the jurors are in another room. We all have to say the same thing. Until then nobody can go home.",
+        "“A person spoke to him at the sea? That’s a lie,” says one man. “Why doesn’t that person come here? Seunggi is the culprit. Come on, let’s do this quickly and go home!”",
+        "The others think so too. Only one old lady hasn’t said anything yet. She asks me.",
+        "“What do you think?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them you saw Seunggi that night.",
+          "answers": [
+            "그날 밤에 승기 씨를 봤어요.",
+            "제가 그날 밤에 승기 씨를 봤어요.",
+            "저는 그날 밤에 승기 씨를 봤어요."
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Say you can’t see a face well at night.",
+          "answers": [
+            "밤에는 얼굴이 잘 안 보여요.",
+            "밤에는 얼굴을 잘 볼 수 없어요.",
+            "밤에는 사람 얼굴이 잘 안 보여요."
+          ],
+          "to": "doubt"
+        },
+        {
+          "english": "Say that Seunggi stole the money.",
+          "answers": [
+            "승기 씨가 돈을 훔쳤어요.",
+            "승기 씨가 훔쳤어요.",
+            "승기 씨가 그 돈을 훔쳤어요."
+          ],
+          "to": "agree"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "“바다에서요?” 할머니가 말해요.",
+        "“네. 승기 씨하고 얘기한 사람이 저예요.”",
+        "아저씨도 그 말을 들었어요. “그럼 왜 지금까지 아무 말도 안 했어요?”",
+        "“죄송해요. 비밀이 하나 있어요.”",
+        "“비밀 얘기는 나중에 해요.” 할머니가 말해요. “빨리 판사님한테 가요!”",
+        "우리는 다시 판사님 앞에 있어요. 할머니가 다 말해요.",
+        "“그 사람이 배심원입니까?” 판사님이 말해요. “그럼 이제 배심원은 할 수 없습니다. 대신 그날 얘기를 해 주세요. 먼저, 두 사람 다 여기에 써 주세요. 바다에서 그 사람이 승기 씨한테 뭐라고 했습니까?”",
+        "우리는 둘 다 써요. 판사님이 그걸 읽어요. “승기 씨는 ‘이 빵 드세요’. 그리고 이쪽도… ‘이 빵 드세요’!”",
+        "“맞아요! 바로 그 사람이에요!” 승기 씨가 말해요.",
+        "하지만 검사님은 아직 우리 말을 안 믿어요. “그날은 다들 회사에 가는 날이었습니다. 그런데 왜 회사에 안 가고 바다에 갔습니까?”"
+      ],
+      "english": [
+        "“At the sea?” says the old lady.",
+        "“Yes. The person who talked with Seunggi is me.”",
+        "The man heard that too. “Then why haven’t you said anything until now?”",
+        "“I’m sorry. I have a secret.”",
+        "“Let’s talk about secrets later,” says the old lady. “Let’s go to the judge, quickly!”",
+        "We’re in front of the judge again. The old lady tells him everything.",
+        "“That person is a juror?” says the judge. “Then you can’t be a juror anymore. Instead, please tell us about that day. First, both of you, please write here: at the sea, what did that person say to Seunggi?”",
+        "We both write. The judge reads it. “Seunggi: ‘Have this bread.’ And over here too… ‘Have this bread’!”",
+        "“That’s right! That’s the person!” says Seunggi.",
+        "But the prosecutor still doesn’t believe us. “That was a day when everybody goes to work. So why did you go to the sea and not to work?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the truth: you lied to your boss.",
+          "answers": [
+            "사장님한테 거짓말을 했어요.",
+            "사실은 사장님한테 거짓말을 했어요.",
+            "제가 사장님한테 거짓말을 했어요."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Say there was no work that day.",
+          "answers": [
+            "그날은 일이 없었어요.",
+            "그날 일이 없었어요.",
+            "그날은 일이 없는 날이었어요."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "doubt",
+      "text": [
+        "“맞아요.” 할머니가 말해요. “가게 불도 꺼져 있었어요. 그런데 문정 씨는 어떻게 얼굴을 봤어요?”",
+        "“음…” 아저씨도 다시 생각해요. “그건 좀 이상해요. 밤에 불이 없으면, 아무것도 안 보여요.”",
+        "사람들은 다시 얘기를 해요. 그때 할머니가 나한테 조용히 말해요.",
+        "“선생님은 아까 판사님 앞에서 계속 승기 씨 얼굴만 보고 있었어요. 혹시 아는 사람이에요?”"
+      ],
+      "english": [
+        "“That’s right,” says the old lady. “The light in the shop was off, too. So how did Munjeong see his face?”",
+        "“Hmm…” The man thinks again too. “That is a bit strange. At night, if there’s no light, you can’t see anything.”",
+        "The others talk it over again. Then the old lady speaks to me quietly.",
+        "“Earlier, in front of the judge, you were looking at nothing but Seunggi’s face. Do you know him, by any chance?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you saw Seunggi that night.",
+          "answers": [
+            "그날 밤에 승기 씨를 봤어요.",
+            "제가 그날 밤에 승기 씨를 봤어요.",
+            "네, 그날 밤에 승기 씨를 봤어요."
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Say no, you don’t know him.",
+          "answers": [
+            "아니요, 몰라요.",
+            "아니요, 모르는 사람이에요.",
+            "제가 모르는 사람이에요."
+          ],
+          "to": "e_doubt"
+        }
+      ]
+    },
+    {
+      "id": "agree",
+      "text": [
+        "“그럼 저도…” 할머니도 이제 우리하고 같은 말을 해요.",
+        "우리는 다시 판사님 앞에 있어요. 아저씨가 말해요. “승기 씨가 범인이에요.”",
+        "“아니에요! 저는 그날 바다에 있었어요!” 승기 씨가 말해요. “제발 그 사람을 찾아 주세요!”",
+        "판사님이 우리한테 마지막으로 물어봐요. “배심원들은 정말 다 같은 생각입니까?”"
+      ],
+      "english": [
+        "“Then I…” Now the old lady says the same as us too.",
+        "We’re in front of the judge again. The man says, “Seunggi is the culprit.”",
+        "“No! I was at the sea that day!” says Seunggi. “Please, find that person!”",
+        "The judge asks us one last time, “Do the jurors really all think the same?”"
+      ],
+      "choices": [
+        {
+          "english": "Say no: you saw Seunggi that night.",
+          "answers": [
+            "아니요, 그날 밤에 승기 씨를 봤어요.",
+            "아니요. 제가 그날 밤에 승기 씨를 봤어요.",
+            "아니요, 저는 그날 밤에 승기 씨를 봤어요."
+          ],
+          "to": "tell2"
+        },
+        {
+          "english": "Say yes, you all think the same.",
+          "answers": [
+            "네, 같은 생각이에요.",
+            "네, 다 같은 생각이에요.",
+            "네, 우리는 같은 생각이에요."
+          ],
+          "to": "e_prison"
+        }
+      ]
+    },
+    {
+      "id": "tell2",
+      "text": [
+        "“뭐라고요?” 아저씨가 말해요. “방금 우리하고 같은 말을 했잖아요!”",
+        "“죄송해요. 비밀이 하나 있어요.” 그리고 나는 말해요. “바다에 저도 있었어요. 승기 씨하고 얘기한 사람이 저예요.”",
+        "“그 사람이 배심원입니까?” 판사님이 말해요. “그럼 이제 배심원은 할 수 없습니다. 대신 그날 얘기를 해 주세요. 먼저, 두 사람 다 여기에 써 주세요. 바다에서 그 사람이 승기 씨한테 뭐라고 했습니까?”",
+        "우리는 둘 다 써요. 판사님이 그걸 읽어요. “승기 씨는 ‘이 빵 드세요’. 그리고 이쪽도… ‘이 빵 드세요’!”",
+        "“맞아요! 바로 그 사람이에요!” 승기 씨가 말해요.",
+        "하지만 검사님은 아직 우리 말을 안 믿어요. “그날은 다들 회사에 가는 날이었습니다. 그런데 왜 회사에 안 가고 바다에 갔습니까?”"
+      ],
+      "english": [
+        "“What?” says the man. “You just said the same as us!”",
+        "“I’m sorry. I have a secret.” Now I say, “I was at the sea too. The person who talked with Seunggi is me.”",
+        "“That person is a juror?” says the judge. “Then you can’t be a juror anymore. Instead, please tell us about that day. First, both of you, please write here: at the sea, what did that person say to Seunggi?”",
+        "We both write. The judge reads it. “Seunggi: ‘Have this bread.’ And over here too… ‘Have this bread’!”",
+        "“That’s right! That’s the person!” says Seunggi.",
+        "But the prosecutor still doesn’t believe us. “That was a day when everybody goes to work. So why did you go to the sea and not to work?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the truth: you lied to your boss.",
+          "answers": [
+            "사장님한테 거짓말을 했어요.",
+            "사실은 사장님한테 거짓말을 했어요.",
+            "제가 사장님한테 거짓말을 했어요."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Say there was no work that day.",
+          "answers": [
+            "그날은 일이 없었어요.",
+            "그날 일이 없었어요.",
+            "그날은 일이 없는 날이었어요."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“사장님한테 ‘아파요’라고 했어요. 그런데 사실은 그냥 바다에 가고 싶었어요.”",
+        "“사장님한테는 거짓말을 하고, 우리한테는 진실을 말합니까?” 검사님이 말해요.",
+        "“네. 제 비밀 때문에 승기 씨가 감옥에 가면 안 돼요.”",
+        "검사님이 바로 우리 사장님한테 전화를 해요. “사장님도 같은 말을 합니다. 그날 정말 회사에 안 왔습니다.”",
+        "판사님이 문정 씨한테 다시 물어봐요. 문정 씨는 승기 씨 얼굴을 오래 봐요. “사실은… 얼굴을 잘 못 봤어요. 승기 씨는 우리 가게에 자주 와요. 그래서 승기 씨인 줄 알았어요. 정말 미안해요.”",
+        "“승기 씨는 범인이 아닙니다.” 판사님이 말해요. “이제 집에 갈 수 있습니다.”",
+        "밖에서 승기 씨가 나를 기다리고 있어요. “정말 고마워요! 우리 같이 저녁 먹어요!” 그런데 그때 문자가 와요. 사장님이에요. ‘바다에 갔다고요? 얘기 좀 해요.’"
+      ],
+      "english": [
+        "“I told my boss, ‘I’m sick.’ But actually I just wanted to go to the sea.”",
+        "“You lie to your boss, and you tell us the truth?” says the prosecutor.",
+        "“Yes. Seunggi mustn’t go to jail because of my secret.”",
+        "The prosecutor calls my boss right away. “Your boss says the same. You really didn’t come to work that day.”",
+        "The judge asks Munjeong again. Munjeong looks at Seunggi’s face for a long time. “Actually… I didn’t see the face well. Seunggi often comes to our shop. So I thought it was Seunggi. I’m really sorry.”",
+        "“Seunggi is not the culprit,” says the judge. “You can go home now.”",
+        "Outside, Seunggi is waiting for me. “Thank you so much! Let’s go and have dinner together!” But just then a text comes. It’s my boss. “You went to the sea? Let’s talk.”"
+      ],
+      "choices": [
+        {
+          "english": "Say OK, let’s go and eat together.",
+          "answers": [
+            "좋아요, 같이 가요.",
+            "네, 같이 먹어요.",
+            "좋아요, 같이 밥 먹어요."
+          ],
+          "to": "e_dinner"
+        },
+        {
+          "english": "Say you have to go to your boss first.",
+          "answers": [
+            "먼저 사장님한테 가야 해요.",
+            "사장님한테 먼저 가야 해요.",
+            "저는 사장님한테 가야 해요."
+          ],
+          "to": "e_boss"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "“일이 없었습니까? 정말입니까?” 검사님이 바로 우리 사장님한테 전화를 해요. 우리도 다 듣고 있어요.",
+        "“그날요? 다들 회사에 왔어요. 그 사람만 ‘아파요’라고 하고 안 왔어요.”",
+        "“보세요! 거짓말입니다.” 검사님이 말해요. “그럼 바다 얘기도 거짓말 아닙니까? 두 사람은 친구 아닙니까? 그래서 둘 다 ‘빵’이라고 한 것 아닙니까?”",
+        "승기 씨가 나를 봐요. “제발 진실을 말해 주세요.”"
+      ],
+      "english": [
+        "“There was no work? Really?” The prosecutor calls my boss right away. We’re all listening too.",
+        "“That day? Everybody came to work. Only that person said, ‘I’m sick,’ and didn’t come.”",
+        "“Look! It’s a lie,” says the prosecutor. “Then the story about the sea is a lie too, isn’t it? You two are friends, aren’t you? That’s why you both said ‘bread’, isn’t it?”",
+        "Seunggi looks at me. “Please tell the truth.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you really did see Seunggi.",
+          "answers": [
+            "정말로 승기 씨를 봤어요.",
+            "저는 정말 승기 씨를 봤어요.",
+            "그날 정말로 승기 씨를 봤어요."
+          ],
+          "to": "e_late"
+        },
+        {
+          "english": "Say you have nothing more to say.",
+          "answers": [
+            "더 할 말이 없어요.",
+            "저는 더 할 말이 없어요.",
+            "이제 할 말 없어요."
+          ],
+          "to": "e_silent"
+        }
+      ]
+    },
+    {
+      "id": "e_dinner",
+      "text": [
+        "승기 씨는 문정 씨한테도 “같이 가요”라고 해요. 저녁을 먹고, 문정 씨는 승기 씨한테 또 “미안해요”라고 해요. 그리고 말해요. “요즘 일이 없죠? 그럼 우리 가게에서 일해 줄래요?”",
+        "다음 날 나는 사장님한테 가서 “죄송합니다”라고 해요. 사장님이 말해요. “알았어요. 대신 한 달 동안은 휴가 없어요!”",
+        "괜찮아요. 이제 바다에 안 가도 승기 씨를 만날 수 있어요. 문정 씨 가게에 가면 돼요. 승기 씨가 나한테 말해요. “이 빵 드세요!”"
+      ],
+      "english": [
+        "Seunggi says “Come with us” to Munjeong too. After dinner, Munjeong says “I’m sorry” to Seunggi again. Then she says, “You have no work these days, right? Then would you work at our shop?”",
+        "The next day I go to my boss and say, “I’m sorry.” My boss says, “All right. But no days off for a month!”",
+        "It’s OK. Now I can meet Seunggi without going to the sea. I just have to go to Munjeong’s shop. Seunggi says to me, “Have this bread!”"
+      ]
+    },
+    {
+      "id": "e_boss",
+      "text": [
+        "나는 바로 회사에 가요. “사장님, 정말 죄송합니다. 제가 그날 거짓말을 했어요.”",
+        "“알아요.” 사장님이 말해요. “다음에는 그냥 휴가를 달라고 하세요. 그런 거짓말은 이제 하지 마세요. 하지만 오늘은 정말 잘했어요.”",
+        "승기 씨 생일이 다시 왔어요. 오늘 나는 휴가예요. 그래서 바다에 가요. 이번에는 거짓말이 아니에요. 그리고 혼자도 아니에요. 승기 씨하고 같이 가요.",
+        "우리는 둘이 같이 생일 노래를 해요. 빵도 있어요. 이번에는 아주 큰 빵이에요."
+      ],
+      "english": [
+        "I go straight to work. “I’m really sorry, sir. I lied that day.”",
+        "“I know,” says my boss. “Next time, just ask for a day off. Don’t tell lies like that anymore. But today you did really well.”",
+        "Seunggi’s birthday has come again. Today I have the day off. So I go to the sea. This time it isn’t a lie. And I’m not alone either. I go with Seunggi.",
+        "The two of us sing the birthday song together. There’s bread too. This time it’s a very big one."
+      ]
+    },
+    {
+      "id": "e_late",
+      "text": [
+        "“아직은 알 수 없습니다.” 판사님이 말해요. “경찰이 그 바다에 가서 직접 확인해야 합니다.”",
+        "승기 씨는 기다려야 해요. 한 달 동안 감옥에 있어야 해요.",
+        "한 달 후에 경찰이 사진을 찾았어요. 바다 앞에 식당이 있어요. 그 식당 카메라에서 나온 사진이에요. 사진에 승기 씨가 있어요. 그 옆에 나도 있어요. 빵도 있어요! 이제 승기 씨는 집에 갈 수 있어요.",
+        "“고마워요. 그런데 그날 왜 검사님한테 거짓말을 했어요?” 승기 씨가 말해요. “정말 힘든 한 달이었어요.”",
+        "“정말 죄송해요.” 내가 말해요. 다른 할 말이 없어요."
+      ],
+      "english": [
+        "“We can’t tell yet,” says the judge. “The police have to go to that sea and check for themselves.”",
+        "Seunggi has to wait. He has to be in jail for a month.",
+        "A month later the police found a photo. There’s a restaurant by the sea. The photo came from that restaurant’s camera. Seunggi is in the photo. I’m there next to him. The bread is there too! Now Seunggi can go home.",
+        "“Thank you. But why did you lie to the prosecutor that day?” says Seunggi. “It was a really hard month.”",
+        "“I’m really sorry,” I say. I have nothing else to say."
+      ]
+    },
+    {
+      "id": "e_silent",
+      "text": [
+        "“그럼 바다 얘기는 믿을 수 없습니다.” 판사님이 말해요. 배심원들도 이제 ‘승기 씨가 범인이에요’라고 해요.",
+        "승기 씨는 감옥에 가야 해요. 나갈 때 나한테 말해요. “왜 말을 안 해요? 우리는 정말로 거기 있었어요.”",
+        "그 말이 맞아요. 하지만 내 거짓말 하나 때문에, 이제 아무도 우리 말을 안 믿어요."
+      ],
+      "english": [
+        "“Then we can’t believe the story about the sea,” says the judge. The jurors too now say, “Seunggi is the culprit.”",
+        "Seunggi has to go to jail. As he goes out he says to me, “Why don’t you say anything? We really were there.”",
+        "He’s right. But because of one lie of mine, nobody believes us now."
+      ]
+    },
+    {
+      "id": "e_doubt",
+      "text": [
+        "나중에 다른 배심원들도 다 ‘범인이 아니에요’라고 해요.",
+        "“승기 씨는 범인이 아닙니다. 이제 집에 갈 수 있습니다.” 판사님이 말해요.",
+        "하지만 사람들은 아직도 승기 씨를 안 믿어요. 승기 씨가 가게에 가면, 다들 가방을 꼭 잡아요.",
+        "어느 날 길에서 승기 씨가 나를 봤어요. “아, 그때 배심원이죠? 정말 고마워요. 그런데 바다에서 본 그 사람은 아직도 못 찾았어요. 그 사람이 없으면, 사람들은 제 말을 안 믿어요.”",
+        "“네… 꼭 찾을 수 있을 거예요.” 내가 말해요.",
+        "그 사람은 나예요. 그런데 나는 오늘도 말을 못 했어요."
+      ],
+      "english": [
+        "Later the other jurors all say, “He isn’t the culprit,” too.",
+        "“Seunggi is not the culprit. You can go home now,” says the judge.",
+        "But people still don’t trust Seunggi. When he goes into a shop, everybody holds on to their bag.",
+        "One day Seunggi saw me in the street. “Oh, you’re the juror from back then, aren’t you? Thank you so much. But I still haven’t found that person from the sea. Without them, people don’t believe me.”",
+        "“Yes… I’m sure you’ll be able to find them,” I say.",
+        "That person is me. But today, too, I couldn’t say it."
+      ]
+    },
+    {
+      "id": "e_prison",
+      "text": [
+        "승기 씨는 감옥에 가요. 나는 다음 날 회사에 가서 일을 해요. 사장님은 아직 아무것도 몰라요.",
+        "나중에 경찰이 진짜 범인을 찾았어요. 그 남자는 다른 가게에서도 돈을 훔쳤어요. 그래서 승기 씨는 이제 집에 갈 수 있어요.",
+        "하지만 그동안 승기 씨 생일이 두 번 있었어요. 두 번 다 승기 씨는 감옥에 있었어요.",
+        "오늘은 다시 승기 씨 생일이에요. 나는 빵을 하나 가지고 그 바다에 가요. 승기 씨도 거기 있어요. 그런데 이번에는 노래를 안 해요. 그냥 바다만 보고 있어요.",
+        "나는 멀리 서 있어요. 빵은 아직 내 가방에 있어요."
+      ],
+      "english": [
+        "Seunggi goes to jail. The next day I go to work. My boss still doesn’t know anything.",
+        "Later the police found the real culprit. That man stole money from other shops too. So now Seunggi can go home.",
+        "But in the meantime Seunggi had two birthdays. Both times he was in jail.",
+        "Today is Seunggi’s birthday again. I take some bread and go to that sea. Seunggi is there too. But this time he isn’t singing. He’s just looking at the sea.",
+        "I’m standing far away. The bread is still in my bag."
+      ]
+    }
+  ]
+}

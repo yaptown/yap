@@ -1,0 +1,645 @@
+{
+  "language": "jpn",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "納屋の侍",
+  "title_english": "The Samurai in the Barn",
+  "genre": "historical",
+  "names": [
+    "平八",
+    "おみつ",
+    "会津",
+    "日本"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "納屋"
+      ],
+      "english": "barn"
+    },
+    {
+      "forms": [
+        "侍"
+      ],
+      "english": "samurai"
+    },
+    {
+      "forms": [
+        "隠す",
+        "隠して",
+        "隠した"
+      ],
+      "english": "to hide (somebody or something)"
+    },
+    {
+      "forms": [
+        "足"
+      ],
+      "english": "leg, foot"
+    },
+    {
+      "forms": [
+        "殺さないで"
+      ],
+      "english": "don't kill"
+    },
+    {
+      "forms": [
+        "言えません"
+      ],
+      "english": "I can't say, I can't tell you"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "これは、日本にまだ侍がいた時の話だ。国の中で戦争が始まると、兄は、私たちの会津を守るために村を出て行った。まだ帰って来ない。家にいるのは、私と妹のおみつだけだ。",
+        "ある日の午後、おみつが急いで私の所に来た。",
+        "「ねえ、来て！　納屋に誰かいるよ！」",
+        "納屋に行くと、馬の横に若い侍がいた。足にひどい怪我をしている。黒い服を着ている。会津の侍の服ではない。敵だ。",
+        "「水を……水をくれ」と、侍は小さな声で言った。"
+      ],
+      "english": [
+        "This is a story from when Japan still had samurai. When war broke out inside the country, our brother left the village to defend our home region, Aizu. He still hasn't come back. There's only me and my little sister Omitsu at home.",
+        "One afternoon, Omitsu came running to me.",
+        "“Hey, come here! There's somebody in the barn!”",
+        "When I went to the barn, there was a young samurai next to our horse. His leg is badly hurt. He's wearing black clothes. They aren't what the Aizu samurai wear. He's an enemy.",
+        "“Water… Give me water,” the samurai said in a small voice."
+      ],
+      "choices": [
+        {
+          "english": "Give him water.",
+          "answers": [
+            "水をあげる。",
+            "侍に水をあげる。"
+          ],
+          "to": "water"
+        },
+        {
+          "english": "Ask him why he's here.",
+          "answers": [
+            "どうしてここにいるの？",
+            "なぜここにいるの？"
+          ],
+          "to": "who"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "text": [
+        "侍は、水を全部飲んだ。",
+        "「ありがとう。俺は平八だ。仲間の所から逃げたんだ」",
+        "「どうして？」と、おみつが聞く。",
+        "「明日の朝、俺の仲間がこの村に来る。そして、全部の家に火をつける。それが命令なんだ。俺は、そんなことをするのは嫌だ。だから、昨日の夜、逃げた。でも、暗い山の中で、足に怪我をしたんだ」",
+        "その時、家の前で大きな声がした。",
+        "「おい、誰かいるか！」",
+        "納屋から見ると、会津の侍だった。私たちの味方だ。でも、平八は敵だ。見つかると、きっと殺されるだろう。"
+      ],
+      "english": [
+        "The samurai drank all the water.",
+        "“Thank you. I'm Heihachi. I ran away from my comrades.”",
+        "“Why?” asks Omitsu.",
+        "“Tomorrow morning, my comrades are coming to this village. And they'll set fire to every house. Those are the orders. I hate the idea of doing a thing like that. So last night I ran. But on the dark mountain, I hurt my leg.”",
+        "Just then, there was a loud voice in front of the house.",
+        "“Hey! Is anybody there?”",
+        "I look out from the barn: it's the Aizu samurai. They're on our side. But Heihachi is an enemy. If he's found, he'll surely be killed."
+      ],
+      "choices": [
+        {
+          "english": "Hide Heihachi.",
+          "answers": [
+            "平八を隠す。",
+            "平八を納屋に隠す。"
+          ],
+          "to": "hide"
+        },
+        {
+          "english": "Tell the Aizu samurai everything.",
+          "answers": [
+            "会津の侍に全部話す。",
+            "全部話す。"
+          ],
+          "to": "front"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "「俺は平八。あんた達の敵だ。でも、仲間の所から逃げたんだ。明日の朝、俺の仲間がこの村に来る。そして、全部の家に火をつける。それが命令なんだ。俺は、そんなことをするのは嫌だ。だから、昨日の夜、逃げた。でも、暗い山の中で、足に怪我をしたんだ」",
+        "おみつが水を持ってきた。平八は、それを全部飲んだ。",
+        "その時、家の前で大きな声がした。",
+        "「おい、誰かいるか！」",
+        "納屋から見ると、会津の侍だった。私たちの味方だ。でも、平八は敵だ。見つかると、きっと殺されるだろう。"
+      ],
+      "english": [
+        "“I'm Heihachi. I'm your enemy. But I ran away from my comrades. Tomorrow morning, they're coming to this village. And they'll set fire to every house. Those are the orders. I hate the idea of doing a thing like that. So last night I ran. But on the dark mountain, I hurt my leg.”",
+        "Omitsu brought some water. Heihachi drank it all.",
+        "Just then, there was a loud voice in front of the house.",
+        "“Hey! Is anybody there?”",
+        "I look out from the barn: it's the Aizu samurai. They're on our side. But Heihachi is an enemy. If he's found, he'll surely be killed."
+      ],
+      "choices": [
+        {
+          "english": "Hide Heihachi.",
+          "answers": [
+            "平八を隠す。",
+            "平八を納屋に隠す。"
+          ],
+          "to": "hide"
+        },
+        {
+          "english": "Tell the Aizu samurai everything.",
+          "answers": [
+            "会津の侍に全部話す。",
+            "全部話す。"
+          ],
+          "to": "front"
+        }
+      ]
+    },
+    {
+      "id": "hide",
+      "text": [
+        "私は、馬の後ろに平八を隠した。おみつも一緒に納屋にいる。私は一人で外に行く。",
+        "家の前に、会津の侍が何人もいた。みんな疲れた顔をしている。一番背が高い侍が言った。",
+        "「昨日の夜、敵が一人、山から村の方に逃げるのを見た。足に怪我をしている若い男だ。見たか？」",
+        "そして、静かに言った。",
+        "「敵を隠す者は殺される。それを忘れるな」"
+      ],
+      "english": [
+        "I hid Heihachi behind the horse. Omitsu is in the barn with him. I go outside alone.",
+        "There were several Aizu samurai in front of the house. They all look tired. The tallest one spoke.",
+        "“Last night, we saw an enemy run from the mountain towards the village. A young man with a hurt leg. Have you seen him?”",
+        "Then he said quietly:",
+        "“Anyone who hides an enemy is killed. Don't forget that.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you haven't seen anybody.",
+          "answers": [
+            "誰も見ていません。",
+            "私は誰も見ていません。"
+          ],
+          "to": "search"
+        },
+        {
+          "english": "Tell him that the man is in the barn.",
+          "answers": [
+            "納屋にいます。",
+            "その人は納屋にいます。"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Tell him that everybody should run away right now.",
+          "answers": [
+            "みんな、すぐに逃げた方がいいです。",
+            "村の人はみんな、すぐに逃げた方がいいです。"
+          ],
+          "to": "warn"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "text": [
+        "私は一人で外に行った。家の前に、会津の侍が何人もいた。みんな疲れた顔をしている。一番背が高い侍が言った。",
+        "「昨日の夜、敵が一人、山から村の方に逃げるのを見た。足に怪我をしている若い男だ。敵を隠す者は殺されるぞ」",
+        "「その人なら、納屋にいます。でも、話を聞いてください。明日の朝、敵がこの村に来て、全部の家に火をつけるんです。それを教えてくれたのは、その人なんです」",
+        "背が高い侍は、急いで納屋に入る。おみつが、平八の前に立っていた。",
+        "「敵が来るのは本当か？」",
+        "「本当だ。明日の朝、ここに来る。俺が嘘をつく理由はない。早く村の人達に教えてやってくれ」と平八が言った。",
+        "「そうか。敵が近くにいることは、俺達も知っていた。村の人達は、敵がいない山へ連れて行く。でも、お前は敵だ」"
+      ],
+      "english": [
+        "I went outside alone. There were several Aizu samurai in front of the house. They all look tired. The tallest one spoke.",
+        "“Last night, we saw an enemy run from the mountain towards the village. A young man with a hurt leg. Anyone who hides an enemy is killed.”",
+        "“He's in the barn. But please listen. Tomorrow morning, the enemy is coming to this village to set fire to every house. He's the one who told us that.”",
+        "The tall samurai hurries into the barn. Omitsu was standing in front of Heihachi.",
+        "“Is it true that the enemy's coming?”",
+        "“It's true. They'll be here tomorrow morning. I have no reason to lie. Hurry and tell the people of the village,” said Heihachi.",
+        "“I see. We knew too that the enemy was near. We'll take the villagers to a mountain where there are no enemies. But you're an enemy.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him not to kill Heihachi.",
+          "answers": [
+            "平八を殺さないでください。",
+            "この人を殺さないでください。"
+          ],
+          "to": "end_help"
+        },
+        {
+          "english": "Say nothing.",
+          "answers": [
+            "何も言わない。",
+            "私は何も言わない。"
+          ],
+          "to": "end_taken"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "「納屋にいます。でも、話を聞いてください。明日の朝、敵がこの村に来て、全部の家に火をつけるんです。それを教えてくれたのは、その人なんです」",
+        "背が高い侍は、急いで納屋に入る。馬の後ろに、平八がいた。おみつが、その前に立っていた。",
+        "「敵が来るのは本当か？」",
+        "「本当だ。明日の朝、ここに来る。俺が嘘をつく理由はない。早く村の人達に教えてやってくれ」と平八が言った。",
+        "「そうか。敵が近くにいることは、俺達も知っていた。村の人達は、敵がいない山へ連れて行く。お前達が敵を隠していたことも、忘れることにする。でも、この男は敵だ」"
+      ],
+      "english": [
+        "“He's in the barn. But please listen. Tomorrow morning, the enemy is coming to this village to set fire to every house. He's the one who told us that.”",
+        "The tall samurai hurries into the barn. Heihachi was behind the horse. Omitsu was standing in front of him.",
+        "“Is it true that the enemy's coming?”",
+        "“It's true. They'll be here tomorrow morning. I have no reason to lie. Hurry and tell the people of the village,” said Heihachi.",
+        "“I see. We knew too that the enemy was near. We'll take the villagers to a mountain where there are no enemies. And I'll forget that you were hiding an enemy. But this man is an enemy.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him not to kill Heihachi.",
+          "answers": [
+            "平八を殺さないでください。",
+            "この人を殺さないでください。"
+          ],
+          "to": "end_help"
+        },
+        {
+          "english": "Say nothing.",
+          "answers": [
+            "何も言わない。",
+            "私は何も言わない。"
+          ],
+          "to": "end_taken"
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "text": [
+        "「そうか。でも、納屋の中は見せてもらうぞ」",
+        "平八は、まだ納屋にいる。見つかると、平八も、おみつも、私も殺される。",
+        "侍達は、もう納屋の方へ歩いている。"
+      ],
+      "english": [
+        "“I see. But we're going to look in the barn.”",
+        "Heihachi is still in the barn. If they find him, Heihachi, Omitsu and I will all be killed.",
+        "The samurai are already walking towards the barn."
+      ],
+      "choices": [
+        {
+          "english": "Tell them there's a sick person in the barn.",
+          "answers": [
+            "納屋には病気の人がいます。",
+            "納屋に病気の人がいます。"
+          ],
+          "to": "sick"
+        },
+        {
+          "english": "Tell them to have a meal first.",
+          "answers": [
+            "その前に、食事をしてください。",
+            "まず食事をしてください。"
+          ],
+          "to": "meal"
+        }
+      ]
+    },
+    {
+      "id": "sick",
+      "text": [
+        "「病気？」",
+        "侍達は、すぐに納屋を離れる。この戦争では、病気で死ぬ人がたくさんいるからだ。",
+        "「私の家族なんです。とても具合が悪いんです」",
+        "背が高い侍は、私に薬を少しくれた。",
+        "「いい薬だ。俺の弟も、先月、ひどい病気だった。でも、この薬でよくなったんだ」",
+        "この人は、いい人だ。そして、明日の朝のことを何も知らない。"
+      ],
+      "english": [
+        "“Sick?”",
+        "The samurai get away from the barn at once. In this war, a great many people die of illness.",
+        "“It's someone in my family. They're very ill.”",
+        "The tall samurai gave me a little medicine.",
+        "“It's good medicine. My little brother was terribly ill too, last month. But he got better with this medicine.”",
+        "He's a good man. And he knows nothing about tomorrow morning."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that everybody should run away right now.",
+          "answers": [
+            "みんな、すぐに逃げた方がいいです。",
+            "村の人はみんな、すぐに逃げた方がいいです。"
+          ],
+          "to": "warn2"
+        },
+        {
+          "english": "Don't tell him about tomorrow.",
+          "answers": [
+            "明日のことは言わない。",
+            "明日のことは何も言わない。"
+          ],
+          "to": "night"
+        }
+      ]
+    },
+    {
+      "id": "meal",
+      "text": [
+        "侍達は、昨日から何も食べていなかった。だから、喜んで家に入る。私は、家にある食べ物で、みんなの食事を作る。",
+        "おみつは、納屋の中で私たちの話を聞いていた。だから、侍達が食べている間に、馬で平八を山へ連れて行った。",
+        "食事の後で、侍達は納屋の中を見た。もちろん、誰もいない。",
+        "「うまかった。ありがとう」と、背が高い侍は言った。そして、みんなで次の村へ行ってしまった。私は、明日の朝のことを言えなかった。敵を隠したことがわかると、殺されるからだ。",
+        "暗くなって、おみつと平八が帰って来た。平八の足では、川まで歩くのは無理だ。それに、川への道を知らない。馬で、今すぐ一緒に出発すれば、朝までに川に着く。川には船がある。船なら安全だ。でも、村の人達は、明日のことをまだ知らない。おみつはまだ子供だ。夜、平八と二人で行くのは危険だ。それに、子供の話は、誰も信じないだろう。"
+      ],
+      "english": [
+        "The samurai hadn't eaten anything since yesterday. So they're glad to come into the house. I make a meal for them all with the food we have.",
+        "In the barn, Omitsu had been listening to us. So while the samurai were eating, Omitsu took Heihachi up the mountain on our horse.",
+        "After the meal, the samurai looked inside the barn. Of course, nobody is there.",
+        "“That was a good meal. Thank you,” said the tall samurai. And they all went off to the next village. I couldn't tell them about tomorrow morning. If they found out that I'd hidden an enemy, I'd be killed.",
+        "When it got dark, Omitsu and Heihachi came back. With that leg, Heihachi can't walk to the river. And he doesn't know the way. If I leave with him on the horse right now, we'll reach the river by morning. There are boats at the river. He'd be safe on a boat. But the villagers still don't know about tomorrow. Omitsu is still a child. It's dangerous for her to go with Heihachi at night, just the two of them. And nobody would believe what a child says."
+      ],
+      "choices": [
+        {
+          "english": "Take Heihachi and go.",
+          "answers": [
+            "平八を連れて行く。",
+            "平八と一緒に行く。"
+          ],
+          "to": "end_river"
+        },
+        {
+          "english": "Go and tell the villagers.",
+          "answers": [
+            "村の人達に話す。",
+            "村のみんなに話す。"
+          ],
+          "to": "end_village"
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "text": [
+        "侍達は、次の村へ行ってしまった。私は平八に、あの薬を見せる。",
+        "「会津の侍にも、いい人がいるんだな」と平八が言った。",
+        "もう暗い。平八の足では、川まで歩くのは無理だ。それに、川への道を知らない。馬で、今すぐ一緒に出発すれば、朝までに川に着く。川には船がある。船なら安全だ。でも、村の人達は、明日のことをまだ知らない。おみつはまだ子供だ。夜、平八と二人で行くのは危険だ。それに、子供の話は、誰も信じないだろう。"
+      ],
+      "english": [
+        "The samurai went off to the next village. I show Heihachi the medicine.",
+        "“So there are good people among the Aizu samurai too,” said Heihachi.",
+        "It's dark now. With that leg, Heihachi can't walk to the river. And he doesn't know the way. If I leave with him on the horse right now, we'll reach the river by morning. There are boats at the river. He'd be safe on a boat. But the villagers still don't know about tomorrow. Omitsu is still a child. It's dangerous for her to go with Heihachi at night, just the two of them. And nobody would believe what a child says."
+      ],
+      "choices": [
+        {
+          "english": "Take Heihachi and go.",
+          "answers": [
+            "平八を連れて行く。",
+            "平八と一緒に行く。"
+          ],
+          "to": "end_river"
+        },
+        {
+          "english": "Go and tell the villagers.",
+          "answers": [
+            "村の人達に話す。",
+            "村のみんなに話す。"
+          ],
+          "to": "end_village"
+        }
+      ]
+    },
+    {
+      "id": "warn",
+      "text": [
+        "「明日の朝、敵がこの村に来るんです。全部の家に火をつけるつもりなんです」",
+        "侍達はとても驚いた。",
+        "「どうしてお前がそれを知っているんだ？」と、背が高い侍が聞く。"
+      ],
+      "english": [
+        "“Tomorrow morning, the enemy is coming to this village. They're going to set fire to every house.”",
+        "The samurai were very surprised.",
+        "“How do you know that?” asks the tall samurai."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the samurai in the barn told you.",
+          "answers": [
+            "納屋にいる侍が教えてくれたんです。",
+            "納屋の侍が教えてくれたんです。"
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Tell him that you can't say.",
+          "answers": [
+            "それは言えません。",
+            "私には言えません。"
+          ],
+          "to": "end_secret"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "「納屋にいる侍が教えてくれたんです。隠していて、ごめんなさい」",
+        "背が高い侍は、急いで納屋に入る。馬の後ろに、平八がいた。おみつが、その前に立っていた。",
+        "「敵が来るのは本当か？」",
+        "「本当だ。明日の朝、ここに来る。俺が嘘をつく理由はない。早く村の人達に教えてやってくれ」と平八が言った。",
+        "「そうか。敵が近くにいることは、俺達も知っていた。村の人達は、敵がいない山へ連れて行く。お前達が敵を隠していたことも、忘れることにする。でも、この男は敵だ」"
+      ],
+      "english": [
+        "“The samurai in the barn told me. I'm sorry I was hiding him.”",
+        "The tall samurai hurries into the barn. Heihachi was behind the horse. Omitsu was standing in front of him.",
+        "“Is it true that the enemy's coming?”",
+        "“It's true. They'll be here tomorrow morning. I have no reason to lie. Hurry and tell the people of the village,” said Heihachi.",
+        "“I see. We knew too that the enemy was near. We'll take the villagers to a mountain where there are no enemies. And I'll forget that you were hiding an enemy. But this man is an enemy.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him not to kill Heihachi.",
+          "answers": [
+            "平八を殺さないでください。",
+            "この人を殺さないでください。"
+          ],
+          "to": "end_help"
+        },
+        {
+          "english": "Say nothing.",
+          "answers": [
+            "何も言わない。",
+            "私は何も言わない。"
+          ],
+          "to": "end_taken"
+        }
+      ]
+    },
+    {
+      "id": "warn2",
+      "text": [
+        "「明日の朝、敵がこの村に来るんです。全部の家に火をつけるつもりなんです」",
+        "侍達はとても驚いた。",
+        "「どうしてお前がそれを知っているんだ？」と、背が高い侍が聞く。"
+      ],
+      "english": [
+        "“Tomorrow morning, the enemy is coming to this village. They're going to set fire to every house.”",
+        "The samurai were very surprised.",
+        "“How do you know that?” asks the tall samurai."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the samurai in the barn told you.",
+          "answers": [
+            "納屋にいる侍が教えてくれたんです。",
+            "納屋の侍が教えてくれたんです。"
+          ],
+          "to": "confess2"
+        },
+        {
+          "english": "Tell him that you can't say.",
+          "answers": [
+            "それは言えません。",
+            "私には言えません。"
+          ],
+          "to": "end_secret"
+        }
+      ]
+    },
+    {
+      "id": "confess2",
+      "text": [
+        "「納屋にいる侍が教えてくれたんです。病気の家族はいません。嘘をついたんです。ごめんなさい」",
+        "背が高い侍は、急いで納屋に入る。馬の後ろに、平八がいた。おみつが、その前に立っていた。",
+        "「敵が来るのは本当か？」",
+        "「本当だ。明日の朝、ここに来る。俺が嘘をつく理由はない。早く村の人達に教えてやってくれ」と平八が言った。",
+        "「そうか。敵が近くにいることは、俺達も知っていた。村の人達は、敵がいない山へ連れて行く。お前達が敵を隠していたことも、忘れることにする。でも、この男は敵だ」"
+      ],
+      "english": [
+        "“The samurai in the barn told me. There's nobody sick in my family. I lied. I'm sorry.”",
+        "The tall samurai hurries into the barn. Heihachi was behind the horse. Omitsu was standing in front of him.",
+        "“Is it true that the enemy's coming?”",
+        "“It's true. They'll be here tomorrow morning. I have no reason to lie. Hurry and tell the people of the village,” said Heihachi.",
+        "“I see. We knew too that the enemy was near. We'll take the villagers to a mountain where there are no enemies. And I'll forget that you were hiding an enemy. But this man is an enemy.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him not to kill Heihachi.",
+          "answers": [
+            "平八を殺さないでください。",
+            "この人を殺さないでください。"
+          ],
+          "to": "end_help"
+        },
+        {
+          "english": "Say nothing.",
+          "answers": [
+            "何も言わない。",
+            "私は何も言わない。"
+          ],
+          "to": "end_taken"
+        }
+      ]
+    },
+    {
+      "id": "end_help",
+      "text": [
+        "「この人は、村のみんなの命を助けてくれたんです。お願いします。この人を殺さないでください」",
+        "背が高い侍は、しばらく考えていた。",
+        "「わかった。こいつは俺達が連れて行く。でも、命を守ると約束する」",
+        "その夜、村の人達は山へ逃げた。次の朝、山から大きな火が見えた。家は全部なくなった。でも、みんな生きている。",
+        "戦争は終わった。ある日、若い男が村に来た。まだ少し足が悪い。",
+        "平八だ。「新しい家が必要だろう？　家を作るのを手伝うよ」"
+      ],
+      "english": [
+        "“He's saved the lives of everybody in the village. Please. Don't kill him.”",
+        "The tall samurai thought for a while.",
+        "“All right. We're taking him with us. But I promise to keep him alive.”",
+        "That night, the villagers fled to the mountain. The next morning, we saw a great fire from there. All the houses are gone. But everybody's alive.",
+        "The war is over. One day a young man came to the village. His leg is still a little bad.",
+        "It's Heihachi. “You need a new house, don't you? I'll help you build it.”"
+      ]
+    },
+    {
+      "id": "end_taken",
+      "text": [
+        "敵を助けるのは、とても危険なことだ。私は怖いから、何も言わなかった。",
+        "「やめて！」とおみつが言う。でも、侍達は平八を連れて行ってしまった。",
+        "その夜、村の人達は山へ逃げた。次の朝、敵は本当に村に来た。でも、そこにはもう誰もいなかった。",
+        "「平八さんは、みんなの命を助けてくれたんだよ」とおみつは言う。「今、どこにいるの？　生きてるの？」",
+        "私にはわからない。あの時、私は侍達に「平八を助けて」と言わなかった。今は、それを後悔している。"
+      ],
+      "english": [
+        "Helping an enemy is a very dangerous thing. I was afraid, so I said nothing.",
+        "“Stop!” says Omitsu. But the samurai took Heihachi away.",
+        "That night, the villagers fled to the mountain. The next morning, the enemy really did come to the village. But there was nobody left there.",
+        "“Heihachi saved everybody's life,” says Omitsu. “Where is he now? Is he alive?”",
+        "I don't know. Back then, I didn't say “Save Heihachi” to the samurai. Now I regret it."
+      ]
+    },
+    {
+      "id": "end_river",
+      "text": [
+        "村を出る前に、隣に住んでいる人に言った。「明日の朝、敵が来るよ。早く逃げた方がいいよ」",
+        "「えっ？　誰がそう言ったの？」　でも、敵を助けていることを話すのは怖い。だから、「ごめん」と言って、村を出て行った。",
+        "朝、私とおみつと平八は、川に着いた。",
+        "「ここからは、船で行くから大丈夫だ。母が待っている家に帰るよ。二人のことは、ずっと覚えているよ」と平八は言った。",
+        "村に戻ると、家は全部なくなっていた。みんな、火が見えた時、やっと逃げたのだ。ひどい怪我をした人もいる。",
+        "「どうして知っていたの？　どうして、もっとちゃんと説明してくれなかったの？」と、隣に住んでいる人が言う。私は何も言えなかった。"
+      ],
+      "english": [
+        "Before leaving the village, I told the person next door: “The enemy's coming tomorrow morning. You'd better run, quickly.”",
+        "“What? Who said so?” But I'm scared to say that we're helping an enemy. So I said “Sorry,” and left the village.",
+        "In the morning, Omitsu, Heihachi and I got to the river.",
+        "“From here I'll go by boat, so I'll be all right. I'm going home, where my mother's waiting. I'll always remember you two,” said Heihachi.",
+        "When we got back to the village, all the houses were gone. People only ran when they saw the fire. Some people are badly hurt.",
+        "“How did you know? Why didn't you explain it properly?” says the person next door. I couldn't say anything."
+      ]
+    },
+    {
+      "id": "end_village",
+      "text": [
+        "村の人達がみんな来てくれた。私は、平八をみんなの前に連れて行った。",
+        "「この人は敵の侍です。でも、私たちを助けてくれるんです。話を聞いてください」",
+        "平八は、明日の朝のことを全部話した。",
+        "「敵を信じるのか！」と怒った人もいた。でも、隣に住んでいるおばあちゃんが言った。",
+        "「この人は、殺されるかもしれないのに、ここで話しているんだよ。私は信じるよ。さあ、早く準備をしよう」",
+        "その夜、みんなで山へ逃げた。次の朝、山から、村の火が見えた。「みんなが一緒だから、大丈夫だよ」と、おばあちゃんが言った。",
+        "戦争は終わった。でも、平八は、自分の国に帰るつもりはないと言う。今も村にいて、みんなの家を作る仕事をしている。"
+      ],
+      "english": [
+        "All the villagers came. I took Heihachi in front of everybody.",
+        "“This man is an enemy samurai. But he's helping us. Please listen to him.”",
+        "Heihachi told them all about tomorrow morning.",
+        "“You believe an enemy?” said some, angry. But the old lady next door spoke.",
+        "“This man might be killed, and he's still here talking to us. I believe him. Come on, let's get ready, quickly.”",
+        "That night, we all fled to the mountain. The next morning, from the mountain, we saw the village in flames. “We're all together, so we'll be all right,” said the old lady.",
+        "The war is over. But Heihachi says he doesn't mean to go back to his own part of the country. He's still in the village, and his work is building everybody's houses."
+      ]
+    },
+    {
+      "id": "end_secret",
+      "text": [
+        "背が高い侍は、長い間、私の顔を見ていた。それから、家と納屋の方を少し見た。もう全部知っているようだ。",
+        "「『言えません』か。わかった。敵が近くにいることは、俺達も知っていた。もう質問はしない。村の人達は、敵がいない山へ連れて行く。お前も早く準備をしろ」",
+        "その夜、村の人達は、侍達と一緒に山へ逃げた。私とおみつは、馬で平八を川に連れて行った。平八は、そこから船で家に帰った。",
+        "次の朝、敵は本当に村に来た。でも、平八のおかげで、誰も死ななかった。",
+        "戦争は終わった。そして、兄がやっと帰って来た。",
+        "「遠い村で怪我をしたんだ。助けてくれたのは、敵の女の人だったよ」と兄は言った。",
+        "「うちの納屋にも、敵の侍がいたよ」と、おみつが言った。"
+      ],
+      "english": [
+        "The tall samurai looked at my face for a long time. Then he glanced towards the house and the barn. He seems to know everything already.",
+        "“‘I can't say’, is it? All right. We knew too that the enemy was near. I won't ask any more questions. We'll take the villagers to a mountain where there are no enemies. You get ready too, quickly.”",
+        "That night, the villagers fled to the mountain with the samurai. Omitsu and I took Heihachi to the river on the horse. From there, he went home by boat.",
+        "The next morning, the enemy really did come to the village. But thanks to Heihachi, nobody died.",
+        "The war is over. And our brother finally came back.",
+        "“I got hurt in a village far away. The one who helped me was an enemy woman,” he said.",
+        "“We had an enemy samurai in our barn too,” said Omitsu."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,517 @@
+{
+  "language": "deu",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "Zum letzten Mal",
+  "title_english": "For the Last Time",
+  "genre": "music",
+  "names": [
+    "Rike",
+    "Sven",
+    "Micha"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Band"
+      ],
+      "english": "band"
+    },
+    {
+      "forms": [
+        "Konzert"
+      ],
+      "english": "concert"
+    },
+    {
+      "forms": [
+        "Lied"
+      ],
+      "english": "song"
+    },
+    {
+      "forms": [
+        "singen",
+        "sing",
+        "singt",
+        "singe",
+        "gesungen"
+      ],
+      "english": "to sing"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "In unserer Band sind vier Leute: Rike und Sven singen, Micha und ich machen die Musik. Rike ist die Schwester von Sven, aber sie spricht nicht mehr mit ihm. Wenn sie ihm etwas sagen will, sagt sie es mir. Heute Abend spielen wir zum letzten Mal zusammen. Danach gibt es die Band nicht mehr.",
+        "Es geht um ein Lied. Es heißt „Für Mama“, und Rike hat es geschrieben, als ihre Mutter gestorben ist. Sven hat es verkauft und sie nicht einmal gefragt. Jetzt hört man es jeden Tag im Fernsehen, weil da jemand Pizza verkaufen will. Eine Pizza singt es!",
+        "Nur ich weiß, warum er das getan hat. Micha hatte kein Geld mehr und hätte fast seine Wohnung verloren. Sven hat ihm das Geld von dem Lied gegeben. Aber Micha glaubt, dass Sven einfach genug Geld hatte, und ich darf es niemandem sagen. Das habe ich Sven versprochen.",
+        "Das Konzert beginnt bald. „Sag Sven, dass wir das Lied heute nicht singen“, sagt Rike zu mir. Sven steht direkt neben ihr."
+      ],
+      "english": [
+        "There are four of us in our band: Rike and Sven sing, Micha and I make the music. Rike is Sven's sister, but she doesn't speak to him any more. When she wants to tell him something, she tells me. Tonight we're playing together for the last time. After that the band won't exist any more.",
+        "It's all because of a song. It's called “For Mum”, and Rike wrote it when their mother died. Sven sold it, and didn't even ask her. Now you hear it on TV every day, because somebody there wants to sell pizza. A pizza sings it!",
+        "Only I know why he did it. Micha had no money left and almost lost his flat. Sven gave him the money from the song. But Micha believes that Sven simply had enough money, and I'm not allowed to tell anybody. I promised Sven that.",
+        "The concert starts soon. “Tell Sven that we're not singing the song today,” Rike says to me. Sven is standing right next to her."
+      ],
+      "choices": [
+        {
+          "english": "Tell Rike to tell him herself.",
+          "answers": [
+            "Sag es ihm selbst!",
+            "Das kannst du ihm selbst sagen."
+          ],
+          "to": "selves"
+        },
+        {
+          "english": "Ask Rike why she doesn't want to sing it.",
+          "answers": [
+            "Warum willst du es nicht singen?",
+            "Warum willst du das Lied nicht singen?"
+          ],
+          "to": "whysong"
+        }
+      ]
+    },
+    {
+      "id": "selves",
+      "text": [
+        "„Gut“, sagt Rike. Sie sieht ihren Bruder an. „Pizza!“, sagt sie zu ihm. Mehr sagt sie nicht.",
+        "„Rike, es tut mir leid“, sagt Sven. Aber sie sieht ihn schon nicht mehr an. Da geht er raus zum Auto.",
+        "Jetzt bin ich mit Rike allein. Micha ist in der Küche und isst etwas."
+      ],
+      "english": [
+        "“All right,” says Rike. She looks at her brother. “Pizza!” she says to him. That's all she says.",
+        "“Rike, I'm sorry,” says Sven. But she isn't looking at him any more. So he goes outside to the car.",
+        "Now I'm alone with Rike. Micha is in the kitchen, eating something."
+      ],
+      "choices": [
+        {
+          "english": "Go out to Sven and tell him that he has to tell her the truth.",
+          "answers": [
+            "Sven, du musst ihr die Wahrheit sagen.",
+            "Du musst Rike die Wahrheit sagen."
+          ],
+          "to": "sven"
+        },
+        {
+          "english": "Tell Rike that he didn't want the money for himself.",
+          "answers": [
+            "Er wollte das Geld nicht für sich.",
+            "Sven wollte das Geld nicht für sich."
+          ],
+          "to": "hint"
+        },
+        {
+          "english": "Go to Micha and tell him that you have to tell him something.",
+          "answers": [
+            "Micha, ich muss dir etwas sagen.",
+            "Ich muss dir etwas sagen, Micha."
+          ],
+          "to": "micha"
+        }
+      ]
+    },
+    {
+      "id": "whysong",
+      "text": [
+        "„Weil es für Mama war“, sagt Rike. „Und jetzt denke ich dabei immer nur an diese Pizza.“",
+        "„Rike, es tut mir leid“, sagt Sven. Aber sie sieht ihn nicht an. Da geht er raus zum Auto.",
+        "Jetzt bin ich mit Rike allein. Micha ist in der Küche und isst etwas."
+      ],
+      "english": [
+        "“Because it was for Mum,” says Rike. “And now it only ever makes me think of that pizza.”",
+        "“Rike, I'm sorry,” says Sven. But she doesn't look at him. So he goes outside to the car.",
+        "Now I'm alone with Rike. Micha is in the kitchen, eating something."
+      ],
+      "choices": [
+        {
+          "english": "Go out to Sven and tell him that he has to tell her the truth.",
+          "answers": [
+            "Sven, du musst ihr die Wahrheit sagen.",
+            "Du musst Rike die Wahrheit sagen."
+          ],
+          "to": "sven"
+        },
+        {
+          "english": "Tell Rike that he didn't want the money for himself.",
+          "answers": [
+            "Er wollte das Geld nicht für sich.",
+            "Sven wollte das Geld nicht für sich."
+          ],
+          "to": "hint"
+        },
+        {
+          "english": "Go to Micha and tell him that you have to tell him something.",
+          "answers": [
+            "Micha, ich muss dir etwas sagen.",
+            "Ich muss dir etwas sagen, Micha."
+          ],
+          "to": "micha"
+        }
+      ]
+    },
+    {
+      "id": "sven",
+      "text": [
+        "Sven sitzt allein im Auto. „Nein“, sagt er. „Dann erzählt sie es Micha. Und wenn er es weiß, will er das Geld nicht behalten. Dann kann er seine Wohnung nicht mehr bezahlen.“",
+        "„Aber deine Schwester spricht nicht mehr mit dir. Und die Band ist am Ende.“",
+        "„Ich weiß“, sagt Sven traurig. „Aber du hast es mir versprochen.“"
+      ],
+      "english": [
+        "Sven is sitting alone in the car. “No,” he says. “Then she'll tell Micha. And if he knows, he won't want to keep the money. Then he can't pay for his flat any more.”",
+        "“But your sister doesn't speak to you any more. And the band is finished.”",
+        "“I know,” Sven says sadly. “But you promised me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll tell her anyway.",
+          "answers": [
+            "Ich werde es ihr trotzdem sagen.",
+            "Trotzdem werde ich es ihr sagen."
+          ],
+          "to": "sventells"
+        },
+        {
+          "english": "Tell him that you won't say anything.",
+          "answers": [
+            "Gut, ich werde nichts sagen.",
+            "Ich werde nichts sagen."
+          ],
+          "to": "quiet"
+        }
+      ]
+    },
+    {
+      "id": "hint",
+      "text": [
+        "„Nicht für sich?“, fragt Rike. „Für wen denn dann?“",
+        "Jetzt habe ich ein Problem. Ich habe Sven versprochen, dass ich nichts sage. Aber Rike ist seine Schwester, und sie wartet."
+      ],
+      "english": [
+        "“Not for himself?” asks Rike. “Who for, then?”",
+        "Now I have a problem. I promised Sven not to say anything. But Rike is his sister, and she's waiting."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it was for Micha.",
+          "answers": [
+            "Für Micha.",
+            "Das Geld war für Micha."
+          ],
+          "to": "telltruth"
+        },
+        {
+          "english": "Tell her that she has to ask Sven.",
+          "answers": [
+            "Das musst du Sven fragen.",
+            "Du musst deinen Bruder fragen."
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "micha",
+      "text": [
+        "Ich erzähle Micha alles. Er hört sofort auf zu essen.",
+        "„Das Geld kam von dem Lied?“, fragt er. „Rike spricht nicht mehr mit ihrem Bruder, und das alles wegen meiner Wohnung? Das wusste ich nicht!“",
+        "Er steht auf. „Das muss sie wissen.“"
+      ],
+      "english": [
+        "I tell Micha everything. He stops eating at once.",
+        "“The money came from the song?” he asks. “Rike doesn't speak to her brother any more, and all because of my flat? I didn't know that!”",
+        "He stands up. “She has to know that.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to tell her now.",
+          "answers": [
+            "Ja, sag es ihr jetzt.",
+            "Sag es ihr sofort!"
+          ],
+          "to": "michatells"
+        },
+        {
+          "english": "Tell him to wait until after the concert.",
+          "answers": [
+            "Warte bis nach dem Konzert.",
+            "Sag es ihr nach dem Konzert."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "sventells",
+      "text": [
+        "„Nein“, sagt Sven. „Wenn sie es hören muss, dann von mir.“",
+        "Er geht rein, und ich gehe mit. „Rike“, sagt er. „Micha hätte fast seine Wohnung verloren. Das Geld war für ihn. Er weiß es nicht.“",
+        "„Warum hast du mich nicht gefragt?“, sagt Rike. „Ich hätte Ja gesagt!“ Dann müssen wir anfangen.",
+        "Das Konzert läuft gut. Am Ende ruft eine Frau: „Singt doch ‚Für Mama‘!“ Alle wollen es hören. Rike sieht mich an. „Was soll ich machen?“, fragt sie."
+      ],
+      "english": [
+        "“No,” says Sven. “If she has to hear it, then from me.”",
+        "He goes in, and I go with him. “Rike,” he says. “Micha almost lost his flat. The money was for him. He doesn't know.”",
+        "“Why didn't you ask me?” says Rike. “I'd have said yes!” Then we have to start.",
+        "The concert goes well. At the end a woman calls out, “Sing ‘For Mum’!” Everyone wants to hear it. Rike looks at me. “What should I do?” she asks."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to sing it with Sven.",
+          "answers": [
+            "Sing es mit Sven.",
+            "Sing es mit deinem Bruder."
+          ],
+          "to": "end_sing"
+        },
+        {
+          "english": "Tell her that the people should sing it.",
+          "answers": [
+            "Die Leute sollen es singen.",
+            "Heute sollen die Leute singen."
+          ],
+          "to": "end_people"
+        }
+      ]
+    },
+    {
+      "id": "telltruth",
+      "text": [
+        "Ich erzähle Rike von Micha und der Wohnung.",
+        "„Und warum hat Sven mir das nicht gesagt?“, fragt sie.",
+        "„Weil Micha es nicht wissen soll.“",
+        "„Er hätte mich fragen können“, sagt Rike. „Ich hätte Ja gesagt!“ Sie ist immer noch wütend, aber jetzt ist sie auch traurig.",
+        "Dann sage ich Sven, dass seine Schwester es weiß. „Du hast es mir doch versprochen!“, sagt er. Aber wir müssen anfangen.",
+        "Das Konzert läuft gut. Am Ende ruft eine Frau: „Singt doch ‚Für Mama‘!“ Alle wollen es hören. Rike sieht mich an. „Was soll ich machen?“, fragt sie."
+      ],
+      "english": [
+        "I tell Rike about Micha and the flat.",
+        "“And why didn't Sven tell me that?” she asks.",
+        "“Because Micha isn't supposed to know.”",
+        "“He could have asked me,” says Rike. “I'd have said yes!” She's still angry, but now she's sad too.",
+        "Then I tell Sven that his sister knows. “But you promised me!” he says. But we have to start.",
+        "The concert goes well. At the end a woman calls out, “Sing ‘For Mum’!” Everyone wants to hear it. Rike looks at me. “What should I do?” she asks."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to sing it with Sven.",
+          "answers": [
+            "Sing es mit Sven.",
+            "Sing es mit deinem Bruder."
+          ],
+          "to": "end_sing"
+        },
+        {
+          "english": "Tell her that the people should sing it.",
+          "answers": [
+            "Die Leute sollen es singen.",
+            "Heute sollen die Leute singen."
+          ],
+          "to": "end_people"
+        }
+      ]
+    },
+    {
+      "id": "michatells",
+      "text": [
+        "Micha geht zu Rike und erzählt ihr alles. „Ohne Sven hätte ich jetzt keine Wohnung mehr“, sagt er.",
+        "„Er hätte mich fragen können“, sagt Rike. „Ich hätte Ja gesagt!“ Sie ist immer noch wütend, aber jetzt ist sie auch traurig.",
+        "Dann geht Micha raus zu Sven. „Danke“, sagt er. „Irgendwann gebe ich dir das Geld wieder.“ Sven sieht mich wütend an. Jetzt weiß er, dass ich geredet habe. Aber wir müssen anfangen.",
+        "Das Konzert läuft gut. Am Ende ruft eine Frau: „Singt doch ‚Für Mama‘!“ Alle wollen es hören. Rike sieht mich an. „Was soll ich machen?“, fragt sie."
+      ],
+      "english": [
+        "Micha goes to Rike and tells her everything. “Without Sven I wouldn't have a flat any more,” he says.",
+        "“He could have asked me,” says Rike. “I'd have said yes!” She's still angry, but now she's sad too.",
+        "Then Micha goes out to Sven. “Thank you,” he says. “I'll give you the money back some day.” Sven gives me an angry look. Now he knows that I talked. But we have to start.",
+        "The concert goes well. At the end a woman calls out, “Sing ‘For Mum’!” Everyone wants to hear it. Rike looks at me. “What should I do?” she asks."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to sing it with Sven.",
+          "answers": [
+            "Sing es mit Sven.",
+            "Sing es mit deinem Bruder."
+          ],
+          "to": "end_sing"
+        },
+        {
+          "english": "Tell her that the people should sing it.",
+          "answers": [
+            "Die Leute sollen es singen.",
+            "Heute sollen die Leute singen."
+          ],
+          "to": "end_people"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "Micha sagt nichts, aber heute Abend spielt er sehr schlecht.",
+        "Am Ende ruft eine Frau: „Singt doch ‚Für Mama‘!“ Alle wollen es hören, aber Rike will schon gehen.",
+        "„Warte!“, ruft Micha, und alle können es hören. „Sven hat das Lied für mich verkauft! Ich hatte kein Geld mehr für meine Wohnung!“",
+        "Es wird ganz ruhig. „Du hättest mich fragen können!“, sagt Rike zu ihrem Bruder. „Ich hätte Ja gesagt!“ Dann sieht sie mich an. „Und was soll ich jetzt machen?“"
+      ],
+      "english": [
+        "Micha says nothing, but he plays very badly this evening.",
+        "At the end a woman calls out, “Sing ‘For Mum’!” Everyone wants to hear it, but Rike already wants to leave.",
+        "“Wait!” calls Micha, and everyone can hear it. “Sven sold the song for me! I didn't have any money left for my flat!”",
+        "It goes completely quiet. “You could have asked me!” Rike says to her brother. “I'd have said yes!” Then she looks at me. “And what should I do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to sing it with Sven.",
+          "answers": [
+            "Sing es mit Sven.",
+            "Sing es mit deinem Bruder."
+          ],
+          "to": "end_sing"
+        },
+        {
+          "english": "Tell her that the people should sing it.",
+          "answers": [
+            "Die Leute sollen es singen.",
+            "Heute sollen die Leute singen."
+          ],
+          "to": "end_people"
+        }
+      ]
+    },
+    {
+      "id": "quiet",
+      "text": [
+        "„Danke“, sagt Sven. Wir gehen wieder rein.",
+        "Das Konzert läuft gut. Rike und Sven singen zusammen, aber sie sehen sich nicht einmal an.",
+        "Am Ende ruft eine Frau: „Singt doch ‚Für Mama‘!“ Alle wollen es hören.",
+        "„Nein“, sagt Rike zu mir. „Er hat es verkauft. Ich singe es nie wieder.“"
+      ],
+      "english": [
+        "“Thank you,” says Sven. We go back in.",
+        "The concert goes well. Rike and Sven sing together, but they don't even look at each other.",
+        "At the end a woman calls out, “Sing ‘For Mum’!” Everyone wants to hear it.",
+        "“No,” Rike says to me. “He sold it. I'm never singing it again.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Rike that the money was for Micha.",
+          "answers": [
+            "Rike, das Geld war für Micha!",
+            "Das Geld war für Micha."
+          ],
+          "to": "end_loud"
+        },
+        {
+          "english": "Tell the people that the concert is over.",
+          "answers": [
+            "Das Konzert ist zu Ende.",
+            "Danke, das Konzert ist zu Ende."
+          ],
+          "to": "end_night"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "Rike geht raus zum Auto. Ich höre, wie sie ihren Bruder fragt: „Für wen war das Geld?“",
+        "„Das kann ich dir nicht sagen“, sagt Sven. Er sieht mich wütend an.",
+        "Dann müssen wir anfangen. Das Konzert läuft gut, aber Rike und Sven sehen sich nicht einmal an. Am Ende ruft eine Frau: „Singt doch ‚Für Mama‘!“ Alle wollen es hören.",
+        "„Nein“, sagt Rike zu mir. „Er sagt mir ja nicht einmal, warum er es verkauft hat.“"
+      ],
+      "english": [
+        "Rike goes out to the car. I hear her ask her brother, “Who was the money for?”",
+        "“I can't tell you that,” says Sven. He gives me an angry look.",
+        "Then we have to start. The concert goes well, but Rike and Sven don't even look at each other. At the end a woman calls out, “Sing ‘For Mum’!” Everyone wants to hear it.",
+        "“No,” Rike says to me. “He won't even tell me why he sold it.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Rike that the money was for Micha.",
+          "answers": [
+            "Rike, das Geld war für Micha!",
+            "Das Geld war für Micha."
+          ],
+          "to": "end_loud"
+        },
+        {
+          "english": "Tell the people that the concert is over.",
+          "answers": [
+            "Das Konzert ist zu Ende.",
+            "Danke, das Konzert ist zu Ende."
+          ],
+          "to": "end_night"
+        }
+      ]
+    },
+    {
+      "id": "end_sing",
+      "text": [
+        "„Dieses Lied ist für unsere Mutter“, sagt Rike. „Mein Bruder hat es verkauft, ohne mich zu fragen. Aber heute singen wir es noch einmal zusammen.“",
+        "Zuerst singt Sven allein, und dann singt auch Rike. Niemand denkt an Pizza.",
+        "Danach sitzen wir alle im Auto. „Sag Sven …“, sagt Rike zu mir. Dann sieht sie ihren Bruder an. „Du hast gut gesungen“, sagt sie zu ihm. „Aber ohne mich wird nichts mehr verkauft.“",
+        "Die Band gibt es jetzt nicht mehr. Aber Rike redet wieder mit Sven, und dafür braucht sie mich nicht."
+      ],
+      "english": [
+        "“This song is for our mother,” says Rike. “My brother sold it without asking me. But today we're going to sing it together one more time.”",
+        "First Sven sings alone, and then Rike sings too. Nobody thinks of pizza.",
+        "Afterwards we're all sitting in the car. “Tell Sven …” Rike says to me. Then she looks at her brother. “You sang well,” she tells him. “But nothing gets sold without me any more.”",
+        "The band doesn't exist any more now. But Rike talks to Sven again, and she doesn't need me for that."
+      ]
+    },
+    {
+      "id": "end_people",
+      "text": [
+        "„Heute könnt ihr es für uns singen“, ruft Rike. Micha und ich spielen, und alle singen. Sie kennen das Lied sehr gut.",
+        "Rike hört zu. Dann geht sie langsam zu ihrem Bruder und bleibt neben ihm stehen, bis das Lied zu Ende ist.",
+        "„Das ist nicht mehr nur mein Lied“, sagt sie danach zu ihm. „Vielleicht ist das gar nicht so schlecht.“",
+        "Die Band gibt es jetzt trotzdem nicht mehr. Aber Rike und ihr Bruder fahren heute zusammen nach Hause."
+      ],
+      "english": [
+        "“Today you can sing it for us,” calls Rike. Micha and I play, and everyone sings. They know the song very well.",
+        "Rike listens. Then she walks slowly over to her brother and stays standing next to him until the song is over.",
+        "“It isn't just my song any more,” she says to him afterwards. “Maybe that isn't so bad.”",
+        "Even so, the band is over now. But today Rike and her brother drive home together."
+      ]
+    },
+    {
+      "id": "end_loud",
+      "text": [
+        "Aber wir sind ja nicht allein. Alle haben es gehört, auch Micha.",
+        "„Für mich?“, fragt er. „Das Geld für meine Wohnung kam von dem Lied?“",
+        "„Ja“, sagt Sven. „Aber jetzt gehört es dir.“",
+        "„Du hättest mich fragen können!“, ruft Rike. „Ich hätte Ja gesagt!“",
+        "„Dann sing es endlich!“, ruft die Frau. Da muss sogar Rike lachen, und dann singt sie es doch, zusammen mit Sven.",
+        "Danach redet Rike wieder mit ihrem Bruder. Nur Sven redet nicht mehr mit mir."
+      ],
+      "english": [
+        "But of course we aren't alone. Everyone heard it, including Micha.",
+        "“For me?” he asks. “The money for my flat came from the song?”",
+        "“Yes,” says Sven. “But it's yours now.”",
+        "“You could have asked me!” calls Rike. “I'd have said yes!”",
+        "“Then sing it already!” shouts the woman. Even Rike has to laugh at that, and then she does sing it, together with Sven.",
+        "After that Rike talks to her brother again. Only now Sven doesn't talk to me any more."
+      ]
+    },
+    {
+      "id": "end_night",
+      "text": [
+        "Die Leute sind enttäuscht, aber dann gehen sie. Auch Rike geht. „Sag Sven Gute Nacht“, sagt sie zu mir.",
+        "„Hast du ihr von Micha erzählt?“, fragt mich Sven.",
+        "„Nein.“",
+        "„Danke“, sagt er. Er sieht seiner Schwester lange nach.",
+        "Ich fahre Micha nach Hause. „Sven hat mir so viel geholfen“, sagt er vor seiner Tür. „Aber ich verstehe nicht, warum er das Lied verkauft hat.“",
+        "Ich habe es versprochen. Also sage ich nur: „Ich weiß es auch nicht.“"
+      ],
+      "english": [
+        "The people are disappointed, but then they leave. Rike leaves too. “Tell Sven good night,” she says to me.",
+        "“Did you tell her about Micha?” Sven asks me.",
+        "“No.”",
+        "“Thank you,” he says. For a long time he watches his sister go.",
+        "I drive Micha home. “Sven has helped me so much,” he says at his door. “But I don't understand why he sold the song.”",
+        "I promised. So I just say, “I don't know either.”"
+      ]
+    }
+  ]
+}

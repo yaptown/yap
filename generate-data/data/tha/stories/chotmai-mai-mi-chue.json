@@ -1,0 +1,416 @@
+{
+  "language": "tha",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "จดหมายไม่มีชื่อ",
+  "title_english": "A Letter with No Name",
+  "genre": "school",
+  "names": [
+    "อิง",
+    "ธีร์"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ข้อสอบ"
+      ],
+      "english": "exam, exam paper"
+    },
+    {
+      "forms": [
+        "บอล"
+      ],
+      "english": "ball; football (soccer)"
+    },
+    {
+      "forms": [
+        "คะแนน"
+      ],
+      "english": "marks, points"
+    },
+    {
+      "forms": [
+        "จดหมาย"
+      ],
+      "english": "letter"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "โรงเรียนเลิกแล้ว ฉันเป็นครู ฉันนั่งตรวจข้อสอบอยู่ในห้องคนเดียว ข้อสอบของธีร์ได้แค่สามคะแนนจากสิบ เขาเป็นเด็กดี แต่เรียนไม่ค่อยเก่ง",
+        "แล้วฉันก็เจอจดหมายอยู่ในข้อสอบของธีร์ “ธีร์ ฉันชอบเธอมานานแล้ว แต่ไม่กล้าบอก ถ้าอยากรู้ว่าฉันเป็นใคร วันนี้เลิกเรียนแล้วมาหาฉันที่ต้นไม้ใหญ่นะ ฉันจะรอ”",
+        "จดหมายไม่มีชื่อคนเขียน ธีร์คงไม่เห็นจดหมายนี้ เขาเลยส่งมาให้ฉันพร้อมกับข้อสอบ",
+        "จดหมายบอกว่า “วันนี้” งั้นตอนนี้ก็ต้องมีคนกำลังรอธีร์อยู่"
+      ],
+      "english": [
+        "School is over for the day. I'm a teacher, and I'm alone in my room, marking exams. Thee's paper gets only three marks out of ten. He's a good boy, but not much of a student.",
+        "Then, inside Thee's paper, I find a letter. “Thee, I've liked you for a long time, but I don't dare to say so. If you want to know who I am, come to the big tree after school today. I'll be waiting.”",
+        "There's no name on it. Thee can't have seen it, so he handed it in to me along with his exam.",
+        "The letter says “today”. So right now, somebody must be waiting for him."
+      ],
+      "choices": [
+        {
+          "english": "Go and see who's waiting.",
+          "answers": [
+            "ไปดูว่าใครรออยู่",
+            "ไปดูว่าใครกำลังรอธีร์",
+            "ฉันจะไปดูว่าใครรออยู่"
+          ],
+          "to": "window"
+        },
+        {
+          "english": "Take the letter to Thee right now.",
+          "answers": [
+            "เอาจดหมายไปให้ธีร์เดี๋ยวนี้",
+            "เอาไปให้ธีร์เลย",
+            "ฉันจะเอาจดหมายไปให้ธีร์"
+          ],
+          "to": "thee_new"
+        }
+      ]
+    },
+    {
+      "id": "window",
+      "text": [
+        "ฉันเดินไปดูที่หน้าต่าง คนที่ยืนอยู่ที่ต้นไม้ใหญ่คืออิง",
+        "อิงเรียนเก่งที่สุดในห้อง ข้อสอบก็ได้ตั้งสิบคะแนน แต่อิงแทบไม่พูดกับใครเลย ฉันไม่เคยเห็นอิงคุยกับธีร์ด้วยซ้ำ",
+        "ธีร์กำลังเล่นบอลกับเพื่อน อิงยืนมองเขาอยู่ แต่เขาไม่ได้เดินไปหาอิง เพราะเขาไม่รู้เรื่องจดหมาย อิงดูเสียใจมาก"
+      ],
+      "english": [
+        "I go to the window and look. The person standing by the big tree is Ing.",
+        "Ing is the best student in the class: she got all of ten marks. But she hardly speaks to anyone. I've never even seen her talk to Thee.",
+        "Thee is playing football with his friends. Ing stands watching him. But he doesn't go over to her, because he knows nothing about the letter. She looks very sad."
+      ],
+      "choices": [
+        {
+          "english": "Go and talk to Ing.",
+          "answers": [
+            "ไปคุยกับอิง",
+            "ฉันจะไปคุยกับอิง",
+            "ไปหาอิง"
+          ],
+          "to": "ing"
+        },
+        {
+          "english": "Take the letter to Thee.",
+          "answers": [
+            "เอาจดหมายไปให้ธีร์",
+            "ฉันจะเอาจดหมายไปให้ธีร์",
+            "เอาไปให้ธีร์"
+          ],
+          "to": "thee"
+        }
+      ]
+    },
+    {
+      "id": "thee_new",
+      "text": [
+        "ธีร์กำลังเล่นบอลกับเพื่อน ฉันเรียกเขามาคุยคนเดียว “ธีร์ จดหมายนี้อยู่ในข้อสอบของเธอ ครูอ่านไปแล้ว ครูขอโทษนะ”",
+        "ธีร์อ่านจดหมาย แล้วก็ตกใจ “ใครเขียนครับครู”",
+        "“ครูก็ไม่รู้ ไม่มีชื่อ แต่เขารอเธออยู่ที่ต้นไม้ใหญ่” เราสองคนมองไปที่ต้นไม้ อิงยืนอยู่ตรงนั้นคนเดียว",
+        "“อิงเหรอครับ อิงเก่งที่สุดในห้องเลยนะครับ ผมไม่เคยคุยกับเขาเลย ผมยังไม่รู้ว่าชอบเขาหรือเปล่า ผมจะทำยังไงดีครับ”"
+      ],
+      "english": [
+        "Thee is playing football with his friends. I call him over to talk to him alone. “Thee, this letter was in your exam. I've read it. I'm sorry.”",
+        "Thee reads the letter and is startled. “Who wrote it, Miss?”",
+        "“I don't know either. There's no name. But they're waiting for you at the big tree.” We both look over at the tree. Ing is standing there, alone.",
+        "“Ing? She's the best in the class! I've never even talked to her. I don't know yet if I like her or not. What should I do, Miss?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to go and talk to her.",
+          "answers": [
+            "ไปคุยกับอิงสิ",
+            "ไปหาอิงสิ",
+            "เธอไปคุยกับเขาสิ"
+          ],
+          "to": "end_meet"
+        },
+        {
+          "english": "Tell him to write her an answer.",
+          "answers": [
+            "เขียนตอบอิงสิ",
+            "เขียนจดหมายตอบเขาสิ",
+            "ลองเขียนตอบเขาดูสิ"
+          ],
+          "to": "end_answer"
+        }
+      ]
+    },
+    {
+      "id": "thee",
+      "text": [
+        "ฉันเรียกธีร์มาคุยคนเดียว “ธีร์ จดหมายนี้อยู่ในข้อสอบของเธอ ครูอ่านไปแล้ว ครูขอโทษนะ”",
+        "ธีร์อ่านจดหมาย แล้วก็ตกใจ “ใครเขียนครับครู”",
+        "ฉันรู้ว่าเป็นอิง แต่อิงไม่ได้เขียนชื่อไว้ อิงอยากบอกเขาเอง"
+      ],
+      "english": [
+        "I call Thee over to talk to him alone. “Thee, this letter was in your exam. I've read it. I'm sorry.”",
+        "Thee reads the letter and is startled. “Who wrote it, Miss?”",
+        "I know it's Ing. But she didn't put her name. She wants to tell him herself."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Ing wrote it.",
+          "answers": [
+            "อิงเป็นคนเขียน",
+            "อิงเขียน",
+            "จดหมายของอิง"
+          ],
+          "to": "name"
+        },
+        {
+          "english": "Tell him to go and see for himself.",
+          "answers": [
+            "ไปดูเองสิ",
+            "ไปดูเองสิว่าใครเขียน",
+            "เธอต้องไปดูเอง"
+          ],
+          "to": "end_meet"
+        }
+      ]
+    },
+    {
+      "id": "name",
+      "text": [
+        "“อิงเหรอครับ อิงเก่งที่สุดในห้องเลยนะครับ ผมนึกว่าเขาไม่ชอบผม เขาไม่เคยพูดกับผมเลย”",
+        "ธีร์อ่านจดหมายอีกครั้ง “ผมยังไม่รู้ว่าชอบเขาหรือเปล่า แต่ผมไม่อยากให้เขาเสียใจ ผมจะทำยังไงดีครับ”"
+      ],
+      "english": [
+        "“Ing? She's the best in the class! I thought she didn't like me. She's never said a word to me.”",
+        "Thee reads the letter again. “I don't know yet if I like her or not. But I don't want her to be sad. What should I do, Miss?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to go and talk to her.",
+          "answers": [
+            "ไปคุยกับอิงสิ",
+            "ไปหาอิงสิ",
+            "เธอไปคุยกับเขาสิ"
+          ],
+          "to": "end_meet"
+        },
+        {
+          "english": "Tell him to write her an answer.",
+          "answers": [
+            "เขียนตอบอิงสิ",
+            "เขียนจดหมายตอบเขาสิ",
+            "ลองเขียนตอบเขาดูสิ"
+          ],
+          "to": "end_answer"
+        }
+      ]
+    },
+    {
+      "id": "ing",
+      "text": [
+        "ฉันส่งจดหมายให้อิง “อิง ครูเจอจดหมายนี้ในข้อสอบของธีร์” อิงตกใจมาก “ครูอ่านแล้วเหรอคะ”",
+        "“อ่านแล้ว ครูขอโทษนะ ตอนนั้นครูไม่รู้ว่าเป็นของใคร แต่ธีร์ยังไม่ได้อ่าน เขาไม่เห็นมันด้วยซ้ำ”",
+        "“หนูแอบใส่ไว้ในข้อสอบ ตอนที่เขาไม่ได้มองค่ะ หนูนึกว่าเขาอ่านแล้ว แต่ไม่อยากมาหาหนู” อิงเริ่มยิ้มได้นิดหน่อย “แล้วหนูทำยังไงดีคะ”"
+      ],
+      "english": [
+        "I hand Ing the letter. “Ing, I found this in Thee's exam.” Ing is horrified. “Have you read it, Miss?”",
+        "“I have. I'm sorry. I didn't know whose it was. But Thee hasn't read it. He didn't even see it.”",
+        "“I slipped it into his exam when he wasn't looking. I thought he'd read it and didn't want to come.” Ing manages a little smile. “So what should I do, Miss?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to go and tell him herself.",
+          "answers": [
+            "ไปบอกเขาเองสิ",
+            "ไปบอกธีร์เองสิ",
+            "อิงไปบอกเขาเองเลย"
+          ],
+          "to": "self"
+        },
+        {
+          "english": "Tell her that she can keep the letter for now.",
+          "answers": [
+            "เก็บจดหมายไว้ก่อนก็ได้",
+            "เก็บไว้ก่อนก็ได้",
+            "อิงเก็บไว้ก่อนก็ได้นะ"
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Ask her if she wants you to take it to Thee.",
+          "answers": [
+            "ให้ครูเอาไปให้ธีร์ไหม",
+            "อยากให้ครูเอาจดหมายไปให้ธีร์ไหม",
+            "ให้ครูเอาไปให้เขาไหม"
+          ],
+          "to": "give"
+        }
+      ]
+    },
+    {
+      "id": "give",
+      "text": [
+        "อิงคิดอยู่นาน “ค่ะ แต่หนูขอเขียนชื่อก่อนนะคะ” อิงเขียนชื่อตัวเองลงไป แล้วคืนจดหมายให้ฉัน",
+        "ฉันเรียกธีร์มาคุยคนเดียว แล้วให้จดหมายเขา ธีร์อ่านจนจบ แล้วก็มองไปที่ต้นไม้ใหญ่",
+        "“ผมนึกว่าอิงไม่ชอบผม เขาไม่เคยพูดกับผมเลย ผมยังไม่รู้ว่าชอบเขาหรือเปล่า แต่ผมไม่อยากให้เขาเสียใจ ผมจะทำยังไงดีครับครู”"
+      ],
+      "english": [
+        "Ing thinks for a long time. “Yes. But let me put my name on it first.” She writes her name and gives me the letter back.",
+        "I call Thee over to talk to him alone, and give him the letter. He reads it to the end, then looks over at the big tree.",
+        "“I thought Ing didn't like me. She's never said a word to me. I don't know yet if I like her or not. But I don't want her to be sad. What should I do, Miss?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to go and talk to her.",
+          "answers": [
+            "ไปคุยกับอิงสิ",
+            "ไปหาอิงสิ",
+            "เธอไปคุยกับเขาสิ"
+          ],
+          "to": "end_meet"
+        },
+        {
+          "english": "Tell him to write her an answer.",
+          "answers": [
+            "เขียนตอบอิงสิ",
+            "เขียนจดหมายตอบเขาสิ",
+            "ลองเขียนตอบเขาดูสิ"
+          ],
+          "to": "end_answer"
+        }
+      ]
+    },
+    {
+      "id": "self",
+      "text": [
+        "“ไม่กล้าค่ะครู เพื่อนเขาอยู่กันตั้งหลายคน” อิงบอก “ถ้าเขาไม่ชอบหนู ทุกคนก็จะได้ยิน”"
+      ],
+      "english": [
+        "“I don't dare, Miss. There are so many of his friends there,” says Ing. “If he doesn't like me, everybody will hear.”"
+      ],
+      "choices": [
+        {
+          "english": "Offer to go with her.",
+          "answers": [
+            "ครูไปด้วย",
+            "ครูจะไปกับอิง",
+            "เดี๋ยวครูไปด้วย",
+            "ให้ครูไปด้วยไหม"
+          ],
+          "to": "end_talk"
+        },
+        {
+          "english": "Tell her that she doesn't have to do it today.",
+          "answers": [
+            "ไม่ต้องบอกวันนี้ก็ได้",
+            "วันนี้ยังไม่ต้องบอกก็ได้",
+            "ยังไม่ต้องบอกเขาวันนี้ก็ได้"
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "อิงเก็บจดหมายใส่กระเป๋า “ครูอย่าบอกธีร์นะคะ หนูยังไม่กล้า หนูไม่รู้จะเริ่มคุยกับเขายังไง”",
+        "ฉันนึกถึงข้อสอบของธีร์ที่ได้แค่สามคะแนน เขาต้องสอบใหม่ แล้วอิงก็เรียนเก่งที่สุดในห้อง"
+      ],
+      "english": [
+        "Ing puts the letter in her bag. “Please don't tell Thee, Miss. I'm not brave enough yet. I don't know how to start talking to him.”",
+        "I think of Thee's exam, with its three marks. He'll have to take it again. And Ing is the best student in the class."
+      ],
+      "choices": [
+        {
+          "english": "Ask her to help teach Thee.",
+          "answers": [
+            "อิงช่วยสอนธีร์หน่อยได้ไหม",
+            "ช่วยสอนธีร์หน่อยได้ไหม",
+            "อิงช่วยสอนธีร์ได้ไหม"
+          ],
+          "to": "end_study"
+        },
+        {
+          "english": "Promise that you won't tell anyone.",
+          "answers": [
+            "ครูจะไม่บอกใคร",
+            "ครูไม่บอกใครหรอก",
+            "ครูจะไม่บอกใครเลย"
+          ],
+          "to": "end_secret"
+        }
+      ]
+    },
+    {
+      "id": "end_meet",
+      "text": [
+        "ธีร์เดินไปที่ต้นไม้ใหญ่ ฉันกลับมาที่ห้อง แล้วก็แอบดูอยู่ที่หน้าต่าง",
+        "ฉันไม่ได้ยินว่าเขาพูดอะไรกัน ตอนแรกทั้งคู่ยืนมองรองเท้าตัวเอง แล้วธีร์ก็พูดอะไรสักอย่าง อิงหัวเราะ ฉันไม่เคยเห็นอิงหัวเราะเลย",
+        "เพื่อนๆ ตะโกนเรียกธีร์ให้กลับไปเล่นบอล แต่ธีร์ไม่ไป เขานั่งลงคุยกับอิงต่อ",
+        "ฉันปิดหน้าต่าง แล้วก็ตรวจข้อสอบที่เหลือ"
+      ],
+      "english": [
+        "Thee walks over to the big tree. I go back to my room and watch in secret from the window.",
+        "I can't hear what they're saying. At first they both stand looking at their own shoes. Then Thee says something, and Ing laughs. I've never seen her laugh before.",
+        "His friends shout for him to come back and play. But he doesn't go. He sits down and goes on talking to Ing.",
+        "I close the window and mark the rest of the exams."
+      ]
+    },
+    {
+      "id": "end_answer",
+      "text": [
+        "ธีร์ขอกระดาษฉัน แล้วก็นั่งเขียนอยู่นาน เขียนเสร็จแล้ว เขาก็ขอให้ฉันเอาไปให้อิง เพราะเขาไม่กล้าไปเอง",
+        "“อิง ขอบคุณที่เขียนมา ฉันยังไม่รู้จะตอบยังไง เพราะเราไม่เคยคุยกันเลย แต่ฉันอยากรู้จักเธอ พรุ่งนี้ไปกินข้าวด้วยกันไหม ธีร์”",
+        "อิงอ่านจดหมายสามครั้ง แล้วก็เขียนลงไปคำเดียวว่า “ไป”",
+        "วันนั้นฉันเดินไปเดินมาส่งจดหมายให้ทั้งคู่ ก็เลยตรวจข้อสอบไม่เสร็จ"
+      ],
+      "english": [
+        "Thee asks me for some paper, and sits writing for a long time. When he's done, he asks me to take it to Ing, because he doesn't dare to go himself.",
+        "“Ing, thank you for writing. I don't know how to answer yet, because we've never talked. But I'd like to get to know you. Do you want to go and eat together tomorrow? Thee.”",
+        "Ing reads the letter three times. Then she writes a single word on it: “Yes.”",
+        "I walk back and forth with their letters that day, so I don't finish marking the exams."
+      ]
+    },
+    {
+      "id": "end_talk",
+      "text": [
+        "ฉันเดินไปกับอิง เพื่อนๆ ของธีร์หยุดเล่นบอล แล้วมองมาที่เรา",
+        "“ธีร์ นี่จดหมายของฉัน ฉันใส่ไว้ในข้อสอบของเธอ แต่เธอไม่เห็น” อิงพูด แล้วส่งจดหมายให้เขาเอง",
+        "เพื่อนๆ เริ่มหัวเราะ “เงียบหน่อย ฉันอ่านอยู่” ธีร์บอกเพื่อน เขาอ่านอยู่นาน แล้วก็ยิ้ม “ไม่เคยมีใครเขียนจดหมายให้ฉันเลย ขอบคุณนะ เรายังไม่เคยคุยกันเลย ไปหาอะไรกินกันไหม”",
+        "ทั้งคู่เดินออกไปด้วยกัน ธีร์ลืมบอลไว้ ฉันก็เลยเล่นบอลกับเพื่อนๆ ของเขาแทน"
+      ],
+      "english": [
+        "I walk over with Ing. Thee's friends stop playing and look at us.",
+        "“Thee, this is my letter. I put it in your exam, but you didn't see it,” says Ing, and she hands it to him herself.",
+        "His friends start to laugh. “Quiet, I'm reading,” Thee tells them. He takes a long time over it, and then he smiles. “Nobody has ever written me a letter. Thank you. We've never even talked. Do you want to go and get something to eat?”",
+        "They walk off together. Thee has forgotten his ball, so I play football with his friends in his place."
+      ]
+    },
+    {
+      "id": "end_study",
+      "text": [
+        "อิงตกใจ แต่ก็ตอบว่าได้ ตั้งแต่วันนั้น หลังจากเลิกเรียน อิงก็สอนธีร์ในห้องของฉันทุกวัน ตอนแรกอิงพูดแต่เรื่องเรียน แต่ไม่นานฉันก็เริ่มได้ยินทั้งคู่หัวเราะกัน",
+        "หนึ่งเดือนผ่านไป ธีร์สอบใหม่ แล้วก็ได้หกคะแนน",
+        "ในข้อสอบของเขามีจดหมายอยู่ ข้างนอกเขียนว่า “ครูครับ ช่วยเอาไปให้อิงหน่อยครับ” แล้วข้างในก็เขียนว่า “อิง ขอบคุณที่สอนฉันทุกวัน ไปดูหนังด้วยกันไหม ธีร์”",
+        "จดหมายนี้มีชื่อ ฉันก็เลยรีบเดินไปหาอิงทันที"
+      ],
+      "english": [
+        "Ing is startled, but she says yes. From that day on, she teaches Thee in my room every day after school. At first she only talks about schoolwork. But before long I start to hear the two of them laughing.",
+        "A month goes by. Thee takes the exam again, and gets six marks.",
+        "Inside his paper there's a letter. On the outside it says, “Miss, please give this to Ing.” And inside it says, “Ing, thank you for teaching me every day. Do you want to go and see a film with me? Thee.”",
+        "This letter has a name on it. So I hurry off to find Ing right away."
+      ]
+    },
+    {
+      "id": "end_secret",
+      "text": [
+        "อิงขอบคุณฉัน แล้วก็เดินกลับบ้านคนเดียว ธีร์ยังเล่นบอลอยู่ เขาไม่รู้อะไรเลย",
+        "ฉันไม่ได้บอกใคร แต่ตอนสอน ฉันเริ่มถามอิงบ่อยๆ ตอนแรกอิงตอบแค่คำเดียว แล้วก็กล้าพูดขึ้นเรื่อยๆ",
+        "วันหนึ่งหลังจากฉันสอนเสร็จ ธีร์ก็ถามเพื่อนๆ ว่า “มีใครเข้าใจที่ครูสอนบ้างไหม” ทุกคนเงียบ แล้วอิงก็พูดว่า “ฉันเข้าใจ เดี๋ยวฉันอธิบายให้ฟัง”"
+      ],
+      "english": [
+        "Ing thanks me, and walks home alone. Thee is still playing football. He doesn't know a thing.",
+        "I don't tell anyone. But in class I start asking Ing questions often. At first she answers with a single word. Then, little by little, she dares to say more.",
+        "One day, when I've finished teaching, Thee asks his classmates, “Did anyone understand the lesson?” Everyone is quiet. And then Ing says, “I did. I'll explain it to you.”"
+      ]
+    }
+  ]
+}

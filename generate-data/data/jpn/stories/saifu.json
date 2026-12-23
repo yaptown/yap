@@ -1,0 +1,568 @@
+{
+  "language": "jpn",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "財布",
+  "title_english": "The Wallet",
+  "genre": "everyday",
+  "names": [
+    "石川"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "財布"
+      ],
+      "english": "wallet"
+    },
+    {
+      "forms": [
+        "お金",
+        "大金"
+      ],
+      "english": "money (大金: a lot of money)"
+    },
+    {
+      "forms": [
+        "交番"
+      ],
+      "english": "police box (a small neighborhood police station)"
+    },
+    {
+      "forms": [
+        "来る",
+        "来ない",
+        "来なかった",
+        "来て",
+        "来ました"
+      ],
+      "english": "to come"
+    },
+    {
+      "forms": [
+        "書いてある"
+      ],
+      "english": "is written"
+    },
+    {
+      "forms": [
+        "出す"
+      ],
+      "english": "to take out"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "私の家の前に、誰かの財布がある。",
+        "中にはお金がある。大金だ！",
+        "「石川」という人の名前も書いてある。でも、石川さんは誰だろう。今、ここには私だけだ。"
+      ],
+      "english": [
+        "There's somebody's wallet in front of my house.",
+        "There's money inside. A lot of money!",
+        "There's a name written in it too: Ishikawa. But who is Ishikawa? I'm the only one here now."
+      ],
+      "choices": [
+        {
+          "english": "Go to the police box.",
+          "answers": [
+            "交番に行く。",
+            "交番へ行く。"
+          ],
+          "to": "koban"
+        },
+        {
+          "english": "Stay here until Ishikawa comes.",
+          "answers": [
+            "石川さんが来るまで、ここにいる。",
+            "石川さんが来るまで、私はここにいる。"
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Take the money.",
+          "answers": [
+            "お金を取る。",
+            "私はお金を取る。"
+          ],
+          "to": "take"
+        }
+      ]
+    },
+    {
+      "id": "koban",
+      "text": [
+        "「あの、これは誰かの財布なんです。私の家の前に……」",
+        "「石川さんという人の財布ですね」と交番の人。「石川さんがずっと来ないなら、このお金は全部あなたのものですよ」",
+        "「全部、私のものですか？」",
+        "「そうです。全部です」",
+        "それはいい！　石川さんが来ないといいな……。"
+      ],
+      "english": [
+        "“Excuse me, this is somebody's wallet. It was in front of my house…”",
+        "“It belongs to a person called Ishikawa, I see,” says the officer at the police box. “If Ishikawa never comes, all of this money is yours.”",
+        "“All of it is mine?”",
+        "“That's right. All of it.”",
+        "That's great! I hope Ishikawa doesn't come…"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want the money.",
+          "answers": [
+            "お金が欲しいです。",
+            "このお金が欲しいです。",
+            "私はこのお金が欲しいです。"
+          ],
+          "to": "want"
+        },
+        {
+          "english": "Say that you'll be here until Ishikawa comes.",
+          "answers": [
+            "石川さんが来るまで、ここにいます。",
+            "石川さんが来るまで、私はここにいます。"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "want",
+      "text": [
+        "「そうですね、大金ですからね。でも、今は石川さんのお金ですよ」と交番の人。",
+        "財布は、今、交番にある。私は仕事に行く。",
+        "すると、私の方に誰かが来る。",
+        "「あの、交番はどこですか？　財布がないんです！　明日、結婚するのに、お金が全部、財布の中なんです！」",
+        "この人が石川さんだ！"
+      ],
+      "english": [
+        "“Well, yes, it is a lot of money. But for now it's Ishikawa's,” says the officer.",
+        "The wallet is at the police box now. I head for work.",
+        "On the way, somebody comes up to me.",
+        "“Excuse me, where's the police box? My wallet is gone! I'm getting married tomorrow, and all the money is in the wallet!”",
+        "This is Ishikawa!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that his wallet is at the police box.",
+          "answers": [
+            "財布は交番です。",
+            "石川さんの財布は交番です。",
+            "財布は交番にあるんです。"
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell him that there's no police box here.",
+          "answers": [
+            "ここに交番はありません。",
+            "ここに交番はないです。",
+            "交番はありません。"
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "「いいですよ」と交番の人。",
+        "私は交番にいる。ずっといる。今日は仕事なのに。",
+        "すると、誰かが来る。",
+        "「石川です！　ここに財布はありませんか？　明日、結婚するから、あのお金が必要なんです」"
+      ],
+      "english": [
+        "“That's fine,” says the officer.",
+        "I'm at the police box. I'm here for ages, even though I have work today.",
+        "Then somebody comes.",
+        "“I'm Ishikawa! Is there a wallet here? I'm getting married tomorrow, so I need that money.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that this is his wallet.",
+          "answers": [
+            "これは石川さんの財布です。",
+            "これ、石川さんの財布です。",
+            "石川さんの財布です。"
+          ],
+          "to": "given"
+        },
+        {
+          "english": "Ask him what kind of wallet it is.",
+          "answers": [
+            "どんな財布ですか？",
+            "それはどんな財布ですか？"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "私はここにいる。すると、誰かが来る。",
+        "「財布がない！　どこにもない！　明日、結婚するのに！」",
+        "その人が、私を見る。「あの、ここに財布はありませんか？」",
+        "財布は私が持っている。"
+      ],
+      "english": [
+        "I stay here. Then somebody comes.",
+        "“My wallet's gone! It's not anywhere! And I'm getting married tomorrow!”",
+        "The person looks at me. “Excuse me, is there a wallet here?”",
+        "I have the wallet."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he's Ishikawa.",
+          "answers": [
+            "石川さんですか？",
+            "あの、石川さんですか？"
+          ],
+          "to": "name"
+        },
+        {
+          "english": "Ask him what kind of wallet it is.",
+          "answers": [
+            "どんな財布ですか？",
+            "それはどんな財布ですか？"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell him that there's no wallet here.",
+          "answers": [
+            "ここに財布はありません。",
+            "ここには財布はありません。",
+            "財布はありません。"
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "name",
+      "text": [
+        "「そうです、石川です！　でも、どうして私の名前を知っているんですか？」"
+      ],
+      "english": [
+        "“Yes, I'm Ishikawa! But how do you know my name?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that his name is written in the wallet.",
+          "answers": [
+            "財布に石川さんの名前が書いてあるんです。",
+            "財布の中に石川さんの名前が書いてあるんです。",
+            "石川さんの名前が書いてあるんです。"
+          ],
+          "to": "given"
+        },
+        {
+          "english": "Tell him that this is his wallet.",
+          "answers": [
+            "これは石川さんの財布です。",
+            "これ、石川さんの財布です。",
+            "石川さんの財布です。"
+          ],
+          "to": "given"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "「中に私の名前が書いてあるんです。『石川』と。お金は……大金です！」",
+        "そうだ。本当に、この人の財布だ。"
+      ],
+      "english": [
+        "“My name is written inside: ‘Ishikawa’. As for money… there's a lot!”",
+        "That's right. It really is this person's wallet."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that this is his wallet.",
+          "answers": [
+            "これは石川さんの財布です。",
+            "これ、石川さんの財布です。",
+            "石川さんの財布です。"
+          ],
+          "to": "given"
+        },
+        {
+          "english": "Tell him that all of the money is here.",
+          "answers": [
+            "お金は全部ここにあるんです。",
+            "ここにお金が全部あるんです。"
+          ],
+          "to": "given"
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "text": [
+        "今、財布は私の家にある。",
+        "でも、中にあるのはお金だけじゃない。誰かが石川さんに何かを書いたのだ。私はそれを読む。",
+        "『石川さんへ。明日、結婚するんですね！　これは、みんなからのお金です』"
+      ],
+      "english": [
+        "Now the wallet is in my house.",
+        "But money isn't the only thing inside. Somebody has written something to Ishikawa. I read it.",
+        "“To Ishikawa: So you're getting married tomorrow! This money is from all of us.”"
+      ],
+      "choices": [
+        {
+          "english": "Go to the police box.",
+          "answers": [
+            "交番に行く。",
+            "交番へ行く。"
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Decide that the money is yours.",
+          "answers": [
+            "このお金は私のものだ。",
+            "お金は私のものだ。",
+            "これは私のお金だ。"
+          ],
+          "to": "keep"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "交番に、もう誰かが来ている。",
+        "「石川です！　財布がないんです！　みんなからのお金が、その中に……」",
+        "石川さんが私の方を見る。財布は私が持っている。",
+        "「それは……！」と石川さん。"
+      ],
+      "english": [
+        "Somebody has already come to the police box.",
+        "“I'm Ishikawa! My wallet is gone! The money from everyone is in it…”",
+        "Ishikawa looks my way. I have the wallet.",
+        "“That's…!” says Ishikawa."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that this is his wallet.",
+          "answers": [
+            "これは石川さんの財布です。",
+            "これ、石川さんの財布です。",
+            "石川さんの財布です。"
+          ],
+          "to": "given"
+        },
+        {
+          "english": "Tell him that you want the money too.",
+          "answers": [
+            "私もお金が欲しいんです。",
+            "私もそのお金が欲しいです。",
+            "私もお金が欲しいです。"
+          ],
+          "to": "sorry"
+        }
+      ]
+    },
+    {
+      "id": "given",
+      "text": [
+        "「私の財布だ！　お金も全部ある！　本当に全部ある！」と石川さん。",
+        "石川さんは、財布の中からお金を少し出す。",
+        "「これ、少しですけど……」"
+      ],
+      "english": [
+        "“My wallet! And all the money is here! It really is all here!” says Ishikawa.",
+        "Ishikawa takes a little of the money out of the wallet.",
+        "“This is for you. It isn't much, but…”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if it's really all right.",
+          "answers": [
+            "本当にいいんですか？",
+            "本当にいいですか？"
+          ],
+          "to": "accept"
+        },
+        {
+          "english": "Tell him that he needs money.",
+          "answers": [
+            "石川さんにはお金が必要です。",
+            "石川さんにはお金が必要ですよ。",
+            "石川さんはお金が必要です。"
+          ],
+          "to": "decline"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "私は、石川さんと一緒に交番に行く。",
+        "「この人が石川さんです」と私。「そうですか！　これは石川さんの財布ですね」と交番の人。",
+        "「私の財布だ！　お金も全部ある！　本当に全部ある！」と石川さん。",
+        "石川さんは、財布の中からお金を少し出す。",
+        "「これ、少しですけど……」"
+      ],
+      "english": [
+        "I go to the police box with Ishikawa.",
+        "“This is Ishikawa,” I say. “Really! Then this is your wallet,” says the officer.",
+        "“My wallet! And all the money is here! It really is all here!” says Ishikawa.",
+        "Ishikawa takes a little of the money out of the wallet.",
+        "“This is for you. It isn't much, but…”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if it's really all right.",
+          "answers": [
+            "本当にいいんですか？",
+            "本当にいいですか？"
+          ],
+          "to": "accept"
+        },
+        {
+          "english": "Tell him that he needs money.",
+          "answers": [
+            "石川さんにはお金が必要です。",
+            "石川さんにはお金が必要ですよ。",
+            "石川さんはお金が必要です。"
+          ],
+          "to": "decline"
+        }
+      ]
+    },
+    {
+      "id": "accept",
+      "text": [
+        "「いいんです、いいんです！　明日、結婚するんですから！」",
+        "石川さんには財布がある。私にも、少しお金がある。",
+        "このお金で、何か新しいものを買うつもりだ。"
+      ],
+      "english": [
+        "“It is, it is! I'm getting married tomorrow, after all!”",
+        "Ishikawa has his wallet. And I have a little money.",
+        "With this money I'm going to buy something new."
+      ]
+    },
+    {
+      "id": "decline",
+      "text": [
+        "「そうですけど……。それなら、明日、来てください！　みんなも来るんです！」",
+        "それは昨日の話だ。今日、石川さんは彼女と結婚する。私も、みんなと一緒にそこにいる。",
+        "「みんな、この人だよ！　昨日の財布の人だよ！」と石川さん。"
+      ],
+      "english": [
+        "“That's true, but… Then please come tomorrow! Everyone's coming too!”",
+        "That was yesterday. Today Ishikawa is marrying his girlfriend. I'm there with everyone too.",
+        "“Everyone, this is the one! The person with the wallet yesterday!” says Ishikawa."
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "「そうですか……。もうダメだ。あのお金が必要なのに」",
+        "この人が石川さんだと思う。財布は、まだ私が持っている。"
+      ],
+      "english": [
+        "“I see… It's all over. And I need that money.”",
+        "I think this is Ishikawa. I still have the wallet."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have his wallet.",
+          "answers": [
+            "財布は私が持っているんです。",
+            "石川さんの財布は私が持っているんです。",
+            "私が財布を持っているんです。"
+          ],
+          "to": "forgive"
+        },
+        {
+          "english": "Suggest going to the police box.",
+          "answers": [
+            "交番に行くのはどうですか？",
+            "交番に行くといいですよ。",
+            "交番に行くのがいいですよ。"
+          ],
+          "to": "sent"
+        }
+      ]
+    },
+    {
+      "id": "forgive",
+      "text": [
+        "「あなたが？　どうして『ここにはない』って言ったんですか？」",
+        "「私もお金が欲しいから……」",
+        "「そうですか……」",
+        "石川さんは財布を取る。そして、すぐに財布の中のお金を見る。",
+        "「お金は全部ある……。もういいです」"
+      ],
+      "english": [
+        "“You do? Why did you say, ‘It isn't here’?”",
+        "“Because I want money too…”",
+        "“I see…”",
+        "Ishikawa takes the wallet. And right away he looks at the money inside.",
+        "“The money's all here… Never mind, then.”"
+      ]
+    },
+    {
+      "id": "sent",
+      "text": [
+        "「そうですね！　交番ですね！」",
+        "石川さんはすぐに交番に行く。でも、財布は交番にはない。私が持っている。",
+        "私は家にいる。大金と一緒に。"
+      ],
+      "english": [
+        "“You're right! The police box!”",
+        "Ishikawa goes to the police box right away. But the wallet isn't at the police box. I have it.",
+        "I'm at home. Together with a lot of money."
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "「そうですか……」",
+        "石川さんは、私の家の方に行く。",
+        "石川さんは、ずっと交番に来なかった。ずっとだ。だから、今、お金は全部私のものだ。",
+        "「明日、結婚するのに！」と石川さんは言った。",
+        "石川さんは今、どうしているだろう。"
+      ],
+      "english": [
+        "“I see…”",
+        "Ishikawa goes off toward my house.",
+        "For a long, long time, Ishikawa never came to the police box. So now all of the money is mine.",
+        "“And I'm getting married tomorrow!” Ishikawa said.",
+        "I wonder how Ishikawa is now."
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "「大金ですからね」と石川さん。「でも、交番に来ましたね」",
+        "石川さんは財布を取る。お金も全部ある。",
+        "「いい人ですね」",
+        "いい人。私が？"
+      ],
+      "english": [
+        "“Well, it is a lot of money,” says Ishikawa. “But you came to the police box.”",
+        "Ishikawa takes the wallet. All the money is there too.",
+        "“You're a good person.”",
+        "A good person. Me?"
+      ]
+    },
+    {
+      "id": "keep",
+      "text": [
+        "私は新しいものを買う。そして、また新しいものを買う。",
+        "明日、石川さんは結婚する。でも、みんなからのお金はない。"
+      ],
+      "english": [
+        "I buy something new. And then I buy something else new.",
+        "Tomorrow Ishikawa is getting married. But the money from everyone isn't there."
+      ]
+    }
+  ]
+}

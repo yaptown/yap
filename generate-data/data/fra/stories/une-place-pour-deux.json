@@ -1,0 +1,382 @@
+{
+  "language": "fra",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "C'est la place de qui ?",
+  "title_english": "Whose Seat Is It?",
+  "genre": "everyday",
+  "names": [
+    "René",
+    "Inès",
+    "Karim"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "bus"
+      ],
+      "english": "bus"
+    },
+    {
+      "forms": [
+        "place"
+      ],
+      "english": "seat, room"
+    },
+    {
+      "forms": [
+        "bébé"
+      ],
+      "english": "baby"
+    },
+    {
+      "forms": [
+        "vieux"
+      ],
+      "english": "old"
+    },
+    {
+      "forms": [
+        "ses genoux"
+      ],
+      "english": "his lap"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Je suis dans le bus. Il y a une place, mais pas pour tout le monde.",
+        "René est très vieux. Inès a un bébé avec elle.",
+        "René, Inès et moi, on n'a pas de place."
+      ],
+      "english": [
+        "I'm on the bus. There's one seat, but not enough for everyone.",
+        "René is very old. Inès has a baby with her.",
+        "René, Inès and I don't have a seat."
+      ],
+      "choices": [
+        {
+          "english": "Tell René that the seat is for him.",
+          "answers": [
+            "René, la place est pour vous.",
+            "René, c'est pour vous.",
+            "C'est pour vous, René."
+          ],
+          "to": "marius"
+        },
+        {
+          "english": "Tell Inès that the seat is for her.",
+          "answers": [
+            "Inès, la place est pour vous.",
+            "Inès, c'est pour vous.",
+            "C'est pour vous, Inès."
+          ],
+          "to": "helene"
+        },
+        {
+          "english": "Say that the seat is for you.",
+          "answers": [
+            "La place est pour moi.",
+            "C'est pour moi.",
+            "C'est à moi."
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "— Pour vous ? Moi, je suis vieux, et Inès a un bébé !"
+      ],
+      "english": [
+        "“For you? I'm old, and Inès has a baby!”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you want the seat.",
+          "answers": [
+            "Oui, je veux la place.",
+            "Oui, je veux cette place."
+          ],
+          "to": "me"
+        },
+        {
+          "english": "Tell Inès that the seat is for her.",
+          "answers": [
+            "Inès, la place est pour vous.",
+            "Inès, c'est pour vous.",
+            "C'est pour vous, Inès."
+          ],
+          "to": "helene"
+        }
+      ]
+    },
+    {
+      "id": "marius",
+      "text": [
+        "— Pour moi ? Non, je n'ai pas besoin de cette place. C'est pour Inès, elle a un bébé !"
+      ],
+      "english": [
+        "“For me? No, I don't need this seat. It's for Inès, she has a baby!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Inès that the seat is for her.",
+          "answers": [
+            "Inès, la place est pour vous.",
+            "Inès, c'est pour vous.",
+            "C'est pour vous, Inès."
+          ],
+          "to": "refuseh"
+        },
+        {
+          "english": "Tell René that he needs this seat.",
+          "answers": [
+            "René, vous avez besoin de cette place.",
+            "Vous avez besoin de cette place, René."
+          ],
+          "to": "msits"
+        }
+      ]
+    },
+    {
+      "id": "helene",
+      "text": [
+        "— Pour moi ? Non, je n'ai pas besoin de cette place. C'est pour René, il est vieux !"
+      ],
+      "english": [
+        "“For me? No, I don't need this seat. It's for René, he's old!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell René that the seat is for him.",
+          "answers": [
+            "René, la place est pour vous.",
+            "René, c'est pour vous.",
+            "C'est pour vous, René."
+          ],
+          "to": "refusem"
+        },
+        {
+          "english": "Tell Inès that she needs this seat.",
+          "answers": [
+            "Inès, vous avez besoin de cette place.",
+            "Vous avez besoin de cette place, Inès."
+          ],
+          "to": "hsits"
+        }
+      ]
+    },
+    {
+      "id": "msits",
+      "text": [
+        "— Oui… Je suis vieux, et je veux bien cette place.",
+        "Maintenant, René a la place. Mais Inès a le bébé avec elle, et elle n'a pas de place."
+      ],
+      "english": [
+        "“Yes… I'm old, and I'd be glad to have this seat.”",
+        "Now René has the seat. But Inès has the baby with her, and she doesn't have a seat."
+      ],
+      "choices": [
+        {
+          "english": "Tell René that the seat is for the baby too.",
+          "answers": [
+            "René, la place est pour le bébé aussi.",
+            "René, c'est aussi pour le bébé.",
+            "C'est pour le bébé aussi, René."
+          ],
+          "to": "baby"
+        },
+        {
+          "english": "Tell the whole bus that Inès needs a seat too.",
+          "answers": [
+            "Il faut une place pour Inès aussi !",
+            "Inès a besoin d'une place aussi !"
+          ],
+          "to": "more"
+        }
+      ]
+    },
+    {
+      "id": "hsits",
+      "text": [
+        "— Oui… Avec le bébé, je veux bien cette place.",
+        "Maintenant, Inès a la place, avec le bébé. Mais René est vieux, et il n'a pas de place."
+      ],
+      "english": [
+        "“Yes… With the baby, I'd be glad to have this seat.”",
+        "Now Inès has the seat, with the baby. But René is old, and he doesn't have a seat."
+      ],
+      "choices": [
+        {
+          "english": "Ask Inès if there's a little room for René.",
+          "answers": [
+            "Inès, il y a un peu de place pour René ?",
+            "Inès, est-ce que vous avez un peu de place pour René ?"
+          ],
+          "to": "share"
+        },
+        {
+          "english": "Tell the whole bus that René needs a seat too.",
+          "answers": [
+            "Il faut une place pour René aussi !",
+            "René a besoin d'une place aussi !"
+          ],
+          "to": "more"
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "Maintenant, j'ai la place.",
+        "— Et René ? Il est vieux ! Et moi, j'ai un bébé !"
+      ],
+      "english": [
+        "Now I have the seat.",
+        "“What about René? He's old! And I have a baby!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that the seat is yours now.",
+          "answers": [
+            "La place est à moi maintenant.",
+            "C'est à moi maintenant.",
+            "Maintenant, c'est à moi."
+          ],
+          "to": "keep"
+        },
+        {
+          "english": "Give the seat to René.",
+          "answers": [
+            "René, la place est à vous.",
+            "René, c'est à vous.",
+            "René, la place est pour vous."
+          ],
+          "to": "give"
+        }
+      ]
+    },
+    {
+      "id": "baby",
+      "text": [
+        "— Pour moi et pour le bébé ? Oui, je veux bien !",
+        "Maintenant, René a la place, et le bébé est sur ses genoux.",
+        "— Le bébé est bien avec vous, René !"
+      ],
+      "english": [
+        "“For me and for the baby? Yes, I'd like that!”",
+        "Now René has the seat, and the baby is on his lap.",
+        "“The baby is happy with you, René!”"
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "Dans le bus, il y a aussi Karim. Karim a une place.",
+        "— Moi, je n'ai pas besoin de place. C'est pour vous !",
+        "Maintenant, René a une place, et Inès aussi. Karim, lui, est avec moi."
+      ],
+      "english": [
+        "Karim is on the bus too. Karim has a seat.",
+        "“I don't need a seat. It's for you!”",
+        "Now René has a seat, and so does Inès. Karim is with me."
+      ]
+    },
+    {
+      "id": "keep",
+      "text": [
+        "— Ce n'est pas bien !",
+        "Oui, je sais. Mais je veux cette place, et maintenant, c'est à moi."
+      ],
+      "english": [
+        "“That's not right!”",
+        "Yes, I know. But I want this seat, and now it's mine."
+      ]
+    },
+    {
+      "id": "give",
+      "text": [
+        "— À moi ? Vraiment ? Oui, je veux bien.",
+        "Maintenant, c'est René qui a la place. Moi, je suis avec Inès et le bébé, et c'est bien aussi."
+      ],
+      "english": [
+        "“Mine? Really? Yes, I'd like that.”",
+        "Now René is the one with the seat. I'm with Inès and the baby, and that's nice too."
+      ]
+    },
+    {
+      "id": "refuseh",
+      "text": [
+        "— Non, c'est pour René, il est vieux !",
+        "— Non, c'est pour Inès, elle a un bébé !"
+      ],
+      "english": [
+        "“No, it's for René, he's old!”",
+        "“No, it's for Inès, she has a baby!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell René that it's for him and the baby.",
+          "answers": [
+            "René, c'est pour vous et pour le bébé.",
+            "René, la place est pour vous et le bébé."
+          ],
+          "to": "baby"
+        },
+        {
+          "english": "Say that the seat is for you.",
+          "answers": [
+            "La place est pour moi.",
+            "C'est pour moi !"
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "refusem",
+      "text": [
+        "— Non, c'est pour Inès, elle a un bébé !",
+        "— Non, c'est pour René, il est vieux !"
+      ],
+      "english": [
+        "“No, it's for Inès, she has a baby!”",
+        "“No, it's for René, he's old!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell René that it's for him and the baby.",
+          "answers": [
+            "René, c'est pour vous et pour le bébé.",
+            "René, la place est pour vous et le bébé."
+          ],
+          "to": "baby"
+        },
+        {
+          "english": "Say that the seat is for you.",
+          "answers": [
+            "La place est pour moi.",
+            "C'est pour moi !"
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "text": [
+        "— Pour René ? Oui, il y a un peu de place ici !",
+        "Maintenant, René est avec Inès et le bébé. Il y a de la place pour lui aussi !",
+        "Et moi ? Je suis bien là où je suis."
+      ],
+      "english": [
+        "“For René? Yes, there's a little room here!”",
+        "Now René is with Inès and the baby. There's room for him too!",
+        "And me? I'm fine where I am."
+      ]
+    }
+  ]
+}

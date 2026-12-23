@@ -1,0 +1,432 @@
+{
+  "language": "zho-hans",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "打井",
+  "title_english": "Digging a Well",
+  "genre": "historical adventure",
+  "names": [
+    "西安",
+    "杨",
+    "老杨",
+    "满仓"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "井",
+        "打井"
+      ],
+      "english": "well"
+    },
+    {
+      "forms": [
+        "泥人"
+      ],
+      "english": "clay figure"
+    },
+    {
+      "forms": [
+        "头"
+      ],
+      "english": "head"
+    },
+    {
+      "forms": [
+        "下雨"
+      ],
+      "english": "to rain"
+    },
+    {
+      "forms": [
+        "外国人"
+      ],
+      "english": "foreigner"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "那时我还很年轻。我们这里三个月没下雨，大家快没有水喝了。",
+        "这里的事，大家都听老杨的。老杨让我和朋友满仓打井。我们打了几天，还是没有水。",
+        "一天早上，满仓突然从井里跑出来。“下面有个人！”他说，“他在看我！”",
+        "我下去看，看见了一个头，跟我的头一样大。可是那不是真人，是个泥人。他的眼睛很大，真的好像在看我。",
+        "“是个泥人！”我告诉满仓。",
+        "“泥人怎么会看人？他一定是鬼！”满仓在上面说，“怎么办？”"
+      ],
+      "english": [
+        "I was still young then. It hadn't rained here for three months, and we were running out of water to drink.",
+        "Around here, everyone did what Old Yang said. Old Yang told me and my friend Mancang to dig a well. We dug for days, and there was still no water.",
+        "One morning Mancang suddenly came running up out of the well. “There's somebody down there!” he said. “He's looking at me!”",
+        "I went down to look, and I saw a head, as big as mine. But it wasn't a real person, it was a clay figure. His eyes were big, and he really did seem to be looking at me.",
+        "“It's a clay figure!” I told Mancang.",
+        "“How can a clay figure look at people? He must be a ghost!” said Mancang from up above. “What do we do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him not to be afraid, and to keep digging.",
+          "answers": [
+            "别怕，我们继续打。",
+            "别怕，继续打井吧。",
+            "不要怕，继续打吧。"
+          ],
+          "to": "dig"
+        },
+        {
+          "english": "Tell him you should both go and ask Old Yang.",
+          "answers": [
+            "我们去问老杨吧。",
+            "去问问老杨吧。",
+            "我们去找老杨吧。"
+          ],
+          "to": "yang"
+        },
+        {
+          "english": "Tell him you should dig somewhere else.",
+          "answers": [
+            "我们去那边打井吧。",
+            "我们去别的地方打井吧。",
+            "我们去其他地方打吧。"
+          ],
+          "to": "away"
+        }
+      ]
+    },
+    {
+      "id": "dig",
+      "text": [
+        "满仓很害怕，可是他还是跟我一起下去了。",
+        "没有水，可是我们找到了一只手，后来又找到了两只。",
+        "“三只手！”满仓说，“这里不是一个人，是很多人！这不是井，这是他们的家！”"
+      ],
+      "english": [
+        "Mancang was very scared, but he went down with me all the same.",
+        "There was no water, but we found a hand, and later two more.",
+        "“Three hands!” said Mancang. “There isn't just one person down here, there are lots of them! This isn't a well, it's their home!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're going to ask Old Yang.",
+          "answers": [
+            "我去问老杨。",
+            "我们去问老杨吧。",
+            "我去找老杨。"
+          ],
+          "to": "yang"
+        },
+        {
+          "english": "Tell him that in that case you'll dig somewhere else.",
+          "answers": [
+            "那我们去那边打井吧。",
+            "那我们去别的地方打井吧。",
+            "那我们去其他地方打吧。"
+          ],
+          "to": "away"
+        }
+      ]
+    },
+    {
+      "id": "away",
+      "text": [
+        "“太好了！”满仓说。他拿了东西，马上就走了，走得很快，好像泥人会跟着他。",
+        "可是老杨看见了我们。“你们要去哪儿？”他问，“为什么不继续打？”"
+      ],
+      "english": [
+        "“Great!” said Mancang. He took his things and left at once, walking fast, as if the clay figure might follow him.",
+        "But Old Yang saw us. “Where are you going?” he asked. “Why don't you keep digging?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him there's a clay figure in the well.",
+          "answers": [
+            "井里有个泥人。",
+            "井里有一个泥人。",
+            "里面有个泥人。"
+          ],
+          "to": "yang"
+        },
+        {
+          "english": "Tell him only that there's no water there.",
+          "answers": [
+            "那里没有水。",
+            "这个井没有水。",
+            "井里没有水。"
+          ],
+          "to": "moved"
+        }
+      ]
+    },
+    {
+      "id": "yang",
+      "text": [
+        "老杨下去看了很久。",
+        "“不管他是谁，我们都要喝水，”他说，“把他放在外面，继续打。”",
+        "“也许他很重要，”我说，“我听说西安有个老师，很懂这种东西。”",
+        "“老师来了，就不会让我们打井了。”老杨说。",
+        "“我也听说有个老板，喜欢买这种东西，”满仓说，“我们有了钱，就可以买水。”",
+        "老杨看着我。“是你们找到的，”他说，“你说吧。”"
+      ],
+      "english": [
+        "Old Yang went down and looked for a long time.",
+        "“Whoever he is, we need water to drink,” he said. “Put him outside and keep digging.”",
+        "“He might be important,” I said. “I've heard there's a teacher in Xi'an who knows a lot about things like this.”",
+        "“If the teacher comes, he won't let us dig our well,” said Old Yang.",
+        "“And I've heard there's a businessman who likes to buy things like this,” said Mancang. “If we had money, we could buy water.”",
+        "Old Yang looked at me. “You two found him,” he said. “You decide.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you'll go to Xi'an and find that teacher.",
+          "answers": [
+            "我去西安找那个老师。",
+            "我去西安找老师。",
+            "我要去西安见那个老师。"
+          ],
+          "to": "xian"
+        },
+        {
+          "english": "Say you should sell the head.",
+          "answers": [
+            "我们把头卖了吧。",
+            "把头卖了吧。",
+            "我们可以把头卖了。"
+          ],
+          "to": "sell"
+        },
+        {
+          "english": "Say you should dig somewhere else.",
+          "answers": [
+            "我们去那边打井吧。",
+            "我们去别的地方打井吧。",
+            "我们去其他地方打井吧。"
+          ],
+          "to": "move"
+        }
+      ]
+    },
+    {
+      "id": "move",
+      "text": [
+        "我们把泥人放在那里，去另一个地方打井。几天后，满仓在井里大叫：“水！有水了！”",
+        "大家都跑来喝水，孩子们高兴得大叫，老杨高兴得哭了。",
+        "晚上，满仓问我：“那个泥人还在下面呢。我们有水了，要告诉西安的那个老师吗？”"
+      ],
+      "english": [
+        "We left the clay figure where he was and went to dig somewhere else. A few days later, Mancang shouted from inside the well, “Water! There's water!”",
+        "Everyone came running to drink, the children shouted with joy, and Old Yang was so happy that he cried.",
+        "That evening Mancang asked me, “That clay figure is still down there. We have water now. Should we tell the teacher in Xi'an?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, let the clay figure sleep.",
+          "answers": [
+            "不，让泥人睡吧。",
+            "不要，让泥人继续睡吧。",
+            "别告诉他，让泥人睡吧。"
+          ],
+          "to": "sleep"
+        },
+        {
+          "english": "Tell him yes, now that you have water, you can tell him.",
+          "answers": [
+            "现在有水了，可以告诉他了。",
+            "要，我们有水了，去告诉他吧。",
+            "好，现在有水了，我们去告诉老师。"
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "moved",
+      "text": [
+        "我们把泥人放在那里，去另一个地方打井。几天后，满仓在井里大叫：“水！有水了！”",
+        "大家都跑来喝水，孩子们高兴得大叫，老杨高兴得哭了。",
+        "晚上，满仓问我：“那个泥人还在下面呢。听说西安有个老师，很懂这种东西。我们要告诉他吗？”"
+      ],
+      "english": [
+        "We left the clay figure where he was and went to dig somewhere else. A few days later, Mancang shouted from inside the well, “Water! There's water!”",
+        "Everyone came running to drink, the children shouted with joy, and Old Yang was so happy that he cried.",
+        "That evening Mancang asked me, “That clay figure is still down there. I've heard there's a teacher in Xi'an who knows a lot about things like that. Should we tell him?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, let the clay figure sleep.",
+          "answers": [
+            "不，让泥人睡吧。",
+            "不要，让泥人继续睡吧。",
+            "别告诉他，让泥人睡吧。"
+          ],
+          "to": "sleep"
+        },
+        {
+          "english": "Tell him yes, now that you have water, you can tell him.",
+          "answers": [
+            "现在有水了，可以告诉他了。",
+            "要，我们有水了，去告诉他吧。",
+            "好，现在有水了，我们去告诉老师。"
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "text": [
+        "我们没告诉别人。后来，我结婚了，也有了孩子。",
+        "那个地方，我经常去看看，跟他说说话。我告诉他，下雨了，满仓结婚了，我有女儿了。",
+        "“爸，你在跟谁说话？”有一天，女儿问我。",
+        "“跟一个朋友，”我说，“他在下面睡觉。”",
+        "她以为我在开玩笑。"
+      ],
+      "english": [
+        "We didn't tell anyone. Later on I got married and had children.",
+        "I often go to that place to check on him and talk to him. I've told him that it rained, that Mancang got married, that I had a daughter.",
+        "“Dad, who are you talking to?” my daughter asked me one day.",
+        "“To a friend,” I said. “He's asleep down there.”",
+        "She thought I was joking."
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "老师带着很多人来了。他们在那里工作了很久，找到了一个泥人，又找到了一个，后来他们说，下面的泥人比我们这里的人还多！",
+        "现在，每天都有人从其他国家来看这些泥人。他们走了很久，都想喝水。",
+        "满仓就把我们井里的水卖给他们。",
+        "“我们打井打对了！”他说。"
+      ],
+      "english": [
+        "The teacher came with a lot of people. They worked there for a long time and found one clay figure, then another, and in the end they said there were more clay people down there than real people up here!",
+        "Now people come every day from other countries to see the clay figures. They do a lot of walking, and they all want something to drink.",
+        "So Mancang sells them water from our well.",
+        "“Digging that well was the right thing to do!” he says."
+      ]
+    },
+    {
+      "id": "xian",
+      "text": [
+        "我带着泥人的头，坐车去西安，找到了那个老师。",
+        "老师看了很久，都不敢用手拿。“你在哪儿找到的？”他问。",
+        "“在我们的井里，”我说，“我们正在找水。”",
+        "“别再打井了！”老师说，“做这个泥人的时候，还没有西安呢！下面可能还有很多泥人，打井会打到他们的！”"
+      ],
+      "english": [
+        "I took the clay figure's head to Xi'an by bus and found the teacher.",
+        "The teacher looked at it for a long time and didn't dare pick it up. “Where did you find it?” he asked.",
+        "“In our well,” I said. “We're looking for water.”",
+        "“Stop digging!” said the teacher. “When this figure was made, there was no Xi'an yet! There may be a lot more clay figures down there, and if you dig a well, you'll hit them!”"
+      ],
+      "choices": [
+        {
+          "english": "Promise him you'll stop digging.",
+          "answers": [
+            "好，我们不打井了。",
+            "好，我们不打了。",
+            "好的，我们不会再打了。"
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell him that you need water.",
+          "answers": [
+            "可是我们需要水。",
+            "可是我们没有水喝。",
+            "我们没有水，怎么办？"
+          ],
+          "to": "deal"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "老师带着很多人来了。他们找到的泥人越来越多，都站在那里，好像在等什么人。没有一个是一样的。",
+        "老师说，下面都是泥人，我们那里不能再打井了，所以我们还是没有水。老杨走了，满仓走了，后来我也离开了。",
+        "现在，我住在西安，每天都有人从其他国家来看那些泥人。有时候我也去看看。",
+        "“你也是来看泥人的？”一个孩子问我。",
+        "“不是，”我说，“我来看我的家。我们那时就住在这里。”"
+      ],
+      "english": [
+        "The teacher came with a lot of people. They found more and more clay figures, all standing there as if they were waiting for someone. No two were the same.",
+        "The teacher said there were clay figures everywhere under us and we couldn't dig any more wells there, so we still had no water. Old Yang left, Mancang left, and later I left, too.",
+        "I live in Xi'an now, and people come every day from other countries to see those clay figures. Sometimes I go, too.",
+        "“Did you come to see the clay figures, too?” a child asked me.",
+        "“No,” I said. “I came to see my home. This is where we lived back then.”"
+      ]
+    },
+    {
+      "id": "deal",
+      "text": [
+        "老师想了一下。“好，”他说，“你们帮我找泥人，我帮你们找一个下面没有泥人的地方打井。”",
+        "两天后，他带着很多人来了。一些人跟我和满仓找泥人，一些人跟老杨在那边打井。",
+        "我们找到的泥人越来越多，都站在那里，好像在等什么人。没有一个是一样的。",
+        "“快来看！”我对老杨说，“他们真漂亮！”",
+        "“你们来看我的！”老杨说。他的井里有水了。",
+        "晚上，我们都喝了很多水。老师也喝了，他说，西安的水没有这么好喝。"
+      ],
+      "english": [
+        "The teacher thought for a moment. “All right,” he said. “You help me find clay figures, and I'll help you find a place for a well with no clay figures under it.”",
+        "Two days later he came with a lot of people. Some of them looked for clay figures with Mancang and me, and some dug a well over there with Old Yang.",
+        "We found more and more clay figures, all standing there as if they were waiting for someone. No two were the same.",
+        "“Come and look!” I said to Old Yang. “They're beautiful!”",
+        "“You come and look at mine!” said Old Yang. There was water in his well.",
+        "We all drank a lot of water that evening. The teacher did, too, and he said the water in Xi'an didn't taste this good."
+      ]
+    },
+    {
+      "id": "sell",
+      "text": [
+        "满仓去找那个老板，老板马上就来了。",
+        "他看着泥人的头，高兴得笑了。“这个我买，”他说，“还有吗？我都要！外国人最喜欢这种东西了，会给很多钱。”",
+        "“你要把泥人卖给外国人？”我问。",
+        "“当然。”老板说。他手里的钱真的很多。"
+      ],
+      "english": [
+        "Mancang went to find the businessman, and he came right away.",
+        "He looked at the clay figure's head and laughed with delight. “I'll buy it,” he said. “Are there any more? I'll take them all! Foreigners love this kind of thing. They'll pay a lot of money.”",
+        "“You'd sell the figure to foreigners?” I asked.",
+        "“Of course,” said the businessman. The money in his hand really was a lot."
+      ],
+      "choices": [
+        {
+          "english": "Agree to sell it.",
+          "answers": [
+            "好，卖给你。",
+            "好，我卖给你。",
+            "好吧，你拿走吧。"
+          ],
+          "to": "sold"
+        },
+        {
+          "english": "Tell him you're not selling: you're going to go and find the teacher in Xi'an.",
+          "answers": [
+            "我不卖了，我要去西安找老师。",
+            "对不起，我不卖，我要去西安找老师。",
+            "不卖了，我要去找西安的老师。"
+          ],
+          "to": "xian"
+        }
+      ]
+    },
+    {
+      "id": "sold",
+      "text": [
+        "我们用那些钱买了水。大家都有水喝了，都很高兴。后来下雨了，钱也没有了。",
+        "后来，西安的那个老师听说了泥人的事，就带着很多人来了。他们找到了很多泥人，都站在那里，好像在等什么人。",
+        "只有一个没有头。",
+        "“他的头呢？”老师问。",
+        "“在别的国家，”我说，“是我卖的。”",
+        "老师没有生气。可是我每次去看那些泥人，都不敢看那个没有头的。"
+      ],
+      "english": [
+        "We bought water with the money. Everyone had water to drink, and everyone was happy. Then it rained, and by then the money was gone.",
+        "Later, the teacher in Xi'an heard about the clay figures and came with a lot of people. They found a lot of them, all standing there as if they were waiting for someone.",
+        "Only one of them had no head.",
+        "“Where's his head?” asked the teacher.",
+        "“In another country,” I said. “I sold it.”",
+        "The teacher wasn't angry. But whenever I go to see the clay figures, I don't dare look at the one with no head."
+      ]
+    }
+  ]
+}

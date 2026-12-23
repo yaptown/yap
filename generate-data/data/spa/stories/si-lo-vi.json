@@ -1,0 +1,469 @@
+{
+  "language": "spa",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "Sí, lo vi",
+  "title_english": "Yes, I Saw Him",
+  "genre": "courtroom drama",
+  "names": [
+    "Óscar",
+    "Felipe",
+    "Mónica"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "jueza"
+      ],
+      "english": "judge"
+    },
+    {
+      "forms": [
+        "juicio"
+      ],
+      "english": "trial"
+    },
+    {
+      "forms": [
+        "vio"
+      ],
+      "english": "saw"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "El año pasado, un hombre se llevó mucho dinero de la tienda que está al lado de mi casa. Era de noche. Yo estaba en la calle. Lo vi salir, y él me vio a mí.",
+        "Todo el mundo piensa que fue Felipe, porque Felipe trabaja en la tienda. Pero no fue él. Fue Óscar, mi mejor amigo.",
+        "Le dije a la policía que vi a un hombre, pero que no le vi la cara. No era verdad.",
+        "Hoy es el juicio de Felipe. Nadie más vio a ese hombre, y todo el mundo lo sabe, así que tengo que hablar.",
+        "Antes de entrar en la sala, Óscar viene a hablar conmigo.",
+        "—Por favor —me dice—, no digas mi nombre."
+      ],
+      "english": [
+        "Last year, a man took a lot of money from the shop next to my house. It was at night. I was in the street. I saw him come out, and he saw me.",
+        "Everybody thinks it was Felipe, because Felipe works in the shop. But it wasn't him. It was Óscar, my best friend.",
+        "I told the police that I saw a man, but that I didn't see his face. It wasn't true.",
+        "Today is Felipe's trial. Nobody else saw that man, and everybody knows it, so I have to speak.",
+        "Before I go into the courtroom, Óscar comes to talk to me.",
+        "“Please,” he says to me, “don't say my name.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what the money was for.",
+          "answers": [
+            "¿Para qué era el dinero?",
+            "¿Para qué era ese dinero?"
+          ],
+          "to": "porque"
+        },
+        {
+          "english": "Tell him that he has to tell the truth.",
+          "answers": [
+            "Tienes que decir la verdad.",
+            "Debes decir la verdad."
+          ],
+          "to": "pedir"
+        }
+      ]
+    },
+    {
+      "id": "porque",
+      "text": [
+        "—Era para mis hijos —dice Óscar—. No tenía trabajo, y no tenía dinero para la comida.",
+        "—Lo entiendo, pero eso no está bien.",
+        "—Lo sé. Fui un idiota.",
+        "—Óscar, Felipe puede pasar tres años en la cárcel. Y él no hizo nada.",
+        "—Lo siento mucho por él. Pero yo no quiero ir a la cárcel."
+      ],
+      "english": [
+        "“It was for my children,” says Óscar. “I didn't have a job, and I didn't have money for food.”",
+        "“I understand, but that isn't right.”",
+        "“I know. I was an idiot.”",
+        "“Óscar, Felipe could spend three years in prison. And he didn't do anything.”",
+        "“I'm very sorry for him. But I don't want to go to prison.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to tell the truth.",
+          "answers": [
+            "Voy a decir la verdad.",
+            "Lo siento, voy a decir la verdad."
+          ],
+          "to": "aviso"
+        },
+        {
+          "english": "Tell him that you won't say his name.",
+          "answers": [
+            "No voy a decir tu nombre.",
+            "Está bien, no voy a decir tu nombre."
+          ],
+          "to": "callar"
+        }
+      ]
+    },
+    {
+      "id": "pedir",
+      "text": [
+        "—No puedo —dice Óscar—. No tenía trabajo, y ese dinero era para mis hijos. Si voy a la cárcel, no los voy a ver en tres años.",
+        "—Felipe también tiene una familia. Y él no hizo nada.",
+        "—Lo sé.",
+        "—Entonces, ¿él tiene que ir a la cárcel por ti?",
+        "—Lo siento mucho por él. Pero tengo miedo."
+      ],
+      "english": [
+        "“I can't,” says Óscar. “I didn't have a job, and that money was for my children. If I go to prison, I won't see them for three years.”",
+        "“Felipe has a family too. And he didn't do anything.”",
+        "“I know.”",
+        "“So he has to go to prison for you?”",
+        "“I'm very sorry for him. But I'm afraid.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to tell the truth.",
+          "answers": [
+            "Voy a decir la verdad.",
+            "Lo siento, voy a decir la verdad."
+          ],
+          "to": "aviso"
+        },
+        {
+          "english": "Tell him that you won't say his name.",
+          "answers": [
+            "No voy a decir tu nombre.",
+            "Está bien, no voy a decir tu nombre."
+          ],
+          "to": "callar"
+        }
+      ]
+    },
+    {
+      "id": "aviso",
+      "text": [
+        "—Pero somos amigos —dice Óscar.",
+        "—Sí. Por eso te lo digo antes de entrar.",
+        "—Lo entiendo —dice él—. Pero no me voy a ir. Si me voy ahora, todo el mundo va a saber que fui yo.",
+        "Óscar entra en la sala, y yo voy detrás de él. Felipe ya está allí con su mujer, Mónica. Ella está muy triste.",
+        "—¿Vio usted al hombre que se llevó el dinero? —dice la jueza.",
+        "—Sí, lo vi.",
+        "—¿Fue Felipe?"
+      ],
+      "english": [
+        "“But we're friends,” says Óscar.",
+        "“Yes. That's why I'm telling you before we go in.”",
+        "“I understand,” he says. “But I'm not going to leave. If I leave now, everybody is going to know that it was me.”",
+        "Óscar goes into the courtroom, and I go in behind him. Felipe is already there with his wife, Mónica. She's very sad.",
+        "“Did you see the man who took the money?” says the judge.",
+        "“Yes, I saw him.”",
+        "“Was it Felipe?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that it wasn't Felipe.",
+          "answers": [
+            "No, no fue Felipe.",
+            "No fue él."
+          ],
+          "to": "no_felipe"
+        },
+        {
+          "english": "Say that you don't know.",
+          "answers": [
+            "No lo sé.",
+            "No sé quién fue."
+          ],
+          "to": "no_se"
+        },
+        {
+          "english": "Say that it was Felipe.",
+          "answers": [
+            "Sí, fue Felipe.",
+            "Fue Felipe."
+          ],
+          "to": "si_felipe"
+        }
+      ]
+    },
+    {
+      "id": "callar",
+      "text": [
+        "—Gracias —dice Óscar—. Eres un buen amigo.",
+        "Óscar entra en la sala. Entonces una mujer viene a hablar conmigo. Es Mónica, la mujer de Felipe.",
+        "—Felipe no fue —me dice—. Él estaba en casa conmigo, pero la policía no me escucha. Usted vio a ese hombre. Por favor, diga la verdad.",
+        "Después voy a la sala con ella. Felipe ya está allí, delante de la jueza.",
+        "—¿Vio usted al hombre que se llevó el dinero? —dice la jueza.",
+        "—Sí, lo vi.",
+        "—¿Fue Felipe?"
+      ],
+      "english": [
+        "“Thank you,” says Óscar. “You're a good friend.”",
+        "Óscar goes into the courtroom. Then a woman comes to talk to me. It's Mónica, Felipe's wife.",
+        "“It wasn't Felipe,” she tells me. “He was at home with me, but the police don't listen to me. You saw that man. Please, tell the truth.”",
+        "Then I go to the courtroom with her. Felipe is already there, in front of the judge.",
+        "“Did you see the man who took the money?” says the judge.",
+        "“Yes, I saw him.”",
+        "“Was it Felipe?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that it wasn't Felipe.",
+          "answers": [
+            "No, no fue Felipe.",
+            "No fue él."
+          ],
+          "to": "no_felipe"
+        },
+        {
+          "english": "Say that you don't know.",
+          "answers": [
+            "No lo sé.",
+            "No sé quién fue."
+          ],
+          "to": "no_se"
+        },
+        {
+          "english": "Say that it was Felipe.",
+          "answers": [
+            "Sí, fue Felipe.",
+            "Fue Felipe."
+          ],
+          "to": "si_felipe"
+        }
+      ]
+    },
+    {
+      "id": "no_se",
+      "text": [
+        "—¿No lo sabe? —dice la jueza—. ¿No le vio la cara?",
+        "Sí, le vi la cara. Pero Óscar me está mirando, y no sé qué hacer.",
+        "Felipe también me mira.",
+        "—Por favor —me dice—. Usted sabe que no fui yo.",
+        "—Es muy importante —dice la jueza—. Nadie más vio a ese hombre."
+      ],
+      "english": [
+        "“You don't know?” says the judge. “Didn't you see his face?”",
+        "Yes, I saw his face. But Óscar is looking at me, and I don't know what to do.",
+        "Felipe is looking at me too.",
+        "“Please,” he says to me. “You know that it wasn't me.”",
+        "“It's very important,” says the judge. “Nobody else saw that man.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that it wasn't Felipe.",
+          "answers": [
+            "No fue Felipe.",
+            "Felipe no fue."
+          ],
+          "to": "no_felipe"
+        },
+        {
+          "english": "Say that you didn't see his face.",
+          "answers": [
+            "No le vi la cara.",
+            "No, no le vi la cara."
+          ],
+          "to": "fin_duda"
+        }
+      ]
+    },
+    {
+      "id": "si_felipe",
+      "text": [
+        "—¡No es verdad! —dice Felipe—. ¡Yo estaba en casa con mi mujer!",
+        "Mónica, su mujer, empieza a llorar. Óscar no dice nada.",
+        "La jueza me mira.",
+        "—Es muy importante —dice—. Si fue Felipe, va a pasar tres años en la cárcel. ¿De verdad vio usted a Felipe?"
+      ],
+      "english": [
+        "“It's not true!” says Felipe. “I was at home with my wife!”",
+        "Mónica, his wife, starts to cry. Óscar doesn't say anything.",
+        "The judge looks at me.",
+        "“It's very important,” she says. “If it was Felipe, he's going to spend three years in prison. Did you really see Felipe?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're sorry, and that it wasn't Felipe.",
+          "answers": [
+            "Lo siento. No fue Felipe.",
+            "Lo siento, no fue él."
+          ],
+          "to": "no_felipe"
+        },
+        {
+          "english": "Say yes, you saw Felipe.",
+          "answers": [
+            "Sí. Vi a Felipe.",
+            "Sí, lo vi. Fue Felipe."
+          ],
+          "to": "fin_mentira"
+        }
+      ]
+    },
+    {
+      "id": "no_felipe",
+      "text": [
+        "Mónica, la mujer de Felipe, está muy feliz.",
+        "—Gracias —me dice Felipe—. Muchas gracias.",
+        "—Entonces, ¿quién fue? —dice la jueza—. ¿Conoce usted a ese hombre?",
+        "—Sí. Lo conozco.",
+        "Óscar me está mirando. Tiene miedo."
+      ],
+      "english": [
+        "Mónica, Felipe's wife, is very happy.",
+        "“Thank you,” Felipe says to me. “Thank you so much.”",
+        "“Then who was it?” says the judge. “Do you know that man?”",
+        "“Yes. I know him.”",
+        "Óscar is looking at me. He's afraid."
+      ],
+      "choices": [
+        {
+          "english": "Say that it was Óscar.",
+          "answers": [
+            "Fue Óscar.",
+            "Fue mi amigo Óscar."
+          ],
+          "to": "fin_verdad"
+        },
+        {
+          "english": "Say that he is here, and that he has to speak.",
+          "answers": [
+            "Está aquí, y él tiene que hablar.",
+            "Está aquí. Tiene que hablar él."
+          ],
+          "to": "fin_oscar"
+        },
+        {
+          "english": "Say that you can't say his name.",
+          "answers": [
+            "No puedo decir su nombre.",
+            "No puedo decir quién es."
+          ],
+          "to": "nombre"
+        }
+      ]
+    },
+    {
+      "id": "nombre",
+      "text": [
+        "—¿Por qué no? —dice la jueza.",
+        "—Porque es mi amigo.",
+        "—Lo entiendo. Pero esto es un juicio, y usted tiene que decir la verdad. Si no me dice el nombre, usted va a pasar una semana en la cárcel."
+      ],
+      "english": [
+        "“Why not?” says the judge.",
+        "“Because he's my friend.”",
+        "“I understand. But this is a trial, and you have to tell the truth. If you don't tell me the name, you're going to spend a week in prison.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that it was Óscar.",
+          "answers": [
+            "Fue Óscar.",
+            "Fue mi amigo Óscar."
+          ],
+          "to": "fin_verdad"
+        },
+        {
+          "english": "Say that you're not going to say anything.",
+          "answers": [
+            "No voy a decir nada.",
+            "No voy a decir nada más."
+          ],
+          "to": "fin_callar"
+        }
+      ]
+    },
+    {
+      "id": "fin_verdad",
+      "text": [
+        "—Fue Óscar —digo—. Es ese hombre. Lo siento, Óscar.",
+        "Óscar no dice nada. La policía se lo lleva.",
+        "Felipe vuelve a casa con Mónica. Óscar va a pasar tres años en la cárcel, y sus hijos están con su madre.",
+        "Un mes después, voy a verlo a la cárcel, pero él no quiere hablar conmigo.",
+        "Perdí a mi mejor amigo. Pero Felipe no hizo nada, y hoy está en su casa."
+      ],
+      "english": [
+        "“It was Óscar,” I say. “It's that man. I'm sorry, Óscar.”",
+        "Óscar doesn't say anything. The police take him away.",
+        "Felipe goes home with Mónica. Óscar is going to spend three years in prison, and his children are with their mother.",
+        "A month later, I go to see him in prison, but he doesn't want to talk to me.",
+        "I lost my best friend. But Felipe didn't do anything, and today he's at home."
+      ]
+    },
+    {
+      "id": "fin_oscar",
+      "text": [
+        "Todo el mundo está esperando. Entonces Óscar habla.",
+        "—No fue Felipe —dice—. Fui yo.",
+        "Felipe vuelve a casa con Mónica. Óscar va a la cárcel, pero sólo un año, porque dijo la verdad. Sus hijos están con su madre.",
+        "Voy a verlo a la cárcel a menudo.",
+        "—Fue muy difícil —me dice un día—. Pero ahora puedo dormir. Gracias por no decir mi nombre.",
+        "—Eres mi amigo —le digo—. Después de la cárcel, te voy a ayudar a buscar trabajo."
+      ],
+      "english": [
+        "Everybody is waiting. Then Óscar speaks.",
+        "“It wasn't Felipe,” he says. “It was me.”",
+        "Felipe goes home with Mónica. Óscar goes to prison, but only for a year, because he told the truth. His children are with their mother.",
+        "I often go to see him in prison.",
+        "“It was very hard,” he tells me one day. “But now I can sleep. Thank you for not saying my name.”",
+        "“You're my friend,” I tell him. “After prison, I'm going to help you look for a job.”"
+      ]
+    },
+    {
+      "id": "fin_callar",
+      "text": [
+        "Felipe vuelve a casa con Mónica. Yo voy a la cárcel.",
+        "Estoy allí una semana, y no digo el nombre de Óscar. Creo que él va a venir a decir la verdad. Pero no viene.",
+        "Después voy a su casa. Una mujer me dice: «Óscar ya no vive aquí. Se fue muy lejos con sus hijos».",
+        "Nunca me llamó por teléfono. Yo fui a la cárcel por él, y ya no es mi amigo."
+      ],
+      "english": [
+        "Felipe goes home with Mónica. I go to prison.",
+        "I'm there for a week, and I don't say Óscar's name. I think he's going to come and tell the truth. But he doesn't come.",
+        "Afterwards I go to his house. A woman tells me: “Óscar doesn't live here anymore. He went very far away with his children.”",
+        "He never called me on the phone. I went to prison for him, and he isn't my friend anymore."
+      ]
+    },
+    {
+      "id": "fin_duda",
+      "text": [
+        "—Si nadie sabe quién fue, Felipe puede volver a casa —dice la jueza.",
+        "Felipe no va a la cárcel. Pero yo no dije la verdad, y todo el mundo piensa que él se llevó el dinero.",
+        "Un mes después, Felipe ya no tiene trabajo. Nadie quiere hablar con él. Al final, él y Mónica se van a vivir muy lejos.",
+        "—Gracias —me dice Óscar—. Eres un buen amigo.",
+        "Pero ya no quiero ser su amigo. Felipe no hizo nada, y lo perdió todo por nosotros."
+      ],
+      "english": [
+        "“If nobody knows who it was, Felipe can go home,” says the judge.",
+        "Felipe doesn't go to prison. But I didn't tell the truth, and everybody thinks that he took the money.",
+        "A month later, Felipe doesn't have a job anymore. Nobody wants to talk to him. In the end, he and Mónica go to live very far away.",
+        "“Thank you,” Óscar says to me. “You're a good friend.”",
+        "But I don't want to be his friend anymore. Felipe didn't do anything, and he lost everything because of us."
+      ]
+    },
+    {
+      "id": "fin_mentira",
+      "text": [
+        "—Muy bien —dice la jueza—. Gracias.",
+        "La policía se lleva a Felipe. Va a estar tres años en la cárcel, y no hizo nada.",
+        "Mónica viene a hablar conmigo.",
+        "—Felipe estaba en casa conmigo —me dice—. Usted no dijo la verdad.",
+        "En la calle, Óscar me quiere dar la mano.",
+        "—Gracias, amigo —me dice.",
+        "—No quiero hablar contigo —le digo—. Un buen hombre está en la cárcel por nosotros.",
+        "Óscar está libre, pero ya no es mi amigo. Y yo no puedo dormir."
+      ],
+      "english": [
+        "“Very well,” says the judge. “Thank you.”",
+        "The police take Felipe away. He's going to be in prison for three years, and he didn't do anything.",
+        "Mónica comes to talk to me.",
+        "“Felipe was at home with me,” she tells me. “You didn't tell the truth.”",
+        "In the street, Óscar wants to shake my hand.",
+        "“Thank you, my friend,” he tells me.",
+        "“I don't want to talk to you,” I tell him. “A good man is in prison because of us.”",
+        "Óscar is free, but he isn't my friend anymore. And I can't sleep."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,562 @@
+{
+  "language": "kor",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "저는 암행어사가 아니에요",
+  "title_english": "I’m Not the Secret Inspector",
+  "genre": "historical comedy",
+  "names": [
+    "춘삼",
+    "돌쇠"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "암행어사",
+        "어사님"
+      ],
+      "english": "the king’s secret inspector"
+    },
+    {
+      "forms": [
+        "사또"
+      ],
+      "english": "governor (of a district, in old Korea)"
+    },
+    {
+      "forms": [
+        "쌀"
+      ],
+      "english": "rice (not cooked yet)"
+    },
+    {
+      "forms": [
+        "배고파",
+        "배고파요"
+      ],
+      "english": "hungry"
+    },
+    {
+      "forms": [
+        "찾는",
+        "찾을게요"
+      ],
+      "english": "look for (찾을게요: I’ll look for)"
+    },
+    {
+      "forms": [
+        "고마웠어요"
+      ],
+      "english": "I was grateful, thank you (for something past)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "옛날 이야기예요. 나는 돈이 없어요. 집도 없어요. 어제부터 먹을 것이 하나도 없어요. 정말 배고파요.",
+        "저기 집이 하나 보여요. 그 집에서 어떤 남자가 나와요.",
+        "“어서 오세요, 어사님! 저는 춘삼이에요. 여기는 우리 집이에요!”",
+        "어사님? 암행어사는 나쁜 사또를 찾는 사람이에요. 그런데 암행어사는 늘 돈 없는 사람처럼 하고 와요. 그리고 이름도 말 안 해요. 그래서 누가 암행어사인지 아무도 몰라요.",
+        "“‘오늘 암행어사가 온다!’ 사람들이 다 그렇게 말해요. 그게 어사님이죠?”"
+      ],
+      "english": [
+        "This is a story from the old days. I have no money and no home. I’ve had nothing to eat since yesterday. I’m really hungry.",
+        "I see a house over there. A man comes out of it.",
+        "“Welcome, Inspector! I’m Chunsam. This is our house!”",
+        "Inspector? A secret inspector is a person who looks for bad governors. But he always comes looking like a person with no money, and he doesn’t say his name. So nobody knows who the inspector is.",
+        "“‘The secret inspector is coming today!’ Everybody says so. That’s you, isn’t it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you’re not the secret inspector.",
+          "answers": [
+            "저는 암행어사가 아니에요.",
+            "아니요, 저는 암행어사가 아니에요.",
+            "저 암행어사 아니에요."
+          ],
+          "to": "deny"
+        },
+        {
+          "english": "Tell him yes, you’re the secret inspector.",
+          "answers": [
+            "네, 제가 암행어사예요.",
+            "네, 저는 암행어사예요.",
+            "제가 암행어사예요."
+          ],
+          "to": "claim"
+        }
+      ]
+    },
+    {
+      "id": "deny",
+      "text": [
+        "“에이, 암행어사는 다 그렇게 말해요! ‘내가 암행어사야.’ 그런 말을 하는 암행어사는 없어요. 자, 어서 들어와요. 밥이 다 됐어요!”",
+        "춘삼은 내 말을 안 믿어요. 그리고 밖에 있는 사람들한테 말해요. “여러분! 암행어사가 우리 집에 왔어요!”",
+        "밥이 나와요. 그런데 춘삼은 안 먹어요. 애들도 안 먹어요. 그냥 내 밥을 보고 있어요.",
+        "“이게 우리 집 마지막 쌀이에요. 사또가 우리 쌀을 다 가지고 갔어요. 그런데 사또는 ‘내 집에도 쌀이 없어’라고 해요. 거짓말이에요! 어사님, 제발 우리 쌀을 찾아 주세요.”"
+      ],
+      "english": [
+        "“Oh, come on, that’s what secret inspectors all say! There’s no secret inspector who says, ‘I’m the secret inspector.’ Come on in. The food is ready!”",
+        "Chunsam doesn’t believe me. And he tells the people outside, “Everybody! The secret inspector has come to our house!”",
+        "The food comes. But Chunsam doesn’t eat. The children don’t eat either. They’re just looking at my rice.",
+        "“This is the last rice in our house. The governor took all our rice. But the governor says, ‘There’s no rice in my house either.’ It’s a lie! Inspector, please find our rice.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them: let’s eat together.",
+          "answers": [
+            "같이 먹어요.",
+            "다 같이 먹어요.",
+            "우리 같이 먹어요."
+          ],
+          "to": "guest"
+        },
+        {
+          "english": "Tell him you have to go now.",
+          "answers": [
+            "저는 이제 가야 해요.",
+            "이제 가야 해요.",
+            "저는 지금 가야 해요."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "claim",
+      "text": [
+        "“역시! 저는 바로 알았어요. 자, 어서 들어와요. 밥이 다 됐어요!”",
+        "춘삼은 밖에 있는 사람들한테도 말해요. “여러분! 암행어사가 우리 집에 왔어요!”",
+        "밥이 나와요. 그런데 춘삼은 안 먹어요. 애들도 안 먹어요. 그냥 내 밥을 보고 있어요.",
+        "“이게 우리 집 마지막 쌀이에요. 사또가 우리 쌀을 다 가지고 갔어요. 그런데 사또는 ‘내 집에도 쌀이 없어’라고 해요. 거짓말이에요! 어사님, 제발 우리 쌀을 찾아 주세요.”"
+      ],
+      "english": [
+        "“I knew it! I could tell right away. Come on in. The food is ready!”",
+        "Chunsam tells the people outside too. “Everybody! The secret inspector has come to our house!”",
+        "The food comes. But Chunsam doesn’t eat. The children don’t eat either. They’re just looking at my rice.",
+        "“This is the last rice in our house. The governor took all our rice. But the governor says, ‘There’s no rice in my house either.’ It’s a lie! Inspector, please find our rice.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them: let’s eat together.",
+          "answers": [
+            "같이 먹어요.",
+            "다 같이 먹어요.",
+            "우리 같이 먹어요."
+          ],
+          "to": "guest"
+        },
+        {
+          "english": "Tell him you have to go now.",
+          "answers": [
+            "저는 이제 가야 해요.",
+            "이제 가야 해요.",
+            "저는 지금 가야 해요."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "guest",
+      "text": [
+        "우리는 다 같이 밥을 먹어요. 애들이 아주 좋아해요.",
+        "그때 모르는 아저씨가 들어와요. 이 아저씨도 돈이 없는 것 같아요. 그래서 아저씨도 우리랑 같이 먹어요.",
+        "나중에 춘삼이 애들을 데리고 나가요. 이제 아저씨가 나한테 조용히 말해요. “사실 진짜 암행어사는 저예요.”",
+        "아저씨가 작은 물건을 하나 보여 줘요. 이건 진짜 암행어사만 가지고 있어요.",
+        "“저는 쌀을 찾아야 해요. 쌀은 사또 집 뒤에 있는 것 같아요. 그런데 다들 선생님이 암행어사인 줄 알아요. 이제 사또도 그 얘기를 들었어요. 그러니까 저 좀 도와줘요. 사또랑 같이 밥을 먹어 주세요. 사또는 선생님만 보고 있을 거예요. 그럼 저는 그때 집 뒤로 가서 쌀을 찾을게요.”"
+      ],
+      "english": [
+        "We all eat together. The children are very happy.",
+        "Just then a man I don’t know comes in. He doesn’t seem to have any money either. So he eats with us too.",
+        "Later Chunsam takes the children out. Now the man speaks to me quietly. “Actually, the real secret inspector is me.”",
+        "The man shows me a small object. Only a real secret inspector has one of these.",
+        "“I have to find the rice. I think it’s behind the governor’s house. But they all think you’re the secret inspector. By now the governor has heard it too. So please help me. Please have a meal with the governor. He’ll be looking only at you. Then I’ll go behind the house and look for the rice.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you’ll go to the governor’s house.",
+          "answers": [
+            "네, 사또 집에 갈게요.",
+            "좋아요, 사또 집에 갈게요.",
+            "사또 집에 갈게요."
+          ],
+          "to": "feast"
+        },
+        {
+          "english": "Tell him no, you don’t want to.",
+          "answers": [
+            "아니요, 저는 싫어요.",
+            "싫어요.",
+            "저는 싫어요."
+          ],
+          "to": "leave2"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "이게 마지막 쌀이에요. 나는 이 밥을 못 먹어요. 그래서 춘삼의 집에서 나와요. 그런데 집 앞에 어떤 남자가 있어요.",
+        "“어사님! 저는 돌쇠예요. 사또 집에서 일을 해요. 자, 이 돈은 어사님 거예요. 사또가 주는 거예요. 대신 지금 바로 가 주세요. 그리고 쌀 얘기는 아무한테도 하지 마세요.”",
+        "돈이 정말 많아요. 나는 이렇게 많은 돈을 본 적이 없어요."
+      ],
+      "english": [
+        "This is their last rice. I can’t eat this food. So I come out of Chunsam’s house. But there’s a man in front of it.",
+        "“Inspector! I’m Dolsoe. I work at the governor’s house. Here, this money is yours. It’s from the governor. In return, please leave right now. And don’t tell anybody about the rice.”",
+        "It’s really a lot of money. I’ve never seen this much money."
+      ],
+      "choices": [
+        {
+          "english": "Say thank you, and that you’ll go now.",
+          "answers": [
+            "고마워요. 지금 갈게요.",
+            "네, 고마워요. 이제 갈게요.",
+            "감사합니다. 지금 갈게요."
+          ],
+          "to": "rich"
+        },
+        {
+          "english": "Tell him you don’t need this money.",
+          "answers": [
+            "이 돈은 필요 없어요.",
+            "저는 돈 필요 없어요.",
+            "돈은 필요 없어요."
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "leave2",
+      "text": [
+        "나는 춘삼의 집에서 나와요. 그런데 집 앞에 어떤 남자가 있어요.",
+        "“어사님! 저는 돌쇠예요. 사또 집에서 일을 해요. 자, 이 돈은 어사님 거예요. 사또가 주는 거예요. 대신 지금 바로 가 주세요. 그리고 쌀 얘기는 아무한테도 하지 마세요.”",
+        "돈이 정말 많아요. 나는 이렇게 많은 돈을 본 적이 없어요."
+      ],
+      "english": [
+        "I come out of Chunsam’s house. But there’s a man in front of it.",
+        "“Inspector! I’m Dolsoe. I work at the governor’s house. Here, this money is yours. It’s from the governor. In return, please leave right now. And don’t tell anybody about the rice.”",
+        "It’s really a lot of money. I’ve never seen this much money."
+      ],
+      "choices": [
+        {
+          "english": "Say thank you, and that you’ll go now.",
+          "answers": [
+            "고마워요. 지금 갈게요.",
+            "네, 고마워요. 이제 갈게요.",
+            "감사합니다. 지금 갈게요."
+          ],
+          "to": "rich"
+        },
+        {
+          "english": "Tell him the real inspector is in Chunsam’s house.",
+          "answers": [
+            "진짜 암행어사는 춘삼 씨 집에 있어요.",
+            "진짜 암행어사는 여기 춘삼 씨 집에 있어요.",
+            "진짜 암행어사는 저 집에 있어요."
+          ],
+          "to": "end_dolsoe"
+        }
+      ]
+    },
+    {
+      "id": "rich",
+      "text": [
+        "나는 돈을 받아요. 그리고 밤에 혼자 길을 가요. 이제 나는 돈이 많아요!",
+        "아침에 나는 정말 배고파요. 그래서 어떤 집에 가서 말해요. “밥 좀 주세요. 돈은 많아요!”",
+        "“돈이요? 돈이 있으면 뭐 해요? 여기는 쌀이 없어요. 사또가 다 가지고 갔어요.”",
+        "다른 집에도 가 봐요. 거기도 쌀이 없어요.",
+        "나는 이제 돈이 아주 많아요. 그런데 먹을 것이 하나도 없어요."
+      ],
+      "english": [
+        "I take the money. And I walk alone along the road at night. Now I have a lot of money!",
+        "In the morning I’m really hungry. So I go to a house and say, “Please give me some food. I have a lot of money!”",
+        "“Money? What good is money? There’s no rice here. The governor took it all.”",
+        "I try another house. There’s no rice there either.",
+        "I have a great deal of money now. But I don’t have a single thing to eat."
+      ]
+    },
+    {
+      "id": "end_dolsoe",
+      "text": [
+        "“네? 진짜 암행어사요?” 우리는 같이 춘삼의 집에 들어가요. 암행어사가 돌쇠한테 그 작은 물건을 보여 줘요. 그래서 돌쇠는 암행어사한테 사또 돈을 줘요.",
+        "“이 돈은 필요 없어요. 쌀이 어디 있는지 말해 주세요.”",
+        "“돈이 필요 없어요? 정말 좋은 어사님이네요! 쌀은 사또 집 뒤에 있어요. 제가 봤어요. 사실 저도 나쁜 사또가 싫어요!”",
+        "밤에 사람들은 쌀을 다 가지고 와요. 사또는 이제 여기 없어요. 암행어사가 데리고 갔어요.",
+        "춘삼이 나한테 말해요. “선생님은 암행어사가 아니네요! 그럼 이제 어디로 가세요?”",
+        "“모르겠어요. 저는 집이 없어요. 아까 그 밥은 정말 고마웠어요.”",
+        "“그럼 우리랑 같이 살아요! 여기는 일이 많아요. 그리고 이제 밥도 많아요!”"
+      ],
+      "english": [
+        "“What? The real inspector?” We go into Chunsam’s house together. The secret inspector shows Dolsoe the small object. So Dolsoe gives the governor’s money to him.",
+        "“I don’t need this money. Please tell me where the rice is.”",
+        "“You don’t need money? You’re a really good inspector! The rice is behind the governor’s house. I saw it. Actually, I don’t like that bad governor either!”",
+        "That night the people bring all their rice back. The governor isn’t here anymore. The secret inspector took him away.",
+        "Chunsam says to me, “So you’re not the secret inspector! Then where are you going now?”",
+        "“I don’t know. I don’t have a home. Thank you so much for the food before.”",
+        "“Then live with us! There’s a lot of work here. And now there’s a lot to eat too!”"
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "돌쇠가 나를 봐요. “정말요? 돈이 필요 없어요? 어사님은 정말 좋은 어사님이네요!”",
+        "그리고 조용히 말해요. “사실 저도 사또가 싫어요. 사또는 거짓말만 해요. 쌀은 사또 집 뒤에 아주 많이 있어요. 제가 봤어요.”",
+        "이제 나는 쌀이 어디 있는지 알아요. 사또는 아직도 내가 암행어사인 줄 알아요."
+      ],
+      "english": [
+        "Dolsoe looks at me. “Really? You don’t need money? You’re a really good inspector!”",
+        "Then he says quietly, “Actually, I don’t like the governor either. He does nothing but lie. There’s a whole lot of rice behind his house. I saw it.”",
+        "Now I know where the rice is. The governor still thinks I’m the secret inspector."
+      ],
+      "choices": [
+        {
+          "english": "Say you have to tell Chunsam.",
+          "answers": [
+            "춘삼 씨한테 말해야 해요.",
+            "춘삼 씨한테 이 얘기를 해야 해요.",
+            "저는 춘삼 씨한테 말해야 해요."
+          ],
+          "to": "end_two"
+        },
+        {
+          "english": "Say you have to talk to the governor.",
+          "answers": [
+            "사또한테 말해야 해요.",
+            "사또랑 얘기를 해야 해요.",
+            "저는 사또한테 말해야 해요."
+          ],
+          "to": "end_bluff"
+        }
+      ]
+    },
+    {
+      "id": "end_two",
+      "text": [
+        "나는 다시 춘삼의 집에 들어가요. 춘삼 옆에 모르는 아저씨가 앉아 있어요. 이 아저씨도 돈이 없는 것 같아요.",
+        "“쌀을 찾았어요! 사또 집 뒤에 있어요. 돌쇠가 다 봤어요!”",
+        "그 아저씨가 바로 일어나요. “고마워요! 저는 그 쌀 때문에 왔어요. 사실 제가 암행어사예요.”",
+        "춘삼은 아저씨를 보고, 또 나를 봐요. “네? 그럼 둘 다 암행어사예요?”",
+        "“아니요. 저는 그냥 배고파요.”",
+        "밤에 사람들은 사또 집에 가서 쌀을 다 가지고 와요. 암행어사는 사또를 데리고 가요. 그리고 나는 춘삼의 집에서 드디어 밥을 먹어요. 애들도 많이 먹어요."
+      ],
+      "english": [
+        "I go back into Chunsam’s house. A man I don’t know is sitting next to Chunsam. He doesn’t seem to have any money either.",
+        "“I’ve found the rice! It’s behind the governor’s house. Dolsoe saw it all!”",
+        "The man gets up at once. “Thank you! I came because of that rice. Actually, I’m the secret inspector.”",
+        "Chunsam looks at the man, and then at me. “What? So you’re both secret inspectors?”",
+        "“No. I’m just hungry.”",
+        "That night the people go to the governor’s house and bring all their rice back. The secret inspector takes the governor away. And at last I eat, at Chunsam’s house. The children eat a lot too."
+      ]
+    },
+    {
+      "id": "end_bluff",
+      "text": [
+        "나는 돌쇠랑 같이 사또한테 가요. “사또, 저는 다 알아요. 쌀은 이 집 뒤에 있죠? 오늘 밤에 사람들한테 다 주세요!”",
+        "“네, 네, 어사님! 지금 바로 할게요!”",
+        "밤에 사람들은 쌀을 다 받아요. 나는 춘삼의 집에서 드디어 밥을 먹어요.",
+        "아침에 모르는 아저씨가 춘삼의 집에 와요. 그리고 조용히 말해요. “사실 저는 암행어사예요. 여기 사람들의 쌀을 찾아야 해요.”",
+        "“쌀이요? 쌀은 여기 다 있어요. 어제 다른 암행어사가 왔어요!”",
+        "“다른 암행어사요? 암행어사는 저 하나예요!”",
+        "나는 춘삼 뒤에 앉아 있어요. 그리고 아무 말도 안 해요. 그냥 조용히 밥을 먹어요."
+      ],
+      "english": [
+        "I go to the governor with Dolsoe. “Governor, I know everything. The rice is behind this house, isn’t it? Give it all back to the people tonight!”",
+        "“Yes, yes, Inspector! I’ll do it right away!”",
+        "That night the people get all their rice. At last I eat, at Chunsam’s house.",
+        "In the morning, a man I don’t know comes to Chunsam’s house. He says quietly, “Actually, I’m the secret inspector. I have to find the people’s rice.”",
+        "“The rice? The rice is all here. Another secret inspector came yesterday!”",
+        "“Another secret inspector? I’m the only one!”",
+        "I’m sitting behind Chunsam. And I don’t say anything. I just quietly eat my rice."
+      ]
+    },
+    {
+      "id": "feast",
+      "text": [
+        "나는 사또 집에 가요. 밥이 정말 많아요!",
+        "“어사님, 어서 오세요! 저는 아주 좋은 사또예요. 여기 사람들은 다 저를 좋아해요. 자, 밥은 많이 있어요!”",
+        "나는 먹고 또 먹어요. 지금 진짜 암행어사는 집 뒤에 있어요. 거기서 쌀을 찾아요.",
+        "“잠깐, 이게 무슨 소리죠?” 사또가 말해요. “집 뒤에 누가 있는 것 같아요. 제가 가 봐야 해요.”",
+        "안 돼요! 사또가 지금 집 뒤로 가면 진짜 암행어사를 볼 수 있어요!"
+      ],
+      "english": [
+        "I go to the governor’s house. There’s so much rice!",
+        "“Welcome, Inspector! I’m a very good governor. Everybody here likes me. Here, there’s plenty of food!”",
+        "I eat and eat. Right now the real secret inspector is behind the house. He’s looking for the rice there.",
+        "“Wait, what’s that sound?” says the governor. “I think there’s somebody behind the house. I have to go and see.”",
+        "No! If the governor goes behind the house now, he could see the real secret inspector!"
+      ],
+      "choices": [
+        {
+          "english": "Ask him to tell you about himself.",
+          "answers": [
+            "사또 얘기 좀 해 주세요.",
+            "사또 얘기를 해 주세요."
+          ],
+          "to": "brag"
+        },
+        {
+          "english": "Ask him for more rice.",
+          "answers": [
+            "밥 좀 더 주세요.",
+            "밥 더 주세요.",
+            "밥을 좀 더 주세요."
+          ],
+          "to": "more"
+        }
+      ]
+    },
+    {
+      "id": "brag",
+      "text": [
+        "“제 얘기요?” 사또는 아주 좋아해요. 그리고 다시 앉아요.",
+        "사또는 어릴 때 얘기부터 해요. 그리고 엄마 얘기를 하고, 아버지 얘기를 하고, 개 얘기도 해요. 사또는 계속 자기 얘기만 해요. 이제 집 뒤에는 안 가요.",
+        "마지막에 사또가 나한테 돈을 많이 줘요. “이건 어사님 돈이에요. 대신 쌀 얘기는 아무한테도 하지 마세요.”"
+      ],
+      "english": [
+        "“About me?” The governor is delighted. And he sits down again.",
+        "The governor starts with when he was little. Then he talks about his mother, and his father, and even his dog. He just keeps talking about himself. He isn’t going behind the house anymore.",
+        "At the end the governor gives me a lot of money. “This is your money, Inspector. In return, don’t tell anybody about the rice.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you don’t need this money.",
+          "answers": [
+            "이 돈은 필요 없어요.",
+            "저는 돈 필요 없어요.",
+            "돈은 필요 없어요."
+          ],
+          "to": "end_good"
+        },
+        {
+          "english": "Say thank you for the money.",
+          "answers": [
+            "돈 고마워요.",
+            "고마워요.",
+            "감사합니다."
+          ],
+          "to": "caught"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "“아, 네! 돌쇠야, 빨리 집 뒤에 가서 쌀 좀 가져와!”",
+        "“네? 하지만 사또 집에는 쌀이 없잖아요!” 돌쇠가 말해요. 돌쇠는 사또 집에서 일을 해요.",
+        "“아… 그래! 맞아! 쌀은 없지! 돌쇠야, 가지 마. 여기 있어!” 사또는 다시 앉아요. 사또도 이제 집 뒤로 안 가요. 내가 같이 가서 그 쌀을 보면 안 돼요!",
+        "그리고 사또가 나한테 돈을 많이 줘요. “이건 어사님 돈이에요. 대신 쌀 얘기는 아무한테도 하지 마세요.”"
+      ],
+      "english": [
+        "“Oh, yes! Dolsoe, quick, go behind the house and get some rice!”",
+        "“What? But there’s no rice in your house, Governor!” says Dolsoe. Dolsoe works at the governor’s house.",
+        "“Oh… yes! That’s right! There’s no rice! Dolsoe, don’t go. Stay here!” The governor sits down again. He isn’t going behind the house anymore either. I might come along and see the rice, and that can’t happen!",
+        "And the governor gives me a lot of money. “This is your money, Inspector. In return, don’t tell anybody about the rice.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you don’t need this money.",
+          "answers": [
+            "이 돈은 필요 없어요.",
+            "저는 돈 필요 없어요.",
+            "돈은 필요 없어요."
+          ],
+          "to": "end_good"
+        },
+        {
+          "english": "Say thank you for the money.",
+          "answers": [
+            "돈 고마워요.",
+            "고마워요.",
+            "감사합니다."
+          ],
+          "to": "caught"
+        }
+      ]
+    },
+    {
+      "id": "end_good",
+      "text": [
+        "“네? 돈이 싫어요? 왜요?” 사또는 이해가 안 돼요.",
+        "바로 그때 사람들이 많이 들어와요. 춘삼도 있어요. 그리고 진짜 암행어사가 앞에 있어요.",
+        "“사또, 제가 암행어사예요! 쌀은 다 이 집 뒤에 있었어요!”",
+        "사또는 아무 말도 못 해요. 사람들은 쌀을 다시 받아요.",
+        "춘삼이 나를 봐요. “그럼 선생님은 암행어사가 아니에요?”",
+        "“네, 아니에요. 저는 그냥 돈 없는 사람이에요. 아까 그 밥은 정말 고마웠어요.”",
+        "“괜찮아요. 선생님은 우리 친구예요. 우리 집에 가요! 이제 우리도 쌀이 많아요. 매일 와서 먹어요!”"
+      ],
+      "english": [
+        "“What? You don’t like money? Why?” The governor doesn’t understand.",
+        "At that very moment a lot of people come in. Chunsam is there too. And the real secret inspector is at the front.",
+        "“Governor, I’m the secret inspector! All the rice was behind this house!”",
+        "The governor can’t say a word. The people get their rice back.",
+        "Chunsam looks at me. “So you’re not the secret inspector?”",
+        "“No, I’m not. I’m just a person with no money. Thank you so much for the food before.”",
+        "“That’s OK. You’re our friend. Let’s go to our house! We have lots of rice now too. Come and eat every day!”"
+      ]
+    },
+    {
+      "id": "caught",
+      "text": [
+        "나는 돈을 받아요. 바로 그때 사람들이 많이 들어와요. 춘삼도 있어요. 그리고 진짜 암행어사가 앞에 있어요.",
+        "“사또, 제가 암행어사예요! 쌀은 다 이 집 뒤에 있었어요!”",
+        "사또는 아무 말도 못 해요. 그런데 암행어사가 이제 나를 봐요. “그 돈은 뭐예요?”"
+      ],
+      "english": [
+        "I take the money. At that very moment a lot of people come in. Chunsam is there too. And the real secret inspector is at the front.",
+        "“Governor, I’m the secret inspector! All the rice was behind this house!”",
+        "The governor can’t say a word. But now the inspector looks at me. “What’s that money?”"
+      ],
+      "choices": [
+        {
+          "english": "Say it’s these people’s money.",
+          "answers": [
+            "이 사람들 돈이에요.",
+            "여기 사람들 돈이에요.",
+            "이건 이 사람들 돈이에요."
+          ],
+          "to": "end_give"
+        },
+        {
+          "english": "Say it’s your money.",
+          "answers": [
+            "제 돈이에요.",
+            "이건 제 돈이에요.",
+            "이 돈은 제 거예요."
+          ],
+          "to": "end_mine"
+        }
+      ]
+    },
+    {
+      "id": "end_give",
+      "text": [
+        "나는 춘삼한테 그 돈을 다 줘요.",
+        "“여러분, 이 돈도, 이 쌀도 다 여러분 거예요.” 암행어사가 말해요. 그리고 나한테도 말해요. “오늘 정말 잘했어요.”",
+        "암행어사는 사또를 데리고 가요.",
+        "밤에 나는 춘삼의 집에서 또 밥을 먹어요. 사또 집 밥보다 더 좋아요. 여기서는 애들도 우리랑 같이 먹어요."
+      ],
+      "english": [
+        "I give all the money to Chunsam.",
+        "“Everybody, this money and this rice are all yours,” says the secret inspector. And he says to me too, “You did really well today.”",
+        "The secret inspector takes the governor away.",
+        "That night I eat at Chunsam’s house again. It’s better than the food at the governor’s house. Here the children eat with us too."
+      ]
+    },
+    {
+      "id": "end_mine",
+      "text": [
+        "“아니요. 선생님은 나쁜 사또의 돈을 받았습니다. 그러니까 사또랑 같이 가야 합니다.”",
+        "사람들은 쌀을 다시 받아요. 하지만 나는 이제 사또랑 같이 작은 방에 있어요. 문 앞에는 늘 사람이 있어요. 우리는 못 나가요.",
+        "여기는 밥이 매일 나와요. 그건 좋아요. 그런데 사또가 매일 자기 얘기만 해요!"
+      ],
+      "english": [
+        "“No. You took a bad governor’s money. So you have to come along with the governor.”",
+        "The people get their rice back. But now I’m in a small room with the governor. There’s always somebody at the door. We can’t get out.",
+        "Here there’s a meal every day. That’s good. But every day the governor does nothing but talk about himself!"
+      ]
+    }
+  ]
+}

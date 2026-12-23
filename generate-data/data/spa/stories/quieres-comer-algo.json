@@ -1,0 +1,510 @@
+{
+  "language": "spa",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "¿Quieres comer algo?",
+  "title_english": "Do You Want Something to Eat?",
+  "genre": "fairy tale",
+  "names": [
+    "Alba"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "dragón"
+      ],
+      "english": "dragon"
+    },
+    {
+      "forms": [
+        "princesa"
+      ],
+      "english": "princess"
+    },
+    {
+      "forms": [
+        "casar"
+      ],
+      "english": "to marry"
+    },
+    {
+      "forms": [
+        "echó"
+      ],
+      "english": "threw out (echó fuego: breathed fire)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "rey",
+      "text": [
+        "Sé cocinar muy bien. Ese era mi trabajo, pero lo perdí, y ya no tenía dinero ni para comer. Un día, el rey me pidió que fuera a su casa.",
+        "—Mi hija, la princesa Alba, ya no está en casa —me dijo—. Alguien la vio en la montaña, con un dragón. El dragón se llevó a mi hija.",
+        "—Se va a casar con un hombre muy rico —dijo luego—. Si ella vuelve a casa contigo, ese hombre te va a dar mucho dinero.",
+        "—Pero yo sólo sé cocinar —le dije.",
+        "—Ya lo sé. Pero nadie más quiere ir.",
+        "Yo necesitaba el dinero, y le dije que sí."
+      ],
+      "english": [
+        "I know how to cook very well. That was my job, but I lost it, and I didn't even have money to eat anymore. One day, the king asked me to go to his house.",
+        "“My daughter, Princess Alba, isn't at home anymore,” he told me. “Somebody saw her on the mountain, with a dragon. The dragon took my daughter.”",
+        "“She's going to marry a very rich man,” he said then. “If she comes back home with you, that man is going to give you a lot of money.”",
+        "“But I only know how to cook,” I told him.",
+        "“I know. But nobody else wants to go.”",
+        "I needed the money, and I told him yes."
+      ],
+      "choices": [
+        {
+          "english": "Ask if the dragon is bad.",
+          "answers": [
+            "¿El dragón es malo?",
+            "¿Es malo el dragón?"
+          ],
+          "to": "malo"
+        },
+        {
+          "english": "Ask why he doesn't go himself.",
+          "answers": [
+            "¿Por qué no va usted?",
+            "¿Y por qué no va usted?"
+          ],
+          "to": "porque"
+        }
+      ]
+    },
+    {
+      "id": "malo",
+      "text": [
+        "—No lo sé —dijo el rey—. No lo conozco. Pero es un dragón, y yo tengo miedo.",
+        "Fui a la montaña. Arriba había una casa muy grande, y dentro, en la cocina, estaba el dragón. Era rojo y más grande que cinco hombres. Tuve mucho miedo.",
+        "—Hola —me dijo el dragón—. ¿Quieres comer algo?",
+        "Con él había una chica.",
+        "—Soy Alba —me dijo—. Siéntate. El dragón es mi amigo."
+      ],
+      "english": [
+        "“I don't know,” said the king. “I don't know him. But he's a dragon, and I'm scared.”",
+        "I went to the mountain. At the top there was a very big house, and inside, in the kitchen, was the dragon. He was red and bigger than five men. I was very scared.",
+        "“Hello,” the dragon said to me. “Do you want something to eat?”",
+        "There was a girl with him.",
+        "“I'm Alba,” she told me. “Sit down. The dragon is my friend.”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you want to eat.",
+          "answers": [
+            "Sí, quiero comer algo.",
+            "Sí, por favor."
+          ],
+          "to": "comer"
+        },
+        {
+          "english": "Tell Alba that she has to go home.",
+          "answers": [
+            "Tienes que volver a casa.",
+            "Alba, tienes que volver a casa."
+          ],
+          "to": "casa"
+        }
+      ]
+    },
+    {
+      "id": "porque",
+      "text": [
+        "—Porque es un dragón —dijo el rey—, y yo tengo miedo.",
+        "Fui a la montaña. Arriba había una casa muy grande, y dentro, en la cocina, estaba el dragón. Era rojo y más grande que cinco hombres. Tuve mucho miedo.",
+        "—Hola —me dijo el dragón—. ¿Quieres comer algo?",
+        "Con él había una chica.",
+        "—Soy Alba —me dijo—. Siéntate. El dragón es mi amigo."
+      ],
+      "english": [
+        "“Because it's a dragon,” said the king, “and I'm scared.”",
+        "I went to the mountain. At the top there was a very big house, and inside, in the kitchen, was the dragon. He was red and bigger than five men. I was very scared.",
+        "“Hello,” the dragon said to me. “Do you want something to eat?”",
+        "There was a girl with him.",
+        "“I'm Alba,” she told me. “Sit down. The dragon is my friend.”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you want to eat.",
+          "answers": [
+            "Sí, quiero comer algo.",
+            "Sí, por favor."
+          ],
+          "to": "comer"
+        },
+        {
+          "english": "Tell Alba that she has to go home.",
+          "answers": [
+            "Tienes que volver a casa.",
+            "Alba, tienes que volver a casa."
+          ],
+          "to": "casa"
+        }
+      ]
+    },
+    {
+      "id": "comer",
+      "text": [
+        "El dragón puso la comida en la mesa. Luego echó fuego por la boca para cocinar, y todo quedó negro: la carne, el pan y la mesa.",
+        "—¿Te gusta? —me dijo el dragón.",
+        "Tuve que comer un poco. Era horrible, pero le dije que sí.",
+        "—El dragón es muy bueno —me dijo Alba—, pero no sabe cocinar. ¿Y tú? ¿Por qué estás aquí?",
+        "—El rey cree que el dragón se llevó a su hija —le dije a Alba—. Si vas a casa conmigo, me van a dar mucho dinero.",
+        "—No fue así —dijo Alba—. Yo me fui de casa. Mi padre me quiere casar con un hombre viejo, porque ese hombre es muy rico. Yo no lo quiero. Se lo dije a mi padre, pero él no me escucha."
+      ],
+      "english": [
+        "The dragon put the food on the table. Then he breathed fire to cook it, and everything went black: the meat, the bread and the table.",
+        "“Do you like it?” the dragon said to me.",
+        "I had to eat a little. It was horrible, but I told him yes.",
+        "“The dragon is very kind,” Alba told me, “but he doesn't know how to cook. And you? Why are you here?”",
+        "“The king thinks that the dragon took his daughter,” I told Alba. “If you go home with me, they're going to give me a lot of money.”",
+        "“It wasn't like that,” said Alba. “I left home. My father wants to marry me to an old man, because that man is very rich. I don't love him. I told my father, but he doesn't listen to me.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you can make the food.",
+          "answers": [
+            "Yo puedo hacer la comida.",
+            "Puedo hacer la cena."
+          ],
+          "to": "cocinar"
+        },
+        {
+          "english": "Tell her that she has to talk to her father.",
+          "answers": [
+            "Tienes que hablar con tu padre.",
+            "Debes hablar con tu padre."
+          ],
+          "to": "hablar"
+        }
+      ]
+    },
+    {
+      "id": "casa",
+      "text": [
+        "—El rey cree que el dragón se llevó a su hija —le dije a Alba—. Si vas a casa conmigo, me van a dar mucho dinero.",
+        "—No fue así —dijo Alba—. Yo me fui de casa. Mi padre me quiere casar con un hombre viejo, porque ese hombre es muy rico. Yo no lo quiero. Se lo dije a mi padre, pero él no me escucha.",
+        "El dragón puso la comida en la mesa. Luego echó fuego por la boca para cocinar, y todo quedó negro: la carne, el pan y la mesa.",
+        "—Estoy muy bien aquí —dijo Alba—. Sólo hay un problema. El dragón es muy bueno, pero no sabe cocinar."
+      ],
+      "english": [
+        "“The king thinks that the dragon took his daughter,” I told Alba. “If you go home with me, they're going to give me a lot of money.”",
+        "“It wasn't like that,” said Alba. “I left home. My father wants to marry me to an old man, because that man is very rich. I don't love him. I told my father, but he doesn't listen to me.”",
+        "The dragon put the food on the table. Then he breathed fire to cook it, and everything went black: the meat, the bread and the table.",
+        "“I'm very happy here,” said Alba. “There's only one problem. The dragon is very kind, but he doesn't know how to cook.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you can make the food.",
+          "answers": [
+            "Yo puedo hacer la comida.",
+            "Puedo hacer la cena."
+          ],
+          "to": "cocinar"
+        },
+        {
+          "english": "Tell her that she has to talk to her father.",
+          "answers": [
+            "Tienes que hablar con tu padre.",
+            "Debes hablar con tu padre."
+          ],
+          "to": "hablar"
+        }
+      ]
+    },
+    {
+      "id": "cocinar",
+      "text": [
+        "En la cocina había huevos, pan y más carne. Hice la cena para los tres, y el dragón puso el fuego.",
+        "—Es demasiado fuego —le dije—. Menos. Un poco menos. ¡Perfecto!",
+        "—¡Es la mejor comida de mi vida! —dijo el dragón.",
+        "—Quédate con nosotros —me dijo Alba—. Tú sabes cocinar, y nosotros no. El dragón es rico, y te va a dar más dinero que ese hombre. Pero primero tienes que hablar con mi padre. Dile que no voy a volver a casa."
+      ],
+      "english": [
+        "In the kitchen there were eggs, bread and more meat. I made dinner for the three of us, and the dragon provided the fire.",
+        "“That's too much fire,” I told him. “Less. A little less. Perfect!”",
+        "“It's the best food of my life!” said the dragon.",
+        "“Stay with us,” Alba told me. “You know how to cook, and we don't. The dragon is rich, and he's going to give you more money than that man. But first you have to talk to my father. Tell him that I'm not going to come back home.”"
+      ],
+      "choices": [
+        {
+          "english": "Accept the job.",
+          "answers": [
+            "Sí, quiero el trabajo.",
+            "Está bien, voy a trabajar aquí."
+          ],
+          "to": "rey2"
+        },
+        {
+          "english": "Say that her father has to come here to eat.",
+          "answers": [
+            "Tu padre tiene que venir a comer.",
+            "Tu padre tiene que venir aquí a comer."
+          ],
+          "to": "invita"
+        },
+        {
+          "english": "Say no: she has to go home with you.",
+          "answers": [
+            "No, tienes que venir conmigo.",
+            "No, tienes que ir a casa conmigo."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "hablar",
+      "text": [
+        "—Mi padre no me escucha —dijo Alba—. Y si voy a su casa, no me va a dejar salir.",
+        "—No quiero que Alba se vaya —dijo el dragón. Parecía muy triste—. No tengo más amigos.",
+        "Nadie podía comer esa carne. Había huevos en la cocina, y los hice para los tres.",
+        "—¡Me encanta! —dijo el dragón.",
+        "—Quédate con nosotros —me dijo Alba—. Tú sabes cocinar, y nosotros no. El dragón es rico, y te va a dar más dinero que ese hombre. Pero primero tienes que hablar con mi padre. Dile que no voy a volver a casa."
+      ],
+      "english": [
+        "“My father doesn't listen to me,” said Alba. “And if I go to his house, he isn't going to let me out.”",
+        "“I don't want Alba to leave,” said the dragon. He looked very sad. “I don't have any other friends.”",
+        "Nobody could eat that meat. There were eggs in the kitchen, and I made them for the three of us.",
+        "“I love it!” said the dragon.",
+        "“Stay with us,” Alba told me. “You know how to cook, and we don't. The dragon is rich, and he's going to give you more money than that man. But first you have to talk to my father. Tell him that I'm not going to come back home.”"
+      ],
+      "choices": [
+        {
+          "english": "Accept the job.",
+          "answers": [
+            "Sí, quiero el trabajo.",
+            "Está bien, voy a trabajar aquí."
+          ],
+          "to": "rey2"
+        },
+        {
+          "english": "Say that her father has to come here to eat.",
+          "answers": [
+            "Tu padre tiene que venir a comer.",
+            "Tu padre tiene que venir aquí a comer."
+          ],
+          "to": "invita"
+        },
+        {
+          "english": "Say no: she has to go home with you.",
+          "answers": [
+            "No, tienes que venir conmigo.",
+            "No, tienes que ir a casa conmigo."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "—No voy a ir —dijo Alba.",
+        "—No va a ir —dijo el dragón, y le salió un poco de fuego de la boca.",
+        "Yo solo no podía hacer nada. El dragón era demasiado grande.",
+        "—¿Y ahora qué vas a hacer? —me dijo Alba."
+      ],
+      "english": [
+        "“I'm not going to go,” said Alba.",
+        "“She's not going to go,” said the dragon, and a little fire came out of his mouth.",
+        "I couldn't do anything by myself. The dragon was too big.",
+        "“And what are you going to do now?” Alba said to me."
+      ],
+      "choices": [
+        {
+          "english": "Say that her father is going to come here to eat.",
+          "answers": [
+            "Tu padre va a venir a comer.",
+            "Tu padre va a venir aquí a comer."
+          ],
+          "to": "invita"
+        },
+        {
+          "english": "Say that you're going to come back with more people.",
+          "answers": [
+            "Voy a volver con más gente.",
+            "Voy a venir con más gente."
+          ],
+          "to": "hombres"
+        }
+      ]
+    },
+    {
+      "id": "rey2",
+      "text": [
+        "Fui a hablar con el rey.",
+        "—¿Dónde está mi hija? —me dijo.",
+        "—En la montaña, y está muy bien. El dragón es su amigo. Ella se fue de casa porque no quiere casarse con ese hombre.",
+        "—¿Se fue por eso? ¡Pero ese hombre es muy rico, y yo ya no tengo dinero! —dijo el rey—. ¿Cuándo va a volver mi hija?",
+        "—No va a volver —le dije.",
+        "El rey se sentó. Parecía muy triste."
+      ],
+      "english": [
+        "I went to talk to the king.",
+        "“Where is my daughter?” he said to me.",
+        "“On the mountain, and she's very well. The dragon is her friend. She left home because she doesn't want to marry that man.”",
+        "“She left because of that? But that man is very rich, and I don't have any money left!” said the king. “When is my daughter going to come back?”",
+        "“She isn't going to come back,” I told him.",
+        "The king sat down. He looked very sad."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to talk to her.",
+          "answers": [
+            "Tiene que hablar con ella.",
+            "Usted tiene que hablar con ella."
+          ],
+          "to": "cena"
+        },
+        {
+          "english": "Tell him that you're leaving, because you have to work.",
+          "answers": [
+            "Me voy. Tengo que trabajar.",
+            "Me voy a trabajar."
+          ],
+          "to": "trabajo"
+        }
+      ]
+    },
+    {
+      "id": "cena",
+      "text": [
+        "El rey tenía miedo del dragón, pero quería ver a su hija. Esa noche, vino a cenar a la casa de la montaña.",
+        "—Papá, escúchame —dijo Alba—. No quiero a ese hombre. No me voy a casar con él.",
+        "—Pero necesitamos su dinero —dijo el rey—. Yo ya no tengo nada.",
+        "—¿Dinero? —dijo el dragón—. Yo tengo mucho, y no lo necesito. Es para ustedes.",
+        "—¿De verdad? —dijo el rey—. Entonces Alba no se tiene que casar. Lo siento mucho, hija. ¿Quieres volver a casa conmigo?",
+        "Alba quería a su padre, pero también quería al dragón.",
+        "—¿Qué hago? —me dijo."
+      ],
+      "english": [
+        "The king was scared of the dragon, but he wanted to see his daughter. That night, he came to have dinner at the house on the mountain.",
+        "“Dad, listen to me,” said Alba. “I don't love that man. I'm not going to marry him.”",
+        "“But we need his money,” said the king. “I don't have anything left.”",
+        "“Money?” said the dragon. “I have a lot, and I don't need it. It's for you two.”",
+        "“Really?” said the king. “Then Alba doesn't have to get married. I'm very sorry, daughter. Do you want to come back home with me?”",
+        "Alba loved her father, but she loved the dragon too.",
+        "“What do I do?” she said to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to go home with her father.",
+          "answers": [
+            "Debes volver a casa con tu padre.",
+            "Tienes que volver a casa con él."
+          ],
+          "to": "vuelve"
+        },
+        {
+          "english": "Tell her to stay here with the dragon.",
+          "answers": [
+            "Quédate aquí con el dragón.",
+            "Debes vivir aquí con el dragón."
+          ],
+          "to": "queda"
+        }
+      ]
+    },
+    {
+      "id": "invita",
+      "text": [
+        "Por la mañana, fui a hablar con el rey. Le dije que el dragón era amigo de Alba, y que ella no quería volver a casa. El rey quería ver a su hija, y esa noche vino a cenar.",
+        "—Papá, escúchame —dijo Alba—. No quiero a ese hombre. No me voy a casar con él.",
+        "—Pero necesitamos su dinero —dijo el rey—. Yo ya no tengo nada.",
+        "—¿Dinero? —dijo el dragón—. Yo tengo mucho, y no lo necesito. Es para ustedes.",
+        "—¿De verdad? —dijo el rey—. Entonces Alba no se tiene que casar. Lo siento mucho, hija. ¿Quieres volver a casa conmigo?",
+        "Alba quería a su padre, pero también quería al dragón.",
+        "—¿Qué hago? —me dijo."
+      ],
+      "english": [
+        "In the morning, I went to talk to the king. I told him that the dragon was Alba's friend, and that she didn't want to come back home. The king wanted to see his daughter, and that night he came to dinner.",
+        "“Dad, listen to me,” said Alba. “I don't love that man. I'm not going to marry him.”",
+        "“But we need his money,” said the king. “I don't have anything left.”",
+        "“Money?” said the dragon. “I have a lot, and I don't need it. It's for you two.”",
+        "“Really?” said the king. “Then Alba doesn't have to get married. I'm very sorry, daughter. Do you want to come back home with me?”",
+        "Alba loved her father, but she loved the dragon too.",
+        "“What do I do?” she said to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to go home with her father.",
+          "answers": [
+            "Debes volver a casa con tu padre.",
+            "Tienes que volver a casa con él."
+          ],
+          "to": "vuelve"
+        },
+        {
+          "english": "Tell her to stay here with the dragon.",
+          "answers": [
+            "Quédate aquí con el dragón.",
+            "Debes vivir aquí con el dragón."
+          ],
+          "to": "queda"
+        }
+      ]
+    },
+    {
+      "id": "vuelve",
+      "text": [
+        "Alba se fue a casa con su padre, y el rey me dio trabajo en la cocina de su casa.",
+        "El dragón todavía vive en la montaña, pero viene a cenar con nosotros casi todos los días. Es demasiado grande para entrar en la casa. Por eso la mesa ahora está en el jardín.",
+        "Alba no se casó con el hombre rico. Y ahora, cuando ella habla, su padre la escucha."
+      ],
+      "english": [
+        "Alba went home with her father, and the king gave me a job in the kitchen of his house.",
+        "The dragon still lives on the mountain, but he comes to have dinner with us almost every day. He's too big to get into the house. That's why the table is now in the garden.",
+        "Alba didn't marry the rich man. And now, when she talks, her father listens to her."
+      ]
+    },
+    {
+      "id": "queda",
+      "text": [
+        "Alba se quedó en la montaña.",
+        "—Tú también te quedas, ¿no? —me dijo el dragón.",
+        "Le dije que sí. Ahora hago la comida para los tres, y me gusta mucho mi trabajo.",
+        "El rey viene a cenar casi todos los días. Ya no tiene miedo. Después de la cena, habla con el dragón toda la noche.",
+        "El dragón quiere aprender a cocinar. Todavía lo hace muy mal, pero cada día lo hace un poco mejor."
+      ],
+      "english": [
+        "Alba stayed on the mountain.",
+        "“You're staying too, aren't you?” the dragon said to me.",
+        "I told him yes. Now I make the food for the three of us, and I like my job a lot.",
+        "The king comes to dinner almost every day. He isn't scared anymore. After dinner, he talks with the dragon all night.",
+        "The dragon wants to learn to cook. He still does it very badly, but every day he does it a little better."
+      ]
+    },
+    {
+      "id": "trabajo",
+      "text": [
+        "—Sin mi hija, no hay dinero —me dijo el rey.",
+        "—Está bien —le dije—. No lo necesito.",
+        "Ahora vivo en la montaña con Alba y el dragón. Es el mejor trabajo de mi vida.",
+        "Alba no se casó con el hombre rico, y está feliz aquí. Pero a veces piensa en su padre, y le ha escrito una carta: «Papá, si me quieres escuchar, puedes venir a cenar».",
+        "Todavía estamos esperando la respuesta."
+      ],
+      "english": [
+        "“Without my daughter, there's no money,” the king told me.",
+        "“That's all right,” I told him. “I don't need it.”",
+        "Now I live on the mountain with Alba and the dragon. It's the best job of my life.",
+        "Alba didn't marry the rich man, and she's happy here. But sometimes she thinks about her father, and she has written him a letter: “Dad, if you want to listen to me, you can come to dinner.”",
+        "We're still waiting for the answer."
+      ]
+    },
+    {
+      "id": "hombres",
+      "text": [
+        "Fui a hablar con el hombre rico, y él me dio diez hombres con armas. Por la mañana, fui con ellos a la montaña. Pero ya no había nadie en la casa. El dragón no quería problemas, y él y Alba ya estaban muy lejos de allí.",
+        "Alba no se casó con el hombre rico, pero su padre nunca más la vio.",
+        "—Sin mi hija, no hay dinero —me dijo el rey.",
+        "Ahora no tengo trabajo ni dinero. El dragón me quería dar un buen trabajo, y yo le dije que no."
+      ],
+      "english": [
+        "I went to talk to the rich man, and he gave me ten men with weapons. In the morning, I went to the mountain with them. But there was nobody in the house anymore. The dragon didn't want any trouble, and he and Alba were already very far from there.",
+        "Alba didn't marry the rich man, but her father never saw her again.",
+        "“Without my daughter, there's no money,” the king told me.",
+        "Now I don't have a job or money. The dragon wanted to give me a good job, and I told him no."
+      ]
+    }
+  ]
+}

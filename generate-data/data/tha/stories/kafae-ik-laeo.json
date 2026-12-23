@@ -1,0 +1,591 @@
+{
+  "language": "tha",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "กาแฟอีกแล้ว",
+  "title_english": "Coffee Again",
+  "genre": "romance",
+  "names": [
+    "ภีม"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "กาแฟ",
+        "กาแฟเย็น"
+      ],
+      "english": "coffee (กาแฟเย็น: iced coffee)"
+    },
+    {
+      "forms": [
+        "แก้ว"
+      ],
+      "english": "glass, cup"
+    },
+    {
+      "forms": [
+        "เช้า",
+        "ตอนเช้า",
+        "ทุกเช้า"
+      ],
+      "english": "morning (ทุกเช้า: every morning)"
+    },
+    {
+      "forms": [
+        "หลับ",
+        "นอนไม่หลับ"
+      ],
+      "english": "asleep (นอนไม่หลับ: can't sleep)"
+    },
+    {
+      "forms": [
+        "คิดถึง"
+      ],
+      "english": "to have someone on your mind, to miss someone"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ฉันซื้อกาแฟเย็นที่ร้านนี้ทุกเช้า แต่ฉันไม่ชอบกาแฟเลย ซื้อแล้วก็เอาไปให้เพื่อนที่ทำงาน",
+        "ฉันมาที่นี่เพราะฉันชอบคนทำกาแฟ เขาชื่อภีม",
+        "แต่เขาไม่รู้ เราคุยกันแค่เรื่องกาแฟ",
+        "“มาแล้วเหรอครับ” ภีมบอก “วันนี้เอากาแฟเย็นอีกไหมครับ”"
+      ],
+      "english": [
+        "I buy an iced coffee at this shop every morning. But I don't like coffee at all. I buy it and then give it to a friend at work.",
+        "I come here because I like the man who makes the coffee. His name is Phim.",
+        "But he doesn't know. We only ever talk about coffee.",
+        "“You're here!” Phim says. “Iced coffee again today?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, an iced coffee.",
+          "answers": [
+            "เอาค่ะ",
+            "เอากาแฟเย็นค่ะ",
+            "ขอกาแฟเย็นค่ะ"
+          ],
+          "to": "how"
+        },
+        {
+          "english": "Tell him you don't want coffee today.",
+          "answers": [
+            "วันนี้ไม่เอากาแฟค่ะ",
+            "ไม่เอาค่ะ",
+            "วันนี้ฉันไม่เอากาแฟค่ะ"
+          ],
+          "to": "nocoffee"
+        }
+      ]
+    },
+    {
+      "id": "how",
+      "text": [
+        "ภีมทำกาแฟให้ฉัน แล้วเขาก็ถามว่า “คุณมาซื้อทุกเช้าเลย กาแฟของผมเป็นยังไงบ้างครับ”",
+        "ฉันไม่รู้ ฉันไม่เคยดื่มเลย"
+      ],
+      "english": [
+        "Phim makes my coffee. Then he asks, “You come and buy it every morning. How is my coffee?”",
+        "I don't know. I've never drunk it."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you like it a lot.",
+          "answers": [
+            "ชอบมากค่ะ",
+            "ฉันชอบมากค่ะ",
+            "ฉันชอบกาแฟของคุณมากค่ะ"
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell him the truth: you don't like coffee.",
+          "answers": [
+            "จริงๆ แล้วฉันไม่ชอบกาแฟค่ะ",
+            "ฉันไม่ชอบกาแฟค่ะ",
+            "ไม่ชอบกาแฟค่ะ"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "good",
+      "text": [
+        "“จริงเหรอครับ! งั้นลองแก้วนี้หน่อยครับ กาแฟใหม่ของผม ยังไม่มีใครได้ลองเลย ผมอยากให้คุณลองก่อน”",
+        "เขาเอาแก้วมาให้ แล้วก็มองฉัน เขารอให้ฉันดื่ม"
+      ],
+      "english": [
+        "“Really? Then try this one. It's my new coffee. Nobody has tried it yet. I want you to be the first.”",
+        "He gives me the glass and looks at me. He's waiting for me to drink it."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll drink it.",
+          "answers": [
+            "ได้ค่ะ ฉันจะดื่ม",
+            "ฉันจะดื่มค่ะ",
+            "ได้ค่ะ"
+          ],
+          "to": "drink"
+        },
+        {
+          "english": "Tell him you'll drink it at work.",
+          "answers": [
+            "ฉันจะไปดื่มที่ทำงานค่ะ",
+            "ขอไปดื่มที่ทำงานนะคะ",
+            "เดี๋ยวฉันไปดื่มที่ทำงานค่ะ"
+          ],
+          "to": "later"
+        },
+        {
+          "english": "Tell him the truth: you don't like coffee.",
+          "answers": [
+            "จริงๆ แล้วฉันไม่ชอบกาแฟค่ะ",
+            "ฉันไม่ชอบกาแฟค่ะ",
+            "ไม่ชอบกาแฟค่ะ"
+          ],
+          "to": "truthlate"
+        }
+      ]
+    },
+    {
+      "id": "drink",
+      "text": [
+        "ฉันดื่มจนหมดแก้ว ไม่ชอบเลย",
+        "“เป็นยังไงบ้างครับ” ภีมถาม"
+      ],
+      "english": [
+        "I drink the whole glass. I don't like it at all.",
+        "“How is it?” Phim asks."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you like it a lot.",
+          "answers": [
+            "ชอบมากค่ะ",
+            "ฉันชอบมากค่ะ",
+            "ฉันชอบแก้วนี้มากค่ะ"
+          ],
+          "to": "again"
+        },
+        {
+          "english": "Tell him the truth: you don't like coffee.",
+          "answers": [
+            "จริงๆ แล้วฉันไม่ชอบกาแฟค่ะ",
+            "ฉันไม่ชอบกาแฟค่ะ",
+            "ไม่ชอบกาแฟค่ะ"
+          ],
+          "to": "truthlate"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "“งั้นดื่มอีกแก้วเลยครับ แก้วนี้ผมให้!” เขามองฉันอีก ฉันก็เลยต้องดื่มอีกแก้ว",
+        "กลับบ้านไป ฉันก็นอนไม่หลับเลย ตอนเช้าฉันก็ไปที่ร้านอีก",
+        "“เป็นอะไรหรือเปล่าครับ” ภีมถาม “คุณได้นอนบ้างหรือเปล่า”"
+      ],
+      "english": [
+        "“Then have another one. This one's on me!” He's looking at me again, so I have to drink another glass.",
+        "Back at home, I can't sleep at all. In the morning I go to the shop again.",
+        "“Is something wrong?” Phim asks. “Did you get any sleep?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you couldn't sleep because of the coffee.",
+          "answers": [
+            "ฉันนอนไม่หลับเพราะกาแฟค่ะ",
+            "นอนไม่หลับเพราะกาแฟค่ะ",
+            "กาแฟทำให้ฉันนอนไม่หลับค่ะ"
+          ],
+          "to": "nosleep"
+        },
+        {
+          "english": "Tell him you couldn't sleep because you were thinking about him.",
+          "answers": [
+            "ฉันนอนไม่หลับเพราะคิดถึงคุณค่ะ",
+            "ฉันคิดถึงคุณจนนอนไม่หลับค่ะ",
+            "เพราะฉันคิดถึงคุณค่ะ"
+          ],
+          "to": "flirt"
+        }
+      ]
+    },
+    {
+      "id": "nosleep",
+      "text": [
+        "“แต่คุณดื่มกาแฟทุกเช้านี่ครับ”",
+        "“ฉันไม่เคยดื่มกาแฟของคุณมาก่อนเลยค่ะ ที่ซื้อทุกเช้า ฉันเอาไปให้เพื่อน”",
+        "“แล้วทำไมต้องมาซื้อให้เพื่อนทุกเช้าล่ะครับ”"
+      ],
+      "english": [
+        "“But you drink coffee every morning.”",
+        "“I'd never drunk your coffee before. The ones I buy every morning, I give to a friend.”",
+        "“Then why do you have to come and buy one for your friend every morning?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's because you like him.",
+          "answers": [
+            "เพราะฉันชอบคุณค่ะ",
+            "ฉันชอบคุณค่ะ",
+            "เพราะชอบคุณค่ะ"
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell him you just want to talk to him.",
+          "answers": [
+            "ฉันแค่อยากคุยกับคุณค่ะ",
+            "แค่อยากคุยกับคุณค่ะ",
+            "ฉันอยากคุยกับคุณค่ะ"
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "flirt",
+      "text": [
+        "“คิดถึงผมเหรอครับ” ภีมถาม เขาหยุดทำกาแฟเลย",
+        "“ผมก็คิดถึงคุณเหมือนกันครับ ผมอยากคุยกับคุณ แต่ทุกเช้าคุณซื้อกาแฟแล้วก็ไปเลย”"
+      ],
+      "english": [
+        "“About me?” Phim asks. He stops making coffee.",
+        "“I think about you too. I want to talk to you, but every morning you buy your coffee and go.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he'd like to go and eat something with you.",
+          "answers": [
+            "ไปกินอะไรกันไหมคะ",
+            "ไปกินอะไรกับฉันไหมคะ",
+            "คุณอยากไปกินอะไรกับฉันไหมคะ"
+          ],
+          "to": "date"
+        },
+        {
+          "english": "Ask for an iced coffee.",
+          "answers": [
+            "ขอกาแฟเย็นค่ะ",
+            "เอากาแฟเย็นค่ะ",
+            "วันนี้เอากาแฟเย็นค่ะ"
+          ],
+          "to": "note"
+        }
+      ]
+    },
+    {
+      "id": "later",
+      "text": [
+        "“ได้ครับ” ภีมบอก",
+        "ที่ทำงาน ฉันเอากาแฟให้เพื่อน “ฉันชอบแก้วนี้มาก! พรุ่งนี้ฉันไปที่ร้านด้วยนะ”",
+        "ตอนเช้าเพื่อนก็ไปกับฉัน “ฉันชอบกาแฟใหม่ของคุณมากค่ะ เพื่อนคนนี้ซื้อกาแฟให้ฉันทุกเช้าเลย” เพื่อนบอกภีม แล้วก็ไปทำงานก่อน",
+        "“คุณให้เพื่อนดื่มเหรอครับ” ภีมถามฉัน “แล้วทำไมต้องมาซื้อให้เพื่อนทุกเช้าล่ะครับ”"
+      ],
+      "english": [
+        "“All right,” Phim says.",
+        "At work I give the coffee to my friend. “I love this one! I'm coming to the shop with you tomorrow.”",
+        "In the morning my friend goes with me. “I love your new coffee. My friend here buys me a coffee every morning,” my friend tells Phim, and then goes on to work.",
+        "“You gave it to your friend?” Phim asks me. “And why do you have to come and buy one for your friend every morning?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's because you like him.",
+          "answers": [
+            "เพราะฉันชอบคุณค่ะ",
+            "ฉันชอบคุณค่ะ",
+            "เพราะชอบคุณค่ะ"
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell him it's because she's your friend.",
+          "answers": [
+            "เพราะเขาเป็นเพื่อนฉันค่ะ",
+            "เขาเป็นเพื่อนฉันค่ะ",
+            "เพราะเป็นเพื่อนกันค่ะ"
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“ไม่ชอบกาแฟเหรอครับ” ภีมมองกาแฟ แล้วก็มองฉัน “แล้วทำไมซื้อทุกเช้าล่ะครับ”"
+      ],
+      "english": [
+        "“You don't like coffee?” Phim looks at the coffee, and then at me. “Then why do you buy it every morning?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's because you like him.",
+          "answers": [
+            "เพราะฉันชอบคุณค่ะ",
+            "ฉันชอบคุณค่ะ",
+            "เพราะชอบคุณค่ะ"
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell him you buy it for a friend.",
+          "answers": [
+            "ฉันซื้อให้เพื่อนค่ะ",
+            "ซื้อให้เพื่อนค่ะ",
+            "ฉันซื้อไปให้เพื่อนค่ะ"
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "truthlate",
+      "text": [
+        "“แต่คุณบอกว่าชอบมากไม่ใช่เหรอครับ”",
+        "“ฉันไม่รู้ว่าจะบอกคุณยังไงค่ะ”",
+        "“แล้วทำไมซื้อทุกเช้าล่ะครับ”"
+      ],
+      "english": [
+        "“But didn't you say you liked it a lot?”",
+        "“I didn't know how to tell you.”",
+        "“Then why do you buy it every morning?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's because you like him.",
+          "answers": [
+            "เพราะฉันชอบคุณค่ะ",
+            "ฉันชอบคุณค่ะ",
+            "เพราะชอบคุณค่ะ"
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell him you buy it for a friend.",
+          "answers": [
+            "ฉันซื้อให้เพื่อนค่ะ",
+            "ซื้อให้เพื่อนค่ะ",
+            "ฉันซื้อไปให้เพื่อนค่ะ"
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "“ซื้อให้เพื่อนทุกเช้าเลย คุณเป็นเพื่อนที่ดีมากเลยนะครับ” ภีมบอก",
+        "“ผมอยากคุยกับคุณบ้าง ไม่ใช่แค่ขายกาแฟ ตอนนี้คุณมีเวลาไหมครับ”"
+      ],
+      "english": [
+        "“For a friend, every single morning. You're a very good friend,” Phim says.",
+        "“I'd like to talk to you sometimes, not just sell you coffee. Do you have time now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you have time.",
+          "answers": [
+            "มีค่ะ",
+            "มีเวลาค่ะ",
+            "ฉันมีเวลาค่ะ"
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Tell him you have to go to work.",
+          "answers": [
+            "ฉันต้องไปทำงานแล้วค่ะ",
+            "ต้องไปทำงานแล้วค่ะ"
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "nocoffee",
+      "text": [
+        "“ไม่เอากาแฟเหรอครับ” ภีมถาม “งั้นวันนี้เอาอะไรดีครับ”"
+      ],
+      "english": [
+        "“No coffee?” Phim asks. “Then what would you like today?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask for some water.",
+          "answers": [
+            "ขอน้ำค่ะ",
+            "ขอน้ำหน่อยค่ะ",
+            "เอาน้ำค่ะ"
+          ],
+          "to": "water"
+        },
+        {
+          "english": "Tell him you just want to talk to him.",
+          "answers": [
+            "ฉันแค่อยากคุยกับคุณค่ะ",
+            "แค่อยากคุยกับคุณค่ะ",
+            "ฉันอยากคุยกับคุณค่ะ"
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "text": [
+        "ภีมเอาน้ำมาให้ฉัน เขาไม่เอาเงิน ฉันนั่งดื่มอยู่ในร้าน",
+        "ตอนนี้ไม่มีคนมาซื้อกาแฟ เขาก็เลยเดินมาหาฉัน “ผมนั่งด้วยได้ไหมครับ”"
+      ],
+      "english": [
+        "Phim brings me some water. He won't take any money. I sit in the shop and drink it.",
+        "Nobody is coming to buy coffee right now, so he walks over to me. “Can I sit with you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, he can.",
+          "answers": [
+            "ได้ค่ะ",
+            "ได้ค่ะ นั่งเลยค่ะ",
+            "นั่งได้ค่ะ"
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Tell him you have to go to work.",
+          "answers": [
+            "ฉันต้องไปทำงานแล้วค่ะ",
+            "ต้องไปทำงานแล้วค่ะ"
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "ภีมนั่งคุยกับฉัน เราคุยกันเรื่องที่บ้าน เรื่องเพื่อน เรื่องหนังสือที่ชอบ ไม่มีใครพูดเรื่องกาแฟเลย",
+        "“คุณรู้ไหม ทุกเช้าผมรอให้คุณมาที่ร้าน” เขาบอก"
+      ],
+      "english": [
+        "Phim sits and talks with me. We talk about home, about friends, about books we like. Nobody says a word about coffee.",
+        "“You know, every morning I wait for you to come,” he says."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he'd like to go and eat something with you.",
+          "answers": [
+            "ไปกินอะไรกันไหมคะ",
+            "ไปกินอะไรกับฉันไหมคะ",
+            "คุณอยากไปกินอะไรกับฉันไหมคะ"
+          ],
+          "to": "date"
+        },
+        {
+          "english": "Ask him if you can come again tomorrow.",
+          "answers": [
+            "พรุ่งนี้ฉันมาอีกได้ไหมคะ",
+            "พรุ่งนี้มาอีกได้ไหมคะ",
+            "ฉันมาอีกพรุ่งนี้ได้ไหมคะ"
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "like",
+      "text": [
+        "“ชอบผมเหรอครับ” ภีมถาม",
+        "“ค่ะ ฉันไม่ชอบกาแฟ แต่ฉันชอบคนทำกาแฟ”",
+        "“ผมก็ชอบคุณครับ แต่ผมไม่รู้ว่าจะพูดยังไง ก็เลยพูดแต่เรื่องกาแฟ”"
+      ],
+      "english": [
+        "“You like me?” Phim asks.",
+        "“Yes. I don't like coffee, but I like the man who makes it.”",
+        "“I like you too. But I didn't know how to say it, so I only ever talked about coffee.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he'd like to go and eat something with you.",
+          "answers": [
+            "ไปกินอะไรกันไหมคะ",
+            "ไปกินอะไรกับฉันไหมคะ",
+            "คุณอยากไปกินอะไรกับฉันไหมคะ"
+          ],
+          "to": "date"
+        },
+        {
+          "english": "Ask him if you can come again tomorrow.",
+          "answers": [
+            "พรุ่งนี้ฉันมาอีกได้ไหมคะ",
+            "พรุ่งนี้มาอีกได้ไหมคะ",
+            "ฉันมาอีกพรุ่งนี้ได้ไหมคะ"
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "date",
+      "text": [
+        "“ไปครับ! คืนนี้เลยได้ไหมครับ”",
+        "เราไปกินที่ร้านอาหารของเพื่อนเขา เราคุยกันจนไม่มีคนอื่นอยู่ในร้านแล้ว",
+        "“เอากาแฟไหม” เพื่อนเขาถาม",
+        "“ไม่เอา” ภีมบอก “คืนนี้ไม่พูดเรื่องกาแฟ”"
+      ],
+      "english": [
+        "“Yes! How about tonight?”",
+        "We eat at his friend's restaurant. We talk until there's nobody else left in the place.",
+        "“Would you like coffee?” his friend asks.",
+        "“No,” Phim says. “No talk about coffee tonight.”"
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "“ได้สิครับ! พรุ่งนี้มานั่งคุยกันนะครับ ไม่ต้องซื้ออะไรก็ได้”",
+        "ตอนนี้ฉันไปที่ร้านทุกเช้า ฉันนั่งดื่มน้ำ แล้วก็คุยกับภีมก่อนไปทำงาน",
+        "แต่ที่ทำงาน เพื่อนฉันถามว่า “แล้วกาแฟของฉันล่ะ”"
+      ],
+      "english": [
+        "“Of course! Come and sit and talk tomorrow. You don't have to buy anything.”",
+        "Now I go to the shop every morning. I sit and drink water, and talk with Phim before work.",
+        "But at work my friend asks, “What about my coffee?”"
+      ]
+    },
+    {
+      "id": "note",
+      "text": [
+        "“ได้ครับ” ภีมทำกาแฟ แล้วก็เขียนอะไรไว้ที่แก้ว ฉันไม่เห็น เพราะฉันมองแต่หน้าเขา",
+        "ที่ทำงาน ฉันเอากาแฟให้เพื่อนเหมือนทุกเช้า เพื่อนอ่านที่ภีมเขียนไว้ “คืนนี้ไปกินอะไรกับผมไหมครับ จากภีม”",
+        "“ภีมนี่ใคร” เพื่อนถาม “ทำไมเขาอยากไปกินกับฉัน”",
+        "“ไม่ใช่เธอ!” ฉันบอก “เขาอยากไปกับฉัน!”"
+      ],
+      "english": [
+        "“All right.” Phim makes the coffee, and he writes something on the cup. I don't see it, because I'm only looking at his face.",
+        "At work I give the coffee to my friend, as I do every morning. My friend reads what Phim wrote. “Will you go and eat with me tonight? From Phim.”",
+        "“Who's Phim?” my friend asks. “Why does he want to go and eat with me?”",
+        "“Not you!” I say. “He wants to go with me!”"
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "“ครับ เจอกันพรุ่งนี้นะครับ” ภีมบอก",
+        "ตอนเช้าฉันก็ไปที่ร้านอีก “วันนี้เอาอะไรครับ” เขาถาม",
+        "ฉันอยากบอกว่าฉันชอบเขา แต่ฉันบอกว่า “ขอกาแฟเย็นค่ะ”",
+        "เพื่อนที่ทำงานก็ได้ดื่มกาแฟอีกแล้ว"
+      ],
+      "english": [
+        "“OK. See you tomorrow,” Phim says.",
+        "In the morning I go to the shop again. “What would you like today?” he asks.",
+        "I want to tell him that I like him. But I say, “An iced coffee, please.”",
+        "So my friend at work gets to drink coffee again."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,494 @@
+{
+  "language": "ita",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "Il posto fisso",
+  "title_english": "A Job for Life",
+  "genre": "satire",
+  "names": [
+    "Mazza",
+    "Loredana"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "posto fisso"
+      ],
+      "english": "permanent job"
+    },
+    {
+      "forms": [
+        "ufficio",
+        "mio ufficio",
+        "suo ufficio"
+      ],
+      "english": "office"
+    },
+    {
+      "forms": [
+        "timbro"
+      ],
+      "english": "stamp"
+    },
+    {
+      "forms": [
+        "bar"
+      ],
+      "english": "bar"
+    },
+    {
+      "forms": [
+        "faceva"
+      ],
+      "english": "did, used to do"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Finalmente ho un lavoro! È un posto fisso, in un grande ufficio, e mia madre è molto felice.",
+        "«Ecco il suo ufficio» mi dice il signor Mazza.",
+        "«Grazie. E che cosa devo fare?»",
+        "«Non lo so».",
+        "«Non lo sa?»",
+        "«No. Ma è un posto fisso!»"
+      ],
+      "english": [
+        "At last I have a job! It's a permanent job, in a big office, and my mother is very happy.",
+        "“Here's your office,” Mr Mazza tells me.",
+        "“Thank you. And what do I have to do?”",
+        "“I don't know.”",
+        "“You don't know?”",
+        "“No. But it's a permanent job!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him who was here before.",
+          "answers": [
+            "Chi c'era prima?",
+            "Chi c'era qui prima?",
+            "Chi c'era prima di me?"
+          ],
+          "to": "before"
+        },
+        {
+          "english": "Ask him who knows.",
+          "answers": [
+            "Chi lo sa?",
+            "E chi lo sa?",
+            "Allora chi lo sa?"
+          ],
+          "to": "who"
+        }
+      ]
+    },
+    {
+      "id": "before",
+      "text": [
+        "«Un uomo. Era qui ogni giorno, sempre. Poi è morto».",
+        "«E lui che cosa faceva qui, ogni giorno?»",
+        "«Non lo so. Ma forse lo sa Loredana. È qui da sempre»."
+      ],
+      "english": [
+        "“A man. He was here every day, always. Then he died.”",
+        "“And what did he do here, every day?”",
+        "“I don't know. But maybe Loredana knows. She's been here for ever.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to talk to Loredana.",
+          "answers": [
+            "Voglio parlare con Loredana.",
+            "Vorrei parlare con Loredana."
+          ],
+          "to": "lore"
+        },
+        {
+          "english": "Ask him what he himself does.",
+          "answers": [
+            "E lei che cosa fa?",
+            "E lei cosa fa?",
+            "E lei che cosa fa qui?"
+          ],
+          "to": "mazza"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "«Nessuno. O forse Loredana. È qui da sempre»."
+      ],
+      "english": [
+        "“Nobody. Or maybe Loredana. She's been here for ever.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to talk to Loredana.",
+          "answers": [
+            "Voglio parlare con Loredana.",
+            "Vorrei parlare con Loredana."
+          ],
+          "to": "lore"
+        },
+        {
+          "english": "Ask him what he himself does.",
+          "answers": [
+            "E lei che cosa fa?",
+            "E lei cosa fa?",
+            "E lei che cosa fa qui?"
+          ],
+          "to": "mazza"
+        }
+      ]
+    },
+    {
+      "id": "mazza",
+      "text": [
+        "«Io? Io devo dire a tutti dov'è il loro ufficio. Ecco, per oggi ho finito! Adesso posso andare a mangiare»."
+      ],
+      "english": [
+        "“Me? I have to tell everyone where their office is. There, I've finished for today! Now I can go and eat.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to talk to Loredana.",
+          "answers": [
+            "Voglio parlare con Loredana.",
+            "Vorrei parlare con Loredana."
+          ],
+          "to": "lore"
+        },
+        {
+          "english": "Say that you want to go to your office.",
+          "answers": [
+            "Voglio andare nel mio ufficio.",
+            "Vado nel mio ufficio."
+          ],
+          "to": "office"
+        }
+      ]
+    },
+    {
+      "id": "office",
+      "text": [
+        "Il mio ufficio è bello, ma nessuno mi dice che cosa fare.",
+        "Ed ecco una signora.",
+        "«È questo l'ufficio del timbro? Io ho un bar, ma senza il timbro non posso lavorare. E ogni ufficio mi dice di no!»"
+      ],
+      "english": [
+        "My office is nice, but nobody tells me what to do.",
+        "And here comes a lady.",
+        "“Is this the stamp office? I have a bar, but without the stamp I can't work. And every office tells me no!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that this isn't the office.",
+          "answers": [
+            "Non è questo l'ufficio.",
+            "No, non è questo l'ufficio.",
+            "Non è questo l'ufficio, signora."
+          ],
+          "to": "away2"
+        },
+        {
+          "english": "Tell her that you want to help her.",
+          "answers": [
+            "La voglio aiutare.",
+            "La voglio aiutare, signora."
+          ],
+          "to": "help2"
+        }
+      ]
+    },
+    {
+      "id": "lore",
+      "text": [
+        "Loredana ha un libro e qualcosa da mangiare, ma non sembra avere molto da fare.",
+        "«Ciao! Tu sai che cosa devo fare qui?»",
+        "«No. Non so nemmeno che cosa devo fare io!»",
+        "«E allora cosa fai tutto il giorno?»",
+        "«Mi piace leggere. E se qualcuno ha bisogno di qualcosa, devi solo dire: “Non è questo l'ufficio”. È facile!»",
+        "Ed ecco una signora.",
+        "«È questo l'ufficio del timbro? Io ho un bar, ma senza il timbro non posso lavorare. E ogni ufficio mi dice di no!»"
+      ],
+      "english": [
+        "Loredana has a book and something to eat, but she doesn't seem to have much to do.",
+        "“Hi! Do you know what I have to do here?”",
+        "“No. I don't even know what I have to do!”",
+        "“So what do you do all day?”",
+        "“I like reading. And if someone needs something, you just have to say: ‘This isn't the office.’ It's easy!”",
+        "And here comes a lady.",
+        "“Is this the stamp office? I have a bar, but without the stamp I can't work. And every office tells me no!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that this isn't the office.",
+          "answers": [
+            "Non è questo l'ufficio.",
+            "No, non è questo l'ufficio.",
+            "Non è questo l'ufficio, signora."
+          ],
+          "to": "away"
+        },
+        {
+          "english": "Tell her that you want to help her.",
+          "answers": [
+            "La voglio aiutare.",
+            "La voglio aiutare, signora."
+          ],
+          "to": "help"
+        }
+      ]
+    },
+    {
+      "id": "away2",
+      "text": [
+        "«Molto bene!» mi dice una donna. «Io sono Loredana. È così che si fa. Adesso puoi andare a mangiare».",
+        "Ma la signora è ancora lì fuori, e sembra triste."
+      ],
+      "english": [
+        "“Very good!” a woman tells me. “I'm Loredana. That's how it's done. Now you can go and eat.”",
+        "But the lady is still out there, and she looks sad."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to help her.",
+          "answers": [
+            "Signora, la voglio aiutare.",
+            "La voglio aiutare."
+          ],
+          "to": "help2"
+        },
+        {
+          "english": "Go and eat.",
+          "answers": [
+            "Vado a mangiare.",
+            "Voglio andare a mangiare."
+          ],
+          "to": "end_sit"
+        }
+      ]
+    },
+    {
+      "id": "away",
+      "text": [
+        "«Molto bene!» mi dice Loredana. «È così che si fa. Adesso puoi andare a mangiare».",
+        "Ma la signora è ancora lì fuori, e sembra triste."
+      ],
+      "english": [
+        "“Very good!” Loredana tells me. “That's how it's done. Now you can go and eat.”",
+        "But the lady is still out there, and she looks sad."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to help her.",
+          "answers": [
+            "Signora, la voglio aiutare.",
+            "La voglio aiutare."
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Go and eat.",
+          "answers": [
+            "Vado a mangiare.",
+            "Voglio andare a mangiare."
+          ],
+          "to": "end_sit"
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "text": [
+        "Io e la signora andiamo nel mio ufficio.",
+        "Lì c'è una cosa di cui nessuno mi ha parlato: un timbro! E il timbro dice: «VA BENE».",
+        "«È quello!» dice la signora, felice."
+      ],
+      "english": [
+        "The lady and I go to my office.",
+        "There's something there that nobody has told me about: a stamp! And the stamp says: “ALL RIGHT”.",
+        "“That's the one!” says the lady, happy."
+      ],
+      "choices": [
+        {
+          "english": "Tell her: here's the stamp.",
+          "answers": [
+            "Ecco il timbro.",
+            "Ecco il timbro, signora."
+          ],
+          "to": "stamp"
+        },
+        {
+          "english": "Say that first you want to talk to Mr Mazza.",
+          "answers": [
+            "Prima voglio parlare con il signor Mazza.",
+            "Prima vorrei parlare con il signor Mazza."
+          ],
+          "to": "askm"
+        }
+      ]
+    },
+    {
+      "id": "help2",
+      "text": [
+        "Nel mio ufficio c'è una cosa di cui nessuno mi ha parlato: un timbro! E il timbro dice: «VA BENE».",
+        "«È quello!» dice la signora, felice."
+      ],
+      "english": [
+        "In my office there's something nobody has told me about: a stamp! And the stamp says: “ALL RIGHT”.",
+        "“That's the one!” says the lady, happy."
+      ],
+      "choices": [
+        {
+          "english": "Tell her: here's the stamp.",
+          "answers": [
+            "Ecco il timbro.",
+            "Ecco il timbro, signora."
+          ],
+          "to": "stamp"
+        },
+        {
+          "english": "Say that first you want to talk to Mr Mazza.",
+          "answers": [
+            "Prima voglio parlare con il signor Mazza.",
+            "Prima vorrei parlare con il signor Mazza."
+          ],
+          "to": "askm"
+        }
+      ]
+    },
+    {
+      "id": "askm",
+      "text": [
+        "«Un timbro? Qui da noi?» Il signor Mazza ha paura. «No, no! Se lo facciamo per la signora, poi lo dobbiamo fare per tutti. E allora dobbiamo lavorare!»"
+      ],
+      "english": [
+        "“A stamp? Here?” Mr Mazza is scared. “No, no! If we do it for the lady, then we have to do it for everyone. And then we have to work!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the lady: here's the stamp.",
+          "answers": [
+            "Ecco il timbro, signora.",
+            "Ecco il timbro.",
+            "Signora, ecco il timbro."
+          ],
+          "to": "stamp"
+        },
+        {
+          "english": "Tell the lady that you're sorry, but you can't.",
+          "answers": [
+            "Mi dispiace, signora, non posso.",
+            "Mi dispiace, non posso."
+          ],
+          "to": "end_sit"
+        }
+      ]
+    },
+    {
+      "id": "stamp",
+      "text": [
+        "E così il bar della signora «VA BENE»! E il timbro è di nuovo nel mio ufficio.",
+        "«Grazie!» dice la signora. «Finalmente posso lavorare! E se un giorno non vuole più il posto fisso, io ho un lavoro per lei al bar».",
+        "La signora parla del timbro a tutti. E il giorno dopo la gente è già qui fuori: tutti hanno bisogno di un timbro!",
+        "Il signor Mazza e Loredana hanno paura.",
+        "«E adesso che cosa facciamo?» dice lui."
+      ],
+      "english": [
+        "And so the lady's bar is “ALL RIGHT”! And the stamp is back in my office.",
+        "“Thank you!” says the lady. “At last I can work! And if one day you don't want the permanent job any more, I have a job for you at the bar.”",
+        "The lady tells everyone about the stamp. And the next day people are already outside: everyone needs a stamp!",
+        "Mr Mazza and Loredana are scared.",
+        "“And now what do we do?” he says."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have to work.",
+          "answers": [
+            "Dobbiamo lavorare.",
+            "Adesso dobbiamo lavorare."
+          ],
+          "to": "end_work"
+        },
+        {
+          "english": "Lie: say that the stamp isn't there any more.",
+          "answers": [
+            "Il timbro non c'è più.",
+            "Non c'è più il timbro."
+          ],
+          "to": "end_hide"
+        },
+        {
+          "english": "Say that you want to work at the bar.",
+          "answers": [
+            "Voglio lavorare al bar.",
+            "Io voglio lavorare al bar.",
+            "Vorrei lavorare al bar."
+          ],
+          "to": "end_bar"
+        }
+      ]
+    },
+    {
+      "id": "end_sit",
+      "text": [
+        "La signora va via senza il timbro.",
+        "Da allora sono qui ogni giorno. C'è sempre un libro da leggere, qualcosa da mangiare e niente da fare.",
+        "Mia madre è felice: ho un posto fisso.",
+        "Ma il bar della signora non c'è più."
+      ],
+      "english": [
+        "The lady leaves without the stamp.",
+        "Since then I've been here every day. There's always a book to read, something to eat and nothing to do.",
+        "My mother is happy: I have a permanent job.",
+        "But the lady's bar isn't there any more."
+      ]
+    },
+    {
+      "id": "end_work",
+      "text": [
+        "Adesso so che cosa devo fare. Io ho il timbro, e Loredana parla con le persone. E la gente va a casa felice.",
+        "«Lavorare mi piace!» dice Loredana, felice.",
+        "E il signor Mazza? Anche lui fa qualcosa. Dice a tutti dov'è il mio ufficio."
+      ],
+      "english": [
+        "Now I know what I have to do. I have the stamp, and Loredana talks to the people. And the people go home happy.",
+        "“I like working!” says Loredana, happy.",
+        "And Mr Mazza? He does something too. He tells everyone where my office is."
+      ]
+    },
+    {
+      "id": "end_hide",
+      "text": [
+        "«Non è questo l'ufficio» dice Loredana a tutti.",
+        "E la gente va via. Il signor Mazza è molto felice: non dobbiamo più lavorare!",
+        "Il timbro è a casa, con me. Ho un posto fisso, e niente da fare. Ma ogni giorno, qui fuori, c'è ancora qualcuno che ha bisogno del timbro."
+      ],
+      "english": [
+        "“This isn't the office,” Loredana tells everyone.",
+        "And the people go away. Mr Mazza is very happy: we don't have to work any more!",
+        "The stamp is at home, with me. I have a permanent job, and nothing to do. But every day, outside, there's still someone who needs the stamp."
+      ]
+    },
+    {
+      "id": "end_bar",
+      "text": [
+        "«Ma è un posto fisso!» dice il signor Mazza.",
+        "Io vado via lo stesso. Il timbro adesso è di Loredana.",
+        "Adesso sono al bar ogni giorno. C'è sempre molto da fare, e io so che cosa devo fare.",
+        "Mia madre non è felice. «E il posto fisso?» mi dice.",
+        "«Mamma, vuoi qualcosa da mangiare?»"
+      ],
+      "english": [
+        "“But it's a permanent job!” says Mr Mazza.",
+        "I leave all the same. The stamp is Loredana's now.",
+        "Now I'm at the bar every day. There's always a lot to do, and I know what I have to do.",
+        "My mother isn't happy. “What about the permanent job?” she says to me.",
+        "“Mum, do you want something to eat?”"
+      ]
+    }
+  ]
+}

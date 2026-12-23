@@ -1,0 +1,617 @@
+{
+  "language": "zho-hans",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "别告诉奶奶",
+  "title_english": "Don't Tell Grandma",
+  "genre": "hospital drama",
+  "names": [
+    "沈",
+    "傅"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "病"
+      ],
+      "english": "illness"
+    },
+    {
+      "forms": [
+        "孙女"
+      ],
+      "english": "granddaughter (a son's daughter)"
+    },
+    {
+      "forms": [
+        "夏天"
+      ],
+      "english": "summer"
+    },
+    {
+      "forms": [
+        "治好",
+        "治不好"
+      ],
+      "english": "to cure (治不好: can't be cured)"
+    },
+    {
+      "forms": [
+        "窗外"
+      ],
+      "english": "outside the window"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "我是沈医生。傅奶奶在我们医院已经住了几天了。昨天，她的检查结果出来了，我马上告诉了她的儿子。她病得很厉害，没有药能治好。她可能活不到夏天。",
+        "傅奶奶还不知道。今天，她的儿子和孙女来到了我的办公室。",
+        "“沈医生，请别告诉我妈，”傅先生说，“您就说她没事。”",
+        "“可是奶奶最不喜欢别人说谎。”孙女说。"
+      ],
+      "english": [
+        "I'm Dr. Shen. Granny Fu has been in our hospital for a few days now. Yesterday her test results came back, and I told her son right away. She's seriously ill, and there's no medicine that can cure it. She may not live until summer.",
+        "Granny Fu doesn't know yet. Today her son and her granddaughter have come to my office.",
+        "“Dr. Shen, please don't tell my mom,” says Mr. Fu. “Just say she's fine.”",
+        "“But Grandma really doesn't like it when people lie,” says the granddaughter."
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you won't tell her.",
+          "answers": [
+            "好，我不告诉她。",
+            "好的，我不告诉她。",
+            "好，我不会告诉她的。"
+          ],
+          "to": "agree"
+        },
+        {
+          "english": "Tell him that she should know.",
+          "answers": [
+            "她应该知道。",
+            "我觉得她应该知道。",
+            "您应该让她知道。"
+          ],
+          "to": "should"
+        },
+        {
+          "english": "Ask him why he doesn't want to tell her.",
+          "answers": [
+            "您为什么不想告诉她？",
+            "您为什么不想让她知道？",
+            "为什么不告诉她？"
+          ],
+          "to": "fear"
+        }
+      ]
+    },
+    {
+      "id": "fear",
+      "text": [
+        "“因为我爸，”傅先生说，“他得的也是这种病。医生告诉他以后，他就不说话，也不吃东西了。没过多久，他就去世了。我怕我妈也会这样。”",
+        "“爷爷是爷爷，奶奶是奶奶，”孙女说，“他们不一样。”"
+      ],
+      "english": [
+        "“Because of my dad,” says Mr. Fu. “He had this illness too. After the doctor told him, he stopped talking and stopped eating. Before long, he passed away. I'm afraid it will be the same with my mom.”",
+        "“Grandpa was Grandpa, and Grandma is Grandma,” says the granddaughter. “They're different.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you won't tell her.",
+          "answers": [
+            "好，我不告诉她。",
+            "好的，我不告诉她。",
+            "好，我不会告诉她的。"
+          ],
+          "to": "agree"
+        },
+        {
+          "english": "Say you want to ask her if she wants to know.",
+          "answers": [
+            "我想问她想不想知道。",
+            "我去问她想不想知道。",
+            "我先问她想不想知道。"
+          ],
+          "to": "room"
+        }
+      ]
+    },
+    {
+      "id": "should",
+      "text": [
+        "“您不明白！”傅先生站了起来，“我爸得的也是这种病。医生告诉他以后，他就不说话，也不吃东西了。没过多久，他就去世了。我不能让我妈也这样！”",
+        "“爸，你坐下，”孙女说，“奶奶不是爷爷。”"
+      ],
+      "english": [
+        "“You don't understand!” Mr. Fu stands up. “My dad had this illness too. After the doctor told him, he stopped talking and stopped eating. Before long, he passed away. I can't let that happen to my mom!”",
+        "“Dad, sit down,” says the granddaughter. “Grandma isn't Grandpa.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you won't tell her.",
+          "answers": [
+            "好，我不告诉她。",
+            "好的，我不告诉她。",
+            "好，我不会告诉她的。"
+          ],
+          "to": "agree"
+        },
+        {
+          "english": "Tell him that you can't lie to her.",
+          "answers": [
+            "我不能对她说谎。",
+            "我不会对她说谎。",
+            "对不起，我不能说谎。"
+          ],
+          "to": "room"
+        },
+        {
+          "english": "Tell him to tell her himself.",
+          "answers": [
+            "那您自己告诉她吧。",
+            "您自己告诉她吧。",
+            "那您自己跟她说吧。"
+          ],
+          "to": "son"
+        }
+      ]
+    },
+    {
+      "id": "son",
+      "text": [
+        "“我自己告诉她？”傅先生坐下了，“我不行。我一看见她就想哭。”",
+        "“我跟你一起去，”孙女拉着他的手说，“沈医生也跟我们去，好吗？”",
+        "傅先生过了很久才站起来。我知道，他还是很害怕。"
+      ],
+      "english": [
+        "“Tell her myself?” Mr. Fu sits back down. “I can't. I want to cry as soon as I see her.”",
+        "“I'll go with you,” the granddaughter says, taking his hand. “Dr. Shen will come with us too, right?”",
+        "It's a long time before Mr. Fu gets up. I can tell he's still very scared."
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll all go together.",
+          "answers": [
+            "好，我们一起去。",
+            "好的，我们一起去吧。",
+            "好，我跟你们一起去。"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Tell him you'll go and talk to her first.",
+          "answers": [
+            "我先去跟她谈谈。",
+            "我先跟她谈谈。",
+            "我想先跟她谈谈。"
+          ],
+          "to": "room"
+        }
+      ]
+    },
+    {
+      "id": "agree",
+      "text": [
+        "“谢谢您，”傅先生说，“您就说她太累了。”",
+        "我一个人去看傅奶奶。她正在吃苹果，看见我，也给了我一个。“坐吧，”她说，“我儿子说我只是太累了。可是以前他一个月来看我一次，现在他每天来两次。”",
+        "“我问你一件事，”她说，“我一辈子没坐过飞机，很想坐一次。票钱我都准备好了，可是我儿子说，现在太冷了，等夏天再去。你是医生，你告诉我，我能等到夏天吗？”"
+      ],
+      "english": [
+        "“Thank you,” says Mr. Fu. “Just say she's been overtired.”",
+        "I go to see Granny Fu alone. She's eating an apple, and when she sees me, she gives me one too. “Sit down,” she says. “My son says I'm just overtired. But he used to come and see me once a month, and now he comes twice a day.”",
+        "“Let me ask you something,” she says. “I've never been on a plane in my life, and I'd really like to go just once. I have the money ready for the ticket, but my son says it's too cold now, and to wait for summer. You're a doctor. Tell me, can I wait until summer?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, she can go in the summer.",
+          "answers": [
+            "能，您夏天再去吧。",
+            "可以，您夏天去吧。",
+            "能，您可以夏天去。"
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell her no, she won't live until summer.",
+          "answers": [
+            "对不起，您等不到夏天了。",
+            "您等不到夏天了。",
+            "您可能等不到夏天了。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Ask her why she doesn't ask her son.",
+          "answers": [
+            "您为什么不问您儿子？",
+            "您怎么不问您儿子？",
+            "为什么不问您儿子？"
+          ],
+          "to": "asks"
+        }
+      ]
+    },
+    {
+      "id": "room",
+      "text": [
+        "“那您去跟她谈谈吧，”傅先生最后说，“可是请您小心一点。”",
+        "我一个人去看傅奶奶。她正在吃苹果，看见我，也给了我一个。“坐吧，”她说，“我儿子说我只是太累了。可是以前他一个月来看我一次，现在他每天来两次。”",
+        "“您想知道检查的结果吗？”我问。",
+        "“我只想知道一件事，”她说，“我一辈子没坐过飞机，很想坐一次。票钱我都准备好了，可是我儿子说，现在太冷了，等夏天再去。你告诉我，我能等到夏天吗？”"
+      ],
+      "english": [
+        "“Then go and talk to her,” Mr. Fu says in the end. “But please be careful.”",
+        "I go to see Granny Fu alone. She's eating an apple, and when she sees me, she gives me one too. “Sit down,” she says. “My son says I'm just overtired. But he used to come and see me once a month, and now he comes twice a day.”",
+        "“Do you want to know your test results?” I ask.",
+        "“I only want to know one thing,” she says. “I've never been on a plane in my life, and I'd really like to go just once. I have the money ready for the ticket, but my son says it's too cold now, and to wait for summer. Tell me, can I wait until summer?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, she can go in the summer.",
+          "answers": [
+            "能，您夏天再去吧。",
+            "可以，您夏天去吧。",
+            "能，您可以夏天去。"
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell her no, she won't live until summer.",
+          "answers": [
+            "对不起，您等不到夏天了。",
+            "您等不到夏天了。",
+            "您可能等不到夏天了。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Ask her why she doesn't ask her son.",
+          "answers": [
+            "您为什么不问您儿子？",
+            "您怎么不问您儿子？",
+            "为什么不问您儿子？"
+          ],
+          "to": "asks"
+        }
+      ]
+    },
+    {
+      "id": "asks",
+      "text": [
+        "“我问过了，”傅奶奶说，“他说我没事，然后就去了厕所。我听见他在里面哭。”",
+        "“他是怕您担心。”我说。",
+        "“可是他这样，我更担心，”她说，“沈医生，我不怕知道。我就怕大家都不敢告诉我。”"
+      ],
+      "english": [
+        "“I did ask,” says Granny Fu. “He said I was fine, and then he went to the bathroom. I heard him crying in there.”",
+        "“He's afraid you'll worry,” I say.",
+        "“But I worry more when he's like this,” she says. “Dr. Shen, I'm not afraid of knowing. What I'm afraid of is that nobody dares to tell me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll ask her son to come in.",
+          "answers": [
+            "我去叫您儿子进来。",
+            "我去请您儿子进来。",
+            "我去叫他来。"
+          ],
+          "to": "tell_a"
+        },
+        {
+          "english": "Tell her no, she won't live until summer.",
+          "answers": [
+            "对不起，您等不到夏天了。",
+            "您等不到夏天了。",
+            "您可能等不到夏天了。"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“我病得很厉害吗？”她问。",
+        "“是。”我说。我把检查的结果都告诉了她。“没有药能治好这个病，可是我会帮您，让您不那么疼。”",
+        "傅奶奶把苹果吃完了。“谢谢你，”她说，“那我不等夏天了，我现在就去坐飞机。”",
+        "然后她拉住我的手：“可是，别告诉我儿子我知道了。他比我还害怕。你就跟他说，坐了飞机，我的病会好一点。”"
+      ],
+      "english": [
+        "“Am I seriously ill?” she asks.",
+        "“Yes,” I say. I tell her all the results. “There's no medicine that can cure it, but I'll help you, so that it doesn't hurt so much.”",
+        "Granny Fu finishes her apple. “Thank you,” she says. “Then I won't wait for summer. I'll go on a plane now.”",
+        "Then she takes hold of my hand. “But don't tell my son that I know. He's more scared than I am. Just tell him that I'll feel a bit better if I go on a plane.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, you won't tell him.",
+          "answers": [
+            "好，我不告诉他。",
+            "好的，我不告诉他。",
+            "好，我不会告诉他的。"
+          ],
+          "to": "secret"
+        },
+        {
+          "english": "Tell her that she should tell him.",
+          "answers": [
+            "您应该告诉他。",
+            "我觉得您应该告诉他。",
+            "您应该自己告诉他。"
+          ],
+          "to": "e_talk"
+        }
+      ]
+    },
+    {
+      "id": "secret",
+      "text": [
+        "傅先生和孙女在外面等我。",
+        "“您告诉她了吗？”傅先生马上问。",
+        "“她想坐飞机。”我说。",
+        "“现在？”傅先生更担心了，“她为什么不等夏天了？您是不是告诉她了？”"
+      ],
+      "english": [
+        "Mr. Fu and the granddaughter are waiting for me outside.",
+        "“Did you tell her?” Mr. Fu asks at once.",
+        "“She wants to go on a plane,” I say.",
+        "“Now?” Mr. Fu is even more worried. “Why isn't she waiting for summer anymore? Did you tell her?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, you didn't tell her.",
+          "answers": [
+            "没有，我没告诉她。",
+            "没有，我什么都没告诉她。",
+            "我没有告诉她。"
+          ],
+          "to": "e_fly"
+        },
+        {
+          "english": "Tell him the truth: she knows.",
+          "answers": [
+            "对不起，她已经知道了。",
+            "她都知道了。",
+            "其实她已经知道了。"
+          ],
+          "to": "e_talk"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "傅先生和孙女走进了房间，我跟在后面。傅奶奶正在吃苹果。傅先生看着她，说不出话来。",
+        "“你说吧，”傅奶奶对他说，“以前你一个月来看我一次，现在你每天来两次，我知道有事。”",
+        "傅先生还是说不出来。",
+        "“那我来问，”她说，“我一辈子没坐过飞机，很想坐一次。你说现在太冷，等夏天再去。我能等到夏天吗？”",
+        "傅先生看着我。"
+      ],
+      "english": [
+        "Mr. Fu and the granddaughter go into the room, and I follow them. Granny Fu is eating an apple. Mr. Fu looks at her and can't get a word out.",
+        "“Go on, say it,” Granny Fu tells him. “You used to come and see me once a month, and now you come twice a day. I know something's wrong.”",
+        "Mr. Fu still can't say it.",
+        "“Then I'll ask,” she says. “I've never been on a plane in my life, and I'd really like to go just once. You said it's too cold now, and to wait for summer. Can I wait until summer?”",
+        "Mr. Fu looks at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell Mr. Fu that he should say it.",
+          "answers": [
+            "傅先生，您说吧。",
+            "您告诉她吧。",
+            "您自己跟她说吧。"
+          ],
+          "to": "e_son"
+        },
+        {
+          "english": "Tell Granny Fu the truth yourself.",
+          "answers": [
+            "对不起，您等不到夏天了。",
+            "傅奶奶，您等不到夏天了。",
+            "您可能等不到夏天了。"
+          ],
+          "to": "e_doc"
+        }
+      ]
+    },
+    {
+      "id": "tell_a",
+      "text": [
+        "我在外面找到了傅先生和孙女。“您妈妈听见您哭了，”我对傅先生说，“她说她不怕知道，就怕没人敢告诉她。”",
+        "“那我自己告诉她。”傅先生最后说。",
+        "我们一起进去了。可是他一看见傅奶奶，就说不出话来了。",
+        "“你说吧，”傅奶奶对他说，“我能等到夏天吗？”",
+        "傅先生看着我。"
+      ],
+      "english": [
+        "I find Mr. Fu and the granddaughter outside. “Your mother heard you crying,” I tell Mr. Fu. “She says she isn't afraid of knowing. She's only afraid that nobody dares to tell her.”",
+        "“Then I'll tell her myself,” Mr. Fu says in the end.",
+        "We go in together. But as soon as he sees Granny Fu, he can't get a word out.",
+        "“Go on, say it,” Granny Fu tells him. “Can I wait until summer?”",
+        "Mr. Fu looks at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell Mr. Fu that he should say it.",
+          "answers": [
+            "傅先生，您说吧。",
+            "您告诉她吧。",
+            "您自己跟她说吧。"
+          ],
+          "to": "e_son"
+        },
+        {
+          "english": "Tell Granny Fu the truth yourself.",
+          "answers": [
+            "对不起，您等不到夏天了。",
+            "傅奶奶，您等不到夏天了。",
+            "您可能等不到夏天了。"
+          ],
+          "to": "e_doc"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "“那就好！”傅奶奶高兴地说，“我儿子没说谎。那我就等夏天。”",
+        "从那天开始，她每天都说飞机的事。她问护士，飞机上能不能打开窗户，能不能自己带苹果。",
+        "可是她越来越不舒服。天气热起来的时候，她已经不能走路了。",
+        "“沈医生，”她问我，“夏天快到了。我什么时候才能好？”"
+      ],
+      "english": [
+        "“That's good!” Granny Fu says happily. “My son wasn't lying. Then I'll wait for summer.”",
+        "From that day on, she talks about planes every day. She asks the nurses if you can open the window on a plane, and if you can bring your own apples.",
+        "But she feels worse and worse. By the time the weather gets warm, she can't walk anymore.",
+        "“Dr. Shen,” she asks me, “it's almost summer. When will I get better?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're sorry, you lied.",
+          "answers": [
+            "对不起，我说谎了。",
+            "对不起，我对您说谎了。",
+            "我说谎了，对不起。"
+          ],
+          "to": "e_late"
+        },
+        {
+          "english": "Tell her she'll be better very soon.",
+          "answers": [
+            "您很快就会好的。",
+            "很快就好了。",
+            "您很快就好了。"
+          ],
+          "to": "e_lie"
+        }
+      ]
+    },
+    {
+      "id": "e_talk",
+      "text": [
+        "傅先生和孙女走进了傅奶奶的房间。她看着儿子，过了一会儿才说话。",
+        "“我的病，我都知道了。”她说。傅先生马上哭了。",
+        "“坐下，吃个苹果，”她说，“我都没哭，你哭什么？”",
+        "“爸那时候也是这种病，”傅先生说，“他知道以后，就不吃东西了，没过多久就去世了。我怕你也这样。”",
+        "“我刚才吃了一个苹果，还想再吃一个，”傅奶奶说，“你爸连坐飞机都怕，我可不怕。去买票吧，我们三个人都去。”",
+        "夏天，傅先生一个人来医院看我。傅奶奶已经去世了。他给我看了一张照片：飞机上，傅奶奶看着窗外，笑得很开心。傅先生坐在她旁边，不敢看外面，一直拉着她的手。",
+        "“我跟我爸一样。”他说。"
+      ],
+      "english": [
+        "Mr. Fu and the granddaughter go into Granny Fu's room. She looks at her son, and it's a moment before she speaks.",
+        "“I know all about my illness,” she says. Mr. Fu starts crying at once.",
+        "“Sit down and have an apple,” she says. “I'm not crying, so why are you?”",
+        "“Dad had this illness too,” says Mr. Fu. “When he found out, he stopped eating, and before long he passed away. I was afraid you'd do the same.”",
+        "“I just ate an apple, and I want another one,” says Granny Fu. “Your dad was even afraid of flying, but I'm not. Go and buy the tickets. All three of us are going.”",
+        "In summer, Mr. Fu comes to the hospital alone to see me. Granny Fu has passed away. He shows me a photo: on the plane, Granny Fu is looking out of the window with a big smile. Mr. Fu is sitting next to her, afraid to look out, holding her hand the whole time.",
+        "“I'm like my dad,” he says."
+      ]
+    },
+    {
+      "id": "e_fly",
+      "text": [
+        "“那就好，”傅先生说，“可是她应该在医院休息。”",
+        "“带她去吧，”我说，“她开心一点，就不会那么不舒服了。”",
+        "两天以后，傅先生来医院接傅奶奶。她穿着新衣服，带着五个苹果。",
+        "傅先生让她先上车，然后对我说：“您看，她这么开心，一定什么都不知道。”",
+        "傅奶奶在车里叫我过去。“你看，”她说，“他这么放心，一定不知道我知道了。”",
+        "孙女最后一个上车。“奶奶已经知道了，对不对？”她问我。",
+        "我不知道怎么回答。",
+        "“没关系，”她说，“我不会告诉我爸的。”"
+      ],
+      "english": [
+        "“That's good,” says Mr. Fu. “But she should be resting in the hospital.”",
+        "“Take her,” I say. “If she's a bit happier, she won't feel so unwell.”",
+        "Two days later, Mr. Fu comes to the hospital to pick up Granny Fu. She's wearing new clothes and has five apples with her.",
+        "Mr. Fu lets her get into the car first, and then says to me, “Look how happy she is. She can't know anything.”",
+        "Granny Fu calls me over from the car. “You see,” she says, “look how relieved he is. He can't know that I know.”",
+        "The granddaughter is the last to get in. “Grandma knows, doesn't she?” she asks me.",
+        "I don't know how to answer.",
+        "“It's OK,” she says. “I won't tell my dad.”"
+      ]
+    },
+    {
+      "id": "e_son",
+      "text": [
+        "“妈，”傅先生终于说，“等不到夏天了。你的病治不好了。”他哭得像个孩子。",
+        "傅奶奶拉着他的手，等他哭完。",
+        "“你小时候，偷了邻居的鸡蛋，”她说，“你三天不敢告诉我，最后也是这样哭的。我那时候生气了吗？”",
+        "“没有，”傅先生说，“你那时候说，说出来就好了。”",
+        "“现在也一样，”她说，“我们三个人一起去坐飞机吧。”",
+        "孙女马上拿出手机，开始找票。傅先生还在哭，可是他问：“飞机上能带苹果吗？”"
+      ],
+      "english": [
+        "“Mom,” Mr. Fu says at last, “you can't wait until summer. Your illness can't be cured.” He cries like a child.",
+        "Granny Fu holds his hand and waits until he has finished crying.",
+        "“When you were little, you stole the neighbors' eggs,” she says. “For three days you didn't dare to tell me, and in the end you cried just like this. Was I angry then?”",
+        "“No,” says Mr. Fu. “You said that once it's out, it's all right.”",
+        "“It's the same now,” she says. “Let's go on a plane, the three of us.”",
+        "The granddaughter takes out her phone at once and starts looking for tickets. Mr. Fu is still crying, but he asks, “Can you take apples on a plane?”"
+      ]
+    },
+    {
+      "id": "e_doc",
+      "text": [
+        "傅奶奶听我说完，对我说：“谢谢你，沈医生。”傅先生没有说话，一个人走了出去。",
+        "几天以后，他们三个人去坐了飞机。回来以后，傅奶奶告诉我，从上面看，医院小得像一个苹果。",
+        "夏天还没到，她就去世了。那天，傅先生来找我。",
+        "“最后这几天，我一直跟她在一起，”他说，“我们聊天气，聊吃的，聊飞机。可是她的病，我一次也没说过。”",
+        "“她知道您很爱她。”我说。",
+        "“我知道她知道，”他说，“可是那天，应该是我自己告诉她的。”"
+      ],
+      "english": [
+        "Granny Fu listens until I've finished and says to me, “Thank you, Dr. Shen.” Mr. Fu says nothing and goes out alone.",
+        "A few days later, the three of them go on a plane. When they get back, Granny Fu tells me that from up there, the hospital is as small as an apple.",
+        "She passes away before summer comes. That day, Mr. Fu comes to see me.",
+        "“These last few days I was with her all the time,” he says. “We talked about the weather, about food, about the plane. But I never once talked about her illness.”",
+        "“She knew that you loved her very much,” I say.",
+        "“I know she knew,” he says. “But that day, I should have been the one to tell her.”"
+      ]
+    },
+    {
+      "id": "e_late",
+      "text": [
+        "我把检查的结果都告诉了她。",
+        "“你应该早点告诉我的，”傅奶奶说，“冬天的时候，我还能走路。”",
+        "她很生气，两天没有跟我说话。后来，她让护士来叫我。她的儿子和孙女也在。",
+        "“我坐不了飞机了，”她说，“可是我还想看看飞机。”",
+        "我们带她到外面去。等了很久，终于有飞机从我们头上飞了过去，很大，很漂亮。",
+        "“上面的人能看见我吗？”傅奶奶问。",
+        "“能。”傅先生说。",
+        "“别说谎。”她说。",
+        "“不能，”傅先生说，“可是我们都能看见你。”"
+      ],
+      "english": [
+        "I tell her all the test results.",
+        "“You should have told me earlier,” says Granny Fu. “In winter I could still walk.”",
+        "She's very angry, and she doesn't talk to me for two days. Then she sends a nurse to get me. Her son and granddaughter are there too.",
+        "“I can't go on a plane anymore,” she says. “But I'd still like to look at one.”",
+        "We take her outside. We wait a long time, and at last a plane flies over us. It's very big and very beautiful.",
+        "“Can the people up there see me?” asks Granny Fu.",
+        "“Yes,” says Mr. Fu.",
+        "“Don't lie,” she says.",
+        "“No,” says Mr. Fu. “But we can all see you.”"
+      ]
+    },
+    {
+      "id": "e_lie",
+      "text": [
+        "“那就好。”她说完就睡着了。",
+        "夏天到了，傅奶奶已经去世了。孙女来医院拿她的东西。在一件衣服里，她找到了很多钱，还有傅奶奶写的一句话：“这是我坐飞机的钱。”",
+        "“她到最后都以为自己能去，”孙女说，“我爸说，这样最好，她一点也没害怕。”",
+        "她把钱放好，然后问我：“沈医生，您也觉得这样最好吗？”",
+        "外面，有飞机飞了过去。我没有回答。"
+      ],
+      "english": [
+        "“That's good,” she says, and falls asleep.",
+        "Summer comes, and Granny Fu has passed away. Her granddaughter comes to the hospital to collect her things. Tucked into her clothes she finds a lot of money, and a note that Granny Fu wrote: “This is my money for the plane.”",
+        "“Right to the end she thought she could go,” says the granddaughter. “My dad says it was best this way. She wasn't afraid at all.”",
+        "She puts the money away, and then she asks me, “Dr. Shen, do you think it was best this way too?”",
+        "Outside, a plane flies past. I don't answer."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,490 @@
+{
+  "language": "tha",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "เอาน้องไปคืน",
+  "title_english": "Take Him Back",
+  "genre": "family comedy",
+  "names": [
+    "ปั้น"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "น้อง"
+      ],
+      "english": "little brother (or sister)"
+    },
+    {
+      "forms": [
+        "ร้องไห้"
+      ],
+      "english": "to cry"
+    },
+    {
+      "forms": [
+        "คืน",
+        "เอาไปคืน"
+      ],
+      "english": "to give back (เอาไปคืน: take back)"
+    },
+    {
+      "forms": [
+        "หลับ"
+      ],
+      "english": "asleep"
+    },
+    {
+      "forms": [
+        "อุ้ม"
+      ],
+      "english": "to carry in your arms"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "แม่ไปหาหมอ แล้ววันนี้แม่ก็กลับมาบ้าน",
+        "หนูบอกแม่ไว้ว่าหนูอยากได้รถ แต่แม่ไม่ได้เอารถมาให้ แม่เอาเด็กมา",
+        "“ปั้น นี่น้องไงลูก” แม่บอก",
+        "น้องพูดไม่ได้ เดินไม่ได้ เล่นก็ไม่ได้ น้องทำได้แค่ร้องไห้"
+      ],
+      "english": [
+        "Mum went to the doctor, and today she's come back home.",
+        "I told Mum I wanted a car. But she hasn't brought me a car. She's brought a baby.",
+        "“Pan, this is your little brother,” Mum says.",
+        "He can't talk, he can't walk, and he can't play. All he can do is cry."
+      ],
+      "choices": [
+        {
+          "english": "Ask them to take him back.",
+          "answers": [
+            "เอาน้องไปคืนได้ไหม",
+            "เอาไปคืนได้ไหม",
+            "เอาน้องไปคืนเถอะ"
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Ask when he's going home.",
+          "answers": [
+            "น้องจะกลับบ้านเมื่อไหร่",
+            "เมื่อไหร่น้องจะกลับบ้าน",
+            "เมื่อไหร่น้องจะกลับ"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "“เอาไปคืนไม่ได้หรอก น้องเป็นลูกของพ่อกับแม่ เหมือนปั้นไง” แม่บอก",
+        "“แต่หนูขอรถ หนูไม่ได้ขอน้อง”",
+        "“น้องก็ไม่ได้ขอพี่เหมือนกัน” พ่อบอก"
+      ],
+      "english": [
+        "“We can't take him back. He's our child, just like you,” Mum says.",
+        "“But I asked for a car. I didn't ask for a brother.”",
+        "“He didn't ask for a big one either,” Dad says."
+      ],
+      "choices": [
+        {
+          "english": "Ask if you can change him for a car.",
+          "answers": [
+            "เอาน้องไปเปลี่ยนเป็นรถได้ไหม",
+            "เอาไปเปลี่ยนเป็นรถได้ไหม",
+            "ขอเปลี่ยนเป็นรถได้ไหม"
+          ],
+          "to": "change"
+        },
+        {
+          "english": "Ask where he came from.",
+          "answers": [
+            "น้องมาจากที่ไหน",
+            "แล้วน้องมาจากที่ไหน"
+          ],
+          "to": "from"
+        }
+      ]
+    },
+    {
+      "id": "from",
+      "text": [
+        "“หมอช่วยแม่เอาน้องออกมาไง” แม่บอก",
+        "หมอเหรอ งั้นน้องก็เป็นของหมอ หนูรู้แล้วว่าต้องเอาไปคืนที่ไหน"
+      ],
+      "english": [
+        "“The doctor helped me to get him out,” Mum says.",
+        "The doctor? So he's the doctor's. Now I know where we have to take him back to."
+      ],
+      "choices": [
+        {
+          "english": "Tell them to take him back to the doctor.",
+          "answers": [
+            "เอาน้องไปคืนหมอ",
+            "งั้นเอาน้องไปคืนหมอ",
+            "เอาน้องไปคืนหมอเถอะ"
+          ],
+          "to": "doctor"
+        },
+        {
+          "english": "Ask if you can change him for a car.",
+          "answers": [
+            "เอาน้องไปเปลี่ยนเป็นรถได้ไหม",
+            "เอาไปเปลี่ยนเป็นรถได้ไหม",
+            "ขอเปลี่ยนเป็นรถได้ไหม"
+          ],
+          "to": "change"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "“ที่นี่คือบ้านของน้อง” พ่อบอก “น้องจะอยู่กับเรา”",
+        "“แล้วน้องจะนอนที่ไหน”",
+        "“นอนห้องพ่อกับแม่” พ่อบอก",
+        "หนูไม่ได้นอนห้องพ่อกับแม่ ทำไมน้องได้นอน"
+      ],
+      "english": [
+        "“This is his home,” Dad says. “He's going to live with us.”",
+        "“And where's he going to sleep?”",
+        "“In Mum and Dad's room,” Dad says.",
+        "I don't get to sleep in Mum and Dad's room. Why does he?"
+      ],
+      "choices": [
+        {
+          "english": "Tell them you're going to sleep there too.",
+          "answers": [
+            "หนูจะนอนด้วย",
+            "หนูก็จะนอนห้องพ่อกับแม่",
+            "หนูจะนอนห้องพ่อกับแม่ด้วย"
+          ],
+          "to": "sleep"
+        },
+        {
+          "english": "Ask them to take him back.",
+          "answers": [
+            "เอาน้องไปคืนได้ไหม",
+            "เอาไปคืนได้ไหม",
+            "เอาน้องไปคืนเถอะ"
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "change",
+      "text": [
+        "“เปลี่ยนไม่ได้หรอกลูก” พ่อบอก",
+        "แม่ไปนอน พ่อก็ทำอาหาร “ปั้น ดูน้องให้พ่อหน่อยนะ พ่ออยู่ตรงนี้แหละ”",
+        "หนูมองน้อง น้องก็มองหนู แล้วน้องก็ร้องไห้อีก"
+      ],
+      "english": [
+        "“We can't do that,” Dad says.",
+        "Mum goes to lie down. Dad is cooking. “Pan, watch your brother for me. I'm right here.”",
+        "I look at him. He looks at me. Then he cries again."
+      ],
+      "choices": [
+        {
+          "english": "Tell the baby to stop crying.",
+          "answers": [
+            "หยุดร้องไห้นะ",
+            "หยุดร้องไห้",
+            "หยุดร้องไห้ได้แล้ว"
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell the baby you'll read him a book.",
+          "answers": [
+            "พี่จะอ่านหนังสือให้ฟัง",
+            "เดี๋ยวพี่อ่านหนังสือให้ฟังนะ",
+            "พี่อ่านหนังสือให้ฟังนะ"
+          ],
+          "to": "read"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "น้องไม่หยุด น้องไม่ฟังหนูเลย หนูก็เลยร้องไห้ด้วย",
+        "“ทำไมร้องไห้กันสองคนเลยล่ะ” พ่อถาม",
+        "“หนูบอกให้หยุด แต่น้องไม่หยุด”",
+        "“น้องยังไม่เข้าใจหรอก” พ่อบอก “ลองทำอะไรที่น้องชอบสิ”"
+      ],
+      "english": [
+        "He doesn't stop. He doesn't listen to me at all. So I cry too.",
+        "“Why are you both crying?” Dad asks.",
+        "“I told him to stop, but he won't stop.”",
+        "“He doesn't understand yet,” Dad says. “Try doing something that he likes.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the baby you'll read him a book.",
+          "answers": [
+            "พี่จะอ่านหนังสือให้ฟัง",
+            "เดี๋ยวพี่อ่านหนังสือให้ฟังนะ",
+            "พี่อ่านหนังสือให้ฟังนะ"
+          ],
+          "to": "read"
+        },
+        {
+          "english": "Tell Dad to take him back to the doctor.",
+          "answers": [
+            "เอาน้องไปคืนหมอ",
+            "งั้นเอาน้องไปคืนหมอ",
+            "เอาน้องไปคืนหมอเถอะ"
+          ],
+          "to": "doctor"
+        }
+      ]
+    },
+    {
+      "id": "read",
+      "text": [
+        "หนูเอาหนังสือมา หนูยังอ่านไม่เป็น แต่หนูพูดไปเอง “มีรถใหญ่… รถไปหาหมอ… รถบอกว่า ‘หมอ เอาน้องมาคืน’”",
+        "น้องหยุดร้องไห้ น้องฟังหนูอยู่!",
+        "“น้องชอบฟังปั้นนะเนี่ย” พ่อบอก “น้องยังไม่มีชื่อเลย ปั้นอยากให้น้องชื่ออะไร”"
+      ],
+      "english": [
+        "I get a book. I can't read yet, but I make it up. “There's a big car… The car goes to the doctor… The car says, ‘Doctor, I'm bringing my brother back.’”",
+        "He stops crying. He's listening to me!",
+        "“He likes listening to you,” Dad says. “He doesn't have a name yet. What do you want him to be called?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Dad you want to call him Car.",
+          "answers": [
+            "ชื่อรถ",
+            "ให้น้องชื่อรถ",
+            "หนูอยากให้น้องชื่อรถ"
+          ],
+          "to": "namecar"
+        },
+        {
+          "english": "Tell Dad you want him to be called Pan, like you.",
+          "answers": [
+            "ชื่อปั้น",
+            "ชื่อปั้นเหมือนหนู",
+            "ให้น้องชื่อปั้นเหมือนหนู"
+          ],
+          "to": "namepan"
+        }
+      ]
+    },
+    {
+      "id": "namecar",
+      "text": [
+        "“ชื่อรถเหรอ” พ่อไม่รู้จะพูดอะไรเลย แต่หนูไปบอกแม่ แล้วแม่ก็ชอบ",
+        "ตอนนี้น้องของหนูชื่อรถ",
+        "ถ้ามีใครถามว่า “ปั้น ได้รถหรือยัง” หนูก็บอกว่า “ได้แล้ว รถกำลังร้องไห้อยู่”"
+      ],
+      "english": [
+        "“Car?” Dad doesn't know what to say. But when I go and tell Mum, she likes it.",
+        "Now my little brother is called Car.",
+        "If somebody asks, “Pan, did you get your car?” I say, “Yes. Car is crying right now.”"
+      ]
+    },
+    {
+      "id": "namepan",
+      "text": [
+        "“ชื่อปั้นสองคนเลยเหรอ ทำไมล่ะ” พ่อถาม",
+        "“ถ้าแม่ถามว่า ‘ใครทำ’ หนูจะได้บอกว่า ‘ปั้นทำ’ แล้วแม่ก็จะไม่รู้ว่าเป็นใคร”",
+        "“แม่รู้สิ” แม่บอก แม่นอนอยู่ แต่แม่ได้ยินทุกอย่าง “น้องยังเดินไม่ได้เลยลูก”"
+      ],
+      "english": [
+        "“Two Pans? Why?” Dad asks.",
+        "“If Mum asks, ‘Who did this?’, I can say, ‘Pan did it.’ And Mum won't know which of us it was.”",
+        "“Of course I'll know,” says Mum. She's lying down, but she has heard everything. “Your brother can't even walk yet.”"
+      ]
+    },
+    {
+      "id": "doctor",
+      "text": [
+        "“ก็ได้ พรุ่งนี้น้องต้องไปหาหมออยู่แล้ว ปั้นไปบอกหมอเองนะ” พ่อบอก",
+        "ตอนเจอหมอ น้องร้องไห้ หนูก็เลยบอกหมอว่า “หนูเอาน้องมาคืน”",
+        "“คืนเหรอ น้องเป็นอะไรล่ะ” หมอถาม"
+      ],
+      "english": [
+        "“All right. He has to go to the doctor tomorrow anyway. You can tell the doctor yourself,” Dad says.",
+        "When he sees the doctor, he cries. So I tell the doctor, “I've come to give my brother back.”",
+        "“Giving him back? What's wrong with him?” the doctor asks."
+      ],
+      "choices": [
+        {
+          "english": "Tell the doctor he won't stop crying.",
+          "answers": [
+            "น้องร้องไห้ไม่หยุดเลย",
+            "น้องไม่หยุดร้องไห้",
+            "น้องร้องไห้ไม่หยุด"
+          ],
+          "to": "cries"
+        },
+        {
+          "english": "Tell the doctor you asked for a car.",
+          "answers": [
+            "หนูขอรถ",
+            "หนูขอรถ ไม่ได้ขอน้อง",
+            "หนูอยากได้รถ ไม่ได้อยากได้น้อง"
+          ],
+          "to": "wantcar"
+        }
+      ]
+    },
+    {
+      "id": "cries",
+      "text": [
+        "“เด็กทุกคนก็ร้องไห้ หมอช่วยแม่เอาปั้นออกมา ปั้นก็ร้องไห้แบบนี้เลย” หมอบอก “แต่พ่อกับแม่ไม่ได้เอาปั้นมาคืนนะ”",
+        "“ถ้าปั้นไม่เอาน้องจริงๆ จะให้หมอไหม”"
+      ],
+      "english": [
+        "“All babies cry. I helped your mum to get you out, and you cried just like this,” the doctor says. “But your mum and dad didn't bring you back.”",
+        "“If you really don't want him, will you give him to me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the doctor to take him.",
+          "answers": [
+            "ให้หมอเลย",
+            "เอาไปเลย",
+            "หมอเอาไปเลย"
+          ],
+          "to": "give"
+        },
+        {
+          "english": "Tell him no, he's your little brother.",
+          "answers": [
+            "ไม่ให้ นี่น้องหนู",
+            "ไม่ให้ เขาเป็นน้องของหนู",
+            "ไม่ได้ นี่น้องหนู"
+          ],
+          "to": "keep"
+        }
+      ]
+    },
+    {
+      "id": "wantcar",
+      "text": [
+        "“หมอไม่มีรถให้หรอก ที่นี่มีแต่เด็ก” หมอบอก",
+        "“ถ้าปั้นไม่เอาน้องจริงๆ จะให้หมอไหม”"
+      ],
+      "english": [
+        "“I don't have any cars to give you. We only have babies here,” the doctor says.",
+        "“If you really don't want him, will you give him to me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the doctor to take him.",
+          "answers": [
+            "ให้หมอเลย",
+            "เอาไปเลย",
+            "หมอเอาไปเลย"
+          ],
+          "to": "give"
+        },
+        {
+          "english": "Tell him no, he's your little brother.",
+          "answers": [
+            "ไม่ให้ นี่น้องหนู",
+            "ไม่ให้ เขาเป็นน้องของหนู",
+            "ไม่ได้ นี่น้องหนู"
+          ],
+          "to": "keep"
+        }
+      ]
+    },
+    {
+      "id": "give",
+      "text": [
+        "หมออุ้มน้องเข้าไปในห้อง แล้วหนูก็ได้ยินเสียงน้องร้องไห้",
+        "หนูวิ่งเข้าไป “หมอทำอะไรน้องหนู! เอาคืนมานะ!”",
+        "“หมอแค่ดูว่าน้องเป็นอะไรหรือเปล่า” หมอบอก “น้องไม่เป็นอะไรเลย”",
+        "หนูบอกพ่อว่า “กลับบ้านกัน หนูไม่คืนแล้ว”"
+      ],
+      "english": [
+        "The doctor carries him into a room. Then I hear him crying.",
+        "I run in. “What are you doing to my brother! Give him back!”",
+        "“I'm just checking that he's all right,” the doctor says. “There's nothing wrong with him.”",
+        "I tell Dad, “Let's go home. I'm not giving him back.”"
+      ]
+    },
+    {
+      "id": "keep",
+      "text": [
+        "“งั้นก็ดูแลน้องดีๆ นะ” หมอบอก",
+        "น้องไม่ร้องไห้แล้ว น้องกำลังมองหนู",
+        "“พ่อ เรากลับบ้านกันเถอะ เร็ว!” หนูบอก “เดี๋ยวหมอเอาน้องไป”"
+      ],
+      "english": [
+        "“Then take good care of him,” the doctor says.",
+        "He isn't crying any more. He's looking at me.",
+        "“Dad, let's go home. Quick!” I say. “Before the doctor takes him.”"
+      ]
+    },
+    {
+      "id": "sleep",
+      "text": [
+        "“ก็ได้ คืนนี้ปั้นมานอนกับพ่อกับแม่นะ” แม่บอก",
+        "แต่น้องร้องไห้ ถ้าแม่อุ้มเดินไปเดินมา น้องก็หยุด ถ้าแม่นั่ง น้องก็ร้องไห้อีก ไม่มีใครหลับเลย"
+      ],
+      "english": [
+        "“All right. Tonight you can sleep with us,” Mum says.",
+        "But he cries. When Mum walks up and down with him in her arms, he stops. When she sits down, he cries again. Nobody gets any sleep."
+      ],
+      "choices": [
+        {
+          "english": "Tell them you're going to sleep in your own room.",
+          "answers": [
+            "หนูจะไปนอนห้องหนู",
+            "หนูจะกลับไปนอนห้องหนู",
+            "หนูไปนอนห้องหนูนะ"
+          ],
+          "to": "ownroom"
+        },
+        {
+          "english": "Ask them to take him back.",
+          "answers": [
+            "เอาน้องไปคืนได้ไหม",
+            "เอาไปคืนได้ไหม",
+            "เอาน้องไปคืนเถอะ"
+          ],
+          "to": "dadtoo"
+        }
+      ]
+    },
+    {
+      "id": "ownroom",
+      "text": [
+        "“พ่อไปด้วย!” พ่อบอก พ่อก็เลยมานอนห้องหนู",
+        "แล้วแม่ก็มา “ทำไมทิ้งแม่ล่ะ” แม่อุ้มน้องมาด้วย",
+        "ห้องหนูไม่ใหญ่ แต่ตอนนี้ทุกคนมานอนกับหนู แล้วน้องก็หลับแล้วด้วย"
+      ],
+      "english": [
+        "“I'm coming too!” Dad says. So Dad comes to sleep in my room.",
+        "Then Mum comes. “Why did you two leave me?” She's got the baby in her arms.",
+        "My room isn't big. But now everybody has come to sleep with me. And my brother is asleep, too."
+      ]
+    },
+    {
+      "id": "dadtoo",
+      "text": [
+        "“พ่อก็อยากเอาไปคืนเหมือนกัน” พ่อบอก พ่ออยากนอนมาก",
+        "“ตอนปั้นยังเดินไม่ได้เหมือนน้อง พ่อก็พูดแบบนี้” แม่บอก",
+        "“พ่ออยากเอาหนูไปคืนเหรอ!”",
+        "“พ่อแค่พูดเล่นน่ะลูก” พ่อบอก",
+        "หนูก็เลยบอกน้องว่า “ไม่ต้องกลัวนะ พ่อแค่พูดเล่น พี่ก็ยังอยู่ที่นี่เลย”"
+      ],
+      "english": [
+        "“I'd like to take him back too,” says Dad, who really wants to sleep.",
+        "“When you couldn't walk yet, just like him, Dad said the same thing,” Mum says.",
+        "“You wanted to take me back?”",
+        "“I was only joking,” Dad says.",
+        "So I tell my brother, “Don't be scared. Dad's only joking. Look, I'm still here.”"
+      ]
+    }
+  ]
+}

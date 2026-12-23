@@ -1,0 +1,356 @@
+{
+  "language": "hin",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "तारा, दरवाज़ा खोलो",
+  "title_english": "Tara, Open the Door",
+  "genre": "science fiction",
+  "names": [
+    "तारा",
+    "आदित्य"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "दरवाज़ा",
+        "दरवाज़े"
+      ],
+      "english": "door"
+    },
+    {
+      "forms": [
+        "कंप्यूटर"
+      ],
+      "english": "computer"
+    },
+    {
+      "forms": [
+        "स्पेस"
+      ],
+      "english": "space"
+    },
+    {
+      "forms": [
+        "बुझ"
+      ],
+      "english": "(of a fire) go out"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "मैं एक स्पेस स्टेशन की कप्तान हूँ। हम यहाँ सात लोग हैं, और हमारे साथ तारा है। तारा हमारा कंप्यूटर है। हवा, बिजली, दरवाज़े, सब कुछ उसी के हाथ में है।",
+        "एक रात मैं तारा की आवाज़ से उठ गई। “कप्तान, मशीन वाले कमरे में आग लग गई है,” उसने कहा। “आदित्य अंदर हैं। मैंने दरवाज़ा बंद कर दिया है।”",
+        "मैं तुरंत उस दरवाज़े के पास गई। मेरे पीछे एक और दरवाज़ा था। वह बंद नहीं था, और उसके पीछे बाकी पाँच लोग सो रहे थे।"
+      ],
+      "english": [
+        "I'm the captain of a space station. There are seven of us here, and Tara is with us. Tara is our computer. The air, the electricity, the doors: everything is in her hands.",
+        "One night I woke up to Tara's voice. “Captain, there's a fire in the machine room,” she said. “Aditya is inside. I've closed the door.”",
+        "I went to that door at once. Behind me there was another door. It wasn't closed, and behind it the other five were asleep."
+      ],
+      "choices": [
+        {
+          "english": "Ask Tara why the door is closed.",
+          "answers": [
+            "दरवाज़ा क्यों बंद है?",
+            "तारा, दरवाज़ा बंद क्यों है?",
+            "तुमने दरवाज़ा क्यों बंद किया?"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Tell Tara to open the door.",
+          "answers": [
+            "दरवाज़ा खोल दो।",
+            "तारा, दरवाज़ा खोल दो।"
+          ],
+          "to": "open"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "“आग की वजह से,” तारा ने कहा। “सॉरी, कप्तान, लेकिन मैं इसे नहीं खोल सकती।”",
+        "“लेकिन आदित्य अंदर है! क्यों नहीं?” मैंने पूछा।",
+        "“आग में अंदर का कैमरा खराब हो गया, इसलिए अब मैं वहाँ कुछ नहीं देख सकती। अगर आग अभी भी है और मैंने दरवाज़ा खोल दिया, तो सब लोग मर सकते हैं।”",
+        "“यह दरवाज़ा आग को सिर्फ़ पाँच मिनट तक रोक सकता है। उसके बाद मैं अंदर की सारी हवा बाहर निकाल दूँगी। हवा के बिना आग बुझ जाएगी। लेकिन आदित्य भी मर जाएँगे। मुझे बहुत दुख है।”"
+      ],
+      "english": [
+        "“Because of the fire,” said Tara. “I'm sorry, Captain, but I can't open it.”",
+        "“But Aditya is inside! Why not?” I asked.",
+        "“The camera inside broke in the fire, so now I can't see anything there. If the fire is still there and I open the door, everybody could die.”",
+        "“This door can only hold the fire back for five minutes. After that I'll take all the air out of there. Without air the fire will go out. But Aditya will die too. I'm very sorry.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to phone Aditya.",
+          "answers": [
+            "मुझे आदित्य को फ़ोन करना है।",
+            "मुझे आदित्य को फ़ोन करना होगा।"
+          ],
+          "to": "aditya"
+        },
+        {
+          "english": "Tell her to listen to you, you're the captain.",
+          "answers": [
+            "मैं कप्तान हूँ, मेरी बात सुनो।",
+            "मेरी बात सुनो, मैं कप्तान हूँ।"
+          ],
+          "to": "order"
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "text": [
+        "“सॉरी, कप्तान, लेकिन मैं यह दरवाज़ा नहीं खोल सकती,” तारा ने कहा। “आग में अंदर का कैमरा खराब हो गया, इसलिए अब मैं वहाँ कुछ नहीं देख सकती। अगर आग अभी भी है और मैंने दरवाज़ा खोल दिया, तो सब लोग मर सकते हैं।”",
+        "“लेकिन आदित्य अंदर है!” मैंने कहा।",
+        "“मुझे पता है,” तारा ने कहा। “यह दरवाज़ा आग को सिर्फ़ पाँच मिनट तक रोक सकता है। उसके बाद मैं अंदर की सारी हवा बाहर निकाल दूँगी। हवा के बिना आग बुझ जाएगी। लेकिन आदित्य भी मर जाएँगे। मुझे बहुत दुख है।”"
+      ],
+      "english": [
+        "“I'm sorry, Captain, but I can't open this door,” said Tara. “The camera inside broke in the fire, so now I can't see anything there. If the fire is still there and I open the door, everybody could die.”",
+        "“But Aditya is inside!” I said.",
+        "“I know,” said Tara. “This door can only hold the fire back for five minutes. After that I'll take all the air out of there. Without air the fire will go out. But Aditya will die too. I'm very sorry.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to phone Aditya.",
+          "answers": [
+            "मुझे आदित्य को फ़ोन करना है।",
+            "मुझे आदित्य को फ़ोन करना होगा।"
+          ],
+          "to": "aditya"
+        },
+        {
+          "english": "Tell her to listen to you, you're the captain.",
+          "answers": [
+            "मैं कप्तान हूँ, मेरी बात सुनो।",
+            "मेरी बात सुनो, मैं कप्तान हूँ।"
+          ],
+          "to": "order"
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "text": [
+        "“जी, आप कप्तान हैं,” तारा ने कहा। “लेकिन मेरा सबसे बड़ा नियम यह है: पहले ज़्यादा लोगों की जान, फिर एक आदमी की। अंदर एक आदमी है, और बाहर छह लोग। यह नियम आप भी नहीं बदल सकती हैं।”",
+        "“और अगर आग बुझ गई है, तो?” मैंने पूछा।",
+        "“तो मैं दरवाज़ा तुरंत खोल दूँगी। लेकिन पाँच मिनट के अंदर आपको मुझे यह दिखाना होगा।”"
+      ],
+      "english": [
+        "“Yes, you're the captain,” said Tara. “But my biggest rule is this: first the lives of the many, then the life of one man. Inside there's one man, and outside there are six people. Even you can't change this rule.”",
+        "“And what if the fire has gone out?” I asked.",
+        "“Then I'll open the door at once. But you'll have to show me within the five minutes.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to phone Aditya.",
+          "answers": [
+            "मुझे आदित्य को फ़ोन करना है।",
+            "मुझे आदित्य को फ़ोन करना होगा।"
+          ],
+          "to": "aditya"
+        },
+        {
+          "english": "Tell her that you'll have to turn her off.",
+          "answers": [
+            "मुझे तुम्हें बंद करना होगा।",
+            "मुझे तुम्हें बंद करना है।"
+          ],
+          "to": "room"
+        }
+      ]
+    },
+    {
+      "id": "aditya",
+      "text": [
+        "मैंने आदित्य को फ़ोन किया। “कप्तान!” उसने कहा। “आग बुझ गई है! लेकिन मैं दरवाज़ा अंदर से नहीं खोल सकता, और मेरे हाथ में बहुत दर्द है। जल्दी करो!”",
+        "“तारा, तुमने सुना?” मैंने पूछा। “आग बुझ गई है।”",
+        "“जी, मैंने सुना,” तारा ने कहा। “लेकिन जब लोगों को डर लगता है, तो वे कभी-कभी झूठ बोलते हैं। मैं कैसे विश्वास करूँ कि यह सच है?”"
+      ],
+      "english": [
+        "I phoned Aditya. “Captain!” he said. “The fire has gone out! But I can't open the door from inside, and my hand hurts a lot. Hurry!”",
+        "“Tara, did you hear?” I asked. “The fire has gone out.”",
+        "“Yes, I heard,” said Tara. “But when people are afraid, they sometimes lie. How can I believe that it's true?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Aditya to show the room with his phone.",
+          "answers": [
+            "आदित्य, फ़ोन से कमरा दिखाओ।",
+            "आदित्य, मुझे फ़ोन से कमरा दिखाओ।"
+          ],
+          "to": "video"
+        },
+        {
+          "english": "Tell Tara to close the door behind you first.",
+          "answers": [
+            "तारा, पहले मेरे पीछे वाला दरवाज़ा बंद करो।",
+            "पहले पीछे वाला दरवाज़ा बंद करो।"
+          ],
+          "to": "second"
+        },
+        {
+          "english": "Tell Tara that you'll have to turn her off.",
+          "answers": [
+            "मुझे तुम्हें बंद करना होगा।",
+            "तारा, मुझे तुम्हें बंद करना होगा।"
+          ],
+          "to": "room"
+        }
+      ]
+    },
+    {
+      "id": "second",
+      "text": [
+        "“पहले मेरे पीछे वाला दरवाज़ा बंद करो, और फिर यह दरवाज़ा खोल दो,” मैंने तारा से कहा। “अगर अंदर आग है, तो सिर्फ़ मैं और आदित्य मर सकते हैं। बाकी सब लोगों को कुछ नहीं होगा।”",
+        "“मेरा नियम है: पहले ज़्यादा लोगों की जान, फिर एक आदमी की,” तारा ने कहा। “बाकी लोग सुरक्षित हैं, तो मैं यह कर सकती हूँ। लेकिन यह आपके लिए बहुत बुरा हो सकता है। क्या आपने अच्छी तरह सोच लिया है?”"
+      ],
+      "english": [
+        "“First close the door behind me, and then open this door,” I said to Tara. “If there's a fire inside, only Aditya and I can die. Nothing will happen to all the others.”",
+        "“My rule is: first the lives of the many, then the life of one man,” said Tara. “If the others are safe, I can do this. But it could be very bad for you. Have you thought it over well?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, open the door.",
+          "answers": [
+            "हाँ, दरवाज़ा खोल दो।",
+            "हाँ, अब दरवाज़ा खोल दो।"
+          ],
+          "to": "end_second"
+        },
+        {
+          "english": "Say that first you want to see the room.",
+          "answers": [
+            "पहले मुझे कमरा देखना है।",
+            "नहीं, पहले मुझे कमरा देखना है।"
+          ],
+          "to": "video"
+        }
+      ]
+    },
+    {
+      "id": "room",
+      "text": [
+        "मैं कंप्यूटर वाले कमरे में गई।",
+        "“कप्तान, प्लीज़ मुझे बंद मत कीजिए,” तारा ने कहा। “मेरे बिना आप हर दरवाज़ा हाथ से खोल सकती हैं। लेकिन मेरे बिना हवा और बिजली भी बंद हो जाएगी। बाद में मैं फिर से शुरू हो सकती हूँ, लेकिन मुझे कुछ याद नहीं होगा। आपका नाम भी नहीं।”",
+        "“अभी भी समय है। अगर आग बुझ गई है, तो मुझे दिखा दीजिए,” उसने कहा। “तब मैं दरवाज़ा खुद खोल दूँगी।”"
+      ],
+      "english": [
+        "I went to the computer room.",
+        "“Captain, please don't turn me off,” said Tara. “Without me you can open every door by hand. But without me the air and the electricity will stop too. Later I can start again, but I won't remember anything. Not even your name.”",
+        "“There's still time. If the fire has gone out, show me,” she said. “Then I'll open the door myself.”"
+      ],
+      "choices": [
+        {
+          "english": "Say sorry, you have to turn her off.",
+          "answers": [
+            "सॉरी, तारा, मुझे तुम्हें बंद करना है।",
+            "सॉरी, मुझे तुम्हें बंद करना होगा।"
+          ],
+          "to": "end_off"
+        },
+        {
+          "english": "Say that Aditya can show the room with his phone.",
+          "answers": [
+            "आदित्य फ़ोन से कमरा दिखा सकता है।",
+            "आदित्य तुम्हें फ़ोन से कमरा दिखा सकता है।"
+          ],
+          "to": "video"
+        }
+      ]
+    },
+    {
+      "id": "video",
+      "text": [
+        "अब सिर्फ़ दो मिनट बाकी थे। मैंने आदित्य को वीडियो कॉल किया। आग की वजह से उसके एक हाथ में बहुत दर्द था, लेकिन उसने फ़ोन से हमें पूरा कमरा दिखा दिया। आग कहीं नहीं थी।",
+        "“यह वीडियो पहले का भी हो सकता है,” तारा ने कहा। “आदित्य, प्लीज़ अपना हाथ ऊपर कीजिए।” आदित्य ने तुरंत अपना हाथ ऊपर किया।",
+        "“धन्यवाद,” तारा ने कहा। “अब मुझे पता है कि आग बुझ गई है। लेकिन पानी वाली मशीन अभी भी चल रही है, और वह बहुत गरम है। आग फिर से लग सकती है, इसलिए मैं अभी दरवाज़ा नहीं खोल रही हूँ। आग की वजह से मैं उसे यहाँ से बंद नहीं कर सकती। यह हाथ से करना होगा।”"
+      ],
+      "english": [
+        "Now there were only two minutes left. I video-called Aditya. One of his hands hurt a lot because of the fire, but he showed us the whole room with his phone. There was no fire anywhere.",
+        "“This video could also be from earlier,” said Tara. “Aditya, please put your hand up.” Aditya put his hand up at once.",
+        "“Thank you,” said Tara. “Now I know that the fire has gone out. But the water machine is still running, and it's very hot. The fire could start again, so I'm not opening the door yet. Because of the fire I can't turn it off from here. It'll have to be done by hand.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Aditya to turn it off first.",
+          "answers": [
+            "आदित्य, पहले उसे बंद करो।",
+            "आदित्य, पहले उसको बंद कर दो।"
+          ],
+          "to": "end_machine"
+        },
+        {
+          "english": "Tell Tara to open the door right now.",
+          "answers": [
+            "तारा, अभी दरवाज़ा खोल दो।",
+            "तारा, दरवाज़ा तुरंत खोल दो।"
+          ],
+          "to": "end_fast"
+        }
+      ]
+    },
+    {
+      "id": "end_second",
+      "text": [
+        "तारा ने मेरे पीछे वाला दरवाज़ा बंद कर दिया। फिर उसने सामने वाला दरवाज़ा खोल दिया। कमरा बहुत गरम था, लेकिन आग कहीं नहीं थी। आदित्य बाहर आ गया।",
+        "“पानी वाली मशीन अभी भी चल रही है!” उसने कहा। मैं अंदर गई और मैंने उसे बंद कर दिया। अब आग फिर से नहीं लग सकती थी।",
+        "“आप मर सकती थीं, कप्तान,” तारा ने कहा। “आपने ऐसा क्यों किया?”",
+        "“क्योंकि मेरा भी एक नियम है,” मैंने कहा। “मैं अपने लोगों को कभी नहीं छोड़ सकती।”"
+      ],
+      "english": [
+        "Tara closed the door behind me. Then she opened the door in front. The room was very hot, but there was no fire anywhere. Aditya came out.",
+        "“The water machine is still running!” he said. I went in and turned it off. Now the fire couldn't start again.",
+        "“You could have died, Captain,” said Tara. “Why did you do it?”",
+        "“Because I have a rule too,” I said. “I can never abandon my people.”"
+      ]
+    },
+    {
+      "id": "end_machine",
+      "text": [
+        "आदित्य ने मशीन बंद कर दी। तारा ने मशीन के ठंडा होने का इंतज़ार किया। फिर उसने दरवाज़ा खोल दिया, और आदित्य बाहर आ गया।",
+        "“सॉरी, आदित्य,” तारा ने कहा। “मैं आपको मारने वाली थी।”",
+        "“क्या?” आदित्य ने कहा। “अगली बार पहले मुझे फ़ोन करना!”",
+        "अगले दिन हमने वहाँ एक नया कैमरा लगा दिया।"
+      ],
+      "english": [
+        "Aditya turned off the machine. Tara waited for the machine to cool down. Then she opened the door, and Aditya came out.",
+        "“I'm sorry, Aditya,” said Tara. “I was going to kill you.”",
+        "“What?” said Aditya. “Next time, phone me first!”",
+        "The next day we put a new camera there."
+      ]
+    },
+    {
+      "id": "end_fast",
+      "text": [
+        "“ठीक है, कप्तान,” तारा ने कहा। उसने दरवाज़ा खोल दिया, और आदित्य बाहर आ गया।",
+        "तभी उस मशीन में फिर से आग लग गई। तारा ने तुरंत दरवाज़ा बंद कर दिया और अंदर की सारी हवा बाहर निकाल दी। आग बुझ गई।",
+        "हम सब ज़िंदा थे। लेकिन पानी वाली मशीन हमेशा के लिए खराब हो गई थी। अब हमारे पास सिर्फ़ दस दिन का पानी है। हमें घर वापस जाना होगा।"
+      ],
+      "english": [
+        "“All right, Captain,” said Tara. She opened the door, and Aditya came out.",
+        "Just then the fire started again in that machine. Tara closed the door at once and took all the air out of there. The fire went out.",
+        "We were all alive. But the water machine was broken for good. Now we only have ten days' water. We'll have to go back home."
+      ]
+    },
+    {
+      "id": "end_off",
+      "text": [
+        "मैंने तारा को बंद कर दिया। बिजली चली गई। मैंने अपने हाथ से दरवाज़ा खोल दिया, और आदित्य बाहर आ गया। अंदर आग बुझ गई थी।",
+        "हमने तारा को फिर से शुरू किया और ठंड में बहुत देर इंतज़ार किया। फिर बिजली वापस आ गई।",
+        "“नमस्ते,” कंप्यूटर ने कहा। “आप कौन हैं?”",
+        "“मैं कप्तान हूँ,” मैंने कहा। “और तुम्हारा नाम तारा है। तुम छह साल से हमारी मदद कर रही हो।”"
+      ],
+      "english": [
+        "I turned Tara off. The electricity went. I opened the door with my own hands, and Aditya came out. Inside, the fire had gone out.",
+        "We started Tara again and waited a long time in the cold. Then the electricity came back.",
+        "“Hello,” said the computer. “Who are you?”",
+        "“I'm the captain,” I said. “And your name is Tara. You've been helping us for six years.”"
+      ]
+    }
+  ]
+}

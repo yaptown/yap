@@ -1,0 +1,377 @@
+{
+  "language": "tha",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "ทุเรียนลูกละล้าน",
+  "title_english": "The Million-Baht Durian",
+  "genre": "whodunit",
+  "names": [
+    "ปรีชา",
+    "รัศมี",
+    "ไกรสร"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ทุเรียน"
+      ],
+      "english": "durian (a big fruit with a thick, spiky shell and a strong smell)"
+    },
+    {
+      "forms": [
+        "ประมูล"
+      ],
+      "english": "to auction"
+    },
+    {
+      "forms": [
+        "ล้าน"
+      ],
+      "english": "million"
+    },
+    {
+      "forms": [
+        "เปลือก"
+      ],
+      "english": "shell (of a fruit)"
+    },
+    {
+      "forms": [
+        "แกะ"
+      ],
+      "english": "to open up, to peel"
+    },
+    {
+      "forms": [
+        "พูหนึ่ง",
+        "พูแรก",
+        "พูที่สอง",
+        "พูนี้",
+        "พูเดียว"
+      ],
+      "english": "one section of a durian (พูแรก: the first section; พูที่สอง: the second; พูนี้พูเดียว: just this one)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ทุกปี โรงแรมที่ผมทำงานจะประมูลทุเรียนหนึ่งลูก แล้วเอาเงินไปสร้างโรงเรียน คุณไกรสรซื้อมาห้าปีแล้ว ลูกละล้าน",
+        "ผมเป็นคนเฝ้าทุเรียนลูกนี้ มันอยู่ในกล่องที่ต้องใช้กุญแจเปิด มีกุญแจแค่สามดอก ผมมีดอกหนึ่ง คุณรัศมี เจ้าของโรงแรม มีดอกหนึ่ง แล้วคุณปรีชาที่ปลูกทุเรียนลูกนี้ก็มีอีกดอก",
+        "เมื่อชั่วโมงก่อนผมออกไปกินข้าว ตอนนั้นทุเรียนยังอยู่ อีกครึ่งชั่วโมงก็จะประมูลแล้ว ผมเปิดกล่องดู ข้างในเหลือแต่เปลือก มีคนกินทุเรียนไปหมดแล้ว!"
+      ],
+      "english": [
+        "Every year the hotel where I work auctions one durian, and the money goes towards building schools. For the last five years Mr Kraisorn has bought it, for a million baht each time.",
+        "I'm the one who guards the durian. It's in a box that has to be opened with a key. There are only three keys. I have one. Ms Rasami, who owns the hotel, has one. And Mr Preecha, who grew this durian, has the other.",
+        "An hour ago I went out to eat, and the durian was still there then. The auction is in half an hour. I open the box to look. There's nothing left inside but the shell. Somebody has eaten the whole durian!"
+      ],
+      "choices": [
+        {
+          "english": "Go and tell Ms Rasami.",
+          "answers": [
+            "ไปบอกคุณรัศมี",
+            "ผมจะไปบอกคุณรัศมี",
+            "ต้องบอกคุณรัศมี"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Look at the shell carefully.",
+          "answers": [
+            "ดูเปลือกดีๆ",
+            "ผมจะดูเปลือกดีๆ",
+            "ดูเปลือกให้ดี",
+            "ขอดูเปลือกก่อน"
+          ],
+          "to": "look"
+        }
+      ]
+    },
+    {
+      "id": "look",
+      "text": [
+        "ผมหยิบเปลือกขึ้นมาดู มันสวยมาก ทุเรียนแกะยากนะ คนที่ทำไม่เป็นจะเจ็บมือ แล้วเปลือกก็จะไม่สวยแบบนี้ ผมเองก็ทำไม่ได้ คนที่กินต้องทำแบบนี้บ่อยมาก",
+        "คุณรัศมีเดินเข้ามา แล้วก็เห็นเปลือกในมือผม “ใครกินทุเรียน!”",
+        "“ผมไม่รู้ครับ แต่เขาต้องมีกุญแจ”",
+        "“ฉันไม่ได้กินนะ ฉันเกลียดทุเรียน แต่ตอนที่คุณออกไปกินข้าว คุณไกรสรมายืมกุญแจฉันไปดูทุเรียน แล้วก็เอามาคืนหลังจากนั้นไม่นาน”",
+        "“หาคนกินให้เจอก่อนประมูลนะ” คุณรัศมีบอก “ถ้าหาไม่เจอ คุณไม่ต้องมาทำงานที่นี่อีก”"
+      ],
+      "english": [
+        "I pick up the shell and look at it. It's very neat. A durian is hard to open. If you don't know how, you hurt your hands, and the shell doesn't come out like this. I couldn't do it myself. Whoever ate it must do this very often.",
+        "Ms Rasami walks in and sees the shell in my hand. “Who ate the durian?!”",
+        "“I don't know. But it must be somebody with a key.”",
+        "“It wasn't me. I hate durian. But while you were out eating, Mr Kraisorn borrowed my key to go and look at the durian. He brought it back not long after.”",
+        "“Find out who ate it before the auction,” says Ms Rasami. “If you don't, you needn't come to work here again.”"
+      ],
+      "choices": [
+        {
+          "english": "Go and talk to Mr Kraisorn.",
+          "answers": [
+            "ไปคุยกับคุณไกรสร",
+            "ผมจะไปคุยกับคุณไกรสร",
+            "ไปหาคุณไกรสร"
+          ],
+          "to": "kraisorn"
+        },
+        {
+          "english": "Go and talk to Mr Preecha.",
+          "answers": [
+            "ไปคุยกับคุณปรีชา",
+            "ผมจะไปคุยกับคุณปรีชา",
+            "ไปหาคุณปรีชา"
+          ],
+          "to": "preecha"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "“กินหมดเลยเหรอ!” คุณรัศมีตกใจ “ฉันไม่ได้กินนะ ฉันเกลียดทุเรียน แค่ได้กลิ่นก็ปวดหัวแล้ว”",
+        "“แต่ตอนที่คุณออกไปกินข้าว คุณไกรสรมายืมกุญแจฉันไปดูทุเรียน แล้วก็เอามาคืนหลังจากนั้นไม่นาน”",
+        "“หาคนกินให้เจอก่อนประมูลนะ” คุณรัศมีบอก “ถ้าหาไม่เจอ คุณไม่ต้องมาทำงานที่นี่อีก”"
+      ],
+      "english": [
+        "“The whole thing?” Ms Rasami is shocked. “It wasn't me. I hate durian. Just the smell gives me a headache.”",
+        "“But while you were out eating, Mr Kraisorn borrowed my key to go and look at the durian. He brought it back not long after.”",
+        "“Find out who ate it before the auction,” says Ms Rasami. “If you don't, you needn't come to work here again.”"
+      ],
+      "choices": [
+        {
+          "english": "Go and talk to Mr Kraisorn.",
+          "answers": [
+            "ไปคุยกับคุณไกรสร",
+            "ผมจะไปคุยกับคุณไกรสร",
+            "ไปหาคุณไกรสร"
+          ],
+          "to": "kraisorn"
+        },
+        {
+          "english": "Go and talk to Mr Preecha.",
+          "answers": [
+            "ไปคุยกับคุณปรีชา",
+            "ผมจะไปคุยกับคุณปรีชา",
+            "ไปหาคุณปรีชา"
+          ],
+          "to": "preecha"
+        }
+      ]
+    },
+    {
+      "id": "kraisorn",
+      "text": [
+        "คุณไกรสรนั่งอยู่หน้าสุด รอประมูล มือของเขามีกลิ่นทุเรียน",
+        "ผมยังไม่ได้บอกเขาว่าทุเรียนโดนกินไปแล้ว ผมถามแค่ว่า “คุณเข้าไปดูทุเรียนมาใช่ไหมครับ”",
+        "“ใช่ ผมหยิบมันขึ้นมาถ่ายรูปด้วย สวยมาก คืนนี้ผมจะซื้ออีก” เขาบอก “ผมไม่เคยกินสักลูก ลูกละล้าน ใครจะกล้ากิน ผมเอาไปวางไว้ที่บริษัท ให้คนมาถ่ายรูป มันเสียเมื่อไหร่ ผมก็ทิ้ง”",
+        "“ตอนผมออกมา คุณปรีชายืนอยู่หน้าห้อง” เขาบอกอีก “เขาก็คงอยากเข้าไปดูเหมือนกัน”"
+      ],
+      "english": [
+        "Mr Kraisorn is sitting in the front row, waiting for the auction. His hands smell of durian.",
+        "I don't tell him yet that the durian has been eaten. I only ask, “You went in to look at the durian, didn't you?”",
+        "“Yes. I picked it up for a photo too. It's beautiful. I'm going to buy it again tonight,” he says. “I've never eaten a single one. At a million each, who'd dare to eat it? I put it on show at my company, and people come and take photos. When it goes bad, I throw it away.”",
+        "“When I came out, Mr Preecha was standing outside the room,” he adds. “He must have wanted to go in and look too.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he ate the durian.",
+          "answers": [
+            "คุณกินทุเรียนในกล่องใช่ไหมครับ",
+            "คุณกินทุเรียนไปหรือเปล่าครับ",
+            "คุณเป็นคนกินทุเรียนใช่ไหมครับ"
+          ],
+          "to": "end_left"
+        },
+        {
+          "english": "Go and talk to Mr Preecha.",
+          "answers": [
+            "ไปคุยกับคุณปรีชา",
+            "ผมจะไปคุยกับคุณปรีชา",
+            "ไปหาคุณปรีชา",
+            "ผมจะไปถามคุณปรีชา"
+          ],
+          "to": "preecha"
+        }
+      ]
+    },
+    {
+      "id": "preecha",
+      "text": [
+        "คุณปรีชานั่งอยู่ในรถของเขา หลังโรงแรม ในรถมีทุเรียนอีกหลายลูกที่เขาจะเอาไปขายในตลาด",
+        "“คุณปรีชาครับ มีคนกินทุเรียนในกล่องไปหมดแล้ว” ผมบอก",
+        "เขาไม่ตกใจเลย เขาถามแค่ว่า “แล้วคุณจะเดือดร้อนไหมครับ”",
+        "“เดือดร้อนสิครับ ผมเป็นคนเฝ้า”",
+        "คุณปรีชามองมือตัวเอง แล้วก็ไม่พูดอะไรต่อ"
+      ],
+      "english": [
+        "Mr Preecha is sitting in his truck behind the hotel. In the truck there are several more durians, which he's going to sell at the market.",
+        "“Mr Preecha, somebody has eaten the durian in the box, all of it,” I say.",
+        "He isn't surprised at all. He only asks, “Will you get into trouble?”",
+        "“Of course I will. I was guarding it.”",
+        "Mr Preecha looks at his hands, and says nothing more."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he ate the durian.",
+          "answers": [
+            "คุณกินทุเรียนในกล่องใช่ไหมครับ",
+            "คุณกินทุเรียนไปหรือเปล่าครับ",
+            "คุณเป็นคนกินใช่ไหมครับ"
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Go and tell Ms Rasami that you don't know who ate it.",
+          "answers": [
+            "ไปบอกคุณรัศมีว่าผมไม่รู้ว่าใครกิน",
+            "ผมจะบอกคุณรัศมีว่าไม่รู้ว่าใครกิน",
+            "บอกคุณรัศมีว่าหาไม่เจอ"
+          ],
+          "to": "end_fired"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "“ครับ ผมกินเอง” คุณปรีชาบอก “ผมปลูกทุเรียนมาสี่สิบปี ลูกที่ดีที่สุดผมต้องขายทุกปี ผมไม่เคยได้กินเลย แล้วคนที่ซื้อไปก็ไม่กิน เขาวางไว้จนมันเสีย”",
+        "“วันนี้ผมแค่อยากไปดูมันเป็นครั้งสุดท้าย แต่ได้กลิ่นแล้วผมก็ทนไม่ไหว ผมขอโทษนะครับ”",
+        "“อร่อยไหมครับ” ผมถาม",
+        "“อร่อยที่สุดในชีวิตเลยครับ”",
+        "ใกล้จะเริ่มประมูลแล้ว ทุเรียนในรถของคุณปรีชาเป็นทุเรียนธรรมดา ขายลูกละสองร้อย แต่ดูข้างนอกก็เหมือนกันมาก ผมยังแยกไม่ออกเลย"
+      ],
+      "english": [
+        "“Yes, I ate it,” says Mr Preecha. “I've been growing durians for forty years. Every year I have to sell the best one. I've never got to eat it. And the man who buys it doesn't eat it either. He leaves it there until it goes bad.”",
+        "“Today I only wanted to go and see it one last time. But once I smelled it, I couldn't resist. I'm sorry.”",
+        "“Was it good?” I ask.",
+        "“The best I've had in my life.”",
+        "The auction is about to begin. The durians in Mr Preecha's truck are ordinary ones that sell for two hundred baht each. But from the outside they look so alike that even I can't tell them apart."
+      ],
+      "choices": [
+        {
+          "english": "Put a durian from the truck in the box.",
+          "answers": [
+            "เอาทุเรียนในรถไปใส่กล่อง",
+            "เอาทุเรียนในรถใส่ในกล่อง",
+            "เอาทุเรียนลูกอื่นใส่กล่อง"
+          ],
+          "to": "swap"
+        },
+        {
+          "english": "Ask him to tell everyone the truth.",
+          "answers": [
+            "บอกความจริงกับทุกคนเถอะครับ",
+            "คุณต้องบอกความจริงกับทุกคน",
+            "ช่วยบอกความจริงกับทุกคนหน่อยครับ"
+          ],
+          "to": "end_truth"
+        }
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "คุณปรีชาเลือกลูกที่สวยที่สุดในรถ แล้วผมก็เอามันไปใส่กล่อง",
+        "ผมบอกคุณรัศมีว่าหาคนกินเจอแล้ว แล้วในกล่องก็เป็นทุเรียนลูกใหม่ “ก็ได้ โรงเรียนต้องได้เงิน” คุณรัศมีบอก “อย่าบอกใครนะ แล้วพรุ่งนี้ค่อยเล่าให้ฉันฟังว่าใครกิน”",
+        "แล้วการประมูลก็เริ่ม ราคาขึ้นไปเร็วมาก ห้าแสน แปดแสน “หนึ่งล้าน!” คุณไกรสรตะโกน ทุกคนดีใจกันใหญ่ ปีนี้ก็จะมีเงินสร้างโรงเรียนอีก",
+        "ผมเอาทุเรียนลูกละสองร้อยไปส่งให้เขา เขากำลังจะเซ็นเช็ค"
+      ],
+      "english": [
+        "Mr Preecha picks out the best-looking one in the truck, and I put it in the box.",
+        "I tell Ms Rasami that I've found out who ate it, and that there's a different durian in the box. “All right. The school has to get its money,” she says. “Don't tell anyone. You can tell me tomorrow who it was.”",
+        "And the auction begins. The price goes up very fast. Five hundred thousand, eight hundred thousand… “One million!” shouts Mr Kraisorn. Everyone is delighted. There will be money to build a school this year too.",
+        "I carry the two-hundred-baht durian over to him. He's about to sign the cheque."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that this is an ordinary durian.",
+          "answers": [
+            "นี่ทุเรียนธรรมดาครับ",
+            "ลูกนี้เป็นทุเรียนธรรมดาครับ",
+            "นี่เป็นแค่ทุเรียนธรรมดาครับ"
+          ],
+          "to": "end_eat"
+        },
+        {
+          "english": "Just thank him.",
+          "answers": [
+            "ขอบคุณครับ",
+            "ขอบคุณมากครับ",
+            "ขอบคุณครับ คุณไกรสร"
+          ],
+          "to": "end_quiet"
+        }
+      ]
+    },
+    {
+      "id": "end_left",
+      "text": [
+        "“อะไรนะ มีคนกินทุเรียนไปแล้วเหรอ แล้วคุณก็คิดว่าเป็นผม” คุณไกรสรตะโกน “ผมให้เงินสร้างโรงเรียนมาห้าปี แล้วคุณว่าผมเป็นขโมยเหรอ”",
+        "เขาลุกขึ้นแล้วก็เดินออกไปจากโรงแรม เพื่อนๆ ของเขาก็กลับไปด้วย",
+        "คุณปรีชาได้ยินเสียงเขา ก็เลยวิ่งเข้ามา “ผมกินเองครับ ผมปลูกทุเรียนมาสี่สิบปี ไม่เคยได้กินลูกที่ดีที่สุดเลย”",
+        "คุณปรีชาจะให้ประมูลทุเรียนลูกอื่นของเขา แต่คนที่มีเงินซื้อกลับไปหมดแล้ว ปีนี้โรงเรียนเลยไม่ได้เงิน วันต่อมาผมไปขอโทษคุณไกรสรที่บริษัท แต่เขาไม่ยอมมาพบผม"
+      ],
+      "english": [
+        "“What? Somebody has eaten the durian, and you think it was me?” shouts Mr Kraisorn. “I've been giving money for schools for five years, and you're calling me a thief?”",
+        "He gets up and walks out of the hotel. His friends leave with him.",
+        "Mr Preecha hears him shouting, and comes running in. “It was me who ate it. I've been growing durians for forty years, and I've never got to eat the best one.”",
+        "Mr Preecha offers another of his durians for the auction. But the people with the money to buy it have all gone home, so there's no money for the school this year. The next day I go to Mr Kraisorn's company to apologise, but he refuses to see me."
+      ]
+    },
+    {
+      "id": "end_fired",
+      "text": [
+        "“ไม่รู้เหรอ” คุณรัศมีโกรธมาก “คุณไกรสรจะกินทำไม เขาซื้อได้ทุกปี คุณปรีชาก็มีทุเรียนทั้งสวน ก็เหลือแต่คุณ คุณกินเองใช่ไหม ออกไปเลยนะ ไม่ต้องมาทำงานที่นี่อีก”",
+        "ผมเดินออกไปทางหลังโรงแรม คุณปรีชาวิ่งตามมา ในมือเขามีทุเรียนอยู่พูหนึ่ง “ผมกินเองครับ ผมขอโทษ ผมปลูกมาสี่สิบปี ไม่เคยได้กินลูกที่ดีที่สุดเลย เหลือพูนี้พูเดียว ผมว่าจะเก็บไว้ให้ภรรยา แต่คุณกินเถอะครับ”",
+        "แล้วเขาก็เข้าไปบอกความจริงกับคุณรัศมี คืนนั้นเลยไม่มีการประมูล ผมนั่งรออยู่ในรถของเขา ผมแบ่งทุเรียนครึ่งหนึ่งไว้ให้ภรรยาของเขา แล้วก็กินอีกครึ่ง ผมไม่เคยกินอะไรอร่อยเท่านี้มาก่อนเลย ตอนที่คุณรัศมีออกมาขอโทษผม แล้วบอกให้ผมกลับไปทำงาน มือผมยังมีกลิ่นทุเรียนอยู่"
+      ],
+      "english": [
+        "“You don't know?” Ms Rasami is furious. “Why would Mr Kraisorn eat it? He can buy one every year. And Mr Preecha has a whole orchard of durians. That only leaves you. You ate it yourself, didn't you? Get out. You don't work here anymore.”",
+        "I walk out the back of the hotel. Mr Preecha comes running after me. He has a section of durian in his hand. “I ate it. I'm sorry. I've been growing them for forty years, and I'd never got to eat the best one. This is the only section left. I was keeping it for my wife, but you have it, please.”",
+        "Then he goes in to tell Ms Rasami the truth. So there's no auction that night. I sit in his truck and wait. I keep half of it for his wife, and eat the other half. I've never tasted anything so good. When Ms Rasami comes out to apologise and tells me to come back to work, my hands still smell of durian."
+      ]
+    },
+    {
+      "id": "end_truth",
+      "text": [
+        "คุณปรีชาเดินไปยืนข้างหน้า แล้วก็เล่าให้ทุกคนฟังว่าเขากินทุเรียนไปแล้ว เพราะเขาปลูกมาสี่สิบปี แต่ไม่เคยได้กินลูกที่ดีที่สุดเลย",
+        "“แล้วเราจะประมูลอะไรล่ะคะ” คุณรัศมีถาม",
+        "“มาที่สวนผมสิครับ” เขาบอก “มากินทุเรียนใต้ต้นกับผมหนึ่งวัน กินได้เท่าที่อยากกิน”",
+        "คุณไกรสรไม่เอา เพราะเขาอยากได้ทุเรียนไว้ถ่ายรูป ครอบครัวหนึ่งที่มีลูกสี่คนได้ไปในราคาสามแสน เงินแค่นั้นสร้างได้แค่ห้องเรียนสองห้อง แต่ปีนี้มีคนได้กินทุเรียนจริงๆ"
+      ],
+      "english": [
+        "Mr Preecha goes and stands at the front, and tells everyone that he has eaten the durian. He'd been growing them for forty years, and had never got to eat the best one.",
+        "“Then what are we going to auction?” asks Ms Rasami.",
+        "“Come to my orchard,” he says. “Spend a day eating durian with me under the trees. You can eat as much as you want.”",
+        "Mr Kraisorn doesn't want that, because what he wants is a durian to take photos of. A family with four children gets it for three hundred thousand. That's only enough to build two classrooms. But this year somebody will really get to eat the durians."
+      ]
+    },
+    {
+      "id": "end_eat",
+      "text": [
+        "คุณไกรสรหยุดเซ็น เขาดูโกรธมาก ผมบอกเขาว่าลูกที่ดีที่สุดโดนกินไปแล้ว ลูกนี้ราคาแค่สองร้อย",
+        "“สองร้อยเหรอ” เขามองทุเรียนอยู่นาน “ลูกละล้าน ผมไม่กล้ากิน แต่ลูกละสองร้อย ผมก็กินได้สิ”",
+        "คุณปรีชาเอามีดมาแกะให้ คุณไกรสรกินพูแรก แล้วก็พูที่สอง แล้วก็ไม่ยอมแบ่งให้ใครเลย ห้าปีแล้วที่เขาซื้อทุเรียน แต่เขาเพิ่งรู้ว่ามันอร่อย",
+        "เขาไม่ได้ให้เงินหนึ่งล้าน เขาให้แค่แสนเดียว โรงเรียนต้องรอไปอีกปี แต่เขาซื้อทุเรียนในรถของคุณปรีชาไปทั้งหมด"
+      ],
+      "english": [
+        "Mr Kraisorn stops signing. He looks very angry. I tell him that the best one has been eaten, and that this one costs only two hundred baht.",
+        "“Two hundred?” He looks at the durian for a long time. “I don't dare to eat one that costs a million. But at two hundred, I can eat it, can't I?”",
+        "Mr Preecha brings a knife and opens it for him. Mr Kraisorn eats one section, then another, and won't share it with anybody. He has been buying durians for five years, and he has only just found out how good they are.",
+        "He doesn't give a million. He gives only a hundred thousand, and the school has to wait another year. But he buys all the durians in Mr Preecha's truck."
+      ]
+    },
+    {
+      "id": "end_quiet",
+      "text": [
+        "คุณไกรสรเซ็นเช็คหนึ่งล้าน แล้วก็ถ่ายรูปกับทุเรียน ไม่มีใครบอกเขาว่านี่เป็นทุเรียนธรรมดา",
+        "สามวันต่อมา ผมเอากล่องใส่ทุเรียนไปส่งที่บริษัทของเขา ทุเรียนวางอยู่บนโต๊ะ คนมายืนถ่ายรูปกันเยอะมาก “ลูกนี้สวยที่สุดในห้าปีเลย” เขาบอกผม",
+        "ปีนั้นมีโรงเรียนใหม่อีกที่หนึ่ง เด็กๆ ได้เรียนหนังสือ คุณไกรสรก็ได้รูปที่เขาอยากได้ รูปนั้นติดอยู่ที่โรงแรมด้วย ทุกครั้งที่ผมเห็นมัน ผมก็ยังรู้สึกว่าผมโกงเขาอยู่ดี"
+      ],
+      "english": [
+        "Mr Kraisorn signs a cheque for a million, and has his photo taken with the durian. Nobody tells him that it's an ordinary one.",
+        "Three days later I deliver the durian's box to his company. The durian is on a table, and a crowd of people are taking photos of it. “This is the most beautiful one in five years,” he tells me.",
+        "That year there is one new school. The children have somewhere to learn, and Mr Kraisorn has the photo he wanted. The photo is up at the hotel too. Every time I see it, I still feel that I cheated him."
+      ]
+    }
+  ]
+}

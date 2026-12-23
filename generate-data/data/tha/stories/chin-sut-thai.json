@@ -1,0 +1,439 @@
+{
+  "language": "tha",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "ชิ้นสุดท้าย",
+  "title_english": "The Last Piece",
+  "genre": "everyday",
+  "names": [
+    "โอ๊ต",
+    "จอย"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "มะม่วง"
+      ],
+      "english": "mango"
+    },
+    {
+      "forms": [
+        "ชิ้น",
+        "ชิ้นสุดท้าย",
+        "ชิ้นเดียว"
+      ],
+      "english": "piece (ชิ้นสุดท้าย: the last piece; ชิ้นเดียว: just one piece)"
+    },
+    {
+      "forms": [
+        "เกรงใจ"
+      ],
+      "english": "to hold back so as not to be a bother to someone"
+    },
+    {
+      "forms": [
+        "แบ่ง",
+        "แบ่งกัน"
+      ],
+      "english": "to divide, to share (แบ่งกัน: to share with each other)"
+    },
+    {
+      "forms": [
+        "เหลือ"
+      ],
+      "english": "to be left, to remain"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ฉันกับโอ๊ตมาบ้านจอย เรากินมะม่วงกัน",
+        "ตอนนี้มะม่วงเหลือแค่ชิ้นเดียว เป็นชิ้นสุดท้าย ทุกคนอยากกิน แต่ก็เกรงใจกัน",
+        "“ใครจะกินชิ้นสุดท้าย” จอยถาม",
+        "“ไม่เอาหรอก” โอ๊ตบอก แต่เขาชอบมะม่วงมาก"
+      ],
+      "english": [
+        "Oat and I have come to Joy's house. We're eating mango.",
+        "Now there's only one piece of mango left. It's the last one. Everyone wants it, but everyone is too polite to say so.",
+        "“Who's going to eat the last piece?” Joy asks.",
+        "“I don't want it,” Oat says. But he loves mango."
+      ],
+      "choices": [
+        {
+          "english": "Say that you don't want it either.",
+          "answers": [
+            "ฉันก็ไม่เอา",
+            "ฉันก็ไม่เอาหรอก",
+            "ฉันก็ไม่อยากกิน"
+          ],
+          "to": "polite"
+        },
+        {
+          "english": "Tell Oat to eat it.",
+          "answers": [
+            "โอ๊ตกินสิ",
+            "โอ๊ตกินเถอะ",
+            "โอ๊ตกินเลย"
+          ],
+          "to": "offer"
+        },
+        {
+          "english": "Say that you want to eat it.",
+          "answers": [
+            "ฉันอยากกิน",
+            "อยากกิน",
+            "ฉันอยากกินนะ"
+          ],
+          "to": "want"
+        }
+      ]
+    },
+    {
+      "id": "polite",
+      "text": [
+        "“ฉันก็ไม่เอา” จอยบอก",
+        "แล้วแม่จอยก็มา",
+        "“มะม่วงชิ้นนี้ไม่มีใครกินเหรอ งั้นแม่กินนะ”"
+      ],
+      "english": [
+        "“I don't want it either,” Joy says.",
+        "Then Joy's mum comes.",
+        "“Isn't anyone eating this piece of mango? Then I'll eat it.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to go ahead and eat it.",
+          "answers": [
+            "กินเลยครับ",
+            "กินเลยค่ะ",
+            "แม่กินเลยครับ",
+            "แม่กินเลยค่ะ"
+          ],
+          "to": "mum"
+        },
+        {
+          "english": "Tell her that you want to eat it.",
+          "answers": [
+            "อยากกินครับ",
+            "อยากกินค่ะ",
+            "ผมอยากกินครับ",
+            "หนูอยากกินค่ะ"
+          ],
+          "to": "toldmum"
+        }
+      ]
+    },
+    {
+      "id": "mum",
+      "text": [
+        "แม่จอยกินมะม่วงชิ้นสุดท้าย",
+        "“แม่ชอบมะม่วงมากเลย”",
+        "โอ๊ตดูแม่จอยกิน เขาไม่พูดอะไรเลย"
+      ],
+      "english": [
+        "Joy's mum eats the last piece of mango.",
+        "“I really love mango.”",
+        "Oat watches her eat. He doesn't say anything at all."
+      ],
+      "choices": [
+        {
+          "english": "Ask Oat if he wanted to eat it.",
+          "answers": [
+            "โอ๊ตอยากกินใช่ไหม",
+            "โอ๊ตอยากกินเหรอ",
+            "โอ๊ตก็อยากกินใช่ไหม"
+          ],
+          "to": "nobody"
+        },
+        {
+          "english": "Suggest that you all go and find some more mango.",
+          "answers": [
+            "เราไปหามะม่วงกันเถอะ",
+            "ไปหามะม่วงกันเถอะ",
+            "ไปหามะม่วงมากินกันเถอะ"
+          ],
+          "to": "find"
+        }
+      ]
+    },
+    {
+      "id": "nobody",
+      "text": [
+        "“อยากกินมาก แต่เกรงใจน่ะ” โอ๊ตบอก",
+        "“ฉันก็อยากกิน” ฉันบอก",
+        "“ฉันด้วย!” จอยบอก",
+        "ทุกคนอยากกิน แต่ไม่มีใครบอก เราก็เลยไม่ได้กิน"
+      ],
+      "english": [
+        "“I wanted it a lot, but I didn't like to say,” Oat says.",
+        "“I wanted it too,” I say.",
+        "“Me too!” Joy says.",
+        "Everyone wanted it, but nobody said so. So we didn't get to eat it."
+      ]
+    },
+    {
+      "id": "find",
+      "text": [
+        "“ไม่ต้องไปหาหรอก บ้านฉันมีมะม่วง” โอ๊ตบอก “ไปกินกันไหม”",
+        "“ไปสิ!” ฉันกับจอยบอก",
+        "เราไปบ้านโอ๊ต แล้วก็กินมะม่วงกันอีก ตอนนี้ไม่มีใครเกรงใจแล้ว"
+      ],
+      "english": [
+        "“We don't need to look. I've got mangoes at my house,” Oat says. “Shall we go and eat them?”",
+        "“Yes!” Joy and I say.",
+        "We go to Oat's house and eat more mango. Nobody is holding back now."
+      ]
+    },
+    {
+      "id": "toldmum",
+      "text": [
+        "“แล้วทำไมไม่กินล่ะ ไม่ต้องเกรงใจ”",
+        "แม่จอยให้มะม่วงชิ้นนั้นกับฉัน แต่โอ๊ตไม่พูดอะไรเลย"
+      ],
+      "english": [
+        "“Then why don't you eat it? You don't have to hold back.”",
+        "Joy's mum gives me the piece of mango. But Oat doesn't say anything at all."
+      ],
+      "choices": [
+        {
+          "english": "Ask Oat if he wants to eat it too.",
+          "answers": [
+            "โอ๊ตก็อยากกินเหรอ",
+            "โอ๊ตอยากกินด้วยไหม",
+            "โอ๊ตก็อยากกินใช่ไหม"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Say that you're going to eat it, then.",
+          "answers": [
+            "งั้นฉันกินนะ",
+            "งั้นฉันจะกินนะ",
+            "งั้นกินนะ"
+          ],
+          "to": "ate"
+        }
+      ]
+    },
+    {
+      "id": "want",
+      "text": [
+        "“งั้นก็กินเลยสิ ไม่ต้องเกรงใจ” จอยบอก",
+        "จอยให้มะม่วงชิ้นนั้นกับฉัน แต่โอ๊ตไม่พูดอะไรเลย"
+      ],
+      "english": [
+        "“Then eat it. You don't have to hold back,” Joy says.",
+        "Joy gives me the piece of mango. But Oat doesn't say anything at all."
+      ],
+      "choices": [
+        {
+          "english": "Ask Oat if he wants to eat it too.",
+          "answers": [
+            "โอ๊ตก็อยากกินเหรอ",
+            "โอ๊ตอยากกินด้วยไหม",
+            "โอ๊ตก็อยากกินใช่ไหม"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Say that you're going to eat it, then.",
+          "answers": [
+            "งั้นฉันกินนะ",
+            "งั้นฉันจะกินนะ",
+            "งั้นกินนะ"
+          ],
+          "to": "ate"
+        }
+      ]
+    },
+    {
+      "id": "offer",
+      "text": [
+        "“ไม่เอาหรอก ให้จอยเถอะ” โอ๊ตบอก",
+        "“ฉันก็ไม่เอา เธอกินเถอะ” จอยบอกฉัน",
+        "ฉันให้โอ๊ต โอ๊ตให้จอย จอยให้ฉัน แต่ไม่มีใครกิน"
+      ],
+      "english": [
+        "“I don't want it. Give it to Joy,” Oat says.",
+        "“I don't want it either. You eat it,” Joy tells me.",
+        "I offer it to Oat, Oat offers it to Joy, and Joy offers it to me. But nobody eats it."
+      ],
+      "choices": [
+        {
+          "english": "Ask Oat if he really doesn't want to eat it.",
+          "answers": [
+            "โอ๊ตไม่อยากกินจริงๆ เหรอ",
+            "โอ๊ตไม่เอาจริงๆ เหรอ",
+            "ไม่อยากกินจริงๆ เหรอโอ๊ต"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Suggest that you all share it.",
+          "answers": [
+            "เราแบ่งกันเถอะ",
+            "แบ่งกันเถอะ",
+            "แบ่งกันกินเถอะ",
+            "เราแบ่งกันกินเถอะ"
+          ],
+          "to": "share"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "“ก็… อยากกิน” โอ๊ตบอก",
+        "“แล้วทำไมบอกว่าไม่เอาล่ะ” จอยถาม",
+        "“ก็เกรงใจน่ะ ทุกคนก็อยากกินไม่ใช่เหรอ”"
+      ],
+      "english": [
+        "“Well… I do want it,” Oat says.",
+        "“Then why did you say you didn't?” Joy asks.",
+        "“I didn't like to say. Everyone wants it, don't they?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Oat to eat it.",
+          "answers": [
+            "โอ๊ตกินเถอะ",
+            "โอ๊ตกินสิ",
+            "โอ๊ตกินเลย"
+          ],
+          "to": "oat"
+        },
+        {
+          "english": "Suggest that you all share it.",
+          "answers": [
+            "เราแบ่งกันเถอะ",
+            "แบ่งกันเถอะ",
+            "แบ่งกันกินเถอะ",
+            "เราแบ่งกันกินเถอะ"
+          ],
+          "to": "share"
+        }
+      ]
+    },
+    {
+      "id": "ate",
+      "text": [
+        "ฉันกินมะม่วงชิ้นสุดท้าย ฉันชอบมากเลย",
+        "“โอ๊ตก็อยากกินนะ” จอยบอกฉัน “เขาดูเธอกิน”"
+      ],
+      "english": [
+        "I eat the last piece of mango. I really like it.",
+        "“Oat wanted it too, you know,” Joy tells me. “He watched you eat.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Oat why he didn't say so.",
+          "answers": [
+            "ทำไมโอ๊ตไม่บอกล่ะ",
+            "ทำไมไม่บอกล่ะ",
+            "โอ๊ต ทำไมไม่บอกล่ะ"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell Oat that you'll go and find some mango for him.",
+          "answers": [
+            "เดี๋ยวฉันไปหามะม่วงมาให้นะ",
+            "เดี๋ยวฉันหามะม่วงมาให้โอ๊ตนะ",
+            "ฉันจะไปหามะม่วงมาให้นะ"
+          ],
+          "to": "bring"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“ก็เกรงใจน่ะ” โอ๊ตบอก",
+        "“ฉันก็เกรงใจ” จอยบอก “ฉันก็อยากกิน”",
+        "ทุกคนอยากกิน แต่มีแค่ฉันที่บอก ฉันก็เลยได้กิน"
+      ],
+      "english": [
+        "“I didn't like to,” Oat says.",
+        "“I didn't like to either,” Joy says. “I wanted it too.”",
+        "Everyone wanted it, but I was the only one who said so. So I got to eat it."
+      ]
+    },
+    {
+      "id": "bring",
+      "text": [
+        "“ไม่ต้องหรอก เกรงใจน่ะ” โอ๊ตบอก",
+        "“อีกแล้วนะโอ๊ต! อยากกินก็บอกสิ” จอยบอก",
+        "“ก็ได้ๆ อยากกินมาก เอามาให้ด้วยนะ”",
+        "“ให้ฉันด้วย!” จอยบอก"
+      ],
+      "english": [
+        "“You don't have to. I don't want to be a bother,” Oat says.",
+        "“There you go again, Oat! If you want it, say so,” Joy says.",
+        "“All right, all right. I want it a lot. Please bring me some.”",
+        "“And me!” Joy says."
+      ]
+    },
+    {
+      "id": "share",
+      "text": [
+        "“เหลือแค่ชิ้นเดียว จะแบ่งยังไง” โอ๊ตถาม",
+        "“แบ่งได้สิ” จอยบอก แล้วก็แบ่งให้ทุกคน",
+        "ทุกคนได้กิน แต่ฉันยังอยากกินอีก"
+      ],
+      "english": [
+        "“There's only one piece left. How are we going to share it?” Oat asks.",
+        "“Of course we can,” Joy says, and she divides it up for everyone.",
+        "Everyone gets some. But I still want more."
+      ],
+      "choices": [
+        {
+          "english": "Ask Joy if she has any more mango.",
+          "answers": [
+            "จอยมีมะม่วงอีกไหม",
+            "มีมะม่วงอีกไหม",
+            "จอย มีมะม่วงอีกไหม"
+          ],
+          "to": "nomore"
+        },
+        {
+          "english": "Suggest that you all go and find some more mango.",
+          "answers": [
+            "เราไปหามะม่วงกันเถอะ",
+            "ไปหามะม่วงกันเถอะ",
+            "ไปหามะม่วงมากินกันเถอะ"
+          ],
+          "to": "find"
+        }
+      ]
+    },
+    {
+      "id": "nomore",
+      "text": [
+        "“ไม่มีแล้ว นั่นเป็นชิ้นสุดท้ายจริงๆ” จอยบอก",
+        "“แต่เราก็ได้กินกันทุกคนนะ” โอ๊ตบอก",
+        "มะม่วงไม่มีแล้ว แต่ฉันชอบที่เราแบ่งกัน"
+      ],
+      "english": [
+        "“No, there isn't. That really was the last piece,” Joy says.",
+        "“But we all got some,” Oat says.",
+        "The mango is gone. But I like that we shared it."
+      ]
+    },
+    {
+      "id": "oat",
+      "text": [
+        "โอ๊ตกินมะม่วงชิ้นสุดท้าย เขาชอบมาก",
+        "“แต่เธอก็อยากกินไม่ใช่เหรอ” โอ๊ตถามฉัน “บ้านฉันมีมะม่วง เดี๋ยวเอามาให้นะ”",
+        "“ไม่ต้องหรอก เกรงใจน่ะ” ฉันบอก",
+        "แต่จริงๆ แล้ว ฉันอยากกินมาก!"
+      ],
+      "english": [
+        "Oat eats the last piece of mango. He really likes it.",
+        "“But you wanted it too, didn't you?” Oat asks me. “I've got mangoes at my house. I'll bring you some.”",
+        "“You don't have to. I don't want to be a bother,” I say.",
+        "But really, I want some a lot!"
+      ]
+    }
+  ]
+}

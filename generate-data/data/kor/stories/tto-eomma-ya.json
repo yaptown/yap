@@ -1,0 +1,475 @@
+{
+  "language": "kor",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "또 엄마야",
+  "title_english": "Mom Again",
+  "genre": "comedy",
+  "names": [
+    "현우"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "전화",
+        "전화했잖아"
+      ],
+      "english": "phone, phone call"
+    },
+    {
+      "forms": [
+        "데이트"
+      ],
+      "english": "date (with someone)"
+    },
+    {
+      "forms": [
+        "어머니"
+      ],
+      "english": "mother (polite)"
+    },
+    {
+      "forms": [
+        "좋아",
+        "좋대요"
+      ],
+      "english": "like (좋대요: says she likes)"
+    },
+    {
+      "forms": [
+        "하세요"
+      ],
+      "english": "says, does (polite, about an older person)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "지금 난 현우 씨랑 같이 있어요. 오늘 우리는 데이트를 해요. 난 현우 씨가 정말 좋아요. 하지만 현우 씨한테는 말을 잘 못해요.",
+        "엄마한테는 말을 다 해요. 오늘 데이트도요.",
+        "그리고 지금 또 전화예요. 또 엄마야! 현우 씨가 내 전화를 봐요.",
+        "“누구예요?”"
+      ],
+      "english": [
+        "I’m with Hyeonu now. We’re on a date today. I really like Hyeonu. But I’m not good at talking to him.",
+        "I tell my mom everything. Even about today’s date.",
+        "And now the phone again. It’s Mom again! Hyeonu looks at my phone.",
+        "“Who is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it’s your mom.",
+          "answers": [
+            "엄마예요.",
+            "우리 엄마예요."
+          ],
+          "to": "mama"
+        },
+        {
+          "english": "Tell him that it’s just a friend.",
+          "answers": [
+            "그냥 친구예요.",
+            "친구예요."
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "mama",
+      "text": [
+        "“어머니요? 집에 무슨 일 있어요?”",
+        "“아니요. 엄마는 그냥 계속 전화를 해요.”"
+      ],
+      "english": [
+        "“Your mother? Is something wrong at home?”",
+        "“No. She just keeps calling.”"
+      ],
+      "choices": [
+        {
+          "english": "Answer the phone: ask your mom what she wants.",
+          "answers": [
+            "엄마, 왜?",
+            "응, 엄마, 왜?"
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell him that you’re with him now.",
+          "answers": [
+            "지금은 현우 씨랑 있어요.",
+            "지금은 현우 씨랑 같이 있어요.",
+            "지금 전 현우 씨랑 있어요."
+          ],
+          "to": "ignore"
+        }
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "“친구요? 그 친구는 왜 계속 전화를 해요? 그냥 친구예요?”"
+      ],
+      "english": [
+        "“A friend? Why does that friend keep calling? Is it just a friend?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, it’s your mom.",
+          "answers": [
+            "아니요, 우리 엄마예요.",
+            "아니요, 엄마예요."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him that you’re with him now.",
+          "answers": [
+            "지금은 현우 씨랑 있어요.",
+            "지금은 현우 씨랑 같이 있어요.",
+            "지금 전 현우 씨랑 있어요."
+          ],
+          "to": "ignore2"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“어머니요? 아, 그럼 괜찮아요! 빨리요, 빨리!”",
+        "“엄마, 왜?”",
+        "“너 왜 말을 안 해? 현우 씨한테 말을 좀 해!”",
+        "“어? 엄마 지금 어디 있어?”",
+        "“나도 여기 있어. 저기 봐!”",
+        "저기 엄마가 있어요. 엄마가 우리를 보고 있어요!"
+      ],
+      "english": [
+        "“Your mother? Oh, that’s all right, then! Quick, quick!”",
+        "“Mom, what is it?”",
+        "“Why aren’t you talking? Say something to Hyeonu!”",
+        "“Huh? Where are you right now, Mom?”",
+        "“I’m here too. Look over there!”",
+        "Mom is over there. Mom is watching us!"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to go home.",
+          "answers": [
+            "엄마, 집에 가.",
+            "엄마, 빨리 집에 가.",
+            "엄마, 제발 집에 가."
+          ],
+          "to": "gone"
+        },
+        {
+          "english": "Tell her to come over here.",
+          "answers": [
+            "엄마, 이리 와.",
+            "엄마도 이리 와."
+          ],
+          "to": "comes"
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "“너 왜 말을 안 해? 현우 씨한테 말을 좀 해!”",
+        "“어? 엄마 지금 어디 있어?”",
+        "“나도 여기 있어. 저기 봐!”",
+        "저기 엄마가 있어요. 엄마가 우리를 보고 있어요!"
+      ],
+      "english": [
+        "“Why aren’t you talking? Say something to Hyeonu!”",
+        "“Huh? Where are you right now, Mom?”",
+        "“I’m here too. Look over there!”",
+        "Mom is over there. Mom is watching us!"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to go home.",
+          "answers": [
+            "엄마, 집에 가.",
+            "엄마, 빨리 집에 가.",
+            "엄마, 제발 집에 가."
+          ],
+          "to": "gone"
+        },
+        {
+          "english": "Tell her to come over here.",
+          "answers": [
+            "엄마, 이리 와.",
+            "엄마도 이리 와."
+          ],
+          "to": "comes"
+        }
+      ]
+    },
+    {
+      "id": "ignore",
+      "text": [
+        "난 전화를 안 봐요. 하지만 또 전화예요. 또, 또, 또! 그리고 이제… 엄마가 왔어요!",
+        "“어? 엄마!”",
+        "“내가 계속 전화했잖아! 너는 뭐 해? 나도 여기 있어! 너 왜 말을 안 해? 현우 씨한테 말을 좀 해!”",
+        "“아, 어머니예요?”",
+        "“네… 우리 엄마예요.”"
+      ],
+      "english": [
+        "I don’t look at the phone. But it’s the phone again. And again, and again! And now… Mom is here!",
+        "“Huh? Mom!”",
+        "“I kept calling! What are you doing? I’m here too! Why aren’t you talking? Say something to Hyeonu!”",
+        "“Oh, is this your mother?”",
+        "“Yes… This is my mom.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to go home.",
+          "answers": [
+            "엄마, 집에 가.",
+            "엄마, 빨리 집에 가.",
+            "엄마, 제발 집에 가."
+          ],
+          "to": "gone2"
+        },
+        {
+          "english": "Tell her that she can stay here too.",
+          "answers": [
+            "엄마도 여기 있어.",
+            "엄마도 같이 있어.",
+            "엄마도 우리랑 같이 있어."
+          ],
+          "to": "three"
+        }
+      ]
+    },
+    {
+      "id": "ignore2",
+      "text": [
+        "“그래요? 정말 친구예요?”",
+        "난 말을 못 해요. 그리고 또 전화예요. 또, 또, 또! 그리고 이제… 엄마가 왔어요!",
+        "“어? 엄마!”",
+        "“내가 계속 전화했잖아! 너는 뭐 해? 나도 여기 있어! 너 왜 말을 안 해? 현우 씨한테 말을 좀 해!”",
+        "“어머니예요? 친구가 아니고요?”",
+        "“네… 우리 엄마예요.”"
+      ],
+      "english": [
+        "“Yeah? Is it really a friend?”",
+        "I can’t say anything. And it’s the phone again. And again, and again! And now… Mom is here!",
+        "“Huh? Mom!”",
+        "“I kept calling! What are you doing? I’m here too! Why aren’t you talking? Say something to Hyeonu!”",
+        "“Your mother? Not a friend?”",
+        "“Yes… This is my mom.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to go home.",
+          "answers": [
+            "엄마, 집에 가.",
+            "엄마, 빨리 집에 가.",
+            "엄마, 제발 집에 가."
+          ],
+          "to": "gone2"
+        },
+        {
+          "english": "Tell her that she can stay here too.",
+          "answers": [
+            "엄마도 여기 있어.",
+            "엄마도 같이 있어.",
+            "엄마도 우리랑 같이 있어."
+          ],
+          "to": "three"
+        }
+      ]
+    },
+    {
+      "id": "gone",
+      "text": [
+        "“그래, 그래. 하지만 현우 씨 정말 괜찮아! 엄마는 현우 씨가 좋아!”",
+        "이제 엄마가 집에 가요.",
+        "“어머니가 뭐라고 하세요?”",
+        "“엄마는 현우 씨가 좋대요.”",
+        "“아, 정말요? 어머니만요?”"
+      ],
+      "english": [
+        "“OK, OK. But Hyeonu is really nice! I like him!”",
+        "Now Mom goes home.",
+        "“What is your mother saying?”",
+        "“She says she likes you.”",
+        "“Oh, really? Only your mother?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like him too.",
+          "answers": [
+            "저도 현우 씨가 좋아요.",
+            "저도 좋아요.",
+            "저도 현우 씨가 정말 좋아요."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell him that you’re not good at talking.",
+          "answers": [
+            "전 말을 잘 못해요.",
+            "저는 말을 잘 못해요.",
+            "말을 잘 못해요."
+          ],
+          "to": "quiet"
+        }
+      ]
+    },
+    {
+      "id": "gone2",
+      "text": [
+        "“그래, 그래. 하지만 현우 씨 정말 괜찮아! 엄마는 현우 씨가 좋아!”",
+        "이제 엄마가 집에 가요. 현우 씨가 나를 보고 있어요.",
+        "“아, 정말요? 어머니만요?”"
+      ],
+      "english": [
+        "“OK, OK. But Hyeonu is really nice! I like him!”",
+        "Now Mom goes home. Hyeonu is looking at me.",
+        "“Oh, really? Only your mother?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like him too.",
+          "answers": [
+            "저도 현우 씨가 좋아요.",
+            "저도 좋아요.",
+            "저도 현우 씨가 정말 좋아요."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell him that you’re not good at talking.",
+          "answers": [
+            "전 말을 잘 못해요.",
+            "저는 말을 잘 못해요.",
+            "말을 잘 못해요."
+          ],
+          "to": "quiet"
+        }
+      ]
+    },
+    {
+      "id": "comes",
+      "text": [
+        "이제 엄마가 왔어요.",
+        "“현우 씨, 우리 엄마예요.”",
+        "“아, 어머니! 제가 현우예요.”",
+        "“현우 씨는 무슨 일을 해요? 친구는 좀 있어요? 돈은 좀 있어요?”",
+        "엄마는 말을 정말 많이 해요. 이제 이건 엄마 데이트예요!"
+      ],
+      "english": [
+        "Now Mom is here.",
+        "“Hyeonu, this is my mom.”",
+        "“Oh, ma’am! I’m Hyeonu.”",
+        "“What work do you do, Hyeonu? Do you have some friends? Do you have some money?”",
+        "Mom talks a whole lot. Now this is Mom’s date!"
+      ],
+      "choices": [
+        {
+          "english": "Tell your mom to go home.",
+          "answers": [
+            "엄마, 집에 가.",
+            "엄마, 이제 집에 가.",
+            "엄마, 제발 집에 가."
+          ],
+          "to": "gone2"
+        },
+        {
+          "english": "Tell Hyeonu that the two of you should go.",
+          "answers": [
+            "현우 씨, 우리 가요.",
+            "우리 가요.",
+            "현우 씨, 우리 빨리 가요."
+          ],
+          "to": "run"
+        }
+      ]
+    },
+    {
+      "id": "three",
+      "text": [
+        "“그래, 그래!”",
+        "이제 엄마도 우리랑 같이 있어요.",
+        "“현우 씨는 무슨 일을 해요? 친구는 좀 있어요? 돈은 좀 있어요?”",
+        "엄마는 말을 정말 많이 해요. 이제 이건 엄마 데이트예요!"
+      ],
+      "english": [
+        "“Yes, yes!”",
+        "Now Mom is here with us too.",
+        "“What work do you do, Hyeonu? Do you have some friends? Do you have some money?”",
+        "Mom talks a whole lot. Now this is Mom’s date!"
+      ],
+      "choices": [
+        {
+          "english": "Tell your mom to go home.",
+          "answers": [
+            "엄마, 집에 가.",
+            "엄마, 이제 집에 가.",
+            "엄마, 제발 집에 가."
+          ],
+          "to": "gone2"
+        },
+        {
+          "english": "Tell Hyeonu that the two of you should go.",
+          "answers": [
+            "현우 씨, 우리 가요.",
+            "우리 가요.",
+            "현우 씨, 우리 빨리 가요."
+          ],
+          "to": "run"
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "text": [
+        "“네? 지금요?”",
+        "“네, 지금 당장요!”",
+        "현우 씨랑 나는 빨리 가요. 엄마는 아직 거기 있어요.",
+        "그리고 또 전화예요. 또 엄마야!",
+        "“전화는요?”",
+        "“괜찮아요! 이건 우리 데이트예요.”"
+      ],
+      "english": [
+        "“What? Now?”",
+        "“Yes, right now!”",
+        "Hyeonu and I leave quickly. Mom is still there.",
+        "And there’s the phone again. Mom again!",
+        "“What about the phone?”",
+        "“It’s OK! This is our date.”"
+      ]
+    },
+    {
+      "id": "like",
+      "text": [
+        "“저도요! 저도 정말 좋아요.”",
+        "이제 난 현우 씨한테도 말을 잘해요. 우리는 말을 정말 많이 해요.",
+        "어? 또 전화예요. 또 엄마야! 하지만 난 전화를 안 봐요. 지금은 현우 씨를 봐요."
+      ],
+      "english": [
+        "“Me too! I really like you too.”",
+        "Now I can talk to Hyeonu too. We talk a whole lot.",
+        "Huh? The phone again. Mom again! But I don’t look at the phone. I look at Hyeonu now."
+      ]
+    },
+    {
+      "id": "quiet",
+      "text": [
+        "“아, 저도 그래요. 저도 말을 잘 못해요.”",
+        "“정말요?”",
+        "“네. 하지만 괜찮아요. 그냥 이렇게 같이 있어요.”",
+        "이제 우리는 말이 없어요. 그래도 난 이 데이트가 정말 좋아요."
+      ],
+      "english": [
+        "“Oh, I’m the same. I’m not good at talking either.”",
+        "“Really?”",
+        "“Yes. But it’s OK. Let’s just be together like this.”",
+        "Now neither of us talks. I still really like this date."
+      ]
+    }
+  ]
+}

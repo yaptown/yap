@@ -1,0 +1,457 @@
+{
+  "language": "kor",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "산에서",
+  "title_english": "On the Mountain",
+  "genre": "adventure",
+  "names": [
+    "기태",
+    "윤아",
+    "119"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "산"
+      ],
+      "english": "mountain"
+    },
+    {
+      "forms": [
+        "눈"
+      ],
+      "english": "snow"
+    },
+    {
+      "forms": [
+        "불"
+      ],
+      "english": "light"
+    },
+    {
+      "forms": [
+        "켜",
+        "켜요",
+        "켰어",
+        "켰어요",
+        "켜서"
+      ],
+      "english": "turn on"
+    },
+    {
+      "forms": [
+        "찍으러",
+        "찍고"
+      ],
+      "english": "to take (a picture)"
+    },
+    {
+      "forms": [
+        "핸드폰"
+      ],
+      "english": "mobile phone"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "나는 친구 기태, 윤아랑 같이 산에 왔어요. 우리는 지금 산에 있는 집에 있어요. 여기 다른 집은 없어요. 우리는 집에 불을 하나만 켰어요.",
+        "오늘 밤은 눈이 아주 많이 와요. 그런데 기태가 집에 없어요. 기태는 사진을 좋아해요. 아까 눈 사진을 찍으러 혼자 나가서 아직 안 왔어요.",
+        "“기태한테 전화를 했어. 그런데 전화가 안 돼.” 윤아가 말해요. “눈 때문에 아무것도 안 보여. 우리가 가서 기태를 찾아야 해!”"
+      ],
+      "english": [
+        "I’ve come to the mountains with my friends Gitae and Yuna. Right now we’re in a house on the mountain. There are no other houses here. We’ve turned on only one light in the house.",
+        "It’s snowing very hard tonight. But Gitae isn’t in the house. Gitae loves photos. Earlier he went out alone, to take pictures of the snow, and he isn’t back yet.",
+        "“I called Gitae. But I can’t get through,” says Yuna. “You can’t see anything because of the snow. We have to go and find Gitae!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, let’s go together.",
+          "answers": [
+            "그래, 같이 가자.",
+            "좋아, 같이 가자.",
+            "같이 가자."
+          ],
+          "to": "out"
+        },
+        {
+          "english": "Tell her to call 119 (emergency) first.",
+          "answers": [
+            "먼저 119에 전화해.",
+            "119에 먼저 전화해.",
+            "먼저 119에 전화를 해."
+          ],
+          "to": "call"
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "윤아가 119에 전화를 해요.",
+        "“네, 119입니다. 무슨 일이에요?”",
+        "“친구가 혼자 나가서 아직 안 왔어요. 우리는 산에 있는 집에 있어요.”",
+        "“아, 그 집 알아요. 지금 바로 나가요. 그런데 눈 때문에 빨리는 못 가요. 집에서 기다려 주세요. 절대 나가지 마세요.”",
+        "윤아가 나를 봐요. “눈 때문에 기태는 집이 안 보여. 우리가 뭐라도 해야 해!”"
+      ],
+      "english": [
+        "Yuna calls 119.",
+        "“119, what’s the matter?”",
+        "“Our friend went out behind the house alone and isn’t back yet. We’re at the house on the mountain.”",
+        "“Ah, I know that house. We’re heading out right now. But because of the snow we can’t go fast. Please wait in the house. Do not go out.”",
+        "Yuna looks at me. “Gitae can’t see our house because of the snow. We have to do something!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to turn on all the lights in the house.",
+          "answers": [
+            "집에 불을 다 켜.",
+            "불을 다 켜.",
+            "집에 있는 불을 다 켜."
+          ],
+          "to": "light"
+        },
+        {
+          "english": "Tell her that you just have to wait.",
+          "answers": [
+            "그냥 기다려야 해.",
+            "우리는 그냥 기다려야 해.",
+            "여기서 기다려야 해."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "우리는 집에서 기다려요. 눈이 더 많이 와요. 119 사람들은 아직 안 와요. 기태도 안 와요.",
+        "“더는 못 기다려!” 윤아가 말해요. “기태가 저기 혼자 있어. 나 지금 나가야 해!”"
+      ],
+      "english": [
+        "We wait in the house. It’s snowing even harder. The 119 people aren’t here yet. Gitae isn’t here either.",
+        "“I can’t wait anymore!” says Yuna. “Gitae is out there alone. I have to go out now!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to turn on all the lights in the house first.",
+          "answers": [
+            "먼저 집에 불을 다 켜.",
+            "먼저 불을 다 켜.",
+            "먼저 집 불을 다 켜."
+          ],
+          "to": "light"
+        },
+        {
+          "english": "Tell her not to go out: just wait.",
+          "answers": [
+            "나가지 마. 그냥 기다려.",
+            "안 돼, 나가지 마. 그냥 기다려.",
+            "나가지 마. 여기서 기다려."
+          ],
+          "to": "late"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "우리는 그냥 기다려요. 계속 기다려요. 이제 119 사람들이 와요. 기태는 집 바로 뒤에 있어요!",
+        "기태는 말을 제대로 못 해요. 그래도 천천히 말해요. “난 집을 못 봤어… 왜 불을 다 안 켰어?”",
+        "나는 할 말이 없어요. 집에는 불이 많이 있어요. 그런데 나는 윤아한테 ‘그냥 기다려’라고만 했어요.",
+        "“괜찮아.” 기태가 말해요. “이제 우리 다 여기 있잖아.”"
+      ],
+      "english": [
+        "We just wait. We keep waiting. Now the 119 people come. Gitae is right behind the house!",
+        "Gitae can hardly talk. Still, he says slowly, “I couldn’t see our house… Why didn’t you turn on all the lights?”",
+        "I have nothing to say. There are a lot of lights in the house. But all I said to Yuna was, ‘Just wait.’",
+        "“It’s OK,” says Gitae. “We’re all here now.”"
+      ]
+    },
+    {
+      "id": "light",
+      "text": [
+        "우리는 집에 불을 다 켜요. 이제 집은 잘 보여요.",
+        "어? 저기 집 뒤에 뭔가 보여요. 기태 핸드폰 불이에요!",
+        "그런데 그 불은 이쪽으로 안 와요. 계속 저기로 가요.",
+        "“안 돼! 거기는 집이 아니야!” 윤아가 말해요. “기태는 집을 못 봤어!”"
+      ],
+      "english": [
+        "We turn on all the lights in the house. Now our house is easy to see.",
+        "Huh? We can see something over there, behind the house. It’s the light on Gitae’s phone!",
+        "But the light isn’t coming this way. It keeps going over there.",
+        "“No! The house isn’t that way!” says Yuna. “Gitae hasn’t seen our house!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Gitae to come this way.",
+          "answers": [
+            "기태야, 이쪽으로 와!",
+            "기태야, 이리 와!",
+            "이쪽으로 와!"
+          ],
+          "to": "shout"
+        },
+        {
+          "english": "Tell Yuna that you should go to Gitae.",
+          "answers": [
+            "기태한테 가자.",
+            "우리 기태한테 가자.",
+            "윤아야, 기태한테 가자."
+          ],
+          "to": "reach"
+        }
+      ]
+    },
+    {
+      "id": "shout",
+      "text": [
+        "“기태야, 이쪽으로 와! 집은 여기야!”",
+        "이제 기태가 집을 봐요. 그 불이 이쪽으로 와요. 천천히, 천천히…",
+        "그런데 갑자기 그 불이 더는 이쪽으로 안 와요. 기태가 거기서 말해요. “여기는 눈이 너무 많이 왔어! 나 더는 못 가!”"
+      ],
+      "english": [
+        "“Gitae, come this way! The house is here!”",
+        "Now Gitae sees our house. The light comes this way. Slowly, slowly…",
+        "But suddenly the light isn’t coming this way any more. Gitae calls from over there. “There’s too much snow here! I can’t go any further!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him he can do it: come slowly.",
+          "answers": [
+            "할 수 있어! 천천히 와!",
+            "넌 할 수 있어! 천천히 와!",
+            "천천히 와. 할 수 있어!"
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Tell him to wait there: you’re coming.",
+          "answers": [
+            "거기서 기다려! 우리가 간다!",
+            "기다려! 우리가 간다!",
+            "거기 있어! 우리가 간다!"
+          ],
+          "to": "reach"
+        }
+      ]
+    },
+    {
+      "id": "reach",
+      "text": [
+        "나는 윤아랑 같이 나가요. 조금 가서 집을 봐요. 불을 다 켜서 집은 아직도 잘 보여요.",
+        "기태는 눈 위에 앉아 있어요. “너희 왔어? 정말 고마워. 그런데 여기는 눈이 너무 많이 왔어. 나 더는 못 가.”",
+        "119 사람들은 아직 안 보여요."
+      ],
+      "english": [
+        "I go out with Yuna. We go a little way and look at the house. Because all the lights are on, our house is still easy to see.",
+        "Gitae is sitting on the snow. “You came? Thank you so much. But there’s too much snow here. I can’t go any further.”",
+        "We can’t see the 119 people yet."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to get up: you can see the house.",
+          "answers": [
+            "일어나! 집이 보여!",
+            "일어나. 저기 집이 보여.",
+            "기태야, 일어나! 집이 보여!"
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Tell him OK, then you have to wait here together.",
+          "answers": [
+            "그래, 여기서 같이 기다려야 해.",
+            "그럼 여기서 같이 기다려야 해.",
+            "우리 여기서 같이 기다려야 해."
+          ],
+          "to": "three"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "천천히, 천천히… 불을 다 켜서 집이 잘 보여요. 조금만 더, 조금만 더… 됐어요! 이제 우리 다 집 안에 있어요!",
+        "“정말 고마워.” 기태가 말해요. “난 집 불만 보고 왔어.”",
+        "이제 119 사람들이 와요. “다들 괜찮아요?”",
+        "“네, 이제 괜찮아요. 여기 커피가 있어요!”",
+        "“기태야, 그런데 눈 사진은?” 윤아가 말해요.",
+        "“사진? 하나도 없어. 눈 때문에 아무것도 못 봤어!”"
+      ],
+      "english": [
+        "Slowly, slowly… The house is easy to see because all the lights are on. A little more, a little more… Done! Now we’re all inside the house!",
+        "“Thank you so much,” says Gitae. “I just kept my eyes on the lights of our house and came.”",
+        "Now the 119 people come. “Is everyone all right?”",
+        "“Yes, we’re fine now. There’s coffee here!”",
+        "“By the way, Gitae, what about the snow pictures?” says Yuna.",
+        "“Pictures? I don’t have a single one. I couldn’t see anything because of the snow!”"
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "우리는 집에서 나와요. “기태야! 기태야!” 기태는 안 보여요.",
+        "조금 가서 집을 봐요. 이제 집도 안 보여요. 우리는 불을 하나만 켰어요.",
+        "“기태는 집 뒤에 있어?” 윤아가 말해요. “아니면 산 위에 있어? 눈 사진을 찍고 있어?”"
+      ],
+      "english": [
+        "We come out of the house. “Gitae! Gitae!” We can’t see him.",
+        "We go a little way and look at our house. Now we can’t see the house either. We turned on only one light.",
+        "“Is Gitae behind the house?” says Yuna. “Or is he up on the mountain? Is he taking pictures of the snow?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you think he’s behind the house.",
+          "answers": [
+            "집 뒤에 있는 것 같아.",
+            "기태는 집 뒤에 있는 것 같아.",
+            "그냥 집 뒤에 있는 것 같아."
+          ],
+          "to": "behind"
+        },
+        {
+          "english": "Tell her that you think he’s up on the mountain.",
+          "answers": [
+            "산 위에 있는 것 같아.",
+            "기태는 산 위에 있는 것 같아."
+          ],
+          "to": "up"
+        }
+      ]
+    },
+    {
+      "id": "up",
+      "text": [
+        "우리는 계속 가요. 이제 산 위에 있어요. 여기는 눈이 더 많이 왔어요. 기태는 안 보여요.",
+        "“기태는 여기 없는 것 같아. 집 뒤에 있는 것 같아.” 윤아가 말해요. “그런데 집이 어디야?”",
+        "“저기인 것 같아. 그런데 잘 모르겠어.”"
+      ],
+      "english": [
+        "We keep going. Now we’re up on the mountain. There’s more snow here. We can’t see Gitae.",
+        "“I don’t think Gitae is here. I think he’s behind the house,” says Yuna. “But where’s the house?”",
+        "“Over there, I think. But I’m not sure.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to call 119 (emergency).",
+          "answers": [
+            "119에 전화해.",
+            "윤아야, 119에 전화해.",
+            "119에 전화를 해."
+          ],
+          "to": "lost"
+        },
+        {
+          "english": "Tell her: let’s go over there.",
+          "answers": [
+            "저기로 가자.",
+            "우리 저기로 가자.",
+            "그럼 저기로 가자."
+          ],
+          "to": "behind"
+        }
+      ]
+    },
+    {
+      "id": "lost",
+      "text": [
+        "“네, 119입니다. 무슨 일이에요?”",
+        "“친구가 아직 집에 안 왔어요. 우리는 친구를 찾아야 해요. 그런데 이제 우리도 집이 안 보여요. 산에 있는 집에서 왔어요. 지금은 산 위에 있어요.”",
+        "“아, 그 집 알아요. 거기서 기다려 주세요. 지금 바로 나가요.”",
+        "우리는 기다려요. 계속 기다려요. 이제 119 사람들이 왔어요. 우리는 먼저 집으로 가요. 그리고 다시 기태를 찾아야 해요.",
+        "어? 집이 아주 잘 보여요! 누가 불을 다 켰어요! 그리고 기태가 집 안에 앉아 있어요!",
+        "“너희 왜 이제 와?” 기태가 말해요. “난 눈 때문에 천천히 왔어. 그런데 집에 아무도 없어! 그래서 내가 불을 다 켰어.”",
+        "“뭐? 우리는 너 때문에 산 위에까지 가서 이제 왔어!”"
+      ],
+      "english": [
+        "“119, what’s the matter?”",
+        "“Our friend hasn’t come back to the house yet. We have to find our friend. But now we can’t see our house either. We came from the house on the mountain. Right now we’re up on the mountain.”",
+        "“Ah, I know that house. Please wait there. We’re heading out right now.”",
+        "We wait. We keep waiting. Now the 119 people are here. First we go to the house. Then we have to look for Gitae again.",
+        "Huh? The house is so easy to see! Somebody turned on all the lights! And Gitae is sitting inside!",
+        "“Why are you only back now?” says Gitae. “I came back slowly because of the snow. But there’s nobody home! So I turned on all the lights.”",
+        "“What? We went up the mountain because of you, and we’ve only just got back!”"
+      ]
+    },
+    {
+      "id": "behind",
+      "text": [
+        "우리는 계속 가요. “기태야! 기태야!”",
+        "“나 여기 있어!”",
+        "기태예요! 기태는 눈 위에 앉아 있어요. “정말 고마워! 눈 때문에 집이 안 보여. 집은 어디야?”",
+        "“우리도 몰라.” 윤아가 말해요. “우리도 이제 집이 안 보여. 그래도 내 핸드폰은 있어.”"
+      ],
+      "english": [
+        "We keep going. “Gitae! Gitae!”",
+        "“I’m here!”",
+        "It’s Gitae! He’s sitting on the snow. “Thank you so much! I can’t see the house because of the snow. Where’s our house?”",
+        "“We don’t know either,” says Yuna. “We can’t see the house anymore either. But I do have my phone.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them to wait here, and that you have to call 119.",
+          "answers": [
+            "여기서 기다려. 119에 전화해야 해.",
+            "여기 있어. 119에 전화해야 해.",
+            "여기서 기다려. 난 119에 전화해야 해."
+          ],
+          "to": "three"
+        },
+        {
+          "english": "Tell them that you have to find the house.",
+          "answers": [
+            "집을 찾아야 해.",
+            "가자. 집을 찾아야 해.",
+            "우리가 집을 찾아야 해."
+          ],
+          "to": "night"
+        }
+      ]
+    },
+    {
+      "id": "three",
+      "text": [
+        "우리는 눈 위에 같이 앉아요. 119에 전화를 했어요. 119 사람들이 곧 와요.",
+        "기태가 나한테 핸드폰을 보여 줘요. “자, 봐! 오늘 사진이야!” 사진에는 눈만 있어요.",
+        "“기태야, 아무것도 안 보여.”",
+        "“응, 그래서 좋은 사진이야!”",
+        "그때 저기 불이 하나 보여요. “119입니다! 다들 괜찮아요?”",
+        "“네! 여기요! 우리 여기 있어요!”",
+        "이제 우리는 119 사람들이랑 같이 가요. “다음에는 꼭 집에서 기다려 주세요.” 119 아저씨가 말해요.",
+        "“네…” 기태가 말해요. “그런데 제 사진은 어때요?”"
+      ],
+      "english": [
+        "We sit on the snow together. We’ve called 119. The 119 people are coming soon.",
+        "Gitae shows me his phone. “Here, look! It’s today’s picture!” There’s nothing but snow in the picture.",
+        "“Gitae, I can’t see anything.”",
+        "“Yes, that’s why it’s a good picture!”",
+        "Then we see a light over there. “119! Is everyone all right?”",
+        "“Yes! Over here! We’re here!”",
+        "Now we go with the people from 119. “Next time, please be sure to wait in the house,” says the man from 119.",
+        "“Yes…” says Gitae. “But what do you think of my picture?”"
+      ]
+    },
+    {
+      "id": "night",
+      "text": [
+        "우리는 계속 가요. 여기로도 가 보고, 저기로도 가 봐요. 집은 안 보여요. 눈은 계속 와요.",
+        "기태가 눈 위에 앉아요. “나 더는 못 가.”",
+        "“안 돼! 일어나! 계속 가야 해!” 윤아가 말해요.",
+        "그리고 이제… 눈이 안 와요. 저기 뭔가 보여요. 집이에요! 집이 바로 저기 있어요!",
+        "“뭐야? 집이 바로 여기 있어!” 윤아가 말해요.",
+        "우리는 얼른 집에 들어가요. 그리고 윤아가 바로 불을 다 켜요. 이제 집은 정말 잘 보여요."
+      ],
+      "english": [
+        "We keep going. We try this way, and we try that way. We can’t see the house. It keeps snowing.",
+        "Gitae sits down on the snow. “I can’t go any further.”",
+        "“No! Get up! We have to keep going!” says Yuna.",
+        "And now… it isn’t snowing. We can see something over there. It’s a house! Our house is right there!",
+        "“What? The house is right here!” says Yuna.",
+        "We go into the house right away. And Yuna turns on all the lights at once. Now our house is really easy to see."
+      ]
+    }
+  ]
+}

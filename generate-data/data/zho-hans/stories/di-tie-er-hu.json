@@ -1,0 +1,412 @@
+{
+  "language": "zho-hans",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "地铁里的二胡",
+  "title_english": "The Erhu in the Subway",
+  "genre": "music",
+  "names": [
+    "阿炳",
+    "董"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "二胡",
+        "拉二胡",
+        "拉"
+      ],
+      "english": "erhu, a Chinese fiddle (to play it is 拉二胡)"
+    },
+    {
+      "forms": [
+        "地铁"
+      ],
+      "english": "subway"
+    },
+    {
+      "forms": [
+        "经理"
+      ],
+      "english": "manager"
+    },
+    {
+      "forms": [
+        "打扫"
+      ],
+      "english": "to clean (a room, a building)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "我在地铁站工作，负责车站的安全。每天晚上，都有一位老先生坐在车站里拉二胡。他叫阿炳。他不要钱，每天都拉很久。我很喜欢听。",
+        "可是今天，董经理叫我去他的办公室。",
+        "“明天晚上，公司的人要来检查，”他说，“车站里不能有人拉二胡，这是规矩。今晚你让他走，以后也别让他来。他不走，你就走！”",
+        "晚上，阿炳又来了。他坐下来，拿出了二胡。"
+      ],
+      "english": [
+        "I work security in a subway station. Every night an old man sits in the station and plays the erhu. His name is A-Bing. He doesn't ask for money, and he plays for a long time every night. I love listening to him.",
+        "But today Manager Dong calls me to his office.",
+        "“Tomorrow night, people from the company are coming to inspect us,” he says. “Nobody is allowed to play the erhu in the station. That's the rule. Tonight you make him leave, and don't let him come back. If he doesn't go, you go!”",
+        "In the evening A-Bing comes again. He sits down and takes out his erhu."
+      ],
+      "choices": [
+        {
+          "english": "Tell him he can't play the erhu here.",
+          "answers": [
+            "对不起，您不能在这里拉二胡。",
+            "您不能在这里拉二胡。",
+            "这里不能拉二胡。"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Ask him why he comes every day.",
+          "answers": [
+            "您为什么每天都来？",
+            "您为什么每天来这里？",
+            "您怎么每天都来？"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "“我知道有这个规矩，”阿炳说，“可是我不来，我老婆会害怕。”",
+        "“您老婆？”",
+        "“她在这里工作，每天晚上打扫车站下面的房间。那里很大，很安静，只有她一个人。听到我的二胡，她就知道我在上面，就不怕了。等她打扫完，我们一起回家。”",
+        "我认识那位阿姨。她每次看见我，都问我冷不冷。"
+      ],
+      "english": [
+        "“I know that's the rule,” says A-Bing. “But if I don't come, my wife will be scared.”",
+        "“Your wife?”",
+        "“She works here. Every night she cleans the rooms below the station. It's very big and very quiet down there, and she's all alone. When she hears my erhu, she knows I'm up here, and then she isn't scared. When she's done cleaning, we go home together.”",
+        "I know the woman he means. Every time she sees me, she asks if I'm cold."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll go and talk to the manager.",
+          "answers": [
+            "我去跟经理谈谈。",
+            "我去跟经理说。",
+            "我去找经理谈谈。"
+          ],
+          "to": "boss"
+        },
+        {
+          "english": "Tell him to play the erhu down there.",
+          "answers": [
+            "您去下面拉二胡吧。",
+            "那您在下面拉二胡吧。",
+            "您可以去下面拉。"
+          ],
+          "to": "down"
+        },
+        {
+          "english": "Tell him you're sorry, but he has to leave.",
+          "answers": [
+            "对不起，您还是得走。",
+            "对不起，您必须离开。",
+            "对不起，请您离开这里。"
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“为了我老婆，”阿炳说，“她在这里工作，每天晚上打扫车站下面的房间。那里很大，很安静，只有她一个人，她很害怕。”",
+        "“所以您拉二胡给她听？”",
+        "“对。听到二胡，她就知道我在上面，就不怕了。等她打扫完，我们一起回家。”",
+        "我认识那位阿姨。她每次看见我，都问我冷不冷。我告诉阿炳，董经理不让他再来了。"
+      ],
+      "english": [
+        "“For my wife,” says A-Bing. “She works here. Every night she cleans the rooms below the station. It's very big and very quiet down there, and she's all alone. She gets scared.”",
+        "“So you play the erhu for her?”",
+        "“Yes. When she hears the erhu, she knows I'm up here, and then she isn't scared. When she's done cleaning, we go home together.”",
+        "I know the woman he means. Every time she sees me, she asks if I'm cold. I tell A-Bing that Manager Dong won't let him come anymore."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll go and talk to the manager.",
+          "answers": [
+            "我去跟经理谈谈。",
+            "我去跟经理说。",
+            "我去找经理谈谈。"
+          ],
+          "to": "boss"
+        },
+        {
+          "english": "Tell him to play the erhu down there.",
+          "answers": [
+            "您去下面拉二胡吧。",
+            "那您在下面拉二胡吧。",
+            "您可以去下面拉。"
+          ],
+          "to": "down"
+        },
+        {
+          "english": "Tell him you're sorry, but he has to leave.",
+          "answers": [
+            "对不起，您还是得走。",
+            "对不起，您必须离开。",
+            "对不起，请您离开这里。"
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "boss",
+      "text": [
+        "我去了董经理的办公室，把阿炳和他老婆的事都告诉了他。",
+        "“我也觉得他拉得很好，”董经理说，“可是明天要检查。上次检查，公司说我们站的问题最多。这次再有问题，我就没工作了。”",
+        "“那他老婆怎么办？”我问。",
+        "“下面有什么好怕的？”他说。"
+      ],
+      "english": [
+        "I go to Manager Dong's office and tell him all about A-Bing and his wife.",
+        "“I think he plays well too,” says Manager Dong. “But the inspection is tomorrow. At the last one, the company said our station had the most problems. If there's a problem again this time, I'll lose my job.”",
+        "“Then what about his wife?” I ask.",
+        "“What is there to be scared of down there?” he says."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to go down there and see.",
+          "answers": [
+            "您自己下去看看吧。",
+            "您下去看看吧。",
+            "那您去下面看看。"
+          ],
+          "to": "e_dong"
+        },
+        {
+          "english": "Tell him that then you quit.",
+          "answers": [
+            "那我不干了。",
+            "我不干了。",
+            "那我不在这里工作了。"
+          ],
+          "to": "e_quit"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "“您不走，经理就会让我走。”我说。",
+        "“我明白，”阿炳说，“你也需要这个工作。”他拿着二胡走了。",
+        "检查那天晚上，公司的人来了。车站里很安静，什么问题也没有。董经理非常高兴。",
+        "可是我听见下面有人在说话。我下去看，只有阿姨一个人。她把所有的灯都打开了，一直在跟自己说话。",
+        "我走出车站，看见阿炳站在雨里。“我等她一起回家，”他说，“我在这里拉，她听不见。”"
+      ],
+      "english": [
+        "“If you don't go, the manager will make me go,” I say.",
+        "“I understand,” says A-Bing. “You need this job too.” He takes his erhu and leaves.",
+        "On the night of the inspection, the people from the company come. The station is quiet, and there are no problems at all. Manager Dong is very pleased.",
+        "But I hear someone talking down below. I go down to look, and there's only A-Bing's wife. She has turned on all the lights, and she keeps talking to herself.",
+        "I go outside and see A-Bing standing in the rain. “I'm waiting to go home with her,” he says. “If I play out here, she can't hear me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to come in and play.",
+          "answers": [
+            "您进来拉二胡吧。",
+            "进来拉二胡吧。",
+            "您进来拉吧。"
+          ],
+          "to": "caught"
+        },
+        {
+          "english": "Tell him to go home.",
+          "answers": [
+            "您回家吧。",
+            "您先回家吧。",
+            "您还是回家吧。"
+          ],
+          "to": "e_quiet"
+        }
+      ]
+    },
+    {
+      "id": "caught",
+      "text": [
+        "阿炳坐下来，又开始拉二胡了。下面，阿姨不再跟自己说话了。",
+        "公司的人早就走了，可是董经理还没回家。他马上跑了过来。“谁让他进来的？”",
+        "“是我，”我说，“他老婆在下面打扫。她一个人害怕，听到二胡才不怕。”",
+        "“下面有什么好怕的？”董经理说，“让他走！”"
+      ],
+      "english": [
+        "A-Bing sits down and starts playing the erhu again. Down below, his wife stops talking to herself.",
+        "The people from the company left long ago, but Manager Dong hasn't gone home yet. He comes running at once. “Who let him in?”",
+        "“I did,” I say. “His wife is cleaning down there. She's scared on her own, and she's only all right when she hears the erhu.”",
+        "“What is there to be scared of down there?” says Manager Dong. “Make him leave!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to go down there and see.",
+          "answers": [
+            "您自己下去看看吧。",
+            "您下去看看吧。",
+            "那您去下面看看。"
+          ],
+          "to": "e_dong"
+        },
+        {
+          "english": "Tell him that then you quit.",
+          "answers": [
+            "那我不干了。",
+            "我不干了。",
+            "那我不在这里工作了。"
+          ],
+          "to": "e_quit"
+        }
+      ]
+    },
+    {
+      "id": "down",
+      "text": [
+        "阿炳同意了。检查那天晚上，他坐在下面的一个房间里拉二胡，他老婆在别的房间打扫。在上面，只能听到一点。",
+        "公司来检查的是一位女士。她看了灯，看了门，看了厕所，都没有问题。董经理跟在她后面，越来越放心。",
+        "突然，她停了下来。“这是什么声音？”她问。",
+        "董经理也听到了。他生气地看着我。"
+      ],
+      "english": [
+        "A-Bing agrees. On the night of the inspection he sits in one of the rooms below and plays the erhu, while his wife cleans the others. Up here, you can only just hear it.",
+        "The person who comes from the company is a woman. She looks at the lights, the doors and the bathrooms, and there are no problems. Manager Dong walks behind her, feeling better and better.",
+        "Suddenly she stops. “What's that sound?” she asks.",
+        "Manager Dong hears it too. He gives me an angry look."
+      ],
+      "choices": [
+        {
+          "english": "Tell her it's the station's own music.",
+          "answers": [
+            "这是我们的音乐。",
+            "是我们放的音乐。",
+            "这是我们自己的音乐。"
+          ],
+          "to": "e_music"
+        },
+        {
+          "english": "Tell her that somebody is playing the erhu.",
+          "answers": [
+            "有人在拉二胡。",
+            "有人在下面拉二胡。",
+            "是有人在拉二胡。"
+          ],
+          "to": "e_honest"
+        }
+      ]
+    },
+    {
+      "id": "e_dong",
+      "text": [
+        "“看就看！”董经理下去了。阿炳也在车站里，我们一起等他。",
+        "没过多久，我们听到他在下面大叫。",
+        "董经理跑了上来。“有人在我后面！”他说。",
+        "“那是我老婆。”阿炳说。",
+        "阿姨也上来了。“我就问了他一句冷不冷。”她说。",
+        "董经理坐下来，喝了一杯水。“地铁停了以后，就没有人坐车了，也没有人会来检查，”他对他们说，“以后，你们等地铁停了再来打扫，再来拉二胡吧。”",
+        "现在，地铁停了以后，阿炳才开始拉二胡。董经理早就可以回家了，可是他经常留下来听。他说，他还有工作。"
+      ],
+      "english": [
+        "“Fine, I will!” Manager Dong goes down. A-Bing is in the station too, and we wait for him together.",
+        "Before long, we hear him scream down there.",
+        "Manager Dong comes running up. “There's someone behind me!” he says.",
+        "“That's my wife,” says A-Bing.",
+        "His wife comes up too. “I only asked him if he was cold,” she says.",
+        "Manager Dong sits down and drinks a glass of water. “After the subway stops for the night, there are no passengers, and nobody comes to inspect,” he tells them. “From now on, wait until the subway has stopped, and then come and clean and play the erhu.”",
+        "Now A-Bing only starts playing after the subway has stopped. Manager Dong could have gone home long before, but he often stays and listens. He says he still has work to do."
+      ]
+    },
+    {
+      "id": "e_quit",
+      "text": [
+        "“为了一个拉二胡的，你工作都不要了？”董经理不敢相信。我把钥匙还给他，走了。",
+        "我带着阿炳走出车站，走到了车站后面。那里有一个很小的窗户，里面有灯。我往里面看，看见阿姨正在下面打扫。",
+        "原来下面的房间也有窗户！“我每天都来，从来不知道有这个窗户。”阿炳说。",
+        "这里是外面，董经理没办法让阿炳走。从那天开始，他每天晚上都坐在这个窗户旁边拉二胡，阿姨在下面都能听见。",
+        "我还在找工作，晚上就跟阿炳学二胡。",
+        "“今天的声音怎么这么奇怪？”阿姨在下面问。",
+        "“是我在拉！”我说。",
+        "“哦，”她说，“那你冷不冷？要不要早点回家？”"
+      ],
+      "english": [
+        "“You're giving up your job for a man who plays the erhu?” Manager Dong can't believe it. I give him back the keys and leave.",
+        "I walk out of the station with A-Bing, and we go around to the back. There's a very small window there, with a light inside. I look in and see his wife cleaning down below.",
+        "So the rooms down there have a window! “I come every day, and I never knew about this window,” says A-Bing.",
+        "It's outside, so Manager Dong can't make A-Bing leave. From that day on, he sits by this window every night and plays the erhu, and his wife can hear it all down below.",
+        "I'm still looking for a job, and at night I learn the erhu from A-Bing.",
+        "“Why does it sound so strange today?” his wife asks from below.",
+        "“It's me playing!” I say.",
+        "“Oh,” she says. “Then are you cold? Do you want to head home early?”"
+      ]
+    },
+    {
+      "id": "e_quiet",
+      "text": [
+        "“我等她。”阿炳说。他没有走。从那天开始，他每天晚上都站在外面等。",
+        "后来，阿姨找到了新工作，早上在学校打扫。最后一天，她还问我冷不冷。我说不冷，可是我不敢看她。",
+        "董经理还没找到新的人，所以现在晚上是我打扫下面。",
+        "下面真的很大，很安静。我走到哪里，都觉得后面还有一个人。",
+        "我把所有的灯都打开了。"
+      ],
+      "english": [
+        "“I'm waiting for her,” says A-Bing. He doesn't leave. From that day on, he stands outside every night and waits.",
+        "Later, his wife finds a new job, cleaning at a school in the mornings. On her last day, she still asks me if I'm cold. I say no, but I don't dare to look at her.",
+        "Manager Dong hasn't found anyone new yet, so for now I'm the one who cleans down there at night.",
+        "It really is very big and very quiet. Wherever I go, I feel like there's someone behind me.",
+        "I've turned on all the lights."
+      ]
+    },
+    {
+      "id": "e_music",
+      "text": [
+        "“音乐？”那位女士听了一会儿，“真不错！别的车站都没有。以后每天都要有！”",
+        "她走了以后，董经理对我说：“你疯了吗？现在怎么办？”",
+        "“您去请他每天来吧。”我说。",
+        "董经理没办法，下去请阿炳。“可以，”阿炳说，“可是我老婆休息的时候，我也不来。”",
+        "“那时候谁来拉？”董经理问。",
+        "“你可以学。”阿炳说。",
+        "董经理真的学了。他拉二胡的时候，车站里的人都走得特别快。"
+      ],
+      "english": [
+        "“Music?” The woman listens for a while. “It's really nice! None of the other stations have it. I want it every day from now on!”",
+        "After she's gone, Manager Dong says to me, “Are you crazy? What do we do now?”",
+        "“Go and ask him to come every day,” I say.",
+        "Manager Dong has no choice. He goes down and asks A-Bing. “All right,” says A-Bing. “But when my wife has a day off, I'm not coming either.”",
+        "“Then who's going to play on those days?” asks Manager Dong.",
+        "“You could learn,” says A-Bing.",
+        "Manager Dong really did learn. When he plays the erhu, everybody in the station walks especially fast."
+      ]
+    },
+    {
+      "id": "e_honest",
+      "text": [
+        "“他老婆在下面打扫，”我说，“她一个人害怕，所以他在这里拉二胡给她听。”",
+        "那位女士下去看了看。阿炳不拉了，阿姨也停了下来，车站里突然非常安静。",
+        "“车站里不能拉二胡，”那位女士说，“这个规矩不能改。”",
+        "然后她看了看那些房间，问董经理：“可是这么大的地方，你为什么让她一个人打扫？”",
+        "董经理说不出话来。",
+        "他想让我走，可是那位女士说，我做得对。",
+        "现在有两个阿姨一起打扫，她们说话的声音很大，我在上面都能听见。阿炳不用再拉二胡给老婆听了，他每天在家里等她。",
+        "大家都很好。只有我，每天晚上还在等二胡的声音。"
+      ],
+      "english": [
+        "“His wife is cleaning down there,” I say. “She's scared on her own, so he plays the erhu here for her.”",
+        "The woman goes down to have a look. A-Bing stops playing, his wife stops working, and all at once the station is very quiet.",
+        "“You can't play the erhu in the station,” says the woman. “That rule can't be changed.”",
+        "Then she looks at the rooms and asks Manager Dong, “But why do you have her cleaning such a big place all by herself?”",
+        "Manager Dong has nothing to say.",
+        "He wants to fire me, but the woman says I did the right thing.",
+        "Now two women clean together. They talk so loudly that I can hear them from up here. A-Bing doesn't have to play for his wife anymore. He waits for her at home.",
+        "Everyone's doing fine. It's only me who still waits every night for the sound of the erhu."
+      ]
+    }
+  ]
+}

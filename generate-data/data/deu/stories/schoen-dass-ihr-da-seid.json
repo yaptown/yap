@@ -1,0 +1,516 @@
+{
+  "language": "deu",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "Endlich seid ihr da!",
+  "title_english": "You're Here at Last!",
+  "genre": "crime comedy",
+  "names": [
+    "Kalle",
+    "Hedwig"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Einbrecher"
+      ],
+      "english": "burglar"
+    },
+    {
+      "forms": [
+        "Tresor"
+      ],
+      "english": "safe"
+    },
+    {
+      "forms": [
+        "aufmachen",
+        "aufgemacht"
+      ],
+      "english": "to open"
+    },
+    {
+      "forms": [
+        "Kuchen"
+      ],
+      "english": "cake"
+    },
+    {
+      "forms": [
+        "lebt"
+      ],
+      "english": "lives, is alive"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Kalle und ich sind Einbrecher. Das Haus hier gehört Hedwig, und Hedwig ist nicht da.",
+        "„Kalle, hast du Geld gefunden?“",
+        "„Nein“, sagt Kalle. „Aber ich habe einen Tresor gefunden!“",
+        "Dann geht die Tür auf. Es ist Hedwig!",
+        "„Oh, Einbrecher!“, sagt sie. „Wie schön! Endlich seid ihr da!“"
+      ],
+      "english": [
+        "Kalle and I are burglars. This house belongs to Hedwig, and Hedwig isn't here.",
+        "“Kalle, have you found any money?”",
+        "“No,” says Kalle. “But I've found a safe!”",
+        "Then the door opens. It's Hedwig!",
+        "“Oh, burglars!” she says. “How lovely! You're here at last!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she thinks that's lovely.",
+          "answers": [
+            "Warum finden Sie das schön?",
+            "Wieso finden Sie das schön?",
+            "Warum ist das schön?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that you're not burglars.",
+          "answers": [
+            "Wir sind keine Einbrecher.",
+            "Nein, wir sind keine Einbrecher."
+          ],
+          "to": "deny"
+        },
+        {
+          "english": "Tell Kalle that you two have to get out.",
+          "answers": [
+            "Kalle, wir müssen hier raus!",
+            "Kalle, wir müssen weg!",
+            "Raus hier, Kalle!"
+          ],
+          "to": "flee"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "„Ich brauche Einbrecher“, sagt Hedwig.",
+        "„Wieso das denn?“, will Kalle wissen.",
+        "„Mein Mann lebt nicht mehr, und das ist sein Tresor. Was ist wohl im Tresor? Ich möchte es endlich wissen, aber ich kann ihn nicht aufmachen.“",
+        "„Vielleicht ist es Geld“, sagt Kalle.",
+        "„Nein, sicher nicht. Mein Mann hat immer gesagt: ‚Hedwig, wir haben kein Geld.‘ Also, könnt ihr mir helfen?“",
+        "Kalle kann das. Er kann das sogar sehr gut."
+      ],
+      "english": [
+        "“I need burglars,” says Hedwig.",
+        "“Why is that?” Kalle wants to know.",
+        "“My husband isn't alive any more, and this is his safe. I wonder what's in the safe? I'd like to finally know, but I can't open it.”",
+        "“Maybe it's money,” says Kalle.",
+        "“No, surely not. My husband always said, ‘Hedwig, we have no money.’ So, can you help me?”",
+        "Kalle can do that. He can even do it very well."
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you'll help her.",
+          "answers": [
+            "Ja, wir helfen Ihnen.",
+            "Ja, wir können Ihnen helfen."
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Ask her what you two get for it.",
+          "answers": [
+            "Und was bekommen wir?",
+            "Was bekommen wir von Ihnen?"
+          ],
+          "to": "deal"
+        },
+        {
+          "english": "Tell her no, you're going now.",
+          "answers": [
+            "Nein, wir gehen jetzt.",
+            "Nein, wir gehen jetzt lieber."
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "deny",
+      "text": [
+        "„Ach nein? Ich kenne euch nicht, und ihr seid hier. Natürlich seid ihr Einbrecher!“, sagt Hedwig. „Und das ist sehr gut. Ich brauche Einbrecher.“",
+        "„Wieso das denn?“, will Kalle wissen.",
+        "„Mein Mann lebt nicht mehr, und das ist sein Tresor. Was ist wohl im Tresor? Ich möchte es endlich wissen, aber ich kann ihn nicht aufmachen.“",
+        "„Vielleicht ist es Geld“, sagt Kalle.",
+        "„Nein, sicher nicht. Mein Mann hat immer gesagt: ‚Hedwig, wir haben kein Geld.‘ Also, könnt ihr mir helfen?“",
+        "Kalle kann das. Er kann das sogar sehr gut."
+      ],
+      "english": [
+        "“Oh, you're not? I don't know you, and you're in here. Of course you're burglars!” says Hedwig. “And that's very good. I need burglars.”",
+        "“Why is that?” Kalle wants to know.",
+        "“My husband isn't alive any more, and this is his safe. I wonder what's in the safe? I'd like to finally know, but I can't open it.”",
+        "“Maybe it's money,” says Kalle.",
+        "“No, surely not. My husband always said, ‘Hedwig, we have no money.’ So, can you help me?”",
+        "Kalle can do that. He can even do it very well."
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you'll help her.",
+          "answers": [
+            "Ja, wir helfen Ihnen.",
+            "Ja, wir können Ihnen helfen."
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Ask her what you two get for it.",
+          "answers": [
+            "Und was bekommen wir?",
+            "Was bekommen wir von Ihnen?"
+          ],
+          "to": "deal"
+        },
+        {
+          "english": "Tell her no, you're going now.",
+          "answers": [
+            "Nein, wir gehen jetzt.",
+            "Nein, wir gehen jetzt lieber."
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "flee",
+      "text": [
+        "„Nein, bitte nicht gehen!“, sagt Hedwig. „Ich tue euch nichts. Ich brauche Einbrecher!“",
+        "„Wieso das denn?“, will Kalle wissen.",
+        "„Mein Mann lebt nicht mehr, und das ist sein Tresor. Was ist wohl im Tresor? Ich möchte es endlich wissen, aber ich kann ihn nicht aufmachen.“",
+        "„Vielleicht ist es Geld“, sagt Kalle.",
+        "„Nein, sicher nicht. Mein Mann hat immer gesagt: ‚Hedwig, wir haben kein Geld.‘ Also, könnt ihr mir helfen?“",
+        "Kalle kann das. Er kann das sogar sehr gut."
+      ],
+      "english": [
+        "“No, please don't go!” says Hedwig. “I won't hurt you. I need burglars!”",
+        "“Why is that?” Kalle wants to know.",
+        "“My husband isn't alive any more, and this is his safe. I wonder what's in the safe? I'd like to finally know, but I can't open it.”",
+        "“Maybe it's money,” says Kalle.",
+        "“No, surely not. My husband always said, ‘Hedwig, we have no money.’ So, can you help me?”",
+        "Kalle can do that. He can even do it very well."
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you'll help her.",
+          "answers": [
+            "Ja, wir helfen Ihnen.",
+            "Ja, wir können Ihnen helfen."
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Ask her what you two get for it.",
+          "answers": [
+            "Und was bekommen wir?",
+            "Was bekommen wir von Ihnen?"
+          ],
+          "to": "deal"
+        },
+        {
+          "english": "Tell her no, you're going now.",
+          "answers": [
+            "Nein, wir gehen jetzt.",
+            "Nein, wir gehen jetzt lieber."
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "deal",
+      "text": [
+        "„Kaffee und Kuchen“, sagt Hedwig. „Den Kuchen habe ich gerade gekauft.“",
+        "„Und wenn es doch Geld ist?“, will ich wissen.",
+        "„Dann sehen wir weiter“, sagt Hedwig.",
+        "„Ich mag Kuchen“, sagt Kalle."
+      ],
+      "english": [
+        "“Coffee and cake,” says Hedwig. “I've just bought the cake.”",
+        "“And if it is money after all?” I want to know.",
+        "“Then we'll see,” says Hedwig.",
+        "“I like cake,” says Kalle."
+      ],
+      "choices": [
+        {
+          "english": "Tell her all right, you'll help her.",
+          "answers": [
+            "Gut, wir helfen Ihnen.",
+            "In Ordnung, wir helfen Ihnen."
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Tell her no, you're going now.",
+          "answers": [
+            "Nein, wir gehen jetzt.",
+            "Nein, wir gehen jetzt lieber."
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "text": [
+        "„Danke!“, sagt Hedwig. „Und ich mache uns Kaffee. Und dann essen wir Kuchen.“ Dann ist sie weg, und wir sind allein.",
+        "Kalle braucht nicht viel Zeit. Der Tresor ist auf!",
+        "„Oh Gott“, sagt Kalle. „So viel Geld!“",
+        "Ich habe noch nie so viel Geld gesehen.",
+        "Dann hören wir Hedwig: „Und? Habt ihr etwas gefunden?“"
+      ],
+      "english": [
+        "“Thank you!” says Hedwig. “And I'll make us some coffee. And then we'll eat cake.” Then she's gone, and we're alone.",
+        "Kalle doesn't need much time. The safe is open!",
+        "“Oh God,” says Kalle. “So much money!”",
+        "I've never seen so much money.",
+        "Then we hear Hedwig: “Well? Have you found anything?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, a lot of money.",
+          "answers": [
+            "Ja, sehr viel Geld!",
+            "Ja, viel Geld!",
+            "Ja, wir haben viel Geld gefunden."
+          ],
+          "to": "money"
+        },
+        {
+          "english": "Tell her no, you haven't found anything.",
+          "answers": [
+            "Nein, wir haben nichts gefunden.",
+            "Nein, da ist nichts."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell Kalle that you two are leaving with the money.",
+          "answers": [
+            "Kalle, wir gehen jetzt mit dem Geld.",
+            "Wir gehen mit dem Geld, Kalle."
+          ],
+          "to": "end_run"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "Hedwig kommt sofort zurück.",
+        "„So viel Geld!“, sagt sie. „Und er hat immer gesagt, wir haben kein Geld! Er hat mir nie etwas gekauft!“",
+        "Dann sagt sie: „Und was mache ich jetzt mit so viel Geld?“"
+      ],
+      "english": [
+        "Hedwig comes back at once.",
+        "“So much money!” she says. “And he always said we had no money! He never bought me anything!”",
+        "Then she says, “And what do I do with so much money now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she can do whatever she wants.",
+          "answers": [
+            "Sie können machen, was Sie wollen.",
+            "Sie können jetzt alles machen, was Sie wollen."
+          ],
+          "to": "end_buy"
+        },
+        {
+          "english": "Tell her that you two want some of it.",
+          "answers": [
+            "Wir wollen etwas davon.",
+            "Wir wollen auch etwas davon.",
+            "Wir wollen etwas davon haben."
+          ],
+          "to": "end_share"
+        },
+        {
+          "english": "Tell her that you'd like to eat cake first.",
+          "answers": [
+            "Ich möchte zuerst Kuchen essen."
+          ],
+          "to": "end_cake"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "Kalle ist schnell. Jetzt hat er das Geld bei sich, und im Tresor ist wirklich nichts mehr.",
+        "Hedwig kommt mit Kaffee und Kuchen zurück. Sie weiß nichts von dem Geld.",
+        "„Also kein Geld“, sagt sie. „Dann hat mein Mann mir immer die Wahrheit gesagt. Danke! Jetzt weiß ich es endlich. Und jetzt essen wir Kuchen.“",
+        "Sonst will Kalle immer Kuchen. Aber jetzt will er nichts essen."
+      ],
+      "english": [
+        "Kalle is quick. Now he has the money on him, and there really is nothing left in the safe.",
+        "Hedwig comes back with coffee and cake. She doesn't know about the money.",
+        "“So there's no money,” she says. “Then my husband always told me the truth. Thank you! Now I finally know. And now we'll eat cake.”",
+        "Kalle always wants cake. But now he doesn't want to eat anything."
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: you two have the money.",
+          "answers": [
+            "Wir haben das Geld.",
+            "Die Wahrheit ist: Wir haben das Geld."
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Tell her that you two have to go now.",
+          "answers": [
+            "Wir müssen jetzt gehen.",
+            "Wir müssen jetzt nach Hause."
+          ],
+          "to": "end_gone"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "„Ihr habt das Geld? Was für Geld?“",
+        "„Es war im Tresor“, sagt Kalle. „Tut mir leid.“ Dann geben wir Hedwig alles zurück.",
+        "„So viel Geld!“, sagt sie. „Und er hat immer gesagt, wir haben kein Geld! Er hat mir nie etwas gekauft!“",
+        "Dann sagt sie: „Aber ihr habt mir die Wahrheit gesagt. Danke! Und was mache ich jetzt mit so viel Geld?“"
+      ],
+      "english": [
+        "“You have the money? What money?”",
+        "“It was in the safe,” says Kalle. “I'm sorry.” Then we give everything back to Hedwig.",
+        "“So much money!” she says. “And he always said we had no money! He never bought me anything!”",
+        "Then she says, “But you told me the truth. Thank you! And what do I do with so much money now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she can do whatever she wants.",
+          "answers": [
+            "Sie können machen, was Sie wollen.",
+            "Sie können jetzt alles machen, was Sie wollen."
+          ],
+          "to": "end_buy"
+        },
+        {
+          "english": "Tell her that you'd like to eat cake first.",
+          "answers": [
+            "Ich möchte zuerst Kuchen essen."
+          ],
+          "to": "end_cake"
+        }
+      ]
+    },
+    {
+      "id": "end_buy",
+      "text": [
+        "„Was ich will? Ich will hier raus!“, sagt Hedwig. „Mein Mann wollte das Haus haben, nicht ich.“",
+        "„Dann kaufen Sie doch ein neues“, sagt Kalle.",
+        "Und genau das macht sie. Kalle und ich helfen ihr dabei, und wir bekommen Geld für die Arbeit.",
+        "„Und was ist mit dem Tresor?“, will Kalle wissen. „Soll der auch mit?“",
+        "„Nein! Den will ich nie wieder sehen!“",
+        "Und dann bleiben wir bei Hedwig. Sie hat immer Arbeit für uns. Jetzt sind wir keine Einbrecher mehr."
+      ],
+      "english": [
+        "“What I want? I want to get out of here!” says Hedwig. “My husband wanted this house, not me.”",
+        "“Then buy a new one,” says Kalle.",
+        "And that's exactly what she does. Kalle and I help her with it, and we get money for the work.",
+        "“And what about the safe?” Kalle wants to know. “Should that come too?”",
+        "“No! I never want to see that again!”",
+        "And then we stay with Hedwig. She always has work for us. Now we're not burglars any more."
+      ]
+    },
+    {
+      "id": "end_share",
+      "text": [
+        "„Natürlich“, sagt Hedwig. „Ihr habt den Tresor aufgemacht. Das war Arbeit, und für Arbeit gibt es Geld.“",
+        "Wir bekommen viel Geld. Und dann essen wir Kuchen, alle drei.",
+        "Später, draußen, sagt Kalle: „Wir haben Geld für unsere Arbeit bekommen! Das ist mir noch nie passiert.“",
+        "„Mir auch nicht.“",
+        "„Und der Kuchen war auch gut“, sagt Kalle."
+      ],
+      "english": [
+        "“Of course,” says Hedwig. “You opened the safe. That was work, and for work you get money.”",
+        "We get a lot of money. And then we eat cake, all three of us.",
+        "Later, outside, Kalle says, “We got money for our work! That's never happened to me before.”",
+        "“Me neither.”",
+        "“And the cake was good too,” says Kalle."
+      ]
+    },
+    {
+      "id": "end_cake",
+      "text": [
+        "„Da ist so viel Geld, und du willst Kuchen essen?“, sagt Hedwig. „Was für ein Einbrecher bist du denn?“",
+        "„Ich will auch Kuchen“, sagt Kalle.",
+        "„Gut“, sagt Hedwig. „Das Geld kann warten.“",
+        "Wir essen alles auf, und Hedwig erzählt viel. Sie ist sonst immer allein.",
+        "„Das war schön“, sagt sie dann. „Kommt morgen wieder! Dann gibt es noch mehr Kuchen.“",
+        "Geld haben wir nicht bekommen. Aber jetzt haben wir Hedwig, und Hedwig hat uns."
+      ],
+      "english": [
+        "“There's so much money here, and you want to eat cake?” says Hedwig. “What kind of burglar are you?”",
+        "“I want cake too,” says Kalle.",
+        "“All right,” says Hedwig. “The money can wait.”",
+        "We eat everything up, and Hedwig talks a lot. The rest of the time she's always alone.",
+        "“That was lovely,” she says then. “Come again tomorrow! Then there'll be even more cake.”",
+        "We didn't get any money. But now we have Hedwig, and Hedwig has us."
+      ]
+    },
+    {
+      "id": "end_leave",
+      "text": [
+        "„Oh“, sagt Hedwig. „Dann muss ich wohl weiter warten.“",
+        "Und dann sind wir draußen, ohne Geld und ohne Kuchen.",
+        "Später erzählt uns jemand, was bei Hedwig passiert ist: Zwei Männer haben den Tresor aufgemacht. Da war sehr viel Geld, und die zwei haben auch etwas davon bekommen.",
+        "„Das hätte unser Geld sein können!“, sagt Kalle."
+      ],
+      "english": [
+        "“Oh,” says Hedwig. “Then I suppose I have to keep waiting.”",
+        "And then we're outside, without money and without cake.",
+        "Later somebody tells us what happened at Hedwig's: two men opened the safe. There was a great deal of money, and the two of them got some of it too.",
+        "“That could have been our money!” says Kalle."
+      ]
+    },
+    {
+      "id": "end_run",
+      "text": [
+        "Schon sind wir draußen, mit dem Geld. Aber wir können Hedwig noch hören.",
+        "„Der Kaffee ist fertig!“, sagt sie. „Hallo? Wo seid ihr?“",
+        "Und dann: „Der Tresor ist auf, und ihr seid weg? Dann war da also doch Geld!“",
+        "Zu Hause haben wir so viel Geld wie noch nie. Aber Kalle will nichts davon haben.",
+        "„Sie hat gesagt: ‚Endlich seid ihr da!‘“, sagt Kalle. „Das hat noch nie jemand zu uns gesagt.“",
+        "„Ich weiß, Kalle.“"
+      ],
+      "english": [
+        "In no time we're outside, with the money. But we can still hear Hedwig.",
+        "“The coffee is ready!” she says. “Hello? Where are you?”",
+        "And then: “The safe is open, and you're gone? So there was money after all!”",
+        "At home we have more money than ever before. But Kalle doesn't want any of it.",
+        "“She said, ‘You're here at last!’” says Kalle. “Nobody has ever said that to us before.”",
+        "“I know, Kalle.”"
+      ]
+    },
+    {
+      "id": "end_gone",
+      "text": [
+        "„Ohne Kuchen? Nein!“, sagt Hedwig. „Der Kuchen ist für euch. Den könnt ihr zu Hause essen.“",
+        "Dann sind wir zu Hause. Wir haben alles: das Geld und den Kuchen.",
+        "„Willst du etwas davon?“, sagt Kalle.",
+        "„Nein. Und du?“",
+        "„Ich auch nicht.“",
+        "Und Hedwig? Sie weiß nicht, was wirklich im Tresor war."
+      ],
+      "english": [
+        "“Without cake? No!” says Hedwig. “The cake is for you. You can eat it at home.”",
+        "Then we're home. We have everything: the money and the cake.",
+        "“Do you want some of it?” says Kalle.",
+        "“No. And you?”",
+        "“Me neither.”",
+        "And Hedwig? She doesn't know what was really in the safe."
+      ]
+    }
+  ]
+}

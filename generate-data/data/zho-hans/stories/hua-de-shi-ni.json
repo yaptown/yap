@@ -1,0 +1,433 @@
+{
+  "language": "zho-hans",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "画的是你",
+  "title_english": "It's You in the Picture",
+  "genre": "family",
+  "names": [
+    "朵朵"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "画"
+      ],
+      "english": "to draw; picture"
+    },
+    {
+      "forms": [
+        "嘴",
+        "小嘴",
+        "一张小嘴"
+      ],
+      "english": "mouth (一张小嘴: a small mouth)"
+    },
+    {
+      "forms": [
+        "大"
+      ],
+      "english": "big"
+    },
+    {
+      "forms": [
+        "像"
+      ],
+      "english": "to look like"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "我们要出去了。我和爸爸都好了，可是我们的孩子朵朵还在画画。",
+        "“朵朵，快！”我说。",
+        "“妈妈，你看！”",
+        "她画了一个人。这个人的嘴很大，真的很大！",
+        "“你喜欢吗？”朵朵说。"
+      ],
+      "english": [
+        "We're about to go out. Dad and I are ready, but our child Duoduo is still drawing.",
+        "“Duoduo, hurry up!” I say.",
+        "“Mommy, look!”",
+        "She has drawn a person. This person's mouth is big, really big!",
+        "“Do you like it?” says Duoduo."
+      ],
+      "choices": [
+        {
+          "english": "Tell her you like it.",
+          "answers": [
+            "我喜欢。",
+            "喜欢。",
+            "我很喜欢。"
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Ask her who it is.",
+          "answers": [
+            "这是谁？",
+            "你画的是谁？",
+            "这个人是谁？"
+          ],
+          "to": "who"
+        }
+      ]
+    },
+    {
+      "id": "like",
+      "text": [
+        "“那你知道我画的是谁吗？”"
+      ],
+      "english": [
+        "“Then do you know who I drew?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if it's Dad.",
+          "answers": [
+            "是爸爸吗？",
+            "是不是爸爸？",
+            "你画的是爸爸吗？"
+          ],
+          "to": "notdad"
+        },
+        {
+          "english": "Tell her you don't know.",
+          "answers": [
+            "不知道。",
+            "我不知道。",
+            "我不知道是谁。"
+          ],
+          "to": "who"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "“是你啊，妈妈！我画的是你！”",
+        "我？不会吧！我的嘴没有那么大。",
+        "“像不像？”朵朵说。"
+      ],
+      "english": [
+        "“It's you, Mommy! I drew you!”",
+        "Me? It can't be! My mouth isn't that big.",
+        "“Does it look like you?” says Duoduo."
+      ],
+      "choices": [
+        {
+          "english": "Tell her it looks a lot like you.",
+          "answers": [
+            "很像。",
+            "很像我。",
+            "像，很像。"
+          ],
+          "to": "alike"
+        },
+        {
+          "english": "Tell her it doesn't look like you.",
+          "answers": [
+            "不像。",
+            "不像我。",
+            "这不像我。"
+          ],
+          "to": "unlike"
+        },
+        {
+          "english": "Ask her why your mouth is so big.",
+          "answers": [
+            "我的嘴为什么那么大？",
+            "为什么我的嘴那么大？",
+            "我的嘴怎么那么大？"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "notdad",
+      "text": [
+        "“不是！爸爸的嘴不大。这是你啊，妈妈！”",
+        "我？不会吧！我的嘴也不大啊。",
+        "“像不像？”朵朵说。"
+      ],
+      "english": [
+        "“No! Daddy's mouth isn't big. It's you, Mommy!”",
+        "Me? It can't be! My mouth isn't big either.",
+        "“Does it look like you?” says Duoduo."
+      ],
+      "choices": [
+        {
+          "english": "Tell her it looks a lot like you.",
+          "answers": [
+            "很像。",
+            "很像我。",
+            "像，很像。"
+          ],
+          "to": "alike"
+        },
+        {
+          "english": "Tell her it doesn't look like you.",
+          "answers": [
+            "不像。",
+            "不像我。",
+            "这不像我。"
+          ],
+          "to": "unlike"
+        },
+        {
+          "english": "Ask her why your mouth is so big.",
+          "answers": [
+            "我的嘴为什么那么大？",
+            "为什么我的嘴那么大？",
+            "我的嘴怎么那么大？"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "alike",
+      "text": [
+        "“爸爸，你也看看！”朵朵说，“我画的是妈妈，很像！”",
+        "爸爸看看画，又看看我。他什么都不说。"
+      ],
+      "english": [
+        "“Daddy, you look too!” says Duoduo. “I drew Mommy, and it looks just like her!”",
+        "Dad looks at the picture, then at me. He doesn't say anything."
+      ],
+      "choices": [
+        {
+          "english": "Ask her why your mouth is so big.",
+          "answers": [
+            "我的嘴为什么那么大？",
+            "为什么我的嘴那么大？",
+            "我的嘴怎么那么大？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask her to draw Dad too.",
+          "answers": [
+            "把爸爸也画上吧。",
+            "你也画一个爸爸吧。",
+            "也画一下爸爸吧。"
+          ],
+          "to": "dad"
+        }
+      ]
+    },
+    {
+      "id": "unlike",
+      "text": [
+        "“像！”朵朵说，“爸爸，你看看，像不像妈妈？”",
+        "爸爸看看画，又看看我。他不说像，也不说不像。"
+      ],
+      "english": [
+        "“It does!” says Duoduo. “Daddy, take a look. Does it look like Mommy?”",
+        "Dad looks at the picture, then at me. He doesn't say yes, and he doesn't say no."
+      ],
+      "choices": [
+        {
+          "english": "Ask her why your mouth is so big.",
+          "answers": [
+            "我的嘴为什么那么大？",
+            "为什么我的嘴那么大？",
+            "我的嘴怎么那么大？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask her to draw Dad too.",
+          "answers": [
+            "把爸爸也画上吧。",
+            "你也画一个爸爸吧。",
+            "也画一下爸爸吧。"
+          ],
+          "to": "dad"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“因为你说‘快’的时候，嘴就是这样，很大！”朵朵说。",
+        "“我什么时候说‘快’了？”",
+        "“今天就说了！‘快来！’‘快吃！’‘朵朵，快！’”"
+      ],
+      "english": [
+        "“Because when you say ‘hurry up,’ your mouth is like this, really big!” says Duoduo.",
+        "“When did I say ‘hurry up’?”",
+        "“You said it today! ‘Come on, hurry!’ ‘Hurry up and eat!’ ‘Duoduo, hurry up!’”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you won't say it anymore.",
+          "answers": [
+            "我不说了。",
+            "那我不说了。",
+            "好，我不说了。"
+          ],
+          "to": "promise"
+        },
+        {
+          "english": "Tell her that if you don't say it, she won't come.",
+          "answers": [
+            "我不说，你就不来。",
+            "我不说你就不来啊。",
+            "如果我不说，你就不来。"
+          ],
+          "to": "retort"
+        }
+      ]
+    },
+    {
+      "id": "promise",
+      "text": [
+        "“好！你不说，我就给你画一张小嘴。”",
+        "她又开始画了。可是我们真的要出去了！"
+      ],
+      "english": [
+        "“OK! If you don't say it, I'll draw you a small mouth.”",
+        "She starts drawing again. But we really do have to go!"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to hurry up.",
+          "answers": [
+            "快！",
+            "朵朵，快！",
+            "快来！"
+          ],
+          "to": "fast"
+        },
+        {
+          "english": "Tell her you'll watch her draw.",
+          "answers": [
+            "我看你画。",
+            "那我看你画。",
+            "你画吧，我看你画。"
+          ],
+          "to": "watch"
+        }
+      ]
+    },
+    {
+      "id": "retort",
+      "text": [
+        "“你不说，我也会来！我先给你画一张小嘴，画好了就来。”",
+        "她又开始画了。我什么都没说，可是我们真的要出去了。"
+      ],
+      "english": [
+        "“I'll come even if you don't say it! First I'll draw you a small mouth, and when I'm done, I'll come.”",
+        "She starts drawing again. I haven't said anything, but we really do have to go."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to hurry up.",
+          "answers": [
+            "快！",
+            "朵朵，快！",
+            "快来！"
+          ],
+          "to": "fast"
+        },
+        {
+          "english": "Tell her you'll watch her draw.",
+          "answers": [
+            "我看你画。",
+            "那我看你画。",
+            "你画吧，我看你画。"
+          ],
+          "to": "watch"
+        }
+      ]
+    },
+    {
+      "id": "dad",
+      "text": [
+        "“好！”朵朵很快就画好了。",
+        "现在画里有我，也有爸爸。可是爸爸没有嘴！",
+        "“爸爸的嘴呢？”我说。",
+        "“妈妈就会说‘快’，所以嘴很大。爸爸什么都不说，所以没有嘴。”"
+      ],
+      "english": [
+        "“OK!” Duoduo is soon done.",
+        "Now I'm in the picture, and so is Dad. But Dad has no mouth!",
+        "“Where's Dad's mouth?” I say.",
+        "“All Mommy ever says is ‘hurry up,’ so her mouth is big. Daddy never says anything, so he has no mouth.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Dad to look at it.",
+          "answers": [
+            "爸爸，你看！",
+            "你看看！",
+            "爸爸，你来看看。"
+          ],
+          "to": "dadlook"
+        },
+        {
+          "english": "Ask Duoduo why she isn't in the picture.",
+          "answers": [
+            "画里为什么没有你？",
+            "为什么画里没有你？",
+            "画里怎么没有你？"
+          ],
+          "to": "self"
+        }
+      ]
+    },
+    {
+      "id": "fast",
+      "text": [
+        "“爸爸，你看！”朵朵说，“你看妈妈的嘴！”",
+        "爸爸看看我的嘴，又看看画里的大嘴。",
+        "“真像！”他说。"
+      ],
+      "english": [
+        "“Daddy, look!” says Duoduo. “Look at Mommy's mouth!”",
+        "Dad looks at my mouth, then at the great big mouth in the picture.",
+        "“It really does look like her!” he says."
+      ]
+    },
+    {
+      "id": "watch",
+      "text": [
+        "我不说“快”，就看她画。她又画了一个我，这个我，嘴不大。",
+        "“快，我们真的要出去了！”爸爸说。",
+        "“爸爸，”朵朵说，“你说‘快’的时候，嘴也很大！”"
+      ],
+      "english": [
+        "I don't say “hurry up,” I just watch her draw. She draws another me, and this me doesn't have a big mouth.",
+        "“Hurry up, we really have to go!” says Dad.",
+        "“Daddy,” says Duoduo, “when you say ‘hurry up,’ your mouth is big too!”"
+      ]
+    },
+    {
+      "id": "dadlook",
+      "text": [
+        "爸爸看了画，什么都没说。",
+        "“妈妈，你看，”朵朵说，“就是这样！”"
+      ],
+      "english": [
+        "Dad looks at the picture and says nothing.",
+        "“See, Mommy?” says Duoduo. “Just like that!”"
+      ]
+    },
+    {
+      "id": "self",
+      "text": [
+        "“因为我在画你们啊！”",
+        "所以画里就我和爸爸两个人。嘴很大的是我，没有嘴的是爸爸。",
+        "我想了想，还真像我们。"
+      ],
+      "english": [
+        "“Because I'm the one drawing you two!”",
+        "So it's just the two of us in the picture, Dad and me. The one with the big mouth is me, and the one with no mouth is Dad.",
+        "I think about it, and it really does look like us."
+      ]
+    }
+  ]
+}

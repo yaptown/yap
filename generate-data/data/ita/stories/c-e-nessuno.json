@@ -1,0 +1,317 @@
+{
+  "language": "ita",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "C'è nessuno?",
+  "title_english": "Is Anybody There?",
+  "genre": "small adventure",
+  "names": [
+    "Fausto"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "vicino"
+      ],
+      "english": "neighbour"
+    },
+    {
+      "forms": [
+        "ascensore"
+      ],
+      "english": "lift, elevator"
+    },
+    {
+      "forms": [
+        "fermo"
+      ],
+      "english": "stopped, not moving"
+    },
+    {
+      "forms": [
+        "paura"
+      ],
+      "english": "fear (ho paura: I'm afraid)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Sono in ascensore con Fausto, il mio vicino.",
+        "Ma adesso l'ascensore è fermo.",
+        "«È fermo! Perché è fermo?»",
+        "«Non lo so, Fausto».",
+        "«Io ho paura! E tu?»"
+      ],
+      "english": [
+        "I'm in the lift with Fausto, my neighbour.",
+        "But now the lift isn't moving.",
+        "“It isn't moving! Why isn't it moving?”",
+        "“I don't know, Fausto.”",
+        "“I'm afraid! Are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you're afraid too.",
+          "answers": [
+            "Sì, anche io ho paura.",
+            "Sì, ho paura anche io.",
+            "Anche io ho paura."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell him no, it's nothing.",
+          "answers": [
+            "No, non è niente."
+          ],
+          "to": "calm"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "«Anche tu? No! Adesso ho davvero paura!»"
+      ],
+      "english": [
+        "“You too? No! Now I'm really afraid!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're here.",
+          "answers": [
+            "Ci sono io qui.",
+            "Ci sono qui io.",
+            "Qui ci sono io."
+          ],
+          "to": "here"
+        },
+        {
+          "english": "Call out: is anybody there?",
+          "answers": [
+            "C'è nessuno?",
+            "C'è nessuno lì?"
+          ],
+          "to": "call"
+        }
+      ]
+    },
+    {
+      "id": "calm",
+      "text": [
+        "«Come, non è niente? L'ascensore è fermo! E qui non c'è nessuno!»"
+      ],
+      "english": [
+        "“What do you mean, it's nothing? The lift isn't moving! And there's nobody here!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're here.",
+          "answers": [
+            "Ci sono io qui.",
+            "Ci sono qui io.",
+            "Qui ci sono io."
+          ],
+          "to": "here"
+        },
+        {
+          "english": "Call out: is anybody there?",
+          "answers": [
+            "C'è nessuno?",
+            "C'è nessuno lì?"
+          ],
+          "to": "call"
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "Niente. Non c'è nessuno.",
+        "«Non c'è nessuno! Adesso sono qui per sempre!»"
+      ],
+      "english": [
+        "Nothing. There's nobody there.",
+        "“There's nobody there! Now I'm here forever!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, it isn't forever.",
+          "answers": [
+            "No, non è per sempre.",
+            "Non è per sempre."
+          ],
+          "to": "forever"
+        },
+        {
+          "english": "Ask him to call out too, please.",
+          "answers": [
+            "Anche tu, per favore.",
+            "Per favore, anche tu."
+          ],
+          "to": "helpf"
+        }
+      ]
+    },
+    {
+      "id": "here",
+      "text": [
+        "«È vero, qui ci sei tu. A casa, quando ho paura, non c'è mai nessuno!»"
+      ],
+      "english": [
+        "“That's true, you're here. At home, when I'm afraid, there's never anybody!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why there's never anybody at his home.",
+          "answers": [
+            "Perché non c'è mai nessuno?",
+            "Perché non c'è mai nessuno a casa?",
+            "Perché a casa non c'è mai nessuno?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Call out: is anybody there?",
+          "answers": [
+            "C'è nessuno?",
+            "C'è nessuno lì?"
+          ],
+          "to": "help"
+        }
+      ]
+    },
+    {
+      "id": "forever",
+      "text": [
+        "«Forse no. Ma a chi ho detto che sono qui? A nessuno! A casa non c'è mai nessuno!»"
+      ],
+      "english": [
+        "“Maybe not. But who have I told that I'm here? Nobody! There's never anybody at home!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why there's never anybody at his home.",
+          "answers": [
+            "Perché non c'è mai nessuno?",
+            "Perché non c'è mai nessuno a casa?",
+            "Perché a casa non c'è mai nessuno?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Call out: is anybody there?",
+          "answers": [
+            "C'è nessuno?",
+            "C'è nessuno lì?"
+          ],
+          "to": "help"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "«Ho sempre paura di tutti. Per questo a casa non c'è mai nessuno».",
+        "«Davvero, Fausto?»",
+        "«Sì. Ma adesso l'ho detto, e non ho più paura!»"
+      ],
+      "english": [
+        "“I'm always afraid of everyone. That's why there's never anybody at home.”",
+        "“Really, Fausto?”",
+        "“Yes. But now I've said it, and I'm not afraid anymore!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that tomorrow you'll be there.",
+          "answers": [
+            "Domani ci sono io.",
+            "Domani ci sono anche io.",
+            "Domani io sono lì."
+          ],
+          "to": "friend"
+        },
+        {
+          "english": "Tell him that you're always afraid of everyone too.",
+          "answers": [
+            "Anche io ho sempre paura di tutti.",
+            "Ho sempre paura di tutti anche io."
+          ],
+          "to": "shy"
+        }
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "«A casa? Tu? Davvero?»",
+        "«Sì, davvero».",
+        "«A domani!»",
+        "E adesso l'ascensore non è più fermo!",
+        "Domani, a casa di Fausto, ci sono anche io."
+      ],
+      "english": [
+        "“At my home? You? Really?”",
+        "“Yes, really.”",
+        "“See you tomorrow!”",
+        "And now the lift is moving again!",
+        "Tomorrow, at Fausto's home, I'll be there too."
+      ]
+    },
+    {
+      "id": "shy",
+      "text": [
+        "«Davvero? Anche tu? E adesso?»",
+        "«Adesso no. Ci sei tu».",
+        "E adesso l'ascensore non è più fermo!",
+        "«A domani, Fausto! In ascensore?»",
+        "«Sì, a domani! In ascensore non ho più paura!»"
+      ],
+      "english": [
+        "“Really? You too? And now?”",
+        "“Not now. You're here.”",
+        "And now the lift is moving again!",
+        "“See you tomorrow, Fausto! In the lift?”",
+        "“Yes, see you tomorrow! I'm not afraid in the lift anymore!”"
+      ]
+    },
+    {
+      "id": "helpf",
+      "text": [
+        "«C'è nessuno? Per favore, c'è nessuno?»",
+        "«Sì! Adesso ci sono io! Chi c'è lì?»",
+        "«Sono Fausto! L'ascensore è fermo, e io ho paura!»",
+        "«Sono qui per l'ascensore!»",
+        "E adesso l'ascensore non è più fermo!",
+        "«Davvero non è più fermo? Ma io in ascensore, mai più!»"
+      ],
+      "english": [
+        "“Is anybody there? Please, is anybody there?”",
+        "“Yes! I'm here now! Who's there?”",
+        "“It's Fausto! The lift isn't moving, and I'm afraid!”",
+        "“I'm here for the lift!”",
+        "And now the lift is moving again!",
+        "“Is it really moving again? But me in a lift, never again!”"
+      ]
+    },
+    {
+      "id": "help",
+      "text": [
+        "«Sì! Adesso ci sono io! Chi c'è lì?»",
+        "«Sono Fausto! L'ascensore è fermo, e io ho paura!»",
+        "«Sono qui per l'ascensore!»",
+        "E adesso l'ascensore non è più fermo!",
+        "«Davvero non è più fermo? Ma io in ascensore, mai più!»"
+      ],
+      "english": [
+        "“Yes! I'm here now! Who's there?”",
+        "“It's Fausto! The lift isn't moving, and I'm afraid!”",
+        "“I'm here for the lift!”",
+        "And now the lift is moving again!",
+        "“Is it really moving again? But me in a lift, never again!”"
+      ]
+    }
+  ]
+}

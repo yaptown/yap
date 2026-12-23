@@ -1,0 +1,459 @@
+{
+  "language": "zho-hans",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "两个客人",
+  "title_english": "Two Clients",
+  "genre": "noir",
+  "names": [
+    "上海",
+    "杜",
+    "白玫"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "侦探"
+      ],
+      "english": "detective"
+    },
+    {
+      "forms": [
+        "报社"
+      ],
+      "english": "newspaper office"
+    },
+    {
+      "forms": [
+        "火车站"
+      ],
+      "english": "train station"
+    },
+    {
+      "forms": [
+        "咖啡馆"
+      ],
+      "english": "café"
+    },
+    {
+      "forms": [
+        "第二天"
+      ],
+      "english": "the next day"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "那时，战争还没有开始，晚上的上海很漂亮，也很危险。我是个侦探，大家都叫我杜先生。",
+        "一天早上，来了一位很有钱的客人。他给了我一张照片，照片上是个年轻女人。",
+        "“她叫白玫，是我妻子，”他说，“她离开了家，不回来了。我想知道她现在住在哪里。”",
+        "他给了我很多钱。已经很久没有客人来找我了，我需要这些钱。"
+      ],
+      "english": [
+        "The war hadn't started yet, and Shanghai at night was beautiful and dangerous. I was a detective, and everybody called me Mr. Du.",
+        "One morning a very rich client came in. He gave me a photo of a young woman.",
+        "“Her name is Bai Mei. She's my wife,” he said. “She left home and isn't coming back. I want to know where she's living now.”",
+        "He gave me a lot of money. No client had come to me for a long time, and I needed it."
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll find her.",
+          "answers": [
+            "好，我去找她。",
+            "好的，我会找到她。",
+            "没问题，我去找她。"
+          ],
+          "to": "follow"
+        },
+        {
+          "english": "Ask him why she left.",
+          "answers": [
+            "她为什么离开您？",
+            "她为什么要离开您？",
+            "她为什么离开家？"
+          ],
+          "to": "husband"
+        }
+      ]
+    },
+    {
+      "id": "husband",
+      "text": [
+        "“这不重要，”他说，“可是她拿走了我的信。她把信给别人之前，我必须找到她。”",
+        "“信里写了什么？”我问。",
+        "“我付钱是让你去找她，不是让你来问我。”他说。"
+      ],
+      "english": [
+        "“That doesn't matter,” he said. “But she took some letters of mine. I have to find her before she gives them to somebody.”",
+        "“What's in the letters?” I asked.",
+        "“I'm paying you to find her, not to question me,” he said."
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll find her.",
+          "answers": [
+            "好，我去找她。",
+            "好的，我会找到她。",
+            "没问题，我去找她。"
+          ],
+          "to": "follow"
+        },
+        {
+          "english": "Tell him that you want more money, then.",
+          "answers": [
+            "那我要更多的钱。",
+            "那您得多给我一点钱。",
+            "那您得给我更多的钱。"
+          ],
+          "to": "more"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "他马上又拿出很多钱，都给了我。就为了那些信，付这么多钱？我觉得很奇怪，可是我还是去了。",
+        "报社旁边有家咖啡馆，有人在那里见过白玫。我就去那里坐着，等她来。那天一直在下雨。",
+        "白玫真的来了。她也坐下喝咖啡，可是一直看着外面的报社。报社外面站着两个男人，正在看每一个进去的人。她不敢过去。",
+        "突然，她往我这里看，我马上打开报纸，放在眼睛前面。她出去了，我跟着她走了很久。可是雨太大，我没看到她最后去了哪里。",
+        "晚上，我回到了办公室。没过多久，又来了一个客人。是白玫！",
+        "“您是侦探吧？”她说，“今天有人跟着我，我想知道是谁。”她也给了我钱。"
+      ],
+      "english": [
+        "He took out a lot more money at once and gave it all to me. So much money just for those letters? I found it strange, but I went anyway.",
+        "Next to a newspaper office there was a café, and somebody had seen Bai Mei there. So I went and sat there, waiting for her. It rained all that day.",
+        "Bai Mei really did come. She sat down for a coffee too, but she kept looking out at the newspaper office. Two men were standing outside it, watching everybody who went in. She didn't dare go over.",
+        "Suddenly she looked my way. I opened my newspaper at once and held it in front of my eyes. She went out, and I followed her for a long time. But it was raining so hard that I didn't see where she went in the end.",
+        "In the evening I went back to my office. Before long, another client came in. It was Bai Mei!",
+        "“You're a detective, aren't you?” she said. “Somebody followed me today, and I want to know who.” She gave me money too."
+      ],
+      "choices": [
+        {
+          "english": "Tell her it was you.",
+          "answers": [
+            "是我。",
+            "跟着您的人是我。",
+            "今天跟着您的人是我。"
+          ],
+          "to": "gun"
+        },
+        {
+          "english": "Ask her who would want to follow her.",
+          "answers": [
+            "谁会跟着您？",
+            "谁想跟着您？",
+            "您觉得谁会跟着您？"
+          ],
+          "to": "who"
+        }
+      ]
+    },
+    {
+      "id": "follow",
+      "text": [
+        "报社旁边有家咖啡馆，有人在那里见过白玫。我就去那里坐着，等她来。那天一直在下雨。",
+        "白玫真的来了。她也坐下喝咖啡，可是一直看着外面的报社。报社外面站着两个男人，正在看每一个进去的人。她不敢过去。",
+        "突然，她往我这里看，我马上打开报纸，放在眼睛前面。她出去了，我跟着她走了很久。可是雨太大，我没看到她最后去了哪里。",
+        "晚上，我回到了办公室。没过多久，又来了一个客人。是白玫！",
+        "“您是侦探吧？”她说，“今天有人跟着我，我想知道是谁。”她也给了我钱。"
+      ],
+      "english": [
+        "Next to a newspaper office there was a café, and somebody had seen Bai Mei there. So I went and sat there, waiting for her. It rained all that day.",
+        "Bai Mei really did come. She sat down for a coffee too, but she kept looking out at the newspaper office. Two men were standing outside it, watching everybody who went in. She didn't dare go over.",
+        "Suddenly she looked my way. I opened my newspaper at once and held it in front of my eyes. She went out, and I followed her for a long time. But it was raining so hard that I didn't see where she went in the end.",
+        "In the evening I went back to my office. Before long, another client came in. It was Bai Mei!",
+        "“You're a detective, aren't you?” she said. “Somebody followed me today, and I want to know who.” She gave me money too."
+      ],
+      "choices": [
+        {
+          "english": "Tell her it was you.",
+          "answers": [
+            "是我。",
+            "跟着您的人是我。",
+            "今天跟着您的人是我。"
+          ],
+          "to": "gun"
+        },
+        {
+          "english": "Ask her who would want to follow her.",
+          "answers": [
+            "谁会跟着您？",
+            "谁想跟着您？",
+            "您觉得谁会跟着您？"
+          ],
+          "to": "who"
+        }
+      ]
+    },
+    {
+      "id": "gun",
+      "text": [
+        "白玫马上拿出一把枪。“谁让你跟着我的？”",
+        "“一个有钱的客人，”我说，“他说您是他的妻子，要我找到您。”",
+        "“我没有结婚！”她说，“我以前在他的公司工作，帮他写信。后来我发现，他把枪卖给敌人。战争一开始，敌人就会用这些枪来杀我们。他的信都在我这里，那就是证据。”",
+        "“您想把信交给报社。”我说。",
+        "“对，可是外面都是他的人。如果他找到我，一定会杀了我。”她慢慢放下了枪。“你没有对我说谎。现在你打算怎么办？”"
+      ],
+      "english": [
+        "Bai Mei pulled out a gun at once. “Who told you to follow me?”",
+        "“A rich client,” I said. “He said you're his wife, and he wants me to find you.”",
+        "“I'm not married!” she said. “I used to work at his company, writing letters for him. Then I found out that he sells guns to the enemy. As soon as the war starts, the enemy will use those guns to kill us. I have his letters, and they're the evidence.”",
+        "“And you want to give the letters to the newspaper,” I said.",
+        "“Yes, but his men are outside. If he finds me, he'll kill me for sure.” Slowly, she put down the gun. “You didn't lie to me. What are you going to do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll help her.",
+          "answers": [
+            "我帮您。",
+            "我来帮您。",
+            "我想帮您。"
+          ],
+          "to": "plan"
+        },
+        {
+          "english": "Tell her this is her business, not yours.",
+          "answers": [
+            "这是您的事，不是我的事。",
+            "这不是我的事。",
+            "这是您自己的事。"
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "“一个很有钱的男人，”她说，“我以前在他的公司工作，帮他写信。后来我发现，他把枪卖给敌人。战争一开始，敌人就会用这些枪来杀我们。”",
+        "“我的朋友说，他现在告诉别人，我是他的妻子，离开家不回来了，”她说，“他一定在找我。”",
+        "他就是我的第一个客人！他对我说谎了。",
+        "“他的信都在我这里，那就是证据，”她说，“我想把信交给报社，可是外面都是他的人。如果他找到我，一定会杀了我。我得知道，今天跟着我的是不是他的人。”"
+      ],
+      "english": [
+        "“A very rich man,” she said. “I used to work at his company, writing letters for him. Then I found out that he sells guns to the enemy. As soon as the war starts, the enemy will use those guns to kill us.”",
+        "“My friend says he's telling people now that I'm his wife, and that I left home and won't come back,” she said. “He must be looking for me.”",
+        "He was my first client! He had lied to me.",
+        "“I have his letters, and they're the evidence,” she said. “I want to give them to the newspaper, but his men are outside. If he finds me, he'll kill me for sure. I have to know if the person who followed me today was one of his men.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're the one who followed her.",
+          "answers": [
+            "跟着您的人是我。",
+            "跟着您的人就是我。",
+            "今天跟着您的人是我。"
+          ],
+          "to": "gunb"
+        },
+        {
+          "english": "Don't tell her it was you. Say you'll find out who it was.",
+          "answers": [
+            "好，我帮您找那个人。",
+            "好，我帮您找。",
+            "我帮您找到那个人。"
+          ],
+          "to": "hide"
+        }
+      ]
+    },
+    {
+      "id": "gunb",
+      "text": [
+        "白玫马上站起来，拿出一把枪。“是他让你跟着我的？你刚才为什么不说？”",
+        "“刚才我还不知道他卖枪，”我说，“我以为您真的是他的妻子。”",
+        "她看着我的眼睛，慢慢放下了枪。“好，我相信你，”她说，“现在你打算怎么办？”"
+      ],
+      "english": [
+        "Bai Mei stood up at once and pulled out a gun. “Did he tell you to follow me? Why didn't you say so just now?”",
+        "“Just now I didn't know that he sold guns,” I said. “I thought you really were his wife.”",
+        "She looked me in the eye, and slowly put down the gun. “All right, I believe you,” she said. “What are you going to do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll help her.",
+          "answers": [
+            "我帮您。",
+            "我来帮您。",
+            "我想帮您。"
+          ],
+          "to": "plan"
+        },
+        {
+          "english": "Tell her this is her business, not yours.",
+          "answers": [
+            "这是您的事，不是我的事。",
+            "这不是我的事。",
+            "这是您自己的事。"
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "hide",
+      "text": [
+        "“谢谢您，”白玫说，“找到那个人，就来告诉我。我现在住在一个朋友的船上，船就在火车站后面。这件事，您别告诉别人。”",
+        "她走了。现在我有两个客人，也有两个人的钱。",
+        "这时，第一个客人打来了电话。“白玫在哪里？”他问。"
+      ],
+      "english": [
+        "“Thank you,” said Bai Mei. “When you've found that person, come and tell me. I'm living on a friend's boat now. The boat is right behind the train station. Don't tell anybody.”",
+        "She left. Now I had two clients, and money from both of them.",
+        "Just then my first client called. “Where is Bai Mei?” he asked."
+      ],
+      "choices": [
+        {
+          "english": "Tell him she's on her friend's boat.",
+          "answers": [
+            "她在朋友的船上。",
+            "她住在朋友的船上。",
+            "她现在住在朋友的船上。"
+          ],
+          "to": "sold"
+        },
+        {
+          "english": "Tell him you don't know.",
+          "answers": [
+            "我不知道。",
+            "不知道。",
+            "我不知道她在哪里。"
+          ],
+          "to": "lied"
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "text": [
+        "“他还以为我在帮他，”我说，“这很好。”",
+        "“可是报社外面有他的人，”白玫说，“我一过去，他们就会抓住我。”",
+        "“信里写着，他明天又要卖枪了，”她说，“我们今晚就得把信送进去。”"
+      ],
+      "english": [
+        "“He still thinks I'm working for him,” I said. “That's good.”",
+        "“But his men are outside the newspaper office,” said Bai Mei. “The moment I go near it, they'll grab me.”",
+        "“The letters say that he's going to sell more guns tomorrow,” she said. “We have to get them in there tonight.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll go to the newspaper office yourself.",
+          "answers": [
+            "我去报社吧。",
+            "我一个人去报社。",
+            "您别去，我去报社。"
+          ],
+          "to": "carry"
+        },
+        {
+          "english": "Tell her you'll tell him she's at the train station.",
+          "answers": [
+            "我告诉他，您在火车站。",
+            "我跟他说，您在火车站。",
+            "我会告诉他您在火车站。"
+          ],
+          "to": "station"
+        }
+      ]
+    },
+    {
+      "id": "carry",
+      "text": [
+        "我把信放在衣服里，去了报社。那两个男人不让我进去。",
+        "“我是侦探，”我给他们看了白玫的照片，“你们老板付钱让我找这个女人。她可能就在里面，我得进去看看。”",
+        "他们也有这张照片，就让我进去了。",
+        "第二天早上，那些信都上了报纸，全上海的人都看到了。警察抓住了我的第一个客人。",
+        "后来，白玫开始在报社工作了。她要找人的时候，就来找我。她每次都付钱，也不会对我说谎。"
+      ],
+      "english": [
+        "I put the letters inside my clothes and went to the newspaper office. The two men wouldn't let me in.",
+        "“I'm a detective,” I said, and showed them the photo of Bai Mei. “Your boss is paying me to find this woman. She might be inside. I have to go in and look.”",
+        "They had the same photo, so they let me in.",
+        "The next morning the letters were all in the newspaper, and everybody in Shanghai saw them. The police caught my first client.",
+        "Later, Bai Mei started working at the newspaper. Whenever she needed to find somebody, she came to me. She paid every time, and she didn't lie to me."
+      ]
+    },
+    {
+      "id": "station",
+      "text": [
+        "我给第一个客人打了电话：“白玫在火车站，她今晚就要离开上海！”",
+        "他把他的人都叫到了火车站。报社外面一个人都没有了，白玫走进去，把信交给了报社的人。",
+        "第二天早上，那些信都上了报纸。可是警察还没有抓住他，他也知道是我做的。",
+        "“他会来找你的，”白玫说，“我们都不能留在这里了。”",
+        "我们一起上了船。上海看起来越来越小了。",
+        "“到了新的地方，你想做什么？”她问我。",
+        "“我只会找人。”我说。",
+        "“那我们一起找吧，”白玫说，“我会写信，也会用枪。”"
+      ],
+      "english": [
+        "I called my first client. “Bai Mei is at the train station. She's leaving Shanghai tonight!”",
+        "He called all his men to the train station. There was nobody left outside the newspaper office. Bai Mei walked in and gave the letters to the people there.",
+        "The next morning the letters were all in the newspaper. But the police hadn't caught him yet, and he knew it was me.",
+        "“He'll come looking for you,” said Bai Mei. “Neither of us can stay here.”",
+        "We got on a boat together. Shanghai looked smaller and smaller.",
+        "“What do you want to do in the new place?” she asked me.",
+        "“All I know how to do is find people,” I said.",
+        "“Then let's find them together,” said Bai Mei. “I can write letters, and I can use a gun.”"
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "“我明白。”白玫说。我把她的钱还给了她，她拿着信走了。",
+        "我告诉第一个客人，我不做了，把他的钱也还给了他。",
+        "我每天都看报纸，可是报纸上没有那些信。几天后，他来找我，要我把白玫的照片还给他。",
+        "“我已经找到她了。”他高兴地说。",
+        "“照片丢了。”我说。",
+        "他走了以后，我把照片拿了出来。我不知道白玫是不是还活着。这次没有人付我钱，可是那天晚上，我出门去找白玫了。"
+      ],
+      "english": [
+        "“I understand,” said Bai Mei. I gave her money back to her, and she left with the letters.",
+        "I told my first client that I was quitting, and gave him his money back too.",
+        "I read the newspaper every day, but the letters weren't in it. A few days later he came to see me and wanted Bai Mei's photo back.",
+        "“I've found her,” he said happily.",
+        "“I lost the photo,” I said.",
+        "After he left, I took out the photo. I didn't know if Bai Mei was still alive. This time nobody was paying me, but that night I went out to look for Bai Mei."
+      ]
+    },
+    {
+      "id": "sold",
+      "text": [
+        "我告诉了他船在哪里。“做得好。”他说。",
+        "那天晚上，我一直没睡。第二天早上，我去找白玫，想让她快点离开上海。可是船上没有人，只有白玫的衣服。信也没有了。",
+        "晚上，第一个客人又给我送来了很多钱。",
+        "“白玫在哪里？”我问他。",
+        "“谁是白玫？”他说。",
+        "我有钱了，可是我不想要。后来，战争开始了。每次听到有人开枪，我都会想，那是不是他卖的枪。"
+      ],
+      "english": [
+        "I told him where the boat was. “Well done,” he said.",
+        "I didn't sleep that night. The next morning I went to find Bai Mei, to tell her to get out of Shanghai quickly. But there was nobody on the boat. There were only Bai Mei's clothes. The letters were gone too.",
+        "In the evening my first client brought me a lot more money.",
+        "“Where is Bai Mei?” I asked him.",
+        "“Who's Bai Mei?” he said.",
+        "I had money now, but I didn't want it. Later, the war started. Every time I heard a gun, I wondered if it was one of the guns he had sold."
+      ]
+    },
+    {
+      "id": "lied",
+      "text": [
+        "“继续找。”他说。",
+        "我放下电话，马上去船上找白玫。这次，我什么都要告诉她。",
+        "“对不起，今天跟着您的人是我，”我说，“那个有钱的男人也是我的客人。他刚才问我您在哪里，我说我不知道。”",
+        "白玫很生气，可是她还是把信给了我。“那你帮我送到报社吧，”她说，“你就说，你在帮他找我，他们会让你进去的。”",
+        "第二天早上，全上海的人都在报纸上看到了那些信，警察也抓住了他。我去告诉白玫，可是船已经走了。晚上，我收到了一封信：",
+        "“杜先生，我请您找一个人，您找到了。谢谢。”"
+      ],
+      "english": [
+        "“Keep looking,” he said.",
+        "I put down the phone and went straight to the boat to find Bai Mei. This time I was going to tell her everything.",
+        "“I'm sorry. The person who followed you today was me,” I said. “That rich man is my client too. Just now he asked me where you were, and I said I didn't know.”",
+        "Bai Mei was angry, but she gave me the letters all the same. “Then take these to the newspaper for me,” she said. “Just say you're helping him find me, and they'll let you in.”",
+        "The next morning everybody in Shanghai saw the letters in the newspaper, and the police caught him. I went to tell Bai Mei, but the boat had already left. In the evening I received a letter:",
+        "“Mr. Du, I asked you to find somebody, and you found him. Thank you.”"
+      ]
+    }
+  ]
+}

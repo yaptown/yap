@@ -1,0 +1,408 @@
+{
+  "language": "rus",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "Гитара не спит",
+  "title_english": "The Guitar Isn't Asleep",
+  "genre": "everyday",
+  "names": [
+    "Глеб",
+    "Глеба",
+    "Глебу"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "сосед"
+      ],
+      "english": "neighbour"
+    },
+    {
+      "forms": [
+        "гитара",
+        "гитары",
+        "гитару"
+      ],
+      "english": "guitar"
+    },
+    {
+      "forms": [
+        "спит",
+        "спать",
+        "сплю"
+      ],
+      "english": "is sleeping"
+    },
+    {
+      "forms": [
+        "сын",
+        "сына"
+      ],
+      "english": "son"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Я хочу спать. Но я не могу: снова гитара!",
+        "Это Глеб, мой сосед. Вчера была гитара, и сегодня гитара. И мне это очень не нравится!",
+        "Гитара есть и у меня, но сейчас я хочу спать!"
+      ],
+      "english": [
+        "I want to sleep. But I can't: it's that guitar again!",
+        "It's Gleb, my neighbour. There was the guitar yesterday, and there's the guitar today too. And I really don't like it!",
+        "I have a guitar too, but right now I want to sleep!"
+      ],
+      "choices": [
+        {
+          "english": "Decide that you need to go to Gleb's.",
+          "answers": [
+            "Мне надо к Глебу.",
+            "Мне нужно к Глебу.",
+            "Надо к Глебу."
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Shout to Gleb that you want to sleep.",
+          "answers": [
+            "Глеб, я хочу спать!",
+            "Я хочу спать!",
+            "Эй, я хочу спать!",
+            "Эй, Глеб, я хочу спать!"
+          ],
+          "to": "wall"
+        }
+      ]
+    },
+    {
+      "id": "wall",
+      "text": [
+        "Глеб:",
+        "— И я хочу спать!",
+        "— Тогда зачем вам гитара?",
+        "— Она не для меня, она для сына! Без гитары он не спит!"
+      ],
+      "english": [
+        "Gleb:",
+        "“I want to sleep too!”",
+        "“Then what do you need the guitar for?”",
+        "“It's not for me, it's for my son! He doesn't sleep without the guitar!”"
+      ],
+      "choices": [
+        {
+          "english": "Decide that you need to go to Gleb's.",
+          "answers": [
+            "Мне надо к Глебу.",
+            "Мне нужно к Глебу.",
+            "Надо к Глебу."
+          ],
+          "to": "home2"
+        },
+        {
+          "english": "Tell him all right, a little more is OK.",
+          "answers": [
+            "Ладно, можно ещё немного.",
+            "Ладно, ещё немного можно.",
+            "Ладно, ещё немного."
+          ],
+          "to": "patience"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "Теперь я у Глеба. Здесь он, его сын и гитара.",
+        "— Глеб, я хочу спать, а у вас гитара!",
+        "— И я хочу спать! Но гитара не для меня, она для сына. Без гитары он не спит.",
+        "— Папа, ещё! Ещё!"
+      ],
+      "english": [
+        "Now I'm at Gleb's. He's here, and his son, and the guitar.",
+        "“Gleb, I want to sleep, and you're at your guitar!”",
+        "“I want to sleep too! But the guitar's not for me, it's for my son. He doesn't sleep without the guitar.”",
+        "“Daddy, more! More!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Gleb that his son will sleep without the guitar.",
+          "answers": [
+            "Без гитары он будет спать.",
+            "Он будет спать без гитары.",
+            "Без гитары сын будет спать."
+          ],
+          "to": "quiet"
+        },
+        {
+          "english": "Ask Gleb if you can have the guitar.",
+          "answers": [
+            "Можно мне гитару?",
+            "А можно мне гитару?",
+            "Можно мне гитару, пожалуйста?",
+            "Глеб, можно мне гитару?"
+          ],
+          "to": "play"
+        },
+        {
+          "english": "Ask Gleb where the boy's mum is.",
+          "answers": [
+            "А где мама?",
+            "Где мама?",
+            "А где его мама?",
+            "Где его мама?"
+          ],
+          "to": "mum"
+        }
+      ]
+    },
+    {
+      "id": "home2",
+      "text": [
+        "Теперь я у Глеба. Здесь он, гитара и его сын.",
+        "— Папа, ещё! Ещё!",
+        "Глеб мне:",
+        "— Вот так всегда, если его мама не дома. Ещё, ещё и ещё!"
+      ],
+      "english": [
+        "Now I'm at Gleb's. He's here, and the guitar, and his son.",
+        "“Daddy, more! More!”",
+        "Gleb, to me:",
+        "“It's always like this if his mum isn't at home. More, more and more!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Gleb that his son will sleep without the guitar.",
+          "answers": [
+            "Без гитары он будет спать.",
+            "Он будет спать без гитары.",
+            "Без гитары сын будет спать."
+          ],
+          "to": "quiet"
+        },
+        {
+          "english": "Ask Gleb if you can have the guitar.",
+          "answers": [
+            "Можно мне гитару?",
+            "А можно мне гитару?",
+            "Можно мне гитару, пожалуйста?",
+            "Глеб, можно мне гитару?"
+          ],
+          "to": "play"
+        },
+        {
+          "english": "Ask Gleb where the boy's mum is.",
+          "answers": [
+            "А где мама?",
+            "Где мама?",
+            "А где его мама?",
+            "Где его мама?"
+          ],
+          "to": "mum"
+        }
+      ]
+    },
+    {
+      "id": "mum",
+      "text": [
+        "— Его мама будет дома только завтра. С ней он всегда спит, а со мной нет. У меня есть только гитара."
+      ],
+      "english": [
+        "“His mum will only be home tomorrow. He always sleeps for her, but not for me. All I have is the guitar.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Gleb that his son will sleep without the guitar.",
+          "answers": [
+            "Без гитары он будет спать.",
+            "Он будет спать без гитары.",
+            "Без гитары сын будет спать."
+          ],
+          "to": "quiet"
+        },
+        {
+          "english": "Ask Gleb if you can have the guitar.",
+          "answers": [
+            "Можно мне гитару?",
+            "А можно мне гитару?",
+            "Можно мне гитару, пожалуйста?",
+            "Глеб, можно мне гитару?"
+          ],
+          "to": "play"
+        },
+        {
+          "english": "Tell him all right, a little more is OK.",
+          "answers": [
+            "Ладно, можно ещё немного.",
+            "Ладно, ещё немного можно.",
+            "Ладно, ещё немного."
+          ],
+          "to": "patience2"
+        }
+      ]
+    },
+    {
+      "id": "quiet",
+      "text": [
+        "— Без гитары? Ладно, давайте.",
+        "А его сын:",
+        "— Папа, а где гитара? Я хочу гитару! Гитару!!!",
+        "Глеб мне:",
+        "— И что теперь?"
+      ],
+      "english": [
+        "“Without the guitar? All right, let's try.”",
+        "But his son:",
+        "“Daddy, where's the guitar? I want the guitar! The guitar!!!”",
+        "Gleb, to me:",
+        "“Now what?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the boy that the guitar is already asleep.",
+          "answers": [
+            "Гитара уже спит.",
+            "А гитара уже спит.",
+            "Гитара спит.",
+            "Она уже спит."
+          ],
+          "to": "asleep"
+        },
+        {
+          "english": "Ask Gleb if you can have the guitar.",
+          "answers": [
+            "Можно мне гитару?",
+            "А можно мне гитару?",
+            "Можно мне гитару, пожалуйста?",
+            "Глеб, можно мне гитару?"
+          ],
+          "to": "play"
+        }
+      ]
+    },
+    {
+      "id": "play",
+      "text": [
+        "— Вам? Давайте! Может, с вами он будет спать.",
+        "Теперь гитара у меня. Немного так, немного вот так…",
+        "— О! Папа, вот как надо! Ещё!",
+        "Глеб уже спит. А его сын — нет!",
+        "— Ещё, пожалуйста!"
+      ],
+      "english": [
+        "“You? Go ahead! Maybe he'll go to sleep for you.”",
+        "Now I have the guitar. A little like this, a little like that…",
+        "“Oh! Daddy, that's how to do it! More!”",
+        "Gleb's already asleep. But his son isn't!",
+        "“More, please!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the boy that the guitar is already asleep.",
+          "answers": [
+            "Гитара уже спит.",
+            "А гитара уже спит.",
+            "Гитара спит.",
+            "Она уже спит."
+          ],
+          "to": "asleep2"
+        },
+        {
+          "english": "Tell him all right, a little more.",
+          "answers": [
+            "Ладно, ещё немного.",
+            "Ладно, давай ещё немного.",
+            "Ладно, можно ещё немного."
+          ],
+          "to": "long"
+        }
+      ]
+    },
+    {
+      "id": "asleep",
+      "text": [
+        "— Гитара спит?",
+        "— Да. Ей тоже нужно спать.",
+        "— Ладно… И мне тоже.",
+        "И вот он уже спит!",
+        "Глеб мне:",
+        "— Спасибо вам!",
+        "Теперь я дома. Гитара спит, и мне тоже можно спать."
+      ],
+      "english": [
+        "“The guitar's asleep?”",
+        "“Yes. It needs to sleep too.”",
+        "“OK… So do I.”",
+        "And just like that, he's asleep!",
+        "Gleb, to me:",
+        "“Thank you!”",
+        "Now I'm at home. The guitar's asleep, and I can sleep too."
+      ]
+    },
+    {
+      "id": "asleep2",
+      "text": [
+        "— И папа спит, и гитара спит?",
+        "— Да. А ты ещё нет.",
+        "— Нет, я тоже сплю!",
+        "Ещё немного, и он уже спит.",
+        "Теперь я дома. Гитара спит, и мне тоже можно спать."
+      ],
+      "english": [
+        "“Daddy's asleep, and the guitar's asleep?”",
+        "“Yes. But you aren't yet.”",
+        "“No, I'm sleeping too!”",
+        "A little longer, and he's asleep.",
+        "Now I'm at home. The guitar's asleep, and I can sleep too."
+      ]
+    },
+    {
+      "id": "long",
+      "text": [
+        "Ещё немного, и ещё немного… Теперь сын Глеба тоже спит.",
+        "Мне уже можно домой. Но гитара всё ещё у меня…",
+        "И теперь я не хочу спать. Я хочу ещё немного гитары!"
+      ],
+      "english": [
+        "A little more, and a little more… And now Gleb's son is asleep too.",
+        "I can go home now. But I still have the guitar…",
+        "And now I don't want to sleep. I want a little more guitar!"
+      ]
+    },
+    {
+      "id": "patience",
+      "text": [
+        "— Спасибо вам!",
+        "У Глеба снова гитара.",
+        "Ещё немного гитары, и ещё, и ещё…",
+        "Потом гитары уже нет: Глеб спит, и его сын тоже спит.",
+        "А я всё ещё не сплю."
+      ],
+      "english": [
+        "“Thank you!”",
+        "Gleb is at his guitar again.",
+        "A little more guitar, and more, and more…",
+        "Then the guitar has stopped: Gleb is asleep, and his son is asleep too.",
+        "But I'm still not asleep."
+      ]
+    },
+    {
+      "id": "patience2",
+      "text": [
+        "— Спасибо вам!",
+        "Теперь я снова дома. А у Глеба снова гитара.",
+        "Ещё немного гитары, и ещё, и ещё…",
+        "Потом гитары уже нет: Глеб спит, и его сын тоже спит.",
+        "А я всё ещё не сплю."
+      ],
+      "english": [
+        "“Thank you!”",
+        "Now I'm back at home. And Gleb is at his guitar again.",
+        "A little more guitar, and more, and more…",
+        "Then the guitar has stopped: Gleb is asleep, and his son is asleep too.",
+        "But I'm still not asleep."
+      ]
+    }
+  ]
+}

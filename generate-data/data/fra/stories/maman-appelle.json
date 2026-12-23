@@ -1,0 +1,376 @@
+{
+  "language": "fra",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "Maman appelle",
+  "title_english": "Mom's Calling",
+  "genre": "everyday",
+  "names": [
+    "Lucas"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "mère"
+      ],
+      "english": "mother"
+    },
+    {
+      "forms": [
+        "rencard"
+      ],
+      "english": "date (with someone)"
+    },
+    {
+      "forms": [
+        "appelle",
+        "rappelle",
+        "rappeler"
+      ],
+      "english": "calls (rappelle: calls back)"
+    },
+    {
+      "forms": [
+        "dit",
+        "dis"
+      ],
+      "english": "says"
+    },
+    {
+      "forms": [
+        "répondre"
+      ],
+      "english": "to answer"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ce soir, j'ai un rencard avec Lucas. J'aime bien Lucas.",
+        "Mais quelqu'un appelle. C'est ma mère.",
+        "— Qui est-ce ? dit Lucas."
+      ],
+      "english": [
+        "Tonight, I have a date with Lucas. I like Lucas.",
+        "But someone's calling. It's my mother.",
+        "“Who is it?” says Lucas."
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's your mother.",
+          "answers": [
+            "C'est ma mère.",
+            "C'est maman."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell him it's nothing.",
+          "answers": [
+            "Ce n'est rien.",
+            "C'est rien.",
+            "Rien."
+          ],
+          "to": "nothing"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "— Elle appelle beaucoup ? dit Lucas.",
+        "— Oui, beaucoup. Elle est comme ça.",
+        "Et elle appelle toujours.",
+        "— Tu peux répondre, si tu veux, dit Lucas."
+      ],
+      "english": [
+        "“Does she call a lot?” says Lucas.",
+        "“Yes, a lot. She's like that.”",
+        "And she's still calling.",
+        "“You can answer, if you want,” says Lucas."
+      ],
+      "choices": [
+        {
+          "english": "Answer your mother: “Yes, Mom?”",
+          "answers": [
+            "Oui, maman ?",
+            "Oui maman ?",
+            "Maman ?"
+          ],
+          "to": "answer"
+        },
+        {
+          "english": "Tell Lucas that tonight you're with him.",
+          "answers": [
+            "Ce soir, je suis avec toi.",
+            "Je suis avec toi ce soir."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "nothing",
+      "text": [
+        "— Rien ? dit Lucas. Mais je vois « Maman », là !",
+        "— D'accord, c'est ma mère. Elle appelle beaucoup.",
+        "Et elle appelle toujours.",
+        "— Tu peux répondre, si tu veux, dit Lucas."
+      ],
+      "english": [
+        "“Nothing?” says Lucas. “But I can see ‘Mom’, right there!”",
+        "“All right, it's my mother. She calls a lot.”",
+        "And she's still calling.",
+        "“You can answer, if you want,” says Lucas."
+      ],
+      "choices": [
+        {
+          "english": "Answer your mother: “Yes, Mom?”",
+          "answers": [
+            "Oui, maman ?",
+            "Oui maman ?",
+            "Maman ?"
+          ],
+          "to": "answer"
+        },
+        {
+          "english": "Tell Lucas that tonight you're with him.",
+          "answers": [
+            "Ce soir, je suis avec toi.",
+            "Je suis avec toi ce soir."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "— Et moi, je suis avec toi, dit Lucas.",
+        "On est bien, là. Mais ma mère rappelle, et rappelle. Et maintenant, plus rien.",
+        "— Elle a peut-être besoin de toi, dit Lucas. Tu peux la rappeler, si tu veux."
+      ],
+      "english": [
+        "“And I'm with you,” says Lucas.",
+        "We're having a nice time. But my mother calls back, and calls back. And now, nothing more.",
+        "“Maybe she needs you,” says Lucas. “You can call her back, if you want.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to call her back now.",
+          "answers": [
+            "Je vais la rappeler maintenant.",
+            "Je la rappelle maintenant.",
+            "Je vais rappeler ma mère maintenant."
+          ],
+          "to": "callback"
+        },
+        {
+          "english": "Tell him that you're going to call her back tomorrow.",
+          "answers": [
+            "Je vais la rappeler demain.",
+            "Je la rappelle demain.",
+            "Je vais rappeler ma mère demain."
+          ],
+          "to": "end_quiet"
+        }
+      ]
+    },
+    {
+      "id": "callback",
+      "text": [
+        "— Maman ? Qu'est-ce qu'il y a ?",
+        "— Rien, dit ma mère. Tu es où ?",
+        "— Avec Lucas.",
+        "— Lucas ? C'est qui, Lucas ? Il est comment ?",
+        "— Il est très bien, maman.",
+        "— Vraiment ? Alors, je peux lui dire quelque chose ?"
+      ],
+      "english": [
+        "“Mom? What is it?”",
+        "“Nothing,” says my mother. “Where are you?”",
+        "“With Lucas.”",
+        "“Lucas? Who's Lucas? What's he like?”",
+        "“He's very nice, Mom.”",
+        "“Really? Then can I say something to him?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Lucas that it's for him.",
+          "answers": [
+            "Lucas, c'est pour toi.",
+            "C'est pour toi, Lucas.",
+            "C'est pour toi."
+          ],
+          "to": "end_lucas"
+        },
+        {
+          "english": "Tell your mother no, not tonight.",
+          "answers": [
+            "Non, pas ce soir.",
+            "Non, maman, pas ce soir.",
+            "Pas ce soir, maman."
+          ],
+          "to": "end_tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "text": [
+        "— Tu es où ? dit ma mère.",
+        "— Pas maintenant, maman !",
+        "— Pourquoi pas maintenant ? Il y a quelqu'un avec toi ?"
+      ],
+      "english": [
+        "“Where are you?” says my mother.",
+        "“Not now, Mom!”",
+        "“Why not now? Is there someone with you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're with Lucas.",
+          "answers": [
+            "Je suis avec Lucas.",
+            "Oui, je suis avec Lucas.",
+            "Oui, Lucas."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her no, there's only you.",
+          "answers": [
+            "Non, il n'y a que moi.",
+            "Non, juste moi."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "— Que toi ? dit Lucas. Et moi, alors ?",
+        "— Il y a quelqu'un ! dit ma mère. Qui est-ce ?"
+      ],
+      "english": [
+        "“Only you?” says Lucas. “What about me, then?”",
+        "“There is someone!” says my mother. “Who is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's Lucas.",
+          "answers": [
+            "C'est Lucas."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her that it's nothing.",
+          "answers": [
+            "Ce n'est rien.",
+            "C'est rien.",
+            "Ce n'est rien, maman."
+          ],
+          "to": "end_alone"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Lucas ? C'est qui, Lucas ? Il est comment ?",
+        "— Il est très bien, maman.",
+        "— Vraiment ? Alors, je peux lui dire quelque chose ?"
+      ],
+      "english": [
+        "“Lucas? Who's Lucas? What's he like?”",
+        "“He's very nice, Mom.”",
+        "“Really? Then can I say something to him?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Lucas that it's for him.",
+          "answers": [
+            "Lucas, c'est pour toi.",
+            "C'est pour toi, Lucas.",
+            "C'est pour toi."
+          ],
+          "to": "end_lucas"
+        },
+        {
+          "english": "Tell your mother no, not tonight.",
+          "answers": [
+            "Non, pas ce soir.",
+            "Non, maman, pas ce soir.",
+            "Pas ce soir, maman."
+          ],
+          "to": "end_tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "end_lucas",
+      "text": [
+        "— Pour moi ? dit Lucas. Oui ? Oui, c'est moi. Merci ! Merci beaucoup !",
+        "Et c'est tout. Maintenant, il n'y a plus que Lucas et moi.",
+        "— Qu'est-ce qu'elle a dit ?",
+        "— Elle a dit que je suis très bien pour toi !",
+        "— Je suis d'accord avec elle."
+      ],
+      "english": [
+        "“For me?” says Lucas. “Yes? Yes, that's me. Thank you! Thank you very much!”",
+        "And that's all. Now it's just Lucas and me.",
+        "“What did she say?”",
+        "“She said that I'm very good for you!”",
+        "“I agree with her.”"
+      ]
+    },
+    {
+      "id": "end_tomorrow",
+      "text": [
+        "— Pas ce soir ? D'accord, dit ma mère. Mais demain, tu me dis tout !",
+        "— Oui, maman. À demain.",
+        "Et maintenant, il n'y a plus que Lucas et moi."
+      ],
+      "english": [
+        "“Not tonight? All right,” says my mother. “But tomorrow, you tell me everything!”",
+        "“Yes, Mom. See you tomorrow.”",
+        "And now it's just Lucas and me."
+      ]
+    },
+    {
+      "id": "end_quiet",
+      "text": [
+        "— Demain ? C'est bien aussi, dit Lucas.",
+        "Et ma mère ne rappelle plus.",
+        "Lucas me dit tout sur lui, et moi, je lui dis tout sur moi.",
+        "On est vraiment bien, ce soir."
+      ],
+      "english": [
+        "“Tomorrow? That's fine too,” says Lucas.",
+        "And my mother doesn't call back anymore.",
+        "Lucas tells me everything about himself, and I tell him everything about myself.",
+        "We're having a really nice time tonight."
+      ]
+    },
+    {
+      "id": "end_alone",
+      "text": [
+        "— Rien ? dit Lucas. D'accord. Alors, je dois y aller.",
+        "— Mais pourquoi ?",
+        "— Parce que pour toi, je ne suis rien.",
+        "— Tu es toujours là ? dit ma mère.",
+        "— Oui, maman. Et maintenant, il n'y a vraiment que moi."
+      ],
+      "english": [
+        "“Nothing?” says Lucas. “All right. Then I have to go.”",
+        "“But why?”",
+        "“Because to you, I'm nothing.”",
+        "“Are you still there?” says my mother.",
+        "“Yes, Mom. And now there really is only me.”"
+      ]
+    }
+  ]
+}

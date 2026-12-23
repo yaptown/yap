@@ -1,0 +1,562 @@
+{
+  "language": "jpn",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "コーヒーが冷たい",
+  "title_english": "The Coffee Is Cold",
+  "genre": "spy comedy",
+  "names": [
+    "佐々木"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "カフェ"
+      ],
+      "english": "café"
+    },
+    {
+      "forms": [
+        "冷たい",
+        "冷たくない"
+      ],
+      "english": "cold (冷たくない: not cold)"
+    },
+    {
+      "forms": [
+        "スパイ"
+      ],
+      "english": "spy"
+    },
+    {
+      "forms": [
+        "合言葉"
+      ],
+      "english": "password"
+    },
+    {
+      "forms": [
+        "入れる"
+      ],
+      "english": "to make (coffee, tea)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "仕事の前に、カフェでコーヒーを飲む。今来たコーヒーなのに、とても冷たい。",
+        "カフェに来た人は、私と、知らない男の人だけだ。私はその人に言った。「コーヒーが冷たいですね」",
+        "男の人は私を見る。そして、静かに言った。「合言葉ですね！　私は佐々木です。あなたと同じ、スパイです」",
+        "佐々木さんは私に手紙を見せる。「これは、スパイの仕事の手紙です。『コーヒーが冷たい』と言う人にこれを見せるのが、私の仕事です。毎日ここで、その人を待つんです。さあ、どうぞ」",
+        "私は本当のことを言っただけだ。コーヒーは、本当に冷たい。"
+      ],
+      "english": [
+        "Before work, I'm drinking coffee in a café. It only just came, but it's very cold.",
+        "The only customers in the café are me and a man I don't know. I said to him, “The coffee's cold, isn't it?”",
+        "The man looks at me. And he said quietly, “That's the password! I'm Sasaki. I'm a spy, the same as you.”",
+        "Mr. Sasaki shows me a letter. “This is a letter about a spy job. My job is to show it to the person who says ‘The coffee's cold.’ I wait for that person here every day. Here you are.”",
+        "I only said what was true. The coffee really is cold."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're not a spy.",
+          "answers": [
+            "私はスパイじゃないです。",
+            "私はスパイではないです。"
+          ],
+          "to": "notspy"
+        },
+        {
+          "english": "Take the letter.",
+          "answers": [
+            "手紙を取る。",
+            "私は手紙を取る。"
+          ],
+          "to": "give"
+        }
+      ]
+    },
+    {
+      "id": "notspy",
+      "text": [
+        "「でも、あれは合言葉ですよ！」と佐々木さんは言った。「どうして合言葉を知っているんですか？」"
+      ],
+      "english": [
+        "“But that was the password!” said Mr. Sasaki. “How do you know the password?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's because the coffee really is cold.",
+          "answers": [
+            "本当にコーヒーが冷たいからです。",
+            "コーヒーが本当に冷たいからです。"
+          ],
+          "to": "cold"
+        },
+        {
+          "english": "Tell him that it was a joke, and you are a spy.",
+          "answers": [
+            "冗談です。私はスパイです。",
+            "冗談ですよ。私はスパイです。"
+          ],
+          "to": "give"
+        }
+      ]
+    },
+    {
+      "id": "cold",
+      "text": [
+        "佐々木さんもコーヒーを飲む。「本当だ、冷たい！　昨日も、合言葉を言う人がいました。でも、その人も『スパイじゃない』と言ったんです。コーヒーのせいなのか……。スパイの仕事をしていると、いつもコーヒーを飲むのを忘れるんですよ」",
+        "「じゃあ、本当のスパイは、まだ来ていないんですね」",
+        "「はい。どうすればいいですか？」と佐々木さんは言った。"
+      ],
+      "english": [
+        "Mr. Sasaki drinks some coffee too. “It's true, it's cold! Yesterday, too, there was somebody who said the password. But that person also said, ‘I'm not a spy.’ So is it because of the coffee...? When I'm on a spy job, I always forget to drink my coffee.”",
+        "“So the real spy still hasn't come.”",
+        "“Right. What should I do?” said Mr. Sasaki."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you need coffee that isn't cold.",
+          "answers": [
+            "冷たくないコーヒーが必要ですね。",
+            "冷たくないコーヒーが必要です。"
+          ],
+          "to": "hot"
+        },
+        {
+          "english": "Tell him that you need a new password.",
+          "answers": [
+            "新しい合言葉が必要ですね。",
+            "新しい合言葉が必要です。"
+          ],
+          "to": "newword"
+        }
+      ]
+    },
+    {
+      "id": "hot",
+      "text": [
+        "「そうか！　コーヒーが冷たくないなら、合言葉を言う人は、本当のスパイだけですね！」",
+        "私はカフェの人と話す。カフェの人は、新しいコーヒーを入れる。もう冷たくない。",
+        "たくさんの人が来た。みんなコーヒーを飲む。合言葉を言う人はいない。",
+        "そこに、女の人が来た。コーヒーを飲む。そして言った。「コーヒーが冷たいですね」"
+      ],
+      "english": [
+        "“I see! If the coffee isn't cold, the only person who'll say the password is the real spy!”",
+        "I talk to the person who works at the café. That person makes new coffee. It isn't cold anymore.",
+        "Lots of people came. They all drink coffee. Nobody says the password.",
+        "Then a woman came. She drinks her coffee. And she said, “The coffee's cold, isn't it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Mr. Sasaki that that woman is the spy.",
+          "answers": [
+            "あの人がスパイですよ。",
+            "あの女の人がスパイです。"
+          ],
+          "to": "letter2"
+        },
+        {
+          "english": "Ask the woman if it's really cold.",
+          "answers": [
+            "本当に冷たいですか？",
+            "コーヒーは本当に冷たいですか？"
+          ],
+          "to": "askher"
+        }
+      ]
+    },
+    {
+      "id": "askher",
+      "text": [
+        "「全然、冷たくないです」と女の人は静かに言った。「でも、そう言うのが私の仕事なんです」",
+        "本当のスパイだ！　佐々木さんは、すぐに手紙を見せる。女の人は手紙を読む。",
+        "「『もうスパイの仕事はない。佐々木さんにも、そう言ってください』……これだけです」",
+        "「じゃあ、私たちは明日から、どうすればいいんですか？」と佐々木さんは言った。スパイ達は、私を見ている。"
+      ],
+      "english": [
+        "“It's not cold at all,” said the woman quietly. “But it's my job to say so.”",
+        "It's the real spy! Mr. Sasaki shows her the letter straight away. The woman reads the letter.",
+        "“‘There's no more spy work. Please tell Mr. Sasaki so too.’... That's all it says.”",
+        "“Then what should we do from tomorrow?” said Mr. Sasaki. The spies are looking at me."
+      ],
+      "choices": [
+        {
+          "english": "Suggest a job at this café.",
+          "answers": [
+            "このカフェの仕事はどうですか？",
+            "ここで仕事をするのはどうですか？"
+          ],
+          "to": "cafe2"
+        },
+        {
+          "english": "Suggest a trip.",
+          "answers": [
+            "旅行はどうですか？",
+            "旅行に行くのはどうですか？"
+          ],
+          "to": "trip2"
+        }
+      ]
+    },
+    {
+      "id": "newword",
+      "text": [
+        "「いいですね！　じゃあ、カフェの前に新しい合言葉を出すのはどうですか？　『スパイの人へ。新しい合言葉は……』」と佐々木さんは言った。「どんな合言葉がいいですか？」"
+      ],
+      "english": [
+        "“Good idea! Then how about putting the new password up in front of the café? ‘To the spy. The new password is...’” said Mr. Sasaki. “What would be a good password?”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest “It's going to rain today”.",
+          "answers": [
+            "「今日は雨が降る」はどうですか？",
+            "「今日は雨が降る」がいいです。"
+          ],
+          "to": "rain"
+        },
+        {
+          "english": "Suggest “My dog is studying French”.",
+          "answers": [
+            "「うちの犬はフランス語を勉強している」はどうですか？",
+            "「うちの犬はフランス語を勉強している」がいいです。"
+          ],
+          "to": "dogword"
+        }
+      ]
+    },
+    {
+      "id": "dogword",
+      "text": [
+        "カフェの前に『スパイの人へ。新しい合言葉は「うちの犬はフランス語を勉強している」です』とある。みんなはそれを見て、冗談だと思う。",
+        "後で、女の人がカフェに来た。私たちの前に座る。そして言った。「うちの犬は、フランス語を勉強しているんですよ」"
+      ],
+      "english": [
+        "In front of the café it says, “To the spy. The new password is ‘My dog is studying French’.” Everybody looks at it and thinks it's a joke.",
+        "Later a woman came to the café. She sits down in front of us. And she said, “My dog is studying French, you know.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Mr. Sasaki that that woman is the spy.",
+          "answers": [
+            "あの人がスパイですよ。",
+            "あの女の人がスパイです。"
+          ],
+          "to": "letter2"
+        },
+        {
+          "english": "Ask the woman if she really has a dog.",
+          "answers": [
+            "本当に犬がいますか？",
+            "本当に犬がいるんですか？"
+          ],
+          "to": "askdog"
+        }
+      ]
+    },
+    {
+      "id": "askdog",
+      "text": [
+        "「うちに犬はいないです」と女の人は静かに言った。「でも、そう言うのが私の仕事なんです」",
+        "本当のスパイだ！　佐々木さんは、すぐに手紙を見せる。女の人は手紙を読む。",
+        "「『もうスパイの仕事はない。佐々木さんにも、そう言ってください』……これだけです」",
+        "「じゃあ、私たちは明日から、どうすればいいんですか？」と佐々木さんは言った。スパイ達は、私を見ている。"
+      ],
+      "english": [
+        "“I don't have a dog,” said the woman quietly. “But it's my job to say so.”",
+        "It's the real spy! Mr. Sasaki shows her the letter straight away. The woman reads the letter.",
+        "“‘There's no more spy work. Please tell Mr. Sasaki so too.’... That's all it says.”",
+        "“Then what should we do from tomorrow?” said Mr. Sasaki. The spies are looking at me."
+      ],
+      "choices": [
+        {
+          "english": "Suggest a job at this café.",
+          "answers": [
+            "このカフェの仕事はどうですか？",
+            "ここで仕事をするのはどうですか？"
+          ],
+          "to": "cafe2"
+        },
+        {
+          "english": "Suggest a trip.",
+          "answers": [
+            "旅行はどうですか？",
+            "旅行に行くのはどうですか？"
+          ],
+          "to": "trip2"
+        }
+      ]
+    },
+    {
+      "id": "letter2",
+      "text": [
+        "佐々木さんは女の人に手紙を見せる。女の人は手紙を読む。",
+        "「『もうスパイの仕事はない。佐々木さんにも、そう言ってください』……これだけです」と女の人は言った。",
+        "「じゃあ、私たちは明日から、どうすればいいんですか？」と佐々木さんは言った。スパイ達は、私を見ている。"
+      ],
+      "english": [
+        "Mr. Sasaki shows the woman the letter. The woman reads the letter.",
+        "“‘There's no more spy work. Please tell Mr. Sasaki so too.’... That's all it says,” said the woman.",
+        "“Then what should we do from tomorrow?” said Mr. Sasaki. The spies are looking at me."
+      ],
+      "choices": [
+        {
+          "english": "Suggest a job at this café.",
+          "answers": [
+            "このカフェの仕事はどうですか？",
+            "ここで仕事をするのはどうですか？"
+          ],
+          "to": "cafe2"
+        },
+        {
+          "english": "Suggest a trip.",
+          "answers": [
+            "旅行はどうですか？",
+            "旅行に行くのはどうですか？"
+          ],
+          "to": "trip2"
+        }
+      ]
+    },
+    {
+      "id": "give",
+      "text": [
+        "今、手紙は私の手にある。",
+        "「それは、あなたの手紙です。だから、私は何も知らないんです」と佐々木さんは言った。「今、ここで手紙を読むんですか？」"
+      ],
+      "english": [
+        "Now the letter is in my hand.",
+        "“It's your letter. So I don't know anything about it,” said Mr. Sasaki. “Are you going to read it here, now?”"
+      ],
+      "choices": [
+        {
+          "english": "Read the letter here.",
+          "answers": [
+            "ここで手紙を読む。",
+            "今、ここで手紙を読む。"
+          ],
+          "to": "read"
+        },
+        {
+          "english": "Read the letter at home.",
+          "answers": [
+            "家で手紙を読む。",
+            "私は家で手紙を読む。"
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "read",
+      "text": [
+        "手紙を読む。『もうスパイの仕事はない。佐々木さんにも、そう言ってください』",
+        "これだけだ。佐々木さんは、私の顔を見ている。「どんな仕事ですか？」"
+      ],
+      "english": [
+        "I read the letter. “There's no more spy work. Please tell Mr. Sasaki so too.”",
+        "That's all. Mr. Sasaki is looking at my face. “What kind of job is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that there's no more work.",
+          "answers": [
+            "もう仕事はないです。",
+            "もうスパイの仕事はないです。"
+          ],
+          "to": "nojob"
+        },
+        {
+          "english": "Tell him that it's a very difficult job.",
+          "answers": [
+            "とても難しい仕事です。",
+            "すごく難しい仕事です。"
+          ],
+          "to": "secret"
+        }
+      ]
+    },
+    {
+      "id": "later",
+      "text": [
+        "家で手紙を読む。『もうスパイの仕事はない。佐々木さんにも、そう言ってください』",
+        "だから今日、私はまたカフェに来た。佐々木さんは、まだそこにいる。「どんな仕事ですか？」"
+      ],
+      "english": [
+        "At home I read the letter. “There's no more spy work. Please tell Mr. Sasaki so too.”",
+        "So today I've come to the café again. Mr. Sasaki is still there. “What kind of job is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that there's no more work.",
+          "answers": [
+            "もう仕事はないです。",
+            "もうスパイの仕事はないです。"
+          ],
+          "to": "nojob"
+        },
+        {
+          "english": "Tell him that it's a very difficult job.",
+          "answers": [
+            "とても難しい仕事です。",
+            "すごく難しい仕事です。"
+          ],
+          "to": "secret"
+        }
+      ]
+    },
+    {
+      "id": "secret",
+      "text": [
+        "「難しい仕事！　いいですね！」と佐々木さんは言った。「私は何をすればいいですか？」"
+      ],
+      "english": [
+        "“A difficult job! Great!” said Mr. Sasaki. “What should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to make good coffee at this café.",
+          "answers": [
+            "このカフェで、いいコーヒーを入れるんです。",
+            "ここで、いいコーヒーを入れるんです。"
+          ],
+          "to": "mission"
+        },
+        {
+          "english": "Tell him that it was a joke, and there's no more work.",
+          "answers": [
+            "冗談です。もう仕事はないです。",
+            "冗談です。もうスパイの仕事はないです。"
+          ],
+          "to": "nojob"
+        }
+      ]
+    },
+    {
+      "id": "nojob",
+      "text": [
+        "「もう、ない……」と佐々木さんは言った。",
+        "「家のみんなは、私のことを学校の先生だと思っているんです。明日から、私はどうすればいいんですか？」"
+      ],
+      "english": [
+        "“No more...” said Mr. Sasaki.",
+        "“Everyone at home thinks I'm a schoolteacher. What should I do from tomorrow?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he should tell the truth at home.",
+          "answers": [
+            "家で本当のことを言った方がいいと思います。",
+            "家のみんなに本当の話をした方がいいと思います。"
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Suggest a job at this café.",
+          "answers": [
+            "このカフェの仕事はどうですか？",
+            "ここで仕事をするのはどうですか？"
+          ],
+          "to": "cafe"
+        }
+      ]
+    },
+    {
+      "id": "mission",
+      "text": [
+        "今、佐々木さんは毎日、カフェでコーヒーを入れる。とてもいいコーヒーだ。もう冷たくない。",
+        "私がコーヒーを飲むと、佐々木さんは静かに言う。「どうですか？」",
+        "「素晴らしい仕事です」と私も静かに言う。",
+        "佐々木さんは今も、これはスパイの仕事だと思っている。"
+      ],
+      "english": [
+        "Now Mr. Sasaki makes coffee at the café every day. It's very good coffee. It isn't cold anymore.",
+        "When I drink my coffee, Mr. Sasaki quietly says, “How is it?”",
+        "“Wonderful work,” I say, quietly too.",
+        "Mr. Sasaki still thinks this is spy work."
+      ]
+    },
+    {
+      "id": "cafe",
+      "text": [
+        "「カフェの仕事？　でも、コーヒーのことは何も知らないですよ」と佐々木さんは言った。",
+        "「大丈夫です。冷たくないなら、いいコーヒーですよ」と私は言った。",
+        "今、佐々木さんはカフェでコーヒーを入れる。冷たくないコーヒーだ。最近、たくさんの人がカフェに来る。",
+        "佐々木さんは、家でも本当のことを言った。「先生じゃない。スパイだったんだ。でも、今はカフェで仕事をしているよ」"
+      ],
+      "english": [
+        "“A job at the café? But I don't know anything about coffee,” said Mr. Sasaki.",
+        "“It'll be all right. If it isn't cold, it's good coffee,” I said.",
+        "Now Mr. Sasaki makes coffee at the café. It's coffee that isn't cold. These days lots of people come to the café.",
+        "Mr. Sasaki told the truth at home too. “I'm not a teacher. I was a spy. But now I work at a café.”"
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "「そうですね」と佐々木さんは言った。「今夜、みんなに本当の話をします」",
+        "その時、カフェにたくさんの人が来た。コーヒーを飲むと、みんな「冷たい」と言う。",
+        "佐々木さんはみんなを見る。それから、自分のコーヒーを飲む。「本当だ、冷たい……。仕事をしていると、いつもコーヒーを飲むのを忘れるんです。じゃあ、あなたもスパイじゃないんですか？」",
+        "「はい、私はスパイじゃないです。コーヒーが冷たいだけなんです」と私は言った。",
+        "「まあ、いいんです。もう、合言葉ではないですから」と佐々木さんは言って、家に帰る。"
+      ],
+      "english": [
+        "“You're right,” said Mr. Sasaki. “I'll tell them the truth tonight.”",
+        "Just then lots of people came to the café. They drink their coffee, and they all say, “It's cold.”",
+        "Mr. Sasaki looks at them all. Then he drinks his own coffee. “It's true, it's cold... When I'm working, I always forget to drink my coffee. Then you're not a spy either?”",
+        "“That's right, I'm not a spy. It's just that the coffee's cold,” I said.",
+        "“Well, it's all right. It isn't a password anymore,” says Mr. Sasaki, and he goes home."
+      ]
+    },
+    {
+      "id": "cafe2",
+      "text": [
+        "今、カフェには新しい人達がいる。佐々木さんと、あの女の人だ。",
+        "佐々木さんは、とてもいいコーヒーを入れる。女の人は、カフェに来た人の話を聞く。",
+        "「人の話を聞くのは、スパイの仕事と同じですね」と女の人は言った。",
+        "「でも、合言葉はもうないですよ」と佐々木さんは言った。"
+      ],
+      "english": [
+        "Now there are new people at the café. Mr. Sasaki and that woman.",
+        "Mr. Sasaki makes very good coffee. The woman listens to the people who come to the café.",
+        "“Listening to people is the same as spy work,” said the woman.",
+        "“But there's no password anymore,” said Mr. Sasaki."
+      ]
+    },
+    {
+      "id": "trip2",
+      "text": [
+        "「旅行？　仕事じゃない旅行は、したことがないです」と女の人は言った。",
+        "「私もです」と佐々木さんは言った。",
+        "今日、カフェに手紙が来た。『旅行はとても楽しいです。でも、ここのコーヒーはとても冷たいです。佐々木』",
+        "これは合言葉なのか？　いや、コーヒーが冷たいだけだろう。"
+      ],
+      "english": [
+        "“A trip? I've never been on a trip that wasn't for work,” said the woman.",
+        "“Me neither,” said Mr. Sasaki.",
+        "Today a letter came to the café. “The trip is a lot of fun. But the coffee here is very cold. Sasaki.”",
+        "Is this a password? No, the coffee's probably just cold."
+      ]
+    },
+    {
+      "id": "rain",
+      "text": [
+        "カフェの前に『スパイの人へ。新しい合言葉は「今日は雨が降る」です』とある。",
+        "でも、今日は本当に雨が降るようだ。カフェに来た人は、みんな「今日は雨が降るね」と言う。みんな、合言葉を言ってしまった。",
+        "佐々木さんは、みんなにスパイの手紙を見せる。ある人が手紙を読む。「『もうスパイの仕事はない。佐々木さんにも、そう言ってください』？　佐々木さんは誰ですか？」",
+        "「私です」と佐々木さんは静かに言った。",
+        "本当のスパイがこの中にいるのか、全くわからない。でも、いいんだ。もうスパイの仕事はないから。"
+      ],
+      "english": [
+        "In front of the café it says, “To the spy. The new password is ‘It's going to rain today’.”",
+        "But it looks as if it really is going to rain today. Everyone who came to the café says, “It's going to rain today, isn't it?” Everyone has said the password.",
+        "Mr. Sasaki shows everybody the spy letter. Somebody reads the letter. “‘There's no more spy work. Please tell Mr. Sasaki so too’? Who's Mr. Sasaki?”",
+        "“I am,” said Mr. Sasaki quietly.",
+        "I have no idea if the real spy is among these people. But that's all right. Because there's no more spy work."
+      ]
+    }
+  ]
+}

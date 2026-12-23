@@ -1,0 +1,494 @@
+{
+  "language": "jpn",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "千夏のカレー",
+  "title_english": "Chinatsu's Curry",
+  "genre": "comedy",
+  "names": [
+    "千夏"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "カレー"
+      ],
+      "english": "curry"
+    },
+    {
+      "forms": [
+        "作る",
+        "作った",
+        "作って"
+      ],
+      "english": "to make, to cook"
+    },
+    {
+      "forms": [
+        "食べる",
+        "食べて",
+        "食べた",
+        "食べたい",
+        "食べていない"
+      ],
+      "english": "to eat"
+    },
+    {
+      "forms": [
+        "おいしい",
+        "おいしくない"
+      ],
+      "english": "delicious, tasty (おいしくない: not good)"
+    },
+    {
+      "forms": [
+        "材料"
+      ],
+      "english": "ingredients"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "今日、私は千夏の家にいる。",
+        "今までカレーを作ったことがない千夏が、今日は私のためにカレーを作った。",
+        "「さあ、食べて！」と千夏。千夏は、まだ食べていない。",
+        "私は食べる。……おいしくない。本当に、本当においしくない！",
+        "「どう？」と千夏。"
+      ],
+      "english": [
+        "Today I'm at Chinatsu's house.",
+        "Chinatsu, who had never made curry before, made curry for me today.",
+        "“Go on, eat!” says Chinatsu. She hasn't had any yet.",
+        "I eat. …It isn't good. It really, really isn't good!",
+        "“How is it?” says Chinatsu."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's delicious.",
+          "answers": [
+            "おいしいよ。",
+            "とてもおいしいよ。",
+            "おいしい！"
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell her that it isn't good.",
+          "answers": [
+            "おいしくないよ。",
+            "おいしくない。",
+            "このカレーはおいしくないよ。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Ask her what kind of curry it is.",
+          "answers": [
+            "これは何のカレー？",
+            "これは何のカレーなの？",
+            "何のカレーなの？"
+          ],
+          "to": "what"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": [
+        "「『全部カレー』だよ！」",
+        "「全部？」",
+        "「そう！　家にあるもの全部！　その方がおいしいと思うから！」"
+      ],
+      "english": [
+        "“It's ‘Everything Curry’!”",
+        "“Everything?”",
+        "“Yes! Everything there was in the house! Because I think it's tastier that way!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to eat some too.",
+          "answers": [
+            "千夏も食べて。",
+            "千夏も食べてよ。",
+            "千夏も食べてね。"
+          ],
+          "to": "taste"
+        },
+        {
+          "english": "Tell her that it isn't good.",
+          "answers": [
+            "おいしくないよ。",
+            "おいしくない。",
+            "このカレーはおいしくないよ。"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "「本当に？　まだあるよ！　全部食べて！」",
+        "まだある……。",
+        "「明日はね、彼が来るの。彼もカレーが好きだから、また作るつもりだよ！」"
+      ],
+      "english": [
+        "“Really? There's more! Eat it all!”",
+        "There's more…",
+        "“Tomorrow my boyfriend's coming. He likes curry too, so I'm going to make it again!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll eat it all.",
+          "answers": [
+            "全部食べるよ。",
+            "全部食べるね。",
+            "私が全部食べるよ。"
+          ],
+          "to": "all"
+        },
+        {
+          "english": "Tell her to eat some too.",
+          "answers": [
+            "千夏も食べて。",
+            "千夏も食べてよ。",
+            "千夏も食べてね。"
+          ],
+          "to": "taste2"
+        },
+        {
+          "english": "Tell her that it isn't good.",
+          "answers": [
+            "おいしくないよ。",
+            "おいしくないんだよ。",
+            "このカレーはおいしくないよ。"
+          ],
+          "to": "confess"
+        }
+      ]
+    },
+    {
+      "id": "taste",
+      "text": [
+        "千夏も食べる。",
+        "「……おいしくない！　どうして？　家にあるもの全部なのに！」",
+        "「だからだよ」",
+        "「どうする？　明日、彼が来るの！　彼にもカレーを作るって言ったの！」"
+      ],
+      "english": [
+        "Chinatsu eats some too.",
+        "“…It isn't good! Why? It's got everything in the house in it!”",
+        "“That's why.”",
+        "“What now? My boyfriend's coming tomorrow! I told him I'd make him curry too!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest making it together now.",
+          "answers": [
+            "今から一緒に作る？",
+            "今、一緒に作る？",
+            "今から一緒に作るのはどう？"
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Ask her if she has a curry book.",
+          "answers": [
+            "カレーの本を持っている？",
+            "カレーの本を持っているの？"
+          ],
+          "to": "book"
+        },
+        {
+          "english": "Suggest buying curry.",
+          "answers": [
+            "カレーを買うのはどう？",
+            "カレーを買うのがいいよ。",
+            "カレーを買うといいよ。"
+          ],
+          "to": "buy"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "「本当に？　おいしくない？」",
+        "千夏も食べる。",
+        "「……そうだね。本当においしくない！」",
+        "「どうする？　明日、彼が来るの！　彼にもカレーを作るって言ったの！」"
+      ],
+      "english": [
+        "“Really? It isn't good?”",
+        "Chinatsu eats some too.",
+        "“…You're right. It really isn't good!”",
+        "“What now? My boyfriend's coming tomorrow! I told him I'd make him curry too!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest making it together now.",
+          "answers": [
+            "今から一緒に作る？",
+            "今、一緒に作る？",
+            "今から一緒に作るのはどう？"
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Ask her if she has a curry book.",
+          "answers": [
+            "カレーの本を持っている？",
+            "カレーの本を持っているの？"
+          ],
+          "to": "book"
+        },
+        {
+          "english": "Suggest buying curry.",
+          "answers": [
+            "カレーを買うのはどう？",
+            "カレーを買うのがいいよ。",
+            "カレーを買うといいよ。"
+          ],
+          "to": "buy"
+        }
+      ]
+    },
+    {
+      "id": "taste2",
+      "text": [
+        "千夏も食べる。",
+        "「……おいしくない！　どうして『おいしい』と言ったの？」",
+        "「千夏が私のために作ったから……」",
+        "「でも、明日は彼が来るの！　彼にもこれを作るって言ったの！　どうする？」"
+      ],
+      "english": [
+        "Chinatsu eats some too.",
+        "“…It isn't good! Why did you say it was delicious?”",
+        "“Because you made it for me…”",
+        "“But my boyfriend's coming tomorrow! I told him I'd make this for him too! What now?”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest making it together now.",
+          "answers": [
+            "今から一緒に作る？",
+            "今、一緒に作る？",
+            "今から一緒に作るのはどう？"
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Ask her if she has a curry book.",
+          "answers": [
+            "カレーの本を持っている？",
+            "カレーの本を持っているの？"
+          ],
+          "to": "book"
+        },
+        {
+          "english": "Suggest buying curry.",
+          "answers": [
+            "カレーを買うのはどう？",
+            "カレーを買うのがいいよ。",
+            "カレーを買うといいよ。"
+          ],
+          "to": "buy"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "「おいしくないの？　それなら、どうして『おいしい』と言ったの？」",
+        "「千夏が私のために作ったから。でも、明日は彼が来る。だから……」",
+        "千夏も食べる。",
+        "「……本当においしくない！　どうする？　彼にもカレーを作るって言ったの！」"
+      ],
+      "english": [
+        "“It isn't good? Then why did you say it was delicious?”",
+        "“Because you made it for me. But your boyfriend's coming tomorrow. So…”",
+        "Chinatsu eats some too.",
+        "“…It really isn't good! What now? I told him I'd make him curry too!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest making it together now.",
+          "answers": [
+            "今から一緒に作る？",
+            "今、一緒に作る？",
+            "今から一緒に作るのはどう？"
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Ask her if she has a curry book.",
+          "answers": [
+            "カレーの本を持っている？",
+            "カレーの本を持っているの？"
+          ],
+          "to": "book"
+        },
+        {
+          "english": "Suggest buying curry.",
+          "answers": [
+            "カレーを買うのはどう？",
+            "カレーを買うのがいいよ。",
+            "カレーを買うといいよ。"
+          ],
+          "to": "buy"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "「今から？　いいの？」",
+        "「いいよ」",
+        "私たちは、カレーの材料を買う。そして、一緒にカレーを作る。新しいカレーは、とてもおいしい！",
+        "「私が作ったカレーも、この中に！　まだあるから！」と千夏。"
+      ],
+      "english": [
+        "“Now? Is that OK?”",
+        "“Sure.”",
+        "We buy the ingredients for curry. Then we make curry together. The new curry is delicious!",
+        "“Let's put the curry I made in here too! There's still some left!” says Chinatsu."
+      ],
+      "choices": [
+        {
+          "english": "Tell her not to do that.",
+          "answers": [
+            "それはダメだよ。",
+            "それはダメだ。",
+            "それはしない方がいいよ。"
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell her that just a little is OK.",
+          "answers": [
+            "少しだけならいいよ。",
+            "ちょっとだけならいいよ。",
+            "少しならいいよ。"
+          ],
+          "to": "little"
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "text": [
+        "「持っているよ。でも、私はそういうのが好きじゃないの」"
+      ],
+      "english": [
+        "“I do. But I don't like that kind of thing.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest reading it.",
+          "answers": [
+            "それを読むのはどう？",
+            "それを読むといいよ。",
+            "でも、それを読むといいよ。"
+          ],
+          "to": "read"
+        },
+        {
+          "english": "Suggest making it together now.",
+          "answers": [
+            "今から一緒に作る？",
+            "今、一緒に作る？",
+            "今から一緒に作るのはどう？"
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "good",
+      "text": [
+        "「そうだね。それはダメだね」",
+        "昨日、千夏は彼と一緒にカレーを食べた。今日は、千夏が私の家に来る。",
+        "「彼がね、『このカレー、おいしい！』って言ったの！」",
+        "「いいね！」",
+        "「彼、また食べたいって！　だから、また一緒に作って！」"
+      ],
+      "english": [
+        "“You're right. That's no good.”",
+        "Yesterday Chinatsu had curry with her boyfriend. Today Chinatsu comes to my house.",
+        "“You know, my boyfriend said, ‘This curry's delicious!’”",
+        "“Great!”",
+        "“He wants to have it again! So make it with me again!”"
+      ]
+    },
+    {
+      "id": "little",
+      "text": [
+        "「少しだけね！」と千夏。",
+        "でも、それは少しじゃない。千夏が作ったカレー全部だ。",
+        "私たちは食べる。……おいしくない！",
+        "「明日、彼は何を食べるの？」と私。",
+        "「……明日は、カレーを買うことにする」と千夏。"
+      ],
+      "english": [
+        "“Just a little!” says Chinatsu.",
+        "But that's not a little. That's all of the curry Chinatsu made.",
+        "We eat. …It isn't good!",
+        "“What's your boyfriend going to eat tomorrow?” I say.",
+        "“…Tomorrow I'll buy curry,” says Chinatsu."
+      ]
+    },
+    {
+      "id": "read",
+      "text": [
+        "「そうだね。今からそれを読むよ」",
+        "昨日、千夏は彼と一緒にカレーを食べた。今日は、千夏が私の家に来る。",
+        "「彼がね、カレーを全部食べたの！　これは、今日作ったカレーだよ」",
+        "私は食べる。……おいしい！　本当に、本当においしい！"
+      ],
+      "english": [
+        "“You're right. I'll read it now.”",
+        "Yesterday Chinatsu had curry with her boyfriend. Today Chinatsu comes to my house.",
+        "“You know, my boyfriend ate all of the curry! And this is curry I made today.”",
+        "I eat. …It's delicious! It really, really is delicious!"
+      ]
+    },
+    {
+      "id": "buy",
+      "text": [
+        "「そうだね。その方がいいね」",
+        "昨日、千夏は彼と一緒にカレーを食べた。今日は、千夏が私の家に来る。",
+        "「彼がね、カレーを全部食べたの。『おいしい！　また作って！』って言ったの！」",
+        "「それは千夏が作ったカレーじゃないよね。彼はそれを知っているの？」",
+        "「それを彼に言うのは、ちょっと……」",
+        "だから、千夏は彼のために、またカレーを買う。"
+      ],
+      "english": [
+        "“You're right. That's better.”",
+        "Yesterday Chinatsu had curry with her boyfriend. Today Chinatsu comes to my house.",
+        "“You know, my boyfriend ate all of the curry. He said, ‘Delicious! Make it again!’”",
+        "“But that isn't curry you made, is it? Does he know that?”",
+        "“Telling him that is a bit…”",
+        "So Chinatsu buys curry for him again."
+      ]
+    },
+    {
+      "id": "all",
+      "text": [
+        "私は全部食べる。",
+        "昨日、彼は千夏のカレーを食べた。今日は、千夏が私の家に来る。",
+        "「彼がね、カレーを全部食べたの！　『おいしい』って言ったよ！　私はまだ食べていないけど。さあ、これは今日のカレー！　食べて！」",
+        "私は食べる。……まだ、おいしくない。",
+        "それなのに、彼も「おいしい」と言ったのだ。彼も、とてもいい人だ。"
+      ],
+      "english": [
+        "I eat it all.",
+        "Yesterday her boyfriend had Chinatsu's curry. Today Chinatsu comes to my house.",
+        "“You know, my boyfriend ate all of the curry! He said it was delicious! I haven't had any yet, though. Here, this is today's curry! Eat!”",
+        "I eat. …It still isn't good.",
+        "And yet he said it was delicious too. He's a very nice person too."
+      ]
+    }
+  ]
+}

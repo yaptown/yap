@@ -1,0 +1,360 @@
+{
+  "language": "fra",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "C'est pas moi !",
+  "title_english": "It Wasn't Me!",
+  "genre": "family comedy",
+  "names": [
+    "Rose",
+    "Gaspard"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "maman"
+      ],
+      "english": "mom"
+    },
+    {
+      "forms": [
+        "lampe"
+      ],
+      "english": "lamp"
+    },
+    {
+      "forms": [
+        "cassée"
+      ],
+      "english": "broken"
+    },
+    {
+      "forms": [
+        "ballon"
+      ],
+      "english": "ball"
+    },
+    {
+      "forms": [
+        "là-bas"
+      ],
+      "english": "over there"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "J'ai une lampe, et maintenant, elle est cassée. Et là, sur la lampe, il y a un ballon.",
+        "Rose et Gaspard sont là. Je sais qui c'est : c'est Rose et Gaspard, avec le ballon.",
+        "— C'est pas moi, maman ! C'est Gaspard !",
+        "— Non, maman, c'est pas moi ! C'est Rose !"
+      ],
+      "english": [
+        "I have a lamp, and now it's broken. And there, on the lamp, there's a ball.",
+        "Rose and Gaspard are here. I know who it was: it was Rose and Gaspard, with the ball.",
+        "“It wasn't me, Mom! It was Gaspard!”",
+        "“No, Mom, it wasn't me! It was Rose!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask them whose ball it is.",
+          "answers": [
+            "Il est à qui, le ballon ?",
+            "Le ballon est à qui ?",
+            "C'est à qui, le ballon ?"
+          ],
+          "to": "ball"
+        },
+        {
+          "english": "Tell them that you know everything.",
+          "answers": [
+            "Je sais tout.",
+            "Moi, je sais tout."
+          ],
+          "to": "know"
+        }
+      ]
+    },
+    {
+      "id": "ball",
+      "text": [
+        "— Il est à Gaspard, maman !",
+        "— Oui, il est à moi. Mais Rose était là aussi, avec le ballon !"
+      ],
+      "english": [
+        "“It's Gaspard's, Mom!”",
+        "“Yes, it's mine. But Rose was there too, with the ball!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that the ball is yours now.",
+          "answers": [
+            "Maintenant, le ballon est à moi.",
+            "Le ballon est à moi maintenant."
+          ],
+          "to": "taken"
+        },
+        {
+          "english": "Say: no ball for Gaspard.",
+          "answers": [
+            "Pas de ballon pour Gaspard."
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Say that you have something for Rose, if it was her.",
+          "answers": [
+            "J'ai quelque chose pour Rose, si c'est elle.",
+            "Si c'est Rose, j'ai quelque chose pour elle."
+          ],
+          "to": "claim"
+        }
+      ]
+    },
+    {
+      "id": "know",
+      "text": [
+        "— Tout ? Mais c'est pas moi, maman ! C'est Gaspard, avec le ballon !",
+        "— Non, c'est pas moi ! C'est Rose, avec le ballon !"
+      ],
+      "english": [
+        "“Everything? But it wasn't me, Mom! It was Gaspard, with the ball!”",
+        "“No, it wasn't me! It was Rose, with the ball!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that the ball told you.",
+          "answers": [
+            "C'est le ballon qui me l'a dit."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Say that you have something for Rose, if it was her.",
+          "answers": [
+            "J'ai quelque chose pour Rose, si c'est elle.",
+            "Si c'est Rose, j'ai quelque chose pour elle."
+          ],
+          "to": "claim"
+        }
+      ]
+    },
+    {
+      "id": "claim",
+      "text": [
+        "— Quelque chose pour moi ? Oui, maman, c'est moi !",
+        "— Non, c'est moi ! C'est pour moi !"
+      ],
+      "english": [
+        "“Something for me? Yes, Mom, it was me!”",
+        "“No, it was me! It's for me!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that it was Rose and Gaspard.",
+          "answers": [
+            "C'est Rose et Gaspard."
+          ],
+          "to": "truth2"
+        },
+        {
+          "english": "Tell them that it's the broken lamp.",
+          "answers": [
+            "C'est la lampe cassée.",
+            "C'est la lampe, et elle est cassée."
+          ],
+          "to": "gift"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Le ballon ? Mais…",
+        "— Oui, maman. C'est nous, avec le ballon."
+      ],
+      "english": [
+        "“The ball? But…”",
+        "“Yes, Mom. It was us, with the ball.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them: no ball in here.",
+          "answers": [
+            "Pas de ballon ici."
+          ],
+          "to": "out"
+        },
+        {
+          "english": "Tell them that the ball is yours now.",
+          "answers": [
+            "Maintenant, le ballon est à moi.",
+            "Le ballon est à moi maintenant."
+          ],
+          "to": "keep"
+        }
+      ]
+    },
+    {
+      "id": "truth2",
+      "text": [
+        "— Oui, maman. C'est nous, avec le ballon.",
+        "— C'est pour nous, maintenant ? Qu'est-ce que c'est ?"
+      ],
+      "english": [
+        "“Yes, Mom. It was us, with the ball.”",
+        "“Is it for us now? What is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that it's the ball, but not in here.",
+          "answers": [
+            "C'est le ballon, mais pas ici.",
+            "C'est le ballon, mais c'est pas pour ici."
+          ],
+          "to": "out"
+        },
+        {
+          "english": "Tell them that it's the broken lamp.",
+          "answers": [
+            "C'est la lampe cassée.",
+            "C'est la lampe, et elle est cassée."
+          ],
+          "to": "gift"
+        }
+      ]
+    },
+    {
+      "id": "taken",
+      "text": [
+        "— Non, maman, pas le ballon ! C'est pas que Gaspard, c'est moi aussi !",
+        "— Oui, c'est nous, maman."
+      ],
+      "english": [
+        "“No, Mom, not the ball! It wasn't only Gaspard, it was me too!”",
+        "“Yes, it was us, Mom.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that the ball is theirs, but not in here.",
+          "answers": [
+            "Le ballon est à vous, mais pas ici.",
+            "Il est à vous, mais pas ici.",
+            "Le ballon est à vous, mais c'est pas pour ici."
+          ],
+          "to": "out"
+        },
+        {
+          "english": "Tell them no, the ball is yours.",
+          "answers": [
+            "Non, le ballon est à moi.",
+            "Non, il est à moi."
+          ],
+          "to": "keep"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "— Pas de ballon pour Gaspard ? Maintenant, il est à moi !",
+        "Maintenant, Rose est là-bas, avec le ballon. Gaspard, lui, est ici, avec moi.",
+        "— Maman ! Ici aussi, il y a une lampe cassée ! C'est Gaspard !"
+      ],
+      "english": [
+        "“No ball for Gaspard? Now it's mine!”",
+        "Now Rose is over there, with the ball. Gaspard is here, with me.",
+        "“Mom! There's a broken lamp here too! It was Gaspard!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Gaspard is with you.",
+          "answers": [
+            "Gaspard est avec moi.",
+            "Mais Gaspard est avec moi !",
+            "Non, Gaspard est avec moi."
+          ],
+          "to": "caught"
+        },
+        {
+          "english": "Say: no ball for Rose.",
+          "answers": [
+            "Pas de ballon pour Rose."
+          ],
+          "to": "noball"
+        }
+      ]
+    },
+    {
+      "id": "caught",
+      "text": [
+        "— Il est là ? Mais…",
+        "— Oui, je suis là ! C'est pas moi !",
+        "— Oui… C'est moi, maman."
+      ],
+      "english": [
+        "“He's there? But…”",
+        "“Yes, I'm here! It wasn't me!”",
+        "“Yes… It was me, Mom.”"
+      ],
+      "choices": []
+    },
+    {
+      "id": "noball",
+      "text": [
+        "Maintenant, j'ai le ballon.",
+        "J'ai aussi une lampe cassée ici, et une lampe cassée là."
+      ],
+      "english": [
+        "Now I have the ball.",
+        "I also have one broken lamp here, and one broken lamp there."
+      ],
+      "choices": []
+    },
+    {
+      "id": "gift",
+      "text": [
+        "— La lampe cassée ? Mais je veux pas de ça !",
+        "— Non, c'est pas pour moi ! C'est pour Rose !",
+        "— C'est pour Rose et pour Gaspard ! Je sais que c'est vous, et maintenant, la lampe est à vous."
+      ],
+      "english": [
+        "“The broken lamp? But I don't want that!”",
+        "“No, it's not for me! It's for Rose!”",
+        "“It's for Rose and for Gaspard! I know it was you two, and now the lamp is yours.”"
+      ],
+      "choices": []
+    },
+    {
+      "id": "out",
+      "text": [
+        "— Oui, maman.",
+        "Maintenant, Rose et Gaspard sont là-bas, avec le ballon.",
+        "Ici, il y a moi, et il y a la lampe cassée."
+      ],
+      "english": [
+        "“Yes, Mom.”",
+        "Now Rose and Gaspard are over there, with the ball.",
+        "In here, there's me, and there's the broken lamp."
+      ],
+      "choices": []
+    },
+    {
+      "id": "keep",
+      "text": [
+        "Maintenant, j'ai le ballon, et j'aime ça !",
+        "Mais… maintenant, le ballon est sur une lampe, et elle est cassée aussi.",
+        "— Maman ! La lampe est cassée ! C'est qui ?",
+        "— C'est moi."
+      ],
+      "english": [
+        "Now I have the ball, and I like it!",
+        "But… now the ball is on a lamp, and that one's broken too.",
+        "“Mom! The lamp is broken! Who was it?”",
+        "“It was me.”"
+      ],
+      "choices": []
+    }
+  ]
+}

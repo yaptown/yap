@@ -1,0 +1,356 @@
+{
+  "language": "hin",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "यह मेरा है!",
+  "title_english": "It's mine!",
+  "genre": "everyday",
+  "names": [
+    "चिंटू"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "गिफ़्ट"
+      ],
+      "english": "present, gift"
+    },
+    {
+      "forms": [
+        "मम्मी"
+      ],
+      "english": "Mum"
+    },
+    {
+      "forms": [
+        "भाई"
+      ],
+      "english": "brother"
+    },
+    {
+      "forms": [
+        "चॉकलेट"
+      ],
+      "english": "chocolate"
+    },
+    {
+      "forms": [
+        "सबकी",
+        "सबके लिए"
+      ],
+      "english": "everybody's (सबके लिए: for everybody)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "चिंटू मेरा भाई है।",
+        "यहाँ मम्मी के लिए एक गिफ़्ट है। लेकिन चिंटू को यह नहीं पता है।",
+        "“यह क्या है?”"
+      ],
+      "english": [
+        "Chintu is my brother.",
+        "There's a present for Mum here. But Chintu doesn't know that.",
+        "“What's this?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's a present.",
+          "answers": [
+            "यह एक गिफ़्ट है।",
+            "यह गिफ़्ट है।"
+          ],
+          "to": "gift"
+        },
+        {
+          "english": "Tell him that it's nothing.",
+          "answers": [
+            "यह कुछ नहीं है।",
+            "कुछ नहीं।",
+            "कुछ नहीं है।"
+          ],
+          "to": "nothing"
+        }
+      ]
+    },
+    {
+      "id": "gift",
+      "text": [
+        "“गिफ़्ट! यह मेरा है! मेरा, मेरा, मेरा!”"
+      ],
+      "english": [
+        "“A present! It's mine! Mine, mine, mine!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's for Mum.",
+          "answers": [
+            "यह मम्मी के लिए है।",
+            "यह गिफ़्ट मम्मी के लिए है।",
+            "नहीं, यह मम्मी के लिए है।"
+          ],
+          "to": "mum"
+        },
+        {
+          "english": "Say yes, it's for Chintu.",
+          "answers": [
+            "हाँ, यह चिंटू के लिए है।",
+            "हाँ, यह गिफ़्ट चिंटू के लिए है।"
+          ],
+          "to": "open"
+        }
+      ]
+    },
+    {
+      "id": "nothing",
+      "text": [
+        "“कुछ नहीं? नहीं, मुझे लगता है कि यह एक गिफ़्ट है! और यह मेरा है!”"
+      ],
+      "english": [
+        "“Nothing? No, I think it's a present! And it's mine!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's for Mum.",
+          "answers": [
+            "यह मम्मी के लिए है।",
+            "यह गिफ़्ट मम्मी के लिए है।",
+            "नहीं, यह मम्मी के लिए है।"
+          ],
+          "to": "mum"
+        },
+        {
+          "english": "Say yes, it's for Chintu.",
+          "answers": [
+            "हाँ, यह चिंटू के लिए है।",
+            "हाँ, यह गिफ़्ट चिंटू के लिए है।"
+          ],
+          "to": "open"
+        }
+      ]
+    },
+    {
+      "id": "mum",
+      "text": [
+        "“मम्मी के लिए? लेकिन मम्मी मेरी हैं! तो गिफ़्ट भी मेरा है!”"
+      ],
+      "english": [
+        "“For Mum? But Mum is mine! So the present is mine too!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Mum is yours too.",
+          "answers": [
+            "मम्मी मेरी भी हैं।",
+            "लेकिन मम्मी मेरी भी हैं।"
+          ],
+          "to": "too"
+        },
+        {
+          "english": "Tell him that Mum doesn't know about it.",
+          "answers": [
+            "मम्मी को नहीं पता है।",
+            "मम्मी को यह नहीं पता है।"
+          ],
+          "to": "secret"
+        }
+      ]
+    },
+    {
+      "id": "too",
+      "text": [
+        "“हाँ… मम्मी सबकी हैं। और गिफ़्ट में क्या है?”",
+        "“चॉकलेट।”",
+        "“चॉकलेट? चॉकलेट भी सबकी है!”"
+      ],
+      "english": [
+        "“Yes… Mum is everybody's. And what's in the present?”",
+        "“Chocolate.”",
+        "“Chocolate? Chocolate is everybody's too!”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, the chocolate is everybody's.",
+          "answers": [
+            "हाँ, चॉकलेट सबकी है।"
+          ],
+          "to": "all"
+        },
+        {
+          "english": "Say no, it's only for Mum.",
+          "answers": [
+            "नहीं, यह बस मम्मी के लिए है।",
+            "नहीं, चॉकलेट बस मम्मी के लिए है।"
+          ],
+          "to": "only"
+        }
+      ]
+    },
+    {
+      "id": "secret",
+      "text": [
+        "“मम्मी को नहीं पता है?”",
+        "“नहीं। बस हमें पता है।”",
+        "अरे! अब मम्मी यहाँ हैं।",
+        "“यहाँ क्या हो रहा है?”",
+        "“कुछ नहीं, मम्मी! यहाँ कोई गिफ़्ट नहीं है!”",
+        "अरे, चिंटू!"
+      ],
+      "english": [
+        "“Mum doesn't know?”",
+        "“No. Only we know.”",
+        "Oh! Now Mum is here.",
+        "“What's going on here?”",
+        "“Nothing, Mum! There's no present here!”",
+        "Oh, Chintu!"
+      ],
+      "choices": [
+        {
+          "english": "Tell Mum that there's a present here.",
+          "answers": [
+            "यहाँ एक गिफ़्ट है।",
+            "मम्मी, यहाँ एक गिफ़्ट है।",
+            "यहाँ गिफ़्ट है।"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Tell Mum that nothing's going on.",
+          "answers": [
+            "कुछ नहीं हो रहा है।",
+            "यहाँ कुछ नहीं हो रहा है।",
+            "कुछ नहीं, मम्मी।"
+          ],
+          "to": "hush"
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "text": [
+        "“हाँ! मेरा गिफ़्ट!”",
+        "गिफ़्ट में चॉकलेट है, बहुत चॉकलेट।",
+        "और अब मम्मी यहाँ हैं।",
+        "“चिंटू, यह क्या है?”"
+      ],
+      "english": [
+        "“Yes! My present!”",
+        "There's chocolate in the present, a lot of chocolate.",
+        "And now Mum is here.",
+        "“Chintu, what's this?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Chintu that it was for Mum.",
+          "answers": [
+            "यह मम्मी के लिए था।",
+            "चिंटू, यह मम्मी के लिए था।",
+            "यह गिफ़्ट मम्मी के लिए था।"
+          ],
+          "to": "was"
+        },
+        {
+          "english": "Say that it's Chintu's.",
+          "answers": [
+            "यह चिंटू का है।",
+            "यह चिंटू का गिफ़्ट है।"
+          ],
+          "to": "his"
+        }
+      ]
+    },
+    {
+      "id": "all",
+      "text": [
+        "“मम्मी, मम्मी! यहाँ चॉकलेट है!”",
+        "अब मम्मी भी यहाँ हैं। एक चॉकलेट मम्मी की, एक चिंटू की, और एक मेरी।",
+        "“और एक और मेरी!”",
+        "अरे, चिंटू!"
+      ],
+      "english": [
+        "“Mum, Mum! There's chocolate here!”",
+        "Now Mum is here too. One chocolate for Mum, one for Chintu, and one for me.",
+        "“And one more for me!”",
+        "Oh, Chintu!"
+      ]
+    },
+    {
+      "id": "only",
+      "text": [
+        "“बस मम्मी के लिए?”",
+        "अब चिंटू यहाँ नहीं है।",
+        "और गिफ़्ट… अरे! गिफ़्ट भी यहाँ नहीं है!"
+      ],
+      "english": [
+        "“Only for Mum?”",
+        "Now Chintu isn't here.",
+        "And the present… Hey! The present isn't here either!"
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "“गिफ़्ट? चिंटू, यह क्या है?”",
+        "“यह मेरा नहीं है! यह मम्मी के लिए है!”",
+        "गिफ़्ट में चॉकलेट है, बहुत चॉकलेट।",
+        "“मम्मी, एक मेरी है ना?”",
+        "“हाँ, चिंटू।”"
+      ],
+      "english": [
+        "“A present? Chintu, what's this?”",
+        "“It isn't mine! It's for Mum!”",
+        "There's chocolate in the present, a lot of chocolate.",
+        "“Mum, one is mine, isn't it?”",
+        "“Yes, Chintu.”"
+      ]
+    },
+    {
+      "id": "hush",
+      "text": [
+        "“कुछ नहीं? तो यह क्या है?”",
+        "“यह… यह मेरा है, मम्मी!”",
+        "अब मम्मी को लगता है कि गिफ़्ट चिंटू का है।",
+        "मम्मी को कुछ नहीं पता है। बस हमें पता है!"
+      ],
+      "english": [
+        "“Nothing? Then what's this?”",
+        "“It's… it's mine, Mum!”",
+        "Now Mum thinks that the present is Chintu's.",
+        "Mum doesn't know a thing. Only we know!"
+      ]
+    },
+    {
+      "id": "was",
+      "text": [
+        "“मम्मी के लिए था? मेरा नहीं है?”",
+        "अब चॉकलेट मम्मी की है।",
+        "“मम्मी… एक भी मेरी नहीं है?”",
+        "“है ना, चिंटू! यह हम सबके लिए है।”"
+      ],
+      "english": [
+        "“It was for Mum? It isn't mine?”",
+        "Now the chocolate is Mum's.",
+        "“Mum… Isn't even one of them mine?”",
+        "“Of course one is, Chintu! This is for all of us.”"
+      ]
+    },
+    {
+      "id": "his",
+      "text": [
+        "“हाँ, मम्मी! सब मेरा है!”",
+        "अब मम्मी यहाँ नहीं हैं। यहाँ बस चिंटू है, और चॉकलेट।",
+        "और अब? अब चॉकलेट नहीं है!",
+        "“अरे… मुझे कुछ हो रहा है…”",
+        "“हाँ, चिंटू। चॉकलेट बहुत थी। और वह मम्मी के लिए थी।”"
+      ],
+      "english": [
+        "“Yes, Mum! It's all mine!”",
+        "Now Mum isn't here. There's only Chintu here, and the chocolate.",
+        "And now? Now there's no chocolate left!",
+        "“Oh… I feel funny…”",
+        "“Yes, Chintu. It was a lot of chocolate. And it was for Mum.”"
+      ]
+    }
+  ]
+}

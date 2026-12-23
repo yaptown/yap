@@ -1,0 +1,500 @@
+{
+  "language": "ita",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "C'è Marta?",
+  "title_english": "Is Marta There?",
+  "genre": "romance",
+  "names": [
+    "Marta",
+    "Enrico"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "numero"
+      ],
+      "english": "number"
+    },
+    {
+      "forms": [
+        "gatto"
+      ],
+      "english": "cat"
+    },
+    {
+      "forms": [
+        "chiama",
+        "chiamo",
+        "chiami",
+        "chiamare"
+      ],
+      "english": "calls (on the phone)"
+    },
+    {
+      "forms": [
+        "dice",
+        "dico",
+        "dici"
+      ],
+      "english": "says"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Stasera qualcuno mi chiama.",
+        "«Ciao! C'è Marta?»",
+        "È di nuovo lui. Chiama ogni giorno, e vuole sempre parlare con Marta. Ma questo è il mio numero, e io non so chi sia Marta.",
+        "Non so neanche chi sia lui, e non ho il suo numero.",
+        "Non gli ho detto niente, perché mi piace parlare con lui. Gli dico sempre: «Marta non c'è»."
+      ],
+      "english": [
+        "Tonight somebody is calling me.",
+        "“Hi! Is Marta there?”",
+        "It's him again. He calls every day, and he always wants to talk to Marta. But this is my number, and I don't know who Marta is.",
+        "I don't know who he is either, and I don't have his number.",
+        "I haven't told him anything, because I like talking to him. I always tell him, “Marta isn't here.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Marta isn't here.",
+          "answers": [
+            "Marta non c'è.",
+            "Marta oggi non c'è.",
+            "Oggi Marta non c'è."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell him the truth: this isn't Marta's number.",
+          "answers": [
+            "Questo non è il numero di Marta.",
+            "Non è il numero di Marta."
+          ],
+          "to": "truth1"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "«Neanche oggi? Non te l'ho detto, ma io ho il suo gatto!»",
+        "«Il gatto di Marta è da te?»",
+        "«Sì. Prima di andare via, Marta mi ha dato il gatto e questo numero. Ma io non sono mai a casa, e il gatto è sempre da solo. Ha bisogno di Marta!»"
+      ],
+      "english": [
+        "“Not today either? I haven't told you this, but I have her cat!”",
+        "“Marta's cat is at your place?”",
+        "“Yes. Before she went away, Marta gave me the cat and this number. But I'm never at home, and the cat is always alone. He needs Marta!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him how the cat is.",
+          "answers": [
+            "Come sta il gatto?",
+            "E come sta il gatto?"
+          ],
+          "to": "cat"
+        },
+        {
+          "english": "Tell him the truth: this isn't Marta's number.",
+          "answers": [
+            "Questo non è il numero di Marta.",
+            "Non è il numero di Marta."
+          ],
+          "to": "truth2"
+        },
+        {
+          "english": "Tell him that Marta doesn't want the cat any more.",
+          "answers": [
+            "Marta non vuole più il gatto.",
+            "Marta non lo vuole più."
+          ],
+          "to": "nocat"
+        }
+      ]
+    },
+    {
+      "id": "cat",
+      "text": [
+        "«Sta bene, ma mi aspetta sempre, e io non ci sono mai. E tu? Tutto bene?»",
+        "«Sì. Adesso sì».",
+        "È vero: mi piace molto parlare con lui. Ma lui vuole ancora parlare con Marta."
+      ],
+      "english": [
+        "“He's fine, but he's always waiting for me, and I'm never there. And you? Everything OK?”",
+        "“Yes. Now it is.”",
+        "It's true: I really like talking to him. But he still wants to talk to Marta."
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: this isn't Marta's number.",
+          "answers": [
+            "Questo non è il numero di Marta.",
+            "Non è il numero di Marta."
+          ],
+          "to": "truth2"
+        },
+        {
+          "english": "Tell him that Marta doesn't want the cat any more.",
+          "answers": [
+            "Marta non vuole più il gatto.",
+            "Marta non lo vuole più."
+          ],
+          "to": "nocat"
+        }
+      ]
+    },
+    {
+      "id": "nocat",
+      "text": [
+        "«Davvero? Non lo vuole più?»",
+        "Ma non è vero. Io non so niente di Marta!",
+        "«E io che cosa devo fare con il gatto?»"
+      ],
+      "english": [
+        "“Really? She doesn't want him any more?”",
+        "But it isn't true. I don't know anything about Marta!",
+        "“And what am I supposed to do with the cat?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: this isn't Marta's number.",
+          "answers": [
+            "Questo non è il numero di Marta.",
+            "Non è il numero di Marta."
+          ],
+          "to": "truth3"
+        },
+        {
+          "english": "Tell him that now it's his cat.",
+          "answers": [
+            "Adesso è il tuo gatto.",
+            "Ora è il tuo gatto."
+          ],
+          "to": "end_his"
+        }
+      ]
+    },
+    {
+      "id": "truth1",
+      "text": [
+        "«Non è il numero di Marta?»",
+        "«No, è il mio. Io non so chi sia Marta».",
+        "«Oh no! Ma io ho il suo gatto! Prima di andare via, Marta mi ha dato il gatto e questo numero. Io non sono mai a casa, e il gatto è sempre da solo».",
+        "«Mi dispiace per il gatto».",
+        "«Ma tu perché mi dici sempre che Marta non c'è?»"
+      ],
+      "english": [
+        "“It isn't Marta's number?”",
+        "“No, it's mine. I don't know who Marta is.”",
+        "“Oh no! But I have her cat! Before she went away, Marta gave me the cat and this number. I'm never at home, and the cat is always alone.”",
+        "“I'm sorry about the cat.”",
+        "“But why do you always tell me that Marta isn't there?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's because you like talking to him.",
+          "answers": [
+            "Perché mi piace parlare con te.",
+            "Mi piace parlare con te."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Ask him who Marta is.",
+          "answers": [
+            "Chi è Marta?",
+            "Ma chi è Marta?"
+          ],
+          "to": "who"
+        }
+      ]
+    },
+    {
+      "id": "truth2",
+      "text": [
+        "«Non è il numero di Marta?»",
+        "«No, è il mio. Io non so chi sia Marta. Mi dispiace».",
+        "«Ma allora perché mi dici sempre che Marta non c'è?»"
+      ],
+      "english": [
+        "“It isn't Marta's number?”",
+        "“No, it's mine. I don't know who Marta is. I'm sorry.”",
+        "“But then why do you always tell me that Marta isn't there?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's because you like talking to him.",
+          "answers": [
+            "Perché mi piace parlare con te.",
+            "Mi piace parlare con te."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Ask him who Marta is.",
+          "answers": [
+            "Chi è Marta?",
+            "Ma chi è Marta?"
+          ],
+          "to": "who"
+        }
+      ]
+    },
+    {
+      "id": "truth3",
+      "text": [
+        "«Non è il numero di Marta? Allora non è vero che non vuole più il gatto!»",
+        "«No, non è vero. Io non so chi sia Marta. Mi dispiace».",
+        "«Ma allora perché mi dici che non lo vuole più?»"
+      ],
+      "english": [
+        "“It isn't Marta's number? Then it isn't true that she doesn't want the cat any more!”",
+        "“No, it isn't true. I don't know who Marta is. I'm sorry.”",
+        "“But then why are you telling me that she doesn't want him any more?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's because you like talking to him.",
+          "answers": [
+            "Perché mi piace parlare con te.",
+            "Mi piace parlare con te."
+          ],
+          "to": "like3"
+        },
+        {
+          "english": "Ask him who Marta is.",
+          "answers": [
+            "Chi è Marta?",
+            "Ma chi è Marta?"
+          ],
+          "to": "who"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "«Non vuoi dire perché? Non mi piace, ma va bene. Marta era a scuola con me. Lei non ha il mio numero, e adesso io non ho il suo. E il gatto aspetta ancora Marta!»"
+      ],
+      "english": [
+        "“You don't want to say why? I don't like that, but all right. Marta was at school with me. She doesn't have my number, and now I don't have hers. And the cat is still waiting for Marta!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want the cat.",
+          "answers": [
+            "Il gatto lo voglio io.",
+            "Voglio io il gatto.",
+            "Lo voglio io."
+          ],
+          "to": "take"
+        },
+        {
+          "english": "Tell him that you like talking to him.",
+          "answers": [
+            "Mi piace parlare con te."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell him that you have to go.",
+          "answers": [
+            "Devo andare.",
+            "Adesso devo andare.",
+            "Ora devo andare."
+          ],
+          "to": "end_nothing"
+        }
+      ]
+    },
+    {
+      "id": "like",
+      "text": [
+        "«Davvero? Anche a me! Non chiamo solo per il gatto!»",
+        "«No?»",
+        "«No. Chiamo anche per parlare con te. Io sono Enrico. E tu?»",
+        "Gli dico chi sono.",
+        "«Ciao!» dice Enrico. «E adesso?»"
+      ],
+      "english": [
+        "“Really? Me too! I don't only call about the cat!”",
+        "“No?”",
+        "“No. I also call to talk to you. I'm Enrico. And you?”",
+        "I tell him who I am.",
+        "“Hi!” says Enrico. “And now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to come here tomorrow with the cat.",
+          "answers": [
+            "Domani vieni qui con il gatto.",
+            "Vieni qui domani con il gatto."
+          ],
+          "to": "end_visit"
+        },
+        {
+          "english": "Tell him to call tomorrow too.",
+          "answers": [
+            "Chiama anche domani.",
+            "Domani chiama ancora."
+          ],
+          "to": "end_phone"
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "text": [
+        "«Davvero? Lo vuoi tu? Grazie!»",
+        "E oggi lui è qui da me, con il gatto.",
+        "«Ciao! Io sono Enrico, e questo è il gatto di Marta. Qui con te sta bene. E io non devo più chiamare»."
+      ],
+      "english": [
+        "“Really? You want him? Thank you!”",
+        "And today he's here at my place, with the cat.",
+        "“Hi! I'm Enrico, and this is Marta's cat. He's fine here with you. And I don't have to call any more.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like talking to him.",
+          "answers": [
+            "Mi piace parlare con te.",
+            "Ma mi piace parlare con te."
+          ],
+          "to": "end_stay"
+        },
+        {
+          "english": "Say goodbye to him.",
+          "answers": [
+            "Ciao, Enrico.",
+            "Ciao, Enrico, e grazie."
+          ],
+          "to": "end_catonly"
+        }
+      ]
+    },
+    {
+      "id": "end_visit",
+      "text": [
+        "Oggi Enrico è qui da me, con il gatto.",
+        "Il gatto guarda qua e là, e poi vuole me, non Enrico.",
+        "«Guarda come sta bene qui!» dice Enrico.",
+        "«Allora per ora sta con me. Ma tu devi venire qui ogni giorno, per lui».",
+        "«Solo per lui?»",
+        "«No. Anche per me»."
+      ],
+      "english": [
+        "Today Enrico is here at my place, with the cat.",
+        "The cat looks here and there, and then he wants me, not Enrico.",
+        "“Look how happy he is here!” says Enrico.",
+        "“Then for now he's staying with me. But you have to come here every day, for him.”",
+        "“Only for him?”",
+        "“No. For me too.”"
+      ]
+    },
+    {
+      "id": "end_phone",
+      "text": [
+        "E oggi Enrico chiama.",
+        "«Mia madre ha detto di sì! Adesso il gatto è a casa con lei, e non è più da solo».",
+        "«Bene! È per questo che chiami?»",
+        "«No. Chiamo perché mi piace parlare con te»."
+      ],
+      "english": [
+        "And today Enrico calls.",
+        "“My mother said yes! Now the cat is at home with her, and he isn't alone any more.”",
+        "“Good! Is that why you're calling?”",
+        "“No. I'm calling because I like talking to you.”"
+      ]
+    },
+    {
+      "id": "end_stay",
+      "text": [
+        "«Davvero?» dice Enrico. «Anche a me!»",
+        "Siamo ancora qui dopo un'ora, io, lui e il gatto.",
+        "«Devo andare» dice Enrico. Ma lo dice da un'ora!"
+      ],
+      "english": [
+        "“Really?” says Enrico. “Me too!”",
+        "An hour later we're still here, me, him and the cat.",
+        "“I have to go,” says Enrico. But he's been saying it for an hour!"
+      ]
+    },
+    {
+      "id": "end_catonly",
+      "text": [
+        "«Ciao!» dice Enrico. E adesso non è più qui.",
+        "Il gatto non è più da solo: è sempre con me. Ma nessuno mi chiama più, e a Enrico non ho detto che mi piace parlare con lui."
+      ],
+      "english": [
+        "“Bye!” says Enrico. And now he isn't here any more.",
+        "The cat isn't alone any more: he's always with me. But nobody calls me any more, and I didn't tell Enrico that I like talking to him."
+      ]
+    },
+    {
+      "id": "end_his",
+      "text": [
+        "«Il mio gatto? Va bene, mi piace! E mia madre è sempre a casa: forse lo vuole lei, quando io non ci sono. Allora non devo più chiamare. Ciao, e grazie di tutto!»",
+        "Adesso lui ha un gatto, e nessuno mi chiama più.",
+        "E Marta? Forse lo vuole ancora, il suo gatto. Ma a lui non l'ho detto."
+      ],
+      "english": [
+        "“My cat? All right, I like him! And my mother is always at home: maybe she'll want him when I'm not there. Then I don't have to call any more. Bye, and thanks for everything!”",
+        "Now he has a cat, and nobody calls me any more.",
+        "And Marta? Maybe she still wants her cat. But I didn't tell him that."
+      ]
+    },
+    {
+      "id": "end_nothing",
+      "text": [
+        "«Va bene. Ciao, e grazie lo stesso».",
+        "Da allora non chiama più.",
+        "Io non so chi sia lui, e non so come sta il gatto. E non gli ho detto che mi piace parlare con lui."
+      ],
+      "english": [
+        "“All right. Bye, and thanks anyway.”",
+        "He hasn't called since then.",
+        "I don't know who he is, and I don't know how the cat is. And I didn't tell him that I like talking to him."
+      ]
+    },
+    {
+      "id": "like3",
+      "text": [
+        "«E per questo mi dici che Marta non vuole più il gatto? Non va bene!»",
+        "«Lo so. Mi dispiace tanto».",
+        "«D'accordo. Ma mi piace parlare con te lo stesso. Io sono Enrico. E tu?»",
+        "Gli dico chi sono.",
+        "«Ciao!» dice Enrico. «E adesso?»"
+      ],
+      "english": [
+        "“And that's why you tell me that Marta doesn't want the cat any more? That isn't right!”",
+        "“I know. I'm so sorry.”",
+        "“All right. But I like talking to you all the same. I'm Enrico. And you?”",
+        "I tell him who I am.",
+        "“Hi!” says Enrico. “And now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to come here tomorrow with the cat.",
+          "answers": [
+            "Domani vieni qui con il gatto.",
+            "Vieni qui domani con il gatto."
+          ],
+          "to": "end_visit"
+        },
+        {
+          "english": "Tell him to call tomorrow too.",
+          "answers": [
+            "Chiama anche domani.",
+            "Domani chiama ancora."
+          ],
+          "to": "end_phone"
+        }
+      ]
+    }
+  ]
+}

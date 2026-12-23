@@ -1,0 +1,377 @@
+{
+  "language": "ita",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "Sempre dritto",
+  "title_english": "Straight Ahead",
+  "genre": "comedy",
+  "names": [
+    "Oreste"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "mare",
+        "al mare"
+      ],
+      "english": "sea"
+    },
+    {
+      "forms": [
+        "dritto"
+      ],
+      "english": "straight ahead"
+    },
+    {
+      "forms": [
+        "visto"
+      ],
+      "english": "seen"
+    },
+    {
+      "forms": [
+        "vengo",
+        "venire"
+      ],
+      "english": "I come"
+    },
+    {
+      "forms": [
+        "scusi"
+      ],
+      "english": "excuse me"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Oggi non ho niente da fare, e il mare è quello che ci vuole.",
+        "Ma non so dov'è il mare. E ora non so più dove sono!",
+        "Qui c'è solo un signore. «Scusi!»",
+        "«Io sono Oreste. Ha bisogno di qualcosa?»"
+      ],
+      "english": [
+        "I have nothing to do today, and the sea is just what I need.",
+        "But I don't know where the sea is. And now I don't know where I am anymore!",
+        "There's only one man here. “Excuse me!”",
+        "“I'm Oreste. Do you need something?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him where the sea is.",
+          "answers": [
+            "Dov'è il mare?",
+            "Scusi, dov'è il mare?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Ask him if he's from here.",
+          "answers": [
+            "Lei è di qui?",
+            "È di qui?"
+          ],
+          "to": "local"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "«Il mare? È… sempre dritto!»",
+        "«È sicuro?»",
+        "«Sì, sì, io sono di qui! Sempre dritto. O forse no… Sì, sempre dritto!»"
+      ],
+      "english": [
+        "“The sea? It's… straight ahead!”",
+        "“Are you sure?”",
+        "“Yes, yes, I'm from here! Straight ahead. Or maybe not… Yes, straight ahead!”"
+      ],
+      "choices": [
+        {
+          "english": "Thank him and go straight on.",
+          "answers": [
+            "Grazie. Allora, sempre dritto.",
+            "Grazie, allora sempre dritto.",
+            "Sempre dritto, grazie."
+          ],
+          "to": "straight"
+        },
+        {
+          "english": "Ask him if he has ever seen the sea.",
+          "answers": [
+            "Lei ha mai visto il mare?",
+            "Ha mai visto il mare?",
+            "Ma lei ha mai visto il mare?"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "text": [
+        "«Io? Sì, sono di qui! E lei no, vero?»",
+        "«No, io no. Dov'è il mare?»",
+        "«Il mare? È… sempre dritto! O forse no… Sì, sempre dritto!»"
+      ],
+      "english": [
+        "“Me? Yes, I'm from here! And you're not, right?”",
+        "“No, I'm not. Where's the sea?”",
+        "“The sea? It's… straight ahead! Or maybe not… Yes, straight ahead!”"
+      ],
+      "choices": [
+        {
+          "english": "Thank him and go straight on.",
+          "answers": [
+            "Grazie. Allora, sempre dritto.",
+            "Grazie, allora sempre dritto.",
+            "Sempre dritto, grazie."
+          ],
+          "to": "straight"
+        },
+        {
+          "english": "Ask him if he has ever seen the sea.",
+          "answers": [
+            "Lei ha mai visto il mare?",
+            "Ha mai visto il mare?",
+            "Ma lei ha mai visto il mare?"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "straight",
+      "text": [
+        "Sempre dritto, per un'ora. Ma il mare non c'è. Non c'è niente!",
+        "Devo parlare con Oreste. E ora sono qui con lui, come prima.",
+        "«Allora? Ha visto il mare?»",
+        "«No! Lì il mare non c'è!»",
+        "«No? Allora è di qua. Sempre dritto!»"
+      ],
+      "english": [
+        "Straight ahead, for an hour. But there's no sea. There's nothing!",
+        "I have to talk to Oreste. And now I'm here with him, like before.",
+        "“So? Did you see the sea?”",
+        "“No! The sea isn't there!”",
+        "“No? Then it's this way. Straight ahead!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he wants to come with you.",
+          "answers": [
+            "Vuole venire con me?",
+            "Lei vuole venire con me?"
+          ],
+          "to": "ride"
+        },
+        {
+          "english": "Ask him if he has ever seen the sea.",
+          "answers": [
+            "Lei ha mai visto il mare?",
+            "Ha mai visto il mare?",
+            "Ma lei ha mai visto il mare?"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "ride",
+      "text": [
+        "«Venire con lei? Sì, vengo!»",
+        "E così adesso siamo in due.",
+        "«Sempre dritto! E ora di qua! E ancora di qua! E ora sempre dritto!»",
+        "E così per un'ora. Ma il mare non c'è!"
+      ],
+      "english": [
+        "“Come with you? Yes, I'm coming!”",
+        "And so now there are two of us.",
+        "“Straight ahead! And now this way! And this way again! And now straight ahead!”",
+        "And so on, for an hour. But there's no sea!"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he has ever seen the sea.",
+          "answers": [
+            "Lei ha mai visto il mare?",
+            "Ha mai visto il mare?",
+            "Ma lei ha mai visto il mare?"
+          ],
+          "to": "truth2"
+        },
+        {
+          "english": "Agree to go straight on.",
+          "answers": [
+            "Sì, sempre dritto.",
+            "Allora, sempre dritto.",
+            "Sempre dritto."
+          ],
+          "to": "lost"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "«Io? Sì… No. No, non l'ho mai visto. E non so dov'è».",
+        "«Allora perché mi ha detto “sempre dritto”?»",
+        "«Perché non voglio mai dire che non lo so!»"
+      ],
+      "english": [
+        "“Me? Yes… No. No, I've never seen it. And I don't know where it is.”",
+        "“Then why did you tell me ‘straight ahead’?”",
+        "“Because I never want to say that I don't know!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he wants to come to the sea with you.",
+          "answers": [
+            "Vuole venire al mare con me?",
+            "Lei vuole venire al mare con me?"
+          ],
+          "to": "join"
+        },
+        {
+          "english": "Thank Oreste, but say that you have to go.",
+          "answers": [
+            "Grazie, ma devo andare.",
+            "Grazie, ma adesso devo andare.",
+            "Grazie, Oreste, ma devo andare."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "truth2",
+      "text": [
+        "«Io? Sì… No. No, non l'ho mai visto. E non so dov'è».",
+        "«Allora perché mi ha detto “sempre dritto”?»",
+        "«Perché non voglio mai dire che non lo so!»",
+        "Ma ora lì c'è un signore. Devo parlare con lui!"
+      ],
+      "english": [
+        "“Me? Yes… No. No, I've never seen it. And I don't know where it is.”",
+        "“Then why did you tell me ‘straight ahead’?”",
+        "“Because I never want to say that I don't know!”",
+        "But now there's a man over there. I have to talk to him!"
+      ],
+      "choices": [
+        {
+          "english": "Ask the man where the sea is.",
+          "answers": [
+            "Dov'è il mare?",
+            "Signore, dov'è il mare?",
+            "Scusi, dov'è il mare?"
+          ],
+          "to": "sea"
+        },
+        {
+          "english": "Thank Oreste, but say that you have to go.",
+          "answers": [
+            "Grazie, ma devo andare.",
+            "Grazie, ma adesso devo andare.",
+            "Grazie, Oreste, ma devo andare."
+          ],
+          "to": "alone2"
+        }
+      ]
+    },
+    {
+      "id": "join",
+      "text": [
+        "«Venire al mare? Io? Sì, vengo! Allora… sempre dritto?»",
+        "Ma ora lì c'è un signore. Forse anche lui è di qui."
+      ],
+      "english": [
+        "“Come to the sea? Me? Yes, I'm coming! So… straight ahead?”",
+        "But now there's a man over there. Maybe he's from here too."
+      ],
+      "choices": [
+        {
+          "english": "Ask the man where the sea is.",
+          "answers": [
+            "Dov'è il mare?",
+            "Signore, dov'è il mare?",
+            "Scusi, dov'è il mare?"
+          ],
+          "to": "sea"
+        },
+        {
+          "english": "Agree to go straight on.",
+          "answers": [
+            "Sì, sempre dritto.",
+            "Allora, sempre dritto.",
+            "Sempre dritto."
+          ],
+          "to": "lost"
+        }
+      ]
+    },
+    {
+      "id": "sea",
+      "text": [
+        "«Il mare? È di qua. Sempre dritto!»",
+        "Oreste: «Sempre dritto! L'ho detto anche io!»",
+        "E ora siamo al mare, io e Oreste.",
+        "«Ma è tutto mare?»",
+        "«Sì, Oreste. È tutto mare».",
+        "«Non ho mai visto una cosa così! Grazie!»"
+      ],
+      "english": [
+        "“The sea? It's this way. Straight ahead!”",
+        "Oreste: “Straight ahead! I said so too!”",
+        "And now we're at the sea, Oreste and I.",
+        "“But is it all sea?”",
+        "“Yes, Oreste. It's all sea.”",
+        "“I've never seen anything like this! Thank you!”"
+      ]
+    },
+    {
+      "id": "lost",
+      "text": [
+        "Sempre dritto, sempre dritto… Ma il mare non c'è.",
+        "«Ehi, ma lì c'è la mia mamma! Sono a casa!»",
+        "Bene. Adesso Oreste è a casa. E io non so ancora dov'è il mare."
+      ],
+      "english": [
+        "Straight ahead, straight ahead… But there's no sea.",
+        "“Hey, but that's my mom over there! I'm home!”",
+        "Great. Now Oreste is home. And I still don't know where the sea is."
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "Adesso Oreste non è più con me. Ma lì c'è un signore.",
+        "«Il mare? È di qua. Sempre dritto!»",
+        "È vero! Ora sono al mare.",
+        "Ma Oreste non è qui, e il mare non l'ha ancora visto."
+      ],
+      "english": [
+        "Now Oreste isn't with me anymore. But there's a man over there.",
+        "“The sea? It's this way. Straight ahead!”",
+        "It's true! Now I'm at the sea.",
+        "But Oreste isn't here, and he still hasn't seen the sea."
+      ]
+    },
+    {
+      "id": "alone2",
+      "text": [
+        "Adesso Oreste non è più con me. Ma il signore è ancora lì.",
+        "«Il mare? È di qua. Sempre dritto!»",
+        "È vero! Ora sono al mare.",
+        "Ma Oreste non è qui, e il mare non l'ha ancora visto."
+      ],
+      "english": [
+        "Now Oreste isn't with me anymore. But the man is still there.",
+        "“The sea? It's this way. Straight ahead!”",
+        "It's true! Now I'm at the sea.",
+        "But Oreste isn't here, and he still hasn't seen the sea."
+      ]
+    }
+  ]
+}

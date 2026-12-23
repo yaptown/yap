@@ -1,0 +1,739 @@
+{
+  "language": "por",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "A princesa não quer sair",
+  "title_english": "The Princess Doesn't Want to Leave",
+  "genre": "fairy tale",
+  "names": [
+    "Aurora",
+    "Brasa"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "princesa"
+      ],
+      "english": "princess"
+    },
+    {
+      "forms": [
+        "rei"
+      ],
+      "english": "king"
+    },
+    {
+      "forms": [
+        "dragão"
+      ],
+      "english": "dragon"
+    },
+    {
+      "forms": [
+        "cavalo",
+        "cavalos"
+      ],
+      "english": "horse"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "O meu trabalho é levar cartas de um lugar para outro. Eu vou andando, e às vezes uma carta leva dez dias para chegar. Eu sempre quis ter um cavalo.",
+        "Hoje o rei mandou me chamar.",
+        "— Um dragão levou a minha filha, a princesa Aurora! — diz ele. — Ela está na casa dele, longe daqui. Se ela voltar para casa com você, eu vou te dar o meu melhor cavalo.",
+        "— Por que eu?",
+        "— Porque você conhece o caminho. E porque os meus homens têm medo."
+      ],
+      "english": [
+        "My job is to take letters from one place to another. I go on foot, and sometimes a letter takes ten days to arrive. I've always wanted to have a horse.",
+        "Today the king sent for me.",
+        "“A dragon took my daughter, Princess Aurora!” he says. “She's at his house, far from here. If she comes back home with you, I'm going to give you my best horse.”",
+        "“Why me?”",
+        "“Because you know the way. And because my men are afraid.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask if the dragon is going to kill you.",
+          "answers": [
+            "O dragão vai me matar?",
+            "Esse dragão vai me matar?"
+          ],
+          "to": "matar"
+        },
+        {
+          "english": "Ask if Aurora wants to come back.",
+          "answers": [
+            "Ela quer voltar?",
+            "A Aurora quer voltar?",
+            "Ela quer voltar para casa?"
+          ],
+          "to": "querer"
+        }
+      ]
+    },
+    {
+      "id": "matar",
+      "text": [
+        "— Acho que não — diz o rei. — Três homens já foram lá, e ninguém morreu. Mas ninguém quis chegar perto dele.",
+        "Dois dias depois, eu vejo a casa do dragão. É enorme e fica longe de tudo. Ele está na frente da casa, e é todo vermelho.",
+        "— Eu te conheço! — diz ele. — Eu sempre te vejo na rua. É você que traz as cartas! Tem uma para mim?",
+        "— Não.",
+        "— Nunca tem — diz o dragão, muito triste."
+      ],
+      "english": [
+        "“I don't think so,” says the king. “Three men have already gone there, and nobody died. But nobody wanted to get close to him.”",
+        "Two days later, I see the dragon's house. It's enormous, and it's far from everything. He's in front of the house, and he's red all over.",
+        "“I know you!” he says. “I always see you in the street. You're the one who brings the letters! Is there one for me?”",
+        "“No.”",
+        "“There never is,” says the dragon, very sad."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're looking for Aurora.",
+          "answers": [
+            "Estou procurando a Aurora.",
+            "Eu estou procurando a Aurora."
+          ],
+          "to": "princesa"
+        },
+        {
+          "english": "Run away.",
+          "answers": [
+            "Vou fugir.",
+            "Eu vou fugir.",
+            "Vou fugir daqui."
+          ],
+          "to": "fuga"
+        }
+      ]
+    },
+    {
+      "id": "querer",
+      "text": [
+        "— Claro que quer! — diz o rei. — É a minha filha!",
+        "— O senhor perguntou para ela?",
+        "— Eu não preciso perguntar.",
+        "Dois dias depois, eu vejo a casa do dragão. É enorme e fica longe de tudo. Ele está na frente da casa, e é todo vermelho.",
+        "— Eu te conheço! — diz ele. — Eu sempre te vejo na rua. É você que traz as cartas! Tem uma para mim?",
+        "— Não.",
+        "— Nunca tem — diz o dragão, muito triste."
+      ],
+      "english": [
+        "“Of course she does!” says the king. “She's my daughter!”",
+        "“Did you ask her?”",
+        "“I don't need to ask.”",
+        "Two days later, I see the dragon's house. It's enormous, and it's far from everything. He's in front of the house, and he's red all over.",
+        "“I know you!” he says. “I always see you in the street. You're the one who brings the letters! Is there one for me?”",
+        "“No.”",
+        "“There never is,” says the dragon, very sad."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're looking for Aurora.",
+          "answers": [
+            "Estou procurando a Aurora.",
+            "Eu estou procurando a Aurora."
+          ],
+          "to": "princesa"
+        },
+        {
+          "english": "Run away.",
+          "answers": [
+            "Vou fugir.",
+            "Eu vou fugir.",
+            "Vou fugir daqui."
+          ],
+          "to": "fuga"
+        }
+      ]
+    },
+    {
+      "id": "princesa",
+      "text": [
+        "— Aurora! É para você! — diz o dragão.",
+        "Uma jovem sai da casa.",
+        "— Eu sou a Aurora — diz ela. — E esse é o Brasa, meu melhor amigo.",
+        "— O seu pai quer que você volte para casa. Ele pensa que o dragão te levou.",
+        "— Ninguém me levou! Eu vim porque quis. Meu pai tem medo de tudo: do frio, do calor, dos cavalos. Lá eu não podia sair de casa. Aqui eu posso voar com o Brasa todo dia. Eu já vi o mundo todo!"
+      ],
+      "english": [
+        "“Aurora! It's for you!” says the dragon.",
+        "A young woman comes out of the house.",
+        "“I'm Aurora,” she says. “And this is Brasa, my best friend.”",
+        "“Your father wants you to come back home. He thinks the dragon took you.”",
+        "“Nobody took me! I came because I wanted to. My father is afraid of everything: the cold, the heat, the horses. There I couldn't leave the house. Here I can fly with Brasa every day. I've already seen the whole world!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she doesn't want to see her father.",
+          "answers": [
+            "Você não quer ver o seu pai?",
+            "Não quer ver o seu pai?"
+          ],
+          "to": "pai"
+        },
+        {
+          "english": "Tell her that she has to come with you, because you want the horse.",
+          "answers": [
+            "Você tem que vir comigo. Eu quero o cavalo.",
+            "Tem que vir comigo, porque eu quero o cavalo."
+          ],
+          "to": "cavalo"
+        }
+      ]
+    },
+    {
+      "id": "fuga",
+      "text": [
+        "Eu vou embora correndo. Mas, um minuto depois, o dragão já está perto de mim, com uma carta.",
+        "— Você perdeu isso aqui — diz ele.",
+        "Uma jovem vem correndo também.",
+        "— Desculpa! — diz ela. — O Brasa é muito bom, mas todo mundo tem medo dele. Eu sou a Aurora.",
+        "— O seu pai quer que você volte para casa. Ele pensa que o dragão te levou.",
+        "— Ninguém me levou! Eu vim porque quis. Meu pai tem medo de tudo: do frio, do calor, dos cavalos. Lá eu não podia sair de casa. Aqui eu posso voar com o Brasa todo dia. Eu já vi o mundo todo!"
+      ],
+      "english": [
+        "I run away. But a minute later, the dragon is already close to me, with a letter.",
+        "“You lost this,” he says.",
+        "A young woman comes running too.",
+        "“Sorry!” she says. “Brasa is very nice, but everybody is afraid of him. I'm Aurora.”",
+        "“Your father wants you to come back home. He thinks the dragon took you.”",
+        "“Nobody took me! I came because I wanted to. My father is afraid of everything: the cold, the heat, the horses. There I couldn't leave the house. Here I can fly with Brasa every day. I've already seen the whole world!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she doesn't want to see her father.",
+          "answers": [
+            "Você não quer ver o seu pai?",
+            "Não quer ver o seu pai?"
+          ],
+          "to": "pai"
+        },
+        {
+          "english": "Tell her that she has to come with you, because you want the horse.",
+          "answers": [
+            "Você tem que vir comigo. Eu quero o cavalo.",
+            "Tem que vir comigo, porque eu quero o cavalo."
+          ],
+          "to": "cavalo"
+        }
+      ]
+    },
+    {
+      "id": "pai",
+      "text": [
+        "— Quero — diz Aurora. — Eu amo o meu pai. Mas, se eu voltar, ele nunca mais vai me deixar sair. E você, por que veio?",
+        "— Ele vai me dar um cavalo. Com um cavalo, uma carta chega em dois dias.",
+        "— Dois dias? — diz Brasa. — Comigo, chega em uma hora!",
+        "— Então vamos levar as cartas juntos! — diz Aurora. — Vem trabalhar com a gente! O Brasa é muito rápido, mas as pessoas têm medo de abrir a porta para um dragão. De você ninguém tem medo."
+      ],
+      "english": [
+        "“I do,” says Aurora. “I love my father. But if I go back, he'll never let me go out again. And you, why did you come?”",
+        "“He's going to give me a horse. With a horse, a letter arrives in two days.”",
+        "“Two days?” says Brasa. “With me, it arrives in an hour!”",
+        "“Then let's take the letters together!” says Aurora. “Come and work with us! Brasa is very fast, but people are afraid to open the door to a dragon. Nobody's afraid of you.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to work with them.",
+          "answers": [
+            "Quero trabalhar com vocês.",
+            "Eu quero trabalhar com vocês."
+          ],
+          "to": "voo"
+        },
+        {
+          "english": "Say that first she has to talk to her father.",
+          "answers": [
+            "Primeiro você tem que falar com o seu pai.",
+            "Você tem que falar com o seu pai primeiro."
+          ],
+          "to": "castelo2"
+        },
+        {
+          "english": "Say no, you want the horse.",
+          "answers": [
+            "Não, eu quero o cavalo.",
+            "Não. Quero o cavalo."
+          ],
+          "to": "nao"
+        }
+      ]
+    },
+    {
+      "id": "cavalo",
+      "text": [
+        "— Que cavalo? — diz Aurora.",
+        "— Se você voltar, o seu pai vai me dar um cavalo. Com um cavalo, uma carta chega em dois dias.",
+        "— Dois dias? — diz Brasa. — Comigo, chega em uma hora!",
+        "— Então vamos levar as cartas juntos! — diz Aurora. — Vem trabalhar com a gente! O Brasa é muito rápido, mas as pessoas têm medo de abrir a porta para um dragão. De você ninguém tem medo."
+      ],
+      "english": [
+        "“What horse?” says Aurora.",
+        "“If you go back, your father's going to give me a horse. With a horse, a letter arrives in two days.”",
+        "“Two days?” says Brasa. “With me, it arrives in an hour!”",
+        "“Then let's take the letters together!” says Aurora. “Come and work with us! Brasa is very fast, but people are afraid to open the door to a dragon. Nobody's afraid of you.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to work with them.",
+          "answers": [
+            "Quero trabalhar com vocês.",
+            "Eu quero trabalhar com vocês."
+          ],
+          "to": "voo"
+        },
+        {
+          "english": "Say that first she has to talk to her father.",
+          "answers": [
+            "Primeiro você tem que falar com o seu pai.",
+            "Você tem que falar com o seu pai primeiro."
+          ],
+          "to": "castelo2"
+        },
+        {
+          "english": "Say no, you want the horse.",
+          "answers": [
+            "Não, eu quero o cavalo.",
+            "Não. Quero o cavalo."
+          ],
+          "to": "nao"
+        }
+      ]
+    },
+    {
+      "id": "voo",
+      "text": [
+        "O Brasa começa a voar com a gente. As cartas estão comigo. Eu estou com medo, mas não quero descer nunca mais.",
+        "Uma hora depois, a gente já está na cidade. De repente, não tem mais ninguém na rua. Todo mundo está em casa, com medo do dragão."
+      ],
+      "english": [
+        "Brasa starts to fly with us. I have the letters with me. I'm scared, but I never want to come down again.",
+        "An hour later, we're already in the city. Suddenly, there's nobody in the street anymore. Everybody is at home, afraid of the dragon."
+      ],
+      "choices": [
+        {
+          "english": "Tell the people that the dragon is your friend.",
+          "answers": [
+            "O dragão é meu amigo!",
+            "O Brasa é meu amigo!",
+            "Esse dragão é meu amigo!"
+          ],
+          "to": "cartas"
+        },
+        {
+          "english": "Ask Brasa to wait far from here.",
+          "answers": [
+            "Brasa, você pode esperar longe daqui?",
+            "Brasa, espera longe daqui.",
+            "Você pode esperar longe daqui, Brasa?"
+          ],
+          "to": "longe"
+        }
+      ]
+    },
+    {
+      "id": "cartas",
+      "text": [
+        "Uma senhora abre a porta, só um pouco.",
+        "— É você! — diz ela. — Tem uma carta do meu filho?",
+        "— Tem! Foi o Brasa que trouxe.",
+        "— Olá, senhora — diz Brasa. Ele também está com medo dela.",
+        "Depois de ler a carta, ela traz um pão para o dragão. Então todo mundo sai de casa, e as crianças querem brincar com ele.",
+        "No fim do dia, só falta uma carta. É da Aurora, para o rei.",
+        "— Eu quero ver o meu pai — diz ela. — Mas não quero ir lá sozinha."
+      ],
+      "english": [
+        "A lady opens her door, just a little.",
+        "“It's you!” she says. “Is there a letter from my son?”",
+        "“There is! It was Brasa who brought it.”",
+        "“Hello, ma'am,” says Brasa. He's afraid of her too.",
+        "After reading the letter, she brings the dragon some bread. Then everybody comes out, and the children want to play with him.",
+        "At the end of the day, there's only one letter left. It's from Aurora, to the king.",
+        "“I want to see my father,” she says. “But I don't want to go there alone.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll go with her.",
+          "answers": [
+            "Eu vou com você.",
+            "Vou com você.",
+            "Eu posso ir com você."
+          ],
+          "to": "castelo"
+        },
+        {
+          "english": "Tell her that her father can come to see her.",
+          "answers": [
+            "O seu pai pode vir te ver.",
+            "Ele pode vir te ver."
+          ],
+          "to": "convite"
+        }
+      ]
+    },
+    {
+      "id": "longe",
+      "text": [
+        "O Brasa vai embora, e a Aurora vai comigo de casa em casa com as cartas. Dá certo, mas leva o dia todo.",
+        "À noite, o Brasa está nos esperando.",
+        "— Alguém falou de mim? — diz ele.",
+        "— Uma menina — diz Aurora. — Ela quer te ver de novo.",
+        "O Brasa fica muito feliz.",
+        "Agora só falta uma carta. É da Aurora, para o rei.",
+        "— Eu quero ver o meu pai — diz ela. — Mas não quero ir lá sozinha."
+      ],
+      "english": [
+        "Brasa goes away, and Aurora goes with me from house to house with the letters. It works, but it takes all day.",
+        "In the evening, Brasa is waiting for us.",
+        "“Did anybody talk about me?” he says.",
+        "“A little girl,” says Aurora. “She wants to see you again.”",
+        "Brasa is very happy.",
+        "Now there's only one letter left. It's from Aurora, to the king.",
+        "“I want to see my father,” she says. “But I don't want to go there alone.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll go with her.",
+          "answers": [
+            "Eu vou com você.",
+            "Vou com você.",
+            "Eu posso ir com você."
+          ],
+          "to": "castelo"
+        },
+        {
+          "english": "Tell her that her father can come to see her.",
+          "answers": [
+            "O seu pai pode vir te ver.",
+            "Ele pode vir te ver."
+          ],
+          "to": "convite"
+        }
+      ]
+    },
+    {
+      "id": "castelo",
+      "text": [
+        "— Então vamos agora — diz Aurora.",
+        "Uma hora depois, a gente chega à casa do rei com o Brasa. Os homens do rei já estão longe. O rei também está com muito medo, mas não sai do lugar.",
+        "— Dragão, deixe a minha filha em paz! — diz ele.",
+        "— Pai, ele é meu amigo — diz Aurora. — Eu fui embora porque aqui eu não podia sair.",
+        "— Mas é perigoso lá fora!",
+        "— Lá fora é lindo, pai. E olha para mim: eu estou bem.",
+        "Ela dá a carta para ele: “Pai, eu te amo, mas quero viver a minha vida”.",
+        "O rei não sabe o que dizer."
+      ],
+      "english": [
+        "“Then let's go now,” says Aurora.",
+        "An hour later, we arrive at the king's house with Brasa. The king's men are already far away. The king is very scared too, but he doesn't move.",
+        "“Dragon, leave my daughter alone!” he says.",
+        "“Dad, he's my friend,” says Aurora. “I left because here I couldn't go out.”",
+        "“But it's dangerous out there!”",
+        "“It's beautiful out there, Dad. And look at me: I'm fine.”",
+        "She gives him the letter: “Dad, I love you, but I want to live my life.”",
+        "The king doesn't know what to say."
+      ],
+      "choices": [
+        {
+          "english": "Ask the king if he wants to come with you all.",
+          "answers": [
+            "O senhor quer vir com a gente?",
+            "Quer vir com a gente?",
+            "O senhor quer ir com a gente?"
+          ],
+          "to": "fim_mar"
+        },
+        {
+          "english": "Tell the king that Aurora can stay here, but she's going to go out every day.",
+          "answers": [
+            "Ela pode ficar aqui, mas vai sair todos os dias.",
+            "A Aurora pode ficar aqui, mas ela vai sair todos os dias."
+          ],
+          "to": "fim_jantar"
+        },
+        {
+          "english": "Tell Aurora: let's get out of here.",
+          "answers": [
+            "Aurora, vamos sair daqui.",
+            "Vamos sair daqui, Aurora.",
+            "Vamos sair daqui."
+          ],
+          "to": "fim_perguntas"
+        }
+      ]
+    },
+    {
+      "id": "castelo2",
+      "text": [
+        "— Mas e se ele não me deixar sair de novo? — diz Aurora.",
+        "— Eu vou estar lá — diz Brasa. — Eu não vou embora sem você.",
+        "— Está bem. Então vamos.",
+        "Uma hora depois, a gente chega à casa do rei com o Brasa. Os homens do rei já estão longe. O rei também está com muito medo, mas não sai do lugar.",
+        "— Dragão, deixe a minha filha em paz! — diz ele.",
+        "— Pai, ele é meu amigo — diz Aurora. — Eu fui embora porque aqui eu não podia sair.",
+        "— Mas é perigoso lá fora!",
+        "— Lá fora é lindo, pai. E olha para mim: eu estou bem.",
+        "O rei não sabe o que dizer."
+      ],
+      "english": [
+        "“But what if he doesn't let me go out again?” says Aurora.",
+        "“I'll be there,” says Brasa. “I won't leave without you.”",
+        "“All right. Let's go, then.”",
+        "An hour later, we arrive at the king's house with Brasa. The king's men are already far away. The king is very scared too, but he doesn't move.",
+        "“Dragon, leave my daughter alone!” he says.",
+        "“Dad, he's my friend,” says Aurora. “I left because here I couldn't go out.”",
+        "“But it's dangerous out there!”",
+        "“It's beautiful out there, Dad. And look at me: I'm fine.”",
+        "The king doesn't know what to say."
+      ],
+      "choices": [
+        {
+          "english": "Ask the king if he wants to come with you all.",
+          "answers": [
+            "O senhor quer vir com a gente?",
+            "Quer vir com a gente?",
+            "O senhor quer ir com a gente?"
+          ],
+          "to": "fim_mar"
+        },
+        {
+          "english": "Tell the king that Aurora can stay here, but she's going to go out every day.",
+          "answers": [
+            "Ela pode ficar aqui, mas vai sair todos os dias.",
+            "A Aurora pode ficar aqui, mas ela vai sair todos os dias."
+          ],
+          "to": "fim_jantar"
+        },
+        {
+          "english": "Tell Aurora: let's get out of here.",
+          "answers": [
+            "Aurora, vamos sair daqui.",
+            "Vamos sair daqui, Aurora.",
+            "Vamos sair daqui."
+          ],
+          "to": "fim_perguntas"
+        }
+      ]
+    },
+    {
+      "id": "convite",
+      "text": [
+        "O Brasa leva a Aurora para a casa dele. Depois ele me leva até o rei. Os homens do rei já estão longe. O rei também está com muito medo, mas não sai do lugar.",
+        "— Cadê a minha filha? — diz ele. — Por que ela não veio?",
+        "— O dragão não levou a Aurora. Ele é amigo dela. Ela foi embora porque aqui não podia sair. Mas ela quer muito ver o senhor.",
+        "Depois de ler a carta da Aurora, o rei fica triste.",
+        "— Eu também quero ver a minha filha — diz ele. — Mas é tão longe!"
+      ],
+      "english": [
+        "Brasa takes Aurora to his house. Then he takes me to the king. The king's men are already far away. The king is very scared too, but he doesn't move.",
+        "“Where's my daughter?” he says. “Why didn't she come?”",
+        "“The dragon didn't take Aurora. He's her friend. She left because here she couldn't go out. But she really wants to see you.”",
+        "After reading Aurora's letter, the king is sad.",
+        "“I want to see my daughter too,” he says. “But it's so far!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the dragon can take him.",
+          "answers": [
+            "O dragão pode levar o senhor.",
+            "O Brasa pode levar o senhor.",
+            "O dragão pode levar o senhor até lá."
+          ],
+          "to": "fim_voo"
+        },
+        {
+          "english": "Ask him if he wants to write to her.",
+          "answers": [
+            "O senhor quer escrever para ela?",
+            "Quer escrever para ela?",
+            "Quer escrever uma carta para ela?"
+          ],
+          "to": "fim_cartas"
+        }
+      ]
+    },
+    {
+      "id": "nao",
+      "text": [
+        "— Eu não vou voltar para lá — diz Aurora.",
+        "— Ela não vai voltar — diz Brasa, e abre a boca. Eu vejo o fogo lá dentro.",
+        "— Está bem, está bem! — digo eu.",
+        "— Mas leva uma carta para o meu pai — diz ela. — Por favor.",
+        "Dois dias depois, a carta está nas mãos do rei: “Pai, ninguém me levou. Eu fui embora porque aí eu não podia sair. Estou bem. Se quiser me ver, pode vir aqui. Aurora”.",
+        "— Ela está bem mesmo? — diz ele.",
+        "— Está.",
+        "— Que bom. Mas, sem a minha filha, você não vai ganhar o cavalo."
+      ],
+      "english": [
+        "“I'm not going back there,” says Aurora.",
+        "“She's not going back,” says Brasa, and he opens his mouth. I see the fire inside.",
+        "“All right, all right!” I say.",
+        "“But take a letter to my father,” she says. “Please.”",
+        "Two days later, the letter is in the king's hands: “Dad, nobody took me. I left because there I couldn't go out. I'm fine. If you want to see me, you can come here. Aurora.”",
+        "“Is she really all right?” he says.",
+        "“She is.”",
+        "“Good. But without my daughter, you're not going to get the horse.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you can take him to her.",
+          "answers": [
+            "Posso levar o senhor até ela.",
+            "Eu posso levar o senhor até lá.",
+            "Vou levar o senhor até ela."
+          ],
+          "to": "fim_cavalo"
+        },
+        {
+          "english": "Tell him that you have to work.",
+          "answers": [
+            "Tenho que trabalhar.",
+            "Eu tenho que trabalhar.",
+            "Tenho que ir trabalhar."
+          ],
+          "to": "fim_andar"
+        }
+      ]
+    },
+    {
+      "id": "fim_mar",
+      "text": [
+        "— Eu? — diz o rei. — Lá em cima?",
+        "Ele vem, mas não quer olhar para nada.",
+        "— Pai, abre os olhos! — diz Aurora.",
+        "Depois de muito tempo, ele abre.",
+        "— O que é aquela coisa tão pequena ali?",
+        "— É a sua casa, pai.",
+        "— A minha casa? — diz o rei. — E o que tem lá longe?",
+        "— Vamos ver! — diz Aurora.",
+        "Agora eu trabalho com a Aurora e o Brasa, e às vezes o rei vem com a gente. Ele ainda quer me dar o cavalo, mas eu não preciso mais de um cavalo."
+      ],
+      "english": [
+        "“Me?” says the king. “Up there?”",
+        "He comes, but he doesn't want to look at anything.",
+        "“Dad, open your eyes!” says Aurora.",
+        "After a long time, he does.",
+        "“What's that tiny thing over there?”",
+        "“It's your house, Dad.”",
+        "“My house?” says the king. “And what's over there, far away?”",
+        "“Let's go and see!” says Aurora.",
+        "Now I work with Aurora and Brasa, and sometimes the king comes with us. He still wants to give me the horse, but I don't need a horse anymore."
+      ]
+    },
+    {
+      "id": "fim_jantar",
+      "text": [
+        "— Todos os dias? — diz o rei.",
+        "— Todos os dias — diz Aurora.",
+        "O rei fica muito tempo sem falar.",
+        "— Está bem — diz ele. — Mas leva um guarda-chuva. E você tem que voltar para o jantar. O seu amigo também.",
+        "Agora a Aurora mora com o pai e trabalha comigo e com o Brasa. Quando ela chega em casa, o rei quer saber tudo o que ela viu.",
+        "E eu tenho o meu cavalo. Mas ele tem medo do Brasa."
+      ],
+      "english": [
+        "“Every day?” says the king.",
+        "“Every day,” says Aurora.",
+        "The king goes a long time without speaking.",
+        "“All right,” he says. “But take an umbrella. And you have to come back for dinner. So does your friend.”",
+        "Now Aurora lives with her father and works with me and Brasa. When she gets home, the king wants to know everything she saw.",
+        "And I have my horse. But it's afraid of Brasa."
+      ]
+    },
+    {
+      "id": "fim_perguntas",
+      "text": [
+        "— Desculpa, pai — diz Aurora. — Eu te amo, mas não posso ficar em casa a vida toda.",
+        "A gente vai embora, e o rei fica sozinho.",
+        "Agora eu trabalho com a Aurora e o Brasa. Um dia, chega uma carta do rei. Mas não é para a Aurora. É para o Brasa.",
+        "“Senhor dragão: a minha filha está comendo bem? Está dormindo bem? Ela está feliz? O rei”.",
+        "O Brasa nunca recebeu uma carta antes! Ele quer responder, mas um dragão não sabe escrever.",
+        "Quem vai escrever a resposta sou eu: “Sim, sim e sim. Venha comer com a gente. Mas venha sem os seus homens”."
+      ],
+      "english": [
+        "“I'm sorry, Dad,” says Aurora. “I love you, but I can't stay at home my whole life.”",
+        "We leave, and the king is left alone.",
+        "Now I work with Aurora and Brasa. One day, a letter arrives from the king. But it isn't for Aurora. It's for Brasa.",
+        "“Mr. Dragon: Is my daughter eating well? Is she sleeping well? Is she happy? The king.”",
+        "Brasa has never received a letter before! He wants to answer, but a dragon doesn't know how to write.",
+        "I'm the one who's going to write the answer: “Yes, yes and yes. Come and eat with us. But come without your men.”"
+      ]
+    },
+    {
+      "id": "fim_voo",
+      "text": [
+        "— Com um dragão? — diz o rei. — Eu tenho medo até de cavalo!",
+        "Mas ele quer muito ver a filha, e vem com a gente.",
+        "Uma hora depois, a Aurora vem correndo.",
+        "— Pai! Você veio!",
+        "— Vim! — diz ele. — Foi horrível! E foi lindo!",
+        "Depois de alguns dias, o rei vai para casa sem a filha. Mas ele não está triste, porque agora sabe que ela está bem e pode visitar a Aurora quando quiser.",
+        "O meu trabalho ainda é levar cartas. Só que agora eu posso voar."
+      ],
+      "english": [
+        "“With a dragon?” says the king. “I'm even afraid of horses!”",
+        "But he really wants to see his daughter, and he comes with us.",
+        "An hour later, Aurora comes running.",
+        "“Dad! You came!”",
+        "“I did!” he says. “It was horrible! And it was beautiful!”",
+        "After a few days, the king goes home without his daughter. But he isn't sad, because now he knows that she's all right, and he can visit Aurora whenever he wants.",
+        "My job is still to take letters. Only now I can fly."
+      ]
+    },
+    {
+      "id": "fim_cartas",
+      "text": [
+        "— Quero! — diz o rei.",
+        "A carta é enorme, e leva a noite toda. No fim, ele diz: “Desculpa, filha. Eu só tinha medo de te perder”.",
+        "A resposta da Aurora chega no outro dia. Agora sempre tem uma carta dela para o pai, e uma do pai para ela.",
+        "Um dia, a carta do rei só diz isso: “Filha, eu também quero ver o mundo. O Brasa pode vir me buscar?”."
+      ],
+      "english": [
+        "“I do!” says the king.",
+        "The letter is enormous, and it takes all night. At the end, he says: “I'm sorry, daughter. I was just afraid of losing you.”",
+        "Aurora's answer arrives the next day. Now there's always a letter from her to her father, and one from her father to her.",
+        "One day, the king's letter says only this: “Daughter, I want to see the world too. Can Brasa come and get me?”"
+      ]
+    },
+    {
+      "id": "fim_cavalo",
+      "text": [
+        "— Até a casa do dragão? — diz o rei.",
+        "Ele tem medo de dragão e tem medo de cavalo. Mas ele quer ver a filha. Então manda buscar dois cavalos, e a gente vai, muito devagar.",
+        "— Pai! — diz Aurora. — Você veio a cavalo?",
+        "— Vim — diz o rei. — Foi horrível.",
+        "Ele fica alguns dias com ela e vê que ela está feliz ali. Na hora de ir embora, ele me dá o cavalo.",
+        "— Mas eu vou escrever muito para a minha filha — diz ele. — E quem vai trazer as cartas é você.",
+        "Hoje o rei escreveu duas cartas: uma para a Aurora e, pela primeira vez, uma para o Brasa."
+      ],
+      "english": [
+        "“To the dragon's house?” says the king.",
+        "He's afraid of dragons, and he's afraid of horses. But he wants to see his daughter. So he has two horses brought, and we go, very slowly.",
+        "“Dad!” says Aurora. “You came on horseback?”",
+        "“I did,” says the king. “It was horrible.”",
+        "He stays with her for a few days and sees that she's happy there. When it's time to leave, he gives me the horse.",
+        "“But I'm going to write to my daughter a lot,” he says. “And you're the one who's going to bring the letters.”",
+        "Today the king wrote two letters: one for Aurora and, for the first time, one for Brasa."
+      ]
+    },
+    {
+      "id": "fim_andar",
+      "text": [
+        "O meu trabalho continua, sem cavalo.",
+        "Um dia, estou na cidade com só uma carta, e um menino vem falar comigo.",
+        "— Agora é o dragão que traz as cartas — diz ele. — Eu tinha medo dele, mas agora ele é meu amigo. E é muito mais rápido que você!",
+        "Lá em cima, eu vejo um dragão vermelho e uma jovem. A Aurora queria trabalhar comigo, e eu disse que não.",
+        "Agora eu não tenho cavalo e quase não tenho trabalho."
+      ],
+      "english": [
+        "My job goes on, without a horse.",
+        "One day, I'm in the city with only one letter, and a boy comes to talk to me.",
+        "“Now it's the dragon who brings the letters,” he says. “I used to be afraid of him, but now he's my friend. And he's much faster than you!”",
+        "Up there, I see a red dragon and a young woman. Aurora wanted to work with me, and I said no.",
+        "Now I don't have a horse, and I hardly have any work."
+      ]
+    }
+  ]
+}

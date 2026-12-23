@@ -1,0 +1,428 @@
+{
+  "language": "deu",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "Was ich gesehen habe",
+  "title_english": "What I Saw",
+  "genre": "courtroom",
+  "names": [
+    "Dorn",
+    "Wegner",
+    "Tarek"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Gericht"
+      ],
+      "english": "court"
+    },
+    {
+      "forms": [
+        "Richterin"
+      ],
+      "english": "judge"
+    },
+    {
+      "forms": [
+        "brennt",
+        "gebrannt",
+        "verbrannt"
+      ],
+      "english": "burns"
+    },
+    {
+      "forms": [
+        "Versicherung"
+      ],
+      "english": "insurance company"
+    },
+    {
+      "forms": [
+        "Miete"
+      ],
+      "english": "rent"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Letztes Jahr hat das alte Haus gegenüber von meiner Wohnung gebrannt. Es gehört Herrn Dorn. Niemand wollte es kaufen, aber jetzt soll die Versicherung ihm viel Geld geben, für das Haus und für seine alten Bücher. Er sagt, dass Tarek es war. Tarek wohnt hier in der Nähe. Er hat oft bis in die Nacht mit Herrn Dorn in dem Haus gearbeitet, und an dem Tag hatten sie Ärger miteinander.",
+        "Ich war in der Nacht noch wach. Zuerst ist Herr Dorn aus dem Haus gekommen, und dann ist er ganz schnell mit dem Auto weg. Gleich danach hat es gebrannt. Erst dann kam Tarek. „Herr Dorn, sind Sie noch da drin?“, hat er gefragt, und dann ist er ins Feuer gegangen, um ihm zu helfen. Aber er kam allein wieder aus dem Haus.",
+        "Der Polizei habe ich nur gesagt, dass Tarek aus dem Haus gekommen ist. Meine Wohnung gehört nämlich auch Herrn Dorn, und ich hatte Angst, sie zu verlieren. Jetzt glauben alle, dass Tarek es war.",
+        "Heute muss ich vor Gericht. Draußen wartet Herr Dorn auf mich. „Ihr Licht war in der Nacht noch an“, sagt er. „Sie haben mich gesehen, das weiß ich. Sagen Sie das niemandem! Dann müssen Sie nie wieder Miete zahlen.“"
+      ],
+      "english": [
+        "Last year, the old house across from my flat burned. It belongs to Mr. Dorn. Nobody wanted to buy it, but now the insurance company is supposed to give him a lot of money, for the house and for his old books. He says that Tarek did it. Tarek lives near here. He often worked in the house with Mr. Dorn until late at night, and that day they had had trouble with each other.",
+        "I was still awake that night. First, Mr. Dorn came out of the house, and then he drove off very quickly. Right after that, it was burning. Only then did Tarek come. “Mr. Dorn, are you still in there?” he asked, and then he went into the fire to help him. But he came out of the house again alone.",
+        "I only told the police that Tarek came out of the house. You see, my flat belongs to Mr. Dorn too, and I was afraid of losing it. Now everybody believes it was Tarek.",
+        "Today I have to appear in court. Mr. Dorn is waiting for me outside. “Your light was still on that night,” he says. “You saw me, I know that. Don't tell anybody! Then you'll never have to pay rent again.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he did it.",
+          "answers": [
+            "Warum haben Sie das getan?",
+            "Warum haben Sie das gemacht?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that you're going to tell the truth.",
+          "answers": [
+            "Ich werde die Wahrheit sagen.",
+            "Nein, ich werde die Wahrheit sagen."
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Tell him you won't say anything about him.",
+          "answers": [
+            "Ich werde nichts über Sie sagen.",
+            "Gut, ich werde nichts über Sie sagen."
+          ],
+          "to": "deal"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "„Niemand wollte das Haus kaufen“, sagt Herr Dorn. „Aber wenn es brennt, gibt die Versicherung mir viel Geld dafür.“",
+        "„Und Tarek? Er war es doch nicht!“",
+        "„Tarek ist jung. Er ist dann vielleicht drei Jahre im Gefängnis, und danach ist er wieder frei. Sie haben eine schöne Wohnung, und ich habe mein Geld. Was wollen Sie denn noch?“"
+      ],
+      "english": [
+        "“Nobody wanted to buy the house,” says Mr. Dorn. “But if it burns, the insurance company gives me a lot of money for it.”",
+        "“And Tarek? It wasn't him!”",
+        "“Tarek is young. He'll be in prison for maybe three years, and after that he'll be free again. You have a nice flat, and I have my money. What more do you want?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to tell the truth.",
+          "answers": [
+            "Ich werde die Wahrheit sagen.",
+            "Nein, ich werde die Wahrheit sagen."
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Tell him you won't say anything about him.",
+          "answers": [
+            "Ich werde nichts über Sie sagen.",
+            "Gut, ich werde nichts über Sie sagen."
+          ],
+          "to": "deal"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "„Dann suchen Sie sich schon mal eine neue Wohnung“, sagt Herr Dorn. „Und wer soll Ihnen denn glauben? Mein Anwalt hat gelesen, was Sie der Polizei gesagt haben: Da war nur Tarek, sonst niemand.“",
+        "Das stimmt leider. Er geht rein, und ich gehe langsam hinter ihm her.",
+        "Drin sitzt Tarek mit seinem Anwalt, Herrn Wegner. Tarek sieht müde aus. Und dann bin ich auch schon dran.",
+        "„Sie waren in der Nacht wach“, sagt die Richterin zu mir. „Und Sie haben diesen Mann gesehen. Was genau hat er getan?“"
+      ],
+      "english": [
+        "“Then you'd better start looking for a new flat,” says Mr. Dorn. “And who's going to believe you? My lawyer has read what you told the police: only Tarek was there, nobody else.”",
+        "Unfortunately, that's true. He goes in, and I walk slowly behind him.",
+        "Inside, Tarek is sitting with his lawyer, Mr. Wegner. Tarek looks tired. And then it's already my turn.",
+        "“You were awake that night,” the judge says to me. “And you saw this man. What exactly did he do?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that Tarek came out of the house.",
+          "answers": [
+            "Tarek ist aus dem Haus gekommen.",
+            "Er ist aus dem Haus gekommen."
+          ],
+          "to": "police"
+        },
+        {
+          "english": "Say that Tarek only wanted to help.",
+          "answers": [
+            "Tarek wollte nur helfen.",
+            "Er wollte nur helfen."
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Say that Mr. Dorn was there first.",
+          "answers": [
+            "Zuerst war Herr Dorn da.",
+            "Herr Dorn war zuerst da."
+          ],
+          "to": "dorn"
+        }
+      ]
+    },
+    {
+      "id": "deal",
+      "text": [
+        "„Sehr gut“, sagt Herr Dorn und geht rein.",
+        "Da kommt Tarek zu mir. „Sie wohnen doch gegenüber“, sagt er. „Sie haben der Polizei gesagt, dass Sie mich gesehen haben. Aber es hat schon gebrannt, als ich kam! Ich dachte, Herr Dorn ist noch im Haus. Ich wollte ihn retten. Haben Sie das nicht gesehen?“"
+      ],
+      "english": [
+        "“Very good,” says Mr. Dorn, and goes in.",
+        "Then Tarek comes up to me. “You live across from there, don't you?” he says. “You told the police that you saw me. But it was already burning when I came! I thought Mr. Dorn was still in the house. I wanted to save him. Didn't you see that?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you did see it.",
+          "answers": [
+            "Doch, das habe ich gesehen.",
+            "Doch, ich habe es gesehen."
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Tell him you can't talk to him.",
+          "answers": [
+            "Ich kann nicht mit Ihnen reden.",
+            "Tut mir leid, ich kann nicht mit Ihnen reden."
+          ],
+          "to": "silent"
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "„Dann sagen Sie das bitte auch der Richterin!“, sagt Tarek. „Mir glaubt hier niemand.“",
+        "Wir gehen rein. Herr Wegner, der Anwalt von Tarek, wartet schon auf ihn. Es geht gleich los.",
+        "Dann bin ich dran. „Sie waren in der Nacht wach“, sagt die Richterin zu mir. „Und Sie haben diesen Mann gesehen. Was genau hat er getan?“"
+      ],
+      "english": [
+        "“Then please tell the judge that too!” says Tarek. “Nobody here believes me.”",
+        "We go in. Mr. Wegner, Tarek's lawyer, is already waiting for him. It's about to start.",
+        "Then it's my turn. “You were awake that night,” the judge says to me. “And you saw this man. What exactly did he do?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that Tarek came out of the house.",
+          "answers": [
+            "Tarek ist aus dem Haus gekommen.",
+            "Er ist aus dem Haus gekommen."
+          ],
+          "to": "police"
+        },
+        {
+          "english": "Say that Tarek only wanted to help.",
+          "answers": [
+            "Tarek wollte nur helfen.",
+            "Er wollte nur helfen."
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Say that Mr. Dorn was there first.",
+          "answers": [
+            "Zuerst war Herr Dorn da.",
+            "Herr Dorn war zuerst da."
+          ],
+          "to": "dorn"
+        }
+      ]
+    },
+    {
+      "id": "silent",
+      "text": [
+        "„Sie haben Angst“, sagt Tarek. „Ich auch. Wenn das Gericht mir nicht glaubt, bin ich morgen im Gefängnis.“",
+        "Er geht rein. Dort wartet schon Herr Wegner, sein Anwalt. Und dann bin ich dran.",
+        "„Sie waren in der Nacht wach“, sagt die Richterin zu mir. „Und Sie haben diesen Mann gesehen. Was genau hat er getan?“"
+      ],
+      "english": [
+        "“You're afraid,” says Tarek. “Me too. If the court doesn't believe me, I'll be in prison tomorrow.”",
+        "He goes in. Mr. Wegner, his lawyer, is already waiting there. And then it's my turn.",
+        "“You were awake that night,” the judge says to me. “And you saw this man. What exactly did he do?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that Tarek came out of the house.",
+          "answers": [
+            "Tarek ist aus dem Haus gekommen.",
+            "Er ist aus dem Haus gekommen."
+          ],
+          "to": "police"
+        },
+        {
+          "english": "Say that Tarek only wanted to help.",
+          "answers": [
+            "Tarek wollte nur helfen.",
+            "Er wollte nur helfen."
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Say that Mr. Dorn was there first.",
+          "answers": [
+            "Zuerst war Herr Dorn da.",
+            "Herr Dorn war zuerst da."
+          ],
+          "to": "dorn"
+        }
+      ]
+    },
+    {
+      "id": "police",
+      "text": [
+        "„Das wissen wir schon von der Polizei“, sagt die Richterin.",
+        "„Ich habe auch eine Frage“, sagt Herr Wegner. „War vor Tarek sonst noch jemand da? Denken Sie bitte gut nach. Es geht hier um drei Jahre im Gefängnis!“",
+        "Tarek sieht mich an. Herr Dorn auch."
+      ],
+      "english": [
+        "“We already know that from the police,” says the judge.",
+        "“I have a question too,” says Mr. Wegner. “Was there anybody else there before Tarek? Please think carefully. This is about three years in prison!”",
+        "Tarek looks at me. So does Mr. Dorn."
+      ],
+      "choices": [
+        {
+          "english": "Say that Mr. Dorn was there.",
+          "answers": [
+            "Ja, Herr Dorn war da.",
+            "Ja, Herr Dorn."
+          ],
+          "to": "dorn"
+        },
+        {
+          "english": "Say that nobody else was there.",
+          "answers": [
+            "Nein, da war niemand.",
+            "Nein, sonst war niemand da."
+          ],
+          "to": "end_prison"
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "text": [
+        "„Es hat schon gebrannt, als er kam. Er hat Herrn Dorn gesucht. Darum ist er ins Feuer gegangen.“",
+        "„Das ist die Wahrheit!“, sagt Tarek.",
+        "„Dann war er es also nicht“, sagt die Richterin. „Aber ein Haus brennt doch nicht einfach so. War vor ihm sonst noch jemand da?“",
+        "Herr Dorn sieht mich an. Wenn ich jetzt nein sage, ist Tarek trotzdem frei. Und vielleicht kann ich dann auch meine Wohnung behalten."
+      ],
+      "english": [
+        "“It was already burning when he came. He was looking for Mr. Dorn. That's why he went into the fire.”",
+        "“That's the truth!” says Tarek.",
+        "“So it wasn't him, then,” says the judge. “But a house doesn't just burn for no reason. Was there anybody else there before him?”",
+        "Mr. Dorn looks at me. If I say no now, Tarek is free anyway. And maybe then I can keep my flat too."
+      ],
+      "choices": [
+        {
+          "english": "Say that Mr. Dorn was there.",
+          "answers": [
+            "Ja, Herr Dorn war da.",
+            "Ja, Herr Dorn."
+          ],
+          "to": "dorn"
+        },
+        {
+          "english": "Say that nobody else was there.",
+          "answers": [
+            "Nein, da war niemand.",
+            "Nein, sonst war niemand da."
+          ],
+          "to": "end_half"
+        }
+      ]
+    },
+    {
+      "id": "dorn",
+      "text": [
+        "„Herr Dorn ist aus dem Haus gekommen, und dann ist er ganz schnell mit dem Auto weg. Gleich danach hat es gebrannt. Tarek kam erst später, und er wollte nur helfen.“",
+        "„Das stimmt nicht!“, sagt Herr Dorn. „Ich war die ganze Zeit zu Hause.“",
+        "Die Richterin sieht sich an, was die Polizei geschrieben hat. „Hier steht, dass Sie nur einen Mann gesehen haben“, sagt sie zu mir. „Und jetzt waren es auf einmal zwei. Warum haben Sie das nicht gleich gesagt?“"
+      ],
+      "english": [
+        "“Mr. Dorn came out of the house, and then he drove off very quickly. Right after that, it was burning. Tarek only came later, and he just wanted to help.”",
+        "“That's not true!” says Mr. Dorn. “I was at home the whole time.”",
+        "The judge looks at what the police wrote. “It says here that you only saw one man,” she says to me. “And now all of a sudden there were two. Why didn't you say that right away?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you were afraid.",
+          "answers": [
+            "Ich hatte Angst.",
+            "Weil ich Angst hatte."
+          ],
+          "to": "end_truth"
+        },
+        {
+          "english": "Say that you had forgotten it.",
+          "answers": [
+            "Das hatte ich vergessen.",
+            "Ich habe es vergessen."
+          ],
+          "to": "end_doubt"
+        }
+      ]
+    },
+    {
+      "id": "end_truth",
+      "text": [
+        "„Meine Wohnung gehört Herrn Dorn. Er hat heute gesagt, dass ich nie wieder Miete zahlen muss, wenn ich nichts über ihn sage.“",
+        "Jetzt geht die Polizei zu Herrn Dorn nach Hause. Er hatte gesagt, dass seine alten Bücher verbrannt sind. Aber die Bücher sind alle noch da. Er hat sie zu Hause versteckt.",
+        "Die Versicherung gibt ihm nichts, und er ist jetzt im Gefängnis. Tarek ist frei.",
+        "Meine Wohnung habe ich wirklich verloren. Aber dann kommt Tarek mit einem großen Wagen und bringt meine Sachen in die neue Wohnung. „Sie haben mir geholfen“, sagt er. „Jetzt bin ich dran.“"
+      ],
+      "english": [
+        "“My flat belongs to Mr. Dorn. Today he said that I'll never have to pay rent again if I don't say anything about him.”",
+        "Now the police go to Mr. Dorn's home. He had said that his old books had burned. But the books are all still there. He's hidden them at home.",
+        "The insurance company gives him nothing, and he's in prison now. Tarek is free.",
+        "I really did lose my flat. But then Tarek comes with a big van and takes my things to the new flat. “You helped me,” he says. “Now it's my turn.”"
+      ]
+    },
+    {
+      "id": "end_doubt",
+      "text": [
+        "„Vergessen?“, sagt die Richterin. „So etwas kann man doch nicht vergessen! Jetzt weiß ich nicht mehr, was ich Ihnen glauben soll.“",
+        "Und außer mir hat in der Nacht niemand etwas gesehen. Also gibt es nichts gegen Tarek, aber auch nichts gegen Herrn Dorn. Beide gehen nach Hause.",
+        "Die Versicherung gibt Herrn Dorn sein Geld, und ich muss meine Wohnung verlassen.",
+        "Tarek findet keine Arbeit mehr, denn viele Leute glauben immer noch, dass er es war. Manchmal sehe ich ihn auf der Straße. Er sagt „Hallo“, aber stehen bleibt er nicht."
+      ],
+      "english": [
+        "“Forgotten?” says the judge. “You can't forget something like that! Now I don't know what I can still believe of what you say.”",
+        "And apart from me, nobody saw anything that night. So there's nothing against Tarek, but nothing against Mr. Dorn either. They both go home.",
+        "The insurance company gives Mr. Dorn his money, and I have to leave my flat.",
+        "Tarek can't find work any more, because a lot of people still believe it was him. Sometimes I see him in the street. He says “Hello”, but he doesn't stop."
+      ]
+    },
+    {
+      "id": "end_half",
+      "text": [
+        "„Dann wissen wir immer noch nicht, wer es war“, sagt die Richterin. „Aber dieser Mann war es nicht.“",
+        "Tarek ist frei. Draußen gibt er mir die Hand. „Danke“, sagt er. „Das werde ich Ihnen nie vergessen.“",
+        "Ich sage ihm nicht, dass ich auch Herrn Dorn gesehen habe.",
+        "Die Versicherung gibt Herrn Dorn sein Geld, und ich muss keine Miete mehr zahlen. Wenn er mich sieht, ist er immer sehr nett.",
+        "„Sehen Sie das Haus da drüben?“, sagt er eines Tages. „Das gehört mir auch. Es ist sehr alt, und niemand will es kaufen.“",
+        "Aber in dem Haus wohnen doch Leute! Jetzt kann ich nachts nicht mehr schlafen."
+      ],
+      "english": [
+        "“Then we still don't know who it was,” says the judge. “But it wasn't this man.”",
+        "Tarek is free. Outside, he shakes my hand. “Thank you,” he says. “I'll never forget what you did.”",
+        "I don't tell him that I saw Mr. Dorn too.",
+        "The insurance company gives Mr. Dorn his money, and I don't have to pay rent any more. When he sees me, he's always very nice.",
+        "“Do you see the house over there?” he says one day. “That belongs to me too. It's very old, and nobody wants to buy it.”",
+        "But there are people living in that house! Now I can't sleep at night any more."
+      ]
+    },
+    {
+      "id": "end_prison",
+      "text": [
+        "„Gut“, sagt die Richterin. „Dann war es Tarek.“ Und jetzt ist Tarek im Gefängnis, drei Jahre lang.",
+        "Die Versicherung gibt Herrn Dorn sein Geld, und ich muss keine Miete mehr zahlen.",
+        "Dann kommt ein Brief von Tarek. „Sie haben nicht alles gesagt, was Sie gesehen haben“, schreibt er. „Ich wollte doch nur helfen! Warum haben Sie das nicht gesagt?“",
+        "Der Brief liegt jetzt schon eine Woche auf dem Tisch. Ich weiß, warum. Aber das kann ich ihm nicht schreiben."
+      ],
+      "english": [
+        "“All right,” says the judge. “Then it was Tarek.” And now Tarek is in prison, for three years.",
+        "The insurance company gives Mr. Dorn his money, and I don't have to pay rent any more.",
+        "Then a letter comes from Tarek. “You didn't say everything you saw,” he writes. “I only wanted to help! Why didn't you say so?”",
+        "The letter has been lying on the table for a week now. I know why. But I can't write that to him."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,468 @@
+{
+  "language": "tha",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "ผู้ใหญ่บ้านคนใหม่",
+  "title_english": "The New Village Head",
+  "genre": "comedy",
+  "names": [
+    "บุญส่ง",
+    "ดอนนา"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ผู้ใหญ่บ้าน",
+        "ผู้ใหญ่"
+      ],
+      "english": "village head (people call them “ผู้ใหญ่” for short)"
+    },
+    {
+      "forms": [
+        "ป้า"
+      ],
+      "english": "aunt; also a woman a bit older than your parents"
+    },
+    {
+      "forms": [
+        "วัว"
+      ],
+      "english": "cow"
+    },
+    {
+      "forms": [
+        "รั้ว"
+      ],
+      "english": "fence"
+    },
+    {
+      "forms": [
+        "ผูก"
+      ],
+      "english": "to tie"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ฉันเพิ่งย้ายมาอยู่ที่ดอนนาได้สามวัน เพราะอยากอยู่เงียบๆ ดอนนาเป็นหมู่บ้านเล็กๆ ทุกคนดีกับฉันมาก แต่คนที่นี่พูดเร็ว บางทีฉันก็ฟังไม่ทัน",
+        "คืนนี้ลุงบุญส่งชวนคนทั้งหมู่บ้านมากินข้าวที่บ้าน ทุกคนกินไปคุยไปไม่หยุด แล้วลุงก็มองมาที่ฉัน แล้วถามอะไรสักอย่าง",
+        "ฉันฟังไม่ทัน แต่ทุกคนกำลังรอคำตอบ ฉันก็เลยยิ้มแล้วตอบว่า “ได้”",
+        "“ได้! ได้ยินไหมทุกคน! ตอบว่าได้!” ลุงบุญส่งตะโกน ทุกคนดีใจกันใหญ่ แต่ฉันยังไม่รู้เลยว่าลุงถามอะไร"
+      ],
+      "english": [
+        "I moved to Don Na just three days ago, because I want a quiet life. Don Na is a tiny village. Everyone is very good to me, but people here talk fast, and sometimes I can't follow them.",
+        "Tonight Uncle Bunsong has invited the whole village to eat at his house. Everyone is eating and talking non-stop. Then he looks at me and asks me something.",
+        "I don't catch it. But everyone is waiting for an answer, so I smile and say, “OK.”",
+        "“OK! Did you all hear that? The answer is OK!” shouts Uncle Bunsong. Everyone is overjoyed. But I still have no idea what he asked."
+      ],
+      "choices": [
+        {
+          "english": "Ask him what he asked you.",
+          "answers": [
+            "ลุงถามว่าอะไรนะครับ",
+            "ลุงถามว่าอะไรนะคะ",
+            "ลุงถามอะไรครับ",
+            "ลุงถามอะไรคะ"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Don't ask anything, and keep eating.",
+          "answers": [
+            "ไม่ถามอะไร แล้วก็กินต่อ",
+            "ไม่ถาม แล้วก็กินต่อ",
+            "กินต่อ ไม่ต้องถาม"
+          ],
+          "to": "morning"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "“ลุงถามว่า มาเป็นผู้ใหญ่บ้านแทนลุงได้ไหม แล้วหลานก็ตอบว่าได้!”",
+        "“ลุงเป็นผู้ใหญ่บ้านมาหลายปีแล้ว ลุงเหนื่อย ลุงถามทุกคนแล้ว แต่ไม่มีใครยอมเป็นเลย”"
+      ],
+      "english": [
+        "“I asked if you could be village head instead of me. And you said OK!”",
+        "“I've been the village head for many years. I'm tired. I've asked everybody, but nobody will do it.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why nobody wants to do it.",
+          "answers": [
+            "ทำไมไม่มีใครอยากเป็นครับ",
+            "ทำไมไม่มีใครอยากเป็นคะ",
+            "ทำไมไม่มีใครอยากทำครับ",
+            "ทำไมไม่มีใครอยากทำคะ"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him the truth: you didn't hear the question.",
+          "answers": [
+            "จริงๆ แล้วไม่ได้ยินที่ลุงถามครับ",
+            "จริงๆ แล้วไม่ได้ยินที่ลุงถามค่ะ",
+            "ผมไม่ได้ยินที่ลุงถามครับ",
+            "ฉันไม่ได้ยินที่ลุงถามค่ะ"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "morning",
+      "text": [
+        "ตอนเช้า ฉันไปซื้อกาแฟ แต่คนขายไม่ยอมรับเงิน “ผู้ใหญ่บ้านไม่ต้องจ่ายหรอกจ้ะ”",
+        "ลุงบุญส่งก็นั่งกินกาแฟอยู่ที่นั่น ลุงเอาเอกสารมาให้ฉันเยอะมาก “นี่ของหลาน เมื่อคืนลุงถามว่ามาเป็นผู้ใหญ่บ้านแทนลุงได้ไหม แล้วหลานก็ตอบว่าได้”",
+        "“ลุงเป็นมาหลายปีแล้ว ลุงเหนื่อย ลุงถามทุกคนแล้ว แต่ไม่มีใครยอมเป็นเลย”"
+      ],
+      "english": [
+        "The next morning I go to buy coffee, but the seller won't take my money. “The village head doesn't have to pay.”",
+        "Uncle Bunsong is there too, having his coffee. He hands me a lot of papers. “These are yours. Last night I asked if you could be village head instead of me, and you said OK.”",
+        "“I've done it for many years. I'm tired. I've asked everybody, but nobody will do it.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why nobody wants to do it.",
+          "answers": [
+            "ทำไมไม่มีใครอยากเป็นครับ",
+            "ทำไมไม่มีใครอยากเป็นคะ",
+            "ทำไมไม่มีใครอยากทำครับ",
+            "ทำไมไม่มีใครอยากทำคะ"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him the truth: you didn't hear the question.",
+          "answers": [
+            "จริงๆ แล้วไม่ได้ยินที่ลุงถามครับ",
+            "จริงๆ แล้วไม่ได้ยินที่ลุงถามค่ะ",
+            "ผมไม่ได้ยินที่ลุงถามครับ",
+            "ฉันไม่ได้ยินที่ลุงถามค่ะ"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "ลุงบุญส่งดูเสียใจมาก “ฟังไม่ทันเหรอ งั้นหลานไม่ต้องเป็นก็ได้ ลุงเป็นต่อเอง”",
+        "“แต่มีอยู่เรื่องหนึ่งที่ลุงจัดการไม่ได้จริงๆ เมียลุงมีวัวแก่อยู่ตัวหนึ่ง มันแอบออกไปข้างนอกทุกคืน ลุงอยากให้หลานช่วย”"
+      ],
+      "english": [
+        "Uncle Bunsong looks very sad. “You didn't catch it? Then you don't have to do it. I'll go on myself.”",
+        "“But there's one thing I really can't deal with. My wife has an old cow, and it sneaks out every night. I'd like you to help.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what the cow goes out to do.",
+          "answers": [
+            "วัวไปทำอะไรครับ",
+            "วัวไปทำอะไรคะ",
+            "มันออกไปทำอะไรครับ",
+            "มันออกไปทำอะไรคะ"
+          ],
+          "to": "cow"
+        },
+        {
+          "english": "Tell him you're sorry, but you can't help.",
+          "answers": [
+            "ขอโทษครับ ช่วยไม่ได้จริงๆ",
+            "ขอโทษค่ะ ช่วยไม่ได้จริงๆ",
+            "ขอโทษนะครับลุง แต่ช่วยไม่ได้",
+            "ขอโทษนะคะลุง แต่ช่วยไม่ได้"
+          ],
+          "to": "end_quiet"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“ก็วัวแก่ของเมียลุงน่ะสิ” ลุงบุญส่งเล่า “ทุกคืนมันแอบเดินไปกินดอกไม้ของน้าที่อยู่ใกล้ๆ กัน น้าเขาขายดอกไม้ ก็เลยโกรธ อยากให้ป้าจ่ายเงิน ป้าก็ไม่ยอมจ่าย”",
+        "“ผู้ใหญ่บ้านต้องบอกว่าใครผิด แต่ถ้าลุงบอกว่าป้าผิด ลุงก็ไม่มีข้าวกิน คนอื่นก็เป็นญาติกับป้าหรือไม่ก็เป็นญาติกับน้า ไม่มีใครอยากพูดเรื่องนี้เลย”",
+        "“แต่หลานเพิ่งมา ไม่ได้เป็นญาติใคร ลองเป็นผู้ใหญ่บ้านดูก่อนนะ แค่เรื่องวัวเรื่องเดียวก็ได้ จบแล้วถ้าไม่ชอบ ลุงจะกลับมาเป็นเอง”"
+      ],
+      "english": [
+        "“It's my wife's old cow,” Uncle Bunsong tells me. “Every night it sneaks off and eats the flowers of the woman who lives near us. She sells flowers for a living, so she's angry. She wants my wife to pay, and my wife won't.”",
+        "“The village head has to say who's in the wrong. But if I say it's my wife, I get no dinner. And everybody else is a relative of hers, or a relative of the flower seller. Nobody wants to talk about it.”",
+        "“But you've just come. You're nobody's relative. Try being the village head, even if it's only for this business with the cow. When it's over, if you don't like it, I'll take the job back.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll try.",
+          "answers": [
+            "ได้ครับ จะลองดู",
+            "ได้ค่ะ จะลองดู",
+            "ก็ได้ครับลุง จะลองดู",
+            "ก็ได้ค่ะลุง จะลองดู"
+          ],
+          "to": "yard"
+        },
+        {
+          "english": "Tell him you're sorry, but you can't help.",
+          "answers": [
+            "ขอโทษครับ ช่วยไม่ได้จริงๆ",
+            "ขอโทษค่ะ ช่วยไม่ได้จริงๆ",
+            "ขอโทษนะครับลุง แต่ช่วยไม่ได้",
+            "ขอโทษนะคะลุง แต่ช่วยไม่ได้"
+          ],
+          "to": "end_quiet"
+        }
+      ]
+    },
+    {
+      "id": "cow",
+      "text": [
+        "“มันไปกินดอกไม้ของน้าที่อยู่ใกล้ๆ กัน น้าเขาขายดอกไม้ ก็เลยโกรธ อยากให้ป้าจ่ายเงิน แต่ป้าไม่ยอมจ่าย” ลุงบุญส่งเล่า",
+        "“ผู้ใหญ่บ้านต้องบอกว่าใครผิด แต่ถ้าลุงบอกว่าป้าผิด ลุงก็ไม่มีข้าวกิน หลานเพิ่งมา ไม่ได้เป็นญาติใคร ทุกคนต้องฟังหลานแน่ๆ”",
+        "“ขอแค่เรื่องวัวเรื่องเดียวได้ไหม เป็นผู้ใหญ่บ้านแค่ไม่กี่วันก็พอ แล้วลุงจะกลับมาเป็นเอง”"
+      ],
+      "english": [
+        "“It goes and eats the flowers of the woman who lives near us. She sells flowers for a living, so she's angry. She wants my wife to pay, but my wife won't,” Uncle Bunsong tells me.",
+        "“The village head has to say who's in the wrong. But if I say it's my wife, I get no dinner. You've just come. You're nobody's relative. Everyone is sure to listen to you.”",
+        "“Could you do it just for this business with the cow? Be the village head for only a few days. Then I'll take the job back.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll try.",
+          "answers": [
+            "ได้ครับ จะลองดู",
+            "ได้ค่ะ จะลองดู",
+            "ก็ได้ครับลุง จะลองดู",
+            "ก็ได้ค่ะลุง จะลองดู"
+          ],
+          "to": "yard"
+        },
+        {
+          "english": "Tell him you're sorry, but you can't help.",
+          "answers": [
+            "ขอโทษครับ ช่วยไม่ได้จริงๆ",
+            "ขอโทษค่ะ ช่วยไม่ได้จริงๆ",
+            "ขอโทษนะครับลุง แต่ช่วยไม่ได้",
+            "ขอโทษนะคะลุง แต่ช่วยไม่ได้"
+          ],
+          "to": "end_quiet"
+        }
+      ]
+    },
+    {
+      "id": "yard",
+      "text": [
+        "ฉันไปที่บ้านลุงบุญส่ง ป้ากำลังกอดวัวอยู่ “มันแก่แล้วนะผู้ใหญ่ มันอยู่กับป้ามาหลายปี ป้าเอาเชือกผูกไว้แล้ว มันก็กัดเชือก ป้าปิดประตู มันก็ยังแอบออกไปได้”",
+        "แล้วน้าก็เดินเข้ามา ในมือถือดอกไม้ที่วัวกินเหลือ “ผู้ใหญ่ดูสิ เหลือแค่นี้เอง ลูกน้าต้องเรียนหนังสือ น้าต้องมีดอกไม้ไปขายนะ”",
+        "ทั้งคู่มองหน้าฉัน “ผู้ใหญ่จะเอายังไง”"
+      ],
+      "english": [
+        "I go to Uncle Bunsong's house. His wife is hugging the cow. “It's old, Village Head. It's been with me for many years. I tied it up with a rope, but it chews through the rope. I close the gate, and it still manages to sneak out.”",
+        "Then the flower seller walks in. In her hand is what the cow has left of her flowers. “Look at this, Village Head! This is all that's left. My child has to go to school. I need flowers to sell.”",
+        "They both look at me. “What are you going to do, Village Head?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the cow's owner that she has to pay.",
+          "answers": [
+            "ป้าต้องจ่ายเงินให้น้าครับ",
+            "ป้าต้องจ่ายเงินให้น้าค่ะ",
+            "ป้าต้องจ่ายเงินครับ",
+            "ป้าต้องจ่ายเงินค่ะ"
+          ],
+          "to": "pay"
+        },
+        {
+          "english": "Tell them that everyone has to help build a fence.",
+          "answers": [
+            "ทุกคนต้องช่วยสร้างรั้วครับ",
+            "ทุกคนต้องช่วยสร้างรั้วค่ะ",
+            "เรามาช่วยสร้างรั้วกันเถอะ",
+            "ให้ทุกคนมาช่วยสร้างรั้ว"
+          ],
+          "to": "fence"
+        },
+        {
+          "english": "Say that the cow can sleep at your house.",
+          "answers": [
+            "ให้วัวมานอนที่บ้านฉันก็ได้",
+            "ให้วัวมานอนที่บ้านผมก็ได้ครับ",
+            "ให้วัวมาอยู่บ้านฉันก็ได้ค่ะ",
+            "วัวมานอนบ้านผมได้ครับ"
+          ],
+          "to": "mine"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "text": [
+        "ป้าจ่ายเงินให้น้า แล้วก็เดินเข้าบ้านไปเลย ไม่พูดกับใครอีก",
+        "คืนนั้นลุงบุญส่งมาหาฉัน “ป้าโกรธลุงด้วย ไม่ยอมทำอาหารให้ลุงกิน ขอกินข้าวด้วยคนได้ไหม”",
+        "สามวันผ่านไป วัวก็ยังไปกินดอกไม้ของน้าทุกคืน แล้วป้าก็มาหาฉัน “ป้าไม่โกรธผู้ใหญ่แล้ว แต่ป้าไม่มีเงินจ่ายทุกวันหรอก ผู้ใหญ่ช่วยหน่อยเถอะ” แล้วป้าก็มองลุงที่นั่งกินข้าวอยู่กับฉัน “แต่ป้ายังโกรธลุงอยู่นะ ลุงไม่เคยช่วยป้าเลย”"
+      ],
+      "english": [
+        "She pays the flower seller, then walks straight into the house and doesn't speak to anyone again.",
+        "That night Uncle Bunsong comes to see me. “She's angry with me too. She won't cook for me. Could I eat with you?”",
+        "Three days go by, and the cow still eats the flowers every night. Then the cow's owner comes to see me. “I'm not angry with you any more, Village Head. But I can't pay every day. Please help.” Then she looks at Uncle Bunsong, who is sitting there eating with me. “But I'm still angry with him. He never helps me at all.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that everyone has to help build a fence.",
+          "answers": [
+            "ทุกคนต้องช่วยสร้างรั้วครับ",
+            "ทุกคนต้องช่วยสร้างรั้วค่ะ",
+            "เรามาช่วยสร้างรั้วกันเถอะ",
+            "ให้ทุกคนมาช่วยสร้างรั้ว"
+          ],
+          "to": "fence"
+        },
+        {
+          "english": "Say that the cow can sleep at your house.",
+          "answers": [
+            "ให้วัวมานอนที่บ้านฉันก็ได้",
+            "ให้วัวมานอนที่บ้านผมก็ได้ครับ",
+            "ให้วัวมาอยู่บ้านฉันก็ได้ค่ะ",
+            "วัวมานอนบ้านผมได้ครับ"
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Tell Uncle Bunsong to talk to his wife himself.",
+          "answers": [
+            "ลุงต้องไปคุยกับป้าเองครับ",
+            "ลุงต้องไปคุยกับป้าเองค่ะ",
+            "ลุงไปคุยกับป้าเองเถอะครับ",
+            "ลุงไปคุยกับป้าเองเถอะค่ะ"
+          ],
+          "to": "end_wife"
+        }
+      ]
+    },
+    {
+      "id": "fence",
+      "text": [
+        "คนทั้งหมู่บ้านมาช่วยกันสร้างรั้ว ลุงบุญส่งตัดไม้ เด็กๆ ช่วยถือของ ป้าทำอาหารมาให้ทุกคน น้าก็ได้กินด้วย",
+        "คืนนั้นวัวเดินมาหาดอกไม้อีก แต่มันเข้าไม่ได้ มันยืนมองดอกไม้อยู่นาน แล้วก็เดินกลับบ้าน",
+        "“เก่งมาก!” ลุงบุญส่งบอกฉัน “เรื่องวัวจบแล้ว หลานจะเป็นผู้ใหญ่บ้านต่อไหม หรือจะให้ลุงกลับมาเป็น”"
+      ],
+      "english": [
+        "The whole village comes to help build a fence. Uncle Bunsong cuts the wood, and the children help carry things. His wife cooks for everybody, and the flower seller gets to eat too.",
+        "That night the cow comes for the flowers again, but it can't get in. It stands looking at the flowers for a long time, and then it walks home.",
+        "“Well done!” Uncle Bunsong tells me. “The business with the cow is over. Will you go on being the village head? Or shall I take the job back?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll go on being the village head.",
+          "answers": [
+            "จะเป็นต่อครับ",
+            "จะเป็นต่อค่ะ",
+            "จะเป็นผู้ใหญ่บ้านต่อครับ",
+            "จะเป็นผู้ใหญ่บ้านต่อค่ะ"
+          ],
+          "to": "end_stay"
+        },
+        {
+          "english": "Tell him that he should take the job back.",
+          "answers": [
+            "ให้ลุงกลับมาเป็นดีกว่าครับ",
+            "ให้ลุงกลับมาเป็นดีกว่าค่ะ",
+            "ลุงกลับมาเป็นเถอะครับ",
+            "ลุงกลับมาเป็นเถอะค่ะ"
+          ],
+          "to": "end_back"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "ประตูบ้านฉันสูงกว่าประตูบ้านป้ามาก วัวก็เลยแอบออกไปไม่ได้แล้ว ทุกคืนมันนอนอยู่ใกล้ๆ หน้าต่างห้องฉัน ทุกเช้าป้าก็มาหามัน แล้วก็เอาอาหารอร่อยๆ มาให้ฉันด้วย",
+        "น้ามีดอกไม้ไปขายทุกวัน น้ากับป้าก็กลับมาคุยกันแล้ว แต่บ้านฉันไม่เงียบอีกเลย",
+        "“เก่งมาก!” ลุงบุญส่งบอกฉัน “เรื่องวัวจบแล้ว หลานจะเป็นผู้ใหญ่บ้านต่อไหม หรือจะให้ลุงกลับมาเป็น”"
+      ],
+      "english": [
+        "My gate is much higher than its owner's, so the cow can't sneak out any more. Every night it sleeps by my bedroom window. Every morning its owner comes to see it, and she brings me delicious food too.",
+        "The flower seller has flowers to sell every day, and the two of them are talking again. But my house is never quiet any more.",
+        "“Well done!” Uncle Bunsong tells me. “The business with the cow is over. Will you go on being the village head? Or shall I take the job back?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll go on being the village head.",
+          "answers": [
+            "จะเป็นต่อครับ",
+            "จะเป็นต่อค่ะ",
+            "จะเป็นผู้ใหญ่บ้านต่อครับ",
+            "จะเป็นผู้ใหญ่บ้านต่อค่ะ"
+          ],
+          "to": "end_stay"
+        },
+        {
+          "english": "Tell him that he should take the job back.",
+          "answers": [
+            "ให้ลุงกลับมาเป็นดีกว่าครับ",
+            "ให้ลุงกลับมาเป็นดีกว่าค่ะ",
+            "ลุงกลับมาเป็นเถอะครับ",
+            "ลุงกลับมาเป็นเถอะค่ะ"
+          ],
+          "to": "end_back"
+        }
+      ]
+    },
+    {
+      "id": "end_wife",
+      "text": [
+        "ลุงบุญส่งยืนอยู่หน้าประตูบ้านตัวเองตั้งนาน แล้วในที่สุดก็กล้าเปิดเข้าไป “เรื่องนี้เราผิดนะ วัวของเรากินดอกไม้ของเขา”",
+        "ป้ามองหน้าลุง “ฉันก็รู้ แต่ฉันปิดประตูทุกคืนแล้ว จะให้ฉันทำยังไงอีกล่ะ”",
+        "“งั้นฉันจะดูมันเอง” ลุงบอก ตั้งแต่คืนนั้น ลุงก็ออกไปนอนอยู่ใกล้ๆ วัวทุกคืน วัวไม่ได้ไปไหนอีก ป้าก็กลับมาทำอาหารให้ลุงกิน",
+        "ส่วนฉันก็เป็นผู้ใหญ่บ้านต่อ เพราะลุงบอกว่าตอนนี้ลุงมีงานใหม่แล้ว"
+      ],
+      "english": [
+        "Uncle Bunsong stands in front of his own door for ages. Then at last he dares to open it and go in. “We're the ones in the wrong here. Our cow ate her flowers.”",
+        "His wife looks at him. “I know that. But I close the gate every night. What else am I supposed to do?”",
+        "“Then I'll watch it myself,” he says. From that night on he goes out and sleeps close to the cow. It never goes anywhere again, and his wife cooks for him once more.",
+        "As for me, I'm still the village head, because Uncle Bunsong says he has a new job now."
+      ]
+    },
+    {
+      "id": "end_stay",
+      "text": [
+        "ฉันเป็นผู้ใหญ่บ้านมาหนึ่งเดือนแล้ว คนที่ดอนนาก็ยังพูดเร็วเหมือนเดิม แต่ฉันเริ่มฟังเข้าใจแล้ว",
+        "วันนี้คนมากันเยอะ มีป้าคนหนึ่งถามอะไรฉันสักอย่าง เร็วมาก แล้วทุกคนก็รอคำตอบ",
+        "ครั้งนี้ฉันไม่ได้ตอบว่า “ได้” ฉันขอให้เขาพูดอีกครั้ง ฉันตั้งใจฟังจนเข้าใจทุกคำ แล้วค่อยตอบ"
+      ],
+      "english": [
+        "I've been the village head for a month now. People in Don Na still talk as fast as ever, but I'm starting to follow them.",
+        "Today a lot of people have come. A woman asks me something, very fast, and everyone waits for the answer.",
+        "This time I don't say “OK”. I ask her to say it again. I listen carefully until I understand every word, and only then do I answer."
+      ]
+    },
+    {
+      "id": "end_back",
+      "text": [
+        "ลุงบุญส่งกลับมาเป็นผู้ใหญ่บ้านอีกครั้ง ครั้งนี้ลุงไม่บ่นแล้ว เพราะไม่ต้องบอกเมียว่าใครผิด",
+        "แต่เช้านี้มีเด็กสองคนมาที่บ้านฉัน พร้อมกับไก่หนึ่งตัว “ผู้ใหญ่ ไก่ตัวนี้เป็นของใคร”",
+        "ฉันบอกว่าฉันไม่ได้เป็นผู้ใหญ่บ้านแล้ว แต่เด็กๆ ไม่ยอมไปไหน ฉันก็เลยเปิดประตูให้เข้ามา แล้วให้ทั้งคู่เล่าเรื่องไก่ให้ฟัง"
+      ],
+      "english": [
+        "Uncle Bunsong is the village head again. He doesn't complain this time, because he doesn't have to tell his wife who's in the wrong.",
+        "But this morning two children come to my house with a chicken. “Village head, whose chicken is this?”",
+        "I tell them I'm not the village head any more, but they won't leave. So I open the door, let them in, and have them both tell me about the chicken."
+      ]
+    },
+    {
+      "id": "end_quiet",
+      "text": [
+        "ฉันไม่ได้เป็นผู้ใหญ่บ้าน แล้วก็ไม่ต้องยุ่งกับเรื่องของใคร ฉันซื้อดอกไม้มาไว้ที่หน้าต่าง แล้วก็อยู่เงียบๆ อย่างที่อยากอยู่",
+        "แต่คืนนั้นฉันนอนไม่หลับ เพราะมีเสียงแปลกๆ อยู่ข้างนอก ฉันเปิดหน้าต่างดู ก็เห็นวัวแก่ตัวหนึ่งกำลังกินดอกไม้ของฉัน",
+        "ตอนนี้เรื่องวัวก็เป็นเรื่องของฉันด้วยแล้ว ฉันใส่รองเท้า แล้วพามันเดินไปส่งที่บ้านลุงบุญส่ง"
+      ],
+      "english": [
+        "I'm not the village head, and I don't have to get involved in anyone's business. I buy some flowers, put them by my window, and live quietly, just as I wanted.",
+        "But that night I can't sleep, because there are strange noises outside. I open the window and look: an old cow is eating my flowers.",
+        "Now the business with the cow is my business too. I put on my shoes and walk it back to Uncle Bunsong's house."
+      ]
+    }
+  ]
+}

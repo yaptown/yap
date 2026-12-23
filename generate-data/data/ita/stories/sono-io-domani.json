@@ -1,0 +1,502 @@
+{
+  "language": "ita",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "Sono io, domani",
+  "title_english": "It's Me, Tomorrow",
+  "genre": "science fiction",
+  "names": [
+    "Chiara",
+    "Stefano",
+    "Giulia"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "telefono"
+      ],
+      "english": "telephone"
+    },
+    {
+      "forms": [
+        "lettera"
+      ],
+      "english": "letter"
+    },
+    {
+      "forms": [
+        "chiama",
+        "chiamo",
+        "chiamare"
+      ],
+      "english": "calls"
+    },
+    {
+      "forms": [
+        "dare",
+        "dato"
+      ],
+      "english": "to give"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Mi chiamo Chiara. Stasera vado alla festa di Giulia. Alla festa c'è anche Stefano, il mio migliore amico.",
+        "Io lo amo, ma lui non lo sa. Non riesco a parlare d'amore con lui, così ho qui una lettera. È per Stefano, e dentro c'è la verità.",
+        "Sono le sei. Il telefono!",
+        "«Chi è?»",
+        "«Chiara, sono io. Io sono te, domani. Qui è già domani, e ti chiamo per dire una cosa importante».",
+        "Parla come me. Parla proprio come me!",
+        "«Stasera non dare la lettera a Stefano!»"
+      ],
+      "english": [
+        "My name is Chiara. Tonight I'm going to Giulia's party. Stefano, my best friend, is going to be at the party too.",
+        "I love him, but he doesn't know. I can't manage to talk about love with him, so I have a letter here. It's for Stefano, and the truth is in it.",
+        "It's six o'clock. The telephone!",
+        "“Who is it?”",
+        "“Chiara, it's me. I'm you, tomorrow. It's already tomorrow here, and I'm calling to tell you something important.”",
+        "She talks like me. She talks exactly like me!",
+        "“Don't give Stefano the letter tonight!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her how she knows about the letter.",
+          "answers": [
+            "Come sai della lettera?",
+            "Come fai a sapere della lettera?",
+            "E tu come lo sai?"
+          ],
+          "to": "how"
+        },
+        {
+          "english": "Ask her why not.",
+          "answers": [
+            "Perché no?",
+            "E perché no?",
+            "Perché?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "how",
+      "text": [
+        "«Nessuno sa della lettera! E tu come lo sai?»",
+        "«Lo so perché sono te. Per te è ancora oggi. Per me è già domani, e ieri sera, alla festa, ho dato la lettera a Stefano».",
+        "È vero: della lettera so solo io. Allora la donna al telefono sono proprio io."
+      ],
+      "english": [
+        "“Nobody knows about the letter! How do you know?”",
+        "“I know because I'm you. For you it's still today. For me it's already tomorrow, and last night, at the party, I gave Stefano the letter.”",
+        "It's true: I'm the only one who knows about the letter. So the woman on the telephone really is me."
+      ],
+      "choices": [
+        {
+          "english": "Ask her what happened at the party.",
+          "answers": [
+            "Cosa è successo alla festa?",
+            "Che cosa è successo?",
+            "E cosa è successo?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that you still want to give Stefano the letter.",
+          "answers": [
+            "Voglio dare la lettera a Stefano.",
+            "Voglio ancora dare la lettera a Stefano."
+          ],
+          "to": "party_letter"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "«Ieri sera ho dato la lettera a Stefano. Lui è andato fuori con la lettera, senza dire niente. Io ero ancora dentro, ad aspettare, perché avevo paura di andare da lui. Ma Stefano non è tornato».",
+        "«E oggi?»",
+        "«Oggi non mi ha chiamato. Era il mio migliore amico, e adesso non mi parla più!»",
+        "Poi, più niente: al telefono non c'è più nessuno. E io devo andare alla festa."
+      ],
+      "english": [
+        "“Last night I gave Stefano the letter. He went outside with the letter, without saying anything. I was still inside, waiting, because I was afraid to go to him. But Stefano didn't come back.”",
+        "“And today?”",
+        "“Today he hasn't called me. He was my best friend, and now he doesn't talk to me anymore!”",
+        "Then, nothing more: there's nobody on the telephone anymore. And I have to go to the party."
+      ],
+      "choices": [
+        {
+          "english": "Take the letter: you still want to give it to Stefano.",
+          "answers": [
+            "Voglio dare la lettera a Stefano.",
+            "Voglio ancora dare la lettera a Stefano."
+          ],
+          "to": "party_letter"
+        },
+        {
+          "english": "Leave the letter at home.",
+          "answers": [
+            "Vado senza la lettera.",
+            "Vado alla festa senza la lettera."
+          ],
+          "to": "party_home"
+        }
+      ]
+    },
+    {
+      "id": "party_letter",
+      "text": [
+        "Vado alla festa con la lettera. Stefano è già lì.",
+        "«Chiara, finalmente!» dice Stefano. «Devo parlare con te. Giulia mi ha chiesto di uscire con lei domani. Tu che dici?»",
+        "Giulia lavora con lui. È bella, e a lui piace parlare con lei."
+      ],
+      "english": [
+        "I go to the party with the letter. Stefano is already there.",
+        "“Chiara, at last!” says Stefano. “I have to talk to you. Giulia asked me to go out with her tomorrow. What do you say?”",
+        "Giulia works with him. She's pretty, and he likes talking to her."
+      ],
+      "choices": [
+        {
+          "english": "Give him the letter.",
+          "answers": [
+            "Ho una lettera per te.",
+            "Questa lettera è per te."
+          ],
+          "to": "reads"
+        },
+        {
+          "english": "Tell him that he should go out with Giulia.",
+          "answers": [
+            "Dovresti uscire con Giulia.",
+            "Devi uscire con Giulia.",
+            "Dovresti uscire con lei."
+          ],
+          "to": "giulia"
+        }
+      ]
+    },
+    {
+      "id": "party_home",
+      "text": [
+        "Vado alla festa senza la lettera. Stefano è già lì.",
+        "«Chiara, finalmente!» dice Stefano. «Devo parlare con te. Giulia mi ha chiesto di uscire con lei domani. Tu che dici?»",
+        "Giulia lavora con lui. È bella, e a lui piace parlare con lei."
+      ],
+      "english": [
+        "I go to the party without the letter. Stefano is already there.",
+        "“Chiara, at last!” says Stefano. “I have to talk to you. Giulia asked me to go out with her tomorrow. What do you say?”",
+        "Giulia works with him. She's pretty, and he likes talking to her."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you love him.",
+          "answers": [
+            "Ti amo.",
+            "Io ti amo.",
+            "Ti amo, Stefano."
+          ],
+          "to": "says"
+        },
+        {
+          "english": "Tell him that he should go out with Giulia.",
+          "answers": [
+            "Dovresti uscire con Giulia.",
+            "Devi uscire con Giulia.",
+            "Dovresti uscire con lei."
+          ],
+          "to": "giulia"
+        }
+      ]
+    },
+    {
+      "id": "says",
+      "text": [
+        "«Me?» dice Stefano. «Ma siamo amici da sempre! E perché io non ne so niente?»"
+      ],
+      "english": [
+        "“Me?” says Stefano. “But we've always been friends! And why don't I know anything about it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you were afraid.",
+          "answers": [
+            "Avevo paura.",
+            "Perché avevo paura."
+          ],
+          "to": "end_love"
+        },
+        {
+          "english": "Tell him that it isn't true: you're just friends.",
+          "answers": [
+            "Non è vero. Siamo solo amici.",
+            "No, siamo solo amici."
+          ],
+          "to": "end_friends"
+        }
+      ]
+    },
+    {
+      "id": "reads",
+      "text": [
+        "Stefano va fuori con la lettera, senza dire niente.",
+        "Io sono ancora dentro, con Giulia e i suoi amici. Dalla porta lo posso vedere: è lì fuori, da solo, con la mia lettera.",
+        "Ho paura."
+      ],
+      "english": [
+        "Stefano goes outside with the letter, without saying anything.",
+        "I'm still inside, with Giulia and her friends. I can see him from the door: he's out there, alone, with my letter.",
+        "I'm afraid."
+      ],
+      "choices": [
+        {
+          "english": "Go outside to him.",
+          "answers": [
+            "Vado fuori anch'io.",
+            "Vado da lui.",
+            "Voglio andare da lui."
+          ],
+          "to": "outside"
+        },
+        {
+          "english": "Wait for him inside.",
+          "answers": [
+            "Voglio aspettare dentro.",
+            "Voglio aspettare qui.",
+            "Voglio aspettare Stefano qui dentro."
+          ],
+          "to": "nextday"
+        }
+      ]
+    },
+    {
+      "id": "outside",
+      "text": [
+        "Vado fuori anch'io.",
+        "«Scusa» dice Stefano. «Dentro ci sono tutti. Volevo leggere la tua lettera da solo».",
+        "«E ora?»",
+        "«Ora ho finito. È tutto vero, Chiara?»"
+      ],
+      "english": [
+        "I go outside too.",
+        "“Sorry,” says Stefano. “Everyone's in there. I wanted to read your letter alone.”",
+        "“And now?”",
+        "“Now I've finished. Is it all true, Chiara?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes: you love him.",
+          "answers": [
+            "Sì, ti amo.",
+            "Sì, è tutto vero.",
+            "Sì. Ti amo, Stefano."
+          ],
+          "to": "end_love"
+        },
+        {
+          "english": "Ask him if you're still friends.",
+          "answers": [
+            "Siamo ancora amici?",
+            "Sei ancora mio amico?"
+          ],
+          "to": "end_time"
+        }
+      ]
+    },
+    {
+      "id": "giulia",
+      "text": [
+        "«Va bene» dice Stefano, e va a parlare con Giulia.",
+        "Il telefono! Sono ancora io, quella di domani.",
+        "«Chiara, che hai fatto? Oggi Stefano è con Giulia, e io sono a casa da sola!»",
+        "«Ma per te la lettera era un errore!»",
+        "«Lo so. Ma questo è un errore più grande. Stefano è felice con lei, e non sa che io lo amo»."
+      ],
+      "english": [
+        "“All right,” says Stefano, and he goes to talk to Giulia.",
+        "The telephone! It's me again, the one from tomorrow.",
+        "“Chiara, what have you done? Today Stefano is with Giulia, and I'm at home alone!”",
+        "“But you thought the letter was a mistake!”",
+        "“I know. But this is a bigger mistake. Stefano is happy with her, and he doesn't know that I love him.”"
+      ],
+      "choices": [
+        {
+          "english": "Go and tell Stefano that you love him.",
+          "answers": [
+            "Stefano, ti amo.",
+            "Ti amo, Stefano.",
+            "Voglio dire a Stefano che lo amo."
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Tell her that you don't want to do anything.",
+          "answers": [
+            "Non voglio fare niente.",
+            "Io non voglio fare niente."
+          ],
+          "to": "end_giulia"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "Vado da Stefano.",
+        "«Stefano, ti amo».",
+        "«Me?» dice lui. «Ma per te dovrei uscire con Giulia! Perché?»"
+      ],
+      "english": [
+        "I go to Stefano.",
+        "“Stefano, I love you.”",
+        "“Me?” he says. “But according to you I should go out with Giulia! Why?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you were afraid.",
+          "answers": [
+            "Avevo paura.",
+            "Perché avevo paura."
+          ],
+          "to": "end_love"
+        },
+        {
+          "english": "Tell him that it isn't true: you're just friends.",
+          "answers": [
+            "Non è vero. Siamo solo amici.",
+            "No, siamo solo amici."
+          ],
+          "to": "end_friends"
+        }
+      ]
+    },
+    {
+      "id": "nextday",
+      "text": [
+        "Dopo un'ora vado fuori, ma Stefano non è più lì. Così vado a casa da sola.",
+        "Il giorno dopo, alle sei, Stefano ancora non mi ha chiamato, e io sono molto triste.",
+        "Il telefono è qui. Posso chiamare Stefano, o posso chiamare me: la Chiara di ieri."
+      ],
+      "english": [
+        "After an hour I go outside, but Stefano isn't there anymore. So I go home alone.",
+        "The next day, at six o'clock, Stefano still hasn't called me, and I'm very sad.",
+        "The telephone is here. I can call Stefano, or I can call myself: the Chiara of yesterday."
+      ],
+      "choices": [
+        {
+          "english": "Call Stefano.",
+          "answers": [
+            "Voglio chiamare Stefano.",
+            "Chiamo Stefano.",
+            "Devo chiamare Stefano."
+          ],
+          "to": "end_call"
+        },
+        {
+          "english": "Call the Chiara of yesterday.",
+          "answers": [
+            "Voglio chiamare la Chiara di ieri.",
+            "Chiamo la Chiara di ieri."
+          ],
+          "to": "end_yesterday"
+        }
+      ]
+    },
+    {
+      "id": "end_love",
+      "text": [
+        "«Ti amo anch'io» dice Stefano. «Ti amo da molto tempo. Domani non voglio uscire con Giulia. Voglio uscire con te».",
+        "Il giorno dopo, alle sei, Stefano è qui con me.",
+        "Il telefono è lì, e forse la Chiara di ieri ha paura. Le vorrei dire che va tutto bene.",
+        "Ma lei può fare tutto da sola. E io, adesso, ho altro da fare."
+      ],
+      "english": [
+        "“I love you too,” says Stefano. “I've loved you for a long time. I don't want to go out with Giulia tomorrow. I want to go out with you.”",
+        "The next day, at six o'clock, Stefano is here with me.",
+        "The telephone is over there, and maybe the Chiara of yesterday is afraid. I'd like to tell her that everything is fine.",
+        "But she can do it all by herself. And right now I have other things to do."
+      ]
+    },
+    {
+      "id": "end_time",
+      "text": [
+        "«Certo che siamo amici» dice Stefano. «Ma questa lettera è importante. Voglio leggere tutto ancora una volta, a casa».",
+        "«Va bene. Posso aspettare».",
+        "Poi andiamo di nuovo dentro, insieme.",
+        "Il giorno dopo, alle sei, il telefono! È lui.",
+        "«Ho letto di nuovo la tua lettera» dice. «Stasera non sono con Giulia. Vieni a mangiare da me? Voglio parlare con te».",
+        "Non so ancora cosa mi vuole dire. Ma siamo ancora amici, e adesso lui sa tutto."
+      ],
+      "english": [
+        "“Of course we're friends,” says Stefano. “But this letter is important. I want to read it all one more time, at home.”",
+        "“All right. I can wait.”",
+        "Then we go back inside, together.",
+        "The next day, at six o'clock, the telephone! It's him.",
+        "“I've read your letter again,” he says. “I'm not with Giulia tonight. Will you come and eat at my place? I want to talk to you.”",
+        "I don't know yet what he wants to tell me. But we're still friends, and now he knows everything."
+      ]
+    },
+    {
+      "id": "end_friends",
+      "text": [
+        "«Certo» dice Stefano. «Siamo amici». E va a parlare con Giulia.",
+        "Il giorno dopo, alle sei, il telefono! È lui.",
+        "«Chiara, sono con Giulia, e sto molto bene con lei!»",
+        "Siamo ancora amici, e questo è bello. Ma io lo amo, e lui pensa che non sia vero."
+      ],
+      "english": [
+        "“Of course,” says Stefano. “We're friends.” And he goes to talk to Giulia.",
+        "The next day, at six o'clock, the telephone! It's him.",
+        "“Chiara, I'm with Giulia, and I'm really happy with her!”",
+        "We're still friends, and that's nice. But I love him, and he thinks it isn't true."
+      ]
+    },
+    {
+      "id": "end_call",
+      "text": [
+        "«Stefano, sono io».",
+        "«Chiara! Finalmente! Ieri sera ero lì fuori con la tua lettera. Volevo parlare con te, ma tu eri ancora dentro!»",
+        "«Avevo paura. E un'ora dopo non eri più lì!»",
+        "«Avevo paura anch'io. Ma ti amo, Chiara, e oggi non sono con Giulia. Vieni da me?»",
+        "«Subito!»"
+      ],
+      "english": [
+        "“Stefano, it's me.”",
+        "“Chiara! At last! Last night I was out there with your letter. I wanted to talk to you, but you were still inside!”",
+        "“I was afraid. And an hour later you weren't there anymore!”",
+        "“I was afraid too. But I love you, Chiara, and today I'm not with Giulia. Will you come over to my place?”",
+        "“Right away!”"
+      ]
+    },
+    {
+      "id": "end_yesterday",
+      "text": [
+        "«Chiara, sono io. Io sono te, domani. Stasera Stefano va fuori con la lettera, da solo. Tu devi andare da lui. Non devi aspettare dentro!»",
+        "«Va bene» dice lei.",
+        "Forse stasera la Chiara di ieri sarà felice con Stefano. Ma per me è tutto come prima. Lui non chiama me, e io non chiamo lui.",
+        "È facile dire cosa fare. Chiamare Stefano è più difficile."
+      ],
+      "english": [
+        "“Chiara, it's me. I'm you, tomorrow. Tonight Stefano goes outside with the letter, alone. You have to go to him. You mustn't wait inside!”",
+        "“All right,” she says.",
+        "Maybe tonight the Chiara of yesterday will be happy with Stefano. But for me everything is the same as before. He doesn't call me, and I don't call him.",
+        "It's easy to say what to do. Calling Stefano is harder."
+      ]
+    },
+    {
+      "id": "end_giulia",
+      "text": [
+        "Stefano non sa niente, e io vado a casa.",
+        "Il giorno dopo, alle sei, sono da sola. Stefano è con Giulia. Ho ancora la lettera per lui.",
+        "Il telefono è qui. Adesso devo chiamare la Chiara di ieri. Ma so già che lei non vuole fare niente."
+      ],
+      "english": [
+        "Stefano doesn't know anything, and I go home.",
+        "The next day, at six o'clock, I'm alone. Stefano is with Giulia. I still have the letter for him.",
+        "The telephone is here. Now I have to call the Chiara of yesterday. But I already know that she doesn't want to do anything."
+      ]
+    }
+  ]
+}

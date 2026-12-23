@@ -1,0 +1,593 @@
+{
+  "language": "hin",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "राजकुमारी घर नहीं जाएगी",
+  "title_english": "The Princess Isn't Going Home",
+  "genre": "fairy tale",
+  "names": [
+    "चंद्रलेखा",
+    "भोलू"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "राक्षस"
+      ],
+      "english": "demon"
+    },
+    {
+      "forms": [
+        "पुल"
+      ],
+      "english": "bridge"
+    },
+    {
+      "forms": [
+        "खेत"
+      ],
+      "english": "field"
+    },
+    {
+      "forms": [
+        "लिखना",
+        "लिखिए",
+        "लिखूँ",
+        "लिखा"
+      ],
+      "english": "to write"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "राजकुमारी चंद्रलेखा पचास दिन से घर पर नहीं थी। राजा ने मुझसे कहा, “किसी ने मेरी बेटी को भोलू नाम के एक राक्षस के साथ देखा है। वह राक्षस उसे ले गया! मेरे सैनिक उसे हर जगह ढूँढ रहे हैं, लेकिन वह नहीं मिली। अगर तुम उसे घर ले आओ, तो मैं तुम्हें एक बड़ा खेत दूँगा।”",
+        "मैं दूसरे लोगों के खेत में काम करता था, और मुझे अपना खेत चाहिए था। इसलिए मैं एक पुरानी तलवार लेकर घर से निकल गया।",
+        "मैंने हर गाँव में राजकुमारी के बारे में पूछा। दस दिन बाद मैं एक पहाड़ के नीचे एक नदी पर पहुँचा। वहाँ एक राक्षस खड़ा था, पेड़ जैसा लंबा। उसके हाथ में एक बहुत बड़ा पत्थर था। और उसके सामने राजकुमारी थी।",
+        "“भोलू, इधर नहीं, उधर!” राजकुमारी ने ज़ोर से कहा। “माफ़ करना,” राक्षस ने कहा, और पत्थर उधर रख दिया।"
+      ],
+      "english": [
+        "Princess Chandralekha had been away from home for fifty days. The king said to me, “Somebody saw my daughter with a demon called Bholu. That demon took her! My soldiers are looking for her everywhere, but they haven't found her. If you bring her home, I'll give you a big field.”",
+        "I worked in other people's fields, and I wanted a field of my own. So I took an old sword and left home.",
+        "I asked about the princess in every village. Ten days later I reached a river at the foot of a mountain. A demon was standing there, as tall as a tree. He had a very big stone in his hands. And in front of him was the princess.",
+        "“Bholu, not here, there!” the princess said loudly. “Sorry,” said the demon, and he put the stone down over there."
+      ],
+      "choices": [
+        {
+          "english": "Tell the princess to come with you.",
+          "answers": [
+            "राजकुमारी जी, मेरे साथ चलिए।",
+            "आप मेरे साथ चलिए।"
+          ],
+          "to": "come"
+        },
+        {
+          "english": "Tell the demon to let the princess go.",
+          "answers": [
+            "राजकुमारी को छोड़ दो!",
+            "राजकुमारी को जाने दो!"
+          ],
+          "to": "letgo"
+        },
+        {
+          "english": "Ask them what they're doing.",
+          "answers": [
+            "आप लोग क्या कर रहे हैं?",
+            "आप दोनों क्या कर रहे हैं?"
+          ],
+          "to": "what"
+        }
+      ]
+    },
+    {
+      "id": "come",
+      "text": [
+        "“तुम्हारे साथ? क्यों?” राजकुमारी ने पूछा।",
+        "“आपके पिता ने मुझे भेजा है,” मैंने कहा। “मैं आपको इस राक्षस से बचा लूँगा।”",
+        "“भोलू से?” राजकुमारी ने कहा। “भोलू तो मेरा दोस्त है। हम यहाँ एक पुल बना रहे हैं, और मुझे बहुत काम है। मुझे घर नहीं जाना।”"
+      ],
+      "english": [
+        "“With you? Why?” the princess asked.",
+        "“Your father sent me,” I said. “I'll save you from this demon.”",
+        "“From Bholu?” said the princess. “But Bholu is my friend. We're building a bridge here, and I have a lot of work. I don't want to go home.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she doesn't want to go home.",
+          "answers": [
+            "आपको घर क्यों नहीं जाना है?",
+            "आप घर क्यों नहीं जा रही हैं?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that her father is worried.",
+          "answers": [
+            "आपके पिता परेशान हैं।",
+            "आपके पिता बहुत परेशान हैं।"
+          ],
+          "to": "father"
+        }
+      ]
+    },
+    {
+      "id": "letgo",
+      "text": [
+        "“मैंने तो उसे पकड़ा ही नहीं,” राक्षस ने कहा। “वह खुद यहाँ आई है।”",
+        "“यह सच है,” राजकुमारी ने कहा। “भोलू मेरा दोस्त है, और हम यहाँ एक पुल बना रहे हैं। लेकिन तुम कौन हो?”",
+        "“आपके पिता ने मुझे भेजा है,” मैंने कहा। “आपको मेरे साथ घर जाना है।”",
+        "“नहीं,” राजकुमारी ने कहा। “मुझे घर नहीं जाना।”"
+      ],
+      "english": [
+        "“But I never grabbed her,” said the demon. “She came here herself.”",
+        "“That's true,” said the princess. “Bholu is my friend, and we're building a bridge here. But who are you?”",
+        "“Your father sent me,” I said. “You have to go home with me.”",
+        "“No,” said the princess. “I don't want to go home.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she doesn't want to go home.",
+          "answers": [
+            "आपको घर क्यों नहीं जाना है?",
+            "आप घर क्यों नहीं जा रही हैं?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that her father is worried.",
+          "answers": [
+            "आपके पिता परेशान हैं।",
+            "आपके पिता बहुत परेशान हैं।"
+          ],
+          "to": "father"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": [
+        "“हम एक पुल बना रहे हैं,” राजकुमारी ने कहा। “भोलू पत्थर उठा रहा है, और मैं उसे बता रही हूँ कि कहाँ रखना है। और तुम? तुम तलवार लेकर यहाँ क्या कर रहे हो?”",
+        "“आपके पिता ने मुझे भेजा है,” मैंने कहा। “मैं आपको इस राक्षस से बचा लूँगा।”",
+        "“मुझसे?” राक्षस ने पूछा। वह थोड़ा दुखी हो गया।",
+        "“भोलू मेरा दोस्त है,” राजकुमारी ने कहा। “और मुझे घर नहीं जाना।”"
+      ],
+      "english": [
+        "“We're building a bridge,” said the princess. “Bholu is lifting the stones, and I'm telling him where to put them. And you? What are you doing here with a sword?”",
+        "“Your father sent me,” I said. “I'll save you from this demon.”",
+        "“From me?” asked the demon. He became a little sad.",
+        "“Bholu is my friend,” said the princess. “And I don't want to go home.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she doesn't want to go home.",
+          "answers": [
+            "आपको घर क्यों नहीं जाना है?",
+            "आप घर क्यों नहीं जा रही हैं?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that her father is worried.",
+          "answers": [
+            "आपके पिता परेशान हैं।",
+            "आपके पिता बहुत परेशान हैं।"
+          ],
+          "to": "father"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“क्योंकि घर पर मेरे पास कोई काम नहीं है,” राजकुमारी ने कहा, “और यहाँ बहुत काम है। सामने वह गाँव देखो। जब बारिश होती है, तो इस नदी में नाव नहीं चल सकती। तब गाँव के लोग शहर नहीं जा सकते, डॉक्टर के पास भी नहीं।”",
+        "“मैंने पिताजी को बताया था,” उसने कहा। “उन्होंने कहा कि पुल बनाना राजकुमारी का काम नहीं है। इसलिए मैं एक रात चुपचाप यहाँ आ गई। भोलू को भी यह पुल चाहिए। उसे दोस्त चाहिए, और यहाँ कोई नहीं आता।”"
+      ],
+      "english": [
+        "“Because at home I have nothing to do,” said the princess, “and here there's a lot to do. Look at that village across from us. When it rains, no boat can go on this river. Then the people of the village can't go to the city, not even to a doctor.”",
+        "“I told Father,” she said. “He said that building bridges isn't a princess's job. So one night I came here quietly. Bholu wants this bridge too. He wants friends, and nobody comes here.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the king is going to give you a field.",
+          "answers": [
+            "राजा मुझे एक खेत देंगे।",
+            "लेकिन राजा मुझे खेत देंगे।"
+          ],
+          "to": "offer"
+        },
+        {
+          "english": "Tell her to write a letter to her father.",
+          "answers": [
+            "अपने पिता को चिट्ठी लिखिए।",
+            "आप राजा को एक चिट्ठी लिखिए।"
+          ],
+          "to": "letter"
+        }
+      ]
+    },
+    {
+      "id": "father",
+      "text": [
+        "“परेशान क्यों? मैं तो ठीक हूँ,” राजकुमारी ने कहा।",
+        "“उन्हें लगता है कि भोलू आपको ले गया,” मैंने कहा।",
+        "“यह सच नहीं है! मैं खुद आई हूँ। सामने वह गाँव देखो। जब बारिश होती है, तो इस नदी में नाव नहीं चल सकती। तब गाँव के लोग शहर नहीं जा सकते, डॉक्टर के पास भी नहीं। मैंने पिताजी से कहा कि यहाँ एक पुल चाहिए। उन्होंने कहा कि यह राजकुमारी का काम नहीं है। इसलिए मैं एक रात चुपचाप यहाँ आ गई।”"
+      ],
+      "english": [
+        "“Worried? Why? I'm fine,” said the princess.",
+        "“He thinks that Bholu took you,” I said.",
+        "“That isn't true! I came myself. Look at that village across from us. When it rains, no boat can go on this river. Then the people of the village can't go to the city, not even to a doctor. I told Father that a bridge was needed here. He said that this isn't a princess's job. So one night I came here quietly.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the king is going to give you a field.",
+          "answers": [
+            "राजा मुझे एक खेत देंगे।",
+            "लेकिन राजा मुझे खेत देंगे।"
+          ],
+          "to": "offer"
+        },
+        {
+          "english": "Tell her to write a letter to her father.",
+          "answers": [
+            "अपने पिता को चिट्ठी लिखिए।",
+            "आप राजा को एक चिट्ठी लिखिए।"
+          ],
+          "to": "letter"
+        }
+      ]
+    },
+    {
+      "id": "offer",
+      "text": [
+        "“आपके बिना मुझे वह खेत नहीं मिलेगा,” मैंने कहा।",
+        "राजकुमारी ने थोड़ी देर सोचा। “हमारे साथ काम करो,” उसने कहा। “हमें गाँव के लोगों की मदद चाहिए, लेकिन वे भोलू को देखकर भाग जाते हैं। तुम उनसे बात कर सकते हो।”",
+        "“और खेत मैं तुम्हें दूँगा,” भोलू ने कहा। “यहाँ मेरे पास तीन खेत हैं। मुझे उनकी ज़रूरत नहीं है, क्योंकि मुझे सिर्फ़ मछली पसंद है।”"
+      ],
+      "english": [
+        "“Without you I won't get that field,” I said.",
+        "The princess thought for a little while. “Work with us,” she said. “We need the help of the people of the village, but they run away when they see Bholu. You can talk to them.”",
+        "“And I'll give you a field,” said Bholu. “I have three fields here. I don't need them, because I only like fish.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you'll help.",
+          "answers": [
+            "मैं आपकी मदद करूँगा।",
+            "ठीक है, मैं मदद करूँगा।"
+          ],
+          "to": "village"
+        },
+        {
+          "english": "Tell them no, you'll tell the king everything.",
+          "answers": [
+            "नहीं, मैं राजा को सब बता दूँगा।",
+            "नहीं, मैं राजा को सब कुछ बता दूँगा।"
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "“राजा अपने सैनिक लेकर आएँगे, आपको घर जाना होगा, और मुझे मेरा खेत मिल जाएगा,” मैंने कहा।",
+        "“और गाँव के लोग?” भोलू ने पूछा। “बारिश में वे डॉक्टर के पास कैसे जाएँगे?”",
+        "“अगर तुम हमारी मदद करो, तो पुल दस दिन में तैयार हो जाएगा,” राजकुमारी ने कहा।"
+      ],
+      "english": [
+        "“The king will come with his soldiers, you'll have to go home, and I'll get my field,” I said.",
+        "“And the people of the village?” asked Bholu. “How will they get to a doctor in the rain?”",
+        "“If you help us, the bridge will be ready in ten days,” said the princess."
+      ],
+      "choices": [
+        {
+          "english": "Tell them all right, you'll help.",
+          "answers": [
+            "ठीक है, मैं आपकी मदद करूँगा।",
+            "ठीक है, मैं मदद करूँगा।"
+          ],
+          "to": "village"
+        },
+        {
+          "english": "Tell them that you're going to the king.",
+          "answers": [
+            "मैं राजा के पास जा रहा हूँ।",
+            "मुझे राजा के पास जाना है।"
+          ],
+          "to": "end_field"
+        }
+      ]
+    },
+    {
+      "id": "village",
+      "text": [
+        "अगले दिन भोलू मुझे अपने हाथ में लेकर नदी में चला, और उसने मुझे गाँव के पास छोड़ दिया। मैं गाँव में अकेला गया।",
+        "“नदी पर एक पुल बन रहा है,” मैंने लोगों से कहा। “राजकुमारी को आपकी मदद चाहिए।”",
+        "“लेकिन वहाँ वह राक्षस भी है,” एक दादा जी ने कहा। “हम वहाँ नहीं जाएँगे। वह हमारे बच्चों को खा जाएगा!”"
+      ],
+      "english": [
+        "The next day Bholu walked through the river with me in his hand, and left me near the village. I went into the village alone.",
+        "“A bridge is being built over the river,” I told the people. “The princess needs your help.”",
+        "“But that demon is there too,” said an old grandfather. “We won't go there. He'll eat our children!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the demon only likes fish.",
+          "answers": [
+            "उसे सिर्फ़ मछली पसंद है।",
+            "उसे तो सिर्फ़ मछली पसंद है।"
+          ],
+          "to": "fish"
+        },
+        {
+          "english": "Tell him to come with you and see the demon.",
+          "answers": [
+            "मेरे साथ चलिए और उसे देखिए।",
+            "चलिए और उसे देखिए।"
+          ],
+          "to": "see"
+        }
+      ]
+    },
+    {
+      "id": "fish",
+      "text": [
+        "“तुम्हें कैसे पता?” दादा जी ने पूछा।",
+        "“कल रात मैं उसके साथ था,” मैंने कहा। “वह बहुत सारी मछली खा गया, और उसने मुझे भी एक दी।”",
+        "उस दिन पाँच लोग अपनी नाव लेकर मेरे साथ आए। अगले दिन पूरा गाँव आ गया। भोलू को सब लोगों के नाम याद हो गए।",
+        "दस दिन बाद पुल तैयार था। लेकिन राजा को भी पुल की खबर मिल गई थी, और वे खुद सौ सैनिक लेकर आ गए। “राक्षस, मेरी बेटी को छोड़ दो!” उन्होंने कहा।"
+      ],
+      "english": [
+        "“How do you know?” asked the grandfather.",
+        "“I was with him last night,” I said. “He ate a whole lot of fish, and he gave me one too.”",
+        "That day five people came with me in their boat. The next day the whole village came. Bholu learned everybody's name.",
+        "Ten days later the bridge was ready. But the king had also heard the news of the bridge, and he came himself, with a hundred soldiers. “Demon, let my daughter go!” he said."
+      ],
+      "choices": [
+        {
+          "english": "Ask the king to look at the bridge first.",
+          "answers": [
+            "पहले यह पुल देखिए।",
+            "महाराज, पहले पुल देखिए।"
+          ],
+          "to": "end_bridges"
+        },
+        {
+          "english": "Tell the king that the princess doesn't want to go home.",
+          "answers": [
+            "राजकुमारी को घर नहीं जाना है।",
+            "महाराज, राजकुमारी को घर नहीं जाना।"
+          ],
+          "to": "end_visit"
+        }
+      ]
+    },
+    {
+      "id": "see",
+      "text": [
+        "“ठीक है, लेकिन बच्चे साथ नहीं आएँगे,” दादा जी ने कहा, और वे मेरे साथ नाव में आए। उन्हें देखकर भोलू इतना डर गया कि वह एक पेड़ के पीछे चला गया। लेकिन वह पेड़ से बड़ा था।",
+        "“नमस्ते, दादा जी,” उसने वहीं से कहा।",
+        "“अरे, यह तो बच्चे जैसा है!” दादा जी ने कहा, और अगले दिन वे पूरे गाँव को लेकर आए।",
+        "दस दिन बाद पुल तैयार था। लेकिन राजा को भी पुल की खबर मिल गई थी, और वे खुद सौ सैनिक लेकर आ गए। “राक्षस, मेरी बेटी को छोड़ दो!” उन्होंने कहा।"
+      ],
+      "english": [
+        "“All right, but the children aren't coming along,” said the grandfather, and he came with me in a boat. When he saw him, Bholu got so scared that he went behind a tree. But he was bigger than the tree.",
+        "“Hello, Grandfather,” he said from there.",
+        "“Oh, he's like a child!” said the grandfather, and the next day he brought the whole village.",
+        "Ten days later the bridge was ready. But the king had also heard the news of the bridge, and he came himself, with a hundred soldiers. “Demon, let my daughter go!” he said."
+      ],
+      "choices": [
+        {
+          "english": "Ask the king to look at the bridge first.",
+          "answers": [
+            "पहले यह पुल देखिए।",
+            "महाराज, पहले पुल देखिए।"
+          ],
+          "to": "end_bridges"
+        },
+        {
+          "english": "Tell the king that the princess doesn't want to go home.",
+          "answers": [
+            "राजकुमारी को घर नहीं जाना है।",
+            "महाराज, राजकुमारी को घर नहीं जाना।"
+          ],
+          "to": "end_visit"
+        }
+      ]
+    },
+    {
+      "id": "letter",
+      "text": [
+        "“ठीक है,” राजकुमारी ने कहा। “और चिट्ठी तुम लेकर जाओगे। लेकिन मैं क्या लिखूँ?”",
+        "“पहले लिखिए कि आप ठीक हैं,” मैंने कहा।",
+        "“और यह भी लिखना कि मैं बहुत अच्छा राक्षस हूँ,” भोलू ने कहा।",
+        "“ठीक है। और क्या?” राजकुमारी ने मुझसे पूछा।"
+      ],
+      "english": [
+        "“All right,” said the princess. “And you'll take the letter. But what should I write?”",
+        "“First write that you're all right,” I said.",
+        "“And also write that I'm a very good demon,” said Bholu.",
+        "“All right. What else?” the princess asked me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to write that she's happy here.",
+          "answers": [
+            "लिखिए कि आप यहाँ खुश हैं।",
+            "आप लिखिए कि आप यहाँ खुश हैं।"
+          ],
+          "to": "happy"
+        },
+        {
+          "english": "Tell her to write that the king should see the bridge.",
+          "answers": [
+            "लिखिए कि राजा को पुल देखना चाहिए।",
+            "लिखिए कि उन्हें यह पुल देखना चाहिए।"
+          ],
+          "to": "invite"
+        }
+      ]
+    },
+    {
+      "id": "happy",
+      "text": [
+        "मैं घर वापस गया और राजा को चिट्ठी दी। चिट्ठी में लिखा था: “पिताजी, मैं ठीक हूँ। मैं यहाँ खुद आई हूँ। मैं एक पुल बना रही हूँ, और मैं बहुत खुश हूँ। भोलू बहुत अच्छा राक्षस है।”",
+        "“यह सच नहीं हो सकता!” राजा ने कहा। “एक राक्षस के साथ कौन खुश होगा?”"
+      ],
+      "english": [
+        "I went back home and gave the king the letter. The letter said: “Father, I'm all right. I came here myself. I'm building a bridge, and I'm very happy. Bholu is a very good demon.”",
+        "“This can't be true!” said the king. “Who would be happy with a demon?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the demon is her friend.",
+          "answers": [
+            "राक्षस उनका दोस्त है।",
+            "वह राक्षस राजकुमारी का दोस्त है।"
+          ],
+          "to": "river"
+        },
+        {
+          "english": "Tell him to come with you and see.",
+          "answers": [
+            "मेरे साथ चलिए और देखिए।",
+            "चलिए और खुद देखिए।"
+          ],
+          "to": "river"
+        }
+      ]
+    },
+    {
+      "id": "invite",
+      "text": [
+        "मैं घर वापस गया और राजा को चिट्ठी दी। चिट्ठी में लिखा था: “पिताजी, मैं ठीक हूँ। मैं यहाँ खुद आई हूँ, और मैं एक पुल बना रही हूँ। आपको यह पुल देखना चाहिए। भोलू बहुत अच्छा राक्षस है।”",
+        "“वह सच में पुल बना रही है?” राजा ने पूछा। “लेकिन उसे तो पुल बनाना नहीं आता!”"
+      ],
+      "english": [
+        "I went back home and gave the king the letter. The letter said: “Father, I'm all right. I came here myself, and I'm building a bridge. You should see this bridge. Bholu is a very good demon.”",
+        "“She's really building a bridge?” asked the king. “But she doesn't know how to build a bridge!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the bridge is very good.",
+          "answers": [
+            "पुल बहुत अच्छा है।",
+            "उनका पुल बहुत अच्छा है।"
+          ],
+          "to": "river"
+        },
+        {
+          "english": "Tell him to come with you and see.",
+          "answers": [
+            "मेरे साथ चलिए और देखिए।",
+            "चलिए और खुद देखिए।"
+          ],
+          "to": "river"
+        }
+      ]
+    },
+    {
+      "id": "river",
+      "text": [
+        "“मुझे खुद देखना है,” राजा ने कहा, और वे अपने सैनिक लेकर मेरे साथ नदी पर आए।",
+        "पुल अभी तैयार नहीं था। राजकुमारी पानी में काम कर रही थी। “पिताजी!” उसने कहा, और राजा को सब कुछ दिखा दिया: पत्थर, पुल और सामने का गाँव। भोलू एक पेड़ के पीछे से देख रहा था। “नमस्ते, महाराज,” उसने धीरे से कहा।",
+        "राजा ने पहले भोलू को देखा, फिर पुल को। “यह राक्षस तो बुरा नहीं लगता,” उन्होंने मुझसे कहा। “और पुल भी अच्छा है। लेकिन बारिश आने वाली है, और ये सिर्फ़ दो लोग हैं। अब क्या करें?”"
+      ],
+      "english": [
+        "“I have to see for myself,” said the king, and he came to the river with me, bringing his soldiers.",
+        "The bridge wasn't ready yet. The princess was working in the water. “Father!” she said, and she showed the king everything: the stones, the bridge and the village across from them. Bholu was watching from behind a tree. “Hello, Your Majesty,” he said softly.",
+        "The king looked first at Bholu, then at the bridge. “This demon doesn't seem bad,” he said to me. “And the bridge is good too. But the rain is about to come, and there are only two of them. What should we do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that his men can help them.",
+          "answers": [
+            "आपके लोग उनकी मदद कर सकते हैं।",
+            "आपके आदमी उनकी मदद कर सकते हैं।"
+          ],
+          "to": "end_soldiers"
+        },
+        {
+          "english": "Tell him to help them himself.",
+          "answers": [
+            "आप खुद उनकी मदद कीजिए।",
+            "महाराज, आप खुद उनकी मदद कीजिए।"
+          ],
+          "to": "end_king"
+        }
+      ]
+    },
+    {
+      "id": "end_bridges",
+      "text": [
+        "राजा पुल पर गए। गाँव के सारे लोग वहाँ खड़े थे। “महाराज,” दादा जी ने कहा, “अब हम बारिश में भी डॉक्टर के पास जा सकते हैं। आपकी बेटी ने हमारे लिए यह पुल बनाया है।”",
+        "राजा ने राजकुमारी से कहा, “मैं गलत था। यह तुम्हारा ही काम है। मुझे पूरे देश में ऐसे पुल चाहिए।”",
+        "अब राजकुमारी और भोलू पूरे देश में पुल बना रहे हैं। और मेरे पास यहाँ, नदी के पास, अपना खेत है। भोलू ने अपना वादा पूरा किया।"
+      ],
+      "english": [
+        "The king went onto the bridge. All the people of the village were standing there. “Your Majesty,” said the grandfather, “now we can go to a doctor even in the rain. Your daughter built this bridge for us.”",
+        "The king said to the princess, “I was wrong. This is your job after all. I want bridges like this all over the country.”",
+        "Now the princess and Bholu are building bridges all over the country. And I have my own field here, by the river. Bholu kept his promise."
+      ]
+    },
+    {
+      "id": "end_visit",
+      "text": [
+        "“क्या यह सच है?” राजा ने राजकुमारी से पूछा।",
+        "“हाँ, पिताजी,” उसने कहा। “मैं यहाँ खुद आई थी। भोलू मेरा दोस्त है, और मुझे यह काम पसंद है।”",
+        "“लेकिन मुझे तुम्हारी बहुत याद आई,” राजा ने कहा।",
+        "इसलिए राजकुमारी ने उनसे एक वादा किया। अब वह महीने में दो दिन अपने पिता के घर जाती है, और भोलू भी साथ जाता है। राजा के घर में अब भोलू के लिए एक नया, बहुत बड़ा दरवाज़ा है।",
+        "और मैं अब नदी के पास रहता हूँ, अपने खेत पर। भोलू ने अपना वादा पूरा किया।"
+      ],
+      "english": [
+        "“Is this true?” the king asked the princess.",
+        "“Yes, Father,” she said. “I came here myself. Bholu is my friend, and I like this work.”",
+        "“But I missed you a lot,” said the king.",
+        "So the princess made him a promise. Now she goes to her father's house two days a month, and Bholu goes along too. The king's house now has a new, very big door for Bholu.",
+        "And I live by the river now, on my own field. Bholu kept his promise."
+      ]
+    },
+    {
+      "id": "end_field",
+      "text": [
+        "राजा सौ सैनिक लेकर नदी पर गए। राजकुमारी को डर था कि कोई भोलू को मार देगा, इसलिए वह अपने पिता के साथ घर चली गई। पुल का काम रुक गया।",
+        "राजा ने मुझे एक बड़ा खेत दे दिया, और एक छोटा घर भी। लेकिन घर और खेत के बीच में वही नदी है।",
+        "जब बारिश होती है, तो मैं अपने खेत पर नहीं जा सकता, क्योंकि वहाँ कोई पुल नहीं है।"
+      ],
+      "english": [
+        "The king went to the river with a hundred soldiers. The princess was afraid that somebody would kill Bholu, so she went home with her father. Work on the bridge stopped.",
+        "The king gave me a big field, and a small house too. But between the house and the field there's that same river.",
+        "When it rains, I can't go to my field, because there's no bridge there."
+      ]
+    },
+    {
+      "id": "end_soldiers",
+      "text": [
+        "राजा ने अपने सौ सैनिक राजकुमारी को दे दिए। पहले दिन सब भोलू से दूर रहे। तीन दिन बाद वे उसके साथ मछली पकड़ने जा रहे थे।",
+        "बारिश से पहले पुल तैयार हो गया। राजकुमारी घर नहीं गई, लेकिन राजा अब परेशान नहीं हैं। उन्हें पता है कि वह कहाँ है और क्या कर रही है।",
+        "और मुझे मेरा खेत मिल गया। “मेरी बेटी घर नहीं आई,” राजा ने मुझसे कहा, “लेकिन तुम मुझे उसके पास ले गए।”"
+      ],
+      "english": [
+        "The king gave the princess his hundred soldiers. On the first day they all stayed away from Bholu. Three days later they were going fishing with him.",
+        "The bridge was ready before the rain. The princess didn't go home, but the king isn't worried any more. He knows where she is and what she's doing.",
+        "And I got my field. “My daughter didn't come home,” the king said to me, “but you took me to her.”"
+      ]
+    },
+    {
+      "id": "end_king",
+      "text": [
+        "“मैं?” राजा ने कहा। “लेकिन मैं तो राजा हूँ!”",
+        "“पिताजी, मुझे वह पत्थर यहाँ चाहिए,” राजकुमारी ने कहा। राजा ने पत्थर उठाया। वह बहुत भारी था, इसलिए भोलू ने उनकी मदद की।",
+        "शाम तक राजा के कपड़े खराब हो गए थे, लेकिन वे बहुत खुश थे। वे और उनके सैनिक वहीं रहे, और दस दिन बाद पुल तैयार था।",
+        "“तुमने अच्छा काम किया,” राजा ने मुझसे कहा, और मुझे नदी के पास एक खेत दे दिया। फिर वे घर चले गए, लेकिन राजकुमारी वहीं रही। अब मैं भी वहीं रहता हूँ, और शाम को हम तीनों मछली पकड़ने जाते हैं।"
+      ],
+      "english": [
+        "“Me?” said the king. “But I'm the king!”",
+        "“Father, I need that stone here,” said the princess. The king picked up the stone. It was very heavy, so Bholu helped him.",
+        "By evening the king's clothes were ruined, but he was very happy. He and his soldiers stayed there, and ten days later the bridge was ready.",
+        "“You did well,” the king said to me, and he gave me a field by the river. Then he went home, but the princess stayed there. Now I live there too, and in the evening the three of us go fishing."
+      ]
+    }
+  ]
+}

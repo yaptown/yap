@@ -1,0 +1,381 @@
+{
+  "language": "jpn",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "最後の一つ",
+  "title_english": "The Last One",
+  "genre": "everyday",
+  "names": [
+    "大輔",
+    "由美"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "たこ焼き"
+      ],
+      "english": "takoyaki (a hot, round snack with octopus inside)"
+    },
+    {
+      "forms": [
+        "最後の一つ"
+      ],
+      "english": "the last one"
+    },
+    {
+      "forms": [
+        "食べる",
+        "食べて",
+        "食べたい",
+        "食べた",
+        "食べない",
+        "食べたくない",
+        "食べたかった"
+      ],
+      "english": "to eat (食べて: eat it; 食べたい: want to eat)"
+    },
+    {
+      "forms": [
+        "じゃんけん",
+        "じゃんけんぽん"
+      ],
+      "english": "rock, paper, scissors (じゃんけんぽん: said as you play)"
+    },
+    {
+      "forms": [
+        "すごく"
+      ],
+      "english": "really, very"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "今日は、大輔と由美が私の家にいる。",
+        "私たちは、たこ焼きがとても好きだ。",
+        "でも、もうこれが最後の一つだ。",
+        "「最後の一つだね」と由美。"
+      ],
+      "english": [
+        "Today, Daisuke and Yumi are at my house.",
+        "We like takoyaki very much.",
+        "But this is already the last one.",
+        "“That's the last one,” says Yumi."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you want to eat it.",
+          "answers": [
+            "私が食べたい。",
+            "私、食べたい。",
+            "食べたい。"
+          ],
+          "to": "want"
+        },
+        {
+          "english": "Tell Daisuke to eat it.",
+          "answers": [
+            "大輔が食べて。",
+            "大輔、食べて。"
+          ],
+          "to": "dai"
+        },
+        {
+          "english": "Ask them if they want to eat it.",
+          "answers": [
+            "食べたい？",
+            "大輔と由美は食べたい？"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "want",
+      "text": [
+        "「いいよ。食べて」と大輔。",
+        "「私もいいよ。食べて」と由美。",
+        "でも、大輔がたこ焼きを見る。由美もたこ焼きを見る。"
+      ],
+      "english": [
+        "“Fine. Eat it,” says Daisuke.",
+        "“Fine with me too. Eat it,” says Yumi.",
+        "But Daisuke looks at the takoyaki. Yumi looks at the takoyaki too."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you'll eat it, then.",
+          "answers": [
+            "食べるね。",
+            "食べるよ。",
+            "私が食べるね。"
+          ],
+          "to": "eat"
+        },
+        {
+          "english": "Ask Daisuke and Yumi if they want to eat it too.",
+          "answers": [
+            "大輔と由美も食べたい？",
+            "大輔も由美も食べたい？"
+          ],
+          "to": "confess"
+        }
+      ]
+    },
+    {
+      "id": "dai",
+      "text": [
+        "「由美が食べて」と大輔。",
+        "「私はいいよ。大輔が食べて」と由美。",
+        "でも、大輔も由美も食べたいのだと思う。私もだ。",
+        "だから、誰も食べない。"
+      ],
+      "english": [
+        "“Yumi, you eat it,” says Daisuke.",
+        "“I'm fine. Daisuke, you eat it,” says Yumi.",
+        "But I think that Daisuke and Yumi both want to eat it. So do I.",
+        "So nobody eats it."
+      ],
+      "choices": [
+        {
+          "english": "Suggest rock, paper, scissors.",
+          "answers": [
+            "じゃんけんする？",
+            "じゃんけんをする？"
+          ],
+          "to": "janken"
+        },
+        {
+          "english": "Tell them that you'll eat it, then.",
+          "answers": [
+            "私が食べるね。",
+            "私が食べるよ。",
+            "私が食べる。"
+          ],
+          "to": "me"
+        },
+        {
+          "english": "Suggest buying more.",
+          "answers": [
+            "もっとたこ焼きを買う？",
+            "もっとたこ焼きを買うのはどう？"
+          ],
+          "to": "buy"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "「私はいいよ」と由美。「大輔が食べて」",
+        "「由美が食べて」と大輔。",
+        "でも、大輔も由美も食べたいのだと思う。私もだ。",
+        "だから、誰も食べない。"
+      ],
+      "english": [
+        "“I'm fine,” says Yumi. “Daisuke, you eat it.”",
+        "“Yumi, you eat it,” says Daisuke.",
+        "But I think that Daisuke and Yumi both want to eat it. So do I.",
+        "So nobody eats it."
+      ],
+      "choices": [
+        {
+          "english": "Suggest rock, paper, scissors.",
+          "answers": [
+            "じゃんけんする？",
+            "じゃんけんをする？"
+          ],
+          "to": "janken"
+        },
+        {
+          "english": "Tell them that you'll eat it, then.",
+          "answers": [
+            "私が食べるね。",
+            "私が食べるよ。",
+            "私が食べる。"
+          ],
+          "to": "me"
+        },
+        {
+          "english": "Suggest buying more.",
+          "answers": [
+            "もっとたこ焼きを買う？",
+            "もっとたこ焼きを買うのはどう？"
+          ],
+          "to": "buy"
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "「ちょっと！　私も食べたい！」と由美。",
+        "「すごく食べたい！」と大輔。"
+      ],
+      "english": [
+        "“Hey! I want to eat it too!” says Yumi.",
+        "“I really want to eat it!” says Daisuke."
+      ],
+      "choices": [
+        {
+          "english": "Suggest rock, paper, scissors.",
+          "answers": [
+            "じゃんけんする？",
+            "じゃんけんをする？"
+          ],
+          "to": "janken"
+        },
+        {
+          "english": "Suggest eating it together.",
+          "answers": [
+            "一緒に食べる？",
+            "これ、一緒に食べる？"
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Suggest buying more.",
+          "answers": [
+            "もっとたこ焼きを買う？",
+            "もっとたこ焼きを買うのはどう？"
+          ],
+          "to": "buy"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "「すごく食べたい！」と大輔。",
+        "「私も！」と由美。",
+        "でも、これが最後の一つだ。"
+      ],
+      "english": [
+        "“I really want to eat it!” says Daisuke.",
+        "“Me too!” says Yumi.",
+        "But this is the last one."
+      ],
+      "choices": [
+        {
+          "english": "Suggest rock, paper, scissors.",
+          "answers": [
+            "じゃんけんする？",
+            "じゃんけんをする？"
+          ],
+          "to": "janken"
+        },
+        {
+          "english": "Suggest eating it together.",
+          "answers": [
+            "一緒に食べる？",
+            "これ、一緒に食べる？"
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Suggest buying more.",
+          "answers": [
+            "もっとたこ焼きを買う？",
+            "もっとたこ焼きを買うのはどう？"
+          ],
+          "to": "buy"
+        }
+      ]
+    },
+    {
+      "id": "janken",
+      "text": [
+        "「じゃんけん？　いいね！」と大輔。",
+        "「私もする！」と由美。",
+        "「じゃんけんぽん！」",
+        "これで、最後の一つは私のだ！"
+      ],
+      "english": [
+        "“Rock, paper, scissors? Good idea!” says Daisuke.",
+        "“I'll play too!” says Yumi.",
+        "“Rock, paper, scissors!”",
+        "And that makes the last one mine!"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you'll eat it, then.",
+          "answers": [
+            "食べるね。",
+            "食べるよ。",
+            "私が食べるね。"
+          ],
+          "to": "won"
+        },
+        {
+          "english": "Suggest eating it together.",
+          "answers": [
+            "一緒に食べる？",
+            "これ、一緒に食べる？"
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "eat",
+      "text": [
+        "私は最後の一つを食べた。",
+        "「私も食べたかった……」と由美。",
+        "「食べたかった……」と大輔。",
+        "「でも、『食べて』って……」"
+      ],
+      "english": [
+        "I ate the last one.",
+        "“I wanted to eat it too…” says Yumi.",
+        "“I wanted to eat it…” says Daisuke.",
+        "“But you said, ‘Eat it’…”"
+      ]
+    },
+    {
+      "id": "won",
+      "text": [
+        "私は最後の一つを食べた。",
+        "「いいな……」と大輔。",
+        "「いいな……」と由美。「もっとたこ焼きを買う？」"
+      ],
+      "english": [
+        "I ate the last one.",
+        "“Lucky you…” says Daisuke.",
+        "“Lucky you…” says Yumi. “Shall we buy more takoyaki?”"
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "「一緒に？　これを？」と由美。",
+        "大輔がちょっと食べた。由美もちょっと食べた。",
+        "もう、たこ焼きはない。",
+        "「私のは？」"
+      ],
+      "english": [
+        "“Together? This?” says Yumi.",
+        "Daisuke ate a bit. Yumi ate a bit too.",
+        "Now there's no takoyaki left.",
+        "“What about mine?”"
+      ]
+    },
+    {
+      "id": "buy",
+      "text": [
+        "「いいね！」と大輔。",
+        "だから、私たちはもっとたこ焼きを買う。もっと、もっと食べる。",
+        "で、また最後の一つになる。",
+        "「私はもういいよ」と由美。",
+        "今は、本当に誰も食べたくない。"
+      ],
+      "english": [
+        "“Good idea!” says Daisuke.",
+        "So we buy more takoyaki. We eat more and more.",
+        "And then we're down to the last one again.",
+        "“I've had enough,” says Yumi.",
+        "This time it's true: nobody wants to eat it."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "language": "fra",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "Le viager",
+  "title_english": "Waiting for the Flat",
+  "genre": "black comedy",
+  "names": [
+    "Marguerite",
+    "84",
+    "94",
+    "104"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "viager"
+      ],
+      "english": "sale where you pay the owner every month until they die"
+    },
+    {
+      "forms": [
+        "appartement"
+      ],
+      "english": "flat, apartment"
+    },
+    {
+      "forms": [
+        "mois"
+      ],
+      "english": "month"
+    },
+    {
+      "forms": [
+        "ans"
+      ],
+      "english": "years (old)"
+    },
+    {
+      "forms": [
+        "cigarettes"
+      ],
+      "english": "cigarettes"
+    },
+    {
+      "forms": [
+        "froide"
+      ],
+      "english": "cold"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "J'ai acheté l'appartement de Marguerite en viager. C'est simple : je lui donne de l'argent tous les mois, et après sa mort, l'appartement est à moi.",
+        "Elle avait 84 ans, et elle avait l'air très malade. Je me suis dit : « Je ne vais pas attendre longtemps. »",
+        "C'était il y a dix ans. Aujourd'hui, Marguerite a 94 ans, et elle va très bien. Moi, je n'ai pas beaucoup d'argent, et je vis avec ma femme et les enfants dans un appartement beaucoup trop petit.",
+        "Alors je vais la voir avec un cadeau : des cigarettes. Je sais, ce n'est pas très gentil."
+      ],
+      "english": [
+        "I bought Marguerite's flat “en viager”. It's simple: I give her money every month, and after her death, the flat is mine.",
+        "She was 84, and she looked very ill. I said to myself, “I won't have to wait long.”",
+        "That was ten years ago. Today, Marguerite is 94, and she's very well. I don't have much money, and I live with my wife and the children in a flat that's much too small.",
+        "So I go to see her with a present: cigarettes. I know, it isn't very nice."
+      ],
+      "choices": [
+        {
+          "english": "Ask her how she is.",
+          "answers": [
+            "Comment allez-vous ?",
+            "Comment ça va ?"
+          ],
+          "to": "fine"
+        },
+        {
+          "english": "Give her the present: it's for her.",
+          "answers": [
+            "C'est pour vous.",
+            "Voici quelque chose pour vous."
+          ],
+          "to": "smoke"
+        }
+      ]
+    },
+    {
+      "id": "fine",
+      "text": [
+        "— Très bien ! J'ai vu le docteur hier. Il dit que je peux vivre encore dix ans ! Et ça, c'est pour moi ? Des cigarettes ? Ah non, ça, c'est fini !",
+        "Encore dix ans ! Et moi, je dois encore payer !",
+        "— Je sais ce que vous attendez, dit Marguerite. Vous attendez ma mort. C'est normal. Mais avant, il y a quelque chose que je veux faire. J'aime beaucoup nager, et je n'ai jamais vu la mer. Ou alors, j'ai envie de conduire une voiture qui va très vite. C'est à vous de choisir ! Après ça, je peux mourir tranquille.",
+        "C'est tout ? Alors, on fait ça lundi !"
+      ],
+      "english": [
+        "“Very well! I saw the doctor yesterday. He says I could live another ten years! And is that for me? Cigarettes? Oh no, I've finished with that!”",
+        "Another ten years! And I still have to pay!",
+        "“I know what you're waiting for,” says Marguerite. “You're waiting for my death. That's normal. But before that, there's something I want to do. I like swimming a lot, and I've never seen the sea. Or else, I want to drive a car that goes very fast. It's up to you to choose! After that, I can die in peace.”",
+        "Is that all? Then we're doing it on Monday!"
+      ],
+      "choices": [
+        {
+          "english": "Take her swimming.",
+          "answers": [
+            "On va nager !",
+            "Vous allez nager."
+          ],
+          "to": "sea"
+        },
+        {
+          "english": "Take her to drive a car.",
+          "answers": [
+            "Vous allez conduire !",
+            "On va conduire une voiture."
+          ],
+          "to": "car"
+        }
+      ]
+    },
+    {
+      "id": "smoke",
+      "text": [
+        "— C'est gentil, mais fumer, c'est fini ! J'ai vu le docteur hier. Il dit que je peux vivre encore dix ans ! Mais c'est un cadeau, alors allez-y, vous !",
+        "Encore dix ans ! Alors c'est moi qui commence à fumer, et très vite, je me sens mal.",
+        "— Je sais ce que vous attendez, dit Marguerite. Vous attendez ma mort. C'est normal. Mais avant, il y a quelque chose que je veux faire. J'aime beaucoup nager, et je n'ai jamais vu la mer. Ou alors, j'ai envie de conduire une voiture qui va très vite. C'est à vous de choisir ! Après ça, je peux mourir tranquille.",
+        "C'est tout ? Alors, on fait ça lundi !"
+      ],
+      "english": [
+        "“That's kind, but I've finished with smoking! I saw the doctor yesterday. He says I could live another ten years! But it's a present, so you go ahead!”",
+        "Another ten years! So I'm the one who starts smoking, and very soon, I feel ill.",
+        "“I know what you're waiting for,” says Marguerite. “You're waiting for my death. That's normal. But before that, there's something I want to do. I like swimming a lot, and I've never seen the sea. Or else, I want to drive a car that goes very fast. It's up to you to choose! After that, I can die in peace.”",
+        "Is that all? Then we're doing it on Monday!"
+      ],
+      "choices": [
+        {
+          "english": "Take her swimming.",
+          "answers": [
+            "On va nager !",
+            "Vous allez nager."
+          ],
+          "to": "sea"
+        },
+        {
+          "english": "Take her to drive a car.",
+          "answers": [
+            "Vous allez conduire !",
+            "On va conduire une voiture."
+          ],
+          "to": "car"
+        }
+      ]
+    },
+    {
+      "id": "sea",
+      "text": [
+        "Lundi, nous voilà devant la mer. Il pleut, et il n'y a personne dans l'eau.",
+        "— C'est magnifique ! dit Marguerite.",
+        "Et elle entre dans l'eau. Elle va loin, puis très loin. Bientôt, elle est toute petite.",
+        "Elle veut me dire quelque chose, mais elle est trop loin, et je ne comprends pas. Est-ce qu'elle a un problème ?",
+        "Moi, je ne sais pas très bien nager. Et puis, il y a l'appartement…"
+      ],
+      "english": [
+        "On Monday, here we are in front of the sea. It's raining, and there's nobody in the water.",
+        "“It's magnificent!” says Marguerite.",
+        "And she goes into the water. She goes far, then very far. Soon, she's tiny.",
+        "She wants to tell me something, but she's too far away, and I don't understand. Is she in trouble?",
+        "I can't swim very well. And then, there's the flat…"
+      ],
+      "choices": [
+        {
+          "english": "Go into the water to help her.",
+          "answers": [
+            "Je vais l'aider.",
+            "Je vais aller l'aider."
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Stay here and wait.",
+          "answers": [
+            "Je vais attendre ici.",
+            "Je préfère attendre ici."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "text": [
+        "L'eau est vraiment froide ! Très vite, je n'arrive plus à bouger.",
+        "Alors Marguerite arrive, et c'est elle qui m'aide à sortir de l'eau.",
+        "— Je voulais juste vous dire que c'était magnifique ! dit-elle. Mais pourquoi avoir fait ça ? C'était dangereux pour vous !"
+      ],
+      "english": [
+        "The water is really cold! Very soon, I can't move any more.",
+        "Then Marguerite arrives, and she's the one who helps me get out of the water.",
+        "“I just wanted to tell you that it was magnificent!” she says. “But why did you do that? It was dangerous for you!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you were afraid for her.",
+          "answers": [
+            "J'ai eu peur pour vous."
+          ],
+          "to": "end_family"
+        },
+        {
+          "english": "Say that you need the flat, but not like that.",
+          "answers": [
+            "J'ai besoin de l'appartement, mais pas comme ça."
+          ],
+          "to": "offer"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "J'attends, et je pense à l'appartement. La cuisine est tellement belle !",
+        "Une heure après, Marguerite est de retour, et elle va très bien.",
+        "— Je voulais juste vous dire que c'était magnifique ! dit-elle. Mais vous, vous n'avez pas l'air bien. Qu'est-ce qu'il y a ?"
+      ],
+      "english": [
+        "I wait, and I think about the flat. The kitchen is so beautiful!",
+        "An hour later, Marguerite is back, and she's very well.",
+        "“I just wanted to tell you that it was magnificent!” she says. “But you don't look well. What's the matter?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you were afraid for her.",
+          "answers": [
+            "J'ai eu peur pour vous."
+          ],
+          "to": "end_family"
+        },
+        {
+          "english": "Tell the truth: it's because of the flat.",
+          "answers": [
+            "C'est à cause de l'appartement.",
+            "C'est l'appartement."
+          ],
+          "to": "offer"
+        }
+      ]
+    },
+    {
+      "id": "car",
+      "text": [
+        "Lundi, nous voilà devant une voiture rouge. Elle est très belle, et très rapide. On peut la conduire pendant une heure.",
+        "— C'est vous qui allez conduire, monsieur ? me demande un homme.",
+        "— Non, c'est moi, dit Marguerite. J'ai 94 ans, et je n'ai pas toute la journée !",
+        "L'homme n'a pas l'air content.",
+        "— C'est dangereux, me dit-il. Et vous, vous êtes qui ?"
+      ],
+      "english": [
+        "On Monday, here we are in front of a red car. It's very beautiful, and very fast. You can drive it for an hour.",
+        "“Are you the one who's going to drive, sir?” a man asks me.",
+        "“No, I am,” says Marguerite. “I'm 94, and I don't have all day!”",
+        "The man doesn't look happy.",
+        "“It's dangerous,” he says to me. “And who are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that she's your mother.",
+          "answers": [
+            "C'est ma mère."
+          ],
+          "to": "mother"
+        },
+        {
+          "english": "Say that you're going to have her flat one day.",
+          "answers": [
+            "Un jour, je vais avoir son appartement.",
+            "Je vais avoir son appartement un jour."
+          ],
+          "to": "buyer"
+        }
+      ]
+    },
+    {
+      "id": "mother",
+      "text": [
+        "— Alors, faites attention à elle ! dit-il.",
+        "Me voilà dans la voiture, à côté de Marguerite. Elle va vite, puis très vite.",
+        "— C'est génial ! dit-elle.",
+        "Moi, je ne peux plus parler. Une heure après, elle s'arrête enfin.",
+        "— Vous avez dit que j'étais votre mère, me dit Marguerite. C'était juste pour lui, ou c'était un peu vrai ?"
+      ],
+      "english": [
+        "“Then look after her!” he says.",
+        "Here I am in the car, next to Marguerite. She goes fast, then very fast.",
+        "“This is great!” she says.",
+        "I can't speak any more. An hour later, she finally stops.",
+        "“You said I was your mother,” Marguerite says to me. “Was that just for him, or was it a little bit true?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that it was a little bit true.",
+          "answers": [
+            "C'était un peu vrai.",
+            "Oui, c'était un peu vrai."
+          ],
+          "to": "end_family"
+        },
+        {
+          "english": "Say no, you just want the flat.",
+          "answers": [
+            "Non, je veux juste l'appartement."
+          ],
+          "to": "offer"
+        }
+      ]
+    },
+    {
+      "id": "buyer",
+      "text": [
+        "— Ah bon ? Quand ?",
+        "— Après sa mort.",
+        "— Donc, sa mort, c'est bien pour vous ! Alors, vous y allez avec elle. Comme ça, je suis tranquille.",
+        "Me voilà donc à côté de Marguerite. Elle va très, très vite. J'ai tellement peur que je me sens mal.",
+        "Une heure après, je suis à l'hôpital, et Marguerite va très bien.",
+        "— Le médecin dit que c'est le cœur, me dit-elle. Vous allez peut-être mourir avant moi ! Et après, qui va me payer ? Votre femme !"
+      ],
+      "english": [
+        "“Oh really? When?”",
+        "“After her death.”",
+        "“So her death is good for you! Then you're going with her. That way, I don't have to worry.”",
+        "So here I am next to Marguerite. She goes very, very fast. I'm so scared that I feel ill.",
+        "An hour later, I'm in hospital, and Marguerite is very well.",
+        "“The doctor says it's your heart,” she says to me. “Maybe you'll die before me! And after that, who's going to pay me? Your wife!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you don't want to pay any more.",
+          "answers": [
+            "Je ne veux plus payer."
+          ],
+          "to": "offer"
+        },
+        {
+          "english": "Say that you can still wait.",
+          "answers": [
+            "Je peux encore attendre.",
+            "Je peux attendre."
+          ],
+          "to": "end_wait"
+        }
+      ]
+    },
+    {
+      "id": "offer",
+      "text": [
+        "— Merci de me dire la vérité, dit Marguerite. C'est mieux comme ça. Et moi aussi, je vais vous dire la vérité : je n'aime pas être seule.",
+        "Elle a une idée.",
+        "— Vous pouvez tous venir vivre chez moi, et vous n'avez plus rien à payer. Ou alors, je vais voir le monde et trouver des amis, et vous avez l'appartement tout de suite. Mais là, il faut continuer à me payer.",
+        "Moi, je pense aussi à autre chose. Marguerite a 94 ans. Si j'attends encore un peu, l'appartement est juste pour nous, et je n'ai plus rien à payer."
+      ],
+      "english": [
+        "“Thank you for telling me the truth,” says Marguerite. “It's better like this. And I'm going to tell you the truth too: I don't like being alone.”",
+        "She has an idea.",
+        "“You can all come and live at my place, and you have nothing more to pay. Or I go and see the world and find some friends, and you have the flat right away. But in that case, you have to keep paying me.”",
+        "I'm thinking of something else too. Marguerite is 94. If I wait a little longer, the flat is just for us, and I have nothing more to pay."
+      ],
+      "choices": [
+        {
+          "english": "Say that you're all going to live with her.",
+          "answers": [
+            "On va vivre avec vous.",
+            "Nous allons vivre avec vous."
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Tell her to go and see the world.",
+          "answers": [
+            "Allez voir le monde !",
+            "Vous devez aller voir le monde."
+          ],
+          "to": "end_travel"
+        },
+        {
+          "english": "Say that you prefer to wait.",
+          "answers": [
+            "Je préfère attendre."
+          ],
+          "to": "end_wait"
+        }
+      ]
+    },
+    {
+      "id": "end_family",
+      "text": [
+        "— C'est gentil, dit Marguerite. Vous savez, je suis toujours toute seule.",
+        "Alors elle mange chez nous une fois, puis deux, puis tout le temps. Elle aime jouer avec les enfants. Pour eux, c'est leur grand-mère.",
+        "Dix ans plus tard, Marguerite a 104 ans. Je dois toujours payer, et notre appartement est toujours trop petit.",
+        "— Papa, me demande mon fils, quand est-ce qu'on va avoir le grand appartement ?",
+        "— Quand Marguerite ne sera plus là, dis-je.",
+        "— Ah non ! dit-il. Alors, on reste ici !"
+      ],
+      "english": [
+        "“That's kind,” says Marguerite. “You know, I'm always all alone.”",
+        "So she eats at our place once, then twice, then all the time. She likes playing with the children. For them, she's their grandmother.",
+        "Ten years later, Marguerite is 104. I still have to pay, and our flat is still too small.",
+        "“Dad,” my son asks me, “when are we going to have the big flat?”",
+        "“When Marguerite is no longer with us,” I say.",
+        "“No way!” he says. “Then we're staying here!”"
+      ]
+    },
+    {
+      "id": "end_together",
+      "text": [
+        "Nous voilà donc chez Marguerite. L'appartement est magnifique, et je n'ai plus rien à payer.",
+        "Il y a juste un petit problème. Marguerite aime danser, et elle commence très tôt le matin. Avec la musique, personne ne peut dormir.",
+        "Puis, un jour, rien du tout. J'ai peur, et je vais vite voir dans la chambre de Marguerite. Personne ! Je vais voir dans la cuisine.",
+        "Marguerite est là, en train de manger.",
+        "— Je peux bien manger un peu avant de danser, non ? dit-elle. Mais vous êtes tout blanc ! Ça ne va pas ?",
+        "— Si, si, dis-je. Ça va très bien.",
+        "Et je vais mettre la musique."
+      ],
+      "english": [
+        "So here we are at Marguerite's. The flat is magnificent, and I have nothing more to pay.",
+        "There's just one small problem. Marguerite loves dancing, and she starts very early in the morning. With the music, nobody can sleep.",
+        "Then, one day, nothing at all. I'm scared, and I quickly go and look in Marguerite's bedroom. She isn't there! I go and look in the kitchen.",
+        "Marguerite is there, eating.",
+        "“I can eat a little before I dance, can't I?” she says. “But you're as white as a sheet! Are you all right?”",
+        "“Yes, yes,” I say. “I'm just fine.”",
+        "And I go and put the music on."
+      ]
+    },
+    {
+      "id": "end_travel",
+      "text": [
+        "Marguerite s'en va, et l'appartement est à nous. Il est magnifique.",
+        "Chaque mois, je lui envoie de l'argent. Et chaque mois, elle m'envoie une photo. Marguerite en train de nager. Marguerite en train de conduire une voiture beaucoup trop rapide. Marguerite en train de danser avec un vieux monsieur.",
+        "Puis, un jour, elle m'envoie une lettre.",
+        "« Je suis très heureuse ! Il est beau, il est drôle, il a 84 ans, et il a une maison près de la mer. Il veut la vendre en viager, et il a l'air très malade. Ça vous dit ? »",
+        "— Non ! dit ma femme."
+      ],
+      "english": [
+        "Marguerite goes off, and the flat is ours. It's magnificent.",
+        "Every month, I send her money. And every month, she sends me a photo. Marguerite swimming. Marguerite driving a car that's much too fast. Marguerite dancing with an old gentleman.",
+        "Then, one day, she sends me a letter.",
+        "“I'm very happy! He's handsome, he's funny, he's 84, and he has a house by the sea. He wants to sell it en viager, and he looks very ill. Are you interested?”",
+        "“No!” says my wife."
+      ]
+    },
+    {
+      "id": "end_wait",
+      "text": [
+        "J'attends un an, deux ans, dix ans. Marguerite a 104 ans, et elle va courir tous les jours.",
+        "Moi, je suis vieux et fatigué. Les enfants ne sont plus à la maison, et je n'ai même plus besoin d'un grand appartement. Mais je dois toujours payer.",
+        "Un jour, je vais voir Marguerite.",
+        "— Je n'ai plus d'argent, dis-je. Je dois vendre mon petit appartement.",
+        "— Et comment allez-vous ? demande-t-elle.",
+        "— Pas très bien.",
+        "— Alors, je vais vous l'acheter, dit Marguerite. En viager."
+      ],
+      "english": [
+        "I wait one year, two years, ten years. Marguerite is 104, and she goes running every day.",
+        "I'm old and tired. The children don't live at home any more, and I don't even need a big flat now. But I still have to pay.",
+        "One day, I go to see Marguerite.",
+        "“I have no money left,” I say. “I have to sell my little flat.”",
+        "“And how are you?” she asks.",
+        "“Not very well.”",
+        "“Then I'm going to buy it from you,” says Marguerite. “En viager.”"
+      ]
+    }
+  ]
+}

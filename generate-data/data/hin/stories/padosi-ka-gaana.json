@@ -1,0 +1,410 @@
+{
+  "language": "hin",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "पड़ोसी का गाना",
+  "title_english": "My Neighbour's Singing",
+  "genre": "comedy",
+  "names": [
+    "त्रिपाठी"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "पड़ोसी"
+      ],
+      "english": "neighbour"
+    },
+    {
+      "forms": [
+        "गाना",
+        "गा",
+        "गाइए"
+      ],
+      "english": "to sing; song, singing (गा रहे हैं: is singing; गाइए: please sing)"
+    },
+    {
+      "forms": [
+        "सोना"
+      ],
+      "english": "to sleep"
+    },
+    {
+      "forms": [
+        "बुरा"
+      ],
+      "english": "bad"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "त्रिपाठी जी मेरे पड़ोसी हैं। वे अभी अपने घर में गा रहे हैं।",
+        "त्रिपाठी जी का गाना बहुत बुरा है!",
+        "और मुझे सोना है। कल मुझे जल्दी काम पर जाना है।"
+      ],
+      "english": [
+        "Tripathi-ji is my neighbour. Right now he's singing in his house.",
+        "Tripathi-ji's singing is very bad!",
+        "And I need to sleep. Tomorrow I have to go to work early."
+      ],
+      "choices": [
+        {
+          "english": "Decide that you have to go to Tripathi-ji's house.",
+          "answers": [
+            "मुझे त्रिपाठी जी के घर जाना है।",
+            "त्रिपाठी जी के घर जाना है।"
+          ],
+          "to": "door"
+        },
+        {
+          "english": "Decide that you don't want to do anything.",
+          "answers": [
+            "मुझे कुछ नहीं करना है।",
+            "कुछ नहीं करना है।"
+          ],
+          "to": "nothing"
+        }
+      ]
+    },
+    {
+      "id": "nothing",
+      "text": [
+        "एक गाना, फिर एक और गाना, फिर एक और…",
+        "मुझे सोना है, लेकिन कैसे?"
+      ],
+      "english": [
+        "One song, then another song, then another…",
+        "I need to sleep, but how?"
+      ],
+      "choices": [
+        {
+          "english": "Decide that you have to go to Tripathi-ji's house.",
+          "answers": [
+            "मुझे त्रिपाठी जी के घर जाना है।",
+            "त्रिपाठी जी के घर जाना है।"
+          ],
+          "to": "door"
+        },
+        {
+          "english": "Decide that you want to sing too.",
+          "answers": [
+            "मुझे भी गाना है।"
+          ],
+          "to": "wall"
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "text": [
+        "अब मैं त्रिपाठी जी के घर के बाहर हूँ।",
+        "“अरे, आप! क्या हुआ?”"
+      ],
+      "english": [
+        "Now I'm outside Tripathi-ji's house.",
+        "“Oh, it's you! What's the matter?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you need to sleep.",
+          "answers": [
+            "मुझे सोना है।"
+          ],
+          "to": "sleep"
+        },
+        {
+          "english": "Tell him that his singing is very bad.",
+          "answers": [
+            "आपका गाना बहुत बुरा है।"
+          ],
+          "to": "bad"
+        },
+        {
+          "english": "Tell him that his singing is very good.",
+          "answers": [
+            "आपका गाना बहुत अच्छा है।"
+          ],
+          "to": "praise"
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "text": [
+        "“आपको सोना है? ओह… लेकिन मुझे गाना है! कल मेरे दोस्त की शादी है, और मुझे वहाँ गाना है। लेकिन मेरा गाना अभी भी बुरा है! अब मैं क्या करूँ?”"
+      ],
+      "english": [
+        "“You need to sleep? Oh… But I need to sing! Tomorrow is my friend's wedding, and I have to sing there. But my singing is still bad! What do I do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him not to sing any more today.",
+          "answers": [
+            "आज और मत गाइए।"
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell him to sing again.",
+          "answers": [
+            "फिर से गाइए।",
+            "तो फिर से गाइए।"
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Tell him to sing with you.",
+          "answers": [
+            "मेरे साथ गाइए।",
+            "तो मेरे साथ गाइए।",
+            "आप मेरे साथ गाइए।"
+          ],
+          "to": "duet"
+        }
+      ]
+    },
+    {
+      "id": "bad",
+      "text": [
+        "“हाँ, मुझे पता है। लेकिन कल मेरे दोस्त की शादी है, और मुझे वहाँ गाना है! अब मैं क्या करूँ?”"
+      ],
+      "english": [
+        "“Yes, I know. But tomorrow is my friend's wedding, and I have to sing there! What do I do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him not to sing any more today.",
+          "answers": [
+            "आज और मत गाइए।"
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell him to sing again.",
+          "answers": [
+            "फिर से गाइए।",
+            "तो फिर से गाइए।"
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Tell him to sing with you.",
+          "answers": [
+            "मेरे साथ गाइए।",
+            "तो मेरे साथ गाइए।",
+            "आप मेरे साथ गाइए।"
+          ],
+          "to": "duet"
+        }
+      ]
+    },
+    {
+      "id": "praise",
+      "text": [
+        "“आपको ऐसा लगता है? तो एक और गाना?”"
+      ],
+      "english": [
+        "“You think so? Then one more song?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, one more song.",
+          "answers": [
+            "हाँ, एक और गाना।",
+            "हाँ, एक और।"
+          ],
+          "to": "night"
+        },
+        {
+          "english": "Tell him no, his singing is bad.",
+          "answers": [
+            "नहीं, आपका गाना बुरा है।"
+          ],
+          "to": "honest"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "“बुरा है? ओह! लेकिन कल मेरे दोस्त की शादी है, और मुझे वहाँ गाना है! अब मैं क्या करूँ?”"
+      ],
+      "english": [
+        "“It's bad? Oh! But tomorrow is my friend's wedding, and I have to sing there! What do I do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him not to sing any more today.",
+          "answers": [
+            "आज और मत गाइए।"
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell him to sing again.",
+          "answers": [
+            "फिर से गाइए।",
+            "तो फिर से गाइए।"
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Tell him to sing with you.",
+          "answers": [
+            "मेरे साथ गाइए।",
+            "तो मेरे साथ गाइए।",
+            "आप मेरे साथ गाइए।"
+          ],
+          "to": "duet"
+        }
+      ]
+    },
+    {
+      "id": "wall",
+      "text": [
+        "अब मेरे घर में भी गाना हो रहा है। और मेरा गाना भी बहुत बुरा है!",
+        "अरे, अब त्रिपाठी जी मेरे घर के बाहर हैं।",
+        "“आपका गाना भी बहुत अच्छा है! कल मेरे दोस्त की शादी है, और मुझे वहाँ गाना है। तो अभी मेरे साथ गाइए!”"
+      ],
+      "english": [
+        "Now there's singing in my house too. And my singing is very bad too!",
+        "Oh, now Tripathi-ji is outside my house.",
+        "“Your singing is very good too! Tomorrow is my friend's wedding, and I have to sing there. So sing with me now!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you want to sing too.",
+          "answers": [
+            "हाँ, मुझे भी गाना है।"
+          ],
+          "to": "duet"
+        },
+        {
+          "english": "Ask him not to sing any more today.",
+          "answers": [
+            "आज और मत गाइए।"
+          ],
+          "to": "stop"
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "text": [
+        "एक गाना, फिर एक और गाना, फिर एक और…",
+        "अब त्रिपाठी जी को सोना है। “बस, आज और नहीं!”",
+        "और मैं? मुझे भी सोना है, लेकिन अब मुझे काम पर जाना है!"
+      ],
+      "english": [
+        "One song, then another song, then another…",
+        "Now Tripathi-ji needs to sleep. “That's enough, no more today!”",
+        "And me? I need to sleep too, but now I have to go to work!"
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "“आज नहीं? ठीक है। कल शादी में गाना है, और शादी के बाद फिर से घर में!”",
+        "“फिर से घर में?”",
+        "“हाँ, हाँ! मुझे और भी गाना है!”",
+        "लेकिन वह कल की बात है। अब कोई नहीं गा रहा है, और मुझे सोना है।"
+      ],
+      "english": [
+        "“Not today? All right. Tomorrow I have to sing at the wedding, and after the wedding, at home again!”",
+        "“At home again?”",
+        "“Yes, yes! I want to sing even more!”",
+        "But that's for tomorrow. Now nobody is singing, and I need to sleep."
+      ]
+    },
+    {
+      "id": "help",
+      "text": [
+        "त्रिपाठी जी फिर से गा रहे हैं।",
+        "“अब ठीक है?”",
+        "“नहीं, अभी भी बुरा है। फिर से!”",
+        "“और अब?”",
+        "“अब ठीक है। फिर से!”",
+        "फिर से, फिर से, और फिर से…",
+        "“और अब?”",
+        "“अब बहुत अच्छा है!”",
+        "हाँ, अब त्रिपाठी जी का गाना बहुत अच्छा है!",
+        "और कल? कल मुझे काम पर जाना है, और त्रिपाठी जी को शादी में गाना है। अब हमें सोना है!"
+      ],
+      "english": [
+        "Tripathi-ji is singing again.",
+        "“Is it all right now?”",
+        "“No, it's still bad. Again!”",
+        "“And now?”",
+        "“It's all right now. Again!”",
+        "Again, again, and again…",
+        "“And now?”",
+        "“Now it's very good!”",
+        "Yes, now Tripathi-ji's singing is very good!",
+        "And tomorrow? Tomorrow I have to go to work, and Tripathi-ji has to sing at the wedding. Now we need to sleep!"
+      ]
+    },
+    {
+      "id": "duet",
+      "text": [
+        "अब हम गा रहे हैं, त्रिपाठी जी भी और मैं भी। हमारा गाना बहुत बुरा है!",
+        "अरे, अब यहाँ एक और पड़ोसी है।",
+        "“आप लोग क्या कर रहे हैं? मुझे सोना है!”"
+      ],
+      "english": [
+        "Now we're singing, both Tripathi-ji and I. Our singing is very bad!",
+        "Oh, now there's another neighbour here.",
+        "“What are you people doing? I need to sleep!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask the neighbour to sing too.",
+          "answers": [
+            "आप भी गाइए।"
+          ],
+          "to": "trio"
+        },
+        {
+          "english": "Say all right, you and Tripathi-ji need to sleep too.",
+          "answers": [
+            "ठीक है, हमें भी सोना है।"
+          ],
+          "to": "quiet"
+        }
+      ]
+    },
+    {
+      "id": "trio",
+      "text": [
+        "“मैं? लेकिन मेरा गाना बहुत बुरा है!”",
+        "“तो क्या हुआ? मेरा गाना भी बुरा है, और त्रिपाठी जी का भी!”",
+        "अब हम सब गा रहे हैं।",
+        "“कल मेरे दोस्त की शादी में भी मेरे साथ गाइए! आप भी, और आप भी!”",
+        "लेकिन त्रिपाठी जी के दोस्त को यह नहीं पता है…"
+      ],
+      "english": [
+        "“Me? But my singing is very bad!”",
+        "“So what? My singing is bad too, and so is Tripathi-ji's!”",
+        "Now we're all singing.",
+        "“Sing with me at my friend's wedding tomorrow too! You too, and you too!”",
+        "But Tripathi-ji's friend doesn't know about this…"
+      ]
+    },
+    {
+      "id": "quiet",
+      "text": [
+        "“त्रिपाठी जी, अब हमें सोना है।”",
+        "“हाँ, ठीक है। कल शादी है, तो मुझे भी सोना है।”",
+        "अब कोई नहीं गा रहा है।",
+        "लेकिन अब मुझे सोना नहीं है। मुझे और गाना है!"
+      ],
+      "english": [
+        "“Tripathi-ji, we need to sleep now.”",
+        "“Yes, all right. The wedding is tomorrow, so I need to sleep too.”",
+        "Now nobody is singing.",
+        "But now I don't want to sleep. I want to sing more!"
+      ]
+    }
+  ]
+}

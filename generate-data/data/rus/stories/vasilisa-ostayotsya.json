@@ -1,0 +1,602 @@
+{
+  "language": "rus",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "Василиса не хочет домой",
+  "title_english": "Vasilisa Doesn't Want to Go Home",
+  "genre": "fairy tale",
+  "names": [
+    "Иван",
+    "Василиса",
+    "Василису",
+    "Василисы",
+    "Василисе",
+    "Василисой",
+    "Кощей",
+    "Кощея",
+    "Кощею"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "царь",
+        "царя",
+        "царю"
+      ],
+      "english": "tsar, king"
+    },
+    {
+      "forms": [
+        "яйцо",
+        "яйце"
+      ],
+      "english": "egg"
+    },
+    {
+      "forms": [
+        "герой",
+        "герои"
+      ],
+      "english": "hero"
+    },
+    {
+      "forms": [
+        "лечить",
+        "лечит"
+      ],
+      "english": "to treat (sick people)"
+    },
+    {
+      "forms": [
+        "посадить"
+      ],
+      "english": "to put (in prison)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Меня зовут Иван. Царь сказал мне: «Кощей украл мою дочь Василису. Ты должен её вернуть. Тогда ты можешь жениться на ней, и у тебя будет большой дом».",
+        "Сам царь не может убить Кощея: он старый, и ему больно ходить. А мне очень нужен большой дом. Нас семь человек: мои родители, бабушка, дедушка, брат, сестра и я. А комната у нас только одна.",
+        "Все знают, что убить Кощея почти невозможно, потому что его смерть — в яйце. Я долго искал это яйцо и нашёл. Теперь оно у меня в кармане. Если бросить его на пол, Кощею конец.",
+        "Уже вечер. Это дом Кощея, и на кухне свет."
+      ],
+      "english": [
+        "My name is Ivan. The tsar told me: “Koshchey has stolen my daughter Vasilisa. You have to bring her back. Then you can marry her, and you'll have a big house.”",
+        "The tsar can't kill Koshchey himself: he's old, and it hurts him to walk. And I really need a big house. There are seven of us: my parents, my grandmother, my grandfather, my brother, my sister and me. And we have only one room.",
+        "Everyone knows that it's almost impossible to kill Koshchey, because his death is in an egg. I looked for that egg for a long time, and I found it. Now it's in my pocket. If you throw it on the floor, that's the end of Koshchey.",
+        "It's evening already. This is Koshchey's house, and there's a light on in the kitchen."
+      ],
+      "choices": [
+        {
+          "english": "Call Koshchey out here.",
+          "answers": [
+            "Кощей, иди сюда!",
+            "Эй, Кощей, иди сюда!"
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Go quietly into the house.",
+          "answers": [
+            "Я тихо пойду в дом.",
+            "Пойду в дом, но тихо."
+          ],
+          "to": "quiet"
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "Старик выходит из дома. В руках у него хлеб. Это и есть Кощей.",
+        "— Опять герой! — говорит он. — Вчера был один, сегодня другой. Можно мне сначала поесть?",
+        "Рядом с ним девушка. В руках у неё книга.",
+        "— Не смей его убивать! — говорит она мне. — Я Василиса. А ты кто?",
+        "— Я Иван.",
+        "— И что тебе здесь нужно, Иван?"
+      ],
+      "english": [
+        "An old man comes out of the house. He has bread in his hands. This is Koshchey.",
+        "“Another hero!” he says. “One yesterday, another one today. Can I eat first?”",
+        "Next to him is a girl. She has a book in her hands.",
+        "“Don't you dare kill him!” she says to me. “I'm Vasilisa. And who are you?”",
+        "“I'm Ivan.”",
+        "“And what do you want here, Ivan?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you've come for her.",
+          "answers": [
+            "Я пришёл за тобой.",
+            "Я за тобой."
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Ask her why she's here.",
+          "answers": [
+            "Почему ты здесь?",
+            "А почему ты здесь?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "quiet",
+      "text": [
+        "На кухне сидит девушка. На столе у неё книги, очень много книг. Рядом сидит старик.",
+        "— Ты вор? — говорит девушка, и в руках у неё уже нож.",
+        "— Нет! Я Иван. Я ищу Василису.",
+        "— Я Василиса, а это Кощей. Что тебе здесь нужно?"
+      ],
+      "english": [
+        "A girl is sitting in the kitchen. She has books on the table, a great many books. An old man is sitting next to her.",
+        "“Are you a thief?” says the girl, and there's already a knife in her hands.",
+        "“No! I'm Ivan. I'm looking for Vasilisa.”",
+        "“I'm Vasilisa, and this is Koshchey. What do you want here?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you've come for her.",
+          "answers": [
+            "Я пришёл за тобой.",
+            "Я за тобой."
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Ask her why she's here.",
+          "answers": [
+            "Почему ты здесь?",
+            "А почему ты здесь?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "— За мной? Но я не хочу домой! — говорит Василиса. — Кощей меня не украл, я сама ушла. Я хочу лечить людей, а отец сказал, что книги мне не нужны и что мне надо выйти замуж.",
+        "— Здесь я могу учиться, — говорит она. — Кощей очень хорошо лечит людей, и я тоже так хочу. Мне нужен ещё один год. Но каждый день здесь новый герой! Убить Кощея они не могут, но ему больно, а я не могу учиться. А тебе что обещал мой отец?",
+        "— Большой дом. Нас семь человек, а комната только одна.",
+        "— Тогда у меня есть предложение. Скажи царю, что я уже твоя жена. У тебя будет дом, а я останусь здесь. И герои меня искать больше не будут."
+      ],
+      "english": [
+        "“For me? But I don't want to go home!” says Vasilisa. “Koshchey didn't steal me, I chose to leave. I want to treat sick people, and my father said that I don't need books and that I have to get married.”",
+        "“Here I can study,” she says. “Koshchey is very good at treating people, and I want to be like that too. I need one more year. But every day there's a new hero here! They can't kill Koshchey, but it hurts him, and I can't study. And what did my father promise you?”",
+        "“A big house. There are seven of us, and only one room.”",
+        "“Then I have a proposal. Tell the tsar that I'm already your wife. You'll have your house, and I'll stay here. And the heroes won't look for me any more.”"
+      ],
+      "choices": [
+        {
+          "english": "Agree: you'll tell the tsar that.",
+          "answers": [
+            "Хорошо, я скажу ему это.",
+            "Хорошо, я скажу это царю.",
+            "Хорошо, я так и скажу."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Suggest going to the tsar together.",
+          "answers": [
+            "Пойдём к нему вместе.",
+            "Давай пойдём к нему вместе.",
+            "Пойдём к царю вместе."
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Say that you can kill Koshchey.",
+          "answers": [
+            "Я могу убить Кощея.",
+            "А я могу убить Кощея."
+          ],
+          "to": "egg"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Потому что здесь я могу учиться, — говорит Василиса. — Кощей очень хорошо лечит людей, и я тоже так хочу. Мне нужен ещё один год.",
+        "— Но царь говорит, что Кощей тебя украл!",
+        "— Нет, я сама ушла. Отец сказал, что книги мне не нужны и что мне надо выйти замуж. А теперь каждый день здесь новый герой! Убить Кощея они не могут, но ему больно, а я не могу учиться. А тебе что обещал мой отец?",
+        "— Большой дом. Нас семь человек, а комната только одна.",
+        "— Тогда у меня есть предложение. Скажи царю, что я уже твоя жена. У тебя будет дом, а я останусь здесь. И герои меня искать больше не будут."
+      ],
+      "english": [
+        "“Because here I can study,” says Vasilisa. “Koshchey is very good at treating people, and I want to be like that too. I need one more year.”",
+        "“But the tsar says that Koshchey stole you!”",
+        "“No, I chose to leave. My father said that I don't need books and that I have to get married. And now every day there's a new hero here! They can't kill Koshchey, but it hurts him, and I can't study. And what did my father promise you?”",
+        "“A big house. There are seven of us, and only one room.”",
+        "“Then I have a proposal. Tell the tsar that I'm already your wife. You'll have your house, and I'll stay here. And the heroes won't look for me any more.”"
+      ],
+      "choices": [
+        {
+          "english": "Agree: you'll tell the tsar that.",
+          "answers": [
+            "Хорошо, я скажу ему это.",
+            "Хорошо, я скажу это царю.",
+            "Хорошо, я так и скажу."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Suggest going to the tsar together.",
+          "answers": [
+            "Пойдём к нему вместе.",
+            "Давай пойдём к нему вместе.",
+            "Пойдём к царю вместе."
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Say that you can kill Koshchey.",
+          "answers": [
+            "Я могу убить Кощея.",
+            "А я могу убить Кощея."
+          ],
+          "to": "egg"
+        }
+      ]
+    },
+    {
+      "id": "egg",
+      "text": [
+        "— Никто не может, — говорит Василиса.",
+        "Но вот яйцо уже у меня в руках. Кощей знает, что это такое, и очень его боится.",
+        "— Я сам много лет искал это яйцо, — говорит он. — Я потерял его, и с тех пор не могу спать ночью.",
+        "— Иван, он никого не убил! — говорит Василиса. — Он лечит людей, и деньги ему не нужны. А ты хочешь его убить?",
+        "Если Кощея не станет, она вернётся домой, и тогда у меня будет дом."
+      ],
+      "english": [
+        "“Nobody can,” says Vasilisa.",
+        "But now the egg is in my hands. Koshchey knows what it is, and he's very afraid of it.",
+        "“I looked for that egg myself for many years,” he says. “I lost it, and since then I can't sleep at night.”",
+        "“Ivan, he hasn't killed anybody!” says Vasilisa. “He treats people, and he doesn't want money. And you want to kill him?”",
+        "If Koshchey is gone, she'll go back home, and then I'll have a house."
+      ],
+      "choices": [
+        {
+          "english": "Give the egg to Koshchey.",
+          "answers": [
+            "Возьми яйцо, Кощей.",
+            "Возьми, Кощей.",
+            "Кощей, возьми яйцо."
+          ],
+          "to": "gift"
+        },
+        {
+          "english": "Say that you have to kill Koshchey.",
+          "answers": [
+            "Я должен убить Кощея.",
+            "Я всё равно должен убить Кощея."
+          ],
+          "to": "end_kill"
+        }
+      ]
+    },
+    {
+      "id": "gift",
+      "text": [
+        "— Спасибо, Иван, — говорит Кощей. — Сегодня я наконец-то буду хорошо спать. А завтра пойдём к царю! Я его боюсь, но я хороший врач, а ему больно ходить. Если я смогу ему помочь, у тебя будет дом.",
+        "— Я тоже пойду, — говорит Василиса. — Отец должен знать, что ты меня не украл. Но он хочет посадить тебя в тюрьму!"
+      ],
+      "english": [
+        "“Thank you, Ivan,” says Koshchey. “Tonight I'm finally going to sleep well. And tomorrow let's go to the tsar! I'm afraid of him, but I'm a good doctor, and it hurts him to walk. If I can help him, you'll have a house.”",
+        "“I'll go too,” says Vasilisa. “My father has to know that you didn't steal me. But he wants to put you in prison!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Koshchey to come with you.",
+          "answers": [
+            "Кощей, пойдём вместе.",
+            "Пойдём вместе, Кощей.",
+            "Хорошо, пойдём вместе."
+          ],
+          "to": "heal"
+        },
+        {
+          "english": "Tell Koshchey that he needs to stay here.",
+          "answers": [
+            "Кощей, тебе надо остаться здесь.",
+            "Тебе надо остаться здесь.",
+            "Кощей, ты должен остаться здесь."
+          ],
+          "to": "locked"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "Я рассказал им о яйце. Теперь оно у Кощея: мне оно больше не нужно.",
+        "На следующий день я уже у царя, один.",
+        "— Василиса теперь моя жена, — говорю я.",
+        "— Отлично! — говорит царь. — Вот тебе ключ от дома. А где же моя дочь? Я очень хочу её увидеть!",
+        "Что же мне ему сказать?"
+      ],
+      "english": [
+        "I've told them about the egg. Now Koshchey has it: I don't need it any more.",
+        "The next day I'm already at the tsar's, alone.",
+        "“Vasilisa is my wife now,” I say.",
+        "“Excellent!” says the tsar. “Here's the key to your house. But where is my daughter? I want to see her very much!”",
+        "What am I going to tell him?"
+      ],
+      "choices": [
+        {
+          "english": "Say that she's at your home.",
+          "answers": [
+            "Она у меня дома.",
+            "Василиса у меня дома."
+          ],
+          "to": "end_brothers"
+        },
+        {
+          "english": "Say that she's at Koshchey's.",
+          "answers": [
+            "Она у Кощея.",
+            "Она живёт у Кощея.",
+            "Василиса у Кощея."
+          ],
+          "to": "end_visit"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "Я рассказал им о яйце. Теперь оно у Кощея: мне оно больше не нужно.",
+        "— Хорошо, пойдём, — говорит Василиса. — Отец должен знать, что Кощей меня не украл. Но отец может закрыть дверь на ключ, и тогда я уже не смогу сюда вернуться.",
+        "— Я пойду с вами, — тихо говорит Кощей. — Царя я боюсь, но я хороший врач, а ему больно ходить. Если я смогу ему помочь, у тебя, Иван, будет дом.",
+        "— Но отец хочет посадить тебя в тюрьму! — говорит Василиса."
+      ],
+      "english": [
+        "I've told them about the egg. Now Koshchey has it: I don't need it any more.",
+        "“All right, let's go,” says Vasilisa. “My father has to know that Koshchey didn't steal me. But my father may lock the door, and then I won't be able to come back here.”",
+        "“I'll go with you,” Koshchey says quietly. “I'm afraid of the tsar, but I'm a good doctor, and it hurts him to walk. If I can help him, you, Ivan, will have a house.”",
+        "“But my father wants to put you in prison!” says Vasilisa."
+      ],
+      "choices": [
+        {
+          "english": "Tell Koshchey to come with you.",
+          "answers": [
+            "Кощей, пойдём вместе.",
+            "Пойдём вместе, Кощей.",
+            "Хорошо, пойдём вместе."
+          ],
+          "to": "heal"
+        },
+        {
+          "english": "Tell Koshchey that he needs to stay here.",
+          "answers": [
+            "Кощей, тебе надо остаться здесь.",
+            "Тебе надо остаться здесь.",
+            "Кощей, ты должен остаться здесь."
+          ],
+          "to": "locked"
+        }
+      ]
+    },
+    {
+      "id": "heal",
+      "text": [
+        "На следующий день мы уже у царя: я, Василиса и Кощей.",
+        "— Это он украл мою дочь! — говорит царь.",
+        "— Папа, никто меня не украл, — говорит Василиса. — Я сама ушла. А тебе всё ещё больно ходить?",
+        "— Да, очень. Мой врач не знает, что делать.",
+        "— А мы знаем, — говорит Кощей. — Вот лекарство.",
+        "— Ему я не верю, — говорит царь Василисе. — Но ты моя дочь. Давай лекарство.",
+        "Василиса лечит отца несколько дней. Кощей всегда рядом. И вот царь сам идёт в сад, и ему совсем не больно!",
+        "— Молодец, дочь, — говорит он. — А что теперь? Иван, ты что скажешь?"
+      ],
+      "english": [
+        "The next day we're already at the tsar's: me, Vasilisa and Koshchey.",
+        "“He's the one who stole my daughter!” says the tsar.",
+        "“Dad, nobody stole me,” says Vasilisa. “I chose to leave. Does it still hurt you to walk?”",
+        "“Yes, a lot. My doctor doesn't know what to do.”",
+        "“But we do,” says Koshchey. “Here's some medicine.”",
+        "“I don't trust him,” the tsar says to Vasilisa. “But you're my daughter. Give me the medicine.”",
+        "Vasilisa treats her father for several days. Koshchey is always there with her. And now the tsar walks to the garden by himself, and it doesn't hurt at all!",
+        "“Well done, daughter,” he says. “And what now? Ivan, what do you say?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that Vasilisa needs to go back to Koshchey's.",
+          "answers": [
+            "Ей надо вернуться к Кощею.",
+            "Василисе надо вернуться к Кощею.",
+            "Ей нужно вернуться к Кощею."
+          ],
+          "to": "end_back"
+        },
+        {
+          "english": "Say that Koshchey can live here.",
+          "answers": [
+            "Кощей может жить здесь.",
+            "Кощей может остаться здесь."
+          ],
+          "to": "end_city"
+        }
+      ]
+    },
+    {
+      "id": "locked",
+      "text": [
+        "На следующий день мы с Василисой уже у царя. Кощей остался дома, но дал нам лекарство для царя.",
+        "— Молодец, Иван! — говорит царь. — Вот тебе ключ от дома. А на следующей неделе ты можешь жениться на ней.",
+        "— Папа, Кощей меня не украл, и муж мне не нужен! — говорит Василиса. — Я хочу вернуться к Кощею.",
+        "— Никогда!",
+        "Теперь Василиса сидит у себя в комнате и не может уйти, потому что ключ от двери у царя.",
+        "— Иван, — говорит она мне вечером через дверь, — помоги мне уйти!",
+        "Но тогда у меня не будет дома."
+      ],
+      "english": [
+        "The next day Vasilisa and I are already at the tsar's. Koshchey has stayed at home, but he gave us medicine for the tsar.",
+        "“Well done, Ivan!” says the tsar. “Here's the key to your house. And next week you can marry her.”",
+        "“Dad, Koshchey didn't steal me, and I don't need a husband!” says Vasilisa. “I want to go back to Koshchey.”",
+        "“Never!”",
+        "Now Vasilisa is sitting in her room and can't leave, because the tsar has the key to the door.",
+        "“Ivan,” she says to me through the door in the evening, “help me get away!”",
+        "But then I won't have a house."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to help her.",
+          "answers": [
+            "Я хочу тебе помочь.",
+            "Хорошо, я хочу тебе помочь."
+          ],
+          "to": "end_flee"
+        },
+        {
+          "english": "Say that you want to talk to her father.",
+          "answers": [
+            "Я хочу поговорить с ним.",
+            "Мне надо поговорить с ним.",
+            "Сначала я хочу поговорить с ним."
+          ],
+          "to": "end_talk"
+        }
+      ]
+    },
+    {
+      "id": "end_kill",
+      "text": [
+        "Я бросил яйцо, и вот Кощей мёртв.",
+        "Василиса идёт домой вместе со мной. Она не говорит мне ни слова.",
+        "Царь сделал всё, что обещал. Теперь у меня большой дом и красивая жена. Но в доме очень тихо: она никогда не говорит со мной.",
+        "А у дома Кощея часто кто-то стоит и ждёт. Кому-то нужно лекарство, у кого-то болен ребёнок. Но в доме теперь никого нет."
+      ],
+      "english": [
+        "I threw the egg, and now Koshchey is dead.",
+        "Vasilisa goes home with me. She doesn't say a word to me.",
+        "The tsar did everything he promised. Now I have a big house and a beautiful wife. But it's very quiet in the house: she never talks to me.",
+        "And there's often somebody standing and waiting by Koshchey's house. One needs medicine, another has a sick child. But there's nobody in the house now."
+      ]
+    },
+    {
+      "id": "end_brothers",
+      "text": [
+        "— Тогда поехали к тебе! — говорит царь.",
+        "И вот он уже у нас. Мои родители здесь, и бабушка, и дедушка, и брат, и сестра. А Василисы нет.",
+        "— И где моя дочь? — говорит он.",
+        "— Она мне не жена, — говорю я наконец. — Она у Кощея. Она хочет учиться.",
+        "— Опять этот Кощей! — говорит царь. — Отдай ключ!",
+        "Нас всё ещё семь человек, а комната только одна. А царь говорит: «Кто хочет вернуть мою дочь?» Кажется, завтра у Кощея будет новый герой."
+      ],
+      "english": [
+        "“Then let's go to your place!” says the tsar.",
+        "And now he's already at our place. My parents are here, and my grandmother, and my grandfather, and my brother, and my sister. But Vasilisa isn't.",
+        "“And where is my daughter?” he says.",
+        "“She isn't my wife,” I say finally. “She's at Koshchey's. She wants to study.”",
+        "“That Koshchey again!” says the tsar. “Give me back the key!”",
+        "There are still seven of us, and only one room. And the tsar says, “Who wants to bring back my daughter?” It looks like Koshchey will have a new hero tomorrow."
+      ]
+    },
+    {
+      "id": "end_visit",
+      "text": [
+        "— У Кощея? — говорит царь. — Твоя жена?",
+        "— Она мне не жена. Кощей её не украл, она сама хочет у него учиться. Скоро она тоже будет лечить людей. Поехали, посмотрите сами!",
+        "Вечером мы уже там. На кухне сидит женщина, и у неё болен ребёнок.",
+        "— Вот лекарство, — говорит ей Василиса. — Скоро он опять будет играть на улице.",
+        "— Это моя дочь? — тихо говорит царь.",
+        "— Вот ваш ключ, — говорю я ему.",
+        "— Не надо. Ты нашёл мою дочь, так что дом твой.",
+        "А потом он идёт к ней и говорит:",
+        "— Доктор, мне больно ходить. Вы можете мне помочь?"
+      ],
+      "english": [
+        "“At Koshchey's?” says the tsar. “Your wife?”",
+        "“She isn't my wife. Koshchey didn't steal her, she's the one who wants to study with him. Soon she'll treat people too. Let's go, see for yourself!”",
+        "In the evening we're there already. A woman is sitting in the kitchen, and her child is ill.",
+        "“Here's some medicine,” Vasilisa tells her. “Soon he'll be playing outside again.”",
+        "“Is that my daughter?” the tsar says quietly.",
+        "“Here's your key,” I say to him.",
+        "“No need. You found my daughter, so the house is yours.”",
+        "And then he goes over to her and says:",
+        "“Doctor, it hurts me to walk. Can you help me?”"
+      ]
+    },
+    {
+      "id": "end_back",
+      "text": [
+        "— Мне нужен только один год, папа, — говорит Василиса.",
+        "— Хорошо, — говорит царь. — А герои туда больше ходить не будут!",
+        "Я нашёл его дочь, и поэтому он даёт мне ключ от дома. Наконец-то у меня есть своя комната!",
+        "Через год Василиса опять дома. Теперь она лучший врач в городе. Кощей часто пишет ей письма. Он пишет, что у него всё хорошо, только очень тихо."
+      ],
+      "english": [
+        "“I need just one year, Dad,” says Vasilisa.",
+        "“All right,” says the tsar. “And no more heroes will go there!”",
+        "I found his daughter, and so he gives me the key to the house. At last I have my own room!",
+        "A year later Vasilisa is home again. Now she's the best doctor in the city. Koshchey often writes her letters. He writes that he's doing well, only it's very quiet."
+      ]
+    },
+    {
+      "id": "end_city",
+      "text": [
+        "— Здесь? — говорит царь. — Кощей?",
+        "— А почему нет? — говорю я. — Он может лечить людей в городе, а Василиса может учиться дома.",
+        "— А у вас ночью тихо? — говорит Кощей. — Я люблю хорошо поспать.",
+        "Теперь он живёт у царя, и к нему ходит весь город. Василиса всегда рядом с ним. Иногда она уже сама лечит людей.",
+        "— А ты, Иван, возьми мой старый дом, — говорит мне Кощей. — Он больше, чем тот, который обещал царь.",
+        "Теперь нас там семь человек, и места много!"
+      ],
+      "english": [
+        "“Here?” says the tsar. “Koshchey?”",
+        "“Why not?” I say. “He can treat people in the city, and Vasilisa can study at home.”",
+        "“And is it quiet here at night?” says Koshchey. “I like a good sleep.”",
+        "Now he lives at the tsar's, and the whole city goes to him. Vasilisa is always at his side. Sometimes she already treats people herself.",
+        "“And you, Ivan, take my old house,” Koshchey says to me. “It's bigger than the one the tsar promised.”",
+        "Now there are seven of us in it, and there's plenty of room!"
+      ]
+    },
+    {
+      "id": "end_flee",
+      "text": [
+        "Ночью царь спит, а ключ лежит рядом с ним. Теперь этот ключ у меня в кармане, а мы с Василисой уже далеко.",
+        "Утром мы уже у Кощея. Я говорю ему, что дома у меня теперь не будет.",
+        "— Как это не будет? — говорит он. — Вот дом! Для меня он слишком большой.",
+        "Теперь мы все здесь: Василиса, я, мои родители, бабушка, дедушка, брат и сестра. В доме уже не так тихо, но Кощей говорит, что ему это нравится.",
+        "Когда у двери стоит новый герой, моя бабушка говорит ему: «Сначала надо поесть». И потом он уже не хочет никого убивать."
+      ],
+      "english": [
+        "At night the tsar is asleep, and the key is lying next to him. Now the key is in my pocket, and Vasilisa and I are already far away.",
+        "In the morning we're at Koshchey's already. I tell him that now I won't have a house.",
+        "“What do you mean, you won't?” he says. “Here's a house! It's too big for me.”",
+        "Now we're all here: Vasilisa, me, my parents, my grandmother, my grandfather, my brother and my sister. It isn't so quiet in the house any more, but Koshchey says that he likes it.",
+        "When there's a new hero at the door, my grandmother says to him, “First you need to eat.” And after that he doesn't want to kill anybody any more."
+      ]
+    },
+    {
+      "id": "end_talk",
+      "text": [
+        "— Я не могу жениться на Василисе, — говорю я царю. — Она этого не хочет.",
+        "— Ну и что?",
+        "— Вам больно ходить, а у неё есть лекарство, и она знает, что делать.",
+        "— Хорошо, — говорит царь. — Если она мне поможет, она может вернуться к нему.",
+        "Она лечит его несколько дней, и вот он сам идёт в сад. Ему совсем не больно! И Василиса опять живёт у Кощея.",
+        "Но она мне не жена, и ключ от дома опять у царя.",
+        "— Ну и где наш большой дом? — говорит мама.",
+        "— Дома нет, — говорю я. — Но теперь у нас есть свой врач. Её зовут Василиса."
+      ],
+      "english": [
+        "“I can't marry Vasilisa,” I tell the tsar. “She doesn't want it.”",
+        "“So what?”",
+        "“It hurts you to walk, and she has medicine, and she knows what to do.”",
+        "“All right,” says the tsar. “If she helps me, she can go back to him.”",
+        "She treats him for several days, and now he walks to the garden by himself. It doesn't hurt at all! And Vasilisa lives at Koshchey's again.",
+        "But she isn't my wife, and the key to the house is back with the tsar.",
+        "“So where's our big house?” says my mum.",
+        "“There's no house,” I say. “But now we have our own doctor. Her name is Vasilisa.”"
+      ]
+    }
+  ]
+}

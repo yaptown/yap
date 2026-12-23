@@ -1,0 +1,618 @@
+{
+  "language": "kor",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "가짜 무당",
+  "title_english": "The Fake Shaman",
+  "genre": "con story",
+  "names": [
+    "연화",
+    "형식",
+    "규리"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "무당"
+      ],
+      "english": "shaman (who speaks with the dead)"
+    },
+    {
+      "forms": [
+        "방울",
+        "방울을"
+      ],
+      "english": "bell"
+    },
+    {
+      "forms": [
+        "팔아",
+        "팔아요",
+        "팔게요",
+        "팔지",
+        "팔면",
+        "팔고",
+        "팔"
+      ],
+      "english": "sell"
+    },
+    {
+      "forms": [
+        "가짜"
+      ],
+      "english": "fake"
+    },
+    {
+      "forms": [
+        "돌아가셨어요"
+      ],
+      "english": "passed away (polite)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "나는 연화예요. 무당이에요. 방울을 들고 죽은 사람하고 얘기해요. 다들 그렇게 믿어요. 하지만 나는 가짜예요. 귀신 목소리는 한 번도 못 들었어요.",
+        "오늘 아침에 어떤 남자가 와서 나한테 돈을 많이 줬어요.",
+        "“저는 빵 가게 사장이에요. 우리 가게 옆에 작은 꽃 가게가 있어요. 저는 그 가게를 사고 싶어요. 그런데 가게 주인 형식 씨가 한 달 전에 돌아가셨어요. 그리고 아내 규리 씨는 가게를 안 팔아요. 오늘 밤에 제가 규리 씨를 데리고 올게요. 형식 씨 목소리로 ‘가게를 팔아’라고 말해 주세요.”",
+        "나는 돈이 필요해요. 그래서 좋다고 했어요.",
+        "이제 밤이에요. 규리 씨하고 사장님이 내 앞에 앉아 있어요.",
+        "“남편한테 직접 듣고 싶어요. 여보, 가게를 팔아도 돼?” 규리 씨가 말해요.",
+        "나는 방울을 들어요. 그때 뒤에서 남자 목소리가 들려요. 사장님 목소리가 아니에요.",
+        "“저는 형식이에요. 규리 남편이에요. 가게를 팔지 말라고 해 주세요.”",
+        "다른 사람들은 아무것도 못 들어요. 나한테만 들려요. 진짜 귀신이에요!"
+      ],
+      "english": [
+        "I’m Yeonhwa. I’m a shaman. I hold my bell and talk with the dead. Everybody believes that. But I’m a fake. I’ve never once heard a ghost’s voice.",
+        "This morning a man came and gave me a lot of money.",
+        "“I own a bakery. Next to my shop there’s a little flower shop. I want to buy that shop. But its owner, Hyeongsik, passed away a month ago. And his wife, Gyuri, won’t sell it. Tonight I’ll bring Gyuri here. Please say ‘Sell the shop’ in Hyeongsik’s voice.”",
+        "I need the money. So I said all right.",
+        "Now it’s night. Gyuri and the bakery owner are sitting in front of me.",
+        "“I want to hear it from my husband himself. Darling, is it all right to sell the shop?” says Gyuri.",
+        "I lift my bell. Then I hear a man’s voice behind me. It isn’t the bakery owner’s voice.",
+        "“I’m Hyeongsik. I’m Gyuri’s husband. Please tell her not to sell the shop.”",
+        "The others don’t hear anything. Only I can hear it. It’s a real ghost!"
+      ],
+      "choices": [
+        {
+          "english": "Say what the man paid for: “Sell the shop.”",
+          "answers": [
+            "가게를 팔아.",
+            "규리야, 가게를 팔아.",
+            "여보, 가게를 팔아."
+          ],
+          "to": "sell"
+        },
+        {
+          "english": "Say what the ghost says: “Don’t sell the shop.”",
+          "answers": [
+            "가게를 팔지 마.",
+            "규리야, 가게를 팔지 마.",
+            "여보, 가게를 팔지 마."
+          ],
+          "to": "nosell"
+        },
+        {
+          "english": "Quietly ask the ghost why she shouldn’t sell it.",
+          "answers": [
+            "왜 팔면 안 돼요?",
+            "왜 가게를 팔면 안 돼요?",
+            "왜요?"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "나는 아주 조용히 말해요. 규리 씨하고 사장님은 내 말을 못 들어요. 형식 씨가 바로 대답해요.",
+        "“지금 팔면 안 돼요. 곧 가게 앞에 새 역을 만들 거예요. 그럼 우리 가게에는 손님이 아주 많이 올 거예요. 역 얘기는 편지에 있어요. 편지는 가게 라디오 밑에 있어요. 빵 가게 사장님도 같은 편지를 받았어요. 그래서 우리 가게를 사고 싶은 거예요. 하지만 규리는 몰라요. 제가 말하려고 했는데, 그날 사고로 죽었어요.”",
+        "“우리 남편이 왔어요? 뭐라고 해요?” 규리 씨가 말해요.",
+        "사장님이 나를 보고 있어요. 내 대답을 기다려요."
+      ],
+      "english": [
+        "I speak very quietly. Gyuri and the bakery owner don’t hear what I say. Hyeongsik answers at once.",
+        "“She mustn’t sell it now. Soon they’re building a new station in front of the shop. Then lots and lots of customers will come. It says so in a letter. The letter is under the radio in the shop. The bakery owner got the same letter. That’s why he wants to buy our shop. But Gyuri doesn’t know. I was going to tell her, but that day I died in an accident.”",
+        "“Has my husband come? What does he say?” says Gyuri.",
+        "The bakery owner is looking at me. He’s waiting for my answer."
+      ],
+      "choices": [
+        {
+          "english": "Say what the man paid for: “Sell the shop.”",
+          "answers": [
+            "가게를 팔아.",
+            "규리야, 가게를 팔아.",
+            "여보, 가게를 팔아."
+          ],
+          "to": "sell"
+        },
+        {
+          "english": "Tell her that there’s a letter under the radio.",
+          "answers": [
+            "라디오 밑에 편지가 있어요.",
+            "가게 라디오 밑에 편지가 있어요.",
+            "라디오 밑에 편지가 있어."
+          ],
+          "to": "letter"
+        },
+        {
+          "english": "Show her the money: it’s money the bakery owner gave you.",
+          "answers": [
+            "이건 사장님이 준 돈이에요.",
+            "저한테 돈을 준 사람은 사장님이에요.",
+            "이건 이 사람이 준 돈이에요."
+          ],
+          "to": "paid"
+        }
+      ]
+    },
+    {
+      "id": "nosell",
+      "text": [
+        "“팔지 말라고요? 저도 팔고 싶지 않아요!” 규리 씨가 웃어요.",
+        "하지만 사장님은 화가 났어요. “이 여자는 가짜예요! 정말 형식 씨가 왔어요? 그럼 증거를 보여 주세요.”",
+        "형식 씨가 바로 말해요. “증거요? 우리 가게 라디오 밑에 편지가 있어요. 곧 가게 앞에 새 역을 만들 거예요. 그럼 손님이 아주 많이 올 거예요. 빵 가게 사장님도 같은 편지를 받았어요. 그래서 우리 가게를 사고 싶은 거예요. 하지만 규리는 몰라요. 제가 말하려고 했는데, 그날 사고로 죽었어요.”"
+      ],
+      "english": [
+        "“He says not to sell? I don’t want to sell it, either!” Gyuri smiles.",
+        "But the bakery owner is angry. “This woman is a fake! Has Hyeongsik really come? Then show us some proof.”",
+        "Hyeongsik speaks at once. “Proof? There’s a letter under the radio in our shop. Soon they’re building a new station in front of the shop. Then lots and lots of customers will come. The bakery owner got the same letter. That’s why he wants to buy our shop. But Gyuri doesn’t know. I was going to tell her, but that day I died in an accident.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that there’s a letter under the radio.",
+          "answers": [
+            "라디오 밑에 편지가 있어요.",
+            "가게 라디오 밑에 편지가 있어요.",
+            "라디오 밑에 편지가 있어."
+          ],
+          "to": "letter"
+        },
+        {
+          "english": "Show her the money: it’s money the bakery owner gave you.",
+          "answers": [
+            "이건 사장님이 준 돈이에요.",
+            "저한테 돈을 준 사람은 사장님이에요.",
+            "이건 이 사람이 준 돈이에요."
+          ],
+          "to": "paid"
+        }
+      ]
+    },
+    {
+      "id": "sell",
+      "text": [
+        "“정말요? 남편이 그렇게 말해요?” 규리 씨는 울고 있어요. “저는 팔고 싶지 않아요… 하지만 남편이 그렇게 말하면, 팔게요.”",
+        "사장님이 웃어요. 그리고 종이를 꺼내요. “잘 생각했어요. 여기 서명하세요.”",
+        "“안 돼요! 제발요!” 형식 씨가 말해요. “가게 앞에 새 역을 만들 거예요. 그럼 손님이 아주 많이 올 거예요. 라디오 밑에 편지가 있어요. 사장님은 다 알아요. 그런데 규리는 몰라요!”"
+      ],
+      "english": [
+        "“Really? Is that what my husband says?” Gyuri is crying. “I don’t want to sell it… But if that’s what my husband says, I’ll sell.”",
+        "The bakery owner smiles and takes out a paper. “You’ve made a good decision. Sign here.”",
+        "“No! Please!” says Hyeongsik. “They’re building a new station in front of the shop. Then lots and lots of customers will come. There’s a letter under the radio. The bakery owner knows everything. But Gyuri doesn’t know!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that there’s a letter under the radio.",
+          "answers": [
+            "라디오 밑에 편지가 있어요.",
+            "가게 라디오 밑에 편지가 있어요.",
+            "라디오 밑에 편지가 있어."
+          ],
+          "to": "letter2"
+        },
+        {
+          "english": "Show her the money: it’s money the bakery owner gave you.",
+          "answers": [
+            "이건 사장님이 준 돈이에요.",
+            "저한테 돈을 준 사람은 사장님이에요.",
+            "이건 이 사람이 준 돈이에요."
+          ],
+          "to": "paid"
+        },
+        {
+          "english": "Say nothing.",
+          "answers": [
+            "아무 말도 안 해요.",
+            "그냥 아무 말도 안 해요."
+          ],
+          "to": "sign"
+        }
+      ]
+    },
+    {
+      "id": "sign",
+      "text": [
+        "규리 씨가 천천히 종이를 읽어요. 그리고 나한테 말해요. “남편이 다른 말은 안 해요? 마지막으로 한 번만 더 듣고 싶어요.”",
+        "“라디오 밑에 편지가 있어요. 제발 그것만 말해 주세요.” 형식 씨가 말해요."
+      ],
+      "english": [
+        "Gyuri reads the paper slowly. And she says to me, “Doesn’t my husband say anything else? I want to hear him just one last time.”",
+        "“There’s a letter under the radio. Please, just tell her that,” says Hyeongsik."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that there’s a letter under the radio.",
+          "answers": [
+            "라디오 밑에 편지가 있어요.",
+            "가게 라디오 밑에 편지가 있어요.",
+            "라디오 밑에 편지가 있어."
+          ],
+          "to": "letter2"
+        },
+        {
+          "english": "Tell her that he says nothing else.",
+          "answers": [
+            "다른 말은 안 해요.",
+            "네, 다른 말은 안 해요.",
+            "네, 아무 말도 안 해요."
+          ],
+          "to": "e_sold"
+        }
+      ]
+    },
+    {
+      "id": "letter",
+      "text": [
+        "“라디오요?” 규리 씨가 말해요. “우리 가게에 남편 라디오가 있어요. 그런데 연화 씨는 우리 가게에 온 적이 없잖아요. 그걸 어떻게 알아요?”",
+        "“형식 씨가 말했어요. 가게를 팔지 말고, 먼저 그 편지를 읽어 보라고 해요.”",
+        "“그럼 지금 같이 가게에 가요!” 규리 씨가 먼저 밖에 나가서 택시를 불러요.",
+        "이제 사장님하고 나만 있어요. 사장님이 조용히 말해요. “돈을 더 줄게요. 아까보다 훨씬 많이요. 규리 씨한테 다 거짓말이라고 하세요.”",
+        "규리 씨가 다시 들어와요. “택시가 왔어요. 가요!”"
+      ],
+      "english": [
+        "“A radio?” says Gyuri. “My husband’s radio is in our shop. But you’ve never been to our shop, Yeonhwa. How do you know that?”",
+        "“Hyeongsik told me. He says not to sell the shop, and to read that letter first.”",
+        "“Then let’s go to the shop together now!” Gyuri goes outside first and calls a taxi.",
+        "Now it’s just the bakery owner and me. He speaks quietly. “I’ll give you more money. Much more than before. Tell Gyuri it’s all a lie.”",
+        "Gyuri comes back in. “The taxi’s here. Let’s go!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Gyuri yes, let’s go: the letter is really there.",
+          "answers": [
+            "가요. 편지는 정말 있어요.",
+            "네, 가요. 편지는 정말 있어요.",
+            "편지는 정말 있어요. 가요."
+          ],
+          "to": "shop"
+        },
+        {
+          "english": "Tell Gyuri that it’s all a lie.",
+          "answers": [
+            "다 거짓말이에요.",
+            "미안해요. 다 거짓말이에요.",
+            "사실은 다 거짓말이에요."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "letter2",
+      "text": [
+        "“라디오요? 하지만 아까는 가게를 팔라고 했잖아요.” 규리 씨가 말해요.",
+        "“미안해요. 그건 제가 한 거짓말이에요. 형식 씨는 가게를 팔지 말라고 해요. 먼저 그 편지를 읽어 보세요.”",
+        "“믿지 마세요! 그냥 서명하세요!” 사장님이 말해요.",
+        "하지만 규리 씨는 일어나요. “우리 가게에 남편 라디오가 있어요. 연화 씨는 우리 가게에 온 적이 없잖아요. 그런데 라디오를 알아요. 지금 가게에 가서 볼 거예요. 같이 갈래요?”"
+      ],
+      "english": [
+        "“A radio? But before, you said to sell the shop,” says Gyuri.",
+        "“I’m sorry. That was a lie of mine. Hyeongsik says not to sell the shop. Read that letter first.”",
+        "“Don’t believe her! Just sign!” says the bakery owner.",
+        "But Gyuri gets up. “My husband’s radio is in our shop. You’ve never been to our shop, Yeonhwa. But you know about the radio. I’m going to the shop now to look. Will you come with me?”"
+      ],
+      "choices": [
+        {
+          "english": "Say you’ll go with her.",
+          "answers": [
+            "네, 같이 가요.",
+            "같이 갈게요.",
+            "네, 같이 갈게요."
+          ],
+          "to": "shop"
+        },
+        {
+          "english": "Tell her to go alone.",
+          "answers": [
+            "혼자 가세요.",
+            "미안해요. 혼자 가세요.",
+            "아니요, 혼자 가세요."
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "“거짓말이라고요?” 규리 씨가 천천히 앉아요. “그럼 라디오는 어떻게 알았어요?”",
+        "“사장님한테 들었어요. 남편은 안 왔어요.”",
+        "“그럼 저 혼자 결정해야 해요. 가게를 팔고 싶지 않아요. 하지만 혼자 일하는 건 너무 힘들어요.” 규리 씨는 울고 있어요.",
+        "사장님이 바로 종이를 꺼내요. “제가 그 가게를 살게요. 그럼 규리 씨는 쉬어도 돼요. 여기 서명하세요.”",
+        "“연화 씨, 제발요!” 형식 씨가 말해요."
+      ],
+      "english": [
+        "“A lie?” Gyuri sits down slowly. “Then how did you know about the radio?”",
+        "“I heard it from the bakery owner. Your husband hasn’t come.”",
+        "“Then I have to decide on my own. I don’t want to sell the shop. But working alone is too hard.” Gyuri is crying.",
+        "The bakery owner takes out a paper at once. “I’ll buy the shop. Then you can rest. Sign here.”",
+        "“Yeonhwa, please!” says Hyeongsik."
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: her husband has come, and there is a letter.",
+          "answers": [
+            "남편은 정말 왔어요. 편지도 있어요.",
+            "남편이 여기 있어요. 편지도 정말 있어요.",
+            "사실은 남편이 왔어요. 편지도 있어요."
+          ],
+          "to": "shop"
+        },
+        {
+          "english": "Say nothing.",
+          "answers": [
+            "아무 말도 안 해요.",
+            "그냥 아무 말도 안 해요."
+          ],
+          "to": "e_sold"
+        }
+      ]
+    },
+    {
+      "id": "shop",
+      "text": [
+        "“제가 직접 볼 거예요. 가요!” 규리 씨가 말해요.",
+        "“저도 갈게요. 편지는 없을 거예요!” 사장님도 말해요.",
+        "우리 셋은 택시를 타고 꽃 가게에 가요. 규리 씨가 라디오를 옮겨요. 라디오 밑에 정말 편지가 있어요!",
+        "규리 씨가 편지를 천천히 읽어요. 그리고 사장님한테 말해요. “가게 앞에 새 역이요? 사장님은 알고 있었어요?”",
+        "사장님은 대답을 안 해요. 그냥 밖으로 나가요.",
+        "“연화 씨, 우리 남편이 아직 여기 있어요?” 규리 씨가 말해요.",
+        "형식 씨는 라디오 옆에 있어요. “제가 죽은 날 아침에 규리한테 인사도 못 했어요. 사랑한다고 말해 주세요.”"
+      ],
+      "english": [
+        "“I’ll see for myself. Let’s go!” says Gyuri.",
+        "“I’ll come too. There won’t be any letter!” says the bakery owner too.",
+        "The three of us take a taxi to the flower shop. Gyuri moves the radio. There really is a letter under it!",
+        "Gyuri reads the letter slowly. And she says to the bakery owner, “A new station in front of the shop? Did you know?”",
+        "He doesn’t answer. He just goes outside.",
+        "“Yeonhwa, is my husband still here?” says Gyuri.",
+        "Hyeongsik is next to the radio. “On the morning of the day I died, I didn’t even say goodbye to Gyuri. Please tell her that I love her.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that he says he loves her.",
+          "answers": [
+            "사랑한다고 해요.",
+            "남편이 사랑한다고 해요.",
+            "형식 씨가 사랑한다고 해요."
+          ],
+          "to": "e_love"
+        },
+        {
+          "english": "Tell her you don’t want to be a shaman any more.",
+          "answers": [
+            "이제 무당은 안 하고 싶어요.",
+            "저는 이제 무당 안 해요.",
+            "이제 무당 안 할 거예요."
+          ],
+          "to": "e_job"
+        }
+      ]
+    },
+    {
+      "id": "paid",
+      "text": [
+        "나는 돈을 다 꺼내서 규리 씨한테 보여 줘요. “오늘 아침에 사장님이 여기 왔어요. 저한테 돈을 주고, ‘가게를 팔아’라고 말해 달라고 했어요.”",
+        "“거짓말이에요!” 사장님이 말해요. 하지만 규리 씨는 안 믿어요. 사장님은 돈을 들고 빨리 나가요.",
+        "“연화 씨는 그 돈을 받고, 지금까지 저한테 말을 안 했잖아요. 이제 연화 씨가 팔라고 해도, 팔지 말라고 해도, 저는 못 믿어요. 집에 갈게요.” 규리 씨도 일어나요.",
+        "“편지요!” 형식 씨가 말해요. “규리는 아직 편지가 있는 걸 몰라요.”"
+      ],
+      "english": [
+        "I take out all the money and show it to Gyuri. “This morning he came here. He gave me money and asked me to say ‘Sell the shop’.”",
+        "“That’s a lie!” says the bakery owner. But Gyuri doesn’t believe him. He takes the money and leaves quickly.",
+        "“You took that money, Yeonhwa, and you didn’t tell me until now. Now, whether you say to sell or not to sell, I can’t believe you. I’m going home.” Gyuri gets up too.",
+        "“The letter!” says Hyeongsik. “Gyuri still doesn’t know there’s a letter.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that there’s a letter under the radio.",
+          "answers": [
+            "라디오 밑에 편지가 있어요.",
+            "가게 라디오 밑에 편지가 있어요.",
+            "가게에 있는 라디오 밑에 편지가 있어요."
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Just say goodbye.",
+          "answers": [
+            "잘 가요.",
+            "네, 잘 가요.",
+            "미안해요. 잘 가요."
+          ],
+          "to": "night"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "규리 씨는 대답을 안 하고 혼자 나가요.",
+        "다음 날 아침 일찍, 규리 씨가 다시 와요. 손에 편지가 있어요.",
+        "“정말 라디오 밑에 있었어요. 가게 앞에 새 역을 만들 거라고 해요. 우리 가게는 안 팔 거예요. 그런데 연화 씨, 편지를 어떻게 알았어요? 우리 남편이 정말 왔어요? 아직 여기 있어요?”",
+        "“네, 규리 씨 옆에 있어요.”",
+        "형식 씨가 말해요. “제가 죽은 날 아침에 규리한테 인사도 못 했어요. 사랑한다고 말해 주세요.”"
+      ],
+      "english": [
+        "Gyuri doesn’t answer, and leaves alone.",
+        "Early the next morning, Gyuri comes back. There’s a letter in her hand.",
+        "“It really was under the radio. It says they’re building a new station in front of the shop. I’m not going to sell our shop. But Yeonhwa, how did you know about the letter? Did my husband really come? Is he still here?”",
+        "“Yes, he’s beside you.”",
+        "Hyeongsik speaks. “On the morning of the day I died, I didn’t even say goodbye to Gyuri. Please tell her that I love her.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that he says he loves her.",
+          "answers": [
+            "사랑한다고 해요.",
+            "남편이 사랑한다고 해요.",
+            "형식 씨가 사랑한다고 해요."
+          ],
+          "to": "e_love"
+        },
+        {
+          "english": "Tell her you don’t want to be a shaman any more.",
+          "answers": [
+            "이제 무당은 안 하고 싶어요.",
+            "저는 이제 무당 안 해요.",
+            "이제 무당 안 할 거예요."
+          ],
+          "to": "e_job"
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "text": [
+        "규리 씨는 집에 갔어요. 나는 침대에 누워 있어요. 하지만 잠을 못 자요.",
+        "“편지요. 라디오 밑에 있어요.” 형식 씨가 계속 말해요. “그 편지를 못 보면, 규리는 언젠가 가게를 팔 거예요. 돈도 조금만 받고요. 제발 도와주세요.”"
+      ],
+      "english": [
+        "Gyuri has gone home. I’m lying in bed. But I can’t sleep.",
+        "“The letter. It’s under the radio,” Hyeongsik keeps saying. “If she doesn’t see that letter, Gyuri will sell the shop one day. And she’ll only get a little money. Please help.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you’ll go to the shop tomorrow.",
+          "answers": [
+            "내일 가게에 갈게요.",
+            "알았어요. 내일 가게에 갈게요.",
+            "내일 꽃 가게에 갈게요."
+          ],
+          "to": "visit"
+        },
+        {
+          "english": "Tell him to be quiet: you want to sleep.",
+          "answers": [
+            "조용히 해 주세요. 자고 싶어요.",
+            "조용히 하세요. 자고 싶어요.",
+            "조용히 좀 해요. 자고 싶어요."
+          ],
+          "to": "e_left"
+        }
+      ]
+    },
+    {
+      "id": "visit",
+      "text": [
+        "다음 날 아침, 나는 꽃 가게에 가요. 규리 씨는 나를 보고 화가 났어요.",
+        "“왜 왔어요? 돈이 더 필요해요?”",
+        "“아니요. 하나만 보고 갈게요.” 나는 라디오를 옮겨요. 라디오 밑에 정말 편지가 있어요!",
+        "규리 씨가 편지를 천천히 읽어요. “가게 앞에 새 역이요? 그럼 가게는 절대 안 팔 거예요. 그런데 연화 씨, 이걸 어떻게 알았어요? 우리 남편이 정말 왔어요?”",
+        "“네. 지금도 여기 있어요.”",
+        "형식 씨가 말해요. “제가 죽은 날 아침에 규리한테 인사도 못 했어요. 사랑한다고 말해 주세요.”"
+      ],
+      "english": [
+        "The next morning I go to the flower shop. Gyuri sees me and is angry.",
+        "“Why have you come? Do you need more money?”",
+        "“No. I’ll look at just one thing and go.” I move the radio. There really is a letter under it!",
+        "Gyuri reads the letter slowly. “A new station in front of the shop? Then I’ll never sell it. But Yeonhwa, how did you know this? Did my husband really come?”",
+        "“Yes. He’s here now, too.”",
+        "Hyeongsik speaks. “On the morning of the day I died, I didn’t even say goodbye to Gyuri. Please tell her that I love her.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that he says he loves her.",
+          "answers": [
+            "사랑한다고 해요.",
+            "남편이 사랑한다고 해요.",
+            "형식 씨가 사랑한다고 해요."
+          ],
+          "to": "e_love"
+        },
+        {
+          "english": "Tell her you don’t want to be a shaman any more.",
+          "answers": [
+            "이제 무당은 안 하고 싶어요.",
+            "저는 이제 무당 안 해요.",
+            "이제 무당 안 할 거예요."
+          ],
+          "to": "e_job"
+        }
+      ]
+    },
+    {
+      "id": "e_love",
+      "text": [
+        "규리 씨가 울고 있어요. 그런데 얼굴은 웃고 있어요. “여보, 나도 사랑해. 가게는 걱정하지 마.”",
+        "“고마워요, 연화 씨.” 형식 씨가 말해요. 그리고 이제 형식 씨 목소리는 안 들려요.",
+        "그날 밤, 나는 집에 혼자 있어요. 방울을 가방에 넣어요. 그런데 뒤에서 할머니 목소리가 들려요.",
+        "“죽은 사람 말을 전해 주는 집이 여기야? 우리 아들한테 할 말이 있어.”",
+        "그 할머니 뒤에서 할아버지 목소리도 들려요. “나도 할 말이 있어요!”",
+        "나는 다시 방울을 꺼내요. 이제 나는 진짜 무당이에요."
+      ],
+      "english": [
+        "Gyuri is crying. But her face is smiling. “Darling, I love you too. Don’t worry about the shop.”",
+        "“Thank you, Yeonhwa,” says Hyeongsik. And now I don’t hear his voice any more.",
+        "That night, I’m at home alone. I put my bell in my bag. But behind me I hear an old woman’s voice.",
+        "“Is this the house that passes on what the dead say? I’ve got something to tell my son.”",
+        "Behind the old woman I hear an old man’s voice too. “I’ve got something to say too!”",
+        "I take the bell out again. Now I’m a real shaman."
+      ]
+    },
+    {
+      "id": "e_job",
+      "text": [
+        "“왜요? 이건 연화 씨만 할 수 있는 일이에요.” 규리 씨가 말해요.",
+        "“진짜 귀신 목소리는 이번이 처음이에요. 지금까지 저는 가짜였어요. 돈을 받고 거짓말만 했어요.” 그리고 나는 형식 씨 말을 전해요. “남편이 사랑한다고 해요. 이건 진짜예요.”",
+        "규리 씨는 한참 울고, 또 웃어요. 그리고 나한테 말해요. “그럼 우리 가게에서 일해요. 새 역이 있으면 손님이 많이 올 거예요. 저 혼자서는 못 해요.”",
+        "이제 나는 꽃 가게에서 일해요. 방울은 가게 문 위에 있어요. 손님이 오면 소리가 나요.",
+        "가끔 형식 씨 목소리도 들려요. “그 꽃에는 물을 더 주세요.”"
+      ],
+      "english": [
+        "“Why? This is something only you can do, Yeonhwa,” says Gyuri.",
+        "“This is the first time it’s been a real ghost’s voice. Until now I was a fake. All I did was take money and tell lies.” And I pass on what Hyeongsik said. “Your husband says he loves you. This is real.”",
+        "Gyuri cries for a long while, and then smiles. And she says to me, “Then work at our shop. When there’s a new station, lots of customers will come. I can’t do it alone.”",
+        "Now I work at the flower shop. My bell is above the shop door. When a customer comes, it rings.",
+        "Sometimes I hear Hyeongsik’s voice, too. “Give that flower more water, please.”"
+      ]
+    },
+    {
+      "id": "e_left",
+      "text": [
+        "형식 씨는 이제 아무 말도 안 해요. 나는 푹 자요.",
+        "몇 달 후, 나는 꽃 가게에 가 봐요. 그런데 이제 꽃이 하나도 없어요. 거기는 커피 가게예요.",
+        "“규리 씨요? 저한테 가게를 팔고 떠났어요. 혼자서는 못 한다고 했어요. 돈도 조금만 받았어요. 이 라디오도 여기 두고 갔어요.” 새 주인이 말해요.",
+        "가게 앞에서는 사람들이 새 역을 만들고 있어요.",
+        "나는 라디오를 옮겨요. 편지는 아직도 그 밑에 있어요."
+      ],
+      "english": [
+        "Hyeongsik doesn’t say anything any more. I sleep soundly.",
+        "A few months later, I go and look at the flower shop. But now there isn’t a single flower. It’s a coffee shop.",
+        "“Gyuri? She sold me the shop and left. She said she couldn’t do it alone. She only got a little money for it, too. She left this radio here as well,” says the new owner.",
+        "In front of the shop, people are building a new station.",
+        "I move the radio. The letter is still under it."
+      ]
+    },
+    {
+      "id": "e_sold",
+      "text": [
+        "결국 규리 씨는 종이에 서명을 해요. 사장님은 웃고 있어요. 규리 씨는 울고 있어요.",
+        "한 달 후, 나는 그 가게에 가요. 이제 꽃 가게는 없어요. 큰 빵 가게만 있어요. 그 앞에서는 사람들이 새 역을 만들고 있어요. 규리 씨는 이 동네를 떠났어요.",
+        "나는 돈이 많아요. 하지만 형식 씨 목소리는 이제 안 들려요. 나는 매일 밤 방울을 들고 말해요.",
+        "“형식 씨, 미안해요. 정말 미안해요.”",
+        "대답은 없어요."
+      ],
+      "english": [
+        "In the end, Gyuri signs the paper. The bakery owner is smiling. Gyuri is crying.",
+        "A month later, I go to the shop. There’s no flower shop now. There’s only a big bakery. In front of it, people are building a new station. Gyuri has left the neighbourhood.",
+        "I have a lot of money. But I don’t hear Hyeongsik’s voice any more. Every night I hold my bell and speak.",
+        "“Hyeongsik, I’m sorry. I’m really sorry.”",
+        "There’s no answer."
+      ]
+    }
+  ]
+}

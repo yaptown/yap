@@ -1,0 +1,464 @@
+{
+  "language": "spa",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "Un amigo de papá",
+  "title_english": "A Friend of Dad's",
+  "genre": "drama",
+  "names": [
+    "Rubén",
+    "Hugo"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "cerveza"
+      ],
+      "english": "beer"
+    },
+    {
+      "forms": [
+        "sofá"
+      ],
+      "english": "sofa"
+    },
+    {
+      "forms": [
+        "dormir"
+      ],
+      "english": "to sleep"
+    },
+    {
+      "forms": [
+        "dice",
+        "digo"
+      ],
+      "english": "says"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "En casa siempre somos dos: mi hijo Hugo y yo. Pero esta noche hay alguien más. Es Rubén.",
+        "Antes era mi mejor amigo. Pero un día se fue de la ciudad con mi dinero, y nunca más lo vi.",
+        "Hoy estaba en la puerta. Le dije: «¿Quieres una cerveza?». Y ahora estamos los dos en el sofá.",
+        "Pero todavía no me dijo por qué está aquí."
+      ],
+      "english": [
+        "At home there are always two of us: my son Hugo and me. But tonight there's someone else. It's Rubén.",
+        "He used to be my best friend. But one day he left the city with my money, and I never saw him again.",
+        "Today he was at the door. I told him, “Do you want a beer?” And now the two of us are on the sofa.",
+        "But he still hasn't told me why he's here."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he is here.",
+          "answers": [
+            "¿Por qué estás aquí?",
+            "Rubén, ¿por qué estás aquí?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask him how he is.",
+          "answers": [
+            "¿Cómo estás?",
+            "¿Y tú cómo estás?"
+          ],
+          "to": "how"
+        },
+        {
+          "english": "Ask him where your money is.",
+          "answers": [
+            "¿Dónde está mi dinero?",
+            "¿Y mi dinero?"
+          ],
+          "to": "cash"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "—Por nada —me dice—. Quería ver a un amigo. Eso es todo.",
+        "Pero no es todo. Hay algo más, y Rubén no quiere hablar de eso."
+      ],
+      "english": [
+        "“No reason,” he tells me. “I wanted to see a friend. That's all.”",
+        "But that's not all. There's something else, and Rubén doesn't want to talk about it."
+      ],
+      "choices": [
+        {
+          "english": "Ask him what's wrong.",
+          "answers": [
+            "¿Qué pasa?",
+            "Rubén, ¿qué pasa?"
+          ],
+          "to": "nohome"
+        },
+        {
+          "english": "Ask him where your money is.",
+          "answers": [
+            "¿Dónde está mi dinero?",
+            "¿Y mi dinero?"
+          ],
+          "to": "cash"
+        }
+      ]
+    },
+    {
+      "id": "how",
+      "text": [
+        "—Bien, muy bien —me dice.",
+        "Pero no es verdad. Rubén no está bien. Lo sé porque era mi mejor amigo."
+      ],
+      "english": [
+        "“Good, very good,” he tells me.",
+        "But it isn't true. Rubén isn't all right. I know because he was my best friend."
+      ],
+      "choices": [
+        {
+          "english": "Ask him what's wrong.",
+          "answers": [
+            "¿Qué pasa?",
+            "Rubén, ¿qué pasa?"
+          ],
+          "to": "nohome"
+        },
+        {
+          "english": "Ask him where your money is.",
+          "answers": [
+            "¿Dónde está mi dinero?",
+            "¿Y mi dinero?"
+          ],
+          "to": "cash"
+        }
+      ]
+    },
+    {
+      "id": "cash",
+      "text": [
+        "—Aquí está el dinero —me dice Rubén—. Está todo. Era para mi madre, que no estaba bien. Lo siento mucho.",
+        "Ahora lo sé: por eso está aquí."
+      ],
+      "english": [
+        "“Here's the money,” Rubén tells me. “It's all there. It was for my mother, who wasn't well. I'm very sorry.”",
+        "Now I know: that's why he's here."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he came now.",
+          "answers": [
+            "¿Por qué ahora?",
+            "¿Por qué hoy?",
+            "¿Por qué estás aquí ahora?"
+          ],
+          "to": "whynow"
+        },
+        {
+          "english": "Tell him that it's all right.",
+          "answers": [
+            "Está bien.",
+            "Está bien, Rubén."
+          ],
+          "to": "all"
+        }
+      ]
+    },
+    {
+      "id": "whynow",
+      "text": [
+        "—Porque ya no puedo más —me dice—. No tengo a dónde ir esta noche. Ese dinero es todo lo que tengo, y es tu dinero."
+      ],
+      "english": [
+        "“Because I can't go on,” he tells me. “I have nowhere to go tonight. That money is all I have, and it's your money.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you need the money.",
+          "answers": [
+            "Necesito el dinero.",
+            "Lo siento, necesito el dinero."
+          ],
+          "to": "took"
+        },
+        {
+          "english": "Tell him that you don't want the money, it's for him.",
+          "answers": [
+            "No quiero el dinero. Es para ti.",
+            "No lo quiero. Es para ti."
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Ask him if he wants to sleep here.",
+          "answers": [
+            "¿Quieres dormir aquí?",
+            "¿Quieres dormir aquí esta noche?"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "all",
+      "text": [
+        "—Gracias, amigo —me dice—. Bueno, me tengo que ir.",
+        "—¿A dónde? —le digo.",
+        "—No lo sé. No tengo a dónde ir, y ya no tengo nada. Ese dinero era todo."
+      ],
+      "english": [
+        "“Thank you, my friend,” he tells me. “Well, I have to go.”",
+        "“Where to?” I say to him.",
+        "“I don't know. I have nowhere to go, and I don't have anything anymore. That money was everything.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you need the money.",
+          "answers": [
+            "Necesito el dinero.",
+            "Lo siento, necesito el dinero."
+          ],
+          "to": "took"
+        },
+        {
+          "english": "Tell him that you don't want the money, it's for him.",
+          "answers": [
+            "No quiero el dinero. Es para ti.",
+            "No lo quiero. Es para ti."
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Ask him if he wants to sleep here.",
+          "answers": [
+            "¿Quieres dormir aquí?",
+            "¿Quieres dormir aquí esta noche?"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "nohome",
+      "text": [
+        "—No tengo a dónde ir esta noche —me dice—. Y esto es todo lo que tengo.",
+        "Es mucho dinero.",
+        "—Es tu dinero. Está todo. Era para mi madre, que no estaba bien. Lo siento mucho."
+      ],
+      "english": [
+        "“I have nowhere to go tonight,” he tells me. “And this is all I have.”",
+        "It's a lot of money.",
+        "“It's your money. It's all there. It was for my mother, who wasn't well. I'm very sorry.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you need the money.",
+          "answers": [
+            "Necesito el dinero.",
+            "Lo siento, necesito el dinero."
+          ],
+          "to": "took"
+        },
+        {
+          "english": "Tell him that you don't want the money, it's for him.",
+          "answers": [
+            "No quiero el dinero. Es para ti.",
+            "No lo quiero. Es para ti."
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Ask him if he wants to sleep here.",
+          "answers": [
+            "¿Quieres dormir aquí?",
+            "¿Quieres dormir aquí esta noche?"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "took",
+      "text": [
+        "—Está bien. Es tu dinero —me dice Rubén—. Ya me voy.",
+        "Ahora está en la puerta. Es la una de la mañana, y no tiene a dónde ir."
+      ],
+      "english": [
+        "“All right. It's your money,” Rubén tells me. “I'm going now.”",
+        "Now he's at the door. It's one in the morning, and he has nowhere to go."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he wants to sleep here.",
+          "answers": [
+            "¿Quieres dormir aquí?",
+            "¿Quieres dormir aquí esta noche?"
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Say goodbye to him.",
+          "answers": [
+            "Hasta luego.",
+            "Hasta luego, Rubén."
+          ],
+          "to": "left"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "—¿Para mí? —me dice Rubén—. ¿Por qué?",
+        "—Porque tú no tienes nada, y yo estoy bien.",
+        "Ahora Rubén tiene el dinero otra vez. Pero todavía no tiene a dónde ir esta noche."
+      ],
+      "english": [
+        "“For me?” Rubén says to me. “Why?”",
+        "“Because you have nothing, and I'm all right.”",
+        "Now Rubén has the money again. But he still has nowhere to go tonight."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he wants to sleep here.",
+          "answers": [
+            "¿Quieres dormir aquí?",
+            "¿Quieres dormir aquí esta noche?"
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Tell him that he has to go now.",
+          "answers": [
+            "Ahora te tienes que ir.",
+            "Te tienes que ir."
+          ],
+          "to": "gone"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "—¿De verdad? —me dice Rubén.",
+        "—Sí. El sofá es para ti.",
+        "Ahora mi hijo Hugo está en la puerta. Mira a Rubén.",
+        "—Papá, ¿quién es? —me dice."
+      ],
+      "english": [
+        "“Really?” Rubén says to me.",
+        "“Yes. The sofa is for you.”",
+        "Now my son Hugo is at the door. He looks at Rubén.",
+        "“Dad, who is he?” he says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell Hugo that he's your friend.",
+          "answers": [
+            "Es mi amigo.",
+            "Es un amigo.",
+            "Es un amigo de papá."
+          ],
+          "to": "friend"
+        },
+        {
+          "english": "Tell Hugo that he's nobody.",
+          "answers": [
+            "No es nadie.",
+            "Nadie."
+          ],
+          "to": "nobody"
+        }
+      ]
+    },
+    {
+      "id": "nobody",
+      "text": [
+        "Rubén me mira. Eso no le gusta.",
+        "—Así que para ti no soy nadie —me dice—. Entonces me voy."
+      ],
+      "english": [
+        "Rubén looks at me. He doesn't like that.",
+        "“So to you I'm nobody,” he tells me. “Then I'm leaving.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Rubén that he is your friend.",
+          "answers": [
+            "Rubén, eres mi amigo.",
+            "No, eres mi amigo."
+          ],
+          "to": "friend"
+        },
+        {
+          "english": "Say goodbye to him.",
+          "answers": [
+            "Hasta luego.",
+            "Hasta luego, Rubén."
+          ],
+          "to": "sad"
+        }
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "—Gracias —me dice Rubén—. Hola, Hugo. Soy Rubén.",
+        "Por la mañana, los dos están juntos en el sofá. A Hugo le gusta mucho hablar con Rubén.",
+        "—Papá, ¿Rubén puede dormir aquí esta noche también? —me dice.",
+        "—Sí —le digo—. Esta también es la casa de Rubén.",
+        "Ahora Rubén tiene a dónde ir, y yo tengo otra vez a mi mejor amigo."
+      ],
+      "english": [
+        "“Thank you,” Rubén tells me. “Hello, Hugo. I'm Rubén.”",
+        "In the morning, the two of them are together on the sofa. Hugo really likes talking to Rubén.",
+        "“Dad, can Rubén sleep here tonight too?” he says to me.",
+        "“Yes,” I tell him. “This is Rubén's home too.”",
+        "Now Rubén has somewhere to go, and I have my best friend again."
+      ]
+    },
+    {
+      "id": "sad",
+      "text": [
+        "Rubén se fue, y nunca más lo vi.",
+        "—Papá, ¿de verdad no era nadie? —me dijo Hugo.",
+        "—No —le dije—. Era mi mejor amigo."
+      ],
+      "english": [
+        "Rubén left, and I never saw him again.",
+        "“Dad, was he really nobody?” Hugo said to me.",
+        "“No,” I told him. “He was my best friend.”"
+      ]
+    },
+    {
+      "id": "left",
+      "text": [
+        "Rubén se fue, y nunca más lo vi.",
+        "Ahora tengo mi dinero. Pero no puedo dejar de pensar en él. ¿Dónde está? ¿Está bien?",
+        "Tengo el dinero, pero ya no tengo a mi amigo."
+      ],
+      "english": [
+        "Rubén left, and I never saw him again.",
+        "Now I have my money. But I can't stop thinking about him. Where is he? Is he all right?",
+        "I have the money, but I don't have my friend anymore."
+      ]
+    },
+    {
+      "id": "gone",
+      "text": [
+        "—Está bien. Gracias por todo —me dijo Rubén, y se fue con el dinero.",
+        "Mucho después, lo vi otra vez en la ciudad.",
+        "—Ahora estoy muy bien —me dijo—. Ya tengo a dónde ir por la noche. Es gracias a ti.",
+        "Ya no es mi mejor amigo, como antes. Pero está bien, y eso me gusta."
+      ],
+      "english": [
+        "“All right. Thank you for everything,” Rubén told me, and he left with the money.",
+        "Much later, I saw him again in the city.",
+        "“I'm very well now,” he told me. “I have somewhere to go at night now. It's thanks to you.”",
+        "He isn't my best friend anymore, like before. But he's all right, and I like that."
+      ]
+    }
+  ]
+}

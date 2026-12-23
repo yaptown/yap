@@ -1,0 +1,354 @@
+{
+  "language": "zho-hans",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "今天是我生日",
+  "title_english": "Today Is My Birthday",
+  "genre": "family",
+  "names": [
+    "佳佳"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "生日"
+      ],
+      "english": "birthday"
+    },
+    {
+      "forms": [
+        "快乐"
+      ],
+      "english": "happy"
+    },
+    {
+      "forms": [
+        "蛋糕"
+      ],
+      "english": "cake"
+    },
+    {
+      "forms": [
+        "妹妹"
+      ],
+      "english": "little sister"
+    },
+    {
+      "forms": [
+        "一口"
+      ],
+      "english": "a bite"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "今天是我生日。我回家了，爸爸和妹妹佳佳都在。",
+        "“你回来了。”爸爸说。",
+        "“你回来了。”佳佳也说。",
+        "就这些。没有人说“生日快乐”。"
+      ],
+      "english": [
+        "Today is my birthday. I come home, and Dad and my little sister Jiajia are both there.",
+        "“You're back,” says Dad.",
+        "“You're back,” says Jiajia too.",
+        "That's all. Nobody says “Happy birthday.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that today is your birthday.",
+          "answers": [
+            "今天是我生日。",
+            "今天是我的生日。"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Ask them if they've forgotten something.",
+          "answers": [
+            "你们是不是忘了什么？",
+            "你们忘了什么吗？"
+          ],
+          "to": "forgot"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "“我给你买了蛋糕！”爸爸说，“但是妈妈还没回来。她回来了我们再一起吃。”",
+        "“蛋糕……”佳佳说。她不看爸爸，也不看我。"
+      ],
+      "english": [
+        "“I bought you a cake!” says Dad. “But Mom isn't back yet. When she's back, we'll eat it together.”",
+        "“The cake…” says Jiajia. She doesn't look at Dad, and she doesn't look at me."
+      ],
+      "choices": [
+        {
+          "english": "Ask Jiajia what's wrong.",
+          "answers": [
+            "佳佳，你怎么了？",
+            "你怎么了？",
+            "佳佳，怎么了？"
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Tell Dad you want to see the cake.",
+          "answers": [
+            "我想看看蛋糕。",
+            "我想看蛋糕。",
+            "爸爸，我想看看蛋糕。"
+          ],
+          "to": "look"
+        }
+      ]
+    },
+    {
+      "id": "forgot",
+      "text": [
+        "“没有啊。”爸爸说。",
+        "“我也没有。”佳佳说，“我什么都没吃！”",
+        "吃？我没说吃的事啊。"
+      ],
+      "english": [
+        "“No,” says Dad.",
+        "“I haven't either,” says Jiajia. “And I didn't eat anything!”",
+        "Eat? I didn't say anything about eating."
+      ],
+      "choices": [
+        {
+          "english": "Ask Jiajia what she ate.",
+          "answers": [
+            "佳佳，你吃了什么？",
+            "你吃了什么？",
+            "你吃什么了？"
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Ask Dad if there's a cake.",
+          "answers": [
+            "爸爸，有蛋糕吗？",
+            "有蛋糕吗？",
+            "有没有蛋糕？"
+          ],
+          "to": "told"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "“我就告诉你一个人。”佳佳说。我们两个就出去了。",
+        "“爸爸给你买的蛋糕，我看了看，然后吃了一口，又吃了一口，又吃了一口……就没有了。”",
+        "“你都吃了？”",
+        "“都吃了。爸爸还不知道。”"
+      ],
+      "english": [
+        "“I'll only tell you,” says Jiajia. So the two of us go outside.",
+        "“The cake Dad bought you: I took a look at it, and then I had a bite, and another bite, and another bite… and it was gone.”",
+        "“You ate it all?”",
+        "“All of it. Dad doesn't know yet.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to go and say it herself.",
+          "answers": [
+            "你自己去说吧。",
+            "你自己说吧。"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Suggest that the two of you go and buy another one.",
+          "answers": [
+            "我们再去买一个吧。",
+            "我们再买一个吧。"
+          ],
+          "to": "buy"
+        },
+        {
+          "english": "Tell her you won't say anything.",
+          "answers": [
+            "我不会说的。",
+            "我什么都不说。",
+            "我不说。"
+          ],
+          "to": "secret"
+        }
+      ]
+    },
+    {
+      "id": "look",
+      "text": [
+        "“好，我去拿。”爸爸说。",
+        "然后他回来了，什么都没拿。“蛋糕没有了！是谁吃的？”",
+        "不是我，也不是爸爸。那就是佳佳了。但是她什么都不说。"
+      ],
+      "english": [
+        "“OK, I'll go get it,” says Dad.",
+        "Then he comes back with nothing. “The cake's gone! Who ate it?”",
+        "It wasn't me, and it wasn't Dad. So it was Jiajia. But she doesn't say anything."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you ate it.",
+          "answers": [
+            "是我吃的。",
+            "是我。",
+            "我吃的。"
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Ask Jiajia if it was her.",
+          "answers": [
+            "佳佳，是你吗？",
+            "佳佳，是不是你？",
+            "佳佳，是你吃的吗？"
+          ],
+          "to": "owns"
+        }
+      ]
+    },
+    {
+      "id": "secret",
+      "text": [
+        "我们回去了。爸爸说：“我去拿你的生日蛋糕。你先看看，妈妈回来了我们再吃。”",
+        "然后他回来了，什么都没拿。“蛋糕没有了！是谁吃的？”",
+        "佳佳什么都不说。"
+      ],
+      "english": [
+        "We go back in. Dad says, “I'll go get your birthday cake. You can take a look now, and we'll eat it when Mom's back.”",
+        "Then he comes back with nothing. “The cake's gone! Who ate it?”",
+        "Jiajia doesn't say anything."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you ate it.",
+          "answers": [
+            "是我吃的。",
+            "是我。",
+            "我吃的。"
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Tell Jiajia to say it herself.",
+          "answers": [
+            "佳佳，你自己说吧。",
+            "佳佳，你说吧。",
+            "你自己说吧。"
+          ],
+          "to": "owns"
+        }
+      ]
+    },
+    {
+      "id": "owns",
+      "text": [
+        "“爸爸，是我。”佳佳说，“蛋糕是我吃的。”",
+        "“你一个人都吃了？”",
+        "然后妈妈回来了。“生日快乐！你们看，我买了蛋糕！”",
+        "“还有蛋糕啊？”佳佳说，“我真的不能再吃了。”"
+      ],
+      "english": [
+        "“Dad, it was me,” says Jiajia. “I'm the one who ate the cake.”",
+        "“You ate it all by yourself?”",
+        "Then Mom comes home. “Happy birthday! Look, everyone, I bought a cake!”",
+        "“More cake?” says Jiajia. “I really can't eat any more.”"
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "我们回去了。“爸爸，”佳佳说，“蛋糕没有了。是我吃的。”",
+        "“你一个人都吃了？”",
+        "“都吃了。”佳佳说，“我还想吃！”",
+        "然后妈妈回来了。“生日快乐！你们看，我买了蛋糕！”",
+        "“佳佳，你别过来！”我和爸爸一起说。"
+      ],
+      "english": [
+        "We go back in. “Dad,” says Jiajia, “the cake's gone. I ate it.”",
+        "“You ate it all by yourself?”",
+        "“All of it,” says Jiajia. “And I still want more!”",
+        "Then Mom comes home. “Happy birthday! Look, everyone, I bought a cake!”",
+        "“Jiajia, stay over there!” Dad and I say together."
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "“真的是你吗？”爸爸说。他看了看佳佳。“好吧，是你的蛋糕，你想吃就吃。生日快乐！”",
+        "然后佳佳过来跟我说：“谢谢你。我生日的时候，我的蛋糕都给你！”"
+      ],
+      "english": [
+        "“Was it really you?” says Dad. He looks at Jiajia. “Oh well, it's your cake. If you want to eat it, you eat it. Happy birthday!”",
+        "Then Jiajia comes over and says to me, “Thank you. On my birthday, you can have all of my cake!”"
+      ]
+    },
+    {
+      "id": "buy",
+      "text": [
+        "我和佳佳去买蛋糕。",
+        "“我要这个！”佳佳说。",
+        "“这是给我买的吗？”",
+        "“是给你买的。但是我也想吃。”"
+      ],
+      "english": [
+        "Jiajia and I go to buy a cake.",
+        "“I want this one!” says Jiajia.",
+        "“Is this for me?”",
+        "“Yes, it's for you. But I want some too.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll eat it together.",
+          "answers": [
+            "我们一起吃。",
+            "我们一起吃吧。",
+            "那我们一起吃吧。"
+          ],
+          "to": "swap"
+        },
+        {
+          "english": "Tell her you'll buy two, then.",
+          "answers": [
+            "那我买两个。",
+            "那我们买两个吧。",
+            "我们买两个吧。"
+          ],
+          "to": "two"
+        }
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "我们把蛋糕拿回去，爸爸没看到。然后妈妈也回来了，爸爸就去拿蛋糕。",
+        "“生日快乐！”他说，“这是我给你买的……我买的是这个吗？”",
+        "“是啊！”佳佳说，“快吃吧！”"
+      ],
+      "english": [
+        "We take the cake home, and Dad doesn't see. Then Mom comes home too, so Dad goes to get the cake.",
+        "“Happy birthday!” he says. “This is the one I bought you… Is this the one I bought?”",
+        "“Yes!” says Jiajia. “Come on, eat!”"
+      ]
+    },
+    {
+      "id": "two",
+      "text": [
+        "我们把两个蛋糕拿回去，爸爸没看到。然后妈妈也回来了，爸爸就去拿蛋糕。",
+        "“怎么有两个？”他说，“我就买了一个啊！”",
+        "“你买的，我已经吃了。”佳佳说，“这两个，一个是我的！”"
+      ],
+      "english": [
+        "We take the two cakes home, and Dad doesn't see. Then Mom comes home too, so Dad goes to get the cake.",
+        "“Why are there two?” he says. “I only bought one!”",
+        "“I already ate the one you bought,” says Jiajia. “And one of these two is mine!”"
+      ]
+    }
+  ]
+}

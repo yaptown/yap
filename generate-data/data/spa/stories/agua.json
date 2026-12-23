@@ -1,0 +1,405 @@
+{
+  "language": "spa",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "Agua",
+  "title_english": "Water",
+  "genre": "adventure",
+  "names": [
+    "San",
+    "Telmo",
+    "Gaspar",
+    "Iván"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "barco"
+      ],
+      "english": "ship"
+    },
+    {
+      "forms": [
+        "agujero"
+      ],
+      "english": "hole"
+    },
+    {
+      "forms": [
+        "sacar"
+      ],
+      "english": "to take out"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "nino",
+      "text": [
+        "Yo era el de la cocina en el San Telmo, un barco grande y muy viejo. El jefe era Gaspar. También había tres chicos para el resto del trabajo.",
+        "Desde el lunes, por la ventana sólo había agua. La ciudad todavía estaba a una semana.",
+        "Pero todos los días había menos comida en la cocina, y yo quería saber por qué. Así que me quedé allí a esperar, después de la cena.",
+        "Y entonces lo vi: un niño pequeño, con comida en la mano.",
+        "—Lo siento —me dijo—. Sólo quería comer algo."
+      ],
+      "english": [
+        "I was the one who worked in the kitchen on the San Telmo, a big, very old ship. The boss was Gaspar. There were also three guys for the rest of the work.",
+        "Since Monday, there was only water outside the window. The city was still a week away.",
+        "But every day there was less food in the kitchen, and I wanted to know why. So I stayed there to wait, after dinner.",
+        "And then I saw him: a small boy, with food in his hand.",
+        "“I'm sorry,” he told me. “I only wanted to eat something.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him who he is.",
+          "answers": [
+            "¿Quién eres?",
+            "¿Quién eres tú?"
+          ],
+          "to": "quien"
+        },
+        {
+          "english": "Take him to Gaspar.",
+          "answers": [
+            "Vamos a ver a Gaspar.",
+            "Vamos a hablar con Gaspar."
+          ],
+          "to": "capitan"
+        }
+      ]
+    },
+    {
+      "id": "quien",
+      "text": [
+        "—Me llamo Iván. Mi mamá está en la ciudad, y quiero vivir con ella. Pero no tengo dinero para el barco. Nadie sabe que estoy aquí.",
+        "—¿Estás solo?",
+        "—Sí. Por favor, Gaspar no lo puede saber. Va a llamar a la policía.",
+        "Era verdad. Gaspar no quería a nadie sin dinero en su barco."
+      ],
+      "english": [
+        "“My name is Iván. My mom is in the city, and I want to live with her. But I don't have money for the ship. Nobody knows I'm here.”",
+        "“Are you alone?”",
+        "“Yes. Please, Gaspar can't know about it. He's going to call the police.”",
+        "It was true. Gaspar didn't want anybody without money on his ship."
+      ],
+      "choices": [
+        {
+          "english": "Promise not to say anything.",
+          "answers": [
+            "No voy a decir nada.",
+            "No voy a decir nada a nadie."
+          ],
+          "to": "abajo"
+        },
+        {
+          "english": "Say that Gaspar has to know.",
+          "answers": [
+            "Gaspar lo tiene que saber.",
+            "Tengo que hablar con Gaspar."
+          ],
+          "to": "capitan"
+        }
+      ]
+    },
+    {
+      "id": "abajo",
+      "text": [
+        "—Gracias —dijo Iván—. Pero hay algo más. Ven conmigo, rápido.",
+        "Cuando llegué abajo con él, vi el agua. Era el agua de afuera, y ya estaba dentro del barco.",
+        "—Por la noche siempre estoy aquí —dijo Iván—. Ayer vi un poco de agua. Hoy hay mucho más.",
+        "—Tenemos que sacar el agua —le dije—, o vamos a morir todos.",
+        "Para eso era mejor tener a todo el mundo. Pero entonces Gaspar iba a ver a Iván."
+      ],
+      "english": [
+        "“Thank you,” said Iván. “But there's something else. Come with me, quick.”",
+        "When I got down below with him, I saw the water. It was the water from outside, and it was already inside the ship.",
+        "“At night I'm always here,” said Iván. “Yesterday I saw a little water. Today there's a lot more.”",
+        "“We have to take the water out,” I told him, “or we're all going to die.”",
+        "For that it was better to have everybody. But then Gaspar was going to see Iván."
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to talk to Gaspar.",
+          "answers": [
+            "Tenemos que hablar con Gaspar.",
+            "Vamos a hablar con Gaspar."
+          ],
+          "to": "juntos"
+        },
+        {
+          "english": "Say that you and he can take the water out alone.",
+          "answers": [
+            "Tú y yo podemos sacar el agua.",
+            "Vamos a sacar el agua tú y yo."
+          ],
+          "to": "solos"
+        }
+      ]
+    },
+    {
+      "id": "juntos",
+      "text": [
+        "Gaspar todavía no estaba en la cama.",
+        "—Hay agua abajo —le dije—. Este niño me lo dijo, y es verdad. Se llama Iván. Va a la ciudad, a vivir con su mamá. No tiene dinero para el barco.",
+        "—¿Sin dinero? Entonces, en la ciudad, voy a hablar con la policía —dijo Gaspar—. Pero primero, el agua.",
+        "Gaspar vino abajo con nosotros. Ya había mucho más agua que antes.",
+        "—Podemos sacar el agua todos juntos —dijo Gaspar—. O podemos salir de aquí en el barco pequeño. ¿Qué es mejor?"
+      ],
+      "english": [
+        "Gaspar wasn't in bed yet.",
+        "“There's water down below,” I told him. “This boy told me, and it's true. His name is Iván. He's going to the city, to live with his mom. He doesn't have money for the ship.”",
+        "“No money? Then, in the city, I'm going to talk to the police,” said Gaspar. “But first, the water.”",
+        "Gaspar came down below with us. There was already a lot more water than before.",
+        "“We can take the water out all together,” said Gaspar. “Or we can get out of here in the small boat. Which is better?”"
+      ],
+      "choices": [
+        {
+          "english": "Say it's better to take the water out.",
+          "answers": [
+            "Es mejor sacar el agua.",
+            "Vamos a sacar el agua."
+          ],
+          "to": "noche"
+        },
+        {
+          "english": "Say it's better to leave the ship.",
+          "answers": [
+            "Es mejor salir de aquí.",
+            "Es mejor salir del barco."
+          ],
+          "to": "fin_bote"
+        }
+      ]
+    },
+    {
+      "id": "capitan",
+      "text": [
+        "Gaspar todavía no estaba en la cama.",
+        "—Este niño estaba en la cocina —le dije.",
+        "—¿Quién eres? —le dijo Gaspar al niño.",
+        "—Me llamo Iván. Mi mamá está en la ciudad, y quiero vivir con ella. Pero no tengo dinero para el barco.",
+        "—¿Sin dinero? Entonces, en la ciudad, voy a hablar con la policía.",
+        "—Pero hay algo más importante —dijo Iván—. ¡Hay agua abajo! Es el agua de afuera, y ya está dentro del barco.",
+        "—No es verdad —me dijo Gaspar—. Es sólo un niño. Mañana voy a ver."
+      ],
+      "english": [
+        "Gaspar wasn't in bed yet.",
+        "“This boy was in the kitchen,” I told him.",
+        "“Who are you?” Gaspar said to the boy.",
+        "“My name is Iván. My mom is in the city, and I want to live with her. But I don't have money for the ship.”",
+        "“No money? Then, in the city, I'm going to talk to the police.”",
+        "“But there's something more important,” said Iván. “There's water down below! It's the water from outside, and it's already inside the ship.”",
+        "“It isn't true,” Gaspar told me. “He's only a boy. I'll go and see tomorrow.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you have to go and see now.",
+          "answers": [
+            "Tenemos que ir a ver ahora.",
+            "Tenemos que ir ahora mismo."
+          ],
+          "to": "todos"
+        },
+        {
+          "english": "Say that tomorrow is fine.",
+          "answers": [
+            "Está bien, mañana.",
+            "Mañana está bien."
+          ],
+          "to": "manana"
+        }
+      ]
+    },
+    {
+      "id": "todos",
+      "text": [
+        "Al final, Gaspar vino conmigo a ver. Abajo había agua, y no era un poco.",
+        "—El niño dijo la verdad —dijo Gaspar—. Podemos sacar el agua todos juntos. O podemos salir de aquí en el barco pequeño. ¿Qué es mejor?"
+      ],
+      "english": [
+        "In the end, Gaspar came with me to see. There was water down below, and it wasn't a little.",
+        "“The boy told the truth,” said Gaspar. “We can take the water out all together. Or we can get out of here in the small boat. Which is better?”"
+      ],
+      "choices": [
+        {
+          "english": "Say it's better to take the water out.",
+          "answers": [
+            "Es mejor sacar el agua.",
+            "Vamos a sacar el agua."
+          ],
+          "to": "noche"
+        },
+        {
+          "english": "Say it's better to leave the ship.",
+          "answers": [
+            "Es mejor salir de aquí.",
+            "Es mejor salir del barco."
+          ],
+          "to": "fin_bote"
+        }
+      ]
+    },
+    {
+      "id": "manana",
+      "text": [
+        "Así que me puse a dormir. Una hora después, Gaspar estaba en la puerta.",
+        "—¡Arriba! ¡Hay agua hasta en la cocina!",
+        "Iván dijo la verdad, y yo me puse a dormir. ¡Qué idiota!",
+        "—Podemos sacar el agua todos juntos —dijo Gaspar—. O podemos salir de aquí en el barco pequeño. ¿Qué es mejor?"
+      ],
+      "english": [
+        "So I went to sleep. An hour later, Gaspar was at the door.",
+        "“Get up! There's water even in the kitchen!”",
+        "Iván told the truth, and I went to sleep. What an idiot!",
+        "“We can take the water out all together,” said Gaspar. “Or we can get out of here in the small boat. Which is better?”"
+      ],
+      "choices": [
+        {
+          "english": "Say it's better to take the water out.",
+          "answers": [
+            "Es mejor sacar el agua.",
+            "Vamos a sacar el agua."
+          ],
+          "to": "noche"
+        },
+        {
+          "english": "Say it's better to leave the ship.",
+          "answers": [
+            "Es mejor salir de aquí.",
+            "Es mejor salir del barco."
+          ],
+          "to": "fin_bote"
+        }
+      ]
+    },
+    {
+      "id": "solos",
+      "text": [
+        "Sacar el agua era mucho trabajo para un hombre y un niño. Siempre había más.",
+        "Más tarde vino Gaspar.",
+        "—¡Hay agua dentro del barco! ¿Qué está pasando aquí? ¿Y quién es este niño?",
+        "—Se llama Iván —le dije—. Va a la ciudad, a vivir con su mamá. No tiene dinero para el barco.",
+        "—Entonces, en la ciudad, voy a hablar con la policía. ¿Y por qué nadie me dijo lo del agua? Ahora hay demasiado trabajo, hasta para todos juntos."
+      ],
+      "english": [
+        "Taking the water out was a lot of work for one man and a boy. There was always more.",
+        "Later Gaspar came.",
+        "“There's water inside the ship! What's going on here? And who is this boy?”",
+        "“His name is Iván,” I told him. “He's going to the city, to live with his mom. He doesn't have money for the ship.”",
+        "“Then, in the city, I'm going to talk to the police. And why didn't anybody tell me about the water? Now it's too much work, even for all of us together.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you can still take the water out all together.",
+          "answers": [
+            "Podemos sacar el agua todos juntos.",
+            "Todavía podemos sacar el agua."
+          ],
+          "to": "noche"
+        },
+        {
+          "english": "Say you all have to leave the ship.",
+          "answers": [
+            "Tenemos que salir de aquí.",
+            "Tenemos que salir del barco."
+          ],
+          "to": "fin_bote"
+        }
+      ]
+    },
+    {
+      "id": "noche",
+      "text": [
+        "Todo el mundo se puso a sacar agua: Gaspar, los tres chicos, Iván y yo. Pero siempre había más.",
+        "—¡Lo encontré! —dijo Iván un poco más tarde—. ¡Hay un agujero! Está abajo, detrás de unas cosas. El agua viene de ahí.",
+        "Pero para entrar ahí había que ser muy pequeño.",
+        "—Yo sí puedo —dijo Iván—. Sólo necesito algo para el agujero.",
+        "—Es sólo un niño —me dijo Gaspar—. Puede morir allí, en el agua. ¿Qué crees que es mejor?"
+      ],
+      "english": [
+        "Everybody started taking water out: Gaspar, the three guys, Iván and I. But there was always more.",
+        "“I found it!” said Iván a little later. “There's a hole! It's down below, behind some things. The water is coming from there.”",
+        "But to get in there you had to be very small.",
+        "“I can,” said Iván. “I only need something for the hole.”",
+        "“He's only a boy,” Gaspar told me. “He could die there, in the water. What do you think is best?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that Iván can do it.",
+          "answers": [
+            "Iván puede hacerlo.",
+            "Creo que puede hacerlo."
+          ],
+          "to": "fin_ivan"
+        },
+        {
+          "english": "Say no, he's only a boy.",
+          "answers": [
+            "No, es sólo un niño.",
+            "No, puede morir."
+          ],
+          "to": "fin_lento"
+        }
+      ]
+    },
+    {
+      "id": "fin_ivan",
+      "text": [
+        "Iván se fue por el agua, hacia el agujero, con cosas de la cama de Gaspar en la mano. Un minuto después, todavía no estaba de vuelta.",
+        "—¡Ya está! —dijo al final—. ¡Ya no hay agujero!",
+        "Era verdad. Gaspar le dio la mano, como a un hombre. Luego, sacar el resto del agua fue mucho más rápido.",
+        "Una semana después, el San Telmo llegó a la ciudad.",
+        "—¿Quién es este niño? —dijo el policía.",
+        "—Es Iván —dijo Gaspar—. Trabaja conmigo.",
+        "Un poco más tarde, Iván ya estaba en casa con su mamá."
+      ],
+      "english": [
+        "Iván went off through the water, towards the hole, with things from Gaspar's bed in his hand. A minute later, he still wasn't back.",
+        "“Done!” he said in the end. “There's no hole anymore!”",
+        "It was true. Gaspar shook his hand, like a man's. Then, taking out the rest of the water was much faster.",
+        "A week later, the San Telmo reached the city.",
+        "“Who is this boy?” said the policeman.",
+        "“He's Iván,” said Gaspar. “He works with me.”",
+        "A little later, Iván was already at home with his mom."
+      ],
+      "choices": []
+    },
+    {
+      "id": "fin_lento",
+      "text": [
+        "—De acuerdo —dijo Gaspar—. Es demasiado para un niño. Entonces vamos a sacar agua hasta llegar a la ciudad.",
+        "Y así fue toda la semana: sacar agua, comer algo, dormir un poco y volver a sacar agua. Iván estaba en la cocina, y la comida era cosa de él.",
+        "Al final, el San Telmo llegó a la ciudad. Había agua hasta en la cama de Gaspar, pero todo el mundo estaba bien.",
+        "—¿Va a hablar con la policía? —le dijo Iván a Gaspar.",
+        "—No. Tú también eres uno de nosotros. No necesito tu dinero. Ve a casa con tu mamá."
+      ],
+      "english": [
+        "“All right,” said Gaspar. “It's too much for a boy. Then we're going to take water out until we get to the city.”",
+        "And that's how it was all week: take out water, eat something, sleep a little and take out water again. Iván was in the kitchen, and the food was his job.",
+        "In the end, the San Telmo reached the city. There was water even in Gaspar's bed, but everybody was all right.",
+        "“Are you going to talk to the police?” Iván said to Gaspar.",
+        "“No. You're one of us too. I don't need your money. Go home to your mom.”"
+      ],
+      "choices": []
+    },
+    {
+      "id": "fin_bote",
+      "text": [
+        "Un minuto después, todo el mundo estaba en el barco pequeño: Gaspar, los tres chicos, Iván y yo.",
+        "Desde allí vi el agua llegar a la ventana de la cocina. Luego, ya no había San Telmo. Sólo había agua.",
+        "Gaspar se puso a llorar. Ese barco era toda su vida. Iván le dio la mano.",
+        "Por la mañana llegó otro barco, muy grande. También iba a la ciudad.",
+        "—¿Va a hablar con la policía? —le dijo Iván a Gaspar.",
+        "—No —dijo Gaspar—. Ya no tengo barco, así que no necesito tu dinero. Lo importante es que estamos todos bien. Ve a casa con tu mamá."
+      ],
+      "english": [
+        "A minute later, everybody was in the small boat: Gaspar, the three guys, Iván and I.",
+        "From there I saw the water reach the kitchen window. Then there was no San Telmo anymore. There was only water.",
+        "Gaspar started to cry. That ship was his whole life. Iván took his hand.",
+        "In the morning another ship came, a very big one. It was going to the city too.",
+        "“Are you going to talk to the police?” Iván said to Gaspar.",
+        "“No,” said Gaspar. “I don't have a ship anymore, so I don't need your money. The important thing is that we're all fine. Go home to your mom.”"
+      ],
+      "choices": []
+    }
+  ]
+}

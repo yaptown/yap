@@ -1,0 +1,546 @@
+{
+  "language": "deu",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "Nicht jetzt, Papa",
+  "title_english": "Not Now, Dad",
+  "genre": "mystery",
+  "names": [
+    "Uwe",
+    "Birgit"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Brief"
+      ],
+      "english": "letter"
+    },
+    {
+      "forms": [
+        "Telefon"
+      ],
+      "english": "telephone"
+    },
+    {
+      "forms": [
+        "Krankenhaus"
+      ],
+      "english": "hospital"
+    },
+    {
+      "forms": [
+        "vorlesen",
+        "vorliest",
+        "liest"
+      ],
+      "english": "to read aloud"
+    },
+    {
+      "forms": [
+        "Handy"
+      ],
+      "english": "cell phone"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Gestern wollte Papa mit mir reden. Er hatte einen Brief dabei.",
+        "„Nicht jetzt, Papa“, habe ich gesagt. „Ich muss lernen. Morgen, ja?“",
+        "Heute ist er weg, und das Auto ist auch weg. Bei der Arbeit ist er nicht. Er hat mir nichts geschrieben.",
+        "Aber sein Handy ist noch hier. Und da liegt dieses Buch. Das habe ich noch nie gesehen."
+      ],
+      "english": [
+        "Yesterday Dad wanted to talk to me. He had a letter with him.",
+        "“Not now, Dad,” I said. “I have to study. Tomorrow, OK?”",
+        "Today he's gone, and the car is gone too. He isn't at work. He hasn't written me anything.",
+        "But his phone is still here. And there's this book lying there. I've never seen it before."
+      ],
+      "choices": [
+        {
+          "english": "Look at the phone.",
+          "answers": [
+            "Ich sehe mir das Handy an.",
+            "Was ist auf dem Handy?",
+            "Ich will das Handy sehen."
+          ],
+          "to": "phone"
+        },
+        {
+          "english": "Look at the book.",
+          "answers": [
+            "Ich sehe mir das Buch an.",
+            "Ich will das Buch sehen."
+          ],
+          "to": "book"
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "text": [
+        "Auf dem Handy kann man es sehen: Papa und Birgit reden fast jeden Tag, auch gestern. Ich kenne keine Birgit. Vielleicht weiß sie etwas!",
+        "Dann habe ich sie am Telefon.",
+        "„Hallo, Uwe!“, sagt Birgit. „Bist du wieder zu Hause?“",
+        "„Nein. Uwe ist mein Vater. Er ist weg!“"
+      ],
+      "english": [
+        "You can see it on the phone: Dad and Birgit talk almost every day, yesterday too. I don't know any Birgit. Maybe she knows something!",
+        "Then I have her on the line.",
+        "“Hello, Uwe!” says Birgit. “Are you back home?”",
+        "“No. Uwe is my father. He's gone!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her where he is.",
+          "answers": [
+            "Wo ist er?",
+            "Wissen Sie, wo er ist?"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Ask her who she is.",
+          "answers": [
+            "Wer sind Sie?",
+            "Und wer sind Sie?"
+          ],
+          "to": "who"
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "text": [
+        "Das Buch ist für Kinder, die lesen lernen wollen. Aber ich kann doch schon lesen!",
+        "Jemand hat etwas in das Buch geschrieben, nicht sehr schön: „Ich bin Uwe. Ich will lesen lernen.“",
+        "Uwe, das ist Papa! Papa kann nicht lesen? Das hat er mir nie gesagt.",
+        "Und da ist noch etwas: „Für Uwe, von Birgit.“ Wer ist Birgit?"
+      ],
+      "english": [
+        "The book is for children who want to learn to read. But I can already read!",
+        "Somebody has written something in the book, not very neatly: “I am Uwe. I want to learn to read.”",
+        "Uwe, that's Dad! Dad can't read? He never told me that.",
+        "And there's something else: “For Uwe, from Birgit.” Who is Birgit?"
+      ],
+      "choices": [
+        {
+          "english": "Talk to Birgit.",
+          "answers": [
+            "Ich muss mit Birgit reden.",
+            "Ich will mit Birgit reden."
+          ],
+          "to": "birgit"
+        },
+        {
+          "english": "Wait for Dad at home.",
+          "answers": [
+            "Ich warte zu Hause auf Papa.",
+            "Ich warte hier auf ihn."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "„Ich bin Birgit, von der Schule. Dein Vater kommt jeden Tag nach der Arbeit zu mir. Er möchte lesen lernen.“",
+        "„Lesen? Papa kann nicht lesen?“",
+        "„Nein. Hat er dir das nie gesagt? Gestern wollte er es dir sagen. Er hat einen Brief vom Krankenhaus bekommen, und er wollte, dass du ihm den Brief vorliest.“",
+        "Und ich habe gesagt: „Nicht jetzt, Papa.“",
+        "„Dann ist er zu mir gekommen“, sagt Birgit. „Sein Bruder ist sehr krank. Dein Vater wollte sofort zu ihm, und jetzt ist er da im Krankenhaus.“"
+      ],
+      "english": [
+        "“I'm Birgit, from the school. Your father comes to me every day after work. He wants to learn to read.”",
+        "“Read? Dad can't read?”",
+        "“No. Did he never tell you that? He wanted to tell you yesterday. He got a letter from the hospital, and he wanted you to read the letter to him.”",
+        "And I said, “Not now, Dad.”",
+        "“Then he came to me,” says Birgit. “His brother is very ill. Your father wanted to go to him at once, and now he's there at the hospital.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to go to the hospital.",
+          "answers": [
+            "Ich will ins Krankenhaus fahren.",
+            "Ich will auch ins Krankenhaus."
+          ],
+          "to": "hospital"
+        },
+        {
+          "english": "Say that you'll wait for him at home.",
+          "answers": [
+            "Ich warte zu Hause auf ihn.",
+            "Ich warte hier auf ihn."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "„Im Krankenhaus“, sagt Birgit. „Sein Bruder ist sehr krank. Gestern hat dein Vater einen Brief vom Krankenhaus bekommen. Aber er kann nicht lesen.“",
+        "„Was? Papa kann nicht lesen?“",
+        "„Hat er dir das nie gesagt? Ich bin von der Schule, und er kommt jeden Tag zu mir und will es lernen. Er wollte gestern, dass du ihm den Brief vorliest. Dann ist er zu mir gekommen.“",
+        "Das wollte er also von mir. Und ich habe gesagt: „Nicht jetzt, Papa.“"
+      ],
+      "english": [
+        "“At the hospital,” says Birgit. “His brother is very ill. Yesterday your father got a letter from the hospital. But he can't read.”",
+        "“What? Dad can't read?”",
+        "“Did he never tell you that? I'm from the school, and he comes to me every day and wants to learn it. He wanted you to read the letter to him yesterday. Then he came to me.”",
+        "So that's what he wanted from me. And I said, “Not now, Dad.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to go to the hospital.",
+          "answers": [
+            "Ich will ins Krankenhaus fahren.",
+            "Ich will auch ins Krankenhaus."
+          ],
+          "to": "hospital"
+        },
+        {
+          "english": "Say that you'll wait for him at home.",
+          "answers": [
+            "Ich warte zu Hause auf ihn.",
+            "Ich warte hier auf ihn."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "birgit",
+      "text": [
+        "Auf dem Handy von Papa ist wirklich eine Birgit. Bald habe ich sie am Telefon.",
+        "„Uwe ist mein Vater, und er ist weg! Wissen Sie etwas?“",
+        "„Ja. Ich bin von der Schule, und er kommt jeden Tag zu mir und will lesen lernen“, sagt Birgit. „Gestern hat er einen Brief bekommen: Sein Bruder ist sehr krank. Darum ist er jetzt im Krankenhaus.“",
+        "„Er wollte gestern mit mir reden, und er hatte einen Brief dabei!“",
+        "„Ja. Er wollte gestern, dass du ihm den Brief vorliest. Dann ist er zu mir gekommen.“"
+      ],
+      "english": [
+        "There really is a Birgit on Dad's phone. Soon I have her on the line.",
+        "“Uwe is my father, and he's gone! Do you know anything?”",
+        "“Yes. I'm from the school, and he comes to me every day and wants to learn to read,” says Birgit. “Yesterday he got a letter: his brother is very ill. That's why he's at the hospital now.”",
+        "“He wanted to talk to me yesterday, and he had a letter with him!”",
+        "“Yes. He wanted you to read the letter to him yesterday. Then he came to me.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to go to the hospital.",
+          "answers": [
+            "Ich will ins Krankenhaus fahren.",
+            "Ich will auch ins Krankenhaus."
+          ],
+          "to": "hospital"
+        },
+        {
+          "english": "Say that you'll wait for him at home.",
+          "answers": [
+            "Ich warte zu Hause auf ihn.",
+            "Ich warte hier auf ihn."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "hospital",
+      "text": [
+        "Im Krankenhaus liegt mein Onkel, und Papa ist bei ihm. Mein Onkel ist müde und sagt nichts.",
+        "„Was machst du denn hier?“, sagt Papa.",
+        "„Birgit hat mir alles gesagt. Wie geht es ihm?“",
+        "„Es geht ihm schon besser.“ Papa sieht mich nicht an. „Alles? Dann weißt du auch, dass ich nicht lesen kann. Ein bisschen geht es jetzt, aber nur ganz langsam.“"
+      ],
+      "english": [
+        "My uncle is lying in the hospital, and Dad is with him. My uncle is tired and says nothing.",
+        "“What are you doing here?” says Dad.",
+        "“Birgit told me everything. How is he?”",
+        "“He's already doing better.” Dad doesn't look at me. “Everything? Then you also know that I can't read. A little works now, but only very slowly.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're sorry that you had no time.",
+          "answers": [
+            "Es tut mir leid, dass ich keine Zeit hatte.",
+            "Tut mir leid, ich hatte gestern keine Zeit."
+          ],
+          "to": "sorry"
+        },
+        {
+          "english": "Ask him why he never told you.",
+          "answers": [
+            "Warum hast du mir das nie gesagt?",
+            "Warum hast du mir nie etwas gesagt?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "Ich warte den ganzen Tag. Endlich ist das Auto wieder da, und Papa kommt rein. Er ist sehr müde.",
+        "„Ich war im Krankenhaus“, sagt er. „Dein Onkel ist krank. Aber jetzt geht es ihm schon besser.“",
+        "Vom Lesen sagt er nichts."
+      ],
+      "english": [
+        "I wait all day. At last the car is back, and Dad comes in. He's very tired.",
+        "“I was at the hospital,” he says. “Your uncle is ill. But he's already doing better now.”",
+        "He doesn't say anything about reading."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have time for him now.",
+          "answers": [
+            "Jetzt habe ich Zeit für dich.",
+            "Papa, jetzt habe ich Zeit."
+          ],
+          "to": "tells"
+        },
+        {
+          "english": "Tell him you know that he can't read.",
+          "answers": [
+            "Ich weiß, du kannst nicht lesen.",
+            "Papa, ich weiß es: Du kannst nicht lesen."
+          ],
+          "to": "knows"
+        },
+        {
+          "english": "See if he tells you himself: ask why he didn't write you anything.",
+          "answers": [
+            "Warum hast du mir nichts geschrieben?",
+            "Warum hast du nichts geschrieben?"
+          ],
+          "to": "note"
+        }
+      ]
+    },
+    {
+      "id": "note",
+      "text": [
+        "„Du warst einfach weg!“",
+        "„Ich … ich hatte keine Zeit“, sagt Papa. „Tut mir leid.“",
+        "Das ist nicht die Wahrheit.",
+        "„Ich gehe jetzt schlafen“, sagt er."
+      ],
+      "english": [
+        "“You were just gone!”",
+        "“I … I didn't have time,” says Dad. “I'm sorry.”",
+        "That isn't the truth.",
+        "“I'm going to sleep now,” he says."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you know that he can't read.",
+          "answers": [
+            "Ich weiß, du kannst nicht lesen.",
+            "Papa, ich weiß es: Du kannst nicht lesen."
+          ],
+          "to": "knows"
+        },
+        {
+          "english": "Just say that you'll see him tomorrow.",
+          "answers": [
+            "Bis morgen, Papa.",
+            "Dann bis morgen."
+          ],
+          "to": "end_letter"
+        }
+      ]
+    },
+    {
+      "id": "tells",
+      "text": [
+        "„Jetzt? Gut“, sagt Papa. Er hat den Brief noch bei sich.",
+        "„Der ist vom Krankenhaus“, sagt er. „Ich wollte gestern, dass du ihn mir vorliest. Weißt du … ich kann nicht lesen. Darum bin ich dann zu Birgit gegangen, von der Schule.“",
+        "Endlich hat er es mir selbst gesagt.",
+        "„Jetzt will ich es bei ihr lernen“, sagt er. „Aber es geht so langsam.“"
+      ],
+      "english": [
+        "“Now? All right,” says Dad. He still has the letter with him.",
+        "“It's from the hospital,” he says. “I wanted you to read it to me yesterday. You know … I can't read. That's why I went to Birgit then, from the school.”",
+        "At last he's told me himself.",
+        "“Now I want to learn it with her,” he says. “But it's going so slowly.”"
+      ],
+      "choices": [
+        {
+          "english": "Offer him your help.",
+          "answers": [
+            "Ich kann dir helfen.",
+            "Ich möchte dir helfen."
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Ask him to read something to you.",
+          "answers": [
+            "Kannst du mir etwas vorlesen?",
+            "Willst du mir etwas vorlesen?"
+          ],
+          "to": "end_reads"
+        }
+      ]
+    },
+    {
+      "id": "knows",
+      "text": [
+        "„Du weißt es also“, sagt Papa. „Und was denkst du jetzt von mir?“",
+        "„Du bist mein Papa. Warum hast du mir das nie gesagt?“",
+        "„Du bist so gut in der Schule“, sagt er. „Und dein Vater kann nicht einmal einen Brief lesen. Jetzt will ich es lernen, bei Birgit von der Schule. Aber es geht so langsam.“"
+      ],
+      "english": [
+        "“So you know,” says Dad. “And what do you think of me now?”",
+        "“You're my dad. Why did you never tell me?”",
+        "“You're so good at school,” he says. “And your father can't even read a letter. Now I want to learn it, with Birgit from the school. But it's going so slowly.”"
+      ],
+      "choices": [
+        {
+          "english": "Offer him your help.",
+          "answers": [
+            "Ich kann dir helfen.",
+            "Ich möchte dir helfen."
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Ask him to read something to you.",
+          "answers": [
+            "Kannst du mir etwas vorlesen?",
+            "Willst du mir etwas vorlesen?"
+          ],
+          "to": "end_reads"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "„Du musst doch lernen“, sagt Papa. „Das ist gut so.“",
+        "„Aber für dich muss ich auch Zeit haben.“",
+        "Jetzt sieht er mich an.",
+        "Mein Onkel hat uns gehört. „Wie schön, dass ihr beide da seid!“, sagt er."
+      ],
+      "english": [
+        "“But you have to study,” says Dad. “And that's a good thing.”",
+        "“But I have to have time for you too.”",
+        "Now he looks at me.",
+        "My uncle has heard us. “How nice that you're both here!” he says."
+      ],
+      "choices": [
+        {
+          "english": "Ask Dad to read something to your uncle.",
+          "answers": [
+            "Kannst du ihm etwas vorlesen, Papa?",
+            "Papa, willst du ihm etwas vorlesen?"
+          ],
+          "to": "end_uncle"
+        },
+        {
+          "english": "Offer Dad your help with learning to read.",
+          "answers": [
+            "Ich kann dir helfen, Papa.",
+            "Papa, ich möchte dir helfen."
+          ],
+          "to": "end_together"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "„Du bist so gut in der Schule“, sagt Papa. „Und dein Vater kann nicht einmal einen Brief lesen. Früher hat mein Bruder das immer für mich gemacht.“",
+        "Mein Onkel hat uns gehört. „Das habe ich gern gemacht“, sagt er."
+      ],
+      "english": [
+        "“You're so good at school,” says Dad. “And your father can't even read a letter. My brother always used to do it for me.”",
+        "My uncle has heard us. “I liked doing that,” he says."
+      ],
+      "choices": [
+        {
+          "english": "Ask Dad to read something to your uncle.",
+          "answers": [
+            "Kannst du ihm etwas vorlesen, Papa?",
+            "Papa, willst du ihm etwas vorlesen?"
+          ],
+          "to": "end_uncle"
+        },
+        {
+          "english": "Offer Dad your help with learning to read.",
+          "answers": [
+            "Ich kann dir helfen, Papa.",
+            "Papa, ich möchte dir helfen."
+          ],
+          "to": "end_together"
+        }
+      ]
+    },
+    {
+      "id": "end_together",
+      "text": [
+        "„Ja“, sagt Papa. „Das wäre schön.“",
+        "Bald ist mein Onkel nicht mehr krank. Und Papa und ich lernen jetzt jeden Tag zusammen: ich Französisch und Papa lesen.",
+        "Manchmal weiß er nicht weiter. „Hast du kurz Zeit?“",
+        "Und ich habe Zeit."
+      ],
+      "english": [
+        "“Yes,” says Dad. “That would be nice.”",
+        "Soon my uncle isn't ill any more. And Dad and I now study together every day: me French, and Dad reading.",
+        "Sometimes he gets stuck. “Do you have a minute?”",
+        "And I have time."
+      ]
+    },
+    {
+      "id": "end_reads",
+      "text": [
+        "Das Buch liegt noch da. Es ist für Kinder. Papa liest sehr langsam:",
+        "„Der … Hund … will … nach … Hause.“",
+        "„Und dann?“",
+        "„Willst du das wirklich hören?“",
+        "„Ja. Ich habe Zeit.“",
+        "Und Papa liest weiter, bis der Hund zu Hause ist."
+      ],
+      "english": [
+        "The book is still lying there. It's for children. Dad reads very slowly:",
+        "“The … dog … wants … to go … home.”",
+        "“And then?”",
+        "“Do you really want to hear it?”",
+        "“Yes. I have time.”",
+        "And Dad goes on reading until the dog is home."
+      ]
+    },
+    {
+      "id": "end_letter",
+      "text": [
+        "Er soll es mir selbst sagen, wenn er bereit ist.",
+        "Nach der Arbeit kommt er nie sofort nach Hause. Er sagt nicht, warum. Aber ich weiß ja, dass er lesen lernen will.",
+        "Eines Tages liegt ein Brief für mich da:",
+        "„Ich konnte nicht lesen und nicht schreiben. Jetzt kann ich es. Und der Brief hier ist für dich. Dein Papa.“"
+      ],
+      "english": [
+        "I want him to tell me himself, when he's ready.",
+        "After work he never comes straight home. He doesn't say why. But I do know that he wants to learn to read.",
+        "One day there's a letter there for me:",
+        "“I couldn't read, and I couldn't write. Now I can. And this letter here is for you. Your Dad.”"
+      ]
+    },
+    {
+      "id": "end_uncle",
+      "text": [
+        "Papa hat nur den Brief vom Krankenhaus dabei. Er weiß schon von Birgit, was das Krankenhaus geschrieben hat. Aber jetzt liest er ihn selbst vor, ganz langsam: „Ihr … Bruder … ist … sehr … krank.“",
+        "„Das weiß ich schon“, sagt mein Onkel. „Aber du kannst ja lesen!“",
+        "„Ein bisschen“, sagt Papa.",
+        "Jetzt fahren wir jeden Tag nach der Schule ins Krankenhaus. Papa will uns immer etwas vorlesen, und mein Onkel und ich hören zu."
+      ],
+      "english": [
+        "Dad only has the letter from the hospital with him. He already knows from Birgit what the hospital wrote. But now he reads it out himself, very slowly: “Your … brother … is … very … ill.”",
+        "“I know that already,” says my uncle. “But you can read!”",
+        "“A little,” says Dad.",
+        "Now we drive to the hospital every day after school. Dad always wants to read something to us, and my uncle and I listen."
+      ]
+    }
+  ]
+}

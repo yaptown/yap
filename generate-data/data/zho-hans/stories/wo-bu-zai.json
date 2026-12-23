@@ -1,0 +1,434 @@
+{
+  "language": "zho-hans",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "我不在！",
+  "title_english": "I'm Not Here!",
+  "genre": "family",
+  "names": [
+    "乐乐"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "儿子"
+      ],
+      "english": "son"
+    },
+    {
+      "forms": [
+        "找"
+      ],
+      "english": "to look for"
+    },
+    {
+      "forms": [
+        "看见",
+        "看不见"
+      ],
+      "english": "to see (看不见: can't see)"
+    },
+    {
+      "forms": [
+        "桌子下面",
+        "桌子"
+      ],
+      "english": "under the table (桌子: table)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "乐乐是我儿子。“爸爸，你来找我！”他说。",
+        "现在他在桌子下面，但是我看见他了。"
+      ],
+      "english": [
+        "Lele is my son. “Dad, come and look for me!” he says.",
+        "Now he's under the table, but I can see him."
+      ],
+      "choices": [
+        {
+          "english": "Ask if Lele is here.",
+          "answers": [
+            "乐乐在吗？",
+            "乐乐，你在吗？",
+            "乐乐在这里吗？"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell him that you can see him.",
+          "answers": [
+            "我看见你了。",
+            "乐乐，我看见你了。"
+          ],
+          "to": "see"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "“不在！乐乐不在！”"
+      ],
+      "english": [
+        "“No! Lele isn't here!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask who he is.",
+          "answers": [
+            "你是谁？",
+            "你是谁啊？"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Say that then there's nobody here.",
+          "answers": [
+            "这里没有人。",
+            "没有人在这里。",
+            "没有人。"
+          ],
+          "to": "nobody"
+        }
+      ]
+    },
+    {
+      "id": "see",
+      "text": [
+        "“没有！你看不见我！”",
+        "“为什么？”",
+        "“因为我看不见你！”"
+      ],
+      "english": [
+        "“No, you can't! You can't see me!”",
+        "“Why?”",
+        "“Because I can't see you!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you can't see him.",
+          "answers": [
+            "我看不见你。",
+            "是啊，我看不见你。"
+          ],
+          "to": "pretend"
+        },
+        {
+          "english": "Tell him that you know he's under the table.",
+          "answers": [
+            "我知道你在桌子下面。",
+            "我知道，你在桌子下面。"
+          ],
+          "to": "found"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "“我是……我是妈妈！”",
+        "“妈妈在桌子下面？”",
+        "“是啊！”"
+      ],
+      "english": [
+        "“I'm… I'm Mom!”",
+        "“Mom's under the table?”",
+        "“That's right!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask “Mom” if she's seen Lele.",
+          "answers": [
+            "妈妈，你看见乐乐了吗？",
+            "你看见乐乐了吗？"
+          ],
+          "to": "mumsays"
+        },
+        {
+          "english": "Tell him he isn't Mom, he's Lele.",
+          "answers": [
+            "你不是妈妈，你是乐乐。",
+            "你不是妈妈，是乐乐。"
+          ],
+          "to": "found"
+        }
+      ]
+    },
+    {
+      "id": "nobody",
+      "text": [
+        "“是啊，这里没有人！”他说，“你去找乐乐吧！”"
+      ],
+      "english": [
+        "“That's right, there's nobody here!” he says. “Go and look for Lele!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you can't be without Lele.",
+          "answers": [
+            "我不能没有乐乐。",
+            "但是我不能没有乐乐。"
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Say that you're not looking any more.",
+          "answers": [
+            "我不找了。",
+            "我不找你了。"
+          ],
+          "to": "stop"
+        }
+      ]
+    },
+    {
+      "id": "pretend",
+      "text": [
+        "“你看不见我，我就不在这里！”他说，“你去找乐乐吧！”"
+      ],
+      "english": [
+        "“If you can't see me, then I'm not here!” he says. “Go and look for Lele!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you can't be without Lele.",
+          "answers": [
+            "我不能没有乐乐。",
+            "但是我不能没有乐乐。"
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Say that you're not looking any more.",
+          "answers": [
+            "我不找了。",
+            "我不找你了。"
+          ],
+          "to": "stop"
+        }
+      ]
+    },
+    {
+      "id": "mumsays",
+      "text": [
+        "“没看见！他不在这里。你去找他吧！”"
+      ],
+      "english": [
+        "“No, I haven't! He isn't here. Go and look for him!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you can't be without Lele.",
+          "answers": [
+            "我不能没有乐乐。",
+            "但是我不能没有乐乐。"
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Tell “Mom” to come and look for you.",
+          "answers": [
+            "妈妈，你来找我吧。",
+            "你来找我吧。",
+            "妈妈，你来找我。"
+          ],
+          "to": "swapmum"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "“不要，不要！你来找我！”他说。",
+        "“为什么？”",
+        "“因为你是我爸爸！”"
+      ],
+      "english": [
+        "“No, no! Come and look for me!” he says.",
+        "“Why?”",
+        "“Because you're my dad!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that now he looks for you.",
+          "answers": [
+            "现在你来找我。",
+            "现在你找我。",
+            "你来找我吧。"
+          ],
+          "to": "swap"
+        },
+        {
+          "english": "Tell him to come here.",
+          "answers": [
+            "来吧，乐乐。",
+            "来这里。",
+            "来我这里。"
+          ],
+          "to": "come"
+        }
+      ]
+    },
+    {
+      "id": "found",
+      "text": [
+        "“没有，没有！你没看见我！”他说，“你来找我！”"
+      ],
+      "english": [
+        "“No, no! You didn't see me!” he says. “Come and look for me!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that now he looks for you.",
+          "answers": [
+            "现在你来找我。",
+            "现在你找我。",
+            "你来找我吧。"
+          ],
+          "to": "swap"
+        },
+        {
+          "english": "Tell him that you can't see him now.",
+          "answers": [
+            "现在我看不见你了。",
+            "我看不见你了。",
+            "我现在看不见你。"
+          ],
+          "to": "again"
+        }
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "现在我在桌子下面。乐乐来找我。",
+        "“你在吗？”他说。"
+      ],
+      "english": [
+        "Now I'm under the table. Lele comes to look for me.",
+        "“Are you there?” he says."
+      ],
+      "choices": [
+        {
+          "english": "Say that you're not here.",
+          "answers": [
+            "不在。",
+            "我不在。",
+            "我不在这里。"
+          ],
+          "to": "nothere"
+        },
+        {
+          "english": "Say that you're here.",
+          "answers": [
+            "在。",
+            "我在。",
+            "我在这里。"
+          ],
+          "to": "here"
+        }
+      ]
+    },
+    {
+      "id": "swapmum",
+      "text": [
+        "“现在我不是妈妈了，我是乐乐！”他说，“我来找你！”",
+        "现在我在桌子下面。",
+        "“你在吗？”他说。"
+      ],
+      "english": [
+        "“Now I'm not Mom any more, I'm Lele!” he says. “I'll look for you!”",
+        "Now I'm under the table.",
+        "“Are you there?” he says."
+      ],
+      "choices": [
+        {
+          "english": "Say that you're not here.",
+          "answers": [
+            "不在。",
+            "我不在。",
+            "我不在这里。"
+          ],
+          "to": "nothere"
+        },
+        {
+          "english": "Say that you're here.",
+          "answers": [
+            "在。",
+            "我在。",
+            "我在这里。"
+          ],
+          "to": "here"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "“是啊，我不在这里！”他说，“你去找乐乐吧！”",
+        "我去找他了。“乐乐，你在吗？”",
+        "“不在！”他说。"
+      ],
+      "english": [
+        "“That's right, I'm not here!” he says. “Go and look for Lele!”",
+        "I go and look for him. “Lele, are you there?”",
+        "“No, I'm not!” he says."
+      ]
+    },
+    {
+      "id": "love",
+      "text": [
+        "“乐乐在！我在这里！”",
+        "他不在桌子下面了。",
+        "“是你！你在这里！”我说。",
+        "“是啊！我也不能没有你！”"
+      ],
+      "english": [
+        "“Lele's here! I'm here!”",
+        "He isn't under the table any more.",
+        "“It's you! You're here!” I say.",
+        "“Yes! I can't be without you either!”"
+      ]
+    },
+    {
+      "id": "come",
+      "text": [
+        "乐乐来了。",
+        "“我不在桌子下面了，我在这里！”他说。",
+        "“是啊，现在我看见你了！”"
+      ],
+      "english": [
+        "Lele comes.",
+        "“I'm not under the table any more, I'm here!” he says.",
+        "“Yes, now I can see you!”"
+      ]
+    },
+    {
+      "id": "nothere",
+      "text": [
+        "“不在？”他说，“我去找你！”",
+        "他去找我了。但是我在桌子下面啊！"
+      ],
+      "english": [
+        "“You're not?” he says. “I'll go and look for you!”",
+        "He goes off to look for me. But I'm under the table!"
+      ]
+    },
+    {
+      "id": "here",
+      "text": [
+        "“我知道！我看见你了！”",
+        "现在乐乐也在桌子下面。",
+        "“我们都在这里！”他说，“现在谁来找我们？”"
+      ],
+      "english": [
+        "“I know! I can see you!”",
+        "Now Lele's under the table too.",
+        "“We're both here!” he says. “Now who's going to look for us?”"
+      ]
+    }
+  ]
+}

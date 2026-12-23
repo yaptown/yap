@@ -1,0 +1,523 @@
+{
+  "language": "fra",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "Le piano de la gare",
+  "title_english": "The Station Piano",
+  "genre": "music",
+  "names": [
+    "Yvan",
+    "Carole",
+    "Lyon"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "piano"
+      ],
+      "english": "piano"
+    },
+    {
+      "forms": [
+        "joue",
+        "jouer",
+        "jouez",
+        "joué"
+      ],
+      "english": "plays"
+    },
+    {
+      "forms": [
+        "camion"
+      ],
+      "english": "truck"
+    },
+    {
+      "forms": [
+        "lave"
+      ],
+      "english": "washes"
+    },
+    {
+      "forms": [
+        "lendemain matin"
+      ],
+      "english": "next morning"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Dans la gare, il y a un piano. Tout le monde a le droit de jouer, mais le meilleur, c'est Yvan. Le soir, il est toujours là.",
+        "Moi, je travaille ici. Quand il n'y a plus personne, je ferme la gare, et Yvan va dormir dehors, juste à côté. Il n'a pas de maison.",
+        "Aujourd'hui, Carole m'appelle. C'est ma chef.",
+        "— Des gens m'ont écrit, dit-elle. Ils ont peur de cet Yvan, parce qu'il vit dehors. S'il arrête de venir, le piano peut rester. Sinon, un camion va venir le chercher demain matin."
+      ],
+      "english": [
+        "In the station, there's a piano. Everyone is allowed to play, but the best one is Yvan. In the evening, he's always there.",
+        "I work here. When there's nobody left, I close the station, and Yvan goes to sleep outside, right next to it. He doesn't have a home.",
+        "Today, Carole calls me. She's my boss.",
+        "“Some people have written to me,” she says. “They're scared of this Yvan, because he lives outside. If he stops coming, the piano can stay. If not, a truck is going to come and take it tomorrow morning.”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you'll talk to him.",
+          "answers": [
+            "D'accord, je vais lui parler.",
+            "Je vais lui parler."
+          ],
+          "to": "evening"
+        },
+        {
+          "english": "Say that he isn't doing anything wrong.",
+          "answers": [
+            "Il ne fait rien de mal.",
+            "Mais il ne fait rien de mal !"
+          ],
+          "to": "defend"
+        },
+        {
+          "english": "Tell her to come and see him tonight.",
+          "answers": [
+            "Venez le voir ce soir.",
+            "Vous devez venir le voir ce soir."
+          ],
+          "to": "carole"
+        }
+      ]
+    },
+    {
+      "id": "defend",
+      "text": [
+        "— Je sais, dit Carole. Mais la gare, c'est pour prendre le train. Ce n'est pas pour la musique.",
+        "— Il joue très bien. Il y a des gens qui sont là juste pour l'écouter. Ils ne vont même pas prendre le train !",
+        "— Et il y a des gens qui ne veulent plus prendre le train à cause de lui. Moi, je dois penser à tout le monde."
+      ],
+      "english": [
+        "“I know,” says Carole. “But the station is for taking the train. It isn't for music.”",
+        "“He plays very well. There are people who are here just to listen to him. They aren't even going to take the train!”",
+        "“And there are people who don't want to take the train any more because of him. I have to think of everyone.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to come and see him tonight.",
+          "answers": [
+            "Venez le voir ce soir.",
+            "Vous devez venir le voir ce soir."
+          ],
+          "to": "carole"
+        },
+        {
+          "english": "Say all right, you'll talk to him.",
+          "answers": [
+            "D'accord, je vais lui parler.",
+            "Je vais lui parler."
+          ],
+          "to": "evening"
+        }
+      ]
+    },
+    {
+      "id": "evening",
+      "text": [
+        "Le soir, Yvan arrive à la gare. Il se lave d'abord les mains, très longtemps, comme un docteur. Puis il commence à jouer.",
+        "Un homme arrête de parler au téléphone. Un bébé arrête de pleurer. Une femme ferme les yeux.",
+        "Après, Yvan me regarde.",
+        "— Vous avez l'air triste, ce soir. Qu'est-ce qui se passe ?"
+      ],
+      "english": [
+        "In the evening, Yvan arrives at the station. First he washes his hands, for a very long time, like a doctor. Then he starts to play.",
+        "A man stops talking on the phone. A baby stops crying. A woman closes her eyes.",
+        "Afterwards, Yvan looks at me.",
+        "“You look sad tonight. What's going on?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the piano is going to be taken tomorrow.",
+          "answers": [
+            "Ils vont prendre le piano demain.",
+            "Demain, ils vont prendre le piano."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Say it's nothing, and ask him to play some more.",
+          "answers": [
+            "Ce n'est rien. Jouez encore, s'il vous plaît.",
+            "Rien. Jouez encore, s'il vous plaît."
+          ],
+          "to": "last"
+        },
+        {
+          "english": "Ask him if he has always played.",
+          "answers": [
+            "Vous avez toujours joué ?",
+            "Est-ce que vous avez toujours joué ?"
+          ],
+          "to": "past"
+        }
+      ]
+    },
+    {
+      "id": "past",
+      "text": [
+        "— Toujours. J'étais professeur de piano, avant. Et puis j'ai perdu ma femme. Je n'ai plus voulu sortir, et je n'ai plus parlé à personne. Après, j'ai perdu ma maison aussi. Tout est allé très vite.",
+        "— Il y avait un piano chez vous ?",
+        "— Oui, le piano de ma femme. J'ai dû le vendre.",
+        "Il regarde le piano de la gare.",
+        "— Et puis j'ai trouvé celui-là."
+      ],
+      "english": [
+        "“Always. I used to be a piano teacher. And then I lost my wife. I didn't want to go out any more, and I didn't talk to anyone any more. After that, I lost my house too. It all went very fast.”",
+        "“Was there a piano at your place?”",
+        "“Yes, my wife's piano. I had to sell it.”",
+        "He looks at the station's piano.",
+        "“And then I found this one.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the piano is going to be taken tomorrow.",
+          "answers": [
+            "Ils vont prendre le piano demain.",
+            "Demain, ils vont prendre le piano."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Ask him to play some more.",
+          "answers": [
+            "Jouez encore, s'il vous plaît.",
+            "Vous pouvez encore jouer un peu ?"
+          ],
+          "to": "last"
+        }
+      ]
+    },
+    {
+      "id": "last",
+      "text": [
+        "Yvan joue encore une heure. C'est très beau.",
+        "Puis il n'y a plus personne dans la gare, et Yvan ferme le piano.",
+        "— Bonne nuit, dit-il. À demain !"
+      ],
+      "english": [
+        "Yvan plays for another hour. It's very beautiful.",
+        "Then there's nobody left in the station, and Yvan closes the piano.",
+        "“Good night,” he says. “See you tomorrow!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the piano is going to be taken tomorrow.",
+          "answers": [
+            "Ils vont prendre le piano demain.",
+            "Demain, ils vont prendre le piano."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell him you'll see him tomorrow.",
+          "answers": [
+            "À demain !",
+            "À demain, Yvan."
+          ],
+          "to": "end_silent"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "Je lui dis tout : les gens qui ont peur, Carole, et le camion de demain matin.",
+        "— Et si je ne joue plus ici, le piano peut rester ?",
+        "— Oui.",
+        "Yvan ne dit rien pendant un moment.",
+        "— Il y a une petite fille qui joue ici après l'école. Elle joue très mal, mais elle aime tellement ça ! Et elle n'a pas de piano chez elle. Il doit rester pour elle. Je vais partir."
+      ],
+      "english": [
+        "I tell him everything: the people who are scared, Carole, and the truck tomorrow morning.",
+        "“And if I don't play here any more, the piano can stay?”",
+        "“Yes.”",
+        "Yvan says nothing for a moment.",
+        "“There's a little girl who plays here after school. She plays very badly, but she loves it so much! And she doesn't have a piano at home. It has to stay for her. I'm going to leave.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that yes, he has to leave.",
+          "answers": [
+            "Oui, vous devez partir.",
+            "D'accord, vous devez partir."
+          ],
+          "to": "end_leaves"
+        },
+        {
+          "english": "Say that the piano can go to your place.",
+          "answers": [
+            "Le piano peut aller chez moi.",
+            "Le piano peut venir chez moi."
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "carole",
+      "text": [
+        "Le soir, quand Carole arrive à la gare, Yvan est déjà au piano.",
+        "Il joue quelque chose de triste, puis quelque chose de très drôle. Carole reste debout, tout au fond, et elle écoute.",
+        "— C'est très beau, me dit-elle enfin.",
+        "— Alors, le piano peut rester ?",
+        "— Non. Ça ne change rien. Il y a toujours des gens qui ont peur de lui."
+      ],
+      "english": [
+        "In the evening, when Carole arrives at the station, Yvan is already at the piano.",
+        "He plays something sad, then something very funny. Carole stays standing, right at the back, and she listens.",
+        "“It's very beautiful,” she tells me at last.",
+        "“So the piano can stay?”",
+        "“No. It doesn't change anything. There are still people who are scared of him.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to talk to the people who are here.",
+          "answers": [
+            "Il y a des gens ici. Il faut leur parler.",
+            "Il faut parler avec les gens qui sont ici."
+          ],
+          "to": "people"
+        },
+        {
+          "english": "Tell her to come and talk to him.",
+          "answers": [
+            "Venez lui parler.",
+            "Vous devez venir lui parler."
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "text": [
+        "Carole n'a pas peur de parler devant tout le monde.",
+        "— Excusez-moi ! Je travaille pour la gare. Est-ce que quelqu'un a peur de ce monsieur ?",
+        "Yvan arrête de jouer.",
+        "— Moi, je travaille la nuit, dit une femme. Je suis souvent toute seule ici, et j'ai peur. Mais pas quand il joue.",
+        "— Moi, j'avais peur de lui, au début, dit un homme. Maintenant, je suis là tous les jours pour l'écouter.",
+        "— Vous voyez ? dis-je à Carole.",
+        "— Oui. Mais les gens qui m'ont écrit ne lui ont jamais parlé, dit Carole. Et moi non plus."
+      ],
+      "english": [
+        "Carole isn't scared of talking in front of everyone.",
+        "“Excuse me! I work for the station. Is anyone scared of this gentleman?”",
+        "Yvan stops playing.",
+        "“I work at night,” says a woman. “I'm often all alone here, and I'm scared. But not when he plays.”",
+        "“I was scared of him in the beginning,” says a man. “Now I'm here every day to listen to him.”",
+        "“You see?” I say to Carole.",
+        "“Yes. But the people who wrote to me have never talked to him,” says Carole. “And neither have I.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to come and talk to him.",
+          "answers": [
+            "Venez lui parler.",
+            "Alors, venez lui parler."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Tell everyone that the piano is going to leave tomorrow.",
+          "answers": [
+            "Demain, le piano va partir.",
+            "Le piano va partir demain."
+          ],
+          "to": "crowd"
+        }
+      ]
+    },
+    {
+      "id": "crowd",
+      "text": [
+        "— Quoi ? dit la femme. Mais pourquoi ?",
+        "Yvan a compris avant tout le monde.",
+        "— C'est à cause de moi, madame ? demande-t-il à Carole.",
+        "— Oui, monsieur. Des gens m'ont écrit, parce qu'ils ont peur de vous. Si vous arrêtez de venir, le piano peut rester.",
+        "Yvan regarde le piano.",
+        "— Il y a une petite fille qui joue ici après l'école. Elle joue très mal, mais elle aime tellement ça ! Et elle n'a pas de piano chez elle. Il doit rester pour elle. Je vais partir.",
+        "— Mais moi, j'ai besoin de vous, la nuit ! dit la femme.",
+        "— Je suis désolé, madame, dit Yvan.",
+        "Puis il me regarde. C'est à moi de dire quelque chose."
+      ],
+      "english": [
+        "“What?” says the woman. “But why?”",
+        "Yvan has understood before everyone else.",
+        "“Is it because of me, madam?” he asks Carole.",
+        "“Yes, sir. Some people have written to me, because they're scared of you. If you stop coming, the piano can stay.”",
+        "Yvan looks at the piano.",
+        "“There's a little girl who plays here after school. She plays very badly, but she loves it so much! And she doesn't have a piano at home. It has to stay for her. I'm going to leave.”",
+        "“But I need you, at night!” says the woman.",
+        "“I'm sorry, madam,” says Yvan.",
+        "Then he looks at me. It's up to me to say something."
+      ],
+      "choices": [
+        {
+          "english": "Say that yes, he has to leave.",
+          "answers": [
+            "Oui, vous devez partir.",
+            "D'accord, vous devez partir."
+          ],
+          "to": "end_leaves"
+        },
+        {
+          "english": "Say that the piano can go to your place.",
+          "answers": [
+            "Le piano peut aller chez moi.",
+            "Le piano peut venir chez moi."
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "Carole va enfin voir Yvan, et moi aussi.",
+        "— Bonsoir, monsieur. Je suis Carole. C'est moi la chef, ici.",
+        "— Bonsoir, madame. Vous jouez aussi ?",
+        "— Moi ? Oh non ! J'ai un peu joué quand j'étais petite, mais j'ai tout oublié.",
+        "— On n'oublie jamais tout, dit Yvan. Venez !",
+        "Alors elle essaie, et Yvan joue avec elle. Carole joue très mal, mais elle a l'air heureuse.",
+        "— Des gens m'ont écrit, dit-elle après. Ils ont peur de vous. Moi aussi, j'avais peur, mais c'était avant de vous parler.",
+        "— Je comprends, madame. Avant, j'avais peur des gens comme moi.",
+        "— Vous pouvez travailler pour la gare, si vous voulez, dit Carole. Comme professeur de piano. Comme ça, les gens ne vont plus avoir peur.",
+        "Yvan me regarde.",
+        "— J'aimerais bien. Mais j'ai un fils, à Lyon. Je ne l'ai pas vu depuis trois ans. Il m'a enfin trouvé, et il veut me prendre chez lui. Qu'est-ce que je dois faire ?"
+      ],
+      "english": [
+        "At last, Carole goes to see Yvan, and so do I.",
+        "“Good evening, sir. I'm Carole. I'm the boss here.”",
+        "“Good evening, madam. Do you play too?”",
+        "“Me? Oh no! I played a little when I was small, but I've forgotten everything.”",
+        "“You never forget everything,” says Yvan. “Come!”",
+        "So she tries, and Yvan plays with her. Carole plays very badly, but she looks happy.",
+        "“Some people have written to me,” she says afterwards. “They're scared of you. I was scared too, but that was before I talked to you.”",
+        "“I understand, madam. I used to be scared of people like me.”",
+        "“You can work for the station, if you want,” says Carole. “As a piano teacher. That way, people won't be scared any more.”",
+        "Yvan looks at me.",
+        "“I'd like that. But I have a son, in Lyon. I haven't seen him for three years. He's finally found me, and he wants to take me in at his place. What should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can stay here.",
+          "answers": [
+            "Vous pouvez rester ici.",
+            "Vous pouvez rester ici, avec nous."
+          ],
+          "to": "end_job"
+        },
+        {
+          "english": "Tell him that he has to go to Lyon.",
+          "answers": [
+            "Vous devez aller à Lyon.",
+            "Il faut aller à Lyon."
+          ],
+          "to": "end_lyon"
+        }
+      ]
+    },
+    {
+      "id": "end_job",
+      "text": [
+        "Yvan est d'accord. Carole appelle tout de suite quelqu'un : le camion ne va pas venir demain.",
+        "Une semaine plus tard, il y a un nom sur le piano : « Yvan, professeur ». Yvan n'a pas encore assez d'argent pour une maison, mais il ne vit plus dehors : il est à l'hôtel.",
+        "Ce soir, une petite fille joue avec lui. Elle joue très mal.",
+        "— C'est très bien, lui dit Yvan.",
+        "Un homme est debout, tout au fond, et il écoute.",
+        "— C'est mon fils, me dit Yvan. Il est venu de Lyon pour me voir jouer."
+      ],
+      "english": [
+        "Yvan agrees. Carole calls someone right away: the truck isn't going to come tomorrow.",
+        "A week later, there's a name on the piano: “Yvan, teacher”. Yvan doesn't have enough money for a house yet, but he doesn't live outside any more: he's in a hotel.",
+        "This evening, a little girl is playing with him. She plays very badly.",
+        "“That's very good,” Yvan tells her.",
+        "A man is standing, right at the back, and he's listening.",
+        "“That's my son,” Yvan tells me. “He came from Lyon to see me play.”"
+      ]
+    },
+    {
+      "id": "end_lyon",
+      "text": [
+        "Yvan dit merci à Carole, mais il a décidé : il va vivre avec son fils. Alors Carole appelle quelqu'un, et le camion ne va pas venir demain.",
+        "Cette nuit-là, je ne ferme pas la gare. Yvan joue toute la nuit, pour les gens qui ont oublié de prendre le train.",
+        "Le lendemain matin, il se lave les mains, il me dit au revoir, et il monte dans le train. C'est Carole qui a payé.",
+        "Le soir, un homme m'appelle. J'entends un piano derrière lui.",
+        "— Bonsoir, monsieur. Je suis le fils d'Yvan. On est à la gare, à Lyon. Ici aussi, il y a un piano, et mon père ne veut plus rentrer à la maison !"
+      ],
+      "english": [
+        "Yvan says thank you to Carole, but he has decided: he's going to live with his son. So Carole calls someone, and the truck isn't going to come tomorrow.",
+        "That night, I don't close the station. Yvan plays all night, for the people who have forgotten to take the train.",
+        "The next morning, he washes his hands, he says goodbye to me, and he gets on the train. Carole has paid for it.",
+        "In the evening, a man calls me. I hear a piano behind him.",
+        "“Good evening, sir. I'm Yvan's son. We're at the station in Lyon. There's a piano here too, and my father doesn't want to come home any more!”"
+      ]
+    },
+    {
+      "id": "end_leaves",
+      "text": [
+        "Yvan me dit au revoir, et il s'en va.",
+        "Il ne va plus venir, alors le lendemain matin, il n'y a pas de camion devant la gare. Le piano reste.",
+        "La petite fille joue tous les jours, après l'école. Mais le soir, plus personne ne joue dans la gare.",
+        "Une semaine après, Carole m'appelle.",
+        "— Des gens m'ont encore écrit, dit-elle. Ils veulent savoir où est le monsieur du piano. Qu'est-ce que je leur dis ?"
+      ],
+      "english": [
+        "Yvan says goodbye to me, and he goes away.",
+        "He isn't going to come any more, so the next morning, there's no truck in front of the station. The piano stays.",
+        "The little girl plays every day, after school. But in the evening, nobody plays in the station any more.",
+        "A week later, Carole calls me.",
+        "“Some people have written to me again,” she says. “They want to know where the gentleman with the piano is. What do I tell them?”"
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "— Chez vous ? dit Yvan. C'est grand ?",
+        "— Non. Mais la petite fille peut venir jouer avec sa mère, et vous, vous pouvez venir quand vous voulez.",
+        "Le lendemain matin, je demande à Carole, et elle dit oui tout de suite. Elle ne veut plus entendre parler de ce piano.",
+        "Une heure après, le camion est devant chez moi. La porte est trop petite, alors le piano entre par la fenêtre. Maintenant, dans ma chambre, on ne peut presque plus bouger.",
+        "Le soir, Yvan se lave les mains et il joue pour moi. Dehors, il fait très froid.",
+        "— Vous pouvez dormir ici, lui dis-je.",
+        "— Où ça ?",
+        "— Sous le piano. C'est tout ce qui reste."
+      ],
+      "english": [
+        "“At your place?” says Yvan. “Is it big?”",
+        "“No. But the little girl can come and play with her mother, and you can come whenever you want.”",
+        "The next morning, I ask Carole, and she says yes right away. She doesn't want to hear any more about this piano.",
+        "An hour later, the truck is in front of my place. The door is too small, so the piano goes in through the window. Now, in my bedroom, you can hardly move any more.",
+        "In the evening, Yvan washes his hands and he plays for me. Outside, it's very cold.",
+        "“You can sleep here,” I say to him.",
+        "“Where?”",
+        "“Under the piano. It's all that's left.”"
+      ]
+    },
+    {
+      "id": "end_silent",
+      "text": [
+        "Il s'en va dormir, et je n'ai rien dit.",
+        "Le lendemain matin, le camion est là, et il s'en va avec le piano.",
+        "Le soir, Yvan arrive, comme tous les jours. Il se lave les mains, très longtemps. Puis il voit qu'il n'y a plus de piano.",
+        "— Hier, vous étiez au courant ? me demande-t-il.",
+        "— Oui.",
+        "— Il fallait me le dire, dit Yvan. J'aurais joué autre chose."
+      ],
+      "english": [
+        "He goes off to sleep, and I haven't said anything.",
+        "The next morning, the truck is there, and it goes away with the piano.",
+        "In the evening, Yvan arrives, like every day. He washes his hands, for a very long time. Then he sees that there's no piano any more.",
+        "“Yesterday, did you know?” he asks me.",
+        "“Yes.”",
+        "“You should have told me,” says Yvan. “I would have played something else.”"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "language": "kor",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "이게 나야?",
+  "title_english": "Is This Me?",
+  "genre": "everyday",
+  "names": [
+    "다은"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "그림",
+        "그릴게"
+      ],
+      "english": "drawing, picture (그릴게: I’ll draw)"
+    },
+    {
+      "forms": [
+        "손"
+      ],
+      "english": "hand"
+    },
+    {
+      "forms": [
+        "많아"
+      ],
+      "english": "there are many, a lot"
+    },
+    {
+      "forms": [
+        "좋아"
+      ],
+      "english": "like, good"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "난 다은이 아빠예요. 오늘은 다은이 엄마도 나도 집에 있어요. 하지만 우리는 지금도 일을 해요.",
+        "“아빠, 이거 봐! 내 그림이야!”",
+        "그림에 어떤 사람이 있어요. 그 사람은 손이 정말 많아요. 여기도 손, 저기도 손!"
+      ],
+      "english": [
+        "I’m Daeun’s dad. Today Daeun’s mom and I are both at home. But we’re working even now.",
+        "“Dad, look at this! It’s my drawing!”",
+        "There’s a person in the drawing. That person has a whole lot of hands. A hand here, a hand there!"
+      ],
+      "choices": [
+        {
+          "english": "Ask her who this is.",
+          "answers": [
+            "이게 누구야?",
+            "이거 누구야?",
+            "이 사람은 누구야?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Ask her if this is you.",
+          "answers": [
+            "이게 나야?",
+            "이거 나야?",
+            "이게 아빠야?"
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "“아빠야!”",
+        "“나야?”",
+        "“응! 아빠, 좋아?”"
+      ],
+      "english": [
+        "“It’s you, Dad!”",
+        "“Me?”",
+        "“Yes! Do you like it, Dad?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you really like it.",
+          "answers": [
+            "정말 좋아!",
+            "정말 좋아.",
+            "응, 정말 좋아."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Ask her why there are so many hands.",
+          "answers": [
+            "왜 손이 이렇게 많아?",
+            "손이 왜 이렇게 많아?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that this isn’t you.",
+          "answers": [
+            "이건 아빠 아니야.",
+            "이거 아빠 아니야.",
+            "이건 내가 아니야."
+          ],
+          "to": "not"
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "“응, 아빠야! 아빠, 좋아?”"
+      ],
+      "english": [
+        "“Yes, it’s you, Dad! Do you like it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you really like it.",
+          "answers": [
+            "정말 좋아!",
+            "정말 좋아.",
+            "응, 정말 좋아."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Ask her why there are so many hands.",
+          "answers": [
+            "왜 손이 이렇게 많아?",
+            "손이 왜 이렇게 많아?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that this isn’t you.",
+          "answers": [
+            "이건 아빠 아니야.",
+            "이거 아빠 아니야.",
+            "이건 내가 아니야."
+          ],
+          "to": "not"
+        }
+      ]
+    },
+    {
+      "id": "like",
+      "text": [
+        "“그럼 엄마도 봐! 엄마, 이리 와!”",
+        "이제 엄마도 그림을 보고 있어요.",
+        "“이게 누구야? 손이 정말 많아!”"
+      ],
+      "english": [
+        "“Then you look too, Mom! Mom, come here!”",
+        "Now Mom is looking at the drawing too.",
+        "“Who is this? What a lot of hands!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it’s you.",
+          "answers": [
+            "나야.",
+            "이게 나야."
+          ],
+          "to": "mama"
+        },
+        {
+          "english": "Ask Daeun why there are so many hands.",
+          "answers": [
+            "왜 손이 이렇게 많아?",
+            "손이 왜 이렇게 많아?"
+          ],
+          "to": "whymom"
+        }
+      ]
+    },
+    {
+      "id": "mama",
+      "text": [
+        "“아빠야? 그럼 왜 손이 이렇게 많아?”",
+        "“엄마, 아빠는 일이 많아! 계속, 계속 일을 해. 그래서 손도 많아!”",
+        "진짜예요. 난 일이 정말 많아요."
+      ],
+      "english": [
+        "“It’s Dad? Then why so many hands?”",
+        "“Mom, Dad has lots of work! He works and works. So he has lots of hands too!”",
+        "It’s true, I really do have a lot of work."
+      ],
+      "choices": [
+        {
+          "english": "Ask Daeun where she is in the drawing.",
+          "answers": [
+            "다은이는 어디 있어?",
+            "그림에 다은이는 어디 있어?",
+            "너는 어디 있어?"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Tell Daeun that you’re not working any more today.",
+          "answers": [
+            "오늘은 이제 일을 안 해.",
+            "아빠는 오늘 이제 일을 안 해."
+          ],
+          "to": "stop"
+        }
+      ]
+    },
+    {
+      "id": "whymom",
+      "text": [
+        "“엄마, 아빠는 일이 많아! 계속, 계속 일을 해. 그래서 손도 많아!”",
+        "“아, 이게 아빠야?”",
+        "“응!”",
+        "진짜예요. 난 일이 정말 많아요."
+      ],
+      "english": [
+        "“Mom, Dad has lots of work! He works and works. So he has lots of hands too!”",
+        "“Oh, is this Dad?”",
+        "“Yes!”",
+        "It’s true, I really do have a lot of work."
+      ],
+      "choices": [
+        {
+          "english": "Ask Daeun where she is in the drawing.",
+          "answers": [
+            "다은이는 어디 있어?",
+            "그림에 다은이는 어디 있어?",
+            "너는 어디 있어?"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Tell Daeun that you’re not working any more today.",
+          "answers": [
+            "오늘은 이제 일을 안 해.",
+            "아빠는 오늘 이제 일을 안 해."
+          ],
+          "to": "stop"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“아빠는 일이 많아! 계속, 계속 일을 해. 그래서 손도 많아!”",
+        "진짜예요. 난 일이 정말 많아요."
+      ],
+      "english": [
+        "“Dad has lots of work! You work and work. So you have lots of hands too!”",
+        "It’s true, I really do have a lot of work."
+      ],
+      "choices": [
+        {
+          "english": "Ask Daeun where she is in the drawing.",
+          "answers": [
+            "다은이는 어디 있어?",
+            "그림에 다은이는 어디 있어?",
+            "너는 어디 있어?"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Tell Daeun that you’re not working any more today.",
+          "answers": [
+            "오늘은 이제 일을 안 해.",
+            "아빠는 오늘 이제 일을 안 해."
+          ],
+          "to": "stop"
+        }
+      ]
+    },
+    {
+      "id": "not",
+      "text": [
+        "“아니야, 아빠야!”",
+        "“하지만 이거 봐. 아빠 손은 이게 다야!”",
+        "“아빠는 일이 많아! 계속, 계속 일을 해. 그래서 손도 많아!”",
+        "진짜예요. 난 일이 정말 많아요."
+      ],
+      "english": [
+        "“No, it is you, Dad!”",
+        "“But look. These are all the hands I have!”",
+        "“Dad has lots of work! You work and work. So you have lots of hands too!”",
+        "It’s true, I really do have a lot of work."
+      ],
+      "choices": [
+        {
+          "english": "Ask Daeun where she is in the drawing.",
+          "answers": [
+            "다은이는 어디 있어?",
+            "그림에 다은이는 어디 있어?",
+            "너는 어디 있어?"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Tell Daeun that you’re not working any more today.",
+          "answers": [
+            "오늘은 이제 일을 안 해.",
+            "아빠는 오늘 이제 일을 안 해."
+          ],
+          "to": "stop"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "“나는 그림에 없어.”",
+        "“왜 없어?”",
+        "“아빠는 계속 일을 해. 나랑 같이 안 있어.”"
+      ],
+      "english": [
+        "“I’m not in the drawing.”",
+        "“Why not?”",
+        "“You’re always working. You’re not with me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Daeun that you’re not working any more today.",
+          "answers": [
+            "오늘은 이제 일을 안 해.",
+            "아빠는 오늘 이제 일을 안 해."
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell Daeun that you have too much work now.",
+          "answers": [
+            "지금은 일이 너무 많아.",
+            "아빠는 지금 일이 너무 많아."
+          ],
+          "to": "busy"
+        }
+      ]
+    },
+    {
+      "id": "busy",
+      "text": [
+        "“그럼 내일은?”",
+        "“내일은 일을 안 해. 정말이야!”",
+        "“진짜? 꼭이야!”",
+        "다은이는 이제 엄마랑 있어요. 난 다시 일을 해요.",
+        "하지만 그림은 아직 여기 있어요. 그림에는 손이 정말 많아요. 하지만 다은이는 없어요."
+      ],
+      "english": [
+        "“What about tomorrow, then?”",
+        "“I’m not working tomorrow. Really!”",
+        "“Really? You promise!”",
+        "Daeun is with Mom now. I’m working again.",
+        "But the drawing is still here. There are a whole lot of hands in the drawing. But there’s no Daeun."
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "“진짜? 그럼 이 그림은 아니야! 내가 다시 그릴게!”",
+        "이제 다른 그림이 있어요. 여기에는 나도 있어요. 그리고 다은이도 있어요.",
+        "“아빠는 이제 일을 안 해. 그래서 손이 안 많아. 그리고 나랑 같이 있어! 아빠, 좋아?”"
+      ],
+      "english": [
+        "“Really? Then this drawing isn’t right! I’ll draw it again!”",
+        "Now there’s another drawing. I’m in this one, and so is Daeun.",
+        "“You’re not working now. So you don’t have lots of hands. And you’re with me! Do you like it, Dad?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you really like it.",
+          "answers": [
+            "정말 좋아!",
+            "정말 좋아.",
+            "응, 정말 좋아."
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Ask her where Mom is in the drawing.",
+          "answers": [
+            "엄마는 어디 있어?",
+            "그럼 엄마는 어디 있어?",
+            "그림에 엄마는 어디 있어?"
+          ],
+          "to": "family"
+        }
+      ]
+    },
+    {
+      "id": "good",
+      "text": [
+        "“나도 좋아!”",
+        "이 그림에는 내 손이 있어요. 그리고 다은이 손도 있어요. 다른 손은 없어요. 이건 진짜 나예요!",
+        "이제 난 일을 안 해요. 다은이랑 같이 있어요."
+      ],
+      "english": [
+        "“I like it too!”",
+        "In this drawing there are my hands. And there are Daeun’s hands too. There are no other hands. This really is me!",
+        "Now I’m not working. I’m with Daeun."
+      ]
+    },
+    {
+      "id": "family",
+      "text": [
+        "“엄마? 엄마는 여기!”",
+        "이제 그림에 엄마도 있어요. 어? 엄마는 손이 정말 많아요!",
+        "“엄마는 지금도 일을 해. 그래서 손이 많아! 엄마! 엄마도 이리 와!”",
+        "“그래! 엄마도 오늘은 이제 일을 안 해.”",
+        "엄마가 왔어요. 이제 엄마도 나도 일을 안 해요. 우리는 다 같이 있어요."
+      ],
+      "english": [
+        "“Mom? Mom’s here!”",
+        "Now Mom is in the drawing too. Huh? Mom has a whole lot of hands!",
+        "“Mom is still working now. So she has lots of hands! Mom! You come here too!”",
+        "“OK! I’m not working any more today either.”",
+        "Mom is here. Now neither Mom nor I am working. We’re all together."
+      ]
+    }
+  ]
+}

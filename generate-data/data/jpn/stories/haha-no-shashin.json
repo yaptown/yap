@@ -1,0 +1,541 @@
+{
+  "language": "jpn",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "母の写真",
+  "title_english": "My Mother's Photo",
+  "genre": "mystery",
+  "names": [
+    "和子",
+    "神戸"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "写真"
+      ],
+      "english": "photo"
+    },
+    {
+      "forms": [
+        "母",
+        "お母さん"
+      ],
+      "english": "mother (母: my own mother; お母さん: Mum, or somebody else's mother)"
+    },
+    {
+      "forms": [
+        "父",
+        "お父さん"
+      ],
+      "english": "father (父: my own father; お父さん: Dad, or somebody else's father)"
+    },
+    {
+      "forms": [
+        "恥ずかしい",
+        "恥ずかしくない"
+      ],
+      "english": "embarrassing, embarrassed (恥ずかしくない: not embarrassed)"
+    },
+    {
+      "forms": [
+        "何て言えば",
+        "言っちゃう"
+      ],
+      "english": "what I should say (言っちゃう: to end up saying)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "古い本を探すために、今日は父と母の家に来た。",
+        "すると、ある本の中に古い写真があった。写真の母は、大好きな人を見る時の顔をしている。",
+        "でも、一緒にいるのは父ではない。私の知らない男の人だ。写真には『神戸の和子』とある。和子は母の名前だ。",
+        "母が神戸の話をしたことはない。この人は誰なんだろう。",
+        "母は今、料理をしている。父はテレビを見ている。"
+      ],
+      "english": [
+        "Today I came to my father and mother's house to look for an old book.",
+        "And inside one of the books there was an old photo. In the photo my mother has the face of someone looking at a person she loves.",
+        "But the one with her isn't my father. It's a man I don't know. On the photo it says “Kazuko in Kobe.” Kazuko is my mother's name.",
+        "My mother has never talked about Kobe. Who is this man?",
+        "My mother is cooking right now. My father is watching television."
+      ],
+      "choices": [
+        {
+          "english": "Ask your mother who this man is.",
+          "answers": [
+            "お母さん、この人は誰？",
+            "この男の人は誰？"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Ask your father if he knows this man.",
+          "answers": [
+            "お父さん、この人を知ってる？",
+            "お父さん、この男の人、知ってる？"
+          ],
+          "to": "dad"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "「その写真、まだあったの？　恥ずかしい！」と母は言った。",
+        "「それは映画の写真なの。お父さんに会う前に、神戸で映画の仕事をしていたのよ。その人は仕事の友達。映画の中で、お母さんはその人と結婚するの」",
+        "「すごい！　どうして今まで、その話をしなかったの？」",
+        "「だって、ひどい映画なの。恥ずかしいから、お父さんも知らないのよ」",
+        "「でもね、昨日、その人から電話があったの。また神戸で新しい映画を作るから、もう一度一緒に仕事をしようって。もちろん、『無理だ』って言ったの。もう、この写真の時の私じゃないから」"
+      ],
+      "english": [
+        "“That photo still exists? How embarrassing!” said my mother.",
+        "“It's a photo from a film. Before I met your father, I worked in films in Kobe. That man is a friend from work. In the film, I marry him.”",
+        "“Wow! Why didn't you ever talk about it until now?”",
+        "“Because it's a terrible film. It's embarrassing, so even your father doesn't know.”",
+        "“But you know, yesterday I had a phone call from him. He's making a new film in Kobe, so he said, let's work together once more. Of course, I told him, ‘I can't.’ I'm not the person I was in this photo anymore.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if you can see the old film.",
+          "answers": [
+            "その古い映画、見てもいい？",
+            "古い映画を見てもいい？"
+          ],
+          "to": "film"
+        },
+        {
+          "english": "Tell her that she should do the new job.",
+          "answers": [
+            "その新しい仕事、やった方がいいよ。",
+            "新しい映画の仕事、やった方がいいよ。"
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Tell her that she should talk to your father about it.",
+          "answers": [
+            "お父さんにも話をした方がいいよ。",
+            "お父さんにもその話をした方がいいよ。"
+          ],
+          "to": "tell"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "text": [
+        "母の部屋に行って、一緒に古い映画を見る。",
+        "映画の中の母は「あなたが好き！」と言う。あの男の人も「君が大好きだ！」と言う。そして、みんな死ぬ。なぜ死ぬのか、全くわからない。",
+        "「ほら、ひどいでしょ？」と母は言った。",
+        "本当にひどい映画だ。でも、映画の中の母は素晴らしい。",
+        "「この仕事が好きだったの？」",
+        "「もちろん！　これが一番楽しい仕事だったのよ」"
+      ],
+      "english": [
+        "We go to my mother's room and watch the old film together.",
+        "In the film my mother says, “I love you!” The man says, “I love you!” too. And then everybody dies. I have no idea why they die.",
+        "“See? It's terrible, isn't it?” said my mother.",
+        "It really is a terrible film. But my mother is wonderful in it.",
+        "“Did you like this job?”",
+        "“Of course! It was the most enjoyable job I ever had.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she should do the new job.",
+          "answers": [
+            "その新しい仕事、やった方がいいよ。",
+            "新しい映画の仕事、やった方がいいよ。"
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Tell her to watch it with Dad too.",
+          "answers": [
+            "お父さんとも一緒に見て。",
+            "お父さんとも、一緒に映画を見て。"
+          ],
+          "to": "showdad"
+        }
+      ]
+    },
+    {
+      "id": "showdad",
+      "text": [
+        "母は父を呼ぶ。そして、みんなで映画を見る。もう一度、映画の中の母が「あなたが好き！」と言って、死ぬ。",
+        "「これは……お母さんじゃないか！」と父は言った。",
+        "母は全部説明した。神戸の仕事のことも、昨日の電話のことも。",
+        "「ひどい映画だな」と父は言った。「でも、お母さんはすごくいいよ。その新しい仕事も、やった方がいい」"
+      ],
+      "english": [
+        "My mother calls my father. And we all watch the film. Once more, my mother in the film says “I love you!” and dies.",
+        "“This is... this is your mother!” said my father.",
+        "My mother explained everything: her job in Kobe, and yesterday's phone call too.",
+        "“It's a terrible film,” said my father. “But you're really good in it. You should do that new job too.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell your mother to phone him now.",
+          "answers": [
+            "今すぐ電話して！",
+            "じゃあ、今、電話して。"
+          ],
+          "to": "phone2"
+        },
+        {
+          "english": "Ask your mother what she wants to do.",
+          "answers": [
+            "お母さんはどうしたいの？",
+            "お母さんは、何がしたいの？"
+          ],
+          "to": "want"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "「でも、その仕事は神戸なの」と母は言った。「お父さんには何て言えばいい？　あの映画のことは、恥ずかしいのよ」"
+      ],
+      "english": [
+        "“But the job is in Kobe,” said my mother. “What should I say to your father? I'm embarrassed about that film.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she should tell your father everything.",
+          "answers": [
+            "お父さんに全部言った方がいいよ。",
+            "お父さんには、全部言った方がいいよ。"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Tell her to say that she's going on a trip.",
+          "answers": [
+            "「旅行に行く」と言って。",
+            "お父さんには「旅行に行く」と言って。"
+          ],
+          "to": "trip"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "母と私は、父の所に行く。母は写真を見せる。そして、古い映画と、昨日の電話の話をした。",
+        "「お母さんが映画に？　この男は誰だ？」と父は言った。",
+        "「仕事の友達よ。映画の中で、お母さんはその人と結婚するの。でも、映画の中だけよ」",
+        "父は、もう一度写真を見る。「いい顔をしているな。神戸に行って、その新しい仕事をすればいい」",
+        "「もう一度あの仕事がしたいの」と母は言った。「でも、電話をすると、また『無理だ』って言っちゃうかもしれない……」"
+      ],
+      "english": [
+        "My mother and I go to my father. My mother shows him the photo. And she told him about the old film and yesterday's phone call.",
+        "“You, in a film? Who's this man?” said my father.",
+        "“A friend from work. In the film, I marry him. But only in the film.”",
+        "My father looks at the photo once more. “You have such a happy look here. You should go to Kobe and do that new job.”",
+        "“I want to do that job once more,” said my mother. “But if I phone him, I might end up saying ‘I can't’ again...”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll phone him, then.",
+          "answers": [
+            "じゃあ、私が電話するよ。",
+            "私が電話するよ。"
+          ],
+          "to": "phone"
+        },
+        {
+          "english": "Tell her that it's all right, and that she should phone him.",
+          "answers": [
+            "大丈夫だよ。お母さんが電話して。",
+            "大丈夫。お母さんが電話した方がいいよ。"
+          ],
+          "to": "phone2"
+        }
+      ]
+    },
+    {
+      "id": "trip",
+      "text": [
+        "母は「友達と旅行に行くの」と父に言った。それから、写真の男の人に電話して、私と一緒に神戸に来た。",
+        "そこに、写真の男の人がいる。「和子さん！　本当に来てくれた！　ありがとう！」",
+        "「私の子供よ」と母は言った。",
+        "男の人は私に言った。「お母さんは、ずっと神戸にいることになるでしょう。お父さんは、この仕事のことを知っているんですか？」"
+      ],
+      "english": [
+        "“I'm going on a trip with a friend,” my mother told my father. Then she phoned the man in the photo, and came to Kobe with me.",
+        "There's the man in the photo. “Kazuko! You really came! Thank you!”",
+        "“This is my child,” said my mother.",
+        "The man said to me, “Your mother will be in Kobe the whole time. Does your father know about this job?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that your father doesn't know anything.",
+          "answers": [
+            "父は何も知らないんです。",
+            "父は、まだ何も知らないです。"
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell him yes, of course.",
+          "answers": [
+            "はい、もちろんです。",
+            "はい、もちろん。"
+          ],
+          "to": "tv"
+        }
+      ]
+    },
+    {
+      "id": "dad",
+      "text": [
+        "「いや、知らない人だな。お母さんが神戸に？　そんな話は知らないよ」",
+        "父は写真を手に、母の所に行く。「お母さん、この男は誰だ？」",
+        "「恥ずかしい！　それは映画の写真なの。お父さんに会う前に、神戸で映画の仕事をしていたのよ。その人は仕事の友達。映画の中で、お母さんはその人と結婚するの。でも、映画の中だけよ」",
+        "「どうして今まで、その話をしなかったんだ？」と父は言った。",
+        "「だって、ひどい映画なの。でもね、昨日、その人から電話があったの。また神戸で新しい映画を作るから、もう一度一緒に仕事をしようって。もちろん、『無理だ』って言ったの。もう、この写真の時の私じゃないから」"
+      ],
+      "english": [
+        "“No, I don't know him. Your mother, in Kobe? I've never heard about that.”",
+        "Photo in hand, my father goes to my mother. “Who is this man?”",
+        "“How embarrassing! It's a photo from a film. Before I met you, I worked in films in Kobe. That man is a friend from work. In the film, I marry him. But only in the film.”",
+        "“Why didn't you ever talk about it until now?” said my father.",
+        "“Because it's a terrible film. But you know, yesterday I had a phone call from him. He's making a new film in Kobe, so he said, let's work together once more. Of course, I told him, ‘I can't.’ I'm not the person I was in this photo anymore.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if you can see the old film.",
+          "answers": [
+            "その古い映画、見てもいい？",
+            "古い映画を見てもいい？"
+          ],
+          "to": "filmall"
+        },
+        {
+          "english": "Ask her what she wants to do.",
+          "answers": [
+            "お母さんはどうしたいの？",
+            "お母さんは、何がしたいの？"
+          ],
+          "to": "want"
+        }
+      ]
+    },
+    {
+      "id": "filmall",
+      "text": [
+        "みんなで古い映画を見る。",
+        "映画の中の母は「あなたが好き！」と言う。あの男の人も「君が大好きだ！」と言う。そして、みんな死ぬ。なぜ死ぬのか、全くわからない。",
+        "「ほら、ひどいでしょ？」と母は言った。「でも、これが一番楽しい仕事だったの」",
+        "「ああ、ひどいな」と父は言った。「でも、お母さんはすごくいいよ。その新しい仕事も、やった方がいい」"
+      ],
+      "english": [
+        "We all watch the old film.",
+        "In the film my mother says, “I love you!” The man says, “I love you!” too. And then everybody dies. I have no idea why they die.",
+        "“See? It's terrible, isn't it?” said my mother. “But it was the most enjoyable job I ever had.”",
+        "“Yes, it's terrible,” said my father. “But you're really good in it. You should do that new job too.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell your mother to phone him now.",
+          "answers": [
+            "今すぐ電話して！",
+            "じゃあ、今、電話して。"
+          ],
+          "to": "phone2"
+        },
+        {
+          "english": "Ask your mother what she wants to do.",
+          "answers": [
+            "お母さんはどうしたいの？",
+            "お母さんは、何がしたいの？"
+          ],
+          "to": "want"
+        }
+      ]
+    },
+    {
+      "id": "want",
+      "text": [
+        "「本当のことを言うと、もう一度、映画の仕事がしたいの」と母は言った。「でも、お父さんは家に一人でいることになるでしょ？」",
+        "「俺は大丈夫だよ」と父は言った。「すぐにその男の人に電話すればいい」",
+        "「でも、電話をすると、また『無理だ』って言っちゃうかもしれない……」と母は言った。"
+      ],
+      "english": [
+        "“To tell the truth, I want to work in a film once more,” said my mother. “But you'd be at home on your own, wouldn't you?”",
+        "“I'll be all right,” said my father. “You should phone that man right away.”",
+        "“But if I phone him, I might end up saying ‘I can't’ again...” said my mother."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll phone him, then.",
+          "answers": [
+            "じゃあ、私が電話するよ。",
+            "私が電話するよ。"
+          ],
+          "to": "phone"
+        },
+        {
+          "english": "Tell her that it's all right, and that she should phone him.",
+          "answers": [
+            "大丈夫だよ。お母さんが電話して。",
+            "大丈夫。お母さんが電話した方がいいよ。"
+          ],
+          "to": "phone2"
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "text": [
+        "私は、写真の男の人に電話する。",
+        "「私は和子の子供です。新しい映画の仕事のことで電話しました」",
+        "「ああ！　お母さんは、一緒に仕事をしてくれるんですか？」",
+        "「神戸か。いいな」と父は静かに言った。母も父も、私を見ている。"
+      ],
+      "english": [
+        "I phone the man in the photo.",
+        "“I'm Kazuko's child. I'm calling about the job in the new film.”",
+        "“Oh! Will your mother work with me?”",
+        "“Kobe, huh. Nice,” said my father quietly. My mother and my father are both looking at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, your mother will do the job.",
+          "answers": [
+            "はい、母はその仕事をします。",
+            "はい、もちろんです。"
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Ask him if your father can go too.",
+          "answers": [
+            "父も一緒に行ってもいいですか？",
+            "父も行っていいですか？"
+          ],
+          "to": "with"
+        }
+      ]
+    },
+    {
+      "id": "phone2",
+      "text": [
+        "母は、写真の男の人に電話する。",
+        "「和子です。……映画の友達は、みんなまだ神戸にいるの？　いいね。でも、新しい映画のことだけど……私には無理だと思うの」",
+        "映画の仕事が大好きなのに、母はそう言ってしまった。電話を手に、私を見ている。"
+      ],
+      "english": [
+        "My mother phones the man in the photo.",
+        "“It's Kazuko... Our friends from the film are all still in Kobe? How nice. But about the new film... I think it's impossible for me.”",
+        "She loves working in films, and yet that's what my mother said. Phone in hand, she's looking at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she can do it.",
+          "answers": [
+            "お母さんならできるよ！",
+            "できるよ、お母さん！"
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Tell her that she could just go to Kobe to see her friends.",
+          "answers": [
+            "神戸の友達に会うだけでもいいよ。",
+            "神戸に行って、友達に会うだけでもいいよ。"
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "母は神戸に行って、映画の仕事をした。毎日、電話が来た。「今日も失敗したの！　でも、すごく楽しい！」",
+        "今日、その新しい映画を見るために、たくさんの人が来た。父も私もそこにいる。映画の中で、母はずっと男を待つ女だ。とても美しい。",
+        "「あの女の人、すごくいいね」と、知らない人が言った。",
+        "「あれは私の母です」と私は言った。",
+        "母は、もう恥ずかしくないはずだ。"
+      ],
+      "english": [
+        "My mother went to Kobe and did the film job. Every day there was a phone call. “I messed up again today! But it's so much fun!”",
+        "Today lots of people came to see the new film. My father and I are there too. In the film, my mother is a woman who is always waiting for a man. She's very beautiful.",
+        "“That woman is really good,” said somebody I don't know.",
+        "“That's my mother,” I said.",
+        "Surely my mother isn't embarrassed anymore."
+      ]
+    },
+    {
+      "id": "with",
+      "text": [
+        "「お父さんも？　もちろん、いいですよ！」",
+        "父と母は、一緒に神戸に行った。男の人は、父を見て言った。「素晴らしい！　お父さんも、一緒に仕事をしてくれませんか？」",
+        "今日、私は神戸で、父と母の仕事を見ている。",
+        "「ねえ、何か言って！」と母は言う。でも、父は何もしない。死んだ男だからだ。",
+        "「死んだ男は難しいな」と、後で父は言った。"
+      ],
+      "english": [
+        "“Your father too? Of course, that's fine!”",
+        "My father and mother went to Kobe together. The man looked at my father and said, “Wonderful! Won't you work with us too?”",
+        "Today I'm in Kobe, watching my father and mother at work.",
+        "“Hey, say something!” says my mother. But my father does nothing. Because he's a dead man.",
+        "“Being a dead man is difficult,” my father said afterwards."
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "「そうだね」と母は私に言った。そして、また電話で話をする。",
+        "「映画の仕事はしないけど、神戸には行くよ。神戸の友達に会うためにね」",
+        "今、母の部屋には、神戸の新しい写真がたくさんある。写真の母は、友達と一緒にいる。とても楽しい旅行だったようだ。",
+        "あの古い写真も、そこにある。もう、本の中ではない。"
+      ],
+      "english": [
+        "“You're right,” my mother said to me. And she talks on the phone again.",
+        "“I won't do the film job, but I will go to Kobe. To see my friends in Kobe.”",
+        "Now there are lots of new photos of Kobe in my mother's room. In the photos she's with her friends. It seems it was a very enjoyable trip.",
+        "That old photo is there too. It isn't inside a book anymore."
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "「それはいけません」と男の人は言った。「みんながこの映画を見るんです。もちろん、お父さんも」",
+        "母は父に電話する。古い映画のことも、新しい映画のことも、全部言った。",
+        "「何だ、そんなことか」と父は言った。「俺も行っていいか？」",
+        "今日は、父も神戸にいる。母の仕事を見る時、父は写真の母と同じ顔をしている。大好きな人を見る時の、あの顔を。"
+      ],
+      "english": [
+        "“That's no good,” said the man. “Everybody is going to watch this film. Your father too, of course.”",
+        "My mother phones my father. She told him everything, about the old film and about the new film too.",
+        "“Oh, is that all?” said my father. “Can I come too?”",
+        "Today my father is in Kobe too. When he watches my mother work, my father has the same face as my mother in the photo. It's the face of someone looking at a person he loves."
+      ]
+    },
+    {
+      "id": "tv",
+      "text": [
+        "「それはよかった！」と男の人は言った。そして、母はとてもいい仕事をした。",
+        "今夜、父は家でテレビを見ている。あの新しい映画だ。",
+        "「この女の人、お母さんと同じ顔をしているな」と父は言った。",
+        "「だって、お母さんだよ」と私は言った。",
+        "「何？　じゃあ、あの旅行は……」",
+        "「仕事だったの。恥ずかしいから、その話はしなかったのよ」と母は言った。",
+        "「恥ずかしい？　この映画で、お母さんが一番いいよ！」と父は言った。"
+      ],
+      "english": [
+        "“That's good!” said the man. And my mother did a very good job.",
+        "Tonight my father is at home watching television. It's that new film.",
+        "“This woman has the same face as your mother,” said my father.",
+        "“Well, it is Mum,” I said.",
+        "“What? So that trip was...”",
+        "“It was for work. I was embarrassed, so I didn't talk about it,” said my mother.",
+        "“Embarrassed? You're the best thing in this film!” said my father."
+      ]
+    }
+  ]
+}

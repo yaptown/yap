@@ -1,0 +1,488 @@
+{
+  "language": "fra",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "Le colis",
+  "title_english": "The Parcel",
+  "genre": "everyday",
+  "names": [
+    "Roussel"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "colis"
+      ],
+      "english": "parcel"
+    },
+    {
+      "forms": [
+        "voisine"
+      ],
+      "english": "neighbour (a woman)"
+    },
+    {
+      "forms": [
+        "ouvert"
+      ],
+      "english": "opened, open"
+    },
+    {
+      "forms": [
+        "chocolats",
+        "chocolat"
+      ],
+      "english": "chocolates"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Aujourd'hui, j'ai deux colis : un pour moi, et un pour ma voisine.",
+        "J'ai ouvert un colis, et ce n'était pas mon colis ! C'était le colis de ma voisine. Il y a des chocolats dans son colis.",
+        "Et maintenant, ma voisine est là.",
+        "— On m'a dit que vous avez un colis pour moi."
+      ],
+      "english": [
+        "Today I have two parcels: one for me, and one for my neighbour.",
+        "I opened one parcel, and it wasn't my parcel! It was my neighbour's parcel. There are chocolates in her parcel.",
+        "And now my neighbour is here.",
+        "“I was told that you have a parcel for me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you opened her parcel.",
+          "answers": [
+            "J'ai ouvert votre colis.",
+            "Oui, mais j'ai ouvert votre colis."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her yes, her parcel is here.",
+          "answers": [
+            "Oui, votre colis est ici.",
+            "Oui, il est ici, votre colis."
+          ],
+          "to": "give"
+        },
+        {
+          "english": "Tell her that you don't have a parcel for her.",
+          "answers": [
+            "Je n'ai pas de colis pour vous.",
+            "Non, je n'ai pas de colis pour vous."
+          ],
+          "to": "nothing"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Vous avez ouvert mon colis ? Mais pourquoi ?",
+        "— J'ai deux colis aujourd'hui. J'ai ouvert un colis, et c'était pour vous.",
+        "— Alors, vous savez que c'est des chocolats. Mais mon père ne sait pas que j'ai encore des chocolats. Il dit que c'est trop ! Vous n'allez pas le dire à mon père, n'est-ce pas ?"
+      ],
+      "english": [
+        "“You opened my parcel? But why?”",
+        "“I have two parcels today. I opened one, and it was for you.”",
+        "“So you know that it's chocolates. But my father doesn't know that I have chocolates again. He says it's too much! You're not going to tell my father, are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're not going to tell.",
+          "answers": [
+            "Je vais pas le dire.",
+            "Non, je vais pas le dire."
+          ],
+          "to": "promise"
+        },
+        {
+          "english": "Tell her all right, but you want a chocolate.",
+          "answers": [
+            "D'accord, mais je veux un chocolat."
+          ],
+          "to": "price"
+        },
+        {
+          "english": "Tell her that she has to tell him she has chocolates.",
+          "answers": [
+            "Il faut lui dire que vous avez des chocolats.",
+            "Vous devez lui dire que vous avez des chocolats."
+          ],
+          "to": "must"
+        }
+      ]
+    },
+    {
+      "id": "give",
+      "text": [
+        "Maintenant, ma voisine a son colis. Elle le regarde.",
+        "— Merci ! Mais… il est ouvert ! Qui a fait ça ?"
+      ],
+      "english": [
+        "Now my neighbour has her parcel. She looks at it.",
+        "“Thank you! But… it's open! Who did that?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it was you.",
+          "answers": [
+            "C'est moi.",
+            "Je l'ai ouvert."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her that you don't know.",
+          "answers": [
+            "Je ne sais pas.",
+            "Je sais pas."
+          ],
+          "to": "dunno"
+        }
+      ]
+    },
+    {
+      "id": "dunno",
+      "text": [
+        "— Oh, mes chocolats ! Ils sont tous là ? Oui, ils sont tous là. Alors, ce n'est rien.",
+        "Elle me regarde.",
+        "— Mais mon père ne sait pas que j'ai encore des chocolats. Il dit que c'est trop ! Vous n'allez pas le dire à mon père, n'est-ce pas ?"
+      ],
+      "english": [
+        "“Oh, my chocolates! Are they all here? Yes, they're all here. Then it's all right.”",
+        "She looks at me.",
+        "“But my father doesn't know that I have chocolates again. He says it's too much! You're not going to tell my father, are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're not going to tell.",
+          "answers": [
+            "Je vais pas le dire.",
+            "Non, je vais pas le dire."
+          ],
+          "to": "promise"
+        },
+        {
+          "english": "Tell her all right, but you want a chocolate.",
+          "answers": [
+            "D'accord, mais je veux un chocolat."
+          ],
+          "to": "price"
+        },
+        {
+          "english": "Tell her that she has to tell him she has chocolates.",
+          "answers": [
+            "Il faut lui dire que vous avez des chocolats.",
+            "Vous devez lui dire que vous avez des chocolats."
+          ],
+          "to": "must"
+        }
+      ]
+    },
+    {
+      "id": "nothing",
+      "text": [
+        "— Non ? Mais il était pour aujourd'hui ! C'est des chocolats, et je veux mes chocolats ce soir !"
+      ],
+      "english": [
+        "“No? But it was for today! It's chocolates, and I want my chocolates tonight!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that her parcel is here.",
+          "answers": [
+            "Votre colis est ici.",
+            "Il est ici, votre colis."
+          ],
+          "to": "admit"
+        },
+        {
+          "english": "Tell her that there's no parcel here.",
+          "answers": [
+            "Il n'y a pas de colis ici.",
+            "Il n'y a pas de colis."
+          ],
+          "to": "end_lie"
+        }
+      ]
+    },
+    {
+      "id": "admit",
+      "text": [
+        "— Il est ici ? Alors, pourquoi est-ce que vous avez dit non ?",
+        "— Parce que je l'ai ouvert. Et ce n'est pas bien.",
+        "— Ce n'est rien. J'ai mes chocolats ! Mais mon père ne sait pas que j'ai encore des chocolats. Il dit que c'est trop ! Vous n'allez pas le dire à mon père, n'est-ce pas ?"
+      ],
+      "english": [
+        "“It's here? Then why did you say no?”",
+        "“Because I opened it. And that isn't right.”",
+        "“It's all right. I have my chocolates! But my father doesn't know that I have chocolates again. He says it's too much! You're not going to tell my father, are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're not going to tell.",
+          "answers": [
+            "Je vais pas le dire.",
+            "Non, je vais pas le dire."
+          ],
+          "to": "promise"
+        },
+        {
+          "english": "Tell her all right, but you want a chocolate.",
+          "answers": [
+            "D'accord, mais je veux un chocolat."
+          ],
+          "to": "price"
+        },
+        {
+          "english": "Tell her that she has to tell him she has chocolates.",
+          "answers": [
+            "Il faut lui dire que vous avez des chocolats.",
+            "Vous devez lui dire que vous avez des chocolats."
+          ],
+          "to": "must"
+        }
+      ]
+    },
+    {
+      "id": "promise",
+      "text": [
+        "— Merci ! Vous êtes quelqu'un de bien !",
+        "Et maintenant, monsieur Roussel est là aussi.",
+        "— Papa ! dit ma voisine.",
+        "Il regarde le colis.",
+        "— C'est quoi, ça ? me dit-il."
+      ],
+      "english": [
+        "“Thank you! You're a good person!”",
+        "And now Mr. Roussel is here too.",
+        "“Dad!” says my neighbour.",
+        "He looks at the parcel.",
+        "“What's that?” he says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's your parcel.",
+          "answers": [
+            "C'est mon colis.",
+            "Ce colis est à moi."
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Tell him that it's for him.",
+          "answers": [
+            "C'est pour vous.",
+            "Ce colis est pour vous."
+          ],
+          "to": "forhim"
+        },
+        {
+          "english": "Tell him that it's your neighbour's parcel.",
+          "answers": [
+            "C'est son colis.",
+            "C'est à elle.",
+            "C'est le colis de ma voisine."
+          ],
+          "to": "tell"
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "text": [
+        "— Un chocolat ? D'accord. Un, mais pas deux !",
+        "Et maintenant, monsieur Roussel est là aussi.",
+        "— Papa ! dit ma voisine.",
+        "Il regarde le colis.",
+        "— C'est quoi, ça ? me dit-il."
+      ],
+      "english": [
+        "“One chocolate? All right. One, but not two!”",
+        "And now Mr. Roussel is here too.",
+        "“Dad!” says my neighbour.",
+        "He looks at the parcel.",
+        "“What's that?” he says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's your parcel.",
+          "answers": [
+            "C'est mon colis.",
+            "Ce colis est à moi."
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Tell him that it's for him.",
+          "answers": [
+            "C'est pour vous.",
+            "Ce colis est pour vous."
+          ],
+          "to": "forhim"
+        },
+        {
+          "english": "Tell him that it's your neighbour's parcel.",
+          "answers": [
+            "C'est son colis.",
+            "C'est à elle.",
+            "C'est le colis de ma voisine."
+          ],
+          "to": "tell"
+        }
+      ]
+    },
+    {
+      "id": "must",
+      "text": [
+        "— Le dire à mon père ? Non, non et non ! Je ne peux pas !",
+        "Et maintenant, monsieur Roussel est là aussi.",
+        "— Papa ! dit ma voisine.",
+        "Il regarde le colis.",
+        "— C'est quoi, ça ? me dit-il."
+      ],
+      "english": [
+        "“Tell my father? No, no and no! I can't!”",
+        "And now Mr. Roussel is here too.",
+        "“Dad!” says my neighbour.",
+        "He looks at the parcel.",
+        "“What's that?” he says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's your parcel.",
+          "answers": [
+            "C'est mon colis.",
+            "Ce colis est à moi."
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Tell him that it's for him.",
+          "answers": [
+            "C'est pour vous.",
+            "Ce colis est pour vous."
+          ],
+          "to": "forhim"
+        },
+        {
+          "english": "Tell him that it's your neighbour's parcel.",
+          "answers": [
+            "C'est son colis.",
+            "C'est à elle.",
+            "C'est le colis de ma voisine."
+          ],
+          "to": "tell"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "— C'est à vous ? Et qu'est-ce que c'est ?"
+      ],
+      "english": [
+        "“It's yours? And what is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's something for you.",
+          "answers": [
+            "C'est quelque chose pour moi."
+          ],
+          "to": "end_secret"
+        },
+        {
+          "english": "Tell him that it's chocolates for everyone.",
+          "answers": [
+            "C'est des chocolats pour tout le monde.",
+            "Des chocolats pour tout le monde."
+          ],
+          "to": "end_share"
+        }
+      ]
+    },
+    {
+      "id": "forhim",
+      "text": [
+        "— Pour moi ? Oh, merci ! Qu'est-ce que c'est ? Des chocolats !",
+        "— Mais papa, avec toi, les chocolats, c'est toujours « non » ! dit ma voisine.",
+        "— Pour toi, oui. Pas pour moi !",
+        "Maintenant, monsieur Roussel a tous les chocolats, et ma voisine n'a rien."
+      ],
+      "english": [
+        "“For me? Oh, thank you! What is it? Chocolates!”",
+        "“But Dad, with you, when it's chocolates, it's always ‘no’!” says my neighbour.",
+        "“For you, yes. Not for me!”",
+        "Now Mr. Roussel has all the chocolates, and my neighbour has nothing."
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "Monsieur Roussel regarde dans le colis.",
+        "— Encore des chocolats ? Non ! C'est trop !",
+        "— Mais papa…",
+        "Maintenant, c'est monsieur Roussel qui a les chocolats.",
+        "— Merci de me l'avoir dit, me dit-il.",
+        "Ma voisine, elle, ne me dit pas merci."
+      ],
+      "english": [
+        "Mr. Roussel looks in the parcel.",
+        "“More chocolates? No! It's too much!”",
+        "“But Dad…”",
+        "Now Mr. Roussel is the one who has the chocolates.",
+        "“Thank you for telling me,” he says to me.",
+        "My neighbour doesn't say thank you to me."
+      ]
+    },
+    {
+      "id": "end_secret",
+      "text": [
+        "— D'accord, dit-il.",
+        "Et il ne regarde plus le colis.",
+        "Ce soir, ma voisine est là, avec moi et les chocolats. Un pour elle, un pour moi.",
+        "— Et monsieur Roussel ?",
+        "— Il ne sait pas que je suis ici !"
+      ],
+      "english": [
+        "“All right,” he says.",
+        "And he doesn't look at the parcel anymore.",
+        "This evening, my neighbour is here, with me and the chocolates. One for her, one for me.",
+        "“And Mr. Roussel?”",
+        "“He doesn't know that I'm here!”"
+      ]
+    },
+    {
+      "id": "end_share",
+      "text": [
+        "— Des chocolats ? Oh, j'aime beaucoup ça ! dit monsieur Roussel.",
+        "Alors, il y en a un pour lui, un pour ma voisine et un pour moi. Et encore un pour lui. Et encore un.",
+        "— C'est trop, papa ! dit ma voisine.",
+        "— Mais non, ce n'est pas trop !"
+      ],
+      "english": [
+        "“Chocolates? Oh, I like them a lot!” says Mr. Roussel.",
+        "So there's one for him, one for my neighbour and one for me. And another one for him. And another one.",
+        "“That's too much, Dad!” says my neighbour.",
+        "“No, it isn't too much!”"
+      ]
+    },
+    {
+      "id": "end_lie",
+      "text": [
+        "— Alors, je n'ai pas de chocolats pour ce soir… Merci quand même.",
+        "Ma voisine n'est plus là. Maintenant, j'ai tous les chocolats.",
+        "Mais ils ne sont pas à moi, et ce n'est pas bien."
+      ],
+      "english": [
+        "“Then I don't have any chocolates for tonight… Thank you anyway.”",
+        "My neighbour isn't here anymore. Now I have all the chocolates.",
+        "But they aren't mine, and this isn't right."
+      ]
+    }
+  ]
+}

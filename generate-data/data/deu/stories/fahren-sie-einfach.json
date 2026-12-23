@@ -1,0 +1,545 @@
+{
+  "language": "deu",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "Fahren Sie einfach",
+  "title_english": "Just Drive",
+  "genre": "noir",
+  "names": [
+    "Viktor"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Taxi"
+      ],
+      "english": "taxi"
+    },
+    {
+      "forms": [
+        "Waffe"
+      ],
+      "english": "gun"
+    },
+    {
+      "forms": [
+        "hinter",
+        "hinten"
+      ],
+      "english": "behind"
+    },
+    {
+      "forms": [
+        "Polizei"
+      ],
+      "english": "police"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ich fahre nachts Taxi. Heute habe ich einen Mann im Taxi, der kaum spricht. Er hat mir nur gesagt, wohin er will: zu einem kleinen Haus in der Stadt.",
+        "Da ist das Haus. Oben ist das Licht noch an.",
+        "„So, da sind wir.“",
+        "Der Mann sieht das Haus lange an. Dann sagt er: „Nein. Fahren Sie weiter.“"
+      ],
+      "english": [
+        "I drive a taxi at night. Today I have a man in the taxi who hardly speaks. He only told me where he wants to go: to a small house in the city.",
+        "There's the house. The light is still on upstairs.",
+        "“Right, here we are.”",
+        "The man looks at the house for a long time. Then he says, “No. Drive on.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him where he wants to go.",
+          "answers": [
+            "Wohin wollen Sie denn?",
+            "Wohin wollen Sie?",
+            "Und wohin?"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Tell him that this is the house.",
+          "answers": [
+            "Das ist doch das Haus.",
+            "Aber das ist doch das Haus.",
+            "Aber das hier ist das Haus."
+          ],
+          "to": "right"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "„Ich weiß es nicht“, sagt der Mann. „Fahren Sie einfach.“",
+        "Wir fahren also weiter, eine Stunde lang, und er sagt nichts. Dann will er wieder zu dem kleinen Haus.",
+        "Wir sind da, aber er bleibt sitzen. „Nein“, sagt er. „Ich kann das nicht. Fahren Sie weiter!“",
+        "Irgendetwas stimmt hier nicht."
+      ],
+      "english": [
+        "“I don't know,” says the man. “Just drive.”",
+        "So we drive on, for an hour, and he says nothing. Then he wants to go to the little house again.",
+        "We're there, but he stays in his seat. “No,” he says. “I can't do it. Drive on!”",
+        "Something isn't right here."
+      ],
+      "choices": [
+        {
+          "english": "Ask him who lives in the house.",
+          "answers": [
+            "Wer lebt in dem Haus?",
+            "Wer lebt da?",
+            "Wer lebt denn in dem Haus?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Ask him if he's afraid.",
+          "answers": [
+            "Haben Sie Angst?",
+            "Haben Sie vor etwas Angst?"
+          ],
+          "to": "afraid"
+        }
+      ]
+    },
+    {
+      "id": "right",
+      "text": [
+        "„Ich weiß“, sagt der Mann. „Aber ich will da noch nicht rein.“ Er gibt mir viel Geld. „Fahren Sie einfach.“",
+        "Wir fahren also weiter, eine Stunde lang, und er sagt nichts. Dann will er wieder zu dem kleinen Haus.",
+        "Wir sind da, aber er bleibt sitzen. „Nein“, sagt er. „Ich kann das nicht. Fahren Sie weiter!“",
+        "Irgendetwas stimmt hier nicht."
+      ],
+      "english": [
+        "“I know,” says the man. “But I don't want to go in there yet.” He gives me a lot of money. “Just drive.”",
+        "So we drive on, for an hour, and he says nothing. Then he wants to go to the little house again.",
+        "We're there, but he stays in his seat. “No,” he says. “I can't do it. Drive on!”",
+        "Something isn't right here."
+      ],
+      "choices": [
+        {
+          "english": "Ask him who lives in the house.",
+          "answers": [
+            "Wer lebt in dem Haus?",
+            "Wer lebt da?",
+            "Wer lebt denn in dem Haus?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Ask him if he's afraid.",
+          "answers": [
+            "Haben Sie Angst?",
+            "Haben Sie vor etwas Angst?"
+          ],
+          "to": "afraid"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "„Ein Arzt“, sagt der Mann. „Er hat gesehen, wie mein Chef jemanden umgebracht hat. Morgen will er es der Polizei sagen.“",
+        "„Und was wollen Sie von ihm?“",
+        "„Ich soll ihn töten.“ Er hat eine Waffe! „Aber ich habe noch nie jemanden getötet. Ich fahre nur das Auto von meinem Chef. Aber er hat gesagt, diesmal bin ich dran. Ich heiße Viktor.“",
+        "„Und wenn Sie es nicht tun?“",
+        "„Dann bringt mein Chef mich um“, sagt Viktor. „Sehen Sie das Auto hinter uns? Das sind seine Leute. Sie warten, bis der Arzt tot ist. Und sie warten nicht mehr lange.“"
+      ],
+      "english": [
+        "“A doctor,” says the man. “He saw my boss kill somebody. Tomorrow he wants to tell the police.”",
+        "“And what do you want from him?”",
+        "“I'm supposed to kill him.” He has a gun! “But I've never killed anybody. I only drive my boss's car. But he said that this time it's my turn. My name is Viktor.”",
+        "“And if you don't do it?”",
+        "“Then my boss will kill me,” says Viktor. “Do you see the car behind us? Those are his people. They're waiting until the doctor is dead. And they won't wait much longer.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're both going to the police.",
+          "answers": [
+            "Wir fahren zur Polizei.",
+            "Wir gehen zur Polizei."
+          ],
+          "to": "police"
+        },
+        {
+          "english": "Tell him that you two have to help the man in the house.",
+          "answers": [
+            "Wir müssen dem Mann in dem Haus helfen.",
+            "Wir müssen dem Mann helfen."
+          ],
+          "to": "doctor"
+        },
+        {
+          "english": "Tell him to get out of the taxi.",
+          "answers": [
+            "Raus aus dem Taxi!",
+            "Raus hier!"
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "afraid",
+      "text": [
+        "„Ja“, sagt der Mann. „In dem Haus wohnt ein Arzt. Er hat gesehen, wie mein Chef jemanden umgebracht hat. Morgen will er es der Polizei sagen. Und ich soll ihn heute Nacht töten.“",
+        "Er hat eine Waffe!",
+        "„Aber ich habe noch nie jemanden getötet. Ich fahre nur das Auto von meinem Chef. Aber er hat gesagt, diesmal bin ich dran. Ich heiße Viktor.“",
+        "„Und wenn Sie es nicht tun?“",
+        "„Dann bringt mein Chef mich um“, sagt Viktor. „Sehen Sie das Auto hinter uns? Das sind seine Leute. Sie warten, bis der Arzt tot ist. Und sie warten nicht mehr lange.“"
+      ],
+      "english": [
+        "“Yes,” says the man. “A doctor lives in that house. He saw my boss kill somebody. Tomorrow he wants to tell the police. And I'm supposed to kill him tonight.”",
+        "He has a gun!",
+        "“But I've never killed anybody. I only drive my boss's car. But he said that this time it's my turn. My name is Viktor.”",
+        "“And if you don't do it?”",
+        "“Then my boss will kill me,” says Viktor. “Do you see the car behind us? Those are his people. They're waiting until the doctor is dead. And they won't wait much longer.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're both going to the police.",
+          "answers": [
+            "Wir fahren zur Polizei.",
+            "Wir gehen zur Polizei."
+          ],
+          "to": "police"
+        },
+        {
+          "english": "Tell him that you two have to help the man in the house.",
+          "answers": [
+            "Wir müssen dem Mann in dem Haus helfen.",
+            "Wir müssen dem Mann helfen."
+          ],
+          "to": "doctor"
+        },
+        {
+          "english": "Tell him to get out of the taxi.",
+          "answers": [
+            "Raus aus dem Taxi!",
+            "Raus hier!"
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "police",
+      "text": [
+        "Ich fahre los. Das Auto ist immer noch hinter uns, und es wird immer schneller.",
+        "„Jetzt fahren wir schon wieder weg“, sagt Viktor. „Die wissen, dass ich den Arzt nicht töten will! Die werden uns beide umbringen!“",
+        "Bis zur Polizei ist es noch weit. Aber ich fahre hier schon lange, und ich kenne die Stadt besser als sie."
+      ],
+      "english": [
+        "I drive off. The car is still behind us, and it's getting faster and faster.",
+        "“Now we're driving away again,” says Viktor. “They know that I don't want to kill the doctor! They're going to kill us both!”",
+        "It's still a long way to the police. But I've been driving here for a long time, and I know the city better than they do."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you can drive very fast.",
+          "answers": [
+            "Ich kann sehr schnell fahren.",
+            "Ich kann schnell fahren."
+          ],
+          "to": "fast"
+        },
+        {
+          "english": "Tell him that the police have to come.",
+          "answers": [
+            "Die Polizei muss kommen.",
+            "Die Polizei muss zu uns kommen.",
+            "Die Polizei muss sofort kommen."
+          ],
+          "to": "call"
+        }
+      ]
+    },
+    {
+      "id": "fast",
+      "text": [
+        "Ich fahre so schnell wie noch nie, und ich mache das Licht aus. Das andere Auto kann uns nicht mehr finden.",
+        "Dann sind wir bei der Polizei. Aber Viktor bleibt sitzen.",
+        "„Ich kann da nicht rein“, sagt er. „Ich habe lange für meinen Chef gearbeitet, und ich habe auch Fehler gemacht. Bitte fahren Sie mich aus der Stadt!“"
+      ],
+      "english": [
+        "I drive faster than ever before, and I turn off the taxi's lights. The other car can't find us any more.",
+        "Then we're at the police station. But Viktor stays in his seat.",
+        "“I can't go in there,” he says. “I've worked for my boss for a long time, and I've made mistakes too. Please drive me out of the city!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll go in with him.",
+          "answers": [
+            "Ich gehe mit Ihnen rein.",
+            "Ich komme mit.",
+            "Wir gehen zusammen rein."
+          ],
+          "to": "end_police"
+        },
+        {
+          "english": "Tell him all right, you two will drive out of the city.",
+          "answers": [
+            "Gut, wir fahren aus der Stadt raus.",
+            "In Ordnung, wir fahren aus der Stadt raus.",
+            "Gut, ich kann Sie aus der Stadt bringen."
+          ],
+          "to": "end_away"
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "Ich rufe die Polizei an. Jetzt weiß sie, wo wir sind und wer hinter uns ist.",
+        "„Fahren Sie weiter“, sagt eine Frau von der Polizei. „Wir sind gleich bei Ihnen. Was ist mit dem Mann in Ihrem Taxi?“",
+        "Viktor hört alles. Er sieht mich an und hat Angst."
+      ],
+      "english": [
+        "I call the police. Now they know where we are and who is behind us.",
+        "“Keep driving,” says a woman from the police. “We'll be with you in a moment. What's the matter with the man in your taxi?”",
+        "Viktor hears everything. He looks at me and he's afraid."
+      ],
+      "choices": [
+        {
+          "english": "Say that he's afraid.",
+          "answers": [
+            "Er hat Angst.",
+            "Der Mann hat Angst."
+          ],
+          "to": "end_help"
+        },
+        {
+          "english": "Say that he has a gun.",
+          "answers": [
+            "Er hat eine Waffe.",
+            "Der Mann hat eine Waffe."
+          ],
+          "to": "end_gun"
+        }
+      ]
+    },
+    {
+      "id": "doctor",
+      "text": [
+        "Wir gehen zusammen zum Haus. Die Leute in dem anderen Auto warten. Sie glauben, dass wir den Arzt jetzt töten.",
+        "„Bitte machen Sie auf! Es geht um Ihr Leben!“ Der Arzt macht uns die Tür auf.",
+        "„Ich soll Sie töten“, sagt Viktor. „Aber ich will nicht. Sie müssen hier weg!“",
+        "Der Arzt sieht die Waffe und dann das Auto draußen. Er versteht sofort. „Und wie komme ich hier raus?“, sagt er. „Die sehen mich doch!“"
+      ],
+      "english": [
+        "We go to the house together. The people in the other car wait. They think that we're going to kill the doctor now.",
+        "“Please open up! Your life is in danger!” The doctor opens the door for us.",
+        "“I'm supposed to kill you,” says Viktor. “But I don't want to. You have to get away from here!”",
+        "The doctor sees the gun, and then the car outside. He understands at once. “And how do I get out of here?” he says. “They'll see me!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that Viktor has to tell them that the doctor is dead.",
+          "answers": [
+            "Viktor muss ihnen sagen, dass Sie tot sind.",
+            "Viktor soll sagen, dass Sie tot sind."
+          ],
+          "to": "end_trick"
+        },
+        {
+          "english": "Ask if you can all get out at the back.",
+          "answers": [
+            "Können wir hinten raus?",
+            "Kommen wir hinten raus?"
+          ],
+          "to": "end_car"
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "„Sie haben recht“, sagt Viktor. „Sie haben damit nichts zu tun.“ Er gibt mir Geld und geht langsam zum Haus. Die Waffe hat er dabei.",
+        "Oben ist das Licht immer noch an. Der Arzt weiß von nichts."
+      ],
+      "english": [
+        "“You're right,” says Viktor. “This has nothing to do with you.” He gives me some money and walks slowly to the house. He has the gun with him.",
+        "There's still a light on upstairs. The doctor has no idea."
+      ],
+      "choices": [
+        {
+          "english": "Call out to Viktor that he should come back.",
+          "answers": [
+            "Viktor, kommen Sie zurück!",
+            "Kommen Sie zurück!"
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Decide to get the police.",
+          "answers": [
+            "Ich muss die Polizei holen."
+          ],
+          "to": "end_door"
+        },
+        {
+          "english": "Decide to drive home.",
+          "answers": [
+            "Ich will jetzt nach Hause fahren.",
+            "Ich muss jetzt nach Hause fahren."
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "Viktor kommt sofort zurück ins Taxi.",
+        "„Danke“, sagt er. „Ich wollte es nicht tun. Aber ich hatte Angst.“",
+        "„Und was machen wir jetzt?“",
+        "„Ich weiß es nicht. Sagen Sie es mir!“"
+      ],
+      "english": [
+        "Viktor comes back into the taxi at once.",
+        "“Thank you,” he says. “I didn't want to do it. But I was scared.”",
+        "“And what do we do now?”",
+        "“I don't know. You tell me!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're both going to the police.",
+          "answers": [
+            "Wir fahren zur Polizei.",
+            "Wir gehen zur Polizei."
+          ],
+          "to": "police"
+        },
+        {
+          "english": "Tell him that you two have to help the man in the house.",
+          "answers": [
+            "Wir müssen dem Mann in dem Haus helfen.",
+            "Wir müssen dem Mann helfen."
+          ],
+          "to": "doctor"
+        }
+      ]
+    },
+    {
+      "id": "end_police",
+      "text": [
+        "Wir gehen zusammen rein. Viktor gibt der Polizei die Waffe und sagt, wo der Arzt wohnt. Zwei Männer fahren sofort hin. Dem Arzt geht es gut.",
+        "Dann erzählt Viktor alles, was er weiß. Er spricht bis zum Morgen, und dann hat die Polizei auch den Chef.",
+        "Viktor muss jetzt ein neues Leben anfangen. „Ich kann ja nur fahren“, sagt er. „Braucht Ihr Chef noch jemanden?“"
+      ],
+      "english": [
+        "We go in together. Viktor gives the police the gun and tells them where the doctor lives. Two men drive there at once. The doctor is all right.",
+        "Then Viktor tells everything he knows. He talks until morning, and then the police have the boss too.",
+        "Viktor has to start a new life now. “Driving is all I can do,” he says. “Does your boss need anybody else?”"
+      ]
+    },
+    {
+      "id": "end_away",
+      "text": [
+        "„Zuerst muss ich den Arzt anrufen“, sagt Viktor. Und dann sagt er zu ihm: „Sie müssen sofort weg! Fahren Sie zur Polizei, jetzt gleich!“",
+        "Dann fahren wir, bis es Morgen wird.",
+        "„Hier ist gut“, sagt Viktor. Er gibt mir alles Geld, das er hat, und dann ist er weg.",
+        "Der Arzt lebt, und die Polizei hat den Chef. Der hat von Viktor erzählt, und jetzt will sie auch ihn finden. Ich habe niemandem gesagt, wo er ist."
+      ],
+      "english": [
+        "“First I have to call the doctor,” says Viktor. And then he says to him, “You have to leave at once! Go to the police, right now!”",
+        "Then we drive until morning comes.",
+        "“Here is good,” says Viktor. He gives me all the money he has, and then he's gone.",
+        "The doctor is alive, and the police have the boss. He told them about Viktor, and now they want to find him too. I haven't told anybody where he is."
+      ]
+    },
+    {
+      "id": "end_help",
+      "text": [
+        "„Er soll einen Arzt töten, aber er will das nicht. Bitte helfen Sie ihm!“",
+        "Dann ist die Polizei da, und das andere Auto kommt nicht weit.",
+        "Viktor gibt der Polizei die Waffe und erzählt alles über seinen Chef. Der Arzt lebt, und jetzt sagen sie beide, was sie wissen.",
+        "„Danke“, sagt Viktor am Ende zu mir. „Ohne Sie hätte ich es vielleicht getan.“"
+      ],
+      "english": [
+        "“He's supposed to kill a doctor, but he doesn't want to. Please help him!”",
+        "Then the police are there, and the other car doesn't get far.",
+        "Viktor gives the police the gun and tells them everything about his boss. The doctor is alive, and now they both tell what they know.",
+        "“Thank you,” Viktor says to me at the end. “Without you, maybe I would have done it.”"
+      ]
+    },
+    {
+      "id": "end_gun",
+      "text": [
+        "Viktor sagt nichts mehr.",
+        "Dann ist die Polizei da. Zwei Männer holen ihn aus dem Taxi und nehmen ihn mit. Das andere Auto ist weg.",
+        "„Aber er wollte es doch gar nicht tun!“ Niemand hört mir zu.",
+        "Der Arzt lebt, und am Morgen erzählt er der Polizei von dem Chef. Viktor erzählt auch alles. Aber er hatte eine Waffe, und niemand glaubt ihm, dass er es nicht tun wollte."
+      ],
+      "english": [
+        "Viktor doesn't say anything any more.",
+        "Then the police are there. Two men get him out of the taxi and take him away. The other car is gone.",
+        "“But he didn't want to do it!” Nobody listens to me.",
+        "The doctor is alive, and in the morning he tells the police about the boss. Viktor tells them everything too. But he had a gun, and nobody believes that he didn't want to do it."
+      ]
+    },
+    {
+      "id": "end_trick",
+      "text": [
+        "Der Arzt macht das Licht aus. Dann geht Viktor raus zu dem anderen Auto. „Er ist tot“, sagt er.",
+        "Die Leute glauben ihm und fahren sofort weg. Sie haben Angst vor der Polizei.",
+        "Dann bringe ich den Arzt zur Polizei. Er erzählt alles, und am Morgen hat sie den Chef.",
+        "Und Viktor? Er wollte nicht mit zur Polizei. Der Arzt hat ihm sein Auto gegeben. „Ich fahre jetzt sehr weit weg“, hat er gesagt. Ich habe ihn nie wieder gesehen."
+      ],
+      "english": [
+        "The doctor turns off the light. Then Viktor goes out to the other car. “He's dead,” he says.",
+        "The people believe him and drive away at once. They're afraid of the police.",
+        "Then I drive the doctor to the police. He tells them everything, and in the morning they have the boss.",
+        "And Viktor? He didn't want to come along to the police. The doctor gave him his car. “I'm driving very far away now,” he said. I never saw him again."
+      ]
+    },
+    {
+      "id": "end_car",
+      "text": [
+        "„Ja“, sagt der Arzt. „Und mein Auto steht auch hinter dem Haus.“",
+        "Oben bleibt das Licht an. Wir gehen hinten raus und fahren mit seinem Auto zur Polizei. Dort erzählen er und Viktor alles.",
+        "Die Leute vom Chef warten und warten. Sie sehen mein Taxi und denken, wir sind noch im Haus.",
+        "Eine Stunde später kommt jemand. Aber es ist nicht Viktor. Es ist die Polizei."
+      ],
+      "english": [
+        "“Yes,” says the doctor. “And my car is behind the house too.”",
+        "Upstairs, the light stays on. We go out at the back and drive to the police in the doctor's car. There he and Viktor tell them everything.",
+        "The boss's people wait and wait. They see my taxi and think we're still in the house.",
+        "An hour later somebody comes. But it isn't Viktor. It's the police."
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "Zu Hause kann ich nicht schlafen.",
+        "Am Morgen höre ich es: Der Arzt ist tot. Die Polizei weiß nicht, wer es war.",
+        "Aber ich weiß es. Ich habe immer noch das Geld von Viktor.",
+        "Ich hätte etwas tun können. Aber ich bin einfach gefahren."
+      ],
+      "english": [
+        "At home I can't sleep.",
+        "In the morning I hear it: the doctor is dead. The police don't know who did it.",
+        "But I know. I still have Viktor's money.",
+        "I could have done something. But I just drove."
+      ]
+    },
+    {
+      "id": "end_door",
+      "text": [
+        "Die Polizei ist schnell da. Das andere Auto fährt sofort weg.",
+        "Viktor sitzt vor dem Haus. Er war gar nicht drin. „Ich konnte es nicht“, sagt er.",
+        "Er gibt ihnen die Waffe. Der Arzt kommt raus und will wissen, was los ist.",
+        "Der Arzt lebt, und er sagt der Polizei noch heute alles. Und Viktor auch."
+      ],
+      "english": [
+        "The police are there quickly. The other car drives away at once.",
+        "Viktor is sitting outside the house. He never went in. “I couldn't do it,” he says.",
+        "He gives them the gun. The doctor comes out and wants to know what's going on.",
+        "The doctor is alive, and he tells the police everything that same night. And so does Viktor."
+      ]
+    }
+  ]
+}

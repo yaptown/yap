@@ -1,0 +1,550 @@
+{
+  "language": "hin",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "कल का फ़ोन",
+  "title_english": "The Call from Tomorrow",
+  "genre": "science fiction",
+  "names": [
+    "मीरा"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "बजे"
+      ],
+      "english": "o'clock"
+    },
+    {
+      "forms": [
+        "लाइट",
+        "लाइट चली गई"
+      ],
+      "english": "light, electricity (लाइट चली गई: the power went out)"
+    },
+    {
+      "forms": [
+        "गिर",
+        "गिरे"
+      ],
+      "english": "to fall (गिर गए: fell)"
+    },
+    {
+      "forms": [
+        "अस्पताल"
+      ],
+      "english": "hospital"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "रात को मैं घर पर एक रिपोर्ट पर काम कर रही थी। मेरे पास सिर्फ़ कल सुबह तक का समय था।",
+        "तब मेरे फ़ोन पर किसी का कॉल आया। मैंने नंबर देखा। वह मेरा ही नंबर था!",
+        "“मीरा, फ़ोन बंद मत करना,” किसी ने कहा। “मैं भी मीरा हूँ। मैं तुम ही हूँ, लेकिन एक दिन आगे की। तुम्हारा कल मेरा आज है।”"
+      ],
+      "english": [
+        "At night I was at home, working on a report. I only had until tomorrow morning.",
+        "Then somebody called on my phone. I looked at the number. It was my own number!",
+        "“Meera, don't hang up,” somebody said. “I'm Meera too. I'm you, but one day ahead. Your tomorrow is my today.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if this is a joke.",
+          "answers": [
+            "यह मज़ाक है क्या?",
+            "क्या यह मज़ाक है?"
+          ],
+          "to": "joke"
+        },
+        {
+          "english": "Ask her what will happen tomorrow.",
+          "answers": [
+            "कल क्या होगा?",
+            "तो कल क्या होगा?"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "joke",
+      "text": [
+        "“नहीं,” उसने कहा। “सुनो। अभी पापा का फ़ोन आएगा: ‘खाना हो गया, बेटा?’ मैंने कहा था, ‘अभी काम है, पापा। कल बात करते हैं।’ जब उनका फ़ोन आएगा, तब तुम समझ जाना कि मैं सच बोल रही हूँ।”",
+        "उसने फ़ोन बंद कर दिया। और फिर सच में पापा का फ़ोन आया!",
+        "“खाना हो गया, बेटा?” पापा ने पूछा।"
+      ],
+      "english": [
+        "“No,” she said. “Listen. Papa is about to phone: ‘Have you eaten, dear?’ I said, ‘I have work right now, Papa. Let's talk tomorrow.’ When he phones, you'll know that I'm telling the truth.”",
+        "She hung up. And then Papa really did phone!",
+        "“Have you eaten, dear?” asked Papa."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you have work right now, and you'll talk tomorrow.",
+          "answers": [
+            "अभी काम है, पापा। कल बात करते हैं।",
+            "अभी मुझे काम है। कल बात करते हैं।"
+          ],
+          "to": "busy"
+        },
+        {
+          "english": "Ask him how he is.",
+          "answers": [
+            "आप कैसे हैं, पापा?",
+            "पापा, आप कैसे हैं?"
+          ],
+          "to": "how"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "“मेरे लिए यह सब कल हुआ था,” उसने कहा। “रात को दस बजे पूरे शहर की लाइट चली गई। पापा ऊपर से नीचे आ रहे थे, और वे गिर गए। वे घर में अकेले थे, और सुबह तक कोई नहीं आया। अब वे अस्पताल में हैं, और मैं भी यहीं हूँ।”",
+        "“लेकिन तुम्हारे लिए अभी दस नहीं बजे हैं। तुम पापा की मदद कर सकती हो। अभी उनका फ़ोन आएगा। मैंने उनसे कहा था, ‘अभी काम है, कल बात करते हैं।’ तुम यह मत कहना।”",
+        "उसने फ़ोन बंद कर दिया। और फिर सच में पापा का फ़ोन आया!",
+        "“खाना हो गया, बेटा?” पापा ने पूछा।"
+      ],
+      "english": [
+        "“For me all this happened yesterday,” she said. “At ten at night the lights went out in the whole city. Papa was coming down from upstairs, and he fell. He was alone in the house, and nobody came until morning. Now he's in the hospital, and I'm here too.”",
+        "“But for you it isn't ten yet. You can help Papa. He's about to phone. I told him, ‘I have work right now, let's talk tomorrow.’ Don't you say that.”",
+        "She hung up. And then Papa really did phone!",
+        "“Have you eaten, dear?” asked Papa."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're coming to him right now.",
+          "answers": [
+            "मैं अभी आपके पास आ रही हूँ।",
+            "पापा, मैं अभी आ रही हूँ।"
+          ],
+          "to": "go_told"
+        },
+        {
+          "english": "Tell him that there'll be no light at ten.",
+          "answers": [
+            "दस बजे लाइट नहीं होगी।",
+            "पापा, दस बजे लाइट नहीं होगी।"
+          ],
+          "to": "warn"
+        }
+      ]
+    },
+    {
+      "id": "busy",
+      "text": [
+        "“ठीक है, बेटा,” पापा ने कहा, और फ़ोन बंद कर दिया। मैंने वही कहा था, जो उस दूसरी मीरा ने कहा था!",
+        "फिर से मेरे ही नंबर से फ़ोन आया। “अब मुझ पर विश्वास है?” उसने पूछा। “तो सुनो। रात को दस बजे पूरे शहर की लाइट चली गई। पापा ऊपर से नीचे आ रहे थे, और वे गिर गए। वे घर में अकेले थे, और सुबह तक कोई नहीं आया। अब वे अस्पताल में हैं, और मैं भी यहीं हूँ।”",
+        "“लेकिन तुम्हारे लिए अभी दस नहीं बजे हैं। तुम पापा की मदद कर सकती हो।”"
+      ],
+      "english": [
+        "“All right, dear,” said Papa, and he hung up. I had said just what that other Meera had said!",
+        "My own number phoned again. “Do you believe me now?” she asked. “Then listen. At ten at night the lights went out in the whole city. Papa was coming down from upstairs, and he fell. He was alone in the house, and nobody came until morning. Now he's in the hospital, and I'm here too.”",
+        "“But for you it isn't ten yet. You can help Papa.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're going to Papa.",
+          "answers": [
+            "मैं अभी पापा के पास जा रही हूँ।",
+            "मैं पापा के पास जा रही हूँ।"
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Tell her that you have to phone Papa.",
+          "answers": [
+            "मुझे पापा को फ़ोन करना है।",
+            "मुझे अभी पापा को फ़ोन करना है।"
+          ],
+          "to": "warn_call"
+        },
+        {
+          "english": "Tell her that you have work tonight.",
+          "answers": [
+            "आज रात मुझे काम है।",
+            "मुझे आज रात काम करना है।"
+          ],
+          "to": "work"
+        }
+      ]
+    },
+    {
+      "id": "how",
+      "text": [
+        "“मैं ठीक हूँ,” पापा ने कहा। “लेकिन तुम बहुत दिन से घर नहीं आई हो। मुझे पता है, तुम्हें बहुत काम है। ठीक है, बेटा, कल बात करते हैं।”",
+        "फिर से मेरे ही नंबर से फ़ोन आया। “अब मुझ पर विश्वास है?” उसने पूछा। “तो सुनो। रात को दस बजे पूरे शहर की लाइट चली गई। पापा ऊपर से नीचे आ रहे थे, और वे गिर गए। वे घर में अकेले थे, और सुबह तक कोई नहीं आया। अब वे अस्पताल में हैं, और मैं भी यहीं हूँ।”",
+        "“लेकिन तुम्हारे लिए अभी दस नहीं बजे हैं। तुम पापा की मदद कर सकती हो।”"
+      ],
+      "english": [
+        "“I'm fine,” said Papa. “But you haven't come home for a long time. I know, you have a lot of work. All right, dear, let's talk tomorrow.”",
+        "My own number phoned again. “Do you believe me now?” she asked. “Then listen. At ten at night the lights went out in the whole city. Papa was coming down from upstairs, and he fell. He was alone in the house, and nobody came until morning. Now he's in the hospital, and I'm here too.”",
+        "“But for you it isn't ten yet. You can help Papa.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're going to Papa.",
+          "answers": [
+            "मैं अभी पापा के पास जा रही हूँ।",
+            "मैं पापा के पास जा रही हूँ।"
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Tell her that you have to phone Papa.",
+          "answers": [
+            "मुझे पापा को फ़ोन करना है।",
+            "मुझे अभी पापा को फ़ोन करना है।"
+          ],
+          "to": "warn_call"
+        },
+        {
+          "english": "Tell her that you have work tonight.",
+          "answers": [
+            "आज रात मुझे काम है।",
+            "मुझे आज रात काम करना है।"
+          ],
+          "to": "work"
+        }
+      ]
+    },
+    {
+      "id": "warn",
+      "text": [
+        "“दस बजे?” पापा ने कहा। “यह तुम्हें किसने बताया? यहाँ तो सब ठीक है। और मेरा कमरा ऊपर है, बेटा। मुझे दस बजे ऊपर-नीचे तो जाना ही है।”"
+      ],
+      "english": [
+        "“At ten?” said Papa. “Who told you that? Everything's fine here. And my room is upstairs, dear. At ten I do have to go up and down.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're coming to him right now.",
+          "answers": [
+            "मैं अभी आपके पास आ रही हूँ।",
+            "पापा, मैं अभी आ रही हूँ।"
+          ],
+          "to": "go_told"
+        },
+        {
+          "english": "Tell him to talk to you until ten.",
+          "answers": [
+            "दस बजे तक मुझसे बात कीजिए।",
+            "पापा, दस बजे तक मुझसे बात कीजिए।"
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "warn_call",
+      "text": [
+        "मैंने पापा को फ़ोन किया। “पापा, दस बजे लाइट नहीं होगी,” मैंने कहा। “तब आपको नीचे नहीं आना है।”",
+        "“यह तुम्हें किसने बताया?” पापा ने पूछा। “यहाँ तो सब ठीक है। और मेरा कमरा ऊपर है, बेटा। मुझे दस बजे ऊपर-नीचे तो जाना ही है।”"
+      ],
+      "english": [
+        "I phoned Papa. “Papa, there'll be no light at ten,” I said. “You mustn't come down then.”",
+        "“Who told you that?” asked Papa. “Everything's fine here. And my room is upstairs, dear. At ten I do have to go up and down.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're coming to him right now.",
+          "answers": [
+            "मैं अभी आपके पास आ रही हूँ।",
+            "पापा, मैं अभी आ रही हूँ।"
+          ],
+          "to": "go_told"
+        },
+        {
+          "english": "Tell him to talk to you until ten.",
+          "answers": [
+            "दस बजे तक मुझसे बात कीजिए।",
+            "पापा, दस बजे तक मुझसे बात कीजिए।"
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "“ठीक है,” पापा ने कहा। “मैं नीचे बैठ गया हूँ। लेकिन तुम्हें तो हमेशा काम होता है। आज तुम्हें क्या हो गया, बेटा?”"
+      ],
+      "english": [
+        "“All right,” said Papa. “I've sat down, downstairs. But you always have work. What's got into you today, dear?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he could fall at ten.",
+          "answers": [
+            "आप दस बजे गिर सकते हैं।",
+            "दस बजे आप गिर सकते हैं।"
+          ],
+          "to": "end_believe"
+        },
+        {
+          "english": "Ask him to tell you about Mum.",
+          "answers": [
+            "मुझे माँ के बारे में बताइए।",
+            "पापा, मुझे माँ के बारे में बताइए।"
+          ],
+          "to": "end_mum"
+        }
+      ]
+    },
+    {
+      "id": "go_told",
+      "text": [
+        "“अभी? इतनी रात को?” पापा ने पूछा। लेकिन वे बहुत खुश थे।",
+        "मैं जल्दी से घर से निकल गई। मेरी रिपोर्ट तैयार नहीं थी, लेकिन मुझे पापा के पास जाना था। तब फिर से मेरे ही नंबर से फ़ोन आया।",
+        "“मैं पापा के घर जा रही हूँ,” मैंने उसे बताया।",
+        "“बहुत अच्छा,” उसने कहा। “मुझे भी एक दूसरी मीरा ने यह सब बताया था, लेकिन मैं नहीं गई।”"
+      ],
+      "english": [
+        "“Now? So late at night?” asked Papa. But he was very happy.",
+        "I quickly left the house. My report wasn't ready, but I had to go to Papa. Then my own number phoned again.",
+        "“I'm going to Papa's house,” I told her.",
+        "“Very good,” she said. “Another Meera told me all this too, but I didn't go.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her what will happen to her now.",
+          "answers": [
+            "अब तुम्हारा क्या होगा?",
+            "तो तुम्हारा क्या होगा?"
+          ],
+          "to": "fate"
+        },
+        {
+          "english": "Ask her how Papa is now.",
+          "answers": [
+            "पापा अब कैसे हैं?",
+            "अब पापा कैसे हैं?"
+          ],
+          "to": "advice"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "मैंने पापा को फ़ोन पर बताया कि मैं आ रही हूँ। वे बहुत खुश थे।",
+        "मैं जल्दी से घर से निकल गई। मेरी रिपोर्ट तैयार नहीं थी, लेकिन मुझे पापा के पास जाना था। तब फिर से मेरे ही नंबर से फ़ोन आया।",
+        "“तुम सच में जा रही हो?” उसने पूछा। “बहुत अच्छा। मुझे भी एक दूसरी मीरा ने यह सब बताया था, लेकिन मैं नहीं गई।”"
+      ],
+      "english": [
+        "I told Papa on the phone that I was coming. He was very happy.",
+        "I quickly left the house. My report wasn't ready, but I had to go to Papa. Then my own number phoned again.",
+        "“Are you really going?” she asked. “Very good. Another Meera told me all this too, but I didn't go.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her what will happen to her now.",
+          "answers": [
+            "अब तुम्हारा क्या होगा?",
+            "तो तुम्हारा क्या होगा?"
+          ],
+          "to": "fate"
+        },
+        {
+          "english": "Ask her how Papa is now.",
+          "answers": [
+            "पापा अब कैसे हैं?",
+            "अब पापा कैसे हैं?"
+          ],
+          "to": "advice"
+        }
+      ]
+    },
+    {
+      "id": "fate",
+      "text": [
+        "“मुझे नहीं पता,” उसने कहा। “अगर पापा नहीं गिरे, तो मेरा यह दिन कभी नहीं आएगा। और शायद मैं भी नहीं।”",
+        "“और फिर भी तुम मेरी मदद कर रही हो?” मैंने पूछा।",
+        "“हाँ,” उसने कहा। “पापा ठीक होंगे, तो मैं खुश हूँ।” और उसने फ़ोन बंद कर दिया।",
+        "दस बजे से पहले मैं पापा के घर पर थी। “आओ, बेटा!” पापा ने कहा। “मुझे तुम्हारी माँ की एक किताब मिल गई है। उसने उसमें तुम्हारे लिए बहुत कुछ लिखा है। किताब ऊपर है। मैं अभी लेकर आया।”",
+        "माँ अब इस दुनिया में नहीं थीं, और मुझे इस किताब के बारे में नहीं पता था।"
+      ],
+      "english": [
+        "“I don't know,” she said. “If Papa doesn't fall, this day of mine will never come. And maybe I won't either.”",
+        "“And you're still helping me?” I asked.",
+        "“Yes,” she said. “If Papa is all right, then I'm happy.” And she hung up.",
+        "Before ten I was at Papa's house. “Come in, dear!” said Papa. “I've found a book of your mother's. She has written a lot in it for you. The book is upstairs. I'll just go and get it.”",
+        "Mum was no longer alive, and I hadn't known about this book."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll go upstairs, not him.",
+          "answers": [
+            "आप नहीं, मैं ऊपर जा रही हूँ।",
+            "मैं ऊपर जा रही हूँ, पापा।"
+          ],
+          "to": "end_book"
+        },
+        {
+          "english": "Tell him not to go upstairs now.",
+          "answers": [
+            "अभी ऊपर नहीं, पापा।",
+            "पापा, अभी ऊपर नहीं।"
+          ],
+          "to": "end_sit"
+        }
+      ]
+    },
+    {
+      "id": "advice",
+      "text": [
+        "“वे मुझे सुन नहीं सकते,” उसने कहा। “मैं बोल रही हूँ, लेकिन कोई जवाब नहीं है। मैंने हमेशा ‘कल, कल’ कहा। तुम आज ही उनके साथ बैठो, और बात करो।” और उसने फ़ोन बंद कर दिया।",
+        "दस बजे से पहले मैं पापा के घर पर थी। “आओ, बेटा!” पापा ने कहा। “मुझे तुम्हारी माँ की एक किताब मिल गई है। उसने उसमें तुम्हारे लिए बहुत कुछ लिखा है। किताब ऊपर है। मैं अभी लेकर आया।”",
+        "माँ अब इस दुनिया में नहीं थीं, और मुझे इस किताब के बारे में नहीं पता था।"
+      ],
+      "english": [
+        "“He can't hear me,” she said. “I'm talking, but there's no answer. I always said ‘tomorrow, tomorrow’. Sit with him today, and talk.” And she hung up.",
+        "Before ten I was at Papa's house. “Come in, dear!” said Papa. “I've found a book of your mother's. She has written a lot in it for you. The book is upstairs. I'll just go and get it.”",
+        "Mum was no longer alive, and I hadn't known about this book."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll go upstairs, not him.",
+          "answers": [
+            "आप नहीं, मैं ऊपर जा रही हूँ।",
+            "मैं ऊपर जा रही हूँ, पापा।"
+          ],
+          "to": "end_book"
+        },
+        {
+          "english": "Tell him not to go upstairs now.",
+          "answers": [
+            "अभी ऊपर नहीं, पापा।",
+            "पापा, अभी ऊपर नहीं।"
+          ],
+          "to": "end_sit"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "text": [
+        "“मैंने भी यही कहा था,” उसने कहा। “मुझे भी एक दूसरी मीरा ने बताया था, और मैं फिर भी घर पर ही रही।” मैंने फ़ोन बंद कर दिया, और फिर से काम शुरू कर दिया।",
+        "दस बजे मेरे घर की लाइट चली गई। मैंने बाहर देखा। पूरे शहर में लाइट नहीं थी!",
+        "मैंने पापा को फ़ोन किया, लेकिन कोई जवाब नहीं मिला।"
+      ],
+      "english": [
+        "“I said the same,” she said. “Another Meera told me too, and I still stayed at home.” I hung up, and started work again.",
+        "At ten the lights in my house went out. I looked outside. The lights were out in the whole city!",
+        "I phoned Papa, but there was no answer."
+      ],
+      "choices": [
+        {
+          "english": "Decide to go to Papa.",
+          "answers": [
+            "मुझे अभी पापा के पास जाना है।",
+            "मुझे पापा के पास जाना है।"
+          ],
+          "to": "end_late"
+        },
+        {
+          "english": "Decide to phone him again tomorrow.",
+          "answers": [
+            "मुझे कल फिर से फ़ोन करना है।",
+            "कल फिर से फ़ोन करना है।"
+          ],
+          "to": "end_caller"
+        }
+      ]
+    },
+    {
+      "id": "end_book",
+      "text": [
+        "मैं ऊपर गई। किताब मेरे हाथ में थी, और तब लाइट चली गई। लेकिन मुझे यह पहले से पता था, और मेरे फ़ोन में भी लाइट थी। मैं आराम से नीचे आ गई।",
+        "मैं और पापा फ़ोन की लाइट में माँ की किताब पढ़ रहे थे। तब फिर से मेरे नंबर से फ़ोन आया।",
+        "“मुझे अस्पताल याद है, लेकिन अब मैं वहाँ नहीं हूँ!” उसने कहा। “मैं पापा के घर पर हूँ, और वे चाय बना रहे हैं।”",
+        "“और रिपोर्ट?” मैंने पूछा।",
+        "“वह तैयार नहीं है,” उसने कहा। “लेकिन पापा ठीक हैं।”"
+      ],
+      "english": [
+        "I went upstairs. The book was in my hand, and then the lights went out. But I knew about it beforehand, and there was a light in my phone too. I came down without any trouble.",
+        "Papa and I were reading Mum's book by the light of the phone. Then my number phoned again.",
+        "“I remember the hospital, but now I'm not there!” she said. “I'm at Papa's house, and he's making tea.”",
+        "“And the report?” I asked.",
+        "“It isn't ready,” she said. “But Papa is all right.”"
+      ]
+    },
+    {
+      "id": "end_sit",
+      "text": [
+        "“ठीक है, किताब बाद में,” पापा ने कहा। हम नीचे बैठ गए, और बात करते रहे।",
+        "दस बजे लाइट चली गई। “अरे!” पापा ने कहा। “तुम्हें यह पहले से पता था, है ना? अच्छा हुआ कि मैं ऊपर नहीं गया।”",
+        "उसके बाद मेरे नंबर से फिर कभी फ़ोन नहीं आया। मुझे नहीं पता कि उस दूसरी मीरा का क्या हुआ। लेकिन दूसरे दिन मैं अस्पताल में नहीं थी। मैं पापा के घर पर चाय बना रही थी।"
+      ],
+      "english": [
+        "“All right, the book later,” said Papa. We sat down downstairs, and kept talking.",
+        "At ten the lights went out. “Oh!” said Papa. “You knew about this beforehand, didn't you? It's a good thing I didn't go upstairs.”",
+        "After that my number never phoned again. I don't know what happened to that other Meera. But the next day I wasn't in the hospital. I was making tea at Papa's house."
+      ]
+    },
+    {
+      "id": "end_believe",
+      "text": [
+        "“मैं?” पापा ने कहा। “यह तुम्हें किसने बताया?”",
+        "“एक दूसरी मीरा ने,” मैंने कहा। “वह एक दिन आगे है, और उसे पता है कि आज रात क्या होगा।”",
+        "“बेटा, तुम बहुत ज़्यादा काम कर रही हो!” पापा ने कहा। लेकिन वे मुझसे बात करते रहे।",
+        "दस बजे मेरे घर की लाइट चली गई, और पापा के घर की भी। “अरे!” पापा ने कहा। “तो वह दूसरी मीरा सच बोल रही थी?”",
+        "“हाँ, पापा,” मैंने कहा। “आप गिरे तो नहीं?”",
+        "“नहीं, बेटा। मैं तो यहाँ बैठ कर तुमसे बात कर रहा हूँ।”"
+      ],
+      "english": [
+        "“Me?” said Papa. “Who told you that?”",
+        "“Another Meera,” I said. “She's one day ahead, and she knows what will happen tonight.”",
+        "“Dear, you're working far too much!” said Papa. But he kept talking to me.",
+        "At ten the lights went out in my house, and in Papa's house too. “Oh!” said Papa. “So that other Meera was telling the truth?”",
+        "“Yes, Papa,” I said. “You didn't fall, did you?”",
+        "“No, dear. I'm sitting here talking to you.”"
+      ]
+    },
+    {
+      "id": "end_mum",
+      "text": [
+        "माँ अब इस दुनिया में नहीं थीं। पापा ने मुझे उनके बारे में वह सब बताया, जो मुझे कभी नहीं पता था।",
+        "दस बजे लाइट चली गई। “अरे, तुम तो सही थीं!” पापा ने कहा। “लेकिन मैं ठीक हूँ। मैं तो बैठ कर तुमसे बात कर रहा हूँ।”",
+        "लाइट के बिना भी हम बात करते रहे। मेरी रिपोर्ट तैयार नहीं थी, लेकिन मैं बहुत खुश थी।"
+      ],
+      "english": [
+        "Mum was no longer alive. Papa told me all the things about her that I had never known.",
+        "At ten the lights went out. “Oh, you were right!” said Papa. “But I'm fine. I'm just sitting here talking to you.”",
+        "Even without lights, we kept talking. My report wasn't ready, but I was very happy."
+      ]
+    },
+    {
+      "id": "end_late",
+      "text": [
+        "पापा नीचे थे, और उनका पैर ठीक नहीं था। “मीरा?” उन्होंने कहा। “तुम यहाँ? मैं अभी गिर गया, और मेरा फ़ोन ऊपर है।”",
+        "मैं उन्हें अस्पताल लेकर गई। “अच्छा हुआ कि आप इन्हें रात को ही लेकर आई हैं,” डॉक्टर ने मुझसे कहा। “ये दो दिन में घर जा सकते हैं।”",
+        "“मुझे पहले आना चाहिए था, पापा,” मैंने कहा।",
+        "“लेकिन अब तुम यहाँ हो,” पापा ने कहा। “बस, मेरे पास बैठो।”"
+      ],
+      "english": [
+        "Papa was downstairs, and there was something wrong with his leg. “Meera?” he said. “You're here? I just fell, and my phone is upstairs.”",
+        "I took him to the hospital. “It's a good thing you brought him tonight,” the doctor said to me. “He can go home in two days.”",
+        "“I should have come earlier, Papa,” I said.",
+        "“But you're here now,” said Papa. “Just sit with me.”"
+      ]
+    },
+    {
+      "id": "end_caller",
+      "text": [
+        "सुबह अस्पताल से फ़ोन आया। पापा रात को गिर गए थे। उस दूसरी मीरा ने मुझे सब बताया था, और मैं फिर भी घर पर ही रही!",
+        "मैं पूरे दिन पापा के पास थी। लेकिन वे बिल्कुल ठीक नहीं थे, और मुझे सुन नहीं सकते थे।",
+        "रात को मैंने अपने ही नंबर पर फ़ोन किया। और किसी ने जवाब दिया!",
+        "“मीरा, फ़ोन बंद मत करना,” मैंने कहा। “मैं तुम ही हूँ, लेकिन एक दिन आगे की। पापा को तुम्हारी मदद चाहिए।”"
+      ],
+      "english": [
+        "In the morning the hospital phoned. Papa had fallen at night. That other Meera had told me everything, and I had still stayed at home!",
+        "I was with Papa all day. But he wasn't well at all, and he couldn't hear me.",
+        "At night I phoned my own number. And somebody answered!",
+        "“Meera, don't hang up,” I said. “I'm you, but one day ahead. Papa needs your help.”"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,503 @@
+{
+  "language": "kor",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "4층",
+  "title_english": "The Fourth Floor",
+  "genre": "horror",
+  "names": [
+    "상호"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "엘리베이터"
+      ],
+      "english": "lift, elevator"
+    },
+    {
+      "forms": [
+        "4층",
+        "3층",
+        "5층"
+      ],
+      "english": "fourth floor (3층: third floor, 5층: fifth floor)"
+    },
+    {
+      "forms": [
+        "갔어요",
+        "가세요"
+      ],
+      "english": "went (가세요: please go)"
+    },
+    {
+      "forms": [
+        "올게요",
+        "올 거예요",
+        "왔네요"
+      ],
+      "english": "I’ll come (왔네요: you came!)"
+    },
+    {
+      "forms": [
+        "누구세요"
+      ],
+      "english": "who are you? who is it? (polite)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "오늘 밤 나는 혼자 엘리베이터에 있어요. 5층 우리 집에 가요.",
+        "여기에는 3층이 있어요. 5층도 있어요. 하지만 4층은 없어요.",
+        "그런데 지금 엘리베이터가 4층에 왔어요!",
+        "아무것도 안 보여요. 그런데 누가 말을 해요.",
+        "“저기요… 거기 누구 있어요? 누구세요?”"
+      ],
+      "english": [
+        "Tonight I'm alone in the lift. I'm going home, to the fifth floor.",
+        "There's a third floor here. There's a fifth floor too. But there's no fourth floor.",
+        "But now the lift has come to the fourth floor!",
+        "I can't see anything. But someone speaks.",
+        "“Excuse me… Is someone there? Who are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask who it is.",
+          "answers": [
+            "누구세요?"
+          ],
+          "to": "who0"
+        },
+        {
+          "english": "Say that you're here.",
+          "answers": [
+            "네, 여기 있어요.",
+            "저 여기 있어요.",
+            "네, 저 여기 있어요."
+          ],
+          "to": "here"
+        },
+        {
+          "english": "Phone home.",
+          "answers": [
+            "집에 전화해요.",
+            "집에 전화를 해요."
+          ],
+          "to": "phone"
+        }
+      ]
+    },
+    {
+      "id": "here",
+      "text": [
+        "“아, 사람이 왔어요! 감사합니다, 정말 감사합니다!”",
+        "이제 그 사람이 보여요. 어떤 아저씨예요. 4층에는 이 아저씨 혼자 있어요."
+      ],
+      "english": [
+        "“Ah, someone's come! Thank you, thank you so much!”",
+        "Now I can see him. It's some middle-aged man. He's alone on the fourth floor."
+      ],
+      "choices": [
+        {
+          "english": "Ask who he is.",
+          "answers": [
+            "누구세요?",
+            "아저씨는 누구세요?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Ask him what this place is.",
+          "answers": [
+            "여기는 어디예요?",
+            "여기가 어디예요?"
+          ],
+          "to": "where"
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "text": [
+        "하지만 전화가 안 돼요. 이제 그 사람이 보여요. 어떤 아저씨예요.",
+        "“여기서는 전화가 안 돼요. 저도 해 봤어요.”"
+      ],
+      "english": [
+        "But the phone doesn't work. Now I can see him. It's some middle-aged man.",
+        "“Phones don't work here. I've tried too.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask who he is.",
+          "answers": [
+            "누구세요?",
+            "아저씨는 누구세요?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Ask him what this place is.",
+          "answers": [
+            "여기는 어디예요?",
+            "여기가 어디예요?"
+          ],
+          "to": "where"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "“저는 상호예요. 3층 사람이에요. 그런데 저는 집에 못 가요.”",
+        "상호 씨는 정말 안 좋아 보여요."
+      ],
+      "english": [
+        "“I'm Sangho. I'm from the third floor. But I can't go home.”",
+        "Sangho really doesn't look well."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he can't go home.",
+          "answers": [
+            "왜 집에 못 가요?",
+            "왜 못 가요?"
+          ],
+          "to": "rule"
+        },
+        {
+          "english": "Ask him when he came here.",
+          "answers": [
+            "언제 왔어요?",
+            "언제 여기 왔어요?",
+            "여기 언제 왔어요?"
+          ],
+          "to": "when"
+        }
+      ]
+    },
+    {
+      "id": "who0",
+      "text": [
+        "이제 그 사람이 보여요. 어떤 아저씨예요. 4층에는 이 아저씨 혼자 있어요.",
+        "“저는 상호예요. 3층 사람이에요. 그런데 저는 집에 못 가요.”",
+        "상호 씨는 정말 안 좋아 보여요."
+      ],
+      "english": [
+        "Now I can see him. It's some middle-aged man. He's alone on the fourth floor.",
+        "“I'm Sangho. I'm from the third floor. But I can't go home.”",
+        "Sangho really doesn't look well."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he can't go home.",
+          "answers": [
+            "왜 집에 못 가요?",
+            "왜 못 가요?"
+          ],
+          "to": "rule"
+        },
+        {
+          "english": "Ask him when he came here.",
+          "answers": [
+            "언제 왔어요?",
+            "언제 여기 왔어요?",
+            "여기 언제 왔어요?"
+          ],
+          "to": "when"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "“여기는 4층이에요. 저는 상호예요. 3층 사람이에요. 그런데 저는 집에 못 가요.”",
+        "상호 씨는 정말 안 좋아 보여요."
+      ],
+      "english": [
+        "“This is the fourth floor. I'm Sangho. I'm from the third floor. But I can't go home.”",
+        "Sangho really doesn't look well."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he can't go home.",
+          "answers": [
+            "왜 집에 못 가요?",
+            "왜 못 가요?"
+          ],
+          "to": "rule"
+        },
+        {
+          "english": "Ask him when he came here.",
+          "answers": [
+            "언제 왔어요?",
+            "언제 여기 왔어요?",
+            "여기 언제 왔어요?"
+          ],
+          "to": "when"
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "text": [
+        "“저는 여기서 어떤 여자를 봤어요. 그 여자는 ‘잠깐만 여기 있어 주세요. 금방 올게요.’ 하고 집에 갔어요. 그런데 다시 안 왔어요.”",
+        "“4층에는 항상 누가 있어야 해요. 전에는 그 여자, 지금은 저예요. 그래서 저는 집에 못 가요.”",
+        "“그러니까 잠깐만 여기 있어 주세요. 저도 우리 아이를 보고 금방 올게요.”"
+      ],
+      "english": [
+        "“I saw a woman here. She said, ‘Please stay here for just a moment. I'll be right back,’ and went home. But she didn't come back.”",
+        "“Somebody always has to be on the fourth floor. Before it was that woman, and now it's me. So I can't go home.”",
+        "“So please stay here for just a moment. I'll see my child, and be right back too.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he'll really come back.",
+          "answers": [
+            "정말 다시 올 거예요?",
+            "진짜 다시 올 거예요?"
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Tell him to go home first.",
+          "answers": [
+            "먼저 집에 가세요.",
+            "그럼 먼저 가세요.",
+            "집에 먼저 가세요."
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Tell him that you have to go home too.",
+          "answers": [
+            "저도 집에 가야 해요.",
+            "저도 이제 집에 가야 해요.",
+            "하지만 저도 집에 가야 해요."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "when",
+      "text": [
+        "“몰라요. 여기는 항상 오늘 밤이에요.”",
+        "“저는 여기서 어떤 여자를 봤어요. 그 여자는 ‘잠깐만 여기 있어 주세요. 금방 올게요.’ 하고 집에 갔어요. 그런데 다시 안 왔어요.”",
+        "“4층에는 항상 누가 있어야 해요. 전에는 그 여자, 지금은 저예요. 그래서 저는 집에 못 가요.”",
+        "“그러니까 잠깐만 여기 있어 주세요. 저도 우리 아이를 보고 금방 올게요.”"
+      ],
+      "english": [
+        "“I don't know. Here it's always tonight.”",
+        "“I saw a woman here. She said, ‘Please stay here for just a moment. I'll be right back,’ and went home. But she didn't come back.”",
+        "“Somebody always has to be on the fourth floor. Before it was that woman, and now it's me. So I can't go home.”",
+        "“So please stay here for just a moment. I'll see my child, and be right back too.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he'll really come back.",
+          "answers": [
+            "정말 다시 올 거예요?",
+            "진짜 다시 올 거예요?"
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Tell him to go home first.",
+          "answers": [
+            "먼저 집에 가세요.",
+            "그럼 먼저 가세요.",
+            "집에 먼저 가세요."
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Tell him that you have to go home too.",
+          "answers": [
+            "저도 집에 가야 해요.",
+            "저도 이제 집에 가야 해요.",
+            "하지만 저도 집에 가야 해요."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "상호 씨는 이제 나를 안 봐요.",
+        "“…아뇨. 미안해요. 다시 안 올 거예요. 저는 여기가 너무 싫어요. 여기서 계속 혼자예요.”"
+      ],
+      "english": [
+        "Sangho isn't looking at me now.",
+        "“…No. I'm sorry. I won't come back. I hate it here so much. I'm always alone here.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest going together.",
+          "answers": [
+            "같이 가요.",
+            "그럼 같이 가요.",
+            "우리 같이 가요."
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell him you'll come again tomorrow.",
+          "answers": [
+            "내일 다시 올게요.",
+            "내일 또 올게요.",
+            "제가 내일 다시 올게요."
+          ],
+          "to": "friend"
+        },
+        {
+          "english": "Tell him that you have to go home too.",
+          "answers": [
+            "저도 집에 가야 해요.",
+            "저도 이제 집에 가야 해요.",
+            "하지만 저도 집에 가야 해요."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "상호 씨도 엘리베이터에 왔어요. 그런데 엘리베이터가 안 가요.",
+        "“우리 둘 다는 못 가요. 4층에는 항상 누가 있어야 해요.”"
+      ],
+      "english": [
+        "Sangho has come into the lift too. But the lift doesn't move.",
+        "“We can't both go. Somebody always has to be on the fourth floor.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you'll wait together in the lift, and see if it moves.",
+          "answers": [
+            "여기서 같이 기다려요.",
+            "같이 기다려요.",
+            "엘리베이터에서 같이 기다려요."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell him you'll come again tomorrow.",
+          "answers": [
+            "내일 다시 올게요.",
+            "내일 또 올게요.",
+            "제가 내일 다시 올게요."
+          ],
+          "to": "friend2"
+        },
+        {
+          "english": "Tell him that you have to go home too.",
+          "answers": [
+            "저도 집에 가야 해요.",
+            "저도 이제 집에 가야 해요.",
+            "하지만 저도 집에 가야 해요."
+          ],
+          "to": "leave2"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "“안 돼요! 제발!”",
+        "하지만 엘리베이터가 가요. 이제 5층이에요. 나는 빨리 집에 가요.",
+        "이제 나는 그 엘리베이터가 싫어요. 상호 씨는 아직도 4층에 있어요. 거기서 다른 사람을 기다려요."
+      ],
+      "english": [
+        "“No! Please!”",
+        "But the lift goes. Now it's the fifth floor. I hurry home.",
+        "Now I hate that lift. Sangho is still on the fourth floor. He's waiting there for somebody else."
+      ]
+    },
+    {
+      "id": "leave2",
+      "text": [
+        "“네, 알아요. 먼저 가세요.”",
+        "상호 씨는 이제 4층에 있어요. 엘리베이터에는 나 혼자 있어요. 그래서 엘리베이터가 가요. 벌써 5층이에요.",
+        "나는 집에 왔어요. 하지만 상호 씨는 아직도 4층에 있어요. 거기서 다른 사람을 기다려요."
+      ],
+      "english": [
+        "“Yes, I know. You go first.”",
+        "Sangho is on the fourth floor now. I'm alone in the lift. So the lift moves. It's already the fifth floor.",
+        "I've come home. But Sangho is still on the fourth floor. He's waiting there for somebody else."
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "“정말요? 고마워요. 정말 고마워요!”",
+        "상호 씨는 엘리베이터로 집에 갔어요. 이제 4층에는 나 혼자 있어요.",
+        "나는 기다려요. 계속 기다려요. 하지만 상호 씨는 안 와요.",
+        "그런데 엘리베이터가 또 왔어요! 엘리베이터에 어떤 할머니가 있어요. 나도 이제 집에 가야 해요.",
+        "“할머니, 잠깐만 여기 있어 주세요. 금방 올게요.”"
+      ],
+      "english": [
+        "“Really? Thank you. Thank you so much!”",
+        "Sangho went home in the lift. Now I'm alone on the fourth floor.",
+        "I wait. I keep waiting. But Sangho doesn't come.",
+        "But the lift has come again! There's an old lady in the lift. I have to go home now too.",
+        "“Ma'am, please stay here for just a moment. I'll be right back.”"
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "우리는 엘리베이터에서 같이 기다려요. 그리고… 엘리베이터가 가요!",
+        "“이제 우리 둘 다 집에 가요!”",
+        "하지만 여기는 3층이 아니에요. 5층도 아니에요. 또 4층이에요.",
+        "그리고 엘리베이터는 이제 안 가요. 우리는 둘 다 계속 4층에 있어요. 아무도 집에 못 가요."
+      ],
+      "english": [
+        "We wait together in the lift. And… the lift moves!",
+        "“Now we're both going home!”",
+        "But this isn't the third floor. It isn't the fifth floor either. It's the fourth floor again.",
+        "And now the lift doesn't move any more. We're both still on the fourth floor. Nobody can go home."
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "“정말요? 꼭 다시 와 주세요.”",
+        "상호 씨는 4층에 있어요. 나는 5층 우리 집에 갔어요.",
+        "하지만 나는 정말 다시 엘리베이터에 왔어요. 그리고 엘리베이터가 또 4층에 왔어요!",
+        "“진짜 왔네요!”",
+        "“네. 같이 얘기를 좀 해요.”",
+        "상호 씨는 아직 집에 못 가요. 하지만 이제 혼자가 아니에요. 나는 내일도 여기에 와요."
+      ],
+      "english": [
+        "“Really? Please be sure to come back.”",
+        "Sangho stays on the fourth floor. I went to my home on the fifth floor.",
+        "But I really did come back to the lift. And it has come to the fourth floor again!",
+        "“You really came!”",
+        "“Yes. Let's talk for a bit.”",
+        "Sangho still can't go home. But he isn't alone any more. I'm coming here tomorrow too."
+      ]
+    },
+    {
+      "id": "friend2",
+      "text": [
+        "“정말요? 꼭 다시 와 주세요.”",
+        "상호 씨는 이제 4층에 있어요. 엘리베이터에는 나 혼자 있어요. 엘리베이터가 다시 가요. 나는 집에 갔어요.",
+        "하지만 나는 정말 다시 엘리베이터에 왔어요. 그리고 엘리베이터가 또 4층에 왔어요!",
+        "“진짜 왔네요!”",
+        "“네. 같이 얘기를 좀 해요.”",
+        "상호 씨는 아직 집에 못 가요. 하지만 이제 혼자가 아니에요. 나는 내일도 여기에 와요."
+      ],
+      "english": [
+        "“Really? Please be sure to come back.”",
+        "Sangho is on the fourth floor now. I'm alone in the lift. The lift moves again. I went home.",
+        "But I really did come back to the lift. And it has come to the fourth floor again!",
+        "“You really came!”",
+        "“Yes. Let's talk for a bit.”",
+        "Sangho still can't go home. But he isn't alone any more. I'm coming here tomorrow too."
+      ]
+    }
+  ]
+}

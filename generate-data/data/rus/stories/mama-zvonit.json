@@ -1,0 +1,428 @@
+{
+  "language": "rus",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "Мама звонит",
+  "title_english": "Mum's Calling",
+  "genre": "romance",
+  "names": [
+    "Юля",
+    "Юлей"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "звонит"
+      ],
+      "english": "is calling (on the phone)"
+    },
+    {
+      "forms": [
+        "свидание"
+      ],
+      "english": "date (a romantic one)"
+    },
+    {
+      "forms": [
+        "нравится",
+        "нравишься",
+        "нравлюсь"
+      ],
+      "english": "like (it pleases)"
+    },
+    {
+      "forms": [
+        "говорит"
+      ],
+      "english": "says"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Сегодня у меня свидание с Юлей. Она мне очень нравится, но я ей этого ещё не сказал.",
+        "Юля уже здесь, со мной. А мне звонит мама. Я сказал ей, что у меня свидание, и теперь она звонит и звонит!",
+        "— Тебе мама звонит, — говорит Юля."
+      ],
+      "english": [
+        "Today I have a date with Yulia. I like her very much, but I haven't told her that yet.",
+        "Yulia is already here with me. And my mum is calling me. I told her that I have a date, and now she's calling and calling!",
+        "“Your mum's calling you,” says Yulia."
+      ],
+      "choices": [
+        {
+          "english": "Answer the phone: it's your mum.",
+          "answers": [
+            "Привет, мама!",
+            "Мама, привет!",
+            "Да, мама, привет!",
+            "Да, мама?"
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Tell Yulia that you don't want to talk to your mum right now.",
+          "answers": [
+            "Я не хочу сейчас с ней говорить.",
+            "Я сейчас не хочу с ней говорить.",
+            "Сейчас я не хочу с ней говорить.",
+            "Я не хочу говорить с ней сейчас."
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "later",
+      "text": [
+        "— Ладно, — говорит Юля.",
+        "Но мама снова звонит. И снова!",
+        "— Может быть, ей что-то нужно? — говорит Юля."
+      ],
+      "english": [
+        "“All right,” says Yulia.",
+        "But Mum calls again. And again!",
+        "“Maybe she needs something?” says Yulia."
+      ],
+      "choices": [
+        {
+          "english": "Answer the phone: it's your mum.",
+          "answers": [
+            "Привет, мама!",
+            "Мама, привет!",
+            "Да, мама, привет!",
+            "Да, мама?"
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Tell Yulia no, she's always like this.",
+          "answers": [
+            "Нет, она всегда так.",
+            "Она всегда так."
+          ],
+          "to": "always"
+        }
+      ]
+    },
+    {
+      "id": "always",
+      "text": [
+        "— Всегда? — говорит Юля.",
+        "— Да. Она звонит всегда, когда я не дома.",
+        "Мама снова звонит.",
+        "— Я могу ей сказать, что ты со мной, — говорит Юля. — Можно?"
+      ],
+      "english": [
+        "“Always?” says Yulia.",
+        "“Yes. She calls whenever I'm not at home.”",
+        "Mum's calling again.",
+        "“I can tell her that you're with me,” says Yulia. “Is that OK?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Yulia yes, she can.",
+          "answers": [
+            "Да, можно.",
+            "Можно.",
+            "Да, пожалуйста.",
+            "Да, конечно.",
+            "Конечно, можно."
+          ],
+          "to": "ytalk"
+        },
+        {
+          "english": "Tell her no, you'll do it yourself.",
+          "answers": [
+            "Нет, я сам.",
+            "Не надо, я сам.",
+            "Я сам."
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "— Ну как свидание? — говорит мама. — Как Юля? Она тебе нравится?",
+        "Это говорит мама, но Юля тоже здесь!",
+        "— Ну как, я тебе нравлюсь? — говорит мне Юля."
+      ],
+      "english": [
+        "“So how's the date?” says Mum. “How's Yulia? Do you like her?”",
+        "That's Mum talking, but Yulia is here too!",
+        "“Well, do you like me?” Yulia says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell your mum yes, you like her very much.",
+          "answers": [
+            "Да, она мне очень нравится.",
+            "Она мне очень нравится.",
+            "Да, мама, она мне очень нравится.",
+            "Да, очень нравится.",
+            "Да, Юля мне очень нравится."
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Tell your mum that Yulia is here with you.",
+          "answers": [
+            "Мама, Юля здесь, со мной.",
+            "Юля здесь, со мной.",
+            "Мама, она здесь, со мной!",
+            "Мама, Юля здесь!",
+            "Мама, она здесь!",
+            "Она здесь, со мной."
+          ],
+          "to": "here"
+        },
+        {
+          "english": "Tell your mum that you can't talk now.",
+          "answers": [
+            "Сейчас я не могу говорить.",
+            "Я не могу сейчас говорить.",
+            "Мама, я не могу сейчас говорить.",
+            "Мама, сейчас я не могу говорить."
+          ],
+          "to": "cut"
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "— А ей ты это сказал? — говорит мама.",
+        "— Теперь да! — говорит Юля.",
+        "— О! Это Юля? Юля, а он тебе нравится?"
+      ],
+      "english": [
+        "“And have you told her that?” says Mum.",
+        "“He has now!” says Yulia.",
+        "“Oh! Is that Yulia? Yulia, do you like him?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Yulia if she likes you.",
+          "answers": [
+            "Юля, я тебе нравлюсь?",
+            "Я тебе нравлюсь?",
+            "А я тебе нравлюсь?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell your mum to stop.",
+          "answers": [
+            "Мама, не надо!",
+            "Не надо, мама!",
+            "Мама, пожалуйста, не надо!"
+          ],
+          "to": "stop"
+        }
+      ]
+    },
+    {
+      "id": "here",
+      "text": [
+        "— Она здесь? О нет! Это было только для тебя! — говорит мама. — Тогда потом!",
+        "— Ну так что? — говорит Юля. — Нравлюсь я тебе или нет?"
+      ],
+      "english": [
+        "“She's here? Oh no! That was only meant for you!” says Mum. “Later, then!”",
+        "“Well?” says Yulia. “Do you like me or not?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Yulia that you like her very much.",
+          "answers": [
+            "Ты мне очень нравишься.",
+            "Да, ты мне очень нравишься.",
+            "Да, очень нравишься.",
+            "Очень нравишься."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell Yulia that you don't know.",
+          "answers": [
+            "Не знаю.",
+            "Я не знаю.",
+            "Я ещё не знаю."
+          ],
+          "to": "gone"
+        }
+      ]
+    },
+    {
+      "id": "cut",
+      "text": [
+        "— Ладно, — говорит мама. — Тогда потом.",
+        "— Почему ты ей ничего не сказал? — говорит Юля. — Я тебе не нравлюсь?"
+      ],
+      "english": [
+        "“All right,” says Mum. “Later, then.”",
+        "“Why didn't you tell her anything?” says Yulia. “Don't you like me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Yulia that you do: you like her very much.",
+          "answers": [
+            "Ты мне очень нравишься.",
+            "Нет, ты мне очень нравишься.",
+            "Ты мне нравишься, очень!",
+            "Нравишься! Очень!"
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell Yulia that you don't know.",
+          "answers": [
+            "Не знаю.",
+            "Я не знаю.",
+            "Я ещё не знаю."
+          ],
+          "to": "gone"
+        }
+      ]
+    },
+    {
+      "id": "ytalk",
+      "text": [
+        "— Это Юля, — говорит она. — Да, он здесь, со мной… Что? Не знаю. Сейчас…",
+        "А потом она говорит мне:",
+        "— Что мне ей сказать? Нравлюсь я тебе или нет?"
+      ],
+      "english": [
+        "“This is Yulia,” she says. “Yes, he's here with me… What? I don't know. Just a moment…”",
+        "And then she says to me:",
+        "“What should I tell her? Do you like me or not?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Yulia that you like her very much.",
+          "answers": [
+            "Ты мне очень нравишься.",
+            "Да, ты мне очень нравишься.",
+            "Да, очень нравишься.",
+            "Очень нравишься."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell Yulia that you don't know.",
+          "answers": [
+            "Не знаю.",
+            "Я не знаю.",
+            "Я ещё не знаю."
+          ],
+          "to": "gone2"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "— Да, — говорит Юля. — Ты мне очень нравишься.",
+        "— И мне он очень нравится! — говорит мама.",
+        "— Мама!",
+        "— Ладно, ладно! Я больше не буду.",
+        "Теперь здесь только мы с Юлей."
+      ],
+      "english": [
+        "“Yes,” says Yulia. “I like you very much.”",
+        "“I like him very much too!” says Mum.",
+        "“Mum!”",
+        "“All right, all right! I'll stop.”",
+        "Now it's just Yulia and me here."
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "— Ладно, — говорит мама. — Тогда завтра!",
+        "И больше она сегодня не звонит.",
+        "— А мне она нравится, — говорит Юля.",
+        "— Мама?",
+        "— Да. И ты тоже."
+      ],
+      "english": [
+        "“All right,” says Mum. “Tomorrow, then!”",
+        "And she doesn't call again today.",
+        "“Well, I like her,” says Yulia.",
+        "“Mum?”",
+        "“Yes. And you too.”"
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "— И ты мне, — говорит Юля.",
+        "А мама снова звонит!",
+        "— Теперь ты можешь ей это сказать, — говорит Юля.",
+        "— Да, мама. Юля мне очень нравится. И я ей тоже!"
+      ],
+      "english": [
+        "“I like you too,” says Yulia.",
+        "And Mum's calling again!",
+        "“Now you can tell her,” says Yulia.",
+        "“Yes, Mum. I like Yulia very much. And she likes me too!”"
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "— Да! — говорит ей Юля. — Он сказал, что да!",
+        "А потом:",
+        "— Мне? Да, он мне тоже очень нравится.",
+        "Теперь мама больше не звонит. А у нас с Юлей свидание!"
+      ],
+      "english": [
+        "“Yes!” Yulia tells her. “He said yes!”",
+        "And then:",
+        "“Me? Yes, I like him very much too.”",
+        "Now Mum isn't calling any more. And Yulia and I have our date!"
+      ]
+    },
+    {
+      "id": "gone",
+      "text": [
+        "— «Не знаю»? — говорит Юля. — Тогда мне лучше домой.",
+        "И вот её уже нет. А мама снова звонит.",
+        "— Ну как свидание?",
+        "— Её здесь уже нет. Она мне очень нравится, но я ей этого не сказал.",
+        "— Тогда тебе нужно сказать это ей, а не мне!"
+      ],
+      "english": [
+        "“‘I don't know’?” says Yulia. “Then I'd better go home.”",
+        "And now she's gone. And Mum's calling again.",
+        "“So how's the date?”",
+        "“She isn't here any more. I like her very much, but I didn't tell her.”",
+        "“Then you need to say it to her, not to me!”"
+      ]
+    },
+    {
+      "id": "gone2",
+      "text": [
+        "— Он сказал: «Не знаю», — говорит ей Юля.",
+        "А потом мне:",
+        "— Мне лучше домой.",
+        "И вот её уже нет. А мама говорит:",
+        "— Почему ты так сказал? Она тебе не нравится?",
+        "— Нравится! Очень!",
+        "— Тогда тебе нужно сказать это ей, а не мне!"
+      ],
+      "english": [
+        "“He said, ‘I don't know,’” Yulia tells her.",
+        "And then to me:",
+        "“I'd better go home.”",
+        "And now she's gone. And Mum says:",
+        "“Why did you say that? Don't you like her?”",
+        "“I do! Very much!”",
+        "“Then you need to say it to her, not to me!”"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,601 @@
+{
+  "language": "fra",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "Le photomaton",
+  "title_english": "The Photo Booth",
+  "genre": "science fiction",
+  "names": [
+    "Nadia"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "photo",
+        "photos"
+      ],
+      "english": "photo"
+    },
+    {
+      "forms": [
+        "photomaton"
+      ],
+      "english": "photo booth"
+    },
+    {
+      "forms": [
+        "ans"
+      ],
+      "english": "years"
+    },
+    {
+      "forms": [
+        "changent",
+        "change",
+        "changé"
+      ],
+      "english": "change"
+    },
+    {
+      "forms": [
+        "sort"
+      ],
+      "english": "comes out"
+    },
+    {
+      "forms": [
+        "tombe"
+      ],
+      "english": "falls"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Demain, je vais commencer à travailler à l'hôpital, et il me faut une photo de moi.",
+        "Il y a un photomaton là-bas, à l'hôpital. Alors, je vais dans le photomaton, et puis j'attends mes photos.",
+        "Voilà, il y en a quatre. C'est moi. Mais sur ces photos, je suis plus vieux !",
+        "Et il y a une femme et un enfant avec moi. Sous les photos, il est écrit : « Vous, dans cinq ans ».",
+        "Je ne connais pas la femme. Et chez moi, je suis tout seul !"
+      ],
+      "english": [
+        "Tomorrow I'm going to start working at the hospital, and I need a photo of myself.",
+        "There's a photo booth there, at the hospital. So I go into the photo booth, and then I wait for my photos.",
+        "Here they are, there are four of them. It's me. But in these photos, I'm older!",
+        "And there are a woman and a child with me. Under the photos, it says: “You, in five years.”",
+        "I don't know the woman. And at home, I'm all alone!"
+      ],
+      "choices": [
+        {
+          "english": "Say that it isn't you.",
+          "answers": [
+            "Ce n'est pas moi.",
+            "C'est pas moi.",
+            "Ça ne peut pas être moi."
+          ],
+          "to": "out"
+        },
+        {
+          "english": "Do it one more time.",
+          "answers": [
+            "Encore une fois.",
+            "Je veux le faire encore une fois."
+          ],
+          "to": "again"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "J'attends encore, et voilà : quatre photos. C'est toujours moi, dans cinq ans.",
+        "La femme et l'enfant sont là aussi. On est à la maison, tous les trois, et on a l'air très heureux."
+      ],
+      "english": [
+        "I wait again, and here they are: four photos. It's still me, in five years.",
+        "The woman and the child are there too. We're at home, all three of us, and we look very happy."
+      ],
+      "choices": [
+        {
+          "english": "Say that it scares you.",
+          "answers": [
+            "Ça me fait peur.",
+            "J'ai peur."
+          ],
+          "to": "out"
+        },
+        {
+          "english": "Say that you want to know who she is.",
+          "answers": [
+            "Je veux savoir qui elle est.",
+            "Je veux savoir qui c'est."
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "Mais dehors, devant le photomaton, il y a quelqu'un. C'est elle ! C'est la femme des photos !",
+        "— Bonjour, me dit-elle. Je peux y aller ? Il me faut une photo. Demain, je vais commencer à travailler ici.",
+        "Elle ne sait pas qui je suis. Et elle n'a pas vu mes photos."
+      ],
+      "english": [
+        "But outside, in front of the photo booth, there's somebody. It's her! It's the woman in the photos!",
+        "“Hello,” she says to me. “Can I go in? I need a photo. Tomorrow I'm going to start working here.”",
+        "She doesn't know who I am. And she hasn't seen my photos."
+      ],
+      "choices": [
+        {
+          "english": "Show her the photos: it's her.",
+          "answers": [
+            "Regardez, c'est vous !",
+            "Regardez ces photos, c'est vous !"
+          ],
+          "to": "show"
+        },
+        {
+          "english": "Tell her that you're going to work here too.",
+          "answers": [
+            "Moi aussi, je vais travailler ici."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Tell her that you have to leave.",
+          "answers": [
+            "Je dois y aller.",
+            "Je dois partir."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "— D'accord. Au revoir, me dit-elle.",
+        "Chez moi, je regarde encore les photos. Elles ont changé ! Dans cinq ans, je suis toujours là. Mais la femme n'est plus là, et l'enfant non plus.",
+        "Alors, je comprends. J'ai dit au revoir à la femme, et ça change ma vie. Et quand ma vie change, les photos changent aussi."
+      ],
+      "english": [
+        "“All right. Goodbye,” she says to me.",
+        "At home, I look at the photos again. They've changed! In five years, I'm still there. But the woman isn't there anymore, and neither is the child.",
+        "Then I understand. I said goodbye to the woman, and that changes my life. And when my life changes, the photos change too."
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to talk to her.",
+          "answers": [
+            "Je veux lui parler.",
+            "Moi, je veux lui parler."
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Say that you're fine all alone.",
+          "answers": [
+            "Je suis bien tout seul.",
+            "Moi, je suis bien tout seul."
+          ],
+          "to": "endalone"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "Je vais très vite à l'hôpital. Elle est encore là, devant le photomaton. Elle regarde ses photos à elle, encore et encore.",
+        "— Regardez ! me dit-elle. C'est moi, dans cinq ans. J'étais toute seule sur ces photos. Et maintenant que vous êtes là, vous êtes aussi sur les photos ! Et il y a un enfant avec nous !",
+        "— Oui, je sais. J'ai des photos, moi aussi, et vous êtes avec moi. Quand on fait autre chose, les photos changent.",
+        "— Alors, il faut qu'on se parle, me dit-elle. Moi, c'est Nadia. On peut se dire « tu », non ?"
+      ],
+      "english": [
+        "I go to the hospital, very fast. She's still there, in front of the photo booth. She's looking at her own photos, again and again.",
+        "“Look!” she says to me. “It's me, in five years. I was all alone in these photos. And now that you're here, you're in the photos too! And there's a child with us!”",
+        "“Yes, I know. I have photos too, and you're with me. When we do something else, the photos change.”",
+        "“Then we have to talk,” she says to me. “I'm Nadia. We can say 'tu' to each other, can't we?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to be with her.",
+          "answers": [
+            "Je veux être avec toi."
+          ],
+          "to": "endtogether"
+        },
+        {
+          "english": "Tell her that you don't want to see these photos anymore.",
+          "answers": [
+            "Je ne veux plus voir ces photos.",
+            "Moi, je ne veux plus voir ces photos."
+          ],
+          "to": "endnophotos"
+        },
+        {
+          "english": "Tell her that children scare you.",
+          "answers": [
+            "Les enfants, ça me fait peur.",
+            "Ça me fait peur, les enfants."
+          ],
+          "to": "endfriends"
+        }
+      ]
+    },
+    {
+      "id": "show",
+      "text": [
+        "— C'est quoi, ça ? me dit-elle. Je ne vous connais pas !",
+        "— Moi non plus, je ne vous connais pas. Mais regardez, c'est écrit : « Vous, dans cinq ans ».",
+        "— Et l'enfant, c'est qui ?",
+        "— Je crois que vous êtes sa mère. Et moi, je suis son père.",
+        "— Quoi ? Vous et moi ? Ça me fait peur, me dit-elle."
+      ],
+      "english": [
+        "“What's this?” she says to me. “I don't know you!”",
+        "“I don't know you either. But look, it says: 'You, in five years.'”",
+        "“And the child, who is it?”",
+        "“I think you're the child's mother. And I'm the father.”",
+        "“What? You and me? That scares me,” she says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to go into the photo booth too.",
+          "answers": [
+            "Allez dans le photomaton, vous aussi.",
+            "Allez-y, vous aussi."
+          ],
+          "to": "hers"
+        },
+        {
+          "english": "Tell her that you're sorry, and that you have to leave.",
+          "answers": [
+            "Je suis désolé, je dois partir.",
+            "Je suis désolé, je dois y aller."
+          ],
+          "to": "leaveshow"
+        }
+      ]
+    },
+    {
+      "id": "leaveshow",
+      "text": [
+        "— D'accord. Au revoir, me dit-elle.",
+        "Chez moi, je regarde encore les photos. Elles ont changé ! Dans cinq ans, je suis toujours là. Mais la femme n'est plus là, et l'enfant non plus.",
+        "Alors, je comprends. J'ai dit au revoir à la femme, et ça change ma vie. Et quand ma vie change, les photos changent aussi."
+      ],
+      "english": [
+        "“All right. Goodbye,” she says to me.",
+        "At home, I look at the photos again. They've changed! In five years, I'm still there. But the woman isn't there anymore, and neither is the child.",
+        "Then I understand. I said goodbye to the woman, and that changes my life. And when my life changes, the photos change too."
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to talk to her.",
+          "answers": [
+            "Je veux lui parler.",
+            "Moi, je veux lui parler."
+          ],
+          "to": "backshow"
+        },
+        {
+          "english": "Say that you're fine all alone.",
+          "answers": [
+            "Je suis bien tout seul.",
+            "Moi, je suis bien tout seul."
+          ],
+          "to": "endalone"
+        }
+      ]
+    },
+    {
+      "id": "backshow",
+      "text": [
+        "Je vais très vite à l'hôpital. Elle est encore là, devant le photomaton. Elle a des photos à la main, elle aussi.",
+        "— Vous m'avez dit la vérité ! me dit-elle. C'est moi, dans cinq ans. J'étais toute seule sur ces photos. Et maintenant que vous êtes là, il y a vous et l'enfant avec moi !",
+        "— Oui. Quand on fait autre chose, les photos changent.",
+        "— Alors, il faut qu'on se parle, me dit-elle. Moi, c'est Nadia. On peut se dire « tu », non ?"
+      ],
+      "english": [
+        "I go to the hospital, very fast. She's still there, in front of the photo booth. She has photos in her hand too.",
+        "“You told me the truth!” she says to me. “It's me, in five years. I was all alone in these photos. And now that you're here, you and the child are with me!”",
+        "“Yes. When we do something else, the photos change.”",
+        "“Then we have to talk,” she says to me. “I'm Nadia. We can say 'tu' to each other, can't we?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to be with her.",
+          "answers": [
+            "Je veux être avec toi."
+          ],
+          "to": "endtogether"
+        },
+        {
+          "english": "Tell her that you don't want to see these photos anymore.",
+          "answers": [
+            "Je ne veux plus voir ces photos.",
+            "Moi, je ne veux plus voir ces photos."
+          ],
+          "to": "endnophotos"
+        },
+        {
+          "english": "Tell her that children scare you.",
+          "answers": [
+            "Les enfants, ça me fait peur.",
+            "Ça me fait peur, les enfants."
+          ],
+          "to": "endfriends"
+        }
+      ]
+    },
+    {
+      "id": "hers",
+      "text": [
+        "Elle va dans le photomaton, et je l'attends. Puis elle sort, elle aussi, avec quatre photos.",
+        "— Regardez, me dit-elle. C'est moi, dans cinq ans. Et vous êtes là, avec l'enfant.",
+        "— Alors, c'est vrai.",
+        "— Je crois que oui. Moi, c'est Nadia. On peut se dire « tu », non ?"
+      ],
+      "english": [
+        "She goes into the photo booth, and I wait for her. Then she comes out too, with four photos.",
+        "“Look,” she says to me. “It's me, in five years. And you're there, with the child.”",
+        "“Then it's true.”",
+        "“I think so. I'm Nadia. We can say 'tu' to each other, can't we?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to be with her.",
+          "answers": [
+            "Je veux être avec toi."
+          ],
+          "to": "endtogether"
+        },
+        {
+          "english": "Tell her that you don't want to see these photos anymore.",
+          "answers": [
+            "Je ne veux plus voir ces photos.",
+            "Moi, je ne veux plus voir ces photos."
+          ],
+          "to": "endnophotos"
+        },
+        {
+          "english": "Tell her that children scare you.",
+          "answers": [
+            "Les enfants, ça me fait peur.",
+            "Ça me fait peur, les enfants."
+          ],
+          "to": "endfriends"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "— C'est vrai ? Alors, on peut se dire « tu », non ? Moi, c'est Nadia. Et toi, tu as fait tes photos ?"
+      ],
+      "english": [
+        "“Really? Then we can say 'tu' to each other, can't we? I'm Nadia. And you, did you take your photos?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, and that it's her and you.",
+          "answers": [
+            "Oui. Regarde, c'est toi et moi.",
+            "Oui, regarde, c'est toi et moi !"
+          ],
+          "to": "showtu"
+        },
+        {
+          "english": "Tell her no, not yet.",
+          "answers": [
+            "Non, pas encore.",
+            "Pas encore."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "showtu",
+      "text": [
+        "Nadia regarde les photos.",
+        "— C'est moi ! me dit-elle. C'est vraiment moi, dans cinq ans ! Mais je ne te connais pas. Et l'enfant, c'est qui ?",
+        "— Je crois que tu es sa mère. Et moi, je suis son père.",
+        "— Attends-moi ici. Je veux voir ça, moi aussi.",
+        "Elle va dans le photomaton. Puis elle sort, elle aussi, avec quatre photos.",
+        "— Il y a moi, il y a toi, et il y a l'enfant, me dit-elle. Alors, c'est vrai. Qu'est-ce qu'on fait ?"
+      ],
+      "english": [
+        "Nadia looks at the photos.",
+        "“It's me!” she says to me. “It's really me, in five years! But I don't know you. And the child, who is it?”",
+        "“I think you're the child's mother. And I'm the father.”",
+        "“Wait for me here. I want to see this too.”",
+        "She goes into the photo booth. Then she comes out too, with four photos.",
+        "“There's me, there's you, and there's the child,” she says to me. “Then it's true. What do we do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to be with her.",
+          "answers": [
+            "Je veux être avec toi."
+          ],
+          "to": "endtogether"
+        },
+        {
+          "english": "Tell her that you don't want to see these photos anymore.",
+          "answers": [
+            "Je ne veux plus voir ces photos.",
+            "Moi, je ne veux plus voir ces photos."
+          ],
+          "to": "endnophotos"
+        },
+        {
+          "english": "Tell her that children scare you.",
+          "answers": [
+            "Les enfants, ça me fait peur.",
+            "Ça me fait peur, les enfants."
+          ],
+          "to": "endfriends"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "Nadia va dans le photomaton, et je l'attends. Puis elle sort, elle aussi, avec quatre photos.",
+        "— Regarde ça ! me dit-elle. C'est moi, dans cinq ans. Et il y a un enfant avec moi, et un homme. L'homme, c'est toi !",
+        "— Moi ?",
+        "— Oui, toi ! Tu sais pourquoi ?"
+      ],
+      "english": [
+        "Nadia goes into the photo booth, and I wait for her. Then she comes out too, with four photos.",
+        "“Look at this!” she says to me. “It's me, in five years. And there's a child with me, and a man. The man is you!”",
+        "“Me?”",
+        "“Yes, you! Do you know why?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you have photos too.",
+          "answers": [
+            "J'ai des photos, moi aussi.",
+            "Moi aussi, j'ai des photos."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her that you don't know anything.",
+          "answers": [
+            "Je ne sais rien.",
+            "Non, je ne sais rien."
+          ],
+          "to": "endlie"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "Nadia regarde mes photos.",
+        "— C'est nous, me dit-elle. Pourquoi tu n'as rien dit avant ?",
+        "— Je ne te connais pas, et j'ai eu peur.",
+        "— Moi aussi, j'ai peur, me dit Nadia. Mais maintenant, tu dois toujours me dire la vérité. Alors, qu'est-ce qu'on fait ?"
+      ],
+      "english": [
+        "Nadia looks at my photos.",
+        "“It's us,” she says to me. “Why didn't you say anything before?”",
+        "“I don't know you, and I got scared.”",
+        "“I'm scared too,” Nadia says to me. “But from now on, you always have to tell me the truth. So, what do we do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to be with her.",
+          "answers": [
+            "Je veux être avec toi."
+          ],
+          "to": "endtogether"
+        },
+        {
+          "english": "Tell her that you don't want to see these photos anymore.",
+          "answers": [
+            "Je ne veux plus voir ces photos.",
+            "Moi, je ne veux plus voir ces photos."
+          ],
+          "to": "endnophotos"
+        },
+        {
+          "english": "Tell her that children scare you.",
+          "answers": [
+            "Les enfants, ça me fait peur.",
+            "Ça me fait peur, les enfants."
+          ],
+          "to": "endfriends"
+        }
+      ]
+    },
+    {
+      "id": "endlie",
+      "text": [
+        "Et là, quelque chose tombe. Ce sont mes photos ! Nadia les regarde.",
+        "— Et ça, c'est quoi ? me dit-elle. C'est moi, avec toi ! Pourquoi tu n'as rien dit ?",
+        "Puis elle regarde encore ses photos à elle.",
+        "— Elles ont changé, me dit-elle. Dans cinq ans, il y a un homme avec moi, et ce n'est pas toi.",
+        "— Mais pourquoi ?",
+        "— Parce que je ne veux pas vivre avec un homme qui ne me dit pas la vérité. Au revoir."
+      ],
+      "english": [
+        "And then something falls. It's my photos! Nadia looks at them.",
+        "“And what's this?” she says to me. “It's me, with you! Why didn't you say anything?”",
+        "Then she looks at her own photos again.",
+        "“They've changed,” she says to me. “In five years, there's a man with me, and it isn't you.”",
+        "“But why?”",
+        "“Because I don't want to live with a man who doesn't tell me the truth. Goodbye.”"
+      ]
+    },
+    {
+      "id": "endalone",
+      "text": [
+        "Cinq ans après, je suis toujours à l'hôpital, et la femme aussi. Elle est souvent avec un homme et un enfant que je ne connais pas.",
+        "On se dit bonjour, elle et moi, et c'est tout.",
+        "Moi, je suis tout seul à la maison, comme sur mes photos. Je fais ce que je veux, quand je veux. Et je suis heureux comme ça."
+      ],
+      "english": [
+        "Five years later, I'm still at the hospital, and so is the woman. She's often with a man and a child that I don't know.",
+        "We say hello to each other, she and I, and that's all.",
+        "I'm all alone at home, like in my photos. I do what I want, when I want. And I'm happy like that."
+      ]
+    },
+    {
+      "id": "endtogether",
+      "text": [
+        "— Alors, viens, me dit Nadia. On va manger, et tu vas me dire qui tu es.",
+        "On va manger, et on parle beaucoup. Et le jour d'après, on se parle encore.",
+        "Cinq ans après, Nadia et moi, on est encore devant le photomaton de l'hôpital. L'enfant des photos est avec nous, et il veut une photo, lui aussi.",
+        "— Regarde ces photos ! me dit Nadia. On a déjà vu ça, non ?",
+        "Oui, on a déjà vu ça, il y a cinq ans. Mais aujourd'hui, sous les photos, il est écrit : « Vous, maintenant »."
+      ],
+      "english": [
+        "“Then come on,” Nadia says to me. “We're going to eat, and you're going to tell me who you are.”",
+        "We go and eat, and we talk a lot. And the day after, we talk again.",
+        "Five years later, Nadia and I are in front of the hospital's photo booth again. The child from the photos is with us, and he wants a photo too.",
+        "“Look at these photos!” Nadia says to me. “We've seen this before, haven't we?”",
+        "Yes, we've seen this before, five years ago. But today, under the photos, it says: “You, now.”"
+      ]
+    },
+    {
+      "id": "endnophotos",
+      "text": [
+        "— Moi non plus, me dit Nadia. Je veux vivre ma vie. Je ne veux pas la voir sur une photo.",
+        "Alors, on ne les regarde plus. Tous les jours, je vois Nadia à l'hôpital, et on se parle beaucoup.",
+        "Un jour, elle me dit :",
+        "— Tu veux aller manger avec moi, ce soir ?",
+        "— C'est pour faire comme sur les photos ?",
+        "— Mais non ! C'est parce que j'aime être avec toi."
+      ],
+      "english": [
+        "“Neither do I,” Nadia says to me. “I want to live my life. I don't want to see it in a photo.”",
+        "So we don't look at them anymore. Every day, I see Nadia at the hospital, and we talk a lot.",
+        "One day, she says to me:",
+        "“Do you want to go and eat with me tonight?”",
+        "“Is it to do the same as in the photos?”",
+        "“Of course not! It's because I like being with you.”"
+      ]
+    },
+    {
+      "id": "endfriends",
+      "text": [
+        "— À moi aussi ! me dit Nadia. Et puis, j'aime être seule chez moi.",
+        "Puis elle regarde encore ses photos.",
+        "— Oh, elles ont changé ! L'enfant n'est plus là. Mais toi, tu es encore avec moi. On est à l'hôpital, tous les deux, et on a l'air heureux.",
+        "Cinq ans après, Nadia et moi, on est toujours à l'hôpital. Elle est bien chez elle, et je suis bien chez moi. Et après l'hôpital, on va souvent boire un verre ensemble."
+      ],
+      "english": [
+        "“Me too!” Nadia says to me. “And I like being alone at home.”",
+        "Then she looks at her photos again.",
+        "“Oh, they've changed! The child isn't there anymore. But you're still with me. We're at the hospital, the two of us, and we look happy.”",
+        "Five years later, Nadia and I are still at the hospital. She's happy in her home, and I'm happy in mine. And after the hospital, we often go for a drink together."
+      ]
+    }
+  ]
+}

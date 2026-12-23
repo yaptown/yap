@@ -1,0 +1,329 @@
+{
+  "language": "deu",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "Ist das für mich?",
+  "title_english": "Is That for Me?",
+  "genre": "family",
+  "names": [
+    "Emil"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Geschenk"
+      ],
+      "english": "present"
+    },
+    {
+      "forms": [
+        "Geburtstag"
+      ],
+      "english": "birthday"
+    },
+    {
+      "forms": [
+        "morgen"
+      ],
+      "english": "tomorrow"
+    },
+    {
+      "forms": [
+        "Ball"
+      ],
+      "english": "ball"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Emil hat morgen Geburtstag. Ich habe ein Geschenk für ihn. Es ist ein Ball.",
+        "Aber jetzt ist Emil da.",
+        "„Ein Geschenk! Ist das für mich?“"
+      ],
+      "english": [
+        "It's Emil's birthday tomorrow. I have a present for him. It's a ball.",
+        "But now Emil is here.",
+        "“A present! Is that for me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the present is for him.",
+          "answers": [
+            "Das Geschenk ist für dich.",
+            "Das ist für dich.",
+            "Es ist für dich."
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Tell him that it isn't for him.",
+          "answers": [
+            "Das ist nicht für dich.",
+            "Das Geschenk ist nicht für dich.",
+            "Es ist nicht für dich."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "„Für mich? Ich will es jetzt! Bitte, bitte, bitte!“"
+      ],
+      "english": [
+        "“For me? I want it now! Please, please, please!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that his birthday is tomorrow.",
+          "answers": [
+            "Du hast morgen Geburtstag.",
+            "Morgen hast du Geburtstag."
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Give it to him: here you go.",
+          "answers": [
+            "Hier, bitte.",
+            "Bitte.",
+            "Hier, das ist für dich."
+          ],
+          "to": "give"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "„Morgen? Aber ich will es heute!“",
+        "„Heute nicht, Emil.“",
+        "„Und was ist es?“"
+      ],
+      "english": [
+        "“Tomorrow? But I want it today!”",
+        "“Not today, Emil.”",
+        "“And what is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's a ball.",
+          "answers": [
+            "Es ist ein Ball.",
+            "Das ist ein Ball.",
+            "Das Geschenk ist ein Ball."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "Ich weiß es nicht.",
+            "Ich weiß nicht."
+          ],
+          "to": "dunno"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "„Nicht für mich? Aber ich habe morgen Geburtstag! Hast du nichts für mich?“"
+      ],
+      "english": [
+        "“Not for me? But it's my birthday tomorrow! Don't you have anything for me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the present is for him.",
+          "answers": [
+            "Das Geschenk ist für dich.",
+            "Das ist für dich.",
+            "Es ist für dich."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him that you have nothing for him.",
+          "answers": [
+            "Ich habe nichts für dich."
+          ],
+          "to": "nothing"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "„Für mich! Das ist für mich! Und was ist es?“"
+      ],
+      "english": [
+        "“For me! It's for me! And what is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's a ball.",
+          "answers": [
+            "Es ist ein Ball.",
+            "Das ist ein Ball.",
+            "Das Geschenk ist ein Ball."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "Ich weiß es nicht.",
+            "Ich weiß nicht."
+          ],
+          "to": "dunno"
+        }
+      ]
+    },
+    {
+      "id": "nothing",
+      "text": [
+        "„Nichts? Dann bin ich morgen nicht da!“"
+      ],
+      "english": [
+        "“Nothing? Then I won't be here tomorrow!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the present is for him.",
+          "answers": [
+            "Das Geschenk ist für dich.",
+            "Das ist für dich.",
+            "Es ist für dich."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him that you'll have something for him tomorrow.",
+          "answers": [
+            "Morgen habe ich etwas für dich.",
+            "Ich habe morgen etwas für dich."
+          ],
+          "to": "secret"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "„Ein Ball! Ich will den Ball!“",
+        "„Der ist für morgen, Emil.“",
+        "„Aber ich weiß es jetzt schon! Warum dann nicht heute?“"
+      ],
+      "english": [
+        "“A ball! I want the ball!”",
+        "“It's for tomorrow, Emil.”",
+        "“But I already know now! So why not today?”"
+      ],
+      "choices": [
+        {
+          "english": "Give it to him: here you go.",
+          "answers": [
+            "Hier, bitte.",
+            "Bitte.",
+            "Hier, das ist für dich."
+          ],
+          "to": "give"
+        },
+        {
+          "english": "Tell him: not today.",
+          "answers": [
+            "Nicht heute.",
+            "Heute nicht.",
+            "Nicht heute, Emil."
+          ],
+          "to": "nag"
+        }
+      ]
+    },
+    {
+      "id": "dunno",
+      "text": [
+        "„Nicht? Aber ist das Geschenk nicht von dir? Bitte, was ist es?“"
+      ],
+      "english": [
+        "“You don't? But isn't the present from you? Please, what is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's a ball.",
+          "answers": [
+            "Es ist ein Ball.",
+            "Das ist ein Ball.",
+            "Das Geschenk ist ein Ball."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell him that the present is for tomorrow.",
+          "answers": [
+            "Das Geschenk ist für morgen.",
+            "Es ist für morgen.",
+            "Das ist für morgen."
+          ],
+          "to": "stolen"
+        }
+      ]
+    },
+    {
+      "id": "give",
+      "text": [
+        "„Ein Ball! Ein Ball für mich!“",
+        "Jetzt hat Emil den Ball.",
+        "„Und was ist morgen? Was hast du morgen für mich?“"
+      ],
+      "english": [
+        "“A ball! A ball for me!”",
+        "Now Emil has the ball.",
+        "“And what about tomorrow? What do you have for me tomorrow?”"
+      ]
+    },
+    {
+      "id": "stolen",
+      "text": [
+        "Dann ist Emil nicht mehr da.",
+        "Und das Geschenk? Das ist auch nicht mehr da!",
+        "„Ein Ball! Ein Ball für mich!“",
+        "Das ist Emil. Er hat das Geschenk schon heute."
+      ],
+      "english": [
+        "Then Emil isn't here anymore.",
+        "And the present? It isn't here anymore either!",
+        "“A ball! A ball for me!”",
+        "That's Emil. He has the present today already."
+      ]
+    },
+    {
+      "id": "nag",
+      "text": [
+        "„Dann morgen. Ist jetzt schon morgen?“",
+        "„Jetzt ist heute, Emil.“",
+        "„Und jetzt?“"
+      ],
+      "english": [
+        "“Tomorrow, then. Is it tomorrow yet?”",
+        "“Now it's today, Emil.”",
+        "“And now?”"
+      ]
+    },
+    {
+      "id": "secret",
+      "text": [
+        "„Etwas für mich? Dann bin ich morgen da!“",
+        "Und morgen hat Emil dann den Ball."
+      ],
+      "english": [
+        "“Something for me? Then I'll be here tomorrow!”",
+        "And tomorrow Emil will have the ball."
+      ]
+    }
+  ]
+}

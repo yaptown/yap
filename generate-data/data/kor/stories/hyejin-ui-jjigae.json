@@ -1,0 +1,565 @@
+{
+  "language": "kor",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "혜진이의 찌개",
+  "title_english": "Hyejin's Stew",
+  "genre": "comedy",
+  "names": [
+    "혜진"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "김치찌개",
+        "찌개"
+      ],
+      "english": "kimchi stew (찌개: stew)"
+    },
+    {
+      "forms": [
+        "먹어",
+        "먹어요",
+        "먹을게",
+        "먹을",
+        "먹자",
+        "먹었어"
+      ],
+      "english": "eat"
+    },
+    {
+      "forms": [
+        "맛있어",
+        "맛있어요",
+        "맛없어",
+        "맛없어요"
+      ],
+      "english": "tastes good (맛없어: tastes bad)"
+    },
+    {
+      "forms": [
+        "설탕"
+      ],
+      "english": "sugar"
+    },
+    {
+      "forms": [
+        "넣었어",
+        "넣어"
+      ],
+      "english": "put in"
+    },
+    {
+      "forms": [
+        "하자"
+      ],
+      "english": "let’s do (it), let’s make (it)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "나는 지금 친구 집에 있어요. 친구 이름은 혜진이예요.",
+        "“자, 내 김치찌개야! 오늘 밤에 우리 엄마랑 아빠가 와. 엄마랑 아빠도 이거 먹을 거야. 근데 네가 먼저 먹어 봐.”",
+        "난 찌개를 먹어요. 어? 이건 설탕이야! 이 김치찌개는 다 설탕이에요. 정말 맛없어요!",
+        "“어때? 맛있어?”"
+      ],
+      "english": [
+        "I’m at a friend’s place right now. My friend’s name is Hyejin.",
+        "“Here, it’s my kimchi stew! My mom and dad are coming tonight. They’re going to eat this too. But you try it first.”",
+        "I eat the stew. Huh? This is sugar! This kimchi stew is all sugar. It tastes really bad!",
+        "“How is it? Is it good?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it’s good.",
+          "answers": [
+            "응, 맛있어.",
+            "맛있어.",
+            "정말 맛있어."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell her that it doesn’t taste good.",
+          "answers": [
+            "맛없어.",
+            "아니, 맛없어.",
+            "미안해. 맛없어."
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Ask her why she put sugar in it.",
+          "answers": [
+            "왜 설탕을 넣었어?",
+            "찌개에 왜 설탕을 넣었어?",
+            "여기 왜 설탕을 넣었어?"
+          ],
+          "to": "sugar"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "“진짜? 그럼 더 먹어! 자, 이거 다 먹어!”",
+        "찌개가 정말 많이 있어요! 그런데 혜진이는 안 먹어요. 그냥 나를 봐요."
+      ],
+      "english": [
+        "“Really? Then have some more! Here, eat all of this!”",
+        "There’s really a lot of stew! But Hyejin isn’t eating. She just watches me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to try it too.",
+          "answers": [
+            "너도 먹어 봐.",
+            "혜진아, 너도 먹어 봐.",
+            "너도 좀 먹어 봐."
+          ],
+          "to": "taste2"
+        },
+        {
+          "english": "Tell her that you can’t eat any more.",
+          "answers": [
+            "더는 못 먹어.",
+            "나 더는 못 먹어.",
+            "더 이상 못 먹어."
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell her OK, you’ll eat it all.",
+          "answers": [
+            "그래, 다 먹을게.",
+            "응, 다 먹을게.",
+            "내가 다 먹을게."
+          ],
+          "to": "all"
+        }
+      ]
+    },
+    {
+      "id": "all",
+      "text": [
+        "난 찌개를 다 먹어요. 정말, 정말 맛없어요. 하지만 이제 다 먹었어요!",
+        "“와, 다 먹었어? 내 찌개가 그렇게 맛있어? 그럼 너 오늘 밤에도 와! 찌개는 아직 많이 있어. 우리 엄마 아빠랑 다 같이 먹자!”"
+      ],
+      "english": [
+        "I eat all the stew. It tastes really, really bad. But now I’ve finished it!",
+        "“Wow, you ate it all? Is my stew that good? Then come tonight too! There’s still lots of stew. Let’s all eat it together with my mom and dad!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you’re sorry, and that it doesn’t taste good.",
+          "answers": [
+            "미안해. 맛없어.",
+            "미안해. 찌개 맛없어.",
+            "혜진아, 미안해. 맛없어."
+          ],
+          "to": "honest2"
+        },
+        {
+          "english": "Tell her OK, see you tonight.",
+          "answers": [
+            "그래, 오늘 밤에 봐.",
+            "응, 오늘 밤에 봐.",
+            "좋아, 오늘 밤에 봐."
+          ],
+          "to": "parents"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "“왜? 맛없어?”"
+      ],
+      "english": [
+        "“Why? Does it taste bad?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it doesn’t taste good.",
+          "answers": [
+            "응, 맛없어.",
+            "맛없어.",
+            "미안해. 맛없어."
+          ],
+          "to": "honest2"
+        },
+        {
+          "english": "Tell her no, it’s good.",
+          "answers": [
+            "아니, 맛있어.",
+            "아니야, 맛있어.",
+            "아니야. 정말 맛있어."
+          ],
+          "to": "invite"
+        }
+      ]
+    },
+    {
+      "id": "invite",
+      "text": [
+        "“그래? 그럼 너 오늘 밤에도 와! 찌개는 아직 많이 있어. 우리 엄마 아빠랑 다 같이 먹자!”"
+      ],
+      "english": [
+        "“Really? Then come tonight too! There’s still lots of stew. Let’s all eat it together with my mom and dad!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you’re sorry, and that it doesn’t taste good.",
+          "answers": [
+            "미안해. 맛없어.",
+            "미안해. 찌개 맛없어.",
+            "혜진아, 미안해. 맛없어."
+          ],
+          "to": "honest2"
+        },
+        {
+          "english": "Tell her OK, see you tonight.",
+          "answers": [
+            "그래, 오늘 밤에 봐.",
+            "응, 오늘 밤에 봐.",
+            "좋아, 오늘 밤에 봐."
+          ],
+          "to": "parents"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "“뭐? 맛없어? 왜?”"
+      ],
+      "english": [
+        "“What? It’s bad? Why?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that this is all sugar.",
+          "answers": [
+            "이거 다 설탕이야.",
+            "이건 다 설탕이야.",
+            "다 설탕이야."
+          ],
+          "to": "sugar2"
+        },
+        {
+          "english": "Tell her to try it too.",
+          "answers": [
+            "너도 먹어 봐.",
+            "혜진아, 너도 먹어 봐.",
+            "너도 좀 먹어 봐."
+          ],
+          "to": "taste"
+        }
+      ]
+    },
+    {
+      "id": "honest2",
+      "text": [
+        "“뭐? 그럼 방금 ‘맛있어’는 뭐야?”",
+        "“미안해. 난 친구한테 그런 말을 잘 못해…”",
+        "“친구한테는 말을 해야 해! 오늘 밤에 우리 엄마랑 아빠가 와! 근데 뭐가 그렇게 맛없어?”"
+      ],
+      "english": [
+        "“What? Then what was that ‘it’s good’ just now?”",
+        "“I’m sorry. I’m not good at saying that kind of thing to a friend…”",
+        "“You have to say it to a friend! My mom and dad are coming tonight! So what’s so bad about it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that this is all sugar.",
+          "answers": [
+            "이거 다 설탕이야.",
+            "이건 다 설탕이야.",
+            "다 설탕이야."
+          ],
+          "to": "sugar2"
+        },
+        {
+          "english": "Tell her to try it too.",
+          "answers": [
+            "너도 먹어 봐.",
+            "혜진아, 너도 먹어 봐.",
+            "너도 좀 먹어 봐."
+          ],
+          "to": "taste"
+        }
+      ]
+    },
+    {
+      "id": "sugar",
+      "text": [
+        "“우리 엄마도 찌개에 설탕을 넣어.”",
+        "“엄마 찌개도 이렇게 다 설탕이야?”",
+        "“아니. 근데 난 설탕이 너무 좋아! 그래서 많이 넣었어. 왜? 맛없어?”"
+      ],
+      "english": [
+        "“My mom puts sugar in her stew too.”",
+        "“Is your mom’s stew all sugar like this too?”",
+        "“No. But I love sugar! So I put in a lot. Why? Does it taste bad?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to try it too.",
+          "answers": [
+            "너도 먹어 봐.",
+            "혜진아, 너도 먹어 봐.",
+            "너도 좀 먹어 봐."
+          ],
+          "to": "taste"
+        },
+        {
+          "english": "Tell her no, it’s good.",
+          "answers": [
+            "아니, 맛있어.",
+            "아니야, 맛있어.",
+            "아니야. 정말 맛있어."
+          ],
+          "to": "invite2"
+        }
+      ]
+    },
+    {
+      "id": "invite2",
+      "text": [
+        "“그래? 그럼 너 오늘 밤에도 와! 찌개는 아직 많이 있어. 우리 엄마 아빠랑 다 같이 먹자!”"
+      ],
+      "english": [
+        "“Really? Then come tonight too! There’s still lots of stew. Let’s all eat it together with my mom and dad!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to try it too.",
+          "answers": [
+            "너도 먹어 봐.",
+            "혜진아, 너도 먹어 봐.",
+            "너도 좀 먹어 봐."
+          ],
+          "to": "taste2"
+        },
+        {
+          "english": "Tell her OK, see you tonight.",
+          "answers": [
+            "그래, 오늘 밤에 봐.",
+            "응, 오늘 밤에 봐.",
+            "좋아, 오늘 밤에 봐."
+          ],
+          "to": "parents"
+        }
+      ]
+    },
+    {
+      "id": "sugar2",
+      "text": [
+        "“설탕? 우리 엄마도 찌개에 설탕을 넣어.”",
+        "“엄마 찌개도 이렇게 다 설탕이야?”",
+        "“아니. 근데 난 설탕이 너무 좋아! 그래서 많이 넣었어.”"
+      ],
+      "english": [
+        "“Sugar? My mom puts sugar in her stew too.”",
+        "“Is your mom’s stew all sugar like this too?”",
+        "“No. But I love sugar! So I put in a lot.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to try it too.",
+          "answers": [
+            "너도 먹어 봐.",
+            "혜진아, 너도 먹어 봐.",
+            "너도 좀 먹어 봐."
+          ],
+          "to": "taste"
+        },
+        {
+          "english": "Tell her to talk to her mom.",
+          "answers": [
+            "엄마한테 말해 봐.",
+            "엄마한테 말해."
+          ],
+          "to": "mum"
+        }
+      ]
+    },
+    {
+      "id": "taste",
+      "text": [
+        "이제 혜진이도 찌개를 먹어요. “어? 진짜 맛없어! 설탕 때문에 정말 맛없어!”",
+        "“응. 이거 다 설탕이야.”",
+        "“이제 어떻게 해? 오늘 밤에 엄마랑 아빠가 와!”"
+      ],
+      "english": [
+        "Now Hyejin eats the stew too. “Huh? It’s really bad! It tastes really bad because of the sugar!”",
+        "“Yeah. This is all sugar.”",
+        "“What do I do now? Mom and Dad are coming tonight!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest making it again together.",
+          "answers": [
+            "같이 다시 하자.",
+            "우리 같이 다시 하자.",
+            "나랑 같이 다시 하자."
+          ],
+          "to": "redo"
+        },
+        {
+          "english": "Tell her to talk to her mom.",
+          "answers": [
+            "엄마한테 말해 봐.",
+            "엄마한테 말해."
+          ],
+          "to": "mum"
+        }
+      ]
+    },
+    {
+      "id": "taste2",
+      "text": [
+        "이제 혜진이도 찌개를 먹어요. “어? 진짜 맛없어! 설탕 때문에 정말 맛없어! 그럼 방금 ‘맛있어’는 뭐야?”",
+        "“미안해. 난 친구한테 그런 말을 잘 못해… 이거 다 설탕이야.”",
+        "“이제 어떻게 해? 오늘 밤에 엄마랑 아빠가 와!”"
+      ],
+      "english": [
+        "Now Hyejin eats the stew too. “Huh? It’s really bad! It tastes really bad because of the sugar! Then what was that ‘it’s good’ just now?”",
+        "“I’m sorry. I’m not good at saying that kind of thing to a friend… This is all sugar.”",
+        "“What do I do now? Mom and Dad are coming tonight!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest making it again together.",
+          "answers": [
+            "같이 다시 하자.",
+            "우리 같이 다시 하자.",
+            "나랑 같이 다시 하자."
+          ],
+          "to": "redo"
+        },
+        {
+          "english": "Tell her to talk to her mom.",
+          "answers": [
+            "엄마한테 말해 봐.",
+            "엄마한테 말해."
+          ],
+          "to": "mum"
+        }
+      ]
+    },
+    {
+      "id": "redo",
+      "text": [
+        "우리는 찌개를 다시 해요.",
+        "“설탕은?” 혜진이가 말해요.",
+        "“안 돼! 설탕은 절대 안 돼!”",
+        "그래서 이 찌개에는 설탕이 없어요. 이제 우리는 같이 먹어요.",
+        "“어때?” 혜진이가 말해요.",
+        "“정말 맛있어! 너는?”",
+        "“나도! 진짜 맛있어! 오늘 밤에 엄마랑 아빠도 이거 먹을 거야!”"
+      ],
+      "english": [
+        "We make the stew again.",
+        "“What about sugar?” says Hyejin.",
+        "“No! Absolutely no sugar!”",
+        "So there’s no sugar in this stew. Now we eat together.",
+        "“How is it?” says Hyejin.",
+        "“It’s really good! What about you?”",
+        "“Me too! It’s really good! Tonight Mom and Dad are going to eat this too!”"
+      ]
+    },
+    {
+      "id": "mum",
+      "text": [
+        "혜진이가 엄마한테 말해요. “엄마, 나야. 친구가 내 김치찌개를 먹었어. 근데 ‘이거 다 설탕이야’라고 해. 어떻게 해?”",
+        "“설탕? 얼마나?”",
+        "“아주 많이… 난 설탕이 좋아…”",
+        "“뭐? 안 돼, 혜진아! 그건 이제 그만 먹어. 오늘 밤에 엄마랑 같이 다시 하자. 응?”",
+        "혜진이는 이제 괜찮아요. “너도 오늘 밤에 와. 오늘은 우리 엄마 찌개야. 진짜 맛있어!”"
+      ],
+      "english": [
+        "Hyejin talks to her mom. “Mom, it’s me. My friend ate my kimchi stew, and says ‘this is all sugar’. What do I do?”",
+        "“Sugar? How much?”",
+        "“A whole lot… I like sugar…”",
+        "“What? Oh no, Hyejin! Don’t eat any more of that. Tonight you and I will make it again together. OK?”",
+        "Now Hyejin is fine. “You come tonight too. Today it’s my mom’s stew. It’s really good!”"
+      ]
+    },
+    {
+      "id": "parents",
+      "text": [
+        "난 다시 혜진이 집에 왔어요. 혜진이 엄마랑 아빠도 왔어요. 이제 엄마랑 아빠가 찌개를 먹어요. 혜진이는 아직 안 먹어요.",
+        "“엄마, 어때?”",
+        "“어… 맛있어, 혜진아. 혜진이 아빠, 맛있어?”",
+        "“응… 정말 맛있어.”",
+        "하지만 엄마도 아빠도 더는 안 먹어요. 그리고 나를 봐요."
+      ],
+      "english": [
+        "I’m back at Hyejin’s place. Hyejin’s mom and dad have come too. Now her mom and dad eat the stew. Hyejin isn’t eating yet.",
+        "“Mom, how is it?”",
+        "“Er… It’s good, Hyejin. Honey, is it good?”",
+        "“Yes… Really good.”",
+        "But neither her mom nor her dad eats any more. And they look at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell Hyejin that it doesn’t taste good.",
+          "answers": [
+            "혜진아, 맛없어.",
+            "혜진아, 찌개 맛없어.",
+            "혜진아, 미안해. 맛없어."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell Hyejin that it’s really good.",
+          "answers": [
+            "혜진아, 정말 맛있어.",
+            "정말 맛있어.",
+            "정말 맛있어, 혜진아."
+          ],
+          "to": "more"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“뭐? 엄마, 진짜야?”",
+        "“응… 미안해, 혜진아. 이거 다 설탕이야.”",
+        "“아빠도?”",
+        "“응… 아빠도 더는 못 먹어.”",
+        "“그럼 방금 ‘맛있어’는 뭐야?” 혜진이가 말해요. “다들 나한테 말을 좀 해!”",
+        "“괜찮아. 이리 와. 엄마랑 같이 다시 하자.”",
+        "이제 찌개가 진짜 맛있어요. 우리는 다 같이 많이 먹어요."
+      ],
+      "english": [
+        "“What? Mom, is that true?”",
+        "“Yes… I’m sorry, Hyejin. This is all sugar.”",
+        "“Dad, you too?”",
+        "“Yes… Dad can’t eat any more either.”",
+        "“Then what was that ‘it’s good’ just now?” says Hyejin. “Everybody, just tell me!”",
+        "“It’s OK. Come here. Let’s make it again together, you and me.”",
+        "Now the stew is really good. We all eat a lot of it together."
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "“진짜? 다들 내 찌개가 그렇게 좋아? 그럼 더 먹어! 아주 많이 있어!”",
+        "이제 찌개가 또 있어요. 엄마 거, 아빠 거, 그리고 내 거.",
+        "“어… 그래. 더 먹을게.” 혜진이 아빠가 말해요.",
+        "우리는 계속 먹어요. 찌개는 아직도 많이 있어요."
+      ],
+      "english": [
+        "“Really? Do you all like my stew that much? Then have some more! There’s a whole lot!”",
+        "Now there’s stew again. Some for her mom, some for her dad, and some for me.",
+        "“Er… Sure. I’ll eat some more,” says Hyejin’s dad.",
+        "We keep eating. There’s still a lot of stew."
+      ]
+    }
+  ]
+}

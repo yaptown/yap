@@ -1,0 +1,475 @@
+{
+  "language": "jpn",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "夜のタクシー",
+  "title_english": "The Night Taxi",
+  "genre": "noir",
+  "names": [
+    "島田",
+    "横浜"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "タクシー"
+      ],
+      "english": "taxi"
+    },
+    {
+      "forms": [
+        "刑務所"
+      ],
+      "english": "prison"
+    },
+    {
+      "forms": [
+        "刑事"
+      ],
+      "english": "police detective"
+    },
+    {
+      "forms": [
+        "殺した",
+        "殺された"
+      ],
+      "english": "killed (殺された: was killed)"
+    },
+    {
+      "forms": [
+        "怖くて"
+      ],
+      "english": "afraid (and so ...)"
+    },
+    {
+      "forms": [
+        "捨てる",
+        "捨てれば"
+      ],
+      "english": "to throw away (捨てれば: if I throw it away)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "俺の仕事はタクシーの運転だ。いつも夜に働いている。今夜、男が俺のタクシーに乗る。",
+        "「横浜の刑務所までお願いします」",
+        "「刑務所？　こんな時間に？　朝に行く方がいいと思いますよ」",
+        "「急いではいないんです。朝に着くのがいいんです。ゆっくりお願いします」",
+        "俺はゆっくり運転する。でも、少し後で、男がまた言った。",
+        "「あの、もっとゆっくりお願いします」",
+        "「本当に、刑務所へ行くんですか？」",
+        "「はい。でも、行くのが怖いんです」",
+        "俺には、それがよくわかる。俺も昔、その刑務所にいたからだ。"
+      ],
+      "english": [
+        "I drive a taxi. I always work nights. Tonight, a man gets into my taxi.",
+        "“To Yokohama prison, please.”",
+        "“The prison? At this hour? I think it's better to go in the morning.”",
+        "“I'm in no hurry. I want to get there in the morning. Take it slowly, please.”",
+        "I drive slowly. But a little later, the man spoke again.",
+        "“Um, more slowly, please.”",
+        "“Are you really going to the prison?”",
+        "“Yes. But I'm afraid to go.”",
+        "I understand that very well. I was in that prison too, long ago."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why.",
+          "answers": [
+            "どうしてですか？",
+            "なぜですか？",
+            "どうして？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that you were in there too.",
+          "answers": [
+            "俺もそこにいたんです。",
+            "俺もその刑務所にいたんです。",
+            "俺もそこにいました。"
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "「私は島田です。昔、刑事でした。ある夜、女の人が殺された。みんな、近くに住んでいる若い男が殺したと言った。私も、そうだと思った。だから、刑事の私のせいで、その男は逮捕されたんです」",
+        "「それで？」",
+        "「後で、あの夜の写真を見つけたんです。別の町の駅の写真です。駅の時計の前に、その男がいる。あの女の人が死んだ時間です。男は、何もしていないんですよ」",
+        "「その写真のことを、誰かに話したんですか？」",
+        "「いいえ。その時は、仕事を失うのが怖くて、何も言わなかったんです。だから、男はずっと刑務所にいました。でも、朝には、やっとそこを出る。私は、この写真を見せるつもりです。でも……彼に会うのが怖いんです」"
+      ],
+      "english": [
+        "“My name is Shimada. I used to be a detective. One night, a woman was killed. Everybody said that a young man who lived nearby had killed her. I thought so too. So because of me, the detective, he was arrested.”",
+        "“And then?”",
+        "“Later, I found a photo from that night. It's a photo of a station in another town. That man is in front of the station clock. It's the time when that woman died. He didn't do anything.”",
+        "“Did you tell anybody about the photo?”",
+        "“No. At the time, I was afraid of losing my job, so I said nothing. So the man has been in prison all this time. But when morning comes, he finally gets out. I'm going to show him this photo. But… I'm afraid of meeting him.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he should go to the prison.",
+          "answers": [
+            "刑務所に行った方がいいです。",
+            "刑務所に行った方がいいと思います。"
+          ],
+          "to": "sea"
+        },
+        {
+          "english": "Tell him it's better to go home.",
+          "answers": [
+            "家に帰るのがいいと思います。",
+            "家に帰る方がいいですよ。"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "「あなたも？　何をしたんですか？」",
+        "「昔、金を盗んだんです。刑務所の最後の朝、外には誰もいなかった。一番ひどい朝でした」",
+        "男は、少し考えているようだった。",
+        "「そうですか。じゃあ、あなたには全部話すことにします。私は島田です。昔、刑事でした。ある夜、女の人が殺された。みんな、近くに住んでいる若い男が殺したと言った。私も、そうだと思った。だから、刑事の私のせいで、その男は逮捕されたんです」",
+        "「それで？」",
+        "「後で、あの夜の写真を見つけたんです。別の町の駅の写真です。駅の時計の前に、その男がいる。あの女の人が死んだ時間です。男は、何もしていないんですよ」",
+        "「その写真のことを、誰かに話したんですか？」",
+        "「いいえ。その時は、仕事を失うのが怖くて、何も言わなかったんです。だから、男はずっと刑務所にいました。でも、朝には、やっとそこを出る。私は、この写真を見せるつもりです。でも……彼に会うのが怖いんです」"
+      ],
+      "english": [
+        "“You too? What did you do?”",
+        "“A long time ago, I stole some money. On my last morning in prison, there was nobody outside. It was the worst morning of all.”",
+        "The man seemed to be thinking.",
+        "“I see. Then I'll tell you everything. My name is Shimada. I used to be a detective. One night, a woman was killed. Everybody said that a young man who lived nearby had killed her. I thought so too. So because of me, the detective, he was arrested.”",
+        "“And then?”",
+        "“Later, I found a photo from that night. It's a photo of a station in another town. That man is in front of the station clock. It's the time when that woman died. He didn't do anything.”",
+        "“Did you tell anybody about the photo?”",
+        "“No. At the time, I was afraid of losing my job, so I said nothing. So the man has been in prison all this time. But when morning comes, he finally gets out. I'm going to show him this photo. But… I'm afraid of meeting him.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he should go to the prison.",
+          "answers": [
+            "刑務所に行った方がいいです。",
+            "刑務所に行った方がいいと思います。"
+          ],
+          "to": "sea"
+        },
+        {
+          "english": "Tell him it's better to go home.",
+          "answers": [
+            "家に帰るのがいいと思います。",
+            "家に帰る方がいいですよ。"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "sea",
+      "text": [
+        "「そうですね。彼に会った方がいいですね」と島田さんは言った。でも、海の近くに来ると、また言った。",
+        "「ちょっと待ってください。少し、海を見てもいいですか？」",
+        "俺は車を止める。島田さんは車から出る。手には、あの写真がある。",
+        "「この写真を捨てれば、もう刑務所に行くこともない。家に帰るだけです」",
+        "島田さんは、写真を海に捨てるつもりだ。"
+      ],
+      "english": [
+        "“You're right. I should meet him,” said Shimada. But when we got near the sea, he spoke again.",
+        "“Wait a moment, please. May I look at the sea for a little?”",
+        "I stop the car. Shimada gets out. He's holding the photo in his hand.",
+        "“If I throw this photo away, there's no more reason to go to the prison. I'll just go home.”",
+        "Shimada is going to throw the photo into the sea."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he mustn't do that.",
+          "answers": [
+            "それはやめてください。",
+            "それはダメだ。",
+            "それはいけません。"
+          ],
+          "to": "gate"
+        },
+        {
+          "english": "Do nothing.",
+          "answers": [
+            "何もしない。",
+            "俺は何もしない。"
+          ],
+          "to": "gone"
+        }
+      ]
+    },
+    {
+      "id": "gate",
+      "text": [
+        "「それは、あなたの写真じゃない。あの男のものですよ」と俺は言った。",
+        "「……そうですね」と島田さんは言った。そして、俺にも写真を見せる。",
+        "朝になった。刑務所の前には、誰もいない。すると、男が一人で出て来る。写真の男は若い。でも、今は、もう若い男ではない。",
+        "「彼だ……。ダメだ、彼に会うのが怖い。私にはできない」と島田さんが言う。"
+      ],
+      "english": [
+        "“That isn't your photo,” I said. “It belongs to that man.”",
+        "“…You're right,” said Shimada. And he shows me the photo, too.",
+        "Morning came. There's nobody in front of the prison. Then a man comes out, alone. The man in the photo is young. But he isn't a young man anymore.",
+        "“It's him… It's no good, I'm afraid to meet him. I can't do it,” says Shimada."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll be there with him.",
+          "answers": [
+            "俺も一緒にいます。",
+            "俺が一緒にいますよ。"
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Ask him for the photo: you'll go.",
+          "answers": [
+            "写真をください。俺が行くので。",
+            "俺が行くので、写真をください。"
+          ],
+          "to": "end_driver"
+        }
+      ]
+    },
+    {
+      "id": "gone",
+      "text": [
+        "写真は、もう海の中だ。",
+        "「これでいいんです。これで……」と島田さんは言った。でも、島田さんはずっと海を見ている。",
+        "俺は、刑務所の最後の朝を思い出す。外には、誰もいなかった。あの男も、同じ朝を待っているのだ。"
+      ],
+      "english": [
+        "The photo is in the sea now.",
+        "“This is fine. This is…” said Shimada. But he keeps looking at the sea.",
+        "I remember my last morning in prison. There was nobody outside. That man is waiting for a morning just like it."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he should still go to the prison.",
+          "answers": [
+            "でも、刑務所に行った方がいいです。",
+            "刑務所に行った方がいいと思います。"
+          ],
+          "to": "gate2"
+        },
+        {
+          "english": "Tell him it's better to go home.",
+          "answers": [
+            "家に帰るのがいいと思います。",
+            "家に帰る方がいいですよ。"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "gate2",
+      "text": [
+        "「そうですね……。やっぱり、彼に会うことにします」と島田さんは言った。",
+        "朝になった。刑務所の前には、誰もいない。すると、男が一人で出て来る。",
+        "「彼だ……。でも、もう写真がない。私は、どうすればいいんですか？」と島田さんが言う。"
+      ],
+      "english": [
+        "“You're right… I'll meet him after all,” said Shimada.",
+        "Morning came. There's nobody in front of the prison. Then a man comes out, alone.",
+        "“It's him…” says Shimada. “But I don't have the photo anymore. What should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to tell the truth.",
+          "answers": [
+            "本当のことを言ってください。",
+            "本当のことを言うんです。",
+            "本当のことを言って。"
+          ],
+          "to": "end_words"
+        },
+        {
+          "english": "Say you'll talk to the man yourself.",
+          "answers": [
+            "俺が彼と話をします。",
+            "俺が彼と話す。",
+            "俺があの男と話をします。"
+          ],
+          "to": "end_driver2"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "「そうですね……。ありがとう」と島田さんは言った。",
+        "俺は、島田さんの家まで運転する。島田さんはお金を払う。そして、何も言わないで家に入る。",
+        "もうすぐ朝だ。横浜の刑務所の前では、きっと誰も待っていない。あの男は、一人でそこを出るのだ。"
+      ],
+      "english": [
+        "“You're right… Thank you,” said Shimada.",
+        "I drive to Shimada's house. He pays. And he goes into the house without a word.",
+        "It's nearly morning. I'm sure nobody is waiting in front of Yokohama prison. That man is going to walk out of there alone."
+      ],
+      "choices": [
+        {
+          "english": "Go to the prison on your own.",
+          "answers": [
+            "一人で刑務所へ行く。",
+            "俺は一人で刑務所に行く。"
+          ],
+          "to": "end_alone"
+        },
+        {
+          "english": "Go home too.",
+          "answers": [
+            "俺も家に帰る。",
+            "家に帰る。"
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "end_together",
+      "text": [
+        "俺と島田さんは、一緒に男のところへ行く。",
+        "「私は、あの時の刑事です。島田です。あなたは何もしていない。私はこの写真を見つけたのに、何も言わなかったんです」",
+        "男は長い時間、写真を見ていた。",
+        "「俺は何度も言ったんです。あの夜は、別の町の駅にいたと」",
+        "「はい。でも、私は嘘だと思った。悪いのは、私です」",
+        "「母は、俺が刑務所にいる間に死んだ」と男は言った。「一緒に弁護士のところに来てください。そして、弁護士にも、今の話をしてください」",
+        "「はい。必ず」と島田さんは言った。",
+        "二人は俺のタクシーに乗る。",
+        "「急いでください」と島田さんが言った。"
+      ],
+      "english": [
+        "Shimada and I go over to the man together.",
+        "“I'm the detective from that time. I'm Shimada. You didn't do anything. I found this photo, but I said nothing.”",
+        "The man looked at the photo for a long time.",
+        "“I told you again and again. That night, I was at the station in another town.”",
+        "“Yes. But I thought it was a lie. I'm the one to blame.”",
+        "“My mother died while I was in prison,” said the man. “Come with me to a lawyer. And tell the lawyer what you've just told me.”",
+        "“Yes. I will,” said Shimada.",
+        "The two of them get into my taxi.",
+        "“Please hurry,” said Shimada."
+      ]
+    },
+    {
+      "id": "end_driver",
+      "text": [
+        "俺は一人で男のところへ行く。そして、写真を見せる。",
+        "「これは、あの夜のあなたです。あなたが別の町にいたことが、これでわかるんです」",
+        "男は長い時間、写真を見ていた。そして、静かに言った。",
+        "「誰が、これを？」",
+        "「島田という人です。昔、刑事でした。あなたに会うのが怖いから、まだ車の中にいるんです」",
+        "その時、島田さんが車から出て来る。そして、ゆっくり、俺達の方に歩いて来る。",
+        "俺は何も言わないで、車に戻る。ここからは、島田さんの仕事だ。"
+      ],
+      "english": [
+        "I go over to the man on my own. And I show him the photo.",
+        "“This is you, that night. This shows that you were in another town.”",
+        "The man looked at the photo for a long time. Then he said quietly:",
+        "“Who had this?”",
+        "“A man called Shimada. He used to be a detective. He's afraid to meet you, and he's still in the car.”",
+        "Just then, Shimada gets out of the car. And slowly, he comes walking towards us.",
+        "I go back to the car without a word. From here on, it's Shimada's job."
+      ]
+    },
+    {
+      "id": "end_words",
+      "text": [
+        "島田さんは、一人で男のところへ行く。俺は車の中から、二人を見ている。",
+        "島田さんは、ずっと話をしていた。男は何も言わなかった。そして、二人で俺のタクシーに来た。",
+        "「写真は、本当に海の中なんですか？」と男が俺に言った。",
+        "「はい。俺はそれを見ていたのに、何もしなかったんです」",
+        "「写真がないなら、俺を信じる人はいないだろう。ひどい話だ。でも……俺が何もしていないと言ったのは、この人が初めてだ」",
+        "「私は、弁護士にも話すつもりです。今日、今すぐに」と島田さんが言った。",
+        "俺は、弁護士のところまで運転する。もう、ゆっくりではない。"
+      ],
+      "english": [
+        "Shimada goes over to the man on his own. I watch the two of them from the car.",
+        "Shimada talked for a long time. The man said nothing. Then the two of them came to my taxi.",
+        "“Is the photo really in the sea?” the man asked me.",
+        "“Yes. I was watching, and I did nothing.”",
+        "“Without the photo, nobody will believe me. It's an awful story. But… this is the first person who has ever said that I didn't do anything.”",
+        "“I'm going to tell a lawyer, too. Today. Right now,” said Shimada.",
+        "I drive to the lawyer's. And not slowly anymore."
+      ]
+    },
+    {
+      "id": "end_driver2",
+      "text": [
+        "俺は男のところへ行って、全部話した。島田さんのことも、写真のことも。",
+        "「その刑事は、今、どこにいるんですか？」",
+        "「俺のタクシーの中です」",
+        "でも、車に戻ると、中には誰もいなかった。島田さんは逃げたのだ。タクシーのお金だけが、そこにあった。",
+        "「逃げたのか」と男が言った。",
+        "「でも、島田さんは、俺に全部話したんです。だから、俺が弁護士に話すつもりです」",
+        "男は、初めて俺の顔を見た。",
+        "「じゃあ、お願いします」"
+      ],
+      "english": [
+        "I went over to the man and told him everything. About Shimada, and about the photo.",
+        "“Where is that detective now?”",
+        "“In my taxi.”",
+        "But when we got back to the car, there was nobody inside. Shimada had run away. There was only the money for the taxi.",
+        "“So he ran away,” said the man.",
+        "“But Shimada told me everything. So I'm going to talk to a lawyer.”",
+        "For the first time, the man looked me in the face.",
+        "“Then please do.”"
+      ]
+    },
+    {
+      "id": "end_alone",
+      "text": [
+        "刑務所の前に、男が一人で立っていた。誰かを探しているようだ。",
+        "「島田という刑事を知っていますか？」と俺は言った。",
+        "男は驚いた。「はい。俺が逮捕された時の刑事です」",
+        "「島田さんは、あなたが何もしていないことを知っているんです」",
+        "俺は男に、昨日の夜の話をする。写真の話もする。男は長い時間、何も言わなかった。",
+        "「どうぞ、俺のタクシーに。お金はいいですよ」",
+        "男は俺のタクシーに乗る。",
+        "「どこまでですか？」",
+        "「その島田さんの家まで、お願いします」"
+      ],
+      "english": [
+        "A man was standing alone in front of the prison. He seems to be looking for somebody.",
+        "“Do you know a detective called Shimada?” I said.",
+        "The man was surprised. “Yes. He was the detective when I was arrested.”",
+        "“Shimada knows that you didn't do anything.”",
+        "I tell the man about last night. I tell him about the photo, too. The man said nothing for a long time.",
+        "“Please, get in my taxi. You don't have to pay.”",
+        "The man gets into my taxi.",
+        "“Where to?”",
+        "“To this Shimada's house, please.”"
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "次の夜、横浜の駅で、男が俺のタクシーに乗る。とても古い服だ。",
+        "「旅行ですか？」",
+        "「いいえ。今朝まで、刑務所にいたんです。外には、誰もいなかった」",
+        "「何をしたんですか？」",
+        "「何もしていないんです」と男は静かに言った。",
+        "あの男だ。俺は本当のことを知っている。でも、「知っている」と言うのが怖い。俺は昨日の夜から知っているのに、何もしなかったからだ。",
+        "だから、俺は何も言わない。島田さんと同じだ。"
+      ],
+      "english": [
+        "The next night, at Yokohama station, a man gets into my taxi. His clothes are very old.",
+        "“Are you travelling?”",
+        "“No. Until this morning, I was in prison. There was nobody outside.”",
+        "“What did you do?”",
+        "“I didn't do anything,” said the man quietly.",
+        "It's that man. I know the truth. But I'm afraid to say, “I know.” Because I've known since last night, and I did nothing.",
+        "So I say nothing. I'm the same as Shimada."
+      ]
+    }
+  ]
+}

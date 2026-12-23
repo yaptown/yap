@@ -1,0 +1,411 @@
+{
+  "language": "zho-hans",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "广场舞",
+  "title_english": "The Dancing Aunties",
+  "genre": "comedy",
+  "names": [
+    "冯",
+    "秀兰"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "广场舞",
+        "跳舞",
+        "跳"
+      ],
+      "english": "square dancing, group dancing outdoors (跳: to dance)"
+    },
+    {
+      "forms": [
+        "比赛"
+      ],
+      "english": "competition"
+    },
+    {
+      "forms": [
+        "腿"
+      ],
+      "english": "leg"
+    },
+    {
+      "forms": [
+        "音响",
+        "音乐声"
+      ],
+      "english": "speakers for music (音乐声: the sound of the music)"
+    },
+    {
+      "forms": [
+        "第二天"
+      ],
+      "english": "the next day"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "每天晚上，都有一些阿姨在我家外面跳广场舞。她们的音响很大，音乐的声音更大。",
+        "我在医院工作，早上得去上班，晚上需要好好休息。可是外面的音乐声这么大，谁能休息呢？",
+        "今晚，我终于下去找她们了。站在最前面的是冯阿姨，她跳得最好，说话的声音也最大。",
+        "“你也是来跳舞的吗？”她问我，“太好了！”",
+        "“不是，”我说，“我就住在上面。我想睡觉。”"
+      ],
+      "english": [
+        "Every evening, some aunties do square dancing outside my home. Their speakers are big, and the music is even louder.",
+        "I work at a hospital. In the morning I have to go to work, so at night I need a good rest. But with music this loud outside, who could rest?",
+        "Tonight I finally go down to them. The one standing at the very front is Auntie Feng. She's the best dancer, and she also has the loudest voice.",
+        "“Have you come to dance too?” she asks me. “Wonderful!”",
+        "“No,” I say. “I live right up there. I want to sleep.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them the music is too loud.",
+          "answers": [
+            "音乐声太大了。",
+            "你们的音乐声太大了。",
+            "音乐声太大了，我要睡觉。"
+          ],
+          "to": "small"
+        },
+        {
+          "english": "Tell them you're going to call the police.",
+          "answers": [
+            "我要叫警察了。",
+            "我要给警察打电话。",
+            "我要打电话给警察。"
+          ],
+          "to": "warn"
+        }
+      ]
+    },
+    {
+      "id": "small",
+      "text": [
+        "“我知道，”冯阿姨说，“可是不能再小了，再小，秀兰就听不到了。别人跟她说话，她都经常听不到。你看上面。”",
+        "上面的一个房间里，有一位阿姨正坐着看我们。",
+        "“那是秀兰，”冯阿姨说，“她的腿受伤了，医生不让她跳舞，她只能在家里听音乐。过几天有个广场舞比赛，没有她，我们还得找一个人，不然就不能参加。”",
+        "“这个比赛很重要吗？”我问。",
+        "“当然！得了第一，我们就能有一个自己的大房间，以后每天都在里面跳，再也不来这里了。”她看了看我的腿。“你来跟我们跳吧！”"
+      ],
+      "english": [
+        "“I know,” says Auntie Feng. “But it can't be any quieter. Any quieter and Xiulan won't be able to hear it. Even when people talk to her, she often can't hear them. Look up there.”",
+        "In one of the rooms above, an auntie is sitting and watching us.",
+        "“That's Xiulan,” says Auntie Feng. “She hurt her leg, and the doctor won't let her dance, so all she can do is listen to the music at home. There's a square dancing competition in a few days. Without her, we have to find one more person, or we can't enter.”",
+        "“Is this competition important?” I ask.",
+        "“Of course! If we come first, we get a big room of our own. From then on we'd dance in there every day and never come here again.” She takes a look at my legs. “Come and dance with us!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, you'll dance with them.",
+          "answers": [
+            "好，我跟你们跳舞。",
+            "好吧，我跟你们一起跳舞。",
+            "好，我可以跟你们跳舞。"
+          ],
+          "to": "learnf"
+        },
+        {
+          "english": "Tell her you'd like to go and see Xiulan first.",
+          "answers": [
+            "我想先去看看她。",
+            "我先去看看她。",
+            "我得先去看看她。"
+          ],
+          "to": "visit"
+        },
+        {
+          "english": "Tell her no, you're calling the police now.",
+          "answers": [
+            "不，我现在就叫警察。",
+            "我不跳舞，我要叫警察。",
+            "不，我要给警察打电话。"
+          ],
+          "to": "police"
+        }
+      ]
+    },
+    {
+      "id": "warn",
+      "text": [
+        "“叫警察？”冯阿姨一点也不害怕，“你先看看上面，看了再叫吧。音乐这么大，是为了让她听到。别人跟她说话，她都经常听不到。”",
+        "上面的一个房间里，有一位阿姨正坐着看我们。",
+        "“那是秀兰，”冯阿姨说，“她的腿受伤了，医生不让她跳舞，她只能在家里听音乐。过几天有个广场舞比赛，没有她，我们还得找一个人，不然就不能参加。”",
+        "“这个比赛很重要吗？”我问。",
+        "“当然！得了第一，我们就能有一个自己的大房间，以后每天都在里面跳，再也不来这里了。”她看了看我的腿。“你来跟我们跳吧！”"
+      ],
+      "english": [
+        "“The police?” Auntie Feng isn't the least bit afraid. “First look up there. Then call them if you like. The music is this loud so that she can hear it. Even when people talk to her, she often can't hear them.”",
+        "In one of the rooms above, an auntie is sitting and watching us.",
+        "“That's Xiulan,” says Auntie Feng. “She hurt her leg, and the doctor won't let her dance, so all she can do is listen to the music at home. There's a square dancing competition in a few days. Without her, we have to find one more person, or we can't enter.”",
+        "“Is this competition important?” I ask.",
+        "“Of course! If we come first, we get a big room of our own. From then on we'd dance in there every day and never come here again.” She takes a look at my legs. “Come and dance with us!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, you'll dance with them.",
+          "answers": [
+            "好，我跟你们跳舞。",
+            "好吧，我跟你们一起跳舞。",
+            "好，我可以跟你们跳舞。"
+          ],
+          "to": "learnf"
+        },
+        {
+          "english": "Tell her you'd like to go and see Xiulan first.",
+          "answers": [
+            "我想先去看看她。",
+            "我先去看看她。",
+            "我得先去看看她。"
+          ],
+          "to": "visit"
+        },
+        {
+          "english": "Tell her no, you're calling the police now.",
+          "answers": [
+            "不，我现在就叫警察。",
+            "我不跳舞，我要叫警察。",
+            "不，我要给警察打电话。"
+          ],
+          "to": "police"
+        }
+      ]
+    },
+    {
+      "id": "police",
+      "text": [
+        "来了一个年轻的警察。他听了听音乐，对冯阿姨说：“晚上音乐不能放这么大，别人要睡觉。”",
+        "我以为冯阿姨会生气，可是她没有。“好，”她说，“以后我们晚上不跳了。”",
+        "她们把音响拿走了，外面一下就安静了。那天晚上，我睡得非常好。",
+        "可是第二天早上我还在睡觉，外面就又有音乐了，还是那么大。我马上跑下去。",
+        "“警察说晚上不行，”冯阿姨高兴地说，“所以我们早上跳。早上好！”",
+        "我又给警察打了电话。“早上？”他说，“早上跳舞，我们不管。”"
+      ],
+      "english": [
+        "A young policeman comes. He listens to the music and says to Auntie Feng, “You can't play music this loud at night. People need to sleep.”",
+        "I expect Auntie Feng to get angry, but she doesn't. “All right,” she says. “We won't dance in the evening anymore.”",
+        "They take the speakers away, and suddenly it's quiet outside. That night I sleep wonderfully.",
+        "But the next morning, while I'm still asleep, there's music outside again, just as loud as before. I run right down.",
+        "“The policeman said not in the evening,” Auntie Feng says happily, “so we're dancing in the morning. Good morning!”",
+        "I call the police again. “In the morning?” he says. “Dancing in the morning isn't our business.”"
+      ]
+    },
+    {
+      "id": "learnf",
+      "text": [
+        "我一点也不会跳舞。大家往前走，我往后走；大家都停了，我还在跳。",
+        "“没关系，”冯阿姨说，“你看着我，我怎么做，你就怎么做。”",
+        "阿姨们都对我很好，有人给我水喝，有人帮我拿衣服。秀兰阿姨也在上面看着我们，我跳得不对的时候，她就笑。",
+        "比赛那天，我终于会跳了。可是秀兰阿姨也下来了。",
+        "“我的腿好了，”她说，“让我跳吧，我练了很久。”可是她只能慢慢地走，还得有人帮她。",
+        "“你们两个，谁跳？”冯阿姨问我。"
+      ],
+      "english": [
+        "I can't dance at all. Everybody steps forward, and I step back. Everybody stops, and I'm still dancing.",
+        "“Never mind,” says Auntie Feng. “Watch me. Whatever I do, you do.”",
+        "The aunties are all very good to me. One gives me water, another holds my jacket. Auntie Xiulan watches us from above, too, and laughs whenever I get it wrong.",
+        "By the day of the competition, I can finally do the dance. But then Auntie Xiulan comes down too.",
+        "“My leg's better,” she says. “Let me dance. I've practiced for so long.” But she can only walk slowly, and somebody has to help her.",
+        "“So which of you two is dancing?” Auntie Feng asks me."
+      ],
+      "choices": [
+        {
+          "english": "Tell Xiulan her leg isn't better yet, you'll dance.",
+          "answers": [
+            "您的腿还没好，我去跳。",
+            "您的腿还没好，我去吧。",
+            "我去比赛，您的腿还没好。"
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Tell Xiulan OK, she can dance.",
+          "answers": [
+            "好，您去跳吧。",
+            "好，您去吧。",
+            "好吧，您去比赛。"
+          ],
+          "to": "hers"
+        }
+      ]
+    },
+    {
+      "id": "visit",
+      "text": [
+        "秀兰阿姨给我开了门，马上又坐下了。她还站不了多久。她有时候听不见，我得再说一次。",
+        "“我也想下去，”她说，“我练了很久。可是医生说，我还要休息一个月。等我好了，比赛已经结束了。”",
+        "外面的音乐又开始了。她还坐着，可是她的手跟着音乐跳了起来，非常漂亮。",
+        "“你看，”她笑着说，“我坐着也能跳！”"
+      ],
+      "english": [
+        "Auntie Xiulan opens the door for me and sits right down again. She still can't stand for long. Sometimes she doesn't hear me, and I have to say it again.",
+        "“I want to be down there too,” she says. “I've practiced for so long. But the doctor says I have to rest for another month. By the time I'm better, the competition will be over.”",
+        "Outside, the music starts again. She stays in her seat, but her hands begin to dance to the music, and it's beautiful.",
+        "“Look,” she says with a smile. “I can even dance sitting down!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you want to learn the dance from her.",
+          "answers": [
+            "我想跟您学跳舞。",
+            "我跟您学吧。"
+          ],
+          "to": "learnx"
+        },
+        {
+          "english": "Tell her to dance in the competition sitting down.",
+          "answers": [
+            "您坐着比赛吧。",
+            "比赛的时候，您坐着跳舞吧。",
+            "您可以坐着跳舞。"
+          ],
+          "to": "sit"
+        }
+      ]
+    },
+    {
+      "id": "learnx",
+      "text": [
+        "每天晚上，我都去秀兰阿姨家学跳舞。她坐着教，我站着学。",
+        "“手，手！”她总是说，“别忘了，你还有手！”",
+        "冯阿姨来看我跳了一次。“可以，”她说，“你来参加比赛吧。”",
+        "可是比赛那天，秀兰阿姨也下来了。",
+        "“我的腿好了，”她说，“还是让我跳吧。”可是她只能慢慢地走，还得有人帮她。",
+        "“你们两个，谁跳？”冯阿姨问我。"
+      ],
+      "english": [
+        "Every evening I go to Auntie Xiulan's home to learn the dance. She teaches sitting down, and I learn standing up.",
+        "“Hands, hands!” she's always saying. “Don't forget that you have hands!”",
+        "Auntie Feng comes to watch me dance once. “That'll do,” she says. “You're in the competition.”",
+        "But on the day of the competition, Auntie Xiulan comes down too.",
+        "“My leg's better,” she says. “Let me dance after all.” But she can only walk slowly, and somebody has to help her.",
+        "“So which of you two is dancing?” Auntie Feng asks me."
+      ],
+      "choices": [
+        {
+          "english": "Tell Xiulan her leg isn't better yet, you'll dance.",
+          "answers": [
+            "您的腿还没好，我去跳。",
+            "您的腿还没好，我去吧。",
+            "我去比赛，您的腿还没好。"
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Tell Xiulan OK, she can dance.",
+          "answers": [
+            "好，您去跳吧。",
+            "好，您去吧。",
+            "好吧，您去比赛。"
+          ],
+          "to": "hers"
+        }
+      ]
+    },
+    {
+      "id": "sit",
+      "text": [
+        "“好！”秀兰阿姨马上说。我们一起下去找冯阿姨。",
+        "“坐着跳？”冯阿姨问，“可以吗？”",
+        "“没有人说过不可以。”我说。",
+        "比赛那天，秀兰阿姨坐在最前面，大家在她后面跳。她的手比别人的腿跳得还好，看比赛的人都站了起来。",
+        "她们没有得第一，也没有得到大房间，还是在我家外面跳。可是现在，秀兰阿姨每天晚上都下来，就坐在音响旁边。",
+        "她能听到了，音乐就不用那么大了。我也终于能好好睡觉了。"
+      ],
+      "english": [
+        "“Yes!” Auntie Xiulan says at once. We go down together to find Auntie Feng.",
+        "“Dance sitting down?” asks Auntie Feng. “Is that allowed?”",
+        "“Nobody ever said it wasn't,” I say.",
+        "On the day of the competition, Auntie Xiulan sits at the very front, and the others dance behind her. Her hands dance better than other people's legs, and the whole audience stands up.",
+        "They don't come first and they don't get the big room, so they still dance outside my home. But now Auntie Xiulan comes down every evening and sits right beside the speakers.",
+        "She can hear it now, so the music doesn't have to be so loud. And I can finally get a good night's sleep."
+      ]
+    },
+    {
+      "id": "hers",
+      "text": [
+        "音乐开始了。秀兰阿姨跳得非常开心，看比赛的人都很喜欢她。可是没过多久，她突然站不住了。",
+        "阿姨们都不跳了，都跑过去看她。音乐还在放，可是没有人想着比赛了。",
+        "我们把她送到了我工作的医院。“我说过，你现在不能跳舞！”医生很生气。",
+        "“对不起，”秀兰阿姨对大家说，“我太想跳了。”",
+        "“我们知道，”冯阿姨说，“等你好了，我们再去比赛。”",
+        "现在，她们还在我家外面跳舞。秀兰阿姨在家里听，音乐还是那么大。那天我不应该让她跳的。"
+      ],
+      "english": [
+        "The music starts. Auntie Xiulan dances with such joy, and the audience loves her. But before long, all of a sudden, she can't stand up anymore.",
+        "The aunties all stop dancing and run over to her. The music is still playing, but nobody is thinking about the competition anymore.",
+        "We take her to the hospital where I work. “I told you, you can't dance right now!” The doctor is angry.",
+        "“I'm sorry,” Auntie Xiulan says to everybody. “I just wanted to dance so much.”",
+        "“We know,” says Auntie Feng. “When you're better, we'll compete again.”",
+        "They're still dancing outside my home now. Auntie Xiulan listens at home, and the music is as loud as ever. I shouldn't have let her dance that day."
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "秀兰阿姨不太高兴，可是她没有再说什么，坐到前面去看我们比赛了。",
+        "开始的时候，我跳得很好。可是突然，我什么都忘了，不知道下面应该怎么跳。阿姨们都在我后面，我看不到她们。",
+        "可是我看到了秀兰阿姨。她坐在我前面，手一直跟着音乐跳。"
+      ],
+      "english": [
+        "Auntie Xiulan isn't very happy, but she says no more about it, and goes to sit at the front to watch us compete.",
+        "At the start I dance very well. But suddenly I forget everything. I don't know what comes next. The aunties are all behind me, and I can't see them.",
+        "But I can see Auntie Xiulan. She's sitting in front of me, and her hands are dancing along to the music."
+      ],
+      "choices": [
+        {
+          "english": "Do what Xiulan does.",
+          "answers": [
+            "我跟着她做。",
+            "她怎么做，我就怎么做。",
+            "我跟着她一起做。"
+          ],
+          "to": "win"
+        },
+        {
+          "english": "Dance any way you like.",
+          "answers": [
+            "我想怎么跳就怎么跳。",
+            "我自己想怎么跳就怎么跳。"
+          ],
+          "to": "own"
+        }
+      ]
+    },
+    {
+      "id": "win",
+      "text": [
+        "她的手往前，我就往前；她的手停了，我也停。跳着跳着，我又知道怎么跳了。",
+        "我们得了第一！冯阿姨高兴得又唱又跳，声音比音响还大。",
+        "现在，她们有了自己的大房间，我家外面安静了。我每天晚上都睡得非常好。",
+        "秀兰阿姨的腿好了以后，她们就不需要我了。可是我还是经常去那个大房间。我发现，我挺喜欢跳舞的。"
+      ],
+      "english": [
+        "Her hands go forward, and I go forward. Her hands stop, and so do I. As I dance, I know the steps again.",
+        "We come first! Auntie Feng is so happy that she sings and dances, louder than the speakers.",
+        "Now they have a big room of their own, and it's quiet outside my home. I sleep wonderfully every night.",
+        "Once Auntie Xiulan's leg is better, they don't need me anymore. But I still often go to that big room. I've found that I rather like dancing."
+      ]
+    },
+    {
+      "id": "own",
+      "text": [
+        "我想怎么跳就怎么跳。大家往前，我往后；大家都停了，我还在跳。看比赛的人笑得很开心。",
+        "我们没有得第一，也没有得到大房间。可是负责比赛的人说，看我们跳舞最开心，还送了我们一个礼物。",
+        "那是一个新音响，比以前的那个大多了。",
+        "“太好了！”冯阿姨说，“以后秀兰能听得更好了！”",
+        "我也能。"
+      ],
+      "english": [
+        "So I dance my own way. Everybody goes forward, and I go back. Everybody stops, and I'm still dancing. The audience has a good laugh.",
+        "We don't come first, and we don't get the big room. But the people in charge of the competition say we were the most fun to watch, and they give us a present.",
+        "They're new speakers, much bigger than the old ones.",
+        "“Wonderful!” says Auntie Feng. “Now Xiulan will hear it even better!”",
+        "So will I."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,577 @@
+{
+  "language": "spa",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "Algo para leer en el tren",
+  "title_english": "Something to Read on the Train",
+  "genre": "spy thriller",
+  "names": [
+    "Ana"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "espía"
+      ],
+      "english": "spy"
+    },
+    {
+      "forms": [
+        "foto"
+      ],
+      "english": "photo"
+    },
+    {
+      "forms": [
+        "perro"
+      ],
+      "english": "dog"
+    },
+    {
+      "forms": [
+        "dice",
+        "digo"
+      ],
+      "english": "says"
+    },
+    {
+      "forms": [
+        "bajar"
+      ],
+      "english": "to get off"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Estoy en el tren. Voy a la ciudad a buscar trabajo. No tengo nada para leer.",
+        "Entonces viene un hombre, muy rápido. No sé quién es.",
+        "—¡Ana! ¡Aquí tienes el libro!",
+        "Ahora tengo un libro. Pero yo no me llamo Ana."
+      ],
+      "english": [
+        "I'm on the train. I'm going to the city to look for work. I don't have anything to read.",
+        "Then a man comes, very fast. I don't know who he is.",
+        "“Ana! Here's the book!”",
+        "Now I have a book. But my name isn't Ana."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're not Ana.",
+          "answers": [
+            "Yo no soy Ana.",
+            "No me llamo Ana."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Say nothing to him and look at the book.",
+          "answers": [
+            "Voy a ver el libro.",
+            "Quiero ver el libro."
+          ],
+          "to": "look"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "—¿No eres Ana? ¡Oh, no! Escucha. En el libro hay una foto de un espía. Ana es de la policía. Sin la foto, nadie va a creer que él es un espía.",
+        "—¿Y dónde está Ana?",
+        "—Está en el tren. Pero el espía también está aquí. Está buscando a Ana, y quiere la foto. No me puede ver contigo. ¡Me tengo que ir!",
+        "Y el hombre se va. El tren ya va hacia la ciudad.",
+        "En la foto hay un hombre viejo con un perro. Ese es el espía."
+      ],
+      "english": [
+        "“You're not Ana? Oh, no! Listen. In the book there's a photo of a spy. Ana is from the police. Without the photo, nobody is going to believe that he's a spy.”",
+        "“And where is Ana?”",
+        "“She's on the train. But the spy is here too. He's looking for Ana, and he wants the photo. He can't see me with you. I have to go!”",
+        "And the man leaves. The train is already going toward the city.",
+        "In the photo there's an old man with a dog. That's the spy."
+      ],
+      "choices": [
+        {
+          "english": "Go and look for Ana.",
+          "answers": [
+            "Voy a buscar a Ana.",
+            "Voy a encontrar a Ana."
+          ],
+          "to": "search"
+        },
+        {
+          "english": "Stay here and read the book.",
+          "answers": [
+            "Voy a leer el libro.",
+            "Quiero leer el libro."
+          ],
+          "to": "spy"
+        }
+      ]
+    },
+    {
+      "id": "look",
+      "text": [
+        "El hombre se va. El tren ya va hacia la ciudad.",
+        "En el libro hay una foto de un hombre viejo con un perro. Con la foto está esto:",
+        "«Ana: el hombre de la foto es el espía. Sin la foto, la policía no va a creer que es él. Él también está en el tren. Te está buscando, y quiere la foto».",
+        "Entonces el libro es para Ana. Ella tiene que hablar con la policía."
+      ],
+      "english": [
+        "The man leaves. The train is already going toward the city.",
+        "In the book there's a photo of an old man with a dog. With the photo there's this:",
+        "“Ana: the man in the photo is the spy. Without the photo, the police aren't going to believe that it's him. He's on the train too. He's looking for you, and he wants the photo.”",
+        "So the book is for Ana. She has to talk to the police."
+      ],
+      "choices": [
+        {
+          "english": "Go and look for Ana.",
+          "answers": [
+            "Voy a buscar a Ana.",
+            "Voy a encontrar a Ana."
+          ],
+          "to": "search"
+        },
+        {
+          "english": "Stay here and read the book.",
+          "answers": [
+            "Voy a leer el libro.",
+            "Quiero leer el libro."
+          ],
+          "to": "spy"
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "text": [
+        "En el tren hay una mujer sola. Me mira, y luego mira el libro.",
+        "—Hola —me dice—. Yo soy Ana, y soy de la policía. El libro es para mí. ¿Tienes la foto del espía?"
+      ],
+      "english": [
+        "On the train there's a woman alone. She looks at me, and then she looks at the book.",
+        "“Hello,” she says to me. “I'm Ana, and I'm from the police. The book is for me. Do you have the photo of the spy?”"
+      ],
+      "choices": [
+        {
+          "english": "Give her the photo.",
+          "answers": [
+            "Aquí tienes la foto.",
+            "Sí, aquí está la foto."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Ask her how you can know that she's Ana.",
+          "answers": [
+            "¿Cómo sé que eres Ana?",
+            "¿Cómo puedo saber que eres Ana?"
+          ],
+          "to": "card"
+        }
+      ]
+    },
+    {
+      "id": "card",
+      "text": [
+        "—Mira —me dice la mujer.",
+        "Tiene algo de la policía, con su foto y su nombre: Ana.",
+        "Parece que es verdad.",
+        "—Necesito la foto, por favor."
+      ],
+      "english": [
+        "“Look,” the woman says to me.",
+        "She has something from the police, with her photo and her name: Ana.",
+        "It seems to be true.",
+        "“I need the photo, please.”"
+      ],
+      "choices": [
+        {
+          "english": "Give her the photo.",
+          "answers": [
+            "Aquí tienes la foto.",
+            "Sí, aquí está la foto."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell her no: the photo is for the police in the city.",
+          "answers": [
+            "No. La foto es para la policía de la ciudad.",
+            "No, voy a ir a la policía de la ciudad."
+          ],
+          "to": "end_police"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "Ahora Ana tiene la foto.",
+        "—Gracias —me dice—. Pero aquí estoy sola. Necesito tiempo para llamar a la policía de la ciudad. El espía todavía no puede saber quién soy.",
+        "Entonces viene un hombre viejo con un perro. ¡Es el espía! Nos mira a las dos.",
+        "—Buen día. ¿Quién es Ana?"
+      ],
+      "english": [
+        "Now Ana has the photo.",
+        "“Thank you,” she says to me. “But I'm alone here. I need time to call the police in the city. The spy can't find out who I am yet.”",
+        "Then an old man with a dog comes. It's the spy! He looks at both of us.",
+        "“Good day. Who is Ana?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're Ana.",
+          "answers": [
+            "Yo soy Ana.",
+            "Soy yo."
+          ],
+          "to": "end_decoy"
+        },
+        {
+          "english": "Tell him that you don't know who Ana is.",
+          "answers": [
+            "No sé quién es Ana.",
+            "No lo sé."
+          ],
+          "to": "end_ana"
+        }
+      ]
+    },
+    {
+      "id": "spy",
+      "text": [
+        "Entonces viene un hombre viejo con un perro. ¡Es el hombre de la foto! ¡Es el espía!",
+        "Él mira el libro.",
+        "—Buen día, señora. ¿Es usted Ana?"
+      ],
+      "english": [
+        "Then an old man with a dog comes. It's the man in the photo! It's the spy!",
+        "He looks at the book.",
+        "“Good day, ma'am. Are you Ana?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're Ana.",
+          "answers": [
+            "Sí, soy Ana.",
+            "Yo soy Ana."
+          ],
+          "to": "yes_ana"
+        },
+        {
+          "english": "Tell him that you're not Ana.",
+          "answers": [
+            "No, no soy Ana.",
+            "No me llamo Ana."
+          ],
+          "to": "no_ana"
+        }
+      ]
+    },
+    {
+      "id": "yes_ana",
+      "text": [
+        "—Muy bien, Ana. En el libro hay una foto, y yo la quiero. Tengo mucho dinero para usted."
+      ],
+      "english": [
+        "“Very good, Ana. In the book there's a photo, and I want it. I have a lot of money for you.”"
+      ],
+      "choices": [
+        {
+          "english": "Give him the book with the photo.",
+          "answers": [
+            "Aquí tiene el libro con la foto.",
+            "Está bien. Aquí tiene la foto."
+          ],
+          "to": "end_spy"
+        },
+        {
+          "english": "Let him have the book, but secretly keep the photo.",
+          "answers": [
+            "El libro es para él, pero la foto no.",
+            "La foto es para mí, y el libro es para él."
+          ],
+          "to": "trick"
+        },
+        {
+          "english": "Tell everybody that he's a spy.",
+          "answers": [
+            "¡Él es un espía!",
+            "¡El hombre del perro es un espía!"
+          ],
+          "to": "end_shout"
+        }
+      ]
+    },
+    {
+      "id": "no_ana",
+      "text": [
+        "—Ah, lo siento. A mí también me gusta leer. ¿De qué es el libro?"
+      ],
+      "english": [
+        "“Ah, I'm sorry. I like reading too. What's the book about?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's about love.",
+          "answers": [
+            "Es sobre el amor.",
+            "El libro es sobre el amor."
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "No lo sé.",
+            "No sé."
+          ],
+          "to": "see"
+        }
+      ]
+    },
+    {
+      "id": "see",
+      "text": [
+        "—¿No? Pero el libro es de usted, ¿verdad? —dice el espía—. Lo quiero ver. Ahora."
+      ],
+      "english": [
+        "“No? But the book is yours, isn't it?” says the spy. “I want to see it. Now.”"
+      ],
+      "choices": [
+        {
+          "english": "Let him have the book, but secretly keep the photo.",
+          "answers": [
+            "El libro es para él, pero la foto no.",
+            "La foto es para mí, y el libro es para él."
+          ],
+          "to": "trick"
+        },
+        {
+          "english": "Tell everybody that he's a spy.",
+          "answers": [
+            "¡Él es un espía!",
+            "¡El hombre del perro es un espía!"
+          ],
+          "to": "end_shout"
+        }
+      ]
+    },
+    {
+      "id": "love",
+      "text": [
+        "—¿Sobre el amor? Entonces no es el libro que quiero —dice el espía.",
+        "Y se va con el perro a buscar a Ana.",
+        "Entonces viene una mujer.",
+        "—Hola. Soy Ana, de la policía. Te vi con el libro. Es para mí. ¿Tienes la foto del espía?"
+      ],
+      "english": [
+        "“About love? Then it isn't the book that I want,” says the spy.",
+        "And he goes off with the dog to look for Ana.",
+        "Then a woman comes.",
+        "“Hello. I'm Ana, from the police. I saw you with the book. It's for me. Do you have the photo of the spy?”"
+      ],
+      "choices": [
+        {
+          "english": "Give her the photo.",
+          "answers": [
+            "Aquí tienes la foto.",
+            "Sí, aquí está la foto."
+          ],
+          "to": "end_ana"
+        },
+        {
+          "english": "Ask her how you can know that she's Ana.",
+          "answers": [
+            "¿Cómo sé que eres Ana?",
+            "¿Cómo puedo saber que eres Ana?"
+          ],
+          "to": "proof"
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "text": [
+        "—Mira —me dice la mujer.",
+        "Tiene algo de la policía, con su foto y su nombre: Ana.",
+        "Parece que es verdad.",
+        "—Necesito la foto, por favor."
+      ],
+      "english": [
+        "“Look,” the woman says to me.",
+        "She has something from the police, with her photo and her name: Ana.",
+        "It seems to be true.",
+        "“I need the photo, please.”"
+      ],
+      "choices": [
+        {
+          "english": "Give her the photo.",
+          "answers": [
+            "Aquí tienes la foto.",
+            "Sí, aquí está la foto."
+          ],
+          "to": "end_ana"
+        },
+        {
+          "english": "Tell her no: the photo is for the police in the city.",
+          "answers": [
+            "No. La foto es para la policía de la ciudad.",
+            "No, voy a ir a la policía de la ciudad."
+          ],
+          "to": "end_police"
+        }
+      ]
+    },
+    {
+      "id": "trick",
+      "text": [
+        "Yo tengo la foto en la mano, pero él sólo mira el libro. Lo toma, y se va con el perro.",
+        "Entonces viene una mujer.",
+        "—Hola. Soy Ana, de la policía. Te vi con un libro. Es para mí. ¿Dónde está?",
+        "—Lo tiene el espía.",
+        "—¡Oh, no! ¡Yo necesito la foto!"
+      ],
+      "english": [
+        "I have the photo in my hand, but he only looks at the book. He takes it, and leaves with the dog.",
+        "Then a woman comes.",
+        "“Hello. I'm Ana, from the police. I saw you with a book. It's for me. Where is it?”",
+        "“The spy has it.”",
+        "“Oh, no! I need the photo!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you have the photo and it's for her.",
+          "answers": [
+            "Yo tengo la foto. Es para ti.",
+            "Aquí tienes la foto."
+          ],
+          "to": "end_trick"
+        },
+        {
+          "english": "Tell her that the photo is only for the police in the city.",
+          "answers": [
+            "La foto es sólo para la policía de la ciudad.",
+            "Yo tengo la foto, pero es para la policía de la ciudad."
+          ],
+          "to": "end_police"
+        }
+      ]
+    },
+    {
+      "id": "end_ana",
+      "text": [
+        "El espía va a buscar a Ana por todo el tren. Pero Ana ya tiene la foto, y puede llamar a la policía.",
+        "Una hora después, estamos en la ciudad. El espía quiere bajar, pero Ana y la policía están en la puerta.",
+        "—Gracias por todo —me dice Ana—. ¿Y qué va a ser del perro?",
+        "El perro me mira.",
+        "—El perro no es un espía —le digo—. Puede venir conmigo.",
+        "Todavía no tengo trabajo. Pero ahora tengo un perro."
+      ],
+      "english": [
+        "The spy goes off to look for Ana all over the train. But Ana has the photo now, and she can call the police.",
+        "An hour later, we're in the city. The spy wants to get off, but Ana and the police are at the door.",
+        "“Thank you for everything,” Ana says to me. “And what's going to become of the dog?”",
+        "The dog looks at me.",
+        "“The dog isn't a spy,” I tell her. “He can come with me.”",
+        "I still don't have a job. But now I have a dog."
+      ]
+    },
+    {
+      "id": "end_shout",
+      "text": [
+        "Ahora todo el mundo mira al espía. Él quiere bajar, pero no puede: el tren va muy rápido.",
+        "Entonces viene una mujer.",
+        "—¡Es verdad! —dice ella—. Yo soy Ana, de la policía, y él es un espía. Necesito la foto.",
+        "Ana toma la foto.",
+        "En la ciudad, la policía está en la puerta, y el espía se va con ellos.",
+        "—Gracias —me dice Ana—. Ahora todo el mundo está mejor sin él."
+      ],
+      "english": [
+        "Now everybody is looking at the spy. He wants to get off, but he can't: the train is going very fast.",
+        "Then a woman comes.",
+        "“It's true!” she says. “I'm Ana, from the police, and he is a spy. I need the photo.”",
+        "Ana takes the photo.",
+        "In the city, the police are at the door, and the spy leaves with them.",
+        "“Thank you,” Ana says to me. “Now everybody is better off without him.”"
+      ]
+    },
+    {
+      "id": "end_decoy",
+      "text": [
+        "Ahora el espía sólo me mira a mí. Quiere la foto, y tiene mucho dinero para mí. Yo le digo que no.",
+        "Así Ana tiene tiempo para llamar a la policía.",
+        "En la ciudad, el espía quiere bajar, pero la policía está en la puerta.",
+        "—¡Muy bien! —me dice Ana—. ¿Quieres trabajar con nosotros?",
+        "—¡Sí! —le digo.",
+        "¡Ya tengo trabajo!"
+      ],
+      "english": [
+        "Now the spy only looks at me. He wants the photo, and he has a lot of money for me. I told him no.",
+        "That way Ana has time to call the police.",
+        "In the city, the spy wants to get off, but the police are at the door.",
+        "“Very good!” Ana says to me. “Do you want to work with us?”",
+        "“Yes!” I tell her.",
+        "Now I have a job!"
+      ]
+    },
+    {
+      "id": "end_police",
+      "text": [
+        "—De acuerdo —dice Ana—. Pero yo sola, sin la foto, no puedo hacer nada.",
+        "En la ciudad, el espía se va muy rápido con el perro.",
+        "Voy a la policía de la ciudad con la foto. Ana también está ahí.",
+        "—Gracias por la foto —me dice Ana—. Pero el espía ya no está en la ciudad.",
+        "Era verdad: ella es de la policía."
+      ],
+      "english": [
+        "“All right,” says Ana. “But alone, without the photo, I can't do anything.”",
+        "In the city, the spy leaves very fast with the dog.",
+        "I go to the police in the city with the photo. Ana is there too.",
+        "“Thank you for the photo,” Ana says to me. “But the spy isn't in the city anymore.”",
+        "It was true: she is from the police."
+      ]
+    },
+    {
+      "id": "end_spy",
+      "text": [
+        "Ahora el espía tiene la foto.",
+        "—¿Y el dinero? —le digo.",
+        "—¿Qué dinero? —me dice, y se va con el perro.",
+        "Entonces viene una mujer.",
+        "—Hola. Soy Ana, de la policía. Te vi con un libro. Es para mí. ¿Dónde está la foto?",
+        "—Ahora la tiene el espía.",
+        "—¡Oh, no! Sin la foto, no puedo hacer nada.",
+        "En la ciudad, el espía se va por la calle con el perro. Ana y yo lo podemos ver por la ventana."
+      ],
+      "english": [
+        "Now the spy has the photo.",
+        "“And the money?” I say to him.",
+        "“What money?” he says to me, and he goes off with the dog.",
+        "Then a woman comes.",
+        "“Hello. I'm Ana, from the police. I saw you with a book. It's for me. Where is the photo?”",
+        "“The spy has it now.”",
+        "“Oh, no! Without the photo, I can't do anything.”",
+        "In the city, the spy goes off down the street with the dog. Ana and I can see him through the window."
+      ]
+    },
+    {
+      "id": "end_trick",
+      "text": [
+        "—¡Muy bien! —dice Ana.",
+        "Ella y yo vamos a buscar al espía. Todavía mira el libro. ¡Quiere encontrar la foto!",
+        "—La foto la tengo yo —le dice Ana—. Soy de la policía.",
+        "En la ciudad, el espía se va con la policía, y Ana tiene el libro.",
+        "—Es para ti —me dice—. Ahora tienes algo para leer."
+      ],
+      "english": [
+        "“Very good!” says Ana.",
+        "She and I go to look for the spy. He's still looking at the book. He wants to find the photo.",
+        "“I have the photo,” Ana tells him. “I'm from the police.”",
+        "In the city, the spy leaves with the police, and Ana has the book.",
+        "“It's for you,” she says to me. “Now you have something to read.”"
+      ]
+    }
+  ]
+}

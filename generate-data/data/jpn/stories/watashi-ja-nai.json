@@ -1,0 +1,487 @@
+{
+  "language": "jpn",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "私じゃない！",
+  "title_english": "It Wasn't Me!",
+  "genre": "family comedy",
+  "names": [
+    "ヒナ",
+    "メイ"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "カップ"
+      ],
+      "english": "cup"
+    },
+    {
+      "forms": [
+        "割った",
+        "割れた",
+        "割れている"
+      ],
+      "english": "broke (割れた: got broken; 割れている: is broken)"
+    },
+    {
+      "forms": [
+        "子供"
+      ],
+      "english": "child, children"
+    },
+    {
+      "forms": [
+        "ごめんなさい",
+        "ごめんね"
+      ],
+      "english": "I'm sorry (ごめんね: to a child or friend)"
+    },
+    {
+      "forms": [
+        "使おう"
+      ],
+      "english": "let's use"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ヒナとメイは私の子供だ。",
+        "家に私のカップがある。私はこのカップが好きだ。",
+        "でも、今日はカップが割れている！"
+      ],
+      "english": [
+        "Hina and Mei are my children.",
+        "There's a cup of mine at home. I like this cup.",
+        "But today the cup is broken!"
+      ],
+      "choices": [
+        {
+          "english": "Ask Hina if she broke it.",
+          "answers": [
+            "ヒナが割ったの？",
+            "ヒナがカップを割ったの？",
+            "ヒナ、カップを割った？"
+          ],
+          "to": "hina"
+        },
+        {
+          "english": "Ask Mei if she broke it.",
+          "answers": [
+            "メイが割ったの？",
+            "メイがカップを割ったの？",
+            "メイ、カップを割った？"
+          ],
+          "to": "mei"
+        }
+      ]
+    },
+    {
+      "id": "hina",
+      "text": [
+        "「私じゃない！　メイだよ！」",
+        "「私じゃない！　ヒナだよ！」"
+      ],
+      "english": [
+        "“It wasn't me! It was Mei!”",
+        "“It wasn't me! It was Hina!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask them what they were doing.",
+          "answers": [
+            "何をしていたの？",
+            "ヒナ、メイ、何をしていたの？"
+          ],
+          "to": "doing"
+        },
+        {
+          "english": "Tell Mei that she broke it.",
+          "answers": [
+            "メイが割ったんだね。"
+          ],
+          "to": "blamem"
+        },
+        {
+          "english": "Tell them that it's all right now.",
+          "answers": [
+            "もういいよ。",
+            "もう、いいよ。"
+          ],
+          "to": "fine"
+        }
+      ]
+    },
+    {
+      "id": "mei",
+      "text": [
+        "「私じゃない！　ヒナだよ！」",
+        "「私じゃない！　メイだよ！」"
+      ],
+      "english": [
+        "“It wasn't me! It was Hina!”",
+        "“It wasn't me! It was Mei!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask them what they were doing.",
+          "answers": [
+            "何をしていたの？",
+            "ヒナ、メイ、何をしていたの？"
+          ],
+          "to": "doing"
+        },
+        {
+          "english": "Tell Hina that she broke it.",
+          "answers": [
+            "ヒナが割ったんだね。"
+          ],
+          "to": "blameh"
+        },
+        {
+          "english": "Tell them that it's all right now.",
+          "answers": [
+            "もういいよ。",
+            "もう、いいよ。"
+          ],
+          "to": "fine"
+        }
+      ]
+    },
+    {
+      "id": "doing",
+      "text": [
+        "「メイが『私の！』って！」",
+        "「ヒナも『私の！』って！」",
+        "ヒナもメイも、私のカップが好きなんだ。",
+        "ヒナがカップを持つと、メイも「私の！」とカップを持つ。",
+        "だから、カップが割れたんだと思う。"
+      ],
+      "english": [
+        "“Mei said, ‘Mine!’”",
+        "“Hina said, ‘Mine!’ too.”",
+        "Hina and Mei both like my cup.",
+        "When Hina holds the cup, Mei says “Mine!” and grabs the cup too.",
+        "I think that's how the cup got broken."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that it's your cup.",
+          "answers": [
+            "それは私のカップだよ。",
+            "私のカップだよ。",
+            "それは私のだよ。"
+          ],
+          "to": "mycup"
+        },
+        {
+          "english": "Tell them that they broke it together.",
+          "answers": [
+            "一緒に割ったんだね。",
+            "ヒナとメイが一緒に割ったんだね。"
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "mycup",
+      "text": [
+        "ヒナはメイを見る。メイはヒナを見る。",
+        "「一緒に割ったの。ごめんなさい」とヒナ。",
+        "「私も、ごめんなさい」とメイ。"
+      ],
+      "english": [
+        "Hina looks at Mei. Mei looks at Hina.",
+        "“We broke it together. I'm sorry,” says Hina.",
+        "“I'm sorry too,” says Mei."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you like them more than the cup.",
+          "answers": [
+            "カップよりヒナとメイが好きだよ。",
+            "カップよりヒナとメイの方が好きだよ。"
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Tell them that now you have no cup.",
+          "answers": [
+            "もう私のカップがないよ。",
+            "私のカップがないよ。",
+            "もうカップがない。"
+          ],
+          "to": "cups"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "ヒナはメイを見る。メイはヒナを見る。",
+        "「私が割ったの。ごめんなさい」とヒナ。",
+        "「私も割ったの。ごめんなさい」とメイ。"
+      ],
+      "english": [
+        "Hina looks at Mei. Mei looks at Hina.",
+        "“I broke it. I'm sorry,” says Hina.",
+        "“I broke it too. I'm sorry,” says Mei."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you like them more than the cup.",
+          "answers": [
+            "カップよりヒナとメイが好きだよ。",
+            "カップよりヒナとメイの方が好きだよ。"
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Tell them that now you have no cup.",
+          "answers": [
+            "もう私のカップがないよ。",
+            "私のカップがないよ。",
+            "もうカップがない。"
+          ],
+          "to": "cups"
+        }
+      ]
+    },
+    {
+      "id": "blamem",
+      "text": [
+        "「でも、ヒナも……」",
+        "ヒナはメイを見る。",
+        "「私も割ったの。メイと一緒に割ったの。ごめんなさい」"
+      ],
+      "english": [
+        "“But Hina also…”",
+        "Hina looks at Mei.",
+        "“I broke it too. I broke it together with Mei. I'm sorry.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Mei that you're sorry.",
+          "answers": [
+            "メイ、ごめんね。",
+            "ごめんね、メイ。",
+            "メイ、ごめんなさい。"
+          ],
+          "to": "sorrym"
+        },
+        {
+          "english": "Tell them that now you have no cup.",
+          "answers": [
+            "もう私のカップがないよ。",
+            "私のカップがないよ。",
+            "もうカップがない。"
+          ],
+          "to": "cups"
+        }
+      ]
+    },
+    {
+      "id": "blameh",
+      "text": [
+        "「でも、メイも……」",
+        "メイはヒナを見る。",
+        "「私も割ったの。ヒナと一緒に割ったの。ごめんなさい」"
+      ],
+      "english": [
+        "“But Mei also…”",
+        "Mei looks at Hina.",
+        "“I broke it too. I broke it together with Hina. I'm sorry.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Hina that you're sorry.",
+          "answers": [
+            "ヒナ、ごめんね。",
+            "ごめんね、ヒナ。",
+            "ヒナ、ごめんなさい。"
+          ],
+          "to": "sorryh"
+        },
+        {
+          "english": "Tell them that now you have no cup.",
+          "answers": [
+            "もう私のカップがないよ。",
+            "私のカップがないよ。",
+            "もうカップがない。"
+          ],
+          "to": "cups"
+        }
+      ]
+    },
+    {
+      "id": "fine",
+      "text": [
+        "「もういいの？」",
+        "「いいよ」",
+        "ヒナはメイを見る。メイはヒナを見る。",
+        "「私が割ったの。ごめんなさい」とヒナ。",
+        "「私も一緒に割ったの。ごめんなさい」とメイ。"
+      ],
+      "english": [
+        "“It's all right now?”",
+        "“It's all right.”",
+        "Hina looks at Mei. Mei looks at Hina.",
+        "“I broke it. I'm sorry,” says Hina.",
+        "“I broke it with her. I'm sorry,” says Mei."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you like them more than the cup.",
+          "answers": [
+            "カップよりヒナとメイが好きだよ。",
+            "カップよりヒナとメイの方が好きだよ。"
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Tell them that now you have no cup.",
+          "answers": [
+            "もう私のカップがないよ。",
+            "私のカップがないよ。",
+            "もうカップがない。"
+          ],
+          "to": "cups"
+        }
+      ]
+    },
+    {
+      "id": "cups",
+      "text": [
+        "ヒナにもメイにも、自分のカップがある。",
+        "「私のカップがあるよ！」とヒナ。",
+        "「私のカップの方がいいよ！」とメイ。"
+      ],
+      "english": [
+        "Hina and Mei each have a cup of their own.",
+        "“I've got a cup!” says Hina.",
+        "“My cup's better!” says Mei."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you'd like Hina's cup.",
+          "answers": [
+            "ヒナのカップがいいな。",
+            "ヒナのカップがいい。",
+            "ヒナのがいいな。"
+          ],
+          "to": "hcup"
+        },
+        {
+          "english": "Tell them that you'd like Mei's cup.",
+          "answers": [
+            "メイのカップがいいな。",
+            "メイのカップがいい。",
+            "メイのがいいな。"
+          ],
+          "to": "mcup"
+        },
+        {
+          "english": "Tell them that both Hina's cup and Mei's cup are good.",
+          "answers": [
+            "ヒナのカップもメイのカップもいいね。",
+            "ヒナのもメイのもいいよ。"
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "love",
+      "text": [
+        "「カップより？」",
+        "「カップよりヒナが好き。カップよりメイが好き」",
+        "もう私のカップはない。でも、家にヒナとメイがいる。",
+        "だから、いいんだ。"
+      ],
+      "english": [
+        "“More than the cup?”",
+        "“I like Hina more than the cup. I like Mei more than the cup.”",
+        "My cup's gone now. But I have Hina and Mei at home.",
+        "So it's all right."
+      ]
+    },
+    {
+      "id": "hcup",
+      "text": [
+        "「私のカップは？」",
+        "「メイのカップもいいよ。でも、今日はヒナのカップにするね」",
+        "「でも、私のカップがないよ！」とヒナ。",
+        "「私のカップがあるよ。一緒に使おう」とメイ。",
+        "だから、今日はメイのカップがヒナとメイのカップだ。"
+      ],
+      "english": [
+        "“What about my cup?”",
+        "“Your cup's good too, Mei. But today I'll go with Hina's cup.”",
+        "“But now I don't have a cup!” says Hina.",
+        "“I've got my cup. Let's use it together,” says Mei.",
+        "So today Mei's cup is Hina and Mei's cup."
+      ]
+    },
+    {
+      "id": "mcup",
+      "text": [
+        "「私のカップは？」",
+        "「ヒナのカップもいいよ。でも、今日はメイのカップにするね」",
+        "「でも、私のカップがないよ！」とメイ。",
+        "「私のカップがあるよ。一緒に使おう」とヒナ。",
+        "だから、今日はヒナのカップがヒナとメイのカップだ。"
+      ],
+      "english": [
+        "“What about my cup?”",
+        "“Your cup's good too, Hina. But today I'll go with Mei's cup.”",
+        "“But now I don't have a cup!” says Mei.",
+        "“I've got my cup. Let's use it together,” says Hina.",
+        "So today Hina's cup is Hina and Mei's cup."
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "「私のカップもいいの？」",
+        "「私のも？」",
+        "「とてもいいよ！」",
+        "私のカップは割れた。でも、今日はヒナのカップとメイのカップがある。"
+      ],
+      "english": [
+        "“My cup's good too?”",
+        "“Mine too?”",
+        "“They're very good!”",
+        "My cup got broken. But today there's Hina's cup and Mei's cup."
+      ]
+    },
+    {
+      "id": "sorrym",
+      "text": [
+        "「いいよ。私も割ったの。ごめんなさい」とメイ。",
+        "「メイ、ごめんね」とヒナ。",
+        "私のカップは割れた。でも、もういいんだ。"
+      ],
+      "english": [
+        "“It's OK. I broke it too. I'm sorry,” says Mei.",
+        "“I'm sorry, Mei,” says Hina.",
+        "My cup got broken. But it's all right now."
+      ]
+    },
+    {
+      "id": "sorryh",
+      "text": [
+        "「いいよ。私も割ったの。ごめんなさい」とヒナ。",
+        "「ヒナ、ごめんね」とメイ。",
+        "私のカップは割れた。でも、もういいんだ。"
+      ],
+      "english": [
+        "“It's OK. I broke it too. I'm sorry,” says Hina.",
+        "“I'm sorry, Hina,” says Mei.",
+        "My cup got broken. But it's all right now."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,501 @@
+{
+  "language": "hin",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "सफ़ेद बैग",
+  "title_english": "The White Bag",
+  "genre": "spy thriller",
+  "names": [
+    "विक्टर",
+    "लीना"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "स्टेशन"
+      ],
+      "english": "station"
+    },
+    {
+      "forms": [
+        "बैग"
+      ],
+      "english": "bag"
+    },
+    {
+      "forms": [
+        "सफ़ेद"
+      ],
+      "english": "white"
+    },
+    {
+      "forms": [
+        "लिखा"
+      ],
+      "english": "written"
+    },
+    {
+      "forms": [
+        "पूछा"
+      ],
+      "english": "asked"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "मैं स्टेशन पर थी। माँ की ट्रेन आ रही थी, और मेरे हाथ में माँ के लिए एक फूल था।",
+        "तब एक आदमी मेरे सामने आया। उसके हाथ में एक सफ़ेद बैग था।",
+        "“हाथ में फूल! आप ही लीना हैं!” उसने कहा। “यह बैग विक्टर के लिए है। उसने आपको कभी नहीं देखा, लेकिन उसे फूल के बारे में पता है। अब मुझे जाना है, पुलिस मेरे पीछे है!”",
+        "और वह भाग गया। अब बैग मेरे हाथ में था। लेकिन मैं लीना नहीं हूँ!"
+      ],
+      "english": [
+        "I was at the station. Mum's train was coming, and in my hand there was a flower for her.",
+        "Then a man came up in front of me. In his hand there was a white bag.",
+        "“A flower in your hand! You're Leena!” he said. “This bag is for Victor. He has never seen you, but he knows about the flower. I have to go now, the police are after me!”",
+        "And he ran away. Now the bag was in my hand. But I'm not Leena!"
+      ],
+      "choices": [
+        {
+          "english": "Decide to look in the bag.",
+          "answers": [
+            "मुझे बैग में देखना है।",
+            "मुझे देखना है कि बैग में क्या है।"
+          ],
+          "to": "open"
+        },
+        {
+          "english": "Decide to go to the police.",
+          "answers": [
+            "मुझे पुलिस के पास जाना है।",
+            "मुझे पुलिस को बताना है।"
+          ],
+          "to": "police"
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "text": [
+        "बैग में एक फ़ोन था और एक किताब। किताब में दस नाम थे, और हर नाम के साथ यह भी लिखा था कि उस आदमी का घर कहाँ है।",
+        "सबसे ऊपर यह लिखा था: “विक्टर, ये लोग पुलिस की मदद कर रहे हैं। इन सबको मारना है।”",
+        "तब उस फ़ोन पर किसी का कॉल आया। “मैं विक्टर हूँ,” एक आदमी ने कहा। “आप लीना हैं ना?”"
+      ],
+      "english": [
+        "In the bag there was a phone and a book. In the book there were ten names, and with each name it also said where that person's home was.",
+        "At the very top was written: “Victor, these people are helping the police. All of them have to be killed.”",
+        "Then there was a call on that phone. “I'm Victor,” said a man. “You're Leena, aren't you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you're Leena.",
+          "answers": [
+            "हाँ, मैं लीना हूँ।",
+            "जी हाँ, मैं लीना हूँ।"
+          ],
+          "to": "v_yes"
+        },
+        {
+          "english": "Tell him that you're not Leena.",
+          "answers": [
+            "नहीं, मैं लीना नहीं हूँ।",
+            "मैं लीना नहीं हूँ।"
+          ],
+          "to": "v_no"
+        }
+      ]
+    },
+    {
+      "id": "v_yes",
+      "text": [
+        "“बहुत अच्छा,” विक्टर ने कहा। “मैं अभी स्टेशन पर आ रहा हूँ। फूल हाथ में होना चाहिए।”",
+        "अब ज़्यादा समय नहीं था। सामने एक पुलिस वाला था।"
+      ],
+      "english": [
+        "“Very good,” said Victor. “I'm coming to the station now. The flower should be in your hand.”",
+        "Now there wasn't much time. There was a policeman in front of me."
+      ],
+      "choices": [
+        {
+          "english": "Decide to go to the police.",
+          "answers": [
+            "मुझे पुलिस के पास जाना है।",
+            "मुझे पुलिस को बताना है।"
+          ],
+          "to": "police2"
+        },
+        {
+          "english": "Decide to give Victor only the bag, not the book.",
+          "answers": [
+            "मुझे विक्टर को सिर्फ़ बैग देना है, किताब नहीं।",
+            "विक्टर को सिर्फ़ बैग देना है, किताब नहीं।"
+          ],
+          "to": "trick"
+        }
+      ]
+    },
+    {
+      "id": "v_no",
+      "text": [
+        "“नहीं? तो मेरा बैग आपके पास क्यों है? मैं अभी स्टेशन पर आ रहा हूँ!” विक्टर ने कहा, और फ़ोन बंद कर दिया।",
+        "तब एक लड़की मेरे पास आई। उसके हाथ में भी एक फूल था।",
+        "“मैं लीना हूँ,” उसने कहा। “यह सफ़ेद बैग मेरे लिए है। मुझे इसे विक्टर के पास ले जाना है।”"
+      ],
+      "english": [
+        "“No? Then why do you have my bag? I'm coming to the station right now!” said Victor, and he hung up.",
+        "Then a young woman came up to me. In her hand there was a flower too.",
+        "“I'm Leena,” she said. “This white bag is for me. I have to take it to Victor.”"
+      ],
+      "choices": [
+        {
+          "english": "Give her the bag.",
+          "answers": [
+            "ठीक है, यह बैग आपका है।",
+            "यह आपका बैग है।"
+          ],
+          "to": "gave"
+        },
+        {
+          "english": "Tell her that she won't get the bag.",
+          "answers": [
+            "यह बैग आपको नहीं मिलेगा।",
+            "नहीं, बैग आपको नहीं मिलेगा।"
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "police",
+      "text": [
+        "“मेरे हाथ में फूल था, तो एक आदमी ने मुझे लीना कहा,” मैंने एक पुलिस वाले को बताया। “उसने मुझे यह बैग दिया और कहा कि यह विक्टर के लिए है। लेकिन मैं लीना नहीं हूँ!”",
+        "बैग में एक किताब थी। किताब में दस नाम थे, और सबसे ऊपर यह लिखा था: “विक्टर, ये लोग पुलिस की मदद कर रहे हैं। इन सबको मारना है।”",
+        "पुलिस वाला बहुत परेशान हो गया। “विक्टर को यह बैग चाहिए, तो वह यहाँ आएगा,” उसने कहा। “और उसे लगता है कि बैग लीना के पास है। तो आज आप लीना हैं, और उसे बैग आपको ही देना है।”",
+        "“हम यहीं हैं,” उसने कहा। “लेकिन पहले बैग विक्टर के हाथ में होना चाहिए। नहीं तो वह बोल सकता है कि यह बैग उसका नहीं है। जब बैग उसके हाथ में होगा, तब हमारा काम शुरू होगा।”"
+      ],
+      "english": [
+        "“There was a flower in my hand, so a man called me Leena,” I told a policeman. “He gave me this bag and said that it's for Victor. But I'm not Leena!”",
+        "In the bag there was a book. In the book there were ten names, and at the very top was written: “Victor, these people are helping the police. All of them have to be killed.”",
+        "The policeman became very worried. “Victor wants this bag, so he'll come here,” he said. “And he thinks that Leena has it. So today you are Leena, and you're the one who has to give him the bag.”",
+        "“We're right here,” he said. “But first the bag has to be in Victor's hand. Otherwise he can say that this bag isn't his. When the bag is in his hand, our work will begin.”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, today you're Leena.",
+          "answers": [
+            "ठीक है, आज मैं लीना हूँ।",
+            "ठीक है, मैं लीना हूँ।"
+          ],
+          "to": "trap"
+        },
+        {
+          "english": "Say no, this isn't your job.",
+          "answers": [
+            "नहीं, यह मेरा काम नहीं है।",
+            "सॉरी, यह मेरा काम नहीं है।"
+          ],
+          "to": "end_refuse"
+        }
+      ]
+    },
+    {
+      "id": "police2",
+      "text": [
+        "मैंने पुलिस वाले को किताब और विक्टर के फ़ोन के बारे में बताया।",
+        "“ये लोग हमारी मदद कर रहे हैं,” उसने कहा। “और विक्टर को लगता है कि आप लीना हैं। तो उसे बैग आपको ही देना है। हम यहीं हैं। लेकिन पहले बैग विक्टर के हाथ में होना चाहिए। नहीं तो वह बोल सकता है कि यह बैग उसका नहीं है। जब बैग उसके हाथ में होगा, तब हमारा काम शुरू होगा।”"
+      ],
+      "english": [
+        "I told the policeman about the book and Victor's phone call.",
+        "“These people are helping us,” he said. “And Victor thinks that you're Leena. So you're the one who has to give him the bag. We're right here. But first the bag has to be in Victor's hand. Otherwise he can say that this bag isn't his. When the bag is in his hand, our work will begin.”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, today you're Leena.",
+          "answers": [
+            "ठीक है, आज मैं लीना हूँ।",
+            "ठीक है, मैं लीना हूँ।"
+          ],
+          "to": "trap"
+        },
+        {
+          "english": "Say no, this isn't your job.",
+          "answers": [
+            "नहीं, यह मेरा काम नहीं है।",
+            "सॉरी, यह मेरा काम नहीं है।"
+          ],
+          "to": "end_refuse"
+        }
+      ]
+    },
+    {
+      "id": "trap",
+      "text": [
+        "मैं बैग लेकर वहीं बैठ गई, और फूल मेरे हाथ में था। पुलिस वाले दूर से मुझे देख रहे थे।",
+        "“लीना?” एक आदमी ने कहा। “मैं विक्टर हूँ।”",
+        "तब पीछे से एक लड़की आई। उसके हाथ में भी एक फूल था। “विक्टर, लीना मैं हूँ!” उसने कहा।",
+        "विक्टर ने मुझे देखा। “तो आप कौन हैं?”"
+      ],
+      "english": [
+        "I sat down right there with the bag, and the flower was in my hand. The policemen were watching me from a distance.",
+        "“Leena?” said a man. “I'm Victor.”",
+        "Then a young woman came from behind. In her hand there was a flower too. “Victor, I'm Leena!” she said.",
+        "Victor looked at me. “Then who are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that this bag is for him.",
+          "answers": [
+            "यह बैग आपके लिए है।",
+            "यह आपका बैग है।"
+          ],
+          "to": "end_caught"
+        },
+        {
+          "english": "Shout for the police.",
+          "answers": [
+            "पुलिस!",
+            "पुलिस! यह विक्टर है!",
+            "पुलिस, यहाँ आइए!"
+          ],
+          "to": "end_fled"
+        }
+      ]
+    },
+    {
+      "id": "trick",
+      "text": [
+        "अब किताब मेरे पास थी, और बैग में सिर्फ़ फ़ोन था।",
+        "“लीना? मैं विक्टर हूँ,” एक आदमी ने कहा। मैंने उसे बैग दे दिया, और उसने बैग में देखा।",
+        "“किताब कहाँ है?” उसने पूछा। अब उसके हाथ में एक बंदूक थी!"
+      ],
+      "english": [
+        "Now I had the book, and there was only the phone in the bag.",
+        "“Leena? I'm Victor,” said a man. I gave him the bag, and he looked in the bag.",
+        "“Where is the book?” he asked. Now there was a gun in his hand!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the police have the book.",
+          "answers": [
+            "किताब पुलिस के पास है।",
+            "वह पुलिस के पास है।"
+          ],
+          "to": "end_bluff"
+        },
+        {
+          "english": "Give him the book.",
+          "answers": [
+            "ठीक है, यह आपकी किताब है।",
+            "यह आपकी किताब है।",
+            "ठीक है, किताब आपकी है।"
+          ],
+          "to": "gave2"
+        }
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "“यह बैग मुझे चाहिए, अभी!” लीना ने कहा। “विक्टर का फ़ोन आया था। वह यहाँ आ रहा है, और उसके पास बंदूक है!”",
+        "सामने एक ट्रेन थी, जो अभी निकल रही थी।"
+      ],
+      "english": [
+        "“I need this bag, now!” said Leena. “Victor phoned me. He's coming here, and he has a gun!”",
+        "In front of me there was a train that was just leaving."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Victor wants to kill ten people.",
+          "answers": [
+            "विक्टर दस लोगों को मार देना चाहता है।",
+            "वह दस लोगों को मार देना चाहता है।"
+          ],
+          "to": "end_leena"
+        },
+        {
+          "english": "Decide to leave on the train in front of you.",
+          "answers": [
+            "मुझे इस ट्रेन में जाना है।",
+            "मुझे इस ट्रेन से जाना है।"
+          ],
+          "to": "end_train"
+        }
+      ]
+    },
+    {
+      "id": "gave",
+      "text": [
+        "लीना बैग लेकर निकल गई। अब किताब भी उसके पास थी, और किताब में दस नाम थे।",
+        "तब माँ की ट्रेन आ गई।"
+      ],
+      "english": [
+        "Leena left with the bag. Now she had the book too, and in the book there were ten names.",
+        "Then Mum's train arrived."
+      ],
+      "choices": [
+        {
+          "english": "Decide to tell the police everything.",
+          "answers": [
+            "मुझे पुलिस को सब बताना है।",
+            "मुझे पुलिस को बताना है।"
+          ],
+          "to": "end_late"
+        },
+        {
+          "english": "Decide to go to Mum.",
+          "answers": [
+            "मुझे माँ के पास जाना है।"
+          ],
+          "to": "end_nothing"
+        }
+      ]
+    },
+    {
+      "id": "end_caught",
+      "text": [
+        "विक्टर को सिर्फ़ बैग चाहिए था। अब बैग उसके हाथ में था।",
+        "“बस, विक्टर!” पुलिस वाले ने पीछे से कहा। पुलिस विक्टर को ले गई, और लीना को भी।",
+        "“शुक्रिया,” पुलिस वाले ने मुझसे कहा। “अब वे दस लोग ठीक हैं।”",
+        "तब माँ की ट्रेन आ गई। “यहाँ इतनी पुलिस क्यों है?” माँ ने पूछा।",
+        "“पूरी कहानी घर पर, माँ,” मैंने कहा। “लेकिन पहले, यह फूल आपके लिए है।”"
+      ],
+      "english": [
+        "Victor only wanted the bag. Now the bag was in his hand.",
+        "“That's enough, Victor!” said the policeman from behind. The police took Victor away, and Leena too.",
+        "“Thank you,” the policeman said to me. “Now those ten people are all right.”",
+        "Then Mum's train arrived. “Why are there so many police here?” asked Mum.",
+        "“The whole story at home, Mum,” I said. “But first, this flower is for you.”"
+      ]
+    },
+    {
+      "id": "end_fled",
+      "text": [
+        "पुलिस आ गई। लेकिन बैग अभी भी मेरे हाथ में था।",
+        "“यह मेरा बैग नहीं है,” विक्टर ने कहा। “और मैं इन दोनों को नहीं जानता।”",
+        "बैग विक्टर के हाथ में नहीं था, तो पुलिस ने उसे जाने दिया। लीना भी भाग गई।",
+        "किताब पुलिस के पास है, और वे दस लोग ठीक हैं। लेकिन विक्टर अब भी बाहर है, और उसने मुझे देखा है।"
+      ],
+      "english": [
+        "The police came. But the bag was still in my hand.",
+        "“This isn't my bag,” said Victor. “And I don't know either of these two.”",
+        "The bag wasn't in Victor's hand, so the police let him go. Leena ran away too.",
+        "The police have the book, and those ten people are all right. But Victor is still out there, and he has seen me."
+      ]
+    },
+    {
+      "id": "end_refuse",
+      "text": [
+        "“ठीक है,” पुलिस वाले ने कहा। वह खुद सफ़ेद बैग लेकर बैठ गया। लेकिन उसके पास फूल नहीं था, और विक्टर उसके पास नहीं आया।",
+        "किताब पुलिस के पास है, और वे दस लोग ठीक हैं। लेकिन विक्टर अब भी बाहर कहीं है।",
+        "तब माँ की ट्रेन आ गई। “मेरे लिए फूल?” माँ ने कहा। वे बहुत खुश थीं। लेकिन मैं विक्टर के बारे में सोच रही थी।"
+      ],
+      "english": [
+        "“All right,” said the policeman. He sat down with the white bag himself. But he didn't have a flower, and Victor didn't come to him.",
+        "The police have the book, and those ten people are all right. But Victor is still out there somewhere.",
+        "Then Mum's train arrived. “A flower for me?” said Mum. She was very happy. But I was thinking about Victor."
+      ]
+    },
+    {
+      "id": "end_bluff",
+      "text": [
+        "“पुलिस के पास?” विक्टर ने कहा। तब उसने सामने वाले पुलिस वाले को देखा, और वह भाग गया।",
+        "मैं किताब लेकर पुलिस वाले के पास गई। अब किताब सच में पुलिस के पास है, और वे दस लोग ठीक हैं।",
+        "लेकिन विक्टर अब भी बाहर कहीं है। और उसे लगता है कि मेरा नाम लीना है।"
+      ],
+      "english": [
+        "“The police have it?” said Victor. Then he saw the policeman in front of him, and he ran away.",
+        "I went to the policeman with the book. Now the police really do have the book, and those ten people are all right.",
+        "But Victor is still out there somewhere. And he thinks that my name is Leena."
+      ]
+    },
+    {
+      "id": "end_train",
+      "text": [
+        "मैं बैग लेकर जल्दी से ट्रेन में बैठ गई, और ट्रेन निकल गई। लीना स्टेशन पर ही थी।",
+        "ट्रेन से मैंने देखा कि एक आदमी लीना के पास आया। उसके हाथ में बंदूक थी। वह विक्टर था! लीना भाग गई, और ट्रेन अब स्टेशन से दूर थी।",
+        "मैंने माँ को फ़ोन किया। “माँ, मैं ट्रेन में हूँ। मैं आज नहीं, कल घर आ रही हूँ।”",
+        "ट्रेन एक दूर के शहर में रुक गई। वहाँ की पुलिस को मैंने सब कुछ बताया। अब किताब पुलिस के पास है, और वे दस लोग ठीक हैं।"
+      ],
+      "english": [
+        "I quickly got on the train with the bag, and the train left. Leena was still at the station.",
+        "From the train I saw a man come up to Leena. There was a gun in his hand. It was Victor! Leena ran away, and now the train was far from the station.",
+        "I phoned Mum. “Mum, I'm on a train. I'm coming home tomorrow, not today.”",
+        "The train stopped in a faraway city. I told the police there everything. Now the police have the book, and those ten people are all right."
+      ]
+    },
+    {
+      "id": "end_late",
+      "text": [
+        "मैं माँ को लेकर एक पुलिस वाले के पास गई, और उसे सब बताया। मुझे वे दस नाम याद थे।",
+        "“ये लोग हमारी मदद कर रहे हैं!” उसने कहा। “आज रात ही हम उन सबको यहाँ से दूर ले जा रहे हैं।”",
+        "अब वे दस लोग ठीक हैं। लेकिन वे अपने घर नहीं जा सकते, क्योंकि वह किताब पुलिस के पास नहीं है।"
+      ],
+      "english": [
+        "I went to a policeman with Mum and told him everything. I remembered the ten names.",
+        "“These people are helping us!” he said. “This very night we're taking all of them far away from here.”",
+        "Now those ten people are all right. But they can't go home, because the police don't have that book."
+      ]
+    },
+    {
+      "id": "end_nothing",
+      "text": [
+        "“यह फूल मेरे लिए है?” माँ ने पूछा। वे बहुत खुश थीं। मैंने उन्हें बैग के बारे में कुछ नहीं बताया, और पुलिस को भी नहीं।",
+        "आज भी मुझे उस किताब के नाम याद हैं। और मुझे नहीं पता कि वे दस लोग अब कहाँ हैं।"
+      ],
+      "english": [
+        "“Is this flower for me?” asked Mum. She was very happy. I didn't tell her anything about the bag, and I didn't tell the police either.",
+        "Even today I remember the names from that book. And I don't know where those ten people are now."
+      ]
+    },
+    {
+      "id": "gave2",
+      "text": [
+        "विक्टर किताब लेकर निकल गया। किताब में दस नाम थे, और अब विक्टर को पता है कि वे लोग कहाँ हैं।",
+        "तब माँ की ट्रेन आ गई।"
+      ],
+      "english": [
+        "Victor left with the book. There were ten names in the book, and now Victor knows where those people are.",
+        "Then Mum's train arrived."
+      ],
+      "choices": [
+        {
+          "english": "Decide to tell the police everything.",
+          "answers": [
+            "मुझे पुलिस को सब बताना है।",
+            "मुझे पुलिस को बताना है।"
+          ],
+          "to": "end_late"
+        },
+        {
+          "english": "Decide to go to Mum.",
+          "answers": [
+            "मुझे माँ के पास जाना है।"
+          ],
+          "to": "end_nothing"
+        }
+      ]
+    },
+    {
+      "id": "end_leena",
+      "text": [
+        "मैंने लीना को किताब के बारे में बताया। वह बहुत परेशान हो गई।",
+        "“मुझे यह नहीं पता था!” उसने कहा। “विक्टर ने मुझे बताया था कि बैग में सिर्फ़ पैसे हैं।”",
+        "हम दोनों बैग लेकर पुलिस के पास गए। फिर लीना फूल लेकर अकेले वहाँ बैठ गई, और पुलिस दूर से उसे देख रही थी।",
+        "एक आदमी उसके पास आया। “लीना? मैं विक्टर हूँ,” उसने कहा। “मेरा बैग कहाँ है?”",
+        "“पुलिस के पास,” लीना ने कहा। और पुलिस विक्टर को ले गई।",
+        "फिर माँ की ट्रेन आ गई। “दो फूल?” माँ ने कहा। “क्या दोनों मेरे लिए हैं?”",
+        "“हाँ, माँ,” मैंने कहा। “एक मेरा है, और एक लीना का।”"
+      ],
+      "english": [
+        "I told Leena about the book. She became very upset.",
+        "“I didn't know this!” she said. “Victor told me that there was only money in the bag.”",
+        "The two of us went to the police with the bag. Then Leena sat down there alone with the flower, and the police watched her from a distance.",
+        "A man came up to her. “Leena? I'm Victor,” he said. “Where is my bag?”",
+        "“The police have it,” said Leena. And the police took Victor away.",
+        "Then Mum's train arrived. “Two flowers?” said Mum. “Are they both for me?”",
+        "“Yes, Mum,” I said. “One is from me, and one is from Leena.”"
+      ]
+    }
+  ]
+}

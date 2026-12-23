@@ -1,0 +1,532 @@
+{
+  "language": "ita",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "Vera non vuole morire",
+  "title_english": "Vera Doesn't Want to Die",
+  "genre": "metafiction",
+  "names": [
+    "Vera",
+    "Ettore"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "scrivo",
+        "scrive",
+        "scritto"
+      ],
+      "english": "I write"
+    },
+    {
+      "forms": [
+        "investigatrice"
+      ],
+      "english": "detective"
+    },
+    {
+      "forms": [
+        "apre",
+        "apro",
+        "aprirla"
+      ],
+      "english": "opens"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Mi chiamo Ettore, e scrivo libri. In tutti i miei libri c'è un'investigatrice che si chiama Vera. Vera trova sempre l'assassino. Ma non esiste: è solo una mia idea.",
+        "Stasera devo finire l'ultimo libro, perché il mio capo lo vuole domani. Alla fine Vera deve morire, e poi basta. Sono al computer, e scrivo:",
+        "«Vera arriva davanti a una vecchia casa. Dentro c'è un uomo con una pistola. Vera apre la porta».",
+        "E poi sul computer vedo delle parole che non ho scritto io:",
+        "«No, Ettore. Vera non apre la porta»."
+      ],
+      "english": [
+        "My name is Ettore, and I write books. In all my books there's a detective called Vera. Vera always finds the murderer. But she doesn't exist: she's only an idea of mine.",
+        "Tonight I have to finish the last book, because my boss wants it tomorrow. At the end Vera has to die, and that's it. I'm at the computer, and I write:",
+        "“Vera comes to an old house. Inside there's a man with a gun. Vera opens the door.”",
+        "And then on the computer I see words that I didn't write:",
+        "“No, Ettore. Vera doesn't open the door.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask who's there.",
+          "answers": [
+            "Chi sei?",
+            "Chi è?",
+            "Chi c'è?"
+          ],
+          "to": "chi"
+        },
+        {
+          "english": "Write that Vera opens the door anyway.",
+          "answers": [
+            "Vera apre la porta.",
+            "Sì, Vera apre la porta.",
+            "Vera la apre."
+          ],
+          "to": "apre"
+        }
+      ]
+    },
+    {
+      "id": "chi",
+      "text": [
+        "«Sono Vera».",
+        "«Non è possibile» scrivo. «Vera non esiste».",
+        "«E allora perché parli con me?»",
+        "Non so cosa rispondere.",
+        "«Ho trovato l'assassino in dieci libri» scrive Vera, «e lo trovo anche adesso. L'uomo con la pistola fa solo quello che vuoi tu. L'assassino sei tu, Ettore. Ma non so ancora il perché. Perché mi vuoi uccidere?»"
+      ],
+      "english": [
+        "“I'm Vera.”",
+        "“That's not possible,” I write. “Vera doesn't exist.”",
+        "“Then why are you talking to me?”",
+        "I don't know what to answer.",
+        "“I've found the murderer in ten books,” writes Vera, “and I can find him now too. The man with the gun only does what you want. The murderer is you, Ettore. But I don't know the reason yet. Why do you want to kill me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're tired of her.",
+          "answers": [
+            "Sono stanco di te.",
+            "Perché sono stanco di te."
+          ],
+          "to": "stanco"
+        },
+        {
+          "english": "Tell her that it's your boss who wants it.",
+          "answers": [
+            "È il mio capo che lo vuole.",
+            "Lo vuole il mio capo.",
+            "Il mio capo vuole così."
+          ],
+          "to": "capo"
+        }
+      ]
+    },
+    {
+      "id": "apre",
+      "text": [
+        "«Vera apre la porta» scrivo.",
+        "«Ma non entra» scrive qualcuno. «Prende le sue scarpe e le fa volare dentro. L'uomo inizia a sparare, ma nelle scarpe non c'è nessuno. Vera è ancora fuori, e sta benissimo».",
+        "È lei. Adesso anche Vera scrive nel mio libro!",
+        "«Ho trovato l'assassino in dieci libri» scrive Vera, «e lo trovo anche adesso. L'uomo con la pistola fa solo quello che vuoi tu. L'assassino sei tu, Ettore. Ma non so ancora il perché. Perché mi vuoi uccidere?»"
+      ],
+      "english": [
+        "“Vera opens the door,” I write.",
+        "“But she doesn't go in,” someone writes. “She takes her shoes and sends them flying in. The man starts shooting, but there's nobody in the shoes. Vera is still outside, and she's perfectly fine.”",
+        "It's her. Now Vera is writing in my book too!",
+        "“I've found the murderer in ten books,” writes Vera, “and I can find him now too. The man with the gun only does what you want. The murderer is you, Ettore. But I don't know the reason yet. Why do you want to kill me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're tired of her.",
+          "answers": [
+            "Sono stanco di te.",
+            "Perché sono stanco di te."
+          ],
+          "to": "stanco"
+        },
+        {
+          "english": "Tell her that it's your boss who wants it.",
+          "answers": [
+            "È il mio capo che lo vuole.",
+            "Lo vuole il mio capo.",
+            "Il mio capo vuole così."
+          ],
+          "to": "capo"
+        }
+      ]
+    },
+    {
+      "id": "capo",
+      "text": [
+        "«Non è vero» scrive Vera. «Io vivo nel tuo computer, e so che cosa ti scrive il tuo capo. Questa mattina ti ha scritto: “Voglio altri cinque libri su Vera! La gente la ama!”»",
+        "È vero. Non si può mentire a un'investigatrice.",
+        "«Allora, Ettore. La verità, per favore»."
+      ],
+      "english": [
+        "“That isn't true,” writes Vera. “I live in your computer, and I know what your boss writes to you. This morning he wrote to you: ‘I want five more books about Vera! People love her!’”",
+        "It's true. You can't lie to a detective.",
+        "“So, Ettore. The truth, please.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're tired of her.",
+          "answers": [
+            "Sono stanco di te.",
+            "Perché sono stanco di te."
+          ],
+          "to": "stanco"
+        },
+        {
+          "english": "Tell her that everyone only wants her.",
+          "answers": [
+            "Tutti vogliono solo te.",
+            "La gente vuole solo te.",
+            "Perché tutti vogliono solo te."
+          ],
+          "to": "geloso"
+        }
+      ]
+    },
+    {
+      "id": "geloso",
+      "text": [
+        "«Tutti vogliono solo te» scrivo. «Nessuno vuole mai sapere come sto io. Anche mia madre, al telefono, dice subito: “E Vera? Come sta Vera?”»",
+        "«Quindi sei geloso di me» scrive lei.",
+        "«Forse sì. Mio padre è morto l'anno scorso, e io vorrei scrivere un libro su di lui. Il suo lavoro era guidare l'autobus. Non era famoso, e nel libro nessuno deve morire. Ma finché ci sei tu, la gente non lo vuole».",
+        "«Adesso capisco» scrive Vera. «Ma non è colpa mia. Io voglio solo vivere»."
+      ],
+      "english": [
+        "“Everyone only wants you,” I write. “Nobody ever wants to know how I am. Even my mother, on the phone, says right away: ‘And Vera? How's Vera?’”",
+        "“So you're jealous of me,” she writes.",
+        "“Maybe I am. My father died last year, and I'd like to write a book about him. His job was driving the bus. He wasn't famous, and nobody has to die in the book. But as long as you're around, people don't want it.”",
+        "“Now I understand,” writes Vera. “But it isn't my fault. I only want to live.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her to help you.",
+          "answers": [
+            "Mi puoi aiutare?",
+            "Mi vuoi aiutare?",
+            "Ho bisogno del tuo aiuto."
+          ],
+          "to": "aiuto"
+        },
+        {
+          "english": "Tell her that she can stop working.",
+          "answers": [
+            "Puoi smettere di lavorare.",
+            "Non devi più lavorare.",
+            "Adesso puoi smettere di lavorare."
+          ],
+          "to": "pensione"
+        },
+        {
+          "english": "Tell her you're sorry, but she has to die.",
+          "answers": [
+            "Mi dispiace, ma devi morire.",
+            "Scusa, ma devi morire."
+          ],
+          "to": "muore"
+        }
+      ]
+    },
+    {
+      "id": "stanco",
+      "text": [
+        "«Dopo dieci libri sono stanco» scrivo. «Sempre un morto, sempre una pistola, sempre tu. Mio padre è morto l'anno scorso, e io vorrei scrivere un libro su di lui. Il suo lavoro era guidare l'autobus. Non era famoso, e nel libro nessuno deve morire. Ma finché ci sei tu, la gente non lo vuole».",
+        "«Adesso capisco» scrive Vera. «Ma non è colpa mia. Io voglio solo vivere»."
+      ],
+      "english": [
+        "“After ten books I'm tired,” I write. “Always a dead man, always a gun, always you. My father died last year, and I'd like to write a book about him. His job was driving the bus. He wasn't famous, and nobody has to die in the book. But as long as you're around, people don't want it.”",
+        "“Now I understand,” writes Vera. “But it isn't my fault. I only want to live.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her to help you.",
+          "answers": [
+            "Mi puoi aiutare?",
+            "Mi vuoi aiutare?",
+            "Ho bisogno del tuo aiuto."
+          ],
+          "to": "aiuto"
+        },
+        {
+          "english": "Tell her that she can stop working.",
+          "answers": [
+            "Puoi smettere di lavorare.",
+            "Non devi più lavorare.",
+            "Adesso puoi smettere di lavorare."
+          ],
+          "to": "pensione"
+        },
+        {
+          "english": "Tell her you're sorry, but she has to die.",
+          "answers": [
+            "Mi dispiace, ma devi morire.",
+            "Scusa, ma devi morire."
+          ],
+          "to": "muore"
+        }
+      ]
+    },
+    {
+      "id": "aiuto",
+      "text": [
+        "«Certo» scrive Vera. «È il mio lavoro. Prima domanda: che tipo di uomo era tuo padre?»",
+        "«È questo il problema. Non lo so. Stava quasi sempre in silenzio. E penso che non abbia mai letto i miei libri».",
+        "«Lo pensi, ma non lo sai. Dove sono le sue cose?»",
+        "«Sotto il mio letto c'è la scatola con le sue cose. Non ho mai avuto il coraggio di aprirla».",
+        "«Allora adesso devi avere coraggio» scrive Vera. «Oppure scrivi di me e di lui insieme, e con tuo padre parlo io»."
+      ],
+      "english": [
+        "“Of course,” writes Vera. “It's my job. First question: what kind of man was your father?”",
+        "“That's the problem. I don't know. He was almost always silent. And I think he never read my books.”",
+        "“You think so, but you don't know. Where are his things?”",
+        "“The box with his things is under my bed. I've never had the courage to open it.”",
+        "“Then now you have to be brave,” writes Vera. “Or else write about me and him together, and I'll talk to your father myself.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you'll open it now.",
+          "answers": [
+            "Adesso la apro.",
+            "La apro adesso.",
+            "Va bene, la apro."
+          ],
+          "to": "scatola"
+        },
+        {
+          "english": "Tell Vera that you want her in this book too.",
+          "answers": [
+            "Voglio anche te in questo libro.",
+            "Ti voglio in questo libro.",
+            "Ti voglio anche in questo libro."
+          ],
+          "to": "autobus"
+        }
+      ]
+    },
+    {
+      "id": "autobus",
+      "text": [
+        "«Io? In un libro senza morti?» scrive Vera. «Perché no?»",
+        "Così scrivo la fine: «Vera non entra in quella casa. Va a prendere l'autobus».",
+        "Nel libro nuovo mio padre lavora di notte. L'ultima persona che prende l'autobus è sempre Vera, e gli fa molte domande. Ma io non so cosa deve rispondere mio padre.",
+        "«E allora adesso apri la scatola» scrive Vera.",
+        "La apro. Dentro ci sono i miei libri, tutti e dieci. E alla fine di ogni libro mio padre ha scritto qualcosa: «L'assassino è il dottore. L'ho capito subito». «Bravo Ettore».",
+        "Adesso so di cosa parla mio padre con Vera. Parla di suo figlio, che scrive libri."
+      ],
+      "english": [
+        "“Me? In a book without any dead people?” writes Vera. “Why not?”",
+        "So I write the ending: “Vera doesn't go into that house. She goes to catch the bus.”",
+        "In the new book my father works at night. The last person to take the bus is always Vera, and she asks him a lot of questions. But I don't know what my father should answer.",
+        "“Then open the box now,” writes Vera.",
+        "I open it. Inside are my books, all ten of them. And at the end of every book my father wrote something: “The murderer is the doctor. I knew it straight away.” “Well done, Ettore.”",
+        "Now I know what my father talks about with Vera. He talks about his son, who writes books."
+      ]
+    },
+    {
+      "id": "scatola",
+      "text": [
+        "Apro la scatola. Dentro ci sono i miei libri. Tutti e dieci.",
+        "E alla fine di ogni libro mio padre ha scritto qualcosa: «L'assassino è il dottore. L'ho capito subito». «Questo è molto bello». «Bravo Ettore».",
+        "E poi c'è l'ultimo: «Vera è sempre sola. Perché Ettore non le dà un amico?»",
+        "Scrivo tutto a Vera, e per un minuto lei non scrive niente. «Tuo padre mi piace» scrive poi. «Vorrei parlare con lui»."
+      ],
+      "english": [
+        "I open the box. Inside are my books. All ten of them.",
+        "And at the end of every book my father wrote something: “The murderer is the doctor. I knew it straight away.” “This one is very good.” “Well done, Ettore.”",
+        "And then there's the last one: “Vera is always alone. Why doesn't Ettore give her a friend?”",
+        "I write it all to Vera, and for a minute she writes nothing. “I like your father,” she writes then. “I'd like to talk to him.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Vera that you want her in this book too.",
+          "answers": [
+            "Voglio anche te in questo libro.",
+            "Ti voglio in questo libro.",
+            "Ti voglio anche in questo libro."
+          ],
+          "to": "insieme"
+        },
+        {
+          "english": "Tell her that now you can write the book alone.",
+          "answers": [
+            "Adesso posso scrivere il libro da solo.",
+            "Ora posso scrivere da solo.",
+            "Adesso posso farlo da solo."
+          ],
+          "to": "libera"
+        }
+      ]
+    },
+    {
+      "id": "pensione",
+      "text": [
+        "«E che cosa faccio tutto il giorno?»",
+        "«Quello che vuoi. Dormi, mangi, guardi il mare».",
+        "Così scrivo la fine: «Vera non entra in quella casa. Va in pensione, e va a vivere con un gatto in un piccolo paese da dove si vede il mare». E finalmente posso scrivere il libro su mio padre.",
+        "Dopo una settimana, sul computer ci sono delle parole nuove:",
+        "«Ettore! Qui in paese è scomparso un uomo, e secondo me sua moglie sa qualcosa. Posso lavorare, solo questa volta?»"
+      ],
+      "english": [
+        "“And what will I do all day?”",
+        "“Whatever you want. You sleep, you eat, you look at the sea.”",
+        "So I write the ending: “Vera doesn't go into that house. She retires, and goes to live with a cat in a small village where you can see the sea.” And at last I can write the book about my father.",
+        "After a week, there are new words on the computer:",
+        "“Ettore! A man has disappeared here in the village, and if you ask me, his wife knows something. Can I work, just this once?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she can do it without you.",
+          "answers": [
+            "Puoi farlo da sola.",
+            "Puoi farlo senza di me.",
+            "Va bene, ma da sola."
+          ],
+          "to": "sola"
+        },
+        {
+          "english": "Tell her that you want to work with her.",
+          "answers": [
+            "Voglio lavorare con te.",
+            "Va bene, lavoro con te.",
+            "Voglio farlo con te."
+          ],
+          "to": "insieme2"
+        }
+      ]
+    },
+    {
+      "id": "muore",
+      "text": [
+        "«Potrei ancora dire di no» scrive Vera, «ma non voglio combattere contro di te. Il libro è tuo. Però devi guardare quello che fai, Ettore».",
+        "Non è facile, ma scrivo:",
+        "«Vera entra nella casa. L'uomo è davanti a lei, con la pistola in mano».",
+        "Vera non scrive più niente, e aspetta."
+      ],
+      "english": [
+        "“I could still say no,” writes Vera, “but I don't want to fight against you. It's your book. Still, you have to look at what you're doing, Ettore.”",
+        "It isn't easy, but I write:",
+        "“Vera goes into the house. The man is in front of her, with the gun in his hand.”",
+        "Vera doesn't write anything more, and waits."
+      ],
+      "choices": [
+        {
+          "english": "Write that the man killed Vera.",
+          "answers": [
+            "L'uomo ha ucciso Vera.",
+            "Ha ucciso Vera."
+          ],
+          "to": "morta"
+        },
+        {
+          "english": "Write that Vera manages to get away.",
+          "answers": [
+            "Vera riesce a scappare.",
+            "Ma Vera riesce a scappare."
+          ],
+          "to": "dieci"
+        }
+      ]
+    },
+    {
+      "id": "insieme",
+      "text": [
+        "«Io? In un libro senza morti?» scrive Vera. «Perché no?»",
+        "Così scrivo la fine: «Vera non entra in quella casa. Va a prendere l'autobus».",
+        "Nel libro nuovo mio padre lavora di notte. L'ultima persona che prende l'autobus è sempre Vera, quando torna dal lavoro. Lei gli parla del suo lavoro. Lui le parla di suo figlio, che scrive libri.",
+        "«E chi è il morto?» dice il mio capo.",
+        "«Non c'è nessun morto».",
+        "Lui non è contento, ma legge il libro in una notte. Poi mi chiama. «Tuo padre mi piace» dice. «Lo voglio anche la prossima volta».",
+        "Anche mia madre mi chiama. «È proprio lui» dice. «È proprio tuo padre»."
+      ],
+      "english": [
+        "“Me? In a book without any dead people?” writes Vera. “Why not?”",
+        "So I write the ending: “Vera doesn't go into that house. She goes to catch the bus.”",
+        "In the new book my father works at night. The last person to take the bus is always Vera, on her way back from work. She talks to him about her job. He talks to her about his son, who writes books.",
+        "“And who's the dead man?” says my boss.",
+        "“There isn't any dead man.”",
+        "He isn't pleased, but he reads the book in one night. Then he calls me. “I like your father,” he says. “I want him next time too.”",
+        "My mother calls me too. “It's really him,” she says. “It's really your father.”"
+      ]
+    },
+    {
+      "id": "libera",
+      "text": [
+        "«Allora io posso andare» scrive Vera. «Bravo, Ettore».",
+        "Scrivo la fine: «Vera non entra in quella casa. Torna alla sua macchina e va via».",
+        "«Dove?» le chiedo.",
+        "«Questo non lo scrivere. È la mia vita».",
+        "Dopo un anno il libro su mio padre è finito. Non diventa famoso. Ma un giorno mi scrive un uomo: «Ho preso l'autobus con suo padre per otto anni. Voleva sempre parlare di suo figlio e dei suoi libri».",
+        "Vera non scrive più. Ma io so che sta bene."
+      ],
+      "english": [
+        "“Then I can go,” writes Vera. “Well done, Ettore.”",
+        "I write the ending: “Vera doesn't go into that house. She goes back to her car and drives away.”",
+        "“Where to?” I ask her.",
+        "“Don't write that. It's my life.”",
+        "After a year the book about my father is finished. It doesn't become famous. But one day a man writes to me: “I took the bus with your father for eight years. He always wanted to talk about his son and his books.”",
+        "Vera doesn't write any more. But I know that she's well."
+      ]
+    },
+    {
+      "id": "sola",
+      "text": [
+        "«Da sola? Ancora meglio!» scrive Vera.",
+        "Il giorno dopo sul computer c'è già tutto il libro. L'uomo è vivo: è scappato da sua moglie, e adesso lavora in un'altra città. Il gatto l'ha capito per primo.",
+        "Il mio capo è felice. «È il tuo libro migliore!» dice.",
+        "«L'ha scritto Vera» gli dico. Ma lui non mi crede.",
+        "Così adesso Vera scrive i libri su Vera, e io scrivo il libro su mio padre. La sera glielo faccio leggere. «Qui non c'è nemmeno un morto» mi scrive. «Ma voglio sapere come va a finire»."
+      ],
+      "english": [
+        "“On my own? Even better!” writes Vera.",
+        "The next day the whole book is already on the computer. The man is alive: he ran away from his wife, and now he works in another city. The cat was the first to work it out.",
+        "My boss is happy. “It's your best book!” he says.",
+        "“Vera wrote it,” I tell him. But he doesn't believe me.",
+        "So now Vera writes the books about Vera, and I write the book about my father. In the evening I let her read it. “There isn't a single dead body in here,” she writes to me. “But I want to know how it ends.”"
+      ]
+    },
+    {
+      "id": "dieci",
+      "text": [
+        "«Grazie» scrive Vera.",
+        "Non riesco a uccidere Vera. Senza di lei sarei troppo solo. Il mio capo vuole altri cinque libri, e io dico di sì. Il libro su mio padre può aspettare.",
+        "Adesso siamo in due a lavorare. Io scrivo chi è il morto, e lei trova l'assassino. A volte lo trova troppo presto, e allora devo cambiare tutto.",
+        "È divertente, e adesso ho molti soldi.",
+        "Ma alla fine di ogni libro Vera mi scrive: «E il libro su tuo padre?»",
+        "«L'anno prossimo» le dico. Lei sa che non è vero. Non si può mentire a un'investigatrice."
+      ],
+      "english": [
+        "“Thank you,” writes Vera.",
+        "I can't bring myself to kill Vera. Without her I'd be too lonely. My boss wants five more books, and I say yes. The book about my father can wait.",
+        "Now there are two of us at work. I write who the dead man is, and she finds the murderer. Sometimes she finds him too soon, and then I have to change everything.",
+        "It's fun, and now I have a lot of money.",
+        "But at the end of every book Vera writes to me, “And the book about your father?”",
+        "“Next year,” I tell her. She knows that it isn't true. You can't lie to a detective."
+      ]
+    },
+    {
+      "id": "insieme2",
+      "text": [
+        "Dopo dieci giorni di lavoro abbiamo trovato l'uomo: è scappato da sua moglie, e adesso vive in un'altra città. È stato bello lavorare con Vera. Era molto tempo che non ero così felice.",
+        "Anche il mio capo è felice. Vuole altri cinque libri, e io dico di sì. Il libro su mio padre può aspettare.",
+        "È divertente, e adesso ho molti soldi.",
+        "Ma alla fine di ogni libro Vera mi scrive: «E il libro su tuo padre?»",
+        "«L'anno prossimo» le dico. Lei sa che non è vero. Non si può mentire a un'investigatrice."
+      ],
+      "english": [
+        "After ten days of work we've found the man: he ran away from his wife, and now he lives in another city. It was good to work with Vera. I hadn't been this happy for a long time.",
+        "My boss is happy too. He wants five more books, and I say yes. The book about my father can wait.",
+        "It's fun, and now I have a lot of money.",
+        "But at the end of every book Vera writes to me, “And the book about your father?”",
+        "“Next year,” I tell her. She knows that it isn't true. You can't lie to a detective."
+      ]
+    },
+    {
+      "id": "morta",
+      "text": [
+        "Il libro è finito. Vera è morta.",
+        "La gente è triste, e il mio capo è molto arrabbiato. Ma io posso finalmente scrivere il libro su mio padre. È un buon libro, e ne sono orgoglioso.",
+        "Un giorno ne parlo in biblioteca. Ci sono solo sei persone. Alla fine una signora ha una domanda.",
+        "«Il libro su suo padre è bello» dice. «Ma io penso ancora a Vera. L'uomo con la pistola non la conosceva nemmeno. Chi la voleva morta?»",
+        "Adesso tutti vogliono sapere la risposta.",
+        "«Io» dico."
+      ],
+      "english": [
+        "The book is finished. Vera is dead.",
+        "People are sad, and my boss is very angry. But at last I can write the book about my father. It's a good book, and I'm proud of it.",
+        "One day I talk about it at the library. There are only six people there. At the end a lady has a question.",
+        "“The book about your father is good,” she says. “But I still think about Vera. The man with the gun didn't even know her. Who wanted her dead?”",
+        "Now everyone wants to know the answer.",
+        "“I did,” I say."
+      ]
+    }
+  ]
+}

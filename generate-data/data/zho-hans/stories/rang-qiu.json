@@ -1,0 +1,480 @@
+{
+  "language": "zho-hans",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "让球",
+  "title_english": "Letting Her Win",
+  "genre": "sport",
+  "names": [
+    "林丹丹",
+    "丹丹",
+    "邓"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "比赛",
+        "世界大赛"
+      ],
+      "english": "match, competition (世界大赛: world championship)"
+    },
+    {
+      "forms": [
+        "赢",
+        "输"
+      ],
+      "english": "to win (输: to lose)"
+    },
+    {
+      "forms": [
+        "教练"
+      ],
+      "english": "coach"
+    },
+    {
+      "forms": [
+        "球",
+        "打球",
+        "乒乓球",
+        "让球",
+        "出界",
+        "接到"
+      ],
+      "english": "ball (打球: to play ball; 乒乓球: table tennis; 让球: to let someone win; 接到: to reach and return a ball; 出界: to go out, to miss the table)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "我和林丹丹都打乒乓球。我们还是小孩的时候，就一起跟邓教练学打球。丹丹是我最好的朋友。",
+        "今天，我要跟丹丹比赛。谁赢了，谁就去打世界大赛。",
+        "比赛之前，邓教练来找我。“今天，你让丹丹赢吧。”他说。",
+        "“为什么？”",
+        "“你能赢丹丹，可是其他国家的人，你每次都输给他们。丹丹能赢他们，我们需要她去。”"
+      ],
+      "english": [
+        "Lin Dandan and I both play table tennis. We've been learning together from Coach Deng since we were little. Dandan is my best friend.",
+        "Today I have a match against Dandan. Whoever wins goes to the world championship.",
+        "Before the match, Coach Deng comes to find me. “Today, let Dandan win,” he says.",
+        "“Why?”",
+        "“You can beat Dandan, but you lose to the players from other countries every time. Dandan can beat them. We need her to go.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll let her win.",
+          "answers": [
+            "好，我让她赢。",
+            "好，我让她。",
+            "好的，我让她赢。"
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Tell him no, you want to win too.",
+          "answers": [
+            "不，我也想赢。",
+            "不行，我也想赢。",
+            "不，我想赢。"
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Ask him if Dandan knows.",
+          "answers": [
+            "丹丹知道吗？",
+            "她知道吗？",
+            "丹丹知道这件事吗？"
+          ],
+          "to": "know"
+        }
+      ]
+    },
+    {
+      "id": "know",
+      "text": [
+        "“不知道，”邓教练说，“你也别告诉她。她知道了，一定不会高兴。”",
+        "“可是我也想去，”我说，“这个机会，我等了很久。”",
+        "“我知道，”他说，“可是你去了，也赢不了。”"
+      ],
+      "english": [
+        "“No,” says Coach Deng. “And don't you tell her. If she knew, she'd be upset for sure.”",
+        "“But I want to go too,” I say. “I've waited a long time for this chance.”",
+        "“I know,” he says. “But if you go, you can't win.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll let her win.",
+          "answers": [
+            "好，我让她赢。",
+            "好，我让她。",
+            "好的，我让她赢。"
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Tell him no, you want to win.",
+          "answers": [
+            "不，我想赢。",
+            "不行，我想赢。",
+            "不，我要赢。"
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "“谢谢你，”邓教练说，“我知道这很难。”他走了。",
+        "然后丹丹来找我。",
+        "“我们每次打球，都是你赢，”她说，“今天我想赢。可是你别让我，我要自己赢！”"
+      ],
+      "english": [
+        "“Thank you,” says Coach Deng. “I know this is hard.” He leaves.",
+        "Then Dandan comes to find me.",
+        "“Every time we play, you win,” she says. “Today I want to win. But don't let me win. I want to do it myself!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, you won't let her win.",
+          "answers": [
+            "好，我不让你。",
+            "好，我不会让你的。",
+            "好，我不让你赢。"
+          ],
+          "to": "match"
+        },
+        {
+          "english": "Tell her the coach wants you to lose to her.",
+          "answers": [
+            "教练让我输给你。",
+            "教练要我输给你。",
+            "邓教练让我输给你。"
+          ],
+          "to": "told"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "“那你自己决定吧，”邓教练说，“可是你好好想想，谁去最好。”他不高兴地走了。",
+        "然后丹丹来找我。",
+        "“邓教练怎么不高兴？”她问，“他跟你说什么了？”"
+      ],
+      "english": [
+        "“Then decide for yourself,” says Coach Deng. “But think carefully about who's the best one to go.” He leaves, not happy.",
+        "Then Dandan comes to find me.",
+        "“Why is Coach Deng unhappy?” she asks. “What did he say to you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her it's nothing, and that you two should go and play.",
+          "answers": [
+            "没什么，我们去比赛吧。",
+            "没什么，去比赛吧。",
+            "没什么，我们去打球吧。"
+          ],
+          "to": "match"
+        },
+        {
+          "english": "Tell her the coach wants you to lose to her.",
+          "answers": [
+            "教练让我输给你。",
+            "教练要我输给你。",
+            "他让我输给你。"
+          ],
+          "to": "told"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "丹丹不敢相信。“他觉得我自己赢不了你？”",
+        "“他想让你去打世界大赛，”我说，“其他国家的人，你能赢，我赢不了。”",
+        "“可是我不要你让我，”丹丹说，“那样赢了，我也不会高兴。”"
+      ],
+      "english": [
+        "Dandan can't believe it. “He thinks I can't beat you on my own?”",
+        "“He wants you to go to the world championship,” I say. “You can beat the players from other countries, and I can't.”",
+        "“But I don't want you to let me win,” says Dandan. “If I won like that, I wouldn't be happy.”"
+      ],
+      "choices": [
+        {
+          "english": "Say OK, neither of you will let the other win.",
+          "answers": [
+            "好，谁也不让谁。",
+            "好，我们谁也不让谁。",
+            "好，谁也别让谁。"
+          ],
+          "to": "match_b"
+        },
+        {
+          "english": "Say that you two should go and talk to the coach.",
+          "answers": [
+            "我们去跟教练谈谈吧。",
+            "我们去找教练谈谈。",
+            "我们去找教练吧。"
+          ],
+          "to": "coach"
+        }
+      ]
+    },
+    {
+      "id": "coach",
+      "text": [
+        "“你告诉她了？”邓教练问我。",
+        "“对，”丹丹说，“教练，我不要别人让我。”",
+        "邓教练坐下了。“是我不对，”他说，“我应该先问你们。那你们说，谁去打世界大赛？”"
+      ],
+      "english": [
+        "“You told her?” Coach Deng asks me.",
+        "“Yes,” says Dandan. “Coach, I don't want anyone to let me win.”",
+        "Coach Deng sits down. “I was wrong,” he says. “I should have asked you two first. So you tell me: who goes to the world championship?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that whoever wins will go.",
+          "answers": [
+            "谁赢了谁去。",
+            "谁赢谁去。",
+            "赢的人去。"
+          ],
+          "to": "match_b"
+        },
+        {
+          "english": "Say that Dandan should go.",
+          "answers": [
+            "让丹丹去吧。",
+            "丹丹去吧。",
+            "丹丹应该去。"
+          ],
+          "to": "end_open"
+        }
+      ]
+    },
+    {
+      "id": "match",
+      "text": [
+        "比赛开始了，很多人在看。我们打了很久。丹丹赢一个球，我赢一个球。",
+        "现在，只要再赢一个球，我就赢了。邓教练看着我，他很担心。",
+        "丹丹把球打过来了。这个球很好打。"
+      ],
+      "english": [
+        "The match begins, and a lot of people are watching. We play for a long time. Dandan wins a point, I win a point, back and forth.",
+        "Now I only need one more point, and I've won. Coach Deng is watching me, and he's worried.",
+        "Dandan hits the ball to me. It's an easy one."
+      ],
+      "choices": [
+        {
+          "english": "You want to win.",
+          "answers": [
+            "我要赢。",
+            "我想赢。",
+            "我要赢这个球。"
+          ],
+          "to": "ball"
+        },
+        {
+          "english": "You'll let Dandan win.",
+          "answers": [
+            "我让丹丹赢。",
+            "让丹丹赢。",
+            "我让她赢。"
+          ],
+          "to": "let"
+        }
+      ]
+    },
+    {
+      "id": "ball",
+      "text": [
+        "我打得很快，丹丹没有接到那个球。大家都在叫我的名字：我赢了！",
+        "可是我看见了：我的球出界了。那个球太快，别人都没看见，丹丹也没看见。"
+      ],
+      "english": [
+        "I hit it fast, and Dandan doesn't reach the ball. Everyone is shouting my name: I've won!",
+        "But I saw it: my ball went out. It was too fast, and nobody else saw it, and neither did Dandan."
+      ],
+      "choices": [
+        {
+          "english": "Tell everyone the ball went out.",
+          "answers": [
+            "球出界了。",
+            "我的球出界了。",
+            "那个球出界了。"
+          ],
+          "to": "end_honest"
+        },
+        {
+          "english": "Say that you won.",
+          "answers": [
+            "我赢了！",
+            "我赢了。",
+            "是我赢了。"
+          ],
+          "to": "end_false"
+        }
+      ]
+    },
+    {
+      "id": "match_b",
+      "text": [
+        "比赛开始了，很多人在看。我们打了很久。丹丹赢一个球，我赢一个球。",
+        "现在，只要再赢一个球，我就赢了。我打得很快，丹丹没有接到那个球。大家都在叫我的名字：我赢了！",
+        "可是我看见了：我的球出界了。那个球太快，别人都没看见，丹丹也没看见。"
+      ],
+      "english": [
+        "The match begins, and a lot of people are watching. We play for a long time. Dandan wins a point, I win a point, back and forth.",
+        "Now I only need one more point, and I've won. I hit it fast, and Dandan doesn't reach the ball. Everyone is shouting my name: I've won!",
+        "But I saw it: my ball went out. It was too fast, and nobody else saw it, and neither did Dandan."
+      ],
+      "choices": [
+        {
+          "english": "Tell everyone the ball went out.",
+          "answers": [
+            "球出界了。",
+            "我的球出界了。",
+            "那个球出界了。"
+          ],
+          "to": "end_honest"
+        },
+        {
+          "english": "Say that you won.",
+          "answers": [
+            "我赢了！",
+            "我赢了。",
+            "是我赢了。"
+          ],
+          "to": "end_false"
+        }
+      ]
+    },
+    {
+      "id": "let",
+      "text": [
+        "我没有好好打那个球，后来也一直没有好好打。丹丹赢了！",
+        "大家都叫着她的名字。邓教练看着我，他知道我让丹丹了。",
+        "看比赛的人都走了以后，丹丹来找我。她高兴得哭了。",
+        "“我终于赢你了！”她说，“你没有让我吧？”"
+      ],
+      "english": [
+        "I don't really try to hit that ball, and after that I don't really try either. Dandan wins!",
+        "Everyone is shouting her name. Coach Deng looks at me. He knows I let Dandan win.",
+        "After the people who were watching have all left, Dandan comes to find me. She's so happy that she's crying.",
+        "“I finally beat you!” she says. “You didn't let me win, did you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her no, she played really well.",
+          "answers": [
+            "没有，你打得真好。",
+            "没有，你打得很好。",
+            "没有，是你打得好。"
+          ],
+          "to": "end_lie"
+        },
+        {
+          "english": "Tell her you're sorry, you let her win.",
+          "answers": [
+            "对不起，我让你赢了。",
+            "对不起，是我让你赢的。",
+            "对不起，我让了你。"
+          ],
+          "to": "end_truth"
+        }
+      ]
+    },
+    {
+      "id": "end_lie",
+      "text": [
+        "丹丹去打世界大赛了，赢了很多人。现在，大家都知道她的名字。",
+        "有人问她：“你什么时候最高兴？”",
+        "“我终于赢了我最好的朋友的时候。”丹丹说。",
+        "邓教练看看我，我看看他。我们什么都没说。"
+      ],
+      "english": [
+        "Dandan went to the world championship and beat a lot of people. Now everyone knows her name.",
+        "Someone asked her, “When were you happiest?”",
+        "“When I finally beat my best friend,” said Dandan.",
+        "Coach Deng looked at me, and I looked at him. Neither of us said anything."
+      ]
+    },
+    {
+      "id": "end_truth",
+      "text": [
+        "丹丹不笑了。她去找邓教练，说：“我没有赢，我们要再打一次。”",
+        "“可是大家都走了。”邓教练说。",
+        "“没有人看，我们也要打。”丹丹说。",
+        "我们又打了很久，谁也没让谁。我赢了。",
+        "我去打世界大赛了，可是很快就输了。我回来的时候，丹丹在等我。",
+        "“下次，我一定会赢你，”她说，“然后我去！”"
+      ],
+      "english": [
+        "Dandan stops smiling. She goes to Coach Deng and says, “I didn't win. We have to play again.”",
+        "“But everybody has left,” says Coach Deng.",
+        "“We'll play even if nobody's watching,” says Dandan.",
+        "We played again for a long time, and neither of us let the other win. I won.",
+        "I went to the world championship, but I soon lost. When I came back, Dandan was waiting for me.",
+        "“Next time I'm definitely going to beat you,” she said. “And then I'll go!”"
+      ]
+    },
+    {
+      "id": "end_open",
+      "text": [
+        "“那你呢？”丹丹问我。",
+        "“你能赢他们，我赢不了，”我说，“可是今天，我要赢你！”",
+        "我们打了很久，谁也没让谁。我赢了，大家都叫着我的名字。",
+        "可是去打世界大赛的是丹丹，我只是跟她一起去帮忙。每天她比赛之前，我都先跟她打球。",
+        "跟其他国家的人比赛，丹丹每次都赢。“没有你，我赢不了。”她对我说。"
+      ],
+      "english": [
+        "“What about you?” Dandan asks me.",
+        "“You can beat them, and I can't,” I say. “But today I'm going to beat you!”",
+        "We played for a long time, and neither of us let the other win. I won, and everyone shouted my name.",
+        "But it was Dandan who went to play in the world championship. I just went along to help. Every day, before her match, I played with her first.",
+        "Dandan won every match against the players from other countries. “I couldn't have won without you,” she said to me."
+      ]
+    },
+    {
+      "id": "end_honest",
+      "text": [
+        "大家都不叫了。邓教练看着我，不敢相信。",
+        "比赛继续。丹丹赢了一个球，又赢了一个球。她赢了比赛！",
+        "“大家都说你赢了，”她问我，“你为什么要告诉他们？”",
+        "“因为我没有赢，”我说，“现在，你是真的赢了。”",
+        "丹丹去打世界大赛了，我也去看了。大家都叫她的名字，我也叫。"
+      ],
+      "english": [
+        "Everyone stops shouting. Coach Deng looks at me and can't believe it.",
+        "The match goes on. Dandan wins one point, and then another. She wins the match!",
+        "“Everyone said you'd won,” she says to me. “Why did you tell them?”",
+        "“Because I hadn't,” I say. “And now you really have.”",
+        "Dandan went to the world championship, and I went to watch. Everyone shouted her name, and so did I."
+      ]
+    },
+    {
+      "id": "end_false",
+      "text": [
+        "没有人问那个球。我赢了比赛。",
+        "晚上，丹丹来找我。她拿着一张照片，是一个看比赛的人给她的。照片上，那个球出界了。",
+        "“比赛的时候，你看见了吗？”她问。",
+        "“看见了。”我说。",
+        "“那你应该自己告诉邓教练，”丹丹说，“我不会帮你说的。”",
+        "我没有告诉他。我去打世界大赛了，很快就输了。",
+        "回来以后，我想找丹丹打球，可是她总是说没有时间。"
+      ],
+      "english": [
+        "Nobody asks about that ball. I've won the match.",
+        "In the evening, Dandan comes to find me. She's holding a photo that someone who was watching the match gave her. In the photo, that ball is out.",
+        "“Did you see it during the match?” she asks.",
+        "“I did,” I say.",
+        "“Then you should tell Coach Deng yourself,” says Dandan. “I won't do it for you.”",
+        "I didn't tell him. I went to the world championship, and I soon lost.",
+        "After I came back, I wanted to play with Dandan, but she always said she didn't have time."
+      ]
+    }
+  ]
+}

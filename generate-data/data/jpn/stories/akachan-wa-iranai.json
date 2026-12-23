@@ -1,0 +1,486 @@
+{
+  "language": "jpn",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "赤ちゃんはいらない",
+  "title_english": "I Don't Want a Baby",
+  "genre": "family comedy",
+  "names": [
+    "カイ"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "赤ちゃん"
+      ],
+      "english": "baby"
+    },
+    {
+      "forms": [
+        "いらない"
+      ],
+      "english": "don't need, don't want"
+    },
+    {
+      "forms": [
+        "お母さん"
+      ],
+      "english": "mother, mom"
+    },
+    {
+      "forms": [
+        "お父さん"
+      ],
+      "english": "father, dad"
+    },
+    {
+      "forms": [
+        "かわいい"
+      ],
+      "english": "cute"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "今日から、僕の家に赤ちゃんがいる。赤ちゃんの名前はカイだ。",
+        "「ああああ！」とカイ。「ああああああ！」",
+        "お母さんも、お父さんも、ずっとカイと一緒にいる。",
+        "今日、僕は一人でこの本を読む。いつもは、お母さんやお父さんと一緒なのに。",
+        "「ああああ！」",
+        "「かわいい赤ちゃんでしょ？」とお母さん。"
+      ],
+      "english": [
+        "From today, there's a baby in my house. The baby's name is Kai.",
+        "“Waaah!” says Kai. “Waaaaaah!”",
+        "Mom and Dad are with Kai the whole time.",
+        "Today I'm reading this book by myself, even though I'm usually with Mom or Dad.",
+        "“Waaah!”",
+        "“Isn't he a cute baby?” says Mom."
+      ],
+      "choices": [
+        {
+          "english": "Say that you don't want a baby.",
+          "answers": [
+            "赤ちゃんはいらない。",
+            "赤ちゃんはいらないよ。",
+            "カイはいらない。"
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Ask what Kai can do.",
+          "answers": [
+            "カイは何ができるの？",
+            "赤ちゃんは何ができるの？"
+          ],
+          "to": "can"
+        },
+        {
+          "english": "Ask if Kai is going to live here.",
+          "answers": [
+            "カイはここに住むの？",
+            "赤ちゃんはここに住むの？",
+            "カイはずっとここにいるの？"
+          ],
+          "to": "live"
+        }
+      ]
+    },
+    {
+      "id": "can",
+      "text": [
+        "「まだ何もできないよ」とお父さん。",
+        "「この本を読むのは？」",
+        "「できないよ」",
+        "僕はできる。カイは「ああああ！」だけだ。"
+      ],
+      "english": [
+        "“He can't do anything yet,” says Dad.",
+        "“What about reading this book?”",
+        "“He can't.”",
+        "I can. All Kai does is go “Waaah!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you don't want a baby.",
+          "answers": [
+            "赤ちゃんはいらない。",
+            "赤ちゃんはいらないよ。",
+            "カイはいらない。"
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Say that you'll read this book for Kai.",
+          "answers": [
+            "カイのためにこの本を読むよ。",
+            "僕がカイのためにこの本を読むよ。",
+            "カイにこの本を読むよ。"
+          ],
+          "to": "loud"
+        }
+      ]
+    },
+    {
+      "id": "live",
+      "text": [
+        "「そうだよ。カイはずっとここに住むんだよ」とお父さん。",
+        "ずっと？　じゃあ、「ああああ！」もずっとなの？"
+      ],
+      "english": [
+        "“That's right. Kai is going to live here for ever,” says Dad.",
+        "For ever? So the “Waaah!” is for ever too?"
+      ],
+      "choices": [
+        {
+          "english": "Say that you don't want a baby.",
+          "answers": [
+            "赤ちゃんはいらない。",
+            "赤ちゃんはいらないよ。",
+            "カイはいらない。"
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Say that you'll live at your friend's house, then.",
+          "answers": [
+            "じゃあ、僕は友達の家に住む。",
+            "じゃあ、友達の家に住むよ。",
+            "僕は友達の家に住むよ。"
+          ],
+          "to": "move"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "「いらないの？」とお母さん。「どうして？」"
+      ],
+      "english": [
+        "“You don't want him?” says Mom. “Why?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that it's because they've been with Kai all day today.",
+          "answers": [
+            "今日はずっとカイと一緒だから。",
+            "お母さんもお父さんも、ずっとカイと一緒だから。"
+          ],
+          "to": "time"
+        },
+        {
+          "english": "Tell her that there are people who want a baby.",
+          "answers": [
+            "赤ちゃんが欲しい人もいるよ。",
+            "赤ちゃんが欲しい人がいるよ。",
+            "他の人は赤ちゃんが欲しいかもしれないよ。"
+          ],
+          "to": "letter"
+        }
+      ]
+    },
+    {
+      "id": "letter",
+      "text": [
+        "だから、僕はこれを書いた。",
+        "『かわいい赤ちゃんです。お金をください』",
+        "今、それはカイの上にある。",
+        "「『かわいい赤ちゃん』なの？」とお母さん。「じゃあ、どうしていらないの？」"
+      ],
+      "english": [
+        "So I wrote this.",
+        "“Cute baby. Money, please.”",
+        "Now it's on top of Kai.",
+        "“He's a ‘cute baby’?” says Mom. “Then why don't you want him?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that it's because they've been with Kai all day today.",
+          "answers": [
+            "今日はずっとカイと一緒だから。",
+            "お母さんもお父さんも、ずっとカイと一緒だから。"
+          ],
+          "to": "time"
+        },
+        {
+          "english": "Tell her that it's because he can't do anything.",
+          "answers": [
+            "何もできないから。",
+            "カイは何もできないから。"
+          ],
+          "to": "cant"
+        }
+      ]
+    },
+    {
+      "id": "cant",
+      "text": [
+        "「そうだね。カイはまだ何もできないね」とお父さん。「でも、お前はできるよ。もう一人でこの本を読むよね」"
+      ],
+      "english": [
+        "“That's true. Kai can't do anything yet,” says Dad. “But you can. You read this book by yourself now, don't you?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you'll read this book for Kai.",
+          "answers": [
+            "カイのためにこの本を読むよ。",
+            "僕がカイのためにこの本を読むよ。",
+            "カイにこの本を読むよ。"
+          ],
+          "to": "loud"
+        },
+        {
+          "english": "Say that Mom and Dad are with Kai all the time, though.",
+          "answers": [
+            "でも、お母さんもお父さんも、ずっとカイと一緒だよ。",
+            "でも、今日はずっとカイと一緒だよ。"
+          ],
+          "to": "time"
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "text": [
+        "「そうか……。今日はずっとカイと一緒だったね」とお父さん。",
+        "「今から、一緒に何かする？　何がしたい？」"
+      ],
+      "english": [
+        "“I see… We've been with Kai all day today, haven't we?” says Dad.",
+        "“Shall we do something together now? What do you want to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him to read this book together with you.",
+          "answers": [
+            "一緒にこの本を読む？",
+            "お父さんと一緒にこの本を読むのがいい。"
+          ],
+          "to": "book"
+        },
+        {
+          "english": "Say that you'll read this book for Kai.",
+          "answers": [
+            "カイのためにこの本を読むよ。",
+            "僕がカイのためにこの本を読むよ。",
+            "カイにこの本を読むよ。"
+          ],
+          "to": "loud"
+        }
+      ]
+    },
+    {
+      "id": "move",
+      "text": [
+        "「友達の家にも赤ちゃんがいるよ」とお父さん。「昨日からね」"
+      ],
+      "english": [
+        "“There's a baby at your friend's house too,” says Dad. “Since yesterday.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you'll stay at school for ever, then.",
+          "answers": [
+            "じゃあ、ずっと学校にいる。",
+            "じゃあ、ずっと学校にいるよ。"
+          ],
+          "to": "school"
+        },
+        {
+          "english": "Say that you'll stay here, then.",
+          "answers": [
+            "じゃあ、ここにいる。",
+            "じゃあ、ここにいるよ。"
+          ],
+          "to": "time2"
+        }
+      ]
+    },
+    {
+      "id": "time2",
+      "text": [
+        "「それがいいよ」とお父さん。",
+        "「今から、一緒に何かする？　何がしたい？」"
+      ],
+      "english": [
+        "“That's best,” says Dad.",
+        "“Shall we do something together now? What do you want to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him to read this book together with you.",
+          "answers": [
+            "一緒にこの本を読む？",
+            "お父さんと一緒にこの本を読むのがいい。"
+          ],
+          "to": "book"
+        },
+        {
+          "english": "Say that you'll read this book for Kai.",
+          "answers": [
+            "カイのためにこの本を読むよ。",
+            "僕がカイのためにこの本を読むよ。",
+            "カイにこの本を読むよ。"
+          ],
+          "to": "loud"
+        }
+      ]
+    },
+    {
+      "id": "school",
+      "text": [
+        "「いいよ。じゃあ、お父さんも一緒に行くよ」",
+        "今、僕はお父さんと学校にいる。他の人は誰もいない。「ああああ！」もない。とてもいい。",
+        "でも、ここには何もない。何かを食べることもできない。お母さんもいない。",
+        "「お父さん、お母さんの所に帰る？」",
+        "「『ずっと学校にいる』と言ったのに？」",
+        "「それは明日からでいいよ」"
+      ],
+      "english": [
+        "“OK. Then I'll come with you.”",
+        "Now I'm at school with Dad. There's nobody else. There's no “Waaah!” either. It's very nice.",
+        "But there's nothing here. We can't eat anything either. And Mom isn't here.",
+        "“Dad, shall we go back to Mom?”",
+        "“But you said you'd stay at school for ever.”",
+        "“I can start that tomorrow.”"
+      ]
+    },
+    {
+      "id": "book",
+      "text": [
+        "お父さんと一緒にこの本を読む。",
+        "そこにお母さんとカイが来る。",
+        "「ああああ！」とカイ。",
+        "「カイもこの本がいいって」とお母さん。",
+        "「いいよ。でも、この本は僕のだからね」",
+        "今は、みんなが一緒にいる。カイもだ。"
+      ],
+      "english": [
+        "I read this book together with Dad.",
+        "Then Mom and Kai come.",
+        "“Waaah!” says Kai.",
+        "“Kai says he wants this book too,” says Mom.",
+        "“OK. But this book is mine.”",
+        "Now everyone is together. Kai too."
+      ]
+    },
+    {
+      "id": "book2",
+      "text": [
+        "お父さんも、一緒にこの本を読む。でも、カイはまだ「ああああ！」だ。",
+        "お母さんもこの本を見る。「カイもこの本が好き？」",
+        "「ああああ！」とカイ。",
+        "でも、今は、お母さんもお父さんもここにいる。だから、「ああああ！」でもいい。"
+      ],
+      "english": [
+        "Dad reads this book with me too. But Kai still goes “Waaah!”",
+        "Mom looks at this book too. “Do you like this book too, Kai?”",
+        "“Waaah!” says Kai.",
+        "But now Mom and Dad are both here. So “Waaah!” is fine."
+      ]
+    },
+    {
+      "id": "loud",
+      "text": [
+        "僕はカイのためにこの本を読む。",
+        "でも、「ああああ！」だけだ。カイはこの本が好きじゃないのかもしれない。"
+      ],
+      "english": [
+        "I read this book for Kai.",
+        "But it's just “Waaah!” Maybe Kai doesn't like this book."
+      ],
+      "choices": [
+        {
+          "english": "Say that you'll read it more.",
+          "answers": [
+            "もっとこの本を読むよ。",
+            "もっとこの本を読むね。"
+          ],
+          "to": "read"
+        },
+        {
+          "english": "Ask Dad to read this book together with you.",
+          "answers": [
+            "お父さんも一緒にこの本を読む？",
+            "お父さんと一緒にこの本を読むのがいい。"
+          ],
+          "to": "book2"
+        }
+      ]
+    },
+    {
+      "id": "read",
+      "text": [
+        "僕はもっとこの本を読む。すると、「ああああ！」が「ああ……」になる。",
+        "カイがこの本を見る。",
+        "「カイはお前が好きなんだね」とお父さん。「お父さんには『ああああ！』だけなのに」",
+        "「カイはずっとここにいるんだけど、いい？」とお母さん。"
+      ],
+      "english": [
+        "I read more of this book. And then the “Waaah!” turns into “Aah…”",
+        "Kai looks at this book.",
+        "“Kai likes you,” says Dad. “With me it's only ‘Waaah!’”",
+        "“Kai is going to be here for ever. Is that OK?” says Mom."
+      ],
+      "choices": [
+        {
+          "english": "Say that he can be here until tomorrow.",
+          "answers": [
+            "明日までいいよ。",
+            "明日までならいいよ。"
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Say that you don't want him.",
+          "answers": [
+            "いらない。",
+            "いらないよ。",
+            "カイはいらない。"
+          ],
+          "to": "mine"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "「明日まで？　いいよ」とお母さん。",
+        "それは昨日のことだ。今日も、カイはここにいる。",
+        "「カイはどうする？」とお父さん。",
+        "「明日までいいよ」",
+        "「昨日もそう言ったよ」とお母さん。",
+        "カイは、ずっとここにいるのかもしれない。"
+      ],
+      "english": [
+        "“Until tomorrow? OK,” says Mom.",
+        "That was yesterday. Kai is here today too.",
+        "“What shall we do about Kai?” says Dad.",
+        "“He can stay until tomorrow.”",
+        "“You said that yesterday too,” says Mom.",
+        "Maybe Kai is going to be here for ever."
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "そこに友達が来る。",
+        "「赤ちゃんだ！　いいな！　私の家にも赤ちゃんがいるけど、この赤ちゃんの方がいい！」",
+        "「僕はいらないんだ」",
+        "「いらないの？　じゃあ、この赤ちゃんも私のにするね！」",
+        "「ダメだよ！　カイは僕のだよ！」"
+      ],
+      "english": [
+        "Then my friend comes.",
+        "“A baby! Lucky you! There's a baby at my house too, but this baby is better!”",
+        "“I don't want him.”",
+        "“You don't want him? Then I'll make this baby mine too!”",
+        "“No! Kai is mine!”"
+      ]
+    }
+  ]
+}

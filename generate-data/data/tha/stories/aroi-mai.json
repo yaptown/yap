@@ -1,0 +1,430 @@
+{
+  "language": "tha",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "อร่อยไหม",
+  "title_english": "Is It Tasty?",
+  "genre": "comedy",
+  "names": [
+    "มิ้นท์"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "อร่อย"
+      ],
+      "english": "tasty"
+    },
+    {
+      "forms": [
+        "ต้มยำ"
+      ],
+      "english": "tom yam (hot and sour soup)"
+    },
+    {
+      "forms": [
+        "น้ำตาล"
+      ],
+      "english": "sugar"
+    },
+    {
+      "forms": [
+        "ขนม"
+      ],
+      "english": "sweets, dessert"
+    },
+    {
+      "forms": [
+        "ชิม"
+      ],
+      "english": "to taste, to try (food)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "วันนี้ฉันอยู่บ้านมิ้นท์ มิ้นท์เป็นเพื่อนฉัน เขากำลังทำต้มยำให้ฉันกิน",
+        "“มิ้นท์อยากทำต้มยำขาย เธอชิมก่อนนะ แล้วบอกมิ้นท์ว่าอร่อยไหม”",
+        "ฉันชิมดู… ไม่อร่อยเลย! มีแต่น้ำตาล!",
+        "“เป็นไง อร่อยไหม” มิ้นท์ถาม"
+      ],
+      "english": [
+        "Today I'm at Mint's house. Mint is my friend, and she's making tom yam for me.",
+        "“I want to make tom yam and sell it. You taste it first, and tell me if it's tasty.”",
+        "I taste it… It's not tasty at all! It's nothing but sugar!",
+        "“So? Is it tasty?” Mint asks."
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, it's tasty.",
+          "answers": [
+            "อร่อย",
+            "อร่อยมาก",
+            "อร่อยมากเลย",
+            "อร่อยดี"
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell her no, it isn't tasty.",
+          "answers": [
+            "ไม่อร่อย",
+            "ไม่อร่อยเลย",
+            "ไม่อร่อยหรอก"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Ask her why she put sugar in it.",
+          "answers": [
+            "ทำไมใส่น้ำตาล",
+            "ใส่น้ำตาลทำไม",
+            "ทำไมเธอใส่น้ำตาล",
+            "ทำไมต้องใส่น้ำตาล"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“มิ้นท์ชอบน้ำตาล ใส่อะไรก็อร่อย!”",
+        "“แต่นี่ต้มยำนะ”",
+        "“แล้วต้มยำของมิ้นท์อร่อยหรือเปล่าล่ะ”"
+      ],
+      "english": [
+        "“I love sugar. It makes everything tasty!”",
+        "“But this is tom yam.”",
+        "“Well, is my tom yam tasty or not?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, it's tasty.",
+          "answers": [
+            "อร่อย",
+            "อร่อยมาก",
+            "อร่อยมากเลย",
+            "อร่อยดี"
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell her to taste it herself.",
+          "answers": [
+            "เธอชิมเองสิ",
+            "มิ้นท์ชิมเองสิ",
+            "เธอก็ชิมเองสิ"
+          ],
+          "to": "taste"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "“จริงเหรอ ดีจัง! งั้นเราเอาไปขายกันเลย!”",
+        "“ตอนนี้เลยเหรอ”",
+        "“ตอนนี้เลย! เธอช่วยมิ้นท์ขายนะ”"
+      ],
+      "english": [
+        "“Really? Great! Then let's go and sell it!”",
+        "“Right now?”",
+        "“Right now! You'll help me sell it, won't you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, you'll help.",
+          "answers": [
+            "ได้ ฉันจะช่วย",
+            "ได้ ฉันช่วยเอง",
+            "ก็ได้ ฉันจะช่วย",
+            "ได้ เดี๋ยวช่วย"
+          ],
+          "to": "sell"
+        },
+        {
+          "english": "Tell her the truth: it isn't tasty.",
+          "answers": [
+            "จริงๆ แล้วไม่อร่อย",
+            "จริงๆ แล้วไม่อร่อยเลย",
+            "จริงๆ แล้วต้มยำไม่อร่อย"
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Tell her to taste it herself.",
+          "answers": [
+            "เธอชิมเองสิ",
+            "มิ้นท์ชิมเองสิ",
+            "เธอก็ชิมเองสิ"
+          ],
+          "to": "taste2"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“ไม่อร่อยเหรอ ทำไมล่ะ มิ้นท์ใส่ทุกอย่างแล้วนะ”"
+      ],
+      "english": [
+        "“It isn't? Why not? I put everything in it.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her there's too much sugar in it.",
+          "answers": [
+            "ใส่น้ำตาลมากไป",
+            "เธอใส่น้ำตาลมากไป",
+            "มิ้นท์ใส่น้ำตาลมากไป",
+            "น้ำตาลมากไป"
+          ],
+          "to": "sugar"
+        },
+        {
+          "english": "Tell her to taste it herself.",
+          "answers": [
+            "เธอชิมเองสิ",
+            "มิ้นท์ชิมเองสิ",
+            "เธอก็ชิมเองสิ"
+          ],
+          "to": "taste"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "“แล้วทำไมบอกว่าอร่อยล่ะ”",
+        "“เธอเป็นเพื่อนฉัน ฉันก็เลยไม่อยากบอกว่าไม่อร่อย”",
+        "“เป็นเพื่อนก็ต้องบอกสิ มิ้นท์จะเอาไปขายนะ! แล้วทำไมต้มยำไม่อร่อยล่ะ”"
+      ],
+      "english": [
+        "“Then why did you say it was tasty?”",
+        "“You're my friend, so I didn't want to tell you it isn't tasty.”",
+        "“If you're my friend, you have to tell me. I'm going to sell it! So why isn't it tasty?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her there's too much sugar in it.",
+          "answers": [
+            "ใส่น้ำตาลมากไป",
+            "เธอใส่น้ำตาลมากไป",
+            "มิ้นท์ใส่น้ำตาลมากไป",
+            "น้ำตาลมากไป"
+          ],
+          "to": "sugar"
+        },
+        {
+          "english": "Tell her to taste it herself.",
+          "answers": [
+            "เธอชิมเองสิ",
+            "มิ้นท์ชิมเองสิ",
+            "เธอก็ชิมเองสิ"
+          ],
+          "to": "taste"
+        }
+      ]
+    },
+    {
+      "id": "sugar",
+      "text": [
+        "“แต่มิ้นท์ชอบน้ำตาล!”",
+        "“คนอื่นเขาไม่กินต้มยำแบบนี้หรอก”",
+        "“งั้นก็ขายไม่ได้น่ะสิ ทำยังไงดีล่ะ”"
+      ],
+      "english": [
+        "“But I love sugar!”",
+        "“Other people don't eat tom yam like this.”",
+        "“So I can't sell it. What should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest making it again together, without sugar.",
+          "answers": [
+            "ทำใหม่ด้วยกันไหม แต่ไม่ใส่น้ำตาล",
+            "มาทำใหม่ด้วยกัน ไม่ใส่น้ำตาล",
+            "เรามาทำใหม่กันเถอะ แต่ไม่ต้องใส่น้ำตาล"
+          ],
+          "to": "again"
+        },
+        {
+          "english": "Tell her to sell desserts instead.",
+          "answers": [
+            "ขายขนมดีกว่า",
+            "งั้นก็ขายขนมสิ",
+            "ทำขนมขายดีกว่า",
+            "งั้นก็ทำขนมขายสิ"
+          ],
+          "to": "dessert"
+        }
+      ]
+    },
+    {
+      "id": "taste",
+      "text": [
+        "มิ้นท์ก็เลยชิม “นี่อะไรเนี่ย! ไม่อร่อยเลย!”",
+        "“เธอใส่น้ำตาลมากไป”",
+        "“มิ้นท์ชอบน้ำตาลนะ แต่แบบนี้มิ้นท์ก็กินไม่ได้! ทำยังไงดีล่ะ ขายไม่ได้แน่”"
+      ],
+      "english": [
+        "So Mint tastes it. “What is this? It's not tasty at all!”",
+        "“You put too much sugar in it.”",
+        "“I love sugar, but even I can't eat this! What should I do? I can't sell it.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest making it again together, without sugar.",
+          "answers": [
+            "ทำใหม่ด้วยกันไหม แต่ไม่ใส่น้ำตาล",
+            "มาทำใหม่ด้วยกัน ไม่ใส่น้ำตาล",
+            "เรามาทำใหม่กันเถอะ แต่ไม่ต้องใส่น้ำตาล"
+          ],
+          "to": "again"
+        },
+        {
+          "english": "Tell her to sell desserts instead.",
+          "answers": [
+            "ขายขนมดีกว่า",
+            "งั้นก็ขายขนมสิ",
+            "ทำขนมขายดีกว่า",
+            "งั้นก็ทำขนมขายสิ"
+          ],
+          "to": "dessert"
+        }
+      ]
+    },
+    {
+      "id": "taste2",
+      "text": [
+        "มิ้นท์ก็เลยชิม “นี่อะไรเนี่ย! ไม่อร่อยเลย! ทำไมเธอบอกว่าอร่อยล่ะ”",
+        "“เธอเป็นเพื่อนฉัน ฉันก็เลยไม่อยากบอกว่าไม่อร่อย”",
+        "“ต่อไปต้องบอกนะ! แล้วทำยังไงดีล่ะ มิ้นท์ใส่น้ำตาลมากไป แบบนี้ขายไม่ได้แน่”"
+      ],
+      "english": [
+        "So Mint tastes it. “What is this? It's not tasty at all! Why did you say it was?”",
+        "“You're my friend, so I didn't want to tell you it isn't tasty.”",
+        "“Next time, tell me! So what should I do? I put too much sugar in it. I can't sell this.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest making it again together, without sugar.",
+          "answers": [
+            "ทำใหม่ด้วยกันไหม แต่ไม่ใส่น้ำตาล",
+            "มาทำใหม่ด้วยกัน ไม่ใส่น้ำตาล",
+            "เรามาทำใหม่กันเถอะ แต่ไม่ต้องใส่น้ำตาล"
+          ],
+          "to": "again"
+        },
+        {
+          "english": "Tell her to sell desserts instead.",
+          "answers": [
+            "ขายขนมดีกว่า",
+            "งั้นก็ขายขนมสิ",
+            "ทำขนมขายดีกว่า",
+            "งั้นก็ทำขนมขายสิ"
+          ],
+          "to": "dessert"
+        }
+      ]
+    },
+    {
+      "id": "sell",
+      "text": [
+        "เราเอาต้มยำออกไปขาย มีเด็กคนหนึ่งเดินมากับแม่ แม่ซื้อต้มยำให้เด็กกิน",
+        "“แม่ ไม่อร่อยเลย! มีแต่น้ำตาล!” เด็กบอก",
+        "มิ้นท์มองฉัน “แต่เธอบอกว่าอร่อยนี่”"
+      ],
+      "english": [
+        "We take the tom yam out to sell. A child comes along with his mother, and she buys him some.",
+        "“Mum, it's not tasty at all! It's nothing but sugar!” says the child.",
+        "Mint looks at me. “But you said it was tasty.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the child is right.",
+          "answers": [
+            "เด็กพูดถูก",
+            "เด็กพูดถูกแล้ว",
+            "เด็กคนนั้นพูดถูก"
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell her the child doesn't know anything.",
+          "answers": [
+            "เด็กไม่รู้อะไรหรอก",
+            "เด็กไม่รู้อะไรเลย"
+          ],
+          "to": "buyall"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "“แล้วทำไมไม่บอกก่อนล่ะ!”",
+        "“เธอเป็นเพื่อนฉัน ฉันก็เลยไม่อยากบอกว่าไม่อร่อย”",
+        "มิ้นท์ไม่เอาเงินของแม่เด็ก แล้วเราก็กลับเข้าบ้าน",
+        "“ต่อไปถ้าไม่อร่อย เธอต้องบอกมิ้นท์ก่อนขายนะ”",
+        "“ได้ แต่อย่าใส่น้ำตาลอีกนะ!”"
+      ],
+      "english": [
+        "“Then why didn't you tell me before?”",
+        "“You're my friend, so I didn't want to tell you it isn't tasty.”",
+        "Mint won't take the mother's money, and we go back inside.",
+        "“Next time it isn't tasty, tell me before I sell it.”",
+        "“OK. But don't put sugar in it again!”"
+      ]
+    },
+    {
+      "id": "buyall",
+      "text": [
+        "“ก็จริง เด็กไม่รู้หรอก”",
+        "เรารอคนมาซื้ออีก แต่ไม่มีใครซื้อเลย",
+        "“ทำไมไม่มีใครซื้อต้มยำของมิ้นท์เลยล่ะ” มิ้นท์ถาม ฉันก็เลยซื้อเอง",
+        "“เธอชอบมากเลยใช่ไหม งั้นเดี๋ยวมิ้นท์ทำให้กินอีกนะ!”"
+      ],
+      "english": [
+        "“True, he doesn't know.”",
+        "We wait for more people to buy some. But nobody does.",
+        "“Why isn't anybody buying my tom yam?” Mint asks. So I buy some myself.",
+        "“You really love it, don't you? Then I'll make you some more!”"
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "เราทำต้มยำใหม่ด้วยกัน ฉันไม่ให้มิ้นท์ใส่น้ำตาลเลย",
+        "มิ้นท์ชิมก่อน “อร่อย! แบบนี้ขายได้แน่!”",
+        "ฉันก็ชิมด้วย อร่อยจริงๆ",
+        "“แต่… ใส่น้ำตาลหน่อยได้ไหม”",
+        "“ไม่ได้!”"
+      ],
+      "english": [
+        "We make the tom yam again together. I don't let Mint put any sugar in.",
+        "Mint tastes it first. “It's tasty! I can definitely sell this!”",
+        "I taste it too. It really is tasty.",
+        "“But… can I put in a little sugar?”",
+        "“No!”"
+      ]
+    },
+    {
+      "id": "dessert",
+      "text": [
+        "“ขนมเหรอ ขนมต้องใส่น้ำตาลนี่ มิ้นท์ชอบ!”",
+        "มิ้นท์ทำขนมให้ฉันกิน “เป็นไง บอกมาจริงๆ นะ”",
+        "“อร่อย! อร่อยจริงๆ!”",
+        "ตอนนี้มิ้นท์ขายขนม แล้วทุกคนก็ชอบมาก แต่เรื่องต้มยำ มีแค่เราสองคนที่รู้"
+      ],
+      "english": [
+        "“Desserts? You have to put sugar in those. I love it!”",
+        "Mint makes a dessert for me. “So? Tell me the truth.”",
+        "“It's tasty! It really is!”",
+        "Now Mint sells desserts, and everybody loves them. But only the two of us know about the tom yam."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,460 @@
+{
+  "language": "por",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "A represa",
+  "title_english": "The Dam",
+  "genre": "social drama",
+  "names": [
+    "Fortunato",
+    "Cândida",
+    "Barrinha"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "represa"
+      ],
+      "english": "dam"
+    },
+    {
+      "forms": [
+        "votar",
+        "vota",
+        "votou",
+        "voto",
+        "votos"
+      ],
+      "english": "to vote"
+    },
+    {
+      "forms": [
+        "barco"
+      ],
+      "english": "boat"
+    },
+    {
+      "forms": [
+        "subir",
+        "sobe",
+        "subiu"
+      ],
+      "english": "to go up, to rise"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "inicio",
+      "text": [
+        "O rio passa por Barrinha, e eu tenho um barco. O meu trabalho é levar as pessoas de um lugar para outro.",
+        "O governo quer fazer uma represa. Se Barrinha votar sim, tudo aqui vai ficar embaixo da água, e cada família vai ganhar uma casa nova na cidade, longe do rio. Se Barrinha votar não, o governo faz a represa em outro lugar.",
+        "Hoje é o último dia para votar. O governo mandou uma mulher para contar os votos. São vinte votos para o sim e vinte para o não. Só falta o meu.",
+        "— Você tem até as dez da noite — diz ela.",
+        "São oito horas. Duas pessoas estão me esperando na porta da escola. O meu tio Fortunato votou não. A minha amiga Cândida votou sim."
+      ],
+      "english": [
+        "The river runs through Barrinha, and I have a boat. My work is taking people from one place to another.",
+        "The government wants to build a dam. If Barrinha votes yes, everything here will end up under water, and every family will get a new house in the city, far from the river. If Barrinha votes no, the government will build the dam somewhere else.",
+        "Today is the last day to vote. The government has sent a woman to count the votes. There are twenty votes for yes and twenty for no. Only mine is missing.",
+        "“You have until ten at night,” she says.",
+        "It’s eight o’clock. Two people are waiting for me at the door of the school. My uncle Fortunato voted no. My friend Cândida voted yes."
+      ],
+      "choices": [
+        {
+          "english": "Go and talk to your uncle.",
+          "answers": [
+            "Vou falar com o meu tio.",
+            "Quero falar com o meu tio."
+          ],
+          "to": "tio"
+        },
+        {
+          "english": "Go and talk to Cândida.",
+          "answers": [
+            "Vou falar com a Cândida.",
+            "Quero falar com a Cândida."
+          ],
+          "to": "candida"
+        }
+      ]
+    },
+    {
+      "id": "tio",
+      "text": [
+        "O meu tio me leva até o rio.",
+        "— Foi aqui que você aprendeu a pescar comigo — diz ele. — Eu já estou velho. O que eu vou fazer numa casa longe do rio? Aqui eu sei viver. Lá, não.",
+        "E eu? Sem o rio, o meu barco não serve para nada, e eu não tenho trabalho.",
+        "— Mas o rio sobe todo ano — digo. — No ano passado, a Cândida perdeu tudo.",
+        "— É que a casa dela fica aqui embaixo, como a minha. O rio nunca chegou à minha terra, lá em cima.",
+        "— Você não usa essa terra, tio.",
+        "— Não. Estou velho demais para trabalhar nela."
+      ],
+      "english": [
+        "My uncle takes me to the river.",
+        "“This is where you learned to fish with me,” he says. “I’m old now. What am I going to do in a house far from the river? Here I know how to live. There, I don’t.”",
+        "And me? Without the river, my boat is no use for anything, and I have no work.",
+        "“But the river rises every year,” I say. “Last year, Cândida lost everything.”",
+        "“That’s because her house is down here, like mine. The river has never reached my land, up there.”",
+        "“You don’t use that land, uncle.”",
+        "“No. I’m too old to work it.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if Cândida can live there.",
+          "answers": [
+            "A Cândida pode viver lá?",
+            "Tio, a Cândida pode viver lá?",
+            "A Cândida pode ficar lá?"
+          ],
+          "to": "terra"
+        },
+        {
+          "english": "Say you're going to talk to Cândida.",
+          "answers": [
+            "Vou falar com a Cândida.",
+            "Agora vou falar com a Cândida.",
+            "Quero falar com a Cândida."
+          ],
+          "to": "candida2"
+        }
+      ]
+    },
+    {
+      "id": "candida",
+      "text": [
+        "A Cândida me leva até a casa dela, perto do rio.",
+        "— No ano passado, o rio subiu até a janela — diz ela. — A gente perdeu a cama, a mesa, as roupas. E a minha filha ficou muito doente.",
+        "Eu me lembro daquela noite. Foram quatro horas no meu barco, na chuva, até o médico. A menina quase morreu no caminho.",
+        "— A casa nova vai ficar na cidade, perto do médico e da escola — diz Cândida. — Olha a carta que o governo mandou.",
+        "A carta diz que a água chega em um ano. Mas não diz quando a gente vai ganhar a casa nova.",
+        "— Você perguntou isso na reunião? — digo.",
+        "— Não. Ninguém perguntou."
+      ],
+      "english": [
+        "Cândida takes me to her house, near the river.",
+        "“Last year, the river rose up to the window,” she says. “We lost the bed, the table, our clothes. And my daughter got very sick.”",
+        "I remember that night. It was four hours in my boat, in the rain, to the doctor. The girl almost died on the way.",
+        "“The new house is going to be in the city, near the doctor and the school,” says Cândida. “Look at the letter the government sent.”",
+        "The letter says that the water will come in a year. But it doesn’t say when we’ll get the new house.",
+        "“Did you ask about that at the meeting?” I say.",
+        "“No. Nobody did.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you're going to ask about the new house.",
+          "answers": [
+            "Vou perguntar sobre a casa nova.",
+            "Vou perguntar da casa nova."
+          ],
+          "to": "governo"
+        },
+        {
+          "english": "Say you're going to talk to your uncle first.",
+          "answers": [
+            "Primeiro vou falar com o meu tio.",
+            "Vou falar com o meu tio.",
+            "Quero falar com o meu tio primeiro."
+          ],
+          "to": "tio2"
+        }
+      ]
+    },
+    {
+      "id": "candida2",
+      "text": [
+        "A Cândida me leva até a casa dela, perto do rio.",
+        "— O meu tio não quer sair daqui — digo.",
+        "— Eu sei — diz ela. — Mas, no ano passado, o rio subiu até a janela. A gente perdeu a cama, a mesa, as roupas. E a minha filha ficou muito doente.",
+        "Eu me lembro daquela noite. Foram quatro horas no meu barco, na chuva, até o médico. A menina quase morreu no caminho.",
+        "— A casa nova vai ficar na cidade, perto do médico e da escola — diz Cândida. — Olha a carta que o governo mandou.",
+        "A carta diz que a água chega em um ano. Mas não diz quando a gente vai ganhar a casa nova."
+      ],
+      "english": [
+        "Cândida takes me to her house, near the river.",
+        "“My uncle doesn’t want to leave here,” I say.",
+        "“I know,” she says. “But last year, the river rose up to the window. We lost the bed, the table, our clothes. And my daughter got very sick.”",
+        "I remember that night. It was four hours in my boat, in the rain, to the doctor. The girl almost died on the way.",
+        "“The new house is going to be in the city, near the doctor and the school,” says Cândida. “Look at the letter the government sent.”",
+        "The letter says that the water will come in a year. But it doesn’t say when we’ll get the new house."
+      ],
+      "choices": [
+        {
+          "english": "Say you're going to ask about the new house.",
+          "answers": [
+            "Vou perguntar sobre a casa nova.",
+            "Vou perguntar da casa nova."
+          ],
+          "to": "governo"
+        },
+        {
+          "english": "Say you're going to vote now.",
+          "answers": [
+            "Vou votar agora.",
+            "Agora vou votar."
+          ],
+          "to": "votar"
+        }
+      ]
+    },
+    {
+      "id": "tio2",
+      "text": [
+        "O meu tio está sentado ao lado do rio.",
+        "— Foi aqui que você aprendeu a pescar comigo — diz ele. — Eu já estou velho. O que eu vou fazer na cidade? Aqui eu sei viver. Lá, não.",
+        "E eu? Sem o rio, o meu barco não serve para nada, e eu não tenho trabalho.",
+        "— Mas a Cândida tem medo do rio, tio — digo.",
+        "— É que a casa dela fica aqui embaixo, como a minha. O rio nunca chegou à minha terra, lá em cima.",
+        "— Você não usa essa terra.",
+        "— Não. Estou velho demais para trabalhar nela."
+      ],
+      "english": [
+        "My uncle is sitting by the river.",
+        "“This is where you learned to fish with me,” he says. “I’m old now. What am I going to do in the city? Here I know how to live. There, I don’t.”",
+        "And me? Without the river, my boat is no use for anything, and I have no work.",
+        "“But Cândida is afraid of the river, uncle,” I say.",
+        "“That’s because her house is down here, like mine. The river has never reached my land, up there.”",
+        "“You don’t use that land.”",
+        "“No. I’m too old to work it.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if Cândida can live there.",
+          "answers": [
+            "A Cândida pode viver lá?",
+            "Tio, a Cândida pode viver lá?",
+            "A Cândida pode ficar lá?"
+          ],
+          "to": "terra"
+        },
+        {
+          "english": "Say you're going to ask about the new house.",
+          "answers": [
+            "Vou perguntar sobre a casa nova.",
+            "Vou perguntar da casa nova."
+          ],
+          "to": "governo"
+        }
+      ]
+    },
+    {
+      "id": "terra",
+      "text": [
+        "— Ela tem uma filha pequena, tio — digo. — Lá em cima, o rio não entra na casa.",
+        "O meu tio pensa um pouco.",
+        "— Pode, sim — diz ele. — A Cândida é uma boa pessoa. Ela pode fazer uma casa lá em cima.",
+        "— A gente pode ajudar.",
+        "— Pode. Mas, se você votar sim, a minha terra também vai ficar embaixo da água."
+      ],
+      "english": [
+        "“She has a small daughter, uncle,” I say. “Up there, the river won’t get into the house.”",
+        "My uncle thinks for a bit.",
+        "“Yes, she can,” he says. “Cândida is a good person. She can build a house up there.”",
+        "“We can help.”",
+        "“We can. But if you vote yes, my land will end up under water too.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you're going to talk to Cândida about this.",
+          "answers": [
+            "Vou falar com a Cândida sobre isso.",
+            "Vou falar sobre isso com a Cândida."
+          ],
+          "to": "oferta"
+        },
+        {
+          "english": "Say you're going to vote yes anyway.",
+          "answers": [
+            "Mesmo assim, vou votar sim.",
+            "Eu vou votar sim mesmo assim."
+          ],
+          "to": "fim_sim"
+        }
+      ]
+    },
+    {
+      "id": "oferta",
+      "text": [
+        "A Cândida está em casa com a filha.",
+        "— O meu tio tem uma terra lá em cima — digo. — O rio nunca chegou lá. Você pode morar lá, e a gente te ajuda a fazer uma casa.",
+        "— O seu tio disse isso? — pergunta ela. — Mas e o médico? Ele fica a quatro horas daqui, e a minha filha ficou muito doente no ano passado.",
+        "— Porque a água entrou na casa. Lá em cima, isso não vai acontecer. E, se ela ficar doente, eu tenho o barco.",
+        "Ela olha para a menina.",
+        "— Então eu quero, sim — diz ela. — Mas quem vota é você. Se você votar sim, a gente vai para a cidade e fica perto do médico. Também é bom.",
+        "Eu volto para a escola. Já são quase dez horas."
+      ],
+      "english": [
+        "Cândida is at home with her daughter.",
+        "“My uncle has some land up there,” I say. “The river has never reached it. You can live there, and we’ll help you build a house.”",
+        "“Your uncle said that?” she asks. “But what about the doctor? He’s four hours from here, and my daughter got very sick last year.”",
+        "“Because the water got into the house. Up there, that won’t happen. And if she gets sick, I have the boat.”",
+        "She looks at the girl.",
+        "“Then yes, I want it,” she says. “But you’re the one who’s voting. If you vote yes, we’ll go to the city and be near the doctor. That’s good too.”",
+        "I go back to the school. It’s almost ten o’clock."
+      ],
+      "choices": [
+        {
+          "english": "Vote yes to the dam.",
+          "answers": [
+            "Voto sim.",
+            "Eu voto sim.",
+            "O meu voto é sim."
+          ],
+          "to": "fim_sim"
+        },
+        {
+          "english": "Vote no to the dam.",
+          "answers": [
+            "Voto não.",
+            "Eu voto não.",
+            "O meu voto é não."
+          ],
+          "to": "fim_terra"
+        }
+      ]
+    },
+    {
+      "id": "governo",
+      "text": [
+        "Eu volto para a escola com a carta da Cândida. A mulher que o governo mandou ainda está lá.",
+        "— Quando a gente vai ganhar a casa nova? — digo.",
+        "— Daqui a dois anos — diz ela. — Talvez três.",
+        "— Mas a água chega em um ano! Onde a gente vai morar durante esse tempo?",
+        "— Essa é uma boa pergunta. Ninguém me perguntou isso antes.",
+        "— E, se Barrinha pedir a casa primeiro e a represa depois, o governo aceita?",
+        "Ela pega o telefone e fala com o chefe por um bom tempo.",
+        "— Ele aceita — diz ela. — Mas só se você votar sim. Já são quase dez horas."
+      ],
+      "english": [
+        "I go back to the school with Cândida’s letter. The woman the government sent is still there.",
+        "“When are we going to get the new house?” I say.",
+        "“In two years,” she says. “Maybe three.”",
+        "“But the water is coming in a year! Where are we going to live during that time?”",
+        "“That’s a good question. Nobody’s asked me that before.”",
+        "“And if Barrinha asks for the house first and the dam afterwards, will the government accept?”",
+        "She picks up the phone and talks to her boss for a good while.",
+        "“He accepts,” she says. “But only if you vote yes. It’s almost ten o’clock.”"
+      ],
+      "choices": [
+        {
+          "english": "Vote yes, but with the house first.",
+          "answers": [
+            "Voto sim, mas primeiro a casa.",
+            "Voto sim, mas a casa vem primeiro.",
+            "Voto sim, mas quero a casa primeiro."
+          ],
+          "to": "fim_primeiro"
+        },
+        {
+          "english": "Vote no to the dam.",
+          "answers": [
+            "Voto não.",
+            "Eu voto não.",
+            "O meu voto é não."
+          ],
+          "to": "fim_nao"
+        }
+      ]
+    },
+    {
+      "id": "votar",
+      "text": [
+        "Eu volto para a escola. Todo mundo está lá.",
+        "O meu tio está sentado à esquerda. A Cândida e a filha estão à direita.",
+        "— Vinte a vinte — diz a mulher. — E você, o que decidiu?"
+      ],
+      "english": [
+        "I go back to the school. Everybody is there.",
+        "My uncle is sitting on the left. Cândida and her daughter are on the right.",
+        "“Twenty and twenty,” says the woman. “And you, what have you decided?”"
+      ],
+      "choices": [
+        {
+          "english": "Vote yes to the dam.",
+          "answers": [
+            "Voto sim.",
+            "Eu voto sim.",
+            "O meu voto é sim."
+          ],
+          "to": "fim_sim"
+        },
+        {
+          "english": "Vote no to the dam.",
+          "answers": [
+            "Voto não.",
+            "Eu voto não.",
+            "O meu voto é não."
+          ],
+          "to": "fim_nao"
+        }
+      ]
+    },
+    {
+      "id": "fim_sim",
+      "text": [
+        "Com o meu voto, Barrinha diz sim à represa. O meu tio vai para casa sem falar comigo.",
+        "Depois de um ano, a água chega, mas a casa nova ainda não. Eu, o meu tio, a Cândida e a menina temos que morar num quarto só, na cidade.",
+        "Em Barrinha, a menina ficou muito doente, e o médico morava longe. Aqui o médico fica ao lado, e ela vai à escola todos os dias. Por isso, a Cândida está feliz.",
+        "Eu tive que vender o barco para pagar o quarto. Agora sou motorista de ônibus.",
+        "— Aqui tem médico, tem escola, tem tudo — diz o meu tio. — Só falta o rio."
+      ],
+      "english": [
+        "With my vote, Barrinha says yes to the dam. My uncle goes home without speaking to me.",
+        "After a year, the water comes, but the new house hasn’t yet. My uncle, Cândida, the girl and I have to live in a single room, in the city.",
+        "In Barrinha, the girl got very sick, and the doctor lived far away. Here the doctor is next door, and she goes to school every day. That’s why Cândida is happy.",
+        "I had to sell the boat to pay for the room. Now I’m a bus driver.",
+        "“Here there’s a doctor, there’s a school, there’s everything,” says my uncle. “The only thing missing is the river.”"
+      ]
+    },
+    {
+      "id": "fim_nao",
+      "text": [
+        "Com o meu voto, Barrinha diz não à represa. O meu tio fica muito feliz, mas a Cândida não quer mais falar comigo.",
+        "Quando a chuva volta, o rio sobe outra vez. No meio da noite, a Cândida bate na minha porta. A menina está doente de novo.",
+        "São quatro horas de barco até o médico, mas a gente chega a tempo.",
+        "— Eu não volto mais para Barrinha — diz Cândida.",
+        "Eu ainda tenho o meu barco, e o meu tio ainda vai pescar todos os dias. Mas agora ninguém mora na casa da Cândida."
+      ],
+      "english": [
+        "With my vote, Barrinha says no to the dam. My uncle is very happy, but Cândida doesn’t want to speak to me anymore.",
+        "When the rain comes back, the river rises again. In the middle of the night, Cândida knocks on my door. The girl is sick again.",
+        "It’s four hours by boat to the doctor, but we get there in time.",
+        "“I’m not going back to Barrinha,” says Cândida.",
+        "I still have my boat, and my uncle still goes fishing every day. But now nobody lives in Cândida’s house."
+      ]
+    },
+    {
+      "id": "fim_terra",
+      "text": [
+        "Com o meu voto, Barrinha diz não à represa. No domingo, a gente começa a fazer a casa. O meu tio diz que está velho demais, mas trabalha mais do que eu.",
+        "Quando a chuva volta, o rio sobe muito. A água entra na casa antiga da Cândida, mas ela e a menina já estão lá em cima.",
+        "A água entra na casa do meu tio também. No meio da noite, ele bate na porta da Cândida, com um peixe na mão.",
+        "— Tem lugar para mais um? — pergunta ele.",
+        "— A terra é sua — diz ela. — Mas quem dorme no chão é você."
+      ],
+      "english": [
+        "With my vote, Barrinha says no to the dam. On Sunday, we start building the house. My uncle says he’s too old, but he works more than I do.",
+        "When the rain comes back, the river rises a lot. The water goes into Cândida’s old house, but she and the girl are already up there.",
+        "The water goes into my uncle’s house too. In the middle of the night, he knocks on Cândida’s door, with a fish in his hand.",
+        "“Is there room for one more?” he asks.",
+        "“The land is yours,” she says. “But you’re the one sleeping on the floor.”"
+      ]
+    },
+    {
+      "id": "fim_primeiro",
+      "text": [
+        "A mulher escreve na carta: “Primeiro a casa, depois a represa.” E Barrinha diz sim.",
+        "Depois de dois anos, cada família tem uma casa nova. A Cândida mora perto da escola, e o médico fica ao lado.",
+        "Só então a água começa a subir. Todo mundo já saiu de Barrinha, menos o meu tio. Ele não quer deixar o rio. Quando a água chega à porta dele, eu vou buscar ele no barco. Ele entra sem dizer nada.",
+        "Agora eu trabalho no hospital da cidade, mas ainda tenho o barco. Todo domingo, as crianças querem ver Barrinha embaixo da água, e o meu tio sempre vai com a gente.",
+        "— A escola está aqui embaixo — diz ele. — E ali é a minha casa."
+      ],
+      "english": [
+        "The woman writes in the letter: “First the house, then the dam.” And Barrinha says yes.",
+        "After two years, every family has a new house. Cândida lives near the school, and the doctor is next door.",
+        "Only then does the water begin to rise. Everybody has left Barrinha by now, except my uncle. He doesn’t want to leave the river. When the water reaches his door, I go and get him in the boat. He gets in without saying anything.",
+        "Now I work at the hospital in the city, but I still have the boat. Every Sunday, the children want to see Barrinha under the water, and my uncle always comes with us.",
+        "“The school is down here,” he says. “And over there is my house.”"
+      ]
+    }
+  ]
+}

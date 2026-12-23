@@ -1,0 +1,707 @@
+{
+  "language": "fra",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "C'est dimanche !",
+  "title_english": "It's Sunday!",
+  "genre": "family drama",
+  "names": [
+    "Gérard",
+    "Camille"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "dimanche",
+        "dimanches"
+      ],
+      "english": "Sunday"
+    },
+    {
+      "forms": [
+        "restaurant"
+      ],
+      "english": "restaurant"
+    },
+    {
+      "forms": [
+        "travail",
+        "travaille"
+      ],
+      "english": "work, job"
+    },
+    {
+      "forms": [
+        "demandé",
+        "demande"
+      ],
+      "english": "asked"
+    },
+    {
+      "forms": [
+        "content",
+        "contents"
+      ],
+      "english": "pleased"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "C'est dimanche. Je suis chez papa et maman, pour manger. Ma sœur Camille est là aussi.",
+        "Mon père, Gérard, a un restaurant. Camille y travaille avec lui. Moi, non.",
+        "— J'ai quelque chose à vous dire, dit mon père. Je vais arrêter de travailler. Et le restaurant, il est à toi, mon fils !",
+        "À moi ? Mais j'ai déjà un autre travail ! C'est à l'école, avec les enfants. J'ai dit oui hier, et je n'ai encore rien dit à mon père."
+      ],
+      "english": [
+        "It's Sunday. I'm at Mum and Dad's, to eat. My sister Camille is here too.",
+        "My father, Gérard, has a restaurant. Camille works there with him. I don't.",
+        "“I have something to tell you all,” says my father. “I'm going to stop working. And the restaurant is yours, son!”",
+        "Mine? But I already have another job! It's at the school, with the children. I said yes yesterday, and I haven't told my father anything yet."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have another job.",
+          "answers": [
+            "J'ai un autre travail.",
+            "J'ai déjà un autre travail."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Thank him.",
+          "answers": [
+            "Merci, papa.",
+            "Merci beaucoup, papa."
+          ],
+          "to": "thanks"
+        },
+        {
+          "english": "Ask him about Camille.",
+          "answers": [
+            "Et Camille ?",
+            "Et Camille, papa ?"
+          ],
+          "to": "camille"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Un autre travail ? Où ça ?",
+        "— À l'école, avec les enfants. J'ai dit oui hier.",
+        "Mon père ne veut plus manger.",
+        "— Mais ce restaurant, me dit-il, c'est toute ma vie ! Et il est pour toi !"
+      ],
+      "english": [
+        "“Another job? Where?”",
+        "“At the school, with the children. I said yes yesterday.”",
+        "My father doesn't want to eat any more.",
+        "“But this restaurant,” he says to me, “is my whole life! And it's for you!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you don't want this restaurant.",
+          "answers": [
+            "Je ne veux pas de ce restaurant.",
+            "Je ne veux pas ce restaurant."
+          ],
+          "to": "never"
+        },
+        {
+          "english": "Ask him about Camille.",
+          "answers": [
+            "Et Camille ?",
+            "Et Camille, papa ?"
+          ],
+          "to": "camille2"
+        }
+      ]
+    },
+    {
+      "id": "never",
+      "text": [
+        "— Et pourquoi tu n'as rien dit avant ?",
+        "— Tu n'as jamais demandé, papa.",
+        "— C'est vrai, dit ma mère. Tu n'as jamais demandé, Gérard.",
+        "— Alors, après moi, dit mon père, il n'y a plus de restaurant ?"
+      ],
+      "english": [
+        "“And why didn't you say anything before?”",
+        "“You never asked, Dad.”",
+        "“That's true,” says my mother. “You never asked, Gérard.”",
+        "“So after me,” says my father, “there's no more restaurant?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that there's Camille.",
+          "answers": [
+            "Il y a Camille.",
+            "Mais il y a Camille !"
+          ],
+          "to": "camille2"
+        },
+        {
+          "english": "Tell him that you're sorry.",
+          "answers": [
+            "Je suis désolé.",
+            "Je suis désolé, papa."
+          ],
+          "to": "endsold"
+        }
+      ]
+    },
+    {
+      "id": "thanks",
+      "text": [
+        "Mon père est très heureux. Il parle, il parle, et il parle encore.",
+        "— Demain, tu viens au restaurant avec moi !",
+        "Camille ne dit rien. Puis elle s'en va."
+      ],
+      "english": [
+        "My father is very happy. He talks and talks, and he talks some more.",
+        "“Tomorrow, you're coming to the restaurant with me!”",
+        "Camille says nothing. Then she leaves."
+      ],
+      "choices": [
+        {
+          "english": "Tell Camille to wait.",
+          "answers": [
+            "Attends, Camille !",
+            "Camille, attends !"
+          ],
+          "to": "outside"
+        },
+        {
+          "english": "Tell your father that you have another job.",
+          "answers": [
+            "Papa, j'ai un autre travail.",
+            "J'ai un autre travail."
+          ],
+          "to": "late"
+        }
+      ]
+    },
+    {
+      "id": "outside",
+      "text": [
+        "— Je travaille avec papa depuis toujours, me dit Camille. Et toi, tu ne sais pas faire à manger !",
+        "— Je sais. Et j'ai déjà un autre travail, à l'école, avec les enfants.",
+        "— Quoi ? Alors, pourquoi tu as dit « merci, papa » ?",
+        "— Parce que je ne sais pas lui dire non.",
+        "— Moi, je veux ce restaurant, me dit-elle. Mais papa ne me demande jamais rien."
+      ],
+      "english": [
+        "“I've always worked with Dad,” Camille says to me. “And you can't cook!”",
+        "“I know. And I already have another job, at the school, with the children.”",
+        "“What? Then why did you say ‘Thank you, Dad’?”",
+        "“Because I don't know how to say no to him.”",
+        "“I want that restaurant,” she says to me. “But Dad never asks me anything.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going to talk to him together.",
+          "answers": [
+            "On va lui parler ensemble.",
+            "Viens, on va lui parler."
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell her that you're going to talk to him later.",
+          "answers": [
+            "Je vais lui parler plus tard.",
+            "Je vais parler à papa plus tard."
+          ],
+          "to": "kitchen"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "— Quoi ? Mais tu as dit « merci, papa » !",
+        "— Oui. Je ne sais pas te dire non. Mais j'ai déjà un travail à l'école, avec les enfants.",
+        "Mon père ne me regarde plus.",
+        "— Et Camille, dit ma mère, tu sais pourquoi elle est dehors ? Elle travaille avec toi depuis toujours, Gérard, et le restaurant n'est pas pour elle !",
+        "— Camille ? dit mon père. Elle ne m'a rien dit."
+      ],
+      "english": [
+        "“What? But you said ‘Thank you, Dad’!”",
+        "“Yes. I don't know how to say no to you. But I already have a job at the school, with the children.”",
+        "My father won't look at me any more.",
+        "“And Camille,” says my mother, “do you know why she's outside? She's always worked with you, Gérard, and the restaurant isn't for her!”",
+        "“Camille?” says my father. “She hasn't said anything to me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to talk to Camille.",
+          "answers": [
+            "Tu dois parler à Camille.",
+            "Papa, tu dois parler à Camille."
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell him that you have to leave.",
+          "answers": [
+            "Je dois partir.",
+            "Je dois y aller."
+          ],
+          "to": "endleave"
+        }
+      ]
+    },
+    {
+      "id": "camille",
+      "text": [
+        "— Camille ? dit mon père. Elle travaille très bien. Elle peut rester au restaurant, avec toi.",
+        "— Rester ? dit Camille. Papa, je travaille avec toi depuis toujours. Moi, je veux ce restaurant !",
+        "— Mais tu n'as jamais rien dit !",
+        "— Et toi, tu n'as jamais demandé !",
+        "Tout le monde me regarde."
+      ],
+      "english": [
+        "“Camille?” says my father. “She works very well. She can stay at the restaurant, with you.”",
+        "“Stay?” says Camille. “Dad, I've always worked with you. I want that restaurant!”",
+        "“But you never said anything!”",
+        "“And you never asked!”",
+        "Everybody looks at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you have another job.",
+          "answers": [
+            "J'ai un autre travail.",
+            "Moi, j'ai un autre travail."
+          ],
+          "to": "camille3"
+        },
+        {
+          "english": "Tell them that you and Camille can do it together.",
+          "answers": [
+            "On peut le faire ensemble, Camille et moi.",
+            "On peut le faire ensemble."
+          ],
+          "to": "twojobs"
+        }
+      ]
+    },
+    {
+      "id": "camille2",
+      "text": [
+        "— Oui, et moi ? dit Camille. Je travaille avec toi depuis toujours, papa. Je veux ce restaurant.",
+        "— Toi ? dit mon père. Mais tu n'as jamais rien dit !",
+        "— Et toi, tu n'as jamais demandé !",
+        "— Mais un restaurant, dit mon père, c'est trop de travail pour une femme.",
+        "— Et qui fait déjà tout le travail, Gérard ? dit ma mère. C'est Camille !"
+      ],
+      "english": [
+        "“Yes, what about me?” says Camille. “I've always worked with you, Dad. I want that restaurant.”",
+        "“You?” says my father. “But you never said anything!”",
+        "“And you never asked!”",
+        "“But a restaurant,” says my father, “is too much work for a woman.”",
+        "“And who already does all the work, Gérard?” says my mother. “Camille does!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Camille does it better than you.",
+          "answers": [
+            "Camille fait ça mieux que moi.",
+            "Elle fait ça mieux que moi."
+          ],
+          "to": "hers"
+        },
+        {
+          "english": "Tell him that he can stay and work with Camille.",
+          "answers": [
+            "Tu peux rester et travailler avec Camille.",
+            "Papa, tu peux rester travailler avec Camille."
+          ],
+          "to": "endboth"
+        }
+      ]
+    },
+    {
+      "id": "camille3",
+      "text": [
+        "— Un autre travail ? dit mon père. Où ça ?",
+        "— À l'école, avec les enfants. J'ai dit oui hier.",
+        "— Et le restaurant, alors ? Camille, c'est trop de travail pour une femme.",
+        "— Et qui fait déjà tout le travail, Gérard ? dit ma mère. C'est Camille !"
+      ],
+      "english": [
+        "“Another job?” says my father. “Where?”",
+        "“At the school, with the children. I said yes yesterday.”",
+        "“And what about the restaurant? Camille, it's too much work for a woman.”",
+        "“And who already does all the work, Gérard?” says my mother. “Camille does!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Camille does it better than you.",
+          "answers": [
+            "Camille fait ça mieux que moi.",
+            "Elle fait ça mieux que moi."
+          ],
+          "to": "hers"
+        },
+        {
+          "english": "Tell him that he can stay and work with Camille.",
+          "answers": [
+            "Tu peux rester et travailler avec Camille.",
+            "Papa, tu peux rester travailler avec Camille."
+          ],
+          "to": "endboth"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "— Papa, j'ai déjà un travail, à l'école, avec les enfants.",
+        "— Quoi ? Mais tu as dit « merci, papa » !",
+        "— Oui. Je ne sais pas te dire non. Mais Camille a quelque chose à te dire, elle aussi.",
+        "— Je veux ce restaurant, dit Camille.",
+        "— Mais un restaurant, dit mon père, c'est trop de travail pour une femme.",
+        "— Et qui fait déjà tout le travail, Gérard ? dit ma mère. C'est Camille !"
+      ],
+      "english": [
+        "“Dad, I already have a job, at the school, with the children.”",
+        "“What? But you said ‘Thank you, Dad’!”",
+        "“Yes. I don't know how to say no to you. But Camille has something to tell you too.”",
+        "“I want that restaurant,” says Camille.",
+        "“But a restaurant,” says my father, “is too much work for a woman.”",
+        "“And who already does all the work, Gérard?” says my mother. “Camille does!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Camille does it better than you.",
+          "answers": [
+            "Camille fait ça mieux que moi.",
+            "Elle fait ça mieux que moi."
+          ],
+          "to": "hers"
+        },
+        {
+          "english": "Tell him that he can stay and work with Camille.",
+          "answers": [
+            "Tu peux rester et travailler avec Camille.",
+            "Papa, tu peux rester travailler avec Camille."
+          ],
+          "to": "endboth"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "Mon père va parler à Camille, dehors. Je vais avec lui.",
+        "— C'est vrai, Camille ? Tu veux le restaurant ?",
+        "— Oui, papa. Depuis toujours.",
+        "— Mais un restaurant, c'est trop de travail pour une femme.",
+        "— Et qui fait déjà tout le travail, papa ? C'est moi !"
+      ],
+      "english": [
+        "My father goes to talk to Camille, outside. I go with him.",
+        "“Is it true, Camille? You want the restaurant?”",
+        "“Yes, Dad. I always have.”",
+        "“But a restaurant is too much work for a woman.”",
+        "“And who already does all the work, Dad? I do!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Camille does it better than you.",
+          "answers": [
+            "Camille fait ça mieux que moi.",
+            "Elle fait ça mieux que moi."
+          ],
+          "to": "hers"
+        },
+        {
+          "english": "Tell him that he can stay and work with Camille.",
+          "answers": [
+            "Tu peux rester et travailler avec Camille.",
+            "Papa, tu peux rester travailler avec Camille."
+          ],
+          "to": "endboth"
+        }
+      ]
+    },
+    {
+      "id": "kitchen",
+      "text": [
+        "Le jour d'après, je suis au restaurant. Mon père veut me voir travailler, alors je fais à manger.",
+        "— C'est quoi, ça ? me dit un homme. Je ne peux pas manger ça !",
+        "— Moi non plus ! dit une femme.",
+        "Mon père n'est pas content du tout.",
+        "— Qu'est-ce que tu as fait ? me dit-il."
+      ],
+      "english": [
+        "The next day, I'm at the restaurant. My father wants to see me work, so I cook.",
+        "“What's that?” a man says to me. “I can't eat that!”",
+        "“Neither can I!” says a woman.",
+        "My father isn't happy at all.",
+        "“What have you done?” he says to me."
+      ],
+      "choices": [
+        {
+          "english": "Ask Camille to come and help you.",
+          "answers": [
+            "Camille, viens m'aider !",
+            "Camille, tu peux m'aider ?"
+          ],
+          "to": "endhelp"
+        },
+        {
+          "english": "Tell him that you have another job.",
+          "answers": [
+            "J'ai un autre travail.",
+            "Papa, j'ai un autre travail."
+          ],
+          "to": "endglad"
+        }
+      ]
+    },
+    {
+      "id": "hers",
+      "text": [
+        "— Ça, c'est vrai, dit mon père. Alors, Camille, le restaurant est à toi.",
+        "— Oh, merci, papa !",
+        "— Et toi, alors ? me dit mon père. On va te voir au restaurant, parfois ?"
+      ],
+      "english": [
+        "“That's true,” says my father. “Then the restaurant is yours, Camille.”",
+        "“Oh, thank you, Dad!”",
+        "“And what about you?” my father says to me. “Are we going to see you at the restaurant sometimes?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you're going to come and eat there.",
+          "answers": [
+            "Oui, je vais venir manger.",
+            "Oui, je vais venir manger au restaurant."
+          ],
+          "to": "endsunday"
+        },
+        {
+          "english": "Tell him that he can come to the school.",
+          "answers": [
+            "Tu peux venir à l'école.",
+            "Toi, tu peux venir à l'école."
+          ],
+          "to": "endschool"
+        }
+      ]
+    },
+    {
+      "id": "twojobs",
+      "text": [
+        "— Ensemble ? Très bien ! dit mon père.",
+        "— D'accord, dit Camille.",
+        "Alors, je fais les deux. Je suis à l'école avec les enfants, et après l'école, je suis au restaurant avec Camille. Je n'ai plus le temps de dormir. Et Camille ne sait pas que je travaille à l'école.",
+        "— Ça ne va pas ? me dit Camille un dimanche. Tu n'as rien dit aujourd'hui."
+      ],
+      "english": [
+        "“Together? Very good!” says my father.",
+        "“All right,” says Camille.",
+        "So I do both. I'm at the school with the children, and after school, I'm at the restaurant with Camille. I don't have time to sleep any more. And Camille doesn't know that I work at the school.",
+        "“Is something wrong?” Camille says to me one Sunday. “You haven't said anything today.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you have another job.",
+          "answers": [
+            "J'ai un autre travail.",
+            "J'ai aussi un autre travail."
+          ],
+          "to": "endtold"
+        },
+        {
+          "english": "Tell her that you're fine.",
+          "answers": [
+            "Ça va.",
+            "Si, ça va."
+          ],
+          "to": "endtired"
+        }
+      ]
+    },
+    {
+      "id": "endsunday",
+      "text": [
+        "Un dimanche, on va tous manger au restaurant de Camille. Mon père ne travaille plus. Il est là pour manger, comme nous.",
+        "— Alors, papa ? dit Camille.",
+        "— C'est mieux qu'avant, dit-il.",
+        "— C'est vrai ?",
+        "— Oui, ma fille. C'est vraiment très bien."
+      ],
+      "english": [
+        "One Sunday, we all go to eat at Camille's restaurant. My father doesn't work any more. He's there to eat, like us.",
+        "“So, Dad?” says Camille.",
+        "“It's better than before,” he says.",
+        "“Really?”",
+        "“Yes, my girl. It's really very good.”"
+      ]
+    },
+    {
+      "id": "endschool",
+      "text": [
+        "— À l'école ? Moi ? Pour quoi faire ?",
+        "— Pour faire à manger avec les enfants.",
+        "Il ne dit pas non. Et un jour, mon père est là, à l'école. Tous les enfants sont avec lui.",
+        "— Regardez bien ! leur dit-il. C'est comme ça qu'on fait !",
+        "Après, on va tous manger.",
+        "— Vous êtes là demain aussi, monsieur ? dit une fille.",
+        "— Bien sûr ! dit mon père."
+      ],
+      "english": [
+        "“To the school? Me? What for?”",
+        "“To cook with the children.”",
+        "He doesn't say no. And one day, my father is there, at the school. All the children are with him.",
+        "“Watch carefully!” he tells them. “This is how you do it!”",
+        "Afterwards, we all go and eat.",
+        "“Will you be here tomorrow too, sir?” says a girl.",
+        "“Of course!” says my father."
+      ]
+    },
+    {
+      "id": "endboth",
+      "text": [
+        "— Rester ? dit mon père. En fait, je préfère ça. Arrêter de travailler, ça me fait peur.",
+        "— D'accord, papa, dit Camille. Mais le restaurant sera à moi.",
+        "— Oui, oui. Il est à toi.",
+        "Un dimanche, je vais les voir au restaurant.",
+        "— Non, papa ! dit Camille. Pas comme ça !",
+        "— Mais j'ai toujours fait comme ça !",
+        "— Oui. Mais maintenant, c'est mon restaurant.",
+        "— Tu as vu ça ? me dit mon père. C'est bien ma fille !"
+      ],
+      "english": [
+        "“Stay?” says my father. “Actually, I'd rather do that. Stopping work scares me.”",
+        "“All right, Dad,” says Camille. “But the restaurant will be mine.”",
+        "“Yes, yes. It's yours.”",
+        "One Sunday, I go to see them at the restaurant.",
+        "“No, Dad!” says Camille. “Not like that!”",
+        "“But I've always done it like that!”",
+        "“Yes. But now it's my restaurant.”",
+        "“Did you see that?” my father says to me. “That's my daughter, all right!”"
+      ]
+    },
+    {
+      "id": "endsold",
+      "text": [
+        "Mon père ne dit plus rien. Camille me regarde, mais elle ne dit rien non plus.",
+        "Un peu plus tard, un homme a acheté le restaurant. Camille y travaille encore, mais ce n'est plus comme avant.",
+        "— Moi, je voulais ce restaurant, me dit-elle un dimanche.",
+        "— Quoi ? Mais pourquoi tu n'as rien dit ?",
+        "— Parce que personne ne m'a demandé."
+      ],
+      "english": [
+        "My father says nothing more. Camille looks at me, but she doesn't say anything either.",
+        "A little later, a man bought the restaurant. Camille still works there, but it isn't like before.",
+        "“I wanted that restaurant,” she says to me one Sunday.",
+        "“What? But why didn't you say anything?”",
+        "“Because nobody asked me.”"
+      ]
+    },
+    {
+      "id": "endleave",
+      "text": [
+        "Mon père ne me dit même pas au revoir.",
+        "Pendant trois dimanches, je suis tout seul chez moi. Puis, un jour, mon père est là.",
+        "— Je voulais te dire, me dit-il. Le restaurant est à Camille, maintenant.",
+        "— C'est très bien, papa.",
+        "— Et ton travail à l'école, ça va ?",
+        "— Oui, ça va bien.",
+        "— Alors… tu viens manger, dimanche ?"
+      ],
+      "english": [
+        "My father doesn't even say goodbye to me.",
+        "For three Sundays, I'm all alone at home. Then, one day, my father is there.",
+        "“I wanted to tell you,” he says to me. “The restaurant is Camille's now.”",
+        "“That's very good, Dad.”",
+        "“And your job at the school, is it going well?”",
+        "“Yes, it's going well.”",
+        "“So… are you coming to eat on Sunday?”"
+      ]
+    },
+    {
+      "id": "endhelp",
+      "text": [
+        "Camille est là tout de suite.",
+        "— Pas comme ça, me dit-elle. Regarde.",
+        "Elle fait tout très vite, et très bien. L'homme et la femme sont très contents.",
+        "— Je suis désolé, mon fils, me dit mon père. Mais le restaurant, je crois qu'il est pour Camille.",
+        "— C'est très bien, papa. Moi, j'ai déjà un autre travail, à l'école.",
+        "— Quoi ? Mais pourquoi tu n'as rien dit ?",
+        "— Parce que tu fais un peu peur, papa."
+      ],
+      "english": [
+        "Camille is there right away.",
+        "“Not like that,” she says to me. “Watch.”",
+        "She does it all very fast, and very well. The man and the woman are very happy.",
+        "“I'm sorry, son,” my father says to me. “But the restaurant, I think it's for Camille.”",
+        "“That's very good, Dad. I already have another job, at the school.”",
+        "“What? But why didn't you say anything?”",
+        "“Because you're a bit scary, Dad.”"
+      ]
+    },
+    {
+      "id": "endglad",
+      "text": [
+        "— Un autre travail ? me dit mon père. Et tu dois faire à manger ?",
+        "— Non, papa. C'est à l'école, avec les enfants.",
+        "— Ah, c'est bien, ça ! dit l'homme.",
+        "Mon père regarde ce que j'ai fait à manger.",
+        "— Oui. C'est mieux pour tout le monde, dit-il. Mais alors, qui va avoir le restaurant ?",
+        "— Camille, papa ! Elle veut ce restaurant.",
+        "— C'est vrai ? Elle ne m'a rien dit. Camille ! Viens ici, ma fille !"
+      ],
+      "english": [
+        "“Another job?” my father says to me. “And do you have to cook?”",
+        "“No, Dad. It's at the school, with the children.”",
+        "“Ah, that's good!” says the man.",
+        "My father looks at the food I've made.",
+        "“Yes. It's better for everybody,” he says. “But then who's going to have the restaurant?”",
+        "“Camille, Dad! She wants that restaurant.”",
+        "“Is that true? She hasn't said anything to me. Camille! Come here, my girl!”"
+      ]
+    },
+    {
+      "id": "endtold",
+      "text": [
+        "— Quoi ? Depuis quand ?",
+        "— Depuis un moment. C'est à l'école, avec les enfants. Et j'aime bien l'école.",
+        "— Et tu fais les deux ? Mais pourquoi ?",
+        "— Parce que je ne sais pas dire non à papa.",
+        "— Moi, je sais, dit Camille. Papa ! Viens ici !",
+        "Le jour d'après, le restaurant est à Camille. Et moi, je peux enfin dormir."
+      ],
+      "english": [
+        "“What? Since when?”",
+        "“For a while now. It's at the school, with the children. And I like the school.”",
+        "“And you do both? But why?”",
+        "“Because I don't know how to say no to Dad.”",
+        "“I do,” says Camille. “Dad! Come here!”",
+        "The next day, the restaurant is Camille's. And I can finally sleep."
+      ]
+    },
+    {
+      "id": "endtired",
+      "text": [
+        "— D'accord, me dit Camille.",
+        "Et je fais encore les deux. Mais un jour, à l'école, je n'arrive plus à parler, et je n'arrive plus à lire. On me dit :",
+        "— Ça ne va pas du tout, monsieur. Vous devez arrêter de travailler avec les enfants.",
+        "Maintenant, je n'ai plus que le restaurant. Mon père est très heureux. Mais moi, je pense souvent à l'école."
+      ],
+      "english": [
+        "“All right,” Camille says to me.",
+        "And I still do both. But one day, at the school, I can't talk any more, and I can't read any more. They tell me:",
+        "“This is no good at all, sir. You have to stop working with the children.”",
+        "Now I only have the restaurant. My father is very happy. But I often think about the school."
+      ]
+    }
+  ]
+}

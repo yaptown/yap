@@ -1,0 +1,302 @@
+{
+  "language": "spa",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "Por aquí",
+  "title_english": "This Way",
+  "genre": "everyday",
+  "names": [
+    "Fernando"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "hotel"
+      ],
+      "english": "hotel"
+    },
+    {
+      "forms": [
+        "calle"
+      ],
+      "english": "street"
+    },
+    {
+      "forms": [
+        "mapa"
+      ],
+      "english": "map"
+    },
+    {
+      "forms": [
+        "mujer"
+      ],
+      "english": "woman"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Tengo que ir a mi hotel, pero no sé dónde está. Tengo un mapa, pero no sé en qué calle estoy.",
+        "Hay un hombre en la calle.",
+        "—¡Hola! Soy Fernando. ¿Está usted bien?"
+      ],
+      "english": [
+        "I have to go to my hotel, but I don't know where it is. I have a map, but I don't know what street I'm on.",
+        "There's a man in the street.",
+        "“Hello! I'm Fernando. Are you all right?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him where the hotel is.",
+          "answers": [
+            "¿Dónde está el hotel?",
+            "Por favor, ¿dónde está el hotel?",
+            "Hola, ¿dónde está el hotel?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Ask him if he's from here.",
+          "answers": [
+            "¿Es usted de aquí?",
+            "¿Usted es de aquí?"
+          ],
+          "to": "local"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "—¿El hotel? Sí, sí. Es por aquí.",
+        "—¿Por aquí?",
+        "—No, no. Por allí."
+      ],
+      "english": [
+        "“The hotel? Yes, yes. It's this way.”",
+        "“This way?”",
+        "“No, no. That way.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if it's this way or that way.",
+          "answers": [
+            "¿Es por aquí o por allí?",
+            "¿Por aquí o por allí?"
+          ],
+          "to": "press"
+        },
+        {
+          "english": "Agree to go that way.",
+          "answers": [
+            "De acuerdo, por allí.",
+            "Está bien, por allí."
+          ],
+          "to": "go"
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "text": [
+        "—¡Sí, sí! Yo soy de aquí.",
+        "—¡Qué bien! Necesito ir a mi hotel.",
+        "—¿A su hotel? Es por aquí. No, no. Por allí."
+      ],
+      "english": [
+        "“Yes, yes! I'm from here.”",
+        "“Great! I need to go to my hotel.”",
+        "“To your hotel? It's this way. No, no. That way.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if it's this way or that way.",
+          "answers": [
+            "¿Es por aquí o por allí?",
+            "¿Por aquí o por allí?"
+          ],
+          "to": "press"
+        },
+        {
+          "english": "Agree to go that way.",
+          "answers": [
+            "De acuerdo, por allí.",
+            "Está bien, por allí."
+          ],
+          "to": "go"
+        }
+      ]
+    },
+    {
+      "id": "press",
+      "text": [
+        "—Es por allí. O por aquí. ¡Sí, por aquí!",
+        "—Pero, señor…",
+        "—¡Yo soy de aquí! ¡Lo sé todo!",
+        "Ahora también hay una mujer en la calle."
+      ],
+      "english": [
+        "“It's that way. Or this way. Yes, this way!”",
+        "“But, sir…”",
+        "“I'm from here! I know everything!”",
+        "Now there's also a woman in the street."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have a map.",
+          "answers": [
+            "Tengo un mapa.",
+            "Yo tengo un mapa."
+          ],
+          "to": "map"
+        },
+        {
+          "english": "Decide to talk to the woman.",
+          "answers": [
+            "Voy a hablar con la mujer.",
+            "Voy a hablar con ella."
+          ],
+          "to": "woman"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "Por allí no está el hotel. No hay nada.",
+        "Ahora estoy otra vez en la calle de antes, y ahí está Fernando.",
+        "—¡Hola! ¿Le gusta el hotel?",
+        "—¡El hotel no está por allí!",
+        "—¿No? Entonces es por aquí."
+      ],
+      "english": [
+        "The hotel isn't that way. There's nothing there.",
+        "Now I'm back on the same street as before, and there's Fernando.",
+        "“Hello! Do you like the hotel?”",
+        "“The hotel isn't that way!”",
+        "“No? Then it's this way.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have a map.",
+          "answers": [
+            "Tengo un mapa.",
+            "Yo tengo un mapa."
+          ],
+          "to": "map"
+        },
+        {
+          "english": "Suggest that you and he go to the hotel.",
+          "answers": [
+            "Vamos al hotel, usted y yo.",
+            "Vamos al hotel usted y yo."
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "map",
+      "text": [
+        "—¿Un mapa? A ver…",
+        "Ahora Fernando tiene mi mapa.",
+        "—Sí, sí. El hotel es por aquí.",
+        "—¿De verdad?",
+        "—Sí… Creo que sí."
+      ],
+      "english": [
+        "“A map? Let's see…”",
+        "Now Fernando has my map.",
+        "“Yes, yes. The hotel is this way.”",
+        "“Really?”",
+        "“Yes… I think so.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want the truth.",
+          "answers": [
+            "Quiero la verdad.",
+            "Quiero la verdad, por favor."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Agree to go this way.",
+          "answers": [
+            "De acuerdo, por aquí.",
+            "Está bien, por aquí."
+          ],
+          "to": "lost"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "—La verdad es que no sé dónde está. Lo siento.",
+        "—Está bien, Fernando. En el mapa, ¿en qué calle estoy?",
+        "—¡Eso sí lo sé! Usted está aquí. Y en el mapa hay un hotel… ¡aquí!",
+        "Así que vamos él y yo. ¡Y ahí está mi hotel!"
+      ],
+      "english": [
+        "“The truth is that I don't know where it is. I'm sorry.”",
+        "“That's all right, Fernando. On the map, what street am I on?”",
+        "“That I do know! You're here. And on the map there's a hotel… here!”",
+        "So he and I go. And there's my hotel!"
+      ]
+    },
+    {
+      "id": "lost",
+      "text": [
+        "Así que vamos por aquí, él y yo. Pero el hotel no está.",
+        "—¿Fernando? ¿Y mi mapa?",
+        "Nada. ¡Fernando se fue con mi mapa!",
+        "Ahora no tengo hotel, y ya no tengo mapa."
+      ],
+      "english": [
+        "So we go this way, he and I. But the hotel isn't here.",
+        "“Fernando? Where's my map?”",
+        "Nothing. Fernando left with my map!",
+        "Now I have no hotel, and I no longer have a map."
+      ]
+    },
+    {
+      "id": "woman",
+      "text": [
+        "—Por favor, ¿dónde está el hotel?",
+        "—¿El hotel? Por ahí.",
+        "Fernando mira a la mujer.",
+        "—¡Eso es, por ahí! ¡Yo lo sé todo!",
+        "Y es verdad. ¡Por ahí está mi hotel!"
+      ],
+      "english": [
+        "“Please, where is the hotel?”",
+        "“The hotel? Over that way.”",
+        "Fernando looks at the woman.",
+        "“That's right, over that way! I know everything!”",
+        "And it's true. My hotel is over that way!"
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "—¡Vamos! Es por aquí. Y ahora por allí. Y ahora por aquí.",
+        "—Fernando, ¿dónde está el hotel?",
+        "—No sé. ¡Pero aquí está la casa de mi mamá! ¡Mamá! ¿Dónde está el hotel?",
+        "Su mamá está en la puerta.",
+        "—Está ahí, Fernando. Es ese.",
+        "Y es verdad. ¡Mi hotel está ahí!"
+      ],
+      "english": [
+        "“Let's go! It's this way. And now that way. And now this way.”",
+        "“Fernando, where is the hotel?”",
+        "“I don't know. But here's my mom's house! Mom! Where is the hotel?”",
+        "His mom is at the door.",
+        "“It's right there, Fernando. It's that one.”",
+        "And it's true. My hotel is right there!"
+      ]
+    }
+  ]
+}

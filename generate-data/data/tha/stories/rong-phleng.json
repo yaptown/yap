@@ -1,0 +1,395 @@
+{
+  "language": "tha",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "ลุงชัยร้องเพลง",
+  "title_english": "Uncle Chai Sings",
+  "genre": "everyday",
+  "names": [
+    "ชัย"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ลุง"
+      ],
+      "english": "uncle (also what you call a man your parents' age)"
+    },
+    {
+      "forms": [
+        "ร้องเพลง",
+        "ร้อง",
+        "เพลง",
+        "ร้องไม่เพราะ"
+      ],
+      "english": "to sing (เพลง: song; ร้องไม่เพราะ: doesn't sing well, isn't nice to listen to)"
+    },
+    {
+      "forms": [
+        "หลับ",
+        "นอนหลับ",
+        "นอนไม่หลับ"
+      ],
+      "english": "to be asleep (นอนหลับ: to sleep; นอนไม่หลับ: can't sleep)"
+    },
+    {
+      "forms": [
+        "ข้างบ้าน"
+      ],
+      "english": "next door"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ลุงชัยอยู่ข้างบ้านผม ลุงชอบร้องเพลง แต่ร้องไม่เพราะเลย",
+        "เวลาผมจะนอน ลุงก็เริ่มร้องเพลง วันนี้ก็เหมือนกัน ผมก็เลยไปหาลุงที่บ้าน",
+        "“เข้ามาๆ มาฟังลุงร้องเพลงเหรอ”"
+      ],
+      "english": [
+        "Uncle Chai lives next door to me. He likes to sing, but he doesn't sing well at all.",
+        "Whenever I'm about to go to sleep, he starts singing. Tonight is the same. So I go to see him at his house.",
+        "“Come in, come in! Have you come to hear me sing?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you've come to hear him sing.",
+          "answers": [
+            "ครับ ผมมาฟังลุงร้องเพลง",
+            "ครับ มาฟังลุงร้องเพลงครับ",
+            "ครับ ผมมาฟังเพลงครับ"
+          ],
+          "to": "listen"
+        },
+        {
+          "english": "Tell him that you can't sleep.",
+          "answers": [
+            "ผมนอนไม่หลับครับ",
+            "นอนไม่หลับครับ"
+          ],
+          "to": "nosleep"
+        }
+      ]
+    },
+    {
+      "id": "listen",
+      "text": [
+        "“ดีเลย! ไม่เคยมีใครมาฟังลุงร้องเพลงเลย”",
+        "ลุงร้องเพลงให้ผมฟัง ร้องไม่เพราะจริงๆ",
+        "“เป็นไง ชอบไหม”"
+      ],
+      "english": [
+        "“Great! Nobody has ever come to hear me sing.”",
+        "He sings for me. He really doesn't sing well at all.",
+        "“How was it? Do you like it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like it.",
+          "answers": [
+            "ชอบครับ",
+            "ผมชอบครับ",
+            "ชอบมากครับ"
+          ],
+          "to": "liked"
+        },
+        {
+          "english": "Tell him that you don't like it.",
+          "answers": [
+            "ไม่ชอบครับ",
+            "ผมไม่ชอบครับ"
+          ],
+          "to": "notliked"
+        }
+      ]
+    },
+    {
+      "id": "nosleep",
+      "text": [
+        "“นอนไม่หลับเหรอ ทำไมล่ะ”"
+      ],
+      "english": [
+        "“You can't sleep? Why not?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's because he's singing.",
+          "answers": [
+            "เพราะลุงร้องเพลงครับ",
+            "ก็ลุงร้องเพลงนี่ครับ",
+            "เพราะลุงร้องเพลงอยู่ครับ"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him you don't know.",
+          "answers": [
+            "ไม่รู้ครับ",
+            "ผมไม่รู้ครับ",
+            "ไม่รู้สิครับ"
+          ],
+          "to": "bed"
+        }
+      ]
+    },
+    {
+      "id": "liked",
+      "text": [
+        "“ชอบเหรอ! งั้นลุงร้องให้ฟังอีกนะ”",
+        "ลุงร้องอีกเพลง แล้วก็อีกเพลง แล้วก็อีกเพลง ผมอยากนอนแล้ว"
+      ],
+      "english": [
+        "“You like it! Then I'll sing for you some more.”",
+        "He sings another song, and another, and another. I want to go to bed."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have to go to bed.",
+          "answers": [
+            "ผมต้องไปนอนแล้วครับ",
+            "ผมต้องนอนแล้วครับ",
+            "ผมต้องไปนอนครับ"
+          ],
+          "to": "bed"
+        },
+        {
+          "english": "Tell him that when he sings, you can't sleep.",
+          "answers": [
+            "ถ้าลุงร้องเพลง ผมก็นอนไม่หลับครับ",
+            "พอลุงร้องเพลง ผมก็นอนไม่หลับครับ",
+            "ถ้าลุงร้องเพลง ผมนอนไม่หลับครับ"
+          ],
+          "to": "truthliked"
+        }
+      ]
+    },
+    {
+      "id": "notliked",
+      "text": [
+        "“ไม่ชอบเหรอ แล้วมาฟังทำไมล่ะ”",
+        "“ผมมาเพราะผมนอนไม่หลับครับ เวลาผมจะนอน ลุงก็ร้องเพลง”",
+        "“ลุงไม่รู้เลย ไม่เคยมีใครบอกลุง ที่บ้านลุงไม่มีใครเลย ลุงไม่มีอะไรทำ ก็เลยร้องเพลง”"
+      ],
+      "english": [
+        "“You don't? Then why did you come to listen?”",
+        "“I came because I can't sleep. Whenever I'm about to go to sleep, you sing.”",
+        "“I had no idea. Nobody has ever told me. There's nobody at my house. I have nothing to do, so I sing.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he can start singing a bit earlier.",
+          "answers": [
+            "เริ่มร้องเพลงเร็วหน่อยได้ไหมครับ",
+            "ลุงเริ่มร้องเพลงเร็วหน่อยได้ไหมครับ",
+            "เริ่มร้องเร็วหน่อยได้ไหมครับ"
+          ],
+          "to": "early"
+        },
+        {
+          "english": "Ask him not to sing.",
+          "answers": [
+            "ไม่ร้องเพลงได้ไหมครับ",
+            "อย่าร้องเพลงเลยครับ",
+            "ลุงไม่ร้องเพลงได้ไหมครับ"
+          ],
+          "to": "stop"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“เพราะลุงเหรอ ลุงไม่รู้เลย ไม่เคยมีใครบอกลุง ที่บ้านลุงไม่มีใครเลย ลุงไม่มีอะไรทำ ก็เลยร้องเพลง”"
+      ],
+      "english": [
+        "“Because of me? I had no idea. Nobody has ever told me. There's nobody at my house. I have nothing to do, so I sing.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he can start singing a bit earlier.",
+          "answers": [
+            "เริ่มร้องเพลงเร็วหน่อยได้ไหมครับ",
+            "ลุงเริ่มร้องเพลงเร็วหน่อยได้ไหมครับ",
+            "เริ่มร้องเร็วหน่อยได้ไหมครับ"
+          ],
+          "to": "early"
+        },
+        {
+          "english": "Ask him not to sing.",
+          "answers": [
+            "ไม่ร้องเพลงได้ไหมครับ",
+            "อย่าร้องเพลงเลยครับ",
+            "ลุงไม่ร้องเพลงได้ไหมครับ"
+          ],
+          "to": "stop"
+        }
+      ]
+    },
+    {
+      "id": "truthliked",
+      "text": [
+        "“แต่บอกว่าชอบไม่ใช่เหรอ”",
+        "“จริงๆ แล้วผมไม่ชอบครับ แต่ผมไม่อยากบอกลุง”",
+        "“บอกลุงได้สิ ลุงไม่รู้เลยว่านอนไม่หลับ ที่บ้านลุงไม่มีใครเลย ลุงไม่มีอะไรทำ ก็เลยร้องเพลง”"
+      ],
+      "english": [
+        "“But didn't you say you liked it?”",
+        "“Actually, I don't like it. But I didn't want to tell you.”",
+        "“Of course you can tell me. I had no idea you couldn't sleep. There's nobody at my house. I have nothing to do, so I sing.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he can start singing a bit earlier.",
+          "answers": [
+            "เริ่มร้องเพลงเร็วหน่อยได้ไหมครับ",
+            "ลุงเริ่มร้องเพลงเร็วหน่อยได้ไหมครับ",
+            "เริ่มร้องเร็วหน่อยได้ไหมครับ"
+          ],
+          "to": "early"
+        },
+        {
+          "english": "Ask him not to sing.",
+          "answers": [
+            "ไม่ร้องเพลงได้ไหมครับ",
+            "อย่าร้องเพลงเลยครับ",
+            "ลุงไม่ร้องเพลงได้ไหมครับ"
+          ],
+          "to": "stop"
+        }
+      ]
+    },
+    {
+      "id": "bed",
+      "text": [
+        "“งั้นไปนอนเลย เดี๋ยวลุงร้องเพลงให้ฟัง จะได้นอนหลับ”",
+        "ผมกลับบ้านไปนอน ลุงก็ร้องเพลงอยู่ข้างบ้าน",
+        "“หลับหรือยัง!” ลุงถามมาจากบ้านลุง"
+      ],
+      "english": [
+        "“Then go to bed. I'll sing for you, so you can fall asleep.”",
+        "I go home to bed, and he sings next door.",
+        "“Are you asleep yet?” he calls from his house."
+      ],
+      "choices": [
+        {
+          "english": "Tell him not yet.",
+          "answers": [
+            "ยังครับ",
+            "ยังไม่หลับครับ",
+            "ผมยังไม่หลับครับ"
+          ],
+          "to": "notyet"
+        },
+        {
+          "english": "Tell him that you're asleep.",
+          "answers": [
+            "หลับแล้วครับ",
+            "ผมหลับแล้วครับ",
+            "นอนหลับแล้วครับ"
+          ],
+          "to": "asleep"
+        }
+      ]
+    },
+    {
+      "id": "notyet",
+      "text": [
+        "“ยังเหรอ งั้นลุงร้องอีกเพลงนะ!”",
+        "ลุงร้องอีกเพลง แล้วก็ถามอีก “หลับหรือยัง!”",
+        "ถ้าลุงร้องเพลงอยู่ ผมก็นอนไม่หลับ แต่ถ้าผมไม่หลับ ลุงก็ร้องเพลงอีก"
+      ],
+      "english": [
+        "“Not yet? Then I'll sing you another song!”",
+        "He sings another song, and then he asks again, “Are you asleep yet?”",
+        "As long as he's singing, I can't sleep. But if I'm not asleep, he sings some more."
+      ]
+    },
+    {
+      "id": "asleep",
+      "text": [
+        "“หลับแล้วเหรอ ดีๆ งั้นลุงไม่ร้องแล้วนะ”",
+        "ลุงไม่ได้คิดเลยว่า ถ้าผมหลับแล้ว ผมจะพูดได้ยังไง",
+        "ลุงไปนอนแล้ว ผมก็นอนหลับได้แล้ว"
+      ],
+      "english": [
+        "“You're asleep? Good, good. Then I'll stop singing.”",
+        "It doesn't occur to him to wonder how I can talk if I'm asleep.",
+        "He goes to bed, and now I can sleep."
+      ]
+    },
+    {
+      "id": "early",
+      "text": [
+        "“ได้สิ! งั้นลุงจะเริ่มเร็วหน่อย”",
+        "ตอนนี้เวลาผมกลับมาบ้าน ลุงก็เริ่มร้องเพลง ลุงก็ยังร้องไม่เพราะอยู่",
+        "แต่เวลาผมจะนอน ลุงก็ไม่ร้องแล้ว ผมก็เลยนอนหลับได้"
+      ],
+      "english": [
+        "“Sure! Then I'll start a bit earlier.”",
+        "Now he starts singing when I get home. He still doesn't sing well.",
+        "But when I'm about to go to sleep, he stops. So I can sleep."
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "“ก็ได้ ลุงไม่ร้องแล้ว”",
+        "ผมกลับบ้านไปนอน แล้วก็หลับไปเลย",
+        "แล้วผมก็ไปทำงาน เมื่อกลับมาบ้าน ลุงก็มาหาผม “ลุงไม่ได้ร้องเพลง ก็เลยไม่มีอะไรทำ ไปกินอะไรที่บ้านลุงไหม”"
+      ],
+      "english": [
+        "“All right. I won't sing anymore.”",
+        "I go home to bed, and I fall asleep right away.",
+        "Then I go to work. When I come back home, he comes to see me. “I'm not singing, so I have nothing to do. Do you want to come and eat something at my house?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you'll go.",
+          "answers": [
+            "ไปครับ",
+            "ไปสิครับ",
+            "ได้ครับ ผมไป"
+          ],
+          "to": "eat"
+        },
+        {
+          "english": "Tell him he can sing, but he should start a bit earlier.",
+          "answers": [
+            "ร้องเพลงก็ได้ครับ แต่เริ่มเร็วหน่อยนะครับ",
+            "ลุงร้องเพลงได้ครับ แต่เริ่มเร็วหน่อยนะครับ"
+          ],
+          "to": "allowed"
+        }
+      ]
+    },
+    {
+      "id": "eat",
+      "text": [
+        "ผมไปกินที่บ้านลุง ลุงพูดเรื่องนั้นเรื่องนี้ แล้วผมก็ฟัง",
+        "“ดีจริงๆ มีคนฟังลุงพูด ลุงก็ไม่ต้องร้องเพลงแล้ว”",
+        "“ผมมาอีกได้ไหมครับ”",
+        "“มาเลย! ลุงจะรอนะ”"
+      ],
+      "english": [
+        "I go and eat at his house. He talks about this and that, and I listen.",
+        "“This is really nice. With someone to listen to me talk, I don't need to sing anymore.”",
+        "“Can I come again?”",
+        "“Please do! I'll be waiting.”"
+      ]
+    },
+    {
+      "id": "allowed",
+      "text": [
+        "“ร้องได้เหรอ! ดีเลย งั้นไปกินกันก่อน แล้วลุงจะร้องเพลงให้ฟัง”",
+        "ผมไปกินที่บ้านลุง แล้วลุงก็ร้องเพลงให้ฟัง ลุงก็ยังร้องไม่เพราะอยู่",
+        "แต่เมื่อได้เวลานอน ลุงก็ไม่ร้องแล้ว ผมก็เลยกลับบ้านไปนอน แล้วก็หลับได้"
+      ],
+      "english": [
+        "“I can sing? Great! Then let's go and eat first, and then I'll sing for you.”",
+        "I go and eat at his house, and then he sings for me. He still doesn't sing well.",
+        "But when it's bedtime, he stops. So I go home to bed, and I can sleep."
+      ]
+    }
+  ]
+}

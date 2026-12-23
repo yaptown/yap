@@ -1,0 +1,322 @@
+{
+  "language": "jpn",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "道はこっち",
+  "title_english": "It's This Way",
+  "genre": "comedy",
+  "names": [
+    "五郎"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "道"
+      ],
+      "english": "way, road"
+    },
+    {
+      "forms": [
+        "こっち",
+        "あっち"
+      ],
+      "english": "this way (あっち: that way)"
+    },
+    {
+      "forms": [
+        "駅"
+      ],
+      "english": "station"
+    },
+    {
+      "forms": [
+        "知らない",
+        "知らなくて",
+        "知らなかった"
+      ],
+      "english": "don't know (知らなくてもいい: it's OK not to know)"
+    },
+    {
+      "forms": [
+        "たくさん"
+      ],
+      "english": "a lot, many"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "父は今、駅にいる。だから、私も駅に行く。",
+        "でも、私は駅までの道を知らない。",
+        "そこに誰かいる。",
+        "「俺は五郎だ。どこに行くの？」"
+      ],
+      "english": [
+        "My father is at the station now. So I'm going to the station too.",
+        "But I don't know the way to the station.",
+        "There's somebody over there.",
+        "“I'm Goro. Where are you going?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him where the station is.",
+          "answers": [
+            "駅はどこですか？",
+            "あの、駅はどこですか？"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Ask him if the station is this way.",
+          "answers": [
+            "駅はこっちですか？",
+            "あの、駅はこっちですか？"
+          ],
+          "to": "agree"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "「駅か。駅はあっちだ。あっち……じゃないな。そう、こっちだ！」",
+        "五郎さんも、道を知らないと思う。"
+      ],
+      "english": [
+        "“The station? The station's that way. That way… no, it isn't. Yes, it's this way!”",
+        "I don't think Goro knows the way either."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he really knows the way.",
+          "answers": [
+            "本当に道を知っているんですか？",
+            "本当に知っているんですか？"
+          ],
+          "to": "press"
+        },
+        {
+          "english": "Go this way with him.",
+          "answers": [
+            "一緒にこっちに行く。",
+            "五郎さんと一緒にこっちに行く。"
+          ],
+          "to": "walk"
+        }
+      ]
+    },
+    {
+      "id": "agree",
+      "text": [
+        "「そうだ、こっちだ！」",
+        "「あっちじゃないですか？」",
+        "「そうだ、あっちだ！」",
+        "「では、こっちじゃないんですか？」",
+        "「そうだ、こっちだ！」",
+        "五郎さんも、道を知らないと思う。"
+      ],
+      "english": [
+        "“That's right, it's this way!”",
+        "“Isn't it that way?”",
+        "“That's right, it's that way!”",
+        "“So it isn't this way?”",
+        "“That's right, it's this way!”",
+        "I don't think Goro knows the way either."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he really knows the way.",
+          "answers": [
+            "本当に道を知っているんですか？",
+            "本当に知っているんですか？"
+          ],
+          "to": "press"
+        },
+        {
+          "english": "Go this way with him.",
+          "answers": [
+            "一緒にこっちに行く。",
+            "五郎さんと一緒にこっちに行く。"
+          ],
+          "to": "walk"
+        }
+      ]
+    },
+    {
+      "id": "press",
+      "text": [
+        "「俺は何でも知っている！　駅のことも知っている！」",
+        "「では、駅はどこですか？」",
+        "「それは……こっちかな？」",
+        "でも、あっちから、たくさんの人が来る。駅はあっちかな。"
+      ],
+      "english": [
+        "“I know everything! I know all about the station too!”",
+        "“Then where is the station?”",
+        "“It's… this way, maybe?”",
+        "But a lot of people are coming from that way. Maybe the station is that way."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's OK not to know.",
+          "answers": [
+            "知らなくてもいいですよ。",
+            "知らなくてもいいんですよ。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him that you think it's that way.",
+          "answers": [
+            "あっちだと思うんです。",
+            "駅はあっちだと思うんです。"
+          ],
+          "to": "mine"
+        }
+      ]
+    },
+    {
+      "id": "walk",
+      "text": [
+        "私は五郎さんと一緒にこっちに行く。でも、駅はない。",
+        "「駅はまだですか？」",
+        "「まだだ。もっとこっちだ！」"
+      ],
+      "english": [
+        "I go this way with Goro. But there's no station.",
+        "“Aren't we at the station yet?”",
+        "“Not yet. It's further this way!”"
+      ],
+      "choices": [
+        {
+          "english": "Go further this way.",
+          "answers": [
+            "もっとこっちに行く。",
+            "五郎さんともっとこっちに行く。"
+          ],
+          "to": "other"
+        },
+        {
+          "english": "Tell him that you think it's that way.",
+          "answers": [
+            "あっちだと思うんです。",
+            "駅はあっちだと思うんです。"
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Tell him that it's OK not to know.",
+          "answers": [
+            "知らなくてもいいですよ。",
+            "知らなくてもいいんですよ。"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "「知らなくてもいいのか？」",
+        "「いいですよ。私も知らないんです」",
+        "「そうか……。俺は、駅までの道を知らないんだ。でも、みんなは『五郎は何でも知っている』って。だから……」",
+        "あっちから、駅の人が来る。「駅の人だ！　駅の人に『知らない』は、ちょっと……」と五郎さん。"
+      ],
+      "english": [
+        "“It's OK not to know?”",
+        "“It's OK. I don't know either.”",
+        "“I see… I don't know the way to the station. But everyone says ‘Goro knows everything.’ So…”",
+        "Someone who works at the station is coming from that way. “It's someone from the station! Saying ‘I don't know’ to someone from the station is a bit…” says Goro."
+      ],
+      "choices": [
+        {
+          "english": "Ask the station worker where the station is.",
+          "answers": [
+            "駅はどこですか？",
+            "あの、駅はどこですか？"
+          ],
+          "to": "staff"
+        },
+        {
+          "english": "Suggest to Goro that you go that way together.",
+          "answers": [
+            "一緒にあっちに行くのはどうですか？",
+            "五郎さん、一緒にあっちに行くのはどうですか？"
+          ],
+          "to": "found"
+        }
+      ]
+    },
+    {
+      "id": "staff",
+      "text": [
+        "「駅はあっちですよ」と駅の人。「五郎さん、また『こっちだ』ですか？　道を知らないのに」",
+        "「知らないんだ……」と五郎さん。",
+        "私は五郎さんと一緒にあっちに行く。駅がある！　父はまだそこにいる！",
+        "五郎さんは、もう誰かと一緒にいる。",
+        "「駅か？　駅はここにあるぞ！」",
+        "今は、五郎さんも本当に知っている。"
+      ],
+      "english": [
+        "“The station's that way,” says the station worker. “Goro, have you been saying ‘It's this way’ again? When you don't know the way?”",
+        "“I don't know it…” says Goro.",
+        "I go that way with Goro. There's the station! And my father is still there!",
+        "Goro is already with somebody else.",
+        "“The station? The station's here!”",
+        "Now Goro really does know."
+      ]
+    },
+    {
+      "id": "found",
+      "text": [
+        "「いいな！　それなら、駅の人は、もういいな！」",
+        "私は五郎さんと一緒にあっちに行く。駅がある！　父はまだそこにいる！",
+        "「駅はあっちだったのか。知らなかったよ」と五郎さん。",
+        "「私もです」",
+        "「でも、もう知っているぞ！　俺は何でも知っている！」"
+      ],
+      "english": [
+        "“Good idea! Then we don't need the station worker any more!”",
+        "I go that way with Goro. There's the station! And my father is still there!",
+        "“So the station was that way. I didn't know,” says Goro.",
+        "“Me neither.”",
+        "“But now I do! I know everything!”"
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "「そうだ、あっちだ！　駅はいつもあっちだ！」",
+        "私は五郎さんと一緒にあっちに行く。駅がある！　父はまだそこにいる！",
+        "「駅だ！　俺は何でも知っているからな！」",
+        "五郎さんはいい人だ。でも、道は知らない。"
+      ],
+      "english": [
+        "“That's right, it's that way! The station's always that way!”",
+        "I go that way with Goro. There's the station! And my father is still there!",
+        "“The station! I know everything, you see!”",
+        "Goro is a nice man. But he doesn't know the way."
+      ]
+    },
+    {
+      "id": "other",
+      "text": [
+        "私は五郎さんと一緒に、もっとこっちに行く。",
+        "「駅だ！」と五郎さん。",
+        "でも、そこに駅はない。",
+        "「駅じゃないですよ！　これは誰かの家ですよ！」",
+        "「そうか。それなら、あっちだ！」",
+        "父は、まだ駅にいるだろう。私は、まだ五郎さんと一緒にいる。"
+      ],
+      "english": [
+        "I go further this way with Goro.",
+        "“The station!” says Goro.",
+        "But there's no station there.",
+        "“It isn't the station! This is somebody's house!”",
+        "“I see. Then it's that way!”",
+        "My father is probably still at the station. And I'm still with Goro."
+      ]
+    }
+  ]
+}

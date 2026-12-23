@@ -1,0 +1,514 @@
+{
+  "language": "hin",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "गलत नंबर",
+  "title_english": "Wrong Number",
+  "genre": "romance",
+  "names": [
+    "कविता",
+    "समीर",
+    "गांधी"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "नंबर"
+      ],
+      "english": "number"
+    },
+    {
+      "forms": [
+        "रोज़"
+      ],
+      "english": "every day"
+    },
+    {
+      "forms": [
+        "आवाज़"
+      ],
+      "english": "voice"
+    },
+    {
+      "forms": [
+        "आऊँगी",
+        "आओगी"
+      ],
+      "english": "will come (a woman: मैं आऊँगी, तुम आओगी)"
+    },
+    {
+      "forms": [
+        "कहती"
+      ],
+      "english": "say (a girl or woman: मैं कहती हूँ)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "फिर से फ़ोन। फिर से समीर।",
+        "“हैलो! कविता है? कल मेरे भाई की शादी है, और मुझे कविता को बताना है!”",
+        "रोज़ यही होता है। लेकिन यह कविता का नंबर नहीं है। यह मेरा नंबर है, और मुझे नहीं पता कि कविता कौन है।",
+        "समीर को लगता है कि मैं कविता की दोस्त हूँ। मैं हमेशा कहती हूँ कि कविता घर पर नहीं है। मैंने कभी नहीं कहा कि यह गलत नंबर है, क्योंकि मुझे समीर से बात करना बहुत पसंद है।"
+      ],
+      "english": [
+        "The phone again. Sameer again.",
+        "“Hello! Is Kavita there? My brother's wedding is tomorrow, and I have to tell Kavita!”",
+        "This happens every day. But this isn't Kavita's number. It's my number, and I don't know who Kavita is.",
+        "Sameer thinks that I'm Kavita's friend. I always say that Kavita isn't at home. I've never said that it's a wrong number, because I really like talking to Sameer."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Kavita isn't at home.",
+          "answers": [
+            "कविता घर पर नहीं है।",
+            "कविता अभी घर पर नहीं है।"
+          ],
+          "to": "away"
+        },
+        {
+          "english": "Tell him the truth: this is a wrong number.",
+          "answers": [
+            "यह गलत नंबर है।",
+            "यह कविता का नंबर नहीं है।"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "away",
+      "text": [
+        "“आज भी नहीं? ओह!”",
+        "“अच्छा, तो तुम कविता को बता देना: कल शादी है, मेरे घर पर। मेरा घर गांधी स्कूल के पास है।”",
+        "“और तुम भी आ जाना, कविता के साथ!”"
+      ],
+      "english": [
+        "“Not today either? Oh!”",
+        "“All right, then you tell Kavita: the wedding is tomorrow, at my house. My house is near the Gandhi School.”",
+        "“And you come too, with Kavita!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're both coming.",
+          "answers": [
+            "हम आ रहे हैं।",
+            "ठीक है, हम आ रहे हैं।"
+          ],
+          "to": "promise"
+        },
+        {
+          "english": "Tell him that Kavita doesn't have time.",
+          "answers": [
+            "कविता के पास समय नहीं है।"
+          ],
+          "to": "notime"
+        },
+        {
+          "english": "Tell him the truth: this is a wrong number.",
+          "answers": [
+            "यह गलत नंबर है।",
+            "यह कविता का नंबर नहीं है।"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "promise",
+      "text": [
+        "“बहुत अच्छा! मैं बहुत खुश हूँ!”",
+        "लेकिन अब कल मुझे कविता के साथ वहाँ जाना है, और मुझे नहीं पता कि कविता कौन है!"
+      ],
+      "english": [
+        "“Great! I'm very happy!”",
+        "But now I have to go there with Kavita tomorrow, and I don't know who Kavita is!"
+      ],
+      "choices": [
+        {
+          "english": "Decide that you have to go to the wedding.",
+          "answers": [
+            "मुझे शादी में जाना है।"
+          ],
+          "to": "wedding_lie"
+        },
+        {
+          "english": "Decide that you have to phone Sameer.",
+          "answers": [
+            "मुझे समीर को फ़ोन करना है।"
+          ],
+          "to": "callback"
+        }
+      ]
+    },
+    {
+      "id": "callback",
+      "text": [
+        "“हैलो, समीर?”",
+        "“अरे, तुम! क्या हुआ?”",
+        "“समीर, मेरा नंबर कविता का नंबर नहीं है। मुझे नहीं पता कि कविता कौन है।”",
+        "“क्या? तो तुमने पहले क्यों नहीं कहा?”"
+      ],
+      "english": [
+        "“Hello, Sameer?”",
+        "“Oh, it's you! What's the matter?”",
+        "“Sameer, my number isn't Kavita's number. I don't know who Kavita is.”",
+        "“What? Then why didn't you say so before?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like talking to him.",
+          "answers": [
+            "मुझे तुमसे बात करना पसंद है।",
+            "मुझे तुमसे बात करना अच्छा लगता है।"
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell him that you're sorry.",
+          "answers": [
+            "मुझे माफ़ करना।",
+            "माफ़ करना।"
+          ],
+          "to": "sorry"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“गलत नंबर? लेकिन तुमने तो कहा था कि कविता घर पर नहीं है!”",
+        "“हाँ। लेकिन यह मेरा नंबर है, और मुझे नहीं पता कि कविता कौन है।”",
+        "“तो तुमने पहले क्यों नहीं कहा?”"
+      ],
+      "english": [
+        "“A wrong number? But you told me that Kavita isn't at home!”",
+        "“Yes. But this is my number, and I don't know who Kavita is.”",
+        "“Then why didn't you say so before?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like talking to him.",
+          "answers": [
+            "मुझे तुमसे बात करना पसंद है।",
+            "मुझे तुमसे बात करना अच्छा लगता है।"
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell him that you're sorry.",
+          "answers": [
+            "मुझे माफ़ करना।",
+            "माफ़ करना।"
+          ],
+          "to": "sorry"
+        }
+      ]
+    },
+    {
+      "id": "notime",
+      "text": [
+        "“समय नहीं है? मेरे भाई की शादी के लिए भी नहीं? ओह। मतलब अब मैं उसका दोस्त नहीं हूँ।”",
+        "“ठीक है। अब मैं फ़ोन नहीं करूँगा।”",
+        "फ़ोन नहीं? तो समीर और मैं फिर कभी बात नहीं करेंगे!"
+      ],
+      "english": [
+        "“She doesn't have time? Not even for my brother's wedding? Oh. That means I'm not her friend any more.”",
+        "“All right. I won't phone any more.”",
+        "No phone calls? Then Sameer and I will never talk again!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: this isn't Kavita's number.",
+          "answers": [
+            "यह कविता का नंबर नहीं है।",
+            "यह गलत नंबर है।"
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Ask him to phone you.",
+          "answers": [
+            "मुझे फ़ोन करना।",
+            "मुझे फ़ोन करो।"
+          ],
+          "to": "callme"
+        },
+        {
+          "english": "Just tell him OK.",
+          "answers": [
+            "ठीक है।"
+          ],
+          "to": "end_bye"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "“क्या? मतलब, कविता ने ना नहीं कहा?”",
+        "“नहीं। यह मेरा नंबर है, और मुझे नहीं पता कि कविता कौन है।”",
+        "“तो तुमने पहले क्यों नहीं कहा?”"
+      ],
+      "english": [
+        "“What? You mean Kavita didn't say no?”",
+        "“No. This is my number, and I don't know who Kavita is.”",
+        "“Then why didn't you say so before?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like talking to him.",
+          "answers": [
+            "मुझे तुमसे बात करना पसंद है।",
+            "मुझे तुमसे बात करना अच्छा लगता है।"
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell him that you're sorry.",
+          "answers": [
+            "मुझे माफ़ करना।",
+            "माफ़ करना।"
+          ],
+          "to": "sorry"
+        }
+      ]
+    },
+    {
+      "id": "callme",
+      "text": [
+        "“तुम्हें? लेकिन यह तो कविता का नंबर है।”",
+        "“नहीं, यह मेरा नंबर है। मुझे नहीं पता कि कविता कौन है।”",
+        "“क्या? तो तुमने पहले क्यों नहीं कहा?”"
+      ],
+      "english": [
+        "“You? But this is Kavita's number.”",
+        "“No, this is my number. I don't know who Kavita is.”",
+        "“What? Then why didn't you say so before?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like talking to him.",
+          "answers": [
+            "मुझे तुमसे बात करना पसंद है।",
+            "मुझे तुमसे बात करना अच्छा लगता है।"
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell him that you're sorry.",
+          "answers": [
+            "मुझे माफ़ करना।",
+            "माफ़ करना।"
+          ],
+          "to": "sorry"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "“ठीक है, कोई बात नहीं। लेकिन कविता मेरी बहुत अच्छी दोस्त थी, स्कूल में। और मेरे पास उसका कोई और नंबर नहीं है।”"
+      ],
+      "english": [
+        "“OK, never mind. But Kavita was a very good friend of mine, at school. And I don't have any other number for her.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if his brother has Kavita's number.",
+          "answers": [
+            "क्या तुम्हारे भाई के पास कविता का नंबर है?",
+            "तुम्हारे भाई के पास उसका नंबर है?"
+          ],
+          "to": "brother"
+        },
+        {
+          "english": "Tell him that you like talking to him.",
+          "answers": [
+            "मुझे तुमसे बात करना पसंद है।",
+            "मुझे तुमसे बात करना अच्छा लगता है।"
+          ],
+          "to": "like"
+        }
+      ]
+    },
+    {
+      "id": "like",
+      "text": [
+        "“सच में? मुझे भी तुमसे बात करना बहुत पसंद है!”",
+        "“मुझे नहीं पता कि कविता अब कहाँ है। लेकिन तुम तो यहाँ हो! कल शादी में तुम आओगी?”"
+      ],
+      "english": [
+        "“Really? I like talking to you a lot too!”",
+        "“I don't know where Kavita is now. But you're here! Will you come to the wedding tomorrow?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you'll come.",
+          "answers": [
+            "हाँ, मैं आऊँगी।",
+            "मैं आऊँगी।"
+          ],
+          "to": "end_wedding"
+        },
+        {
+          "english": "Tell him that you don't have time tomorrow, but he should phone you.",
+          "answers": [
+            "कल मेरे पास समय नहीं है, लेकिन मुझे फ़ोन करना।"
+          ],
+          "to": "end_phone"
+        }
+      ]
+    },
+    {
+      "id": "brother",
+      "text": [
+        "“अरे हाँ! वह भी हमारे स्कूल में था! मुझे अभी उसे फ़ोन करना है!”",
+        "बाद में फिर से फ़ोन। फिर से समीर।",
+        "“मेरे भाई के पास कविता का नंबर था! और कविता ने हाँ कहा!”",
+        "“तुमने मेरी बहुत मदद की। कल शादी में तुम भी आओगी?”"
+      ],
+      "english": [
+        "“Oh yes! He was at our school too! I have to phone him right now!”",
+        "Later, the phone again. Sameer again.",
+        "“My brother had Kavita's number! And Kavita said yes!”",
+        "“You helped me a lot. Will you come to the wedding tomorrow too?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you'll come.",
+          "answers": [
+            "हाँ, मैं आऊँगी।",
+            "मैं आऊँगी।"
+          ],
+          "to": "end_three"
+        },
+        {
+          "english": "Tell him that you don't have time tomorrow, but he should phone you.",
+          "answers": [
+            "कल मेरे पास समय नहीं है, लेकिन मुझे फ़ोन करना।"
+          ],
+          "to": "end_phone"
+        }
+      ]
+    },
+    {
+      "id": "wedding_lie",
+      "text": [
+        "शादी में बहुत लोग हैं। मैंने समीर को पहले कभी नहीं देखा है।",
+        "“हैलो, समीर कहाँ है?”",
+        "“मैं ही समीर हूँ! और यह आवाज़… फ़ोन वाली आवाज़! यह तुम हो! लेकिन कविता कहाँ है?”"
+      ],
+      "english": [
+        "There are a lot of people at the wedding. I've never seen Sameer before.",
+        "“Hello, where's Sameer?”",
+        "“I'm Sameer! And that voice… the voice from the phone! It's you! But where's Kavita?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you don't know who Kavita is.",
+          "answers": [
+            "मुझे नहीं पता कि कविता कौन है।"
+          ],
+          "to": "end_wedding_truth"
+        },
+        {
+          "english": "Tell him that Kavita doesn't have time.",
+          "answers": [
+            "कविता के पास समय नहीं है।"
+          ],
+          "to": "end_wedding_lie"
+        }
+      ]
+    },
+    {
+      "id": "end_wedding_truth",
+      "text": [
+        "“क्या? तुम कविता की दोस्त नहीं हो?”",
+        "“नहीं। तुम्हारे पास मेरा नंबर है, कविता का नहीं। मैंने पहले नहीं कहा, क्योंकि मुझे तुमसे बात करना पसंद है।”",
+        "“ओह! मुझे भी तुमसे बात करना पसंद है। चलो, अंदर चलो। यहाँ बहुत अच्छा खाना है!”",
+        "कविता यहाँ नहीं है। लेकिन समीर खुश है, और मैं भी।"
+      ],
+      "english": [
+        "“What? You're not Kavita's friend?”",
+        "“No. You have my number, not Kavita's. I didn't say so before, because I like talking to you.”",
+        "“Oh! I like talking to you too. Come on, let's go in. There's very good food here!”",
+        "Kavita isn't here. But Sameer is happy, and so am I."
+      ]
+    },
+    {
+      "id": "end_wedding_lie",
+      "text": [
+        "“ओह। ठीक है।”",
+        "समीर अब खुश नहीं है। उसे लगता है कि कविता अब उसकी दोस्त नहीं है।",
+        "मैंने आज भी नहीं कहा कि वह नंबर मेरा है, कविता का नहीं। अब मैं भी खुश नहीं हूँ।"
+      ],
+      "english": [
+        "“Oh. All right.”",
+        "Sameer isn't happy now. He thinks that Kavita isn't his friend any more.",
+        "Even today I didn't say that the number is mine, not Kavita's. Now I'm not happy either."
+      ]
+    },
+    {
+      "id": "end_wedding",
+      "text": [
+        "शादी समीर के घर पर है, गांधी स्कूल के पास। यहाँ बहुत लोग हैं, और मैंने समीर को पहले कभी नहीं देखा है।",
+        "“हैलो, समीर कहाँ है?”",
+        "“मैं ही समीर हूँ! और यह आवाज़… फ़ोन वाली आवाज़! यह तुम हो!”",
+        "“हाँ! मैंने कहा था ना, मैं आऊँगी!”",
+        "समीर बहुत खुश है, और मैं भी। आज हम फ़ोन पर नहीं, यहाँ बात कर रहे हैं।"
+      ],
+      "english": [
+        "The wedding is at Sameer's house, near the Gandhi School. There are a lot of people here, and I've never seen Sameer before.",
+        "“Hello, where's Sameer?”",
+        "“I'm Sameer! And that voice… the voice from the phone! It's you!”",
+        "“Yes! I told you I'd come, didn't I?”",
+        "Sameer is very happy, and so am I. Today we aren't talking on the phone, but here."
+      ]
+    },
+    {
+      "id": "end_three",
+      "text": [
+        "शादी समीर के घर पर है, गांधी स्कूल के पास। यहाँ बहुत लोग हैं, और मैंने समीर को पहले कभी नहीं देखा है।",
+        "“हैलो, समीर कहाँ है?”",
+        "“मैं ही समीर हूँ! और यह आवाज़… फ़ोन वाली आवाज़! यह तुम हो! देखो, यह कविता है!”",
+        "कविता बहुत अच्छी है। लेकिन अब समीर कविता से नहीं, मुझसे बात कर रहा है।"
+      ],
+      "english": [
+        "The wedding is at Sameer's house, near the Gandhi School. There are a lot of people here, and I've never seen Sameer before.",
+        "“Hello, where's Sameer?”",
+        "“I'm Sameer! And that voice… the voice from the phone! It's you! Look, this is Kavita!”",
+        "Kavita is very nice. But now Sameer isn't talking to Kavita, he's talking to me."
+      ]
+    },
+    {
+      "id": "end_phone",
+      "text": [
+        "शादी के बाद फिर से फ़ोन। फिर से समीर।",
+        "“हैलो! शादी बहुत अच्छी थी। लेकिन तुम वहाँ नहीं थीं!”",
+        "“मुझे सब कुछ बताओ, समीर! आज मेरे पास बहुत समय है।”",
+        "अब समीर का फ़ोन कविता के लिए नहीं है। यह मेरे लिए है।"
+      ],
+      "english": [
+        "After the wedding, the phone again. Sameer again.",
+        "“Hello! The wedding was very nice. But you weren't there!”",
+        "“Tell me everything, Sameer! Today I have plenty of time.”",
+        "Now Sameer's phone call isn't for Kavita. It's for me."
+      ]
+    },
+    {
+      "id": "end_bye",
+      "text": [
+        "बस। अब कोई फ़ोन नहीं।",
+        "मेरे पास समीर का नंबर है, लेकिन मैंने उसे फ़ोन नहीं किया है।",
+        "समीर को आज भी लगता है कि कविता उसकी दोस्त नहीं है। और उसे नहीं पता कि मुझे उससे बात करना अच्छा लगता है।"
+      ],
+      "english": [
+        "That's all. No more phone calls now.",
+        "I have Sameer's number, but I haven't phoned him.",
+        "Sameer still thinks that Kavita isn't his friend. And he doesn't know that I like talking to him."
+      ]
+    }
+  ]
+}

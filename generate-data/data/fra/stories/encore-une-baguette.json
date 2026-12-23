@@ -1,0 +1,410 @@
+{
+  "language": "fra",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "Encore une baguette",
+  "title_english": "One More Baguette",
+  "genre": "romance",
+  "names": [
+    "Élodie"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "baguette",
+        "baguettes"
+      ],
+      "english": "baguette"
+    },
+    {
+      "forms": [
+        "boulangerie"
+      ],
+      "english": "bakery"
+    },
+    {
+      "forms": [
+        "manger",
+        "mange",
+        "mangez"
+      ],
+      "english": "to eat"
+    },
+    {
+      "forms": [
+        "père"
+      ],
+      "english": "father"
+    },
+    {
+      "forms": [
+        "chez"
+      ],
+      "english": "at (someone's) home"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Me voici encore à la boulangerie. Je suis toujours là, et c'est toujours pour une baguette.",
+        "Mais les baguettes, ce n'est pas pour moi. Je ne les mange pas, et à la maison, il y en a déjà beaucoup trop !",
+        "Je suis là pour Élodie. C'est la boulangerie de son père, et c'est Élodie qui fait les baguettes. J'aime beaucoup Élodie, mais elle ne sait pas que c'est pour elle que je suis là.",
+        "— Bonjour ! C'est encore vous ! me dit Élodie. Encore une baguette ?"
+      ],
+      "english": [
+        "Here I am at the bakery again. I'm always here, and it's always for a baguette.",
+        "But baguettes aren't for me. I don't eat them, and at home, there are already far too many of them!",
+        "I'm here for Élodie. It's her father's bakery, and Élodie is the one who makes the baguettes. I like Élodie a lot, but she doesn't know that it's for her that I'm here.",
+        "“Hello! It's you again!” Élodie says to me. “Another baguette?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask for a baguette, please.",
+          "answers": [
+            "Oui, une baguette, s'il vous plaît.",
+            "Une baguette, s'il vous plaît."
+          ],
+          "to": "one"
+        },
+        {
+          "english": "Ask for two baguettes, please.",
+          "answers": [
+            "Deux baguettes, s'il vous plaît.",
+            "Non, deux baguettes, s'il vous plaît."
+          ],
+          "to": "two"
+        }
+      ]
+    },
+    {
+      "id": "one",
+      "text": [
+        "— Voici votre baguette. Et la baguette d'hier, ça a été ?"
+      ],
+      "english": [
+        "“Here's your baguette. And yesterday's baguette, was it all right?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, very good, thank you.",
+          "answers": [
+            "Oui, très bien, merci.",
+            "Très bien, merci."
+          ],
+          "to": "caught"
+        },
+        {
+          "english": "Tell her that you don't eat her baguettes.",
+          "answers": [
+            "Je ne mange pas vos baguettes.",
+            "Moi, je ne mange pas vos baguettes."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "two",
+      "text": [
+        "— Deux aujourd'hui ? D'accord ! Alors, la baguette d'hier, ça a été ?"
+      ],
+      "english": [
+        "“Two today? All right! So yesterday's baguette was all right?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, very good, thank you.",
+          "answers": [
+            "Oui, très bien, merci.",
+            "Très bien, merci."
+          ],
+          "to": "caught"
+        },
+        {
+          "english": "Tell her that you don't eat her baguettes.",
+          "answers": [
+            "Je ne mange pas vos baguettes.",
+            "Moi, je ne mange pas vos baguettes."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "caught",
+      "text": [
+        "— Vraiment ? Mais hier, c'est mon père qui a fait les baguettes, et on ne peut pas manger ça ! Tout le monde est venu me le dire.",
+        "Oh non. Moi, je ne sais pas comment elle est, la baguette d'hier. Elle est encore à la maison."
+      ],
+      "english": [
+        "“Really? But yesterday, it was my father who made the baguettes, and you can't eat that! Everybody came to tell me.”",
+        "Oh no. I don't know what yesterday's baguette is like. It's still at home."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you don't eat her baguettes.",
+          "answers": [
+            "Je ne mange pas vos baguettes.",
+            "Moi, je ne mange pas vos baguettes."
+          ],
+          "to": "admit"
+        },
+        {
+          "english": "Tell her that you like her father's baguettes.",
+          "answers": [
+            "J'aime les baguettes de votre père.",
+            "Moi, j'aime les baguettes de votre père."
+          ],
+          "to": "father"
+        }
+      ]
+    },
+    {
+      "id": "father",
+      "text": [
+        "— Papa ! dit Élodie. Il y a quelqu'un ici pour tes baguettes !",
+        "Et voici son père, avec une baguette d'hier.",
+        "— Quelqu'un pour mes baguettes ? Vraiment ? me dit-il. Oh, merci ! Allez, mangez !",
+        "Je mange un peu de baguette. Oh non. On ne peut vraiment pas manger ça !",
+        "— Alors ? dit son père."
+      ],
+      "english": [
+        "“Dad!” says Élodie. “There's somebody here for your baguettes!”",
+        "And here's her father, with one of yesterday's baguettes.",
+        "“Somebody for my baguettes? Really?” he says to me. “Oh, thank you! Go on, eat!”",
+        "I eat a bit of baguette. Oh no. You really can't eat this!",
+        "“Well?” says her father."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you can't eat this.",
+          "answers": [
+            "Je ne peux pas manger ça.",
+            "Non, je ne peux pas manger ça."
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Tell him that you want another baguette.",
+          "answers": [
+            "Je veux encore une baguette.",
+            "Encore une baguette, s'il vous plaît."
+          ],
+          "to": "endfather"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "— Oh non, vous aussi ! dit son père. Tout le monde me dit ça !",
+        "Et il s'en va. Maintenant, il n'y a plus qu'Élodie et moi.",
+        "— Et la baguette d'hier ? me dit-elle.",
+        "— Moi, je ne mange pas de baguettes.",
+        "— Alors, pourquoi me dire « très bien, merci » ? Et pourquoi est-ce que vous êtes toujours là ?"
+      ],
+      "english": [
+        "“Oh no, you too!” says her father. “Everybody tells me that!”",
+        "And he goes away. Now there's only Élodie and me.",
+        "“And yesterday's baguette?” she says to me.",
+        "“I don't eat baguettes.”",
+        "“Then why tell me 'very good, thank you'? And why are you always here?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like talking with her.",
+          "answers": [
+            "J'aime parler avec vous.",
+            "Parce que j'aime parler avec vous."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell her that the baguettes are for your mother.",
+          "answers": [
+            "C'est pour ma mère.",
+            "Les baguettes sont pour ma mère."
+          ],
+          "to": "mother"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Vous ne mangez pas mes baguettes ? Mais vous êtes toujours là pour une baguette ! Pourquoi ?"
+      ],
+      "english": [
+        "“You don't eat my baguettes? But you're always here for a baguette! Why?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like talking with her.",
+          "answers": [
+            "J'aime parler avec vous.",
+            "Parce que j'aime parler avec vous."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell her that the baguettes are for your mother.",
+          "answers": [
+            "C'est pour ma mère.",
+            "Les baguettes sont pour ma mère."
+          ],
+          "to": "mother"
+        }
+      ]
+    },
+    {
+      "id": "admit",
+      "text": [
+        "— Vous ne mangez pas mes baguettes ? Alors, pourquoi me dire « très bien, merci » ? Et pourquoi est-ce que vous êtes toujours là ?"
+      ],
+      "english": [
+        "“You don't eat my baguettes? Then why tell me 'very good, thank you'? And why are you always here?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like talking with her.",
+          "answers": [
+            "J'aime parler avec vous.",
+            "Parce que j'aime parler avec vous."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell her that the baguettes are for your mother.",
+          "answers": [
+            "C'est pour ma mère.",
+            "Les baguettes sont pour ma mère."
+          ],
+          "to": "mother"
+        }
+      ]
+    },
+    {
+      "id": "mother",
+      "text": [
+        "— Pour votre maman ? C'est bien, ça ! Et elle mange tout ?",
+        "Mais ce n'est pas pour ma mère. Ma mère ne mange même pas de baguettes."
+      ],
+      "english": [
+        "“For your mom? That's nice! And she eats it all?”",
+        "But it isn't for my mother. My mother doesn't even eat baguettes."
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, your mother eats a lot.",
+          "answers": [
+            "Oui, elle mange beaucoup.",
+            "Oui, ma mère mange beaucoup."
+          ],
+          "to": "endmother"
+        },
+        {
+          "english": "Tell her it isn't for your mother: you like talking with her.",
+          "answers": [
+            "Ce n'est pas pour ma mère. J'aime parler avec vous.",
+            "Non, ce n'est pas pour elle. J'aime parler avec vous."
+          ],
+          "to": "like"
+        }
+      ]
+    },
+    {
+      "id": "like",
+      "text": [
+        "— Avec moi ? Alors, tout ça, c'était juste pour me parler ?",
+        "— Oui. Vos baguettes sont toutes à la maison.",
+        "— Vous savez, moi aussi, j'aime parler avec vous, me dit Élodie. Et ce soir, je n'ai rien à faire."
+      ],
+      "english": [
+        "“With me? So all that was just to talk to me?”",
+        "“Yes. Your baguettes are all at home.”",
+        "“You know, I like talking with you too,” Élodie says to me. “And tonight, I have nothing to do.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she wants to eat with you tonight.",
+          "answers": [
+            "Vous voulez manger avec moi ce soir ?",
+            "Est-ce que vous voulez manger avec moi ce soir ?"
+          ],
+          "to": "endhome"
+        },
+        {
+          "english": "Tell her that you have to go, and see you tomorrow.",
+          "answers": [
+            "Je dois partir. À demain !",
+            "Je dois y aller. À demain !"
+          ],
+          "to": "endshy"
+        }
+      ]
+    },
+    {
+      "id": "endhome",
+      "text": [
+        "— Ce soir ? Oui, je veux bien !",
+        "Et ce soir, Élodie est chez moi.",
+        "— Il y a des baguettes ici, me dit-elle. Et là aussi ! Et là-bas ! C'est tout ce que vous avez à manger ?",
+        "— Oui.",
+        "Alors, on mange une baguette, tous les deux. Et avec Élodie, j'aime vraiment ça."
+      ],
+      "english": [
+        "“Tonight? Yes, I'd like that!”",
+        "And tonight, Élodie is at my place.",
+        "“There are baguettes here,” she says to me. “And there too! And over there! Is that all you have to eat?”",
+        "“Yes.”",
+        "So we eat a baguette, the two of us. And with Élodie, I really like it."
+      ]
+    },
+    {
+      "id": "endshy",
+      "text": [
+        "— Oh… D'accord. À demain, alors.",
+        "Et maintenant, je suis à la maison, avec beaucoup de baguettes, mais sans Élodie.",
+        "Elle n'a rien à faire ce soir. Moi non plus. Alors, pourquoi est-ce que je ne suis pas avec elle ?"
+      ],
+      "english": [
+        "“Oh... All right. See you tomorrow, then.”",
+        "And now I'm at home, with a lot of baguettes, but without Élodie.",
+        "She has nothing to do tonight. Neither do I. So why am I not with her?"
+      ]
+    },
+    {
+      "id": "endfather",
+      "text": [
+        "— Encore une ? Vraiment ? Vous êtes le premier à me dire ça !",
+        "Et maintenant, quand je vais à la boulangerie, il est toujours là aussi, avec une baguette pour moi.",
+        "Et il me parle de ses baguettes. Il a toujours quelque chose à me dire !",
+        "Moi, je veux juste parler avec Élodie. Mais maintenant, je ne peux plus."
+      ],
+      "english": [
+        "“Another one? Really? You're the first to tell me that!”",
+        "And now, when I go to the bakery, he's always there too, with a baguette for me.",
+        "And he talks to me about his baguettes. He always has something to tell me!",
+        "I just want to talk with Élodie. But now I can't anymore."
+      ]
+    },
+    {
+      "id": "endmother",
+      "text": [
+        "— Alors, voici encore une baguette, me dit Élodie. C'est pour votre maman !",
+        "Et maintenant, c'est toujours comme ça.",
+        "— Comment va votre maman ? me dit Élodie.",
+        "— Elle va bien, merci.",
+        "À la maison, il y a encore plus de baguettes. Et Élodie ne sait pas que je suis là pour elle."
+      ],
+      "english": [
+        "“Then here's another baguette,” Élodie says to me. “It's for your mom!”",
+        "And now it's always like that.",
+        "“How is your mom?” Élodie says to me.",
+        "“She's well, thank you.”",
+        "At home, there are even more baguettes. And Élodie doesn't know that I'm here for her."
+      ]
+    }
+  ]
+}

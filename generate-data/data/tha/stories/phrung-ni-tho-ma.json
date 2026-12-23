@@ -1,0 +1,497 @@
+{
+  "language": "tha",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "พรุ่งนี้โทรมา",
+  "title_english": "Tomorrow Is Calling",
+  "genre": "science fiction",
+  "names": [
+    "นนท์"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ลอตเตอรี่"
+      ],
+      "english": "lottery ticket"
+    },
+    {
+      "forms": [
+        "ใบ"
+      ],
+      "english": "(counts tickets and sheets of paper)"
+    },
+    {
+      "forms": [
+        "รางวัล",
+        "ถูกรางวัล"
+      ],
+      "english": "prize (ถูกรางวัล: to win a prize in the lottery)"
+    },
+    {
+      "forms": [
+        "รวย"
+      ],
+      "english": "rich"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ผมเลิกงานแล้ว กำลังเดินกลับบ้าน ในมือมีปลาตัวหนึ่ง คืนนี้ผมจะทำปลากิน แล้วก็มีคนโทรมา",
+        "“นนท์ใช่ไหมครับ” เสียงของเขาเหมือนเสียงผมมาก",
+        "“ครับ ใครครับ”",
+        "“ผมก็ชื่อนนท์ครับ ผมคือคุณ แต่เป็นคุณของวันพรุ่งนี้”"
+      ],
+      "english": [
+        "I've finished work and I'm walking home. I have a fish in my hand. Tonight I'm going to cook it. Then somebody calls me.",
+        "“Is that Non?” His voice is very much like mine.",
+        "“Yes. Who's this?”",
+        "“My name is Non too. I'm you. But I'm you tomorrow.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you don't believe him.",
+          "answers": [
+            "ผมไม่เชื่อครับ",
+            "ผมไม่เชื่อคุณครับ",
+            "ไม่เชื่อครับ"
+          ],
+          "to": "fish"
+        },
+        {
+          "english": "Ask him what happens tomorrow.",
+          "answers": [
+            "พรุ่งนี้เกิดอะไรขึ้นครับ",
+            "พรุ่งนี้จะเกิดอะไรขึ้นครับ",
+            "พรุ่งนี้มีอะไรครับ"
+          ],
+          "to": "save"
+        }
+      ]
+    },
+    {
+      "id": "fish",
+      "text": [
+        "“งั้นก็ดูปลาไว้ดีๆ นะครับ เดี๋ยวจะมีหมามาเอาไป”",
+        "ผมหัวเราะ แถวนี้ไม่มีหมา แต่แล้วหมาตัวใหญ่ก็วิ่งมาจากไหนไม่รู้ แล้วก็เอาปลาของผมไปเลย!",
+        "“ผมรู้ เพราะหมาตัวนั้นก็เอาปลาของผมไปเหมือนกัน” เขาบอก “ทีนี้เชื่อหรือยังครับ”",
+        "ทีนี้ผมเชื่อแล้ว"
+      ],
+      "english": [
+        "“Then watch out for your fish. A dog is about to come and take it.”",
+        "I laugh. There aren't any dogs around here. But then a big dog comes running from who knows where, and takes my fish!",
+        "“I know because that dog took my fish too,” he says. “Do you believe me now?”",
+        "Now I believe him."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he's calling.",
+          "answers": [
+            "คุณโทรมาทำไมครับ",
+            "โทรมาทำไมครับ",
+            "แล้วคุณโทรหาผมทำไมครับ"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Ask him if you're rich tomorrow.",
+          "answers": [
+            "พรุ่งนี้ผมรวยไหมครับ",
+            "พรุ่งนี้ผมรวยหรือยังครับ",
+            "แล้วพรุ่งนี้ผมรวยไหมครับ"
+          ],
+          "to": "tell"
+        }
+      ]
+    },
+    {
+      "id": "save",
+      "text": [
+        "“เดี๋ยวผมเล่าให้ฟังครับ แต่ตอนนี้จับปลาไว้ดีๆ ก่อน กำลังจะมีหมามาเอาไป”",
+        "ผมจับปลาไว้ แล้วหมาตัวใหญ่ก็วิ่งมาจริงๆ! มันมองปลา มันมองผม แต่มันเอาปลาไปไม่ได้",
+        "“ผมรู้ เพราะหมาตัวนั้นเอาปลาของผมไป” เขาบอก “ผมก็เลยไม่ได้กินปลา แต่คืนนี้คุณจะได้กิน”",
+        "ทีนี้ผมเชื่อแล้วว่าเขามาจากวันพรุ่งนี้จริงๆ"
+      ],
+      "english": [
+        "“I'll tell you in a moment. But right now, hold on tight to your fish. A dog is about to come and take it.”",
+        "I hold on to the fish, and a big dog really does come running! It looks at the fish. It looks at me. But it can't take the fish.",
+        "“I know because that dog took my fish,” he says. “So I didn't get to eat fish. But tonight you will.”",
+        "Now I believe that he really is from tomorrow."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he's calling.",
+          "answers": [
+            "คุณโทรมาทำไมครับ",
+            "โทรมาทำไมครับ",
+            "แล้วคุณโทรหาผมทำไมครับ"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Ask him if you're rich tomorrow.",
+          "answers": [
+            "พรุ่งนี้ผมรวยไหมครับ",
+            "พรุ่งนี้ผมรวยหรือยังครับ",
+            "แล้วพรุ่งนี้ผมรวยไหมครับ"
+          ],
+          "to": "tell"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "“ผมโทรมาเรื่องเงินครับ ผมยังไม่รวย แต่นนท์รวยได้”",
+        "“แถวนี้มีน้าคนหนึ่งขายลอตเตอรี่อยู่ วันนี้น้าเหลือใบสุดท้ายแล้ว พรุ่งนี้ใบนั้นจะถูกรางวัลใหญ่”",
+        "“ผมไม่ได้ซื้อ ไม่มีใครซื้อเลย น้าก็เลยเก็บไว้เอง คนที่ได้รางวัลก็คือน้า ลูกสาวน้าอยากเป็นหมอ ตอนนี้ก็มีเงินเรียนแล้ว”",
+        "“แต่วันนี้น้ายังไม่รู้อะไรเลย มีแค่เราที่รู้ นนท์ไปซื้อใบนั้นสิ เราจะได้รวย”"
+      ],
+      "english": [
+        "“I'm calling about money. I'm not rich. But you can be, Non.”",
+        "“There's a woman near you who sells lottery tickets. Today she has one last ticket left. Tomorrow that ticket is going to win the big prize.”",
+        "“I didn't buy it. Nobody did. So she kept it herself, and the one who got the prize was her. Her daughter wants to be a doctor, and now they have the money for her studies.”",
+        "“But today she doesn't know anything yet. We're the only ones who know. Go and buy that ticket, Non, and we'll be rich.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK: you'll go and buy it.",
+          "answers": [
+            "ได้ครับ ผมจะไปซื้อ",
+            "ผมจะไปซื้อครับ",
+            "ตกลงครับ ผมจะซื้อ"
+          ],
+          "to": "seller"
+        },
+        {
+          "english": "Tell him no: you won't buy it.",
+          "answers": [
+            "ไม่ครับ ผมไม่ซื้อ",
+            "ผมไม่ซื้อครับ",
+            "ผมจะไม่ซื้อครับ"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "seller",
+      "text": [
+        "ผมเดินไปหาน้าคนนั้น น้านั่งอยู่คนเดียว เหลือลอตเตอรี่อยู่แค่ใบเดียวจริงๆ",
+        "“ใบสุดท้ายแล้วจ้ะน้อง ช่วยน้าหน่อยนะ ขายใบนี้ได้ น้าก็จะได้กลับบ้าน ลูกสาวรอกินข้าวอยู่”",
+        "“ลูกสาวน้าเรียนเก่งมากเลยนะ เขาอยากเป็นหมอ แต่เรียนหมอต้องใช้เงินเยอะ น้าก็เลยต้องขายทุกวัน”"
+      ],
+      "english": [
+        "I walk over to the woman. She's sitting alone, and she really does have just one ticket left.",
+        "“It's the last one, dear. Help me out, won't you? If I can sell this one, I can go home. My daughter's waiting to eat with me.”",
+        "“My daughter's a very good student, you know. She wants to be a doctor. But studying medicine takes a lot of money, so I have to sell every day.”"
+      ],
+      "choices": [
+        {
+          "english": "Buy the ticket.",
+          "answers": [
+            "ผมซื้อครับ",
+            "ผมซื้อใบนี้ครับ",
+            "ขอซื้อใบนี้ครับ"
+          ],
+          "to": "bought"
+        },
+        {
+          "english": "Tell her to keep it herself.",
+          "answers": [
+            "น้าเก็บไว้เองนะครับ",
+            "น้าเก็บใบนี้ไว้เองนะครับ",
+            "น้าเก็บไว้เองดีกว่าครับ"
+          ],
+          "to": "keep"
+        }
+      ]
+    },
+    {
+      "id": "keep",
+      "text": [
+        "“เก็บไว้ทำไมล่ะ น้าอยากได้เงิน ไม่ได้อยากได้ลอตเตอรี่” น้าหัวเราะ",
+        "“แต่ถ้าคืนนี้ไม่มีใครซื้อ น้าก็ต้องเก็บไว้เองแหละ”"
+      ],
+      "english": [
+        "“Keep it? What for? I want money, not a lottery ticket.” She laughs.",
+        "“But if nobody buys it tonight, I'll have to keep it myself.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her this ticket is going to win.",
+          "answers": [
+            "ใบนี้จะถูกรางวัลครับ",
+            "พรุ่งนี้ใบนี้จะถูกรางวัลครับ",
+            "น้าครับ ใบนี้จะถูกรางวัลใหญ่ครับ"
+          ],
+          "to": "laugh"
+        },
+        {
+          "english": "Tell her you'll buy it for her.",
+          "answers": [
+            "ผมซื้อให้น้าครับ",
+            "ผมจะซื้อให้น้าครับ",
+            "ผมซื้อใบนี้ให้น้าครับ"
+          ],
+          "to": "end_give"
+        },
+        {
+          "english": "Tell her you're not buying it, and you're going home.",
+          "answers": [
+            "ผมไม่ซื้อครับ ผมจะกลับบ้านแล้ว",
+            "ผมไม่ซื้อครับ กลับบ้านก่อนนะครับ",
+            "ไม่ซื้อครับ ผมกลับบ้านก่อนนะครับ"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "laugh",
+      "text": [
+        "“น้าก็บอกลูกค้าแบบนี้ทุกวันแหละ!” น้าไม่เชื่อผมเลย",
+        "แต่ผู้ชายคนหนึ่งได้ยินที่ผมพูด “ใบนี้จะถูกรางวัลเหรอครับ ผมเอาครับน้า”",
+        "“ได้จ้ะ” น้ากำลังจะขายให้เขา ถ้าเขาได้ใบนี้ไป น้าก็จะไม่ได้รางวัล"
+      ],
+      "english": [
+        "“That's what I tell my customers every day!” She doesn't believe me at all.",
+        "But a man has heard what I said. “This ticket's going to win? I'll take it.”",
+        "“Of course.” She's about to sell it to him. If he gets this ticket, she won't get the prize."
+      ],
+      "choices": [
+        {
+          "english": "Say you were here first, and you'll buy it for yourself.",
+          "answers": [
+            "ผมมาก่อนครับ ผมจะซื้อให้ตัวเอง",
+            "ผมมาก่อน ผมจะซื้อเก็บไว้เองครับ",
+            "ผมมาก่อนครับ ผมจะซื้อเอง"
+          ],
+          "to": "won_told"
+        },
+        {
+          "english": "Say you were here first, and you'll buy it for her.",
+          "answers": [
+            "ผมมาก่อนครับ ผมซื้อให้น้า",
+            "ผมมาก่อน ผมจะซื้อให้น้าครับ",
+            "ผมมาก่อนครับ ผมจะซื้อใบนี้ให้น้า"
+          ],
+          "to": "end_give"
+        }
+      ]
+    },
+    {
+      "id": "bought",
+      "text": [
+        "ผมจ่ายเงิน น้าก็เอาลอตเตอรี่ให้ผม “ขอบคุณนะน้อง ขอให้ถูกรางวัลนะ” แล้วน้าก็เริ่มเก็บของ",
+        "นนท์ของวันพรุ่งนี้โทรมาอีก “ซื้อแล้วใช่ไหม ดีมาก! พรุ่งนี้นนท์จะรวยแล้ว”",
+        "น้ายิ้มให้ผม แล้วก็เตรียมจะกลับไปหาลูกสาว"
+      ],
+      "english": [
+        "I pay, and she gives me the ticket. “Thank you, dear. I hope you win.” Then she starts packing up.",
+        "Tomorrow's Non calls again. “You've bought it, right? Very good! Tomorrow you'll be rich, Non.”",
+        "The woman smiles at me and gets ready to go back to her daughter."
+      ],
+      "choices": [
+        {
+          "english": "Give her the ticket.",
+          "answers": [
+            "ผมให้น้าครับ",
+            "น้าครับ ผมให้ใบนี้ครับ",
+            "ผมให้ลอตเตอรี่น้าครับ"
+          ],
+          "to": "end_give"
+        },
+        {
+          "english": "Keep the ticket and go home.",
+          "answers": [
+            "เก็บลอตเตอรี่ไว้ แล้วกลับบ้าน",
+            "ผมจะเก็บไว้ แล้วก็กลับบ้าน",
+            "ผมเก็บลอตเตอรี่ไว้แล้วกลับบ้าน"
+          ],
+          "to": "won"
+        }
+      ]
+    },
+    {
+      "id": "won",
+      "text": [
+        "แล้วพรุ่งนี้ก็มาถึง ใบของผมถูกรางวัลใหญ่จริงๆ ผมรวยแล้ว!",
+        "ตอนเดินกลับบ้าน ผมเจอน้าอีก น้ายังนั่งขายลอตเตอรี่อยู่ที่เดิม “น้อง! ใบนั้นถูกรางวัลใหญ่เลยนะ!”",
+        "น้าไม่ได้เสียใจเลย น้ายิ้มให้ผม แต่ลูกสาวของน้าก็ยังไม่มีเงินเรียนหมอ"
+      ],
+      "english": [
+        "And tomorrow comes. My ticket really does win the big prize. I'm rich!",
+        "On my way home I meet the woman again. She's still sitting in the same place, selling tickets. “It's you! That ticket won the big prize!”",
+        "She isn't sad at all. She smiles at me. But her daughter still has no money to study medicine."
+      ],
+      "choices": [
+        {
+          "english": "Tell her you want to help her daughter.",
+          "answers": [
+            "ผมอยากช่วยลูกน้าครับ",
+            "ผมจะช่วยลูกของน้าครับ",
+            "ผมอยากช่วยลูกน้าเรียนหมอครับ"
+          ],
+          "to": "end_share"
+        },
+        {
+          "english": "Thank her and go home.",
+          "answers": [
+            "ขอบคุณครับน้า ผมกลับบ้านก่อนนะครับ",
+            "ขอบคุณครับ ผมกลับบ้านแล้วนะครับ",
+            "ขอบคุณครับ กลับบ้านก่อนนะครับ"
+          ],
+          "to": "end_rich"
+        }
+      ]
+    },
+    {
+      "id": "won_told",
+      "text": [
+        "น้าขายใบนั้นให้ผม ไม่ได้ขายให้ผู้ชายคนนั้น แล้วพรุ่งนี้ก็มาถึง ใบของผมถูกรางวัลใหญ่จริงๆ ผมรวยแล้ว!",
+        "ตอนเดินกลับบ้าน ผมเจอน้าอีก น้ายังนั่งขายลอตเตอรี่อยู่ที่เดิม “น้อง! ใบนั้นถูกรางวัลใหญ่จริงๆ ด้วย! น้องบอกน้าแล้ว แต่น้าไม่เชื่อเอง”",
+        "น้าไม่ได้โกรธเลย น้ายิ้มให้ผม แต่ลูกสาวของน้าก็ยังไม่มีเงินเรียนหมอ"
+      ],
+      "english": [
+        "She sells the ticket to me, and not to that man. And tomorrow comes. My ticket really does win the big prize. I'm rich!",
+        "On my way home I meet the woman again. She's still sitting in the same place, selling tickets. “It's you! That ticket really did win the big prize! You told me, and I didn't believe you.”",
+        "She isn't angry at all. She smiles at me. But her daughter still has no money to study medicine."
+      ],
+      "choices": [
+        {
+          "english": "Tell her you want to help her daughter.",
+          "answers": [
+            "ผมอยากช่วยลูกน้าครับ",
+            "ผมจะช่วยลูกของน้าครับ",
+            "ผมอยากช่วยลูกน้าเรียนหมอครับ"
+          ],
+          "to": "end_share"
+        },
+        {
+          "english": "Thank her and go home.",
+          "answers": [
+            "ขอบคุณครับน้า ผมกลับบ้านก่อนนะครับ",
+            "ขอบคุณครับ ผมกลับบ้านแล้วนะครับ",
+            "ขอบคุณครับ กลับบ้านก่อนนะครับ"
+          ],
+          "to": "end_rich"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "ผมกลับบ้าน ไม่ได้ซื้อลอตเตอรี่ แล้วพรุ่งนี้ก็มาถึง",
+        "ไม่มีใครซื้อใบสุดท้ายของน้า น้าก็เลยเก็บไว้เอง แล้วก็ได้รางวัลใหญ่ ตอนนี้น้ามีเงินให้ลูกสาวเรียนหมอแล้ว",
+        "ส่วนผมก็ยังไม่รวย ผมอยากรู้ว่าผมจะโทรหาตัวเองได้จริงไหม ก็เลยลองดู แล้วก็มีคนรับ “สวัสดีครับ ผมกำลังถือปลาอยู่ รอเดี๋ยวนะครับ” นั่นเสียงผม!",
+        "เขาคือผมตอนที่กำลังเดินกลับบ้าน หมายังไม่มา แล้วเขาก็คงยังไม่รู้อะไรเลย"
+      ],
+      "english": [
+        "I go home without buying the ticket. And tomorrow comes.",
+        "Nobody bought the woman's last ticket, so she kept it, and she got the big prize. Now she has the money for her daughter to study medicine.",
+        "As for me, I'm still not rich. I want to know if I can really call myself, so I give it a try. Somebody answers. “Hello? I'm carrying a fish. Just a moment.” That's my voice!",
+        "He's me, back when I was walking home. The dog hasn't come yet, and he probably doesn't know anything."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to buy the last lottery ticket.",
+          "answers": [
+            "ไปซื้อลอตเตอรี่ใบสุดท้ายนะครับ",
+            "ซื้อลอตเตอรี่ใบสุดท้ายของน้านะครับ",
+            "คุณต้องไปซื้อลอตเตอรี่ใบสุดท้ายครับ"
+          ],
+          "to": "end_loop"
+        },
+        {
+          "english": "Tell him only to watch out for his fish.",
+          "answers": [
+            "ดูปลาไว้ดีๆ นะครับ",
+            "ระวังหมามาเอาปลานะครับ",
+            "จับปลาไว้ดีๆ นะครับ"
+          ],
+          "to": "end_fish"
+        }
+      ]
+    },
+    {
+      "id": "end_give",
+      "text": [
+        "ผมจ่ายเงินแล้ว แต่ให้น้าเก็บลอตเตอรี่ไว้ “ใบนี้เป็นของน้าครับ น้าต้องเก็บไว้เองนะ ห้ามขายให้ใคร”",
+        "“น้องนี่แปลกจริงๆ” น้าหัวเราะ แต่น้าก็เก็บไว้",
+        "แล้วพรุ่งนี้ก็มาถึง น้านั่งรอผมอยู่ที่เดิมกับลูกสาว “ใบนั้นถูกรางวัลใหญ่! น้องรู้ได้ยังไงเนี่ย ลูกน้าจะได้เรียนหมอแล้วนะ น้าอยากให้เงินน้องด้วย”",
+        "ผมไม่เอาเงิน น้าก็เลยให้ปลาผมมาตัวหนึ่ง ตัวใหญ่มาก",
+        "ผมถือปลาเดินกลับบ้าน จับไว้ดีๆ เพราะหมาตัวใหญ่กำลังเดินตามผมมา"
+      ],
+      "english": [
+        "I've paid, but I let her keep the ticket. “This one's yours. You have to keep it yourself. Don't sell it to anyone.”",
+        "“You really are strange,” she laughs. But she keeps it.",
+        "And tomorrow comes. She's sitting in the same place, waiting for me with her daughter. “That ticket won the big prize! How did you know? My girl's going to study medicine! I want to give you some of the money too.”",
+        "I won't take the money, so she gives me a fish instead. It's a very big one.",
+        "I walk home with the fish, holding on to it tight, because a big dog is walking along behind me."
+      ]
+    },
+    {
+      "id": "end_share",
+      "text": [
+        "“ช่วยทำไมล่ะ น้องซื้อไปแล้ว รางวัลก็เป็นของน้อง”",
+        "ผมเล่าเรื่องคนที่โทรมากับเรื่องหมาให้น้าฟัง น้าหัวเราะ คงไม่เชื่อหรอก แต่น้าก็รับเงินไว้ให้ลูก",
+        "วันแรกที่ลูกสาวไปเรียนหมอ น้าไม่ไปขายลอตเตอรี่ แต่ไปส่งลูกเอง ผมเป็นคนขับรถให้"
+      ],
+      "english": [
+        "“Help? Why? You bought it, so the prize is yours.”",
+        "I tell her about the man who called and about the dog. She laughs. I don't suppose she believes me. But she takes the money for her girl.",
+        "On her daughter's first day of studying medicine, the woman doesn't sell tickets. She takes her there herself. I drive them."
+      ]
+    },
+    {
+      "id": "end_rich",
+      "text": [
+        "ผมซื้อบ้านใหม่ ซื้อรถใหม่ แล้วก็ซื้อปลากินได้ทุกวัน แต่ผมไม่เดินไปทางนั้นอีกเลย เพราะผมไม่อยากเจอน้า",
+        "แล้ววันหนึ่งก็มีคนโทรมา เสียงเหมือนผมอีกแล้ว “นนท์ ฟังนะ พรุ่งนี้…”",
+        "“ขอโทษครับ” ผมบอกเขา “เรื่องพรุ่งนี้ ผมไม่อยากรู้แล้ว”"
+      ],
+      "english": [
+        "I buy a new house and a new car, and I can buy fish to eat every day. But I never walk that way again, because I don't want to meet the woman.",
+        "Then one day somebody calls. It's a voice like mine again. “Non, listen. Tomorrow…”",
+        "“I'm sorry,” I tell him. “I don't want to know about tomorrow any more.”"
+      ]
+    },
+    {
+      "id": "end_loop",
+      "text": [
+        "“ใครครับ” เขาถาม",
+        "“ผมคือคุณของวันพรุ่งนี้ ใบนั้นจะถูกรางวัลใหญ่ ถ้าคุณซื้อ เราจะรวย”",
+        "“ผมไม่เชื่อครับ”",
+        "คนที่โทรมาหาผมก็ไม่ได้ซื้อใบนั้น เขาก็เลยอยากให้ผมซื้อ ตอนนี้ผมเป็นเหมือนเขาแล้ว",
+        "“งั้นก็ดูปลาไว้ดีๆ นะครับ” ผมบอก “เดี๋ยวจะมีหมามาเอาไป”"
+      ],
+      "english": [
+        "“Who's this?” he asks.",
+        "“I'm you tomorrow. That ticket is going to win the big prize. If you buy it, we'll be rich.”",
+        "“I don't believe you.”",
+        "The man who called me hadn't bought that ticket either, so he wanted me to buy it. Now I'm just like him.",
+        "“Then watch out for your fish,” I say. “A dog is about to come and take it.”"
+      ]
+    },
+    {
+      "id": "end_fish",
+      "text": [
+        "“ปลาเหรอครับ แล้วนี่ใครครับ” เขาถาม",
+        "“ผมคือคุณของวันพรุ่งนี้ เดี๋ยวจะมีหมามาเอาไป จับไว้ดีๆ นะครับ”",
+        "“ผมไม่ค่อยเชื่อนะ แต่ก็ได้ครับ มีอะไรอีกไหม”",
+        "แล้วน้ากับลูกสาวล่ะ ถ้าผมบอกเรื่องลอตเตอรี่ เขาอาจจะซื้อ แล้วน้าก็จะไม่ได้อะไรเลย",
+        "“ไม่มีแล้วครับ แค่เรื่องปลา”"
+      ],
+      "english": [
+        "“My fish? And who's this?” he asks.",
+        "“I'm you tomorrow. A dog is about to come and take it. Hold on to it tight.”",
+        "“I don't really believe you, but OK. Is there anything else?”",
+        "But what about the woman and her daughter? If I tell him about the ticket, he might buy it, and then she wouldn't get anything.",
+        "“No, nothing else. Just the fish.”"
+      ]
+    }
+  ]
+}

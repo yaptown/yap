@@ -1,0 +1,410 @@
+{
+  "language": "rus",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "Место в автобусе",
+  "title_english": "A Seat on the Bus",
+  "genre": "everyday",
+  "names": [],
+  "extra_words": [
+    {
+      "forms": [
+        "место",
+        "мест"
+      ],
+      "english": "seat"
+    },
+    {
+      "forms": [
+        "автобус",
+        "автобусе"
+      ],
+      "english": "bus"
+    },
+    {
+      "forms": [
+        "бабушка",
+        "бабушке",
+        "бабушки"
+      ],
+      "english": "grandma (also said to any old woman)"
+    },
+    {
+      "forms": [
+        "мальчик",
+        "мальчика",
+        "мальчику"
+      ],
+      "english": "boy"
+    },
+    {
+      "forms": [
+        "садитесь",
+        "садись"
+      ],
+      "english": "sit down, have a seat"
+    },
+    {
+      "forms": [
+        "сидит",
+        "сижу"
+      ],
+      "english": "is sitting"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Вот и автобус. Мне надо домой.",
+        "В автобусе есть место! А больше мест нет.",
+        "Я хочу туда. Но тут ещё и бабушка. Ей тоже нужно место."
+      ],
+      "english": [
+        "Here's the bus. I need to get home.",
+        "There's a seat on the bus! And there are no other seats.",
+        "I want to sit there. But there's an old woman here too. She needs a seat as well."
+      ],
+      "choices": [
+        {
+          "english": "Say, “Grandma, have a seat.”",
+          "answers": [
+            "Бабушка, садитесь.",
+            "Садитесь, бабушка.",
+            "Бабушка, садитесь, пожалуйста.",
+            "Садитесь, пожалуйста, бабушка."
+          ],
+          "to": "gran"
+        },
+        {
+          "english": "Tell her that you need this seat.",
+          "answers": [
+            "Мне нужно это место.",
+            "Это место нужно мне."
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "gran",
+      "text": [
+        "— Бабушка? Я вам не бабушка! Мне это место не нужно.",
+        "А вот мама, и с ней мальчик.",
+        "— Мама, я хочу туда!"
+      ],
+      "english": [
+        "“Grandma? I'm not your grandma! I don't need this seat.”",
+        "And here's a mother, with a boy.",
+        "“Mum, I want to sit there!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the old woman to please have a seat.",
+          "answers": [
+            "Садитесь, пожалуйста.",
+            "Пожалуйста, садитесь.",
+            "Но вы садитесь, пожалуйста.",
+            "Вы садитесь, пожалуйста."
+          ],
+          "to": "gyes"
+        },
+        {
+          "english": "Tell the boy to have a seat, then.",
+          "answers": [
+            "Тогда садись.",
+            "Тогда ты садись.",
+            "Мальчик, тогда садись.",
+            "Тогда садись, мальчик."
+          ],
+          "to": "polite"
+        }
+      ]
+    },
+    {
+      "id": "polite",
+      "text": [
+        "А его мама мне:",
+        "— Нет-нет, нам не надо. Вы садитесь!",
+        "— Но, мама, мне надо!"
+      ],
+      "english": [
+        "But his mother says to me:",
+        "“No, no, we don't need it. You have a seat!”",
+        "“But, Mum, I need it!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the boy that he can.",
+          "answers": [
+            "Тебе можно.",
+            "Да, тебе можно.",
+            "Можно."
+          ],
+          "to": "bsit"
+        },
+        {
+          "english": "Tell his mother no, she should have a seat.",
+          "answers": [
+            "Нет, вы садитесь.",
+            "Нет, садитесь вы.",
+            "Нет, садитесь, пожалуйста.",
+            "Нет, вы садитесь, пожалуйста."
+          ],
+          "to": "taken"
+        }
+      ]
+    },
+    {
+      "id": "up",
+      "text": [
+        "Теперь я здесь, а место там, для мальчика. Но его мама мне:",
+        "— Нет-нет, нам не надо. Вы садитесь!",
+        "— Но, мама, мне надо!"
+      ],
+      "english": [
+        "Now I'm over here, and the seat's there for the boy. But his mother says to me:",
+        "“No, no, we don't need it. You have a seat!”",
+        "“But, Mum, I need it!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the boy that he can.",
+          "answers": [
+            "Тебе можно.",
+            "Да, тебе можно.",
+            "Можно."
+          ],
+          "to": "bsit"
+        },
+        {
+          "english": "Tell his mother no, she should have a seat.",
+          "answers": [
+            "Нет, вы садитесь.",
+            "Нет, садитесь вы.",
+            "Нет, садитесь, пожалуйста.",
+            "Нет, вы садитесь, пожалуйста."
+          ],
+          "to": "taken"
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "— Но мне тоже нужно!",
+        "Но я уже сижу. А вот мама, и с ней мальчик.",
+        "— Мама, а где место для меня?"
+      ],
+      "english": [
+        "“But I need it too!”",
+        "But I'm already sitting. And here's a mother, with a boy.",
+        "“Mum, where's a seat for me?”"
+      ],
+      "choices": [
+        {
+          "english": "Say, “Grandma, have a seat.”",
+          "answers": [
+            "Бабушка, садитесь.",
+            "Садитесь, бабушка.",
+            "Бабушка, садитесь, пожалуйста.",
+            "Садитесь, пожалуйста, бабушка."
+          ],
+          "to": "gsit"
+        },
+        {
+          "english": "Tell the boy to have a seat.",
+          "answers": [
+            "Садись.",
+            "Мальчик, садись.",
+            "Садись, мальчик.",
+            "Садись, пожалуйста."
+          ],
+          "to": "up"
+        },
+        {
+          "english": "Tell the boy that you don't know.",
+          "answers": [
+            "Не знаю.",
+            "Я не знаю."
+          ],
+          "to": "keep"
+        }
+      ]
+    },
+    {
+      "id": "keep",
+      "text": [
+        "— Мама, я не могу больше!",
+        "— Я знаю. Но мест больше нет."
+      ],
+      "english": [
+        "“Mum, I can't take any more!”",
+        "“I know. But there are no more seats.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the boy to have a seat.",
+          "answers": [
+            "Садись.",
+            "Мальчик, садись.",
+            "Садись, мальчик.",
+            "Садись, пожалуйста."
+          ],
+          "to": "bsit"
+        },
+        {
+          "english": "Tell them that you need this seat too.",
+          "answers": [
+            "Мне тоже нужно это место.",
+            "И мне нужно это место."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "gsit",
+      "text": [
+        "— Мне? Ну да, мне надо.",
+        "Теперь она сидит.",
+        "— Мама, а мне?"
+      ],
+      "english": [
+        "“For me? Well, yes, I do need it.”",
+        "Now she's sitting.",
+        "“Mum, what about me?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask the old woman if the boy can sit with her.",
+          "answers": [
+            "Можно мальчику с вами?",
+            "А можно мальчику с вами?",
+            "А мальчику можно с вами?"
+          ],
+          "to": "lap"
+        },
+        {
+          "english": "Tell the boy that there are no more seats.",
+          "answers": [
+            "Мест больше нет.",
+            "Больше мест нет."
+          ],
+          "to": "gstand"
+        }
+      ]
+    },
+    {
+      "id": "gyes",
+      "text": [
+        "— Ну… Если вам не нужно, то мне можно.",
+        "Теперь она сидит.",
+        "— Мама, а мне?"
+      ],
+      "english": [
+        "“Well… If you don't need it, then I can have it.”",
+        "Now she's sitting.",
+        "“Mum, what about me?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask the old woman if the boy can sit with her.",
+          "answers": [
+            "Можно мальчику с вами?",
+            "А можно мальчику с вами?",
+            "А мальчику можно с вами?"
+          ],
+          "to": "lap"
+        },
+        {
+          "english": "Tell the boy that there are no more seats.",
+          "answers": [
+            "Мест больше нет.",
+            "Больше мест нет."
+          ],
+          "to": "gstand"
+        }
+      ]
+    },
+    {
+      "id": "lap",
+      "text": [
+        "— Мальчику? Можно! Сюда, сюда!",
+        "— Мама, мне можно к бабушке?",
+        "— Можно.",
+        "— Я не бабушка! Но для тебя место есть."
+      ],
+      "english": [
+        "“The boy? He can! Over here, over here!”",
+        "“Mum, can I go and sit with the grandma?”",
+        "“You can.”",
+        "“I'm not a grandma! But there's room for you.”"
+      ]
+    },
+    {
+      "id": "gstand",
+      "text": [
+        "— Как нет? А это? Мальчик, сюда! Садись!",
+        "— А вам?",
+        "— А я могу и так. Я ещё не бабушка!",
+        "Теперь мальчик сидит, а бабушка здесь, с нами."
+      ],
+      "english": [
+        "“What do you mean, no seats? What about this one? Over here, boy! Have a seat!”",
+        "“And what about you?”",
+        "“I can manage without. I'm not a grandma yet!”",
+        "Now the boy is sitting, and the old woman is here with us."
+      ]
+    },
+    {
+      "id": "bsit",
+      "text": [
+        "Теперь мальчик сидит, а его мама здесь, со мной.",
+        "— Мама, а бабушка? Здесь есть место и для бабушки!",
+        "— Я не бабушка! Но если место есть и для меня, то можно.",
+        "Теперь место есть и у неё, и у него."
+      ],
+      "english": [
+        "Now the boy is sitting, and his mother is here with me.",
+        "“Mum, what about the grandma? There's room here for the grandma too!”",
+        "“I'm not a grandma! But if there's room for me too, then all right.”",
+        "Now she has a seat, and so does he."
+      ]
+    },
+    {
+      "id": "taken",
+      "text": [
+        "— Нет-нет, вы садитесь!",
+        "Я здесь, мама здесь, и мальчик тоже здесь. А там уже кто-то есть! Кто это? Я не знаю.",
+        "— Мама, но это место для меня!",
+        "— Вам не надо, а мне надо!",
+        "Вот и всё. Больше мест нет."
+      ],
+      "english": [
+        "“No, no, you have a seat!”",
+        "I'm here, the mother is here, and the boy is here too. And there's already somebody sitting there! Who is it? I don't know.",
+        "“But Mum, that seat is for me!”",
+        "“You people don't need it, but I do!”",
+        "And that's that. No more seats."
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "— Мама, почему это место не для меня?",
+        "— Я не знаю.",
+        "А бабушка мне:",
+        "— И почему не для меня?",
+        "Место у меня есть. Но мне не лучше."
+      ],
+      "english": [
+        "“Mum, why isn't this seat for me?”",
+        "“I don't know.”",
+        "And the old woman says to me:",
+        "“And why isn't it for me?”",
+        "I have a seat. But I don't feel any better."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,503 @@
+{
+  "language": "por",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "O lugar no ônibus",
+  "title_english": "The Seat on the Bus",
+  "genre": "everyday",
+  "names": [
+    "Zilda",
+    "Otávio"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ônibus"
+      ],
+      "english": "bus"
+    },
+    {
+      "forms": [
+        "lugar"
+      ],
+      "english": "seat, room"
+    },
+    {
+      "forms": [
+        "senhora",
+        "senhor"
+      ],
+      "english": "older lady, ma'am / older gentleman, sir"
+    },
+    {
+      "forms": [
+        "bolsa"
+      ],
+      "english": "bag"
+    },
+    {
+      "forms": [
+        "desce"
+      ],
+      "english": "gets off (a bus)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "A Zilda é uma senhora. Ela está sempre no meu ônibus, com uma bolsa. Na bolsa dela tem tudo!",
+        "O Otávio é um senhor. Ele também está sempre no meu ônibus.",
+        "Hoje não tem lugar para ninguém. Mas agora tem um! Só um."
+      ],
+      "english": [
+        "Zilda is an older lady. She's always on my bus, with a bag. There's everything in her bag!",
+        "Otávio is an older gentleman. He's always on my bus too.",
+        "Today there's no seat for anyone. But now there's one! Only one."
+      ],
+      "choices": [
+        {
+          "english": "Tell Zilda that it's for her.",
+          "answers": [
+            "É para a senhora.",
+            "O lugar é para a senhora.",
+            "Senhora, o lugar é seu."
+          ],
+          "to": "zilda"
+        },
+        {
+          "english": "Tell Otávio that it's for him.",
+          "answers": [
+            "É para o senhor.",
+            "O lugar é para o senhor.",
+            "Senhor, o lugar é seu."
+          ],
+          "to": "otavio"
+        },
+        {
+          "english": "Tell them that the seat is yours.",
+          "answers": [
+            "O lugar é meu.",
+            "Esse lugar é meu."
+          ],
+          "to": "mine"
+        }
+      ]
+    },
+    {
+      "id": "zilda",
+      "text": [
+        "— Para mim? Não, não. É para o senhor aqui.",
+        "— Para mim? E a senhora, sem lugar? Isso não!",
+        "E ninguém quer o lugar."
+      ],
+      "english": [
+        "“For me? No, no. It's for the gentleman here.”",
+        "“For me? And you without a seat, ma'am? No way!”",
+        "And nobody wants the seat."
+      ],
+      "choices": [
+        {
+          "english": "Say please to Zilda.",
+          "answers": [
+            "Por favor, senhora.",
+            "Senhora, por favor."
+          ],
+          "to": "zsits"
+        },
+        {
+          "english": "Tell them that it's for the gentleman, then.",
+          "answers": [
+            "Então é para o senhor.",
+            "Então o lugar é para o senhor."
+          ],
+          "to": "cara"
+        },
+        {
+          "english": "Tell them that it's yours, then.",
+          "answers": [
+            "Então é meu.",
+            "Então o lugar é meu."
+          ],
+          "to": "mine"
+        }
+      ]
+    },
+    {
+      "id": "otavio",
+      "text": [
+        "— Para mim? Não, não. É para a senhora aqui.",
+        "— Para mim? E o senhor, sem lugar? Isso não!",
+        "E ninguém quer o lugar."
+      ],
+      "english": [
+        "“For me? No, no. It's for the lady here.”",
+        "“For me? And you without a seat, sir? No way!”",
+        "And nobody wants the seat."
+      ],
+      "choices": [
+        {
+          "english": "Say please to Otávio.",
+          "answers": [
+            "Por favor, senhor.",
+            "Senhor, por favor."
+          ],
+          "to": "osits"
+        },
+        {
+          "english": "Tell them that it's for the lady, then.",
+          "answers": [
+            "Então é para a senhora.",
+            "Então o lugar é para a senhora."
+          ],
+          "to": "cara"
+        },
+        {
+          "english": "Tell them that it's yours, then.",
+          "answers": [
+            "Então é meu.",
+            "Então o lugar é meu."
+          ],
+          "to": "mine"
+        }
+      ]
+    },
+    {
+      "id": "cara",
+      "text": [
+        "O Otávio não quer, e a Zilda também não. É sempre “é para a senhora” e “é para o senhor”!",
+        "Mas tem mais alguém no ônibus, e ele quer!",
+        "— Esse lugar é de alguém?"
+      ],
+      "english": [
+        "Otávio doesn't want it, and neither does Zilda. It's always “it's for you, ma'am” and “it's for you, sir”!",
+        "But there's someone else on the bus, and he wants it!",
+        "“Is that seat anyone's?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's the lady's.",
+          "answers": [
+            "É da senhora.",
+            "O lugar é da senhora.",
+            "Sim, é da senhora."
+          ],
+          "to": "zsitsc"
+        },
+        {
+          "english": "Tell him that it's the gentleman's.",
+          "answers": [
+            "É do senhor.",
+            "O lugar é do senhor.",
+            "Sim, é do senhor."
+          ],
+          "to": "ositsc"
+        },
+        {
+          "english": "Tell him that it's nobody's.",
+          "answers": [
+            "Não é de ninguém.",
+            "Não, não é de ninguém."
+          ],
+          "to": "gone"
+        }
+      ]
+    },
+    {
+      "id": "gone",
+      "text": [
+        "— Então é meu!",
+        "Agora ele tem um lugar.",
+        "A Zilda está sem lugar, o Otávio está sem lugar, e eu também.",
+        "— O lugar era do senhor!",
+        "— Não, não. Era da senhora!"
+      ],
+      "english": [
+        "“Then it's mine!”",
+        "Now he has a seat.",
+        "Zilda has no seat, Otávio has no seat, and neither do I.",
+        "“It was your seat, sir!”",
+        "“No, no. It was yours, ma'am!”"
+      ]
+    },
+    {
+      "id": "zsitsc",
+      "text": [
+        "— Da senhora? Então está bem.",
+        "E lá vai ele.",
+        "— Está bem, está bem. O lugar é meu!",
+        "Agora a Zilda tem um lugar, e o Otávio está aqui com ela.",
+        "— O senhor está sempre no meu ônibus, não é?",
+        "— Sempre. E a senhora também!"
+      ],
+      "english": [
+        "“The lady's? OK, then.”",
+        "And off he goes.",
+        "“All right, all right. The seat is mine!”",
+        "Now Zilda has a seat, and Otávio is here with her.",
+        "“You're always on my bus, sir, aren't you?”",
+        "“Always. And so are you, ma'am!”"
+      ]
+    },
+    {
+      "id": "zsits",
+      "text": [
+        "— Está bem, está bem.",
+        "Agora a Zilda tem um lugar.",
+        "E alguém desce do ônibus!",
+        "— Agora tem mais um lugar, aqui comigo!"
+      ],
+      "english": [
+        "“All right, all right.”",
+        "Now Zilda has a seat.",
+        "And someone gets off the bus!",
+        "“Now there's one more seat, here with me!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Otávio that it's for him.",
+          "answers": [
+            "É para o senhor.",
+            "O lugar é para o senhor.",
+            "Senhor, o lugar é seu."
+          ],
+          "to": "pairz"
+        },
+        {
+          "english": "Tell her that it's for you, then.",
+          "answers": [
+            "Então é para mim.",
+            "Então o lugar é para mim."
+          ],
+          "to": "withz"
+        }
+      ]
+    },
+    {
+      "id": "pairz",
+      "text": [
+        "— Para mim? Com a senhora? Então eu vou!",
+        "Agora o Otávio está com a Zilda.",
+        "— A senhora está sempre no meu ônibus, não é?",
+        "— Sempre. E o senhor também, eu sei!",
+        "— Então, amanhã, no mesmo ônibus?",
+        "— No mesmo ônibus!"
+      ],
+      "english": [
+        "“For me? With you, ma'am? Then I'll go!”",
+        "Now Otávio is with Zilda.",
+        "“You're always on my bus, ma'am, aren't you?”",
+        "“Always. And so are you, sir, I know!”",
+        "“So, tomorrow, on the same bus?”",
+        "“On the same bus!”"
+      ]
+    },
+    {
+      "id": "withz",
+      "text": [
+        "Agora eu tenho um lugar com a Zilda.",
+        "— Eu sei de tudo aqui no ônibus!",
+        "— E esse senhor?",
+        "— Ele quer muito falar com alguém no ônibus. E esse alguém sou eu!",
+        "— Então por que ele não vai falar com a senhora?",
+        "— Porque agora você está no lugar dele!"
+      ],
+      "english": [
+        "Now I have a seat with Zilda.",
+        "“I know about everything here on the bus!”",
+        "“And this gentleman?”",
+        "“He really wants to talk to someone on the bus. And that someone is me!”",
+        "“Then why doesn't he go and talk to you?”",
+        "“Because now you're in his seat!”"
+      ]
+    },
+    {
+      "id": "osits",
+      "text": [
+        "— Está bem, está bem.",
+        "Agora o Otávio tem um lugar, e a Zilda está sem lugar, com a bolsa.",
+        "— Senhora, tem lugar para a bolsa aqui comigo.",
+        "— Tem? Quero, sim!",
+        "Agora a bolsa está com ele.",
+        "E alguém desce do ônibus!",
+        "— Agora tem mais um lugar, aqui comigo!"
+      ],
+      "english": [
+        "“All right, all right.”",
+        "Now Otávio has a seat, and Zilda has no seat, and has her bag.",
+        "“Ma'am, there's room for the bag here with me.”",
+        "“Is there? Yes, I'd like that!”",
+        "Now he has the bag.",
+        "And someone gets off the bus!",
+        "“Now there's one more seat, here with me!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Zilda that it's for her.",
+          "answers": [
+            "É para a senhora.",
+            "O lugar é para a senhora.",
+            "Senhora, o lugar é seu."
+          ],
+          "to": "pairo"
+        },
+        {
+          "english": "Tell him that it's for you, then.",
+          "answers": [
+            "Então é para mim.",
+            "Então o lugar é para mim."
+          ],
+          "to": "witho"
+        }
+      ]
+    },
+    {
+      "id": "pairo",
+      "text": [
+        "— Para mim? Então eu vou!",
+        "Agora a Zilda está com o Otávio.",
+        "— E a bolsa?",
+        "— A bolsa está muito bem aqui comigo!",
+        "— Então, amanhã, no mesmo ônibus?",
+        "— No mesmo ônibus, com a bolsa e tudo!"
+      ],
+      "english": [
+        "“For me? Then I'll go!”",
+        "Now Zilda is with Otávio.",
+        "“And the bag?”",
+        "“The bag is just fine here with me!”",
+        "“So, tomorrow, on the same bus?”",
+        "“On the same bus, with the bag and everything!”"
+      ]
+    },
+    {
+      "id": "witho",
+      "text": [
+        "Agora eu tenho um lugar, mas a Zilda não.",
+        "— Você tem lugar, e a senhora não tem? Isso não!",
+        "E o Otávio não quer mais o lugar dele.",
+        "— Senhora, por favor! Agora é seu.",
+        "Agora a Zilda está aqui comigo, com a bolsa dela, e o Otávio está sem lugar.",
+        "Mas ele está muito bem assim: agora a senhora tem um lugar!"
+      ],
+      "english": [
+        "Now I have a seat, but Zilda doesn't.",
+        "“You have a seat, and the lady doesn't? No way!”",
+        "And Otávio doesn't want his seat any more.",
+        "“Ma'am, please! Now it's yours.”",
+        "Now Zilda is here with me, with her bag, and Otávio has no seat.",
+        "But he's just fine like that: now the lady has a seat!"
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "Agora eu tenho um lugar.",
+        "O Otávio está sem lugar. A Zilda também está sem lugar, e com a bolsa.",
+        "Isso não é bom para ela."
+      ],
+      "english": [
+        "Now I have a seat.",
+        "Otávio has no seat. Zilda has no seat either, and has her bag.",
+        "That isn't good for her."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that there's room for the bag here with you.",
+          "answers": [
+            "Tem lugar para a bolsa aqui comigo.",
+            "Tem lugar para a bolsa aqui.",
+            "Aqui comigo tem lugar para a bolsa."
+          ],
+          "to": "bag"
+        },
+        {
+          "english": "Tell her that the seat is hers.",
+          "answers": [
+            "O lugar é seu.",
+            "Senhora, o lugar é seu.",
+            "O lugar é da senhora."
+          ],
+          "to": "seatm"
+        },
+        {
+          "english": "Tell her that there are no more seats.",
+          "answers": [
+            "Não tem mais lugar."
+          ],
+          "to": "bad"
+        }
+      ]
+    },
+    {
+      "id": "bag",
+      "text": [
+        "— Tem? Quero, sim!",
+        "Agora a bolsa vai aqui comigo.",
+        "— Assim, sim!",
+        "E agora, sem a bolsa, ela vai falar com o Otávio.",
+        "— O senhor está sempre no meu ônibus, não é?",
+        "— Sempre. E a senhora também!"
+      ],
+      "english": [
+        "“Is there? Yes, I'd like that!”",
+        "Now the bag rides here with me.",
+        "“That's more like it!”",
+        "And now, without the bag, she goes to talk to Otávio.",
+        "“You're always on my bus, sir, aren't you?”",
+        "“Always. And so are you, ma'am!”"
+      ]
+    },
+    {
+      "id": "bad",
+      "text": [
+        "— Eu sei, eu sei.",
+        "Mas e o Otávio?",
+        "— Você tem lugar, e a senhora, com a bolsa, não tem? Isso não!",
+        "É, eu sei. Mas o lugar é meu."
+      ],
+      "english": [
+        "“I know, I know.”",
+        "But what about Otávio?",
+        "“You have a seat, and the lady, with her bag, doesn't? No way!”",
+        "Yes, I know. But the seat is mine."
+      ]
+    },
+    {
+      "id": "seatm",
+      "text": [
+        "— Meu? E o senhor?",
+        "— Não, não. Por favor, senhora!",
+        "— Então está bem!",
+        "Agora a Zilda tem um lugar, com a bolsa e tudo.",
+        "O Otávio está sem lugar, e eu também. Mas tudo bem!"
+      ],
+      "english": [
+        "“Mine? And you, sir?”",
+        "“No, no. Please, ma'am!”",
+        "“All right, then!”",
+        "Now Zilda has a seat, with the bag and everything.",
+        "Otávio has no seat, and neither do I. But that's fine!"
+      ]
+    },
+    {
+      "id": "ositsc",
+      "text": [
+        "— Do senhor? Então está bem.",
+        "E lá vai ele.",
+        "— Está bem, está bem. O lugar é meu!",
+        "Agora o Otávio tem um lugar, e a Zilda está aqui com ele.",
+        "— Senhora, tem lugar para a bolsa aqui comigo.",
+        "— Tem? Quero, sim!"
+      ],
+      "english": [
+        "“The gentleman's? OK, then.”",
+        "And off he goes.",
+        "“All right, all right. The seat is mine!”",
+        "Now Otávio has a seat, and Zilda is here with him.",
+        "“Ma'am, there's room for the bag here with me.”",
+        "“Is there? Yes, I'd like that!”"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "language": "kor",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "내 열쇠 어디 있어?",
+  "title_english": "Where's My Key?",
+  "genre": "everyday",
+  "names": [
+    "민지"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "열쇠"
+      ],
+      "english": "key"
+    },
+    {
+      "forms": [
+        "나가",
+        "나가요",
+        "나갈게",
+        "나가야",
+        "나가잖아",
+        "나갔지"
+      ],
+      "english": "go out"
+    },
+    {
+      "forms": [
+        "가방"
+      ],
+      "english": "bag"
+    },
+    {
+      "forms": [
+        "문"
+      ],
+      "english": "door"
+    },
+    {
+      "forms": [
+        "앞에"
+      ],
+      "english": "in front of"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "나는 지금 나가야 해요. 그리고 민지도 오늘 나가요. 그럼 집에는 아무도 없어요.",
+        "하지만 내 열쇠가 없어요! 내 가방에도 없어요.",
+        "“민지야, 내 열쇠 어디 있어?”",
+        "“네 열쇠? 네 가방에 있어!”"
+      ],
+      "english": [
+        "I have to go out now. And Minji's going out today too. Then there'll be nobody at home.",
+        "But my key's not here! It's not in my bag either.",
+        "“Minji, where's my key?”",
+        "“Your key? It's in your bag!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her it's not in your bag.",
+          "answers": [
+            "내 가방에 없어.",
+            "내 가방에는 없어.",
+            "아니, 내 가방에 없어."
+          ],
+          "to": "notmine"
+        },
+        {
+          "english": "Ask her if it's in her bag.",
+          "answers": [
+            "네 가방에 있어?",
+            "그럼 네 가방에 있어?",
+            "내 열쇠가 네 가방에 있어?"
+          ],
+          "to": "herbag"
+        }
+      ]
+    },
+    {
+      "id": "notmine",
+      "text": [
+        "“없어? 그럼 내 가방에… 아, 네 열쇠 여기 있어! 자!”",
+        "하지만 이건 내 열쇠가 아니고 민지 열쇠예요."
+      ],
+      "english": [
+        "“It's not? Then in my bag… Oh, here's your key! Here you go!”",
+        "But this isn't my key, it's Minji's key."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's hers.",
+          "answers": [
+            "그건 네 거야.",
+            "이건 네 거야.",
+            "그건 네 열쇠야."
+          ],
+          "to": "bagkey"
+        },
+        {
+          "english": "Tell her you're going out now.",
+          "answers": [
+            "이제 나갈게.",
+            "나 이제 나갈게.",
+            "지금 나갈게."
+          ],
+          "to": "trap"
+        }
+      ]
+    },
+    {
+      "id": "herbag",
+      "text": [
+        "“내 가방에? 아, 네 열쇠 여기 있어! 자!”",
+        "하지만 이건 내 열쇠가 아니고 민지 열쇠예요."
+      ],
+      "english": [
+        "“In my bag? Oh, here's your key! Here you go!”",
+        "But this isn't my key, it's Minji's key."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's hers.",
+          "answers": [
+            "그건 네 거야.",
+            "이건 네 거야.",
+            "그건 네 열쇠야."
+          ],
+          "to": "bagkey"
+        },
+        {
+          "english": "Tell her you're going out now.",
+          "answers": [
+            "이제 나갈게.",
+            "나 이제 나갈게.",
+            "지금 나갈게."
+          ],
+          "to": "trap"
+        }
+      ]
+    },
+    {
+      "id": "bagkey",
+      "text": [
+        "“아, 그래! 이건 내 거야. 그럼 이건? 이건 네 거야!”",
+        "“아니, 그건 가방 열쇠야.”",
+        "“그래? 그럼 그냥 나가!”",
+        "“안 돼. 너도 오늘 나가잖아. 그럼 집에 아무도 없어.”"
+      ],
+      "english": [
+        "“Oh, right! This is mine. Then what about this one? This one's yours!”",
+        "“No, that's the key to a bag.”",
+        "“Is it? Then just go out!”",
+        "“I can't. You're going out today too. Then there's nobody at home.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that her key is yours today.",
+          "answers": [
+            "오늘은 네 열쇠가 내 거야.",
+            "네 열쇠는 오늘 내 거야.",
+            "네 열쇠가 오늘은 내 거야."
+          ],
+          "to": "andme"
+        },
+        {
+          "english": "Tell her to stay at home.",
+          "answers": [
+            "너는 집에 있어.",
+            "네가 집에 있어.",
+            "그럼 너는 집에 있어."
+          ],
+          "to": "stays"
+        },
+        {
+          "english": "Tell her you're not going out today.",
+          "answers": [
+            "오늘은 안 나갈게.",
+            "나 오늘 안 나가.",
+            "나는 오늘 안 나갈게."
+          ],
+          "to": "both_in"
+        }
+      ]
+    },
+    {
+      "id": "andme",
+      "text": [
+        "“내 열쇠가? 그럼 나는? 나도 오늘 나가!”"
+      ],
+      "english": [
+        "“My key? What about me, then? I'm going out today too!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to stay at home.",
+          "answers": [
+            "너는 집에 있어.",
+            "네가 집에 있어.",
+            "그럼 너는 집에 있어."
+          ],
+          "to": "stays"
+        },
+        {
+          "english": "Tell her to just go out anyway.",
+          "answers": [
+            "너는 그냥 나가.",
+            "그럼 너는 그냥 나가."
+          ],
+          "to": "swap"
+        }
+      ]
+    },
+    {
+      "id": "trap",
+      "text": [
+        "“그래! 아니, 안 돼! 그건 내 거야! 나도 오늘 나가!”",
+        "“그래, 자. 그럼 내 열쇠는 어디 있어?”",
+        "“네 열쇠는 여기 없어. 그냥 나가!”"
+      ],
+      "english": [
+        "“OK! No, you can't! That one's mine! I'm going out today too!”",
+        "“OK, here. Then where's my key?”",
+        "“Your key isn't here. Just go out!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to stay at home.",
+          "answers": [
+            "너는 집에 있어.",
+            "네가 집에 있어.",
+            "그럼 너는 집에 있어."
+          ],
+          "to": "stays"
+        },
+        {
+          "english": "Tell her you'll just go out.",
+          "answers": [
+            "그냥 나갈게.",
+            "나 그냥 나갈게.",
+            "나는 그냥 나갈게."
+          ],
+          "to": "without"
+        },
+        {
+          "english": "Tell her you're not going out today.",
+          "answers": [
+            "오늘은 안 나갈게.",
+            "나 오늘 안 나가.",
+            "나는 오늘 안 나갈게."
+          ],
+          "to": "both_in"
+        }
+      ]
+    },
+    {
+      "id": "without",
+      "text": [
+        "나는 그냥 나가요. 그리고… 문에 열쇠가 있어요! 내 열쇠예요!",
+        "“민지야! 내 열쇠가 문에 있어!”",
+        "“정말? 그럼 이제 나가! 빨리!”",
+        "이제 나도 열쇠가 있어요."
+      ],
+      "english": [
+        "I just go out. And… there's a key in the door! It's my key!",
+        "“Minji! My key's in the door!”",
+        "“Really? Then go out now! Quickly!”",
+        "Now I have a key too."
+      ]
+    },
+    {
+      "id": "stays",
+      "text": [
+        "“그래, 나는 오늘 안 나가도 괜찮아. 하지만 너는 지금 나가야 해!”",
+        "이제 집에 민지가 있어요. 그래서 열쇠가 없어도 괜찮아요. 나는 빨리 나가요. 민지는 문 앞에 있어요.",
+        "“야! 여기 또 열쇠가 있어! 문에 있어!”",
+        "“민지야, 그건 또 뭐야?”",
+        "“네 거야! 이건 진짜 네 거야! 그럼 나도 나갈게!”"
+      ],
+      "english": [
+        "“OK, I don't have to go out today. But you have to go out now!”",
+        "Now Minji's at home. So it's OK not to have a key. I hurry out. Minji is at the door.",
+        "“Hey! Here's another key! It's in the door!”",
+        "“Minji, what's that one now?”",
+        "“It's yours! This one really is yours! Then I'll go out too!”"
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "“그냥? 내 열쇠는?”",
+        "“네 열쇠는 오늘 내 거야. 자, 빨리 나가!”",
+        "우리는 이제 나가요. 그리고… 문에 열쇠가 있어요! 내 열쇠예요!",
+        "“민지야, 이제 이건 다시 네 거야.”",
+        "“그래, 내 열쇠! 이제 너도 나도 열쇠가 있어!”"
+      ],
+      "english": [
+        "“Just like that? What about my key?”",
+        "“Your key's mine today. Come on, out, quickly!”",
+        "We go out now. And… there's a key in the door! It's my key!",
+        "“Minji, now this one's yours again.”",
+        "“Yes, my key! Now we both have a key!”"
+      ]
+    },
+    {
+      "id": "both_in",
+      "text": [
+        "“그래? 그럼 나는 이제 나갈게!”",
+        "민지는 아주 빨리 나가요. 나는 못 나가요. 오늘은 계속 집에 있어요.",
+        "아, 또 민지예요!",
+        "“야, 네 열쇠 여기 있어! 문에 있어!”",
+        "“문에? 그럼 나는 오늘 왜 못 나갔지…”"
+      ],
+      "english": [
+        "“Oh? Then I'm going out now!”",
+        "Minji goes out in a big hurry. I can't go out. I stay at home all day.",
+        "Oh, it's Minji again!",
+        "“Hey, your key's here! It's in the door!”",
+        "“In the door? Then why couldn't I go out today…”"
+      ]
+    }
+  ]
+}

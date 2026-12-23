@@ -1,0 +1,540 @@
+{
+  "language": "zho-hans",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "你要走了",
+  "title_english": "You're Leaving",
+  "genre": "drama",
+  "names": [
+    "思远",
+    "成都"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "搬",
+        "搬走",
+        "搬回"
+      ],
+      "english": "to move (搬走: move away; 搬回: move back)"
+    },
+    {
+      "forms": [
+        "舍不得"
+      ],
+      "english": "can't bear to part with, to hate to leave"
+    },
+    {
+      "forms": [
+        "生气"
+      ],
+      "english": "to be angry"
+    },
+    {
+      "forms": [
+        "早上",
+        "第二天"
+      ],
+      "english": "morning (第二天早上: the next morning)"
+    },
+    {
+      "forms": [
+        "纸条",
+        "留了张纸条"
+      ],
+      "english": "note (留了张纸条: left a note)"
+    },
+    {
+      "forms": [
+        "上班"
+      ],
+      "english": "to go to work, to be at work"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "思远是我最好的朋友，我们住在一起。",
+        "今天有个朋友问我：“思远明天早上就要搬走了，他要搬回成都，不回来了。你知道吗？”",
+        "我不知道。思远什么都没告诉我。",
+        "我回家的时候，思远已经做了很多吃的。",
+        "“你回来了！”他说，“快来吃吧！”"
+      ],
+      "english": [
+        "Siyuan is my best friend, and we live together.",
+        "Today a friend asked me, “Siyuan is moving out tomorrow morning. He's moving back to Chengdu, for good. Did you know?”",
+        "I didn't know. Siyuan hasn't told me anything.",
+        "When I get home, Siyuan has already made a lot of food.",
+        "“You're back!” he says. “Come and eat!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he's moving away.",
+          "answers": [
+            "你要搬走吗？",
+            "你是不是要搬走？",
+            "你要搬回成都吗？"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Ask him why he made so much.",
+          "answers": [
+            "你为什么做了这么多？",
+            "怎么做了这么多？",
+            "为什么做这么多吃的？"
+          ],
+          "to": "food"
+        },
+        {
+          "english": "Tell him you don't want to eat.",
+          "answers": [
+            "我不想吃。",
+            "我不吃。",
+            "我现在不想吃。"
+          ],
+          "to": "cold"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "text": [
+        "“今天我想跟你一起多吃一点，多说说话，”思远说，“这些都是你喜欢吃的。”",
+        "他还是没说他要走。"
+      ],
+      "english": [
+        "“Today I want us to eat a lot and talk a lot together,” says Siyuan. “These are all things you like.”",
+        "He still hasn't said that he's leaving."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he has something to tell you.",
+          "answers": [
+            "你有什么事要告诉我吗？",
+            "你是不是有什么事要告诉我？",
+            "你有什么要告诉我的吗？"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Tell him OK, let's eat.",
+          "answers": [
+            "好，我们吃吧。",
+            "好，吃吧。",
+            "那我们吃吧。"
+          ],
+          "to": "eat"
+        }
+      ]
+    },
+    {
+      "id": "cold",
+      "text": [
+        "“怎么了？”思远问，“你生气了？”"
+      ],
+      "english": [
+        "“What's wrong?” asks Siyuan. “Are you angry?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he's moving away.",
+          "answers": [
+            "你要搬走吗？",
+            "你是不是要搬走？",
+            "你要搬回成都吗？"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell him you're not angry, and to eat with you.",
+          "answers": [
+            "我没生气，我们吃吧。",
+            "没有，我们吃吧。",
+            "我没有生气，一起吃吧。"
+          ],
+          "to": "eat"
+        }
+      ]
+    },
+    {
+      "id": "eat",
+      "text": [
+        "我跟他一起吃了一点。我们说了工作的事，也说了朋友的事。",
+        "他没说成都的事，我也没问。",
+        "“明天你还要上班，”思远说，“你先去睡吧。”"
+      ],
+      "english": [
+        "I eat a little with him. We talk about work, and about our friends.",
+        "He doesn't say anything about Chengdu, and I don't ask.",
+        "“You have work tomorrow,” says Siyuan. “Go on to bed.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he's moving away.",
+          "answers": [
+            "你要搬走吗？",
+            "你是不是要搬走？",
+            "你要搬回成都吗？"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell him OK, you're going to bed.",
+          "answers": [
+            "好，我去睡了。",
+            "好，那我去睡了。",
+            "我去睡了。"
+          ],
+          "to": "silent"
+        }
+      ]
+    },
+    {
+      "id": "silent",
+      "text": [
+        "第二天早上，思远已经走了，他的东西也不在了。",
+        "他给我留了张纸条：“我搬回成都了，不回来了。我一直想告诉你，可是我不想让你生气。对不起。”",
+        "他到了成都，我打电话跟他说：“你要走，我已经知道了。可是我也不知道怎么跟你说。”",
+        "“对不起，”思远说，“我妈妈一个人在这里，她需要我。你快来看我吧。”"
+      ],
+      "english": [
+        "The next morning, Siyuan has already left. His things are gone too.",
+        "He has left me a note: “I've moved back to Chengdu, for good. I kept wanting to tell you, but I didn't want to make you angry. I'm sorry.”",
+        "When he gets to Chengdu, I phone him and say, “I already knew you were leaving. But I didn't know how to say it to you either.”",
+        "“I'm sorry,” says Siyuan. “My mom is alone here, and she needs me. Come and see me soon.”"
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "“谁告诉你的？”思远问。",
+        "“一个朋友。”",
+        "“对不起，”他说，“明天早上我就搬回成都，不回来了。我一直想告诉你，可是我不想让你生气。”"
+      ],
+      "english": [
+        "“Who told you?” asks Siyuan.",
+        "“A friend.”",
+        "“I'm sorry,” he says. “I'm moving back to Chengdu tomorrow morning, for good. I kept wanting to tell you, but I didn't want to make you angry.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're very angry.",
+          "answers": [
+            "我很生气。",
+            "我真的很生气。",
+            "我现在很生气。"
+          ],
+          "to": "angry"
+        },
+        {
+          "english": "Ask him why he wants to leave.",
+          "answers": [
+            "你为什么要走？",
+            "你为什么要搬走？",
+            "你为什么想走？"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "“有，”思远说，“明天早上我就搬回成都，不回来了。”",
+        "“我知道，”我说，“今天有个朋友告诉我了。”",
+        "“对不起，”他说，“我一直想告诉你，可是我不想让你生气。”"
+      ],
+      "english": [
+        "“Yes,” says Siyuan. “I'm moving back to Chengdu tomorrow morning, for good.”",
+        "“I know,” I say. “A friend told me today.”",
+        "“I'm sorry,” he says. “I kept wanting to tell you, but I didn't want to make you angry.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're very angry.",
+          "answers": [
+            "我很生气。",
+            "我真的很生气。",
+            "我现在很生气。"
+          ],
+          "to": "angry"
+        },
+        {
+          "english": "Ask him why he wants to leave.",
+          "answers": [
+            "你为什么要走？",
+            "你为什么要搬走？",
+            "你为什么想走？"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "angry",
+      "text": [
+        "“你是我最好的朋友，”我说，“可是你要走，是别人告诉我的！”",
+        "“你说得对，”思远说，“真的对不起。”"
+      ],
+      "english": [
+        "“You're my best friend,” I say, “but I had to hear from somebody else that you're leaving!”",
+        "“You're right,” says Siyuan. “I'm really sorry.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he wants to leave.",
+          "answers": [
+            "你为什么要走？",
+            "你为什么要搬走？",
+            "你为什么想走？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him you don't want to talk to him.",
+          "answers": [
+            "我不想跟你说话。",
+            "我不想跟你说话了。",
+            "我现在不想跟你说话。"
+          ],
+          "to": "bad"
+        }
+      ]
+    },
+    {
+      "id": "bad",
+      "text": [
+        "我没看他，自己去睡了。",
+        "第二天早上，我出来的时候，思远已经走了。他给我做了吃的，还留了张纸条：“别生气了，快吃吧。”",
+        "我一个人吃着他做的东西。",
+        "其实我已经不生气了，我只是舍不得他。可是我没告诉他，也没问他为什么要走。"
+      ],
+      "english": [
+        "I don't look at him. I go off to bed.",
+        "The next morning, when I come out, Siyuan has already left. He's made me something to eat, and left a note: “Don't be angry anymore. Eat up.”",
+        "I eat what he made, all by myself.",
+        "Actually, I'm not angry anymore. I just hated to see him go. But I didn't tell him, and I didn't ask why he was leaving."
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“我妈妈一个人在成都，她需要我，”思远说，“我也不喜欢这里的工作。这里我什么都不喜欢，就是舍不得你。”"
+      ],
+      "english": [
+        "“My mom is alone in Chengdu, and she needs me,” says Siyuan. “I don't like my job here, either. There's nothing I like here. It's only you I hate to leave.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him not to leave.",
+          "answers": [
+            "你别走。",
+            "别走。",
+            "你不要走。"
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Tell him he should go home.",
+          "answers": [
+            "你应该回家。",
+            "你应该回去。",
+            "你应该回成都。"
+          ],
+          "to": "right"
+        },
+        {
+          "english": "Tell him you'll go with him.",
+          "answers": [
+            "我跟你一起去。",
+            "我跟你去。",
+            "那我跟你一起去。"
+          ],
+          "to": "along"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "“我也想过不走，”思远说，“可是我妈妈只有我一个孩子。我得回去。”",
+        "“可是今晚我还在这里，”他说，“我们做什么？”"
+      ],
+      "english": [
+        "“I've thought about not leaving,” says Siyuan. “But I'm my mom's only child. I have to go back.”",
+        "“But I'm still here tonight,” he says. “What shall we do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll help him with his things.",
+          "answers": [
+            "我帮你拿东西吧。",
+            "我帮你搬东西。",
+            "我帮你搬吧。"
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Tell him you two shouldn't sleep tonight.",
+          "answers": [
+            "今晚我们别睡了。",
+            "今晚我们不睡了。",
+            "我们今晚别睡了。"
+          ],
+          "to": "night"
+        }
+      ]
+    },
+    {
+      "id": "right",
+      "text": [
+        "“你真的这么想？”思远问。",
+        "“真的，”我说，“我也舍不得你，可是你妈妈需要你。”",
+        "“谢谢你，”他说，“那今晚我们做什么？”"
+      ],
+      "english": [
+        "“Do you really think so?” asks Siyuan.",
+        "“Really,” I say. “I hate to see you go too, but your mom needs you.”",
+        "“Thank you,” he says. “So what shall we do tonight?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll help him with his things.",
+          "answers": [
+            "我帮你拿东西吧。",
+            "我帮你搬东西。",
+            "我帮你搬吧。"
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Tell him you two shouldn't sleep tonight.",
+          "answers": [
+            "今晚我们别睡了。",
+            "今晚我们不睡了。",
+            "我们今晚别睡了。"
+          ],
+          "to": "night"
+        }
+      ]
+    },
+    {
+      "id": "along",
+      "text": [
+        "“真的？”思远说，“可是你喜欢这里，也喜欢你的工作。你是想去成都，还是只是舍不得我？”"
+      ],
+      "english": [
+        "“Really?” says Siyuan. “But you like it here, and you like your job. Do you want to go to Chengdu, or do you just hate to see me go?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you really want to go to Chengdu.",
+          "answers": [
+            "我真的想去成都。",
+            "我想去成都。",
+            "我真的很想去成都。"
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Tell him you just hate to see him go.",
+          "answers": [
+            "我只是舍不得你。",
+            "我就是舍不得你。"
+          ],
+          "to": "cant"
+        }
+      ]
+    },
+    {
+      "id": "cant",
+      "text": [
+        "“我知道，”思远说，“我也舍不得你。可是你应该做你喜欢的工作。”",
+        "他看着我。“那今晚我们做什么？”"
+      ],
+      "english": [
+        "“I know,” says Siyuan. “I hate to leave you too. But you should do the job you like.”",
+        "He looks at me. “So what shall we do tonight?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll help him with his things.",
+          "answers": [
+            "我帮你拿东西吧。",
+            "我帮你搬东西。",
+            "我帮你搬吧。"
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Tell him you two shouldn't sleep tonight.",
+          "answers": [
+            "今晚我们别睡了。",
+            "今晚我们不睡了。",
+            "我们今晚别睡了。"
+          ],
+          "to": "night"
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "text": [
+        "思远有很多东西，我们一起拿。",
+        "“这些你不拿走吗？”我问。",
+        "“不拿，”他说，“你来成都看我的时候，再帮我拿来。这样你就一定会来！”",
+        "第二天早上，车来了，我们一起把他的东西搬上车。",
+        "“我什么时候去？”我问。",
+        "“什么时候都可以，”思远说，“只要你来。”"
+      ],
+      "english": [
+        "Siyuan has a lot of things, and we carry them together.",
+        "“Aren't you taking these?” I ask.",
+        "“No,” he says. “Bring them for me when you come to see me in Chengdu. That way you're sure to come!”",
+        "The next morning the car comes, and together we load his things into it.",
+        "“When should I come?” I ask.",
+        "“Any time,” says Siyuan, “as long as you come.”"
+      ]
+    },
+    {
+      "id": "night",
+      "text": [
+        "我们没有睡，一直吃东西，说话。",
+        "“你还记得吗？”思远说，“我们开始住在一起的时候，你很不喜欢我。”",
+        "“因为你总是吃我买的东西！”",
+        "“所以今天我做了这么多，都是给你的！”",
+        "第二天早上，思远走了。他到了成都，就打电话问我：“我做的东西，你都吃了吗？”",
+        "“还没有，”我说，“太多了，我一个人吃不了。”",
+        "“那你快来成都，”他说，“我们再一起吃。”"
+      ],
+      "english": [
+        "We don't sleep. We just keep eating and talking.",
+        "“Do you remember?” says Siyuan. “When we started living together, you didn't like me at all.”",
+        "“Because you were always eating the food I bought!”",
+        "“That's why I made so much today. It's all for you!”",
+        "The next morning, Siyuan leaves. As soon as he gets to Chengdu, he phones and asks me, “Did you eat everything I made?”",
+        "“Not yet,” I say. “There's too much. I can't eat it all by myself.”",
+        "“Then come to Chengdu soon,” he says, “and we'll eat together again.”"
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "“那太好了！”思远说，“我妈妈一定会喜欢你的。”",
+        "第二天早上，他先走了。我还有工作，也还有很多东西要搬。",
+        "现在，思远总是打电话问我：“你什么时候来？我妈妈也一直在问呢。”",
+        "今天我告诉他：“明天就来！这里的工作，我已经不做了。”",
+        "“太好了，”他说，“我现在就去告诉她！”"
+      ],
+      "english": [
+        "“That's great, then!” says Siyuan. “My mom is sure to like you.”",
+        "The next morning, he leaves first. I still have my job, and a lot of things to move.",
+        "Now Siyuan is always phoning me and asking, “When are you coming? My mom keeps asking too.”",
+        "Today I tell him, “Tomorrow! I've already left my job here.”",
+        "“Great,” he says. “I'll go and tell her right now!”"
+      ]
+    }
+  ]
+}

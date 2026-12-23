@@ -1,0 +1,290 @@
+{
+  "language": "por",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "O de sempre",
+  "title_english": "The Usual",
+  "genre": "everyday",
+  "names": [
+    "Wagner"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "padaria"
+      ],
+      "english": "bakery"
+    },
+    {
+      "forms": [
+        "pão de queijo"
+      ],
+      "english": "cheese bread (a small, warm cheese roll)"
+    },
+    {
+      "forms": [
+        "café"
+      ],
+      "english": "coffee"
+    },
+    {
+      "forms": [
+        "bolo"
+      ],
+      "english": "cake"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Aqui é a padaria do Wagner. Comigo é sempre assim: um café e um pão de queijo.",
+        "Mas hoje eu quero bolo!",
+        "— Aqui está o de sempre! Um café e um pão de queijo!"
+      ],
+      "english": [
+        "This is Wagner's bakery. With me it's always like this: a coffee and a cheese bread.",
+        "But today I want cake!",
+        "“Here's the usual! A coffee and a cheese bread!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that today you want cake.",
+          "answers": [
+            "Hoje eu quero bolo.",
+            "Hoje eu quero bolo, Wagner."
+          ],
+          "to": "cake"
+        },
+        {
+          "english": "Ask him if there's cake today.",
+          "answers": [
+            "Tem bolo hoje?",
+            "Hoje tem bolo?"
+          ],
+          "to": "what"
+        },
+        {
+          "english": "Tell him yes, the usual.",
+          "answers": [
+            "Sim, o de sempre.",
+            "É, o de sempre.",
+            "Isso, o de sempre."
+          ],
+          "to": "usual"
+        }
+      ]
+    },
+    {
+      "id": "cake",
+      "text": [
+        "— Bolo? Mas com você é sempre pão de queijo! Não é bom?"
+      ],
+      "english": [
+        "“Cake? But with you it's always cheese bread! Isn't it good?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's good, but today you want cake.",
+          "answers": [
+            "É bom, sim, mas hoje eu quero bolo.",
+            "É bom, mas hoje eu quero bolo."
+          ],
+          "to": "relief"
+        },
+        {
+          "english": "Tell him that you want the cheese bread and the cake.",
+          "answers": [
+            "Eu quero o pão de queijo e o bolo.",
+            "Eu quero pão de queijo e bolo."
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": [
+        "— Tem, sim. Mas você nunca quer bolo!"
+      ],
+      "english": [
+        "“Yes, there is. But you never want cake!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that today you do want cake.",
+          "answers": [
+            "Hoje eu quero, sim!",
+            "Mas hoje eu quero bolo!",
+            "Hoje eu quero bolo, sim."
+          ],
+          "to": "relief"
+        },
+        {
+          "english": "Tell him that you want the cheese bread and the cake.",
+          "answers": [
+            "Eu quero o pão de queijo e o bolo.",
+            "Eu quero pão de queijo e bolo."
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "usual",
+      "text": [
+        "— É sempre isso que você quer!",
+        "Mas lá está o bolo! E hoje eu quero bolo!",
+        "— É só isso?"
+      ],
+      "english": [
+        "“That's always what you want!”",
+        "But there's the cake! And today I want cake!",
+        "“Is that all?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, you want cake too.",
+          "answers": [
+            "Não, eu quero bolo também.",
+            "Não. Eu quero bolo também."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell him yes, that's all.",
+          "answers": [
+            "Sim, é só isso.",
+            "É, é só isso.",
+            "É só isso."
+          ],
+          "to": "shy"
+        }
+      ]
+    },
+    {
+      "id": "relief",
+      "text": [
+        "— Aqui está o bolo! Mas e o pão de queijo? Para quem é?"
+      ],
+      "english": [
+        "“Here's the cake! But what about the cheese bread? Who's it for?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's for him.",
+          "answers": [
+            "É para você, Wagner.",
+            "É para você!",
+            "O pão de queijo é para você."
+          ],
+          "to": "wagner"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "Não sei.",
+            "Eu não sei."
+          ],
+          "to": "who"
+        }
+      ]
+    },
+    {
+      "id": "wagner",
+      "text": [
+        "— Mas comigo é sempre bolo! Nunca é pão de queijo!",
+        "— Você tem uma padaria e nunca quer pão de queijo? Por favor, Wagner, só hoje!",
+        "E hoje ele quer, sim!",
+        "— É bom! Agora eu sei por que você sempre quer um!"
+      ],
+      "english": [
+        "“But with me it's always cake! It's never cheese bread!”",
+        "“You have a bakery and you never want cheese bread? Please, Wagner, just today!”",
+        "And today he does!",
+        "“It's good! Now I know why you always want one!”"
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "Tem mais alguém na padaria.",
+        "— Quem quer um pão de queijo?",
+        "— Eu quero, Wagner! Comigo é sempre bolo, mas hoje não!",
+        "Hoje não sou só eu!"
+      ],
+      "english": [
+        "There's someone else in the bakery.",
+        "“Who wants a cheese bread?”",
+        "“I do, Wagner! With me it's always cake, but not today!”",
+        "Today it's not just me!"
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "— Tudo isso? Agora o de sempre é isso: um café, um pão de queijo e bolo?"
+      ],
+      "english": [
+        "“All that? Is this the usual now: a coffee, a cheese bread and cake?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, now that's the usual.",
+          "answers": [
+            "Sim, agora o de sempre é isso.",
+            "Sim, agora é isso.",
+            "É, agora é isso."
+          ],
+          "to": "always"
+        },
+        {
+          "english": "Tell him no, it's only today.",
+          "answers": [
+            "Não, é só hoje.",
+            "Não, só hoje.",
+            "É só hoje, Wagner."
+          ],
+          "to": "today"
+        }
+      ]
+    },
+    {
+      "id": "shy",
+      "text": [
+        "O café é bom, e o pão de queijo também.",
+        "Mas o que eu quero ainda está lá: o bolo!"
+      ],
+      "english": [
+        "The coffee is good, and so is the cheese bread.",
+        "But what I want is still over there: the cake!"
+      ]
+    },
+    {
+      "id": "always",
+      "text": [
+        "— É muito, não é?",
+        "— É, sim, Wagner. Mas é assim que eu quero!",
+        "— Amanhã tem bolo para você também!"
+      ],
+      "english": [
+        "“That's a lot, isn't it?”",
+        "“Yes, it is, Wagner. But that's how I want it!”",
+        "“There'll be cake for you tomorrow too!”"
+      ]
+    },
+    {
+      "id": "today",
+      "text": [
+        "— Só hoje? E amanhã? Um café e um pão de queijo?",
+        "— Amanhã, o de sempre. Mas hoje eu quero bolo também!",
+        "— Na padaria do Wagner, tudo é bom!"
+      ],
+      "english": [
+        "“Only today? And tomorrow? A coffee and a cheese bread?”",
+        "“Tomorrow, the usual. But today I want cake too!”",
+        "“At Wagner's bakery, everything is good!”"
+      ]
+    }
+  ]
+}

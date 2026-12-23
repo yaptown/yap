@@ -1,0 +1,388 @@
+{
+  "language": "deu",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "Die Stimme im Keller",
+  "title_english": "The Voice in the Cellar",
+  "genre": "horror",
+  "names": [],
+  "extra_words": [
+    {
+      "forms": [
+        "Stimme"
+      ],
+      "english": "voice"
+    },
+    {
+      "forms": [
+        "Keller"
+      ],
+      "english": "cellar"
+    },
+    {
+      "forms": [
+        "sagt",
+        "sage",
+        "sag"
+      ],
+      "english": "says"
+    },
+    {
+      "forms": [
+        "klingen"
+      ],
+      "english": "to sound"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ich bin mit Papa zu Hause, und wir essen gerade. Mama ist noch nicht da. Sie kommt später.",
+        "Dann kommt eine Stimme aus dem Keller.",
+        "„Komm in den Keller!“, sagt die Stimme. „Ich brauche dich hier.“",
+        "Das ist die Stimme von Papa! Aber Papa ist doch hier bei mir."
+      ],
+      "english": [
+        "I'm at home with Dad, and we're eating. Mom isn't here yet. She's coming later.",
+        "Then a voice comes from the cellar.",
+        "“Come to the cellar!” says the voice. “I need you here.”",
+        "That's Dad's voice! But Dad is here with me."
+      ],
+      "choices": [
+        {
+          "english": "Ask Dad who that is.",
+          "answers": [
+            "Papa, wer ist das?",
+            "Wer ist das, Papa?",
+            "Wer ist das?"
+          ],
+          "to": "explain"
+        },
+        {
+          "english": "Say that you're going to the cellar.",
+          "answers": [
+            "Ich gehe in den Keller.",
+            "Ich gehe jetzt in den Keller."
+          ],
+          "to": "stop"
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "text": [
+        "„Das bin nicht ich“, sagt Papa. „Da ist etwas im Keller. Es kann so klingen wie ich, und es kann auch so klingen wie Mama. Mein Vater hat es auch schon gehört.“",
+        "„Und was will es?“, sage ich.",
+        "„Es will zu uns. Aber es kann nur aus dem Keller kommen, wenn wir zu jemand ‚Komm!‘ sagen. Also sag das jetzt zu niemand, auch nicht zu mir oder zu Mama! Dann kommt es auch.“",
+        "„Und wir gehen jetzt nicht in den Keller. Wer jetzt in den Keller geht, kommt nicht mehr zurück.“"
+      ],
+      "english": [
+        "“That isn't me,” says Dad. “There's something in the cellar. It can sound like me, and it can sound like Mom too. My father heard it too.”",
+        "“And what does it want?” I say.",
+        "“It wants to get to us. But it can only come out of the cellar if we say ‘Come!’ to someone. So don't say that to anyone now, not even to me or to Mom! Then it will come too.”",
+        "“And we're not going to the cellar now. Whoever goes to the cellar now doesn't come back.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to stay here with him.",
+          "answers": [
+            "Ich will hier bei dir bleiben.",
+            "Ich will bei dir bleiben.",
+            "Ich möchte bei dir bleiben."
+          ],
+          "to": "voice"
+        },
+        {
+          "english": "Ask him what his father did.",
+          "answers": [
+            "Was hat dein Vater gemacht?",
+            "Und was hat dein Vater gemacht?"
+          ],
+          "to": "grandpa"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "„Nein!“, sagt Papa. „Wer jetzt in den Keller geht, kommt nicht mehr zurück! Das bin nicht ich. Da ist etwas im Keller. Es kann so klingen wie ich, und es kann auch so klingen wie Mama. Mein Vater hat es auch schon gehört.“",
+        "„Und was will es?“, sage ich.",
+        "„Es will zu uns. Aber es kann nur aus dem Keller kommen, wenn wir zu jemand ‚Komm!‘ sagen. Also sag das jetzt zu niemand, auch nicht zu mir oder zu Mama! Dann kommt es auch.“"
+      ],
+      "english": [
+        "“No!” says Dad. “Whoever goes to the cellar now doesn't come back! That isn't me. There's something in the cellar. It can sound like me, and it can sound like Mom too. My father heard it too.”",
+        "“And what does it want?” I say.",
+        "“It wants to get to us. But it can only come out of the cellar if we say ‘Come!’ to someone. So don't say that to anyone now, not even to me or to Mom! Then it will come too.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to stay here with him.",
+          "answers": [
+            "Ich will hier bei dir bleiben.",
+            "Ich will bei dir bleiben.",
+            "Ich möchte bei dir bleiben."
+          ],
+          "to": "voice"
+        },
+        {
+          "english": "Ask him what his father did.",
+          "answers": [
+            "Was hat dein Vater gemacht?",
+            "Und was hat dein Vater gemacht?"
+          ],
+          "to": "grandpa"
+        }
+      ]
+    },
+    {
+      "id": "grandpa",
+      "text": [
+        "„Er hat immer nur ‚Nein!‘ gesagt“, sagt Papa. „Und dann hat die Stimme nichts mehr gesagt.“",
+        "Jetzt ist die Stimme wieder da.",
+        "„Ich bin hier so allein“, sagt sie. Es ist immer noch die Stimme von Papa. „Kann ich zu euch kommen? Oder willst du zu mir? Ich habe hier etwas für dich.“"
+      ],
+      "english": [
+        "“He only ever said ‘No!’” says Dad. “And then the voice didn't say anything more.”",
+        "Now the voice is there again.",
+        "“I'm so alone here,” it says. It's still Dad's voice. “Can I come to you? Or do you want to come to me? I have something for you here.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the voice no, it can't come.",
+          "answers": [
+            "Nein, du kannst nicht kommen.",
+            "Nein, du kannst nicht zu uns kommen.",
+            "Du kannst nicht kommen."
+          ],
+          "to": "mama"
+        },
+        {
+          "english": "Tell the voice that it isn't your dad.",
+          "answers": [
+            "Du bist nicht mein Papa.",
+            "Du bist nicht Papa.",
+            "Du bist nicht mein Vater."
+          ],
+          "to": "mama"
+        },
+        {
+          "english": "Say that you're going to the cellar.",
+          "answers": [
+            "Ich gehe in den Keller.",
+            "Ich gehe jetzt in den Keller."
+          ],
+          "to": "cellar"
+        }
+      ]
+    },
+    {
+      "id": "voice",
+      "text": [
+        "Jetzt ist die Stimme wieder da.",
+        "„Ich bin hier so allein“, sagt sie. Es ist immer noch die Stimme von Papa. „Kann ich zu euch kommen? Oder willst du zu mir? Ich habe hier etwas für dich.“"
+      ],
+      "english": [
+        "Now the voice is there again.",
+        "“I'm so alone here,” it says. It's still Dad's voice. “Can I come to you? Or do you want to come to me? I have something for you here.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the voice no, it can't come.",
+          "answers": [
+            "Nein, du kannst nicht kommen.",
+            "Nein, du kannst nicht zu uns kommen.",
+            "Du kannst nicht kommen."
+          ],
+          "to": "mama"
+        },
+        {
+          "english": "Tell the voice that it isn't your dad.",
+          "answers": [
+            "Du bist nicht mein Papa.",
+            "Du bist nicht Papa.",
+            "Du bist nicht mein Vater."
+          ],
+          "to": "mama"
+        },
+        {
+          "english": "Say that you're going to the cellar.",
+          "answers": [
+            "Ich gehe in den Keller.",
+            "Ich gehe jetzt in den Keller."
+          ],
+          "to": "cellar"
+        }
+      ]
+    },
+    {
+      "id": "mama",
+      "text": [
+        "Die Stimme von Papa sagt nichts mehr. Aber jetzt kommt die Stimme von Mama aus dem Keller!",
+        "„Ich bin's, Mama“, sagt sie. „Ich bin schon zu Hause. Ich war nur schnell im Keller. Kann ich jetzt zu euch kommen?“"
+      ],
+      "english": [
+        "Dad's voice doesn't say anything any more. But now Mom's voice comes from the cellar!",
+        "“It's me, Mom,” it says. “I'm home already. I was just in the cellar for a moment. Can I come to you now?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Dad if that's really Mom.",
+          "answers": [
+            "Papa, ist das wirklich Mama?",
+            "Ist das wirklich Mama?"
+          ],
+          "to": "askdad"
+        },
+        {
+          "english": "Tell her to come here.",
+          "answers": [
+            "Komm her, Mama!",
+            "Komm zu uns, Mama!",
+            "Komm, Mama!"
+          ],
+          "to": "out"
+        },
+        {
+          "english": "Tell her that she isn't your mom.",
+          "answers": [
+            "Du bist nicht meine Mama.",
+            "Du bist nicht Mama.",
+            "Nein, du bist nicht Mama."
+          ],
+          "to": "quiet"
+        }
+      ]
+    },
+    {
+      "id": "askdad",
+      "text": [
+        "„Nein“, sagt Papa. „Mama sagt nicht: ‚Kann ich kommen?‘ Sie kommt einfach zu uns. Das da ist nicht Mama.“",
+        "„Bitte!“, sagt die Stimme im Keller. „Ich bin doch deine Mama!“"
+      ],
+      "english": [
+        "“No,” says Dad. “Mom doesn't say, ‘Can I come?’ She just comes to us. That thing isn't Mom.”",
+        "“Please!” says the voice in the cellar. “But I am your mom!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to come here.",
+          "answers": [
+            "Komm her, Mama!",
+            "Komm zu uns, Mama!",
+            "Komm, Mama!"
+          ],
+          "to": "out"
+        },
+        {
+          "english": "Tell her that she isn't your mom.",
+          "answers": [
+            "Du bist nicht meine Mama.",
+            "Du bist nicht Mama.",
+            "Nein, du bist nicht Mama."
+          ],
+          "to": "quiet"
+        }
+      ]
+    },
+    {
+      "id": "quiet",
+      "text": [
+        "Jetzt sagt die Stimme im Keller nichts mehr.",
+        "Später kommt jemand nach Hause. „Hallo, ich bin wieder da! Wo seid ihr denn?“",
+        "Das ist die Stimme von Mama, und sie kommt nicht aus dem Keller."
+      ],
+      "english": [
+        "Now the voice in the cellar doesn't say anything any more.",
+        "Later someone comes home. “Hello, I'm back! Where are you two?”",
+        "That's Mom's voice, and it isn't coming from the cellar."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're both here.",
+          "answers": [
+            "Wir sind hier, Mama!",
+            "Wir sind hier!",
+            "Mama, wir sind hier!"
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell her to come here.",
+          "answers": [
+            "Komm her, Mama!",
+            "Komm zu uns, Mama!",
+            "Komm, Mama!"
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "good",
+      "text": [
+        "„Da seid ihr ja!“, sagt Mama. Sie ist es wirklich.",
+        "„Mama, da ist etwas im Keller“, sage ich. „Es hat deine Stimme.“",
+        "„Schon wieder?“, sagt Mama. „Dann gehen wir heute nicht in den Keller. Habt ihr noch etwas zu essen für mich?“",
+        "Jetzt essen wir alle drei zusammen. Und aus dem Keller kommt keine Stimme mehr."
+      ],
+      "english": [
+        "“There you are!” says Mom. It's really her.",
+        "“Mom, there's something in the cellar,” I say. “It has your voice.”",
+        "“Again?” says Mom. “Then we won't go to the cellar today. Do you two still have something for me to eat?”",
+        "Now all three of us are eating together. And no voice comes from the cellar any more."
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "Oh nein. Ich habe „Komm!“ gesagt, und das im Keller hat mich gehört.",
+        "Mama kommt zu uns. Aber sie ist nicht allein. Da ist noch jemand, und das ist auch Mama!",
+        "„Ich bin deine Mama“, sagen die zwei.",
+        "Wer von ihnen kommt aus dem Keller? Ich weiß es nicht, und Papa kann es mir auch nicht sagen."
+      ],
+      "english": [
+        "Oh no. I said “Come!”, and the thing in the cellar heard me.",
+        "Mom comes to us. But she isn't alone. There's someone else there, and that's Mom too!",
+        "“I'm your mom,” the two of them say.",
+        "Which of them came from the cellar? I don't know, and Dad can't tell me either."
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "Jetzt kommt Mama aus dem Keller. „Danke!“, sagt sie. „Ich war dort immer so allein.“",
+        "„Nein!“, sagt Papa. „Das ist nicht Mama!“",
+        "Später kommt noch jemand nach Hause. „Hallo, ich bin wieder da!“",
+        "Das ist wirklich Mama! Aber das aus dem Keller will nicht mehr zurück. Es will jetzt immer bei uns bleiben."
+      ],
+      "english": [
+        "Now Mom comes out of the cellar. “Thank you!” she says. “I was always so alone there.”",
+        "“No!” says Dad. “That's not Mom!”",
+        "Later someone else comes home. “Hello, I'm back!”",
+        "That's really Mom! But the thing from the cellar doesn't want to go back any more. Now it wants to stay with us forever."
+      ]
+    },
+    {
+      "id": "cellar",
+      "text": [
+        "Ich war zu schnell für Papa. Jetzt bin ich im Keller. Ich kann nichts sehen, aber ich bin nicht allein. Da ist etwas bei mir.",
+        "„Nein!“, sagt Papa. „Komm zurück!“",
+        "Oh nein. Jetzt hat Papa „Komm!“ gesagt! Es geht aus dem Keller, und ich kann nicht mehr zurück.",
+        "„Papa, ich bin wieder da“, sagt es. Das ist meine Stimme!",
+        "„Nein, Papa!“, sage ich. „Ich bin noch im Keller!“",
+        "„Das ist nur die Stimme im Keller“, sagt es zu Papa.",
+        "Papa kann mich nicht sehen. „Ja“, sagt er. „Aber du bist ja wieder bei mir. Das da im Keller vergessen wir einfach.“"
+      ],
+      "english": [
+        "I was too fast for Dad. Now I'm in the cellar. I can't see anything, but I'm not alone. There's something here with me.",
+        "“No!” says Dad. “Come back!”",
+        "Oh no. Now Dad has said “Come!” It goes out of the cellar, and I can't go back any more.",
+        "“Dad, I'm back,” it says. That's my voice!",
+        "“No, Dad!” I say. “I'm still in the cellar!”",
+        "“That's just the voice in the cellar,” it says to Dad.",
+        "Dad can't see me. “Yes,” he says. “But you're back with me. We'll just forget about that thing in the cellar.”"
+      ]
+    }
+  ]
+}

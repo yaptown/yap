@@ -1,0 +1,540 @@
+{
+  "language": "fra",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "Le loup cherche du travail",
+  "title_english": "The Wolf Is Looking for Work",
+  "genre": "fairy tale",
+  "names": [
+    "Perrine"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "loup",
+        "loups"
+      ],
+      "english": "wolf"
+    },
+    {
+      "forms": [
+        "mouton",
+        "moutons"
+      ],
+      "english": "sheep"
+    },
+    {
+      "forms": [
+        "garder",
+        "garde"
+      ],
+      "english": "to look after"
+    },
+    {
+      "forms": [
+        "dents"
+      ],
+      "english": "teeth"
+    },
+    {
+      "forms": [
+        "bergerie"
+      ],
+      "english": "sheep barn"
+    },
+    {
+      "forms": [
+        "lendemain matin"
+      ],
+      "english": "next morning"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "J'avais dix moutons, mais il ne m'en reste plus que sept. Il y a Perrine, leur chef, et il y a le plus petit, qui parle toute la journée et qui veut voir la mer.",
+        "J'avais aussi un chien, mais il est mort. Depuis, il y a souvent trois loups devant chez moi, la nuit. Je n'arrive presque plus à dormir.",
+        "Ce matin, un vieux loup est assis sous l'arbre, devant ma maison.",
+        "— Bonjour, monsieur. On m'a dit que le chien était mort. Moi, je cherche du travail. Je peux garder vos moutons.",
+        "— Garder mes moutons ? Toi ? Mais tu es un loup !",
+        "— Justement. Je connais bien les loups, et je connais bien les moutons."
+      ],
+      "english": [
+        "I used to have ten sheep, but I only have seven left. There's Perrine, their leader, and there's the smallest one, who talks all day long and who wants to see the sea.",
+        "I used to have a dog too, but he died. Since then, there are often three wolves outside my house at night. I can hardly sleep any more.",
+        "This morning, an old wolf is sitting under the tree in front of my house.",
+        "“Good morning, sir. I've been told that the dog died. I'm looking for work. I can look after your sheep.”",
+        "“Look after my sheep? You? But you're a wolf!”",
+        "“Exactly. I know wolves well, and I know sheep well.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he likes eating sheep.",
+          "answers": [
+            "Tu aimes manger des moutons ?",
+            "Est-ce que tu aimes manger des moutons ?"
+          ],
+          "to": "eaten"
+        },
+        {
+          "english": "Ask him why he isn't with the other wolves.",
+          "answers": [
+            "Pourquoi tu n'es pas avec les autres loups ?",
+            "Pourquoi n'es-tu pas avec les autres loups ?"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "eaten",
+      "text": [
+        "— Oui, beaucoup. J'ai même mangé un de vos moutons, il y a deux ans. Il était très bon.",
+        "— Et tu me le dis, comme ça ?",
+        "— Vous voulez la vérité, non ? Mais je suis vieux, maintenant, et je ne peux plus courir. J'ai trois fils, et ils sont souvent devant chez vous, la nuit. Un jour, ils ont décidé de vivre sans moi.",
+        "Il n'a pas l'air en colère. Il a surtout l'air d'avoir faim.",
+        "— Je ne veux pas d'argent, dit-il. Je veux du pain tous les jours, et le matin, je veux dormir devant le feu. Et vos moutons ne vont plus avoir peur : mes fils, je sais comment leur parler."
+      ],
+      "english": [
+        "“Yes, a lot. I even ate one of your sheep, two years ago. He tasted very good.”",
+        "“And you tell me, just like that?”",
+        "“You want the truth, don't you? But I'm old now, and I can't run any more. I have three sons, and they're often outside your house at night. One day, they decided to live without me.”",
+        "He doesn't look angry. Mostly, he looks hungry.",
+        "“I don't want any money,” he says. “I want bread every day, and in the morning I want to sleep in front of the fire. And your sheep won't be scared any more: I know how to talk to my sons.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him he can work here.",
+          "answers": [
+            "Tu peux travailler ici.",
+            "D'accord, tu peux travailler ici."
+          ],
+          "to": "night"
+        },
+        {
+          "english": "Say that you have to talk to Perrine.",
+          "answers": [
+            "Je dois parler à Perrine."
+          ],
+          "to": "perrine"
+        },
+        {
+          "english": "Tell him you don't want a wolf here.",
+          "answers": [
+            "Je ne veux pas de loup ici.",
+            "Je ne veux pas de loup chez moi."
+          ],
+          "to": "refused"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "— Parce que je suis trop vieux. Chez les loups, il faut courir pour manger, et je ne peux plus courir.",
+        "— Et les trois loups devant chez moi, la nuit, tu sais qui c'est ?",
+        "— Oui, ce sont mes fils. Un jour, ils ont décidé de vivre sans moi.",
+        "Il n'a pas l'air en colère. Il a surtout l'air d'avoir faim.",
+        "— Je ne veux pas d'argent, dit-il. Je veux du pain tous les jours, et le matin, je veux dormir devant le feu. Et vos moutons ne vont plus avoir peur : mes fils, je sais comment leur parler."
+      ],
+      "english": [
+        "“Because I'm too old. Among wolves, you have to run to eat, and I can't run any more.”",
+        "“And the three wolves outside my house at night, do you know who they are?”",
+        "“Yes, they're my sons. One day, they decided to live without me.”",
+        "He doesn't look angry. Mostly, he looks hungry.",
+        "“I don't want any money,” he says. “I want bread every day, and in the morning I want to sleep in front of the fire. And your sheep won't be scared any more: I know how to talk to my sons.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him he can work here.",
+          "answers": [
+            "Tu peux travailler ici.",
+            "D'accord, tu peux travailler ici."
+          ],
+          "to": "night"
+        },
+        {
+          "english": "Say that you have to talk to Perrine.",
+          "answers": [
+            "Je dois parler à Perrine."
+          ],
+          "to": "perrine"
+        },
+        {
+          "english": "Tell him you don't want a wolf here.",
+          "answers": [
+            "Je ne veux pas de loup ici.",
+            "Je ne veux pas de loup chez moi."
+          ],
+          "to": "refused"
+        }
+      ]
+    },
+    {
+      "id": "perrine",
+      "text": [
+        "— Un loup ? dit Perrine. Pour nous garder, nous ? Vous êtes complètement fou, patron !",
+        "— Maintenant, il est vieux, et il ne veut que du pain.",
+        "Perrine n'est pas contente, mais elle va quand même le voir. Elle reste derrière moi.",
+        "— Et si un jour on n'a plus rien à vous donner, dit-elle au loup, qu'est-ce que vous allez manger ?",
+        "— Rien, madame. Je n'ai plus que trois dents. Pour du pain, ça va. Pour un mouton, il m'en faut plus.",
+        "Perrine regarde ses dents, puis elle me regarde, moi.",
+        "— C'est vous le patron. Mais je ne veux pas dormir à côté de lui."
+      ],
+      "english": [
+        "“A wolf?” says Perrine. “To look after us? You're completely mad, boss!”",
+        "“He's old now, and he only wants bread.”",
+        "Perrine isn't happy, but she goes to see him anyway. She stays behind me.",
+        "“And if one day we have nothing left to give you,” she says to the wolf, “what are you going to eat?”",
+        "“Nothing, madam. I only have three teeth left. For bread, that's all right. For a sheep, I need more.”",
+        "Perrine looks at his teeth, then she looks at me.",
+        "“You're the boss. But I don't want to sleep next to him.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the wolf he can work here.",
+          "answers": [
+            "Tu peux travailler ici.",
+            "D'accord, tu peux travailler ici."
+          ],
+          "to": "night"
+        },
+        {
+          "english": "Tell the wolf you don't want a wolf here.",
+          "answers": [
+            "Je ne veux pas de loup ici.",
+            "Je ne veux pas de loup chez moi."
+          ],
+          "to": "refused"
+        }
+      ]
+    },
+    {
+      "id": "refused",
+      "text": [
+        "— Je comprends, monsieur. Si vous avez besoin de moi, je serai là, sous l'arbre.",
+        "Cette nuit-là, je suis au lit quand Perrine m'appelle. Je regarde par la fenêtre. Les trois loups sont devant la porte de la bergerie, et ils veulent l'ouvrir. Le vieux loup, lui, est toujours sous l'arbre."
+      ],
+      "english": [
+        "“I understand, sir. If you need me, I'll be here, under the tree.”",
+        "That night, I'm in bed when Perrine calls me. I look out of the window. The three wolves are in front of the door of the sheep barn, and they want to open it. The old wolf is still under the tree."
+      ],
+      "choices": [
+        {
+          "english": "Call the old wolf for help.",
+          "answers": [
+            "Loup, j'ai besoin de toi !",
+            "Loup, viens m'aider !"
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Tell the three wolves to leave.",
+          "answers": [
+            "Allez-vous-en !",
+            "Vous devez partir !"
+          ],
+          "to": "end_alone"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "Le vieux loup va devant la porte de la bergerie. Il ne va pas vite, et personne ne dit rien.",
+        "— Papa ? dit le plus grand. Qu'est-ce que tu fais là ?",
+        "— Je travaille. Je garde les moutons de ce monsieur.",
+        "Puis il me regarde :",
+        "— C'est bien ça, monsieur ?",
+        "— Mais on a faim, papa ! dit le plus grand."
+      ],
+      "english": [
+        "The old wolf goes to the door of the sheep barn. He doesn't go fast, and nobody says anything.",
+        "“Dad?” says the biggest one. “What are you doing here?”",
+        "“I'm working. I look after this gentleman's sheep.”",
+        "Then he looks at me:",
+        "“That's right, isn't it, sir?”",
+        "“But we're hungry, Dad!” says the biggest one."
+      ],
+      "choices": [
+        {
+          "english": "Say yes, and tell the three wolves to leave.",
+          "answers": [
+            "Oui, c'est ça. Et vous trois, vous devez partir.",
+            "Oui. Et vous trois, allez-vous-en !"
+          ],
+          "to": "morning"
+        },
+        {
+          "english": "Tell all four of them that they can work here.",
+          "answers": [
+            "Vous pouvez travailler ici tous les quatre.",
+            "Vous pouvez tous travailler ici."
+          ],
+          "to": "end_four"
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "text": [
+        "Le soir, je donne du pain au loup. Il mange tout, puis il va devant la porte de la bergerie. Moi, je suis au lit, mais je n'arrive pas à dormir.",
+        "Plus tard, j'entends les trois loups par la fenêtre.",
+        "— Papa ? dit le plus grand. Qu'est-ce que tu fais là ?",
+        "— Je travaille. Je garde les moutons.",
+        "— Super ! Alors ouvre la porte, et on mange tous ensemble, comme avant !"
+      ],
+      "english": [
+        "In the evening, I give the wolf some bread. He eats it all, then he goes to the door of the sheep barn. I'm in bed, but I can't get to sleep.",
+        "Later, I hear the three wolves through the window.",
+        "“Dad?” says the biggest one. “What are you doing here?”",
+        "“I'm working. I'm looking after the sheep.”",
+        "“Great! Then open the door, and we'll all eat together, like before!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the old wolf you're coming to help him.",
+          "answers": [
+            "Je viens t'aider !",
+            "Je vais t'aider !"
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Say that you want to know what he's going to say.",
+          "answers": [
+            "Je veux savoir ce qu'il va dire."
+          ],
+          "to": "listen"
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "text": [
+        "Un instant plus tard, je suis à côté de lui, devant la porte.",
+        "— C'est ça, ton patron ? dit le plus grand. Il est tout petit !",
+        "— Il est petit, mais il me donne du pain, dit le vieux loup. Et il est venu m'aider, lui. Vous, vous avez décidé de vivre sans moi.",
+        "Le plus grand ne sait plus quoi dire.",
+        "— Mais on a faim, papa, dit-il enfin."
+      ],
+      "english": [
+        "A moment later, I'm next to him, in front of the door.",
+        "“That's your boss?” says the biggest one. “He's tiny!”",
+        "“He's small, but he gives me bread,” says the old wolf. “And he came to help me. You decided to live without me.”",
+        "The biggest one doesn't know what to say any more.",
+        "“But we're hungry, Dad,” he says at last."
+      ],
+      "choices": [
+        {
+          "english": "Tell the three wolves to leave.",
+          "answers": [
+            "Allez-vous-en !",
+            "Vous devez partir."
+          ],
+          "to": "morning"
+        },
+        {
+          "english": "Tell the three wolves that they can all work here.",
+          "answers": [
+            "Vous pouvez travailler ici aussi.",
+            "Vous pouvez tous travailler ici."
+          ],
+          "to": "end_four"
+        }
+      ]
+    },
+    {
+      "id": "listen",
+      "text": [
+        "Je vais à la fenêtre, et le vieux loup me voit.",
+        "— Avant, c'est grâce à moi qu'il y avait à manger, dit le vieux loup. Et quand je n'ai plus pu courir, vous avez décidé de vivre sans moi. Ici, j'ai du pain et du travail. Je ne vais pas ouvrir cette porte.",
+        "— Mais on a faim, papa !",
+        "— Alors, il faut demander à mon patron. Il est là-haut, à la fenêtre, et il écoute tout.",
+        "Plus personne ne parle. C'est à moi de dire quelque chose."
+      ],
+      "english": [
+        "I go to the window, and the old wolf sees me.",
+        "“Before, it was thanks to me that there was food,” says the old wolf. “And when I couldn't run any more, you decided to live without me. Here, I have bread and work. I'm not going to open this door.”",
+        "“But we're hungry, Dad!”",
+        "“Then you have to ask my boss. He's up there at the window, and he's listening to everything.”",
+        "Nobody is talking any more. It's up to me to say something."
+      ],
+      "choices": [
+        {
+          "english": "Tell the three wolves to leave.",
+          "answers": [
+            "Allez-vous-en !",
+            "Vous devez partir."
+          ],
+          "to": "morning"
+        },
+        {
+          "english": "Tell the three wolves that they can all work here.",
+          "answers": [
+            "Vous pouvez travailler ici aussi.",
+            "Vous pouvez tous travailler ici."
+          ],
+          "to": "end_four"
+        }
+      ]
+    },
+    {
+      "id": "morning",
+      "text": [
+        "Le vieux loup reste devant la porte, et ses fils s'en vont. Je peux enfin dormir.",
+        "Mais le lendemain matin, Perrine m'appelle. Il n'y a plus que six moutons ! Le plus petit n'est pas là.",
+        "— C'est le vieux loup ! dit-elle. Il l'a mangé !",
+        "— Moi ? dit le vieux loup. Mais je n'ai plus que trois dents !",
+        "— Pour un petit mouton, trois dents, ça suffit, dit Perrine.",
+        "— Je n'ai mangé personne. Il est sûrement passé par la fenêtre, derrière : elle est toute petite, et lui aussi. Mais il m'a beaucoup parlé, cette nuit, et je sais où il est : il est allé voir la mer. Je peux aller le chercher, patron."
+      ],
+      "english": [
+        "The old wolf stays in front of the door, and his sons go away. I can finally sleep.",
+        "But the next morning, Perrine calls me. There are only six sheep left! The smallest one isn't there.",
+        "“It's the old wolf!” she says. “He ate him!”",
+        "“Me?” says the old wolf. “But I only have three teeth left!”",
+        "“For a little sheep, three teeth are enough,” says Perrine.",
+        "“I haven't eaten anybody. He must have gone through the window, at the back: it's tiny, and so is he. But he talked to me a lot last night, and I know where he is: he went to see the sea. I can go and get him, boss.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the wolf you're coming with him.",
+          "answers": [
+            "Je viens avec toi.",
+            "D'accord, je viens avec toi."
+          ],
+          "to": "end_sea"
+        },
+        {
+          "english": "Tell the wolf to go, and that you're waiting here.",
+          "answers": [
+            "D'accord, vas-y. Moi, j'attends ici.",
+            "Vas-y, j'attends ici."
+          ],
+          "to": "end_home"
+        },
+        {
+          "english": "Tell the wolf that he has to leave, and that you don't want to see him any more.",
+          "answers": [
+            "Tu dois partir. Je ne veux plus te voir ici.",
+            "Va-t'en ! Je ne veux plus te voir."
+          ],
+          "to": "end_fired"
+        }
+      ]
+    },
+    {
+      "id": "end_sea",
+      "text": [
+        "La mer n'est pas très loin. Une heure après, le vieux loup et moi, on est devant l'eau.",
+        "Le plus petit est là. Et à côté de lui, il y a les trois loups !",
+        "— Vous n'allez pas le manger ? dis-je.",
+        "— On voulait, dit le plus grand. Mais il dit que papa est son ami. On ne mange pas les amis de papa.",
+        "— On parle ! dit le plus petit. On parle de la mer, de l'amour, de la vie, de tout !",
+        "Le plus grand a l'air très fatigué.",
+        "— Papa, dit-il, tu peux le prendre, maintenant ? S'il te plaît ?"
+      ],
+      "english": [
+        "The sea isn't very far. An hour later, the old wolf and I are at the water.",
+        "The smallest one is there. And next to him are the three wolves!",
+        "“You're not going to eat him?” I say.",
+        "“We wanted to,” says the biggest one. “But he says that Dad is his friend. We don't eat Dad's friends.”",
+        "“We're talking!” says the smallest one. “We're talking about the sea, love, life, everything!”",
+        "The biggest one looks very tired.",
+        "“Dad,” he says, “can you take him now? Please?”"
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "Toute la journée, j'attends devant la maison.",
+        "— Il ne va pas revenir, dit Perrine.",
+        "Le soir, il pleut. Et sous la pluie, je vois enfin le vieux loup. Il a le plus petit sur le dos, et il ne peut presque plus marcher.",
+        "— Pourquoi tu n'as que trois dents ? lui demande le plus petit. Pourquoi il y a de l'eau dans la mer ? Pourquoi tu ne dis plus rien ?",
+        "Le vieux loup va devant la porte de la bergerie, comme hier. Il pleut toujours.",
+        "Alors Perrine ouvre la porte.",
+        "— Venez avec nous, monsieur, lui dit-elle. Vous n'allez pas dormir dehors."
+      ],
+      "english": [
+        "All day, I wait in front of the house.",
+        "“He's not going to come back,” says Perrine.",
+        "In the evening, it's raining. And in the rain, at last I see the old wolf. He has the smallest one on his back, and he can hardly walk any more.",
+        "“Why do you only have three teeth?” the smallest one asks him. “Why is there water in the sea? Why don't you say anything any more?”",
+        "The old wolf goes to the door of the sheep barn, like yesterday. It's still raining.",
+        "Then Perrine opens the door.",
+        "“Come with us, sir,” she says to him. “You're not going to sleep outside.”"
+      ]
+    },
+    {
+      "id": "end_fired",
+      "text": [
+        "Le vieux loup me regarde un instant.",
+        "— Bien, monsieur, dit-il. Au revoir.",
+        "Et il s'en va sous la pluie.",
+        "Le soir, quelqu'un m'appelle. C'est le plus petit ! Il est tout seul, et il va très bien.",
+        "— J'ai vu la mer ! dit-il. Il est où, le loup ? Je veux tout lui dire !",
+        "Je cherche le vieux loup partout, mais il n'est plus sous l'arbre, et personne ne l'a vu.",
+        "Et cette nuit-là, les trois loups sont encore devant chez moi.",
+        "— Papa n'est pas là ? demande le plus grand."
+      ],
+      "english": [
+        "The old wolf looks at me for a moment.",
+        "“Very well, sir,” he says. “Goodbye.”",
+        "And he goes off in the rain.",
+        "In the evening, someone calls me. It's the smallest one! He's all alone, and he's just fine.",
+        "“I saw the sea!” he says. “Where's the wolf? I want to tell him everything!”",
+        "I look for the old wolf everywhere, but he isn't under the tree any more, and nobody has seen him.",
+        "And that night, the three wolves are outside my house again.",
+        "“Isn't Dad here?” asks the biggest one."
+      ]
+    },
+    {
+      "id": "end_alone",
+      "text": [
+        "J'y vais tout seul.",
+        "— Le chien est mort, dit le plus grand. Et ce type est tout seul.",
+        "Et ils n'ont pas peur de moi. Quand ils s'en vont, il ne me reste plus que cinq moutons.",
+        "Le lendemain matin, je vais sous l'arbre.",
+        "— Tu peux commencer aujourd'hui, dis-je au vieux loup.",
+        "— Je suis désolé, monsieur, mais une femme m'a parlé, ce matin, très tôt. Elle aussi, elle a des moutons, et mes fils sont souvent chez elle, la nuit. Elle m'a donné du travail tout de suite.",
+        "— Mais cette nuit, tu étais là, sous l'arbre, et tu n'as rien fait !",
+        "— Hier, vous avez dit non, monsieur."
+      ],
+      "english": [
+        "I go out there all alone.",
+        "“The dog is dead,” says the biggest one. “And this guy is all alone.”",
+        "And they aren't afraid of me. When they go away, I only have five sheep left.",
+        "The next morning, I go to the tree.",
+        "“You can start today,” I say to the old wolf.",
+        "“I'm sorry, sir, but a woman talked to me this morning, very early. She has sheep too, and my sons are often at her place at night. She gave me work right away.”",
+        "“But last night, you were there, under the tree, and you didn't do anything!”",
+        "“Yesterday, you said no, sir.”"
+      ]
+    },
+    {
+      "id": "end_four",
+      "text": [
+        "Et c'est comme ça que j'ai quatre loups chez moi.",
+        "— Quatre ? dit Perrine le lendemain matin. Quatre loups, patron ?",
+        "— Ils ont promis de ne manger personne.",
+        "— Et qu'est-ce qu'ils vont manger ?",
+        "— Du pain.",
+        "La nuit, les loups sont tous les quatre devant la porte, et les moutons n'ont plus peur. Tout le monde peut dormir, sauf moi. Quatre loups, ça mange beaucoup, et moi, je fais du pain.",
+        "Le plus petit me voit par la fenêtre.",
+        "— Vous n'allez pas dormir, patron ? Super ! On va pouvoir parler !"
+      ],
+      "english": [
+        "And that's how I come to have four wolves at my place.",
+        "“Four?” says Perrine the next morning. “Four wolves, boss?”",
+        "“They've promised not to eat anybody.”",
+        "“And what are they going to eat?”",
+        "“Bread.”",
+        "At night, all four wolves are at the door, and the sheep aren't afraid any more. Everyone can sleep, except me. Four wolves eat a lot, and I make bread.",
+        "The smallest one sees me through the window.",
+        "“Aren't you going to sleep, boss? Great! We'll be able to talk!”"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,501 @@
+{
+  "language": "spa",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "La cartera",
+  "title_english": "The Wallet",
+  "genre": "everyday",
+  "names": [
+    "Joaquín"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "cartera"
+      ],
+      "english": "wallet"
+    },
+    {
+      "forms": [
+        "calle"
+      ],
+      "english": "street"
+    },
+    {
+      "forms": [
+        "dice"
+      ],
+      "english": "says"
+    },
+    {
+      "forms": [
+        "busca",
+        "busco"
+      ],
+      "english": "is looking for"
+    },
+    {
+      "forms": [
+        "policía"
+      ],
+      "english": "police officer"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Estoy en la calle. Ahí hay un policía. No hay nadie más.",
+        "Pero ¿qué es esto? ¡Es una cartera! Y hay mucho dinero.",
+        "La cartera es de alguien. Aquí dice: «Joaquín»."
+      ],
+      "english": [
+        "I'm in the street. There's a police officer over there. There's nobody else.",
+        "But what's this? It's a wallet! And there's a lot of money.",
+        "The wallet belongs to someone. Here it says: “Joaquín.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask out loud where Joaquín is.",
+          "answers": [
+            "¿Dónde está Joaquín?"
+          ],
+          "to": "man"
+        },
+        {
+          "english": "Say that you're going to talk to the police officer.",
+          "answers": [
+            "Voy a hablar con el policía."
+          ],
+          "to": "police"
+        },
+        {
+          "english": "Say that the money is for you.",
+          "answers": [
+            "El dinero es para mí.",
+            "Este dinero es para mí."
+          ],
+          "to": "keep"
+        }
+      ]
+    },
+    {
+      "id": "man",
+      "text": [
+        "Ahora hay un hombre en la calle.",
+        "—¡Soy yo! —dice el hombre—. Yo soy Joaquín. Esa es mi cartera.",
+        "¿Es él? ¿Es verdad? No lo sé."
+      ],
+      "english": [
+        "Now there's a man in the street.",
+        "“That's me!” says the man. “I'm Joaquín. That's my wallet.”",
+        "Is it him? Is it true? I don't know."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that here is his wallet.",
+          "answers": [
+            "Aquí está su cartera.",
+            "Aquí tiene su cartera."
+          ],
+          "to": "given"
+        },
+        {
+          "english": "Ask him what there is in the wallet.",
+          "answers": [
+            "¿Qué hay en la cartera?",
+            "¿Qué hay en su cartera?"
+          ],
+          "to": "what"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": [
+        "—¿En la cartera? Pues… un poco de dinero.",
+        "—¿Solo un poco?",
+        "—Sí, sí —dice el hombre—. Solo un poco. Nada más."
+      ],
+      "english": [
+        "“In the wallet? Well… a little money.”",
+        "“Only a little?”",
+        "“Yes, yes,” says the man. “Only a little. Nothing else.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that this isn't his wallet.",
+          "answers": [
+            "Esta no es su cartera.",
+            "No, esta no es su cartera."
+          ],
+          "to": "denied"
+        },
+        {
+          "english": "Tell him that here is his wallet.",
+          "answers": [
+            "Aquí está su cartera.",
+            "Aquí tiene su cartera."
+          ],
+          "to": "given"
+        }
+      ]
+    },
+    {
+      "id": "given",
+      "text": [
+        "Ahora el hombre tiene la cartera. Y ya no está aquí.",
+        "Pero ahora alguien busca algo en la calle. Es un hombre.",
+        "—Busco mi cartera —dice él—. Es una cartera con mucho dinero. ¡Es todo lo que tengo! Y dice «Joaquín», porque yo soy Joaquín.",
+        "Entonces, ¡el hombre de antes no era Joaquín!"
+      ],
+      "english": [
+        "Now the man has the wallet. And he isn't here anymore.",
+        "But now someone is looking for something in the street. It's a man.",
+        "“I'm looking for my wallet,” he says. “It's a wallet with a lot of money. It's all I have! And it says ‘Joaquín,’ because I'm Joaquín.”",
+        "So the man from before wasn't Joaquín!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that a man has it.",
+          "answers": [
+            "La tiene un hombre.",
+            "Un hombre la tiene."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him that you know nothing.",
+          "answers": [
+            "No sé nada.",
+            "Yo no sé nada."
+          ],
+          "to": "kept"
+        }
+      ]
+    },
+    {
+      "id": "denied",
+      "text": [
+        "—En esta cartera hay mucho dinero. Usted no es Joaquín.",
+        "—Bueno… Lo siento —dice el hombre. Y ya no está aquí.",
+        "Ahora alguien busca algo en la calle. Es un hombre.",
+        "—Busco mi cartera —dice él—. Es una cartera con mucho dinero. ¡Es todo lo que tengo! Y dice «Joaquín», porque yo soy Joaquín. ¿La tiene usted?"
+      ],
+      "english": [
+        "“There's a lot of money in this wallet. You're not Joaquín.”",
+        "“Well… I'm sorry,” says the man. And he isn't here anymore.",
+        "Now someone is looking for something in the street. It's a man.",
+        "“I'm looking for my wallet,” he says. “It's a wallet with a lot of money. It's all I have! And it says ‘Joaquín,’ because I'm Joaquín. Do you have it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that here is his wallet.",
+          "answers": [
+            "Aquí está su cartera.",
+            "Aquí tiene su cartera."
+          ],
+          "to": "thanks"
+        },
+        {
+          "english": "Tell him that you're sorry, you don't have it.",
+          "answers": [
+            "Lo siento, no la tengo.",
+            "Lo siento, yo no la tengo."
+          ],
+          "to": "seen"
+        }
+      ]
+    },
+    {
+      "id": "keep",
+      "text": [
+        "Tengo la cartera y quiero ir a casa.",
+        "Pero ahora hay un hombre en la calle. Busca algo.",
+        "—Hola. Soy Joaquín —dice él—. Busco mi cartera. Es todo el dinero que tengo. ¿La tiene usted?"
+      ],
+      "english": [
+        "I have the wallet and I want to go home.",
+        "But now there's a man in the street. He's looking for something.",
+        "“Hello. I'm Joaquín,” he says. “I'm looking for my wallet. It's all the money I have. Do you have it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that here is his wallet.",
+          "answers": [
+            "Aquí está su cartera.",
+            "Aquí tiene su cartera."
+          ],
+          "to": "thanks"
+        },
+        {
+          "english": "Tell him that you're sorry, you don't have it.",
+          "answers": [
+            "Lo siento, no la tengo.",
+            "Lo siento, yo no la tengo."
+          ],
+          "to": "seen"
+        }
+      ]
+    },
+    {
+      "id": "police",
+      "text": [
+        "—Señor, tengo una cartera con mucho dinero. Aquí dice «Joaquín».",
+        "—No sé quién es Joaquín —dice el policía—. Pero ahí hay un hombre, y busca algo.",
+        "Voy a hablar con el hombre, y el policía también."
+      ],
+      "english": [
+        "“Sir, I have a wallet with a lot of money. Here it says ‘Joaquín.’”",
+        "“I don't know who Joaquín is,” says the police officer. “But there's a man there, and he's looking for something.”",
+        "I'm going to talk to the man, and so is the police officer."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he is Joaquín.",
+          "answers": [
+            "¿Es usted Joaquín?",
+            "¿Usted es Joaquín?"
+          ],
+          "to": "name"
+        },
+        {
+          "english": "Ask him what he's looking for.",
+          "answers": [
+            "¿Qué busca?",
+            "¿Qué busca usted?"
+          ],
+          "to": "search"
+        }
+      ]
+    },
+    {
+      "id": "name",
+      "text": [
+        "—Sí, soy yo. ¿Por qué?",
+        "—Porque tengo una cartera.",
+        "—¡Es mi cartera! —dice Joaquín."
+      ],
+      "english": [
+        "“Yes, that's me. Why?”",
+        "“Because I have a wallet.”",
+        "“It's my wallet!” says Joaquín."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that here is his wallet.",
+          "answers": [
+            "Aquí está su cartera.",
+            "Aquí tiene su cartera."
+          ],
+          "to": "thanks"
+        },
+        {
+          "english": "Ask him what there is in the wallet.",
+          "answers": [
+            "¿Qué hay en la cartera?",
+            "¿Qué hay en su cartera?"
+          ],
+          "to": "checked"
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "text": [
+        "—Busco mi cartera —dice el hombre.",
+        "—¿Y quién es usted? —dice el policía.",
+        "—Soy Joaquín."
+      ],
+      "english": [
+        "“I'm looking for my wallet,” says the man.",
+        "“And who are you?” says the police officer.",
+        "“I'm Joaquín.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that here is his wallet.",
+          "answers": [
+            "Aquí está su cartera.",
+            "Aquí tiene su cartera."
+          ],
+          "to": "thanks"
+        },
+        {
+          "english": "Ask him what there is in the wallet.",
+          "answers": [
+            "¿Qué hay en la cartera?",
+            "¿Qué hay en su cartera?"
+          ],
+          "to": "checked"
+        }
+      ]
+    },
+    {
+      "id": "checked",
+      "text": [
+        "—Hay mucho dinero —dice Joaquín—. Es todo lo que tengo.",
+        "—Es verdad. Es él —dice el policía.",
+        "Ahora Joaquín ya tiene su cartera.",
+        "—¡Gracias, gracias! Un poco de este dinero es para usted."
+      ],
+      "english": [
+        "“There's a lot of money,” says Joaquín. “It's all I have.”",
+        "“That's true. It's him,” says the police officer.",
+        "Now Joaquín has his wallet.",
+        "“Thank you, thank you! A little of this money is for you.”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes and thank him.",
+          "answers": [
+            "Sí, gracias.",
+            "Sí. Gracias."
+          ],
+          "to": "accept"
+        },
+        {
+          "english": "Say no, thank you, it's his money.",
+          "answers": [
+            "No, gracias. Es su dinero.",
+            "No, gracias, es su dinero."
+          ],
+          "to": "decline"
+        }
+      ]
+    },
+    {
+      "id": "seen",
+      "text": [
+        "—¿No? —dice Joaquín—. Es que es todo mi dinero. Si no tengo la cartera, no tengo nada.",
+        "Pero yo sí tengo su cartera."
+      ],
+      "english": [
+        "“No?” says Joaquín. “It's just that it's all my money. If I don't have the wallet, I have nothing.”",
+        "But I do have his wallet."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you know nothing.",
+          "answers": [
+            "No sé nada.",
+            "Yo no sé nada."
+          ],
+          "to": "kept"
+        },
+        {
+          "english": "Tell him the truth: you have his wallet.",
+          "answers": [
+            "La verdad es que tengo su cartera.",
+            "La verdad es que yo tengo su cartera."
+          ],
+          "to": "sorry"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "—¿Usted la tiene? ¿Y por qué me dijo que no?",
+        "—Porque es mucho dinero. Lo siento mucho. Aquí está todo.",
+        "Ahora Joaquín tiene su cartera.",
+        "—Eso no está bien —dice él—. Pero ahora me dijo la verdad. Gracias."
+      ],
+      "english": [
+        "“You have it? And why did you tell me no?”",
+        "“Because it's a lot of money. I'm very sorry. It's all here.”",
+        "Now Joaquín has his wallet.",
+        "“That's not right,” he says. “But now you've told me the truth. Thank you.”"
+      ]
+    },
+    {
+      "id": "thanks",
+      "text": [
+        "—¡Sí, es mi cartera! —dice Joaquín—. ¡Y todo el dinero está aquí! Gracias, gracias.",
+        "—Sí, está todo.",
+        "—¡Qué bien! Pues un poco de este dinero es para usted."
+      ],
+      "english": [
+        "“Yes, it's my wallet!” says Joaquín. “And all the money is here! Thank you, thank you.”",
+        "“Yes, it's all there.”",
+        "“Great! Well, a little of this money is for you.”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes and thank him.",
+          "answers": [
+            "Sí, gracias.",
+            "Sí. Gracias."
+          ],
+          "to": "accept"
+        },
+        {
+          "english": "Say no, thank you, it's his money.",
+          "answers": [
+            "No, gracias. Es su dinero.",
+            "No, gracias, es su dinero."
+          ],
+          "to": "decline"
+        }
+      ]
+    },
+    {
+      "id": "accept",
+      "text": [
+        "—Gracias a usted —dice Joaquín.",
+        "Ahora él tiene su cartera, y yo tengo un poco de dinero.",
+        "Es bueno para él, y es bueno para mí."
+      ],
+      "english": [
+        "“No, no, thank you,” says Joaquín.",
+        "Now he has his wallet, and I have a little money.",
+        "It's good for him, and it's good for me."
+      ]
+    },
+    {
+      "id": "decline",
+      "text": [
+        "—¿No? ¿De verdad?",
+        "—De verdad. No lo necesito.",
+        "—Me gusta la gente como usted —dice Joaquín.",
+        "No tengo más dinero que antes. Pero así está bien."
+      ],
+      "english": [
+        "“No? Really?”",
+        "“Really. I don't need it.”",
+        "“I like people like you,” says Joaquín.",
+        "I don't have more money than before. But it's fine that way."
+      ]
+    },
+    {
+      "id": "kept",
+      "text": [
+        "—Está bien. Gracias —dice Joaquín.",
+        "Él busca en la calle todo el día. Pero la cartera ya no está ahí.",
+        "Ahora Joaquín no tiene nada. Y yo no le dije la verdad."
+      ],
+      "english": [
+        "“All right. Thank you,” says Joaquín.",
+        "He searches in the street all day. But the wallet isn't there anymore.",
+        "Now Joaquín has nothing. And I didn't tell him the truth."
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "—¿Un hombre? ¿Quién? —dice Joaquín.",
+        "—No lo sé. Me dijo que era Joaquín. Lo siento mucho.",
+        "—Es todo el dinero que tengo…",
+        "—El policía está ahí. Vamos a hablar con él.",
+        "—Sí, vamos —dice Joaquín—. Gracias."
+      ],
+      "english": [
+        "“A man? Who?” says Joaquín.",
+        "“I don't know. He told me that he was Joaquín. I'm very sorry.”",
+        "“It's all the money I have…”",
+        "“The police officer is over there. Let's go and talk to him.”",
+        "“Yes, let's go,” says Joaquín. “Thank you.”"
+      ]
+    }
+  ]
+}

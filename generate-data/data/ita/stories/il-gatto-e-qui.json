@@ -1,0 +1,241 @@
+{
+  "language": "ita",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "Il gatto è qui",
+  "title_english": "The Cat Is Here",
+  "genre": "everyday",
+  "names": [
+    "Milo"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "gatto"
+      ],
+      "english": "cat"
+    },
+    {
+      "forms": [
+        "letto",
+        "sul letto"
+      ],
+      "english": "bed"
+    },
+    {
+      "forms": [
+        "pesce"
+      ],
+      "english": "fish"
+    },
+    {
+      "forms": [
+        "cucina"
+      ],
+      "english": "kitchen"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Milo è il mio gatto.",
+        "È ora di andare a letto. Ma non posso: il gatto è qui, e il letto è tutto per lui!"
+      ],
+      "english": [
+        "Milo is my cat.",
+        "It's time to go to bed. But I can't: the cat is here, and the bed is all for him!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that this is your bed.",
+          "answers": [
+            "Questo è il mio letto.",
+            "Milo, questo è il mio letto.",
+            "È il mio letto."
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Say please.",
+          "answers": [
+            "Per favore.",
+            "Per favore, Milo.",
+            "Milo, per favore."
+          ],
+          "to": "please"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "Niente. Per Milo, questo è il letto di Milo.",
+        "Milo ha un letto in cucina. E oggi ho fatto il pesce: è in cucina."
+      ],
+      "english": [
+        "Nothing. To Milo, this is Milo's bed.",
+        "Milo has a bed in the kitchen. And today I made fish: it's in the kitchen."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that his bed is in the kitchen.",
+          "answers": [
+            "Il tuo letto è in cucina.",
+            "Milo, il tuo letto è in cucina."
+          ],
+          "to": "hisbed"
+        },
+        {
+          "english": "Tell him that the fish is in the kitchen.",
+          "answers": [
+            "Il pesce è in cucina.",
+            "Milo, il pesce è in cucina."
+          ],
+          "to": "fish"
+        }
+      ]
+    },
+    {
+      "id": "please",
+      "text": [
+        "Niente. Per favore, per favore, per favore! Niente.",
+        "Milo ha un letto in cucina. E oggi ho fatto il pesce: è in cucina."
+      ],
+      "english": [
+        "Nothing. Please, please, please! Nothing.",
+        "Milo has a bed in the kitchen. And today I made fish: it's in the kitchen."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that his bed is in the kitchen.",
+          "answers": [
+            "Il tuo letto è in cucina.",
+            "Milo, il tuo letto è in cucina."
+          ],
+          "to": "hisbed"
+        },
+        {
+          "english": "Tell him that the fish is in the kitchen.",
+          "answers": [
+            "Il pesce è in cucina.",
+            "Milo, il pesce è in cucina."
+          ],
+          "to": "fish"
+        }
+      ]
+    },
+    {
+      "id": "hisbed",
+      "text": [
+        "Niente. Milo è sempre qui."
+      ],
+      "english": [
+        "Nothing. Milo is still here."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the fish is in the kitchen.",
+          "answers": [
+            "Il pesce è in cucina.",
+            "Milo, il pesce è in cucina."
+          ],
+          "to": "fish"
+        },
+        {
+          "english": "Tell him that the bed is everybody's.",
+          "answers": [
+            "Il letto è di tutti.",
+            "Questo letto è di tutti.",
+            "Milo, il letto è di tutti."
+          ],
+          "to": "share"
+        },
+        {
+          "english": "Tell him that this is his bed now.",
+          "answers": [
+            "Adesso questo è il tuo letto.",
+            "Ora questo è il tuo letto.",
+            "Questo adesso è il tuo letto."
+          ],
+          "to": "swap"
+        }
+      ]
+    },
+    {
+      "id": "fish",
+      "text": [
+        "Il gatto è andato in cucina! E io sono a letto.",
+        "Ma ora Milo è qui, sul letto, con il pesce!"
+      ],
+      "english": [
+        "The cat has gone to the kitchen! And I'm in bed.",
+        "But now Milo is here, on the bed, with the fish!"
+      ],
+      "choices": [
+        {
+          "english": "Say: not on the bed!",
+          "answers": [
+            "Non sul letto!",
+            "Non sul letto, Milo!",
+            "Milo, non sul letto!"
+          ],
+          "to": "fishout"
+        },
+        {
+          "english": "Tell him that this is his bed now.",
+          "answers": [
+            "Adesso questo è il tuo letto.",
+            "Ora questo è il tuo letto.",
+            "Questo adesso è il tuo letto."
+          ],
+          "to": "swapfish"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "text": [
+        "Per Milo è un sì! E adesso sono a letto con il gatto.",
+        "Il letto non è tutto per lui: ora è per tutti."
+      ],
+      "english": [
+        "For Milo, that's a yes! And now I'm in bed with the cat.",
+        "The bed isn't all for him: now it's for everybody."
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "Adesso io sono in cucina, e Milo ha tutto il mio letto.",
+        "Il letto di Milo è un letto da gatto. Ma è un letto."
+      ],
+      "english": [
+        "Now I'm in the kitchen, and Milo has my whole bed.",
+        "Milo's bed is a cat's bed. But it's a bed."
+      ]
+    },
+    {
+      "id": "swapfish",
+      "text": [
+        "Adesso Milo ha il mio letto e il pesce.",
+        "E io? Io sono in cucina, con il letto del gatto!"
+      ],
+      "english": [
+        "Now Milo has my bed and the fish.",
+        "And me? I'm in the kitchen, with the cat's bed!"
+      ]
+    },
+    {
+      "id": "fishout",
+      "text": [
+        "Niente. Ho fatto tutto io: ora il pesce è in cucina. E Milo è con il pesce.",
+        "E a letto? Per ora, a letto ci sono solo io!"
+      ],
+      "english": [
+        "Nothing. I did it all myself: now the fish is in the kitchen. And Milo is with the fish.",
+        "And in bed? For now, in bed there's only me!"
+      ]
+    }
+  ]
+}

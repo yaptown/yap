@@ -1,0 +1,655 @@
+{
+  "language": "hin",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "मिठाई किसने खाई?",
+  "title_english": "Who Ate the Sweets?",
+  "genre": "family comedy",
+  "names": [
+    "चीकू"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "मिठाई"
+      ],
+      "english": "sweets (Indian sweets)"
+    },
+    {
+      "forms": [
+        "दादी"
+      ],
+      "english": "grandmother (father's mother)"
+    },
+    {
+      "forms": [
+        "खाई",
+        "खा ली"
+      ],
+      "english": "ate (खा ली: ate up)"
+    },
+    {
+      "forms": [
+        "किसने"
+      ],
+      "english": "who (did something)"
+    },
+    {
+      "forms": [
+        "सबने",
+        "सबके लिए"
+      ],
+      "english": "everybody (सबने खाई: everybody ate; सबके लिए: for everybody)"
+    },
+    {
+      "forms": [
+        "बता मत देना"
+      ],
+      "english": "don't tell (don't let it slip)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "आज पापा ने कहा, “मेरे साहब हमारे घर आ रहे हैं!” माँ के पास साहब के लिए बहुत अच्छी मिठाई थी।",
+        "लेकिन मैंने देखा: दादी ने बहुत मिठाई खाई! अब बस एक मिठाई थी, दादी के हाथ में।",
+        "डॉक्टर ने दादी से कहा था, “मिठाई बिल्कुल मत खाना!”",
+        "दादी ने मुझे देखा। “चीकू! तूने कुछ नहीं देखा, ठीक है?”"
+      ],
+      "english": [
+        "Today Papa said, “My boss is coming to our house!” Mum had some very good sweets for the boss.",
+        "But I saw it: Grandma ate a lot of sweets! Now there was only one sweet, in Grandma's hand.",
+        "The doctor had told Grandma, “Don't eat any sweets at all!”",
+        "Grandma saw me. “Chiku! You didn't see anything, OK?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, you didn't see anything.",
+          "answers": [
+            "ठीक है, मैंने कुछ नहीं देखा।",
+            "मैंने कुछ नहीं देखा।"
+          ],
+          "to": "ok"
+        },
+        {
+          "english": "Remind her what the doctor said: don't eat sweets.",
+          "answers": [
+            "डॉक्टर ने कहा था, मिठाई मत खाना।",
+            "लेकिन डॉक्टर ने कहा था, मिठाई मत खाना।"
+          ],
+          "to": "doctor"
+        },
+        {
+          "english": "Tell her that you want sweets too.",
+          "answers": [
+            "मुझे भी मिठाई चाहिए।"
+          ],
+          "to": "share"
+        }
+      ]
+    },
+    {
+      "id": "ok",
+      "text": [
+        "“बहुत अच्छा!” दादी ने कहा, और वह मिठाई भी खा ली। “अब माँ को बता मत देना।”",
+        "अब वहाँ कोई मिठाई नहीं थी, और माँ ने यह देखा। “मिठाई कहाँ है? किसने खाई?”",
+        "दादी ने कुछ नहीं कहा।"
+      ],
+      "english": [
+        "“Very good!” said Grandma, and ate that sweet too. “Now don't tell Mum.”",
+        "Now there weren't any sweets there, and Mum saw that. “Where are the sweets? Who ate them?”",
+        "Grandma didn't say anything."
+      ],
+      "choices": [
+        {
+          "english": "Tell Mum that Grandma ate them.",
+          "answers": [
+            "दादी ने खाई।",
+            "दादी ने मिठाई खाई।"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell Mum that you ate them.",
+          "answers": [
+            "मैंने खाई।",
+            "मैंने मिठाई खाई।"
+          ],
+          "to": "me"
+        },
+        {
+          "english": "Tell Mum that you don't know.",
+          "answers": [
+            "मुझे नहीं पता।",
+            "पता नहीं।"
+          ],
+          "to": "dunno"
+        }
+      ]
+    },
+    {
+      "id": "doctor",
+      "text": [
+        "“डॉक्टर को कुछ नहीं पता!” दादी ने कहा। “मुझे मिठाई बहुत पसंद है। बस, माँ को बता मत देना!”"
+      ],
+      "english": [
+        "“The doctor doesn't know anything!” said Grandma. “I like sweets very much. Just don't tell Mum!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, you didn't see anything.",
+          "answers": [
+            "ठीक है, मैंने कुछ नहीं देखा।",
+            "मैंने कुछ नहीं देखा।"
+          ],
+          "to": "ok"
+        },
+        {
+          "english": "Tell her not to eat any more sweets.",
+          "answers": [
+            "और मिठाई मत खाना।",
+            "अब और मिठाई मत खाना।"
+          ],
+          "to": "nomore"
+        }
+      ]
+    },
+    {
+      "id": "nomore",
+      "text": [
+        "“ठीक है, बेटा, यह तू ले ले,” दादी ने कहा। मैंने वह मिठाई खा ली। “लेकिन माँ को बता मत देना।”",
+        "अब वहाँ कोई मिठाई नहीं थी, और माँ ने यह देखा। “मिठाई कहाँ है? किसने खाई?”",
+        "दादी ने कुछ नहीं कहा।"
+      ],
+      "english": [
+        "“All right, dear, you take this one,” said Grandma. I ate that sweet. “But don't tell Mum.”",
+        "Now there weren't any sweets there, and Mum saw that. “Where are the sweets? Who ate them?”",
+        "Grandma didn't say anything."
+      ],
+      "choices": [
+        {
+          "english": "Tell Mum that Grandma ate them.",
+          "answers": [
+            "दादी ने खाई।",
+            "दादी ने मिठाई खाई।"
+          ],
+          "to": "told_share"
+        },
+        {
+          "english": "Tell Mum that you ate them.",
+          "answers": [
+            "मैंने खाई।",
+            "मैंने मिठाई खाई।"
+          ],
+          "to": "me"
+        },
+        {
+          "english": "Tell Mum that you don't know.",
+          "answers": [
+            "मुझे नहीं पता।",
+            "पता नहीं।"
+          ],
+          "to": "dunno"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "text": [
+        "“ये ले,” दादी ने कहा। “यह तेरी है। अब माँ को बता मत देना!” मैंने वह मिठाई खा ली।",
+        "अब वहाँ कोई मिठाई नहीं थी, और माँ ने यह देखा। “मिठाई कहाँ है? किसने खाई?”",
+        "दादी ने कुछ नहीं कहा।"
+      ],
+      "english": [
+        "“Here,” said Grandma. “This one's yours. Now don't tell Mum!” I ate that sweet.",
+        "Now there weren't any sweets there, and Mum saw that. “Where are the sweets? Who ate them?”",
+        "Grandma didn't say anything."
+      ],
+      "choices": [
+        {
+          "english": "Tell Mum that Grandma ate them.",
+          "answers": [
+            "दादी ने खाई।",
+            "दादी ने मिठाई खाई।"
+          ],
+          "to": "told_share"
+        },
+        {
+          "english": "Tell Mum that you ate them.",
+          "answers": [
+            "मैंने खाई।",
+            "मैंने मिठाई खाई।"
+          ],
+          "to": "me"
+        },
+        {
+          "english": "Tell Mum that you don't know.",
+          "answers": [
+            "मुझे नहीं पता।",
+            "पता नहीं।"
+          ],
+          "to": "dunno"
+        }
+      ]
+    },
+    {
+      "id": "told_share",
+      "text": [
+        "“और एक चीकू ने भी खाई!” दादी ने कहा।",
+        "माँ बिल्कुल खुश नहीं थीं।",
+        "“डॉक्टर ने क्या कहा था?” माँ ने दादी से कहा। “अगर आपको कुछ हो गया, तो हम क्या करेंगे?”"
+      ],
+      "english": [
+        "“And Chiku ate one too!” said Grandma.",
+        "Mum wasn't happy at all.",
+        "“What did the doctor say?” Mum said to Grandma. “If something happens to you, what will we do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Grandma that you're sorry.",
+          "answers": [
+            "मुझे माफ़ करना, दादी।",
+            "माफ़ करना, दादी।"
+          ],
+          "to": "sorry"
+        },
+        {
+          "english": "Tell Grandma not to eat any more sweets.",
+          "answers": [
+            "और मिठाई मत खाना, दादी।",
+            "अब और मिठाई मत खाना।"
+          ],
+          "to": "care"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "माँ ने दादी को देखा। “आपने? इतनी मिठाई?”",
+        "“बस एक,” दादी ने कहा। “और फिर एक और। और फिर एक और…”",
+        "“लेकिन डॉक्टर ने क्या कहा था?” माँ ने कहा। “अगर आपको कुछ हो गया, तो हम क्या करेंगे?”",
+        "दादी ने मुझे देखा। “चीकू, मैंने कहा था ना, माँ को बता मत देना!”"
+      ],
+      "english": [
+        "Mum looked at Grandma. “You? So many sweets?”",
+        "“Just one,” said Grandma. “And then one more. And then one more…”",
+        "“But what did the doctor say?” said Mum. “If something happens to you, what will we do?”",
+        "Grandma looked at me. “Chiku, I told you not to tell Mum!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Grandma that you're sorry.",
+          "answers": [
+            "मुझे माफ़ करना, दादी।",
+            "माफ़ करना, दादी।"
+          ],
+          "to": "sorry"
+        },
+        {
+          "english": "Tell Grandma not to eat any more sweets.",
+          "answers": [
+            "और मिठाई मत खाना, दादी।",
+            "अब और मिठाई मत खाना।"
+          ],
+          "to": "care"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "“कोई बात नहीं, बेटा,” दादी ने कहा। “तूने सही किया।”",
+        "तब पापा के साहब आए। उनके हाथ में मिठाई थी! “यह आप सबके लिए है!” उन्होंने कहा।",
+        "दादी ने मिठाई को देखा।"
+      ],
+      "english": [
+        "“It's all right, dear,” said Grandma. “You did the right thing.”",
+        "Then Papa's boss came. He had sweets in his hand! “These are for all of you!” he said.",
+        "Grandma looked at the sweets."
+      ],
+      "choices": [
+        {
+          "english": "Tell Grandma not to eat them.",
+          "answers": [
+            "दादी, मत खाना!",
+            "मिठाई मत खाना, दादी।"
+          ],
+          "to": "end_stop"
+        },
+        {
+          "english": "Say that Grandma only wants tea.",
+          "answers": [
+            "दादी को सिर्फ़ चाय चाहिए।",
+            "दादी को बस चाय चाहिए।"
+          ],
+          "to": "end_tea"
+        },
+        {
+          "english": "Say that Grandma wants sweets too.",
+          "answers": [
+            "दादी को भी मिठाई चाहिए।"
+          ],
+          "to": "end_no"
+        }
+      ]
+    },
+    {
+      "id": "care",
+      "text": [
+        "“ठीक है, बेटा, अब और नहीं,” दादी ने कहा।",
+        "तब पापा के साहब आए। उनके हाथ में मिठाई थी! “यह आप सबके लिए है!” उन्होंने कहा।",
+        "दादी ने मिठाई को देखा।"
+      ],
+      "english": [
+        "“All right, dear, no more now,” said Grandma.",
+        "Then Papa's boss came. He had sweets in his hand! “These are for all of you!” he said.",
+        "Grandma looked at the sweets."
+      ],
+      "choices": [
+        {
+          "english": "Tell Grandma not to eat them.",
+          "answers": [
+            "दादी, मत खाना!",
+            "मिठाई मत खाना, दादी।"
+          ],
+          "to": "end_stop"
+        },
+        {
+          "english": "Say that Grandma only wants tea.",
+          "answers": [
+            "दादी को सिर्फ़ चाय चाहिए।",
+            "दादी को बस चाय चाहिए।"
+          ],
+          "to": "end_tea"
+        },
+        {
+          "english": "Say that Grandma wants sweets too.",
+          "answers": [
+            "दादी को भी मिठाई चाहिए।"
+          ],
+          "to": "end_no"
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "“तूने?” माँ ने कहा। “मुझे तेरा फ़ोन चाहिए, अभी! आज फ़ोन बिल्कुल नहीं! और अब मैं क्या करूँ? साहब के लिए मिठाई नहीं है!”",
+        "बाद में दादी ने मुझसे कहा, “बेटा, यह सही नहीं है। इतनी मिठाई मैंने खाई, और फ़ोन तेरा गया!”"
+      ],
+      "english": [
+        "“You?” said Mum. “Give me your phone, now! No phone at all today! And now what do I do? There are no sweets for the boss!”",
+        "Later Grandma said to me, “Dear, this isn't right. I ate so many sweets, and your phone got taken away!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her to tell Mum.",
+          "answers": [
+            "माँ को बता देना।",
+            "आप माँ को बता देना।"
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Tell her it's no problem.",
+          "answers": [
+            "कोई बात नहीं।",
+            "कोई बात नहीं, दादी।"
+          ],
+          "to": "cover"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "“ठीक है,” दादी ने कहा। और उन्होंने माँ से कहा, “इतनी मिठाई चीकू ने नहीं, मैंने खाई।”",
+        "“आपने? लेकिन अगर आपको कुछ हो गया, तो हम क्या करेंगे?” माँ ने कहा। “चीकू, ये ले अपना फ़ोन।”",
+        "तब पापा के साहब आए। उनके हाथ में मिठाई थी! “यह आप सबके लिए है!” उन्होंने कहा।",
+        "दादी ने मिठाई को देखा।"
+      ],
+      "english": [
+        "“All right,” said Grandma. And she told Mum, “It wasn't Chiku who ate so many sweets, it was me.”",
+        "“You? But if something happens to you, what will we do?” said Mum. “Chiku, here's your phone.”",
+        "Then Papa's boss came. He had sweets in his hand! “These are for all of you!” he said.",
+        "Grandma looked at the sweets."
+      ],
+      "choices": [
+        {
+          "english": "Tell Grandma not to eat them.",
+          "answers": [
+            "दादी, मत खाना!",
+            "मिठाई मत खाना, दादी।"
+          ],
+          "to": "end_stop"
+        },
+        {
+          "english": "Say that Grandma only wants tea.",
+          "answers": [
+            "दादी को सिर्फ़ चाय चाहिए।",
+            "दादी को बस चाय चाहिए।"
+          ],
+          "to": "end_tea"
+        },
+        {
+          "english": "Say that Grandma wants sweets too.",
+          "answers": [
+            "दादी को भी मिठाई चाहिए।"
+          ],
+          "to": "end_no"
+        }
+      ]
+    },
+    {
+      "id": "cover",
+      "text": [
+        "“मेरा अच्छा बेटा!” दादी ने कहा।",
+        "तब पापा के साहब आए। उनके हाथ में मिठाई थी! “यह आप सबके लिए है!” उन्होंने कहा।",
+        "दादी ने मिठाई को देखा। माँ को अभी भी नहीं पता था कि दादी ने आज बहुत मिठाई खाई थी।"
+      ],
+      "english": [
+        "“My good child!” said Grandma.",
+        "Then Papa's boss came. He had sweets in his hand! “These are for all of you!” he said.",
+        "Grandma looked at the sweets. Mum still didn't know that Grandma had eaten a lot of sweets today."
+      ],
+      "choices": [
+        {
+          "english": "Tell Grandma not to eat them.",
+          "answers": [
+            "दादी, मत खाना!",
+            "मिठाई मत खाना, दादी।"
+          ],
+          "to": "end_out"
+        },
+        {
+          "english": "Say that Grandma only wants tea.",
+          "answers": [
+            "दादी को सिर्फ़ चाय चाहिए।",
+            "दादी को बस चाय चाहिए।"
+          ],
+          "to": "end_tea"
+        },
+        {
+          "english": "Say that Grandma wants sweets too.",
+          "answers": [
+            "दादी को भी मिठाई चाहिए।"
+          ],
+          "to": "end_sick"
+        }
+      ]
+    },
+    {
+      "id": "dunno",
+      "text": [
+        "“तुझे नहीं पता? तो पापा ने खाई!” माँ ने कहा।",
+        "“मैंने नहीं खाई!” पापा ने कहा।",
+        "“तुमने पहले भी ऐसा किया है,” माँ ने कहा।"
+      ],
+      "english": [
+        "“You don't know? Then Papa ate them!” said Mum.",
+        "“I didn't eat them!” said Papa.",
+        "“You've done it before,” said Mum."
+      ],
+      "choices": [
+        {
+          "english": "Say that Papa didn't eat them, Grandma did.",
+          "answers": [
+            "पापा ने नहीं खाई, दादी ने खाई।",
+            "दादी ने खाई, पापा ने नहीं।"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Say that you ate them.",
+          "answers": [
+            "मैंने खाई।",
+            "मैंने मिठाई खाई।"
+          ],
+          "to": "me"
+        },
+        {
+          "english": "Say that yes, Papa ate them.",
+          "answers": [
+            "हाँ, पापा ने खाई।",
+            "पापा ने खाई।"
+          ],
+          "to": "frame"
+        }
+      ]
+    },
+    {
+      "id": "frame",
+      "text": [
+        "“चीकू! मैंने नहीं खाई!” पापा ने कहा।",
+        "“जाओ, और मिठाई लेकर आओ,” माँ ने पापा से कहा। “जल्दी!”",
+        "पापा मिठाई लेकर आए। फिर साहब आए, और उनके हाथ में भी मिठाई थी!",
+        "दादी ने मिठाई को देखा। माँ को अभी भी नहीं पता था कि दादी ने आज बहुत मिठाई खाई थी।"
+      ],
+      "english": [
+        "“Chiku! I didn't eat them!” said Papa.",
+        "“Go and bring some more sweets,” Mum told Papa. “Quick!”",
+        "Papa came back with sweets. Then the boss came, and he had sweets in his hand too!",
+        "Grandma looked at the sweets. Mum still didn't know that Grandma had eaten a lot of sweets today."
+      ],
+      "choices": [
+        {
+          "english": "Tell Grandma not to eat them.",
+          "answers": [
+            "दादी, मत खाना!",
+            "मिठाई मत खाना, दादी।"
+          ],
+          "to": "end_papa"
+        },
+        {
+          "english": "Say that Grandma only wants tea.",
+          "answers": [
+            "दादी को सिर्फ़ चाय चाहिए।",
+            "दादी को बस चाय चाहिए।"
+          ],
+          "to": "end_tea"
+        },
+        {
+          "english": "Say that Grandma wants sweets too.",
+          "answers": [
+            "दादी को भी मिठाई चाहिए।"
+          ],
+          "to": "end_sick"
+        }
+      ]
+    },
+    {
+      "id": "end_stop",
+      "text": [
+        "“मैंने तो बस देखा!” दादी ने कहा।",
+        "सबने मिठाई खाई। दादी के हाथ में सिर्फ़ चाय थी।",
+        "बाद में डॉक्टर ने दादी को देखा। “बहुत अच्छा!” उन्होंने कहा। “अब मिठाई नहीं?”",
+        "“नहीं,” दादी ने कहा। “हमारे घर में चीकू है!”"
+      ],
+      "english": [
+        "“I only looked!” said Grandma.",
+        "Everyone ate sweets. Grandma had only tea in her hand.",
+        "Later the doctor saw Grandma. “Very good!” he said. “No sweets now?”",
+        "“No,” said Grandma. “We have Chiku at home!”"
+      ]
+    },
+    {
+      "id": "end_no",
+      "text": [
+        "“बिल्कुल नहीं!” माँ ने कहा। “डॉक्टर ने क्या कहा था? आज और मिठाई नहीं!”",
+        "सबने मिठाई खाई, लेकिन दादी ने नहीं।",
+        "“कोई बात नहीं, चीकू,” दादी ने मुझसे कहा। “माँ सही है। और मैंने आज बहुत मिठाई खाई है!”"
+      ],
+      "english": [
+        "“Absolutely not!” said Mum. “What did the doctor say? No more sweets today!”",
+        "Everyone ate sweets, but not Grandma.",
+        "“Never mind, Chiku,” Grandma said to me. “Mum is right. And I've eaten a lot of sweets today!”"
+      ]
+    },
+    {
+      "id": "end_tea",
+      "text": [
+        "“हाँ… सिर्फ़ चाय,” दादी ने कहा।",
+        "सबने मिठाई खाई, लेकिन दादी ने नहीं।",
+        "बाद में दादी ने मुझसे कहा, “मुझे वह मिठाई बहुत पसंद है। लेकिन आज मेरे लिए चाय ही सही है। मैंने आज बहुत मिठाई खाई है!”"
+      ],
+      "english": [
+        "“Yes… only tea,” said Grandma.",
+        "Everyone ate sweets, but not Grandma.",
+        "Later Grandma said to me, “I like those sweets very much. But today tea is the right thing for me. I've eaten a lot of sweets today!”"
+      ]
+    },
+    {
+      "id": "end_out",
+      "text": [
+        "“क्यों?” साहब ने कहा।",
+        "“चीकू सही है,” दादी ने कहा। “डॉक्टर ने कहा था, मिठाई मत खाना। और मैंने आज बहुत मिठाई खाई है।”",
+        "“आपने?” माँ ने कहा। “मतलब, वह मिठाई आपने खाई थी?”",
+        "“हाँ,” दादी ने कहा। “चीकू ने बस मेरी मदद की।”",
+        "“चीकू, ये ले अपना फ़ोन,” माँ ने कहा। “और दादी को सिर्फ़ चाय दे देना!”"
+      ],
+      "english": [
+        "“Why not?” said the boss.",
+        "“Chiku is right,” said Grandma. “The doctor said not to eat sweets. And I've eaten a lot of sweets today.”",
+        "“You?” said Mum. “You mean, you were the one who ate those sweets?”",
+        "“Yes,” said Grandma. “Chiku was only helping me.”",
+        "“Chiku, here's your phone,” said Mum. “And give Grandma only tea!”"
+      ]
+    },
+    {
+      "id": "end_papa",
+      "text": [
+        "“क्यों?” साहब ने कहा।",
+        "“चीकू सही है,” दादी ने कहा। “डॉक्टर ने कहा था, मिठाई मत खाना। और मैंने आज बहुत मिठाई खाई है।”",
+        "“आपने?” माँ ने कहा। “मतलब, वह मिठाई आपने खाई थी?”",
+        "“मैंने कहा था ना, मैंने नहीं खाई!” पापा ने कहा।",
+        "“मुझे माफ़ करना, पापा,” मैंने कहा।",
+        "“और दादी को सिर्फ़ चाय दे देना!” माँ ने कहा।"
+      ],
+      "english": [
+        "“Why not?” said the boss.",
+        "“Chiku is right,” said Grandma. “The doctor said not to eat sweets. And I've eaten a lot of sweets today.”",
+        "“You?” said Mum. “You mean, you were the one who ate those sweets?”",
+        "“I told you I didn't eat them!” said Papa.",
+        "“I'm sorry, Papa,” I said.",
+        "“And give Grandma only tea!” said Mum."
+      ]
+    },
+    {
+      "id": "end_sick",
+      "text": [
+        "“हाँ, हाँ!” साहब ने कहा। माँ ने नहीं देखा, और दादी ने एक मिठाई खाई। फिर एक और। और फिर एक और।",
+        "बाद में दादी ने कहा, “मुझे कुछ हो रहा है। डॉक्टर को फ़ोन करो!” डॉक्टर जल्दी आए।",
+        "“बहुत ज़्यादा मिठाई!” डॉक्टर ने कहा। “अभी तो सब ठीक है। लेकिन अब मिठाई बिल्कुल नहीं!”",
+        "मुझे पहले ही माँ को बता देना चाहिए था।"
+      ],
+      "english": [
+        "“Yes, yes!” said the boss. Mum didn't see, and Grandma ate one sweet. Then one more. And then one more.",
+        "Later Grandma said, “Something's happening to me. Phone the doctor!” The doctor came quickly.",
+        "“Far too many sweets!” said the doctor. “She's all right for now. But no more sweets at all!”",
+        "I should have told Mum right at the start."
+      ]
+    }
+  ]
+}

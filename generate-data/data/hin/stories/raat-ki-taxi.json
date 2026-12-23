@@ -1,0 +1,522 @@
+{
+  "language": "hin",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "रात की टैक्सी",
+  "title_english": "The Night Taxi",
+  "genre": "noir",
+  "names": [
+    "मुंबई",
+    "रोज़ी",
+    "मेहरा",
+    "गोवा"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "टैक्सी"
+      ],
+      "english": "taxi"
+    },
+    {
+      "forms": [
+        "समुद्र"
+      ],
+      "english": "sea"
+    },
+    {
+      "forms": [
+        "रेडियो"
+      ],
+      "english": "radio"
+    },
+    {
+      "forms": [
+        "मकान"
+      ],
+      "english": "house; “makaan maalik” is a landlord"
+    },
+    {
+      "forms": [
+        "रहता"
+      ],
+      "english": "stays (बंद रहता है: is always off)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "मुंबई में रात थी, और मेरी टैक्सी एक होटल के सामने थी। मैं बहुत परेशान था। मकान मालिक ने मुझसे कहा था, “कल तक मेरे पैसे दो, या घर खाली करो।”",
+        "तभी एक औरत मेरी टैक्सी में बैठ गई। उसके कपड़े लाल थे, और उसके हाथ में एक बैग था।",
+        "“मेहरा साहब के घर चलिए,” उसने कहा। मेहरा को पूरा शहर जानता है। वह बहुत अमीर है, और बहुत बुरा आदमी है।",
+        "रेडियो पर एक गाना चल रहा था। बहुत सुंदर आवाज़ थी।",
+        "“इसे बंद कर दीजिए,” औरत ने कहा।"
+      ],
+      "english": [
+        "It was night in Mumbai, and my taxi was in front of a hotel. I was very worried. My landlord had told me, “Give me my money by tomorrow, or get out of the house.”",
+        "Just then a woman got into my taxi. Her clothes were red, and she had a bag in her hand.",
+        "“Take me to Mr Mehra's house,” she said. The whole city knows Mehra. He's very rich, and he's a very bad man.",
+        "A song was playing on the radio. It was a very beautiful voice.",
+        "“Turn it off,” said the woman."
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you'll turn it off.",
+          "answers": [
+            "ठीक है, मैं इसे बंद कर रहा हूँ।",
+            "ठीक है, बंद कर रहा हूँ।"
+          ],
+          "to": "quiet"
+        },
+        {
+          "english": "Ask why, and say that the song is good.",
+          "answers": [
+            "क्यों? यह गाना तो बहुत अच्छा है।",
+            "क्यों? गाना तो अच्छा है।"
+          ],
+          "to": "song"
+        }
+      ]
+    },
+    {
+      "id": "quiet",
+      "text": [
+        "मैंने रेडियो बंद कर दिया। बहुत देर तक हम दोनों चुप रहे।",
+        "“शुक्रिया,” उसने कहा। “वह मेरी आवाज़ थी। मैं रोज़ी हूँ। लेकिन आज मैं अपना गाना नहीं सुन सकती।”",
+        "अब मेहरा का घर पास ही था।",
+        "“रुक जाइए!” रोज़ी ने अचानक कहा। “मुझे अभी वहाँ नहीं जाना है!”",
+        "मैंने टैक्सी रोक दी।"
+      ],
+      "english": [
+        "I turned off the radio. For a long time we were both silent.",
+        "“Thank you,” she said. “That was my voice. I'm Rosie. But today I can't listen to my own song.”",
+        "Now Mehra's house was close by.",
+        "“Stop!” said Rosie suddenly. “I don't want to go there yet!”",
+        "I stopped the taxi."
+      ],
+      "choices": [
+        {
+          "english": "Ask her why not.",
+          "answers": [
+            "क्यों नहीं?",
+            "क्यों? क्या हुआ?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask her where she wants to go.",
+          "answers": [
+            "तो आपको कहाँ जाना है?",
+            "तो अब कहाँ जाना है?"
+          ],
+          "to": "sea"
+        }
+      ]
+    },
+    {
+      "id": "song",
+      "text": [
+        "“क्योंकि यह मेरी आवाज़ है,” उसने कहा। “मैं रोज़ी हूँ। और आज मैं अपना गाना नहीं सुन सकती।”",
+        "मैंने रेडियो बंद कर दिया। अब मेहरा का घर पास ही था।",
+        "“रुक जाइए!” रोज़ी ने अचानक कहा। “मुझे अभी वहाँ नहीं जाना है!”",
+        "मैंने टैक्सी रोक दी।"
+      ],
+      "english": [
+        "“Because that's my voice,” she said. “I'm Rosie. And today I can't listen to my own song.”",
+        "I turned off the radio. Now Mehra's house was close by.",
+        "“Stop!” said Rosie suddenly. “I don't want to go there yet!”",
+        "I stopped the taxi."
+      ],
+      "choices": [
+        {
+          "english": "Ask her why not.",
+          "answers": [
+            "क्यों नहीं?",
+            "क्यों? क्या हुआ?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask her where she wants to go.",
+          "answers": [
+            "तो आपको कहाँ जाना है?",
+            "तो अब कहाँ जाना है?"
+          ],
+          "to": "sea"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“कल सुबह मेहरा से मेरी शादी है,” उसने कहा। “लेकिन मैं यह शादी नहीं चाहती।”",
+        "“तो यह शादी क्यों?” मैंने पूछा।",
+        "“पिछले साल मेरी माँ बीमार थीं, और मैंने मेहरा से बहुत सारा पैसा लिया था। अब माँ ठीक हैं, और गोवा में हैं। लेकिन मेहरा ने मुझसे कहा, ‘मेरे पैसे वापस दो, या मुझसे शादी करो।’”",
+        "“मैंने पूरे साल बहुत काम किया, और अब सारे पैसे मेरे बैग में हैं,” उसने कहा। “मेहरा आज रात मेरा इंतज़ार कर रहा है। लेकिन मुझे डर है। कहीं वह यह न बोल दे कि उसे पैसे नहीं, शादी ही चाहिए। और पुलिस वाले उसके दोस्त हैं।”"
+      ],
+      "english": [
+        "“Tomorrow morning I'm to marry Mehra,” she said. “But I don't want this marriage.”",
+        "“Then why this marriage?” I asked.",
+        "“Last year my mother was ill, and I took a lot of money from Mehra. Now my mother is fine, and she's in Goa. But Mehra said to me, ‘Give me my money back, or marry me.’”",
+        "“I've worked very hard all year, and now all the money is in my bag,” she said. “Mehra is waiting for me tonight. But I'm afraid. He might say that he doesn't want money, only the wedding. And the police are his friends.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you should both go and talk to Mehra.",
+          "answers": [
+            "चलिए, मेहरा से बात करते हैं।",
+            "मैं आपके साथ हूँ। मेहरा से बात करते हैं।"
+          ],
+          "to": "house"
+        },
+        {
+          "english": "Tell her to go to her mother.",
+          "answers": [
+            "आपको अपनी माँ के पास जाना चाहिए।",
+            "आप अपनी माँ के पास जा सकती हैं।"
+          ],
+          "to": "station"
+        },
+        {
+          "english": "Suggest getting some tea first.",
+          "answers": [
+            "पहले चाय लेते हैं।",
+            "चलिए, पहले चाय लेते हैं।"
+          ],
+          "to": "man"
+        }
+      ]
+    },
+    {
+      "id": "sea",
+      "text": [
+        "“समुद्र के पास,” उसने कहा। वहाँ हम दोनों टैक्सी से बाहर आ गए। रात बहुत शांत थी।",
+        "“कल सुबह मेहरा से मेरी शादी है,” रोज़ी ने कहा। “लेकिन मैं यह शादी नहीं चाहती।”",
+        "“पिछले साल मेरी माँ बीमार थीं, और मैंने मेहरा से बहुत सारा पैसा लिया था। अब माँ ठीक हैं, और गोवा में हैं। लेकिन मेहरा ने मुझसे कहा, ‘मेरे पैसे वापस दो, या मुझसे शादी करो।’”",
+        "“मैंने पूरे साल बहुत काम किया, और अब सारे पैसे मेरे बैग में हैं,” उसने कहा। “मेहरा आज रात मेरा इंतज़ार कर रहा है। लेकिन मुझे डर है। कहीं वह यह न बोल दे कि उसे पैसे नहीं, शादी ही चाहिए। और पुलिस वाले उसके दोस्त हैं।”"
+      ],
+      "english": [
+        "“By the sea,” she said. There we both got out of the taxi. The night was very quiet.",
+        "“Tomorrow morning I'm to marry Mehra,” said Rosie. “But I don't want this marriage.”",
+        "“Last year my mother was ill, and I took a lot of money from Mehra. Now my mother is fine, and she's in Goa. But Mehra said to me, ‘Give me my money back, or marry me.’”",
+        "“I've worked very hard all year, and now all the money is in my bag,” she said. “Mehra is waiting for me tonight. But I'm afraid. He might say that he doesn't want money, only the wedding. And the police are his friends.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you should both go and talk to Mehra.",
+          "answers": [
+            "चलिए, मेहरा से बात करते हैं।",
+            "मैं आपके साथ हूँ। मेहरा से बात करते हैं।"
+          ],
+          "to": "house"
+        },
+        {
+          "english": "Tell her to go to her mother.",
+          "answers": [
+            "आपको अपनी माँ के पास जाना चाहिए।",
+            "आप अपनी माँ के पास जा सकती हैं।"
+          ],
+          "to": "station"
+        },
+        {
+          "english": "Suggest getting some tea first.",
+          "answers": [
+            "पहले चाय लेते हैं।",
+            "चलिए, पहले चाय लेते हैं।"
+          ],
+          "to": "man"
+        }
+      ]
+    },
+    {
+      "id": "man",
+      "text": [
+        "पास में एक चाय की दुकान थी। रोज़ी टैक्सी के पास रुक गई, और मैं चाय लेने गया।",
+        "वहाँ एक आदमी मेरे पास आया। “आपकी टैक्सी में रोज़ी है ना?” उसने पूछा। “मैं मेहरा साहब का आदमी हूँ। होटल से मैं आपके पीछे ही था। साहब को डर है कि रोज़ी भाग जाएगी।”",
+        "उसके हाथ में बहुत सारे पैसे थे। “मैंने देखा कि वह आपसे बात कर रही थी। उसे आप पर भरोसा है। उसे साहब के घर ले आइए, और ये सारे पैसे आपके हैं।”",
+        "इतने पैसे! मेरे मकान मालिक के लिए काफ़ी थे।"
+      ],
+      "english": [
+        "There was a tea stall nearby. Rosie stayed by the taxi, and I went to get tea.",
+        "A man came up to me there. “Rosie is in your taxi, isn't she?” he asked. “I'm Mr Mehra's man. I've been right behind you since the hotel. He's afraid that Rosie will run away.”",
+        "There was a lot of money in his hand. “I saw that she was talking to you. She trusts you. Bring her to his house, and all this money is yours.”",
+        "So much money! It was enough for my landlord."
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you'll bring her.",
+          "answers": [
+            "ठीक है, मैं उसे लेकर आ रहा हूँ।",
+            "ठीक है, मैं रोज़ी को लेकर आ रहा हूँ।"
+          ],
+          "to": "take"
+        },
+        {
+          "english": "Say you don't want this money.",
+          "answers": [
+            "नहीं, मुझे ये पैसे नहीं चाहिए।",
+            "मुझे आपके पैसे नहीं चाहिए।"
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "text": [
+        "मैं बिना चाय के वापस आया। “दुकान बंद है,” मैंने झूठ बोला। “चलिए।”",
+        "“कहाँ?” रोज़ी ने पूछा। मैंने जवाब नहीं दिया।",
+        "थोड़ी देर बाद मेहरा का घर हमारे सामने था। “हम यहाँ क्यों आए हैं?” उसने पूछा।"
+      ],
+      "english": [
+        "I came back without tea. “The stall is closed,” I lied. “Let's go.”",
+        "“Where to?” asked Rosie. I didn't answer.",
+        "A little later Mehra's house was in front of us. “Why have we come here?” she asked."
+      ],
+      "choices": [
+        {
+          "english": "Say sorry, and that you have to tell her the truth.",
+          "answers": [
+            "सॉरी, मुझे आपको सच बताना है।",
+            "सॉरी। मुझे आपको सच बताना है।"
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Tell her she has to go to Mehra.",
+          "answers": [
+            "आपको मेहरा साहब के पास जाना है।",
+            "आपको मेहरा के घर जाना होगा।"
+          ],
+          "to": "end_sold"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "“मेहरा का आदमी वहाँ चाय की दुकान पर था,” मैंने कहा। “मुझे पैसे की बहुत ज़रूरत है, और वह मुझे बहुत पैसे दे रहा था। लेकिन मैं यह नहीं कर सकता।”",
+        "रोज़ी बहुत देर तक चुप रही।",
+        "“आपने मुझे सच बताया,” उसने कहा। “इस शहर में बहुत कम लोग सच बोलते हैं। तो अब बताइए, मैं क्या करूँ?”"
+      ],
+      "english": [
+        "“Mehra's man was there at the tea stall,” I said. “I need money badly, and he was giving me a lot of it. But I can't do this.”",
+        "Rosie was silent for a long time.",
+        "“You told me the truth,” she said. “Very few people in this city speak the truth. So now tell me, what should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Say you should both go and talk to Mehra.",
+          "answers": [
+            "चलिए, मेहरा से बात करते हैं।",
+            "मैं आपके साथ हूँ। मेहरा से बात करते हैं।"
+          ],
+          "to": "house"
+        },
+        {
+          "english": "Tell her to go to her mother.",
+          "answers": [
+            "आपको अपनी माँ के पास जाना चाहिए।",
+            "आप अपनी माँ के पास जा सकती हैं।"
+          ],
+          "to": "station"
+        }
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "“यह आपकी बहुत बड़ी गलती है,” उसने कहा। फिर वह मेहरा को फ़ोन करने लगा।",
+        "मैं जल्दी से रोज़ी के पास गया, और मैंने उसे सब कुछ बताया।",
+        "“मेहरा का आदमी यहाँ है?” उसने पूछा। “तो अब मैं यहाँ नहीं रुक सकती। हम कहाँ जाएँगे?”"
+      ],
+      "english": [
+        "“That's a very big mistake,” he said. Then he started to phone Mehra.",
+        "I quickly went to Rosie and told her everything.",
+        "“Mehra's man is here?” she asked. “Then I can't stay here now. Where will we go?”"
+      ],
+      "choices": [
+        {
+          "english": "Say you should both go and talk to Mehra.",
+          "answers": [
+            "चलिए, मेहरा से बात करते हैं।",
+            "मैं आपके साथ हूँ। मेहरा से बात करते हैं।"
+          ],
+          "to": "house"
+        },
+        {
+          "english": "Tell her to go to her mother.",
+          "answers": [
+            "आपको अपनी माँ के पास जाना चाहिए।",
+            "आप अपनी माँ के पास जा सकती हैं।"
+          ],
+          "to": "station"
+        }
+      ]
+    },
+    {
+      "id": "station",
+      "text": [
+        "“हाँ,” रोज़ी ने कहा। “मुझे माँ के पास ही जाना है।”",
+        "हम पूरे शहर का चक्कर लगा कर स्टेशन गए, ताकि मेहरा का कोई आदमी हमारे पीछे न हो। गोवा की ट्रेन सुबह की थी। हम वहीं बैठ गए, और रोज़ी ने मुझे अपना बैग दिखा दिया। उसमें बहुत सारे पैसे थे।",
+        "“ये पैसे मेहरा के हैं,” उसने कहा। “मैं चोर नहीं हूँ। लेकिन अब मैं उसके घर नहीं जा सकती। क्या आप यह बैग मेहरा को दे सकते हैं?”"
+      ],
+      "english": [
+        "“Yes,” said Rosie. “It's my mother I want to go to.”",
+        "We drove all around the city on the way to the station, so that none of Mehra's men would be behind us. The train to Goa was in the morning. We sat down there, and Rosie showed me her bag. There was a lot of money in it.",
+        "“This money is Mehra's,” she said. “I'm not a thief. But I can't go to his house now. Can you give Mehra this bag?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you can give it to him.",
+          "answers": [
+            "हाँ, मैं उसे दे सकता हूँ।",
+            "जी हाँ, मैं यह कर सकता हूँ।"
+          ],
+          "to": "end_deliver"
+        },
+        {
+          "english": "Tell her no, the money is hers now.",
+          "answers": [
+            "नहीं, अब ये पैसे आपके हैं।",
+            "नहीं, ये पैसे अब आपके हैं।"
+          ],
+          "to": "end_keep"
+        }
+      ]
+    },
+    {
+      "id": "house",
+      "text": [
+        "“ठीक है,” रोज़ी ने कहा। “आप मेरे साथ हैं, तो मैं यह कर सकती हूँ।”",
+        "मेहरा के घर में शादी के मेहमान थे। मेहरा खुद बाहर आ गया।",
+        "“रोज़ी, तुम इतनी देर तक कहाँ थीं?” उसने पूछा। “और यह आदमी यहाँ क्यों है?”",
+        "रोज़ी ने बैग उसके हाथ में दे दिया। “ये आपके सारे पैसे हैं,” उसने कहा। “अब शादी नहीं होगी।”",
+        "“धीरे बोलो!” मेहरा ने कहा। “अंदर मेरी माँ और सारे मेहमान हैं, और उन्हें पैसे के बारे में कुछ पता नहीं है। मुझे पैसे नहीं चाहिए। शादी कल ही होगी!”"
+      ],
+      "english": [
+        "“All right,” said Rosie. “If you're with me, I can do this.”",
+        "There were wedding guests in Mehra's house. Mehra came outside himself.",
+        "“Rosie, where were you for so long?” he asked. “And why is this man here?”",
+        "Rosie put the bag in his hands. “This is all your money,” she said. “Now there won't be a wedding.”",
+        "“Speak softly!” said Mehra. “My mother and all the guests are inside, and they know nothing about the money. I don't want money. The wedding will be tomorrow!”"
+      ],
+      "choices": [
+        {
+          "english": "Call everybody to come outside.",
+          "answers": [
+            "सब लोग बाहर आइए!",
+            "सब लोग यहाँ आइए!"
+          ],
+          "to": "end_loud"
+        },
+        {
+          "english": "Tell Rosie to come away with you.",
+          "answers": [
+            "चलिए, रोज़ी जी!",
+            "रोज़ी जी, मेरे साथ चलिए!"
+          ],
+          "to": "end_drive"
+        }
+      ]
+    },
+    {
+      "id": "end_sold",
+      "text": [
+        "मेहरा का आदमी पैसे लेकर बाहर आ गया। रोज़ी ने उसे देखा, और फिर मुझे देखा। “आपको कितने पैसे मिले?” उसने धीरे से पूछा। मैंने जवाब नहीं दिया।",
+        "वह अपना बैग लेकर चुपचाप अंदर चली गई। और उस आदमी के पैसे अब मेरे हाथ में थे।",
+        "अगले दिन मकान मालिक को अपना पैसा मिल गया। और रोज़ी की मेहरा से शादी हो गई।",
+        "लेकिन उस रात के बाद रोज़ी का कोई नया गाना नहीं आया। अब मेरी टैक्सी का रेडियो हमेशा बंद रहता है।"
+      ],
+      "english": [
+        "Mehra's man came out with the money. Rosie looked at him, and then she looked at me. “How much money did you get?” she asked softly. I didn't answer.",
+        "She took her bag and went inside without a word. And that man's money was now in my hands.",
+        "The next day the landlord got his money. And Rosie was married to Mehra.",
+        "But after that night no new song of Rosie's came out. Now the radio in my taxi is always off."
+      ]
+    },
+    {
+      "id": "end_deliver",
+      "text": [
+        "सुबह रोज़ी ट्रेन में बैठ गई, और मैं बैग लेकर मेहरा के घर गया। वहाँ शादी के बहुत सारे मेहमान थे।",
+        "“यह रोज़ी जी ने भेजा है,” मैंने सब लोगों के सामने कहा। “यह आपका सारा पैसा है। अब शादी नहीं होगी।”",
+        "मेहरा को बहुत गुस्सा आया। लेकिन सारे मेहमान उसे देख रहे थे। “ठीक है,” उसने कहा, और बैग ले लिया।",
+        "मकान मालिक के लिए मेरे पास अब भी पैसे नहीं थे। लेकिन मैंने उसे उस रात के बारे में सब कुछ बताया, और उसने मुझे दस दिन का समय दे दिया।",
+        "कुछ दिन बाद रेडियो पर रोज़ी का नया गाना आया। उसका नाम था ‘रात की टैक्सी’।"
+      ],
+      "english": [
+        "In the morning Rosie got on the train, and I went to Mehra's house with the bag. There were a lot of wedding guests there.",
+        "“Rosie ji sent this,” I said in front of everyone. “This is all your money. Now there won't be a wedding.”",
+        "Mehra was very angry. But all the guests were looking at him. “All right,” he said, and took the bag.",
+        "I still had no money for my landlord. But I told him everything about that night, and he gave me ten days' time.",
+        "A few days later Rosie's new song came on the radio. Its name was “The Night Taxi.”"
+      ]
+    },
+    {
+      "id": "end_keep",
+      "text": [
+        "“लेकिन मैं चोर नहीं हूँ!” रोज़ी ने कहा।",
+        "“चोर तो मेहरा है,” मैंने कहा। “वह आपसे पैसे नहीं, आपकी पूरी ज़िंदगी चाहता है।”",
+        "रोज़ी ने थोड़ी देर सोचा। सुबह वह पैसे लेकर ट्रेन में बैठ गई।",
+        "अगले दिन रात को मेहरा का आदमी मेरे घर आ गया। उसे मेरी टैक्सी का नंबर मिल गया था। “रोज़ी कहाँ है? और साहब के पैसे कहाँ हैं?” उसने पूछा।",
+        "“मुझे नहीं पता,” मैंने झूठ बोला। उसने मेरी टैक्सी तोड़ दी।",
+        "मकान मालिक को भी पैसे नहीं मिले। अब मेरे पास न टैक्सी है, न घर। और रोज़ी मुंबई वापस नहीं आ सकती। रेडियो पर भी अब उसका कोई गाना नहीं है, क्योंकि मेहरा सबको जानता है।",
+        "लेकिन कल मेरे एक दोस्त ने कहा, “मैं गोवा गया था। वहाँ समुद्र के पास एक होटल में हर रात एक औरत का शो होता है। क्या आवाज़ है!”",
+        "मैंने उसे कुछ नहीं बताया। लेकिन मैं बहुत दिन बाद खुश था।"
+      ],
+      "english": [
+        "“But I'm not a thief!” said Rosie.",
+        "“It's Mehra who's a thief,” I said. “He doesn't want money from you, he wants your whole life.”",
+        "Rosie thought for a little while. In the morning she got on the train with the money.",
+        "The next day, at night, Mehra's man came to my home. He had got my taxi's number. “Where is Rosie? And where is his money?” he asked.",
+        "“I don't know,” I lied. He smashed up my taxi.",
+        "My landlord didn't get his money either. Now I have no taxi and no home. And Rosie can't come back to Mumbai. There are no songs of hers on the radio now either, because Mehra knows everyone.",
+        "But yesterday a friend of mine said, “I went to Goa. In a hotel there by the sea, there's a woman who does a show every night. What a voice!”",
+        "I didn't tell him anything. But for the first time in many days I was happy."
+      ]
+    },
+    {
+      "id": "end_loud",
+      "text": [
+        "सब लोग बाहर आ गए, और मेहरा की माँ भी।",
+        "“पिछले साल मैंने मेहरा साहब से बहुत सारा पैसा लिया था,” रोज़ी ने कहा। “आज मैंने सारा पैसा वापस कर दिया है। लेकिन ये मुझे जाने नहीं दे रहे हैं। मैं यह शादी नहीं चाहती!”",
+        "“क्या यह सच है, बेटा?” मेहरा की माँ ने पूछा। मेहरा चुप था।",
+        "“तो शादी नहीं होगी,” उन्होंने कहा। “बेटी, तुम अपने घर जाओ।”",
+        "मैं रोज़ी को स्टेशन ले गया, क्योंकि उसे अपनी माँ के पास गोवा जाना था। फिर मैं वापस आया, क्योंकि अब सब लोगों को घर जाना था! पूरी रात मेरी टैक्सी खाली नहीं रही।",
+        "सुबह मेरे पास मकान मालिक के लिए काफ़ी पैसे थे। और रेडियो पर रोज़ी का गाना चल रहा था।"
+      ],
+      "english": [
+        "Everyone came outside, and Mehra's mother too.",
+        "“Last year I took a lot of money from Mr Mehra,” said Rosie. “Today I've given all the money back. But he isn't letting me go. I don't want this marriage!”",
+        "“Is this true, son?” asked Mehra's mother. Mehra was silent.",
+        "“Then there won't be a wedding,” she said. “Go home, my girl.”",
+        "I took Rosie to the station, because she wanted to go to her mother in Goa. Then I came back, because now everybody had to go home! All night my taxi wasn't empty.",
+        "In the morning I had enough money for my landlord. And Rosie's song was playing on the radio."
+      ]
+    },
+    {
+      "id": "end_drive",
+      "text": [
+        "हम जल्दी से टैक्सी में बैठ गए। बैग अब मेहरा के पास था।",
+        "लेकिन मेहरा का एक आदमी अपनी गाड़ी लेकर हमारे पीछे आ गया!",
+        "मैं मुंबई का हर रास्ता जानता हूँ। वह नहीं जानता था। पूरी रात हम शहर में रहे, और सुबह हमारे पीछे कोई नहीं था।",
+        "“शादी का समय निकल गया,” रोज़ी ने कहा। वह पहली बार खुश थी। “अब मुझे पता है कि मुझे कहाँ जाना है।”",
+        "“कहाँ?” मैंने पूछा।",
+        "“गोवा, माँ के पास। बहुत दूर है। क्या आप मुझे ले जा सकते हैं?”",
+        "“जी हाँ,” मैंने कहा। “लेकिन रास्ते में रेडियो बंद नहीं होगा!”",
+        "गोवा में रोज़ी की माँ ने मुझे टैक्सी का पूरा पैसा दे दिया। मकान मालिक को अपना पैसा दो दिन बाद मिला, लेकिन मिल गया।"
+      ],
+      "english": [
+        "We quickly got into the taxi. Mehra had the bag now.",
+        "But one of Mehra's men came after us in his car!",
+        "I know every road in Mumbai. He didn't. All night we were in the city, and in the morning there was nobody behind us.",
+        "“The time for the wedding has passed,” said Rosie. For the first time she was happy. “Now I know where I want to go.”",
+        "“Where?” I asked.",
+        "“To Goa, to my mother. It's very far. Can you take me?”",
+        "“Yes,” I said. “But on the way the radio won't be turned off!”",
+        "In Goa, Rosie's mother paid me the whole taxi fare. My landlord got his money two days late, but he got it."
+      ]
+    }
+  ]
+}

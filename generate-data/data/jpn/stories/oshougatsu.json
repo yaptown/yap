@@ -1,0 +1,562 @@
+{
+  "language": "jpn",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "お正月の話",
+  "title_english": "A Talk at New Year",
+  "genre": "family drama",
+  "names": [
+    "浩",
+    "明美"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "お正月"
+      ],
+      "english": "New Year (a family holiday)"
+    },
+    {
+      "forms": [
+        "会社"
+      ],
+      "english": "company"
+    },
+    {
+      "forms": [
+        "お餅"
+      ],
+      "english": "mochi (rice cakes eaten at New Year)"
+    },
+    {
+      "forms": [
+        "待て"
+      ],
+      "english": "wait! (said to a dog)"
+    },
+    {
+      "forms": [
+        "ばかり"
+      ],
+      "english": "nothing but, only"
+    },
+    {
+      "forms": [
+        "息子"
+      ],
+      "english": "son"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "お正月なので、彼女の明美と一緒に家に帰る。家では、父はいつも僕の会社の話をする。大きな会社だからだ。",
+        "でも、僕はもうその会社にいない。仕事ばかりの毎日はもう嫌だと思ったから、会社をやめた。",
+        "今は、犬の学校の先生だ。悪い犬に「待て」を教える。あまりお金にはならないけど、とても楽しい。",
+        "家で、これを知っているのは明美だけだ。父は、まだ何も知らない。",
+        "みんなでお餅を食べる。うちの犬も、お餅を見ている。とても悪い犬だ。",
+        "「浩、会社はどうだ？」と父は言った。"
+      ],
+      "english": [
+        "It's New Year, so I go home with my girlfriend, Akemi. At home my father always talks about my company. That's because it's a big company.",
+        "But I'm not at that company anymore. I hated having nothing but work every day, so I quit.",
+        "Now I'm a teacher at a dog school. I teach bad dogs “Wait!” It doesn't pay much, but it's a lot of fun.",
+        "At home, Akemi is the only one who knows this. My father still doesn't know anything.",
+        "We all eat mochi. Our dog is looking at the mochi too. It's a very bad dog.",
+        "“Hiroshi, how's the company?” said my father."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you quit the company.",
+          "answers": [
+            "会社をやめたんだ。",
+            "あの会社をやめたんだよ。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him that work is fun.",
+          "answers": [
+            "仕事は楽しいよ。",
+            "仕事はとても楽しいよ。"
+          ],
+          "to": "fine"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "父は、お餅を食べるのをやめた。「あの会社をやめた？　どうしてだ？」"
+      ],
+      "english": [
+        "My father stopped eating his mochi. “You quit that company? Why?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you hated having nothing but work every day.",
+          "answers": [
+            "仕事ばかりの毎日はもう嫌だと思ったから。",
+            "毎日仕事ばかりだから、もう嫌だと思ったんだ。"
+          ],
+          "to": "sad"
+        },
+        {
+          "english": "Tell him that you found a better job.",
+          "answers": [
+            "もっといい仕事を見つけたから。",
+            "もっといい仕事を見つけたんだ。"
+          ],
+          "to": "better"
+        }
+      ]
+    },
+    {
+      "id": "sad",
+      "text": [
+        "「俺も毎日仕事ばかりだった」と父は言った。「みんなそうだ」",
+        "「それで、今は何をしているの？」と母は言った。"
+      ],
+      "english": [
+        "“I had nothing but work every day too,” said my father. “It's the same for everybody.”",
+        "“So what are you doing now?” said my mother."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're a teacher at a dog school.",
+          "answers": [
+            "犬の学校の先生だよ。",
+            "犬の学校で先生をしているんだ。"
+          ],
+          "to": "dogs"
+        },
+        {
+          "english": "Tell her only that you're a teacher.",
+          "answers": [
+            "今は先生だよ。",
+            "今は先生をしているんだ。"
+          ],
+          "to": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "better",
+      "text": [
+        "「もっといい仕事？　そうか、よかった！」と父は言った。「どんな仕事だ？」"
+      ],
+      "english": [
+        "“A better job? I see, that's great!” said my father. “What kind of job?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're a teacher at a dog school.",
+          "answers": [
+            "犬の学校の先生だよ。",
+            "犬の学校で先生をしているんだ。"
+          ],
+          "to": "dogs"
+        },
+        {
+          "english": "Tell him only that you're a teacher.",
+          "answers": [
+            "今は先生だよ。",
+            "今は先生をしているんだ。"
+          ],
+          "to": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "teacher",
+      "text": [
+        "「先生か！　素晴らしい！」父はすぐに友達に電話する。「うちの浩は、今、先生なんだ！」",
+        "「どこの学校なの？　何の先生？」と母は言った。",
+        "明美が僕を見ている。"
+      ],
+      "english": [
+        "“A teacher! Wonderful!” My father phones a friend straight away. “Our Hiroshi is a teacher now!”",
+        "“Which school is it? What do you teach?” said my mother.",
+        "Akemi is looking at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're a teacher at a dog school.",
+          "answers": [
+            "犬の学校の先生だよ。",
+            "犬の学校で先生をしているんだ。"
+          ],
+          "to": "dogs"
+        },
+        {
+          "english": "Tell her that it's a school where people study English.",
+          "answers": [
+            "英語を勉強する学校だよ。",
+            "みんなが英語を勉強する学校だよ。"
+          ],
+          "to": "english"
+        }
+      ]
+    },
+    {
+      "id": "dogs",
+      "text": [
+        "「犬の学校？」と父は言った。「あの大きな会社より、犬の方がいいのか？」",
+        "「浩さんは、犬に『待て』を教えるんです。とてもいい先生ですよ」と明美は言った。",
+        "でも、父はテレビを見ている。"
+      ],
+      "english": [
+        "“A dog school?” said my father. “You'd rather have dogs than that big company?”",
+        "“Hiroshi teaches dogs ‘Wait!’ He's a very good teacher,” said Akemi.",
+        "But my father is watching television."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you love your job now.",
+          "answers": [
+            "今の仕事が大好きなんだ。",
+            "僕は今の仕事が大好きだよ。"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that you'll teach our dog “Wait!”",
+          "answers": [
+            "うちの犬に「待て」を教えるよ。",
+            "じゃあ、うちの犬に「待て」を教えるよ。"
+          ],
+          "to": "show"
+        }
+      ]
+    },
+    {
+      "id": "show",
+      "text": [
+        "僕は犬の前に座る。僕と犬の間には、お餅がある。",
+        "「待て」と僕は言う。失敗した。犬はお餅を食べる。",
+        "母はまた新しいお餅を出す。",
+        "もう一度、静かに「待て」と言う。そして、また、もう一度。",
+        "すると、犬は僕を見た。お餅があるのに、何もしない。",
+        "「すごい！　これは本当にうちの犬なの？」と母は言った。",
+        "父は犬を見る。それから、僕を見る。「俺にもできるか？」"
+      ],
+      "english": [
+        "I sit down in front of the dog. Between me and the dog there's some mochi.",
+        "“Wait!” I say. I failed. The dog eats the mochi.",
+        "My mother brings out some more mochi.",
+        "Once more, I quietly say, “Wait!” And then once more again.",
+        "And the dog looked at me. There's mochi there, and it does nothing.",
+        "“Amazing! Is this really our dog?” said my mother.",
+        "My father looks at the dog. Then he looks at me. “Can I do it too?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him of course, and to say “Wait!” quietly.",
+          "answers": [
+            "もちろん。静かに「待て」と言って。",
+            "できるよ。静かに「待て」と言って。"
+          ],
+          "to": "dadtry"
+        },
+        {
+          "english": "Tell him to come to the dog school.",
+          "answers": [
+            "犬の学校に来て。",
+            "じゃあ、犬の学校に来てよ。"
+          ],
+          "to": "school"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "「そうか」と父は言った。「お前は、会社の話を全然しなかったな。あの会社は、どうだったんだ？」"
+      ],
+      "english": [
+        "“I see,” said my father. “You never talked about the company at all. How was it there?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that every day you thought you'd die.",
+          "answers": [
+            "毎日、死ぬかと思った。",
+            "毎日、死ぬかと思ったよ。"
+          ],
+          "to": "dadsame"
+        },
+        {
+          "english": "Ask him if he liked his own job.",
+          "answers": [
+            "お父さんは、自分の仕事が好きだった？",
+            "お父さんは、仕事が好きだったの？"
+          ],
+          "to": "dadwork"
+        }
+      ]
+    },
+    {
+      "id": "dadtry",
+      "text": [
+        "父は犬の前に座る。そして、静かに「待て」と言った。",
+        "犬はお餅を見る。そして、全部食べる。",
+        "「難しい仕事だな」と父は言った。",
+        "後で、父は友達に電話した。「うちの浩は、すごい先生なんだ。犬の先生だよ。いや、本当だ。本当にすごいんだ！」"
+      ],
+      "english": [
+        "My father sits down in front of the dog. And he quietly said, “Wait!”",
+        "The dog looks at the mochi. And it eats it all.",
+        "“It's a difficult job,” said my father.",
+        "Later my father phoned a friend. “Our Hiroshi is an amazing teacher. A dog teacher. No, it's true. He's really amazing!”"
+      ]
+    },
+    {
+      "id": "school",
+      "text": [
+        "今日、父はうちの犬と一緒に学校に来た。",
+        "学校には、悪い犬がたくさんいる。父はずっと、僕の仕事を見ている。",
+        "「お前、いい顔をしているな」と父は言った。「会社の話をする時とは、全然違うな」",
+        "それから、父は言った。「明日も来ていいか？　うちの犬は、まだ悪い犬だから」"
+      ],
+      "english": [
+        "Today my father came to the school with our dog.",
+        "There are lots of bad dogs at the school. My father watches me work the whole time.",
+        "“You look happy,” said my father. “Completely different from when you talk about the company.”",
+        "Then my father said, “Can I come tomorrow too? Our dog is still a bad dog.”"
+      ]
+    },
+    {
+      "id": "dadsame",
+      "text": [
+        "父は僕を見る。「どうして、すぐに電話しなかったんだ？」",
+        "「お父さんは、あの会社が大好きだから」と僕は言った。",
+        "「違う」と父は言った。「会社なんて、どうでもいいんだ。お前が一番だ」",
+        "母は、新しいお餅を出す。「さあ、お餅だよ！」",
+        "後で、父は静かに言った。「それで、犬の学校はどうだ？」僕は、ずっと犬の話をした。"
+      ],
+      "english": [
+        "My father looks at me. “Why didn't you phone straight away?”",
+        "“Because you love that company,” I said.",
+        "“No,” said my father. “I don't care about the company. You come first.”",
+        "My mother brings out more mochi. “Come on, mochi time!”",
+        "Later my father said quietly, “So, how's the dog school?” I talked about dogs for a long time."
+      ]
+    },
+    {
+      "id": "dadwork",
+      "text": [
+        "「俺か？」と父は言った。「いや、全然。お金のためにしていただけだ」",
+        "「お前は、楽しい仕事をすればいい」と父は言った。",
+        "「お父さんも、何か楽しいことをすればいいのに」と母は言った。",
+        "父は犬を見る。「なあ、浩。『待て』は、どうやるんだ？」"
+      ],
+      "english": [
+        "“Me?” said my father. “No, not at all. I only did it for the money.”",
+        "“You should do a job that's fun,” said my father.",
+        "“You should do something fun too,” said my mother.",
+        "My father looks at the dog. “Hey, Hiroshi. How do you do ‘Wait!’?”"
+      ]
+    },
+    {
+      "id": "english",
+      "text": [
+        "父は友達を呼ぶ。友達は、子供と一緒に来た。",
+        "「先生、今すぐ一緒に英語を勉強しよう！」と子供は言った。",
+        "でも、僕はどうすればいいのか、全くわからない。よく知っているのは、犬のことだけだ。",
+        "「浩、どうしたんだ？　お前は本当に先生なのか？」と父は言った。",
+        "僕は、みんなの前で本当のことを言うことになった。父は、死んだような顔をしている。",
+        "「うちの犬も、悪い犬なんだ」と友達は言った。「浩先生、お願いします」"
+      ],
+      "english": [
+        "My father invites his friend over. The friend came with his child.",
+        "“Sensei, let's study English together right now!” said the child.",
+        "But I have no idea what to do. The only thing I know a lot about is dogs.",
+        "“Hiroshi, what's the matter? Are you really a teacher?” said my father.",
+        "I ended up telling the truth in front of everybody. My father looks as if he'd died.",
+        "“Our dog is a bad dog too,” said the friend. “Please help us, Hiroshi-sensei.”"
+      ]
+    },
+    {
+      "id": "fine",
+      "text": [
+        "「そうか、よかった！」と父は言った。「俺の友達の息子が学校を出るんだ。それで、お前の会社に入るつもりだそうだ。今夜ここに来るから、会社の話をしてくれるか？」"
+      ],
+      "english": [
+        "“I see, that's great!” said my father. “My friend's son is finishing school. And he says he's planning to join your company. He's coming here tonight, so will you talk to him about the company?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him of course.",
+          "answers": [
+            "もちろん、いいよ。",
+            "いいよ。会社の話をするよ。"
+          ],
+          "to": "akemi"
+        },
+        {
+          "english": "Tell him that you have work tonight.",
+          "answers": [
+            "今夜は仕事なんだ。",
+            "今夜は仕事があるんだ。"
+          ],
+          "to": "akemi2"
+        }
+      ]
+    },
+    {
+      "id": "akemi",
+      "text": [
+        "後で、明美は静かに言った。「どうして本当の話をしないの？　お父さんの友達の息子は、あの会社に入るつもりだよ！」"
+      ],
+      "english": [
+        "Later Akemi said quietly, “Why don't you tell the truth? Your father's friend's son is planning to join that company!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll talk to your father now.",
+          "answers": [
+            "今、お父さんに話をするよ。",
+            "今すぐお父さんに話をするよ。"
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Tell her that you can't now.",
+          "answers": [
+            "今は無理だよ。",
+            "今はできないよ。"
+          ],
+          "to": "visit"
+        }
+      ]
+    },
+    {
+      "id": "akemi2",
+      "text": [
+        "「お正月なのに？　大変だな」と父は言った。「じゃあ、今すぐ来るように電話するよ」",
+        "後で、明美は静かに言った。「どうして本当の話をしないの？　お父さんの友達の息子は、あの会社に入るつもりだよ！」"
+      ],
+      "english": [
+        "“Even though it's New Year? That's tough,” said my father. “Then I'll phone and tell him to come right away.”",
+        "Later Akemi said quietly, “Why don't you tell the truth? Your father's friend's son is planning to join that company!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll talk to your father now.",
+          "answers": [
+            "今、お父さんに話をするよ。",
+            "今すぐお父さんに話をするよ。"
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Tell her that you can't now.",
+          "answers": [
+            "今は無理だよ。",
+            "今はできないよ。"
+          ],
+          "to": "visit"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "父はテレビを見ている。「お父さん、僕、あの会社をやめたんだ」",
+        "「何？　でも、仕事は楽しいって言ったじゃないか」と父は言った。",
+        "「楽しいのは、新しい仕事なんだ。犬の学校の先生だよ。犬に『待て』を教えるんだ」",
+        "父は友達に電話して言った。「今日は無理だ。浩は、もうあの会社の人じゃない」",
+        "それから、僕に言った。「犬の学校？　あの大きな会社より、犬の方がいいのか？」"
+      ],
+      "english": [
+        "My father is watching television. “Dad, I quit that company.”",
+        "“What? But you said work was fun,” said my father.",
+        "“It's my new job that's fun. I'm a teacher at a dog school. I teach dogs ‘Wait!’”",
+        "My father phoned his friend and said, “Today's off. Hiroshi isn't at that company anymore.”",
+        "Then he said to me, “A dog school? You'd rather have dogs than that big company?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you love your job now.",
+          "answers": [
+            "今の仕事が大好きなんだ。",
+            "僕は今の仕事が大好きだよ。"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that you'll teach our dog “Wait!”",
+          "answers": [
+            "うちの犬に「待て」を教えるよ。",
+            "じゃあ、うちの犬に「待て」を教えるよ。"
+          ],
+          "to": "show"
+        }
+      ]
+    },
+    {
+      "id": "visit",
+      "text": [
+        "あの友達が、息子と一緒に来た。息子は僕の前に座る。",
+        "「浩さんの会社は、いい会社ですか？」",
+        "みんなが僕を見ている。"
+      ],
+      "english": [
+        "My father's friend came with his son. The son sits down in front of me.",
+        "“Hiroshi, is your company a good company?”",
+        "Everybody is looking at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's a good company.",
+          "answers": [
+            "いい会社だよ。",
+            "とてもいい会社だよ。"
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell him that you quit the company.",
+          "answers": [
+            "僕はもう会社をやめたんだ。",
+            "あの会社をやめたんだよ。"
+          ],
+          "to": "public"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "今、あの友達の息子は、僕のいた会社にいる。最近、その人から電話が来た。",
+        "「浩さん、僕は今も会社にいます。毎日、仕事ばかりなんです。浩さんは、もうここにはいないんですね。どうして『いい会社だ』と言ったんですか？」",
+        "「みんなの前だったからだよ。僕も毎日、死ぬかと思った。だから、会社をやめたんだ」",
+        "僕のせいだ。僕は明日、その人に会うことにした。もう、本当のことだけを言うつもりだ。"
+      ],
+      "english": [
+        "Now my father's friend's son works at the company where I used to be. Recently I had a phone call from him.",
+        "“Hiroshi, I'm still at the office, even now. Every day it's nothing but work. And you're not here anymore, are you? Why did you say it was a good company?”",
+        "“Because it was in front of everybody. I thought I was going to die every day too. That's why I quit.”",
+        "It's my fault. I decided to meet him tomorrow. From now on I'll only tell the truth."
+      ]
+    },
+    {
+      "id": "public",
+      "text": [
+        "「会社をやめた？」と父は言った。",
+        "「仕事ばかりの毎日はもう嫌だと思ったからだよ。今は、犬の学校の先生だよ」と僕は言った。",
+        "「あの会社の人は、みんな『いい会社だ』と言うんです」と友達の息子は言った。「本当の話をしてくれたのは、浩さんだけです。本当によかったです！」",
+        "友達が家に帰ると、父は言った。「俺には、もっと早く言ってくれ」",
+        "それから、父はお餅を食べる。「で、犬の学校はどうなんだ？」"
+      ],
+      "english": [
+        "“You quit the company?” said my father.",
+        "“Because I hated having nothing but work every day. Now I'm a teacher at a dog school,” I said.",
+        "“People at that company all say it's a good company,” said the friend's son. “You're the only one who's told me the truth. I'm so glad!”",
+        "When his friend had gone home, my father said, “Tell me sooner than that.”",
+        "Then my father eats his mochi. “So, how is the dog school?”"
+      ]
+    }
+  ]
+}

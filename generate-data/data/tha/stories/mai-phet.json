@@ -1,0 +1,449 @@
+{
+  "language": "tha",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "ไม่เผ็ด ไม่ใส่ถั่ว",
+  "title_english": "Not Spicy, No Peanuts",
+  "genre": "spy comedy",
+  "names": [
+    "ดาหวัน"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ส้มตำ"
+      ],
+      "english": "green papaya salad (usually very spicy, with peanuts)"
+    },
+    {
+      "forms": [
+        "เผ็ด"
+      ],
+      "english": "spicy, hot"
+    },
+    {
+      "forms": [
+        "ถั่ว"
+      ],
+      "english": "nuts, beans (here: peanuts)"
+    },
+    {
+      "forms": [
+        "สายลับ"
+      ],
+      "english": "spy"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ผมชอบส้มตำมาก แต่ผมกินเผ็ดไม่ค่อยได้ แล้วก็กินถั่วไม่ได้ วันนี้ผมมากินที่ร้านใหม่",
+        "“กินอะไรดีจ๊ะ” พี่คนขายถาม",
+        "“ขอส้มตำครับ ไม่เผ็ด ไม่ใส่ถั่ว”",
+        "พี่เขาหยุดทำส้มตำ แล้วก็มองหน้าผม “พูดอีกครั้งได้ไหม”"
+      ],
+      "english": [
+        "I love somtam. But I can't eat very spicy food, and I can't eat peanuts. Today I've come to eat at a new place.",
+        "“What would you like?” asks the woman selling it.",
+        "“A somtam, please. Not spicy, no peanuts.”",
+        "She stops making somtam and looks at my face. “Can you say that again?”"
+      ],
+      "choices": [
+        {
+          "english": "Say it again: not spicy, no peanuts.",
+          "answers": [
+            "ไม่เผ็ด ไม่ใส่ถั่วครับ",
+            "ขอส้มตำ ไม่เผ็ด ไม่ใส่ถั่วครับ",
+            "ไม่เผ็ด แล้วก็ไม่ใส่ถั่วครับ"
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Tell her that a little spicy is OK.",
+          "answers": [
+            "เผ็ดนิดหน่อยก็ได้ครับ",
+            "เผ็ดนิดหน่อยได้ครับ",
+            "งั้นเผ็ดนิดหน่อยก็ได้ครับ"
+          ],
+          "to": "change"
+        }
+      ]
+    },
+    {
+      "id": "change",
+      "text": [
+        "“เผ็ดนิดหน่อยเหรอ” พี่เขาดูเสียใจ “งั้นก็ไม่ใช่คุณ”",
+        "“ไม่ใช่ผมเหรอครับ”",
+        "“ฉันรอคนที่ขอส้มตำแบบไม่เผ็ด ไม่ใส่ถั่วอยู่น่ะ”"
+      ],
+      "english": [
+        "“A little spicy?” She looks sad. “Then it isn't you.”",
+        "“It isn't me?”",
+        "“I'm waiting for someone who asks for somtam not spicy, no peanuts.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want it not spicy, no peanuts.",
+          "answers": [
+            "ผมอยากได้แบบไม่เผ็ด ไม่ใส่ถั่วครับ",
+            "ผมเอาแบบไม่เผ็ด ไม่ใส่ถั่วครับ",
+            "ขอแบบไม่เผ็ด ไม่ใส่ถั่วครับ"
+          ],
+          "to": "yes_again"
+        },
+        {
+          "english": "Tell her that you'll have it a little spicy.",
+          "answers": [
+            "เผ็ดนิดหน่อยก็ได้ครับ",
+            "ผมเอาเผ็ดนิดหน่อยครับ",
+            "เอาเผ็ดนิดหน่อยครับ"
+          ],
+          "to": "watch"
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "text": [
+        "ผมนั่งกินส้มตำ เผ็ดมาก! แล้วก็มีลุงคนหนึ่งมาที่ร้าน “ขอส้มตำ ไม่เผ็ด ไม่ใส่ถั่วครับ”",
+        "“คุณมาแล้ว!” พี่คนขายเอากระเป๋าให้ลุง “ฉันดาหวัน เป็นสายลับเหมือนคุณ ในนี้มีรูปคนที่ขโมยเงินโรงเรียน เอาไปให้ตำรวจนะ”",
+        "“สายลับอะไร ลุงแค่อยากกินส้มตำ” ลุงคืนกระเป๋าให้พี่เขา แล้วก็รีบเดินหนีไปเลย",
+        "พี่ดาหวันมองหน้าผม ตอนนี้ผมก็รู้แล้วว่าพี่เขาเป็นสายลับ"
+      ],
+      "english": [
+        "I sit and eat my somtam. It's very spicy! Then an older man comes to the stall. “A somtam, please. Not spicy, no peanuts.”",
+        "“You've come!” She gives the man a bag. “I'm Dawan. I'm a spy, like you. In here there are photos of the person who stole the school's money. Take them to the police.”",
+        "“What spy? I just want to eat somtam.” The man gives her back the bag and hurries away.",
+        "Dawan looks at me. Now I know that she's a spy."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that lots of people eat it like that.",
+          "answers": [
+            "คนกินแบบนี้เยอะครับ",
+            "มีคนกินแบบนี้เยอะครับพี่",
+            "พี่ครับ คนกินแบบนี้เยอะนะครับ"
+          ],
+          "to": "end_many"
+        },
+        {
+          "english": "Offer to take the bag to the police.",
+          "answers": [
+            "ให้ผมเอากระเป๋าไปให้ตำรวจไหมครับ",
+            "ผมเอาไปให้ตำรวจเองครับ",
+            "ให้ผมเอาไปให้ตำรวจไหมครับ"
+          ],
+          "to": "mission"
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "“คุณมาแล้ว! ฉันรอมาสามวันแล้ว” พี่เขาเอากระเป๋าให้ผม",
+        "“ฉันดาหวัน เป็นสายลับเหมือนคุณ ในนี้มีรูปคนที่ขโมยเงินโรงเรียน คุณต้องเอาไปให้ตำรวจ”",
+        "แต่ผมไม่ใช่สายลับ ผมแค่อยากกินส้มตำ"
+      ],
+      "english": [
+        "“You've come! I've been waiting for three days.” She gives me a bag.",
+        "“I'm Dawan. I'm a spy, like you. In here there are photos of the person who stole the school's money. You have to take them to the police.”",
+        "But I'm not a spy. I just want to eat somtam."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're not a spy.",
+          "answers": [
+            "ผมไม่ใช่สายลับครับ",
+            "พี่ครับ ผมไม่ใช่สายลับ",
+            "ผมไม่ได้เป็นสายลับครับ"
+          ],
+          "to": "notspy"
+        },
+        {
+          "english": "Tell her OK: you'll take the bag to the police.",
+          "answers": [
+            "ได้ครับ ผมจะเอาไปให้ตำรวจ",
+            "ผมจะเอากระเป๋าไปให้ตำรวจครับ",
+            "ได้ครับ ผมเอาไปให้ตำรวจเอง"
+          ],
+          "to": "mission"
+        }
+      ]
+    },
+    {
+      "id": "yes_again",
+      "text": [
+        "“พูดถูกแล้ว! งั้นก็เป็นคุณจริงๆ ฉันรอมาสามวันแล้ว” พี่เขาเอากระเป๋าให้ผม",
+        "“ฉันดาหวัน เป็นสายลับเหมือนคุณ ในนี้มีรูปคนที่ขโมยเงินโรงเรียน คุณต้องเอาไปให้ตำรวจ”",
+        "แต่ผมไม่ใช่สายลับ ผมแค่อยากกินส้มตำ"
+      ],
+      "english": [
+        "“That's it, you said it! So it is you. I've been waiting for three days.” She gives me a bag.",
+        "“I'm Dawan. I'm a spy, like you. In here there are photos of the person who stole the school's money. You have to take them to the police.”",
+        "But I'm not a spy. I just want to eat somtam."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're not a spy.",
+          "answers": [
+            "ผมไม่ใช่สายลับครับ",
+            "พี่ครับ ผมไม่ใช่สายลับ",
+            "ผมไม่ได้เป็นสายลับครับ"
+          ],
+          "to": "notspy"
+        },
+        {
+          "english": "Tell her OK: you'll take the bag to the police.",
+          "answers": [
+            "ได้ครับ ผมจะเอาไปให้ตำรวจ",
+            "ผมจะเอากระเป๋าไปให้ตำรวจครับ",
+            "ได้ครับ ผมเอาไปให้ตำรวจเอง"
+          ],
+          "to": "mission"
+        }
+      ]
+    },
+    {
+      "id": "notspy",
+      "text": [
+        "“แล้วทำไมคุณพูดว่า ‘ไม่เผ็ด ไม่ใส่ถั่ว’ ล่ะ!”",
+        "“เพราะผมกินเผ็ดไม่ค่อยได้ แล้วก็กินถั่วไม่ได้ครับ”",
+        "“สายลับของเราพูดแบบนี้ เพราะเราคิดว่าไม่มีใครกินส้มตำแบบนี้!”"
+      ],
+      "english": [
+        "“Then why did you say ‘not spicy, no peanuts’?”",
+        "“Because I can't eat very spicy food, and I can't eat peanuts.”",
+        "“Our spies say that because we thought nobody eats somtam that way!”"
+      ],
+      "choices": [
+        {
+          "english": "Give her the bag back.",
+          "answers": [
+            "ผมคืนกระเป๋าให้ครับ",
+            "คืนกระเป๋าให้ครับ",
+            "เอากระเป๋าคืนไปเลยครับ"
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Offer to take the bag to the police anyway.",
+          "answers": [
+            "ผมเอาไปให้ตำรวจได้ครับ",
+            "ผมช่วยเอาไปให้ตำรวจได้ครับ",
+            "ให้ผมเอาไปให้ตำรวจไหมครับ"
+          ],
+          "to": "mission"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "พี่ดาหวันเก็บกระเป๋า “อย่าบอกใครนะว่าฉันเป็นสายลับ”",
+        "“ครับ แล้วส้มตำของผมล่ะครับ”",
+        "แล้วก็มีลุงคนหนึ่งมาที่ร้าน “ขอส้มตำ ไม่เผ็ด ไม่ใส่ถั่วครับ”",
+        "พี่ดาหวันมองหน้าผม “คนนี้ใช่ไหม”"
+      ],
+      "english": [
+        "Dawan puts the bag away. “Don't tell anyone that I'm a spy.”",
+        "“I won't. And what about my somtam?”",
+        "Then an older man comes to the stall. “A somtam, please. Not spicy, no peanuts.”",
+        "Dawan looks at my face. “Is this the one?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to give him the bag.",
+          "answers": [
+            "ให้กระเป๋าเขาเลยครับ",
+            "เอากระเป๋าให้เขาเลยครับ",
+            "ให้กระเป๋าลุงเลยครับ"
+          ],
+          "to": "end_two"
+        },
+        {
+          "english": "Tell her to make his somtam first.",
+          "answers": [
+            "ทำส้มตำให้เขาก่อนครับ",
+            "ทำส้มตำให้ลุงก่อนครับ",
+            "รอก่อนครับ ทำส้มตำให้เขาก่อน"
+          ],
+          "to": "end_word"
+        }
+      ]
+    },
+    {
+      "id": "mission",
+      "text": [
+        "“ดีมาก! มีตำรวจรออยู่ที่โรงเรียน ฉันไปเองไม่ได้ ต้องอยู่ที่ร้าน” พี่ดาหวันบอก ผมถือกระเป๋า กำลังจะเดินออกไป",
+        "แต่มีผู้ชายคนหนึ่งเดินมาที่ร้าน “คนนี้แหละ คนในรูป!” พี่ดาหวันบอกผม “เขากำลังหารูปนี้อยู่ ระวังนะ”",
+        "ผู้ชายคนนั้นมองกระเป๋า แล้วก็ถามผมว่า “ในกระเป๋ามีอะไร”"
+      ],
+      "english": [
+        "“Very good! There's a policeman waiting at the school. I can't go myself, I have to stay at the stall,” says Dawan. I take the bag and am about to leave.",
+        "But a man is walking up to the stall. “That's him, the man in the photos!” Dawan tells me. “He's looking for these photos. Be careful.”",
+        "The man looks at the bag and asks me, “What's in the bag?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him there's somtam in it.",
+          "answers": [
+            "มีส้มตำครับ",
+            "ส้มตำครับ",
+            "ในกระเป๋ามีส้มตำครับ"
+          ],
+          "to": "somtam"
+        },
+        {
+          "english": "Tell him there's nothing in it.",
+          "answers": [
+            "ไม่มีอะไรครับ",
+            "ไม่มีอะไรเลยครับ",
+            "ในกระเป๋าไม่มีอะไรครับ"
+          ],
+          "to": "nothing"
+        }
+      ]
+    },
+    {
+      "id": "somtam",
+      "text": [
+        "“ส้มตำเหรอ ดีเลย ผมชอบส้มตำ ขอกินหน่อย” เขายืนรออยู่ ไม่ให้ผมไป"
+      ],
+      "english": [
+        "“Somtam? Great. I love somtam. Let me have some.” He stands there waiting, and won't let me leave."
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's not spicy and has no peanuts.",
+          "answers": [
+            "ไม่เผ็ด ไม่ใส่ถั่วนะครับ",
+            "มันไม่เผ็ด แล้วก็ไม่ใส่ถั่วครับ",
+            "ส้มตำนี้ไม่เผ็ด ไม่ใส่ถั่วครับ"
+          ],
+          "to": "end_mild"
+        },
+        {
+          "english": "Ask Dawan to make him a very spicy one.",
+          "answers": [
+            "พี่ครับ ทำส้มตำเผ็ดมากๆ ให้เขาหน่อยครับ",
+            "พี่ดาหวันครับ ทำเผ็ดๆ ให้เขาหน่อย",
+            "พี่ครับ ขอเผ็ดมากๆ ให้เขาหน่อยครับ"
+          ],
+          "to": "end_hot"
+        }
+      ]
+    },
+    {
+      "id": "nothing",
+      "text": [
+        "“ผมมากินส้มตำ แต่ผมอยากดูในกระเป๋าก่อน ถ้าไม่มีอะไร ก็ให้ผมดูสิ” เขาไม่ยอมให้ผมไป"
+      ],
+      "english": [
+        "“I came to eat somtam, but I'd like to look at this bag first. If there's nothing in it, let me see.” He won't let me leave."
+      ],
+      "choices": [
+        {
+          "english": "Give him the bag.",
+          "answers": [
+            "เอาไปเลยครับ",
+            "เอากระเป๋าไปเลยครับ",
+            "ได้ครับ เอาไปเลย"
+          ],
+          "to": "end_lost"
+        },
+        {
+          "english": "Ask Dawan for help.",
+          "answers": [
+            "พี่ดาหวัน ช่วยผมด้วยครับ",
+            "พี่ครับ ช่วยผมด้วย",
+            "ช่วยด้วยครับพี่"
+          ],
+          "to": "end_hot"
+        }
+      ]
+    },
+    {
+      "id": "end_word",
+      "text": [
+        "พี่ดาหวันทำส้มตำให้ลุงกับผม ลุงกินหมด จ่ายเงิน แล้วก็กลับบ้าน ไม่ได้ถามหากระเป๋าเลย ลุงไม่ใช่สายลับ แค่กินเผ็ดไม่ได้เหมือนผม",
+        "แล้วก็มีผู้หญิงคนหนึ่งวิ่งเข้ามา “ขอส้มตำ… เอ่อ… ฉันลืมแล้วค่ะ ว่าต้องพูดว่าอะไร”",
+        "พี่ดาหวันยิ้ม แล้วก็เอากระเป๋าให้ผู้หญิงคนนั้น “คนนี้แหละ สายลับของเรา”"
+      ],
+      "english": [
+        "Dawan makes a somtam for the man and one for me. The man eats it all up, pays, and goes home. He never asks about a bag. He isn't a spy. He just doesn't eat spicy food, like me.",
+        "Then a woman comes running in. “A somtam, please… er… I've forgotten what I'm supposed to say.”",
+        "Dawan smiles and gives the woman the bag. “This is the one. This is our spy.”"
+      ]
+    },
+    {
+      "id": "end_many",
+      "text": [
+        "“เยอะเหรอ!” พี่ดาหวันถาม “เราให้สายลับพูดแบบนี้ เพราะเราคิดว่าไม่มีใครกินส้มตำแบบนี้”",
+        "“ลุงคนนั้นก็กินครับ ผมก็กิน แม่ผมก็กิน” ผมบอก",
+        "พี่ดาหวันไม่รอสายลับแล้ว พี่เขาโทรหาตำรวจ ตำรวจก็เลยมากินส้มตำ แล้วก็เอากระเป๋าไป",
+        "แล้ววันหนึ่งผมก็มากินอีก หน้าร้านเขียนไว้ว่า ‘มีส้มตำไม่เผ็ด ไม่ใส่ถั่ว’ แล้วก็มีคนมารอกินเยอะมาก ผมต้องรอนานเลย"
+      ],
+      "english": [
+        "“Lots?” asks Dawan. “We have our spies say that because we thought nobody eats somtam that way.”",
+        "“That man does. I do. My mum does,” I say.",
+        "Dawan stops waiting for her spy. She calls the police, so a policeman comes, eats a somtam, and takes the bag away.",
+        "Then one day I come to eat there again. There's a sign on the front of the shop: “Somtam, not spicy, no peanuts.” So many people are waiting for one that I have to wait a long time."
+      ]
+    },
+    {
+      "id": "end_two",
+      "text": [
+        "“กระเป๋าอะไร ลุงแค่อยากกินส้มตำ” ลุงเปิดกระเป๋าดู “อ้าว รูปใครเนี่ย”",
+        "พี่ดาหวันเอากระเป๋าคืน “พรุ่งนี้ต้องเปลี่ยนแล้ว สายลับต้องพูดว่า ‘เผ็ดมาก ใส่ถั่วเยอะๆ’”",
+        "“พี่ครับ” ผมบอก “แบบนั้นใครๆ ก็กินนะครับ”"
+      ],
+      "english": [
+        "“What bag? I just want to eat somtam.” The man opens the bag and looks. “Oh, who's this in the photos?”",
+        "Dawan takes the bag back. “We'll have to change it tomorrow. Our spies must say ‘very spicy, with lots of peanuts’.”",
+        "“But everybody eats it that way,” I tell her."
+      ]
+    },
+    {
+      "id": "end_mild",
+      "text": [
+        "“ไม่เผ็ด ไม่ใส่ถั่วเหรอ” เขาถาม “แบบนั้นใครจะกิน” แล้วเขาก็ไปขอส้มตำเผ็ดมากๆ จากพี่ดาหวัน",
+        "ผมเอากระเป๋าไปให้ตำรวจที่โรงเรียน ตำรวจดูรูป แล้วก็ไปจับเขาที่ร้าน",
+        "พี่ดาหวันทำส้มตำให้ผม ไม่เผ็ด ไม่ใส่ถั่ว “คุณไม่ต้องจ่ายหรอก คุณเป็นสายลับที่ดีมาก”"
+      ],
+      "english": [
+        "“Not spicy, no peanuts?” he asks. “Who would eat that?” And he goes and asks Dawan for a very spicy one.",
+        "I take the bag to the policeman at the school. He looks at the photos, and goes and arrests the man at the stall.",
+        "Dawan makes me a somtam, not spicy, no peanuts. “You don't have to pay. You're a very good spy.”"
+      ]
+    },
+    {
+      "id": "end_hot",
+      "text": [
+        "พี่ดาหวันเอาส้มตำมาให้เขา “กินก่อนสิจ๊ะ ไม่ต้องจ่าย แต่เผ็ดมากนะ กินได้หรือเปล่า”",
+        "“กินได้สิ ผมไม่กลัวเผ็ด” เขานั่งลงกินเลย แล้วเขาก็หยุด “น้ำ! ขอน้ำ!”",
+        "ผมวิ่งเอากระเป๋าไปให้ตำรวจที่โรงเรียน ตอนที่ตำรวจมาจับเขา เขายังดื่มน้ำอยู่เลย",
+        "“เขาบอกว่าไม่กลัวเผ็ดไม่ใช่เหรอครับ” ผมถาม “ส้มตำนั้นไม่มีใครกินได้หรอก” พี่ดาหวันตอบ “ฉันยังกินไม่ได้เลย”"
+      ],
+      "english": [
+        "Dawan brings him a somtam. “Have something to eat first. You don't have to pay. But it's very spicy. Can you eat it?”",
+        "“Of course I can. I'm not afraid of spicy food.” He sits down and starts eating at once. Then he stops. “Water! Water, please!”",
+        "I run and take the bag to the policeman at the school. When the policeman comes to arrest him, he's still drinking water.",
+        "“Didn't he say he wasn't afraid of spicy food?” I ask. “Nobody can eat that somtam,” answers Dawan. “Not even me.”"
+      ]
+    },
+    {
+      "id": "end_lost",
+      "text": [
+        "เขาเปิดกระเป๋า เห็นรูปของตัวเอง แล้วก็เอากระเป๋าวิ่งหนีไปเลย",
+        "“คุณเป็นสายลับที่แย่มาก” พี่ดาหวันบอก",
+        "“ผมไม่ใช่สายลับครับ” ผมตอบ “ผมแค่มากินส้มตำ”"
+      ],
+      "english": [
+        "He opens the bag, sees the photos of himself, and runs away with the bag.",
+        "“You're a terrible spy,” says Dawan.",
+        "“I'm not a spy,” I answer. “I only came to eat somtam.”"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,555 @@
+{
+  "language": "ita",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "Il libro per Anna",
+  "title_english": "The Book for Anna",
+  "genre": "spy thriller",
+  "names": [
+    "Anna"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "treno"
+      ],
+      "english": "train"
+    },
+    {
+      "forms": [
+        "spia",
+        "spie"
+      ],
+      "english": "spy"
+    },
+    {
+      "forms": [
+        "polizia"
+      ],
+      "english": "police"
+    },
+    {
+      "forms": [
+        "arriva"
+      ],
+      "english": "arrives"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Sono sul treno per andare a casa, da sola, e non ho niente da leggere.",
+        "Poi arriva un uomo. Non l'ho mai visto prima, e sembra avere paura.",
+        "«Anna! Ecco il libro!»",
+        "Adesso ho un libro. Ma io non mi chiamo Anna!"
+      ],
+      "english": [
+        "I'm on the train to go home, alone, and I have nothing to read.",
+        "Then a man comes. I've never seen him before, and he seems scared.",
+        "“Anna! Here's the book!”",
+        "Now I have a book. But my name isn't Anna!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're not Anna.",
+          "answers": [
+            "Non sono Anna.",
+            "Io non sono Anna.",
+            "Non mi chiamo Anna."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Look at the book.",
+          "answers": [
+            "Voglio vedere il libro.",
+            "Voglio leggere il libro."
+          ],
+          "to": "look"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "«Non è Anna? Oh no! Anna è della polizia, e il libro è per lei. Dice chi sono le spie!»",
+        "«E dov'è Anna?»",
+        "«È su questo treno. Ma io non so chi è. E c'è anche una spia, che vuole il libro!»",
+        "«Allora come posso trovare Anna?»",
+        "«Lei deve dire: “Le piace cantare?” E Anna deve dire: “Solo con mia sorella”. La spia questo non lo sa. Io avevo paura, e non l'ho fatto! Ora devo andare!»",
+        "L'uomo va via, e io sono qui con il libro."
+      ],
+      "english": [
+        "“You're not Anna? Oh no! Anna is from the police, and the book is for her. It says who the spies are!”",
+        "“And where is Anna?”",
+        "“She's on this train. But I don't know who she is. And there's a spy too, who wants the book!”",
+        "“Then how can I find Anna?”",
+        "“You have to say: ‘Do you like singing?’ And Anna has to say: ‘Only with my sister.’ The spy doesn't know that. I was scared, and I didn't do it! Now I have to go!”",
+        "The man leaves, and here I am with the book."
+      ],
+      "choices": [
+        {
+          "english": "Go and look for Anna.",
+          "answers": [
+            "Voglio trovare Anna.",
+            "Devo trovare Anna."
+          ],
+          "to": "search"
+        },
+        {
+          "english": "Wait for Anna here.",
+          "answers": [
+            "Voglio aspettare qui.",
+            "Voglio aspettare Anna qui."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "look",
+      "text": [
+        "L'uomo va via subito. E dentro il libro c'è questo:",
+        "«Il libro dice chi sono le spie, ed è per Anna, della polizia. Lei è sul treno, ma c'è anche una spia. Prima devi dire: “Le piace cantare?” E Anna deve dire: “Solo con mia sorella”. La spia questo non lo sa».",
+        "L'uomo aveva paura, e non l'ha fatto. E adesso il libro è qui con me. Ma Anna è sul treno. E anche la spia!"
+      ],
+      "english": [
+        "The man leaves at once. And inside the book there's this:",
+        "“The book says who the spies are, and it's for Anna, from the police. She's on the train, but there's also a spy. First you have to say: ‘Do you like singing?’ And Anna has to say: ‘Only with my sister.’ The spy doesn't know that.”",
+        "The man was scared, and he didn't do it. And now the book is here with me. But Anna is on the train. And so is the spy!"
+      ],
+      "choices": [
+        {
+          "english": "Go and look for Anna.",
+          "answers": [
+            "Voglio trovare Anna.",
+            "Devo trovare Anna."
+          ],
+          "to": "search"
+        },
+        {
+          "english": "Wait for Anna here.",
+          "answers": [
+            "Voglio aspettare qui.",
+            "Voglio aspettare Anna qui."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "Poi arriva una donna, e guarda subito il libro.",
+        "«Signora, ho sentito l'uomo di prima. Anna sono io, e il libro è per me»."
+      ],
+      "english": [
+        "Then a woman comes, and she looks at the book at once.",
+        "“Madam, I heard the man from before. I'm Anna, and the book is for me.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she likes singing.",
+          "answers": [
+            "Le piace cantare?",
+            "A lei piace cantare?"
+          ],
+          "to": "false"
+        },
+        {
+          "english": "Give her the book.",
+          "answers": [
+            "Ecco il libro.",
+            "Va bene, ecco il libro."
+          ],
+          "to": "gave"
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "text": [
+        "Più avanti ci sono un uomo e una donna. La donna guarda il libro.",
+        "«Ha bisogno di qualcosa, signora?» mi dice l'uomo."
+      ],
+      "english": [
+        "Further along there are a man and a woman. The woman looks at the book.",
+        "“Do you need something, madam?” the man says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you're looking for Anna.",
+          "answers": [
+            "Sto cercando Anna.",
+            "Sì, sto cercando Anna."
+          ],
+          "to": "wife"
+        },
+        {
+          "english": "Tell them no, thank you.",
+          "answers": [
+            "No, grazie.",
+            "No, grazie, va tutto bene."
+          ],
+          "to": "real"
+        }
+      ]
+    },
+    {
+      "id": "wife",
+      "text": [
+        "«Anna? Mi dispiace, non so chi è» dice l'uomo.",
+        "«Sono io Anna!» dice la donna. «Il libro è per me»."
+      ],
+      "english": [
+        "“Anna? I'm sorry, I don't know who that is,” says the man.",
+        "“I'm Anna!” says the woman. “The book is for me.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she likes singing.",
+          "answers": [
+            "Le piace cantare?",
+            "A lei piace cantare?"
+          ],
+          "to": "false"
+        },
+        {
+          "english": "Give her the book.",
+          "answers": [
+            "Ecco il libro.",
+            "Va bene, ecco il libro."
+          ],
+          "to": "gave"
+        }
+      ]
+    },
+    {
+      "id": "false",
+      "text": [
+        "«Cantare? Sì, molto» dice la donna. «Ma adesso mi dia il libro, per favore»."
+      ],
+      "english": [
+        "“Singing? Yes, a lot,” says the woman. “But now give me the book, please.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she isn't Anna.",
+          "answers": [
+            "Lei non è Anna.",
+            "No, lei non è Anna."
+          ],
+          "to": "notanna"
+        },
+        {
+          "english": "Give her the book.",
+          "answers": [
+            "Va bene, ecco il libro.",
+            "Ecco il libro."
+          ],
+          "to": "gave"
+        }
+      ]
+    },
+    {
+      "id": "notanna",
+      "text": [
+        "«E va bene, non sono Anna» dice la donna. «Ma ho i soldi. Quanto vuole per il libro?»",
+        "Adesso lo so: è lei la spia!"
+      ],
+      "english": [
+        "“All right, I'm not Anna,” says the woman. “But I have money. How much do you want for the book?”",
+        "Now I know: she's the spy!"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want the money.",
+          "answers": [
+            "Voglio i soldi.",
+            "Va bene, voglio i soldi."
+          ],
+          "to": "end_money"
+        },
+        {
+          "english": "Tell everyone that she's a spy.",
+          "answers": [
+            "È una spia!",
+            "È lei la spia!",
+            "La donna è una spia!"
+          ],
+          "to": "end_shout"
+        }
+      ]
+    },
+    {
+      "id": "gave",
+      "text": [
+        "La donna va via subito con il libro, senza dire grazie.",
+        "Poi arriva una signora.",
+        "«Sono Anna, della polizia. Un uomo su questo treno ha un libro per me. L'ha visto?»",
+        "Oh no! Se è lei Anna, la donna con il libro è la spia!"
+      ],
+      "english": [
+        "The woman leaves at once with the book, without saying thank you.",
+        "Then a lady comes.",
+        "“I'm Anna, from the police. A man on this train has a book for me. Have you seen him?”",
+        "Oh no! If she's Anna, the woman with the book is the spy!"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: the spy has the book.",
+          "answers": [
+            "La spia ha il libro.",
+            "È la spia che ha il libro.",
+            "Adesso la spia ha il libro."
+          ],
+          "to": "chase"
+        },
+        {
+          "english": "Tell her that you don't know anything about a book.",
+          "answers": [
+            "Non so niente.",
+            "Io non so niente.",
+            "Mi dispiace, non so niente."
+          ],
+          "to": "end_lost"
+        }
+      ]
+    },
+    {
+      "id": "chase",
+      "text": [
+        "«Allora il libro è ancora sul treno, e anche la spia! Ma io non so chi è. Lei sì. Mi vuole aiutare?»"
+      ],
+      "english": [
+        "“Then the book is still on the train, and so is the spy! But I don't know who it is. You do. Will you help me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you want to help.",
+          "answers": [
+            "Sì, la voglio aiutare.",
+            "Sì, voglio aiutare."
+          ],
+          "to": "end_catch"
+        },
+        {
+          "english": "Tell her no, you're afraid.",
+          "answers": [
+            "No, ho paura.",
+            "Mi dispiace, ho paura."
+          ],
+          "to": "end_lost"
+        }
+      ]
+    },
+    {
+      "id": "real",
+      "text": [
+        "Vado ancora avanti. Poi arriva una signora.",
+        "«Chi le ha dato il libro? Un uomo? Allora è per me. Sono Anna, della polizia»."
+      ],
+      "english": [
+        "I go further along. Then a lady comes.",
+        "“Who gave you the book? A man? Then it's for me. I'm Anna, from the police.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she likes singing.",
+          "answers": [
+            "Le piace cantare?",
+            "A lei piace cantare?"
+          ],
+          "to": "anna"
+        },
+        {
+          "english": "Give her the book.",
+          "answers": [
+            "Ecco il libro.",
+            "Va bene, ecco il libro."
+          ],
+          "to": "anna2"
+        }
+      ]
+    },
+    {
+      "id": "anna",
+      "text": [
+        "«Solo con mia sorella» dice subito.",
+        "È Anna!",
+        "«Allora ecco il libro».",
+        "«Grazie!» Anna guarda il libro. «Dice come si chiama la spia del treno, ma io non so chi è. Però se lei ha il libro, la spia arriva. E ci sarò anch'io. Mi vuole aiutare?»"
+      ],
+      "english": [
+        "“Only with my sister,” she says at once.",
+        "It's Anna!",
+        "“Then here's the book.”",
+        "“Thank you!” Anna looks at the book. “It says what the spy on the train is called, but I don't know who it is. But if you have the book, the spy will come. And I'll be there too. Will you help me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you want to help.",
+          "answers": [
+            "Sì, la voglio aiutare.",
+            "Sì, voglio aiutare."
+          ],
+          "to": "end_trap"
+        },
+        {
+          "english": "Tell her no, you're afraid.",
+          "answers": [
+            "No, ho paura.",
+            "Mi dispiace, ho paura."
+          ],
+          "to": "end_no"
+        }
+      ]
+    },
+    {
+      "id": "anna2",
+      "text": [
+        "«Grazie. Ma non mi ha chiesto se mi piace cantare! E se sono io la spia?»",
+        "Oh no!",
+        "«No, va tutto bene. Sono davvero Anna, e mi piace cantare solo con mia sorella».",
+        "Poi Anna guarda il libro.",
+        "«Dice come si chiama la spia del treno, ma io non so chi è. Però se lei ha il libro, la spia arriva. E ci sarò anch'io. Mi vuole aiutare?»"
+      ],
+      "english": [
+        "“Thank you. But you didn't ask me if I like singing! What if I'm the spy?”",
+        "Oh no!",
+        "“No, it's all right. I really am Anna, and I only like singing with my sister.”",
+        "Then Anna looks at the book.",
+        "“It says what the spy on the train is called, but I don't know who it is. But if you have the book, the spy will come. And I'll be there too. Will you help me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you want to help.",
+          "answers": [
+            "Sì, la voglio aiutare.",
+            "Sì, voglio aiutare."
+          ],
+          "to": "end_trap"
+        },
+        {
+          "english": "Tell her no, you're afraid.",
+          "answers": [
+            "No, ho paura.",
+            "Mi dispiace, ho paura."
+          ],
+          "to": "end_no"
+        }
+      ]
+    },
+    {
+      "id": "end_money",
+      "text": [
+        "La spia ha il libro, e io ho i soldi.",
+        "Quando il treno arriva, fuori c'è la polizia. Con loro ci sono una signora e l'uomo che mi ha dato il libro.",
+        "«Io sono Anna» mi dice la signora. «Il libro era per me. Dov'è?»",
+        "Non so cosa dire. E ho ancora i soldi con me.",
+        "Adesso la polizia pensa che anch'io sia una spia."
+      ],
+      "english": [
+        "The spy has the book, and I have the money.",
+        "When the train arrives, the police are outside. With them are a lady and the man who gave me the book.",
+        "“I'm Anna,” the lady tells me. “The book was for me. Where is it?”",
+        "I don't know what to say. And I still have the money with me.",
+        "Now the police think that I'm a spy too."
+      ]
+    },
+    {
+      "id": "end_shout",
+      "text": [
+        "La donna vuole andare via, ma siamo su un treno: dove può andare?",
+        "Poi arriva una signora.",
+        "«Ho sentito tutto» dice. «Io sono Anna, della polizia».",
+        "«Le piace cantare?»",
+        "«Solo con mia sorella».",
+        "«Allora ecco il libro».",
+        "Più tardi la spia va via con la polizia. Ma Anna è ancora qui con me.",
+        "«Anch'io ho un libro per lei» mi dice. «Parla d'amore. Niente spie»."
+      ],
+      "english": [
+        "The woman wants to leave, but we're on a train: where can she go?",
+        "Then a lady comes.",
+        "“I heard everything,” she says. “I'm Anna, from the police.”",
+        "“Do you like singing?”",
+        "“Only with my sister.”",
+        "“Then here's the book.”",
+        "Later the spy leaves with the police. But Anna is still here with me.",
+        "“I have a book for you too,” she tells me. “It's about love. No spies.”"
+      ]
+    },
+    {
+      "id": "end_catch",
+      "text": [
+        "Io e Anna andiamo avanti sul treno. La donna è lì, da sola, con il libro.",
+        "«Ecco la spia!»",
+        "«Io? Io sono Anna» dice la donna.",
+        "«No» dice Anna. «Anna sono io».",
+        "La donna non dice più niente. Adesso la polizia ha il libro, e anche una spia.",
+        "«Grazie» mi dice Anna. «Senza di lei non avrei potuto farlo»."
+      ],
+      "english": [
+        "Anna and I go along the train. The woman is there, alone, with the book.",
+        "“There's the spy!”",
+        "“Me? I'm Anna,” says the woman.",
+        "“No,” says Anna. “I'm Anna.”",
+        "The woman says nothing more. Now the police have the book, and a spy too.",
+        "“Thank you,” Anna tells me. “Without you I couldn't have done it.”"
+      ]
+    },
+    {
+      "id": "end_lost",
+      "text": [
+        "Anna va via senza il libro.",
+        "Quando il treno arriva, la donna va via. Non vedo il libro, ma so che è con lei. Anna è lì, e non sa chi è la spia.",
+        "Io sì. Ma ho paura di parlare."
+      ],
+      "english": [
+        "Anna leaves without the book.",
+        "When the train arrives, the woman leaves. I can't see the book, but I know it's with her. Anna is there, and she doesn't know who the spy is.",
+        "I do. But I'm afraid to speak."
+      ]
+    },
+    {
+      "id": "end_trap",
+      "text": [
+        "Il libro è di nuovo con me. Anna è qui, ma non mi parla: la spia non deve sapere chi è.",
+        "Poi arriva la donna di prima, quella che era con l'uomo.",
+        "«Il libro è per me» dice la donna. «Sono Anna».",
+        "«Le piace cantare?»",
+        "«Sì, molto».",
+        "«A me piace solo con mia sorella» dice Anna. «E sono della polizia».",
+        "Quando il treno arriva, la spia va via con la polizia.",
+        "«Grazie» mi dice Anna. «E adesso vado a cantare con mia sorella!»"
+      ],
+      "english": [
+        "The book is with me again. Anna is here, but she doesn't talk to me: the spy mustn't know who she is.",
+        "Then the woman from before comes, the one who was with the man.",
+        "“The book is for me,” says the woman. “I'm Anna.”",
+        "“Do you like singing?”",
+        "“Yes, a lot.”",
+        "“I only like it with my sister,” says Anna. “And I'm from the police.”",
+        "When the train arrives, the spy leaves with the police.",
+        "“Thank you,” Anna tells me. “And now I'm going to go and sing with my sister!”"
+      ]
+    },
+    {
+      "id": "end_no",
+      "text": [
+        "«Va bene» dice Anna. «Grazie per il libro». E va via.",
+        "Quando il treno arriva, vado subito a casa.",
+        "Adesso la polizia sa chi sono le spie. Ma la spia del treno è ancora in giro.",
+        "Forse mi ha visto. E forse sa dove sono."
+      ],
+      "english": [
+        "“All right,” says Anna. “Thank you for the book.” And she leaves.",
+        "When the train arrives, I go straight home.",
+        "Now the police know who the spies are. But the spy from the train is still out there.",
+        "Maybe the spy saw me. And maybe the spy knows where I am."
+      ]
+    }
+  ]
+}

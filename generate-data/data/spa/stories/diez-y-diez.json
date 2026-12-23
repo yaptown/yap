@@ -1,0 +1,442 @@
+{
+  "language": "spa",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "Diez y diez",
+  "title_english": "Ten and Ten",
+  "genre": "social drama",
+  "names": [
+    "Nuria",
+    "Teo",
+    "Martín",
+    "Elsa"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "presa"
+      ],
+      "english": "dam"
+    },
+    {
+      "forms": [
+        "votar",
+        "votó",
+        "votaron",
+        "voto",
+        "votos",
+        "votas",
+        "vota"
+      ],
+      "english": "to vote"
+    },
+    {
+      "forms": [
+        "tumba",
+        "tumbas"
+      ],
+      "english": "grave"
+    },
+    {
+      "forms": [
+        "alcalde"
+      ],
+      "english": "mayor"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "iglesia",
+      "text": [
+        "El río pasa al lado del pueblo de mi padre. Elsa trabaja para la empresa que quiere hacer una presa ahí. Si hacen la presa, todo el pueblo va a quedar bajo el agua. Pero si la gente vota que sí, la empresa le va a dar a cada familia una casa nueva en la ciudad.",
+        "Yo vivo en la ciudad desde hace diez años, pero mi nombre todavía está en la lista del pueblo. Por eso puedo votar.",
+        "Esta noche todo el mundo está en la iglesia. Martín, el alcalde, ya tiene los votos de los demás.",
+        "—Diez votaron que sí y diez que no —me dice—. Sólo falta tu voto. Puedes votar hasta las diez. Si no votas, va a decidir el gobierno, y podemos perder el pueblo y también las casas en la ciudad.",
+        "Ahora son las ocho. Mi padre votó que no, porque no quiere dejar su casa. Mi amiga Nuria, la de la tienda, votó que sí. Quiere vivir en la ciudad con su hijo, Teo. Mi padre y Nuria quieren hablar conmigo."
+      ],
+      "english": [
+        "The river runs past my father's village. Elsa works for the company that wants to build a dam there. If they build the dam, the whole village is going to end up under water. But if the people vote yes, the company is going to give each family a new house in the city.",
+        "I've lived in the city for ten years, but my name is still on the village list. That's why I can vote.",
+        "Tonight everybody is at the church. Martín, the mayor, already has everyone else's votes.",
+        "“Ten voted yes and ten no,” he tells me. “Only your vote is missing. You can vote until ten. If you don't vote, the government is going to decide, and we could lose the village and the houses in the city too.”",
+        "Now it's eight o'clock. My father voted no, because he doesn't want to leave his home. My friend Nuria, who has the shop, voted yes. She wants to live in the city with her son, Teo. My father and Nuria both want to talk to me."
+      ],
+      "choices": [
+        {
+          "english": "Go and talk to your father.",
+          "answers": [
+            "Voy a hablar con mi padre.",
+            "Quiero hablar con mi padre."
+          ],
+          "to": "padre"
+        },
+        {
+          "english": "Go and talk to Nuria.",
+          "answers": [
+            "Voy a hablar con Nuria.",
+            "Quiero hablar con Nuria."
+          ],
+          "to": "nuria"
+        }
+      ]
+    },
+    {
+      "id": "padre",
+      "text": [
+        "Mi padre me lleva a su casa y me da un café.",
+        "—Tu madre y yo hicimos esta casa —dice—. Aquí te vi caminar por primera vez. Y la tumba de tu madre está detrás de la iglesia. Voy a verla todos los días. Si hacen la presa, todo eso va a quedar bajo el agua.",
+        "—¿Y no estás muy solo aquí, papá?",
+        "—A veces —dice—. Ya casi no queda gente en el pueblo. Pero no quiero irme."
+      ],
+      "english": [
+        "My father takes me to his house and gives me a coffee.",
+        "“Your mother and I built this house,” he says. “Here I saw you walk for the first time. And your mother's grave is behind the church. I go to see her every day. If they build the dam, all of that is going to end up under water.”",
+        "“And aren't you very lonely here, Dad?”",
+        "“Sometimes,” he says. “There's hardly anyone left in the village now. But I don't want to leave.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he wants to live with you in the city.",
+          "answers": [
+            "¿Quieres vivir conmigo en la ciudad?",
+            "Papá, ¿quieres vivir conmigo?"
+          ],
+          "to": "ciudad"
+        },
+        {
+          "english": "Say that now you want to talk to Nuria.",
+          "answers": [
+            "Ahora quiero hablar con Nuria.",
+            "Ahora voy a hablar con Nuria."
+          ],
+          "to": "nuria2"
+        }
+      ]
+    },
+    {
+      "id": "nuria",
+      "text": [
+        "Nuria está en la tienda con Teo, que tiene siete años.",
+        "—Aquí ya casi nadie viene a comprar —me dice—. No hay médico, y la escuela está muy lejos. Teo pasa dos horas en el autobús cada día. Yo quiero una vida mejor para él.",
+        "—A mí me gusta el autobús —dice Teo.",
+        "—En la ciudad yo puedo tener un buen trabajo —dice Nuria—, y él puede ir a la escuela a pie."
+      ],
+      "english": [
+        "Nuria is in the shop with Teo, who is seven years old.",
+        "“Hardly anyone comes here to buy things now,” she tells me. “There's no doctor, and the school is very far away. Teo spends two hours on the bus every day. I want a better life for him.”",
+        "“I like the bus,” says Teo.",
+        "“In the city I can have a good job,” says Nuria, “and he can walk to school.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she doesn't leave now.",
+          "answers": [
+            "¿Por qué no te vas ahora?",
+            "¿Y por qué no te vas ya?"
+          ],
+          "to": "dinero"
+        },
+        {
+          "english": "Say that now you want to talk to your father.",
+          "answers": [
+            "Ahora quiero hablar con mi padre.",
+            "Ahora voy a hablar con mi padre."
+          ],
+          "to": "padre2"
+        }
+      ]
+    },
+    {
+      "id": "ciudad",
+      "text": [
+        "—¿Contigo? —dice mi padre—. Tú trabajas todo el día. ¿Y qué voy a hacer yo en la ciudad? Mi vida está aquí.",
+        "Bebe un poco de café y piensa.",
+        "—Pero también es difícil vivir aquí solo —dice—. El mes pasado me caí en la escalera. Estuve toda la noche en el suelo, y nadie vino a ayudarme.",
+        "—¡Papá! ¿Por qué no me dijiste nada?",
+        "—Porque no quiero ser un problema para ti. Yo quiero quedarme, hija. Pero tú tienes que decidir lo que es mejor."
+      ],
+      "english": [
+        "“With you?” says my father. “You work all day. And what am I going to do in the city? My life is here.”",
+        "He drinks a little coffee and thinks.",
+        "“But it's hard living here alone, too,” he says. “Last month I fell on the stairs. I was on the floor all night, and nobody came to help me.”",
+        "“Dad! Why didn't you tell me anything?”",
+        "“Because I don't want to be a problem for you. I want to stay, daughter. But you have to decide what's best.”"
+      ],
+      "choices": [
+        {
+          "english": "Go and talk to Elsa, the woman from the company.",
+          "answers": [
+            "Voy a hablar con Elsa.",
+            "Quiero hablar con Elsa."
+          ],
+          "to": "empresa"
+        },
+        {
+          "english": "Say you're going to vote now.",
+          "answers": [
+            "Voy a votar ahora.",
+            "Ahora voy a votar."
+          ],
+          "to": "votar"
+        }
+      ]
+    },
+    {
+      "id": "nuria2",
+      "text": [
+        "Nuria está en la tienda con Teo, que tiene siete años.",
+        "—A mí también me gusta el pueblo —me dice—. Pero aquí no hay médico, y la escuela está muy lejos. Teo pasa dos horas en el autobús cada día. Y a la tienda ya no viene casi nadie.",
+        "—Mi padre no quiere irse —le digo.",
+        "—Ya lo sé, y lo siento mucho por él. Pero Teo es un niño, y tengo que pensar en él. Y sin la casa de la ciudad, no nos podemos ir. No tengo dinero."
+      ],
+      "english": [
+        "Nuria is in the shop with Teo, who is seven years old.",
+        "“I like the village too,” she tells me. “But there's no doctor here, and the school is very far away. Teo spends two hours on the bus every day. And hardly anyone comes to the shop now.”",
+        "“My father doesn't want to leave,” I tell her.",
+        "“I know, and I'm very sorry for him. But Teo is a child, and I have to think of him. And without the house in the city, we can't leave. I don't have any money.”"
+      ],
+      "choices": [
+        {
+          "english": "Go and talk to Elsa, the woman from the company.",
+          "answers": [
+            "Voy a hablar con Elsa.",
+            "Quiero hablar con Elsa."
+          ],
+          "to": "empresa"
+        },
+        {
+          "english": "Say you're going to vote now.",
+          "answers": [
+            "Voy a votar ahora.",
+            "Ahora voy a votar."
+          ],
+          "to": "votar"
+        }
+      ]
+    },
+    {
+      "id": "dinero",
+      "text": [
+        "—Porque no tengo dinero —dice Nuria—. Nadie quiere comprar mi casa, y nadie quiere comprar la tienda. Si hacen la presa, la empresa me da una casa en la ciudad. Si no la hacen, no me puedo ir.",
+        "—Mi padre no quiere irse —le digo.",
+        "—Ya lo sé. Va todos los días a la tumba de tu madre, y no la quiere dejar. Lo siento mucho por él. Pero Teo es un niño, y tengo que pensar en él."
+      ],
+      "english": [
+        "“Because I don't have any money,” says Nuria. “Nobody wants to buy my house, and nobody wants to buy the shop. If they build the dam, the company gives me a house in the city. If they don't build it, I can't leave.”",
+        "“My father doesn't want to leave,” I tell her.",
+        "“I know. He goes to your mother's grave every day, and he doesn't want to leave her. I'm very sorry for him. But Teo is a child, and I have to think of him.”"
+      ],
+      "choices": [
+        {
+          "english": "Go and talk to Elsa, the woman from the company.",
+          "answers": [
+            "Voy a hablar con Elsa.",
+            "Quiero hablar con Elsa."
+          ],
+          "to": "empresa"
+        },
+        {
+          "english": "Say you're going to vote now.",
+          "answers": [
+            "Voy a votar ahora.",
+            "Ahora voy a votar."
+          ],
+          "to": "votar"
+        }
+      ]
+    },
+    {
+      "id": "padre2",
+      "text": [
+        "Mi padre está detrás de la iglesia, al lado de la tumba de mi madre.",
+        "—Estoy aquí con ella todos los días —me dice—. Si hacen la presa, su tumba va a quedar bajo el agua. Y nuestra casa también.",
+        "—Nuria quiere irse por Teo —le digo—. Quiere una vida mejor para él.",
+        "—Ya lo sé, y es una buena madre. Pero yo soy viejo. No quiero empezar otra vez en la ciudad. Mi vida está aquí."
+      ],
+      "english": [
+        "My father is behind the church, next to my mother's grave.",
+        "“I'm here with her every day,” he tells me. “If they build the dam, her grave is going to end up under water. And so is our house.”",
+        "“Nuria wants to leave because of Teo,” I tell him. “She wants a better life for him.”",
+        "“I know, and she's a good mother. But I'm old. I don't want to start again in the city. My life is here.”"
+      ],
+      "choices": [
+        {
+          "english": "Go and talk to Elsa, the woman from the company.",
+          "answers": [
+            "Voy a hablar con Elsa.",
+            "Quiero hablar con Elsa."
+          ],
+          "to": "empresa"
+        },
+        {
+          "english": "Say you're going to vote now.",
+          "answers": [
+            "Voy a votar ahora.",
+            "Ahora voy a votar."
+          ],
+          "to": "votar"
+        }
+      ]
+    },
+    {
+      "id": "empresa",
+      "text": [
+        "Elsa está en su coche, delante de la iglesia.",
+        "—Mi padre no quiere dejar la tumba de mi madre —le digo—. Pero Nuria quiere una vida mejor para su hijo.",
+        "—Hay otra cosa que podemos hacer —dice Elsa—. Podemos hacer el pueblo otra vez en la montaña, con un médico y con la escuela muy cerca. También podemos mover las tumbas. Pero las casas no van a ser muy grandes.",
+        "—¿Y por qué no lo sabe nadie?",
+        "—Porque mi jefe quiere hacer las casas en la ciudad. Es más fácil para la empresa. Pero si todo el pueblo lo pide, tiene que decir que sí.",
+        "Ya casi son las diez. Vuelvo a la iglesia y les digo a todos lo que me dijo Elsa. A algunas personas les gusta la idea, y a otras no.",
+        "—¿Y tú qué quieres? —me pregunta Martín."
+      ],
+      "english": [
+        "Elsa is in her car, in front of the church.",
+        "“My father doesn't want to leave my mother's grave,” I tell her. “But Nuria wants a better life for her son.”",
+        "“There's something else we can do,” says Elsa. “We can build the village again on the mountain, with a doctor and with the school very close. We can move the graves too. But the houses aren't going to be very big.”",
+        "“And why doesn't anybody know that?”",
+        "“Because my boss wants to build the houses in the city. It's easier for the company. But if the whole village asks for it, he has to say yes.”",
+        "It's almost ten. I go back to the church and tell everybody what Elsa told me. Some people like the idea, and others don't.",
+        "“And what do you want?” Martín asks me."
+      ],
+      "choices": [
+        {
+          "english": "Say you want the village on the mountain, all of you together.",
+          "answers": [
+            "Quiero el pueblo en la montaña.",
+            "Podemos vivir todos en la montaña."
+          ],
+          "to": "nuevo"
+        },
+        {
+          "english": "Vote yes to the dam and the houses in the city.",
+          "answers": [
+            "Voto que sí.",
+            "Voto sí a la presa."
+          ],
+          "to": "si"
+        },
+        {
+          "english": "Vote no to the dam.",
+          "answers": [
+            "Voto que no.",
+            "Voto no a la presa."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "votar",
+      "text": [
+        "Vuelvo a la iglesia. Todo el mundo me está mirando.",
+        "Mi padre está a la derecha, con la gente que votó que no. Nuria está a la izquierda, con la gente que votó que sí.",
+        "—Diez votaron que sí y diez que no —dice Martín—. ¿Qué votas tú?"
+      ],
+      "english": [
+        "I go back to the church. Everybody is looking at me.",
+        "My father is on the right, with the people who voted no. Nuria is on the left, with the people who voted yes.",
+        "“Ten voted yes and ten no,” says Martín. “What do you vote?”"
+      ],
+      "choices": [
+        {
+          "english": "Vote yes to the dam.",
+          "answers": [
+            "Voto que sí.",
+            "Voto sí a la presa."
+          ],
+          "to": "si"
+        },
+        {
+          "english": "Vote no to the dam.",
+          "answers": [
+            "Voto que no.",
+            "Voto no a la presa."
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Say you're not going to vote.",
+          "answers": [
+            "No voy a votar.",
+            "No quiero votar."
+          ],
+          "to": "nada"
+        }
+      ]
+    },
+    {
+      "id": "nuevo",
+      "text": [
+        "—Quiero el pueblo en la montaña —digo—. Mi padre va a estar cerca de la tumba de mi madre, y Teo va a estar cerca de la escuela. Pero lo tenemos que pedir todos.",
+        "—Entonces vamos a votar otra vez, ahora mismo —dice Martín—. ¿Quién quiere vivir en la montaña?",
+        "Nuria es la primera en decir que sí. Mi padre es el último. Pero todos dicen que sí.",
+        "Dos años después, el pueblo viejo está bajo el agua, y la gente vive en la montaña. Nuria trabaja en la tienda, y Teo va a la escuela a pie.",
+        "La casa nueva de mi padre es muy pequeña, y no le gusta la cocina. Pero la tumba de mi madre está muy cerca, y él va a verla todos los días. Luego va a comer a casa de Nuria."
+      ],
+      "english": [
+        "“I want the village on the mountain,” I say. “My father will be near my mother's grave, and Teo will be near the school. But all of us have to ask for it.”",
+        "“Then we're going to vote again, right now,” says Martín. “Who wants to live on the mountain?”",
+        "Nuria is the first to say yes. My father is the last. But everybody says yes.",
+        "Two years later, the old village is under water, and the people live on the mountain. Nuria works in the shop, and Teo walks to school.",
+        "My father's new house is very small, and he doesn't like the kitchen. But my mother's grave is very close, and he goes to see her every day. Then he goes to eat at Nuria's house."
+      ]
+    },
+    {
+      "id": "si",
+      "text": [
+        "—Voto que sí —digo.",
+        "Nuria me da las gracias. Mi padre se va a su casa sin decir nada.",
+        "Dos años después, el pueblo está bajo el agua. Pero la tumba de mi madre no: la empresa ha llevado todas las tumbas a la montaña.",
+        "Nuria tiene un buen trabajo en la ciudad, y Teo va a la escuela a pie. Mi padre vive cerca de mí. Está triste, y no habla mucho.",
+        "Un día lo llevo a la montaña en el coche, con flores para la tumba de mi madre. Desde ahí se ve el agua.",
+        "—Nuestra casa está ahí abajo —dice—. Todavía pienso en ella todos los días. Pero me gusta vivir cerca de ti. ¿Podemos volver el domingo que viene?"
+      ],
+      "english": [
+        "“I vote yes,” I say.",
+        "Nuria thanks me. My father goes home without saying anything.",
+        "Two years later, the village is under water. But my mother's grave isn't: the company has taken all the graves to the mountain.",
+        "Nuria has a good job in the city, and Teo walks to school. My father lives near me. He's sad, and he doesn't talk much.",
+        "One day I take him to the mountain in the car, with flowers for my mother's grave. From there you can see the water.",
+        "“Our house is down there,” he says. “I still think about it every day. But I like living near you. Can we come back next Sunday?”"
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "—Voto que no —digo.",
+        "Mi padre me da un beso. Nuria se va con Teo sin decirme adiós.",
+        "La empresa hace la presa en otro lugar, muy lejos de aquí. En el pueblo no cambia nada. No hay médico, y Teo todavía pasa dos horas en el autobús cada día. Nuria no tiene dinero para irse.",
+        "Los domingos voy a ver a mi padre. Vamos juntos a la tumba de mi madre, y luego él hace la comida.",
+        "—Muchas gracias, hija —me dice—. Sigo en mi casa gracias a ti.",
+        "Pero cuando voy a la tienda, Nuria no quiere hablar conmigo."
+      ],
+      "english": [
+        "“I vote no,” I say.",
+        "My father gives me a kiss. Nuria leaves with Teo without saying goodbye to me.",
+        "The company builds the dam in another place, very far from here. In the village nothing changes. There's no doctor, and Teo still spends two hours on the bus every day. Nuria doesn't have the money to leave.",
+        "On Sundays I go to see my father. We go to my mother's grave together, and then he makes lunch.",
+        "“Thank you very much, daughter,” he tells me. “I'm still in my own home thanks to you.”",
+        "But when I go to the shop, Nuria doesn't want to talk to me."
+      ]
+    },
+    {
+      "id": "nada",
+      "text": [
+        "—No voy a votar —digo—. Mi padre no quiere irse, y Nuria sí. No puedo decidir por ellos.",
+        "—Entonces va a decidir el gobierno —dice Martín.",
+        "Tres meses después, el gobierno dice que sí a la presa. Todo el mundo se tiene que ir. Y como el pueblo no votó que sí, la empresa no le da una casa a nadie.",
+        "Ahora mi padre vive conmigo, en mi casa, que es muy pequeña. Nuria y Teo viven con la hermana de Nuria. La tumba de mi madre está bajo el agua.",
+        "—Tu voto era muy importante —me dice mi padre una noche—. Con un sí o con un no, alguien estaría contento. Ahora no hay nadie contento.",
+        "Tiene razón."
+      ],
+      "english": [
+        "“I'm not going to vote,” I say. “My father doesn't want to leave, and Nuria does. I can't decide for them.”",
+        "“Then the government is going to decide,” says Martín.",
+        "Three months later, the government says yes to the dam. Everybody has to leave. And since the village didn't vote yes, the company doesn't give anybody a house.",
+        "Now my father lives with me, in my house, which is very small. Nuria and Teo live with Nuria's sister. My mother's grave is under water.",
+        "“Your vote was very important,” my father tells me one night. “With a yes or a no, somebody would be happy. Now nobody is happy.”",
+        "He's right."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "language": "zho-hans",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "她是我妈",
+  "title_english": "She's My Mom",
+  "genre": "satire",
+  "names": [
+    "蔡",
+    "小蔡"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "证明",
+        "开证明"
+      ],
+      "english": "proof, to prove (开证明: to issue a certificate as proof)"
+    },
+    {
+      "forms": [
+        "老人卡",
+        "卡",
+        "办卡"
+      ],
+      "english": "senior card (卡: card; 办卡: to apply for a card)"
+    },
+    {
+      "forms": [
+        "办公室"
+      ],
+      "english": "office"
+    },
+    {
+      "forms": [
+        "小时候"
+      ],
+      "english": "as a child"
+    },
+    {
+      "forms": [
+        "忙"
+      ],
+      "english": "busy"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "我妈来跟我一起住了。她想要一张老人卡，有了老人卡，她坐车就不要钱。",
+        "今天我和妈去了一个办公室。里面坐着一个女孩，大家都叫她小蔡。",
+        "“没问题，”小蔡对我说，“您可以帮您妈妈办卡。可是，您得证明她是您妈妈。”",
+        "“她就在这里。”我说。",
+        "“对，我就在这里！”妈说。",
+        "“我看见了，”小蔡说，“可是那不是证明。”"
+      ],
+      "english": [
+        "My mom has come to live with me. She wants a senior card. With a senior card, she can ride the bus for free.",
+        "Today Mom and I went to an office. A girl is sitting inside. Everybody calls her Xiao Cai.",
+        "“No problem,” Xiao Cai says to me. “You can get the card for your mother. But you have to prove that she's your mother.”",
+        "“She's right here,” I say.",
+        "“Yes, I'm right here!” says Mom.",
+        "“I can see that,” says Xiao Cai. “But that isn't proof.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Mom to tell her something about you.",
+          "answers": [
+            "妈，你说说我的事。",
+            "妈，说说我的事吧。",
+            "妈，你跟她说我的事。"
+          ],
+          "to": "story"
+        },
+        {
+          "english": "Tell her you have a photo of you two.",
+          "answers": [
+            "我有我们的照片。",
+            "我有我和我妈的照片。",
+            "我有我们两个人的照片。"
+          ],
+          "to": "photo"
+        },
+        {
+          "english": "Ask her where you can get proof.",
+          "answers": [
+            "在哪里开证明？",
+            "我去哪里开证明？",
+            "证明在哪里开？"
+          ],
+          "to": "office"
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "text": [
+        "“这孩子最怕鱼！”妈说，“有一次我买了一条鱼，这孩子一看到就哭，跑到外面去了，晚上才回家。”",
+        "“那都是过去的事了！”我说。",
+        "等着的人都笑了，小蔡也笑了。",
+        "“我相信您是这孩子的妈妈，”她对妈说，“可是我不能写‘这孩子怕鱼’。我需要证明。”"
+      ],
+      "english": [
+        "“This child is so scared of fish!” says Mom. “Once I bought a fish, and this one saw it, started crying, ran outside, and didn't come home until night.”",
+        "“That was all in the past!” I say.",
+        "The people waiting all laugh, and Xiao Cai laughs too.",
+        "“I believe you're this child's mother,” she says to Mom. “But I can't write 'This child is scared of fish.' I need proof.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you have a photo of you two.",
+          "answers": [
+            "我有我们的照片。",
+            "我有我和我妈的照片。",
+            "我有我们两个人的照片。"
+          ],
+          "to": "photo"
+        },
+        {
+          "english": "Ask her where you can get proof.",
+          "answers": [
+            "在哪里开证明？",
+            "我去哪里开证明？",
+            "证明在哪里开？"
+          ],
+          "to": "office"
+        }
+      ]
+    },
+    {
+      "id": "photo",
+      "text": [
+        "照片上是妈和一个小孩。",
+        "“这个小孩是谁？”小蔡问。",
+        "“是我。”",
+        "她看看照片，又看看我。“不像。”",
+        "“那是因为我现在不是小孩了！”",
+        "“是啊，”妈看着照片说，“这孩子小时候多漂亮啊！”",
+        "“那您还得证明，照片上的孩子就是您。”小蔡说。"
+      ],
+      "english": [
+        "The photo shows Mom and a small child.",
+        "“Who's this child?” asks Xiao Cai.",
+        "“It's me.”",
+        "She looks at the photo, then at me. “It doesn't look like you.”",
+        "“That's because I'm not a child anymore!”",
+        "“Yes,” says Mom, looking at the photo. “What a beautiful child this used to be!”",
+        "“Then you also have to prove that the child in the photo is you,” says Xiao Cai."
+      ],
+      "choices": [
+        {
+          "english": "Ask her where you can get proof.",
+          "answers": [
+            "在哪里开证明？",
+            "我去哪里开证明？",
+            "证明在哪里开？"
+          ],
+          "to": "office"
+        },
+        {
+          "english": "Ask her what she would do if it were her mom.",
+          "answers": [
+            "如果是你妈妈，你怎么办？",
+            "如果这是你妈妈，你会怎么做？",
+            "要是她是你妈妈，你怎么办？"
+          ],
+          "to": "hermom"
+        }
+      ]
+    },
+    {
+      "id": "office",
+      "text": [
+        "“去那边的办公室开证明。”小蔡说。",
+        "那个办公室里有个男人，他正在喝水。",
+        "“我需要一个证明，”我说，“证明她是我妈。”",
+        "“没问题，”他说，“请先给我看看她的老人卡。”",
+        "“她还没有卡！没有证明，小蔡就不给我们卡。”",
+        "“没有卡，我怎么知道她是谁？”他问。"
+      ],
+      "english": [
+        "“You get it at the office over there,” says Xiao Cai.",
+        "In that office there's a man, drinking water.",
+        "“I need proof,” I say, “proof that she's my mom.”",
+        "“No problem,” he says. “First, please show me her senior card.”",
+        "“She doesn't have a card yet! Without proof, Xiao Cai won't give us the card.”",
+        "“Without a card, how do I know who she is?” he asks."
+      ],
+      "choices": [
+        {
+          "english": "Ask him how he proves that his mom is his mom.",
+          "answers": [
+            "你怎么证明你妈是你妈？",
+            "你怎么证明你妈妈是你妈妈？",
+            "你怎么能证明你妈是你妈？"
+          ],
+          "to": "man"
+        },
+        {
+          "english": "Tell Mom you two should go back and ask Xiao Cai.",
+          "answers": [
+            "我们回去问小蔡吧。",
+            "我们回去问问小蔡。",
+            "妈，我们去问小蔡吧。"
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "man",
+      "text": [
+        "“我妈？”他说，“我妈就是我妈，不需要证明。”",
+        "“我妈也不需要！”我说。",
+        "他想了很久。“你说得对。”他说。然后他写了一个证明，也写了自己的名字，给我们看：",
+        "“这个人说，这位是妈妈。我看了看，她就是妈妈。”",
+        "这也是证明吗？我不知道小蔡会怎么说。"
+      ],
+      "english": [
+        "“My mom?” he says. “My mom is my mom. She doesn't need proof.”",
+        "“Neither does mine!” I say.",
+        "He thinks for a long time. “You're right,” he says. Then he writes a proof, signs his name, and shows it to us:",
+        "“This person says that this lady is the mother. I took a look, and she's the mother.”",
+        "Does this count as proof? I don't know what Xiao Cai will say."
+      ],
+      "choices": [
+        {
+          "english": "Say thank you, you'll give it to Xiao Cai.",
+          "answers": [
+            "谢谢，我去给小蔡。",
+            "谢谢，我把它给小蔡。",
+            "谢谢你，我给小蔡看看。"
+          ],
+          "to": "paper"
+        },
+        {
+          "english": "Ask him to come with you and tell Xiao Cai himself.",
+          "answers": [
+            "你跟我们一起去告诉小蔡吧。",
+            "你能跟我们一起去告诉小蔡吗？",
+            "请你自己去告诉小蔡。"
+          ],
+          "to": "witness"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "“没有卡，他就不给我们证明。”我对小蔡说。",
+        "“可是没有证明，我就不能给您卡。”小蔡说。",
+        "“那怎么办？”",
+        "“我也不知道，”她说，“您看这位先生，他也需要证明，他已经等了一个月了。”",
+        "这位先生正在看书。“你们好，”他说，“坐吧。”",
+        "我们也坐下等。“多穿点衣服。”妈一直对我说。"
+      ],
+      "english": [
+        "“Without a card, he won't give us proof,” I tell Xiao Cai.",
+        "“But without proof, I can't give you a card,” says Xiao Cai.",
+        "“So what do we do?”",
+        "“I don't know, either,” she says. “Look, that gentleman needs proof too. He's been waiting for a month.”",
+        "The gentleman is reading a book. “Hello,” he says. “Have a seat.”",
+        "We sit down and wait too. “Put on more clothes,” Mom keeps telling me."
+      ],
+      "choices": [
+        {
+          "english": "Ask everybody there to help you.",
+          "answers": [
+            "大家帮帮我们吧！",
+            "请大家帮帮我们。",
+            "大家能帮我们吗？"
+          ],
+          "to": "crowd"
+        },
+        {
+          "english": "Ask Xiao Cai what she would do if it were her mom.",
+          "answers": [
+            "如果是你妈妈，你怎么办？",
+            "如果这是你妈妈，你会怎么做？",
+            "要是她是你妈妈，你怎么办？"
+          ],
+          "to": "hermom"
+        },
+        {
+          "english": "Tell Mom you don't want the card anymore, let's go home.",
+          "answers": [
+            "我们不要卡了，回家吧。",
+            "妈，卡不要了，回家吧。",
+            "不要卡了，我们回家。"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "hermom",
+      "text": [
+        "“我妈？”小蔡想了想，“她不住在这里。我工作很忙，很久没回家看她了。”",
+        "“那你给她打电话吗？”妈问。",
+        "“也很久没打了。”",
+        "“现在就打！”妈说。",
+        "小蔡就打了。“妈，是我。”她说。",
+        "“你是谁？”她妈妈问。",
+        "“我是你的孩子啊！”",
+        "“我的孩子不给我打电话，”她妈妈说，“你怎么证明你是她？”",
+        "小蔡看着我们，不知道怎么办。"
+      ],
+      "english": [
+        "“My mom?” Xiao Cai thinks about it. “She doesn't live here. I'm very busy at work, and I haven't been home to see her for a long time.”",
+        "“Do you call her, then?” asks Mom.",
+        "“I haven't done that for a long time, either.”",
+        "“Call her right now!” says Mom.",
+        "So Xiao Cai calls. “Mom, it's me,” she says.",
+        "“Who are you?” asks her mother.",
+        "“I'm your child!”",
+        "“My child doesn't call me,” says her mother. “How can you prove that you're her?”",
+        "Xiao Cai looks at us. She doesn't know what to do."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to say something other people don't know.",
+          "answers": [
+            "说点别人不知道的事。",
+            "你说点别人不知道的事。",
+            "说一点别人不知道的事。"
+          ],
+          "to": "dog"
+        },
+        {
+          "english": "Tell Mom to help Xiao Cai.",
+          "answers": [
+            "妈，你帮帮她吧。",
+            "妈，你帮帮小蔡。",
+            "妈，你帮她一下。"
+          ],
+          "to": "moms"
+        }
+      ]
+    },
+    {
+      "id": "dog",
+      "text": [
+        "小蔡想了想，说：“妈，你最漂亮的衣服找不到了，你以为是狗拿走的。其实是我拿的，我穿着它去跳舞了。”",
+        "“真的是你！”她妈妈说，“你什么时候回家？”",
+        "“明天就回！”",
+        "小蔡把老人卡给了妈。“您不用证明了，”她说，“妈妈就是妈妈。”",
+        "“明天你回家，那谁在这里工作？”一个等着办卡的人问。",
+        "“没有人，”小蔡高兴地说，“你们也都回家看妈妈吧！”"
+      ],
+      "english": [
+        "Xiao Cai thinks and says, “Mom, your most beautiful dress disappeared, and you thought the dog had taken it. Actually, I took it. I wore it to go dancing.”",
+        "“It really is you!” says her mother. “When are you coming home?”",
+        "“Tomorrow!”",
+        "Xiao Cai gives Mom the senior card. “You don't have to prove anything,” she says. “A mom is a mom.”",
+        "“If you're going home tomorrow, who'll be working here?” asks somebody waiting for a card.",
+        "“Nobody,” Xiao Cai says happily. “All of you, go home and see your moms too!”"
+      ]
+    },
+    {
+      "id": "moms",
+      "text": [
+        "妈对小蔡的妈妈说：“你好！你的孩子在这里工作。我就坐在这里，可是她让我证明我是妈妈！”",
+        "“那一定是她！”小蔡的妈妈说，“她在家里也是这样，什么都要问，什么都不相信！”",
+        "两个妈妈都笑了。她们一直说，说了很久，说的都是我和小蔡的事。",
+        "“请别再说了！”小蔡说。她马上把老人卡给了妈。",
+        "现在，妈和小蔡的妈妈是朋友了。小蔡也每天都给她妈妈打电话。"
+      ],
+      "english": [
+        "Mom says to Xiao Cai's mother, “Hello! Your child works here. I'm sitting right here, but she wants me to prove that I'm a mother!”",
+        "“Then it must be her!” says Xiao Cai's mother. “She's like that at home too. She questions everything and believes nothing!”",
+        "Both moms laugh. They go on talking for a long time, and it's all about me and Xiao Cai.",
+        "“Please, no more!” says Xiao Cai. She gives Mom the senior card at once.",
+        "Now Mom and Xiao Cai's mother are friends. And Xiao Cai calls her mother every day."
+      ]
+    },
+    {
+      "id": "crowd",
+      "text": [
+        "“我可以证明！”一个奶奶说，“我一直在看他们。她一直让孩子多穿点衣服。那当然是妈妈！”",
+        "“对，我也听到了！”大家都说。每个人都写了自己的名字。",
+        "小蔡看着那么多名字。“好吧，”她说，“这就是证明。”",
+        "妈终于拿到了卡。可是我们还不能走，因为奶奶也想要卡。她儿子在这里，他也得证明她是他妈妈。",
+        "我也写了我的名字。其实我今天才见到他们。"
+      ],
+      "english": [
+        "“I can prove it!” says an old lady. “I've been watching them. She keeps telling her child to put on more clothes. Of course that's a mother!”",
+        "“Yes, I heard it too!” everybody says. They all write down their names.",
+        "Xiao Cai looks at all those names. “All right,” she says. “This is proof.”",
+        "Mom finally gets her card. But we can't leave yet, because the old lady wants a card too. Her son is here, and he also has to prove that she's his mother.",
+        "I write my name too. Actually, I only met them today."
+      ]
+    },
+    {
+      "id": "witness",
+      "text": [
+        "他跟我们一起去了。“我可以证明，她是这个人的妈妈。”他对小蔡说。",
+        "“您是谁？”小蔡问。",
+        "“我在那边的办公室工作啊！证明都是我写的！”",
+        "“可是我没见过您，”小蔡说，“您有证明吗？”",
+        "他没有。他看看我们，不知道说什么好。",
+        "“我可以证明！”妈说，“我看见他坐在那个办公室里喝水。”",
+        "小蔡想了想。“好，”她说，“您证明了他，他也证明了您。”她把老人卡给了妈。",
+        "他也非常高兴，请妈给他也写一个证明。"
+      ],
+      "english": [
+        "He comes with us. “I can prove that she's this person's mother,” he says to Xiao Cai.",
+        "“Who are you?” asks Xiao Cai.",
+        "“I work in the office over there! I'm the one who writes the proofs!”",
+        "“But I've never seen you,” says Xiao Cai. “Do you have proof?”",
+        "He doesn't. He looks at us and doesn't know what to say.",
+        "“I can prove it!” says Mom. “I saw him sitting in that office drinking water.”",
+        "Xiao Cai thinks about it. “All right,” she says. “You've proved who he is, and he's proved who you are.” She gives Mom the senior card.",
+        "He's very happy too, and asks Mom to write him a proof as well."
+      ]
+    },
+    {
+      "id": "paper",
+      "text": [
+        "小蔡看了很久。",
+        "“这里写着‘妈妈’，也写着那个人的名字，”她说，“可以，这是证明。您叫什么名字？”",
+        "我告诉了她。",
+        "她给了妈一张老人卡。可是卡上写的是我的名字！",
+        "“这个名字不对。”我说。",
+        "“那您得证明……”",
+        "“没错，没错！”妈马上说，“谢谢，再见！”",
+        "现在妈坐车真的不要钱了。只是在车上，她得用我的名字。"
+      ],
+      "english": [
+        "Xiao Cai looks at it for a long time.",
+        "“It says 'mother,' and it has that man's name,” she says. “Fine. This is proof. What's your name?”",
+        "I tell her.",
+        "She gives Mom a senior card. But the name on it is mine!",
+        "“This name is wrong,” I say.",
+        "“Then you have to prove...”",
+        "“It's right, it's right!” Mom says at once. “Thank you, goodbye!”",
+        "Now Mom really does ride for free. It's just that on the bus, she has to use my name."
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "“没什么，”妈说，“我知道我是你妈，你也知道。这就行了。”",
+        "一个月后，妈说：“我们再去问问吧。”我们就又去了那个办公室。",
+        "“现在不需要证明了！”小蔡说。",
+        "“太好了！那请给我们卡吧。”",
+        "“也不需要卡了，”小蔡说，“从今天开始，每个妈妈坐车都不要钱。”",
+        "“可是在车上，她们怎么证明自己是妈妈呢？”我问。",
+        "“等一下，”小蔡说，“我去问问。”"
+      ],
+      "english": [
+        "“Never mind,” says Mom. “I know I'm your mom, and so do you. That's enough.”",
+        "A month later, Mom says, “Let's go and ask again.” So we go back to that office.",
+        "“You don't need proof anymore!” says Xiao Cai.",
+        "“Great! Then please give us the card.”",
+        "“You don't need the card anymore, either,” says Xiao Cai. “Starting today, all mothers ride for free.”",
+        "“But on the bus, how do they prove that they're mothers?” I ask.",
+        "“Just a moment,” says Xiao Cai. “I'll go and ask.”"
+      ]
+    }
+  ]
+}

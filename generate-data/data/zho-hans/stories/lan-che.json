@@ -1,0 +1,523 @@
+{
+  "language": "zho-hans",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "缆车",
+  "title_english": "The Cable Car",
+  "genre": "two-hander",
+  "names": [
+    "华山",
+    "立新",
+    "雅琴"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "缆车"
+      ],
+      "english": "cable car"
+    },
+    {
+      "forms": [
+        "锁"
+      ],
+      "english": "lock; to lock"
+    },
+    {
+      "forms": [
+        "养"
+      ],
+      "english": "to keep (a pet)"
+    },
+    {
+      "forms": [
+        "累"
+      ],
+      "english": "tired"
+    },
+    {
+      "forms": [
+        "天亮"
+      ],
+      "english": "dawn, to get light"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "明天早上十点，我和雅琴要去离婚。",
+        "我们没有骂过对方，也没有爱上别人。可是几年前，我没有问雅琴，就去了另一个城市工作，一个月只回一次家。我们说的话越来越少。一个月以前，雅琴说想离婚，我说：“好。”",
+        "今天，我们一起来了华山。结婚以前，我们在山上锁了一把锁，上面写着我们的名字：立新，雅琴。那时候，很多年轻人都这么做。雅琴说，离婚以前，得把那把锁打开。钥匙在我这里。",
+        "出门的时候，我说今天风太大，可是雅琴还是想来。",
+        "缆车里只有我们两个人。突然，它停了。外面的风很大，下面的路看起来像一根头发。",
+        "“风太大了，缆车要停一会儿，”一个声音说，“请大家坐好，不要站起来。”",
+        "雅琴很怕高。她不敢看外面，也不敢动。"
+      ],
+      "english": [
+        "Tomorrow morning at ten, Yaqin and I are getting divorced.",
+        "We've never yelled at each other, and neither of us has fallen in love with someone else. But a few years ago I went to work in another city without asking Yaqin, and I only come home once a month. We've talked less and less. A month ago Yaqin said she wanted a divorce, and I said, “OK.”",
+        "Today we've come to Mount Hua together. Before we got married, we fastened a lock up there with our names on it: Lixin and Yaqin. A lot of young people did that back then. Yaqin says that before we get divorced, we have to open that lock. I have the key.",
+        "When we were leaving home, I said it was too windy today, but Yaqin still wanted to come.",
+        "There are only the two of us in the cable car. Suddenly it stops. The wind outside is very strong, and the road down below looks like a hair.",
+        "“The wind is too strong, so the cable car will be stopping for a while,” says a voice. “Please stay in your seats and do not stand up.”",
+        "Yaqin is very afraid of heights. She doesn't dare to look outside, and she doesn't dare to move."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to give you her hand.",
+          "answers": [
+            "把手给我。",
+            "把你的手给我。",
+            "给我你的手。"
+          ],
+          "to": "hand"
+        },
+        {
+          "english": "Tell her you said the wind was too strong today.",
+          "answers": [
+            "我说过，今天风太大。",
+            "我早就说过，今天风太大了。",
+            "我跟你说过今天风很大。"
+          ],
+          "to": "blame"
+        }
+      ]
+    },
+    {
+      "id": "hand",
+      "text": [
+        "她把手给了我。她的手很冷。",
+        "“第一次坐这个缆车的时候，我也很害怕，”她说，“那时候，你拉着我的手，一直跟我说话。现在你回到家里，什么都不说，我就觉得你不想回家。”"
+      ],
+      "english": [
+        "She gives me her hand. It's very cold.",
+        "“I was scared the first time we rode in this cable car, too,” she says. “That time you held my hand and kept talking to me. Now when you come home you don't say anything, and I feel like you don't want to be there.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're very tired, but you miss her every day.",
+          "answers": [
+            "我很累，可是我每天都想你。",
+            "我很累，但是我每天都很想你。",
+            "我很累，可是每天都想你。"
+          ],
+          "to": "question"
+        },
+        {
+          "english": "Ask her what you said back then.",
+          "answers": [
+            "当时我说了什么？",
+            "那时我说了什么？",
+            "我当时跟你说了什么？"
+          ],
+          "to": "remember"
+        },
+        {
+          "english": "Tell her she doesn't talk to you, either.",
+          "answers": [
+            "你也不跟我说话。",
+            "你也不说话。",
+            "你也什么都不说。"
+          ],
+          "to": "fight"
+        }
+      ]
+    },
+    {
+      "id": "remember",
+      "text": [
+        "“你说，以后我们会有自己的房子，窗户要很大，还要养一只狗，”雅琴说，“后来我们买了房子，窗户也很大。可是没有狗。”",
+        "“你去那边工作以后，晚上家里只有我一个人。我问你，能不能养狗。你说：‘随便。’我听了很难过，就没有养。”",
+        "这件事，我完全不记得了。"
+      ],
+      "english": [
+        "“You said that one day we'd have our own house, with really big windows, and we'd get a dog, too,” says Yaqin. “Later we bought a house, and the windows are big. But there's no dog.”",
+        "“After you went to work over there, I was alone in the house at night. I asked you if we could get a dog. You said, ‘Whatever.’ That made me sad, so I didn't get one.”",
+        "I don't remember that at all."
+      ],
+      "choices": [
+        {
+          "english": "Say you're sorry you didn't listen to her properly.",
+          "answers": [
+            "对不起，我没有好好听你说话。",
+            "对不起，我没好好听。",
+            "对不起，我没有好好听你说。"
+          ],
+          "to": "question"
+        },
+        {
+          "english": "Tell her you didn't know she was sad.",
+          "answers": [
+            "我不知道你很难过。",
+            "我当时不知道你很难过。",
+            "我不知道你会难过。"
+          ],
+          "to": "question"
+        }
+      ]
+    },
+    {
+      "id": "blame",
+      "text": [
+        "“对，你总是‘早就说过’。”雅琴说。她还是不敢看下面，可是她很生气。“几年前，你也说过：‘我要去那边工作了。’你没有问我怎么想，你只是告诉我。”"
+      ],
+      "english": [
+        "“Right, you always ‘said so,’” says Yaqin. She still doesn't dare to look down, but she's angry. “A few years ago you said something, too: ‘I'm going to work over there.’ You didn't ask me what I thought. You just told me.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you're sorry: you should have asked her first.",
+          "answers": [
+            "对不起，我应该先问你。",
+            "对不起，我应该先问问你。",
+            "对不起，我那时应该先问你。"
+          ],
+          "to": "question"
+        },
+        {
+          "english": "Tell her you went to work for the family.",
+          "answers": [
+            "我去工作是为了这个家。",
+            "我工作是为了这个家。",
+            "我是为了这个家才去工作的。"
+          ],
+          "to": "fight"
+        }
+      ]
+    },
+    {
+      "id": "fight",
+      "text": [
+        "“家里只有我一个人！”雅琴说，“灯坏了，是我修的。我爸生病，是我一个人送他去的医院。我需要你的时候，你都不在。”",
+        "“可是我每个月都给你钱。”我说。",
+        "“我不要钱，我要你在家！”",
+        "那个声音又说话了：“风还是很大，请大家再等一个小时。”",
+        "缆车里越来越冷。雅琴穿得不多。"
+      ],
+      "english": [
+        "“I'm all alone at home!” says Yaqin. “When a light broke, I was the one who fixed it. When my dad was ill, I took him to the hospital by myself. Whenever I needed you, you weren't there.”",
+        "“But I give you money every month,” I say.",
+        "“I don't want money, I want you at home!”",
+        "The voice speaks again: “The wind is still very strong. Please wait for another hour.”",
+        "It's getting colder and colder in the cable car. Yaqin isn't dressed warmly."
+      ],
+      "choices": [
+        {
+          "english": "It's cold: tell her to wear your clothes.",
+          "answers": [
+            "穿我的衣服吧。",
+            "你穿我的衣服吧。",
+            "你先穿我的衣服吧。"
+          ],
+          "to": "coat"
+        },
+        {
+          "english": "Tell her to stop talking: tomorrow it'll be over.",
+          "answers": [
+            "别说了，明天就结束了。",
+            "不要再说了，明天就结束了。",
+            "别再说了，明天就都结束了。"
+          ],
+          "to": "e_cold"
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "text": [
+        "雅琴看着我。“我很久没听你说过这样的话了，”她说，“那我问你一件事。那天我说想离婚，你为什么只说了一个‘好’字？晚上，我在厨房里坐到天亮，一直等你来跟我说话。”",
+        "我记得那个晚上。我也没睡着。我看见厨房的灯一直开着，可是我没有去。"
+      ],
+      "english": [
+        "Yaqin looks at me. “I haven't heard you say anything like that in a long time,” she says. “So let me ask you something. That day, when I said I wanted a divorce, why did you just say ‘OK’? That night I sat in the kitchen until dawn, waiting for you to come and talk to me.”",
+        "I remember that night. I couldn't sleep, either. I saw that the kitchen light was still on, but I didn't go."
+      ],
+      "choices": [
+        {
+          "english": "Tell her you thought she'd already decided.",
+          "answers": [
+            "我以为你已经决定了。",
+            "我还以为你已经决定了。",
+            "我觉得你已经决定了。"
+          ],
+          "to": "decided"
+        },
+        {
+          "english": "Tell her you don't want a divorce.",
+          "answers": [
+            "我不想离婚。",
+            "其实我不想离婚。",
+            "我不想跟你离婚。"
+          ],
+          "to": "stayq"
+        },
+        {
+          "english": "Tell her that you want a divorce, too.",
+          "answers": [
+            "我也想离婚。",
+            "因为我也想离婚。",
+            "其实我也想离婚。"
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "decided",
+      "text": [
+        "“我没有决定，”雅琴说，“我只是想知道，你会不会说‘不’。”",
+        "“我看见厨房的灯开着，”我说，“我以为你不想见我。”",
+        "“我以为你睡得很好！”",
+        "我们结婚这么久了，可是那天晚上，一个在床上，一个在厨房，都在等对方先说话。"
+      ],
+      "english": [
+        "“I hadn't decided,” says Yaqin. “I just wanted to know if you'd say no.”",
+        "“I saw the kitchen light was on,” I say. “I thought you didn't want to see me.”",
+        "“I thought you were sleeping just fine!”",
+        "We'd been married for so long, but that night one of us was in bed and one of us was in the kitchen, and we were both waiting for the other to speak first."
+      ],
+      "choices": [
+        {
+          "english": "Tell her you don't want a divorce.",
+          "answers": [
+            "我不想离婚。",
+            "其实我不想离婚。",
+            "我不想跟你离婚。"
+          ],
+          "to": "stayq"
+        },
+        {
+          "english": "Tell her that maybe you should still get divorced.",
+          "answers": [
+            "也许我们还是应该离婚。",
+            "可能我们还是应该离婚。",
+            "我觉得我们还是应该离婚。"
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "stayq",
+      "text": [
+        "“不离婚，然后呢？”雅琴问，“过几天你又走了，家里还是只有我一个人。”"
+      ],
+      "english": [
+        "“We don't get divorced, and then what?” asks Yaqin. “In a few days you'll be gone again, and I'll still be alone in the house.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll come home and find work there.",
+          "answers": [
+            "我不去那边了，我回家找工作。",
+            "我不在那边工作了，我回家找工作。",
+            "我要回家找工作。"
+          ],
+          "to": "e_stay"
+        },
+        {
+          "english": "Tell her to come and work over there, too.",
+          "answers": [
+            "你也去那边工作吧。",
+            "你去那边工作吧。",
+            "你跟我一起去那边工作吧。"
+          ],
+          "to": "e_go"
+        },
+        {
+          "english": "Suggest thinking of a way together.",
+          "answers": [
+            "我们一起想办法吧。",
+            "我们一起想想办法。",
+            "我们可以一起想办法。"
+          ],
+          "to": "e_think"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "“好。”雅琴说。过了一会儿，她又说：“我很难过，可是我不生气。至少今天我们都说清楚了。”",
+        "“你还记得我们的第一个家吗？”我问。",
+        "“记得，”她说，“那么小，冬天那么冷。那时候我最幸福。”",
+        "“我也是。”",
+        "风小了，缆车又开了。到了山上，我们找了很久，终于找到了那把锁。它已经很旧了，可是上面的名字还看得清楚。"
+      ],
+      "english": [
+        "“OK,” says Yaqin. After a while she adds, “I'm sad, but I'm not angry. At least today we've been clear with each other.”",
+        "“Do you remember our first home?” I ask.",
+        "“I do,” she says. “It was so small, and so cold in the winter. That's when I was happiest.”",
+        "“Me too.”",
+        "The wind dies down, and the cable car starts again. Up on the mountain we search for a long time and finally find the lock. It's very old now, but you can still read the names on it."
+      ],
+      "choices": [
+        {
+          "english": "Suggest opening the lock together.",
+          "answers": [
+            "我们一起打开它吧。",
+            "我们一起把锁打开吧。",
+            "我们打开它吧。"
+          ],
+          "to": "e_open"
+        },
+        {
+          "english": "Suggest leaving the lock here.",
+          "answers": [
+            "把锁留在这里吧。",
+            "我们把它留在这里吧。",
+            "让它留在这里吧。"
+          ],
+          "to": "e_leave"
+        }
+      ]
+    },
+    {
+      "id": "e_open",
+      "text": [
+        "锁太旧了，我一个人打不开，雅琴一个人也打不开。最后，我拿着锁，她用钥匙，我们一起把它打开了。",
+        "“锁给你，钥匙给我，”她说，“这样，我们谁也不会忘了。”",
+        "现在，我们已经离婚了。有时候，雅琴会给我打电话，问我累不累，今天吃了什么。以前我总是说“还好”。现在，我会好好告诉她。"
+      ],
+      "english": [
+        "The lock is so old that I can't open it alone, and neither can Yaqin. In the end I hold the lock, she turns the key, and we open it together.",
+        "“You take the lock, and I'll take the key,” she says. “That way neither of us will forget.”",
+        "We're divorced now. Sometimes Yaqin phones me and asks if I'm tired and what I ate today. I always used to say, “Fine.” Now I really tell her."
+      ]
+    },
+    {
+      "id": "e_leave",
+      "text": [
+        "“好，”雅琴说，“那时候，我们是真的想在一起。这把锁没有错。”",
+        "第二天早上十点，我们离婚了。出来的时候，外面下着雨。我开车送雅琴回家。她下了车，又走回来，让我路上小心。",
+        "那把锁还在华山上，上面还是我们两个人的名字。"
+      ],
+      "english": [
+        "“OK,” says Yaqin. “Back then we really did want to be together. There's nothing wrong with this lock.”",
+        "At ten the next morning we got divorced. When we came out, it was raining. I drove Yaqin home. She got out of the car, then came back and told me to drive carefully.",
+        "The lock is still up on Mount Hua, and it still has both our names on it."
+      ]
+    },
+    {
+      "id": "e_cold",
+      "text": [
+        "雅琴没有再说话，我也没有。过了一个小时，风小了，缆车又开了。",
+        "到了山上，雅琴找到了那把锁。她从我手里拿走钥匙，自己把锁打开，扔了。",
+        "下山的时候，她坐前面的缆车，我坐后面的。",
+        "第二天早上十点，一个女人问我们：“你们都想好了吗？”",
+        "“想好了。”雅琴说。",
+        "“想好了。”我也说。其实，我不想离婚。在缆车里，我有很多时间可以告诉她，可是我没有说。"
+      ],
+      "english": [
+        "Yaqin doesn't say anything more, and neither do I. An hour later the wind dies down, and the cable car starts again.",
+        "Up on the mountain, Yaqin finds the lock. She takes the key out of my hand, opens the lock herself, and throws it away.",
+        "On the way down, she takes the cable car in front, and I take the one behind.",
+        "At ten the next morning a woman asked us, “Have you both thought it over?”",
+        "“Yes,” said Yaqin.",
+        "“Yes,” I said, too. The truth is, I didn't want a divorce. In the cable car I had plenty of time to tell her, but I didn't."
+      ]
+    },
+    {
+      "id": "e_stay",
+      "text": [
+        "“你说真的？”雅琴问。",
+        "我拿出手机，给老板打了电话。“对不起，我不干了，”我说，“我要回家。”",
+        "“你那边的风怎么这么大？”老板问，“你在哪儿？”",
+        "“在缆车里，下不去了。”",
+        "雅琴笑了。她笑得太开心了，都忘了害怕。",
+        "后来风小了，我们到了山上，找到了那把锁，可是没有打开它。",
+        "第二天早上十点，我们本来应该去离婚。可是那时候，我们还在睡觉。"
+      ],
+      "english": [
+        "“Are you serious?” asks Yaqin.",
+        "I take out my phone and call my boss. “I'm sorry, I'm quitting,” I say. “I'm going home.”",
+        "“Why is it so windy where you are?” asks my boss. “Where are you?”",
+        "“In a cable car. I can't get down.”",
+        "Yaqin laughs. She laughs so hard that she forgets to be scared.",
+        "Later the wind dies down. We get to the top and find the lock, but we don't open it.",
+        "At ten the next morning we were supposed to be getting divorced. But at that time we were still asleep."
+      ]
+    },
+    {
+      "id": "e_go",
+      "text": [
+        "“那我的学生怎么办？我爸怎么办？”雅琴说。她是老师，她爸身体也不好。这些我都知道，可是我没有想到。",
+        "“对不起。”我说。",
+        "“几年前，你没有问我，就去了那边，”她说，“今天，你又没有问我，就要我也去。以后还会这样的。立新，我们离婚吧。”",
+        "后来风小了，我们到了山上。雅琴找到那把锁，自己打开了它。",
+        "第二天早上十点，我们离婚了。现在，做决定以前，我都想先问问她。可是家里已经没有人可以问了。"
+      ],
+      "english": [
+        "“Then what about my students? What about my dad?” says Yaqin. She's a teacher, and her dad's health isn't good. I know all that, but I didn't think of it.",
+        "“I'm sorry,” I say.",
+        "“A few years ago you went there without asking me,” she says. “Today you want me to go, too, and again you didn't ask me. It'll always be like this. Lixin, let's get divorced.”",
+        "Later the wind dies down, and we get to the top. Yaqin finds the lock and opens it herself.",
+        "At ten the next morning we got divorced. These days, before I decide anything, I want to ask her first. But there's nobody at home to ask anymore."
+      ]
+    },
+    {
+      "id": "e_think",
+      "text": [
+        "雅琴想了很久。“我知道，你现在不能不工作，”她说，“可是，你可以每个周末都回家。”",
+        "“我还可以每天晚上给你打电话，”我说，“告诉你我吃了什么，累不累。”",
+        "“你能做到吗？”",
+        "“我不知道，可是我想试试。”",
+        "我们决定，先不离婚，试三个月。我们一直在说话，缆车又开了，我们都没注意到。",
+        "到了山上，我们找到了那把锁。雅琴看了一会儿，把钥匙拿走了。“钥匙先放在我这里，”她说，“三个月以后，我们再来看看，要不要打开它。”"
+      ],
+      "english": [
+        "Yaqin thinks for a long time. “I know you can't just stop working now,” she says. “But you could come home every weekend.”",
+        "“I could phone you every night, too,” I say, “and tell you what I ate and if I'm tired.”",
+        "“Can you do that?”",
+        "“I don't know, but I want to try.”",
+        "We decide not to get divorced for now, and to try it for three months. We're so busy talking that neither of us notices when the cable car starts moving again.",
+        "Up on the mountain we find the lock. Yaqin looks at it for a while, and then takes the key. “Let me keep the key for now,” she says. “In three months we'll come back and see if we want to open it.”"
+      ]
+    },
+    {
+      "id": "coat",
+      "text": [
+        "雅琴穿上了我的外套。“那你不冷吗？”她问。",
+        "“没事。”我说。",
+        "她看着我，声音也小了。“我想问你一件事，”她说，“那天我说想离婚，你为什么只说了一个‘好’字？晚上，我在厨房里坐到天亮，一直等你来跟我说话。”",
+        "我记得那个晚上。我也没睡着。我看见厨房的灯一直开着，可是我没有去。"
+      ],
+      "english": [
+        "Yaqin puts on my coat. “Then won't you be cold?” she asks.",
+        "“I'm fine,” I say.",
+        "She looks at me, and her voice is quieter now. “I want to ask you something,” she says. “That day, when I said I wanted a divorce, why did you just say ‘OK’? That night I sat in the kitchen until dawn, waiting for you to come and talk to me.”",
+        "I remember that night. I couldn't sleep, either. I saw that the kitchen light was still on, but I didn't go."
+      ],
+      "choices": [
+        {
+          "english": "Tell her you thought she'd already decided.",
+          "answers": [
+            "我以为你已经决定了。",
+            "我还以为你已经决定了。",
+            "我觉得你已经决定了。"
+          ],
+          "to": "decided"
+        },
+        {
+          "english": "Tell her you don't want a divorce.",
+          "answers": [
+            "我不想离婚。",
+            "其实我不想离婚。",
+            "我不想跟你离婚。"
+          ],
+          "to": "stayq"
+        },
+        {
+          "english": "Tell her that you want a divorce, too.",
+          "answers": [
+            "我也想离婚。",
+            "因为我也想离婚。",
+            "其实我也想离婚。"
+          ],
+          "to": "both"
+        }
+      ]
+    }
+  ]
+}

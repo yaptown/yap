@@ -1,0 +1,544 @@
+{
+  "language": "hin",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "पटरी पर हाथी",
+  "title_english": "Elephants on the Track",
+  "genre": "two-hander",
+  "names": [
+    "हरिया",
+    "पांडे"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "हाथी",
+        "हाथियों"
+      ],
+      "english": "elephant"
+    },
+    {
+      "forms": [
+        "पटरी"
+      ],
+      "english": "railway track"
+    },
+    {
+      "forms": [
+        "कटहल"
+      ],
+      "english": "jackfruit (a very big, sweet fruit)"
+    },
+    {
+      "forms": [
+        "रोकना",
+        "रोकूँगा"
+      ],
+      "english": "to stop (something)"
+    },
+    {
+      "forms": [
+        "नाती"
+      ],
+      "english": "grandson (daughter's son)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "हमारा छोटा सा स्टेशन जंगल के बीच में था। वहाँ सिर्फ़ दो लोग काम करते थे: दिन में पांडे, और रात में मैं, हरिया।",
+        "पहले हम बहुत अच्छे दोस्त थे। लेकिन छह साल पहले वह मेरी बेटी की शादी में नहीं आया। शादी से पहले उसने कहा था, “तुम जाओ, शहर से दो आदमी आएँगे और हमारा काम करेंगे।” लेकिन वह खुद नहीं आया, और उसने मुझे इसका कारण भी नहीं बताया। मैंने उससे कहा, “आज से तुम मेरे दोस्त नहीं हो।” तब से हमने एक-दूसरे से बात नहीं की थी। हर शाम वह मुझे स्टेशन की चाबी देता था, हर सुबह मैं उसे चाबी देता था, और हम कुछ नहीं बोलते थे।",
+        "एक रात बहुत बारिश हो रही थी। मैं बाहर गया, और मैंने पटरी पर तीन हाथी देखे: दो बड़े और एक बच्चा। वे वहीं खड़े थे। थोड़ी देर में एक ट्रेन आने वाली थी, और उसमें पाँच सौ लोग थे। बारिश की वजह से फ़ोन भी बंद था।",
+        "एक आदमी को लाल लाइट लेकर ट्रेन को रोकना था, और एक आदमी को हाथियों को पटरी से दूर ले जाना था। यह दो लोगों का काम था। और मेरा एक पैर खराब था, इसलिए मैं तेज़ नहीं चल सकता था। पांडे अपने कमरे में सो रहा था।"
+      ],
+      "english": [
+        "Our little station was in the middle of the jungle. Only two people worked there: Pandey by day, and by night me, Hariya.",
+        "We used to be very good friends. But six years ago he didn't come to my daughter's wedding. Before the wedding he'd said, “You go, two men will come from the city and do our work.” But he himself didn't come, and he didn't even tell me the reason. I told him, “From today you're not my friend.” Since then we hadn't talked to each other. Every evening he gave me the key to the station, every morning I gave him the key, and we said nothing.",
+        "One night it was raining hard. I went outside, and I saw three elephants on the track: two big ones and a baby. They were just standing there. In a little while a train was going to come, with five hundred people on it. And because of the rain, the phone was dead.",
+        "One man had to take the red light and stop the train, and one man had to get the elephants off the track. It was a job for two people. And I had a bad leg, so I couldn't walk fast. Pandey was asleep in his room."
+      ],
+      "choices": [
+        {
+          "english": "Wake Pandey and tell him you need his help.",
+          "answers": [
+            "पांडे, उठो! मुझे तुम्हारी मदद चाहिए।",
+            "पांडे, मुझे तुम्हारी मदद चाहिए।"
+          ],
+          "to": "speak"
+        },
+        {
+          "english": "Go to Pandey but don't talk, just give him the key.",
+          "answers": [
+            "मैं उसे बस चाबी दूँगा।",
+            "मैं पांडे को बस चाबी दूँगा।"
+          ],
+          "to": "key"
+        },
+        {
+          "english": "Do it alone.",
+          "answers": [
+            "मैं यह अकेला करूँगा।",
+            "मैं अकेला जाऊँगा।"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "speak",
+      "text": [
+        "पांडे दरवाज़े पर आया। “तुम मुझसे बात कर रहे हो?” उसने पूछा।",
+        "“हाँ। पटरी पर तीन हाथी हैं, और ट्रेन आ रही है।”",
+        "उसने तुरंत अपने जूते पहने। “हाथियों को कटहल बहुत पसंद है,” उसने कहा। “मेरे कमरे में पाँच कटहल हैं। और किसी को लाल लाइट लेकर बहुत तेज़ जाना होगा। मैं क्या करूँ?”"
+      ],
+      "english": [
+        "Pandey came to the door. “Are you talking to me?” he asked.",
+        "“Yes. There are three elephants on the track, and the train is coming.”",
+        "He put on his shoes at once. “Elephants love jackfruit,” he said. “I have five jackfruits in my room. And somebody will have to go very fast with the red light. What should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to stop the train.",
+          "answers": [
+            "तुम ट्रेन को रोको।",
+            "तुम जाओ और ट्रेन को रोको।"
+          ],
+          "to": "he_train"
+        },
+        {
+          "english": "Tell him that you'll stop the train yourself.",
+          "answers": [
+            "मैं ट्रेन को रोकूँगा।",
+            "ट्रेन को मैं रोकूँगा, तुम हाथियों को देखो।"
+          ],
+          "to": "i_train"
+        }
+      ]
+    },
+    {
+      "id": "key",
+      "text": [
+        "पांडे दरवाज़े पर आया, और मैंने उसके हाथ में चाबी दे दी। उसने घड़ी देखी। अभी सुबह नहीं हुई थी। उसे कुछ समझ नहीं आया, लेकिन उसने भी कुछ नहीं पूछा।",
+        "फिर उसने बाहर देखा। उसे पटरी पर तीन हाथी दिखाई दिए। वह अंदर गया और पाँच कटहल और एक लाल लाइट लेकर आया। हाथियों को कटहल बहुत पसंद है।",
+        "उसने मुझे चाबी वापस दी। उसे भी पता था कि ट्रेन आने वाली है। लेकिन ट्रेन की तरफ़ कौन जाएगा, और हाथियों की तरफ़ कौन? वह मेरे जवाब का इंतज़ार कर रहा था। अब मुझे कुछ बोलना ही था।"
+      ],
+      "english": [
+        "Pandey came to the door, and I put the key in his hand. He looked at the clock. It wasn't morning yet. He didn't understand, but he didn't ask anything either.",
+        "Then he looked outside. He saw three elephants on the track. He went in and came back with five jackfruits and a red light. Elephants love jackfruit.",
+        "He gave me back the key. He knew too that the train was coming. But who would go to the train, and who to the elephants? He was waiting for my answer. Now I had to say something."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to stop the train.",
+          "answers": [
+            "तुम ट्रेन को रोको।",
+            "तुम जाओ और ट्रेन को रोको।"
+          ],
+          "to": "he_train"
+        },
+        {
+          "english": "Tell him that you'll stop the train yourself.",
+          "answers": [
+            "मैं ट्रेन को रोकूँगा।",
+            "ट्रेन को मैं रोकूँगा, तुम हाथियों को देखो।"
+          ],
+          "to": "i_train"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "मैंने लाल लाइट ली और बाहर गया। पांडे के कमरे में अंधेरा था। मुझे उसकी मदद नहीं चाहिए थी।",
+        "हाथी स्टेशन के एक तरफ़ खड़े थे, और ट्रेन दूसरी तरफ़ से आने वाली थी। मेरे पास बहुत कम समय था।"
+      ],
+      "english": [
+        "I took the red light and went outside. It was dark in Pandey's room. I didn't want his help.",
+        "The elephants were standing on one side of the station, and the train was going to come from the other side. I had very little time."
+      ],
+      "choices": [
+        {
+          "english": "First get the elephants off the track.",
+          "answers": [
+            "पहले हाथी, फिर ट्रेन।",
+            "पहले मैं हाथियों को दूर ले जाऊँगा।"
+          ],
+          "to": "first_elephants"
+        },
+        {
+          "english": "First stop the train.",
+          "answers": [
+            "पहले ट्रेन, फिर हाथी।",
+            "पहले मैं ट्रेन को रोकूँगा।"
+          ],
+          "to": "first_train"
+        }
+      ]
+    },
+    {
+      "id": "first_elephants",
+      "text": [
+        "“चलो, हट जाओ!” मैंने हाथियों से कहा। वे बस मुझे देखते रहे। एक बड़ा हाथी मेरी तरफ़ आया, और मुझे पीछे जाना पड़ा। वे पटरी पर ही खड़े रहे।",
+        "दस मिनट निकल गए। अब मैंने दूर से ट्रेन की आवाज़ सुनी।"
+      ],
+      "english": [
+        "“Come on, move!” I told the elephants. They just kept looking at me. One of the big ones came towards me, and I had to go back. They stayed right there on the track.",
+        "Ten minutes were gone. Now I heard the sound of the train in the distance."
+      ],
+      "choices": [
+        {
+          "english": "Call Pandey after all.",
+          "answers": [
+            "पांडे! मेरी मदद करो!",
+            "पांडे, जल्दी आओ!"
+          ],
+          "to": "he_train2"
+        },
+        {
+          "english": "Go to stop the train alone.",
+          "answers": [
+            "मैं अकेला ट्रेन को रोकूँगा।",
+            "मैं अकेला ही जाऊँगा।"
+          ],
+          "to": "late"
+        }
+      ]
+    },
+    {
+      "id": "first_train",
+      "text": [
+        "मैं लाल लाइट लेकर पटरी पर चलने लगा। लेकिन बारिश बहुत तेज़ थी, और मेरे पैर में दर्द हो रहा था। दस मिनट बाद भी मैं स्टेशन के पास ही था।",
+        "हाथी अभी भी पटरी पर थे। अब मैंने दूर से ट्रेन की आवाज़ सुनी।"
+      ],
+      "english": [
+        "I started walking along the track with the red light. But the rain was very heavy, and my leg was hurting. Ten minutes later I was still close to the station.",
+        "The elephants were still on the track. Now I heard the sound of the train in the distance."
+      ],
+      "choices": [
+        {
+          "english": "Call Pandey after all.",
+          "answers": [
+            "पांडे! मेरी मदद करो!",
+            "पांडे, जल्दी आओ!"
+          ],
+          "to": "he_train2"
+        },
+        {
+          "english": "Keep going alone.",
+          "answers": [
+            "मैं अकेला ट्रेन को रोकूँगा।",
+            "मैं अकेला ही जाऊँगा।"
+          ],
+          "to": "late"
+        }
+      ]
+    },
+    {
+      "id": "he_train",
+      "text": [
+        "पांडे लाल लाइट लेकर तेज़ी से चला गया। मैंने कटहल पटरी से थोड़ी दूर, पेड़ के नीचे रखे। पहले बच्चा आया, फिर दोनों बड़े हाथी भी उसके पीछे आ गए।",
+        "फिर मैंने ट्रेन की आवाज़ सुनी। वह धीरे-धीरे रुक गई। पांडे ने उसे रोक दिया था। खाने के बाद हाथी जंगल में चले गए, और थोड़ी देर बाद ट्रेन भी चली गई।",
+        "पांडे वापस आया और मेरे पास बैठ गया। एक कटहल बचा था, और हमने उसे साथ में खाया। फिर वह अपने कमरे की तरफ़ जाने लगा।"
+      ],
+      "english": [
+        "Pandey went off fast with the red light. I put the jackfruits under a tree, a little way from the track. First the baby came, and then the two big elephants came after it.",
+        "Then I heard the sound of the train. It slowly came to a stop. Pandey had stopped it. After eating, the elephants went off into the jungle, and a little later the train left too.",
+        "Pandey came back and sat down beside me. One jackfruit was left, and we ate it together. Then he started off towards his room."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he didn't come to the wedding.",
+          "answers": [
+            "तुम मेरी बेटी की शादी में क्यों नहीं आए?",
+            "तुम शादी में क्यों नहीं आए थे?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Thank him.",
+          "answers": [
+            "शुक्रिया, पांडे।",
+            "मदद के लिए शुक्रिया।"
+          ],
+          "to": "thanks"
+        },
+        {
+          "english": "Tell him to go to sleep.",
+          "answers": [
+            "जाओ, सो जाओ।",
+            "अब सो जाओ, पांडे।"
+          ],
+          "to": "book"
+        }
+      ]
+    },
+    {
+      "id": "he_train2",
+      "text": [
+        "पांडे मेरी आवाज़ सुनकर बाहर आया। “तुमने मुझे बुलाया?” उसने पूछा। फिर उसने पटरी पर हाथी देखे, और उसने मेरे हाथ से लाल लाइट ले ली। “ट्रेन को मैं रोकूँगा,” उसने कहा। “मेरे कमरे में कटहल हैं। हाथियों को कटहल बहुत पसंद है।” और वह तेज़ी से चला गया।",
+        "मैंने कटहल पटरी से थोड़ी दूर, पेड़ के नीचे रखे। पहले बच्चा आया, फिर दोनों बड़े हाथी भी उसके पीछे आ गए। फिर ट्रेन धीरे-धीरे रुक गई। पांडे ने उसे रोक दिया था।",
+        "हाथी जंगल में चले गए, और ट्रेन भी चली गई। पांडे वापस आया और मेरे पास बैठ गया। एक कटहल बचा था, और हमने उसे साथ में खाया। फिर वह अपने कमरे की तरफ़ जाने लगा।"
+      ],
+      "english": [
+        "Pandey heard my voice and came outside. “Did you call me?” he asked. Then he saw the elephants on the track, and he took the red light from my hand. “I'll stop the train,” he said. “There are jackfruits in my room. Elephants love jackfruit.” And he went off fast.",
+        "I put the jackfruits under a tree, a little way from the track. First the baby came, and then the two big elephants came after it. Then the train slowly came to a stop. Pandey had stopped it.",
+        "The elephants went off into the jungle, and the train left too. Pandey came back and sat down beside me. One jackfruit was left, and we ate it together. Then he started off towards his room."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he didn't come to the wedding.",
+          "answers": [
+            "तुम मेरी बेटी की शादी में क्यों नहीं आए?",
+            "तुम शादी में क्यों नहीं आए थे?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Thank him.",
+          "answers": [
+            "शुक्रिया, पांडे।",
+            "मदद के लिए शुक्रिया।"
+          ],
+          "to": "thanks"
+        },
+        {
+          "english": "Tell him to go to sleep.",
+          "answers": [
+            "जाओ, सो जाओ।",
+            "अब सो जाओ, पांडे।"
+          ],
+          "to": "book"
+        }
+      ]
+    },
+    {
+      "id": "i_train",
+      "text": [
+        "मैं लाल लाइट लेकर पटरी पर चलने लगा। लेकिन मेरे पैर में बहुत दर्द था, और मैं ज़्यादा दूर नहीं जा पाया। ड्राइवर ने लाल लाइट देखी, लेकिन बहुत देर से। ट्रेन मेरे पास से निकली और स्टेशन के पास जाकर रुकी।",
+        "मैं जितना तेज़ चल सकता था, वापस आया। पांडे ट्रेन के सामने खड़ा था, और उसके हाथ में कटहल था। दोनों बड़े हाथी चले गए थे, लेकिन बच्चा उसके पास ही खा रहा था। “मैं इसे छोड़कर नहीं भाग सकता था,” पांडे ने कहा।",
+        "फिर बच्चा भी जंगल में चला गया, और ट्रेन भी चली गई। एक कटहल बचा था, और हमने उसे साथ में खाया। फिर पांडे अपने कमरे की तरफ़ जाने लगा।"
+      ],
+      "english": [
+        "I started walking along the track with the red light. But my leg hurt a lot, and I couldn't get very far. The driver saw the red light, but very late. The train went past me and stopped close to the station.",
+        "I went back as fast as I could walk. Pandey was standing in front of the train, with jackfruit in his hand. The two big elephants had gone, but the baby was eating right beside him. “I couldn't run away and leave it,” said Pandey.",
+        "Then the baby went off into the jungle too, and the train left as well. One jackfruit was left, and we ate it together. Then Pandey started off towards his room."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he didn't come to the wedding.",
+          "answers": [
+            "तुम मेरी बेटी की शादी में क्यों नहीं आए?",
+            "तुम शादी में क्यों नहीं आए थे?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Thank him.",
+          "answers": [
+            "शुक्रिया, पांडे।",
+            "मदद के लिए शुक्रिया।"
+          ],
+          "to": "thanks"
+        },
+        {
+          "english": "Tell him to go to sleep.",
+          "answers": [
+            "जाओ, सो जाओ।",
+            "अब सो जाओ, पांडे।"
+          ],
+          "to": "book"
+        }
+      ]
+    },
+    {
+      "id": "thanks",
+      "text": [
+        "“मुझे शुक्रिया मत कहो,” पांडे ने कहा। “यह मेरा भी स्टेशन है।” फिर उसने पूछा, “तुम्हारी बेटी कैसी है?”",
+        "“वह ठीक है,” मैंने कहा। “अब उसका एक बेटा है। वह चार साल का है।”",
+        "“मैं उसकी शादी में आना चाहता था,” उसने कहा।"
+      ],
+      "english": [
+        "“Don't thank me,” said Pandey. “It's my station too.” Then he asked, “How is your daughter?”",
+        "“She's fine,” I said. “She has a son now. He's four years old.”",
+        "“I wanted to come to her wedding,” he said."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he didn't come, then.",
+          "answers": [
+            "तो तुम क्यों नहीं आए?",
+            "तुम शादी में क्यों नहीं आए?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that it's late and he should sleep.",
+          "answers": [
+            "बहुत देर हो गई है, सो जाओ।",
+            "देर हो गई है, अब सो जाओ।"
+          ],
+          "to": "book"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“शादी के लिए तुम्हें तीन दिन की छुट्टी चाहिए थी,” पांडे ने कहा। “लेकिन बॉस के पास कोई और आदमी नहीं था। तो मैंने उनसे कहा कि मैं दिन में भी काम करूँगा और रात में भी।”",
+        "“तुमने तो मुझसे कहा था कि शहर से दो आदमी आएँगे!” मैंने कहा।",
+        "“अगर तुम्हें सच पता होता, तो तुम अपनी बेटी की शादी में नहीं जाते,” उसने कहा। “मैं तुम्हें बाद में बताने वाला था। लेकिन तुमने मुझसे पूछा ही नहीं। तुमने बस कहा कि मैं तुम्हारा दोस्त नहीं हूँ। तो मैं भी नाराज़ हो गया।”"
+      ],
+      "english": [
+        "“You needed three days off for the wedding,” said Pandey. “But the boss had nobody else. So I told him that I'd work days and nights too.”",
+        "“But you told me that two men would come from the city!” I said.",
+        "“If you'd known the truth, you wouldn't have gone to your daughter's wedding,” he said. “I was going to tell you afterwards. But you didn't even ask me. You just said that I wasn't your friend. So I got angry too.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're sorry.",
+          "answers": [
+            "मुझे माफ़ कर दो।",
+            "मुझे माफ़ कर दो, पांडे।"
+          ],
+          "to": "end_friends"
+        },
+        {
+          "english": "Tell him to phone your daughter tomorrow.",
+          "answers": [
+            "कल मेरी बेटी को फ़ोन करना।",
+            "कल मेरी बेटी को फ़ोन करो।"
+          ],
+          "to": "end_phone"
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "text": [
+        "पांडे सोने चला गया। हमारे स्टेशन पर एक किताब थी, जिसमें हर दिन और हर रात का काम लिखा था। मैंने उसमें हाथियों के बारे में लिखा।",
+        "शादी के बाद मैं बहुत नाराज़ था, और मैंने उसमें पुरानी बातें कभी नहीं देखी थीं। आज मैंने देखा कि छह साल पहले किसने काम किया था। मेरी बेटी की शादी के लिए मुझे तीन दिन की छुट्टी मिली थी। पांडे ने मुझसे कहा था कि शहर से दो आदमी आएँगे। लेकिन किताब में सिर्फ़ पांडे का नाम था। तीन दिन और तीन रात उसने अकेले काम किया था। इसलिए वह शादी में नहीं आया था! और अगर मुझे सच पता होता, तो मैं भी नहीं जाता।",
+        "सुबह पांडे चाबी लेने आया।"
+      ],
+      "english": [
+        "Pandey went to bed. In our station there was a book in which every day's and every night's work was written down. I wrote about the elephants in it.",
+        "After the wedding I'd been very angry, and I had never looked at the old entries. Now I looked at who had worked six years ago. I'd had three days off for my daughter's wedding. Pandey had told me that two men would come from the city. But in the book there was only Pandey's name. For three days and three nights he had worked alone. That's why he hadn't come to the wedding! And if I'd known the truth, I wouldn't have gone either.",
+        "In the morning Pandey came to get the key."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you've seen the old book, and you're sorry.",
+          "answers": [
+            "मैंने पुरानी किताब देखी। मुझे माफ़ कर दो।",
+            "मैंने किताब देखी है, मुझे माफ़ कर दो।"
+          ],
+          "to": "end_friends"
+        },
+        {
+          "english": "Just give him the key.",
+          "answers": [
+            "यह लो चाबी।",
+            "चाबी लो।"
+          ],
+          "to": "end_hand"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "ड्राइवर ने मेरी लाल लाइट बहुत देर से देखी। ट्रेन अचानक रुक गई। हाथी डर गए और जंगल में भाग गए, लेकिन ट्रेन में दस लोगों को चोट लगी।",
+        "पांडे आवाज़ सुनकर बाहर आया। हमने पूरी रात लोगों की मदद की, लेकिन एक-दूसरे से कुछ नहीं कहा।",
+        "सुबह बॉस शहर से आए। मैंने उन्हें बताया कि मैं ट्रेन की तरफ़ अकेला गया था। “यह दो लोगों का काम था!” उन्होंने कहा। “पांडे ने तुम्हारी मदद क्यों नहीं की?”"
+      ],
+      "english": [
+        "The driver saw my red light very late. The train stopped suddenly. The elephants got scared and ran off into the jungle, but ten people on the train were hurt.",
+        "Pandey heard the noise and came outside. We helped people all night, but we said nothing to each other.",
+        "In the morning the boss came from the city. I told him that I'd gone to the train alone. “That was a job for two people!” he said. “Why didn't Pandey help you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: you didn't tell Pandey.",
+          "answers": [
+            "मैंने पांडे को नहीं बताया।",
+            "गलती मेरी है, मैंने उसे नहीं बताया।"
+          ],
+          "to": "end_boss"
+        },
+        {
+          "english": "Tell him that Pandey didn't want to help you.",
+          "answers": [
+            "वह मेरी मदद नहीं करना चाहता था।",
+            "पांडे मेरी मदद नहीं करना चाहता था।"
+          ],
+          "to": "end_alone"
+        }
+      ]
+    },
+    {
+      "id": "end_friends",
+      "text": [
+        "“मैं भी छह साल चुप रहा,” पांडे ने कहा। “गलती हम दोनों की थी।”",
+        "उसके बाद हम कई घंटे साथ बैठे रहे और बातें करते रहे। छह साल की बहुत सारी बातें थीं।",
+        "अब हर शाम पांडे मुझे चाबी देता है, लेकिन वह तुरंत अपने कमरे में नहीं जाता। और अगर रात को हाथी आते हैं, तो मैं सबसे पहले उसे बुलाता हूँ।"
+      ],
+      "english": [
+        "“I kept quiet for six years too,” said Pandey. “It was the fault of both of us.”",
+        "After that we sat together for hours and kept talking. There were six years of things to talk about.",
+        "Now every evening Pandey gives me the key, but he doesn't go to his room right away. And if elephants come at night, he's the first one I call."
+      ]
+    },
+    {
+      "id": "end_phone",
+      "text": [
+        "अगले दिन फ़ोन ठीक हो गया। पांडे ने मेरी बेटी को सब कुछ बताया, और उन्होंने एक घंटे बात की।",
+        "फिर उसने मुझसे कहा, “वह हम दोनों को अपने घर बुला रही है। लेकिन स्टेशन पर कौन काम करेगा?”",
+        "मैंने खुद बॉस को फ़ोन किया। इस बार शहर से सच में दो आदमी आए, और हम दोनों साथ में ट्रेन में बैठे। मेरे नाती के लिए पांडे एक बहुत बड़ा कटहल लाया।"
+      ],
+      "english": [
+        "The next day the phone was working again. Pandey told my daughter everything, and they talked for an hour.",
+        "Then he said to me, “She's inviting us both to her house. But who'll work at the station?”",
+        "I phoned the boss myself. This time two men really did come from the city, and the two of us got on the train together. Pandey brought a very big jackfruit for my grandson."
+      ]
+    },
+    {
+      "id": "end_hand",
+      "text": [
+        "मैंने उसके हाथ में चाबी दी, लेकिन मैंने उसका हाथ नहीं छोड़ा। फिर मैंने उसे किताब में उसका नाम दिखाया, और उसे पता चल गया कि अब मुझे सच पता है।",
+        "हमने कुछ नहीं कहा। लेकिन उस शाम चाबी के साथ उसने मुझे आधा कटहल दिया, और अगली सुबह मैंने उसे अपनी बेटी की शादी की एक फ़ोटो दी।",
+        "हम आज भी बहुत कम बोलते हैं। लेकिन अब हम नाराज़ नहीं हैं।"
+      ],
+      "english": [
+        "I put the key in his hand, but I didn't let go of his hand. Then I showed him his name in the book, and he knew that now I knew the truth.",
+        "We didn't say anything. But that evening he gave me half a jackfruit along with the key, and the next morning I gave him a photo of my daughter's wedding.",
+        "We still talk very little. But we're not angry now."
+      ]
+    },
+    {
+      "id": "end_boss",
+      "text": [
+        "“क्यों नहीं बताया?” बॉस ने पूछा। “हमने छह साल से बात नहीं की है,” मैंने कहा। “क्योंकि वह मेरी बेटी की शादी में नहीं आया था।”",
+        "“वह कैसे आता?” बॉस ने कहा। “तुम्हारी छुट्टी के लिए उसने तीन दिन और तीन रात अकेले काम किया था! उसने मुझसे कहा था कि मैं तुम्हें यह बात न बताऊँ, नहीं तो तुम शादी में नहीं जाओगे।” मैंने पांडे के पास जाकर कहा, “मुझे माफ़ कर दो।”",
+        "बॉस ने मुझे दूसरे स्टेशन भेज दिया। अब मैं और पांडे हर रात फ़ोन पर बात करते हैं। वह बहुत दूर है, लेकिन अब वह फिर से मेरा दोस्त है।"
+      ],
+      "english": [
+        "“Why didn't you tell him?” asked the boss. “We haven't talked for six years,” I said. “Because he didn't come to my daughter's wedding.”",
+        "“How could he have come?” said the boss. “So that you could have your days off, he worked alone for three days and three nights! He told me not to tell you, or you wouldn't go to the wedding.” I went to Pandey and said, “I'm sorry.”",
+        "The boss sent me to another station. Now Pandey and I talk on the phone every night. He's very far away, but now he's my friend again."
+      ]
+    },
+    {
+      "id": "end_alone",
+      "text": [
+        "बॉस पांडे से बहुत नाराज़ हुए, और उन्होंने उसे दूसरे स्टेशन भेज दिया। पांडे ने कुछ नहीं कहा। जाते समय उसने मुझे चाबी दी, और तब भी वह कुछ नहीं बोला।",
+        "बाद में मैंने स्टेशन की पुरानी किताब देखी, जिसमें हर दिन और हर रात का काम लिखा है। मेरी बेटी की शादी के तीन दिन पांडे ने दिन में भी काम किया था और रात में भी, ताकि मुझे छुट्टी मिले। इसलिए वह शादी में नहीं आया था। और उसने मुझे यह कभी नहीं बताया।",
+        "अब यहाँ एक नया आदमी है। वह बहुत बात करता है। मैं पांडे को एक चिट्ठी लिख रहा हूँ, लेकिन मुझे नहीं पता कि कहाँ से शुरू करूँ।"
+      ],
+      "english": [
+        "The boss was very angry with Pandey and sent him to another station. Pandey said nothing. When he left he gave me the key, and even then he didn't speak.",
+        "Later I looked at the station's old book, in which every day's and every night's work is written down. On the three days of my daughter's wedding Pandey had worked both days and nights, so that I could have the time off. That's why he hadn't come to the wedding. And he never told me.",
+        "There's a new man here now. He talks a lot. I'm writing a letter to Pandey, but I don't know where to begin."
+      ]
+    }
+  ]
+}

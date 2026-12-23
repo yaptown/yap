@@ -1,0 +1,337 @@
+{
+  "language": "jpn",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "夜のギター",
+  "title_english": "The Guitar at Night",
+  "genre": "everyday",
+  "names": [
+    "木村"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ギター",
+        "ギターを弾く",
+        "ギターを弾いて",
+        "ギターを弾いている",
+        "弾く",
+        "弾いて",
+        "弾いた",
+        "弾きます",
+        "弾きません",
+        "弾かない",
+        "弾かないで"
+      ],
+      "english": "guitar (ギターを弾く: to play the guitar)"
+    },
+    {
+      "forms": [
+        "夜"
+      ],
+      "english": "night"
+    },
+    {
+      "forms": [
+        "下手"
+      ],
+      "english": "bad at something"
+    },
+    {
+      "forms": [
+        "寝る",
+        "寝たい",
+        "寝ている",
+        "寝ていない",
+        "寝ないで",
+        "寝る前",
+        "寝ます",
+        "寝られる"
+      ],
+      "english": "to sleep, to go to bed (寝たい: want to sleep; 寝る前: before going to bed)"
+    },
+    {
+      "forms": [
+        "仕事中"
+      ],
+      "english": "at work, working"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "私の家の前に、木村さんの家がある。夜、木村さんはいつもギターを弾く。",
+        "木村さんはギターが好きだ。でも、下手だ。とても下手だ。",
+        "もう夜だ。明日は仕事だから、私は寝たい。でも、木村さんはまだギターを弾いている。"
+      ],
+      "english": [
+        "Mr. Kimura's house is just across from mine. At night, he always plays the guitar.",
+        "Mr. Kimura likes the guitar. But he's bad at it. Very bad.",
+        "It's night now. I have work tomorrow, so I want to sleep. But Mr. Kimura is still playing the guitar."
+      ],
+      "choices": [
+        {
+          "english": "Go to Mr. Kimura's house.",
+          "answers": [
+            "木村さんの家に行く。",
+            "私は木村さんの家に行く。"
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Go to bed.",
+          "answers": [
+            "もう寝る。",
+            "寝る。",
+            "私は寝る。"
+          ],
+          "to": "bed"
+        }
+      ]
+    },
+    {
+      "id": "bed",
+      "text": [
+        "ギター、ギター、ギター……。木村さんは、まだ弾いている。",
+        "私はまだ寝ていない。明日は仕事なのに！"
+      ],
+      "english": [
+        "Guitar, guitar, guitar… Mr. Kimura is still playing.",
+        "I'm still not asleep. And I have work tomorrow!"
+      ],
+      "choices": [
+        {
+          "english": "Go to Mr. Kimura's house.",
+          "answers": [
+            "木村さんの家に行く。",
+            "私は木村さんの家に行く。"
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Stay at home.",
+          "answers": [
+            "家にいる。",
+            "私は家にいる。"
+          ],
+          "to": "nothing"
+        }
+      ]
+    },
+    {
+      "id": "nothing",
+      "text": [
+        "今日は仕事だ。でも、私は寝たい。ずっと寝たい。",
+        "私は……寝ている！",
+        "「仕事中ですよ！」",
+        "もう夜だ。私は家にいる。今から寝るつもりだ。",
+        "でも、木村さんは、またギターを弾いている。"
+      ],
+      "english": [
+        "Today I'm at work. But I want to sleep. I want to sleep the whole time.",
+        "I'm… asleep!",
+        "“You're at work!”",
+        "Now it's night. I'm at home. I'm going to go to sleep.",
+        "But Mr. Kimura is playing the guitar again."
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "私は木村さんの家にいる。木村さんはギターを持っている。",
+        "「ああ！　私のギターはどうですか？」"
+      ],
+      "english": [
+        "I'm at Mr. Kimura's house. He's holding his guitar.",
+        "“Ah! How do you like my guitar playing?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like it.",
+          "answers": [
+            "木村さんのギターが好きです。",
+            "私は木村さんのギターが好きです。"
+          ],
+          "to": "praise"
+        },
+        {
+          "english": "Tell him that he's a little bad at it.",
+          "answers": [
+            "ちょっと下手です。",
+            "ちょっと下手ですね。"
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Tell him that you want to go to sleep.",
+          "answers": [
+            "もう寝たいんです。",
+            "寝たいんです。",
+            "私はもう寝たいんです。"
+          ],
+          "to": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "praise",
+      "text": [
+        "「本当に？　私のギターが好きなんですか？」",
+        "木村さんは、とてもいい人だ。でも、ギターは下手だ。",
+        "「では、もっと弾いてもいいですか？」"
+      ],
+      "english": [
+        "“Really? You like my guitar playing?”",
+        "Mr. Kimura is a very nice man. But he's bad at the guitar.",
+        "“Well then, may I play some more?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can play more.",
+          "answers": [
+            "もっと弾いてもいいですよ。",
+            "弾いてもいいですよ。"
+          ],
+          "to": "fan"
+        },
+        {
+          "english": "Tell him that you want to go to sleep.",
+          "answers": [
+            "もう寝たいんです。",
+            "寝たいんです。",
+            "私はもう寝たいんです。"
+          ],
+          "to": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "「下手ですか……。でも、私はギターが好きなんです」",
+        "「下手だから、もっと弾いた方がいいですよね？」"
+      ],
+      "english": [
+        "“I'm bad, am I… But I like the guitar.”",
+        "“I'm bad at it, so it'd be better to play more, wouldn't it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's better to play more.",
+          "answers": [
+            "もっと弾いた方がいいです。",
+            "もっと弾いた方がいいですよ。"
+          ],
+          "to": "study"
+        },
+        {
+          "english": "Tell him that you want to go to sleep.",
+          "answers": [
+            "もう寝たいんです。",
+            "寝たいんです。",
+            "私はもう寝たいんです。"
+          ],
+          "to": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "text": [
+        "「ああ、もう寝るんですか？　明日は仕事ですか？」",
+        "「仕事です」",
+        "「私も仕事があるから、ギターを弾くのは、いつも夜なんです」"
+      ],
+      "english": [
+        "“Oh, are you going to bed already? Do you have work tomorrow?”",
+        "“I do.”",
+        "“I have a job too, so when I play the guitar, it's always at night.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him to play before you go to bed.",
+          "answers": [
+            "私が寝る前に弾いてください。",
+            "私が寝る前にギターを弾いてください。"
+          ],
+          "to": "before"
+        },
+        {
+          "english": "Ask him not to play the guitar at night.",
+          "answers": [
+            "夜はギターを弾かないでください。",
+            "夜は弾かないでください。"
+          ],
+          "to": "stop"
+        }
+      ]
+    },
+    {
+      "id": "fan",
+      "text": [
+        "「では、もっと弾きます！」",
+        "木村さんはギターを弾く。ずっと弾く。もっともっと弾く。",
+        "「明日の夜は、もっと弾きますね！」",
+        "私はもう家にいる。でも、まだ寝ていない。明日は仕事なのに！"
+      ],
+      "english": [
+        "“Then I'll play some more!”",
+        "Mr. Kimura plays the guitar. He keeps on playing. He plays more and more.",
+        "“Tomorrow night I'll play even more!”",
+        "I'm back home now. But I'm still not asleep. And I have work tomorrow!"
+      ]
+    },
+    {
+      "id": "study",
+      "text": [
+        "「そうですよね。もっと弾きます！」",
+        "木村さんは、もっともっとギターを弾いた。ずっと弾いた。",
+        "今、木村さんはもう下手じゃない。木村さんのギターは、とてもいい。",
+        "だから私は、夜は寝ないで、木村さんのギターを聞く。明日も仕事なのに！"
+      ],
+      "english": [
+        "“You're right. I'll play more!”",
+        "Mr. Kimura played the guitar more and more. He kept on playing.",
+        "Now Mr. Kimura isn't bad any more. His guitar playing is very good.",
+        "So at night I don't sleep: I listen to his guitar. And I have work again tomorrow!"
+      ]
+    },
+    {
+      "id": "before",
+      "text": [
+        "「寝る前なら、いいんですか？」",
+        "「いいですよ」",
+        "今、木村さんは、いつも私が寝る前にギターを弾く。まだ下手だ。でも、それでいい。私はまだ寝ていないから。",
+        "「もう寝ます！」と私。「では、また明日！」と木村さん。",
+        "木村さんは、今日はもう弾かない。これで寝られる。"
+      ],
+      "english": [
+        "“Before you go to bed, it's OK?”",
+        "“It's OK.”",
+        "Now Mr. Kimura always plays the guitar before I go to bed. He's still bad at it. But that's fine, because I'm not asleep yet.",
+        "“I'm going to bed now!” I say. “Well then, until tomorrow!” says Mr. Kimura.",
+        "Mr. Kimura won't play any more today. Now I can sleep."
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "「夜は弾かないで、ですか……。そうですよね。夜はもう弾きません」",
+        "木村さんは、もう夜は弾かない。これで寝られる。",
+        "今日は、仕事の前に木村さんに会う。",
+        "「木村さん、ギターは？」",
+        "「もう弾きません。私がギターを弾くのは、いつも夜だったから」",
+        "木村さんは、ギターが好きなのに。"
+      ],
+      "english": [
+        "“Not at night… You're right. I won't play at night any more.”",
+        "Mr. Kimura doesn't play at night any more. Now I can sleep.",
+        "Today I meet Mr. Kimura before work.",
+        "“Mr. Kimura, what about the guitar?”",
+        "“I don't play any more, because it was always at night that I played.”",
+        "Even though he likes the guitar."
+      ]
+    }
+  ]
+}

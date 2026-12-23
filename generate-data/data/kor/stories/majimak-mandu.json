@@ -1,0 +1,337 @@
+{
+  "language": "kor",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "마지막 만두",
+  "title_english": "The Last Dumpling",
+  "genre": "everyday",
+  "names": [
+    "영수",
+    "미정"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "만두"
+      ],
+      "english": "dumpling"
+    },
+    {
+      "forms": [
+        "마지막"
+      ],
+      "english": "last"
+    },
+    {
+      "forms": [
+        "먹어",
+        "먹어요",
+        "먹을",
+        "먹을게",
+        "먹자",
+        "먹었어",
+        "먹었어요"
+      ],
+      "english": "eat"
+    },
+    {
+      "forms": [
+        "배불러",
+        "배불러요"
+      ],
+      "english": "full (after eating)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "오늘 우리 집에 영수와 미정이가 있어요. 엄마도 집에 있어요.",
+        "우리는 만두를 많이 먹었어요. 이제 이게 마지막 만두예요.",
+        "나는 안 배불러요. 하지만 영수와 미정이도 이 만두를 봐요."
+      ],
+      "english": [
+        "Yeongsu and Mijeong are at our house today. Mum is home too.",
+        "We've eaten a lot of dumplings. Now this is the last dumpling.",
+        "I'm not full. But Yeongsu and Mijeong are looking at this dumpling too."
+      ],
+      "choices": [
+        {
+          "english": "Tell Yeongsu to eat it.",
+          "answers": [
+            "영수야, 네가 먹어.",
+            "영수야, 이거 먹어.",
+            "영수야, 먹어."
+          ],
+          "to": "full"
+        },
+        {
+          "english": "Ask who's going to eat it.",
+          "answers": [
+            "누가 먹을 거야?",
+            "이거 누가 먹을 거야?"
+          ],
+          "to": "full"
+        },
+        {
+          "english": "Say that you're going to eat it.",
+          "answers": [
+            "내가 먹을 거야.",
+            "이거 내가 먹을 거야.",
+            "내가 먹을게."
+          ],
+          "to": "mine"
+        }
+      ]
+    },
+    {
+      "id": "full",
+      "text": [
+        "“난 배불러. 미정아, 네가 먹어.”",
+        "“아니야, 영수야. 나도 배불러.”",
+        "하지만 영수는 계속 만두를 봐요. 미정이도 계속 봐요. 아무도 안 배불러요!"
+      ],
+      "english": [
+        "“I'm full. Mijeong, you eat it.”",
+        "“No, Yeongsu. I'm full too.”",
+        "But Yeongsu keeps looking at the dumpling. Mijeong keeps looking too. Nobody is full!"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're full too.",
+          "answers": [
+            "나도 배불러."
+          ],
+          "to": "nobody"
+        },
+        {
+          "english": "Ask Yeongsu if he's really full.",
+          "answers": [
+            "영수야, 진짜 배불러?",
+            "영수야, 정말 배불러?",
+            "영수야, 너 진짜 배불러?"
+          ],
+          "to": "real"
+        },
+        {
+          "english": "Suggest eating it together.",
+          "answers": [
+            "같이 먹자.",
+            "그럼 같이 먹자.",
+            "우리 같이 먹자."
+          ],
+          "to": "share"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "“그래, 네가 먹어. 난 배불러. 미정아, 너도 배불러?”",
+        "“응, 나도 배불러.”",
+        "하지만 영수는 계속 만두를 봐요. 미정이도 계속 봐요. 아무도 안 배불러요!"
+      ],
+      "english": [
+        "“OK, you eat it. I'm full. Mijeong, are you full too?”",
+        "“Yes, I'm full too.”",
+        "But Yeongsu keeps looking at the dumpling. Mijeong keeps looking too. Nobody is full!"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that this is your dumpling.",
+          "answers": [
+            "이건 내 만두야.",
+            "이거 내 만두야."
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Ask Yeongsu if he's really full.",
+          "answers": [
+            "영수야, 진짜 배불러?",
+            "영수야, 정말 배불러?",
+            "영수야, 너 진짜 배불러?"
+          ],
+          "to": "real"
+        },
+        {
+          "english": "Suggest eating it together.",
+          "answers": [
+            "같이 먹자.",
+            "그럼 같이 먹자.",
+            "우리 같이 먹자."
+          ],
+          "to": "share"
+        }
+      ]
+    },
+    {
+      "id": "nobody",
+      "text": [
+        "이제 아무도 만두를 안 먹어요. 우리는 그냥 만두를 봐요.",
+        "엄마도 만두를 봐요.",
+        "“이게 마지막 만두야? 이거 누가 먹을 거야?”"
+      ],
+      "english": [
+        "Now nobody eats the dumpling. We just look at it.",
+        "Mum looks at the dumpling too.",
+        "“Is this the last dumpling? Who's going to eat it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell your mum to eat it.",
+          "answers": [
+            "엄마가 먹어.",
+            "엄마, 이거 먹어.",
+            "엄마, 먹어."
+          ],
+          "to": "mum"
+        },
+        {
+          "english": "Tell her that you're not full.",
+          "answers": [
+            "난 안 배불러.",
+            "나 안 배불러.",
+            "나는 안 배불러."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "영수가 나를 봐요.",
+        "“진짜? 나도 안 배불러!”",
+        "이제 미정이가 영수를 봐요.",
+        "“영수야, 너도? 나도 안 배불러!”"
+      ],
+      "english": [
+        "Yeongsu looks at me.",
+        "“Really? I'm not full either!”",
+        "Now Mijeong looks at Yeongsu.",
+        "“You too, Yeongsu? I'm not full either!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that this is your dumpling.",
+          "answers": [
+            "이건 내 만두야.",
+            "이거 내 만두야."
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Suggest eating it together.",
+          "answers": [
+            "같이 먹자.",
+            "그럼 같이 먹자.",
+            "우리 같이 먹자."
+          ],
+          "to": "share"
+        }
+      ]
+    },
+    {
+      "id": "real",
+      "text": [
+        "“응. 아니… 나 안 배불러.”",
+        "미정이가 영수를 봐요.",
+        "“진짜? 나도 안 배불러!”"
+      ],
+      "english": [
+        "“Yes. No… I'm not full.”",
+        "Mijeong looks at Yeongsu.",
+        "“Really? I'm not full either!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Yeongsu to eat it.",
+          "answers": [
+            "영수야, 네가 먹어.",
+            "그럼 영수야, 네가 먹어.",
+            "영수야, 먹어."
+          ],
+          "to": "yeats"
+        },
+        {
+          "english": "Tell them that this is your dumpling.",
+          "answers": [
+            "이건 내 만두야.",
+            "이거 내 만두야."
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Suggest eating it together.",
+          "answers": [
+            "같이 먹자.",
+            "그럼 같이 먹자.",
+            "우리 같이 먹자."
+          ],
+          "to": "share"
+        }
+      ]
+    },
+    {
+      "id": "yeats",
+      "text": [
+        "영수가 마지막 만두를 먹어요. 아주 빨리 먹어요.",
+        "“아, 이제 진짜 배불러!”",
+        "미정이와 나는 그냥 영수를 봐요. 우리는 안 배불러요."
+      ],
+      "english": [
+        "Yeongsu eats the last dumpling. He eats it very quickly.",
+        "“Ah, now I'm really full!”",
+        "Mijeong and I just look at Yeongsu. We're not full."
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "나는 마지막 만두를 먹어요. 이제 나는 배불러요.",
+        "“너 그거 진짜 다 먹었어?”",
+        "“응, 이제 없어.”",
+        "영수와 미정이는 안 배불러요. 계속 나를 봐요."
+      ],
+      "english": [
+        "I eat the last dumpling. Now I'm full.",
+        "“Did you really eat all of it?”",
+        "“Yes, it's gone now.”",
+        "Yeongsu and Mijeong aren't full. They keep looking at me."
+      ]
+    },
+    {
+      "id": "share",
+      "text": [
+        "“그래, 같이 먹자!”",
+        "우리는 마지막 만두를 같이 먹어요. 하지만 아무도 안 배불러요.",
+        "“엄마, 만두 더 없어?”",
+        "“응, 이제 진짜 없어!”"
+      ],
+      "english": [
+        "“Yes, let's eat it together!”",
+        "We eat the last dumpling together. But nobody is full.",
+        "“Mum, aren't there any more dumplings?”",
+        "“No, now there really aren't any!”"
+      ]
+    },
+    {
+      "id": "mum",
+      "text": [
+        "“그래? 그럼 엄마가 먹을게.”",
+        "엄마가 마지막 만두를 먹어요. 이제 만두가 없어요.",
+        "영수가 나를 봐요.",
+        "“나 안 배불러…”",
+        "“응, 나도.”"
+      ],
+      "english": [
+        "“Really? Then I'll eat it.”",
+        "Mum eats the last dumpling. Now there are no dumplings.",
+        "Yeongsu looks at me.",
+        "“I'm not full…”",
+        "“Yeah, me neither.”"
+      ]
+    }
+  ]
+}

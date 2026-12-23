@@ -1,0 +1,499 @@
+{
+  "language": "zho-hans",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "我不想进去",
+  "title_english": "I Don't Want to Go In",
+  "genre": "family",
+  "names": [
+    "糖糖"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "幼儿园"
+      ],
+      "english": "kindergarten"
+    },
+    {
+      "forms": [
+        "进去"
+      ],
+      "english": "to go in"
+    },
+    {
+      "forms": [
+        "哭"
+      ],
+      "english": "to cry"
+    },
+    {
+      "forms": [
+        "钥匙"
+      ],
+      "english": "key"
+    },
+    {
+      "forms": [
+        "上班"
+      ],
+      "english": "to go to work, to be at work"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "糖糖是我的孩子。今天她要去幼儿园了，她还没去过呢。",
+        "我们要走的时候，我忘了拿钥匙，又回去拿。",
+        "现在我们到了。大家一个一个进去，可是糖糖不走了。",
+        "“爸爸，我不想进去。”"
+      ],
+      "english": [
+        "Tangtang is my child. Today she's going to kindergarten, and she's never been before.",
+        "As we were leaving, I forgot my keys and had to go back for them.",
+        "Now we're here. Everyone is going in, one by one, but Tangtang has stopped walking.",
+        "“Daddy, I don't want to go in.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she doesn't want to go in.",
+          "answers": [
+            "为什么不想进去？",
+            "你为什么不想进去？",
+            "你怎么不想进去？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her you can't go home now.",
+          "answers": [
+            "我们现在不能回家。",
+            "现在不能回家。"
+          ],
+          "to": "must"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“因为你要走。你走了，要是不回来呢？”"
+      ],
+      "english": [
+        "“Because you're going to leave. What if you leave and don't come back?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll come back.",
+          "answers": [
+            "我会回来的。",
+            "爸爸会回来的。",
+            "我会回来。"
+          ],
+          "to": "doubt"
+        },
+        {
+          "english": "Tell her you'll go in with her.",
+          "answers": [
+            "我跟你一起进去。",
+            "我和你一起进去。",
+            "那我跟你一起进去吧。"
+          ],
+          "to": "inside"
+        },
+        {
+          "english": "Suggest going home, then.",
+          "answers": [
+            "那我们回家吧。",
+            "我们回家吧。",
+            "那就回家吧。"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "must",
+      "text": [
+        "“那你也别走！我要跟你在一起！”糖糖哭了。",
+        "“糖糖，别哭。怎么了？”",
+        "“你走了，要是不回来呢？”"
+      ],
+      "english": [
+        "“Then don't you leave either! I want to be with you!” Tangtang cries.",
+        "“Tangtang, don't cry. What's wrong?”",
+        "“What if you leave and don't come back?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll come back.",
+          "answers": [
+            "我会回来的。",
+            "爸爸会回来的。",
+            "我会回来。"
+          ],
+          "to": "doubt"
+        },
+        {
+          "english": "Tell her you'll go in with her.",
+          "answers": [
+            "我跟你一起进去。",
+            "我和你一起进去。",
+            "那我跟你一起进去吧。"
+          ],
+          "to": "inside"
+        },
+        {
+          "english": "Suggest going home, then.",
+          "answers": [
+            "那我们回家吧。",
+            "我们回家吧。",
+            "那就回家吧。"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "doubt",
+      "text": [
+        "“要是你忘了呢？”",
+        "“我不会的。”",
+        "“你会的！今天你就忘了拿钥匙！”",
+        "“是啊。可是我不会忘了你！”",
+        "“我还是不想进去。”"
+      ],
+      "english": [
+        "“What if you forget?”",
+        "“I won't.”",
+        "“You will! Just today you forgot your keys!”",
+        "“True. But I won't forget you!”",
+        "“I still don't want to go in.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll give her your keys.",
+          "answers": [
+            "我把钥匙给你。",
+            "我把我的钥匙给你。",
+            "那我把钥匙给你吧。"
+          ],
+          "to": "keys"
+        },
+        {
+          "english": "Tell her you'll go in with her.",
+          "answers": [
+            "我跟你一起进去。",
+            "我和你一起进去。",
+            "那我跟你一起进去吧。"
+          ],
+          "to": "inside"
+        },
+        {
+          "english": "Suggest going home, then.",
+          "answers": [
+            "那我们回家吧。",
+            "我们回家吧。",
+            "那就回家吧。"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "inside",
+      "text": [
+        "老师过来了。“对不起，爸爸不能进去。”",
+        "“那我也不进去！”糖糖说。",
+        "那里还有个孩子，他在哭。“他怎么了？”糖糖问老师。",
+        "“他爸爸走了，他也想回家。”"
+      ],
+      "english": [
+        "The teacher comes over. “I'm sorry, dads can't go in.”",
+        "“Then I'm not going in either!” says Tangtang.",
+        "There's another child there, and he's crying. “What's wrong with him?” Tangtang asks the teacher.",
+        "“His dad left, and he wants to go home too.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to go and talk to him.",
+          "answers": [
+            "你去跟他说说话吧。",
+            "去跟他说说话吧。",
+            "你去跟他说话吧。"
+          ],
+          "to": "boy"
+        },
+        {
+          "english": "Suggest going home, then.",
+          "answers": [
+            "那我们回家吧。",
+            "我们回家吧。",
+            "那就回家吧。"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "boy",
+      "text": [
+        "糖糖去跟他说话了。“你别哭，你爸爸会回来的。”",
+        "“你怎么知道？”那个孩子问。",
+        "糖糖想了想，然后问我：“爸爸，你会回来吗？”"
+      ],
+      "english": [
+        "Tangtang goes to talk to him. “Don't cry. Your dad will come back.”",
+        "“How do you know?” asks the child.",
+        "Tangtang thinks about it, and then asks me, “Daddy, will you come back?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you'll come back.",
+          "answers": [
+            "会，我会回来的。",
+            "我会回来的。",
+            "当然会。"
+          ],
+          "to": "friends"
+        },
+        {
+          "english": "Ask her what she thinks.",
+          "answers": [
+            "你觉得呢？",
+            "你觉得我会回来吗？",
+            "糖糖，你觉得呢？"
+          ],
+          "to": "friends"
+        }
+      ]
+    },
+    {
+      "id": "friends",
+      "text": [
+        "糖糖跟那个孩子说：“我爸爸会回来，你爸爸也会回来。我们一起进去吧！”",
+        "他不哭了，他们就一起进去了。",
+        "我回来的时候，他们两个还在一起。",
+        "“爸爸，我们先别走。”糖糖说，“他爸爸还没来呢。”"
+      ],
+      "english": [
+        "Tangtang tells the child, “My dad will come back, and your dad will come back too. Let's go in together!”",
+        "He stops crying, and they go in together.",
+        "When I come back, the two of them are still together.",
+        "“Daddy, let's not leave yet,” says Tangtang. “His dad isn't here yet.”"
+      ]
+    },
+    {
+      "id": "keys",
+      "text": [
+        "糖糖拿着我的钥匙，想了想。",
+        "“没有钥匙，你就不能回家了。”",
+        "“对，所以我得回来啊。”",
+        "“好，我进去。爸爸，那你现在做什么？”"
+      ],
+      "english": [
+        "Tangtang holds my keys and thinks.",
+        "“Without your keys, you can't go home.”",
+        "“Right, so I have to come back.”",
+        "“OK, I'll go in. So what are you going to do now, Daddy?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're going to work.",
+          "answers": [
+            "我去上班。",
+            "我要去上班。",
+            "那我去上班吧。"
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Tell her you're going home.",
+          "answers": [
+            "我回家。",
+            "我要回家。",
+            "我现在回家。"
+          ],
+          "to": "stuck"
+        },
+        {
+          "english": "Tell her you'll be right here.",
+          "answers": [
+            "我就在这里。",
+            "那我就在这里吧。"
+          ],
+          "to": "here"
+        }
+      ]
+    },
+    {
+      "id": "stuck",
+      "text": [
+        "“爸爸！你的钥匙在我这里啊！”",
+        "“对，我忘了……”",
+        "“你真是的！那你现在做什么？”"
+      ],
+      "english": [
+        "“Daddy! I've got your keys!”",
+        "“Right, I forgot…”",
+        "“Oh, Daddy! So what are you going to do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're going to work.",
+          "answers": [
+            "我去上班。",
+            "我要去上班。",
+            "那我去上班吧。"
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Tell her you'll be right here.",
+          "answers": [
+            "我就在这里。",
+            "那我就在这里吧。"
+          ],
+          "to": "here"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "text": [
+        "“好，你去吧！”糖糖拿着我的钥匙进去了。",
+        "上班的时候，我一直在想她。",
+        "我回来的时候，糖糖还拿着我的钥匙呢。",
+        "“爸爸，你真的回来了！”",
+        "“当然。现在我们可以回家了。”",
+        "“那你明天再把钥匙给我，好吗？”"
+      ],
+      "english": [
+        "“OK, off you go!” Tangtang goes in, holding my keys.",
+        "At work, I keep thinking about her.",
+        "When I come back, Tangtang is still holding my keys.",
+        "“Daddy, you really came back!”",
+        "“Of course. Now we can go home.”",
+        "“Then will you give me your keys again tomorrow?”"
+      ]
+    },
+    {
+      "id": "here",
+      "text": [
+        "“你不走？”",
+        "“不走。”",
+        "糖糖进去了，可是又回来看我。“爸爸，你还在吗？”",
+        "“还在。”她又进去了。",
+        "这一次，她没回来。老师过来跟我说：“糖糖爸爸，糖糖很好，您回家吧。”",
+        "“我不能回家，她拿着我的钥匙呢！”"
+      ],
+      "english": [
+        "“You're not leaving?”",
+        "“I'm not.”",
+        "Tangtang goes in, but comes back to check on me. “Daddy, are you still there?”",
+        "“Still here.” She goes in again.",
+        "This time she doesn't come back. The teacher comes over and tells me, “Tangtang's dad, Tangtang is doing fine. You can go home.”",
+        "“I can't go home. She's got my keys!”"
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "我们就回家了。可是我得工作，不能一直跟糖糖说话。",
+        "“爸爸，大家现在在幼儿园做什么？”",
+        "我打电话问老师。“他们在吃东西。”我跟糖糖说。",
+        "“吃什么？我也想吃！”"
+      ],
+      "english": [
+        "So we go home. But I have to work, and I can't talk to Tangtang all the time.",
+        "“Daddy, what's everyone doing at kindergarten now?”",
+        "I call and ask the teacher. “They're eating,” I tell Tangtang.",
+        "“Eating what? I want to eat too!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest going back to the kindergarten now.",
+          "answers": [
+            "那我们现在回幼儿园吧。",
+            "我们现在回去吧。",
+            "那我们现在就去幼儿园吧。"
+          ],
+          "to": "again"
+        },
+        {
+          "english": "Tell her you'll go tomorrow.",
+          "answers": [
+            "我们明天去吧。",
+            "明天去。",
+            "那我们明天去。"
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "我们又到了幼儿园。",
+        "“我进去吃东西，”糖糖说，“可是你会回来吗？”"
+      ],
+      "english": [
+        "We're at the kindergarten again.",
+        "“I'll go in and eat,” says Tangtang. “But will you come back?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you'll come back.",
+          "answers": [
+            "会，我会回来的。",
+            "我会回来的。",
+            "当然会。"
+          ],
+          "to": "eating"
+        },
+        {
+          "english": "Tell her you'll give her your keys.",
+          "answers": [
+            "我把钥匙给你。",
+            "我把我的钥匙给你。",
+            "那我把钥匙给你吧。"
+          ],
+          "to": "keys"
+        }
+      ]
+    },
+    {
+      "id": "eating",
+      "text": [
+        "“好，那你走吧！”糖糖就进去了。",
+        "我回来的时候，她还在吃东西。",
+        "“糖糖，我们回家吧。”",
+        "“爸爸，你怎么现在就来了？我还没吃好呢！”"
+      ],
+      "english": [
+        "“OK, then you can go!” And Tangtang goes in.",
+        "When I come back, she's still eating.",
+        "“Tangtang, let's go home.”",
+        "“Daddy, why are you here already? I'm not done eating!”"
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "“明天他们还吃东西吗？”",
+        "“是啊，明天也吃。”",
+        "“那我去。可是你要回来啊！”",
+        "“当然会。”",
+        "“那说好了！”"
+      ],
+      "english": [
+        "“Will they be eating tomorrow too?”",
+        "“Yes, tomorrow too.”",
+        "“Then I'll go. But you have to come back!”",
+        "“Of course I will.”",
+        "“Then it's a deal!”"
+      ]
+    }
+  ]
+}

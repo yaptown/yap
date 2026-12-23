@@ -1,0 +1,614 @@
+{
+  "language": "tha",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "อย่าตอบ",
+  "title_english": "Don't Answer",
+  "genre": "horror",
+  "names": [
+    "บัว"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ตอบ"
+      ],
+      "english": "to answer"
+    },
+    {
+      "forms": [
+        "หลับ"
+      ],
+      "english": "asleep, to fall asleep"
+    },
+    {
+      "forms": [
+        "ประตู",
+        "เปิดประตู",
+        "หน้าประตู"
+      ],
+      "english": "door (เปิดประตู: open the door, หน้าประตู: outside the door)"
+    },
+    {
+      "forms": [
+        "เช้า",
+        "ตอนเช้า"
+      ],
+      "english": "morning"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "คืนนี้พ่อไม่อยู่บ้าน พ่อจะกลับมาพรุ่งนี้ ฉันก็เลยนอนห้องแม่",
+        "“บัว คืนนี้ถ้าได้ยินเสียงเรียกชื่อ อย่าตอบนะลูก” แม่บอก",
+        "“ทำไมคะ”",
+        "“เพราะมันไม่ใช่คน ถ้าเราตอบ หรือเปิดประตูให้มัน มันจะเข้ามาในบ้านได้ แต่ถ้าเราไม่ตอบ มันก็จะไป”",
+        "แม่หลับไปแล้ว ฉันก็ได้ยินเสียงมาจากหน้าประตูบ้าน “บัว… บัวลูก…”",
+        "เป็นเสียงแม่ แต่แม่หลับอยู่ในห้องกับฉัน"
+      ],
+      "english": [
+        "Dad isn't home tonight. He's coming back tomorrow, so I'm sleeping in Mum's room.",
+        "“Bua, if you hear a voice calling your name tonight, don't answer it,” Mum says.",
+        "“Why?”",
+        "“Because it isn't human. If we answer, or open the door for it, it can come into the house. But if we don't answer, it goes away.”",
+        "Once Mum is asleep, I hear a voice from outside the front door. “Bua… Bua, dear…”",
+        "It's Mum's voice. But Mum is asleep in the room with me."
+      ],
+      "choices": [
+        {
+          "english": "Answer the voice: “Yes, Mum?”",
+          "answers": [
+            "คะแม่",
+            "คะ"
+          ],
+          "to": "answer"
+        },
+        {
+          "english": "Tell your mother, next to you, that a voice is calling you.",
+          "answers": [
+            "แม่คะ มีเสียงเรียกหนู",
+            "แม่คะ มีเสียงเรียกชื่อหนูค่ะ",
+            "แม่ หนูได้ยินเสียงเรียกชื่อหนู"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Don't answer it.",
+          "answers": [
+            "ฉันจะไม่ตอบ",
+            "ไม่ตอบ",
+            "ฉันไม่ตอบ"
+          ],
+          "to": "quiet"
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "text": [
+        "“บัวตอบแม่แล้ว” เสียงนั้นบอก “ดีมากลูก แม่จะเข้าไปหานะ”",
+        "แล้วฉันก็ได้ยินเสียงประตู มีคนเดินเข้ามาในบ้าน",
+        "แม่ยังหลับอยู่ในห้องกับฉัน"
+      ],
+      "english": [
+        "“You answered me,” the voice says. “Very good, dear. I'm coming in to you.”",
+        "Then I hear the door. Somebody is walking into the house.",
+        "Mum is still asleep in the room with me."
+      ],
+      "choices": [
+        {
+          "english": "Tell your mother, next to you, that it's in the house.",
+          "answers": [
+            "แม่คะ มันเข้ามาแล้ว",
+            "แม่ มันเข้ามาในบ้านแล้ว",
+            "แม่คะ มันเข้ามาในบ้านแล้วค่ะ"
+          ],
+          "to": "twoa"
+        },
+        {
+          "english": "Shout at it to get out.",
+          "answers": [
+            "ออกไปนะ",
+            "ออกไป",
+            "ออกไปจากบ้านเรานะ"
+          ],
+          "to": "twoc"
+        }
+      ]
+    },
+    {
+      "id": "twoa",
+      "text": [
+        "แม่ได้ยินฉันเรียก แล้วแม่ก็ได้ยินคนเดินอยู่ในบ้านด้วย",
+        "“รออยู่ในห้องนะลูก แม่ออกไปดูเอง”",
+        "ฉันรอ แล้วแม่ก็กลับมา แต่กลับมาสองคน",
+        "“นี่แม่เอง” คนหนึ่งบอก “ไม่ใช่! นี่แม่เอง!” อีกคนบอก",
+        "หน้าเหมือนกัน เสียงก็เหมือนกัน ฉันไม่รู้ว่าใครเป็นแม่จริงๆ"
+      ],
+      "english": [
+        "Mum hears me calling her. And she hears somebody walking in the house, too.",
+        "“Wait in the room, dear. I'll go out and look.”",
+        "I wait. Then Mum comes back. But two of her come back.",
+        "“It's me, Mum,” says one. “No! I'm Mum!” says the other.",
+        "They have the same face and the same voice. I don't know which one really is Mum."
+      ],
+      "choices": [
+        {
+          "english": "Ask them what your mother told you tonight.",
+          "answers": [
+            "คืนนี้แม่บอกอะไรหนูคะ",
+            "คืนนี้แม่บอกอะไรหนู",
+            "แม่บอกอะไรหนูคืนนี้คะ"
+          ],
+          "to": "asked"
+        },
+        {
+          "english": "Tell them you're scared.",
+          "answers": [
+            "หนูกลัว",
+            "แม่คะ หนูกลัว",
+            "หนูกลัวค่ะ"
+          ],
+          "to": "scared"
+        }
+      ]
+    },
+    {
+      "id": "twoc",
+      "text": [
+        "“ไม่ไปหรอก บัวตอบแม่แล้วไง” เสียงนั้นบอก",
+        "“บัว คุยกับใครน่ะ” แม่ที่นอนอยู่กับฉันถาม แล้วแม่ก็ได้ยินคนเดินอยู่ในบ้าน",
+        "แม่ออกไปดู แล้วแม่ก็กลับมา แต่กลับมาสองคน",
+        "“นี่แม่เอง” คนหนึ่งบอก “ไม่ใช่! นี่แม่เอง!” อีกคนบอก",
+        "หน้าเหมือนกัน เสียงก็เหมือนกัน ฉันไม่รู้ว่าใครเป็นแม่จริงๆ"
+      ],
+      "english": [
+        "“I'm not leaving. You answered me, remember?” the voice says.",
+        "“Bua, who are you talking to?” asks the Mum lying next to me. Then she hears somebody walking in the house.",
+        "Mum goes out to look. Then she comes back. But two of her come back.",
+        "“It's me, Mum,” says one. “No! I'm Mum!” says the other.",
+        "They have the same face and the same voice. I don't know which one really is Mum."
+      ],
+      "choices": [
+        {
+          "english": "Ask them what your mother told you tonight.",
+          "answers": [
+            "คืนนี้แม่บอกอะไรหนูคะ",
+            "คืนนี้แม่บอกอะไรหนู",
+            "แม่บอกอะไรหนูคืนนี้คะ"
+          ],
+          "to": "asked"
+        },
+        {
+          "english": "Tell them you're scared.",
+          "answers": [
+            "หนูกลัว",
+            "แม่คะ หนูกลัว",
+            "หนูกลัวค่ะ"
+          ],
+          "to": "scared"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "แม่ได้ยินฉันเรียก แล้วแม่ก็ฟังเสียงนั้นกับฉัน",
+        "“บัว… เปิดประตูให้แม่หน่อย…”",
+        "“นั่นไม่ใช่แม่นะ อย่าตอบมันนะลูก” แม่บอก",
+        "แล้วเสียงนั้นก็หยุด เราฟังอยู่ แต่ไม่ได้ยินอะไรเลย",
+        "ตอนเราจะนอน ก็มีเสียงพ่อมาจากหน้าประตู “พ่อกลับมาแล้ว เปิดประตูให้พ่อหน่อย”",
+        "“เสียงพ่อนี่” แม่บอก “พ่อบอกว่าจะกลับมาพรุ่งนี้ แต่คงกลับมาก่อน แม่ไปเปิดประตูนะ”"
+      ],
+      "english": [
+        "Mum hears me calling her. And she listens to the voice with me.",
+        "“Bua… Open the door for Mum…”",
+        "“That isn't me. Don't answer it, dear,” Mum says.",
+        "Then the voice stops. We listen, but we don't hear anything.",
+        "Just as we're about to sleep, Dad's voice comes from outside the door. “I'm back. Open the door for me.”",
+        "“That's Dad's voice,” Mum says. “He said he'd be back tomorrow, but he must have come back early. I'll go and open the door.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her not to open the door.",
+          "answers": [
+            "อย่าเปิดประตูค่ะแม่",
+            "แม่คะ อย่าเปิดประตู",
+            "อย่าเปิดประตูนะคะ"
+          ],
+          "to": "stopped"
+        },
+        {
+          "english": "Tell her to open the door for Dad.",
+          "answers": [
+            "เปิดประตูให้พ่อเลยค่ะ",
+            "แม่ไปเปิดประตูให้พ่อเลยค่ะ",
+            "เปิดประตูให้พ่อเถอะค่ะ"
+          ],
+          "to": "mumopens"
+        }
+      ]
+    },
+    {
+      "id": "mumopens",
+      "text": [
+        "แม่ออกไปเปิดประตู ฉันรออยู่ในห้อง",
+        "พ่อไม่ได้เข้ามา แม่กลับมา แต่กลับมาสองคน",
+        "“นี่แม่เอง” คนหนึ่งบอก “ไม่ใช่! นี่แม่เอง!” อีกคนบอก",
+        "หน้าเหมือนกัน เสียงก็เหมือนกัน ฉันไม่รู้ว่าใครเป็นแม่จริงๆ"
+      ],
+      "english": [
+        "Mum goes out to open the door. I wait in the room.",
+        "Dad doesn't come in. Mum comes back. But two of her come back.",
+        "“It's me, Mum,” says one. “No! I'm Mum!” says the other.",
+        "They have the same face and the same voice. I don't know which one really is Mum."
+      ],
+      "choices": [
+        {
+          "english": "Ask them what your mother told you tonight.",
+          "answers": [
+            "คืนนี้แม่บอกอะไรหนูคะ",
+            "คืนนี้แม่บอกอะไรหนู",
+            "แม่บอกอะไรหนูคืนนี้คะ"
+          ],
+          "to": "asked"
+        },
+        {
+          "english": "Tell them you're scared.",
+          "answers": [
+            "หนูกลัว",
+            "แม่คะ หนูกลัว",
+            "หนูกลัวค่ะ"
+          ],
+          "to": "scared"
+        }
+      ]
+    },
+    {
+      "id": "stopped",
+      "text": [
+        "“มันเป็นเสียงแม่ได้ มันก็คงเป็นเสียงพ่อได้นะคะ”",
+        "“จริงด้วย นั่นไม่ใช่พ่อ” แม่บอก",
+        "เสียงนั้นเรียกแม่ แล้วก็เรียกฉัน แต่เราไม่ตอบ จนเราหลับไป",
+        "ตอนเช้า ฉันได้ยินเสียงพ่ออีก “บัว! พ่อกลับมาแล้ว เปิดประตูให้พ่อหน่อย!”"
+      ],
+      "english": [
+        "“It can sound like you, so it can probably sound like Dad too.”",
+        "“You're right. That isn't Dad,” Mum says.",
+        "The voice calls Mum, and then it calls me. But we don't answer, and in the end we fall asleep.",
+        "In the morning I hear Dad's voice again. “Bua! I'm back. Open the door for me!”"
+      ],
+      "choices": [
+        {
+          "english": "Open the door for him.",
+          "answers": [
+            "ฉันจะเปิดประตูให้พ่อ",
+            "เปิดประตูให้พ่อ",
+            "ไปเปิดประตูให้พ่อ"
+          ],
+          "to": "dadin"
+        },
+        {
+          "english": "Don't answer him.",
+          "answers": [
+            "ฉันจะไม่ตอบ",
+            "ไม่ตอบ",
+            "ฉันจะไม่ตอบพ่อ"
+          ],
+          "to": "dadout"
+        }
+      ]
+    },
+    {
+      "id": "quiet",
+      "text": [
+        "“บัว แม่อยู่หน้าประตู เปิดประตูให้แม่หน่อย” เสียงนั้นบอก",
+        "“คนที่นอนอยู่กับบัวไม่ใช่แม่นะลูก”",
+        "ฉันมองแม่ แม่ยังหลับอยู่"
+      ],
+      "english": [
+        "“Bua, I'm outside the front door. Open the door for me,” the voice says.",
+        "“The one lying next to you isn't your mum, dear.”",
+        "I look at Mum. She's still asleep."
+      ],
+      "choices": [
+        {
+          "english": "Go and open the door.",
+          "answers": [
+            "ฉันจะไปเปิดประตู",
+            "ไปเปิดประตู",
+            "ฉันจะเปิดประตูให้แม่"
+          ],
+          "to": "open"
+        },
+        {
+          "english": "Ask the voice who the woman next to you is, then.",
+          "answers": [
+            "แล้วคนนี้เป็นใครคะ",
+            "แล้วคนที่นอนอยู่กับหนูเป็นใครคะ",
+            "แล้วคนนี้คือใครคะ"
+          ],
+          "to": "answer"
+        },
+        {
+          "english": "Don't answer it.",
+          "answers": [
+            "ฉันจะไม่ตอบ",
+            "ไม่ตอบ",
+            "ฉันไม่ตอบ"
+          ],
+          "to": "dadvoice"
+        }
+      ]
+    },
+    {
+      "id": "dadvoice",
+      "text": [
+        "แล้วเสียงก็เปลี่ยนไป ตอนนี้เป็นเสียงพ่อ",
+        "“บัว พ่อเอง พ่อกลับมาแล้ว เปิดประตูให้พ่อหน่อยลูก”",
+        "แต่พ่อบอกไว้ว่าจะกลับมาพรุ่งนี้"
+      ],
+      "english": [
+        "Then the voice changes. Now it's Dad's voice.",
+        "“Bua, it's me, Dad. I'm back. Open the door for me, dear.”",
+        "But Dad said he'd be back tomorrow."
+      ],
+      "choices": [
+        {
+          "english": "Go and open the door.",
+          "answers": [
+            "ฉันจะไปเปิดประตู",
+            "ไปเปิดประตู",
+            "ฉันจะเปิดประตูให้พ่อ"
+          ],
+          "to": "open"
+        },
+        {
+          "english": "Don't answer it.",
+          "answers": [
+            "ฉันจะไม่ตอบ",
+            "ไม่ตอบ",
+            "ฉันไม่ตอบ"
+          ],
+          "to": "morning"
+        }
+      ]
+    },
+    {
+      "id": "morning",
+      "text": [
+        "เสียงนั้นเรียกฉันอีก แต่ฉันไม่ตอบ จนฉันหลับไป",
+        "ตอนเช้า ฉันได้ยินเสียงพ่ออีก “บัว! พ่อกลับมาแล้ว เปิดประตูให้พ่อหน่อย!”"
+      ],
+      "english": [
+        "The voice calls me again. But I don't answer, and in the end I fall asleep.",
+        "In the morning I hear Dad's voice again. “Bua! I'm back. Open the door for me!”"
+      ],
+      "choices": [
+        {
+          "english": "Open the door for him.",
+          "answers": [
+            "ฉันจะเปิดประตูให้พ่อ",
+            "เปิดประตูให้พ่อ",
+            "ไปเปิดประตูให้พ่อ"
+          ],
+          "to": "dadin"
+        },
+        {
+          "english": "Don't answer him.",
+          "answers": [
+            "ฉันจะไม่ตอบ",
+            "ไม่ตอบ",
+            "ฉันจะไม่ตอบพ่อ"
+          ],
+          "to": "dadout"
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "text": [
+        "ฉันออกไปเปิดประตู แต่หน้าประตูไม่มีใครเลย",
+        "“ดีมากลูก” เสียงแม่บอก",
+        "ตอนนี้เสียงไม่ได้มาจากหน้าประตูแล้ว มันมาจากในบ้าน"
+      ],
+      "english": [
+        "I go out and open the door. But there's nobody outside the front door.",
+        "“Very good, dear,” says Mum's voice.",
+        "Now the voice isn't coming from outside the front door. It's coming from inside."
+      ],
+      "choices": [
+        {
+          "english": "Go back to your mother in the room.",
+          "answers": [
+            "ฉันจะกลับไปหาแม่ที่ห้อง",
+            "กลับไปหาแม่",
+            "กลับไปหาแม่ในห้อง"
+          ],
+          "to": "twob"
+        },
+        {
+          "english": "Run out of the house.",
+          "answers": [
+            "ฉันจะวิ่งออกไปจากบ้าน",
+            "วิ่งออกไปจากบ้าน",
+            "ฉันจะวิ่งออกไป"
+          ],
+          "to": "run"
+        }
+      ]
+    },
+    {
+      "id": "twob",
+      "text": [
+        "ฉันกลับไปที่ห้อง มีแม่นั่งอยู่ในห้องสองคน",
+        "“นี่แม่เอง” คนหนึ่งบอก “ไม่ใช่! นี่แม่เอง!” อีกคนบอก",
+        "หน้าเหมือนกัน เสียงก็เหมือนกัน ฉันไม่รู้ว่าใครเป็นแม่จริงๆ"
+      ],
+      "english": [
+        "I go back to the room. There are two Mums sitting in it.",
+        "“It's me, Mum,” says one. “No! I'm Mum!” says the other.",
+        "They have the same face and the same voice. I don't know which one really is Mum."
+      ],
+      "choices": [
+        {
+          "english": "Ask them what your mother told you tonight.",
+          "answers": [
+            "คืนนี้แม่บอกอะไรหนูคะ",
+            "คืนนี้แม่บอกอะไรหนู",
+            "แม่บอกอะไรหนูคืนนี้คะ"
+          ],
+          "to": "asked"
+        },
+        {
+          "english": "Tell them you're scared.",
+          "answers": [
+            "หนูกลัว",
+            "แม่คะ หนูกลัว",
+            "หนูกลัวค่ะ"
+          ],
+          "to": "scared"
+        }
+      ]
+    },
+    {
+      "id": "asked",
+      "text": [
+        "“แม่บอกว่าแม่รักบัวไง” คนหนึ่งบอก “มากับแม่นะลูก”",
+        "“แม่บอกว่าอย่าตอบมัน” อีกคนบอก"
+      ],
+      "english": [
+        "“I told you that I love you,” one of them says. “Come with me, dear.”",
+        "“I told you not to answer it,” says the other one."
+      ],
+      "choices": [
+        {
+          "english": "Go with the one who said that she loves you.",
+          "answers": [
+            "ไปกับคนที่บอกว่ารักบัว",
+            "ฉันจะไปกับคนที่บอกว่ารักฉัน",
+            "ไปกับแม่ที่บอกว่ารักบัว"
+          ],
+          "to": "wrong"
+        },
+        {
+          "english": "Go to the one who said not to answer.",
+          "answers": [
+            "ไปหาคนที่บอกว่าอย่าตอบ",
+            "ฉันจะไปหาคนที่บอกว่าอย่าตอบ",
+            "ไปหาแม่ที่บอกว่าอย่าตอบ"
+          ],
+          "to": "right"
+        }
+      ]
+    },
+    {
+      "id": "scared",
+      "text": [
+        "“ไม่ต้องกลัว ออกไปจากบ้านนี้กัน มากับแม่นะลูก” คนหนึ่งบอก",
+        "“อย่าไป! แล้วก็อย่าตอบมันนะ!” อีกคนบอก"
+      ],
+      "english": [
+        "“Don't be scared. Let's get out of this house. Come with me, dear,” one of them says.",
+        "“Don't go! And don't answer it!” says the other one."
+      ],
+      "choices": [
+        {
+          "english": "Leave the house with the first one.",
+          "answers": [
+            "ไปกับคนที่จะพาออกไปจากบ้าน",
+            "ออกไปจากบ้านกับแม่คนนั้น",
+            "ฉันจะออกไปจากบ้านกับเขา"
+          ],
+          "to": "wrong"
+        },
+        {
+          "english": "Go to the one who said not to answer.",
+          "answers": [
+            "ไปหาคนที่บอกว่าอย่าตอบ",
+            "ฉันจะไปหาคนที่บอกว่าอย่าตอบ",
+            "ไปหาแม่ที่บอกว่าอย่าตอบ"
+          ],
+          "to": "right"
+        }
+      ]
+    },
+    {
+      "id": "right",
+      "text": [
+        "ฉันไปหาแม่คนนั้น คนนี้คือแม่จริงๆ",
+        "“อย่าตอบนะลูก แล้วมันจะไปเอง” แม่บอก",
+        "อีกคนเรียก “บัว… บัวลูก…” ฉันได้ยิน แต่ฉันไม่ตอบ",
+        "มันก็เลยเดินออกไปจากบ้าน ตอนเช้าพ่อกลับมา บ้านเราก็มีแค่พ่อ แม่ แล้วก็ฉัน"
+      ],
+      "english": [
+        "I go to her. This one really is Mum.",
+        "“Don't answer, dear, and it'll go away by itself,” Mum says.",
+        "The other one calls, “Bua… Bua, dear…” I hear it, but I don't answer.",
+        "So it walks out of the house. In the morning Dad comes back, and there's only Dad, Mum and me at home."
+      ]
+    },
+    {
+      "id": "wrong",
+      "text": [
+        "เขาพาฉันออกไปจากบ้าน",
+        "“บัว! กลับมา! นั่นไม่ใช่แม่!” แม่เรียกมาจากในบ้าน",
+        "ฉันอยากตอบแม่ แต่ฉันพูดไม่ได้แล้ว",
+        "ตอนนี้มันเอาเสียงของฉันไปแล้ว แม่คะ คืนนี้ถ้าได้ยินเสียงบัวเรียก อย่าตอบนะคะ"
+      ],
+      "english": [
+        "She takes me out of the house.",
+        "“Bua! Come back! That isn't me!” Mum calls from inside the house.",
+        "I want to answer her, but I can't speak any more.",
+        "Now it has taken my voice. Mum, if you hear Bua's voice calling tonight, don't answer."
+      ]
+    },
+    {
+      "id": "run",
+      "text": [
+        "ฉันวิ่งออกไป แล้วก็นั่งรอพ่ออยู่หน้าประตู ฉันกลัว ไม่อยากเข้าไปในบ้านอีก",
+        "ตอนเช้าพ่อกลับมา “บัว ทำไมมานั่งอยู่ตรงนี้ แม่อยู่ไหน”",
+        "“แม่อยู่นี่” แม่บอก แล้วแม่ก็ออกมาจากบ้าน",
+        "“แม่อยู่นี่” แม่บอก แล้วแม่อีกคนก็ออกมา"
+      ],
+      "english": [
+        "I run out, and sit outside the front door to wait for Dad. I'm scared. I don't want to go back into the house.",
+        "In the morning Dad comes back. “Bua, why are you sitting here? Where's Mum?”",
+        "“I'm here,” Mum says, and she comes out of the house.",
+        "“I'm here,” Mum says, and another Mum comes out."
+      ]
+    },
+    {
+      "id": "dadin",
+      "text": [
+        "ฉันเปิดประตู เป็นพ่อจริงๆ!",
+        "“ทำไมไม่ตอบพ่อก่อนล่ะ” พ่อถาม",
+        "“แม่บอกว่าอย่าตอบค่ะ”",
+        "พ่อไม่เข้าใจเลย แต่พ่อก็เข้ามาในบ้าน เช้านี้ไม่มีเสียงอะไรเรียกฉันอีก"
+      ],
+      "english": [
+        "I open the door. It really is Dad!",
+        "“Why didn't you answer me first?” Dad asks.",
+        "“Mum told me not to answer.”",
+        "Dad doesn't understand at all, but he comes in. This morning no voice is calling me any more."
+      ]
+    },
+    {
+      "id": "dadout",
+      "text": [
+        "ฉันไม่ตอบ “บัว! แม่! ไม่มีใครอยู่เหรอ!” เสียงนั้นเรียก",
+        "“บัว นั่นพ่อจริงๆ ลูก” แม่บอก “เช้าแล้ว พ่อบอกไว้ว่าจะกลับมาวันนี้ไง”",
+        "เราไปเปิดประตู พ่อนั่งรออยู่หน้าประตู",
+        "“พ่อคิดว่าไม่มีใครอยากให้พ่อกลับมาแล้ว”"
+      ],
+      "english": [
+        "I don't answer. “Bua! Mum! Is nobody home?” the voice calls.",
+        "“Bua, that really is Dad,” Mum says. “It's morning. He said he'd be back today, remember?”",
+        "We go and open the door. Dad is sitting outside the front door, waiting.",
+        "“I thought nobody wanted me back any more.”"
+      ]
+    }
+  ]
+}

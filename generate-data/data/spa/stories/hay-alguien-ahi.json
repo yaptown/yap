@@ -1,0 +1,552 @@
+{
+  "language": "spa",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "¿Hay alguien ahí?",
+  "title_english": "Is Anybody There?",
+  "genre": "con story",
+  "names": [
+    "Nico",
+    "Amparo",
+    "Ricardo"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "médium"
+      ],
+      "english": "medium (someone who talks to the dead)"
+    },
+    {
+      "forms": [
+        "fantasma",
+        "fantasmas"
+      ],
+      "english": "ghost"
+    },
+    {
+      "forms": [
+        "piano"
+      ],
+      "english": "piano"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "inicio",
+      "text": [
+        "Soy médium, pero no soy un médium de verdad. La gente me paga para hablar con su familia muerta, pero yo no puedo hablar con gente muerta. Sólo digo mentiras.",
+        "Mi amigo Nico me ayuda. Él busca información sobre cada persona. Está en el cuarto de al lado y me dice por la radio lo que tengo que decir. La radio es muy pequeña: nadie la ve, y sólo yo la escucho.",
+        "Esta noche ha venido una señora que se llama Amparo. Su marido, Ricardo, murió hace un mes.",
+        "—Todo nuestro dinero está en algún lugar de la casa —me dice—. Pero Ricardo murió y no me dijo dónde. Busco por todas partes, y nada. Si no puedo pagar la casa el viernes, la voy a perder. Por eso necesito hablar con él.",
+        "Nico no sabe dónde está ese dinero, y yo tampoco."
+      ],
+      "english": [
+        "I'm a medium, but I'm not a real medium. People pay me to talk to their dead relatives, but I can't talk to dead people. I only tell lies.",
+        "My friend Nico helps me. He looks for information about each person. He's in the next room, and he tells me over the radio what I have to say. The radio is very small: nobody sees it, and only I hear it.",
+        "Tonight a lady called Amparo has come. Her husband, Ricardo, died a month ago.",
+        "“All our money is somewhere in the house,” she tells me. “But Ricardo died and didn't tell me where. I look everywhere, and nothing. If I can't pay for the house on Friday, I'm going to lose it. That's why I need to talk to him.”",
+        "Nico doesn't know where that money is, and neither do I."
+      ],
+      "choices": [
+        {
+          "english": "Ask Ricardo where the money is.",
+          "answers": [
+            "Ricardo, ¿dónde está el dinero?",
+            "¿Dónde está el dinero, Ricardo?"
+          ],
+          "to": "dinero"
+        },
+        {
+          "english": "Ask Amparo what her husband was like.",
+          "answers": [
+            "¿Cómo era su marido?",
+            "¿Cómo era Ricardo?"
+          ],
+          "to": "marido"
+        }
+      ]
+    },
+    {
+      "id": "dinero",
+      "text": [
+        "—Ricardo —digo—, ¿dónde está el dinero?",
+        "Espero la ayuda de Nico. Pero entonces escucho a otro hombre. No habla por la radio. Está al lado de Amparo, pero ahí yo no veo a nadie.",
+        "—El dinero está en el piano —dice.",
+        "—¿Quién eres? —digo, muy bajo.",
+        "—¡Soy Ricardo! Ahora soy un fantasma, y sólo tú me puedes oír. Dile a mi mujer que el dinero está en el piano.",
+        "Tengo mucho miedo. Es la primera vez que un fantasma habla conmigo de verdad."
+      ],
+      "english": [
+        "“Ricardo,” I say, “where is the money?”",
+        "I wait for Nico's help. But then I hear another man. He isn't talking over the radio. He's next to Amparo, but I don't see anybody there.",
+        "“The money is in the piano,” he says.",
+        "“Who are you?” I say, very quietly.",
+        "“I'm Ricardo! I'm a ghost now, and only you can hear me. Tell my wife that the money is in the piano.”",
+        "I'm very scared. It's the first time that a ghost has really talked to me."
+      ],
+      "choices": [
+        {
+          "english": "Ask Ricardo what he knows that nobody else knows, only he and Amparo.",
+          "answers": [
+            "¿Qué sabes tú que nadie más sabe?",
+            "¿Qué sabes tú que no sabe nadie más?"
+          ],
+          "to": "prueba"
+        },
+        {
+          "english": "Tell Amparo that the money is in the piano.",
+          "answers": [
+            "El dinero está en el piano.",
+            "Señora, el dinero está en el piano."
+          ],
+          "to": "piano"
+        },
+        {
+          "english": "Tell Amparo that Ricardo doesn't want to talk today.",
+          "answers": [
+            "Ricardo no quiere hablar hoy.",
+            "Hoy Ricardo no quiere hablar."
+          ],
+          "to": "mentira"
+        }
+      ]
+    },
+    {
+      "id": "marido",
+      "text": [
+        "—Era un buen hombre —dice Amparo—. Me quería mucho. Pero siempre quería tener razón.",
+        "—¡Es que siempre tenía razón! —dice un hombre.",
+        "No es Nico. No habla por la radio. Está al lado de Amparo, pero ahí yo no veo a nadie.",
+        "—¿Quién eres? —digo, muy bajo.",
+        "—¡Soy Ricardo! Ahora soy un fantasma, y sólo tú me puedes oír. Dile a mi mujer que el dinero está en el piano.",
+        "Tengo mucho miedo. Es la primera vez que un fantasma habla conmigo de verdad."
+      ],
+      "english": [
+        "“He was a good man,” says Amparo. “He loved me very much. But he always wanted to be right.”",
+        "“That's because I was always right!” says a man.",
+        "It isn't Nico. He isn't talking over the radio. He's next to Amparo, but I don't see anybody there.",
+        "“Who are you?” I say, very quietly.",
+        "“I'm Ricardo! I'm a ghost now, and only you can hear me. Tell my wife that the money is in the piano.”",
+        "I'm very scared. It's the first time that a ghost has really talked to me."
+      ],
+      "choices": [
+        {
+          "english": "Ask Ricardo what he knows that nobody else knows, only he and Amparo.",
+          "answers": [
+            "¿Qué sabes tú que nadie más sabe?",
+            "¿Qué sabes tú que no sabe nadie más?"
+          ],
+          "to": "prueba"
+        },
+        {
+          "english": "Tell Amparo that the money is in the piano.",
+          "answers": [
+            "El dinero está en el piano.",
+            "Señora, el dinero está en el piano."
+          ],
+          "to": "piano"
+        },
+        {
+          "english": "Tell Amparo that Ricardo doesn't want to talk today.",
+          "answers": [
+            "Ricardo no quiere hablar hoy.",
+            "Hoy Ricardo no quiere hablar."
+          ],
+          "to": "mentira"
+        }
+      ]
+    },
+    {
+      "id": "prueba",
+      "text": [
+        "—El día de la boda, el anillo se me cayó en la sopa —dice Ricardo—. Amparo casi se lo comió. Eso no lo sabe nadie más.",
+        "—Señora —le digo a Amparo—, el día de la boda, ¿se cayó el anillo en la sopa?",
+        "—¡Sí! —dice Amparo—. ¡Pero eso sólo lo sabía mi marido!",
+        "Entonces es verdad. El fantasma de Ricardo está aquí, y yo sé dónde está el dinero. Amparo todavía no lo sabe."
+      ],
+      "english": [
+        "“On our wedding day, I dropped the ring in the soup,” says Ricardo. “Amparo almost ate it. Nobody else knows that.”",
+        "“Madam,” I say to Amparo, “on your wedding day, did the ring fall in the soup?”",
+        "“Yes!” says Amparo. “But only my husband knew that!”",
+        "So it's true. Ricardo's ghost is here, and I know where the money is. Amparo doesn't know yet."
+      ],
+      "choices": [
+        {
+          "english": "Tell Amparo that the money is in the piano.",
+          "answers": [
+            "El dinero está en el piano.",
+            "Señora, el dinero está en el piano."
+          ],
+          "to": "piano"
+        },
+        {
+          "english": "Tell Amparo that Ricardo doesn't want to talk about the money.",
+          "answers": [
+            "Ricardo no quiere hablar del dinero.",
+            "No quiere hablar del dinero."
+          ],
+          "to": "mentira"
+        }
+      ]
+    },
+    {
+      "id": "piano",
+      "text": [
+        "—¿En el piano? —dice Amparo—. ¡Claro! ¡Ese piano está cerrado desde hace años!",
+        "Se pone de pie.",
+        "—Tengo que volver a casa ahora mismo —dice—. ¿Puede venir conmigo? Quiero hablar un poco más con Ricardo."
+      ],
+      "english": [
+        "“In the piano?” says Amparo. “Of course! That piano has been closed for years!”",
+        "She gets to her feet.",
+        "“I have to go back home right now,” she says. “Can you come with me? I want to talk to Ricardo a little more.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're going with her.",
+          "answers": [
+            "Voy con usted.",
+            "Yo voy con usted, señora."
+          ],
+          "to": "casa"
+        },
+        {
+          "english": "Tell her that first you have to talk to a friend.",
+          "answers": [
+            "Primero tengo que hablar con un amigo.",
+            "Tengo que hablar con un amigo."
+          ],
+          "to": "nico"
+        }
+      ]
+    },
+    {
+      "id": "nico",
+      "text": [
+        "Amparo me espera, y yo voy a hablar con Nico. Le digo que he oído a un fantasma, y que el dinero está en el piano.",
+        "Nico se ríe.",
+        "—No creo en los fantasmas —dice—. Pero si hay dinero en ese piano, lo quiero. Yo le digo a la señora que tiene que esperar aquí. Luego vamos a su casa en el coche para robar el dinero. La mitad para ti y la mitad para mí.",
+        "Yo necesito dinero. Pero Amparo también lo necesita."
+      ],
+      "english": [
+        "Amparo waits for me, and I go to talk to Nico. I tell him that I've heard a ghost, and that the money is in the piano.",
+        "Nico laughs.",
+        "“I don't believe in ghosts,” he says. “But if there's money in that piano, I want it. I'll tell the lady she has to wait here. Then we go to her house in the car to steal the money. Half for you and half for me.”",
+        "I need money. But Amparo needs it too."
+      ],
+      "choices": [
+        {
+          "english": "Say no: the money is Amparo's.",
+          "answers": [
+            "No, el dinero es de Amparo.",
+            "No, ese dinero es de ella."
+          ],
+          "to": "casa"
+        },
+        {
+          "english": "Say yes, let's go now.",
+          "answers": [
+            "Está bien, vamos.",
+            "Sí, vamos ahora."
+          ],
+          "to": "robo_ya"
+        }
+      ]
+    },
+    {
+      "id": "mentira",
+      "text": [
+        "—¿No? —dice Amparo—. Entonces voy a perder mi casa.",
+        "—¿Qué haces? —me dice Ricardo—. ¡Yo sí quiero hablar! ¡Dile que el dinero está en el piano!",
+        "Pero no se lo digo. Amparo me paga, me da las gracias y se va a su casa.",
+        "Luego voy a hablar con Nico. Le digo que he oído a un fantasma, y que el dinero está en el piano de Amparo.",
+        "Nico se ríe.",
+        "—No creo en los fantasmas —dice—. Pero si hay dinero en ese piano, lo quiero. Vamos a robar el dinero esta noche, cuando ella esté en la cama. La mitad para ti y la mitad para mí.",
+        "Yo necesito dinero. Pero Amparo también lo necesita."
+      ],
+      "english": [
+        "“No?” says Amparo. “Then I'm going to lose my house.”",
+        "“What are you doing?” Ricardo says to me. “I do want to talk! Tell her that the money is in the piano!”",
+        "But I don't tell her. Amparo pays me, thanks me and goes home.",
+        "Then I go to talk to Nico. I tell him that I've heard a ghost, and that the money is in Amparo's piano.",
+        "Nico laughs.",
+        "“I don't believe in ghosts,” he says. “But if there's money in that piano, I want it. We're going to steal the money tonight, when she's in bed. Half for you and half for me.”",
+        "I need money. But Amparo needs it too."
+      ],
+      "choices": [
+        {
+          "english": "Say no: the money is Amparo's.",
+          "answers": [
+            "No, el dinero es de Amparo.",
+            "No, ese dinero es de ella."
+          ],
+          "to": "vuelta"
+        },
+        {
+          "english": "Say yes, you'll go tonight.",
+          "answers": [
+            "Está bien, vamos esta noche.",
+            "Sí, vamos esta noche."
+          ],
+          "to": "robo"
+        }
+      ]
+    },
+    {
+      "id": "casa",
+      "text": [
+        "Amparo y yo vamos a su casa. Ricardo viene con nosotros, pero sólo yo lo escucho.",
+        "Amparo abre el piano. Dentro hay una caja verde, y está llena de dinero.",
+        "—¡Puedo pagar la casa! —dice, y me da un beso—. Muchas gracias. Usted es un médium de verdad.",
+        "Luego me da un poco de dinero.",
+        "—Esto es para usted —dice.",
+        "—Espera —me dice Ricardo—. Antes de morir, le dije a mi mujer que la sopa era horrible. No era verdad. Quiero pedir perdón."
+      ],
+      "english": [
+        "Amparo and I go to her house. Ricardo comes with us, but only I hear him.",
+        "Amparo opens the piano. Inside there's a green box, and it's full of money.",
+        "“I can pay for the house!” she says, and she gives me a kiss. “Thank you so much. You're a real medium.”",
+        "Then she gives me a little money.",
+        "“This is for you,” she says.",
+        "“Wait,” Ricardo says to me. “Before I died, I told my wife that her soup was horrible. It wasn't true. I want to say sorry.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Amparo that Ricardo wants to say sorry.",
+          "answers": [
+            "Ricardo quiere pedir perdón.",
+            "Su marido quiere pedir perdón."
+          ],
+          "to": "perdon"
+        },
+        {
+          "english": "Just thank her for the money.",
+          "answers": [
+            "Muchas gracias por el dinero, señora.",
+            "Gracias por el dinero."
+          ],
+          "to": "trabajo"
+        },
+        {
+          "english": "Tell Amparo the truth: you're not a real medium.",
+          "answers": [
+            "La verdad es que no soy un médium de verdad.",
+            "No soy un médium de verdad."
+          ],
+          "to": "verdad"
+        }
+      ]
+    },
+    {
+      "id": "robo",
+      "text": [
+        "A las dos de la mañana, Nico me lleva a casa de Amparo y me espera en el coche. La ventana de la cocina está abierta.",
+        "—¡Ese dinero es de mi mujer! —me dice Ricardo, muy enojado. Pero sólo yo lo escucho.",
+        "Dentro del piano hay una caja verde, llena de dinero.",
+        "Ya tengo la caja en la mano. Pero cuando quiero cerrar el piano, hago mucho ruido.",
+        "Alguien baja por la escalera. Es Amparo.",
+        "—¿Usted? —dice—. ¿Qué hace en mi casa? ¿Y adónde va con la caja?"
+      ],
+      "english": [
+        "At two in the morning, Nico takes me to Amparo's house and waits for me in the car. The kitchen window is open.",
+        "“That money is my wife's!” Ricardo says to me, very angry. But only I hear him.",
+        "Inside the piano there's a green box, full of money.",
+        "I already have the box in my hand. But when I try to close the piano, I make a lot of noise.",
+        "Somebody comes down the stairs. It's Amparo.",
+        "“You?” she says. “What are you doing in my house? And where are you going with the box?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: it's her money.",
+          "answers": [
+            "Es su dinero, señora.",
+            "La verdad es que es su dinero."
+          ],
+          "to": "devolver"
+        },
+        {
+          "english": "Say nothing to her and run off with the money.",
+          "answers": [
+            "No digo nada y me voy corriendo con el dinero.",
+            "Me voy corriendo con el dinero."
+          ],
+          "to": "ladron"
+        }
+      ]
+    },
+    {
+      "id": "perdon",
+      "text": [
+        "—Ricardo quiere pedir perdón —le digo—. Antes de morir, le dijo que la sopa era horrible, y no era verdad.",
+        "—¿Ricardo quiere pedir perdón? —dice Amparo—. ¡En treinta años, es la primera vez!",
+        "Se ríe mucho. Luego habla con su marido:",
+        "—Está bien, Ricardo. Te quiero mucho.",
+        "—Yo también la quiero —me dice Ricardo—. Ahora ya me puedo ir. Adiós, amigo.",
+        "El viernes, Amparo paga la casa.",
+        "Ricardo no ha vuelto a hablar conmigo, y ningún otro fantasma tampoco. Pero yo ya no quiero decir mentiras a la gente. Ahora estoy buscando otro trabajo."
+      ],
+      "english": [
+        "“Ricardo wants to say sorry,” I tell her. “Before he died, he told you that your soup was horrible, and it wasn't true.”",
+        "“Ricardo wants to say sorry?” says Amparo. “In thirty years, it's the first time!”",
+        "She laughs a lot. Then she talks to her husband:",
+        "“It's OK, Ricardo. I love you very much.”",
+        "“I love her too,” Ricardo tells me. “Now I can go. Goodbye, my friend.”",
+        "On Friday, Amparo pays for the house.",
+        "Ricardo hasn't talked to me again, and neither has any other ghost. But I don't want to tell people lies anymore. Now I'm looking for another job."
+      ]
+    },
+    {
+      "id": "trabajo",
+      "text": [
+        "No le digo a Amparo que Ricardo quiere pedir perdón. Ya tengo mi dinero, y me quiero ir a casa.",
+        "El viernes, ella paga la casa. Está muy feliz, y le habla de mí a todo el mundo. Ahora mucha gente quiere hablar conmigo, y me paga muy bien.",
+        "Pero Ricardo está en mi casa de día y de noche.",
+        "—¿Cuándo vas a hablar con mi mujer? —me dice a la hora de comer, en el trabajo y cuando quiero dormir.",
+        "Después de dos semanas, no puedo más. Voy a casa de Amparo.",
+        "—Señora, Ricardo quiere pedir perdón por lo de la sopa —le digo.",
+        "—¿Por lo de la sopa? ¡Eso no es nada! —dice ella—. Lo quiero mucho.",
+        "Esa noche, Ricardo ya no está en mi casa, y por fin puedo dormir."
+      ],
+      "english": [
+        "I don't tell Amparo that Ricardo wants to say sorry. I have my money now, and I want to go home.",
+        "On Friday, she pays for the house. She's very happy, and she tells everybody about me. Now a lot of people want to talk to me, and they pay me very well.",
+        "But Ricardo is at my house day and night.",
+        "“When are you going to talk to my wife?” he says to me at mealtimes, at work and when I want to sleep.",
+        "After two weeks, I can't take any more. I go to Amparo's house.",
+        "“Madam, Ricardo wants to say sorry about the soup,” I tell her.",
+        "“About the soup? That's nothing!” she says. “I love him very much.”",
+        "That night, Ricardo isn't at my house anymore, and at last I can sleep."
+      ]
+    },
+    {
+      "id": "verdad",
+      "text": [
+        "—¿No? —dice Amparo—. ¿Y cómo sabía usted que el dinero estaba en el piano?",
+        "—Me lo dijo Ricardo. Pero hoy es la primera vez que un fantasma habla conmigo. Antes, un amigo me decía por la radio lo que tenía que decir.",
+        "—La gente que va a verlo está triste —dice ella—. No les puede decir mentiras.",
+        "—Tiene razón —dice Ricardo.",
+        "—Su marido dice que usted tiene razón —le digo—. Y también quiere pedir perdón por lo de la sopa.",
+        "—¿Ricardo dice que yo tengo razón? —Amparo se ríe—. ¡Eso no me lo dijo nunca!",
+        "El viernes, ella paga la casa. Yo ya no trabajo de médium: ahora trabajo en la tienda de mi hermano. Pero los domingos voy a comer con Amparo, y Ricardo habla con ella a través de mí."
+      ],
+      "english": [
+        "“No?” says Amparo. “And how did you know that the money was in the piano?”",
+        "“Ricardo told me. But today is the first time that a ghost has talked to me. Before, a friend told me over the radio what I had to say.”",
+        "“The people who go to see you are sad,” she says. “You can't tell them lies.”",
+        "“She's right,” says Ricardo.",
+        "“Your husband says that you're right,” I tell her. “And he also wants to say sorry about the soup.”",
+        "“Ricardo says that I'm right?” Amparo laughs. “He never told me that!”",
+        "On Friday, she pays for the house. I don't work as a medium anymore: now I work in my brother's shop. But on Sundays I go to eat with Amparo, and Ricardo talks to her through me."
+      ]
+    },
+    {
+      "id": "devolver",
+      "text": [
+        "—Es su dinero —le digo—. Estaba en el piano, y yo lo quería robar. Lo siento mucho.",
+        "Amparo abre la caja, ve el dinero y luego me mira.",
+        "—Con esto puedo pagar la casa —dice—. No voy a llamar a la policía. Pero no quiero verlo nunca más.",
+        "Vuelvo al coche sin el dinero. Nico está muy enojado conmigo.",
+        "—Al final hiciste lo correcto —me dice Ricardo—. Pero eres un idiota.",
+        "Luego vuelve a la casa con su mujer. Desde esa noche no escucho a ningún fantasma."
+      ],
+      "english": [
+        "“It's your money,” I tell her. “It was in the piano, and I wanted to steal it. I'm very sorry.”",
+        "Amparo opens the box, sees the money and then looks at me.",
+        "“With this I can pay for the house,” she says. “I'm not going to call the police. But I don't want to see you ever again.”",
+        "I go back to the car without the money. Nico is very angry with me.",
+        "“In the end you did the right thing,” Ricardo tells me. “But you're an idiot.”",
+        "Then he goes back to the house with his wife. Since that night I haven't heard any ghosts."
+      ]
+    },
+    {
+      "id": "ladron",
+      "text": [
+        "Salgo corriendo con la caja, y Nico me lleva muy lejos de allí.",
+        "Nos vamos a vivir a otra ciudad. El viernes, Amparo no puede pagar y se queda sin casa.",
+        "Ahora tengo dinero, pero no puedo dormir. Ricardo ha venido conmigo.",
+        "—¡Mi mujer no tiene casa, y la culpa la tienes tú! —me dice toda la noche.",
+        "Nico no lo puede oír. Él duerme muy bien.",
+        "Un día voy a ver a otro médium para pedir ayuda. Me dice que en mi casa no hay ningún fantasma. Él tampoco es un médium de verdad."
+      ],
+      "english": [
+        "I run out with the box, and Nico drives me far away from there.",
+        "We go to live in another city. On Friday, Amparo can't pay and ends up without a home.",
+        "Now I have money, but I can't sleep. Ricardo has come with me.",
+        "“My wife has no home, and you're to blame!” he tells me all night long.",
+        "Nico can't hear him. He sleeps very well.",
+        "One day I go to see another medium to ask for help. He tells me there's no ghost in my house. He isn't a real medium either."
+      ]
+    },
+    {
+      "id": "vuelta",
+      "text": [
+        "Nico se va a casa, muy enojado. Yo voy a casa de Amparo.",
+        "—Señora, no le dije la verdad —le digo—. Ricardo sí quiere hablar. El dinero está en el piano. No se lo dije, y eso estuvo muy mal. Lo siento mucho.",
+        "Amparo no dice nada. Abre el piano. Dentro hay una caja verde, y está llena de dinero.",
+        "—¡Puedo pagar la casa! —dice—. Usted ha hecho algo muy malo. Pero ha vuelto, y eso está bien.",
+        "—Espera —me dice Ricardo—. Antes de morir, le dije a mi mujer que la sopa era horrible. No era verdad. Quiero pedir perdón."
+      ],
+      "english": [
+        "Nico goes home, very angry. I go to Amparo's house.",
+        "“Madam, I didn't tell you the truth,” I tell her. “Ricardo does want to talk. The money is in the piano. I didn't tell you, and that was very wrong. I'm very sorry.”",
+        "Amparo doesn't say anything. She opens the piano. Inside there's a green box, and it's full of money.",
+        "“I can pay for the house!” she says. “You did something very bad. But you came back, and that's good.”",
+        "“Wait,” Ricardo says to me. “Before I died, I told my wife that her soup was horrible. It wasn't true. I want to say sorry.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Amparo that Ricardo wants to say sorry.",
+          "answers": [
+            "Ricardo quiere pedir perdón.",
+            "Su marido quiere pedir perdón."
+          ],
+          "to": "perdon"
+        },
+        {
+          "english": "Tell Amparo the truth: you're not a real medium.",
+          "answers": [
+            "La verdad es que no soy un médium de verdad.",
+            "No soy un médium de verdad."
+          ],
+          "to": "verdad"
+        }
+      ]
+    },
+    {
+      "id": "robo_ya",
+      "text": [
+        "Amparo nos espera, y nosotros vamos a su casa en el coche. Nico se queda en la calle. La ventana de la cocina está abierta.",
+        "—¡Ese dinero es de mi mujer! —me dice Ricardo, muy enojado. Pero sólo yo lo escucho.",
+        "Dentro del piano hay una caja verde, llena de dinero. Ya la tengo en la mano.",
+        "Entonces alguien abre la puerta. Es Amparo. No quería esperar más, y ha venido en un taxi.",
+        "—¿Usted? —dice—. ¿Qué hace en mi casa? ¿Y adónde va con la caja?"
+      ],
+      "english": [
+        "Amparo waits for us, and we go to her house in the car. Nico stays in the street. The kitchen window is open.",
+        "“That money is my wife's!” Ricardo says to me, very angry. But only I hear him.",
+        "Inside the piano there's a green box, full of money. I already have it in my hand.",
+        "Then somebody opens the door. It's Amparo. She didn't want to wait any longer, and she's come in a taxi.",
+        "“You?” she says. “What are you doing in my house? And where are you going with the box?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: it's her money.",
+          "answers": [
+            "Es su dinero, señora.",
+            "La verdad es que es su dinero."
+          ],
+          "to": "devolver"
+        },
+        {
+          "english": "Say nothing to her and run off with the money.",
+          "answers": [
+            "No digo nada y me voy corriendo con el dinero.",
+            "Me voy corriendo con el dinero."
+          ],
+          "to": "ladron"
+        }
+      ]
+    }
+  ]
+}

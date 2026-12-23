@@ -1,0 +1,938 @@
+{
+  "language": "jpn",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "雨の日の人",
+  "title_english": "The Rainy-Day Person",
+  "genre": "romance",
+  "names": [
+    "圭介"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "雨の日",
+        "雨"
+      ],
+      "english": "rainy day (雨: rain)"
+    },
+    {
+      "forms": [
+        "傘"
+      ],
+      "english": "umbrella"
+    },
+    {
+      "forms": [
+        "店"
+      ],
+      "english": "shop, restaurant"
+    },
+    {
+      "forms": [
+        "かばん"
+      ],
+      "english": "bag"
+    },
+    {
+      "forms": [
+        "使って"
+      ],
+      "english": "use (使ってください: please use it)"
+    },
+    {
+      "forms": [
+        "返す"
+      ],
+      "english": "to give back"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "雨の日、圭介さんはいつもこの店の前にいる。傘がないからだ。",
+        "私もいつもここにいる。でも、私には傘がある。今も、かばんの中にある。",
+        "圭介さんが好きだから、私はここにいるのだ。",
+        "「また雨ですね」と圭介さん。「今日も傘がないんですか？」"
+      ],
+      "english": [
+        "On rainy days, Keisuke is always in front of this shop. It's because he has no umbrella.",
+        "I'm always here too. But I do have an umbrella. It's in my bag right now.",
+        "I'm here because I like Keisuke.",
+        "“Rain again,” says Keisuke. “No umbrella today either?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you don't have an umbrella.",
+          "answers": [
+            "傘はないんです。",
+            "傘がないんです。",
+            "今日もないんです。"
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell him that you like the rain.",
+          "answers": [
+            "雨が好きなんです。",
+            "雨が好きです。",
+            "雨の日が好きなんです。"
+          ],
+          "to": "rain"
+        },
+        {
+          "english": "Tell him that you do have an umbrella.",
+          "answers": [
+            "傘はあるんです。",
+            "傘があるんです。",
+            "今日は傘があるんです。"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "「私もないんです。今日だけは、雨はいやなんです」"
+      ],
+      "english": [
+        "“I don't have one either. Today of all days, I don't want rain.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why.",
+          "answers": [
+            "どうしてですか？",
+            "なんでですか？"
+          ],
+          "to": "whyL"
+        },
+        {
+          "english": "Ask him if he has work.",
+          "answers": [
+            "仕事があるんですか？",
+            "仕事ですか？",
+            "今日は仕事ですか？"
+          ],
+          "to": "jobL"
+        }
+      ]
+    },
+    {
+      "id": "rain",
+      "text": [
+        "「いいですね。私も雨が好きです。でも、今日だけは、雨はいやなんです」"
+      ],
+      "english": [
+        "“That's nice. I like the rain too. But today of all days, I don't want it.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why.",
+          "answers": [
+            "どうしてですか？",
+            "なんでですか？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask him if he has work.",
+          "answers": [
+            "仕事があるんですか？",
+            "仕事ですか？",
+            "今日は仕事ですか？"
+          ],
+          "to": "job"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "「いいですね。今日だけは、私も傘が欲しいんです」"
+      ],
+      "english": [
+        "“Lucky you. Today of all days, I want an umbrella too.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why.",
+          "answers": [
+            "どうしてですか？",
+            "なんでですか？"
+          ],
+          "to": "why2"
+        },
+        {
+          "english": "Ask him if he has work.",
+          "answers": [
+            "仕事があるんですか？",
+            "仕事ですか？",
+            "今日は仕事ですか？"
+          ],
+          "to": "job2"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "「友達が、もう私の家の前にいるって言うんです。友達も傘がないので、すぐに帰るんです」"
+      ],
+      "english": [
+        "“My friend says he's already in front of my house. He has no umbrella either, so I'm going home right away.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest going together under your umbrella.",
+          "answers": [
+            "私の傘で一緒にどうですか？",
+            "一緒に私の傘に入るのはどうですか？",
+            "傘があるんです。一緒にどうですか？"
+          ],
+          "to": "walkR"
+        },
+        {
+          "english": "Suggest that he use your umbrella while you stay here.",
+          "answers": [
+            "私の傘を使ってください。私はここにいます。",
+            "私はここにいるので、私の傘を使ってください。"
+          ],
+          "to": "lendR"
+        },
+        {
+          "english": "Ask him to phone his friend.",
+          "answers": [
+            "友達に電話してください。",
+            "電話してください。"
+          ],
+          "to": "call"
+        }
+      ]
+    },
+    {
+      "id": "job",
+      "text": [
+        "「いや、仕事じゃないんです」",
+        "「友達が、もう私の家の前にいるって言うんです。友達も傘がないので、すぐに帰るんです」"
+      ],
+      "english": [
+        "“No, it isn't work.”",
+        "“My friend says he's already in front of my house. He has no umbrella either, so I'm going home right away.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest going together under your umbrella.",
+          "answers": [
+            "私の傘で一緒にどうですか？",
+            "一緒に私の傘に入るのはどうですか？",
+            "傘があるんです。一緒にどうですか？"
+          ],
+          "to": "walkR"
+        },
+        {
+          "english": "Suggest that he use your umbrella while you stay here.",
+          "answers": [
+            "私の傘を使ってください。私はここにいます。",
+            "私はここにいるので、私の傘を使ってください。"
+          ],
+          "to": "lendR"
+        },
+        {
+          "english": "Ask him to phone his friend.",
+          "answers": [
+            "友達に電話してください。",
+            "電話してください。"
+          ],
+          "to": "call"
+        }
+      ]
+    },
+    {
+      "id": "whyL",
+      "text": [
+        "「友達が、もう私の家の前にいるって言うんです。友達も傘がないので、すぐに帰るんです」"
+      ],
+      "english": [
+        "“My friend says he's already in front of my house. He has no umbrella either, so I'm going home right away.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest going together under your umbrella.",
+          "answers": [
+            "私の傘で一緒にどうですか？",
+            "一緒に私の傘に入るのはどうですか？",
+            "傘があるんです。一緒にどうですか？"
+          ],
+          "to": "walkL"
+        },
+        {
+          "english": "Suggest that he use your umbrella while you stay here.",
+          "answers": [
+            "私の傘を使ってください。私はここにいます。",
+            "私はここにいるので、私の傘を使ってください。"
+          ],
+          "to": "lendL"
+        },
+        {
+          "english": "Ask him to phone his friend.",
+          "answers": [
+            "友達に電話してください。",
+            "電話してください。"
+          ],
+          "to": "callL"
+        }
+      ]
+    },
+    {
+      "id": "jobL",
+      "text": [
+        "「いや、仕事じゃないんです」",
+        "「友達が、もう私の家の前にいるって言うんです。友達も傘がないので、すぐに帰るんです」"
+      ],
+      "english": [
+        "“No, it isn't work.”",
+        "“My friend says he's already in front of my house. He has no umbrella either, so I'm going home right away.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest going together under your umbrella.",
+          "answers": [
+            "私の傘で一緒にどうですか？",
+            "一緒に私の傘に入るのはどうですか？",
+            "傘があるんです。一緒にどうですか？"
+          ],
+          "to": "walkL"
+        },
+        {
+          "english": "Suggest that he use your umbrella while you stay here.",
+          "answers": [
+            "私の傘を使ってください。私はここにいます。",
+            "私はここにいるので、私の傘を使ってください。"
+          ],
+          "to": "lendL"
+        },
+        {
+          "english": "Ask him to phone his friend.",
+          "answers": [
+            "友達に電話してください。",
+            "電話してください。"
+          ],
+          "to": "callL"
+        }
+      ]
+    },
+    {
+      "id": "why2",
+      "text": [
+        "「友達が、もう私の家の前にいるって言うんです。友達も傘がないので、すぐに帰るんです」"
+      ],
+      "english": [
+        "“My friend says he's already in front of my house. He has no umbrella either, so I'm going home right away.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest going together under your umbrella.",
+          "answers": [
+            "私の傘で一緒にどうですか？",
+            "一緒に私の傘に入るのはどうですか？",
+            "傘があるんです。一緒にどうですか？"
+          ],
+          "to": "walk"
+        },
+        {
+          "english": "Suggest that he use your umbrella while you stay here.",
+          "answers": [
+            "私の傘を使ってください。私はここにいます。",
+            "私はここにいるので、私の傘を使ってください。"
+          ],
+          "to": "lend"
+        }
+      ]
+    },
+    {
+      "id": "job2",
+      "text": [
+        "「いや、仕事じゃないんです」",
+        "「友達が、もう私の家の前にいるって言うんです。友達も傘がないので、すぐに帰るんです」"
+      ],
+      "english": [
+        "“No, it isn't work.”",
+        "“My friend says he's already in front of my house. He has no umbrella either, so I'm going home right away.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest going together under your umbrella.",
+          "answers": [
+            "私の傘で一緒にどうですか？",
+            "一緒に私の傘に入るのはどうですか？",
+            "傘があるんです。一緒にどうですか？"
+          ],
+          "to": "walk"
+        },
+        {
+          "english": "Suggest that he use your umbrella while you stay here.",
+          "answers": [
+            "私の傘を使ってください。私はここにいます。",
+            "私はここにいるので、私の傘を使ってください。"
+          ],
+          "to": "lend"
+        }
+      ]
+    },
+    {
+      "id": "walk",
+      "text": [
+        "「いいんですか？」",
+        "私たちは一緒に私の傘に入る。圭介さんの家に行くのだ。",
+        "「この傘は、いつもかばんの中にあるんですか？」",
+        "「そうです」",
+        "「じゃあ、どうして雨の日はいつも店の前にいるんですか？」"
+      ],
+      "english": [
+        "“Is that all right?”",
+        "We get under my umbrella together. We're going to Keisuke's house.",
+        "“Is this umbrella always in your bag?”",
+        "“Yes.”",
+        "“Then why are you always in front of the shop on rainy days?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's because you like him.",
+          "answers": [
+            "圭介さんが好きだからです。",
+            "圭介さんが好きなんです。"
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Tell him that it's because you like the rain.",
+          "answers": [
+            "雨が好きだからです。",
+            "雨の日が好きだからです。"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "love",
+      "text": [
+        "「私もです」と圭介さん。「だから、一緒にいるのが雨の日だけなのは、いやなんです」",
+        "「今日は友達もいるんですけど、私の家で、もっと話をするのはどうですか？」"
+      ],
+      "english": [
+        "“I like you too,” says Keisuke. “So I don't like it that we're only together on rainy days.”",
+        "“My friend is here today too, but how about talking some more at my house?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'd like that.",
+          "answers": [
+            "いいですね。",
+            "それはいいですね。"
+          ],
+          "to": "friend"
+        },
+        {
+          "english": "Tell him that tomorrow would be better.",
+          "answers": [
+            "明日の方がいいです。",
+            "明日がいいです。"
+          ],
+          "to": "two"
+        }
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "圭介さんの家に着く。そこに、圭介さんの友達がいる。",
+        "「この人は？　ああ、『雨の日の人』だね！」",
+        "「『雨の日の人』？　それは私のことですか？」",
+        "「そうです。圭介は、いつもあなたの話をしているんです」",
+        "「ちょっと！　今、それはいいから！」と圭介さん。"
+      ],
+      "english": [
+        "We get to Keisuke's house. His friend is there.",
+        "“Who's this? Oh, it's the ‘rainy-day person’!”",
+        "“The ‘rainy-day person’? Is that me?”",
+        "“Yes. Keisuke is always talking about you.”",
+        "“Hey! Never mind that now!” says Keisuke."
+      ]
+    },
+    {
+      "id": "two",
+      "text": [
+        "今日は雨じゃない。今、私は圭介さんの家にいる。友達はもういない。圭介さんと私だけだ。",
+        "「雨の日じゃないのに、一緒にいますね」と圭介さん。",
+        "今日は、かばんの中に傘がない。"
+      ],
+      "english": [
+        "It isn't raining today. I'm at Keisuke's house now. His friend is gone. It's just Keisuke and me.",
+        "“It isn't a rainy day, but here we are together,” says Keisuke.",
+        "Today there's no umbrella in my bag."
+      ]
+    },
+    {
+      "id": "walkR",
+      "text": [
+        "「傘があるんですか？」",
+        "「そうなんです」",
+        "私たちは一緒に私の傘に入る。圭介さんの家に行くのだ。",
+        "「この傘は、いつもかばんの中にあるんですか？」",
+        "「そうです」",
+        "「じゃあ、どうして雨の日はいつも店の前にいるんですか？」"
+      ],
+      "english": [
+        "“You have an umbrella?”",
+        "“I do.”",
+        "We get under my umbrella together. We're going to Keisuke's house.",
+        "“Is this umbrella always in your bag?”",
+        "“Yes.”",
+        "“Then why are you always in front of the shop on rainy days?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's because you like him.",
+          "answers": [
+            "圭介さんが好きだからです。",
+            "圭介さんが好きなんです。"
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Tell him that it's because you like the rain.",
+          "answers": [
+            "雨が好きだからです。",
+            "雨の日が好きだからです。"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "walkL",
+      "text": [
+        "「傘があるんですか？　『ない』と言ったのに？」",
+        "「あるんです……。『ない』と言った私が悪いんです」",
+        "私たちは一緒に私の傘に入る。圭介さんの家に行くのだ。",
+        "「この傘は、いつもかばんの中にあるんですか？」",
+        "「そうです」",
+        "「じゃあ、どうして雨の日はいつも店の前にいるんですか？」"
+      ],
+      "english": [
+        "“You have an umbrella? But you said you didn't.”",
+        "“I do… It was wrong of me to say I didn't.”",
+        "We get under my umbrella together. We're going to Keisuke's house.",
+        "“Is this umbrella always in your bag?”",
+        "“Yes.”",
+        "“Then why are you always in front of the shop on rainy days?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's because you like him.",
+          "answers": [
+            "圭介さんが好きだからです。",
+            "圭介さんが好きなんです。"
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Tell him that it's because you like the rain.",
+          "answers": [
+            "雨が好きだからです。",
+            "雨の日が好きだからです。"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "lendR",
+      "text": [
+        "「傘があるんですか？」",
+        "「そうなんです」",
+        "「私に？　本当にいいんですか？」",
+        "「いいんです。使ってください。私は時間があるんです」",
+        "「じゃあ、この傘を返すのは、明日でもいいですか？　明日は雨の日じゃないですけど」"
+      ],
+      "english": [
+        "“You have an umbrella?”",
+        "“I do.”",
+        "“For me? Is that really all right?”",
+        "“It's fine. Please use it. I have time.”",
+        "“Then is it OK if I give this umbrella back tomorrow? Tomorrow isn't a rainy day, though.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that tomorrow is fine.",
+          "answers": [
+            "明日でいいです。",
+            "明日でいいですよ。",
+            "明日でもいいですよ。"
+          ],
+          "to": "tomorrow"
+        },
+        {
+          "english": "Tell him that it's his umbrella now.",
+          "answers": [
+            "それはもう圭介さんの傘です。",
+            "もう圭介さんの傘ですよ。"
+          ],
+          "to": "gift"
+        }
+      ]
+    },
+    {
+      "id": "lendL",
+      "text": [
+        "「傘があるんですか？　『ない』と言ったのに？」",
+        "「あるんです……。『ない』と言った私が悪いんです」",
+        "「私に？　本当にいいんですか？」",
+        "「いいんです。使ってください。私は時間があるんです」",
+        "「じゃあ、この傘を返すのは、明日でもいいですか？　明日は雨の日じゃないですけど」"
+      ],
+      "english": [
+        "“You have an umbrella? But you said you didn't.”",
+        "“I do… It was wrong of me to say I didn't.”",
+        "“For me? Is that really all right?”",
+        "“It's fine. Please use it. I have time.”",
+        "“Then is it OK if I give this umbrella back tomorrow? Tomorrow isn't a rainy day, though.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that tomorrow is fine.",
+          "answers": [
+            "明日でいいです。",
+            "明日でいいですよ。",
+            "明日でもいいですよ。"
+          ],
+          "to": "tomorrow"
+        },
+        {
+          "english": "Tell him that it's his umbrella now.",
+          "answers": [
+            "それはもう圭介さんの傘です。",
+            "もう圭介さんの傘ですよ。"
+          ],
+          "to": "gift"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "「そうですか」",
+        "圭介さんの家に着く。そこに、圭介さんの友達がいる。",
+        "「じゃあ、また雨の日に」と圭介さん。",
+        "そして、私の家に帰る。一人で。",
+        "私は、雨よりも圭介さんが好きだ。でも、それを知っているのは私だけだ。"
+      ],
+      "english": [
+        "“I see.”",
+        "We get to Keisuke's house. His friend is there.",
+        "“See you on a rainy day, then,” says Keisuke.",
+        "And I go back to my own house. Alone.",
+        "I like Keisuke more than the rain. But I'm the only one who knows that."
+      ]
+    },
+    {
+      "id": "lend",
+      "text": [
+        "「本当にいいんですか？」",
+        "「いいんです。使ってください。私は時間があるんです」",
+        "「じゃあ、この傘を返すのは、明日でもいいですか？　明日は雨の日じゃないですけど」"
+      ],
+      "english": [
+        "“Is that really all right?”",
+        "“It's fine. Please use it. I have time.”",
+        "“Then is it OK if I give this umbrella back tomorrow? Tomorrow isn't a rainy day, though.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that tomorrow is fine.",
+          "answers": [
+            "明日でいいです。",
+            "明日でいいですよ。",
+            "明日でもいいですよ。"
+          ],
+          "to": "tomorrow"
+        },
+        {
+          "english": "Tell him that it's his umbrella now.",
+          "answers": [
+            "それはもう圭介さんの傘です。",
+            "もう圭介さんの傘ですよ。"
+          ],
+          "to": "gift"
+        }
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "今日は雨じゃない。でも、圭介さんは店の前にいる。私の傘を持っている。",
+        "「とてもいい傘でした。本当に」",
+        "傘は、また私のかばんの中だ。",
+        "「今日は、時間がありますか？　いい店があるんです。一緒にどうですか？」"
+      ],
+      "english": [
+        "It isn't raining today. But Keisuke is in front of the shop. He has my umbrella.",
+        "“It was a very good umbrella. Really.”",
+        "The umbrella is in my bag again.",
+        "“Do you have time today? There's a good restaurant. How about going together?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'd like that.",
+          "answers": [
+            "いいですね。",
+            "それはいいですね。"
+          ],
+          "to": "eat"
+        },
+        {
+          "english": "Tell him that you don't have time today.",
+          "answers": [
+            "今日は時間がないんです。",
+            "時間がないんです。"
+          ],
+          "to": "notime"
+        }
+      ]
+    },
+    {
+      "id": "eat",
+      "text": [
+        "私は、圭介さんと一緒に何かを食べる。とてもいい店だ。",
+        "「雨の日じゃないのに、一緒にいますね」と圭介さん。",
+        "「雨の日よりもいいですね」と私は言った。"
+      ],
+      "english": [
+        "I eat something with Keisuke. It's a very good restaurant.",
+        "“It isn't a rainy day, but here we are together,” says Keisuke.",
+        "“It's better than a rainy day,” I said."
+      ]
+    },
+    {
+      "id": "notime",
+      "text": [
+        "「そうですか……。じゃあ、また雨の日に」",
+        "圭介さんはもういない。",
+        "私には時間がある。どうして「ない」と言ったのだろう。",
+        "早く、また雨の日になるといい。"
+      ],
+      "english": [
+        "“I see… See you on a rainy day, then.”",
+        "Keisuke is gone.",
+        "I do have time. Why did I say I didn't?",
+        "I hope it's a rainy day again soon."
+      ]
+    },
+    {
+      "id": "gift",
+      "text": [
+        "また雨の日になった。でも、圭介さんはいない。もう傘があるからだ。",
+        "私は一人で店の前にいる。",
+        "今は、私に傘がないからだ。"
+      ],
+      "english": [
+        "It's a rainy day again. But Keisuke isn't here. It's because he has an umbrella now.",
+        "I'm in front of the shop alone.",
+        "It's because now I'm the one with no umbrella."
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "圭介さんは友達に電話して、話をした。",
+        "「私の家の前にも店があるんです。友達は、その店の中にいるって。だから、私はまだここにいます」",
+        "私たちは仕事の話をする。友達の話もする。でも、私の傘の話はしない。",
+        "「私は明日、傘を買うんです」と圭介さん。",
+        "傘があるなら、雨の日でも、圭介さんはもうここにいないだろう。"
+      ],
+      "english": [
+        "Keisuke phoned his friend, and they talked.",
+        "“There's a shop in front of my house too. My friend says he's inside it. So I'll stay here for now.”",
+        "We talk about work. We talk about friends too. But we don't talk about my umbrella.",
+        "“I'm going to buy an umbrella tomorrow,” says Keisuke.",
+        "If he has an umbrella, Keisuke won't be here any more, even on rainy days."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like him.",
+          "answers": [
+            "圭介さんが好きです。",
+            "圭介さんが好きなんです。"
+          ],
+          "to": "love2"
+        },
+        {
+          "english": "Tell him that it's better not to have an umbrella.",
+          "answers": [
+            "傘はない方がいいです。",
+            "傘がない方がいいです。",
+            "傘はない方がいいと思うんです。"
+          ],
+          "to": "none"
+        },
+        {
+          "english": "Tell him that that's a good idea.",
+          "answers": [
+            "それがいいですね。",
+            "それはいいですね。",
+            "いいですね。"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "none",
+      "text": [
+        "「ない方がいい？　どうしてですか？」"
+      ],
+      "english": [
+        "“Better not to have one? Why?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's because you like him.",
+          "answers": [
+            "圭介さんが好きだからです。",
+            "圭介さんが好きなんです。"
+          ],
+          "to": "love2"
+        },
+        {
+          "english": "Tell him that it's nothing.",
+          "answers": [
+            "何でもないです。",
+            "何でもないんです。"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "love2",
+      "text": [
+        "「本当に？　私もです！」と圭介さん。",
+        "「傘は、いつもかばんの中にあるんです。でも、圭介さんがいるから、ここにいるんです」と私は言った。",
+        "「いつもですか？　じゃあ、私は傘を買うよりも、一緒にその傘に入る方がいいです」",
+        "今日から、これは私たちの傘だ。"
+      ],
+      "english": [
+        "“Really? I like you too!” says Keisuke.",
+        "“There's always an umbrella in my bag. But I'm here because you're here,” I said.",
+        "“Always? Then I'd rather get under that umbrella with you than buy one.”",
+        "From today, this is our umbrella."
+      ]
+    },
+    {
+      "id": "callL",
+      "text": [
+        "圭介さんは友達に電話して、話をした。",
+        "「私の家の前にも店があるんです。友達は、その店の中にいるって。だから、私はまだここにいます」",
+        "私たちは仕事の話をする。友達の話もする。でも、私の傘の話はしない。",
+        "「私は明日、傘を買うんです」と圭介さん。",
+        "傘があるなら、雨の日でも、圭介さんはもうここにいないだろう。"
+      ],
+      "english": [
+        "Keisuke phoned his friend, and they talked.",
+        "“There's a shop in front of my house too. My friend says he's inside it. So I'll stay here for now.”",
+        "We talk about work. We talk about friends too. But we don't talk about my umbrella.",
+        "“I'm going to buy an umbrella tomorrow,” says Keisuke.",
+        "If he has an umbrella, Keisuke won't be here any more, even on rainy days."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like him.",
+          "answers": [
+            "圭介さんが好きです。",
+            "圭介さんが好きなんです。"
+          ],
+          "to": "love2L"
+        },
+        {
+          "english": "Tell him that it's better not to have an umbrella.",
+          "answers": [
+            "傘はない方がいいです。",
+            "傘がない方がいいです。",
+            "傘はない方がいいと思うんです。"
+          ],
+          "to": "noneL"
+        },
+        {
+          "english": "Tell him that that's a good idea.",
+          "answers": [
+            "それがいいですね。",
+            "それはいいですね。",
+            "いいですね。"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "noneL",
+      "text": [
+        "「ない方がいい？　どうしてですか？」"
+      ],
+      "english": [
+        "“Better not to have one? Why?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's because you like him.",
+          "answers": [
+            "圭介さんが好きだからです。",
+            "圭介さんが好きなんです。"
+          ],
+          "to": "love2L"
+        },
+        {
+          "english": "Tell him that it's nothing.",
+          "answers": [
+            "何でもないです。",
+            "何でもないんです。"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "love2L",
+      "text": [
+        "「本当に？　私もです！」と圭介さん。",
+        "「傘は、いつもかばんの中にあるんです。でも、圭介さんがいるから、ここにいるんです」と私は言った。",
+        "「傘があるんですか？　『ない』と言ったのに！　じゃあ、私は傘を買うよりも、一緒にその傘に入る方がいいです」",
+        "今日から、これは私たちの傘だ。"
+      ],
+      "english": [
+        "“Really? I like you too!” says Keisuke.",
+        "“There's always an umbrella in my bag. But I'm here because you're here,” I said.",
+        "“You have an umbrella? But you said you didn't! Then I'd rather get under that umbrella with you than buy one.”",
+        "From today, this is our umbrella."
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "また雨の日になった。圭介さんはいない。新しい傘があるからだ。",
+        "私の傘はかばんの中だ。でも、私はまだ店の前にいる。",
+        "「圭介さんが好きです」と私は言った。",
+        "でも、ここにはもう誰もいない。"
+      ],
+      "english": [
+        "It's a rainy day again. Keisuke isn't here. It's because he has a new umbrella.",
+        "My umbrella is in my bag. But I'm still in front of the shop.",
+        "“I like you, Keisuke,” I said.",
+        "But there's nobody here any more."
+      ]
+    }
+  ]
+}

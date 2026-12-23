@@ -1,0 +1,428 @@
+{
+  "language": "fra",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "Vive le maire !",
+  "title_english": "Long Live the Mayor!",
+  "genre": "comedy",
+  "names": [
+    "Solange",
+    "Montbrun",
+    "Raoul",
+    "César",
+    "40"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "maire"
+      ],
+      "english": "mayor"
+    },
+    {
+      "forms": [
+        "vive"
+      ],
+      "english": "long live"
+    },
+    {
+      "forms": [
+        "coq"
+      ],
+      "english": "rooster"
+    },
+    {
+      "forms": [
+        "lumière"
+      ],
+      "english": "light"
+    },
+    {
+      "forms": [
+        "voit"
+      ],
+      "english": "can see (voir)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Je suis à Montbrun depuis une semaine. C'est tout petit : avec moi, on est 40. Il y a aussi un coq, et la nuit, il n'arrête pas de chanter.",
+        "Ce matin, il y a des gens dans la rue. Je regarde par la fenêtre : tout Montbrun est dehors, devant chez moi !",
+        "— Vive le maire ! dit tout le monde.",
+        "— Bonjour, monsieur le maire ! me dit une femme.",
+        "— Bonjour, madame. Mais je ne suis pas le maire.",
+        "— Si, depuis hier soir ! Tout le monde est d'accord. Je m'appelle Solange, et je travaille avec le maire. Donc, avec vous !"
+      ],
+      "english": [
+        "I've been in Montbrun for a week. It's tiny: with me, there are 40 of us. There's also a rooster, and at night, he won't stop crowing.",
+        "This morning, there are people in the street. I look out of the window: all of Montbrun is outside, in front of my house!",
+        "“Long live the mayor!” everybody says.",
+        "“Good morning, Mr. Mayor!” a woman says to me.",
+        "“Good morning, madam. But I'm not the mayor.”",
+        "“Yes, you are, since last night! Everybody agrees. My name is Solange, and I work with the mayor. So, with you!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask why it's you.",
+          "answers": [
+            "Pourquoi moi ?",
+            "Mais pourquoi moi ?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Say that you don't want to be mayor.",
+          "answers": [
+            "Je ne veux pas être maire.",
+            "Je ne veux pas être le maire."
+          ],
+          "to": "refuse"
+        },
+        {
+          "english": "Say all right, you're the mayor.",
+          "answers": [
+            "D'accord, je suis le maire.",
+            "D'accord, je suis maire."
+          ],
+          "to": "accept"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Parce que vous n'avez pas dit non, me dit Solange.",
+        "— Mais on ne m'a rien demandé !",
+        "— C'est vrai. Hier soir, j'ai demandé à tout le monde : « Qui veut être maire ? » Et tout le monde a dit non. Mais vous, vous étiez chez vous. Donc, vous n'avez pas dit non !"
+      ],
+      "english": [
+        "“Because you didn't say no,” Solange tells me.",
+        "“But nobody asked me anything!”",
+        "“That's true. Last night, I asked everybody, ‘Who wants to be mayor?’ And everybody said no. But you were at home. So you didn't say no!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you don't want to be mayor.",
+          "answers": [
+            "Je ne veux pas être maire.",
+            "Je ne veux pas être le maire."
+          ],
+          "to": "refuse"
+        },
+        {
+          "english": "Say all right, you're the mayor.",
+          "answers": [
+            "D'accord, je suis le maire.",
+            "D'accord, je suis maire."
+          ],
+          "to": "accept"
+        }
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "— Personne ne veut être maire, me dit Solange. C'est à cause de mon coq. La nuit, il n'arrête pas de chanter. Moi, je l'aime, ce coq. Mais il y a des gens qui ont envie de le manger ! Et c'est au maire de dire si le coq reste ou s'il s'en va.",
+        "— Je suis désolé, mais c'est non.",
+        "— Bon. Alors, il me faut un autre maire, et tout de suite. Vous voulez qui ?"
+      ],
+      "english": [
+        "“Nobody wants to be mayor,” Solange tells me. “It's because of my rooster. At night, he won't stop crowing. I love that rooster. But there are people who want to eat him! And it's up to the mayor to say whether the rooster stays or goes.”",
+        "“I'm sorry, but it's no.”",
+        "“Fine. Then I need another mayor, and right now. Who do you want?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want Solange.",
+          "answers": [
+            "Je veux Solange.",
+            "Moi, je veux Solange."
+          ],
+          "to": "end_solange"
+        },
+        {
+          "english": "Say that the rooster can be mayor.",
+          "answers": [
+            "Le coq peut être maire.",
+            "Le coq peut être le maire."
+          ],
+          "to": "end_rooster"
+        },
+        {
+          "english": "Say all right, you're the mayor.",
+          "answers": [
+            "D'accord, je suis le maire.",
+            "D'accord, je suis maire."
+          ],
+          "to": "accept"
+        }
+      ]
+    },
+    {
+      "id": "accept",
+      "text": [
+        "Tout le monde est très content, et on fait la fête toute la journée.",
+        "Mais la nuit, comme toujours, le coq n'arrête pas de chanter, et je ne peux pas dormir.",
+        "Le jour d'après, Solange arrive chez moi avec un homme très fatigué. Il s'appelle Raoul.",
+        "— Monsieur le maire, me dit-il, vous avez entendu le coq ? Il fait ça toute la nuit ! Chez moi, le bébé ne peut pas dormir, et moi non plus. Ce coq doit partir !",
+        "— Mon coq reste ici ! dit Solange. Il s'appelle César, et il est né à Montbrun, lui. Toi, Raoul, tu viens de la ville !",
+        "Et c'est au maire de dire ce qu'on va faire."
+      ],
+      "english": [
+        "Everybody is very happy, and we party all day.",
+        "But at night, as always, the rooster won't stop crowing, and I can't sleep.",
+        "The next day, Solange arrives at my house with a very tired man. His name is Raoul.",
+        "“Mr. Mayor,” he says to me, “did you hear the rooster? He does that all night! At my house, the baby can't sleep, and neither can I. That rooster has to go!”",
+        "“My rooster is staying here!” says Solange. “His name is César, and he was born in Montbrun. You come from the city, Raoul!”",
+        "And it's up to the mayor to say what we're going to do."
+      ],
+      "choices": [
+        {
+          "english": "Say that the rooster has to leave.",
+          "answers": [
+            "Il doit partir.",
+            "Le coq, il doit partir."
+          ],
+          "to": "out"
+        },
+        {
+          "english": "Say that the rooster can stay.",
+          "answers": [
+            "Le coq peut rester.",
+            "César peut rester."
+          ],
+          "to": "stays"
+        },
+        {
+          "english": "Ask Solange why he does that at night.",
+          "answers": [
+            "Pourquoi il fait ça la nuit ?",
+            "Pourquoi la nuit ?"
+          ],
+          "to": "light"
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "text": [
+        "— C'est à cause de la lumière, me dit Solange. Un coq aime chanter quand la nuit est finie. Mais dans la rue, devant chez moi, il y a de la lumière toute la nuit. Alors, César ne sait pas que c'est la nuit ! Je l'ai dit au maire d'avant, mais il n'a rien fait.",
+        "— De la lumière toute la nuit ? Mais pour qui ?",
+        "— Pour moi, dit Raoul. Je travaille loin d'ici, et je dois rentrer la nuit. Sans lumière, on ne voit rien dans la rue. Le maire d'avant a mis ça là pour moi.",
+        "— Alors, dis-je à Raoul, si le bébé ne peut pas dormir, c'est à cause de vous !",
+        "— Mais non ! C'est à cause de ce coq !"
+      ],
+      "english": [
+        "“It's because of the light,” Solange tells me. “A rooster likes to crow when the night is over. But in the street, in front of my house, there's light all night. So César doesn't know it's night! I told the last mayor, but he didn't do anything.”",
+        "“Light all night? But who for?”",
+        "“For me,” says Raoul. “I work far from here, and I have to come home at night. Without light, you can't see anything in the street. The last mayor put that there for me.”",
+        "“So,” I say to Raoul, “if the baby can't sleep, it's because of you!”",
+        "“No it isn't! It's because of that rooster!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you don't want light at night any more.",
+          "answers": [
+            "Je ne veux plus de lumière la nuit."
+          ],
+          "to": "end_dark"
+        },
+        {
+          "english": "Say that the rooster has to leave.",
+          "answers": [
+            "Il doit partir.",
+            "Le coq, il doit partir."
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "stays",
+      "text": [
+        "— Merci, monsieur le maire ! dit Solange. Et elle s'en va vite.",
+        "Mais Raoul ne veut pas partir.",
+        "— Vous avez entendu le coq, me dit-il, mais vous n'avez pas entendu le bébé ! Ce soir, venez dormir chez moi, avec ma femme et le bébé. Après ça, vous allez comprendre."
+      ],
+      "english": [
+        "“Thank you, Mr. Mayor!” says Solange. And she quickly leaves.",
+        "But Raoul doesn't want to leave.",
+        "“You've heard the rooster,” he tells me, “but you haven't heard the baby! Tonight, come and sleep at my house, with my wife and the baby. After that, you'll understand.”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you're going to sleep at his house.",
+          "answers": [
+            "D'accord, je vais dormir chez vous.",
+            "Je vais dormir chez vous."
+          ],
+          "to": "night"
+        },
+        {
+          "english": "Say no, you're the mayor, and the rooster can stay.",
+          "answers": [
+            "Non, je suis le maire, et le coq peut rester.",
+            "Je suis le maire, et le coq peut rester."
+          ],
+          "to": "end_sing"
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "text": [
+        "C'est vraiment difficile de dormir chez Raoul. César n'arrête pas de chanter, et le bébé n'arrête pas de pleurer.",
+        "Je regarde par la fenêtre. C'est la nuit, mais il y a de la lumière dans la rue, juste devant chez Solange.",
+        "— Pourquoi est-ce qu'il y a de la lumière ?",
+        "— C'est pour moi, me dit Raoul. Je travaille loin d'ici, et je dois rentrer la nuit. Sans lumière, on ne voit rien dans la rue. Le maire d'avant a mis ça là pour moi.",
+        "— Mais c'est à cause de ça que César n'arrête pas de chanter ! Avec la lumière, il ne sait pas que c'est la nuit !"
+      ],
+      "english": [
+        "It's really hard to sleep at Raoul's. César won't stop crowing, and the baby won't stop crying.",
+        "I look out of the window. It's night, but there's light in the street, right in front of Solange's house.",
+        "“Why is there light?”",
+        "“It's for me,” Raoul tells me. “I work far from here, and I have to come home at night. Without light, you can't see anything in the street. The last mayor put that there for me.”",
+        "“But that's why César won't stop crowing! With the light, he doesn't know it's night!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you don't want light at night any more.",
+          "answers": [
+            "Je ne veux plus de lumière la nuit."
+          ],
+          "to": "end_dark"
+        },
+        {
+          "english": "Say that the rooster has to leave.",
+          "answers": [
+            "Il doit partir.",
+            "Le coq, il doit partir."
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "Raoul est très content, et il le dit à tout le monde. Le jour d'après, Solange arrive chez moi avec César.",
+        "— Alors, mon coq doit partir ? me dit-elle. Mais c'est à vous de le lui dire !",
+        "César me regarde. Il est petit, il est rouge, et il est très beau."
+      ],
+      "english": [
+        "Raoul is very pleased, and he tells everybody. The next day, Solange arrives at my house with César.",
+        "“So my rooster has to leave?” she says to me. “But you're the one who has to tell him!”",
+        "César looks at me. He's small, he's red, and he's very handsome."
+      ],
+      "choices": [
+        {
+          "english": "Tell César that he has to leave.",
+          "answers": [
+            "Tu dois partir.",
+            "César, tu dois partir."
+          ],
+          "to": "end_gone"
+        },
+        {
+          "english": "Tell Solange that he can stay.",
+          "answers": [
+            "Il peut rester.",
+            "César peut rester."
+          ],
+          "to": "end_sing"
+        }
+      ]
+    },
+    {
+      "id": "end_gone",
+      "text": [
+        "Solange a donné César à un ami, très loin d'ici.",
+        "La nuit, tout Montbrun peut enfin dormir. Mais le jour d'après, tout Montbrun est en retard : les enfants à l'école, les gens au travail, et moi aussi.",
+        "Raoul arrive chez moi.",
+        "— Mon chef est en colère, me dit-il. Avec César, on ne peut pas dormir, mais on n'est jamais en retard ! Monsieur le maire, il faut aller chercher ce coq !"
+      ],
+      "english": [
+        "Solange gave César to a friend, very far from here.",
+        "At night, all of Montbrun can sleep at last. But the next day, all of Montbrun is late: the children for school, people for work, and me too.",
+        "Raoul arrives at my house.",
+        "“My boss is angry,” he tells me. “With César, you can't sleep, but you're never late! Mr. Mayor, we have to go and get that rooster!”"
+      ]
+    },
+    {
+      "id": "end_sing",
+      "text": [
+        "César reste donc à Montbrun.",
+        "La nuit d'après, il est encore en train de chanter. Mais il n'est pas tout seul. Je regarde par la fenêtre : devant chez moi, il y a Raoul, sa femme, le bébé et tous leurs amis. Ils sont en train de chanter, eux aussi, et ce n'est pas beau du tout.",
+        "— Vous allez rester là longtemps ?",
+        "— Le coq reste, me dit Raoul. Alors, nous aussi, on reste !"
+      ],
+      "english": [
+        "So César stays in Montbrun.",
+        "The next night, he's crowing again. But he isn't alone. I look out of the window: in front of my house, there's Raoul, his wife, the baby and all their friends. They're singing too, and it isn't beautiful at all.",
+        "“Are you going to stay there long?”",
+        "“The rooster's staying,” Raoul tells me. “So we're staying too!”"
+      ]
+    },
+    {
+      "id": "end_dark",
+      "text": [
+        "La nuit d'après, il n'y a plus de lumière dans la rue. Enfin, je peux dormir !",
+        "Mais plus tard, quelqu'un m'appelle dehors. C'est Raoul. Il est tombé devant chez moi.",
+        "— Je n'ai rien vu, monsieur le maire !",
+        "— Je suis désolé, Raoul. Demain, je vais vous donner une petite lumière, juste pour vous.",
+        "— Attendez, me dit-il. Écoutez !",
+        "J'écoute. Rien. César ne dit rien, et le bébé non plus.",
+        "— C'est beau, me dit Raoul."
+      ],
+      "english": [
+        "The next night, there's no more light in the street. At last, I can sleep!",
+        "But later, somebody calls out to me from outside. It's Raoul. He fell down in front of my house.",
+        "“I didn't see a thing, Mr. Mayor!”",
+        "“I'm sorry, Raoul. Tomorrow, I'll give you a little light, just for you.”",
+        "“Wait,” he says to me. “Listen!”",
+        "I listen. Nothing. César isn't saying anything, and neither is the baby.",
+        "“It's beautiful,” Raoul tells me."
+      ]
+    },
+    {
+      "id": "end_solange",
+      "text": [
+        "— Vive Solange ! dit tout le monde.",
+        "— Moi ? dit-elle. Mais c'est mon coq !",
+        "— Alors, il reste ou il s'en va ? dit un homme.",
+        "— Il reste !",
+        "Tout de suite, il y a des gens en colère. Solange me regarde.",
+        "— Le maire a besoin de quelqu'un pour leur parler, me dit-elle. Et le maire a décidé que ce serait vous."
+      ],
+      "english": [
+        "“Long live Solange!” everybody says.",
+        "“Me?” she says. “But he's my rooster!”",
+        "“So, does he stay or does he go?” says a man.",
+        "“He stays!”",
+        "Right away, there are angry people. Solange looks at me.",
+        "“The mayor needs somebody to talk to them,” she tells me. “And the mayor has decided that it's going to be you.”"
+      ]
+    },
+    {
+      "id": "end_rooster",
+      "text": [
+        "— Mon coq ? me dit Solange.",
+        "— Pourquoi pas ? Tout le monde le connaît, et il aime beaucoup parler.",
+        "— Et il n'a pas dit non ! dit une femme. Vive le maire !",
+        "Tout Montbrun est d'accord. Une minute après, Solange arrive avec son coq, et on fait la fête.",
+        "Mais un homme très fatigué arrive devant le coq.",
+        "— Monsieur le maire, lui dit-il, chez moi, le bébé ne peut pas dormir, à cause de vous. Il faut qu'on parle."
+      ],
+      "english": [
+        "“My rooster?” Solange says to me.",
+        "“Why not? Everybody knows him, and he really likes talking.”",
+        "“And he didn't say no!” says a woman. “Long live the mayor!”",
+        "All of Montbrun agrees. A minute later, Solange arrives with her rooster, and we party.",
+        "But a very tired man comes up to the rooster.",
+        "“Mr. Mayor,” he says to him, “at my house, the baby can't sleep, because of you. We need to talk.”"
+      ]
+    }
+  ]
+}

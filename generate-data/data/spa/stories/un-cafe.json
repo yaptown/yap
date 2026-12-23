@@ -1,0 +1,449 @@
+{
+  "language": "spa",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "¿Un café?",
+  "title_english": "Coffee?",
+  "genre": "black comedy",
+  "names": [
+    "Amalia",
+    "Ramón",
+    "Robles"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "tía"
+      ],
+      "english": "aunt"
+    },
+    {
+      "forms": [
+        "vender"
+      ],
+      "english": "to sell"
+    },
+    {
+      "forms": [
+        "mar"
+      ],
+      "english": "sea"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Mi tía Amalia murió hace una semana y me dejó su casa. Sólo la vi dos veces en mi vida. Yo perdí mi trabajo y no tengo dinero, así que quiero vender la casa.",
+        "Hoy voy a ver la casa. En la cocina hay un hombre muy viejo.",
+        "—¿Quién es usted? —le digo—. Esta es la casa de mi tía Amalia.",
+        "—Soy Ramón. Amalia era mi mujer. Hace muchos años me dijo: «Ya no te quiero. Vete de mi casa».",
+        "—¿Y qué hizo usted?",
+        "—Nada. Me gusta esta casa. ¿Quieres un café?"
+      ],
+      "english": [
+        "My aunt Amalia died a week ago and left me her house. I only saw her twice in my life. I lost my job and I don't have any money, so I want to sell the house.",
+        "Today I go to see the house. In the kitchen there's a very old man.",
+        "“Who are you?” I say to him. “This is my aunt Amalia's house.”",
+        "“I'm Ramón. Amalia was my wife. Many years ago she told me, ‘I don't love you anymore. Get out of my house.’”",
+        "“And what did you do?”",
+        "“Nothing. I like this house. Do you want a coffee?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that this is your house now.",
+          "answers": [
+            "Ahora esta es mi casa.",
+            "Esta es mi casa ahora."
+          ],
+          "to": "carta"
+        },
+        {
+          "english": "Say yes to the coffee.",
+          "answers": [
+            "Sí, gracias.",
+            "Sí, por favor."
+          ],
+          "to": "cafe"
+        }
+      ]
+    },
+    {
+      "id": "carta",
+      "text": [
+        "—Lo sé —dice Ramón—. Tengo una carta de Amalia para ti.",
+        "La carta dice: «La casa es para ti. Pero Ramón puede vivir ahí toda la vida. Lo siento mucho. Le dije que se fuera, y todavía está ahí. Pero no tiene otra casa, y su café es muy bueno».",
+        "—Pero yo quiero vender la casa —le digo—. ¡Y nadie va a comprar una casa con un hombre en la cocina!",
+        "—No va a ser mucho tiempo —dice Ramón—. Estoy muy enfermo. Me voy a morir pronto."
+      ],
+      "english": [
+        "“I know,” says Ramón. “I have a letter from Amalia for you.”",
+        "The letter says: “The house is for you. But Ramón can live there all his life. I'm very sorry. I told him to leave, and he's still there. But he doesn't have another house, and his coffee is very good.”",
+        "“But I want to sell the house,” I tell him. “And nobody is going to buy a house with a man in the kitchen!”",
+        "“It won't be for long,” says Ramón. “I'm very ill. I'm going to die soon.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to talk to his doctor.",
+          "answers": [
+            "Quiero hablar con su doctor.",
+            "Voy a hablar con el doctor."
+          ],
+          "to": "doctor"
+        },
+        {
+          "english": "Ask Ramón why he doesn't leave.",
+          "answers": [
+            "¿Por qué no se va?",
+            "¿Por qué no se va de aquí?"
+          ],
+          "to": "quedarse"
+        }
+      ]
+    },
+    {
+      "id": "cafe",
+      "text": [
+        "El café está muy bueno. Después, Ramón me trae una carta de mi tía.",
+        "La carta dice: «La casa es para ti. Pero Ramón puede vivir ahí toda la vida. Lo siento mucho. Le dije que se fuera, y todavía está ahí. Pero no tiene otra casa, y su café es muy bueno».",
+        "—Pero yo quiero vender la casa —le digo—. ¡Y nadie va a comprar una casa con un hombre en la cocina!",
+        "—No va a ser mucho tiempo —dice Ramón—. Estoy muy enfermo. Me voy a morir pronto."
+      ],
+      "english": [
+        "The coffee is very good. Then Ramón brings me a letter from my aunt.",
+        "The letter says: “The house is for you. But Ramón can live there all his life. I'm very sorry. I told him to leave, and he's still there. But he doesn't have another house, and his coffee is very good.”",
+        "“But I want to sell the house,” I tell him. “And nobody is going to buy a house with a man in the kitchen!”",
+        "“It won't be for long,” says Ramón. “I'm very ill. I'm going to die soon.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to talk to his doctor.",
+          "answers": [
+            "Quiero hablar con su doctor.",
+            "Voy a hablar con el doctor."
+          ],
+          "to": "doctor"
+        },
+        {
+          "english": "Ask Ramón why he doesn't leave.",
+          "answers": [
+            "¿Por qué no se va?",
+            "¿Por qué no se va de aquí?"
+          ],
+          "to": "quedarse"
+        }
+      ]
+    },
+    {
+      "id": "doctor",
+      "text": [
+        "Esa tarde voy al hospital a hablar con su doctor.",
+        "—¿Ramón? —dice el doctor—. Ramón está muy bien. Sale a correr todos los días. Va a vivir diez años más.",
+        "¡Diez años! Yo necesito el dinero ahora. Voy a la casa y le digo a Ramón:",
+        "—¡Usted no está enfermo!",
+        "—No —me dice—. Pero siempre lo digo, porque entonces la gente me trae comida."
+      ],
+      "english": [
+        "That afternoon I go to the hospital to talk to his doctor.",
+        "“Ramón?” says the doctor. “Ramón is very well. He goes out running every day. He's going to live ten more years.”",
+        "Ten years! I need the money now. I go to the house and tell Ramón:",
+        "“You're not ill!”",
+        "“No,” he tells me. “But I always say it, because then people bring me food.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to sell the house anyway.",
+          "answers": [
+            "Voy a vender la casa.",
+            "Yo voy a vender la casa."
+          ],
+          "to": "robles"
+        },
+        {
+          "english": "Say that you're going to live here too.",
+          "answers": [
+            "Voy a vivir aquí también.",
+            "Yo también voy a vivir aquí."
+          ],
+          "to": "vivir"
+        }
+      ]
+    },
+    {
+      "id": "quedarse",
+      "text": [
+        "—Porque aquí tengo todo lo que necesito —dice Ramón—. Y no tengo familia.",
+        "—Pero mi tía ya no lo quería.",
+        "—No, pero todavía quería mi café.",
+        "—¿Y es verdad que está muy enfermo?",
+        "—No. Lo digo porque entonces la gente me trae comida. Me gusta mucho correr, y el doctor dice que voy a vivir diez años más.",
+        "¡Diez años! Yo necesito el dinero ahora."
+      ],
+      "english": [
+        "“Because I have everything I need here,” says Ramón. “And I don't have any family.”",
+        "“But my aunt didn't love you anymore.”",
+        "“No, but she still wanted my coffee.”",
+        "“And is it true that you're very ill?”",
+        "“No. I say it because then people bring me food. I really like running, and the doctor says I'm going to live ten more years.”",
+        "Ten years! I need the money now."
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to sell the house anyway.",
+          "answers": [
+            "Voy a vender la casa.",
+            "Yo voy a vender la casa."
+          ],
+          "to": "robles"
+        },
+        {
+          "english": "Say that you're going to live here too.",
+          "answers": [
+            "Voy a vivir aquí también.",
+            "Yo también voy a vivir aquí."
+          ],
+          "to": "vivir"
+        }
+      ]
+    },
+    {
+      "id": "robles",
+      "text": [
+        "El lunes, la señora Robles viene a ver la casa. Tiene mucho dinero.",
+        "—¡Me encanta! —dice—. La quiero comprar.",
+        "Entonces entra en la cocina y ve a Ramón.",
+        "—¿Y quién es este señor? —me dice la señora Robles."
+      ],
+      "english": [
+        "On Monday, Mrs. Robles comes to see the house. She has a lot of money.",
+        "“I love it!” she says. “I want to buy it.”",
+        "Then she goes into the kitchen and sees Ramón.",
+        "“And who is this gentleman?” Mrs. Robles says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that he lives here.",
+          "answers": [
+            "Es Ramón. Vive aquí.",
+            "Él vive aquí."
+          ],
+          "to": "verdad"
+        },
+        {
+          "english": "Tell her that he's leaving tomorrow.",
+          "answers": [
+            "Se va mañana.",
+            "Él se va mañana."
+          ],
+          "to": "mentira"
+        }
+      ]
+    },
+    {
+      "id": "verdad",
+      "text": [
+        "—Es Ramón —le digo—. Puede vivir aquí toda la vida.",
+        "La señora Robles mira a Ramón.",
+        "—¿Está usted enfermo? —le dice.",
+        "—No —dice Ramón—. Estoy muy bien. ¿Quiere un café?",
+        "Ella toma el café y piensa un minuto.",
+        "—Es una casa con un viejo dentro —me dice—. Le puedo dar la mitad del dinero."
+      ],
+      "english": [
+        "“He's Ramón,” I tell her. “He can live here all his life.”",
+        "Mrs. Robles looks at Ramón.",
+        "“Are you ill?” she says to him.",
+        "“No,” says Ramón. “I'm very well. Would you like a coffee?”",
+        "She drinks the coffee and thinks for a minute.",
+        "“It's a house with an old man in it,” she tells me. “I can give you half the money.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that that's fine.",
+          "answers": [
+            "Está bien.",
+            "De acuerdo, está bien."
+          ],
+          "to": "fin_mitad"
+        },
+        {
+          "english": "Say no, you're going to live here with Ramón.",
+          "answers": [
+            "No, voy a vivir aquí con Ramón.",
+            "No. Voy a vivir aquí con él."
+          ],
+          "to": "fin_familia"
+        }
+      ]
+    },
+    {
+      "id": "mentira",
+      "text": [
+        "—Muy bien —dice ella—. Voy a volver mañana con el dinero.",
+        "La señora Robles se va. Ramón me mira.",
+        "—Yo no me voy mañana —dice.",
+        "—Por favor, Ramón. Necesito el dinero.",
+        "—Y yo necesito una casa."
+      ],
+      "english": [
+        "“Very good,” she says. “I'm going to come back tomorrow with the money.”",
+        "Mrs. Robles leaves. Ramón looks at me.",
+        "“I'm not leaving tomorrow,” he says.",
+        "“Please, Ramón. I need the money.”",
+        "“And I need a house.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to give him a lot of money.",
+          "answers": [
+            "Le voy a dar mucho dinero.",
+            "Le voy a dar mucho dinero si se va."
+          ],
+          "to": "fin_mar"
+        },
+        {
+          "english": "Tell him that he can't come out of the bedroom tomorrow.",
+          "answers": [
+            "Mañana no puede salir de la habitación.",
+            "No puede salir de la habitación mañana."
+          ],
+          "to": "fin_habitacion"
+        }
+      ]
+    },
+    {
+      "id": "vivir",
+      "text": [
+        "—¿Aquí? ¿Conmigo? —dice Ramón.",
+        "—Sí. No tengo trabajo, y no tengo dinero para otra casa.",
+        "Vivir con Ramón no es fácil. Empieza a cantar a las seis de la mañana, y su ropa está por toda la casa.",
+        "Pero también hace la cena todos los días, y le gusta escuchar mis problemas.",
+        "Un mes después, me dice:",
+        "—¿Todavía quieres vender la casa?"
+      ],
+      "english": [
+        "“Here? With me?” says Ramón.",
+        "“Yes. I don't have a job, and I don't have money for another house.”",
+        "Living with Ramón isn't easy. He starts singing at six in the morning, and his clothes are all over the house.",
+        "But he also makes dinner every day, and he likes listening to my problems.",
+        "A month later, he says to me:",
+        "“Do you still want to sell the house?”"
+      ],
+      "choices": [
+        {
+          "english": "Say no, you like living with him.",
+          "answers": [
+            "No, me gusta vivir con usted.",
+            "No. Me gusta vivir aquí con usted."
+          ],
+          "to": "fin_familia"
+        },
+        {
+          "english": "Say yes, but that you can wait.",
+          "answers": [
+            "Sí, pero puedo esperar.",
+            "Sí, pero voy a esperar."
+          ],
+          "to": "fin_esperar"
+        }
+      ]
+    },
+    {
+      "id": "fin_mitad",
+      "text": [
+        "Ahora la casa es de la señora Robles, con Ramón dentro. Yo tengo la mitad del dinero, y estoy feliz.",
+        "Un año después, voy a ver a Ramón. La señora Robles abre la puerta.",
+        "—¿Cómo está Ramón? —le digo.",
+        "—Muy bien. Ahora es mi marido.",
+        "—¡Pero usted no quería a un viejo en la casa!",
+        "—Sí, pero su café es muy bueno."
+      ],
+      "english": [
+        "Now the house belongs to Mrs. Robles, with Ramón inside. I have half the money, and I'm happy.",
+        "A year later, I go to see Ramón. Mrs. Robles opens the door.",
+        "“How is Ramón?” I say to her.",
+        "“Very well. He's my husband now.”",
+        "“But you didn't want an old man in the house!”",
+        "“Yes, but his coffee is very good.”"
+      ]
+    },
+    {
+      "id": "fin_familia",
+      "text": [
+        "Así que no voy a vender la casa. Ahora es mi casa y la de Ramón. Un mes después ya tengo trabajo cerca de aquí.",
+        "Todos los días, Ramón hace café para los dos. Él me habla de mi tía Amalia, y yo le digo cómo va el trabajo.",
+        "—Tu tía no me quería aquí —me dice un día—. ¿Y tú?",
+        "—Yo sí —le digo—. Me gusta mucho su café.",
+        "Ramón ya tiene familia, y yo también."
+      ],
+      "english": [
+        "So I'm not going to sell the house. Now it's my house and Ramón's. A month later I have a job near here.",
+        "Every day, Ramón makes coffee for the two of us. He talks to me about my aunt Amalia, and I tell him how work is going.",
+        "“Your aunt didn't want me here,” he tells me one day. “And you?”",
+        "“I do,” I tell him. “I really like your coffee.”",
+        "Ramón has a family now, and so do I."
+      ]
+    },
+    {
+      "id": "fin_mar",
+      "text": [
+        "—¿Mucho dinero? —dice Ramón—. Entonces puedo comprar una casa pequeña cerca del mar.",
+        "La señora Robles vuelve con el dinero, y la mitad es para Ramón. Él se va muy feliz.",
+        "Un mes después, voy a ver a Ramón. En la cocina de su casa hay una mujer muy vieja.",
+        "—¿Quién es? —le digo a Ramón.",
+        "—Vive aquí —me dice—. Compré la casa, y ella no se quiere ir."
+      ],
+      "english": [
+        "“A lot of money?” says Ramón. “Then I can buy a small house near the sea.”",
+        "Mrs. Robles comes back with the money, and half of it is for Ramón. He leaves very happy.",
+        "A month later, I go to see Ramón. In the kitchen of his house there's a very old woman.",
+        "“Who is she?” I say to Ramón.",
+        "“She lives here,” he tells me. “I bought the house, and she doesn't want to leave.”"
+      ]
+    },
+    {
+      "id": "fin_habitacion",
+      "text": [
+        "—Está bien —dice Ramón—. Pero después voy a salir.",
+        "Por la mañana, la señora Robles vuelve con el dinero, y yo tengo la llave para ella. Todo va muy bien. Entonces Ramón sale de la habitación.",
+        "—Buenos días —dice—. ¿Quién quiere café?",
+        "—¡Usted me dijo que se iba hoy! —me dice la señora Robles.",
+        "—No me voy —dice Ramón—. Vivo aquí.",
+        "La señora Robles se va con su dinero, y le dice a todo el mundo que yo no digo la verdad. Ahora nadie quiere comprar la casa.",
+        "Ramón me trae un café. Todavía no tengo dinero, y todavía tengo a Ramón."
+      ],
+      "english": [
+        "“All right,” says Ramón. “But afterwards I'm going to come out.”",
+        "In the morning, Mrs. Robles comes back with the money, and I have the key for her. Everything is going very well. Then Ramón comes out of the bedroom.",
+        "“Good morning,” he says. “Who wants coffee?”",
+        "“You told me that he was leaving today!” Mrs. Robles says to me.",
+        "“I'm not leaving,” says Ramón. “I live here.”",
+        "Mrs. Robles leaves with her money, and she tells everybody that I don't tell the truth. Now nobody wants to buy the house.",
+        "Ramón brings me a coffee. I still don't have any money, and I still have Ramón."
+      ]
+    },
+    {
+      "id": "fin_esperar",
+      "text": [
+        "—Cuando yo esté muerto, ¿vas a vender la casa? —dice Ramón.",
+        "—Sí.",
+        "—Muy bien. ¿Un café?",
+        "Espero un año, y después otro. Ramón sale a correr todos los días.",
+        "Diez años después, Ramón está muy bien. Yo no. No me gusta correr, y ahora me duele todo y no puedo subir la escalera. Voy al hospital a ver al doctor.",
+        "—Está usted muy mal —me dice el doctor—. ¿Por qué no sale a correr? Ramón lo hace, y va a vivir diez años más.",
+        "En casa, Ramón me trae un café.",
+        "—Si yo vivo más que tú —me dice—, ¿la casa es para mí?"
+      ],
+      "english": [
+        "“When I'm dead, are you going to sell the house?” says Ramón.",
+        "“Yes.”",
+        "“Very well. Coffee?”",
+        "I wait a year, and then another. Ramón goes out running every day.",
+        "Ten years later, Ramón is very well. I'm not. I don't like running, and now everything hurts and I can't climb the stairs. I go to the hospital to see the doctor.",
+        "“You're in very bad shape,” the doctor tells me. “Why don't you go out running? Ramón does it, and he's going to live ten more years.”",
+        "At home, Ramón brings me a coffee.",
+        "“If I live longer than you,” he says to me, “is the house for me?”"
+      ]
+    }
+  ]
+}

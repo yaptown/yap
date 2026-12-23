@@ -1,0 +1,271 @@
+{
+  "language": "hin",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "बिल्ली यहाँ है",
+  "title_english": "The cat is here",
+  "genre": "everyday",
+  "names": [
+    "रानी"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "बिल्ली"
+      ],
+      "english": "cat"
+    },
+    {
+      "forms": [
+        "बिस्तर"
+      ],
+      "english": "bed"
+    },
+    {
+      "forms": [
+        "सोना",
+        "सो जाओ",
+        "सो रही"
+      ],
+      "english": "to sleep (सो जाओ: go to sleep; सो रही है: she is sleeping)"
+    },
+    {
+      "forms": [
+        "दूध"
+      ],
+      "english": "milk"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "मुझे सोना है। लेकिन मेरे बिस्तर में एक बिल्ली है।",
+        "यह रानी है, मेरी बिल्ली।",
+        "रानी का भी एक बिस्तर है, और वहाँ दूध भी है। लेकिन रानी वहाँ नहीं है।"
+      ],
+      "english": [
+        "I need to sleep. But there's a cat in my bed.",
+        "This is Rani, my cat.",
+        "Rani has a bed too, and there's milk there as well. But Rani isn't there."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you need to sleep.",
+          "answers": [
+            "मुझे सोना है।",
+            "रानी, मुझे सोना है।"
+          ],
+          "to": "sleep"
+        },
+        {
+          "english": "Tell her to go to sleep over there.",
+          "answers": [
+            "वहाँ सो जाओ।",
+            "रानी, वहाँ सो जाओ।",
+            "तुम वहाँ सो जाओ।"
+          ],
+          "to": "there"
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "text": [
+        "“मुझे सोना है, रानी!”",
+        "लेकिन रानी को भी सोना है। और उसे यहाँ सोना है, मेरे बिस्तर में।"
+      ],
+      "english": [
+        "“I need to sleep, Rani!”",
+        "But Rani needs to sleep too. And she wants to sleep here, in my bed."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that there's milk over there.",
+          "answers": [
+            "वहाँ दूध है।",
+            "रानी, वहाँ दूध है।"
+          ],
+          "to": "milk"
+        },
+        {
+          "english": "Say that then this is Rani's bed.",
+          "answers": [
+            "तो यह रानी का बिस्तर है।",
+            "तो यह बिस्तर रानी का है।"
+          ],
+          "to": "hers"
+        }
+      ]
+    },
+    {
+      "id": "there",
+      "text": [
+        "“वहाँ सो जाओ, रानी। वहाँ भी एक बिस्तर है!”",
+        "लेकिन रानी को वहाँ नहीं सोना है। उसे यहाँ सोना है, मेरे बिस्तर में।"
+      ],
+      "english": [
+        "“Go to sleep over there, Rani. There's a bed there too!”",
+        "But Rani doesn't want to sleep there. She wants to sleep here, in my bed."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that there's milk over there.",
+          "answers": [
+            "वहाँ दूध है।",
+            "रानी, वहाँ दूध है।"
+          ],
+          "to": "milk"
+        },
+        {
+          "english": "Say that then this is Rani's bed.",
+          "answers": [
+            "तो यह रानी का बिस्तर है।",
+            "तो यह बिस्तर रानी का है।"
+          ],
+          "to": "hers"
+        }
+      ]
+    },
+    {
+      "id": "milk",
+      "text": [
+        "“रानी, वहाँ दूध है!”",
+        "रानी को पता है कि दूध क्या है! अब वह यहाँ नहीं है, वहाँ है।",
+        "और मेरे बिस्तर में कोई नहीं है।"
+      ],
+      "english": [
+        "“Rani, there's milk over there!”",
+        "Rani knows what milk is! Now she isn't here, she's over there.",
+        "And there's nobody in my bed."
+      ],
+      "choices": [
+        {
+          "english": "Say that now you need to sleep.",
+          "answers": [
+            "अब मुझे सोना है।"
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Tell her that there's more milk.",
+          "answers": [
+            "और भी दूध है।",
+            "वहाँ और भी दूध है।",
+            "रानी, और भी दूध है।"
+          ],
+          "to": "more"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "अब मैं बिस्तर में हूँ।",
+        "लेकिन अब वहाँ दूध नहीं है। और रानी… अरे! रानी भी बिस्तर में है!"
+      ],
+      "english": [
+        "Now I'm in bed.",
+        "But now there's no milk left over there. And Rani… Hey! Rani is in the bed too!"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to go to sleep here too.",
+          "answers": [
+            "तुम भी यहाँ सो जाओ।",
+            "रानी, तुम भी यहाँ सो जाओ।"
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Say that then this is Rani's bed.",
+          "answers": [
+            "तो यह रानी का बिस्तर है।",
+            "तो यह बिस्तर रानी का है।"
+          ],
+          "to": "hers"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "और दूध, और दूध, और दूध…",
+        "अब दूध नहीं है। और रानी वहाँ सो रही है!",
+        "मेरे बिस्तर में अब बस मैं हूँ। अब यह बिस्तर मेरा है!"
+      ],
+      "english": [
+        "More milk, more milk, more milk…",
+        "Now there's no milk left. And Rani is sleeping over there!",
+        "Now it's only me in my bed. Now this bed is mine!"
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "रानी सो रही है। वह यहाँ है, और मैं भी यहाँ हूँ।",
+        "यह बिस्तर मेरा भी है, और रानी का भी।",
+        "अब मुझे भी सोना है।"
+      ],
+      "english": [
+        "Rani is sleeping. She's here, and I'm here too.",
+        "This bed is mine, and it's Rani's too.",
+        "Now I need to sleep too."
+      ]
+    },
+    {
+      "id": "hers",
+      "text": [
+        "अब मेरा बिस्तर रानी का है। तो रानी का बिस्तर मेरा है!",
+        "अब मैं रानी के बिस्तर में हूँ। और… अरे! रानी भी यहाँ है!",
+        "और वहाँ, मेरे बिस्तर में, अब कोई नहीं है।"
+      ],
+      "english": [
+        "Now my bed is Rani's. So Rani's bed is mine!",
+        "Now I'm in Rani's bed. And… Hey! Rani is here too!",
+        "And over there, in my bed, there's nobody now."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to go to sleep here too.",
+          "answers": [
+            "तुम भी यहाँ सो जाओ।",
+            "रानी, तुम भी यहाँ सो जाओ।"
+          ],
+          "to": "bothhers"
+        },
+        {
+          "english": "Say that then you need to sleep over there.",
+          "answers": [
+            "तो मुझे वहाँ सोना है।"
+          ],
+          "to": "swap"
+        }
+      ]
+    },
+    {
+      "id": "bothhers",
+      "text": [
+        "अब रानी के बिस्तर में रानी भी है, और मैं भी।",
+        "रानी सो रही है। अब मुझे भी सोना है।"
+      ],
+      "english": [
+        "Now Rani is in Rani's bed, and so am I.",
+        "Rani is sleeping. Now I need to sleep too."
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "रानी अब सो रही है। उसे कुछ नहीं पता है।",
+        "और मैं? अब मेरे बिस्तर में बस मैं हूँ!",
+        "मेरा बिस्तर मेरा है, और रानी का बिस्तर रानी का है।"
+      ],
+      "english": [
+        "Rani is sleeping now. She doesn't notice a thing.",
+        "And me? Now it's only me in my bed!",
+        "My bed is mine, and Rani's bed is Rani's."
+      ]
+    }
+  ]
+}

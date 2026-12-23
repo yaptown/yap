@@ -1,0 +1,600 @@
+{
+  "language": "ita",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "Buongiorno, amore",
+  "title_english": "Good Morning, My Love",
+  "genre": "psychological",
+  "names": [
+    "Davide",
+    "Elisa",
+    "Tobia"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "buongiorno"
+      ],
+      "english": "good morning"
+    },
+    {
+      "forms": [
+        "tuo marito",
+        "mio marito",
+        "un marito"
+      ],
+      "english": "your husband"
+    },
+    {
+      "forms": [
+        "incidente"
+      ],
+      "english": "accident"
+    },
+    {
+      "forms": [
+        "ricordo",
+        "ricordi"
+      ],
+      "english": "remember"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Sono a letto. C'è un uomo con me, e non so chi è.",
+        "«Buongiorno, amore».",
+        "Amore? Ma io non l'ho mai visto!",
+        "Mi chiamo Elisa. Questo lo so. Ma non so dove sono."
+      ],
+      "english": [
+        "I'm in bed. There's a man with me, and I don't know who he is.",
+        "“Good morning, my love.”",
+        "My love? But I've never seen him!",
+        "My name is Elisa. That I know. But I don't know where I am."
+      ],
+      "choices": [
+        {
+          "english": "Ask him who he is.",
+          "answers": [
+            "Chi sei?",
+            "Tu chi sei?",
+            "E tu chi sei?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Ask him where you are.",
+          "answers": [
+            "Dove sono?",
+            "Dove siamo?"
+          ],
+          "to": "where"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "«Sono Davide, tuo marito».",
+        "«Io non ho un marito!»",
+        "«Sì che hai un marito, Elisa. Ma non ti ricordi di me. È per l'incidente».",
+        "«Quale incidente?»",
+        "«È successo qui fuori. Adesso va tutto bene, ma ogni giorno è così: ti ricordi di tua madre, di quando eri a scuola, e di me no. E ogni giorno te lo dico io chi sono»."
+      ],
+      "english": [
+        "“I'm Davide, your husband.”",
+        "“I don't have a husband!”",
+        "“You do have a husband, Elisa. But you don't remember me. It's because of the accident.”",
+        "“What accident?”",
+        "“It happened just outside. Everything's fine now, but every day it's like this: you remember your mother, and when you were at school, but not me. And every day I tell you who I am.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it isn't true.",
+          "answers": [
+            "Non è vero.",
+            "Questo non è vero."
+          ],
+          "to": "proof"
+        },
+        {
+          "english": "Say that you want to talk to your mother.",
+          "answers": [
+            "Voglio parlare con mia madre.",
+            "Voglio parlare con la mamma."
+          ],
+          "to": "mother"
+        },
+        {
+          "english": "Say that you want to leave.",
+          "answers": [
+            "Voglio andare via.",
+            "Io voglio andare via.",
+            "Voglio andare via da qui."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "«A casa. Io sono Davide, tuo marito».",
+        "«Io non ho un marito!»",
+        "«Sì che hai un marito, Elisa. Ma non ti ricordi di me. È per l'incidente».",
+        "«Quale incidente?»",
+        "«È successo qui fuori. Adesso va tutto bene, ma ogni giorno è così: ti ricordi di tua madre, di quando eri a scuola, e di me no. E ogni giorno te lo dico io chi sono»."
+      ],
+      "english": [
+        "“At home. I'm Davide, your husband.”",
+        "“I don't have a husband!”",
+        "“You do have a husband, Elisa. But you don't remember me. It's because of the accident.”",
+        "“What accident?”",
+        "“It happened just outside. Everything's fine now, but every day it's like this: you remember your mother, and when you were at school, but not me. And every day I tell you who I am.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it isn't true.",
+          "answers": [
+            "Non è vero.",
+            "Questo non è vero."
+          ],
+          "to": "proof"
+        },
+        {
+          "english": "Say that you want to talk to your mother.",
+          "answers": [
+            "Voglio parlare con mia madre.",
+            "Voglio parlare con la mamma."
+          ],
+          "to": "mother"
+        },
+        {
+          "english": "Say that you want to leave.",
+          "answers": [
+            "Voglio andare via.",
+            "Io voglio andare via.",
+            "Voglio andare via da qui."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "text": [
+        "«È vero, Elisa. Ti piace leggere a letto. Non ti piace il cane di tua madre. E non ti piace parlare prima di mangiare».",
+        "È tutto vero!",
+        "«E tu come lo sai?»",
+        "«Da te, Elisa».",
+        "Lui sa tutto di me. E io di lui non so niente."
+      ],
+      "english": [
+        "“It is true, Elisa. You like reading in bed. You don't like your mother's dog. And you don't like talking before you've eaten.”",
+        "It's all true!",
+        "“And how do you know that?”",
+        "“From you, Elisa.”",
+        "He knows everything about me. And I know nothing about him."
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to know something about him.",
+          "answers": [
+            "Voglio sapere qualcosa di te.",
+            "Voglio sapere qualcosa su di te."
+          ],
+          "to": "him"
+        },
+        {
+          "english": "Say that you want to talk to your mother.",
+          "answers": [
+            "Voglio parlare con mia madre.",
+            "Voglio parlare con la mamma."
+          ],
+          "to": "mother"
+        }
+      ]
+    },
+    {
+      "id": "mother",
+      "text": [
+        "Davide ha chiamato mia madre, e adesso posso parlare con lei.",
+        "«Mamma, qui c'è un uomo. Dice che è mio marito!»",
+        "«È vero, tesoro. Non ti ricordi, lo so. Ma è Davide, e ti vuole molto bene. E anche il bambino».",
+        "«Il bambino? Chi è il bambino?»",
+        "«È Tobia! E tu sei la sua mamma».",
+        "Io sono una mamma?",
+        "Adesso parla Davide: «Tobia è di là. Lui non sa che non ti ricordi: quando è con te, ci sono sempre anch'io»."
+      ],
+      "english": [
+        "Davide has called my mother, and now I can talk to her.",
+        "“Mum, there's a man here. He says he's my husband!”",
+        "“It's true, darling. You don't remember, I know. But it's Davide, and he loves you very much. And so does the little boy.”",
+        "“The little boy? Who's the little boy?”",
+        "“It's Tobia! And you're his mum.”",
+        "I'm a mum?",
+        "Now Davide speaks: “Tobia is in the other room. He doesn't know that you don't remember: when he's with you, I'm always there too.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to see him.",
+          "answers": [
+            "Voglio vedere Tobia.",
+            "Voglio vedere il bambino.",
+            "Lo voglio vedere."
+          ],
+          "to": "kid"
+        },
+        {
+          "english": "Ask what happens if you don't love him.",
+          "answers": [
+            "E se non gli voglio bene?",
+            "E se non voglio bene a Tobia?"
+          ],
+          "to": "afraid"
+        }
+      ]
+    },
+    {
+      "id": "him",
+      "text": [
+        "«Di me? Va bene. Mi piace mangiare. Mi piace parlare, forse troppo. E amo te».",
+        "«Sei felice?»",
+        "«Quasi sempre. A volte sono stanco: ogni giorno, per te, non sono nessuno. Ma ho te, e ho Tobia».",
+        "«Chi è Tobia?»",
+        "«È di là. Tu sei la sua mamma, e io il suo papà. Lui non sa che non ti ricordi: quando è con te, ci sono sempre anch'io».",
+        "Io sono una mamma?"
+      ],
+      "english": [
+        "“About me? All right. I like eating. I like talking, maybe too much. And I love you.”",
+        "“Are you happy?”",
+        "“Almost always. Sometimes I'm tired: every day, to you, I'm nobody. But I have you, and I have Tobia.”",
+        "“Who's Tobia?”",
+        "“He's in the other room. You're his mum, and I'm his dad. He doesn't know that you don't remember: when he's with you, I'm always there too.”",
+        "I'm a mum?"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to see him.",
+          "answers": [
+            "Voglio vedere Tobia.",
+            "Voglio vedere il bambino.",
+            "Lo voglio vedere."
+          ],
+          "to": "kid"
+        },
+        {
+          "english": "Ask what happens if you don't love him.",
+          "answers": [
+            "E se non gli voglio bene?",
+            "E se non voglio bene a Tobia?"
+          ],
+          "to": "afraid"
+        }
+      ]
+    },
+    {
+      "id": "afraid",
+      "text": [
+        "«Ogni giorno è così. Ma poi lui è con te, e tu sei felice».",
+        "«E se non so cosa dire?»",
+        "«Ci sono io lì con te»."
+      ],
+      "english": [
+        "“It's like this every day. But then he's with you, and you're happy.”",
+        "“And if I don't know what to say?”",
+        "“I'll be there with you.”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you want to see him.",
+          "answers": [
+            "Va bene, voglio vedere Tobia.",
+            "Va bene, lo voglio vedere."
+          ],
+          "to": "kid"
+        },
+        {
+          "english": "Say no, you want to leave.",
+          "answers": [
+            "No, voglio andare via.",
+            "No, io voglio andare via."
+          ],
+          "to": "end_go"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "«Aspetta, Elisa! Dove vuoi andare?»",
+        "«A casa!»",
+        "«Ma sei già a casa».",
+        "Voglio andare via, ma lì fuori c'è il bambino di qualcuno.",
+        "«Mamma! Dove vai?»",
+        "Mamma? Chi, io?",
+        "Davide parla solo con me: «È Tobia. Tu sei la sua mamma, e io il suo papà. Lui non sa che non ti ricordi: quando è con te, ci sono sempre anch'io»."
+      ],
+      "english": [
+        "“Wait, Elisa! Where do you want to go?”",
+        "“Home!”",
+        "“But you are home.”",
+        "I want to leave, but out there is somebody's little boy.",
+        "“Mum! Where are you going?”",
+        "Mum? Who, me?",
+        "Davide speaks only to me: “It's Tobia. You're his mum, and I'm his dad. He doesn't know that you don't remember: when he's with you, I'm always there too.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the child that you're here.",
+          "answers": [
+            "Sono qui.",
+            "Sono qui, Tobia.",
+            "Sono qui con te."
+          ],
+          "to": "kid2"
+        },
+        {
+          "english": "Tell the child that you have to leave.",
+          "answers": [
+            "Devo andare via.",
+            "Mi dispiace, devo andare.",
+            "Devo andare."
+          ],
+          "to": "end_go"
+        }
+      ]
+    },
+    {
+      "id": "kid",
+      "text": [
+        "Adesso a letto siamo in tre: io, Davide e Tobia. Il bambino sembra molto felice.",
+        "«Buongiorno, mamma! Vuoi leggere il libro con me?»",
+        "«Quale?»",
+        "«Lo sai quale! È sempre lo stesso!»",
+        "Ma io non lo so."
+      ],
+      "english": [
+        "Now there are three of us in bed: me, Davide and Tobia. The little boy looks very happy.",
+        "“Good morning, Mum! Do you want to read the book with me?”",
+        "“Which one?”",
+        "“You know which one! It's always the same one!”",
+        "But I don't know."
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: you don't remember.",
+          "answers": [
+            "Non mi ricordo.",
+            "Non me lo ricordo.",
+            "La verità è che non mi ricordo."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Ask Davide where the book is.",
+          "answers": [
+            "Davide, dov'è il libro?",
+            "Dov'è il libro, Davide?"
+          ],
+          "to": "pretend"
+        }
+      ]
+    },
+    {
+      "id": "kid2",
+      "text": [
+        "Così sono di nuovo a letto, con Davide e Tobia. Il bambino sembra molto felice.",
+        "«Mamma, vuoi leggere il libro con me?»",
+        "«Quale?»",
+        "«Lo sai quale! È sempre lo stesso!»",
+        "Ma io non lo so."
+      ],
+      "english": [
+        "So I'm in bed again, with Davide and Tobia. The little boy looks very happy.",
+        "“Mum, do you want to read the book with me?”",
+        "“Which one?”",
+        "“You know which one! It's always the same one!”",
+        "But I don't know."
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: you don't remember.",
+          "answers": [
+            "Non mi ricordo.",
+            "Non me lo ricordo.",
+            "La verità è che non mi ricordo."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Ask Davide where the book is.",
+          "answers": [
+            "Davide, dov'è il libro?",
+            "Dov'è il libro, Davide?"
+          ],
+          "to": "pretend"
+        }
+      ]
+    },
+    {
+      "id": "pretend",
+      "text": [
+        "«È qui, amore».",
+        "È bello leggere con Tobia. Lui è felice, e anch'io.",
+        "Poi Tobia va di là a mangiare, e siamo solo io e Davide.",
+        "«È felice, Davide. E non sa niente».",
+        "«È così ogni giorno, Elisa. Ma un giorno deve sapere la verità»."
+      ],
+      "english": [
+        "“It's here, my love.”",
+        "It's lovely reading with Tobia. He's happy, and so am I.",
+        "Then Tobia goes to the other room to eat, and it's just me and Davide.",
+        "“He's happy, Davide. And he knows nothing.”",
+        "“It's like this every day, Elisa. But one day he has to know the truth.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to tell Tobia the truth.",
+          "answers": [
+            "Voglio dire la verità a Tobia.",
+            "Voglio dire la verità."
+          ],
+          "to": "truth2"
+        },
+        {
+          "english": "Say that it's better like this.",
+          "answers": [
+            "È meglio così.",
+            "Così è meglio."
+          ],
+          "to": "end_secret"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "«Non ti ricordi? Perché, mamma?»",
+        "«Per l'incidente. Non mi ricordo più le cose. E non mi ricordo di te, Tobia».",
+        "Adesso non è più felice.",
+        "«Ma mi vuoi bene?»"
+      ],
+      "english": [
+        "“You don't remember? Why, Mum?”",
+        "“Because of the accident. I don't remember things any more. And I don't remember you, Tobia.”",
+        "Now he isn't happy any more.",
+        "“But do you love me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you love him.",
+          "answers": [
+            "Sì, ti voglio bene.",
+            "Ti voglio bene.",
+            "Sì, ti voglio tanto bene."
+          ],
+          "to": "end_yes"
+        },
+        {
+          "english": "Ask him if he wants to help you.",
+          "answers": [
+            "Mi vuoi aiutare?",
+            "Vuoi aiutare la mamma?"
+          ],
+          "to": "end_help"
+        }
+      ]
+    },
+    {
+      "id": "truth2",
+      "text": [
+        "Così Tobia è di nuovo qui con noi.",
+        "«Tobia, ti devo dire una cosa. Dopo l'incidente non mi ricordo più le cose. E non mi ricordo di te».",
+        "«Di me?»",
+        "Adesso non è più felice.",
+        "«Ma mi vuoi bene?»"
+      ],
+      "english": [
+        "So Tobia is here with us again.",
+        "“Tobia, I have to tell you something. Since the accident I don't remember things any more. And I don't remember you.”",
+        "“Me?”",
+        "Now he isn't happy any more.",
+        "“But do you love me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you love him.",
+          "answers": [
+            "Sì, ti voglio bene.",
+            "Ti voglio bene.",
+            "Sì, ti voglio tanto bene."
+          ],
+          "to": "end_yes"
+        },
+        {
+          "english": "Ask him if he wants to help you.",
+          "answers": [
+            "Mi vuoi aiutare?",
+            "Vuoi aiutare la mamma?"
+          ],
+          "to": "end_help"
+        }
+      ]
+    },
+    {
+      "id": "end_yes",
+      "text": [
+        "«Anche se non ti ricordi di me?»",
+        "«Sì. Non so perché, ma è così».",
+        "«Allora va bene, mamma. Io mi ricordo di te. E ti voglio bene anch'io!»",
+        "Davide è con noi, e sembra felice: adesso non è più l'unico che sa la verità."
+      ],
+      "english": [
+        "“Even if you don't remember me?”",
+        "“Yes. I don't know why, but that's how it is.”",
+        "“Then it's all right, Mum. I remember you. And I love you too!”",
+        "Davide is with us, and he looks happy: now he's no longer the only one who knows the truth."
+      ]
+    },
+    {
+      "id": "end_help",
+      "text": [
+        "«Sì, ma tu mi vuoi bene?»",
+        "«Sì, Tobia. Molto».",
+        "«Allora va bene! Cosa devo fare?»",
+        "«Mi devi dire chi sei. Ogni giorno».",
+        "Il giorno dopo sono a letto. Non sono da sola, e non so chi c'è con me.",
+        "«Buongiorno, mamma! Io sono Tobia. Lui è papà. Tu non ti ricordi di noi, ma va tutto bene. E questo è il libro che mi piace!»",
+        "È vero, non mi ricordo. Ma va tutto bene."
+      ],
+      "english": [
+        "“Yes, but do you love me?”",
+        "“Yes, Tobia. Very much.”",
+        "“Then it's all right! What do I have to do?”",
+        "“You have to tell me who you are. Every day.”",
+        "The next day I'm in bed. I'm not alone, and I don't know who's with me.",
+        "“Good morning, Mum! I'm Tobia. He's Dad. You don't remember us, but everything's all right. And this is the book I like!”",
+        "It's true, I don't remember. But everything's all right."
+      ]
+    },
+    {
+      "id": "end_secret",
+      "text": [
+        "«Va bene, Elisa. Per ora».",
+        "Siamo insieme tutto il giorno, io, Davide e Tobia. Io di Tobia non so quasi niente, ma Tobia non lo sa.",
+        "Più tardi siamo di nuovo a letto, io e Davide.",
+        "«E domani? Domani non mi ricordo più di te?»",
+        "«No. Ma domani te lo dico di nuovo chi sono».",
+        "«Perché lo fai?»",
+        "«Perché ti amo»."
+      ],
+      "english": [
+        "“All right, Elisa. For now.”",
+        "We're together all day, me, Davide and Tobia. I know almost nothing about Tobia, but Tobia doesn't know that.",
+        "Later we're in bed again, Davide and I.",
+        "“And tomorrow? Tomorrow I won't remember you any more?”",
+        "“No. But tomorrow I'll tell you again who I am.”",
+        "“Why do you do it?”",
+        "“Because I love you.”"
+      ]
+    },
+    {
+      "id": "end_go",
+      "text": [
+        "Da allora sono a casa di mia madre. Qui so dove sono, e di lei mi ricordo sempre.",
+        "Mia madre dice che Davide e Tobia sono qui ogni giorno, e che adesso Tobia sa la verità.",
+        "«Ciao, mamma! Io sono Tobia. Vuoi leggere un libro con me?»",
+        "Non mi ricordo di lui. Ma è bello leggere con Tobia."
+      ],
+      "english": [
+        "Since then I've been at my mother's house. Here I know where I am, and I always remember her.",
+        "My mother says that Davide and Tobia are here every day, and that Tobia knows the truth now.",
+        "“Hello, Mum! I'm Tobia. Do you want to read a book with me?”",
+        "I don't remember him. But it's lovely reading with Tobia."
+      ]
+    }
+  ]
+}

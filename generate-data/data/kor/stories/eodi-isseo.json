@@ -1,0 +1,377 @@
+{
+  "language": "kor",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "어디 있어?",
+  "title_english": "Where Are You?",
+  "genre": "everyday",
+  "names": [
+    "소라"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "1번 출구",
+        "2번 출구",
+        "3번 출구"
+      ],
+      "english": "Exit 1, 2, 3 (of a subway station)"
+    },
+    {
+      "forms": [
+        "전화"
+      ],
+      "english": "phone call"
+    },
+    {
+      "forms": [
+        "와",
+        "와요",
+        "왔어",
+        "왔네",
+        "오지 마",
+        "오잖아"
+      ],
+      "english": "come (오지 마: don't come)"
+    },
+    {
+      "forms": [
+        "가",
+        "가요",
+        "갈게",
+        "가자"
+      ],
+      "english": "go"
+    },
+    {
+      "forms": [
+        "없는 거예요"
+      ],
+      "english": "that’s why (somebody) isn’t there"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "오늘 소라가 또 우리 집에 와요.",
+        "그래서 나는 지금 1번 출구에 있어요. 하지만 소라가 없어요. 소라에게 전화해요.",
+        "“소라야, 너 어디 있어?”",
+        "“나? 나 여기 있어! 너는 어디 있어?”"
+      ],
+      "english": [
+        "Sora is coming to our house again today.",
+        "So I'm at Exit 1 now. But Sora isn't here. I call her.",
+        "“Sora, where are you?”",
+        "“Me? I'm here! Where are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're here too.",
+          "answers": [
+            "나도 여기 있어.",
+            "나도 지금 여기 있어."
+          ],
+          "to": "here"
+        },
+        {
+          "english": "Tell her you're at Exit 1.",
+          "answers": [
+            "나는 1번 출구에 있어.",
+            "나 1번 출구에 있어.",
+            "1번 출구에 있어."
+          ],
+          "to": "one"
+        }
+      ]
+    },
+    {
+      "id": "here",
+      "text": [
+        "“여기? 아니, 너는 여기 없어!”",
+        "“있어! 나 지금 여기 있어!”",
+        "“없어! 여기에는 아무도 없어. 너 진짜 어디 있어?”"
+      ],
+      "english": [
+        "“Here? No, you're not here!”",
+        "“I am! I'm here right now!”",
+        "“You're not! There's nobody here. Where are you really?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're at Exit 1.",
+          "answers": [
+            "나는 1번 출구에 있어.",
+            "나 1번 출구에 있어.",
+            "1번 출구에 있어."
+          ],
+          "to": "one"
+        },
+        {
+          "english": "Ask her if she's at Exit 1.",
+          "answers": [
+            "너 1번 출구에 있어?",
+            "너는 1번 출구에 있어?",
+            "1번 출구에 있어?"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "one",
+      "text": [
+        "“1번 출구? 나는 3번 출구에 있어!”",
+        "그래서 소라가 여기 없는 거예요."
+      ],
+      "english": [
+        "“Exit 1? I'm at Exit 3!”",
+        "So that's why Sora isn't here."
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll come to her.",
+          "answers": [
+            "내가 갈게.",
+            "내가 3번 출구로 갈게.",
+            "내가 3번 출구에 갈게."
+          ],
+          "to": "cross"
+        },
+        {
+          "english": "Tell her to come to you.",
+          "answers": [
+            "네가 와.",
+            "1번 출구로 와.",
+            "네가 1번 출구에 와."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "“아니, 나는 3번 출구에 있어. 너는?”",
+        "“나는 1번 출구에 있어.”",
+        "그래서 소라가 여기 없는 거예요."
+      ],
+      "english": [
+        "“No, I'm at Exit 3. And you?”",
+        "“I'm at Exit 1.”",
+        "So that's why Sora isn't here."
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll come to her.",
+          "answers": [
+            "내가 갈게.",
+            "내가 3번 출구로 갈게.",
+            "내가 3번 출구에 갈게."
+          ],
+          "to": "cross"
+        },
+        {
+          "english": "Tell her to come to you.",
+          "answers": [
+            "네가 와.",
+            "1번 출구로 와.",
+            "네가 1번 출구에 와."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "cross",
+      "text": [
+        "“아니, 내가 갈게!”",
+        "“아니, 내가!”",
+        "나는 빨리 3번 출구로 가요. 하지만 소라가 없어요. 다시 전화해요.",
+        "“소라야, 나 3번 출구에 왔어. 너 어디 있어?”",
+        "“나? 나는 1번 출구에 왔어! 너는 왜 없어?”"
+      ],
+      "english": [
+        "“No, I'll come to you!”",
+        "“No, I will!”",
+        "I go quickly to Exit 3. But Sora isn't there. I call again.",
+        "“Sora, I've come to Exit 3. Where are you?”",
+        "“Me? I've come to Exit 1! Why aren't you here?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to just stay where she is.",
+          "answers": [
+            "그냥 있어.",
+            "너는 그냥 있어."
+          ],
+          "to": "stay1"
+        },
+        {
+          "english": "Tell her you'll go to Exit 1 again.",
+          "answers": [
+            "내가 다시 1번 출구로 갈게.",
+            "다시 1번 출구로 갈게.",
+            "내가 1번 출구에 다시 갈게."
+          ],
+          "to": "again"
+        }
+      ]
+    },
+    {
+      "id": "stay1",
+      "text": [
+        "“그래, 나 이제 안 가. 네가 와!”",
+        "나는 다시 1번 출구로 가요. 소라가 있어요! 진짜 있어요!",
+        "“안녕, 소라야!”",
+        "“안녕! 이제 너도 나도 여기 있어!”",
+        "“그래. 이제 우리 집에 가자.”"
+      ],
+      "english": [
+        "“OK, I'm not going anywhere now. You come!”",
+        "I go back to Exit 1. Sora's there! She's really there!",
+        "“Hi, Sora!”",
+        "“Hi! Now we're both here!”",
+        "“Yes. Now let's go to our house.”"
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "“아니, 내가 다시 갈게!”",
+        "“아니, 내가!”",
+        "나는 빨리 1번 출구로 가요. 하지만 소라가 또 없어요. 또 전화해요.",
+        "“소라야, 너 또 3번 출구에 있어?”",
+        "“또 3번 출구에 있어! 너는 또 1번 출구에 있어?”",
+        "“또 1번 출구에 있어…”"
+      ],
+      "english": [
+        "“No, I'll come to you again!”",
+        "“No, I will!”",
+        "I go quickly to Exit 1. But again, Sora isn't there. I call once more.",
+        "“Sora, are you at Exit 3 again?”",
+        "“I'm at Exit 3 again! Are you at Exit 1 again?”",
+        "“I'm at Exit 1 again…”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to please just stay where she is.",
+          "answers": [
+            "제발 그냥 있어.",
+            "너는 제발 그냥 있어."
+          ],
+          "to": "stay3"
+        },
+        {
+          "english": "Tell her to come to your house.",
+          "answers": [
+            "우리 집에 와.",
+            "그냥 우리 집에 와."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "stay3",
+      "text": [
+        "“그래, 그래. 나 이제 안 가.”",
+        "나는 다시 3번 출구로 가요. 이제 소라가 있어요!",
+        "“나 왔어, 소라야.”",
+        "“정말 너야?”",
+        "“그래, 나야. 이제 빨리 우리 집에 가자!”"
+      ],
+      "english": [
+        "“OK, OK. I'm not going anywhere now.”",
+        "I go back to Exit 3. Now Sora's there!",
+        "“I'm here, Sora.”",
+        "“Is it really you?”",
+        "“Yes, it's me. Now let's go to our house, quickly!”"
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "“그래! 나 지금 가!”",
+        "나도 집에 가요. 집에는 엄마가 있어요. 그리고 소라도 있어요!",
+        "“소라야! 너 진짜 왔네!”",
+        "“그래, 나는 빨리 왔어. 너는 왜 이제 와?”"
+      ],
+      "english": [
+        "“OK! I'm going there now!”",
+        "I go home too. Mum's at home. And so is Sora!",
+        "“Sora! You really came!”",
+        "“Yes, I came quickly. Why are you only coming now?”"
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "“그래, 내가 갈게. 너는 그냥 있어.”",
+        "나는 계속 1번 출구에 있어요. 하지만 소라가 안 와요. 다시 전화해요.",
+        "“소라야, 왜 안 와?”",
+        "“나 왔어! 지금 1번 출구에 있어. 너는 왜 없어?”",
+        "“아니, 내가 1번 출구에 있어. 너는 여기 없어.”",
+        "“그래? 아, 여기는 2번 출구야!”"
+      ],
+      "english": [
+        "“OK, I'll come to you. You just stay where you are.”",
+        "I stay at Exit 1. But Sora doesn't come. I call again.",
+        "“Sora, why aren't you coming?”",
+        "“I'm here! I'm at Exit 1 now. Why aren't you here?”",
+        "“No, I'm at Exit 1. You're not here.”",
+        "“Really? Oh, this is Exit 2!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to come to Exit 1.",
+          "answers": [
+            "1번 출구로 와.",
+            "1번 출구에 와.",
+            "네가 1번 출구로 와."
+          ],
+          "to": "fix"
+        },
+        {
+          "english": "Tell her not to come today.",
+          "answers": [
+            "오늘은 오지 마.",
+            "그럼 오늘은 오지 마.",
+            "너 오늘 오지 마."
+          ],
+          "to": "gone"
+        }
+      ]
+    },
+    {
+      "id": "fix",
+      "text": [
+        "“그래, 1번 출구! 지금 갈게!”",
+        "이제 소라가 와요. 진짜 와요!",
+        "“나 왔어! 이제 진짜 1번 출구야!”",
+        "“그래, 소라야. 이제 우리 집에 가자.”"
+      ],
+      "english": [
+        "“Yes, Exit 1! I'm coming now!”",
+        "Now Sora's coming. She's really coming!",
+        "“I'm here! Now it's really Exit 1!”",
+        "“Yes, Sora. Now let's go to our house.”"
+      ]
+    },
+    {
+      "id": "gone",
+      "text": [
+        "“오지 마? 왜?”",
+        "“너는 계속 안 오잖아. 나는 그냥 집에 갈게.”",
+        "“그래… 그럼 나도 집에 갈게.”",
+        "나는 집에 가요. 오늘 우리 집에는 아무도 안 와요."
+      ],
+      "english": [
+        "“Don't come? Why?”",
+        "“You just don't come. I'm just going home.”",
+        "“OK… Then I'll go home too.”",
+        "I go home. Nobody comes to our house today."
+      ]
+    }
+  ]
+}

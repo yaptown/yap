@@ -1,0 +1,353 @@
+{
+  "language": "jpn",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "ちょっとだけ",
+  "title_english": "Just a Little",
+  "genre": "comedy",
+  "names": [
+    "さゆり"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ちょっとだけ"
+      ],
+      "english": "just a little"
+    },
+    {
+      "forms": [
+        "髪",
+        "前髪"
+      ],
+      "english": "hair (前髪: bangs, fringe)"
+    },
+    {
+      "forms": [
+        "切る",
+        "切って",
+        "切ります",
+        "切らない"
+      ],
+      "english": "to cut"
+    },
+    {
+      "forms": [
+        "短い",
+        "短く",
+        "短くない"
+      ],
+      "english": "short"
+    },
+    {
+      "forms": [
+        "長い"
+      ],
+      "english": "long"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "私の髪を切るのは、いつもさゆりさんだ。",
+        "「髪はどうしますか？」とさゆりさん。",
+        "「ちょっとだけ切ってください」",
+        "「ちょっとだけですか？　もっと短い方がいいですよ」"
+      ],
+      "english": [
+        "Sayuri is the one who always cuts my hair.",
+        "“What shall we do with your hair?” asks Sayuri.",
+        "“Just cut a little, please.”",
+        "“Just a little? Shorter would be better.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like your hair as it is now.",
+          "answers": [
+            "今の髪が好きなんです。",
+            "今の髪が好きです。",
+            "私は今の髪が好きです。"
+          ],
+          "to": "little"
+        },
+        {
+          "english": "Tell her that short hair is nice too.",
+          "answers": [
+            "短い髪もいいですね。",
+            "短いのもいいですね。"
+          ],
+          "to": "more"
+        }
+      ]
+    },
+    {
+      "id": "little",
+      "text": [
+        "「そうですか。では、ちょっとだけ」",
+        "本当にちょっとだけだ。とてもいい。",
+        "でも、さゆりさんは私の前髪を見る。",
+        "「前髪は、もっと短い方がいいと思うんです」"
+      ],
+      "english": [
+        "“I see. Just a little, then.”",
+        "It really is just a little. It looks very good.",
+        "But Sayuri looks at my bangs.",
+        "“I think your bangs would be better shorter.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her to cut your bangs just a little too.",
+          "answers": [
+            "前髪もちょっとだけ切ってください。",
+            "前髪もちょっとだけ。"
+          ],
+          "to": "bangs"
+        },
+        {
+          "english": "Tell her that your bangs are fine like this.",
+          "answers": [
+            "前髪はこれでいいです。"
+          ],
+          "to": "her"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "「いいですね！」",
+        "さゆりさんは髪を切る。もっと切る。もっともっと切る。",
+        "これは「ちょっとだけ」じゃない！　髪はもう、とても短い。",
+        "「前髪も切りますか？」"
+      ],
+      "english": [
+        "“Great!”",
+        "Sayuri cuts my hair. She cuts more. She cuts more and more.",
+        "This isn't “just a little”! My hair is very short now.",
+        "“Shall I cut your bangs too?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her not to cut any more.",
+          "answers": [
+            "もう切らないでください。"
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Ask her to make your bangs short too.",
+          "answers": [
+            "前髪も短くしてください。",
+            "前髪も短く切ってください。"
+          ],
+          "to": "short"
+        }
+      ]
+    },
+    {
+      "id": "bangs",
+      "text": [
+        "「ちょっとだけですね」",
+        "さゆりさんは前髪を切る。もっと切る。",
+        "短い！　前髪がとても短い！　これは「ちょっとだけ」じゃない！",
+        "「とてもいいですね。髪も前髪も、短い方がいいですよ」"
+      ],
+      "english": [
+        "“Just a little, right?”",
+        "Sayuri cuts my bangs. She cuts more.",
+        "They're short! My bangs are very short! This isn't “just a little”!",
+        "“That looks very good. Your hair and your bangs would both be better short.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her to make your hair short too.",
+          "answers": [
+            "髪も短くしてください。",
+            "髪も短く切ってください。"
+          ],
+          "to": "short"
+        },
+        {
+          "english": "Ask her not to cut any more.",
+          "answers": [
+            "もう切らないでください。"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "her",
+      "text": [
+        "「そうですか？　短い前髪も、とてもいいですよ」",
+        "私はさゆりさんの髪を見る。",
+        "さゆりさんの髪は短くない。前髪も短くない。"
+      ],
+      "english": [
+        "“Are you sure? Short bangs are very nice too.”",
+        "I look at Sayuri's hair.",
+        "Sayuri's hair isn't short. Her bangs aren't short either."
+      ],
+      "choices": [
+        {
+          "english": "Ask her why her own hair isn't short.",
+          "answers": [
+            "どうしてさゆりさんの髪は短くないんですか？",
+            "どうしてさゆりさんは短くないんですか？"
+          ],
+          "to": "reason"
+        },
+        {
+          "english": "Tell her that short hair would be better for her too.",
+          "answers": [
+            "さゆりさんも短い方がいいですよ。",
+            "さゆりさんの髪も短い方がいいですよ。"
+          ],
+          "to": "swap"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "「もういいんですか？　短い前髪も、とてもいいですよ」",
+        "そうかもしれない。でも……。",
+        "私はさゆりさんの髪を見る。",
+        "さゆりさんの髪は短くない。前髪も短くない。"
+      ],
+      "english": [
+        "“Is that enough already? Short bangs are very nice too.”",
+        "Maybe so. But…",
+        "I look at Sayuri's hair.",
+        "Sayuri's hair isn't short. Her bangs aren't short either."
+      ],
+      "choices": [
+        {
+          "english": "Ask her to make your bangs short too.",
+          "answers": [
+            "前髪も短くしてください。",
+            "前髪も短く切ってください。"
+          ],
+          "to": "short"
+        },
+        {
+          "english": "Tell her that short hair would be better for her too.",
+          "answers": [
+            "さゆりさんも短い方がいいですよ。",
+            "さゆりさんの髪も短い方がいいですよ。"
+          ],
+          "to": "swap"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "text": [
+        "「いいですね！」",
+        "さゆりさんは切る。もっともっと切る。",
+        "今、私の髪はとても短い。前髪もとても短い。",
+        "「今の髪はどうですか？」"
+      ],
+      "english": [
+        "“Great!”",
+        "Sayuri cuts. She cuts more and more.",
+        "Now my hair is very short. My bangs are very short too.",
+        "“How is your hair now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like this hair.",
+          "answers": [
+            "この髪が好きです。",
+            "私はこの髪が好きです。"
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell her that you think long hair is better.",
+          "answers": [
+            "長い方がいいと思うんです。",
+            "長い方がいいです。"
+          ],
+          "to": "mine"
+        }
+      ]
+    },
+    {
+      "id": "reason",
+      "text": [
+        "「それは……私は今の髪が好きなんです」",
+        "「私もです！　私も、今の髪が好きなんです！」",
+        "「そうですね。では、今日はこれでいいですね」",
+        "さゆりさんは、今日はもう切らない。本当に「ちょっとだけ」だった。"
+      ],
+      "english": [
+        "“Well… I like my hair as it is now.”",
+        "“Me too! I like my hair as it is now too!”",
+        "“That's true. Then this is fine for today.”",
+        "Sayuri doesn't cut any more today. It really was “just a little”."
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "「私もですか？」",
+        "さゆりさんは自分の髪を見る。",
+        "「そうですね。では、ちょっとだけ」",
+        "さゆりさんは自分の髪を切る。もっと切る。もっともっと切る。",
+        "「これは『ちょっとだけ』じゃない！」とさゆりさん。",
+        "今、さゆりさんの髪はとても短い。でも、とてもいい。"
+      ],
+      "english": [
+        "“Me too?”",
+        "Sayuri looks at her own hair.",
+        "“You're right. Just a little, then.”",
+        "Sayuri cuts her own hair. She cuts more. She cuts more and more.",
+        "“This isn't ‘just a little’!” says Sayuri.",
+        "Now Sayuri's hair is very short. But it looks very good."
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "「そうですか。では、これで」",
+        "今、私は家にいる。前髪はとても短い。",
+        "明日も家にいるつもりだ。みんなが私の前髪を見るから。"
+      ],
+      "english": [
+        "“I see. We'll leave it there, then.”",
+        "Now I'm at home. My bangs are very short.",
+        "I'm going to stay at home tomorrow too, because everyone would look at my bangs."
+      ]
+    },
+    {
+      "id": "good",
+      "text": [
+        "「私もその髪が好きです！」",
+        "今、私は家にいる。みんなも家にいる。",
+        "「いいね！　短い方がいいよ！」とみんな。",
+        "「ちょっとだけ」じゃない。でも、私はこの髪が好きだ。"
+      ],
+      "english": [
+        "“I like that hair too!”",
+        "Now I'm at home. Everyone else is at home too.",
+        "“Nice! It's better short!” says everyone.",
+        "It isn't “just a little”. But I like this hair."
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "「私もです。私の髪も、長い方がいいんです」",
+        "だから、さゆりさんの髪は長いのか！",
+        "でも、私の髪はもう短い。とても短い。"
+      ],
+      "english": [
+        "“Me too. I like my own hair better long, too.”",
+        "So that's why Sayuri's hair is long!",
+        "But my hair is already short. Very short."
+      ]
+    }
+  ]
+}

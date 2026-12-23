@@ -1,0 +1,307 @@
+{
+  "language": "fra",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "C'est par là",
+  "title_english": "It's That Way",
+  "genre": "comedy",
+  "names": [
+    "Fabrice"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "plage"
+      ],
+      "english": "beach"
+    },
+    {
+      "forms": [
+        "panneau"
+      ],
+      "english": "sign (by a road)"
+    },
+    {
+      "forms": [
+        "monsieur"
+      ],
+      "english": "gentleman, man"
+    },
+    {
+      "forms": [
+        "perdu",
+        "perdus"
+      ],
+      "english": "lost"
+    },
+    {
+      "forms": [
+        "viens"
+      ],
+      "english": "come"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Je vais à la plage, mais je suis perdu. Et là, il y a un monsieur.",
+        "— Vous êtes perdu ? Vous avez besoin de Fabrice ! Et Fabrice, c'est moi."
+      ],
+      "english": [
+        "I'm going to the beach, but I'm lost. And there's a man there.",
+        "“Are you lost? You need Fabrice! And Fabrice, that's me.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him where the beach is.",
+          "answers": [
+            "Où est la plage ?",
+            "Elle est où, la plage ?",
+            "La plage, c'est où ?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Ask him if he's from here.",
+          "answers": [
+            "Vous êtes d'ici ?",
+            "Est-ce que vous êtes d'ici ?"
+          ],
+          "to": "local"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "— La plage ? C'est par là ! Non, par ici. Non, non, c'est par là !",
+        "Je pense que lui aussi, il est perdu !"
+      ],
+      "english": [
+        "“The beach? It's that way! No, this way. No, no, it's that way!”",
+        "I think he's lost too!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going that way.",
+          "answers": [
+            "Je vais par là.",
+            "Oui, je vais par là."
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Ask him if it's this way or that way.",
+          "answers": [
+            "C'est par ici ou par là ?",
+            "C'est par là ou par ici ?"
+          ],
+          "to": "press"
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "text": [
+        "— Moi ? Oui, oui, je suis d'ici !",
+        "— Et la plage, c'est où ?",
+        "— La plage ? C'est par là ! Non, par ici. Non, non, c'est par là !",
+        "Je pense que lui aussi, il est perdu !"
+      ],
+      "english": [
+        "“Me? Yes, yes, I'm from here!”",
+        "“And where's the beach?”",
+        "“The beach? It's that way! No, this way. No, no, it's that way!”",
+        "I think he's lost too!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going that way.",
+          "answers": [
+            "Je vais par là.",
+            "Oui, je vais par là."
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Ask him if it's this way or that way.",
+          "answers": [
+            "C'est par ici ou par là ?",
+            "C'est par là ou par ici ?"
+          ],
+          "to": "press"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "— Je viens avec vous !",
+        "On va par là, Fabrice et moi. Mais il n'y a pas de plage.",
+        "Il y a un panneau. Et sur le panneau, la plage, ce n'est pas par là !"
+      ],
+      "english": [
+        "“I'm coming with you!”",
+        "We go that way, Fabrice and I. But there's no beach.",
+        "There's a sign. And according to the sign, the beach isn't that way!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that there's a sign.",
+          "answers": [
+            "Il y a un panneau.",
+            "Il y a un panneau, là.",
+            "Mais il y a un panneau !"
+          ],
+          "to": "sign"
+        },
+        {
+          "english": "Ask him if he's lost too.",
+          "answers": [
+            "Vous êtes perdu aussi ?",
+            "Vous êtes perdu, vous aussi ?",
+            "Est-ce que vous êtes perdu aussi ?"
+          ],
+          "to": "admit"
+        }
+      ]
+    },
+    {
+      "id": "press",
+      "text": [
+        "— C'est par là ! Je sais où est la plage, moi !",
+        "Mais il y a un panneau. Et sur le panneau, la plage, c'est par ici !"
+      ],
+      "english": [
+        "“It's that way! I know where the beach is!”",
+        "But there's a sign. And according to the sign, the beach is this way!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that there's a sign.",
+          "answers": [
+            "Il y a un panneau.",
+            "Il y a un panneau, là.",
+            "Mais il y a un panneau !"
+          ],
+          "to": "sign"
+        },
+        {
+          "english": "Tell him that you're going this way.",
+          "answers": [
+            "Je vais par ici.",
+            "Moi, je vais par ici."
+          ],
+          "to": "end_alone"
+        }
+      ]
+    },
+    {
+      "id": "sign",
+      "text": [
+        "— Un panneau ? Je n'ai pas besoin de panneau, moi ! C'est par là !"
+      ],
+      "english": [
+        "“A sign? I don't need a sign! It's that way!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're coming with him.",
+          "answers": [
+            "Je viens avec vous.",
+            "Oui, je viens avec vous."
+          ],
+          "to": "end_lost"
+        },
+        {
+          "english": "Tell him that you're going without him.",
+          "answers": [
+            "Je vais y aller sans vous.",
+            "Moi, je vais y aller sans vous."
+          ],
+          "to": "end_alone"
+        },
+        {
+          "english": "Ask him if he's lost too.",
+          "answers": [
+            "Vous êtes perdu aussi ?",
+            "Vous êtes perdu, vous aussi ?",
+            "Est-ce que vous êtes perdu aussi ?"
+          ],
+          "to": "admit"
+        }
+      ]
+    },
+    {
+      "id": "admit",
+      "text": [
+        "— Moi, perdu ? Non ! Non, non… Oui. Je suis perdu, et je suis pas d'ici. Mais j'aime pas dire que je suis perdu !"
+      ],
+      "english": [
+        "“Me, lost? No! No, no… Yes. I'm lost, and I'm not from here. But I don't like saying that I'm lost!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest going to the beach, you and him.",
+          "answers": [
+            "On va à la plage, vous et moi ?",
+            "On va à la plage, vous et moi."
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Tell him that you're going without him.",
+          "answers": [
+            "Je vais y aller sans vous.",
+            "Moi, je vais y aller sans vous."
+          ],
+          "to": "end_alone"
+        }
+      ]
+    },
+    {
+      "id": "end_alone",
+      "text": [
+        "Je n'ai pas besoin de Fabrice. J'ai le panneau !",
+        "Et maintenant, je suis à la plage. On est bien, ici.",
+        "Et Fabrice, il est où ? Je ne sais pas. Et lui non plus !"
+      ],
+      "english": [
+        "I don't need Fabrice. I have the sign!",
+        "And now I'm at the beach. It's nice here.",
+        "And where's Fabrice? I don't know. And neither does he!"
+      ]
+    },
+    {
+      "id": "end_together",
+      "text": [
+        "— Vous et moi ? Oui, je veux bien !",
+        "On a le panneau. Et maintenant, on est à la plage !",
+        "— On est bien, ici, Fabrice, non ?",
+        "— Oui, très bien. Et je ne suis plus perdu !"
+      ],
+      "english": [
+        "“You and me? Yes, I'd like that!”",
+        "We have the sign. And now we're at the beach!",
+        "“It's nice here, Fabrice, isn't it?”",
+        "“Yes, very. And I'm not lost any more!”"
+      ]
+    },
+    {
+      "id": "end_lost",
+      "text": [
+        "On va par là. Et par là. Et par là. Mais il n'y a pas de plage.",
+        "Et maintenant, il n'y a plus de panneau non plus.",
+        "— On est où, Fabrice ?",
+        "— Je ne sais pas. On est perdus."
+      ],
+      "english": [
+        "We go that way. And that way. And that way. But there's no beach.",
+        "And now there's no sign any more either.",
+        "“Where are we, Fabrice?”",
+        "“I don't know. We're lost.”"
+      ]
+    }
+  ]
+}

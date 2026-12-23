@@ -1,0 +1,498 @@
+{
+  "language": "spa",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "Hoy soy Inés",
+  "title_english": "Today I'm Inés",
+  "genre": "family drama",
+  "names": [
+    "Rosa",
+    "Inés"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "abuela"
+      ],
+      "english": "grandmother"
+    },
+    {
+      "forms": [
+        "perdono",
+        "perdonas",
+        "perdona",
+        "perdonar"
+      ],
+      "english": "I forgive"
+    },
+    {
+      "forms": [
+        "hermana"
+      ],
+      "english": "sister"
+    },
+    {
+      "forms": [
+        "dice",
+        "digo"
+      ],
+      "english": "says"
+    },
+    {
+      "forms": [
+        "sabe"
+      ],
+      "english": "knows"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Mamá tiene que trabajar, y hoy estoy en casa con mi abuela Rosa. A veces ella no está bien, y no sabe quién soy.",
+        "—Hola, abuela. ¿Quieres un poco de agua?",
+        "Ella me mira.",
+        "—¡Inés! ¡Eres tú!",
+        "Pero yo no soy Inés. Inés es la hermana de mi abuela, y está en la ciudad. A veces habla con mamá, pero nunca habla con mi abuela. No sé por qué."
+      ],
+      "english": [
+        "Mom has to work, and today I'm at home with my grandmother Rosa. Sometimes she isn't well, and she doesn't know who I am.",
+        "“Hi, Grandma. Do you want a little water?”",
+        "She looks at me.",
+        "“Inés! It's you!”",
+        "But I'm not Inés. Inés is my grandmother's sister, and she's in the city. Sometimes she talks to Mom, but she never talks to my grandmother. I don't know why."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're Inés.",
+          "answers": [
+            "Sí, soy Inés.",
+            "Sí, soy yo, Inés."
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Tell her that you're not Inés.",
+          "answers": [
+            "No soy Inés, abuela.",
+            "Yo no soy Inés."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "Mi abuela me toma de la mano. Está muy feliz.",
+        "—Inés, te tengo que decir algo —me dice—. Yo no quería estar sola. Por eso te dije que no: «Si te vas a la ciudad, ya no eres mi hermana».",
+        "Entonces eso fue lo que pasó. Inés quería vivir en la ciudad, y mi abuela no quería estar sola.",
+        "—Lo siento mucho —me dice mi abuela—. ¿Me perdonas?"
+      ],
+      "english": [
+        "My grandmother takes me by the hand. She's very happy.",
+        "“Inés, I have to tell you something,” she says to me. “I didn't want to be alone. That's why I told you no: 'If you go to the city, you're not my sister anymore.'”",
+        "So that's what happened. Inés wanted to live in the city, and my grandmother didn't want to be alone.",
+        "“I'm very sorry,” my grandmother says to me. “Do you forgive me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, that you forgive her.",
+          "answers": [
+            "Sí, te perdono.",
+            "Te perdono, Rosa."
+          ],
+          "to": "forgive"
+        },
+        {
+          "english": "Tell her the truth: you're not Inés.",
+          "answers": [
+            "La verdad es que no soy Inés.",
+            "No soy Inés, abuela."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "—¿No eres Inés?",
+        "—No, abuela. Inés está en la ciudad.",
+        "—Quiero hablar con ella. Pero ¿y si ella no quiere hablar conmigo? ¿Crees que me va a perdonar?"
+      ],
+      "english": [
+        "“You're not Inés?”",
+        "“No, Grandma. Inés is in the city.”",
+        "“I want to talk to her. But what if she doesn't want to talk to me? Do you think she's going to forgive me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going to call Inés.",
+          "answers": [
+            "Voy a llamar a Inés.",
+            "Vamos a llamar a Inés."
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell her that tomorrow is better.",
+          "answers": [
+            "Mejor mañana.",
+            "Es mejor mañana, abuela."
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "—¿No? ¿Y dónde está Inés?",
+        "—Está en la ciudad, abuela.",
+        "—Quiero hablar con ella. Le tengo que decir que lo siento."
+      ],
+      "english": [
+        "“No? And where is Inés?”",
+        "“She's in the city, Grandma.”",
+        "“I want to talk to her. I have to tell her that I'm sorry.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why.",
+          "answers": [
+            "¿Por qué?",
+            "¿Por qué? ¿Qué fue lo que pasó?"
+          ],
+          "to": "why_no"
+        },
+        {
+          "english": "Ask her if she wants to call Inés.",
+          "answers": [
+            "¿Quieres llamar a Inés?",
+            "¿Vamos a llamar a Inés?"
+          ],
+          "to": "afraid"
+        }
+      ]
+    },
+    {
+      "id": "why_no",
+      "text": [
+        "—Inés quería vivir en la ciudad, y yo no quería estar sola —me dice—. Le dije: «Si te vas, ya no eres mi hermana». Y ella se fue.",
+        "—¿Y después?",
+        "—Después, nada. Quiero hablar con ella, pero no sé si me va a perdonar."
+      ],
+      "english": [
+        "“Inés wanted to live in the city, and I didn't want to be alone,” she says to me. “I told her, 'If you go, you're not my sister anymore.' And she left.”",
+        "“And afterwards?”",
+        "“Afterwards, nothing. I want to talk to her, but I don't know if she's going to forgive me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going to call Inés.",
+          "answers": [
+            "Voy a llamar a Inés.",
+            "Vamos a llamar a Inés."
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell her that tomorrow is better.",
+          "answers": [
+            "Mejor mañana.",
+            "Es mejor mañana, abuela."
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "afraid",
+      "text": [
+        "—Sí —dice mi abuela—. Pero ¿y si ella no quiere hablar conmigo? Yo no quería estar sola, y le dije: «Si te vas a la ciudad, ya no eres mi hermana». Y ella se fue. ¿Crees que me va a perdonar?"
+      ],
+      "english": [
+        "“Yes,” says my grandmother. “But what if she doesn't want to talk to me? I didn't want to be alone, and I told her, 'If you go to the city, you're not my sister anymore.' And she left. Do you think she's going to forgive me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going to call Inés.",
+          "answers": [
+            "Voy a llamar a Inés.",
+            "Vamos a llamar a Inés."
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell her that tomorrow is better.",
+          "answers": [
+            "Mejor mañana.",
+            "Es mejor mañana, abuela."
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "later",
+      "text": [
+        "Mi abuela está en la ventana. Desde ahí mira la calle.",
+        "—¿Quieres comer algo, abuela?",
+        "—No, gracias. Quiero hablar con Inés. ¿Puede ser hoy?"
+      ],
+      "english": [
+        "My grandmother is at the window. From there she looks at the street.",
+        "“Do you want to eat something, Grandma?”",
+        "“No, thank you. I want to talk to Inés. Can it be today?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going to call Inés.",
+          "answers": [
+            "Voy a llamar a Inés.",
+            "Vamos a llamar a Inés."
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell her not today.",
+          "answers": [
+            "Hoy no, abuela.",
+            "No, hoy no."
+          ],
+          "to": "end_wait"
+        }
+      ]
+    },
+    {
+      "id": "forgive",
+      "text": [
+        "—Gracias, Inés —dice mi abuela.",
+        "Ahora está muy feliz, y quiere comer algo.",
+        "Luego, mamá viene del trabajo. Ahora ella también sabe todo lo que pasó.",
+        "—Muy bien —me dice mamá—. Pero la Inés de verdad está en la ciudad, y todavía no habla con tu abuela. ¿Quieres llamar a Inés?"
+      ],
+      "english": [
+        "“Thank you, Inés,” says my grandmother.",
+        "Now she's very happy, and she wants to eat something.",
+        "Later, Mom comes home from work. Now she knows everything that happened too.",
+        "“Very good,” Mom says to me. “But the real Inés is in the city, and she still isn't talking to your grandmother. Do you want to call Inés?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, that you're going to call Inés.",
+          "answers": [
+            "Sí, voy a llamar a Inés.",
+            "Voy a llamar a Inés."
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell her no, that it's better this way.",
+          "answers": [
+            "No, es mejor así.",
+            "No, así está bien."
+          ],
+          "to": "again"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "Por la mañana, mi abuela me mira otra vez.",
+        "—¡Inés! ¡Eres tú! Te tengo que decir algo. Lo siento mucho. ¿Me perdonas?",
+        "Para ella, es la primera vez."
+      ],
+      "english": [
+        "In the morning, my grandmother looks at me again.",
+        "“Inés! It's you! I have to tell you something. I'm very sorry. Do you forgive me?”",
+        "For her, it's the first time."
+      ],
+      "choices": [
+        {
+          "english": "Tell her again that you forgive her.",
+          "answers": [
+            "Sí, te perdono.",
+            "Te perdono, Rosa."
+          ],
+          "to": "end_sleep"
+        },
+        {
+          "english": "Tell her that you're going to call the real Inés.",
+          "answers": [
+            "Voy a llamar a la Inés de verdad.",
+            "No soy Inés, pero voy a llamar a Inés."
+          ],
+          "to": "call"
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "—¿Sí? —dice una mujer.",
+        "—Hola. ¿Es usted Inés? Rosa es mi abuela.",
+        "—¿Rosa? ¿Mi hermana? ¿Está bien?",
+        "—Sí, pero a veces no sabe quién soy. Y habla mucho de usted."
+      ],
+      "english": [
+        "“Yes?” says a woman.",
+        "“Hello. Are you Inés? Rosa is my grandmother.”",
+        "“Rosa? My sister? Is she OK?”",
+        "“Yes, but sometimes she doesn't know who I am. And she talks about you a lot.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she forgives Rosa.",
+          "answers": [
+            "¿Usted perdona a Rosa?",
+            "¿Perdona usted a mi abuela?"
+          ],
+          "to": "sorry"
+        },
+        {
+          "english": "Ask her if she wants to talk to Rosa.",
+          "answers": [
+            "¿Quiere hablar con Rosa?",
+            "¿Quiere hablar con mi abuela?"
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "—¿Por qué? ¿Rosa quiere saber eso? —dice Inés.",
+        "—Sí. Me dijo que no quería estar sola.",
+        "—¡Claro que la perdono! Es mi hermana, y la quiero mucho. ¿Qué puedo hacer?"
+      ],
+      "english": [
+        "“Why? Does Rosa want to know that?” says Inés.",
+        "“Yes. She told me that she didn't want to be alone.”",
+        "“Of course I forgive her! She's my sister, and I love her very much. What can I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she can come to the house.",
+          "answers": [
+            "Puede venir a casa.",
+            "Puede venir aquí, a casa."
+          ],
+          "to": "end_come"
+        },
+        {
+          "english": "Tell her that she can talk to Rosa now.",
+          "answers": [
+            "Puede hablar con ella ahora.",
+            "Puede hablar con Rosa ahora mismo."
+          ],
+          "to": "end_phone"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "—No lo sé —dice Inés—. Un día me dijo: «Ya no eres mi hermana».",
+        "—Lo sé. Ahora quiere saber si usted la perdona.",
+        "—¡Claro que sí! La quiero mucho. ¿Qué puedo hacer?"
+      ],
+      "english": [
+        "“I don't know,” says Inés. “One day she told me, 'You're not my sister anymore.'”",
+        "“I know. Now she wants to know if you forgive her.”",
+        "“Of course I do! I love her very much. What can I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she can come to the house.",
+          "answers": [
+            "Puede venir a casa.",
+            "Puede venir aquí, a casa."
+          ],
+          "to": "end_come"
+        },
+        {
+          "english": "Tell her that she can talk to Rosa now.",
+          "answers": [
+            "Puede hablar con ella ahora.",
+            "Puede hablar con Rosa ahora mismo."
+          ],
+          "to": "end_phone"
+        }
+      ]
+    },
+    {
+      "id": "end_come",
+      "text": [
+        "Por la mañana, Inés está en la puerta.",
+        "Mi abuela la mira.",
+        "—¿Inés? ¿Eres tú?",
+        "—Sí, Rosa. Soy yo.",
+        "—Lo siento mucho, Inés. ¿Me perdonas?",
+        "—Claro que te perdono. Eres mi hermana.",
+        "Inés toma a mi abuela de la mano. Hoy tienen mucho de qué hablar.",
+        "Yo voy a buscar agua para las dos."
+      ],
+      "english": [
+        "In the morning, Inés is at the door.",
+        "My grandmother looks at her.",
+        "“Inés? Is it you?”",
+        "“Yes, Rosa. It's me.”",
+        "“I'm very sorry, Inés. Do you forgive me?”",
+        "“Of course I forgive you. You're my sister.”",
+        "Inés takes my grandmother by the hand. Today they have a lot to talk about.",
+        "I go to get water for both of them."
+      ]
+    },
+    {
+      "id": "end_phone",
+      "text": [
+        "—Rosa, soy yo, Inés.",
+        "—¡Inés! Lo siento mucho. ¿Me perdonas?",
+        "—Sí, Rosa. Te perdono.",
+        "Desde entonces, mi abuela habla con Inés todos los días.",
+        "Hoy mi abuela me mira otra vez.",
+        "—¡Inés!",
+        "—No, abuela —le digo—. Soy yo. Pero ahora puedes hablar con Inés."
+      ],
+      "english": [
+        "“Rosa, it's me, Inés.”",
+        "“Inés! I'm very sorry. Do you forgive me?”",
+        "“Yes, Rosa. I forgive you.”",
+        "Since then, my grandmother talks to Inés every day.",
+        "Today my grandmother looks at me again.",
+        "“Inés!”",
+        "“No, Grandma,” I tell her. “It's me. But now you can talk to Inés.”"
+      ]
+    },
+    {
+      "id": "end_sleep",
+      "text": [
+        "—Gracias, Inés —me dice.",
+        "Ahora es así todos los días: para mi abuela, yo siempre soy Inés.",
+        "Ella está feliz. Pero la Inés de verdad todavía no habla con su hermana."
+      ],
+      "english": [
+        "“Thank you, Inés,” she says to me.",
+        "Now it's like this every day: for my grandmother, I'm always Inés.",
+        "She's happy. But the real Inés still doesn't talk to her sister."
+      ]
+    },
+    {
+      "id": "end_wait",
+      "text": [
+        "—Entonces, mañana —dice mi abuela.",
+        "Ahora es así todos los días. Ella quiere hablar con Inés, y para mí nunca es un buen día. Siempre es «mañana».",
+        "Mi abuela todavía está en la ventana, y todavía no habla con su hermana."
+      ],
+      "english": [
+        "“Then tomorrow,” says my grandmother.",
+        "Now it's like this every day. She wants to talk to Inés, and for me it's never a good day. It's always “tomorrow.”",
+        "My grandmother is still at the window, and she still isn't talking to her sister."
+      ]
+    }
+  ]
+}

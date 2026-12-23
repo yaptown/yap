@@ -1,0 +1,570 @@
+{
+  "language": "ita",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "Non voglio entrare",
+  "title_english": "I Don't Want to Go In",
+  "genre": "family",
+  "names": [
+    "Gioia"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "entrare",
+        "entra"
+      ],
+      "english": "to go in"
+    },
+    {
+      "forms": [
+        "bambino",
+        "bambini"
+      ],
+      "english": "child, boy"
+    },
+    {
+      "forms": [
+        "maestra"
+      ],
+      "english": "teacher"
+    },
+    {
+      "forms": [
+        "dice",
+        "dico"
+      ],
+      "english": "says"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Gioia è sempre a casa con me. Ma oggi deve andare a scuola.",
+        "Siamo già qui fuori.",
+        "«Papà, io non voglio entrare»."
+      ],
+      "english": [
+        "Gioia is always at home with me. But today she has to go to school.",
+        "We're already here outside.",
+        "“Daddy, I don't want to go in.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she doesn't want to go in.",
+          "answers": [
+            "Perché non vuoi entrare?",
+            "Perché non vuoi?",
+            "E perché non vuoi entrare?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that she has to go in.",
+          "answers": [
+            "Devi entrare.",
+            "Gioia, devi entrare.",
+            "Ma devi entrare."
+          ],
+          "to": "must"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "«Perché poi tu a casa sei da solo! Che cosa vuoi fare senza di me?»"
+      ],
+      "english": [
+        "“Because then you'll be all alone at home! What are you going to do without me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you have a lot to do at home.",
+          "answers": [
+            "Ho tanto da fare a casa.",
+            "Ho molto da fare a casa.",
+            "A casa ho tanto da fare."
+          ],
+          "to": "busy"
+        },
+        {
+          "english": "Tell her that you want to go in with her.",
+          "answers": [
+            "Voglio entrare con te.",
+            "Io voglio entrare con te."
+          ],
+          "to": "inside"
+        }
+      ]
+    },
+    {
+      "id": "must",
+      "text": [
+        "«No, no e no!»",
+        "«Ma perché no?»",
+        "«Perché poi tu a casa sei da solo! E a scuola io sono senza di te!»"
+      ],
+      "english": [
+        "“No, no, no!”",
+        "“But why not?”",
+        "“Because then you'll be all alone at home! And at school I'll be without you!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her all right, let's go home.",
+          "answers": [
+            "Va bene, andiamo a casa.",
+            "Allora andiamo a casa.",
+            "Andiamo a casa."
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Tell her that all the children are there.",
+          "answers": [
+            "Lì ci sono tutti i bambini.",
+            "Ci sono tutti i bambini.",
+            "Ma lì ci sono tutti i bambini."
+          ],
+          "to": "boy"
+        }
+      ]
+    },
+    {
+      "id": "busy",
+      "text": [
+        "«Davvero? E stasera?»",
+        "«Stasera siamo di nuovo insieme».",
+        "«Va bene. Ma a scuola chi c'è con me?»"
+      ],
+      "english": [
+        "“Really? And tonight?”",
+        "“Tonight we'll be together again.”",
+        "“All right. But who's with me at school?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that all the children are there.",
+          "answers": [
+            "Lì ci sono tutti i bambini.",
+            "Ci sono tutti i bambini.",
+            "Ma lì ci sono tutti i bambini."
+          ],
+          "to": "boy"
+        },
+        {
+          "english": "Suggest going to talk to the teacher.",
+          "answers": [
+            "Andiamo a parlare con la maestra."
+          ],
+          "to": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "boy",
+      "text": [
+        "«Non tutti!» dice Gioia. «C'è ancora un bambino fuori, lì!»",
+        "È vero. È fuori da solo. Forse non vuole entrare neanche lui."
+      ],
+      "english": [
+        "“Not all of them!” says Gioia. “One boy is still outside, over there!”",
+        "It's true. He's outside all alone. Maybe he doesn't want to go in either."
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she wants to talk to him.",
+          "answers": [
+            "Vuoi parlare con lui?",
+            "Gioia, vuoi parlare con lui?"
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Suggest going to talk to the teacher.",
+          "answers": [
+            "Andiamo a parlare con la maestra."
+          ],
+          "to": "teacher_boy"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "«Sì!» dice Gioia, e adesso è lì con il bambino. Poi è di nuovo qui con me.",
+        "«Papà, lui non vuole entrare da solo! Che cosa devo fare?»"
+      ],
+      "english": [
+        "“Yes!” says Gioia, and now she's over there with the boy. Then she's back here with me.",
+        "“Daddy, he doesn't want to go in alone! What should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Gioia to tell the boy to go in with her.",
+          "answers": [
+            "Digli di entrare con te."
+          ],
+          "to": "end_boy"
+        },
+        {
+          "english": "Tell her that you want to go in with them.",
+          "answers": [
+            "Voglio entrare con voi.",
+            "Io voglio entrare con voi."
+          ],
+          "to": "inside_boy"
+        }
+      ]
+    },
+    {
+      "id": "teacher_boy",
+      "text": [
+        "La maestra è qui fuori, e adesso il bambino è con lei.",
+        "«Ciao!» dice la maestra a Gioia. «Lui non vuole entrare da solo. E tu?»",
+        "«Neanche io» dice Gioia. «Papà, che cosa devo fare?»"
+      ],
+      "english": [
+        "The teacher is out here, and now the boy is with her.",
+        "“Hi!” the teacher says to Gioia. “He doesn't want to go in alone. And you?”",
+        "“Me neither,” says Gioia. “Daddy, what should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Gioia to tell the boy to go in with her.",
+          "answers": [
+            "Digli di entrare con te."
+          ],
+          "to": "end_boy"
+        },
+        {
+          "english": "Tell her that you want to go in with them.",
+          "answers": [
+            "Voglio entrare con voi.",
+            "Io voglio entrare con voi."
+          ],
+          "to": "inside_boy"
+        }
+      ]
+    },
+    {
+      "id": "teacher",
+      "text": [
+        "Anche la maestra è qui fuori.",
+        "«Ciao! Tu chi sei?» dice la maestra.",
+        "«Sono Gioia, e non voglio entrare senza papà».",
+        "«Allora oggi può entrare anche lui».",
+        "«Papà, vuoi?» dice Gioia."
+      ],
+      "english": [
+        "The teacher is out here too.",
+        "“Hi! Who are you?” says the teacher.",
+        "“I'm Gioia, and I don't want to go in without Daddy.”",
+        "“Then today he can go in too.”",
+        "“Daddy, do you want to?” says Gioia."
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you want to go in with her.",
+          "answers": [
+            "Sì, voglio entrare con te.",
+            "Sì, voglio entrare."
+          ],
+          "to": "inside"
+        },
+        {
+          "english": "Tell her no, she can go in without you.",
+          "answers": [
+            "No, puoi entrare senza di me.",
+            "No, tu puoi entrare senza di me."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "Siamo di nuovo a casa. Io ho molto da fare, e Gioia non ha niente da fare.",
+        "«Papà, vieni qui!»",
+        "«Adesso non posso, Gioia».",
+        "«Allora qui non c'è nessuno con me! A scuola ci sono i bambini»."
+      ],
+      "english": [
+        "We're back at home. I have a lot to do, and Gioia has nothing to do.",
+        "“Daddy, come here!”",
+        "“I can't right now, Gioia.”",
+        "“Then there's nobody here with me! At school there are children.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest going to school.",
+          "answers": [
+            "Andiamo a scuola.",
+            "Allora andiamo a scuola."
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Ask her if she wants to do something with you.",
+          "answers": [
+            "Vuoi fare qualcosa con me?",
+            "Allora vuoi fare qualcosa con me?",
+            "Vuoi fare una cosa con me?"
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "Siamo di nuovo a scuola, e la maestra è qui fuori.",
+        "«Ciao! Che cosa c'è?» dice.",
+        "«Io voglio entrare» dice Gioia. «Ma papà poi è da solo a casa!»"
+      ],
+      "english": [
+        "We're back at the school, and the teacher is out here.",
+        "“Hi! What's the matter?” she says.",
+        "“I want to go in,” says Gioia. “But then Daddy will be all alone at home!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to go in with her.",
+          "answers": [
+            "Voglio entrare con te.",
+            "Io voglio entrare con te."
+          ],
+          "to": "inside"
+        },
+        {
+          "english": "Tell her that she can go in without you.",
+          "answers": [
+            "Puoi entrare senza di me.",
+            "Tu puoi entrare senza di me."
+          ],
+          "to": "alone_back"
+        }
+      ]
+    },
+    {
+      "id": "inside",
+      "text": [
+        "La maestra dice che va bene, e adesso sono a scuola con Gioia e tutti i bambini.",
+        "«E lui chi è?» dice un bambino.",
+        "«È il mio papà» dice Gioia.",
+        "«Ma perché è qui? Non è un bambino!»",
+        "«È vero. Papà, ora puoi andare a casa»."
+      ],
+      "english": [
+        "The teacher says it's all right, and now I'm in the school with Gioia and all the children.",
+        "“And who's he?” says a boy.",
+        "“He's my daddy,” says Gioia.",
+        "“But why is he here? He's not a child!”",
+        "“That's true. Daddy, you can go home now.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her all right, goodbye.",
+          "answers": [
+            "Va bene, ciao.",
+            "Va bene. Ciao, Gioia!",
+            "Va bene, ciao Gioia."
+          ],
+          "to": "end_go"
+        },
+        {
+          "english": "Tell her that you don't want to leave.",
+          "answers": [
+            "Non voglio andare via.",
+            "Io non voglio andare via.",
+            "Ma io non voglio andare via."
+          ],
+          "to": "end_stay"
+        }
+      ]
+    },
+    {
+      "id": "inside_boy",
+      "text": [
+        "La maestra dice che va bene, e adesso sono a scuola con Gioia e il bambino.",
+        "«Lui è il tuo papà?» dice il bambino a Gioia.",
+        "«Sì».",
+        "«Ma perché è qui? Non è un bambino!»",
+        "«È vero. Papà, ora puoi andare a casa»."
+      ],
+      "english": [
+        "The teacher says it's all right, and now I'm in the school with Gioia and the boy.",
+        "“Is he your daddy?” the boy says to Gioia.",
+        "“Yes.”",
+        "“But why is he here? He's not a child!”",
+        "“That's true. Daddy, you can go home now.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her all right, goodbye.",
+          "answers": [
+            "Va bene, ciao.",
+            "Va bene. Ciao, Gioia!",
+            "Va bene, ciao Gioia."
+          ],
+          "to": "end_go"
+        },
+        {
+          "english": "Tell her that you don't want to leave.",
+          "answers": [
+            "Non voglio andare via.",
+            "Io non voglio andare via.",
+            "Ma io non voglio andare via."
+          ],
+          "to": "end_stay"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "«Senza papà?» dice Gioia.",
+        "«Con me!» dice la maestra. «Vuoi?»",
+        "«Va bene» dice Gioia. «E tu, papà? Poi sei a casa?»"
+      ],
+      "english": [
+        "“Without Daddy?” says Gioia.",
+        "“With me!” says the teacher. “Do you want to?”",
+        "“All right,” says Gioia. “And you, Daddy? Will you be at home then?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you have a lot to do.",
+          "answers": [
+            "Sì, ho tanto da fare.",
+            "Sì, ho molto da fare."
+          ],
+          "to": "end_alone"
+        },
+        {
+          "english": "Tell her no, you'll be out here.",
+          "answers": [
+            "No, sono qui fuori.",
+            "No, io sono qui fuori."
+          ],
+          "to": "end_wait"
+        }
+      ]
+    },
+    {
+      "id": "alone_back",
+      "text": [
+        "«Va bene» dice Gioia. «Ma tu poi sei da solo!»"
+      ],
+      "english": [
+        "“All right,” says Gioia. “But then you'll be all alone!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that tonight you'll be together again.",
+          "answers": [
+            "Stasera siamo di nuovo insieme.",
+            "Ma stasera siamo di nuovo insieme."
+          ],
+          "to": "end_alone"
+        },
+        {
+          "english": "Tell her that you'll be out here.",
+          "answers": [
+            "Sono qui fuori.",
+            "Io sono qui fuori.",
+            "Ma io sono qui fuori."
+          ],
+          "to": "end_wait"
+        }
+      ]
+    },
+    {
+      "id": "end_boy",
+      "text": [
+        "«Vuoi entrare con me?» dice Gioia al bambino.",
+        "«Con te? Sì!»",
+        "E adesso sono già a scuola con la maestra, tutti e due.",
+        "Gioia non mi ha detto neanche ciao. Ma va bene così!"
+      ],
+      "english": [
+        "“Do you want to go in with me?” Gioia says to the boy.",
+        "“With you? Yes!”",
+        "And now they're already in the school with the teacher, both of them.",
+        "Gioia didn't even say goodbye to me. But that's fine!"
+      ]
+    },
+    {
+      "id": "end_go",
+      "text": [
+        "«Ciao, papà!» E Gioia è già con i bambini.",
+        "Adesso sono a casa. Ho molto da fare, ma non riesco a fare niente.",
+        "Gioia non ha bisogno di me. Ma io ho bisogno di Gioia!"
+      ],
+      "english": [
+        "“Bye, Daddy!” And Gioia is already with the children.",
+        "Now I'm at home. I have a lot to do, but I can't manage to do anything.",
+        "Gioia doesn't need me. But I need Gioia!"
+      ]
+    },
+    {
+      "id": "end_stay",
+      "text": [
+        "«No, papà! Devi andare via!»",
+        "«Mi dispiace, signore» dice la maestra. «Adesso deve andare a casa».",
+        "E ora sono di nuovo qui fuori. Gioia è a scuola, e io non voglio andare a casa!"
+      ],
+      "english": [
+        "“No, Daddy! You have to go away!”",
+        "“I'm sorry, sir,” says the teacher. “You have to go home now.”",
+        "And now I'm out here again. Gioia is in school, and I don't want to go home!"
+      ]
+    },
+    {
+      "id": "end_alone",
+      "text": [
+        "«Allora va bene. Ciao, papà!» dice Gioia, e poi entra con la maestra.",
+        "Stasera è di nuovo a casa con me.",
+        "«Papà, domani devo andare di nuovo a scuola. La maestra ha bisogno di me!»"
+      ],
+      "english": [
+        "“All right, then. Bye, Daddy!” says Gioia, and then she goes in with the teacher.",
+        "Tonight she's back at home with me.",
+        "“Daddy, tomorrow I have to go to school again. The teacher needs me!”"
+      ]
+    },
+    {
+      "id": "end_wait",
+      "text": [
+        "«Allora va bene!» dice Gioia, e poi entra con la maestra. E io sono ancora qui fuori.",
+        "Poi tutti i bambini sono di nuovo fuori, e Gioia è con un bambino.",
+        "«Andiamo a casa, Gioia?»",
+        "«Adesso? No, papà! Voglio parlare ancora con lui!»"
+      ],
+      "english": [
+        "“All right, then!” says Gioia, and then she goes in with the teacher. And I'm still out here.",
+        "Then all the children are outside again, and Gioia is with a boy.",
+        "“Shall we go home, Gioia?”",
+        "“Now? No, Daddy! I want to talk to him some more!”"
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "«Sì! Voglio fare tutto con te!»",
+        "E così oggi siamo insieme, e io non ho fatto niente!",
+        "«Ma domani devi andare a scuola» le dico.",
+        "«Va bene, papà. Ma tu devi parlare con qualcuno, così non sei da solo!»"
+      ],
+      "english": [
+        "“Yes! I want to do everything with you!”",
+        "And so today we're together, and I haven't got anything done!",
+        "“But tomorrow you have to go to school,” I say to her.",
+        "“All right, Daddy. But you have to talk to somebody, so you're not all alone!”"
+      ]
+    }
+  ]
+}

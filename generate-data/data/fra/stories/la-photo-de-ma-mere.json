@@ -1,0 +1,633 @@
+{
+  "language": "fra",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "La photo de ma mère",
+  "title_english": "The Photo of My Mother",
+  "genre": "family mystery",
+  "names": [
+    "Jeanne",
+    "Henri"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "photo",
+        "photos"
+      ],
+      "english": "photo"
+    },
+    {
+      "forms": [
+        "marché"
+      ],
+      "english": "market"
+    },
+    {
+      "forms": [
+        "frère"
+      ],
+      "english": "brother"
+    },
+    {
+      "forms": [
+        "téléphone"
+      ],
+      "english": "telephone"
+    },
+    {
+      "forms": [
+        "écrit"
+      ],
+      "english": "written"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Au marché, un homme a beaucoup de photos. Pour un peu d'argent, on peut en avoir une. Je les regarde, et là, je vois ma mère !",
+        "C'était avant moi, mais c'est bien elle. Elle est avec un homme que je n'ai jamais vu.",
+        "Sous la photo, il est écrit : « Jeanne et Henri ». Jeanne, c'est ma mère. Mais Henri, je ne sais pas qui c'est."
+      ],
+      "english": [
+        "At the market, a man has lots of photos. For a little money, you can have one. I'm looking at them, and there I see my mother!",
+        "It was before I was born, but it really is her. She's with a man I've never seen.",
+        "Under the photo it says: ‘Jeanne and Henri’. Jeanne is my mother. But Henri, I don't know who that is."
+      ],
+      "choices": [
+        {
+          "english": "Ask the man who Henri is.",
+          "answers": [
+            "Qui est Henri ?",
+            "C'est qui, Henri ?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Tell the man that it's your mother.",
+          "answers": [
+            "C'est ma mère.",
+            "C'est ma mère, sur la photo."
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Tell the man that you'd like this photo.",
+          "answers": [
+            "Je voudrais cette photo.",
+            "Je veux cette photo."
+          ],
+          "to": "buy"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "— Henri, c'est moi, me dit l'homme. Et là, c'est ma sœur.",
+        "Quoi ? Mais ma mère m'a toujours dit : « Je n'ai pas de frère. »",
+        "— Mais elle ne veut plus me voir, me dit Henri."
+      ],
+      "english": [
+        "“I'm Henri,” the man says to me. “And that's my sister.”",
+        "What? But my mother has always told me, “I don't have a brother.”",
+        "“But she doesn't want to see me any more,” Henri says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Jeanne is your mother.",
+          "answers": [
+            "Jeanne est ma mère.",
+            "Jeanne, c'est ma mère."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell him that you'd like this photo.",
+          "answers": [
+            "Je voudrais cette photo.",
+            "Je veux cette photo."
+          ],
+          "to": "mum"
+        }
+      ]
+    },
+    {
+      "id": "buy",
+      "text": [
+        "— Cette photo ? me dit l'homme. Là, c'est moi, Henri. Et là, c'est ma sœur. Mais elle ne veut plus me voir.",
+        "Quoi ? Mais ma mère m'a toujours dit : « Je n'ai pas de frère. »"
+      ],
+      "english": [
+        "“This photo?” the man says to me. “That's me there, Henri. And that's my sister. But she doesn't want to see me any more.”",
+        "What? But my mother has always told me, “I don't have a brother.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Jeanne is your mother.",
+          "answers": [
+            "Jeanne est ma mère.",
+            "Jeanne, c'est ma mère."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Just tell him that you like this photo.",
+          "answers": [
+            "J'aime bien cette photo.",
+            "J'aime beaucoup cette photo."
+          ],
+          "to": "mum"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "— Votre maman, c'est Jeanne ? me dit l'homme.",
+        "— Oui. Et vous, vous êtes qui ?",
+        "— Je suis Henri. Jeanne est ma sœur.",
+        "— Mais elle m'a toujours dit : « Je n'ai pas de frère. »",
+        "— Je sais pourquoi, dit Henri. Quand mon père est mort, il y avait de l'argent pour Jeanne et pour moi. Mais je voulais tout avoir. J'ai dit à Jeanne : « Il n'y a pas d'argent. » Et un jour, quelqu'un lui a dit la vérité."
+      ],
+      "english": [
+        "“Your mum is Jeanne?” the man says to me.",
+        "“Yes. And who are you?”",
+        "“I'm Henri. Jeanne is my sister.”",
+        "“But she's always told me, ‘I don't have a brother.’”",
+        "“I know why,” says Henri. “When my father died, there was money for Jeanne and for me. But I wanted to have it all. I told Jeanne, ‘There's no money.’ And one day, somebody told her the truth.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he still has the money.",
+          "answers": [
+            "Vous avez encore l'argent ?",
+            "Vous avez toujours l'argent ?"
+          ],
+          "to": "money"
+        },
+        {
+          "english": "Ask him if he wants to see her.",
+          "answers": [
+            "Vous voulez la voir ?",
+            "Est-ce que vous voulez la voir ?"
+          ],
+          "to": "see"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "— C'est votre maman ? me dit Henri. Comment va-t-elle ?",
+        "— Elle va bien. Mais elle m'a toujours dit : « Je n'ai pas de frère. » Pourquoi ?",
+        "— Quand mon père est mort, il y avait de l'argent pour Jeanne et pour moi. Mais je voulais tout avoir. J'ai dit à Jeanne : « Il n'y a pas d'argent. » Et un jour, quelqu'un lui a dit la vérité."
+      ],
+      "english": [
+        "“She's your mum?” Henri says to me. “How is she?”",
+        "“She's well. But she's always told me, ‘I don't have a brother.’ Why?”",
+        "“When my father died, there was money for Jeanne and for me. But I wanted to have it all. I told Jeanne, ‘There's no money.’ And one day, somebody told her the truth.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he still has the money.",
+          "answers": [
+            "Vous avez encore l'argent ?",
+            "Vous avez toujours l'argent ?"
+          ],
+          "to": "money"
+        },
+        {
+          "english": "Ask him if he wants to see her.",
+          "answers": [
+            "Vous voulez la voir ?",
+            "Est-ce que vous voulez la voir ?"
+          ],
+          "to": "see"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "— Oui. Regardez, l'argent de Jeanne est là, avec moi. C'est à elle, pas à moi. Un jour, peut-être, elle sera là, au marché.",
+        "— Pourquoi vous n'allez pas la voir ?",
+        "— Parce que j'ai peur de lui parler."
+      ],
+      "english": [
+        "“Yes. Look, Jeanne's money is here, with me. It's hers, not mine. One day, maybe, she'll be here, at the market.”",
+        "“Why don't you go and see her?”",
+        "“Because I'm afraid to talk to her.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can talk to her on the telephone.",
+          "answers": [
+            "Vous pouvez lui parler au téléphone.",
+            "Vous pouvez parler à ma mère au téléphone."
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell him that you're going to see her with the money.",
+          "answers": [
+            "Je vais aller la voir avec l'argent.",
+            "Je vais la voir avec l'argent."
+          ],
+          "to": "carry"
+        }
+      ]
+    },
+    {
+      "id": "see",
+      "text": [
+        "— Oui ! dit Henri. Mais j'ai peur de lui parler. Et regardez, l'argent de Jeanne est là, avec moi. C'est à elle, pas à moi. Un jour, peut-être, elle sera là, au marché."
+      ],
+      "english": [
+        "“Yes!” says Henri. “But I'm afraid to talk to her. And look, Jeanne's money is here, with me. It's hers, not mine. One day, maybe, she'll be here, at the market.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can talk to her on the telephone.",
+          "answers": [
+            "Vous pouvez lui parler au téléphone.",
+            "Vous pouvez parler à ma mère au téléphone."
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell him that you're going to see her with the money.",
+          "answers": [
+            "Je vais aller la voir avec l'argent.",
+            "Je vais la voir avec l'argent."
+          ],
+          "to": "carry"
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "— D'accord, dit Henri. Mais vous pouvez lui parler avant moi ?",
+        "Un peu plus tard, j'ai ma mère au téléphone.",
+        "— Maman ? Je suis au marché, avec Henri.",
+        "— Quel Henri ?",
+        "— Ton frère. Il veut te voir.",
+        "— Je n'ai pas de frère, me dit ma mère."
+      ],
+      "english": [
+        "“All right,” says Henri. “But could you talk to her before I do?”",
+        "A little later, I have my mother on the telephone.",
+        "“Mum? I'm at the market, with Henri.”",
+        "“Which Henri?”",
+        "“Your brother. He wants to see you.”",
+        "“I don't have a brother,” my mother says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that he has the money for her.",
+          "answers": [
+            "Il a l'argent pour toi.",
+            "Henri a l'argent pour toi."
+          ],
+          "to": "hermoney"
+        },
+        {
+          "english": "Tell Henri that he has to talk to her.",
+          "answers": [
+            "Vous devez lui parler.",
+            "Henri, vous devez lui parler."
+          ],
+          "to": "speak"
+        }
+      ]
+    },
+    {
+      "id": "hermoney",
+      "text": [
+        "— Je ne veux pas d'argent ! dit ma mère. Je voulais un frère, moi ! Et il ne m'a jamais dit : « Je suis désolé. »",
+        "Henri est avec moi, et il a entendu. Il lui parle :",
+        "— Jeanne ? C'est moi. Je suis désolé.",
+        "Elle ne lui dit rien. C'est à moi qu'elle veut parler.",
+        "— Et toi ? me dit-elle. Tu crois que je dois venir ?"
+      ],
+      "english": [
+        "“I don't want any money!” says my mother. “I wanted a brother! And he has never said to me, ‘I'm sorry.’”",
+        "Henri is with me, and he heard. He talks to her:",
+        "“Jeanne? It's me. I'm sorry.”",
+        "She doesn't say anything to him. It's me she wants to talk to.",
+        "“And you?” she says to me. “Do you think I should come?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, she should come to the market.",
+          "answers": [
+            "Oui, viens au marché.",
+            "Oui, tu dois venir au marché."
+          ],
+          "to": "endmarket"
+        },
+        {
+          "english": "Tell her not today, but later.",
+          "answers": [
+            "Pas aujourd'hui, mais plus tard.",
+            "Pas aujourd'hui. Plus tard."
+          ],
+          "to": "endphone"
+        }
+      ]
+    },
+    {
+      "id": "speak",
+      "text": [
+        "Henri a peur, mais il parle à ma mère.",
+        "— Jeanne ? C'est moi. J'ai fait quelque chose de très mal. Je suis désolé.",
+        "Elle ne lui dit rien. C'est à moi qu'elle veut parler.",
+        "— Et toi ? me dit-elle. Tu crois que je dois venir ?"
+      ],
+      "english": [
+        "Henri is afraid, but he talks to my mother.",
+        "“Jeanne? It's me. I did something very wrong. I'm sorry.”",
+        "She doesn't say anything to him. It's me she wants to talk to.",
+        "“And you?” she says to me. “Do you think I should come?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, she should come to the market.",
+          "answers": [
+            "Oui, viens au marché.",
+            "Oui, tu dois venir au marché."
+          ],
+          "to": "endmarket"
+        },
+        {
+          "english": "Tell her not today, but later.",
+          "answers": [
+            "Pas aujourd'hui, mais plus tard.",
+            "Pas aujourd'hui. Plus tard."
+          ],
+          "to": "endphone"
+        }
+      ]
+    },
+    {
+      "id": "carry",
+      "text": [
+        "— Merci, dit Henri. Et la photo aussi, c'est pour elle.",
+        "Je vais tout de suite chez ma mère, et je lui parle d'Henri. Elle regarde l'argent, puis la photo.",
+        "— Et lui, pourquoi il n'est pas là ?",
+        "— Parce que tu lui fais peur.",
+        "— Moi ? Je fais peur à mon frère ?"
+      ],
+      "english": [
+        "“Thank you,” says Henri. “And the photo's for her too.”",
+        "I go straight to my mother's, and I tell her about Henri. She looks at the money, then at the photo.",
+        "“And him, why isn't he here?”",
+        "“Because you scare him.”",
+        "“Me? I scare my brother?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you can go and see him together.",
+          "answers": [
+            "On peut aller le voir ensemble.",
+            "On va le voir ensemble ?"
+          ],
+          "to": "endtogether"
+        },
+        {
+          "english": "Tell her that she doesn't need to see him.",
+          "answers": [
+            "Tu n'as pas besoin de le voir.",
+            "Tu n'as pas besoin d'aller le voir."
+          ],
+          "to": "endmoney"
+        }
+      ]
+    },
+    {
+      "id": "mum",
+      "text": [
+        "Pour un peu d'argent, la photo est à moi. Je vais tout de suite chez ma mère.",
+        "— Maman, regarde. C'est Henri, ton frère ! Pourquoi tu n'as rien dit ?",
+        "— Parce que je ne veux plus le voir. Quand mon père est mort, il y avait de l'argent pour Henri et pour moi. Mais Henri a pris tout l'argent, et il m'a dit : « Il n'y a pas d'argent. »",
+        "Elle regarde encore la photo.",
+        "— Et… il va bien ?"
+      ],
+      "english": [
+        "For a little money, the photo is mine. I go straight to my mother's.",
+        "“Mum, look. It's Henri, your brother! Why didn't you say anything?”",
+        "“Because I don't want to see him any more. When my father died, there was money for Henri and for me. But Henri took all the money, and he told me, ‘There's no money.’”",
+        "She looks at the photo again.",
+        "“And… is he well?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to come and see him with you.",
+          "answers": [
+            "Viens le voir avec moi.",
+            "Tu peux venir le voir avec moi."
+          ],
+          "to": "mumno"
+        },
+        {
+          "english": "Tell her that you want to talk to him.",
+          "answers": [
+            "Je veux lui parler.",
+            "Moi, je veux lui parler."
+          ],
+          "to": "mumme"
+        }
+      ]
+    },
+    {
+      "id": "mumno",
+      "text": [
+        "— Non, me dit ma mère. Il est heureux sans moi.",
+        "— Pas vraiment, maman. Il m'a parlé de toi. Il m'a dit : « Elle ne veut plus me voir. »",
+        "— Et ça lui fait mal ?",
+        "— Oui, je crois."
+      ],
+      "english": [
+        "“No,” my mother says to me. “He's happy without me.”",
+        "“Not really, Mum. He talked to me about you. He told me, ‘She doesn't want to see me any more.’”",
+        "“And that hurts him?”",
+        "“Yes, I think so.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you can go and see him together.",
+          "answers": [
+            "On peut aller le voir ensemble.",
+            "On va le voir ensemble ?"
+          ],
+          "to": "endback"
+        },
+        {
+          "english": "Tell her that you're going to see him without her.",
+          "answers": [
+            "Je vais le voir sans toi.",
+            "Je vais aller le voir sans toi."
+          ],
+          "to": "endme"
+        }
+      ]
+    },
+    {
+      "id": "mumme",
+      "text": [
+        "— Pourquoi ? me dit ma mère.",
+        "— Parce que c'est ton frère, et il ne sait pas qui je suis.",
+        "— Et tu n'as rien dit ?",
+        "— Non. Je voulais te parler avant.",
+        "Elle regarde encore la photo.",
+        "— Avant tout ça, on était toujours ensemble, lui et moi, me dit-elle."
+      ],
+      "english": [
+        "“Why?” my mother says to me.",
+        "“Because he's your brother, and he doesn't know who I am.”",
+        "“And you didn't say anything?”",
+        "“No. I wanted to talk to you first.”",
+        "She looks at the photo again.",
+        "“Before all that, he and I were always together,” she says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you can go and see him together.",
+          "answers": [
+            "On peut aller le voir ensemble.",
+            "On va le voir ensemble ?"
+          ],
+          "to": "endback"
+        },
+        {
+          "english": "Tell her that you're going to see him without her.",
+          "answers": [
+            "Je vais le voir sans toi.",
+            "Je vais aller le voir sans toi."
+          ],
+          "to": "endme"
+        }
+      ]
+    },
+    {
+      "id": "endmarket",
+      "text": [
+        "Un peu plus tard, ma mère est au marché avec nous. Elle regarde Henri, et Henri la regarde.",
+        "— L'argent est là, dit Henri. C'est à toi.",
+        "— Plus tard, l'argent ! dit ma mère. Viens manger avec nous.",
+        "Une femme regarde les photos d'Henri.",
+        "— Je voudrais cette photo, s'il vous plaît.",
+        "C'est la photo de Jeanne et Henri.",
+        "— Ah non, madame, dit Henri. Pas cette photo. Là, c'est moi avec ma sœur !"
+      ],
+      "english": [
+        "A little later, my mother is at the market with us. She looks at Henri, and Henri looks at her.",
+        "“The money's here,” says Henri. “It's yours.”",
+        "“The money can wait!” says my mother. “Come and eat with us.”",
+        "A woman is looking at Henri's photos.",
+        "“I'd like this photo, please.”",
+        "It's the photo of Jeanne and Henri.",
+        "“Oh no, madam,” says Henri. “Not this photo. That's me with my sister!”"
+      ]
+    },
+    {
+      "id": "endphone",
+      "text": [
+        "— D'accord, me dit ma mère. Mais mon frère, il a un téléphone ?",
+        "Un jour, je vais voir Henri au marché. Il est très heureux.",
+        "— Jeanne m'a appelé hier ! me dit-il. Elle m'a parlé de tout, et de vous aussi.",
+        "— Et l'argent ?",
+        "— C'est pour elle. Je vais chez elle demain ! Et la photo, c'est pour elle aussi."
+      ],
+      "english": [
+        "“All right,” my mother says to me. “But my brother, does he have a telephone?”",
+        "One day, I go to see Henri at the market. He's very happy.",
+        "“Jeanne called me yesterday!” he says to me. “She talked to me about everything, and about you too.”",
+        "“And the money?”",
+        "“It's for her. I'm going to her place tomorrow! And the photo's for her too.”"
+      ]
+    },
+    {
+      "id": "endtogether",
+      "text": [
+        "Je vais au marché avec ma mère. Henri est encore là.",
+        "— Alors, je te fais peur ? lui dit ma mère.",
+        "— Un peu, dit Henri. Jeanne, je suis désolé. J'ai fait quelque chose de très mal.",
+        "— Oui. Très mal.",
+        "Mais elle ne s'en va pas. Elle lui parle de leur maman et de leur papa, et elle lui parle de moi.",
+        "— Viens manger chez moi demain, lui dit-elle."
+      ],
+      "english": [
+        "I go to the market with my mother. Henri is still there.",
+        "“So I scare you?” my mother says to him.",
+        "“A little,” says Henri. “Jeanne, I'm sorry. I did something very wrong.”",
+        "“Yes. Very wrong.”",
+        "But she doesn't leave. She talks to him about their mum and dad, and she talks to him about me.",
+        "“Come and eat at my place tomorrow,” she says to him."
+      ]
+    },
+    {
+      "id": "endmoney",
+      "text": [
+        "— C'est vrai, dit ma mère. Il m'a fait trop de mal. L'argent est à moi, mais je ne veux plus voir Henri.",
+        "Alors, je vais voir Henri sans elle.",
+        "— Elle a l'argent, mais elle ne veut pas vous parler.",
+        "— D'accord, dit Henri. Merci quand même.",
+        "— Mais moi, je peux venir vous voir, si vous voulez.",
+        "— Oh oui, me dit-il. Ça, je veux bien !"
+      ],
+      "english": [
+        "“That's true,” says my mother. “He hurt me too much. The money's mine, but I don't want to see Henri any more.”",
+        "So I go to see Henri without her.",
+        "“She has the money, but she doesn't want to talk to you.”",
+        "“All right,” says Henri. “Thank you anyway.”",
+        "“But I can come and see you, if you want.”",
+        "“Oh yes,” he says to me. “I'd like that!”"
+      ]
+    },
+    {
+      "id": "endback",
+      "text": [
+        "Je vais au marché avec ma mère. Henri est encore là, avec ses photos.",
+        "— Jeanne ! dit-il.",
+        "Puis il me regarde.",
+        "— Alors, Jeanne est votre maman ?",
+        "— Oui. Et elle veut vous voir.",
+        "— Je suis désolé, Jeanne, dit Henri. Tu sais, j'ai encore l'argent. Il est à toi.",
+        "— Je ne suis pas là pour ça, dit ma mère. Je suis là pour voir mon frère."
+      ],
+      "english": [
+        "I go to the market with my mother. Henri is still there, with his photos.",
+        "“Jeanne!” he says.",
+        "Then he looks at me.",
+        "“So Jeanne is your mum?”",
+        "“Yes. And she wants to see you.”",
+        "“I'm sorry, Jeanne,” says Henri. “You know, I still have the money. It's yours.”",
+        "“I'm not here for that,” says my mother. “I'm here to see my brother.”"
+      ]
+    },
+    {
+      "id": "endme",
+      "text": [
+        "Je vais au marché sans ma mère.",
+        "— Encore vous ? me dit Henri.",
+        "— Oui. Je n'ai pas tout dit. Jeanne est ma mère.",
+        "Il me regarde, et il est très heureux. Il me parle de ma mère, de leur maman et de leur papa.",
+        "— Et j'ai encore l'argent de Jeanne, me dit-il. C'est pour elle.",
+        "Ma mère a l'argent, maintenant. Moi, je vais souvent voir Henri au marché. Elle ne veut pas venir avec moi. Mais après, elle me dit toujours :",
+        "— Alors ? Comment va mon frère ?"
+      ],
+      "english": [
+        "I go to the market without my mother.",
+        "“You again?” Henri says to me.",
+        "“Yes. I didn't tell you everything. Jeanne is my mother.”",
+        "He looks at me, and he's very happy. He talks to me about my mother, and about their mum and dad.",
+        "“And I still have Jeanne's money,” he says to me. “It's for her.”",
+        "My mother has the money now. And I often go and see Henri at the market. She doesn't want to come with me. But afterwards, she always says to me:",
+        "“So? How's my brother?”"
+      ]
+    }
+  ]
+}

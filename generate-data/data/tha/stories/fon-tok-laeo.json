@@ -1,0 +1,449 @@
+{
+  "language": "tha",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "ฝนตกแล้ว",
+  "title_english": "It's Raining",
+  "genre": "everyday",
+  "names": [
+    "เจน"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ฝน",
+        "ฝนตก",
+        "ฝนก็ตก",
+        "ฝนไม่ตก",
+        "ฝนก็หยุดตก",
+        "ฝนไม่ได้ตก",
+        "ฝนตกหนัก"
+      ],
+      "english": "rain (ฝนตก: it rains, ฝนตกหนัก: it rains hard, ฝนไม่ตก: it doesn't rain, ฝนก็หยุดตก: then it stops raining)"
+    },
+    {
+      "forms": [
+        "ผ้า",
+        "ตากผ้า",
+        "เก็บผ้า"
+      ],
+      "english": "clothes, washing (ตากผ้า: to hang the washing out to dry, เก็บผ้า: to bring it in)"
+    },
+    {
+      "forms": [
+        "เปียก"
+      ],
+      "english": "wet, to get wet"
+    },
+    {
+      "forms": [
+        "ร่ม",
+        "ร่มคันเดียว"
+      ],
+      "english": "umbrella (ร่มคันเดียว: just one umbrella)"
+    },
+    {
+      "forms": [
+        "ใส่"
+      ],
+      "english": "to put on, to wear"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ฉันอยู่บ้านกับเจน ฉันตากผ้าไว้ แล้วฝนก็ตก",
+        "“ฝนตกแล้ว! ใครจะไปเก็บผ้า” เจนถาม",
+        "ฉันไม่อยากออกไป เจนก็ไม่อยากออกไป เราไม่อยากเปียก"
+      ],
+      "english": [
+        "I'm at home with Jane. I've hung the washing out, and then it starts to rain.",
+        "“It's raining! Who's going to get the washing?” Jane asks.",
+        "I don't want to go out. Jane doesn't want to go out either. We don't want to get wet."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to go and get it.",
+          "answers": [
+            "เธอไปเก็บผ้าสิ",
+            "เธอไปเอาผ้าสิ",
+            "เธอไปเอาสิ",
+            "เจนไปเอาสิ"
+          ],
+          "to": "argue"
+        },
+        {
+          "english": "Say that nobody needs to go, it's wet already.",
+          "answers": [
+            "ไม่ต้องไปหรอก ผ้าเปียกแล้ว",
+            "ผ้าเปียกแล้ว ไม่ต้องไปหรอก",
+            "ไม่ต้องไปเอาหรอก เปียกแล้ว"
+          ],
+          "to": "lazy"
+        },
+        {
+          "english": "Say that you'll go and get it.",
+          "answers": [
+            "เดี๋ยวฉันไปเก็บผ้า",
+            "เดี๋ยวฉันไปเอาผ้า",
+            "เดี๋ยวฉันไปเอา",
+            "ฉันไปเอาก็ได้",
+            "ฉันจะไปเอา"
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "argue",
+      "text": [
+        "“ทำไมต้องเป็นฉันล่ะ”",
+        "“ก็ฉันเป็นคนตากผ้าไง” ฉันบอก",
+        "“แต่ฝนตกหนักนะ ฉันไม่อยากเปียก”"
+      ],
+      "english": [
+        "“Why does it have to be me?”",
+        "“Because I'm the one who hung it out,” I say.",
+        "“But it's raining hard. I don't want to get wet.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to take the umbrella.",
+          "answers": [
+            "เอาร่มไปสิ",
+            "เธอเอาร่มไปสิ",
+            "ก็เอาร่มไปสิ"
+          ],
+          "to": "jen"
+        },
+        {
+          "english": "Say that you'll go with her.",
+          "answers": [
+            "งั้นฉันไปด้วย",
+            "ฉันไปกับเธอก็ได้",
+            "ฉันจะไปกับเธอ",
+            "เดี๋ยวฉันไปด้วย"
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "jen",
+      "text": [
+        "เจนเอาร่มออกไป แล้วก็เอาผ้ากลับมา แต่มีแค่ผ้าของเจน",
+        "“แล้วผ้าของฉันล่ะ” ฉันถาม",
+        "“ก็เธอไม่ไปช่วยฉันนี่ ผ้าของเธอ เธอก็ไปเอาสิ”"
+      ],
+      "english": [
+        "Jane takes the umbrella and goes out. She brings the washing back. But it's only her own.",
+        "“What about my clothes?” I ask.",
+        "“Well, you didn't come and help me. They're your clothes. You go and get them.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if you can use the umbrella.",
+          "answers": [
+            "ฉันใช้ร่มได้ไหม",
+            "ใช้ร่มได้ไหม",
+            "ฉันเอาร่มไปได้ไหม"
+          ],
+          "to": "dry"
+        },
+        {
+          "english": "Say that you aren't going to go.",
+          "answers": [
+            "ฉันไม่ไปหรอก",
+            "ฉันไม่ไป",
+            "ไม่ไปหรอก"
+          ],
+          "to": "borrow"
+        }
+      ]
+    },
+    {
+      "id": "dry",
+      "text": [
+        "“ได้สิ เอาไปเลย” เจนบอก",
+        "ฉันเอาร่มออกไป แต่ตอนนี้ฝนไม่ตกแล้ว! ฉันไม่เปียกเลย แต่ผ้าของฉันเปียกมาก",
+        "“เดี๋ยวฉันช่วยตากผ้านะ” เจนบอก “แต่ถ้าฝนตกอีก เราต้องไปเก็บผ้าด้วยกันนะ”"
+      ],
+      "english": [
+        "“Sure, take it,” Jane says.",
+        "I take the umbrella and go out. But now it isn't raining anymore! I'm not wet at all, but my clothes are very wet.",
+        "“I'll help you hang them out,” Jane says. “But if it rains again, we have to go and get the washing together.”"
+      ]
+    },
+    {
+      "id": "borrow",
+      "text": [
+        "ฝนตกหนัก ตอนนี้ผ้าของฉันเปียกมาก",
+        "ผ้าของเจนไม่เปียก ฉันก็เลยเอามาใส่",
+        "“เดี๋ยว! นั่นผ้าของฉันไม่ใช่เหรอ” เจนถาม",
+        "“ก็ผ้าของฉันเปียกนี่”",
+        "“ก็เธอไม่ไปเอานี่!”"
+      ],
+      "english": [
+        "It rains hard. Now my clothes are very wet.",
+        "Jane's clothes aren't wet, so I put them on.",
+        "“Wait! Aren't those my clothes?” Jane asks.",
+        "“Well, mine are wet.”",
+        "“Well, you didn't go and get them!”"
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "“งั้นไปกัน” เจนบอก",
+        "เราเอาร่มออกไป แต่เรามีร่มคันเดียว",
+        "“ถ้าเราใช้ร่ม ผ้าก็จะเปียกมาก” เจนบอก “ถ้าให้ผ้าใช้ร่ม เราก็จะเปียก จะเอายังไง”"
+      ],
+      "english": [
+        "“Then let's go,” Jane says.",
+        "We take the umbrella and go out. But we have just one umbrella.",
+        "“If we use the umbrella, the washing will get very wet,” Jane says. “If the washing gets the umbrella, we'll get wet. What do you want to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to let the washing have the umbrella.",
+          "answers": [
+            "ให้ผ้าใช้ร่ม",
+            "ให้ผ้าใช้ร่มเถอะ",
+            "ให้ผ้าใช้เถอะ",
+            "เอาร่มให้ผ้าเถอะ"
+          ],
+          "to": "clothes"
+        },
+        {
+          "english": "Say that you two should use the umbrella.",
+          "answers": [
+            "เราใช้ร่มเถอะ",
+            "เราใช้เถอะ"
+          ],
+          "to": "us"
+        }
+      ]
+    },
+    {
+      "id": "clothes",
+      "text": [
+        "เราเอาผ้ากลับมาได้แล้ว เราเปียกมาก แต่ผ้าไม่เปียกมาก",
+        "“เธอเปียกมากเลย!” เจนบอก",
+        "“เธอก็เปียก!”",
+        "“แต่ฉันชอบนะ ไปเก็บผ้ากับเธอแบบนี้” เจนบอก"
+      ],
+      "english": [
+        "We've got the washing in. We're very wet, but the washing isn't very wet.",
+        "“You're so wet!” Jane says.",
+        "“So are you!”",
+        "“But I like it, getting the washing with you like this,” Jane says."
+      ]
+    },
+    {
+      "id": "us",
+      "text": [
+        "เราเอาผ้ากลับมาได้แล้ว เราไม่เปียกเลย แต่ผ้าเปียกมาก",
+        "“แล้วเราออกไปทำไมเนี่ย” เจนถาม",
+        "“ไปเก็บผ้าไง”",
+        "“แต่ผ้าเปียกแล้ว เราต้องตากผ้ากันอีกนะ!”"
+      ],
+      "english": [
+        "We've got the washing in. We aren't wet at all, but the washing is very wet.",
+        "“So why did we go out?” Jane asks.",
+        "“To get the washing.”",
+        "“But it's wet now. We have to hang it out again!”"
+      ]
+    },
+    {
+      "id": "lazy",
+      "text": [
+        "“แต่ถ้าไม่ไปเอาตอนนี้ ผ้าจะเปียกมากนะ” เจนบอก",
+        "“งั้นเธอจะไปเอาไหม” ฉันถาม",
+        "“ฝนตกหนักนะ ถ้าเธอไม่ไป ฉันก็ไม่ไป”"
+      ],
+      "english": [
+        "“But if we don't get it now, it'll get really wet,” Jane says.",
+        "“Then are you going to get it?” I ask.",
+        "“It's raining hard. If you don't go, I'm not going.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you'll go and get the washing.",
+          "answers": [
+            "งั้นฉันไปเก็บผ้า",
+            "เดี๋ยวฉันไปเก็บผ้า",
+            "เดี๋ยวฉันไปเอาผ้า",
+            "ฉันไปเอาก็ได้"
+          ],
+          "to": "me"
+        },
+        {
+          "english": "Say that you two should just leave it there.",
+          "answers": [
+            "ทิ้งไว้แบบนั้นเถอะ",
+            "งั้นก็ทิ้งไว้แบบนั้นเถอะ",
+            "ทิ้งผ้าไว้แบบนั้นเถอะ"
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "“ก็ได้” เจนบอก",
+        "ไม่มีใครออกไปเก็บผ้า แล้วฝนก็หยุดตก ตอนนี้ผ้าเปียกมาก",
+        "“ฉันต้องไปทำงาน แต่ผ้าเปียกแบบนี้ ฉันจะไปได้ยังไง” เจนถาม"
+      ],
+      "english": [
+        "“All right,” Jane says.",
+        "Nobody goes out to get the washing. Then it stops raining. Now the washing is very wet.",
+        "“I have to go to work. But with my clothes this wet, how can I go?” Jane asks."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to stay at home with you.",
+          "answers": [
+            "อยู่บ้านกับฉันเถอะ",
+            "เธออยู่บ้านกับฉันเถอะ",
+            "อยู่บ้านกับฉันสิ"
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Tell her that she can go to work wet.",
+          "answers": [
+            "เปียกๆ ก็ไปทำงานได้",
+            "เปียกก็ไปทำงานได้",
+            "เธอเปียกๆ ก็ไปทำงานได้"
+          ],
+          "to": "wet"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "“ก็ได้ เดี๋ยวฉันบอกที่ทำงานว่า ฝนตกหนัก ฉันไปไม่ได้” เจนบอก",
+        "“แต่ตอนนี้ฝนไม่ได้ตกนะ”",
+        "“ก็เขาไม่รู้นี่!”",
+        "เจนอยู่บ้านกับฉัน แล้วเราก็ตากผ้ากันอีก"
+      ],
+      "english": [
+        "“All right. I'll tell them at work that it's raining hard and I can't come,” Jane says.",
+        "“But it isn't raining now.”",
+        "“Well, they don't know that!”",
+        "Jane stays at home with me, and we hang the washing out again."
+      ]
+    },
+    {
+      "id": "wet",
+      "text": [
+        "เจนก็ไปทำงานเปียกๆ แบบนั้น แล้วก็กลับมาบ้าน",
+        "“ทุกคนถามฉันว่า ‘ทำไมเธอเปียก’” เจนบอก",
+        "“แล้วเธอบอกว่าอะไร”",
+        "“ฉันบอกว่า คนที่บ้านไม่ไปเก็บผ้าให้ฉัน!”"
+      ],
+      "english": [
+        "Jane goes to work in wet clothes, and then she comes home.",
+        "“Everyone asked me, ‘Why are you wet?’” Jane says.",
+        "“And what did you say?”",
+        "“I said that somebody at home wouldn't get my washing in for me!”"
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "“จริงๆ เหรอ เอาร่มไปด้วยนะ” เจนบอก “ให้ฉันไปด้วยไหม”"
+      ],
+      "english": [
+        "“Really? Take the umbrella,” Jane says. “Do you want me to come too?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to come too.",
+          "answers": [
+            "ไปด้วยสิ",
+            "เธอไปด้วยสิ",
+            "ไปด้วยกันสิ",
+            "มาด้วยสิ"
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell her that she doesn't have to come.",
+          "answers": [
+            "ไม่ต้องไปหรอก",
+            "เธอไม่ต้องไปหรอก",
+            "ไม่ต้องหรอก",
+            "ไม่ต้องมาหรอก"
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "ฉันเอาร่มออกไป แต่ฉันต้องเก็บผ้า ก็เลยใช้ร่มไม่ได้",
+        "ตอนนี้ฉันเปียกแล้ว",
+        "เจนเห็นฉันจากในบ้าน “ให้ฉันไปช่วยไหม”"
+      ],
+      "english": [
+        "I take the umbrella and go out. But I have to bring the washing in, so I can't use the umbrella.",
+        "Now I'm wet.",
+        "Jane sees me from the house. “Do you want me to come and help?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to come and help.",
+          "answers": [
+            "มาช่วยหน่อย",
+            "มาช่วยฉันหน่อย",
+            "มาช่วยหน่อยสิ",
+            "ช่วยหน่อย"
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Tell her not to come, or she'll get wet too.",
+          "answers": [
+            "ไม่ต้องมา เดี๋ยวเธอเปียกด้วย",
+            "อย่ามา เดี๋ยวเธอก็เปียกด้วย",
+            "ไม่ต้อง เดี๋ยวเธอเปียกด้วย"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "text": [
+        "เจนออกมาช่วยฉันเก็บผ้า",
+        "ตอนนี้เจนก็เปียกแล้ว",
+        "“เธอไม่อยากเปียกไม่ใช่เหรอ” ฉันถาม",
+        "“ไม่อยากเปียก แต่ฉันอยากช่วยเธอ” เจนบอก"
+      ],
+      "english": [
+        "Jane comes out and helps me with the washing.",
+        "Now Jane is wet too.",
+        "“I thought you didn't want to get wet,” I say.",
+        "“I didn't. But I wanted to help you,” Jane says."
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "ฉันเอาผ้ากลับมาได้ แต่แล้วฝนก็หยุดตก!",
+        "“แบบนี้ก็ได้เหรอ” ฉันบอก “ฉันเปียกแล้วนะ!”",
+        "“เดี๋ยวฉันทำอะไรให้กินนะ” เจนบอก “แล้วถ้าฝนตกอีก ฉันจะไปเก็บผ้า”"
+      ],
+      "english": [
+        "I get the washing in. But then it stops raining!",
+        "“Seriously?” I say. “I'm wet already!”",
+        "“I'll make you something to eat,” Jane says. “And if it rains again, I'll go and get the washing.”"
+      ]
+    }
+  ]
+}

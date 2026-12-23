@@ -1,0 +1,460 @@
+{
+  "language": "hin",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "ट्रक में बच्चा",
+  "title_english": "The Child in the Truck",
+  "genre": "adventure",
+  "names": [
+    "हरप्रीत",
+    "जुगनू",
+    "मुंबई"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ट्रक"
+      ],
+      "english": "truck"
+    },
+    {
+      "forms": [
+        "बोरियाँ",
+        "बोरियों"
+      ],
+      "english": "sacks"
+    },
+    {
+      "forms": [
+        "चाचा"
+      ],
+      "english": "uncle (father's younger brother)"
+    },
+    {
+      "forms": [
+        "नंबर"
+      ],
+      "english": "number"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "रात थी, और बारिश हो रही थी। मैं अपना ट्रक लेकर मुंबई जा रहा था। पीछे चाय की बोरियाँ थीं।",
+        "मैं घर से बहुत दूर आ गया था। तभी पीछे से एक आवाज़ आई। मैंने ट्रक रोक दिया और पीछे जाकर देखा।",
+        "बोरियों के बीच एक लड़का था। वह दस साल का था। “प्लीज़, पुलिस को फ़ोन मत कीजिए!” उसने कहा। “मैं चोर नहीं हूँ!”"
+      ],
+      "english": [
+        "It was night, and it was raining. I was going to Mumbai in my truck. In the back there were sacks of tea.",
+        "I had come very far from home. Then a sound came from the back. I stopped the truck and went to the back and looked.",
+        "Among the sacks there was a boy. He was ten years old. “Please don't phone the police!” he said. “I'm not a thief!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what he's doing here.",
+          "answers": [
+            "तुम यहाँ क्या कर रहे हो?",
+            "तुम मेरे ट्रक में क्या कर रहे हो?",
+            "यहाँ क्या कर रहे हो?"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Tell him to get out of your truck.",
+          "answers": [
+            "मेरे ट्रक से बाहर आओ!",
+            "ट्रक से बाहर आओ!",
+            "बाहर आओ!"
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "“मुझे माँ के पास जाना है,” उसने कहा। “मेरा नाम जुगनू है।”",
+        "“मैं हरप्रीत हूँ,” मैंने कहा। “आओ, आगे बैठो, और मुझे सब कुछ बताओ।”",
+        "“माँ को मुंबई के एक अस्पताल में नौकरी मिल गई है, तो मुझे चाचा के घर पर रहना पड़ता है। चाचा माँ से मेरे स्कूल के पैसे लेते हैं। लेकिन मैं स्कूल में नहीं, उनकी दुकान में होता हूँ। मैं वहाँ सारा दिन काम करता हूँ।”",
+        "“तुम्हारी माँ को पता है?”",
+        "“नहीं। जब माँ का फ़ोन आता है, तब चाचा मेरे पास ही होते हैं, और मैं कुछ नहीं बता सकता। माँ का नंबर सिर्फ़ चाचा के फ़ोन में है। लेकिन मुझे अस्पताल का नाम पता है! और आज आपका ट्रक चाचा की दुकान के सामने था। उस पर ‘मुंबई’ लिखा है, तो मैं अंदर आ गया।”"
+      ],
+      "english": [
+        "“I want to go to my mum,” he said. “My name is Jugnu.”",
+        "“I'm Harpreet,” I said. “Come, sit in front, and tell me everything.”",
+        "“Mum has got a job at a hospital in Mumbai, so I have to live at my uncle's house. My uncle takes money from Mum for my school. But I'm not at school, I'm in his shop. I work there all day.”",
+        "“Does your mum know?”",
+        "“No. When Mum phones, my uncle is right next to me, and I can't tell her anything. Mum's number is only in my uncle's phone. But I know the name of the hospital! And today your truck was in front of my uncle's shop. It says ‘Mumbai’ on it, so I got in.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're going to his mother.",
+          "answers": [
+            "हम तुम्हारी माँ के पास जा रहे हैं।",
+            "चलो, हम तुम्हारी माँ के पास जा रहे हैं।"
+          ],
+          "to": "road"
+        },
+        {
+          "english": "Ask him for his uncle's number.",
+          "answers": [
+            "चाचा का नंबर क्या है?",
+            "मुझे चाचा का नंबर दो।",
+            "मुझे अपने चाचा का नंबर बताओ।"
+          ],
+          "to": "uncle"
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "वह बाहर आ गया। वहाँ एक भी घर नहीं था। “मुंबई किधर है?” उसने पूछा।",
+        "“बहुत दूर,” मैंने कहा। मैं उसे वहाँ अकेला नहीं छोड़ सकता था। “मेरा नाम हरप्रीत है। आओ, आगे बैठो। मुंबई क्यों जाना है?”",
+        "“मेरा नाम जुगनू है,” उसने कहा। “माँ को मुंबई के एक अस्पताल में नौकरी मिल गई है, तो मुझे चाचा के घर पर रहना पड़ता है। चाचा माँ से मेरे स्कूल के पैसे लेते हैं। लेकिन मैं स्कूल में नहीं, उनकी दुकान में होता हूँ। मैं वहाँ सारा दिन काम करता हूँ।”",
+        "“माँ को यह पता नहीं है। जब उनका फ़ोन आता है, तब चाचा मेरे पास ही होते हैं, और मैं कुछ नहीं बता सकता। माँ का नंबर सिर्फ़ चाचा के फ़ोन में है। लेकिन मुझे अस्पताल का नाम पता है! और आज आपका ट्रक चाचा की दुकान के सामने था। उस पर ‘मुंबई’ लिखा है, तो मैं अंदर आ गया।”"
+      ],
+      "english": [
+        "He came out. There wasn't a single house there. “Which way is Mumbai?” he asked.",
+        "“Very far,” I said. I couldn't leave him alone there. “My name is Harpreet. Come, sit in front. Why do you want to go to Mumbai?”",
+        "“My name is Jugnu,” he said. “Mum has got a job at a hospital in Mumbai, so I have to live at my uncle's house. My uncle takes money from Mum for my school. But I'm not at school, I'm in his shop. I work there all day.”",
+        "“Mum doesn't know this. When she phones, my uncle is right next to me, and I can't tell her anything. Mum's number is only in my uncle's phone. But I know the name of the hospital! And today your truck was in front of my uncle's shop. It says ‘Mumbai’ on it, so I got in.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're going to his mother.",
+          "answers": [
+            "हम तुम्हारी माँ के पास जा रहे हैं।",
+            "चलो, हम तुम्हारी माँ के पास जा रहे हैं।"
+          ],
+          "to": "road"
+        },
+        {
+          "english": "Ask him for his uncle's number.",
+          "answers": [
+            "चाचा का नंबर क्या है?",
+            "मुझे चाचा का नंबर दो।",
+            "मुझे अपने चाचा का नंबर बताओ।"
+          ],
+          "to": "uncle"
+        }
+      ]
+    },
+    {
+      "id": "uncle",
+      "text": [
+        "जुगनू ने मुझे नंबर दे दिया, लेकिन वह खुश नहीं था। “मैं उनसे सिर्फ़ बात करूँगा,” मैंने कहा, और उसके चाचा को फ़ोन किया।",
+        "“जुगनू आपके ट्रक में है?” चाचा ने पूछा। “बहुत अच्छा! आप कहाँ हैं?” मैंने उन्हें बताया। “ठीक है, वहीं रुक जाइए, मैं गाड़ी लेकर आ रहा हूँ। दुकान में बहुत काम है।”",
+        "“और उसका स्कूल?” मैंने पूछा।",
+        "“उसे स्कूल की क्या ज़रूरत है? और भाई साहब, उसकी माँ को कुछ मत बताइए।”",
+        "तो जुगनू ने मुझे सच बताया था।"
+      ],
+      "english": [
+        "Jugnu gave me the number, but he wasn't happy. “I'll only talk to him,” I said, and I phoned his uncle.",
+        "“Jugnu is in your truck?” asked the uncle. “Very good! Where are you?” I told him. “All right, stop right there, I'm coming with the car. There's a lot of work in the shop.”",
+        "“And his school?” I asked.",
+        "“What does he need school for? And listen, brother, don't tell his mother anything.”",
+        "So Jugnu had told me the truth."
+      ],
+      "choices": [
+        {
+          "english": "Tell Jugnu that you're going to his mother.",
+          "answers": [
+            "हम तुम्हारी माँ के पास जा रहे हैं।",
+            "चलो, हम तुम्हारी माँ के पास जा रहे हैं।"
+          ],
+          "to": "road"
+        },
+        {
+          "english": "Tell Jugnu that you'll wait for his uncle here.",
+          "answers": [
+            "हमें यहाँ चाचा का इंतज़ार करना है।",
+            "हमें यहीं चाचा का इंतज़ार करना है।",
+            "हमें चाचा का इंतज़ार करना होगा।"
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "बहुत देर बाद चाचा आ गए। “चल, गाड़ी में बैठ!” उन्होंने जुगनू से कहा।",
+        "जुगनू ने मेरा हाथ पकड़ लिया।"
+      ],
+      "english": [
+        "After a long time the uncle came. “Come on, get in the car!” he said to Jugnu.",
+        "Jugnu took hold of my hand."
+      ],
+      "choices": [
+        {
+          "english": "Tell Jugnu to go with his uncle.",
+          "answers": [
+            "ठीक है, चाचा के साथ जाओ।",
+            "चाचा के साथ जाओ।",
+            "जुगनू, चाचा के साथ जाओ।"
+          ],
+          "to": "end_uncle"
+        },
+        {
+          "english": "Tell the uncle to phone the boy's mother first.",
+          "answers": [
+            "पहले उसकी माँ को फ़ोन कीजिए।",
+            "पहले जुगनू की माँ को फ़ोन कीजिए।",
+            "नहीं, पहले इसकी माँ को फ़ोन कीजिए।"
+          ],
+          "to": "end_call"
+        }
+      ]
+    },
+    {
+      "id": "road",
+      "text": [
+        "सुबह से पहले हम मुंबई के पास पहुँच गए। लेकिन आगे पुलिस थी। मैंने ट्रक रोक दिया, और जुगनू तुरंत पीछे चला गया, बोरियों के बीच। फिर मैं ट्रक लेकर आगे गया।",
+        "एक पुलिस वाला मेरे पास आया। “एक आदमी का फ़ोन आया है,” उसने कहा। “दस साल का एक लड़का घर से भाग गया है। वह मुंबई जाने वाले किसी ट्रक में है। आपने उसे देखा है?”"
+      ],
+      "english": [
+        "Before morning we got near Mumbai. But there were police ahead. I stopped the truck, and Jugnu went to the back at once, in among the sacks. Then I drove on.",
+        "A policeman came up to me. “A man has phoned,” he said. “A ten-year-old boy has run away from home. He's in some truck to Mumbai. Have you seen him?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, he's in the back.",
+          "answers": [
+            "हाँ, वह पीछे है।",
+            "जी हाँ, वह मेरे ट्रक में है।",
+            "हाँ, वह मेरे ट्रक में है।"
+          ],
+          "to": "police"
+        },
+        {
+          "english": "Say no, you haven't seen anybody.",
+          "answers": [
+            "नहीं, मैंने किसी को नहीं देखा।",
+            "नहीं, मैंने उसे नहीं देखा।",
+            "मैंने किसी को नहीं देखा।"
+          ],
+          "to": "hide"
+        }
+      ]
+    },
+    {
+      "id": "hide",
+      "text": [
+        "“और पीछे क्या है?” उसने पूछा।",
+        "“सिर्फ़ चाय,” मैंने कहा।",
+        "तभी पीछे से एक आवाज़ आई। पुलिस वाले ने मुझे देखा। “चाय बोल रही है?”"
+      ],
+      "english": [
+        "“And what's in the back?” he asked.",
+        "“Only tea,” I said.",
+        "Just then a sound came from the back. The policeman looked at me. “Is the tea talking?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's your son.",
+          "answers": [
+            "वह मेरा बेटा है।",
+            "पीछे मेरा बेटा है।",
+            "वह तो मेरा बेटा है।"
+          ],
+          "to": "mumbai"
+        },
+        {
+          "english": "Tell him the truth: it's that boy.",
+          "answers": [
+            "यह वही बच्चा है।",
+            "वह वही बच्चा है।",
+            "सच यह है कि यह वही बच्चा है।"
+          ],
+          "to": "police_b"
+        }
+      ]
+    },
+    {
+      "id": "police",
+      "text": [
+        "जुगनू बाहर आया, और उसने पुलिस वाले को सब कुछ बताया: माँ, चाचा, स्कूल, दुकान।",
+        "पुलिस वाले ने अस्पताल को फ़ोन किया, लेकिन जुगनू की माँ रात को वहाँ नहीं थीं, और वहाँ किसी के पास उनका नंबर नहीं था।",
+        "“बेटा, अब मेरे पास सिर्फ़ तुम्हारे चाचा का नंबर है,” उसने कहा। “और मैं तुम्हें यहाँ नहीं रख सकता। तुम्हारे चाचा तुम्हें लेने आ सकते हैं।”",
+        "“नहीं!” जुगनू ने कहा, और मुझे देखा।"
+      ],
+      "english": [
+        "Jugnu came out, and he told the policeman everything: his mum, his uncle, the school, the shop.",
+        "The policeman phoned the hospital, but Jugnu's mum wasn't there at night, and nobody there had her number.",
+        "“Son, now I only have your uncle's number,” he said. “And I can't keep you here. Your uncle can come to get you.”",
+        "“No!” said Jugnu, and looked at me."
+      ],
+      "choices": [
+        {
+          "english": "Say that the uncle has the mother's number.",
+          "answers": [
+            "चाचा के पास उसकी माँ का नंबर है।",
+            "उसकी माँ का नंबर चाचा के पास है।",
+            "माँ का नंबर चाचा के फ़ोन में है।"
+          ],
+          "to": "end_police"
+        },
+        {
+          "english": "Say all right, the uncle can come.",
+          "answers": [
+            "ठीक है, चाचा आ सकते हैं।",
+            "ठीक है, उसके चाचा आ सकते हैं।"
+          ],
+          "to": "end_uncle"
+        }
+      ]
+    },
+    {
+      "id": "police_b",
+      "text": [
+        "“आपने पहले सच क्यों नहीं बताया?” पुलिस वाले ने मुझसे पूछा।",
+        "“क्योंकि उसे चाचा के पास वापस नहीं जाना है,” मैंने कहा।",
+        "जुगनू बाहर आया, और उसने पुलिस वाले को सब कुछ बताया: माँ, चाचा, स्कूल, दुकान।",
+        "पुलिस वाले ने अस्पताल को फ़ोन किया, लेकिन जुगनू की माँ रात को वहाँ नहीं थीं, और वहाँ किसी के पास उनका नंबर नहीं था।",
+        "“बेटा, अब मेरे पास सिर्फ़ तुम्हारे चाचा का नंबर है,” उसने कहा। “और मैं तुम्हें यहाँ नहीं रख सकता। तुम्हारे चाचा तुम्हें लेने आ सकते हैं।”",
+        "“नहीं!” जुगनू ने कहा, और मुझे देखा।"
+      ],
+      "english": [
+        "“Why didn't you tell the truth before?” the policeman asked me.",
+        "“Because he doesn't want to go back to his uncle,” I said.",
+        "Jugnu came out, and he told the policeman everything: his mum, his uncle, the school, the shop.",
+        "The policeman phoned the hospital, but Jugnu's mum wasn't there at night, and nobody there had her number.",
+        "“Son, now I only have your uncle's number,” he said. “And I can't keep you here. Your uncle can come to get you.”",
+        "“No!” said Jugnu, and looked at me."
+      ],
+      "choices": [
+        {
+          "english": "Say that the uncle has the mother's number.",
+          "answers": [
+            "चाचा के पास उसकी माँ का नंबर है।",
+            "उसकी माँ का नंबर चाचा के पास है।",
+            "माँ का नंबर चाचा के फ़ोन में है।"
+          ],
+          "to": "end_police"
+        },
+        {
+          "english": "Say all right, the uncle can come.",
+          "answers": [
+            "ठीक है, चाचा आ सकते हैं।",
+            "ठीक है, उसके चाचा आ सकते हैं।"
+          ],
+          "to": "end_uncle"
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "text": [
+        "पुलिस वाले ने पीछे देखा। “पापा, हम घर कब जा रहे हैं?” जुगनू ने तुरंत मुझसे पूछा।",
+        "“बेटा, ये तुम्हारे पापा हैं?” पुलिस वाले ने पूछा। “हाँ,” जुगनू ने कहा। “मैं पीछे सो रहा था।”",
+        "“ठीक है, जाइए,” उसने कहा।",
+        "सुबह हम अस्पताल पहुँच गए। लेकिन चाचा वहाँ पहले से थे! “मुझे पता था कि तू यहीं आएगा,” उन्होंने जुगनू से कहा।",
+        "फिर वे मेरे पास आए। उनके हाथ में बहुत सारे पैसे थे। “भाई साहब, ये पैसे आपके हैं। लड़का मुझे चाहिए, और इसकी माँ को कुछ मत बताइए।”"
+      ],
+      "english": [
+        "The policeman looked in the back. “Papa, when are we going home?” Jugnu asked me at once.",
+        "“Son, is this your papa?” asked the policeman. “Yes,” said Jugnu. “I was sleeping in the back.”",
+        "“All right, go,” he said.",
+        "In the morning we reached the hospital. But the uncle was already there! “I knew that you'd come here,” he said to Jugnu.",
+        "Then he came up to me. In his hand there was a lot of money. “Brother, this money is yours. I want the boy, and don't tell his mother anything.”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you want the money.",
+          "answers": [
+            "ठीक है, मुझे पैसे चाहिए।",
+            "हाँ, मुझे पैसे चाहिए।",
+            "ठीक है, मुझे ये पैसे चाहिए।"
+          ],
+          "to": "end_money"
+        },
+        {
+          "english": "Say that you don't want money.",
+          "answers": [
+            "मुझे पैसे नहीं चाहिए।",
+            "मुझे आपके पैसे नहीं चाहिए।",
+            "नहीं, मुझे पैसे नहीं चाहिए।"
+          ],
+          "to": "end_mother"
+        }
+      ]
+    },
+    {
+      "id": "end_mother",
+      "text": [
+        "“जुगनू, अंदर जाओ!” मैंने कहा। वह तुरंत अंदर चला गया, और मैं चाचा के सामने आ गया।",
+        "दो मिनट बाद वह अपनी माँ को लेकर बाहर आया। अब उन्हें सब कुछ पता था।",
+        "“मेरे पैसे कहाँ हैं?” माँ ने चाचा से पूछा। चाचा के पास कोई जवाब नहीं था।",
+        "अब जुगनू मुंबई में अपनी माँ के साथ है, और हर दिन स्कूल जाता है। कभी-कभी वह मुझे फ़ोन करता है, और हम उसके स्कूल के बारे में बात करते हैं।"
+      ],
+      "english": [
+        "“Jugnu, go inside!” I said. He went in at once, and I stood in front of the uncle.",
+        "Two minutes later he came out with his mum. Now she knew everything.",
+        "“Where is my money?” his mum asked the uncle. The uncle had no answer.",
+        "Now Jugnu is in Mumbai with his mum, and he goes to school every day. Sometimes he phones me, and we talk about his school."
+      ]
+    },
+    {
+      "id": "end_money",
+      "text": [
+        "पैसे अब मेरे हाथ में थे, और चाचा जुगनू को गाड़ी के पास ले गए।",
+        "“आपने कहा था कि हम माँ के पास जा रहे हैं!” जुगनू ने मुझसे कहा।",
+        "उसकी माँ अस्पताल के अंदर थीं, बस दो मिनट दूर। मैंने उन्हें कुछ नहीं बताया।",
+        "उसके बाद भी मैं चाय लेकर मुंबई गया। लेकिन उस अस्पताल के पास मैं फिर कभी नहीं गया।"
+      ],
+      "english": [
+        "The money was in my hand now, and the uncle took Jugnu to the car.",
+        "“You said that we were going to Mum!” Jugnu said to me.",
+        "His mum was inside the hospital, just two minutes away. I told her nothing.",
+        "After that I still went to Mumbai with tea. But I never went near that hospital again."
+      ]
+    },
+    {
+      "id": "end_call",
+      "text": [
+        "“नहीं,” चाचा ने कहा। लेकिन उनकी गाड़ी के सामने मेरा ट्रक था। तो उन्होंने फ़ोन किया।",
+        "“माँ, चाचा झूठ बोलते हैं!” जुगनू ने फ़ोन पर कहा। “मैं स्कूल में नहीं हूँ! मैं उनकी दुकान में काम करता हूँ!”",
+        "उसकी माँ ने मुझसे बात की। “भैया,” उन्होंने कहा, “मेरे बेटे को मेरे पास ले आइए।”",
+        "चाचा अकेले घर गए। और अगले दिन जुगनू अपनी माँ के साथ था।"
+      ],
+      "english": [
+        "“No,” said the uncle. But my truck was in front of his car. So he phoned.",
+        "“Mum, Uncle tells lies!” said Jugnu on the phone. “I'm not at school! I work in his shop!”",
+        "His mum talked to me. “Brother,” she said, “bring my son to me.”",
+        "The uncle went home alone. And the next day Jugnu was with his mum."
+      ]
+    },
+    {
+      "id": "end_police",
+      "text": [
+        "पुलिस वाले ने चाचा को फ़ोन किया, और उनसे माँ का नंबर ले लिया। फिर उसने माँ को फ़ोन किया। “आपका बेटा मेरे साथ है,” उसने कहा।",
+        "“लेकिन वह तो अपने चाचा के घर पर है!” माँ ने कहा।",
+        "“नहीं,” पुलिस वाले ने कहा। “वह यहाँ है।” और जुगनू ने उन्हें सब कुछ बता दिया।",
+        "“मैं अभी आ रही हूँ!” उन्होंने कहा। फिर पुलिस वाले ने चाचा को दोबारा फ़ोन किया। “आप भी आइए,” उसने कहा। “अब आपको जवाब देना होगा।”",
+        "मुझे चाय लेकर आगे जाना था। “शुक्रिया, हरप्रीत अंकल!” जुगनू ने कहा।"
+      ],
+      "english": [
+        "The policeman phoned the uncle, and got the mum's number from him. Then he phoned the mum. “Your son is with me,” he said.",
+        "“But he's at his uncle's house!” said the mum.",
+        "“No,” said the policeman. “He's here.” And Jugnu told her everything.",
+        "“I'm coming right now!” she said. Then the policeman phoned the uncle again. “You come too,” he said. “Now you'll have to answer for this.”",
+        "I had to go on with the tea. “Thank you, Uncle Harpreet!” said Jugnu."
+      ]
+    },
+    {
+      "id": "end_uncle",
+      "text": [
+        "चाचा जुगनू को गाड़ी में ले गए। उसने एक बार पीछे देखा, लेकिन कुछ नहीं कहा।",
+        "मैं चाय लेकर मुंबई चला गया। जुगनू की माँ का अस्पताल भी वहीं था। लेकिन मैं वहाँ नहीं गया, और मैंने उन्हें कुछ नहीं बताया।",
+        "शायद जुगनू आज भी चाचा की दुकान में काम कर रहा है।"
+      ],
+      "english": [
+        "The uncle took Jugnu away in the car. He looked back once, but he said nothing.",
+        "I went on to Mumbai with the tea. The hospital of Jugnu's mum was there too. But I didn't go there, and I told her nothing.",
+        "Maybe Jugnu is still working in his uncle's shop today."
+      ]
+    }
+  ]
+}

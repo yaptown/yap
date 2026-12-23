@@ -1,0 +1,493 @@
+{
+  "language": "kor",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "지갑",
+  "title_english": "The Wallet",
+  "genre": "everyday",
+  "names": [
+    "철호"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "지갑"
+      ],
+      "english": "wallet"
+    },
+    {
+      "forms": [
+        "카페"
+      ],
+      "english": "café"
+    },
+    {
+      "forms": [
+        "회사"
+      ],
+      "english": "company, workplace"
+    },
+    {
+      "forms": [
+        "줘요",
+        "줘야",
+        "줄",
+        "줬어요"
+      ],
+      "english": "give"
+    },
+    {
+      "forms": [
+        "어떻게 되세요"
+      ],
+      "english": "what is …? (politely asking a name or number)"
+    },
+    {
+      "forms": [
+        "죄송해요"
+      ],
+      "english": "I’m sorry (polite)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "여긴 내 카페예요. 하지만 사람이 많이 안 와요. 그래서 난 돈이 없어요.",
+        "어? 여기 지갑이 있어요. 지갑 안에 돈이 정말 많이 있어요! 그리고 이름이 있어요. 이름은 철호예요.",
+        "카페에 아직 어떤 사람이 있어요. 그 사람이 지갑을 봐요.",
+        "“어! 그거 제 지갑이에요!”"
+      ],
+      "english": [
+        "This is my café. But not many people come. So I have no money.",
+        "Huh? There’s a wallet here. There’s really a lot of money in the wallet! And there’s a name. The name is Cheolho.",
+        "There’s still somebody in the café. He looks at the wallet.",
+        "“Oh! That’s my wallet!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what his name is.",
+          "answers": [
+            "이름이 어떻게 되세요?",
+            "혹시 이름이 어떻게 되세요?"
+          ],
+          "to": "name"
+        },
+        {
+          "english": "Ask him how much money is in it.",
+          "answers": [
+            "돈이 얼마나 있어요?",
+            "지갑 안에 돈이 얼마나 있어요?",
+            "안에 돈이 얼마나 있어요?"
+          ],
+          "to": "money"
+        },
+        {
+          "english": "Tell him OK, here it is.",
+          "answers": [
+            "네, 여기 있어요.",
+            "여기 있어요."
+          ],
+          "to": "gave"
+        }
+      ]
+    },
+    {
+      "id": "name",
+      "text": [
+        "“어… 이름은 왜요?”",
+        "“지갑 안에 이름이 있어요. 이름이 어떻게 되세요?”",
+        "“아… 그래요? 그럼… 그거 제 지갑 아니에요!”",
+        "그 사람은 빨리 가요. 이제 카페에는 나 혼자예요.",
+        "그런데 다른 사람이 와요. “저기요, 혹시 여기 지갑 없어요?”"
+      ],
+      "english": [
+        "“Er… Why my name?”",
+        "“There’s a name in the wallet. What’s your name?”",
+        "“Oh… Is there? Then… That isn’t my wallet!”",
+        "He leaves in a hurry. Now I’m alone in the café.",
+        "But then somebody else comes. “Excuse me, is there a wallet here, by any chance?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what his name is.",
+          "answers": [
+            "이름이 어떻게 되세요?",
+            "혹시 이름이 어떻게 되세요?"
+          ],
+          "to": "cheolho"
+        },
+        {
+          "english": "Tell him that you haven’t seen it.",
+          "answers": [
+            "못 봤어요.",
+            "아니요, 못 봤어요.",
+            "지갑 못 봤어요."
+          ],
+          "to": "lie1"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "“돈요? 어… 돈은 없어요.”",
+        "“없어요? 여기 돈이 정말 많이 있어요.”",
+        "“네? 아, 네, 네! 많이 있어요! 그거 다 제 돈이에요!”"
+      ],
+      "english": [
+        "“Money? Er… There’s no money.”",
+        "“None? There’s really a lot of money here.”",
+        "“What? Oh, yes, yes! There’s a lot! That’s all my money!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that this is somebody else’s wallet.",
+          "answers": [
+            "이건 다른 사람 지갑이에요.",
+            "이거 다른 사람 지갑이에요.",
+            "다른 사람 지갑이에요."
+          ],
+          "to": "notyours"
+        },
+        {
+          "english": "Tell him OK, here it is.",
+          "answers": [
+            "네, 여기 있어요.",
+            "여기 있어요."
+          ],
+          "to": "gave"
+        }
+      ]
+    },
+    {
+      "id": "notyours",
+      "text": [
+        "“아… 네. 제 거 아니에요.”",
+        "그 사람은 빨리 가요. 이제 카페에는 나 혼자예요.",
+        "그런데 다른 사람이 와요. “저기요, 혹시 여기 지갑 없어요?”"
+      ],
+      "english": [
+        "“Oh… Right. It isn’t mine.”",
+        "He leaves in a hurry. Now I’m alone in the café.",
+        "But then somebody else comes. “Excuse me, is there a wallet here, by any chance?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what his name is.",
+          "answers": [
+            "이름이 어떻게 되세요?",
+            "혹시 이름이 어떻게 되세요?"
+          ],
+          "to": "cheolho"
+        },
+        {
+          "english": "Tell him that you haven’t seen it.",
+          "answers": [
+            "못 봤어요.",
+            "아니요, 못 봤어요.",
+            "지갑 못 봤어요."
+          ],
+          "to": "lie1"
+        }
+      ]
+    },
+    {
+      "id": "cheolho",
+      "text": [
+        "“철호예요. 지갑 안에도 제 이름이 있어요. 그리고 돈이 아주 많이 있어요.”",
+        "그럼 이 사람이 철호 씨예요! 이건 이 사람 지갑이에요."
+      ],
+      "english": [
+        "“Cheolho. My name is in the wallet too. And there’s a whole lot of money.”",
+        "So this is Cheolho! This is his wallet."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it’s here.",
+          "answers": [
+            "네, 여기 있어요.",
+            "여기 있어요.",
+            "지갑 여기 있어요."
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Tell him that you haven’t seen it.",
+          "answers": [
+            "못 봤어요.",
+            "아니요, 못 봤어요.",
+            "지갑 못 봤어요."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "lie1",
+      "text": [
+        "“없어요? 제 이름은 철호예요. 지갑 안에도 제 이름이 있어요. 그리고 돈도 있어요. 그건 제 돈이 아니에요. 우리 회사 돈이에요. 내일 회사에 꼭 줘야 해요!”",
+        "철호 씨 지갑은 나한테 있어요. 하지만 철호 씨는 몰라요."
+      ],
+      "english": [
+        "“It isn’t here? My name is Cheolho. My name is in the wallet too. And there’s money in it. That isn’t my money. It’s my company’s money. I have to give it to the company tomorrow, without fail!”",
+        "I have Cheolho’s wallet. But Cheolho doesn’t know."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you’re sorry, and that it’s here.",
+          "answers": [
+            "죄송해요. 여기 있어요.",
+            "죄송해요. 지갑 여기 있어요.",
+            "죄송해요. 지갑은 여기 있어요."
+          ],
+          "to": "sorry"
+        },
+        {
+          "english": "Tell him that he has to go to the police.",
+          "answers": [
+            "경찰에 가야 해요.",
+            "그럼 경찰에 가야 해요.",
+            "그럼 빨리 경찰에 가야 해요."
+          ],
+          "to": "kept"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "“없어요? 그럼 전 이제 어떻게 해요? 그건 제 돈이 아니에요. 우리 회사 돈이에요. 내일 회사에 꼭 줘야 해요!”",
+        "철호 씨 지갑은 나한테 있어요. 하지만 철호 씨는 몰라요."
+      ],
+      "english": [
+        "“It isn’t here? Then what do I do now? That isn’t my money. It’s my company’s money. I have to give it to the company tomorrow, without fail!”",
+        "I have Cheolho’s wallet. But Cheolho doesn’t know."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you’re sorry, and that it’s here.",
+          "answers": [
+            "죄송해요. 여기 있어요.",
+            "죄송해요. 지갑 여기 있어요.",
+            "죄송해요. 지갑은 여기 있어요."
+          ],
+          "to": "sorry"
+        },
+        {
+          "english": "Tell him that he has to go to the police.",
+          "answers": [
+            "경찰에 가야 해요.",
+            "그럼 경찰에 가야 해요.",
+            "그럼 빨리 경찰에 가야 해요."
+          ],
+          "to": "kept"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "“아, 네! 이거예요! 돈도 다 있어요! 고마워요!”",
+        "“이거 다 철호 씨 돈이에요?”",
+        "“아니요, 우리 회사 돈이에요. 내일 회사에 꼭 줘야 해요.”",
+        "그런데 철호 씨한테는 지갑이 하나 더 있어요. 거기에도 돈이 있어요. “이 돈은 진짜 제 거예요. 자, 여기요! 정말 고마워요.”"
+      ],
+      "english": [
+        "“Oh, yes! This is it! And all the money is here! Thank you!”",
+        "“Is this all your money?”",
+        "“No, it’s my company’s money. I have to give it to the company tomorrow, without fail.”",
+        "But Cheolho has one more wallet. There’s money in that one too. “This money really is mine. Here you are! Thank you so much.”"
+      ],
+      "choices": [
+        {
+          "english": "Take the money and thank him.",
+          "answers": [
+            "네, 고마워요.",
+            "고마워요.",
+            "네, 정말 고마워요."
+          ],
+          "to": "reward"
+        },
+        {
+          "english": "Tell him no, that’s his money.",
+          "answers": [
+            "아니요, 이건 철호 씨 돈이에요.",
+            "아니에요, 이건 철호 씨 돈이에요.",
+            "아니요, 그건 철호 씨 돈이에요."
+          ],
+          "to": "full"
+        },
+        {
+          "english": "Tell him no, but you’ll see him again at the café.",
+          "answers": [
+            "아니요. 하지만 카페에서 또 봐요.",
+            "아니요. 근데 카페에서 또 봐요.",
+            "아니에요. 하지만 카페에서 다시 봐요."
+          ],
+          "to": "full"
+        }
+      ]
+    },
+    {
+      "id": "gave",
+      "text": [
+        "“고마워요!” 그 사람은 지갑을 보고, 아주 빨리 가요.",
+        "그런데 다른 사람이 와요. “저기요, 혹시 여기 지갑 없어요? 제 이름은 철호예요. 지갑 안에도 제 이름이 있어요. 그리고 돈이 아주 많이 있어요.”",
+        "철호? 그럼 그건 이 사람 지갑이에요!"
+      ],
+      "english": [
+        "“Thanks!” He looks at the wallet, and leaves in a big hurry.",
+        "But then somebody else comes. “Excuse me, is there a wallet here, by any chance? My name is Cheolho. My name is in the wallet too. And there’s a whole lot of money.”",
+        "Cheolho? Then that was this man’s wallet!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you gave it to somebody else.",
+          "answers": [
+            "다른 사람한테 줬어요.",
+            "지갑을 다른 사람한테 줬어요.",
+            "제가 다른 사람한테 줬어요."
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Tell him that you haven’t seen it.",
+          "answers": [
+            "못 봤어요.",
+            "아니요, 못 봤어요.",
+            "지갑 못 봤어요."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "“네? 누구한테요?”",
+        "“어떤 사람한테 줬어요. 이름은 저도 몰라요. 정말 죄송해요.”",
+        "“안 돼요! 그건 우리 회사 돈이에요. 내일 회사에 꼭 줘야 해요! 저랑 같이 경찰에 가요, 네?”"
+      ],
+      "english": [
+        "“What? To who?”",
+        "“I gave it to some man. I don’t know his name either. I’m really sorry.”",
+        "“Oh no! That’s my company’s money. I have to give it to the company tomorrow, without fail! Come to the police with me, please?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, let’s go together.",
+          "answers": [
+            "네, 같이 가요.",
+            "네, 가요.",
+            "같이 가요."
+          ],
+          "to": "police"
+        },
+        {
+          "english": "Tell him that you have to go home now.",
+          "answers": [
+            "전 이제 집에 가야 해요.",
+            "이제 집에 가야 해요.",
+            "저는 이제 집에 가야 해요."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "full",
+      "text": [
+        "“네, 정말 고마워요!” 철호 씨가 카페를 봐요. “그런데 여긴 왜 아무도 없어요?”",
+        "“사람이 많이 안 와요.”",
+        "“그래요? 그럼 오늘 밤에 다시 봐요!”",
+        "철호 씨가 정말 카페에 다시 왔어요. 그런데 혼자가 아니에요. 회사에서 다 같이 왔어요!",
+        "“여기 정말 좋아요! 우리 내일도 와요!”",
+        "이제 내 카페에 사람이 아주 많이 와요."
+      ],
+      "english": [
+        "“OK, thank you so much!” Cheolho looks around the café. “But why is there nobody here?”",
+        "“Not many people come.”",
+        "“Is that so? Then see you again tonight!”",
+        "Cheolho really is back at the café. But he isn’t alone. Everybody from his company has come along!",
+        "“It’s really nice here! Let’s come tomorrow too!”",
+        "Now lots and lots of people come to my café."
+      ]
+    },
+    {
+      "id": "reward",
+      "text": [
+        "철호 씨가 나한테 돈을 좀 줘요. 그리고 집에 가요.",
+        "이제 나도 돈이 좀 있어요. 그리고 이건 진짜 내 돈이에요.",
+        "카페에는 아직 사람이 안 와요. 하지만 오늘은 괜찮아요. 오늘은 정말 좋아요."
+      ],
+      "english": [
+        "Cheolho gives me some money. And he goes home.",
+        "Now I have a little money too. And this really is my money.",
+        "People still aren’t coming to the café. But today that’s OK. Today is really good."
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "“네? 여기 있어요? 그럼 방금 그 말은 뭐예요?”",
+        "“정말 죄송해요. 카페에 사람이 안 와요. 그래서 전 돈이 없어요.”",
+        "“…네. 하지만 이건 우리 회사 돈이에요. 카페 돈이 아니에요.”",
+        "철호 씨가 지갑을 봐요. 돈은 다 있어요. 철호 씨는 그냥 가요.",
+        "난 아직 돈이 없어요. 하지만 철호 씨는 이제 지갑이 있어요. 회사 돈도 다 있어요."
+      ],
+      "english": [
+        "“What? It’s here? Then what was that you just said?”",
+        "“I’m really sorry. People don’t come to the café. So I have no money.”",
+        "“…I see. But this is my company’s money. It isn’t the café’s money.”",
+        "Cheolho looks at the wallet. All the money is there. Cheolho just leaves.",
+        "I still have no money. But Cheolho has his wallet now. All the company’s money too."
+      ]
+    },
+    {
+      "id": "kept",
+      "text": [
+        "“네, 지금 가요. 고마워요.”",
+        "철호 씨는 경찰에 가요. 나는 집에 가요. 이제 지갑은 우리 집에 있어요.",
+        "이제 나도 돈이 있어요. 아주 많이요. 하지만 이건 내 돈이 아니에요.",
+        "내일 철호 씨는 회사에 줄 돈이 없어요. 나 때문에요."
+      ],
+      "english": [
+        "“Yes, I’m going now. Thank you.”",
+        "Cheolho goes to the police. I go home. Now the wallet is at my place.",
+        "Now I have money too. A whole lot. But it isn’t my money.",
+        "Tomorrow Cheolho will have no money to give to his company. Because of me."
+      ]
+    },
+    {
+      "id": "police",
+      "text": [
+        "우리는 같이 경찰에 가요. 난 경찰한테 그 사람에 대해 다 말해요.",
+        "“아, 또 그 사람이에요?” 경찰은 그 사람을 아주 잘 알아요.",
+        "경찰이 그 사람한테 가요. 이제 지갑이 다시 철호 씨한테 있어요. 돈도 다 있어요!",
+        "“정말 고마워요. 이제 다 괜찮아요.” 철호 씨가 나한테 말해요."
+      ],
+      "english": [
+        "We go to the police together. I tell the police everything about that man.",
+        "“Oh, him again?” The police know that man very well.",
+        "The police go to the man. Now Cheolho has the wallet again. All the money is there too!",
+        "“Thank you so much. Everything is OK now,” Cheolho tells me."
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "“네… 그럼 전 경찰에 가야 해요. 그건 제 돈이 아니에요. 회사 돈이에요…”",
+        "철호 씨는 혼자 경찰에 가요. 난 집에 가요.",
+        "하지만 지갑은 다른 사람한테 있어요. 철호 씨도, 경찰도 그 사람을 못 봤어요.",
+        "내일 철호 씨는 회사에 줄 돈이 없어요. 나 때문에요."
+      ],
+      "english": [
+        "“OK… Then I have to go to the police. That isn’t my money. It’s my company’s…”",
+        "Cheolho goes to the police alone. I go home.",
+        "But somebody else has the wallet. Neither Cheolho nor the police saw that person.",
+        "Tomorrow Cheolho will have no money to give to his company. Because of me."
+      ]
+    }
+  ]
+}

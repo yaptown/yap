@@ -1,0 +1,471 @@
+{
+  "language": "kor",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "시우는 언제 집에 가?",
+  "title_english": "When Is Siwu Going Home?",
+  "genre": "family comedy",
+  "names": [
+    "시우"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "동생",
+        "아기"
+      ],
+      "english": "baby brother or sister (아기: baby)"
+    },
+    {
+      "forms": [
+        "5살"
+      ],
+      "english": "five years old"
+    },
+    {
+      "forms": [
+        "울어요",
+        "울어",
+        "울지",
+        "울었어"
+      ],
+      "english": "cry"
+    },
+    {
+      "forms": [
+        "웃어요",
+        "웃어"
+      ],
+      "english": "smile, laugh"
+    },
+    {
+      "forms": [
+        "갈 거야",
+        "갈게"
+      ],
+      "english": "I’m going to go (갈게: I’ll go)"
+    },
+    {
+      "forms": [
+        "다음 날"
+      ],
+      "english": "the next day"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "나는 5살이에요. 오늘 엄마랑 아빠가 집에 왔어요. 그런데 아기도 하나 있어요!",
+        "“엄마, 이게 뭐야?”",
+        "“네 동생이야. 이름은 시우야.”",
+        "시우는 말을 못해요. 그냥 울어요. 그런데 엄마도 아빠도 시우만 봐요. 아무도 나를 안 봐요!"
+      ],
+      "english": [
+        "I'm five years old. Today Mum and Dad came home. But there's a baby too!",
+        "“Mum, what's this?”",
+        "“It's your baby brother. His name is Siwu.”",
+        "Siwu can't talk. He just cries. But Mum and Dad only look at Siwu. Nobody looks at me!"
+      ],
+      "choices": [
+        {
+          "english": "Ask when Siwu is going home.",
+          "answers": [
+            "시우는 언제 집에 가?",
+            "시우 언제 집에 가?",
+            "언제 집에 가?"
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Tell them that you don't like Siwu.",
+          "answers": [
+            "나는 시우 싫어.",
+            "난 시우가 싫어.",
+            "시우 싫어."
+          ],
+          "to": "dislike"
+        },
+        {
+          "english": "Tell your mum to look at you.",
+          "answers": [
+            "엄마, 나 좀 봐.",
+            "엄마, 나를 봐.",
+            "엄마, 나 좀 봐 줘."
+          ],
+          "to": "look"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "“시우는 안 가. 시우도 우리 아이야.”",
+        "“아니야! 우리 집에는 내가 있어!”",
+        "“응. 그리고 이제 시우도 있어.”",
+        "“오늘만?”",
+        "“아니. 계속.”"
+      ],
+      "english": [
+        "“Siwu isn't going. Siwu is our child too.”",
+        "“No! You have me at our house!”",
+        "“Yes. And now we have Siwu too.”",
+        "“Just today?”",
+        "“No. For good.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them to give Siwu to Grandma.",
+          "answers": [
+            "시우는 할머니한테 줘.",
+            "시우를 할머니한테 줘.",
+            "할머니한테 시우를 줘."
+          ],
+          "to": "grandma"
+        },
+        {
+          "english": "Tell them that then you're going to Grandma's house.",
+          "answers": [
+            "그럼 나는 할머니 집에 갈 거야.",
+            "그럼 난 할머니 집에 갈 거야.",
+            "그럼 나는 할머니한테 갈 거야."
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Tell Siwu not to cry.",
+          "answers": [
+            "시우야, 울지 마.",
+            "울지 마, 시우야.",
+            "울지 마."
+          ],
+          "to": "cry"
+        }
+      ]
+    },
+    {
+      "id": "dislike",
+      "text": [
+        "“왜 싫어?”",
+        "“계속 울어. 말도 못해. 아무것도 못 해!”",
+        "“너도 전에는 말을 못했어. 너도 계속 울었어.”",
+        "“내가? 아니야!”",
+        "“그래도 시우도 우리 아이야.”"
+      ],
+      "english": [
+        "“Why don't you like him?”",
+        "“He keeps crying. He can't talk. He can't do anything!”",
+        "“You couldn't talk before, either. You kept crying too.”",
+        "“Me? No!”",
+        "“Even so, Siwu is our child too.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them to give Siwu to Grandma.",
+          "answers": [
+            "시우는 할머니한테 줘.",
+            "시우를 할머니한테 줘.",
+            "할머니한테 시우를 줘."
+          ],
+          "to": "grandma"
+        },
+        {
+          "english": "Tell them that then you're going to Grandma's house.",
+          "answers": [
+            "그럼 나는 할머니 집에 갈 거야.",
+            "그럼 난 할머니 집에 갈 거야.",
+            "그럼 나는 할머니한테 갈 거야."
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Tell Siwu not to cry.",
+          "answers": [
+            "시우야, 울지 마.",
+            "울지 마, 시우야.",
+            "울지 마."
+          ],
+          "to": "cry"
+        }
+      ]
+    },
+    {
+      "id": "look",
+      "text": [
+        "“응, 엄마는 너를 보고 있어.”",
+        "아니에요. 엄마는 시우를 보고 있어요.",
+        "“엄마는 왜 시우만 봐?”",
+        "“시우가 계속 울어. 그래서 그래.”",
+        "“그럼 시우는 언제 가?”",
+        "“안 가. 시우도 우리 아이야.”"
+      ],
+      "english": [
+        "“Yes, Mum's looking at you.”",
+        "No. Mum is looking at Siwu.",
+        "“Why do you only look at Siwu?”",
+        "“Siwu keeps crying. That's why.”",
+        "“Then when is Siwu going?”",
+        "“He isn't. Siwu is our child too.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them to give Siwu to Grandma.",
+          "answers": [
+            "시우는 할머니한테 줘.",
+            "시우를 할머니한테 줘.",
+            "할머니한테 시우를 줘."
+          ],
+          "to": "grandma"
+        },
+        {
+          "english": "Tell them that then you're going to Grandma's house.",
+          "answers": [
+            "그럼 나는 할머니 집에 갈 거야.",
+            "그럼 난 할머니 집에 갈 거야.",
+            "그럼 나는 할머니한테 갈 거야."
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Tell Siwu not to cry.",
+          "answers": [
+            "시우야, 울지 마.",
+            "울지 마, 시우야.",
+            "울지 마."
+          ],
+          "to": "cry"
+        }
+      ]
+    },
+    {
+      "id": "cry",
+      "text": [
+        "시우가 나를 봐요. 어? 이제 안 울어요!",
+        "“이거 봐! 시우는 네가 좋아!”",
+        "“내가? 왜?”",
+        "“네 동생이잖아.”"
+      ],
+      "english": [
+        "Siwu looks at me. Huh? Now he isn't crying!",
+        "“Look at this! Siwu likes you!”",
+        "“Me? Why?”",
+        "“He's your little brother, that's why.”"
+      ],
+      "choices": [
+        {
+          "english": "Say hello to Siwu.",
+          "answers": [
+            "안녕, 시우야.",
+            "시우야, 안녕.",
+            "안녕."
+          ],
+          "to": "hello"
+        },
+        {
+          "english": "Say that Siwu can stay just until tomorrow.",
+          "answers": [
+            "그럼 내일까지만 있어.",
+            "시우는 내일까지만 여기 있어.",
+            "내일까지만 여기 있어."
+          ],
+          "to": "until"
+        },
+        {
+          "english": "Tell them to give Siwu to Grandma.",
+          "answers": [
+            "시우는 할머니한테 줘.",
+            "시우를 할머니한테 줘.",
+            "할머니한테 시우를 줘."
+          ],
+          "to": "grandma"
+        }
+      ]
+    },
+    {
+      "id": "grandma",
+      "text": [
+        "“할머니한테?” 아빠예요. “그럼 할머니한테 직접 말해 봐.”",
+        "그래서 나는 할머니한테 전화를 해요.",
+        "“할머니, 나야! 우리 집에 시우가 있어. 시우는 이제 할머니 거야!”",
+        "“정말? 고마워! 그럼 너도 같이 와. 할머니는 너도 정말 좋아.”"
+      ],
+      "english": [
+        "“To Grandma?” It's Dad. “Then tell Grandma yourself.”",
+        "So I phone Grandma.",
+        "“Grandma, it's me! Siwu is at our house. Siwu is yours now!”",
+        "“Really? Thank you! Then you come along too. Grandma really loves you too.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, you'll go together with Siwu.",
+          "answers": [
+            "알았어. 나도 시우랑 같이 갈게.",
+            "응, 나도 시우랑 같이 갈게.",
+            "좋아. 나도 시우랑 같이 갈게."
+          ],
+          "to": "trip"
+        },
+        {
+          "english": "Tell her no, only Siwu is going.",
+          "answers": [
+            "싫어. 시우만 가.",
+            "아니, 시우만 가.",
+            "안 돼. 시우만 가."
+          ],
+          "to": "only"
+        }
+      ]
+    },
+    {
+      "id": "only",
+      "text": [
+        "“그래? 그럼 시우를 빨리 할머니한테 줘.”",
+        "그런데 아빠가 나한테 말해요.",
+        "“시우는 혼자 못 가. 시우는 아직 아무것도 못 해.”",
+        "그건 그래요. 시우는 정말 아무것도 못 해요. 그래서 시우는 아직 우리 집에 있어요."
+      ],
+      "english": [
+        "“Is that so? Then give Siwu to Grandma, quickly.”",
+        "But Dad speaks to me.",
+        "“Siwu can't go alone. Siwu can't do anything yet.”",
+        "That's true. Siwu really can't do anything. So Siwu is still at our house."
+      ],
+      "choices": [
+        {
+          "english": "Say hello to Siwu.",
+          "answers": [
+            "안녕, 시우야.",
+            "시우야, 안녕.",
+            "안녕."
+          ],
+          "to": "hello"
+        },
+        {
+          "english": "Say that Siwu can stay just until tomorrow.",
+          "answers": [
+            "그럼 내일까지만 있어.",
+            "시우는 내일까지만 여기 있어.",
+            "내일까지만 여기 있어."
+          ],
+          "to": "until"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "나한테는 물이 있어요. 돈도 있어요. 이제 가요!",
+        "“잠깐만!” 아빠예요. “혼자 갈 거야?”",
+        "“응. 아무도 나를 안 봐. 다들 시우만 봐.”",
+        "“미안해. 아빠는 네가 정말 좋아. 그냥 여기 있어.”"
+      ],
+      "english": [
+        "I have water. I have money too. Now I'm going!",
+        "“Wait a moment!” It's Dad. “Are you going alone?”",
+        "“Yes. Nobody looks at me. Everyone only looks at Siwu.”",
+        "“I'm sorry. Dad really loves you. Just stay here.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to be with only you today.",
+          "answers": [
+            "그럼 오늘은 나랑만 있어.",
+            "오늘은 나랑만 있어 줘."
+          ],
+          "to": "dad"
+        },
+        {
+          "english": "Tell him that you're still going.",
+          "answers": [
+            "그래도 나는 갈 거야.",
+            "그래도 난 할머니 집에 갈 거야."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "dad",
+      "text": [
+        "“좋아! 오늘 아빠는 네 거야!”",
+        "이제 엄마는 시우랑 있어요. 아빠는 나랑 있어요. 시우가 또 울어요. 그래도 아빠는 나만 봐요.",
+        "“엄마! 시우는 엄마 거야! 오늘 아빠는 내 거야!”"
+      ],
+      "english": [
+        "“OK! Today Dad is all yours!”",
+        "Now Mum is with Siwu. Dad is with me. Siwu is crying again. But Dad still looks only at me.",
+        "“Mum! Siwu is yours! Today Dad is mine!”"
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "“그럼 아빠랑 같이 가자.”",
+        "이제 아빠랑 나는 할머니 집에 있어요. 오늘은 계속 여기 있어요. 여기에는 시우가 없어요. 할머니는 나만 봐요. 정말 좋아요!",
+        "그런데 나는 엄마한테 전화를 해요.",
+        "“엄마, 시우 지금도 울어?”",
+        "“응, 많이 울어. 너를 찾아.”",
+        "“그럼 시우한테 말해 줘. ‘나 내일 집에 갈게. 울지 마.’”"
+      ],
+      "english": [
+        "“Then let's go together, you and me.”",
+        "Now Dad and I are at Grandma's house. We're staying here today. Siwu isn't here. Grandma looks only at me. It's really nice!",
+        "But I phone Mum.",
+        "“Mum, is Siwu still crying?”",
+        "“Yes, he's crying a lot. He's looking for you.”",
+        "“Then tell Siwu, ‘I'm coming home tomorrow. Don't cry.’”"
+      ]
+    },
+    {
+      "id": "trip",
+      "text": [
+        "이제 나는 시우랑 할머니 집에 있어요. 아빠도 같이 왔어요.",
+        "그런데 이게 뭐예요? 할머니도 시우만 봐요! 나를 안 봐요!",
+        "“할머니, 이제 그만! 시우는 할머니 거 아니야. 내 동생이야!”",
+        "그리고 나는 시우를 봐요.",
+        "“시우야, 우리 집에 가자.”"
+      ],
+      "english": [
+        "Now I'm at Grandma's house with Siwu. Dad came along too.",
+        "But what's this? Grandma only looks at Siwu too! She doesn't look at me!",
+        "“Grandma, that's enough! Siwu isn't yours. He's my little brother!”",
+        "And I look at Siwu.",
+        "“Siwu, let's go home.”"
+      ]
+    },
+    {
+      "id": "until",
+      "text": [
+        "“내일까지만?” 아빠예요.",
+        "“응. 내일은 꼭 가야 해.”",
+        "다음 날이에요! 나는 시우한테 가요.",
+        "“시우야, 이제 가야 해.”",
+        "그런데 시우가 나를 보고 웃어요.",
+        "“…그럼 또 내일까지만.”"
+      ],
+      "english": [
+        "“Just until tomorrow?” It's Dad.",
+        "“Yes. Tomorrow he really has to go.”",
+        "It's the next day! I go to Siwu.",
+        "“Siwu, you have to go now.”",
+        "But Siwu looks at me and smiles.",
+        "“…Then just until tomorrow again.”"
+      ]
+    },
+    {
+      "id": "hello",
+      "text": [
+        "시우가 나를 봐요. 그리고 웃어요!",
+        "“엄마! 시우가 나를 보고 웃어!”",
+        "엄마가 시우를 봐요. 아빠도 시우를 봐요. 하지만 시우는 나만 봐요.",
+        "“좋아. 엄마, 시우도 우리 거야. 내 동생이야.”"
+      ],
+      "english": [
+        "Siwu looks at me. And he smiles!",
+        "“Mum! Siwu's looking at me and smiling!”",
+        "Mum looks at Siwu. Dad looks at Siwu too. But Siwu looks only at me.",
+        "“OK. Mum, Siwu is ours too. He's my little brother.”"
+      ]
+    }
+  ]
+}

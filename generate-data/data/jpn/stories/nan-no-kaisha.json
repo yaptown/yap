@@ -1,0 +1,504 @@
+{
+  "language": "jpn",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "何の会社ですか？",
+  "title_english": "What Does the Company Do?",
+  "genre": "satire",
+  "names": [
+    "黒田"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "会社"
+      ],
+      "english": "company"
+    },
+    {
+      "forms": [
+        "面接"
+      ],
+      "english": "job interview"
+    },
+    {
+      "forms": [
+        "箱"
+      ],
+      "english": "box"
+    },
+    {
+      "forms": [
+        "社長"
+      ],
+      "english": "president of a company"
+    },
+    {
+      "forms": [
+        "給料"
+      ],
+      "english": "pay, salary"
+    },
+    {
+      "forms": [
+        "ありがとうございます"
+      ],
+      "english": "thank you very much"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "私には仕事が必要だ。だから今日は、大きな会社の面接に来た。給料はとてもいい。",
+        "でも、何の会社なのか、まだわからない。会社から来た手紙には『私たちは明日を作る会社です』とあるだけだ。",
+        "面接の部屋に、黒田さんという男の人がいる。黒田さんの前には、美しい箱がある。",
+        "「どうして、うちの会社で仕事がしたいんですか？」と黒田さんは言った。"
+      ],
+      "english": [
+        "I need a job. So today I've come to an interview at a big company. The pay is very good.",
+        "But I still don't know what the company does. The letter that came from the company only says, “We are a company that makes tomorrow.”",
+        "In the interview room there's a man called Mr. Kuroda. In front of him there's a beautiful box.",
+        "“Why do you want to work at our company?” said Mr. Kuroda."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's because the pay is good.",
+          "answers": [
+            "給料がいいからです。",
+            "給料がとてもいいからです。"
+          ],
+          "to": "money"
+        },
+        {
+          "english": "Tell him that you want to do work that makes tomorrow.",
+          "answers": [
+            "明日を作る仕事がしたいからです。",
+            "みんなの明日を作る仕事がしたいからです。"
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "「給料ですか。いいですね。本当のことを言う人は好きですよ」と黒田さんは言った。",
+        "でも、会社の話は何もしない。"
+      ],
+      "english": [
+        "“The pay? I like that. I like people who tell the truth,” said Mr. Kuroda.",
+        "But he says nothing at all about the company."
+      ],
+      "choices": [
+        {
+          "english": "Ask him what the company does.",
+          "answers": [
+            "ここは何の会社ですか？",
+            "この会社は何をする会社ですか？"
+          ],
+          "to": "what"
+        },
+        {
+          "english": "Ask him what that box is.",
+          "answers": [
+            "その箱は何ですか？",
+            "それは何の箱ですか？"
+          ],
+          "to": "box"
+        }
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "「素晴らしい！　面接に来る人は、みんなそう言うんですよ」と黒田さんは言った。",
+        "でも、会社の話は何もしない。"
+      ],
+      "english": [
+        "“Wonderful! Everyone who comes for an interview says that,” said Mr. Kuroda.",
+        "But he says nothing at all about the company."
+      ],
+      "choices": [
+        {
+          "english": "Ask him what the company does.",
+          "answers": [
+            "ここは何の会社ですか？",
+            "この会社は何をする会社ですか？"
+          ],
+          "to": "what"
+        },
+        {
+          "english": "Ask him what that box is.",
+          "answers": [
+            "その箱は何ですか？",
+            "それは何の箱ですか？"
+          ],
+          "to": "box"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": [
+        "「明日を作る会社です」と黒田さんは言った。",
+        "「でも、どうやって明日を作るんですか？」",
+        "「この箱を作るんです」と黒田さんは言った。それから、静かに言った。「ここだけの話ですが……何をする箱なのか、私も知らないんです。もうずっと、この会社にいるのに。みんなは知っているようだから、もう、それを聞くことはできないんですよ」"
+      ],
+      "english": [
+        "“It's a company that makes tomorrow,” said Mr. Kuroda.",
+        "“But how do you make tomorrow?”",
+        "“We make this box,” said Mr. Kuroda. Then he said quietly, “Just between us... I don't know what the box does either. Even though I've been at this company for a very long time. Everybody else seems to know, so it's too late to ask that now.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what he does every day.",
+          "answers": [
+            "黒田さんは毎日、何をしているんですか？",
+            "毎日、どんな仕事をしているんですか？"
+          ],
+          "to": "daily"
+        },
+        {
+          "english": "Ask him if you can meet the president.",
+          "answers": [
+            "社長に会うことはできますか？",
+            "私が社長に会うことはできますか？"
+          ],
+          "to": "boss"
+        }
+      ]
+    },
+    {
+      "id": "box",
+      "text": [
+        "「うちの会社は、この箱を作る会社なんです。美しいでしょう？」",
+        "「はい。でも、何をする箱ですか？」",
+        "黒田さんは静かに言った。「ここだけの話ですが……私も知らないんです。もうずっと、この会社にいるのに。みんなは知っているようだから、もう、それを聞くことはできないんですよ」"
+      ],
+      "english": [
+        "“Our company is the company that makes this box. Beautiful, isn't it?”",
+        "“Yes. But what does the box do?”",
+        "Mr. Kuroda said quietly, “Just between us... I don't know either. Even though I've been at this company for a very long time. Everybody else seems to know, so it's too late to ask that now.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if you can open the box.",
+          "answers": [
+            "箱を開けることはできますか？",
+            "その箱を開けることはできますか？"
+          ],
+          "to": "open"
+        },
+        {
+          "english": "Ask him if you can meet the president.",
+          "answers": [
+            "社長に会うことはできますか？",
+            "私が社長に会うことはできますか？"
+          ],
+          "to": "boss"
+        }
+      ]
+    },
+    {
+      "id": "daily",
+      "text": [
+        "「電話が私の仕事です。この箱のことで、毎日電話が来るんですよ」",
+        "電話が来た。「ああ、いいですね。これも面接です。どうぞ！」と黒田さんは言った。",
+        "私は電話に出る。",
+        "「私の箱は変だと思うんです」と女の人は言った。「全然、何もしないんですよ」"
+      ],
+      "english": [
+        "“The phone is my job. Every day we get phone calls about this box.”",
+        "A call came in. “Ah, perfect. This is part of the interview too. Go ahead!” said Mr. Kuroda.",
+        "I answer the phone.",
+        "“I think there's something wrong with my box,” said a woman. “It doesn't do anything at all.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her what she does with the box.",
+          "answers": [
+            "箱で何をするんですか？",
+            "その箱で何をしているんですか？"
+          ],
+          "to": "customer"
+        },
+        {
+          "english": "Tell her that she needs a new box.",
+          "answers": [
+            "新しい箱が必要です。",
+            "じゃあ、新しい箱が必要ですね。"
+          ],
+          "to": "newbox"
+        }
+      ]
+    },
+    {
+      "id": "customer",
+      "text": [
+        "「何を？　さあ……。友達がみんな持っているから、うちにもあるんです」",
+        "「箱の中には、何がありますか？」",
+        "「さあ、見たことがないです。まあ、いいです。新しい箱をください」",
+        "電話の後で、黒田さんは言った。「素晴らしい！　明日から、うちの会社に来てください」"
+      ],
+      "english": [
+        "“What do I do? Well... All my friends have one, so I have one too.”",
+        "“What's in the box?”",
+        "“I don't know, I've never looked. Oh well. Give me a new box, please.”",
+        "After the call, Mr. Kuroda said, “Wonderful! Please start at our company tomorrow.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to work at this company.",
+          "answers": [
+            "はい、この会社で仕事がしたいです。",
+            "はい、ここで仕事がしたいです。",
+            "はい、お願いします。"
+          ],
+          "to": "join"
+        },
+        {
+          "english": "Tell him that you can't work here, because you don't know what the box does.",
+          "answers": [
+            "何をする箱かわからないから、仕事はできないです。",
+            "何をする箱か知らないから、ここで仕事はできないです。"
+          ],
+          "to": "refuse"
+        },
+        {
+          "english": "Ask him if you can open the box.",
+          "answers": [
+            "箱を開けることはできますか？",
+            "その箱を開けることはできますか？"
+          ],
+          "to": "open"
+        }
+      ]
+    },
+    {
+      "id": "newbox",
+      "text": [
+        "「そうですね。じゃあ、新しい箱をたくさんください」",
+        "電話の後で、黒田さんは言った。「素晴らしい！　明日から、うちの会社に来てください」",
+        "でも、何をする箱なのか、私はまだ知らない。"
+      ],
+      "english": [
+        "“You're right. Then give me lots of new boxes, please.”",
+        "After the call, Mr. Kuroda said, “Wonderful! Please start at our company tomorrow.”",
+        "But I still don't know what the box does."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to work at this company.",
+          "answers": [
+            "はい、この会社で仕事がしたいです。",
+            "はい、ここで仕事がしたいです。",
+            "はい、お願いします。"
+          ],
+          "to": "join"
+        },
+        {
+          "english": "Tell him that you can't work here, because you don't know what the box does.",
+          "answers": [
+            "何をする箱かわからないから、仕事はできないです。",
+            "何をする箱か知らないから、ここで仕事はできないです。"
+          ],
+          "to": "refuse"
+        },
+        {
+          "english": "Ask him if you can open the box.",
+          "answers": [
+            "箱を開けることはできますか？",
+            "その箱を開けることはできますか？"
+          ],
+          "to": "open"
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "text": [
+        "「箱を？　そんなことをした人は、まだ誰もいないですよ。でも……いいですね」",
+        "黒田さんは箱を開ける。中には何もない。",
+        "「何もない！」と黒田さんは言った。「じゃあ、これは、ただの箱なんだ。物を箱に入れる。それだけだ。うちの会社は、ただの箱の会社なんだ！」"
+      ],
+      "english": [
+        "“The box? Nobody has ever done such a thing. But... all right.”",
+        "Mr. Kuroda opens the box. There's nothing inside.",
+        "“Nothing!” said Mr. Kuroda. “So this is just a box. You put things in the box. That's all. Our company is just a box company!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest writing a new letter saying “We're a box company”.",
+          "answers": [
+            "「箱の会社です」と、新しい手紙を書くのはどうですか？",
+            "「箱の会社です」という新しい手紙を書くのはどうですか？"
+          ],
+          "to": "letter"
+        },
+        {
+          "english": "Tell Mr. Kuroda that you think a box job isn't for you.",
+          "answers": [
+            "箱の仕事は、私には無理だと思います。",
+            "私には、箱の仕事は無理だと思います。"
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "boss",
+      "text": [
+        "「社長に？　いいですよ。でも、箱のことを聞くのは、あなたですよ。私には無理だから」",
+        "黒田さんと一緒に、社長の部屋に行く。社長は、テレビを見ている。",
+        "「社長、この人は、今日の面接に来た人です」と黒田さんは言った。",
+        "「そうか。うちの会社はどうだ？」と社長は言った。"
+      ],
+      "english": [
+        "“The president? All right. But you're the one who has to ask about the box. Because I can't.”",
+        "I go to the president's room with Mr. Kuroda. The president is watching television.",
+        "“Sir, this person has come for today's interview,” said Mr. Kuroda.",
+        "“I see. How do you like our company?” said the president."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you think it's a wonderful company.",
+          "answers": [
+            "素晴らしい会社だと思います。",
+            "とてもいい会社だと思います。"
+          ],
+          "to": "flat"
+        },
+        {
+          "english": "Ask him what that box does.",
+          "answers": [
+            "あの箱は何をする箱ですか？",
+            "黒田さんの箱は、何をする箱ですか？"
+          ],
+          "to": "bossans"
+        }
+      ]
+    },
+    {
+      "id": "flat",
+      "text": [
+        "「そうだろう！　みんな、そう言うんだよ」と社長は言った。「じゃあ、明日から来てくれ」",
+        "社長は、まだテレビを見ている。何をする箱なのかは、まだわからない。"
+      ],
+      "english": [
+        "“Isn't it!” said the president. “Everybody says that. Well, start tomorrow.”",
+        "The president is still watching television. I still don't know what the box does."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to work at this company.",
+          "answers": [
+            "はい、この会社で仕事がしたいです。",
+            "はい、ここで仕事がしたいです。",
+            "はい、お願いします。"
+          ],
+          "to": "join"
+        },
+        {
+          "english": "Ask him what that box does.",
+          "answers": [
+            "あの箱は何をする箱ですか？",
+            "黒田さんの箱は、何をする箱ですか？"
+          ],
+          "to": "bossans"
+        }
+      ]
+    },
+    {
+      "id": "bossans",
+      "text": [
+        "「何をする箱？　何もしないよ」と社長は言った。「物を箱に入れるだろう？　それだけだ。うちの会社は、ただの箱の会社だよ」",
+        "「ただの箱ですか？」と黒田さんは言った。",
+        "「そう、ただの箱だ。でも、『箱の会社です』という手紙だと、面接には誰も来ないだろう？　だから『明日を作る会社です』にしたんだ」"
+      ],
+      "english": [
+        "“What does it do? It doesn't do anything,” said the president. “You put things in a box, don't you? That's all. Our company is just a box company.”",
+        "“Just boxes?” said Mr. Kuroda.",
+        "“That's right, just boxes. But if the letter said ‘We are a box company’, nobody would come to the interviews, would they? So I made it ‘We are a company that makes tomorrow’.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest writing a new letter saying “We're a box company”.",
+          "answers": [
+            "「箱の会社です」と、新しい手紙を書くのはどうですか？",
+            "「箱の会社です」という新しい手紙を書くのはどうですか？"
+          ],
+          "to": "letter"
+        },
+        {
+          "english": "Tell Mr. Kuroda that you think a box job isn't for you.",
+          "answers": [
+            "箱の仕事は、私には無理だと思います。",
+            "私には、箱の仕事は無理だと思います。"
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "join",
+      "text": [
+        "今、私の仕事は、黒田さんと一緒に電話に出ることだ。あの箱のことで、毎日たくさん電話が来る。",
+        "「新しい仕事はどう？　何の会社なの？」と母は言った。",
+        "「明日を作る会社だよ」と私は言った。",
+        "「すごい！」と母は言った。",
+        "何をする箱なのか、私はまだ知らない。でも、給料はいい。会社がくれた美しい箱も、家にたくさんある。いつか、箱を開けるつもりだ。"
+      ],
+      "english": [
+        "Now my job is to answer the phone with Mr. Kuroda. Every day we get lots of calls about that box.",
+        "“How's the new job? What does the company do?” said my mother.",
+        "“It's a company that makes tomorrow,” I said.",
+        "“Amazing!” said my mother.",
+        "I still don't know what the box does. But the pay is good. I also have lots of beautiful boxes at home that the company gave me. Someday I'm going to open one."
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "「そうですよね……」と黒田さんは言った。私は一人で家に帰る。",
+        "後で、黒田さんから電話が来た。",
+        "「あの箱の中を見たんです！　何もないんですよ！　物を箱に入れる。それだけなんですよ。うちの会社は、ただの箱の会社なんです！　ありがとうございます！」",
+        "私にはまだ仕事がない。でも、少しだけ、いいことをしたようだ。"
+      ],
+      "english": [
+        "“You're right...” said Mr. Kuroda. I go home alone.",
+        "Later, there was a phone call from Mr. Kuroda.",
+        "“I looked inside that box! There's nothing there! You put things in the box. That's all. Our company is just a box company! Thank you very much!”",
+        "I still don't have a job. But it seems I did a little bit of good."
+      ]
+    },
+    {
+      "id": "letter",
+      "text": [
+        "黒田さんと私は、社長に新しい手紙を見せる。社長は「それもいいな」と言った。そして、私に「明日から来てくれ」と言った。",
+        "今、会社の手紙には『私たちは箱を作る会社です。とてもいい箱です』とある。その手紙を書くのが、私の仕事になった。",
+        "今日の面接に来た人は、ほとんどいない。でも、女の人が言った。「子供の時から、箱が大好きなんです！」",
+        "「素晴らしい！」と黒田さんは言った。黒田さんは最近、誰とでも箱の話をする。"
+      ],
+      "english": [
+        "Mr. Kuroda and I show the president the new letter. “That's not bad either,” said the president. And he told me, “Start tomorrow.”",
+        "Now the company's letter says, “We are a company that makes boxes. They are very good boxes.” Writing that letter became my job.",
+        "Hardly anybody came to today's interviews. But one woman said, “I've loved boxes ever since I was a child!”",
+        "“Wonderful!” said Mr. Kuroda. These days Mr. Kuroda talks about boxes with everybody."
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "「ただの箱の会社は、私も、もう嫌だな……」と黒田さんは静かに言った。「私は、明日を作る仕事がしたいんです」",
+        "黒田さんは会社をやめた。今は、私と一緒に、他の会社の面接に行く。",
+        "面接の部屋に入ると、黒田さんは必ず言う。「ここは何の会社ですか？」"
+      ],
+      "english": [
+        "“I've had enough of just a box company too...” said Mr. Kuroda quietly. “I want to do work that makes tomorrow.”",
+        "Mr. Kuroda left the company. Now he goes to interviews at other companies with me.",
+        "When he goes into an interview room, Mr. Kuroda always says, “What does this company do?”"
+      ]
+    }
+  ]
+}

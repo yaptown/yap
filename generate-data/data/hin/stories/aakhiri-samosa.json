@@ -1,0 +1,351 @@
+{
+  "language": "hin",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "बस एक समोसा",
+  "title_english": "Just one samosa",
+  "genre": "everyday",
+  "names": [
+    "विवेक"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "समोसा",
+        "समोसे"
+      ],
+      "english": "samosa"
+    },
+    {
+      "forms": [
+        "खाना",
+        "खाओ",
+        "खाया",
+        "खा लिया"
+      ],
+      "english": "to eat (खाओ: eat!; खाया: ate; खा लिया: ate up)"
+    },
+    {
+      "forms": [
+        "आधा"
+      ],
+      "english": "half"
+    },
+    {
+      "forms": [
+        "बड़ा"
+      ],
+      "english": "big, bigger"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "आज विवेक यहाँ है। पहले यहाँ बहुत समोसे थे।",
+        "अब बस एक समोसा है। वह मुझे खाना है, और विवेक को भी।",
+        "“अरे विवेक, बस एक समोसा है!”"
+      ],
+      "english": [
+        "Vivek is here today. Earlier there were a lot of samosas here.",
+        "Now there's just one samosa. I want to eat it, and so does Vivek.",
+        "“Hey Vivek, there's just one samosa!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to eat it.",
+          "answers": [
+            "यह मुझे खाना है।",
+            "मुझे यह समोसा खाना है।",
+            "यह समोसा मुझे खाना है।"
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Tell him to eat it.",
+          "answers": [
+            "तुम खाओ।",
+            "यह तुम खाओ।",
+            "यह समोसा तुम खाओ।"
+          ],
+          "to": "offer"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "“लेकिन यह मुझे भी खाना है! मैंने एक ही समोसा खाया है!”",
+        "“मैंने भी एक ही खाया है!”",
+        "लेकिन मुझे पता है कि मैंने एक और भी खाया था। और विवेक ने भी।"
+      ],
+      "english": [
+        "“But I want to eat it too! I've only eaten one samosa!”",
+        "“I've only eaten one too!”",
+        "But I know that I had eaten another one too. And so had Vivek."
+      ],
+      "choices": [
+        {
+          "english": "Say that half is yours and half is his.",
+          "answers": [
+            "आधा मेरा, आधा तुम्हारा।",
+            "आधा मेरा है, आधा तुम्हारा।",
+            "आधा तुम्हारा, आधा मेरा।"
+          ],
+          "to": "half"
+        },
+        {
+          "english": "Tell him to eat it.",
+          "answers": [
+            "तुम खाओ।",
+            "यह तुम खाओ।",
+            "यह समोसा तुम खाओ।"
+          ],
+          "to": "his_mine"
+        }
+      ]
+    },
+    {
+      "id": "offer",
+      "text": [
+        "“मैं? नहीं, नहीं, तुम खाओ!”",
+        "“नहीं, विवेक, तुम खाओ!”",
+        "“नहीं यार, तुम!”",
+        "समोसा अभी भी यहाँ है।"
+      ],
+      "english": [
+        "“Me? No, no, you eat it!”",
+        "“No, Vivek, you eat it!”",
+        "“No, man, you!”",
+        "The samosa is still here."
+      ],
+      "choices": [
+        {
+          "english": "Say that half is yours and half is his.",
+          "answers": [
+            "आधा मेरा, आधा तुम्हारा।",
+            "आधा मेरा है, आधा तुम्हारा।",
+            "आधा तुम्हारा, आधा मेरा।"
+          ],
+          "to": "half"
+        },
+        {
+          "english": "Tell him you know that he wants it.",
+          "answers": [
+            "मुझे पता है कि तुम्हें यह चाहिए।",
+            "मुझे पता है, तुम्हें यह चाहिए।",
+            "मुझे पता है कि तुम्हें समोसा चाहिए।"
+          ],
+          "to": "his"
+        },
+        {
+          "english": "Say: then it's mine.",
+          "answers": [
+            "तो यह मेरा है।",
+            "तो यह समोसा मेरा है।"
+          ],
+          "to": "yours"
+        }
+      ]
+    },
+    {
+      "id": "yours",
+      "text": [
+        "“हाँ… यह तुम्हारा है।”",
+        "लेकिन मुझे पता है कि विवेक को भी यह समोसा खाना है।"
+      ],
+      "english": [
+        "“Yes… it's yours.”",
+        "But I know that Vivek wants to eat this samosa too."
+      ],
+      "choices": [
+        {
+          "english": "Say that half is yours and half is his.",
+          "answers": [
+            "आधा मेरा, आधा तुम्हारा।",
+            "आधा मेरा है, आधा तुम्हारा।",
+            "आधा तुम्हारा, आधा मेरा।"
+          ],
+          "to": "half"
+        },
+        {
+          "english": "Say: yes, it's mine.",
+          "answers": [
+            "हाँ, यह मेरा है।",
+            "हाँ, मेरा है।",
+            "हाँ, यह समोसा मेरा है।"
+          ],
+          "to": "ate"
+        }
+      ]
+    },
+    {
+      "id": "half",
+      "text": [
+        "“हाँ, आधा-आधा!”",
+        "अब आधा समोसा मेरा है, और आधा विवेक का।",
+        "लेकिन विवेक का आधा बड़ा है!"
+      ],
+      "english": [
+        "“Yes, half each!”",
+        "Now half the samosa is mine, and half is Vivek's.",
+        "But Vivek's half is bigger!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that his half is bigger.",
+          "answers": [
+            "तुम्हारा आधा बड़ा है।",
+            "लेकिन तुम्हारा आधा बड़ा है।"
+          ],
+          "to": "big"
+        },
+        {
+          "english": "Say: come on, eat.",
+          "answers": [
+            "चलो, खाओ।",
+            "चलो, विवेक, खाओ।"
+          ],
+          "to": "eat"
+        }
+      ]
+    },
+    {
+      "id": "his",
+      "text": [
+        "“हाँ यार, मुझे यह चाहिए!”",
+        "तो विवेक ने समोसा खा लिया। अब यहाँ कोई समोसा नहीं है।",
+        "“और तुम? तुम्हें भी समोसा चाहिए?”"
+      ],
+      "english": [
+        "“Yes, man, I do want it!”",
+        "So Vivek ate the samosa. Now there are no samosas here.",
+        "“And you? Do you want a samosa too?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want a samosa too.",
+          "answers": [
+            "मुझे भी समोसा चाहिए।",
+            "मुझे भी एक समोसा चाहिए।",
+            "मुझे भी समोसा खाना है।"
+          ],
+          "to": "more"
+        },
+        {
+          "english": "Tell him that you don't want anything.",
+          "answers": [
+            "मुझे कुछ नहीं चाहिए।",
+            "नहीं, मुझे कुछ नहीं चाहिए।",
+            "नहीं, कुछ नहीं।"
+          ],
+          "to": "nothing"
+        }
+      ]
+    },
+    {
+      "id": "his_mine",
+      "text": [
+        "“हाँ यार, मुझे यह चाहिए!”",
+        "तो विवेक ने समोसा खा लिया। अब यहाँ कोई समोसा नहीं है।",
+        "“लेकिन वह तुम्हें भी खाना था! अब तुम्हें क्या चाहिए?”"
+      ],
+      "english": [
+        "“Yes, man, I do want it!”",
+        "So Vivek ate the samosa. Now there are no samosas here.",
+        "“But you wanted to eat it too! What do you want now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want a samosa too.",
+          "answers": [
+            "मुझे भी समोसा चाहिए।",
+            "मुझे भी एक समोसा चाहिए।",
+            "मुझे भी समोसा खाना है।"
+          ],
+          "to": "more"
+        },
+        {
+          "english": "Tell him that you don't want anything.",
+          "answers": [
+            "मुझे कुछ नहीं चाहिए।",
+            "नहीं, मुझे कुछ नहीं चाहिए।",
+            "नहीं, कुछ नहीं।"
+          ],
+          "to": "nothing"
+        }
+      ]
+    },
+    {
+      "id": "big",
+      "text": [
+        "“हाँ? तो यह तुम खाओ, यार।”",
+        "अब बड़ा आधा मेरा है।",
+        "“लेकिन अब तुम्हारा आधा बड़ा है!”",
+        "“हाँ, विवेक। मुझे पता है।”"
+      ],
+      "english": [
+        "“Is it? Then you eat this one, man.”",
+        "Now the bigger half is mine.",
+        "“But now your half is bigger!”",
+        "“Yes, Vivek. I know.”"
+      ]
+    },
+    {
+      "id": "eat",
+      "text": [
+        "“हाँ, तुम भी खाओ!”",
+        "मैंने आधा समोसा खाया, और विवेक ने भी।",
+        "“विवेक, मुझे एक और समोसा खाना है।”",
+        "“मुझे भी!”"
+      ],
+      "english": [
+        "“Yes, you eat too!”",
+        "I ate half the samosa, and so did Vivek.",
+        "“Vivek, I want to eat one more samosa.”",
+        "“Me too!”"
+      ]
+    },
+    {
+      "id": "ate",
+      "text": [
+        "तो मैंने समोसा खा लिया।",
+        "“यार, वह मुझे भी खाना था!”",
+        "“मुझे पता है। लेकिन अब यहाँ कोई समोसा नहीं है।”"
+      ],
+      "english": [
+        "So I ate the samosa.",
+        "“Man, I wanted to eat it too!”",
+        "“I know. But now there are no samosas here.”"
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "“तो चलो, बाहर चलो! हमें और समोसे चाहिए!”",
+        "अब हम बाहर हैं, और यहाँ बहुत समोसे हैं।",
+        "एक समोसा मैंने खाया, और एक विवेक ने।",
+        "“यार, एक और?”",
+        "“हाँ, एक और!”"
+      ],
+      "english": [
+        "“Then come on, let's go out! We need more samosas!”",
+        "Now we're out, and there are a lot of samosas here.",
+        "I ate one samosa, and Vivek ate one.",
+        "“Man, one more?”",
+        "“Yes, one more!”"
+      ]
+    },
+    {
+      "id": "nothing",
+      "text": [
+        "“कुछ नहीं? लेकिन मुझे तो एक और समोसा चाहिए!”",
+        "“बस, विवेक, बस!”"
+      ],
+      "english": [
+        "“Nothing? But I want another samosa!”",
+        "“Enough, Vivek, enough!”"
+      ]
+    }
+  ]
+}

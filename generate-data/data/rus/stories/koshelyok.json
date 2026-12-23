@@ -1,0 +1,474 @@
+{
+  "language": "rus",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "Кошелёк",
+  "title_english": "The Wallet",
+  "genre": "everyday",
+  "names": [
+    "Степан",
+    "Степана",
+    "Степану"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "кошелёк"
+      ],
+      "english": "wallet"
+    },
+    {
+      "forms": [
+        "квартира",
+        "квартиру"
+      ],
+      "english": "flat, apartment"
+    },
+    {
+      "forms": [
+        "платить",
+        "заплатить"
+      ],
+      "english": "to pay"
+    },
+    {
+      "forms": [
+        "ремонт"
+      ],
+      "english": "repairs, redecorating"
+    },
+    {
+      "forms": [
+        "потерял"
+      ],
+      "english": "lost"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Завтра мне надо платить за квартиру, а денег у меня нет.",
+        "Но сегодня у дома — кошелёк! Теперь он у меня, и там очень много денег.",
+        "Я знаю, что это кошелёк Степана: вчера я видел его у Степана. Это и мой дом, и его, так что я знаю, где его квартира."
+      ],
+      "english": [
+        "Tomorrow I have to pay for my flat, and I have no money.",
+        "But today, outside my building, a wallet! Now I have it, and there's a lot of money in it.",
+        "I know it's Stepan's wallet: I saw Stepan with it yesterday. This is his building as well as mine, so I know where his flat is."
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to go to Stepan.",
+          "answers": [
+            "Я пойду к Степану."
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Say that now you can pay for your flat.",
+          "answers": [
+            "Теперь я могу заплатить за квартиру."
+          ],
+          "to": "keep"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "Вот и его квартира. Степан дома.",
+        "— Я потерял кошелёк! Вчера он был, а сегодня его нет. А мне завтра платить за квартиру! Вы знаете, где он?",
+        "Ему тоже надо платить завтра!"
+      ],
+      "english": [
+        "Here's his flat. Stepan is at home.",
+        "“I've lost my wallet! Yesterday I had it, and today it's gone. And I have to pay for my flat tomorrow! Do you know where it is?”",
+        "He has to pay tomorrow too!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have the wallet.",
+          "answers": [
+            "Кошелёк у меня.",
+            "Он у меня."
+          ],
+          "to": "found"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "Я не знаю.",
+            "Нет, я не знаю.",
+            "Не знаю.",
+            "Я не знаю, где он."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "found",
+      "text": [
+        "— У вас?!",
+        "— Да. Он был у дома. Вот он.",
+        "— И все деньги здесь! Спасибо! Вот, это вам. Здесь немного денег."
+      ],
+      "english": [
+        "“You have it?!”",
+        "“Yes. It was outside the building. Here it is.”",
+        "“And all the money is here! Thank you! Here, this is for you. It's a little money.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him thank you, you really need it.",
+          "answers": [
+            "Спасибо, мне это очень нужно.",
+            "Спасибо! Мне это очень нужно."
+          ],
+          "to": "accept"
+        },
+        {
+          "english": "Tell him no, thank you, there's no need.",
+          "answers": [
+            "Спасибо, не надо.",
+            "Нет, спасибо, не надо.",
+            "Не надо, спасибо.",
+            "Спасибо, не нужно."
+          ],
+          "to": "refuse"
+        },
+        {
+          "english": "Tell him that you have to pay for your flat too.",
+          "answers": [
+            "Мне тоже надо платить за квартиру.",
+            "Мне тоже нужно платить за квартиру.",
+            "Мне тоже надо заплатить за квартиру."
+          ],
+          "to": "tell"
+        }
+      ]
+    },
+    {
+      "id": "accept",
+      "text": [
+        "— Это вам спасибо!",
+        "Теперь у Степана есть кошелёк, а у меня есть немного денег.",
+        "Мне нужно больше: за квартиру надо заплатить много. Но это уже что-то."
+      ],
+      "english": [
+        "“I'm the one who should thank you!”",
+        "Now Stepan has his wallet, and I have a little money.",
+        "I need more: I have to pay a lot for the flat. But it's something."
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "— Точно не надо?",
+        "— Точно. Вам же завтра платить за квартиру.",
+        "— Тогда, может быть, кофе?",
+        "— Кофе — это хорошо!",
+        "И вот мы вместе у него дома. Мне нравится этот человек.",
+        "А денег у меня всё ещё нет. Что я буду делать завтра, я не знаю."
+      ],
+      "english": [
+        "“Are you sure?”",
+        "“I'm sure. You have to pay for your flat tomorrow, after all.”",
+        "“Then maybe a coffee?”",
+        "“Coffee would be nice!”",
+        "So here we are together at his place. I like this man.",
+        "But I still have no money. What I'm going to do tomorrow, I don't know."
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "— Завтра?",
+        "— Да. Мне нужно много денег, а у меня их нет.",
+        "— Тогда вам нужно больше. Вот что: у меня дома ремонт, а сам я не могу сделать всё. Вы можете мне помочь? Я могу заплатить вам уже сегодня."
+      ],
+      "english": [
+        "“Tomorrow?”",
+        "“Yes. I need a lot of money, and I don't have it.”",
+        "“Then you need more. Listen: I'm doing up my flat, and I can't do everything myself. Can you help me? I can pay you today.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, and ask if you can do it now.",
+          "answers": [
+            "Да. Можно сделать это сейчас?",
+            "Да. Можно это сделать сейчас?",
+            "Да, а можно сейчас?"
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Ask him what needs to be done.",
+          "answers": [
+            "Что нужно сделать?",
+            "А что нужно сделать?",
+            "Что надо сделать?"
+          ],
+          "to": "what"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": [
+        "— Давайте ко мне… Вот это. И вот это. И там ещё немного.",
+        "— Это всё?",
+        "— Нет. Ещё вот тут.",
+        "Да, это много. Но мне очень нужно заплатить за квартиру."
+      ],
+      "english": [
+        "“Come in, come in. This. And this. And a little more over there.”",
+        "“Is that all?”",
+        "“No. Here, too.”",
+        "Yes, it's a lot. But I really need to pay for my flat."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you can do it.",
+          "answers": [
+            "Я могу это сделать.",
+            "Да, я могу это сделать.",
+            "Я могу сделать это."
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Ask him if you can have a coffee first.",
+          "answers": [
+            "Можно сначала кофе?",
+            "А можно сначала кофе?",
+            "Можно мне сначала кофе?"
+          ],
+          "to": "coffee"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "text": [
+        "— Очень хорошо! Давайте.",
+        "Это было не быстро, но я всё сделал.",
+        "— Вот вам деньги. Спасибо!",
+        "Теперь я могу заплатить за квартиру. И Степан тоже может."
+      ],
+      "english": [
+        "“Very good! Let's get started.”",
+        "It wasn't quick, but I did everything.",
+        "“Here's your money. Thank you!”",
+        "Now I can pay for my flat. And so can Stepan."
+      ]
+    },
+    {
+      "id": "coffee",
+      "text": [
+        "— Конечно! Кофе у меня есть всегда.",
+        "Сначала был кофе. Потом я сделал всё, что нужно.",
+        "— Вот вам деньги. А завтра — опять кофе!",
+        "Завтра я могу заплатить за квартиру."
+      ],
+      "english": [
+        "“Of course! I always have coffee.”",
+        "First there was coffee. Then I did everything that was needed.",
+        "“Here's your money. And tomorrow, coffee again!”",
+        "Tomorrow I can pay for my flat."
+      ]
+    },
+    {
+      "id": "keep",
+      "text": [
+        "Я дома, и кошелёк у меня. Но кофе дома нет. Надо идти!",
+        "Кошелёк со мной. А у дома — Степан.",
+        "— Что мне делать? Я потерял кошелёк! Вчера он был, а сегодня его нет. А мне завтра платить за квартиру! Вы знаете, где он?",
+        "Ему тоже надо платить завтра!"
+      ],
+      "english": [
+        "I'm at home, and I have the wallet. But there's no coffee at home. I have to go out!",
+        "The wallet is with me. And outside the building is Stepan.",
+        "“What am I going to do? I've lost my wallet! Yesterday I had it, and today it's gone. And I have to pay for my flat tomorrow! Do you know where it is?”",
+        "He has to pay tomorrow too!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have the wallet.",
+          "answers": [
+            "Кошелёк у меня.",
+            "Он у меня."
+          ],
+          "to": "sorry"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "Я не знаю.",
+            "Нет, я не знаю.",
+            "Не знаю.",
+            "Я не знаю, где он."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "— У вас?!",
+        "— Да. Сегодня он был у дома.",
+        "— И вы знаете, что это мой кошелёк?",
+        "— Да, я знаю.",
+        "— Тогда почему он всё ещё у вас?"
+      ],
+      "english": [
+        "“You have it?!”",
+        "“Yes. It was outside the building today.”",
+        "“And you know that it's my wallet?”",
+        "“Yes, I know.”",
+        "“Then why do you still have it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have to pay for your flat too.",
+          "answers": [
+            "Мне тоже надо платить за квартиру.",
+            "Мне тоже нужно платить за квартиру.",
+            "Мне тоже надо заплатить за квартиру."
+          ],
+          "to": "tell2"
+        },
+        {
+          "english": "Give him the wallet and say that all the money is there.",
+          "answers": [
+            "Вот он. Все деньги там.",
+            "Вот кошелёк. Все деньги там."
+          ],
+          "to": "returned"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "— Нет? Ну ладно… Но как же я без денег?",
+        "А кошелёк всё ещё у меня."
+      ],
+      "english": [
+        "“No? Oh well… But what will I do without money?”",
+        "And I still have the wallet."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have the wallet.",
+          "answers": [
+            "Кошелёк у меня.",
+            "Он у меня."
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Tell him that you have to go home.",
+          "answers": [
+            "Мне надо домой.",
+            "Мне нужно домой."
+          ],
+          "to": "kept"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "— У вас?! А почему тогда «не знаю»?"
+      ],
+      "english": [
+        "“You have it?! Then why did you say you didn't know?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have to pay for your flat too.",
+          "answers": [
+            "Мне тоже надо платить за квартиру.",
+            "Мне тоже нужно платить за квартиру.",
+            "Мне тоже надо заплатить за квартиру."
+          ],
+          "to": "tell2"
+        },
+        {
+          "english": "Give him the wallet and say that all the money is there.",
+          "answers": [
+            "Вот он. Все деньги там.",
+            "Вот кошелёк. Все деньги там."
+          ],
+          "to": "returned"
+        }
+      ]
+    },
+    {
+      "id": "tell2",
+      "text": [
+        "— Завтра?",
+        "— Да. А денег у меня нет. Но это не мой кошелёк. Вот он, и все деньги там.",
+        "— Да, все здесь. Спасибо… Я знаю, как это, когда денег нет. Вот что: у меня дома ремонт, а сам я не могу сделать всё. Вы можете мне помочь? Я могу заплатить вам уже сегодня."
+      ],
+      "english": [
+        "“Tomorrow?”",
+        "“Yes. And I have no money. But it isn't my wallet. Here it is, and all the money is in it.”",
+        "“Yes, it's all here. Thank you… I know what it's like when you have no money. Listen: I'm doing up my flat, and I can't do everything myself. Can you help me? I can pay you today.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, and ask if you can do it now.",
+          "answers": [
+            "Да. Можно сделать это сейчас?",
+            "Да. Можно это сделать сейчас?",
+            "Да, а можно сейчас?"
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Ask him what needs to be done.",
+          "answers": [
+            "Что нужно сделать?",
+            "А что нужно сделать?",
+            "Что надо сделать?"
+          ],
+          "to": "what"
+        }
+      ]
+    },
+    {
+      "id": "returned",
+      "text": [
+        "— Да, все здесь. Ну… спасибо.",
+        "Степан может заплатить за квартиру, а я не могу.",
+        "Но так лучше. Это не мой кошелёк."
+      ],
+      "english": [
+        "“Yes, it's all here. Well… thank you.”",
+        "Stepan can pay for his flat, and I can't.",
+        "But it's better this way. It isn't my wallet."
+      ]
+    },
+    {
+      "id": "kept",
+      "text": [
+        "Завтра я могу заплатить за квартиру. А Степан не может.",
+        "Потом у дома — Степан, и я говорю:",
+        "— Как вы? У вас всё хорошо?",
+        "— Нет. У меня теперь нет денег.",
+        "И это из-за меня. Но я не могу ему это сказать."
+      ],
+      "english": [
+        "Tomorrow I can pay for my flat. And Stepan can't.",
+        "Later Stepan is outside the building, and I say:",
+        "“How are you? Is everything OK with you?”",
+        "“No. I have no money now.”",
+        "And that's because of me. But I can't tell him that."
+      ]
+    }
+  ]
+}

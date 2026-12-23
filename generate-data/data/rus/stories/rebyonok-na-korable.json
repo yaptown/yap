@@ -1,0 +1,601 @@
+{
+  "language": "rus",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "Ребёнок на корабле",
+  "title_english": "The Child on the Ship",
+  "genre": "adventure",
+  "names": [
+    "Гриша",
+    "Матвей",
+    "Матвея",
+    "Матвеем",
+    "Кузьма",
+    "Кузьмы",
+    "Кузьме",
+    "Кузьму",
+    "Гришей",
+    "Аврора",
+    "Авроре",
+    "Авроры"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "корабль",
+        "корабле"
+      ],
+      "english": "ship"
+    },
+    {
+      "forms": [
+        "море"
+      ],
+      "english": "sea"
+    },
+    {
+      "forms": [
+        "шторм"
+      ],
+      "english": "storm"
+    },
+    {
+      "forms": [
+        "папа",
+        "папы",
+        "папе",
+        "папой"
+      ],
+      "english": "dad"
+    },
+    {
+      "forms": [
+        "позвонил"
+      ],
+      "english": "called, phoned"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Я капитан, и это мой корабль. Мы в море уже три дня. Ещё три дня, и мы будем в городе. Там, в больнице, очень нужно всё, что у нас на корабле.",
+        "Сегодня утром я была у себя. Вдруг пришёл Матвей. Он работает у меня уже очень давно.",
+        "— Капитан, я нашёл на корабле ребёнка! — говорит он. — Он был здесь все три дня!",
+        "Рядом с ним мальчик.",
+        "— Меня зовут Гриша, — говорит он. — Где мой папа? Он работает на корабле, и его очень давно нет дома. Его зовут Кузьма.",
+        "Но Кузьмы у нас нет. Это не тот корабль!"
+      ],
+      "english": [
+        "I'm the captain, and this is my ship. We've been at sea for three days now. Three more days, and we'll be in the city. There, at the hospital, they badly need everything we have on the ship.",
+        "This morning I was in my cabin. Suddenly Matvey came in. He's been working for me for a very long time.",
+        "“Captain, I found a child on the ship!” he says. “He's been here all three days!”",
+        "Next to him is a boy.",
+        "“My name's Grisha,” he says. “Where's my dad? He works on a ship, and he's been away from home for a very long time. His name is Kuzma.”",
+        "But we don't have a Kuzma. It's the wrong ship!"
+      ],
+      "choices": [
+        {
+          "english": "Tell Grisha that his dad isn't here.",
+          "answers": [
+            "Папы здесь нет.",
+            "Гриша, папы здесь нет.",
+            "Твой папа не здесь.",
+            "Гриша, твой папа не здесь."
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Ask Grisha if his mum knows where he is.",
+          "answers": [
+            "Твоя мама знает, где ты?",
+            "Гриша, твоя мама знает, где ты?"
+          ],
+          "to": "mama"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "— Как нет? Это же корабль!",
+        "— Да, но это не его корабль, — говорю я.",
+        "— Гриша дал мне номер матери, и я ей уже звонил, — говорит мне Матвей. — Она хочет, чтобы сын вернулся домой.",
+        "— Хорошо. А где Кузьма?",
+        "— Капитан, я знаю Кузьму, — говорит Матвей. — Он работает на «Авроре». Через три дня «Аврора» тоже будет в городе, но только один день.",
+        "— Папа будет там? — говорит Гриша. — Тогда я с вами!",
+        "— Что будем делать, капитан? — говорит Матвей."
+      ],
+      "english": [
+        "“What do you mean, he isn't here? This is a ship!”",
+        "“Yes, but it isn't his ship,” I say.",
+        "“Grisha gave me his mother's number, and I've already called her,” Matvey tells me. “She wants her son to come back home.”",
+        "“Good. And where's Kuzma?”",
+        "“Captain, I know Kuzma,” says Matvey. “He works on the Aurora. In three days the Aurora will be in the city too, but only for one day.”",
+        "“Dad will be there?” says Grisha. “Then I'm coming with you!”",
+        "“What are we going to do, captain?” says Matvey."
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to go back.",
+          "answers": [
+            "Мы должны вернуться.",
+            "Нам надо вернуться.",
+            "Нам нужно вернуться."
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Say that you have to get to the hospital.",
+          "answers": [
+            "Нам надо в больницу.",
+            "Нам нужно в больницу.",
+            "Мы не можем вернуться, нам надо в больницу."
+          ],
+          "to": "on"
+        }
+      ]
+    },
+    {
+      "id": "mama",
+      "text": [
+        "— Нет, — говорит Гриша. — Я ей ничего не сказал. Я просто хочу к папе!",
+        "— Теперь она всё знает, — говорит мне Матвей. — Гриша дал мне номер, и я ей уже звонил. Она хочет, чтобы сын вернулся домой.",
+        "— Гриша, папы здесь нет, — говорю я. — Это не его корабль.",
+        "— Капитан, я знаю Кузьму, — говорит Матвей. — Он работает на «Авроре». Через три дня «Аврора» тоже будет в городе, но только один день.",
+        "— Папа будет там? — говорит Гриша. — Тогда я с вами!",
+        "— Что будем делать, капитан? — говорит Матвей."
+      ],
+      "english": [
+        "“No,” says Grisha. “I didn't tell her anything. I just want to be with my dad!”",
+        "“She knows everything now,” Matvey tells me. “Grisha gave me the number, and I've already called her. She wants her son to come back home.”",
+        "“Grisha, your dad isn't here,” I say. “This isn't his ship.”",
+        "“Captain, I know Kuzma,” says Matvey. “He works on the Aurora. In three days the Aurora will be in the city too, but only for one day.”",
+        "“Dad will be there?” says Grisha. “Then I'm coming with you!”",
+        "“What are we going to do, captain?” says Matvey."
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to go back.",
+          "answers": [
+            "Мы должны вернуться.",
+            "Нам надо вернуться.",
+            "Нам нужно вернуться."
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Say that you have to get to the hospital.",
+          "answers": [
+            "Нам надо в больницу.",
+            "Нам нужно в больницу.",
+            "Мы не можем вернуться, нам надо в больницу."
+          ],
+          "to": "on"
+        }
+      ]
+    },
+    {
+      "id": "on",
+      "text": [
+        "— Отлично! — говорит Гриша.",
+        "Матвей позвонил Кузьме. Теперь он знает, что его сын у нас.",
+        "— А что мне делать? — говорит Гриша. — Я тоже хочу работать!",
+        "Он весь день рядом с Матвеем и всё хочет знать: «Что это такое? А зачем это? А можно мне?»",
+        "На следующий день Матвей говорит:",
+        "— Капитан, там шторм! Можно идти через шторм, и тогда мы будем в городе вовремя. А можно подождать здесь, но это ещё три дня.",
+        "— Но папа будет там только один день! — говорит Гриша."
+      ],
+      "english": [
+        "“Great!” says Grisha.",
+        "Matvey called Kuzma. Now he knows that his son is with us.",
+        "“And what do I do?” says Grisha. “I want to work too!”",
+        "He's next to Matvey all day, and he wants to know everything: “What's this? What's it for? Can I do it?”",
+        "The next day Matvey says:",
+        "“Captain, there's a storm out there! We can go through the storm, and then we'll be in the city on time. Or we can wait here, but that's three more days.”",
+        "“But Dad will only be there for one day!” says Grisha."
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to go through the storm.",
+          "answers": [
+            "Надо идти через шторм.",
+            "Мы должны идти через шторм.",
+            "Нам надо идти через шторм."
+          ],
+          "to": "storm"
+        },
+        {
+          "english": "Say that it's better to wait.",
+          "answers": [
+            "Лучше подождать.",
+            "Лучше подождать здесь.",
+            "Нам лучше подождать."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "— Хорошо, — говорит Матвей. — Тогда я позвоню в больницу и скажу, что мы не будем там вовремя.",
+        "— Нет! — говорит Гриша. — Я не хочу домой! Я хочу к папе!",
+        "Весь день он не хочет ни есть, ни спать."
+      ],
+      "english": [
+        "“All right,” says Matvey. “Then I'll call the hospital and say that we won't be there on time.”",
+        "“No!” says Grisha. “I don't want to go home! I want to be with my dad!”",
+        "All day he doesn't want to eat or sleep."
+      ],
+      "choices": [
+        {
+          "english": "Ask him to tell you about his dad.",
+          "answers": [
+            "Расскажи мне о папе.",
+            "Расскажи мне о нём.",
+            "Гриша, расскажи мне о папе."
+          ],
+          "to": "dad"
+        },
+        {
+          "english": "Tell him that his mum loves him very much.",
+          "answers": [
+            "Твоя мама очень тебя любит.",
+            "Мама очень тебя любит.",
+            "Мама тебя очень любит."
+          ],
+          "to": "mum"
+        }
+      ]
+    },
+    {
+      "id": "dad",
+      "text": [
+        "— Он всегда говорит: «Я скоро буду дома». А потом его очень долго нет.",
+        "Теперь я понимаю, почему Гриша здесь.",
+        "На следующий день Матвей говорит:",
+        "— Капитан, вон там «Аврора»!",
+        "Матвей уже звонил и Кузьме. «Аврора» была не очень далеко, и теперь она здесь. Она скоро будет в городе, так что всё, что нужно в больнице, теперь на «Авроре».",
+        "И вот Кузьма уже у нас на корабле.",
+        "— Папа!",
+        "— Сынок! — говорит Кузьма. А потом он говорит мне: — Спасибо вам, капитан. Но что мне теперь делать? Я ещё очень долго буду на «Авроре», а он не хочет быть без меня. Мой капитан не против, но ему ведь надо ходить в школу."
+      ],
+      "english": [
+        "“He always says, ‘I'll be home soon.’ And then he's gone for a very long time.”",
+        "Now I understand why Grisha is here.",
+        "The next day Matvey says:",
+        "“Captain, the Aurora is over there!”",
+        "Matvey had called Kuzma too. The Aurora wasn't very far away, and now it's here. It'll be in the city soon, so everything the hospital needs is on the Aurora now.",
+        "And now Kuzma is on our ship.",
+        "“Dad!”",
+        "“Son!” says Kuzma. And then he says to me: “Thank you, captain. But what do I do now? I'll be on the Aurora for a very long time yet, and he doesn't want to be without me. My captain doesn't mind, but he has to go to school, after all.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that Grisha has to go back home.",
+          "answers": [
+            "Гриша должен вернуться домой.",
+            "Он должен вернуться домой.",
+            "Ему надо вернуться домой."
+          ],
+          "to": "end_home"
+        },
+        {
+          "english": "Say that Grisha can stay with him.",
+          "answers": [
+            "Он может остаться с вами.",
+            "Гриша может остаться с вами."
+          ],
+          "to": "end_stay"
+        },
+        {
+          "english": "Tell Kuzma that he can work for you.",
+          "answers": [
+            "Вы можете работать у меня.",
+            "Вы можете работать на меня."
+          ],
+          "to": "end_crew"
+        }
+      ]
+    },
+    {
+      "id": "mum",
+      "text": [
+        "— Я знаю, — говорит Гриша. — Я её тоже люблю. Но она дома каждый день, а папа — никогда.",
+        "На следующий день Матвей говорит:",
+        "— Капитан, вон там «Аврора»!",
+        "Матвей уже звонил и Кузьме. «Аврора» была не очень далеко, и теперь она здесь. Она скоро будет в городе, так что всё, что нужно в больнице, теперь на «Авроре».",
+        "И вот Кузьма уже у нас на корабле.",
+        "— Папа!",
+        "— Сынок! — говорит Кузьма. А потом он говорит мне: — Спасибо вам, капитан. Но что мне теперь делать? Я ещё очень долго буду на «Авроре», а он не хочет быть без меня. Мой капитан не против, но ему ведь надо ходить в школу."
+      ],
+      "english": [
+        "“I know,” says Grisha. “I love her too. But she's at home every day, and Dad never is.”",
+        "The next day Matvey says:",
+        "“Captain, the Aurora is over there!”",
+        "Matvey had called Kuzma too. The Aurora wasn't very far away, and now it's here. It'll be in the city soon, so everything the hospital needs is on the Aurora now.",
+        "And now Kuzma is on our ship.",
+        "“Dad!”",
+        "“Son!” says Kuzma. And then he says to me: “Thank you, captain. But what do I do now? I'll be on the Aurora for a very long time yet, and he doesn't want to be without me. My captain doesn't mind, but he has to go to school, after all.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that Grisha has to go back home.",
+          "answers": [
+            "Гриша должен вернуться домой.",
+            "Он должен вернуться домой.",
+            "Ему надо вернуться домой."
+          ],
+          "to": "end_home"
+        },
+        {
+          "english": "Say that Grisha can stay with him.",
+          "answers": [
+            "Он может остаться с вами.",
+            "Гриша может остаться с вами."
+          ],
+          "to": "end_stay"
+        },
+        {
+          "english": "Tell Kuzma that he can work for you.",
+          "answers": [
+            "Вы можете работать у меня.",
+            "Вы можете работать на меня."
+          ],
+          "to": "end_crew"
+        }
+      ]
+    },
+    {
+      "id": "storm",
+      "text": [
+        "— Гриша, тебе нельзя здесь быть! — говорю я. — Ты должен быть внутри.",
+        "На корабле всё больше воды. Работы много для всех. Вдруг Гриша опять рядом со мной.",
+        "— Капитан! Матвея нет на корабле! Он там, в море! Я всё видел!"
+      ],
+      "english": [
+        "“Grisha, you can't be out here!” I say. “You have to be inside.”",
+        "There's more and more water on the ship. There's a lot of work for everyone. Suddenly Grisha is next to me again.",
+        "“Captain! Matvey isn't on the ship! He's out there, in the sea! I saw it all!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Grisha where Matvey is.",
+          "answers": [
+            "Где он?",
+            "Где Матвей?",
+            "Гриша, где он?"
+          ],
+          "to": "save"
+        },
+        {
+          "english": "Tell Grisha to go back.",
+          "answers": [
+            "Гриша, иди назад!",
+            "Иди обратно!",
+            "Гриша, иди обратно!",
+            "Иди назад!"
+          ],
+          "to": "late"
+        }
+      ]
+    },
+    {
+      "id": "save",
+      "text": [
+        "— Вон там! — говорит Гриша.",
+        "И правда, это Матвей! Он даже плавать не умеет! Но теперь мы знаем, где он. Ещё немного — и он опять на корабле.",
+        "— Гриша, если бы не ты, я бы умер, — говорит он.",
+        "И вот мы в городе, и вовремя: «Аврора» тоже здесь.",
+        "— Папа! — говорит Гриша.",
+        "— Сынок! — говорит Кузьма. А потом он говорит мне: — Спасибо вам, капитан. Но что мне теперь делать? Я ещё очень долго буду на «Авроре», а он не хочет быть без меня. Мой капитан не против, но ему ведь надо ходить в школу."
+      ],
+      "english": [
+        "“Over there!” says Grisha.",
+        "And it's true, it's Matvey! He can't even swim! But now we know where he is. A little longer, and he's on the ship again.",
+        "“Grisha, if it weren't for you, I'd have died,” he says.",
+        "And now we're in the city, and on time: the Aurora is here too.",
+        "“Dad!” says Grisha.",
+        "“Son!” says Kuzma. And then he says to me: “Thank you, captain. But what do I do now? I'll be on the Aurora for a very long time yet, and he doesn't want to be without me. My captain doesn't mind, but he has to go to school, after all.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that Grisha has to go back home.",
+          "answers": [
+            "Гриша должен вернуться домой.",
+            "Он должен вернуться домой.",
+            "Ему надо вернуться домой."
+          ],
+          "to": "end_home"
+        },
+        {
+          "english": "Say that Grisha can stay with him.",
+          "answers": [
+            "Он может остаться с вами.",
+            "Гриша может остаться с вами."
+          ],
+          "to": "end_stay"
+        },
+        {
+          "english": "Tell Kuzma that he can work for you.",
+          "answers": [
+            "Вы можете работать у меня.",
+            "Вы можете работать на меня."
+          ],
+          "to": "end_crew"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "— Но Матвей там! — говорит Гриша. — Он в море, и он не умеет плавать!",
+        "И правда, на корабле Матвея нет.",
+        "Найти его очень трудно. Наконец он опять на корабле, но ему плохо.",
+        "— Я же вам говорил! — говорит Гриша.",
+        "— Прости меня, — говорю я. — Я должна была сначала посмотреть.",
+        "И вот мы в городе. Матвей в больнице, и врач говорит, что скоро всё будет хорошо. «Аврора» тоже здесь.",
+        "— Папа! — говорит Гриша.",
+        "— Сынок! — говорит Кузьма. А потом он говорит мне: — Спасибо вам, капитан. Но что мне теперь делать? Я ещё очень долго буду на «Авроре», а он не хочет быть без меня. Мой капитан не против, но ему ведь надо ходить в школу."
+      ],
+      "english": [
+        "“But Matvey's out there!” says Grisha. “He's in the sea, and he can't swim!”",
+        "And it's true, Matvey isn't on the ship.",
+        "Finding him is very hard. At last he's on the ship again, but he's in a bad way.",
+        "“I told you!” says Grisha.",
+        "“I'm sorry,” I say. “I should have looked first.”",
+        "And now we're in the city. Matvey is in hospital, and the doctor says that everything will be fine soon. The Aurora is here too.",
+        "“Dad!” says Grisha.",
+        "“Son!” says Kuzma. And then he says to me: “Thank you, captain. But what do I do now? I'll be on the Aurora for a very long time yet, and he doesn't want to be without me. My captain doesn't mind, but he has to go to school, after all.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that Grisha has to go back home.",
+          "answers": [
+            "Гриша должен вернуться домой.",
+            "Он должен вернуться домой.",
+            "Ему надо вернуться домой."
+          ],
+          "to": "end_home"
+        },
+        {
+          "english": "Say that Grisha can stay with him.",
+          "answers": [
+            "Он может остаться с вами.",
+            "Гриша может остаться с вами."
+          ],
+          "to": "end_stay"
+        },
+        {
+          "english": "Tell Kuzma that he can work for you.",
+          "answers": [
+            "Вы можете работать у меня.",
+            "Вы можете работать на меня."
+          ],
+          "to": "end_crew"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "Надо было ждать три дня. А потом мы пошли дальше, и теперь мы в городе.",
+        "— Почему так долго? — говорит мне врач в больнице.",
+        "А «Авроры» здесь уже нет: она была в городе только один день.",
+        "— Папа был здесь, а меня не было, — говорит Гриша."
+      ],
+      "english": [
+        "We had to wait three days. And then we went on, and now we're in the city.",
+        "“Why did it take so long?” the doctor at the hospital says to me.",
+        "And the Aurora isn't here any more: it was only in the city for one day.",
+        "“Dad was here, and I wasn't,” says Grisha."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he wants to talk to his dad.",
+          "answers": [
+            "Хочешь поговорить с папой?",
+            "Ты хочешь поговорить с папой?",
+            "Гриша, хочешь поговорить с папой?"
+          ],
+          "to": "end_call"
+        },
+        {
+          "english": "Tell him that it's time for him to go home.",
+          "answers": [
+            "Тебе пора домой.",
+            "Гриша, тебе пора домой.",
+            "Пора домой."
+          ],
+          "to": "end_late"
+        }
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "— Капитан правильно говорит, сынок, — говорит Кузьма. — И я тоже скоро буду дома.",
+        "— Ты всегда так говоришь! — говорит Гриша.",
+        "Через три дня Гриша уже дома.",
+        "— Никогда больше так не делай! — говорит мать.",
+        "А Кузьма на этот раз сказал правду. Он ушёл с «Авроры», и теперь он каждый день дома."
+      ],
+      "english": [
+        "“The captain's right, son,” says Kuzma. “And I'll be home soon too.”",
+        "“You always say that!” says Grisha.",
+        "Three days later Grisha is home.",
+        "“Never do that again!” says his mother.",
+        "And this time Kuzma told the truth. He left the Aurora, and now he's at home every day."
+      ]
+    },
+    {
+      "id": "end_stay",
+      "text": [
+        "— Правда? — говорит Гриша. — Спасибо!",
+        "Теперь он на «Авроре» вместе с папой. А его мать не хочет со мной разговаривать.",
+        "Но потом Гриша написал мне письмо:",
+        "«Капитан, здесь очень хорошо! Папа всегда рядом, и у меня тоже есть работа. Но мама сказала, что в школу ходить всё равно надо. Папа тоже хочет домой, так что скоро мы с ним будем дома!»"
+      ],
+      "english": [
+        "“Really?” says Grisha. “Thank you!”",
+        "Now he's on the Aurora with his dad. And his mother doesn't want to talk to me.",
+        "But then Grisha wrote me a letter:",
+        "“Captain, it's great here! Dad is always close by, and I have a job too. But Mum said I still have to go to school. Dad wants to go home too, so he and I will be home soon!”"
+      ]
+    },
+    {
+      "id": "end_crew",
+      "text": [
+        "— У вас? — говорит Кузьма.",
+        "— Да. Мне как раз нужен ещё один человек. И мы очень часто дома.",
+        "— Папа, скажи «да»! — говорит Гриша.",
+        "Теперь Кузьма работает у меня. Он часто дома, вместе с Гришей.",
+        "Иногда Гриша тоже с нами в море. Но теперь его мама всегда знает, где он."
+      ],
+      "english": [
+        "“For you?” says Kuzma.",
+        "“Yes. I happen to need one more person. And we're home very often.”",
+        "“Dad, say yes!” says Grisha.",
+        "Now Kuzma works for me. He's often at home, together with Grisha.",
+        "Sometimes Grisha is at sea with us too. But now his mum always knows where he is."
+      ]
+    },
+    {
+      "id": "end_call",
+      "text": [
+        "Матвей знает номер «Авроры».",
+        "— Папа, это я! — говорит Гриша.",
+        "Они говорили очень долго. А потом Гриша говорит мне:",
+        "— Папа не знал, что мне так плохо! Он больше не хочет работать на «Авроре». Скоро он будет дома!",
+        "И это была правда. Когда Гриша вернулся домой, Кузьма был уже там."
+      ],
+      "english": [
+        "Matvey knows the Aurora's number.",
+        "“Dad, it's me!” says Grisha.",
+        "They talked for a very long time. And then Grisha says to me:",
+        "“Dad didn't know that I was so unhappy! He doesn't want to work on the Aurora any more. He'll be home soon!”",
+        "And it was true. When Grisha got back home, Kuzma was already there."
+      ]
+    },
+    {
+      "id": "end_late",
+      "text": [
+        "— Но я так хотел его увидеть! — говорит он.",
+        "— Я понимаю, — говорю я. — Но мама тоже хочет тебя увидеть.",
+        "Мы опять в море. Гриша каждый день вместе с Матвеем, и он уже очень много знает о море.",
+        "Наконец он опять дома.",
+        "— Мама, я тоже хочу работать на корабле! — говорит он.",
+        "— Хорошо, но сначала тебе надо в школу, — говорит она. — А папа звонил. Скоро он тоже будет дома."
+      ],
+      "english": [
+        "“But I wanted to see him so much!” he says.",
+        "“I understand,” I say. “But your mum wants to see you too.”",
+        "We're at sea again. Grisha is with Matvey every day, and he already knows a lot about the sea.",
+        "At last he's home again.",
+        "“Mum, I want to work on a ship too!” he says.",
+        "“All right, but first you have to go to school,” she says. “And Dad called. He'll be home soon too.”"
+      ]
+    }
+  ]
+}

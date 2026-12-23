@@ -1,0 +1,495 @@
+{
+  "language": "ita",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "Un vecchio amico",
+  "title_english": "An Old Friend",
+  "genre": "drama",
+  "names": [
+    "Sandro"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "vecchio amico",
+        "vecchi amici",
+        "amici"
+      ],
+      "english": "old friend; friends"
+    },
+    {
+      "forms": [
+        "soldi",
+        "i miei soldi",
+        "i tuoi soldi"
+      ],
+      "english": "money"
+    },
+    {
+      "forms": [
+        "macchina"
+      ],
+      "english": "car"
+    },
+    {
+      "forms": [
+        "ospedale"
+      ],
+      "english": "hospital"
+    },
+    {
+      "forms": [
+        "padre",
+        "suo padre",
+        "mio padre"
+      ],
+      "english": "father"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Stasera Sandro è qui da me.",
+        "Sandro è un vecchio amico. Una volta era sempre qui, e suo padre era come un padre anche per me.",
+        "Poi Sandro è andato via con tutti i miei soldi, e da allora niente.",
+        "Adesso è di nuovo qui, e vuole qualcosa.",
+        "«Ho bisogno di te»."
+      ],
+      "english": [
+        "Tonight Sandro is here at my place.",
+        "Sandro is an old friend. He used to be here all the time, and his father was like a father to me too.",
+        "Then Sandro went away with all my money, and since then, nothing.",
+        "Now he's here again, and he wants something.",
+        "“I need you.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him where your money is.",
+          "answers": [
+            "Dove sono i miei soldi?",
+            "E i miei soldi?",
+            "E i miei soldi dove sono?"
+          ],
+          "to": "money"
+        },
+        {
+          "english": "Ask him what has happened.",
+          "answers": [
+            "Che cosa è successo?",
+            "Cosa è successo?",
+            "Che è successo?"
+          ],
+          "to": "what"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "«Non ci sono più. Mi dispiace tanto. Ma oggi non sono qui per i soldi».",
+        "«E allora che cosa vuoi?»",
+        "«La tua macchina. Mio padre è in ospedale, e forse domani non c'è più. Devo andare da lui stasera, e non ho la macchina»."
+      ],
+      "english": [
+        "“It's gone. I'm so sorry. But today I'm not here about the money.”",
+        "“Then what do you want?”",
+        "“Your car. My father is in the hospital, and tomorrow he may be gone. I have to go to him tonight, and I don't have a car.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can go with your car.",
+          "answers": [
+            "Puoi andare con la mia macchina.",
+            "Va bene, puoi andare con la mia macchina."
+          ],
+          "to": "lend"
+        },
+        {
+          "english": "Tell him that you're going together.",
+          "answers": [
+            "Andiamo insieme.",
+            "Ci andiamo insieme.",
+            "Andiamo insieme da lui."
+          ],
+          "to": "car"
+        },
+        {
+          "english": "Tell him no, you're sorry.",
+          "answers": [
+            "No, mi dispiace.",
+            "Mi dispiace, no."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": [
+        "«Mio padre è in ospedale, e forse domani non c'è più. Devo andare da lui stasera, ma non ho la macchina. Tu ne hai una»."
+      ],
+      "english": [
+        "“My father is in the hospital, and tomorrow he may be gone. I have to go to him tonight, but I don't have a car. You have one.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can go with your car.",
+          "answers": [
+            "Puoi andare con la mia macchina.",
+            "Va bene, puoi andare con la mia macchina."
+          ],
+          "to": "lend"
+        },
+        {
+          "english": "Tell him that you're going together.",
+          "answers": [
+            "Andiamo insieme.",
+            "Ci andiamo insieme.",
+            "Andiamo insieme da lui."
+          ],
+          "to": "car"
+        },
+        {
+          "english": "Ask him where your money is.",
+          "answers": [
+            "Dove sono i miei soldi?",
+            "E i miei soldi?",
+            "E i miei soldi dove sono?"
+          ],
+          "to": "money2"
+        }
+      ]
+    },
+    {
+      "id": "money2",
+      "text": [
+        "«Non ci sono più. Mi dispiace tanto. Ma stasera non è per me: è per mio padre»."
+      ],
+      "english": [
+        "“It's gone. I'm so sorry. But tonight it isn't for me: it's for my father.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can go with your car.",
+          "answers": [
+            "Puoi andare con la mia macchina.",
+            "Va bene, puoi andare con la mia macchina."
+          ],
+          "to": "lend"
+        },
+        {
+          "english": "Tell him that you're going together.",
+          "answers": [
+            "Andiamo insieme.",
+            "Ci andiamo insieme.",
+            "Andiamo insieme da lui."
+          ],
+          "to": "car"
+        },
+        {
+          "english": "Tell him no, you're sorry.",
+          "answers": [
+            "No, mi dispiace.",
+            "Mi dispiace, no."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "«Va bene. Non vuoi, lo so. Dopo tutto quello che ho fatto…»",
+        "Adesso Sandro è fuori, da solo e senza macchina.",
+        "E suo padre? Forse domani non c'è più."
+      ],
+      "english": [
+        "“All right. You don't want to, I know. After everything I've done…”",
+        "Now Sandro is outside, alone and without a car.",
+        "And his father? Tomorrow he may be gone."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to wait: you're going together.",
+          "answers": [
+            "Aspetta, andiamo insieme!",
+            "Aspetta! Andiamo insieme."
+          ],
+          "to": "car"
+        },
+        {
+          "english": "Say goodbye to him.",
+          "answers": [
+            "Ciao, Sandro.",
+            "Ciao."
+          ],
+          "to": "end_alone"
+        }
+      ]
+    },
+    {
+      "id": "car",
+      "text": [
+        "Adesso siamo in macchina, io e Sandro.",
+        "«Grazie. Ma perché vieni con me, dopo tutto quello che ho fatto?»"
+      ],
+      "english": [
+        "Now we're in the car, Sandro and I.",
+        "“Thank you. But why are you coming with me, after everything I've done?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's for his father, not for him.",
+          "answers": [
+            "Non è per te, è per lui.",
+            "È per lui, non per te."
+          ],
+          "to": "forhim"
+        },
+        {
+          "english": "Tell him it's because you're old friends.",
+          "answers": [
+            "Perché siamo vecchi amici.",
+            "Siamo vecchi amici."
+          ],
+          "to": "forfriend"
+        }
+      ]
+    },
+    {
+      "id": "forhim",
+      "text": [
+        "«Lo so. Anche lui ti vuole bene, e ha chiesto di te. Ma non gli ho detto dei soldi. Per lui siamo ancora amici».",
+        "E adesso siamo in ospedale. Il padre di Sandro ci guarda.",
+        "«Sandro! E ci sei anche tu! Siete sempre amici, voi due?»",
+        "Sandro non riesce a parlare."
+      ],
+      "english": [
+        "“I know. He's fond of you too, and he has asked about you. But I haven't told him about the money. As far as he knows, we're still friends.”",
+        "And now we're at the hospital. Sandro's father is looking at us.",
+        "“Sandro! And you're here too! Are you two still friends?”",
+        "Sandro can't speak."
+      ],
+      "choices": [
+        {
+          "english": "Tell his father yes, you're still friends.",
+          "answers": [
+            "Sì, siamo ancora amici.",
+            "Sì, siamo sempre amici."
+          ],
+          "to": "end_friends"
+        },
+        {
+          "english": "Tell his father no: Sandro went away with your money.",
+          "answers": [
+            "No, Sandro è andato via con i miei soldi.",
+            "No, è andato via con i miei soldi."
+          ],
+          "to": "end_truth"
+        }
+      ]
+    },
+    {
+      "id": "forfriend",
+      "text": [
+        "«Grazie. Anche per mio padre siamo ancora amici: non gli ho detto dei soldi. E ha chiesto di te».",
+        "E adesso siamo in ospedale. Il padre di Sandro ci guarda.",
+        "«Sandro! E ci sei anche tu! Siete sempre amici, voi due?»",
+        "Sandro non riesce a parlare."
+      ],
+      "english": [
+        "“Thank you. My father thinks we're still friends too: I haven't told him about the money. And he has asked about you.”",
+        "And now we're at the hospital. Sandro's father is looking at us.",
+        "“Sandro! And you're here too! Are you two still friends?”",
+        "Sandro can't speak."
+      ],
+      "choices": [
+        {
+          "english": "Tell his father yes, you're still friends.",
+          "answers": [
+            "Sì, siamo ancora amici.",
+            "Sì, siamo sempre amici."
+          ],
+          "to": "end_friends"
+        },
+        {
+          "english": "Tell his father no: Sandro went away with your money.",
+          "answers": [
+            "No, Sandro è andato via con i miei soldi.",
+            "No, è andato via con i miei soldi."
+          ],
+          "to": "end_truth"
+        }
+      ]
+    },
+    {
+      "id": "lend",
+      "text": [
+        "«Davvero? Dopo tutto quello che ho fatto?»"
+      ],
+      "english": [
+        "“Really? After everything I've done?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's for his father, not for him.",
+          "answers": [
+            "Non è per te, è per lui.",
+            "È per lui, non per te."
+          ],
+          "to": "lend_him"
+        },
+        {
+          "english": "Tell him yes, but you want the car here tomorrow.",
+          "answers": [
+            "Sì, ma domani voglio qui la mia macchina.",
+            "Sì, ma domani la voglio qui."
+          ],
+          "to": "lend_back"
+        }
+      ]
+    },
+    {
+      "id": "lend_him",
+      "text": [
+        "«Lo so. Grazie».",
+        "Sandro è andato via con la mia macchina. Una volta è andato via con i miei soldi. E se lo fa di nuovo?",
+        "Ma ecco, è già domani, e la macchina è qui fuori! Dentro c'è Sandro.",
+        "«Mio padre è morto. Ma io ero lì con lui, grazie a te»."
+      ],
+      "english": [
+        "“I know. Thank you.”",
+        "Sandro has gone away with my car. Once he went away with my money. What if he does it again?",
+        "But look, it's already tomorrow, and the car is outside! Sandro is in it.",
+        "“My father is dead. But I was there with him, thanks to you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him not to go away, to come inside.",
+          "answers": [
+            "Non andare via, vieni dentro.",
+            "Vieni dentro."
+          ],
+          "to": "end_in"
+        },
+        {
+          "english": "Say you're sorry, and goodbye.",
+          "answers": [
+            "Mi dispiace. Ciao, Sandro.",
+            "Mi dispiace tanto. Ciao."
+          ],
+          "to": "end_bye"
+        }
+      ]
+    },
+    {
+      "id": "lend_back",
+      "text": [
+        "«Domani sarà qui. Grazie!»",
+        "Sandro è andato via con la mia macchina. Una volta è andato via con i miei soldi. E se lo fa di nuovo?",
+        "Ma ecco, è già domani, e la macchina è qui fuori! Dentro c'è Sandro.",
+        "«Mio padre è morto. Ma io ero lì con lui, grazie a te»."
+      ],
+      "english": [
+        "“It'll be here tomorrow. Thank you!”",
+        "Sandro has gone away with my car. Once he went away with my money. What if he does it again?",
+        "But look, it's already tomorrow, and the car is outside! Sandro is in it.",
+        "“My father is dead. But I was there with him, thanks to you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him not to go away, to come inside.",
+          "answers": [
+            "Non andare via, vieni dentro.",
+            "Vieni dentro."
+          ],
+          "to": "end_in"
+        },
+        {
+          "english": "Say you're sorry, and goodbye.",
+          "answers": [
+            "Mi dispiace. Ciao, Sandro.",
+            "Mi dispiace tanto. Ciao."
+          ],
+          "to": "end_bye"
+        }
+      ]
+    },
+    {
+      "id": "end_friends",
+      "text": [
+        "«Bene. Sandro ha bisogno di un amico».",
+        "Il padre di Sandro è morto dopo un'ora. Sandro era lì con lui, e anche io.",
+        "Adesso siamo di nuovo in macchina.",
+        "«Grazie. Ma noi due siamo davvero ancora amici?»",
+        "«Domani dobbiamo parlare dei soldi. Ma stasera siamo due vecchi amici»."
+      ],
+      "english": [
+        "“Good. Sandro needs a friend.”",
+        "Sandro's father died an hour later. Sandro was there with him, and so was I.",
+        "Now we're in the car again.",
+        "“Thank you. But are the two of us really still friends?”",
+        "“Tomorrow we have to talk about the money. But tonight we're two old friends.”"
+      ]
+    },
+    {
+      "id": "end_truth",
+      "text": [
+        "«È vero, Sandro?»",
+        "«Sì, papà. Mi dispiace».",
+        "«Allora devi fare qualcosa per il tuo amico. Subito!»",
+        "Il padre di Sandro è morto ieri. E oggi Sandro è di nuovo qui da me.",
+        "«Ecco. Erano i soldi di mio padre. Ha detto che sono per te. Non è tutto, ma è qualcosa»."
+      ],
+      "english": [
+        "“Is it true, Sandro?”",
+        "“Yes, Dad. I'm sorry.”",
+        "“Then you have to do something for your friend. Right away!”",
+        "Sandro's father died yesterday. And today Sandro is here at my place again.",
+        "“Here. This was my father's money. He said it's for you. It isn't everything, but it's something.”"
+      ]
+    },
+    {
+      "id": "end_in",
+      "text": [
+        "Adesso Sandro è qui dentro con me, come una volta. Vuole parlare di quando suo padre era ancora con noi.",
+        "«Mi dispiace per i tuoi soldi».",
+        "«Non oggi, Sandro».",
+        "Dei soldi dobbiamo ancora parlare. Ma il mio vecchio amico è di nuovo qui."
+      ],
+      "english": [
+        "Now Sandro is inside with me, like in the old days. He wants to talk about when his father was still with us.",
+        "“I'm sorry about your money.”",
+        "“Not today, Sandro.”",
+        "We still have to talk about the money. But my old friend is here again."
+      ]
+    },
+    {
+      "id": "end_bye",
+      "text": [
+        "«Ciao. E grazie ancora».",
+        "Sandro è andato via senza la macchina, e da allora niente.",
+        "Non ho più i miei soldi, e non ho più un amico. Ma il padre di Sandro non è morto da solo, e per me va bene così."
+      ],
+      "english": [
+        "“Bye. And thank you again.”",
+        "Sandro went away without the car, and since then, nothing.",
+        "I don't have my money any more, and I don't have a friend any more. But Sandro's father didn't die alone, and that's all right with me."
+      ]
+    },
+    {
+      "id": "end_alone",
+      "text": [
+        "Sandro è andato via, e da allora niente.",
+        "Dopo ho sentito che suo padre è morto, e che Sandro non era lì con lui.",
+        "Mi ha chiesto solo una cosa, e io ho detto di no."
+      ],
+      "english": [
+        "Sandro went away, and since then, nothing.",
+        "Later I heard that his father had died, and that Sandro wasn't there with him.",
+        "He asked me for only one thing, and I said no."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,601 @@
+{
+  "language": "jpn",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "町で一番の男",
+  "title_english": "The Best Man in Town",
+  "genre": "sport",
+  "names": [
+    "鉄平",
+    "楓"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "祭り"
+      ],
+      "english": "festival"
+    },
+    {
+      "forms": [
+        "相撲",
+        "相撲を取る",
+        "相撲を取っている",
+        "相撲が取りたい",
+        "相撲を取ろう",
+        "相撲を取って",
+        "相撲を取らなかった",
+        "相撲を取った"
+      ],
+      "english": "sumo (相撲を取る: to do sumo)"
+    },
+    {
+      "forms": [
+        "勝つ",
+        "勝った",
+        "勝って",
+        "勝ちたい",
+        "勝てる",
+        "勝てない",
+        "勝たせて",
+        "勝たせる",
+        "勝たせた",
+        "勝たなかった"
+      ],
+      "english": "to win (勝てる: can win; 勝たせる: to let someone win)"
+    },
+    {
+      "forms": [
+        "横"
+      ],
+      "english": "side"
+    },
+    {
+      "forms": [
+        "本気"
+      ],
+      "english": "serious (本気で: seriously, for real)"
+    },
+    {
+      "forms": [
+        "ばかり"
+      ],
+      "english": "nothing but, only"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "今日は町の祭りだ。町の男達は、みんな相撲を取る。最後の相撲に勝った男が、町で一番の男だ。",
+        "最後の相撲は、俺と鉄平だ。鉄平は、子供の時からの友達だ。そして、いつも勝つのは鉄平だ。",
+        "でも、俺は最近、毎日相撲を取っている。俺には、楓という子供がいる。小さな女の子だ。俺は楓に「今日は必ず勝つ」と約束した。",
+        "相撲の前に、鉄平が俺の所に来た。「なあ、今日は俺を勝たせてくれ」"
+      ],
+      "english": [
+        "Today is the town festival. All the men in town do sumo. The man who wins the last match is the best man in town.",
+        "The last match is between me and Teppei. Teppei has been my friend since we were children. And the one who wins is always Teppei.",
+        "But lately I've been doing sumo every day. I have a child called Kaede, a little girl. I promised her, “Today I'll win for sure.”",
+        "Before the match, Teppei came over to me. “Hey, let me win today.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why.",
+          "answers": [
+            "どうして？",
+            "どうしてだ？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him you can't: you want to win too.",
+          "answers": [
+            "それは無理だ。俺も勝ちたい。",
+            "無理だ。俺も勝ちたいんだ。"
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "「俺は、もうすぐこの町を出るんだ」と鉄平は言った。「新しい仕事のためだ。だから、これが最後の祭りになる」",
+        "「うちの息子は、俺が町で一番だと思っている。でも、最近は仕事ばかりで、相撲を取る時間がない。お前は、毎日相撲を取っているんだろう？　今のお前には勝てないよ」"
+      ],
+      "english": [
+        "“I'm leaving this town soon,” said Teppei. “It's for a new job. So this is my last festival.”",
+        "“My son thinks I'm the best in town. But lately it's been nothing but work, and I have no time for sumo. You've been doing sumo every day, haven't you? I can't beat you now.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes: you'll let him win.",
+          "answers": [
+            "いいよ。勝たせるよ。",
+            "じゃあ、お前を勝たせるよ。"
+          ],
+          "to": "agree"
+        },
+        {
+          "english": "Tell him you want a real match.",
+          "answers": [
+            "俺は本気で相撲が取りたい。",
+            "俺は本気で相撲が取りたいんだ。"
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "「待ってくれ」と鉄平は言った。「俺は、もうすぐこの町を出るんだ。新しい仕事のためだ。だから、これが最後の祭りになる」",
+        "「うちの息子は、俺が町で一番だと思っている。でも、最近は仕事ばかりで、相撲を取る時間がない。お前は、毎日相撲を取っているんだろう？　今のお前には勝てないよ」"
+      ],
+      "english": [
+        "“Wait,” said Teppei. “I'm leaving this town soon. It's for a new job. So this is my last festival.”",
+        "“My son thinks I'm the best in town. But lately it's been nothing but work, and I have no time for sumo. You've been doing sumo every day, haven't you? I can't beat you now.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes: you'll let him win.",
+          "answers": [
+            "いいよ。勝たせるよ。",
+            "じゃあ、お前を勝たせるよ。"
+          ],
+          "to": "agree"
+        },
+        {
+          "english": "Tell him you want a real match.",
+          "answers": [
+            "俺は本気で相撲が取りたい。",
+            "俺は本気で相撲が取りたいんだ。"
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "agree",
+      "text": [
+        "「ありがとう」と鉄平は言った。「誰にも言うなよ。俺の息子にもだ」",
+        "後で、楓が俺の所に来た。",
+        "「お父さん、今日は勝てる？」"
+      ],
+      "english": [
+        "“Thank you,” said Teppei. “Don't tell anyone. Not even my son.”",
+        "Later, Kaede came over to me.",
+        "“Dad, can you win today?”"
+      ],
+      "choices": [
+        {
+          "english": "Say of course you'll win.",
+          "answers": [
+            "もちろん勝つよ。",
+            "もちろん、お父さんが勝つよ。"
+          ],
+          "to": "bout_a"
+        },
+        {
+          "english": "Tell the truth: you'll let Teppei win.",
+          "answers": [
+            "鉄平を勝たせるんだ。",
+            "今日は、鉄平を勝たせることにした。"
+          ],
+          "to": "told"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "「どうして？　必ず勝つと約束したのに！」",
+        "「鉄平は、もうすぐこの町を出るんだ。これが最後の相撲なんだよ」",
+        "「でも、それは本気の相撲じゃないよ。鉄平さんは、それでいいの？」"
+      ],
+      "english": [
+        "“Why? You promised you'd win for sure!”",
+        "“Teppei is leaving this town soon. This is his last match.”",
+        "“But that isn't serious sumo. Is Teppei really OK with that?”"
+      ],
+      "choices": [
+        {
+          "english": "Say you've already promised Teppei.",
+          "answers": [
+            "もう鉄平と約束したんだ。",
+            "鉄平と約束したんだよ。"
+          ],
+          "to": "bout_b"
+        },
+        {
+          "english": "Go and tell Teppei you want a real match.",
+          "answers": [
+            "鉄平の所に行って、「本気で相撲が取りたい」と言う。",
+            "鉄平に「本気で相撲が取りたい」と言う。"
+          ],
+          "to": "refuse_b"
+        }
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "「そうか……」と鉄平は言った。「じゃあ、本気で相撲を取ろう。俺も勝つつもりだ」",
+        "最後の相撲の時間だ。町のみんなが見ている。",
+        "鉄平はいつも、すぐに前に来る。それは、よく知っている。",
+        "俺が横に行くと、鉄平は一人で前に行くことになる。だから、俺は必ず勝てる。でも、町の人は、そんな相撲が嫌いだ。"
+      ],
+      "english": [
+        "“I see...” said Teppei. “Then let's have a real match. I'm going to try to win too.”",
+        "It's time for the last match. The whole town is watching.",
+        "Teppei always comes forward right away. I know that well.",
+        "If I go to the side, Teppei will end up going forward all by himself. Then I can win for sure. But the people in town hate that kind of sumo."
+      ],
+      "choices": [
+        {
+          "english": "Go forward.",
+          "answers": [
+            "前に行く。",
+            "俺も前に行く。"
+          ],
+          "to": "front"
+        },
+        {
+          "english": "Go to the side.",
+          "answers": [
+            "横に行く。",
+            "俺は横に行く。"
+          ],
+          "to": "side"
+        }
+      ]
+    },
+    {
+      "id": "refuse_b",
+      "text": [
+        "俺は鉄平の所に行く。「お前を勝たせることはできない。俺は、本気で相撲が取りたいんだ」",
+        "「約束したのに……」と鉄平は言った。「でも、わかるよ。本気で相撲を取ろう。俺も勝つつもりだ」",
+        "最後の相撲の時間だ。町のみんなが見ている。",
+        "鉄平はいつも、すぐに前に来る。それは、よく知っている。",
+        "俺が横に行くと、鉄平は一人で前に行くことになる。だから、俺は必ず勝てる。でも、町の人は、そんな相撲が嫌いだ。"
+      ],
+      "english": [
+        "I go over to Teppei. “I can't let you win. I want a real match.”",
+        "“You promised...” said Teppei. “But I understand. Let's have a real match. I'm going to try to win too.”",
+        "It's time for the last match. The whole town is watching.",
+        "Teppei always comes forward right away. I know that well.",
+        "If I go to the side, Teppei will end up going forward all by himself. Then I can win for sure. But the people in town hate that kind of sumo."
+      ],
+      "choices": [
+        {
+          "english": "Go forward.",
+          "answers": [
+            "前に行く。",
+            "俺も前に行く。"
+          ],
+          "to": "front"
+        },
+        {
+          "english": "Go to the side.",
+          "answers": [
+            "横に行く。",
+            "俺は横に行く。"
+          ],
+          "to": "side"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "text": [
+        "鉄平が前に来る。俺も前に行く。鉄平はすごい。でも、今日は俺もすごい。",
+        "俺は、ゆっくり、ゆっくり前に行く。そして……俺が勝った！",
+        "「お父さんが勝った！」と、楓が言っている。町の人も「すごい相撲だ！」と言っている。",
+        "でも、鉄平の息子は、静かに鉄平の顔を見ている。"
+      ],
+      "english": [
+        "Teppei comes forward. I go forward too. Teppei is amazing. But today, so am I.",
+        "Slowly, slowly, I move forward. And... I won!",
+        "“Dad won!” Kaede is saying. The people of the town are saying “What a match!” too.",
+        "But Teppei's son is quietly looking at Teppei's face."
+      ],
+      "choices": [
+        {
+          "english": "Tell the boy that his father is amazing.",
+          "answers": [
+            "お前のお父さんはすごいよ。",
+            "お父さんは、すごい男だよ。"
+          ],
+          "to": "end_son"
+        },
+        {
+          "english": "Ask Teppei to come to the next festival too.",
+          "answers": [
+            "次の祭りにも来てくれ。",
+            "鉄平、次の祭りにも来てくれ。"
+          ],
+          "to": "end_next"
+        }
+      ]
+    },
+    {
+      "id": "side",
+      "text": [
+        "鉄平が前に来る。でも、俺はもうそこにいない。鉄平は、一人で前に行ってしまった。俺が勝った。",
+        "でも、「すごい」と言う人はいない。町の人は、静かに俺を見ている。",
+        "「お父さん、これも相撲なの？」と、楓が言った。"
+      ],
+      "english": [
+        "Teppei comes forward. But I'm not there anymore. Teppei went forward all by himself. I won.",
+        "But nobody says “Amazing.” The people of the town look at me quietly.",
+        "“Dad, is this sumo too?” said Kaede."
+      ],
+      "choices": [
+        {
+          "english": "Say yes, it's sumo too.",
+          "answers": [
+            "これも相撲だよ。",
+            "そうだよ。これも相撲だ。"
+          ],
+          "to": "end_side"
+        },
+        {
+          "english": "Ask Teppei for one more match.",
+          "answers": [
+            "鉄平、もう一度、相撲を取ろう。",
+            "もう一度、相撲を取ろう。"
+          ],
+          "to": "again"
+        }
+      ]
+    },
+    {
+      "id": "bout_a",
+      "text": [
+        "最後の相撲の時間だ。町のみんなが見ている。",
+        "鉄平が前に来る。俺も前に行く。でも、いつもの鉄平じゃない。今なら、俺は勝てる。",
+        "「お父さん！」と鉄平の息子が言っている。「お父さん！」と、楓も言っている。"
+      ],
+      "english": [
+        "It's time for the last match. The whole town is watching.",
+        "Teppei comes forward. I go forward too. But this isn't the usual Teppei. Right now, I can win.",
+        "“Dad!” Teppei's son is saying. “Dad!” Kaede is saying too."
+      ],
+      "choices": [
+        {
+          "english": "Let Teppei win.",
+          "answers": [
+            "鉄平を勝たせる。",
+            "約束したから、鉄平を勝たせる。"
+          ],
+          "to": "lose_a"
+        },
+        {
+          "english": "Win.",
+          "answers": [
+            "俺が勝つ。",
+            "でも、俺が勝つ。"
+          ],
+          "to": "broke"
+        }
+      ]
+    },
+    {
+      "id": "bout_b",
+      "text": [
+        "最後の相撲の時間だ。町のみんなが見ている。楓も見ている。",
+        "鉄平が前に来る。俺も前に行く。でも、いつもの鉄平じゃない。今なら、俺は勝てる。"
+      ],
+      "english": [
+        "It's time for the last match. The whole town is watching. Kaede is watching too.",
+        "Teppei comes forward. I go forward too. But this isn't the usual Teppei. Right now, I can win."
+      ],
+      "choices": [
+        {
+          "english": "Let Teppei win.",
+          "answers": [
+            "鉄平を勝たせる。",
+            "約束したから、鉄平を勝たせる。"
+          ],
+          "to": "end_night"
+        },
+        {
+          "english": "Win.",
+          "answers": [
+            "俺が勝つ。",
+            "でも、俺が勝つ。"
+          ],
+          "to": "broke"
+        }
+      ]
+    },
+    {
+      "id": "lose_a",
+      "text": [
+        "俺は、前に行くのをやめた。鉄平が勝った。",
+        "「お父さんが一番だ！」と鉄平の息子が言う。鉄平は俺に、静かに「ありがとう」と言った。",
+        "祭りから帰ると、楓が言った。「お父さん、どうして勝たなかったの？　必ず勝つと言ったのに」"
+      ],
+      "english": [
+        "I stopped moving forward. Teppei won.",
+        "“Dad's the best!” says Teppei's son. Teppei quietly said “Thank you” to me.",
+        "When we got home from the festival, Kaede said, “Dad, why didn't you win? You said you'd win for sure.”"
+      ],
+      "choices": [
+        {
+          "english": "Say it's because Teppei is better than you.",
+          "answers": [
+            "鉄平の方がすごいからだよ。",
+            "鉄平の方がすごいんだ。"
+          ],
+          "to": "end_secret"
+        },
+        {
+          "english": "Tell her that you let him win.",
+          "answers": [
+            "鉄平を勝たせたんだ。",
+            "お父さんは、鉄平を勝たせたんだよ。"
+          ],
+          "to": "end_truth"
+        }
+      ]
+    },
+    {
+      "id": "broke",
+      "text": [
+        "俺は前に行く。そして、俺が勝った！",
+        "町の人が「すごい！」と言っている。でも、鉄平は俺の所に来て、静かに言った。「約束したのに……。お前が勝たせてくれると思ったから、俺は、本気で相撲を取らなかったんだぞ」"
+      ],
+      "english": [
+        "I go forward. And I won!",
+        "The people of the town are saying “Amazing!” But Teppei came over to me and said quietly, “You promised... I didn't do sumo seriously, because I thought you'd let me win.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'd made a promise to Kaede too.",
+          "answers": [
+            "俺は楓にも約束したんだ。",
+            "楓にも約束したんだよ。"
+          ],
+          "to": "end_broke"
+        },
+        {
+          "english": "Ask him for one more match, a real one.",
+          "answers": [
+            "もう一度、本気で相撲を取ろう。",
+            "鉄平、もう一度、本気で相撲を取ろう。"
+          ],
+          "to": "again"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "「もう一度？　いいのか？」と鉄平は言った。町の人も「もう一度！」と言っている。",
+        "俺は前に行く。鉄平も前に来る。すごい！　これが、本当の鉄平だ。",
+        "俺も、まだ前に行く。でも、鉄平の方がすごい。そして……鉄平が勝った！",
+        "「すごい相撲だ！」と、みんなが言っている。「お父さんが一番だ！」と鉄平の息子が言う。",
+        "「お前に勝てるとは思わなかった」と鉄平は言った。「これが最後の相撲で、本当によかった。ありがとう」",
+        "楓も言った。「お父さん、今の相撲が一番よかったよ！」"
+      ],
+      "english": [
+        "“One more? Are you sure?” said Teppei. The people of the town are saying “One more!” too.",
+        "I go forward. Teppei comes forward too. Incredible! This is the real Teppei.",
+        "I keep going forward too. But Teppei is better. And... Teppei won!",
+        "“What a match!” everyone is saying. “Dad's the best!” says Teppei's son.",
+        "“I never thought I could beat you,” said Teppei. “I'm really glad this was my last match. Thank you.”",
+        "Kaede spoke up too. “Dad, that match was the best one!”"
+      ]
+    },
+    {
+      "id": "end_son",
+      "text": [
+        "「知ってるよ」と鉄平の息子は言った。「僕のお父さんだから」",
+        "「でも、お父さんはもう一番じゃないぞ」と鉄平は言った。「それでいいか？」",
+        "「いいよ。すごい相撲だったから」と息子は言った。",
+        "今、町で一番の男は俺だ。でも、鉄平は別の町に住んでいる。俺は時々、鉄平に電話する。「次の祭りに来てくれ。もう一度、お前と相撲が取りたいんだ」"
+      ],
+      "english": [
+        "“I know,” said Teppei's son. “He's my dad.”",
+        "“But I'm not the best anymore,” said Teppei. “Is that OK?”",
+        "“Yes. Because it was an amazing match,” said his son.",
+        "Now I'm the best man in town. But Teppei lives in another town. Sometimes I phone him. “Come to the next festival. I want to do sumo with you one more time.”"
+      ]
+    },
+    {
+      "id": "end_next",
+      "text": [
+        "「もちろん、来るよ」と鉄平は言った。「これが最後の祭りだと思ったけど、必ず戻って来る。次は、俺が勝つぞ」",
+        "「僕も相撲が取りたい！」と鉄平の息子が言う。「私も！」と、楓も言う。",
+        "子供達が相撲を取る。俺と鉄平は、一緒にそれを見ている。",
+        "鉄平の息子は、すぐに前に行く。でも、楓は、もうそこにいない。横にいる！",
+        "「おい、横に行くのはダメだ！」と俺は言った。"
+      ],
+      "english": [
+        "“Of course I'll come,” said Teppei. “I thought this was my last festival, but I'll come back for sure. Next time, I'll win.”",
+        "“I want to do sumo too!” says Teppei's son. “So do I!” says Kaede.",
+        "The children do sumo. Teppei and I watch them together.",
+        "Teppei's son goes forward right away. But Kaede isn't there anymore. She's off to the side!",
+        "“Hey, no going to the side!” I said."
+      ]
+    },
+    {
+      "id": "end_side",
+      "text": [
+        "俺は、町で一番の男になった。でも、今日の相撲の話をする人は、誰もいない。",
+        "「お前は『本気で相撲が取りたい』と言ったのに……」と鉄平は言った。俺は、「悪い……」とだけ言った。鉄平は、もうすぐこの町を出る。",
+        "「私は横に行くのは嫌いだな」と、楓が言う。「私も相撲が取りたい。でも、必ず前に行くよ」"
+      ],
+      "english": [
+        "I became the best man in town. But nobody talks about today's match.",
+        "“But you said you wanted a real match...” said Teppei. All I said was, “Sorry...” Teppei is leaving this town soon.",
+        "“I don't like going to the side,” says Kaede. “I want to do sumo too. But I'll always go forward.”"
+      ]
+    },
+    {
+      "id": "end_secret",
+      "text": [
+        "「そうか。じゃあ、次は勝ってね」と、楓は言った。",
+        "でも、次はもうない。鉄平は、もうすぐこの町を出る。",
+        "鉄平の息子は、鉄平が町で一番だと思っている。それでいい。",
+        "でも、俺はまだ鉄平に勝ったことがない。今日は、俺が勝たせたんだ。"
+      ],
+      "english": [
+        "“Oh. Then win next time, OK?” said Kaede.",
+        "But there won't be a next time. Teppei is leaving this town soon.",
+        "Teppei's son thinks Teppei is the best in town. That's fine.",
+        "But I've still never beaten Teppei. Today, I let him win."
+      ]
+    },
+    {
+      "id": "end_truth",
+      "text": [
+        "「どうして？」",
+        "「鉄平は、もうすぐこの町を出るんだ。これが最後の相撲だから、息子の前で勝ちたいと言ったんだよ」",
+        "「じゃあ、本当に一番なのは、お父さんなの？」",
+        "「それは、もう誰にもわからないな」",
+        "「お父さんは、いい友達だね」と、楓は言った。「でも、これからは、私に本当のことを言ってね」"
+      ],
+      "english": [
+        "“Why?”",
+        "“Teppei is leaving this town soon. He said that since this was his last match, he wanted to win in front of his son.”",
+        "“Then the one who's really the best is you, Dad?”",
+        "“Nobody will ever know that now.”",
+        "“You're a good friend, Dad,” said Kaede. “But from now on, tell me the truth, OK?”"
+      ]
+    },
+    {
+      "id": "end_broke",
+      "text": [
+        "「じゃあ、どうして『勝たせる』と言ったんだ？」と鉄平は言った。",
+        "そして、俺が何か言う前に、息子と一緒に行ってしまった。",
+        "今、鉄平は別の町に住んでいる。電話をしても、もう俺と話をしてくれない。",
+        "俺は町で一番の男だ。でも、一番の友達は、もういない。"
+      ],
+      "english": [
+        "“Then why did you say you'd let me win?” said Teppei.",
+        "And before I could say anything, he left with his son.",
+        "Now Teppei lives in another town. Even when I phone, he won't talk to me anymore.",
+        "I'm the best man in town. But my best friend is gone."
+      ]
+    },
+    {
+      "id": "end_night",
+      "text": [
+        "俺は、前に行くのをやめた。鉄平が勝った。でも、鉄平の息子は、変だと思っているようだ。",
+        "後で、鉄平が息子と一緒に俺の家に来た。「誰にも言うなと言ったのに、お前、楓に言っただろう？　楓が、うちの息子に全部言ったんだ。でも、それでよかったよ。息子は『本気で相撲を取って』と言っている。だから、もう一度、俺と相撲を取ってくれ」",
+        "見ているのは、子供達だけだ。俺は前に行く。鉄平も前に来る。そして、俺が勝った。",
+        "「やっぱり、お父さんはすごい！」と、楓が言う。",
+        "「うちのお父さんも、すごいよ」と鉄平の息子が言う。「本気で相撲を取ったから」"
+      ],
+      "english": [
+        "I stopped moving forward. Teppei won. But Teppei's son seems to think something is odd.",
+        "Later, Teppei came to my house with his son. “I said not to tell anyone, but you told Kaede, didn't you? And Kaede told my son everything. But it's a good thing she did. He says, ‘Do sumo for real.’ So do sumo with me one more time.”",
+        "Only the children are watching. I go forward. Teppei comes forward too. And I won.",
+        "“I knew it, Dad, you're amazing!” says Kaede.",
+        "“My dad's amazing too,” says Teppei's son. “Because he did sumo for real.”"
+      ]
+    }
+  ]
+}

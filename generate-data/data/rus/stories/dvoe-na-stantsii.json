@@ -1,0 +1,562 @@
+{
+  "language": "rus",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "Двое на станции",
+  "title_english": "Two at the Station",
+  "genre": "two-hander",
+  "names": [
+    "Георгий",
+    "Георгия",
+    "Георгию",
+    "Георгием",
+    "Мила"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "медведь",
+        "медведя"
+      ],
+      "english": "bear"
+    },
+    {
+      "forms": [
+        "сарай",
+        "сарае"
+      ],
+      "english": "shed"
+    },
+    {
+      "forms": [
+        "пилот",
+        "пилоту"
+      ],
+      "english": "pilot"
+    },
+    {
+      "forms": [
+        "до утра"
+      ],
+      "english": "until morning"
+    },
+    {
+      "forms": [
+        "разговаривали"
+      ],
+      "english": "talked (to each other)"
+    },
+    {
+      "forms": [
+        "улетел"
+      ],
+      "english": "left, flew away"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "На станции, где я работаю, всегда холодно и всегда снег. Здесь только два человека: я и Георгий. Но весь последний месяц мы не разговаривали друг с другом.",
+        "Месяц назад здесь был последний самолёт. Он вернётся только летом. Я хотел уехать домой: моя жена ждала ребёнка. Но в тот день я долго работал на улице, и Георгий сказал пилоту, что ждать меня не надо.",
+        "Самолёт улетел без меня. Я сказал Георгию: «Никогда больше не говори со мной». А через неделю он написал мне: «Твоя жена говорила со мной по радио. У тебя дочь». Я очень хотел поговорить с ней, но радио — это работа Георгия. А я не хотел ни о чём его просить.",
+        "Сегодня ночью я вышел из дома, чтобы узнать, какая погода: это моя работа. Вдруг я слышу голос Георгия из окна:",
+        "— Стой! Там медведь!",
+        "Большой белый медведь стоит у двери дома. Мне туда нельзя. Но рядом со мной есть сарай."
+      ],
+      "english": [
+        "At the station where I work it's always cold and there's always snow. There are only two people here: me and Georgy. But we haven't talked to each other for a whole month.",
+        "A month ago the last plane was here. It won't be back until the summer. I wanted to go home: my wife was expecting a baby. But that day I was working outside for a long time, and Georgy told the pilot that there was no need to wait for me.",
+        "The plane left without me. I told Georgy: “Never talk to me again.” And a week later he wrote to me: “Your wife talked to me on the radio. You have a daughter.” I really wanted to talk to her, but the radio is Georgy's job. And I didn't want to ask him for anything.",
+        "Tonight I went out of the house to find out what the weather is like: that's my job. Suddenly I hear Georgy's voice from the window:",
+        "“Stop! There's a bear there!”",
+        "A big white bear is standing by the door of the house. I can't go there. But there's a shed next to me."
+      ],
+      "choices": [
+        {
+          "english": "Run to the shed.",
+          "answers": [
+            "Надо бежать в сарай.",
+            "Быстрее в сарай!",
+            "Мне надо бежать в сарай."
+          ],
+          "to": "shed"
+        },
+        {
+          "english": "Ask Georgy what to do.",
+          "answers": [
+            "Георгий, что мне делать?",
+            "Что мне делать?"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "Весь месяц я ничего не говорил Георгию, а теперь мне нужна его помощь.",
+        "— Не беги! — говорит он. — Смотри на медведя и медленно иди в сарай!",
+        "Я так и делаю. Медведь смотрит на меня, но стоит на месте. И вот я в сарае и могу закрыть дверь.",
+        "Здесь очень холодно. Но в сарае есть радио, и скоро я опять слышу Георгия:",
+        "— Медведь ждёт тебя, он не хочет уходить. Я на кухне и могу бросить ему мясо из окна. Он пойдёт есть, а ты иди домой. Или я возьму пистолет и буду стрелять. Говорят, они этого боятся."
+      ],
+      "english": [
+        "All month I said nothing to Georgy, and now I need his help.",
+        "“Don't run!” he says. “Look at the bear and go slowly to the shed!”",
+        "That's what I do. The bear looks at me but stays where it is. And now I'm in the shed and I can shut the door.",
+        "It's very cold here. But there's a radio in the shed, and soon I hear Georgy again:",
+        "“The bear is waiting for you, he doesn't want to leave. I'm in the kitchen and can throw him some meat from the window. He'll go and eat, and you come home. Or I'll take the gun and shoot. They say bears are afraid of that.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to give the bear the meat.",
+          "answers": [
+            "Дай ему мясо.",
+            "Пусть ест мясо.",
+            "Дай ему поесть."
+          ],
+          "to": "meat"
+        },
+        {
+          "english": "Tell him to take the gun.",
+          "answers": [
+            "Возьми оружие.",
+            "Надо взять оружие."
+          ],
+          "to": "shoot"
+        },
+        {
+          "english": "Say that it's better to wait here.",
+          "answers": [
+            "Лучше подождать.",
+            "Надо подождать.",
+            "Лучше подождать здесь."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "shed",
+      "text": [
+        "Медведь увидел, что я хочу бежать, и пошёл за мной. Но сарай совсем рядом. Вот я уже там, и дверь он открыть не может.",
+        "Здесь очень холодно. Но в сарае есть радио, и скоро я слышу Георгия:",
+        "— Ты жив? Скажи что-нибудь! Ты меня слышишь?",
+        "Я всё ещё ненавижу его."
+      ],
+      "english": [
+        "The bear saw that I wanted to run, and he came after me. But the shed is very near. Now I'm there, and he can't open the door.",
+        "It's very cold here. But there's a radio in the shed, and soon I hear Georgy:",
+        "“Are you alive? Say something! Can you hear me?”",
+        "I still hate him."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're alive.",
+          "answers": [
+            "Да, я жив.",
+            "Я жив.",
+            "Я в порядке.",
+            "Я здесь, всё хорошо."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Say nothing to him.",
+          "answers": [
+            "Я ничего не скажу.",
+            "Я не хочу с ним говорить.",
+            "Я не буду с ним разговаривать."
+          ],
+          "to": "silent"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "— Хорошо! — говорит Георгий. — Я очень боялся за тебя!",
+        "— Где медведь?",
+        "— Медведь ждёт тебя, он не хочет уходить. Я на кухне и могу бросить ему мясо из окна. Он пойдёт есть, а ты иди домой. Или я возьму пистолет и буду стрелять. Говорят, они этого боятся."
+      ],
+      "english": [
+        "“Good!” says Georgy. “I was very afraid for you!”",
+        "“Where's the bear?”",
+        "“The bear is waiting for you, he doesn't want to leave. I'm in the kitchen and can throw him some meat from the window. He'll go and eat, and you come home. Or I'll take the gun and shoot. They say bears are afraid of that.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to give the bear the meat.",
+          "answers": [
+            "Дай ему мясо.",
+            "Пусть ест мясо.",
+            "Дай ему поесть."
+          ],
+          "to": "meat"
+        },
+        {
+          "english": "Tell him to take the gun.",
+          "answers": [
+            "Возьми оружие.",
+            "Надо взять оружие."
+          ],
+          "to": "shoot"
+        },
+        {
+          "english": "Say that it's better to wait here.",
+          "answers": [
+            "Лучше подождать.",
+            "Надо подождать.",
+            "Лучше подождать здесь."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "silent",
+      "text": [
+        "Георгий ждёт ответа. Потом я вижу его в окно. Он уже на улице, и у него в руках пистолет.",
+        "— Я иду к тебе! — говорит он. — Держись!",
+        "Он думает, что мне очень плохо. Но медведь уже увидел его!"
+      ],
+      "english": [
+        "Georgy waits for an answer. Then I see him through the window. He's already outside, and he has the gun in his hands.",
+        "“I'm coming to you!” he says. “Hold on!”",
+        "He thinks I'm in a bad way. But the bear has already seen him!"
+      ],
+      "choices": [
+        {
+          "english": "Shout to him to go home.",
+          "answers": [
+            "Иди домой!",
+            "Иди обратно в дом!",
+            "Беги домой!"
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Shout to him to come to you in the shed.",
+          "answers": [
+            "Иди сюда!",
+            "Быстро сюда!",
+            "Беги в сарай!"
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "— Ты жив! — говорит Георгий. Он уже опять в доме, но медведь чуть не поймал его.",
+        "Скоро я опять слышу его по радио:",
+        "— Почему ты мне не ответил? Я думал, что ты умер!",
+        "— Прости, — говорю я.",
+        "— Ладно. Медведь опять ждёт тебя. Я на кухне и могу бросить ему мясо из окна. Он пойдёт есть, а ты иди домой. Или я опять возьму пистолет и буду стрелять. Говорят, они этого боятся."
+      ],
+      "english": [
+        "“You're alive!” says Georgy. He's already back in the house, but the bear almost caught him.",
+        "Soon I hear him on the radio again:",
+        "“Why didn't you answer me? I thought you were dead!”",
+        "“Sorry,” I say.",
+        "“OK. The bear is waiting for you again. I'm in the kitchen and can throw him some meat from the window. He'll go and eat, and you come home. Or I'll take the gun again and shoot. They say bears are afraid of that.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to give the bear the meat.",
+          "answers": [
+            "Дай ему мясо.",
+            "Пусть ест мясо.",
+            "Дай ему поесть."
+          ],
+          "to": "meat"
+        },
+        {
+          "english": "Tell him to take the gun.",
+          "answers": [
+            "Возьми оружие.",
+            "Надо взять оружие."
+          ],
+          "to": "shoot"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "Я открыл дверь, и вот Георгий уже в сарае. Медведь чуть не поймал его, а пистолет он потерял.",
+        "— Ты жив! — говорит он. — Почему ты мне не ответил? Я думал, что ты умер!",
+        "— Прости, — говорю я.",
+        "Медведь сидит у двери. Нам придётся ждать здесь до утра."
+      ],
+      "english": [
+        "I opened the door, and now Georgy is in the shed. The bear almost caught him, and he lost the gun.",
+        "“You're alive!” he says. “Why didn't you answer me? I thought you were dead!”",
+        "“Sorry,” I say.",
+        "The bear is sitting by the door. We'll have to wait here until morning."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he told the pilot not to wait.",
+          "answers": [
+            "Почему ты сказал пилоту, что ждать не надо?",
+            "Почему ты сказал, что меня не надо ждать?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask him about your daughter.",
+          "answers": [
+            "Как там моя дочь?",
+            "Как зовут мою дочь?",
+            "Ты знаешь, как там моя дочь?"
+          ],
+          "to": "daughter"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "Мы ждём уже час. Георгий бросил мясо, но медведь съел его и вернулся. А пистолет не работает. Мне так холодно, что я хочу спать.",
+        "— Тебе нельзя спать! — говорит Георгий по радио. — Там слишком холодно. Говори со мной!",
+        "— О чём?",
+        "— О чём хочешь. Я буду говорить с тобой до утра."
+      ],
+      "english": [
+        "We've been waiting for an hour. Georgy threw some meat, but the bear ate it and came back. And the gun doesn't work. I'm so cold that I want to sleep.",
+        "“You mustn't sleep!” says Georgy on the radio. “It's too cold there. Talk to me!”",
+        "“What about?”",
+        "“Whatever you want. I'll talk to you until morning.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he told the pilot not to wait.",
+          "answers": [
+            "Почему ты сказал пилоту, что ждать не надо?",
+            "Почему ты сказал, что меня не надо ждать?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask him about your daughter.",
+          "answers": [
+            "Как там моя дочь?",
+            "Как зовут мою дочь?",
+            "Ты знаешь, как там моя дочь?"
+          ],
+          "to": "daughter"
+        }
+      ]
+    },
+    {
+      "id": "meat",
+      "text": [
+        "Георгий бросил мясо из окна. Медведь сразу пошёл туда, а я — домой.",
+        "Вот я уже на кухне, и Георгий даёт мне чай.",
+        "— Это было всё наше мясо, — говорит он. — Теперь мы будем есть только рыбу.",
+        "Первый раз за месяц нам смешно."
+      ],
+      "english": [
+        "Georgy threw the meat out of the window. The bear went there at once, and I went home.",
+        "Now I'm in the kitchen, and Georgy gives me tea.",
+        "“That was all our meat,” he says. “Now we'll only eat fish.”",
+        "For the first time in a month we find something funny."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he told the pilot not to wait.",
+          "answers": [
+            "Почему ты сказал пилоту, что ждать не надо?",
+            "Почему ты сказал, что меня не надо ждать?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Thank him, and go to bed.",
+          "answers": [
+            "Спасибо. Я иду спать.",
+            "Спасибо за всё. Я хочу спать.",
+            "Спасибо, спокойной ночи."
+          ],
+          "to": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "shoot",
+      "text": [
+        "Георгий открыл окно. Он не хотел убить медведя и начал стрелять в снег. Медведь сразу ушёл, и я пошёл домой.",
+        "Вот я уже на кухне, и Георгий даёт мне чай. Пистолет лежит на столе.",
+        "— Я не умею стрелять, — говорит он. — Раньше я никогда этого не делал."
+      ],
+      "english": [
+        "Georgy opened the window. He didn't want to kill the bear, and he started shooting at the snow. The bear left at once, and I went home.",
+        "Now I'm in the kitchen, and Georgy gives me tea. The gun is lying on the table.",
+        "“I don't know how to shoot,” he says. “I've never done it before.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he told the pilot not to wait.",
+          "answers": [
+            "Почему ты сказал пилоту, что ждать не надо?",
+            "Почему ты сказал, что меня не надо ждать?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Thank him, and go to bed.",
+          "answers": [
+            "Спасибо. Я иду спать.",
+            "Спасибо за всё. Я хочу спать.",
+            "Спасибо, спокойной ночи."
+          ],
+          "to": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "daughter",
+      "text": [
+        "— Её зовут Мила, — говорит Георгий. — У неё всё хорошо, и она очень любит спать. Твоя жена всегда говорит о ней по радио.",
+        "— А обо мне? — говорю я.",
+        "— Она всегда хочет знать, почему ты с ней не говоришь. Я говорю ей, что у тебя всё хорошо, просто много работы."
+      ],
+      "english": [
+        "“Her name's Mila,” says Georgy. “She's doing well, and she really loves sleeping. Your wife always talks about her on the radio.”",
+        "“And about me?” I say.",
+        "“She always wants to know why you don't talk to her. I tell her that you're fine, you just have a lot of work.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to talk to your wife.",
+          "answers": [
+            "Я хочу поговорить с ней.",
+            "Можно мне поговорить с ней?",
+            "Мне надо поговорить с ней."
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Ask him why he told the pilot not to wait.",
+          "answers": [
+            "Почему ты сказал пилоту, что ждать не надо?",
+            "Почему ты сказал, что меня не надо ждать?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Был сильный ветер, и пилот боялся ждать, — говорит Георгий. — Он дал мне десять минут, чтобы найти тебя. Но я не пошёл искать.",
+        "— Почему?",
+        "— Я боялся остаться здесь один. Совсем один, столько времени! Я боялся сойти с ума. Это моя вина. Прости меня."
+      ],
+      "english": [
+        "“There was a strong wind, and the pilot was afraid to wait,” says Georgy. “He gave me ten minutes to find you. But I didn't go and look.”",
+        "“Why?”",
+        "“I was afraid of staying here alone. All alone, for so long! I was afraid of going mad. It's my fault. Forgive me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you understand him.",
+          "answers": [
+            "Я понимаю.",
+            "Я понимаю тебя.",
+            "Да, я понимаю тебя."
+          ],
+          "to": "forgive"
+        },
+        {
+          "english": "Tell him that you don't want to talk to him any more.",
+          "answers": [
+            "Я больше не хочу с тобой говорить.",
+            "Я не хочу с тобой говорить.",
+            "Больше не говори со мной."
+          ],
+          "to": "cold"
+        }
+      ]
+    },
+    {
+      "id": "forgive",
+      "text": [
+        "— Я бы тоже боялся, — говорю я.",
+        "Медведь ушёл и больше не вернулся. Теперь мы друзья, и он помогает мне говорить с женой по радио. Я узнал, что Георгия дома никто не ждёт: у него есть только эта работа.",
+        "Летом вернулся самолёт.",
+        "Я был на улице и смотрел, какая погода. Вдруг пришёл Георгий, и в руках у него был мой чемодан.",
+        "— Быстрее! — сказал он. — Я сказал пилоту, что надо подождать."
+      ],
+      "english": [
+        "“I would have been afraid too,” I say.",
+        "The bear left and never came back. Now we're friends, and he helps me talk to my wife on the radio. I found out that nobody is waiting for Georgy at home: he only has this job.",
+        "In the summer the plane came back.",
+        "I was outside, looking at the weather. Suddenly Georgy came, and he had my suitcase in his hands.",
+        "“Hurry up!” he said. “I told the pilot that he has to wait.”"
+      ]
+    },
+    {
+      "id": "cold",
+      "text": [
+        "— Я понимаю, — говорит Георгий.",
+        "Медведь ушёл и больше не вернулся. После этого я опять ничего не говорил Георгию. Я сам узнал, как работает радио, и говорил с женой без него.",
+        "Летом нас забрал самолёт. В аэропорту меня ждала жена, и я впервые увидел дочь. А Георгия никто не ждал.",
+        "— Это Георгий? — сказала жена. — Он может поехать с нами!",
+        "— Не надо, — ответил я.",
+        "И мы поехали домой без него."
+      ],
+      "english": [
+        "“I understand,” says Georgy.",
+        "The bear left and never came back. After that I said nothing to Georgy again. I found out how the radio works by myself, and talked to my wife without him.",
+        "In the summer the plane picked us up. My wife was waiting for me at the airport, and I saw my daughter for the first time. And nobody was waiting for Georgy.",
+        "“Is that Georgy?” said my wife. “He can come with us!”",
+        "“No need,” I answered.",
+        "And we went home without him."
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "Утром медведь ушёл. Я уже у радио, а Георгий рядом со мной.",
+        "— Это ты? — говорит моя жена. — Это правда ты? Подожди!",
+        "И вот я слышу, как Мила плачет. Я никогда не слышал ничего лучше.",
+        "Георгий хочет уйти.",
+        "— Не уходи, — говорю я. — Ты тоже можешь послушать.",
+        "Самолёт улетел без меня, и я не смогу это забыть. Но сегодня я очень счастлив, и он тоже."
+      ],
+      "english": [
+        "In the morning the bear left. I'm already at the radio, and Georgy is next to me.",
+        "“Is it you?” says my wife. “Is it really you? Wait!”",
+        "And then I hear Mila crying. I've never heard anything better.",
+        "Georgy wants to leave.",
+        "“Don't go,” I say. “You can listen too.”",
+        "The plane left without me, and I won't be able to forget that. But today I'm very happy, and so is he."
+      ]
+    },
+    {
+      "id": "sleep",
+      "text": [
+        "Георгий хотел что-то сказать, но я уже ушёл в свою комнату.",
+        "После этого он помог мне поговорить с женой по радио. Теперь он каждый день говорит мне «доброе утро», а я ему — «спокойной ночи». Но я не спросил его, почему самолёт улетел без меня.",
+        "Летом нас забрал самолёт. Дома я впервые увидел дочь. Её зовут Мила.",
+        "— Вчера я говорила с Георгием, — сказала жена. — Он сказал, что самолёт улетел без тебя из-за него. Он боялся остаться там один. Он просит у тебя прощения.",
+        "— Мне он этого не говорил.",
+        "— А ты его спрашивал?",
+        "Я не знал, что ответить."
+      ],
+      "english": [
+        "Georgy wanted to say something, but I'd already gone to my room.",
+        "After that he helped me talk to my wife on the radio. Now he says good morning to me every day, and I say good night to him. But I didn't ask him why the plane left without me.",
+        "In the summer the plane picked us up. At home I saw my daughter for the first time. Her name is Mila.",
+        "“I talked to Georgy yesterday,” said my wife. “He said that the plane left without you because of him. He was afraid of staying there alone. He's asking you to forgive him.”",
+        "“He never told me that.”",
+        "“And did you ask him?”",
+        "I didn't know what to answer."
+      ]
+    }
+  ]
+}

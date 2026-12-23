@@ -1,0 +1,331 @@
+{
+  "language": "hin",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "बस थोड़ा सा",
+  "title_english": "Just a Little",
+  "genre": "comedy",
+  "names": [
+    "असलम"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "नाई"
+      ],
+      "english": "barber"
+    },
+    {
+      "forms": [
+        "बाल"
+      ],
+      "english": "hair"
+    },
+    {
+      "forms": [
+        "थोड़ा",
+        "सा"
+      ],
+      "english": "a little (बस थोड़ा सा: just a little)"
+    },
+    {
+      "forms": [
+        "टोपी"
+      ],
+      "english": "cap"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "असलम भाई नाई हैं। आज मैं असलम भाई के पास हूँ।",
+        "“भाई साहब, आज क्या करना है?”",
+        "“बस थोड़ा सा।”",
+        "“ठीक है। आपके पापा भी आज यहाँ थे। उन्हें भी बस थोड़ा सा चाहिए था।”",
+        "अब असलम भाई अपना काम कर रहे हैं। बाल यहाँ, बाल वहाँ… अरे! यह थोड़ा सा नहीं है!"
+      ],
+      "english": [
+        "Aslam is a barber. Today I'm at Aslam's.",
+        "“What are we doing today, sir?”",
+        "“Just a little.”",
+        "“All right. Your father was here today too. He wanted just a little too.”",
+        "Now Aslam is doing his work. Hair here, hair there… Hey! This isn't a little!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that's enough.",
+          "answers": [
+            "बस, असलम भाई!",
+            "बस, बस!",
+            "अब बस!"
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Ask him what he's doing.",
+          "answers": [
+            "आप क्या कर रहे हैं?",
+            "ये क्या कर रहे हैं आप?",
+            "यह आप क्या कर रहे हैं?"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "“बस? लेकिन भाई साहब, यहाँ बाल हैं, और यहाँ नहीं हैं।”",
+        "अरे, हाँ! यहाँ तो कुछ भी नहीं है!",
+        "“थोड़ा और?”"
+      ],
+      "english": [
+        "“Enough? But sir, there's hair here, and there isn't any here.”",
+        "Oh, yes! There's nothing at all here!",
+        "“A little more?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, a little more.",
+          "answers": [
+            "हाँ, थोड़ा और।",
+            "थोड़ा और।",
+            "जी, थोड़ा और।"
+          ],
+          "to": "more"
+        },
+        {
+          "english": "Tell him no, you have to go.",
+          "answers": [
+            "नहीं, मुझे जाना है।",
+            "नहीं, अब मुझे जाना है।"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "“मैं? अपना काम, भाई साहब!”",
+        "अब यहाँ बाल हैं, और वहाँ नहीं हैं।",
+        "“थोड़ा और?”"
+      ],
+      "english": [
+        "“Me? My job, sir!”",
+        "Now there's hair here, and there isn't any there.",
+        "“A little more?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, a little more.",
+          "answers": [
+            "हाँ, थोड़ा और।",
+            "थोड़ा और।",
+            "जी, थोड़ा और।"
+          ],
+          "to": "more"
+        },
+        {
+          "english": "Tell him that you wanted just a little.",
+          "answers": [
+            "मुझे बस थोड़ा सा चाहिए था।",
+            "बस थोड़ा सा चाहिए था।"
+          ],
+          "to": "uneven"
+        }
+      ]
+    },
+    {
+      "id": "uneven",
+      "text": [
+        "“अरे हाँ, बस थोड़ा सा! तो अब क्या करना है, भाई साहब?”"
+      ],
+      "english": [
+        "“Oh yes, just a little! So what do we do now, sir?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him a little more, then.",
+          "answers": [
+            "तो थोड़ा और।",
+            "थोड़ा और।"
+          ],
+          "to": "more"
+        },
+        {
+          "english": "Tell him that you need a cap.",
+          "answers": [
+            "मुझे एक टोपी चाहिए।",
+            "मुझे टोपी चाहिए।"
+          ],
+          "to": "cap"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "थोड़ा और, थोड़ा और, थोड़ा और…",
+        "अब यहाँ भी बाल नहीं हैं, और वहाँ भी नहीं हैं। मेरे बाल अब हैं ही नहीं!",
+        "“बहुत अच्छा है! है ना, भाई साहब?”"
+      ],
+      "english": [
+        "A little more, a little more, a little more…",
+        "Now there's no hair here, and none there either. I have no hair at all now!",
+        "“It's very good! Isn't it, sir?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, it's very good.",
+          "answers": [
+            "हाँ, बहुत अच्छा है।",
+            "जी, बहुत अच्छा है।",
+            "हाँ, यह बहुत अच्छा है।"
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell him that you want your hair back.",
+          "answers": [
+            "मुझे मेरे बाल वापस चाहिए।",
+            "मुझे अपने बाल वापस चाहिए।"
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "“वापस? लेकिन क्यों?”",
+        "“क्या यह थोड़ा सा है, असलम भाई?”",
+        "“नहीं, यह तो बहुत है… ठीक है, मुझे आपके पैसे नहीं चाहिए। और क्या करूँ, भाई साहब?”"
+      ],
+      "english": [
+        "“Back? But why?”",
+        "“Is this a little, Aslam?”",
+        "“No, it's a lot… All right, I don't want your money. What else can I do, sir?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you need a cap.",
+          "answers": [
+            "मुझे एक टोपी चाहिए।",
+            "मुझे टोपी चाहिए।"
+          ],
+          "to": "cap"
+        },
+        {
+          "english": "Tell him that you don't need anything.",
+          "answers": [
+            "मुझे कुछ नहीं चाहिए।",
+            "कुछ नहीं चाहिए।",
+            "कुछ नहीं।"
+          ],
+          "to": "free"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "अब मैं घर पर हूँ। पापा भी घर पर हैं, और पापा के पास एक टोपी है।",
+        "“बेटा, यह क्या है? यहाँ बाल हैं, और वहाँ नहीं हैं!”"
+      ],
+      "english": [
+        "Now I'm at home. Dad is at home too, and Dad has a cap.",
+        "“Son, what's this? There's hair here, and there isn't any there!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him, why the cap?",
+          "answers": [
+            "यह टोपी क्यों?",
+            "पापा, यह टोपी क्यों?",
+            "यह टोपी क्यों है?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that you need a cap too.",
+          "answers": [
+            "मुझे भी टोपी चाहिए।",
+            "मुझे भी एक टोपी चाहिए।"
+          ],
+          "to": "two"
+        }
+      ]
+    },
+    {
+      "id": "good",
+      "text": [
+        "“मुझे पता है! मेरा काम बहुत अच्छा है!”",
+        "अब मेरे पैसे असलम भाई के पास हैं। और मेरे बाल भी!"
+      ],
+      "english": [
+        "“I know! My work is very good!”",
+        "Now Aslam has my money. And my hair too!"
+      ]
+    },
+    {
+      "id": "cap",
+      "text": [
+        "“टोपी? हाँ, हाँ! यहाँ बहुत हैं।”",
+        "अब मैं घर पर हूँ, और मेरे पास एक टोपी है। पापा भी घर पर हैं। और… अरे! पापा के पास भी एक टोपी है!",
+        "“पापा, क्या हुआ?”",
+        "“असलम भाई, बेटा। मुझे बस थोड़ा सा चाहिए था!”"
+      ],
+      "english": [
+        "“A cap? Yes, yes! There are lots here.”",
+        "Now I'm at home, and I have a cap. Dad is at home too. And… Hey! Dad has a cap too!",
+        "“Dad, what happened?”",
+        "“Aslam, son. I wanted just a little!”"
+      ]
+    },
+    {
+      "id": "free",
+      "text": [
+        "मेरे बाल नहीं हैं, लेकिन मेरे पैसे मेरे पास हैं।",
+        "अब मैं घर पर हूँ। और पापा… अरे! पापा के बाल कहाँ हैं?",
+        "“असलम भाई, बेटा। मुझे बस थोड़ा सा चाहिए था!”",
+        "“और पैसे, पापा?”",
+        "“पैसे भी असलम भाई के पास हैं।”"
+      ],
+      "english": [
+        "I don't have any hair, but I do have my money.",
+        "Now I'm at home. And Dad… Hey! Where's Dad's hair?",
+        "“Aslam, son. I wanted just a little!”",
+        "“And the money, Dad?”",
+        "“Aslam has the money too.”"
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“मेरे तो अब बाल ही नहीं हैं, बेटा। मुझे बस थोड़ा सा चाहिए था!”",
+        "मेरे तो अभी भी कुछ बाल हैं! चलो, यह भी ठीक है।"
+      ],
+      "english": [
+        "“I have no hair at all now, son. I wanted just a little!”",
+        "I still have some hair! Oh well, this is OK too."
+      ]
+    },
+    {
+      "id": "two",
+      "text": [
+        "“टोपी? हाँ, मेरे पास एक और है। मेरे अब बाल नहीं हैं, बेटा।”",
+        "अब पापा के पास एक टोपी है, और मेरे पास भी।",
+        "“पापा, अब असलम भाई के पास कभी नहीं जाना है!”",
+        "“कभी नहीं, बेटा!”"
+      ],
+      "english": [
+        "“A cap? Yes, I have one more. I don't have any hair now, son.”",
+        "Now Dad has a cap, and so do I.",
+        "“Dad, we must never go to Aslam again!”",
+        "“Never, son!”"
+      ]
+    }
+  ]
+}

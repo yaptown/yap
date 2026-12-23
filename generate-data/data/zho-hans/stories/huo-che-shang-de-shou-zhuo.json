@@ -1,0 +1,453 @@
+{
+  "language": "zho-hans",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "火车上的手镯",
+  "title_english": "The Bracelet on the Train",
+  "genre": "whodunit",
+  "names": [
+    "哈尔滨",
+    "贾",
+    "崔",
+    "莉莉"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "手镯"
+      ],
+      "english": "bracelet"
+    },
+    {
+      "forms": [
+        "大衣"
+      ],
+      "english": "coat"
+    },
+    {
+      "forms": [
+        "包厢"
+      ],
+      "english": "sleeping compartment"
+    },
+    {
+      "forms": [
+        "洞",
+        "挖"
+      ],
+      "english": "hole (挖洞: to dig or cut out a hole)"
+    },
+    {
+      "forms": [
+        "儿媳妇"
+      ],
+      "english": "daughter-in-law"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "晚上，火车离开了哈尔滨。外面很冷，到处都是雪。我在这辆火车上工作，照顾客人。",
+        "一个包厢里有三个客人。崔奶奶的儿子要结婚了，她坐火车去看他。她打开箱子，给大家看一个很漂亮的手镯。“这是我妈妈给我的，”她说，“现在我要送给儿媳妇。”",
+        "贾先生带着一个很大的面包，比人的头还大。“这是哈尔滨的面包，给我女儿的，”他说，“大家千万别碰。”",
+        "还有一个年轻的女孩，叫莉莉。包厢里很热，可是她一直穿着大衣，不愿意脱。",
+        "后来，我给贾先生送了一杯热水。他坐在床上，对我说了谢谢。崔奶奶已经睡了，莉莉不在。",
+        "一个小时以后，崔奶奶叫我：“我的手镯不见了！”",
+        "火车一直没有停，所以手镯一定还在车上。可是，火车马上就要到下一个车站了，贾先生要在那里下车。"
+      ],
+      "english": [
+        "In the evening, the train leaves Harbin. It's cold outside, and there's snow everywhere. I work on this train, looking after the passengers.",
+        "There are three passengers in one compartment. Granny Cui's son is getting married, and she's on her way to him. She opens her suitcase and shows everyone a beautiful bracelet. “My mother gave me this,” she says. “Now I'm giving it to my daughter-in-law.”",
+        "Mr. Jia has a very big loaf of bread with him, bigger than a person's head. “This is Harbin bread, for my daughter,” he says. “Please, nobody touch it.”",
+        "And there's a young girl called Lili. It's hot in the compartment, but she keeps her coat on and won't take it off.",
+        "Later, I bring Mr. Jia a cup of hot water. He's sitting on his bed, and he thanks me. Granny Cui is already asleep, and Lili isn't there.",
+        "An hour later, Granny Cui calls me: “My bracelet's gone!”",
+        "The train hasn't stopped, so the bracelet must still be on board. But we'll soon be at the next station, and Mr. Jia is getting off there."
+      ],
+      "choices": [
+        {
+          "english": "Ask Mr. Jia if he saw anything.",
+          "answers": [
+            "贾先生，您看见什么了吗？",
+            "您看到什么了吗？",
+            "您有没有看见什么？"
+          ],
+          "to": "jia"
+        },
+        {
+          "english": "Ask Lili where she was just now.",
+          "answers": [
+            "莉莉，你刚才去哪里了？",
+            "你刚才在哪里？",
+            "你刚才去哪儿了？"
+          ],
+          "to": "lili"
+        }
+      ]
+    },
+    {
+      "id": "jia",
+      "text": [
+        "“我什么都没看见，”贾先生说，“我一上车就睡了，刚刚才醒来。崔奶奶的手镯真的不见了？太可惜了！”",
+        "然后他把我拉到旁边，对我说：“你去问问那个女孩吧。她出去了很久，还一直穿着大衣。里面一定有东西。”"
+      ],
+      "english": [
+        "“I didn't see anything,” says Mr. Jia. “I went to sleep as soon as I got on, and I've only just woken up. Is Granny Cui's bracelet really gone? What a pity!”",
+        "Then he pulls me aside and says, “Go and ask that girl. She was out for a long time, and she's had her coat on all along. There must be something in it.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him he wasn't asleep: you brought him water.",
+          "answers": [
+            "我给您送水的时候，您还没睡。",
+            "您没睡，我给您送过水。",
+            "您没有睡觉，我给您送了水。"
+          ],
+          "to": "tea"
+        },
+        {
+          "english": "Ask Lili where she was just now.",
+          "answers": [
+            "莉莉，你刚才去哪里了？",
+            "你刚才在哪里？",
+            "你刚才去哪儿了？"
+          ],
+          "to": "lili"
+        }
+      ]
+    },
+    {
+      "id": "tea",
+      "text": [
+        "“水？”贾先生不敢看我的眼睛，“哦，对，我喝了水，然后才睡的。我忘了。”",
+        "水还在桌子上，他一点也没喝。水旁边是那个大面包，还有一把刀。",
+        "贾先生马上把面包抱了起来。“我得准备下车了。”他说。我看见面包下面有个洞，好像是用刀挖的。"
+      ],
+      "english": [
+        "“Water?” Mr. Jia doesn't dare look me in the eye. “Oh, right, I had some water, and then I went to sleep. I forgot.”",
+        "The water is still on the table. He hasn't drunk any. Next to the water is the big loaf, and a knife.",
+        "Mr. Jia quickly picks up the bread and holds it in his arms. “I have to get ready to get off,” he says. I see a hole in the bottom of the bread. It looks as if it was made with a knife."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to look at the bread.",
+          "answers": [
+            "我想看看您的面包。",
+            "请让我看看这个面包。",
+            "我可以看看您的面包吗？"
+          ],
+          "to": "bread"
+        },
+        {
+          "english": "Tell him that you're going to call the police.",
+          "answers": [
+            "我要叫警察。",
+            "我要给警察打电话。",
+            "我现在就叫警察来。"
+          ],
+          "to": "police"
+        }
+      ]
+    },
+    {
+      "id": "lili",
+      "text": [
+        "我请莉莉到包厢外面来。",
+        "“我在厕所，”她说，“我肚子不舒服。”",
+        "可是她的大衣在动！里面有东西。",
+        "“大衣里面是什么？”我问。",
+        "“没什么。”她说。她看起来很害怕。"
+      ],
+      "english": [
+        "I ask Lili to come outside the compartment.",
+        "“I was in the bathroom,” she says. “My stomach didn't feel good.”",
+        "But her coat is moving! There's something inside.",
+        "“What's inside your coat?” I ask.",
+        "“Nothing,” she says. She looks scared."
+      ],
+      "choices": [
+        {
+          "english": "Tell her not to be afraid, and that she can tell you.",
+          "answers": [
+            "别怕，你可以告诉我。",
+            "别害怕，告诉我吧。",
+            "不要怕，跟我说吧。"
+          ],
+          "to": "cat"
+        },
+        {
+          "english": "Tell her to show you her coat, or you'll call the police.",
+          "answers": [
+            "给我看看你的大衣，不然我叫警察。",
+            "让我看看你的大衣，不然我就叫警察了。",
+            "你不给我看大衣，我就叫警察。"
+          ],
+          "to": "force"
+        }
+      ]
+    },
+    {
+      "id": "cat",
+      "text": [
+        "莉莉让我看了看大衣里面。是一只小猫。",
+        "“我知道，火车上不能带猫，”她说，“可是我要搬家了，不能不要它。刚才它饿了，我就带它去厕所吃东西。”",
+        "“那你看见什么了吗？”",
+        "“我回来的时候，贾先生正在关崔奶奶的箱子。我以为他在帮她。后来，他以为我睡了，就用刀在他的面包下面挖了一个洞。我觉得很奇怪，可是我不敢告诉你。我怕你看见猫，让我们下车。”"
+      ],
+      "english": [
+        "Lili lets me look inside her coat. It's a kitten.",
+        "“I know you can't bring cats on the train,” she says. “But I'm moving, and I can't leave it behind. It was hungry before, so I took it to the bathroom to eat something.”",
+        "“And did you see anything?”",
+        "“When I came back, Mr. Jia was closing Granny Cui's suitcase. I thought he was helping her. Later, when he thought I was asleep, he used a knife to make a hole in the bottom of his bread. I thought it was strange, but I didn't dare tell you. I was afraid you'd see the cat and make us get off.”"
+      ],
+      "choices": [
+        {
+          "english": "Go to Mr. Jia and ask to look at his bread.",
+          "answers": [
+            "贾先生，我想看看您的面包。",
+            "请让我看看您的面包。",
+            "我可以看看您的面包吗？"
+          ],
+          "to": "bread"
+        },
+        {
+          "english": "Tell Lili you'll call the police to come and look at his bread.",
+          "answers": [
+            "我要叫警察来看他的面包。",
+            "我去叫警察来看他的面包。",
+            "我会让警察看看他的面包。"
+          ],
+          "to": "found"
+        }
+      ]
+    },
+    {
+      "id": "force",
+      "text": [
+        "莉莉哭了。她脱了大衣，一只小猫跳了出来，跑进了包厢。",
+        "“猫！”贾先生大声说，“我就知道，这个女孩有问题。火车上不能带猫，你应该让她下车！”",
+        "莉莉把猫抱回来。大衣里没有手镯。",
+        "“我看见了一件事，”她哭着说，“可是你要叫警察抓我，我为什么要告诉你？”"
+      ],
+      "english": [
+        "Lili starts to cry. She takes off her coat, and a kitten jumps out and runs into the compartment.",
+        "“A cat!” says Mr. Jia loudly. “I knew there was something wrong with that girl. You can't bring cats on a train. You should make her get off!”",
+        "Lili picks the cat up and comes back. There's no bracelet in her coat.",
+        "“I saw something,” she says, crying. “But you wanted to call the police on me. Why should I tell you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're sorry, and that the cat can stay.",
+          "answers": [
+            "对不起，猫可以留下。",
+            "对不起，小猫可以留在车上。",
+            "对不起，猫可以留下来。"
+          ],
+          "to": "sorry"
+        },
+        {
+          "english": "Tell her that she and the cat have to get off.",
+          "answers": [
+            "你和猫都得下车。",
+            "你们必须下车。",
+            "你得带着猫下车。"
+          ],
+          "to": "off"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "莉莉把猫放回大衣里，把我拉到了厕所旁边。",
+        "“我带猫去厕所吃东西了，”她说，“我回来的时候，贾先生正在关崔奶奶的箱子。后来，他以为我睡了，就用刀在他的面包下面挖了一个洞。”",
+        "“他不是说，那个面包谁都不能碰吗？”",
+        "“对，所以我觉得很奇怪。”"
+      ],
+      "english": [
+        "Lili puts the cat back in her coat and pulls me over to the bathroom.",
+        "“I took the cat to the bathroom to eat something,” she says. “When I came back, Mr. Jia was closing Granny Cui's suitcase. Later, when he thought I was asleep, he used a knife to make a hole in the bottom of his bread.”",
+        "“Didn't he say nobody could touch that bread?”",
+        "“Yes. That's why I thought it was strange.”"
+      ],
+      "choices": [
+        {
+          "english": "Go to Mr. Jia and ask to look at his bread.",
+          "answers": [
+            "贾先生，我想看看您的面包。",
+            "请让我看看您的面包。",
+            "我可以看看您的面包吗？"
+          ],
+          "to": "bread"
+        },
+        {
+          "english": "Tell Lili you'll call the police to come and look at his bread.",
+          "answers": [
+            "我要叫警察来看他的面包。",
+            "我去叫警察来看他的面包。",
+            "我会让警察看看他的面包。"
+          ],
+          "to": "found"
+        }
+      ]
+    },
+    {
+      "id": "bread",
+      "text": [
+        "我把贾先生叫到包厢外面，他抱着面包出来了。",
+        "“这个面包是给我女儿的，”他说，“你不能碰。”",
+        "“那我只能请警察来看了。”",
+        "他站了一会儿，把手放进那个洞里，拿出了手镯。",
+        "“我女儿也要结婚了，”他说，“我没有工作，能买的只有一个面包。我看见那个手镯，就想，要是我女儿也有一个，多好。我知道我错了。求求你，别叫警察。”"
+      ],
+      "english": [
+        "I call Mr. Jia out of the compartment. He comes out with the bread in his arms.",
+        "“This bread is for my daughter,” he says. “You can't touch it.”",
+        "“Then I'll have to ask the police to look at it.”",
+        "He stands there for a while. Then he puts his hand into the hole and takes out the bracelet.",
+        "“My daughter's getting married too,” he says. “I don't have a job, and all I could buy was a loaf of bread. I saw that bracelet, and I thought how nice it would be if my daughter had one too. I know I did wrong. Please, I beg you, don't call the police.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to give it back to Granny Cui himself.",
+          "answers": [
+            "您自己去还给崔奶奶吧。",
+            "您自己还给她。",
+            "请您自己去还给崔奶奶。"
+          ],
+          "to": "giveback"
+        },
+        {
+          "english": "Tell him that you have to call the police.",
+          "answers": [
+            "对不起，我必须叫警察。",
+            "我得叫警察。",
+            "不行，我要叫警察。"
+          ],
+          "to": "arrested"
+        }
+      ]
+    },
+    {
+      "id": "police",
+      "text": [
+        "我给下一个车站的警察打了电话。火车一停，两个警察就上来了。",
+        "他们打开了所有的箱子，也看了每一张床，什么都没找到。莉莉的大衣里只有一只小猫。她哭着说：“我怕你们让它下车。”",
+        "“我可以走了吧？”贾先生抱着他的面包说，“我女儿在外面等我呢。”"
+      ],
+      "english": [
+        "I phone the police at the next station. As soon as the train stops, two police officers get on.",
+        "They open all the suitcases and look at every bed, and find nothing. In Lili's coat there's only a kitten. She's crying, and says, “I was afraid you'd make it get off.”",
+        "“Can I go now?” says Mr. Jia, with his bread in his arms. “My daughter's waiting for me outside.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the police to look in the bread.",
+          "answers": [
+            "请看看他的面包。",
+            "看看那个面包里面。",
+            "你们还没看他的面包。"
+          ],
+          "to": "found"
+        },
+        {
+          "english": "Tell him he can go.",
+          "answers": [
+            "可以，您走吧。",
+            "您可以走了。",
+            "好，您可以下车了。"
+          ],
+          "to": "gone"
+        }
+      ]
+    },
+    {
+      "id": "found",
+      "text": [
+        "火车停在车站，警察打开了贾先生的面包。手镯就在里面。",
+        "崔奶奶拿着手镯，什么都说不出来，只是一直拉着我的手。",
+        "警察把贾先生带下了车。我往外面看。一个年轻女人站在雪里，手里拿着花。她看见了她爸爸，也看见了他旁边的警察。",
+        "我听不到他们说什么。火车开了，她还站在那里。",
+        "“他跟我说过，他很爱他女儿。”崔奶奶说。那天晚上，她把手镯戴在手上，抱着莉莉的小猫睡着了。"
+      ],
+      "english": [
+        "The train is standing at the station. The police open Mr. Jia's bread. The bracelet is inside.",
+        "Granny Cui holds the bracelet and can't say a word. She just keeps holding my hand.",
+        "The police take Mr. Jia off the train. I look out of the window. A young woman is standing in the snow with flowers in her hand. She sees her dad, and she sees the police next to him.",
+        "I can't hear what they're saying. The train leaves, and she's still standing there.",
+        "“He told me he loves his daughter very much,” says Granny Cui. That night, she fell asleep with the bracelet on her wrist and Lili's kitten in her arms."
+      ]
+    },
+    {
+      "id": "arrested",
+      "text": [
+        "“我明白。”贾先生说。他把手镯和面包都给了我，坐下来等。",
+        "火车停了，警察上来把他带走了。我往外面看。一个年轻女人站在雪里，手里拿着花。她看见了她爸爸，也看见了他旁边的警察。",
+        "我把手镯还给了崔奶奶，也告诉了她贾先生女儿的事。",
+        "“你做得对，”她说，“可是他女儿没有错。”",
+        "我把面包放在桌子上，可是我们都不想吃。莉莉脱了大衣，她的小猫跑出来，吃了一点。"
+      ],
+      "english": [
+        "“I understand,” says Mr. Jia. He gives me the bracelet and the bread, and sits down to wait.",
+        "The train stops, and the police get on and take him away. I look out of the window. A young woman is standing in the snow with flowers in her hand. She sees her dad, and she sees the police next to him.",
+        "I give the bracelet back to Granny Cui, and I also tell her about Mr. Jia's daughter.",
+        "“You did the right thing,” she says. “But his daughter didn't do anything wrong.”",
+        "I put the bread on the table, but none of us wants to eat it. Lili takes off her coat, and her kitten runs out and eats a little."
+      ]
+    },
+    {
+      "id": "giveback",
+      "text": [
+        "贾先生回到包厢，放下面包，把手镯放在崔奶奶的手里。“是我拿的，”他说，“对不起。”",
+        "崔奶奶很生气。“这是我妈妈的！”她说，“我还请你吃了我的苹果！”",
+        "“我女儿快要结婚了，”贾先生说，“我不想让她知道，我没有钱给她买礼物。”",
+        "“那你就告诉她！”崔奶奶说，“她想要的是爸爸，不是小偷。”",
+        "“这个面包，你们吃吧。”贾先生说。火车停了，他下了车，什么都没带。我从窗户看见一个年轻女人跑过来抱住了他。",
+        "莉莉脱了大衣，让她的小猫出来吃面包。火车上不能带猫，可是那天晚上，我和崔奶奶都说没看见。"
+      ],
+      "english": [
+        "Mr. Jia goes back into the compartment, puts down the bread, and puts the bracelet in Granny Cui's hand. “I took it,” he says. “I'm sorry.”",
+        "Granny Cui is very angry. “This was my mother's!” she says. “And I even gave you one of my apples!”",
+        "“My daughter's getting married soon,” says Mr. Jia. “I didn't want her to know that I have no money for a present.”",
+        "“Then tell her!” says Granny Cui. “What she wants is a dad, not a thief.”",
+        "“You have the bread,” says Mr. Jia. The train stops, and he gets off with nothing in his hands. Through the window I see a young woman run up and hug him.",
+        "Lili takes off her coat and lets her kitten out to eat the bread. Cats aren't allowed on the train, but that night Granny Cui and I both said we hadn't seen one."
+      ]
+    },
+    {
+      "id": "gone",
+      "text": [
+        "贾先生下了车。警察也走了。火车又开了。",
+        "“他的面包下面有个洞，”莉莉突然问我，“警察检查了吗？”",
+        "“没有。”我说。那个洞我也看见了，可是我没有告诉警察。",
+        "“那个洞是他用刀挖的！”莉莉说，“我看见了。可是警察发现了我的猫，我很害怕，不敢说。”",
+        "我又给警察打了电话，可是贾先生已经走了。崔奶奶的儿子结婚那天，她什么礼物都没有。"
+      ],
+      "english": [
+        "Mr. Jia gets off. The police leave too. The train sets off again.",
+        "“There's a hole in the bottom of his bread,” Lili says to me suddenly. “Did the police check it?”",
+        "“No,” I say. I saw that hole too, but I didn't tell the police.",
+        "“He made that hole with a knife!” says Lili. “I saw him. But the police had found my cat, and I was scared. I didn't dare say anything.”",
+        "I phone the police again, but Mr. Jia has already gone. On the day her son got married, Granny Cui had no present to give."
+      ]
+    },
+    {
+      "id": "off",
+      "text": [
+        "火车停了。莉莉抱着猫，站在雪里。贾先生也下了车，他抱着他的大面包，对我笑了。",
+        "火车开了，莉莉突然跑到窗户前面，大声说：“手镯在他的面包里！我看见他用刀挖了一个洞！”",
+        "我马上给警察打了电话，可是贾先生已经上了一辆车，走了。没有人知道他去了哪里。",
+        "崔奶奶坐在床上哭。我不知道应该跟她说什么。",
+        "警察告诉我，那个女孩和她的猫在车站等了一晚上，才等到别的火车。如果我那时好好问她，她一定会告诉我的。"
+      ],
+      "english": [
+        "The train stops. Lili stands in the snow with the cat in her arms. Mr. Jia gets off too, holding his big loaf, and smiles at me.",
+        "As the train starts to move, Lili suddenly runs up to the window and shouts, “The bracelet's in his bread! I saw him make a hole in it with a knife!”",
+        "I phone the police at once, but Mr. Jia has already left in a car. Nobody knows where he went.",
+        "Granny Cui sits on her bed and cries. I don't know what to say to her.",
+        "The police told me that the girl and her cat waited at the station all night before another train came. If I'd asked her nicely, I'm sure she would have told me."
+      ]
+    }
+  ]
+}

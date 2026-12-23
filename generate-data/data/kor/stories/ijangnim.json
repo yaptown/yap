@@ -1,0 +1,536 @@
+{
+  "language": "kor",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "오늘만 이장님",
+  "title_english": "Village Head, Just for Today",
+  "genre": "comedy",
+  "names": [
+    "덕배",
+    "산내"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "이장님",
+        "이장",
+        "이장님이세요"
+      ],
+      "english": "village head (이장님이세요?: Are you the village head?)"
+    },
+    {
+      "forms": [
+        "버스"
+      ],
+      "english": "bus"
+    },
+    {
+      "forms": [
+        "병원"
+      ],
+      "english": "hospital"
+    },
+    {
+      "forms": [
+        "타",
+        "타요",
+        "타야",
+        "타고",
+        "타는",
+        "탄",
+        "내려요",
+        "타면"
+      ],
+      "english": "get on, ride (a bus or car) (내려요: gets off)"
+    },
+    {
+      "forms": [
+        "계시죠"
+      ],
+      "english": "is there, have (polite, about an older person)"
+    },
+    {
+      "forms": [
+        "드릴게요"
+      ],
+      "english": "I’ll (do it) for you (polite)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "나는 산내 마을에 새로 왔어요. 산내는 아주 작은 마을이에요. 나는 사람이 많은 곳이 싫어요. 여기서는 혼자 조용히 살 수 있어요. 그래서 이 마을이 정말 좋아요.",
+        "오늘 아침, 집 앞에서 덕배 아저씨가 나한테 말해요.",
+        "“안녕하세요, 이장님!”",
+        "“네? 저는 이장이 아니에요.”",
+        "“이제 이장님이야. 어젯밤에 마을 사람들이 다 우리 집에 왔어. 새 이장님이 필요해. 그런데 아무도 ‘내가 할게’라고 안 했어. 안 온 사람은 딱 한 명이야. 그래서 그 사람이 이장님이야!”",
+        "“그 사람이… 저예요?”",
+        "“응! 자, 이장님, 오늘은 중요한 일이 있어. 버스 사장님이 여기 와. 우리 마을 버스에는 사람이 별로 없어. 그래서 사장님은 이제 버스를 안 보내고 싶어 해. 그런데 버스가 없으면 마을 사람들은 병원에 못 가. 이장님이 사장님한테 말해야 해!”"
+      ],
+      "english": [
+        "I’m new in the village of Sannae. Sannae is a very small village. I don’t like places with a lot of people. Here I can live alone, in peace and quiet. So I really like this village.",
+        "This morning, in front of my house, Mr. Deokbae speaks to me.",
+        "“Good morning, village head!”",
+        "“Sorry? I’m not the village head.”",
+        "“You are now. Last night the whole village came to my house. We need a new village head. But nobody said ‘I’ll do it.’ Only one person didn’t come. So that person is the head!”",
+        "“And that person is… me?”",
+        "“Yes! Now, village head, there’s something important today. The boss of the bus company is coming here. There are never many people on our village’s bus. So the boss doesn’t want to send the bus any more. But without the bus, the people of the village can’t get to the hospital. The village head has to talk to him!”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you’ll be the head just for today.",
+          "answers": [
+            "좋아요. 오늘만 제가 이장 할게요.",
+            "네, 오늘만 제가 이장 할게요.",
+            "좋아요. 오늘만 할게요."
+          ],
+          "to": "ok"
+        },
+        {
+          "english": "Say you don’t want to be the head.",
+          "answers": [
+            "저는 이장 안 해요.",
+            "아니요, 저는 안 해요.",
+            "싫어요. 저는 이장 안 해요."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "ok",
+      "text": [
+        "“고마워, 이장님! 사장님이 직접 버스를 운전하고 와. 이제 곧 올 거야.”",
+        "“아저씨, 버스에 사람이 많이 타면, 버스는 계속 올 것 같아요. 마을 사람들은 지금 어디 있어요?”",
+        "“다들 집에 있지. 내가 말하면 금방 나와. 다 같이 버스를 타고 얘기할까? 아니면 이장님 혼자 갈 거야?”"
+      ],
+      "english": [
+        "“Thank you, village head! The boss is driving the bus here himself. He’ll be here soon.”",
+        "“Mr. Deokbae, if there are a lot of people on the bus, I think it will keep coming. Where are the people of the village now?”",
+        "“They’re all at home, of course. If I tell them, they’ll come right out. Shall we all get on the bus together and talk to him? Or will you go alone?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that everyone should get on the bus together.",
+          "answers": [
+            "다 같이 버스를 타요.",
+            "우리 다 같이 타요.",
+            "다들 버스를 타야 해요."
+          ],
+          "to": "full"
+        },
+        {
+          "english": "Say you’ll go and meet him alone.",
+          "answers": [
+            "저 혼자 갈게요.",
+            "제가 혼자 갈게요.",
+            "혼자 갈게요."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "full",
+      "text": [
+        "버스가 왔어요. 버스 사장님이 직접 운전하고 있어요. 다른 사람은 아무도 없어요.",
+        "“자, 다들 타!” 덕배 아저씨가 말해요.",
+        "마을 사람들이 다 타요. 덕배 아저씨는 개도 데리고 타요. 그리고 할머니 한 명이 나한테 말해요. “이장님도 여기 앉아!”",
+        "“와, 사람이 왜 이렇게 많아요?” 사장님이 말해요. “다들 어디 가세요?”",
+        "“나는 병원에 가요!” 할머니가 말해요.",
+        "“나는 학교에 가요!” 덕배 아저씨가 말해요.",
+        "“학교요?” 사장님이 이제 나를 봐요. “이장님, 이 버스에는 항상 이렇게 사람이 많아요?”"
+      ],
+      "english": [
+        "The bus is here. The bus boss is driving it himself. There’s nobody else on it.",
+        "“All right, everybody on!” says Mr. Deokbae.",
+        "Everyone in the village gets on. Mr. Deokbae even brings his dog. And one of the grandmas says to me, “You sit here too, village head!”",
+        "“Wow, why are there so many people?” says the boss. “Where are you all going?”",
+        "“I’m going to the hospital!” says a grandma.",
+        "“I’m going to school!” says Mr. Deokbae.",
+        "“To school?” Now the boss looks at me. “Village head, are there always this many people on this bus?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, it’s like this every day.",
+          "answers": [
+            "네, 매일 그래요.",
+            "네, 항상 그래요.",
+            "매일 그래요."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell him the truth: it’s only today.",
+          "answers": [
+            "아니요, 오늘만 그래요.",
+            "사실은 오늘만 그래요.",
+            "오늘만 그래요."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "“그래요? 그럼 내일부터는 매일 아침 제가 직접 운전할게요. 정말 매일 이렇게 사람이 많이 타면, 버스는 계속 올 거예요. 내일 봐요!”",
+        "매일 아침이요? 사장님도요?",
+        "이제 우리는 매일 아침 다 같이 버스를 타야 해요. 사장님이 매일 거기 있어요!",
+        "그런데 이제는 다들 그 시간을 정말 좋아해요. 다들 버스에서 커피를 마셔요. 덕배 아저씨는 노래를 해요. 사장님도 같이 노래를 해요.",
+        "나는 사람이 많은 곳이 싫어요. 그런데 이 버스는 좋아요. 이제 그 노래도 다 알아요. 그리고 제일 먼저 버스를 타는 사람은 나예요."
+      ],
+      "english": [
+        "“Really? Then from tomorrow I’ll drive this bus myself every morning. If there really are this many people every day, the bus will keep coming. See you tomorrow!”",
+        "Every morning? The boss too?",
+        "Now we all have to get on the bus together every morning. The boss is there every day!",
+        "But by now everyone really loves that time. Everyone drinks coffee on the bus. Mr. Deokbae sings. The boss sings along.",
+        "I don’t like places with a lot of people. But I like this bus. I know all of those songs now, too. And the first person on the bus is me."
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“오늘만요? 그럼 학교는요?”",
+        "“사실 나는 학교에 안 가요.” 덕배 아저씨가 말해요. “이 할머니도 오늘은 병원에 안 가요. 우리는 다 버스 때문에 왔어요. 버스가 없으면 안 돼요.”",
+        "다들 버스에서 내려요. 사장님이 나한테 말해요.",
+        "“그럼 내일은 버스에 또 아무도 없죠? 미안해요. 하지만 사람이 없는 버스는 못 보내요. 왜 이 버스가 꼭 필요해요?”"
+      ],
+      "english": [
+        "“Only today? Then what about school?”",
+        "“Actually, I’m not going to school,” says Mr. Deokbae. “And she isn’t going to the hospital today either. We all came because of the bus. We can’t do without the bus.”",
+        "Everyone gets off the bus. The boss says to me:",
+        "“So tomorrow there’ll be nobody on the bus again, right? I’m sorry. But I can’t send a bus with no people. Why do you really need this bus?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that people have to go to the hospital.",
+          "answers": [
+            "사람들이 병원에 가야 해요.",
+            "다들 병원에 가야 해요.",
+            "사람들이 버스를 타고 병원에 가야 해요."
+          ],
+          "to": "deal"
+        },
+        {
+          "english": "Ask him to eat with you all first.",
+          "answers": [
+            "먼저 같이 밥 먹어요.",
+            "먼저 우리랑 같이 밥 먹어요.",
+            "같이 밥 먹고 가세요."
+          ],
+          "to": "meal"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "버스가 왔어요. 버스 사장님이 직접 운전하고 있어요. 다른 사람은 아무도 없어요. 사장님이 버스에서 내려요. 덕배 아저씨는 집 앞에서 우리를 보고 있어요.",
+        "“안녕하세요. 이장님이세요?”",
+        "“네. 오늘만요.”",
+        "“그래요? 이장님, 보세요. 오늘 이 버스를 탄 사람은 아무도 없어요. 어제도 없었어요. 사람이 없는 버스는 못 보내요. 왜 이 버스가 꼭 필요해요?”"
+      ],
+      "english": [
+        "The bus is here. The bus boss is driving it himself. There’s nobody else on it. He gets off the bus. Mr. Deokbae is watching us from outside his house.",
+        "“Hello. Are you the village head?”",
+        "“Yes. Just for today.”",
+        "“Oh? Well, look, village head. Nobody has got on this bus today. Nobody did yesterday either. I can’t send a bus with no people. Why do you really need this bus?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that people have to go to the hospital.",
+          "answers": [
+            "사람들이 병원에 가야 해요.",
+            "다들 병원에 가야 해요.",
+            "사람들이 버스를 타고 병원에 가야 해요."
+          ],
+          "to": "deal"
+        },
+        {
+          "english": "Ask him to eat with you all first.",
+          "answers": [
+            "먼저 같이 밥 먹어요.",
+            "먼저 우리랑 같이 밥 먹어요.",
+            "같이 밥 먹고 가세요."
+          ],
+          "to": "meal"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "“싫어? 그럼 누가 말해? 나는 말을 잘 못 해.”",
+        "그때 버스가 왔어요. 버스 사장님이 직접 운전하고 있어요. 다른 사람은 아무도 없어요. 사장님이 버스에서 내려요.",
+        "“안녕하세요. 누가 이장님이세요?”",
+        "덕배 아저씨가 나를 봐요. 나도 덕배 아저씨를 봐요."
+      ],
+      "english": [
+        "“You don’t want to? Then who’s going to talk to him? I’m not good at talking.”",
+        "Just then the bus arrives. The bus boss is driving it himself. There’s nobody else on it. He gets off the bus.",
+        "“Hello. Which of you is the village head?”",
+        "Mr. Deokbae looks at me. I look at Mr. Deokbae."
+      ],
+      "choices": [
+        {
+          "english": "Say that you’re the head, just for today.",
+          "answers": [
+            "오늘만 제가 이장이에요.",
+            "오늘은 제가 이장이에요.",
+            "저예요. 오늘만요."
+          ],
+          "to": "me"
+        },
+        {
+          "english": "Say that Mr. Deokbae is the head.",
+          "answers": [
+            "덕배 아저씨가 이장님이에요.",
+            "이 아저씨가 이장님이에요.",
+            "아저씨가 이장님이에요."
+          ],
+          "to": "deok"
+        },
+        {
+          "english": "Say that you’re going home.",
+          "answers": [
+            "저는 집에 갈게요.",
+            "저는 집에 가요.",
+            "저는 이제 집에 갈게요."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "“맞아요, 우리 새 이장님이에요!” 덕배 아저씨가 아주 좋아해요.",
+        "“그래요? 이장님, 보세요. 오늘 이 버스를 탄 사람은 아무도 없어요. 어제도 없었어요. 사람이 없는 버스는 못 보내요. 왜 이 버스가 꼭 필요해요?”"
+      ],
+      "english": [
+        "“That’s right, this is our new village head!” Mr. Deokbae is delighted.",
+        "“Is that so? Well, look, village head. Nobody has got on this bus today. Nobody did yesterday either. I can’t send a bus with no people. Why do you really need this bus?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that people have to go to the hospital.",
+          "answers": [
+            "사람들이 병원에 가야 해요.",
+            "다들 병원에 가야 해요.",
+            "사람들이 버스를 타고 병원에 가야 해요."
+          ],
+          "to": "deal"
+        },
+        {
+          "english": "Ask him to eat with you all first.",
+          "answers": [
+            "먼저 같이 밥 먹어요.",
+            "먼저 우리랑 같이 밥 먹어요.",
+            "같이 밥 먹고 가세요."
+          ],
+          "to": "meal"
+        }
+      ]
+    },
+    {
+      "id": "meal",
+      "text": [
+        "덕배 아저씨가 우리를 데리고 어떤 할머니 집에 가요. 이 마을에서 밥을 제일 잘하는 할머니예요. 사장님은 정말 잘 먹어요. 그래서 할머니는 밥을 더 줘요.",
+        "“우리 엄마 밥 같아요.” 사장님이 말해요. “우리 엄마도 이런 작은 마을에 혼자 살아요. 그런데 저는 요즘 일이 많아서 엄마를 못 봤어요.”",
+        "“어머니 마을에는 버스가 있어요?” 할머니가 말해요.",
+        "“아니요, 없어요. 그래서 엄마는 병원에도 혼자 못 가요.”",
+        "사장님은 이제 밥을 안 먹어요. 엄마 생각을 하고 있어요."
+      ],
+      "english": [
+        "Mr. Deokbae takes us to a grandma’s house. She’s the best cook in this village. The boss eats really well. So the grandma gives him even more.",
+        "“It’s just like my mom’s cooking,” says the boss. “My mom lives alone in a small village like this too. But I’ve had a lot of work lately, so I haven’t seen her.”",
+        "“Is there a bus in your mom’s village?” says the grandma.",
+        "“No, there isn’t. So my mom can’t even go to the hospital on her own.”",
+        "The boss isn’t eating now. He’s thinking about his mom."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the bus has to keep coming here.",
+          "answers": [
+            "버스가 계속 와야 해요.",
+            "버스가 여기 계속 와야 해요.",
+            "우리 마을에도 버스가 계속 와야 해요."
+          ],
+          "to": "deal"
+        },
+        {
+          "english": "Tell him to go to his mom now.",
+          "answers": [
+            "지금 어머니한테 가세요.",
+            "어머니한테 가세요.",
+            "지금 어머니한테 가 보세요."
+          ],
+          "to": "mom"
+        }
+      ]
+    },
+    {
+      "id": "deal",
+      "text": [
+        "사장님은 조금 생각해요. 그리고 말해요. “아무도 없는 버스를 매일은 못 보내요. 하지만 이장님이 저한테 전화하면, 그날은 꼭 버스를 보내 드릴게요. 어때요?”",
+        "“좋아요! 정말 고마워요!”",
+        "사장님은 혼자 버스를 타고 가요. 덕배 아저씨가 나한테 와서 말해요.",
+        "“이장님, 정말 잘했어! 그런데… 사실은 내가 이장이 되고 싶어. 근데 난 말을 잘 못 해. 그래서 어젯밤에 아무 말도 안 했어.”",
+        "‘오늘만 이장님’은 이제 끝났어요. 내일부터는 누가 이장님이에요?"
+      ],
+      "english": [
+        "The boss thinks for a bit. Then he says, “I can’t send an empty bus every day. But if the village head phones me, I promise to send the bus that day. How about that?”",
+        "“Great! Thank you so much!”",
+        "The boss leaves on the bus, alone. Mr. Deokbae comes up to me and says:",
+        "“Well done, village head! But… actually, I want to be the village head. It’s just that I’m not good at talking. So I didn’t say anything last night.”",
+        "‘Head just for today’ is over now. Who’s the head from tomorrow?"
+      ],
+      "choices": [
+        {
+          "english": "Say that you’re still the head tomorrow.",
+          "answers": [
+            "내일도 제가 이장이에요.",
+            "내일부터는 제가 진짜 이장이에요.",
+            "제가 계속 이장이에요."
+          ],
+          "to": "e_me"
+        },
+        {
+          "english": "Say that Mr. Deokbae is the head from tomorrow.",
+          "answers": [
+            "내일부터는 아저씨가 이장님이에요.",
+            "이제 아저씨가 이장님이에요.",
+            "내일부터 덕배 아저씨가 이장님이에요."
+          ],
+          "to": "e_deok"
+        }
+      ]
+    },
+    {
+      "id": "deok",
+      "text": [
+        "“나?” 덕배 아저씨가 나를 봐요. 그리고 천천히 말해요.",
+        "“네… 제가 이장입니다. 사장님, 버스에 사람이 별로 없는 건 저도 알아요. 하지만 버스가 없으면 우리는 병원에 못 가요. 사장님도 어머니가 계시죠? 어머니가 병원에 가야 하는데 버스가 없으면, 어떻게 해야 해요?”",
+        "와, 아저씨는 말을 정말 잘해요!",
+        "“알았어요, 이장님.” 사장님이 말해요. “버스가 매일은 못 와요. 하지만 이장님이 저한테 전화하면, 그날은 꼭 버스를 보내 드릴게요.”",
+        "사장님은 버스를 타고 가요. 덕배 아저씨는 아주 좋아해요.",
+        "“나 잘했어? 사실은 난 진짜 이장이 되고 싶어. 근데 난 말을 잘 못 해. 그래서 어젯밤에는 아무 말도 안 했어. 그런데 오늘은 했어!”"
+      ],
+      "english": [
+        "“Me?” Mr. Deokbae looks at me. Then he speaks slowly.",
+        "“Yes… I’m the village head. Sir, I know there aren’t many people on the bus. But without the bus, we can’t get to the hospital. You have a mother too, don’t you? If your mother had to go to the hospital and there was no bus, what should you do?”",
+        "Wow, he’s really good at talking!",
+        "“All right, village head,” says the boss. “The bus can’t come every day. But if you phone me, I promise to send the bus that day.”",
+        "The boss leaves on the bus. Mr. Deokbae is very happy.",
+        "“Did I do well? Actually, I want to be the real village head. It’s just that I’m not good at talking. So I didn’t say anything last night. But today I did!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that from now on he’s the head.",
+          "answers": [
+            "이제 아저씨가 이장님이에요.",
+            "이제부터 아저씨가 이장님이에요.",
+            "그럼 아저씨가 이장님이에요."
+          ],
+          "to": "e_deok"
+        },
+        {
+          "english": "Say you want to do it together with him.",
+          "answers": [
+            "저도 같이 하고 싶어요.",
+            "저랑 같이 해요.",
+            "우리 같이 해요."
+          ],
+          "to": "e_both"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "나는 집에 가요. 덕배 아저씨는 아무 말도 못 해요. 버스 사장님도 그냥 가요.",
+        "이제 산내에는 버스가 안 와요.",
+        "어느 날 아침, 덕배 아저씨가 나한테 전화를 해요. “할머니가 많이 아파! 병원에 가야 해! 그런데 버스가 없어!”",
+        "나는 차가 있어요. 그래서 할머니를 데리고 병원에 가요. 할머니는 이제 괜찮아요. 하지만 다음에는 다른 할머니가 병원에 가야 해요. 그리고 그다음에는 덕배 아저씨예요.",
+        "이제 마을 사람들은 어디 갈 때 항상 내 차를 타요. “내일은 더 일찍 와!” 할머니가 말해요.",
+        "나는 산내의 이장이 아니에요. 이제 나는 산내의 버스예요."
+      ],
+      "english": [
+        "I go home. Mr. Deokbae can’t say a word. The bus boss just leaves too.",
+        "Now no bus comes to Sannae.",
+        "One morning, Mr. Deokbae phones me. “One of the grandmas is very ill! She has to go to the hospital! But there’s no bus!”",
+        "I have a car. So I take the grandma to the hospital. She’s fine now. But next time another grandma has to go to the hospital. And the time after that, it’s Mr. Deokbae.",
+        "Now, whenever the people of the village go anywhere, they ride in my car. “Come earlier tomorrow!” says a grandma.",
+        "I’m not the village head of Sannae. Now I’m the bus of Sannae."
+      ]
+    },
+    {
+      "id": "mom",
+      "text": [
+        "“지금요? 네… 맞아요. 지금 가야 해요.” 사장님은 바로 버스를 타고 엄마한테 가요.",
+        "밤에 사장님이 나한테 전화를 해요.",
+        "“이장님, 지금 엄마 집이에요. 엄마가 아주 좋아해요. 엄마 마을에도 버스가 꼭 필요해요. 그리고 산내에도 필요해요. 이제 알겠어요. 내일부터 버스가 매일 두 마을에 다 갈 거예요!”",
+        "이제 사장님 어머니는 버스를 타고 산내에도 와요. 그리고 우리랑 같이 밥을 먹어요.",
+        "나는 아직도 이장이에요. 이제 아무도 ‘오늘만’이라고 안 해요. 나도 안 해요."
+      ],
+      "english": [
+        "“Now? Yes… you’re right. I have to go now.” The boss gets straight on the bus and goes to his mom.",
+        "At night the boss phones me.",
+        "“Village head, I’m at my mom’s house. She’s so happy. My mom’s village really needs a bus too. And so does Sannae. I understand that now. From tomorrow, the bus will go to both villages every day!”",
+        "Now the boss’s mother comes to Sannae on the bus too. And she eats with us.",
+        "I’m still the village head. Nobody says ‘just for today’ any more. Neither do I."
+      ]
+    },
+    {
+      "id": "e_me",
+      "text": [
+        "“그래, 이장님! 나는 이장님을 도와줄게.” 덕배 아저씨가 말해요.",
+        "아침 일찍 전화가 와요. “이장님, 우리 고양이가 안 보여!” 내가 고양이를 찾아요. 그럼 또 전화가 와요. “이장님, 비가 와! 어떡해?” 그리고 또 와요. “이장님, 밥은? 우리 집에 와서 먹어!”",
+        "처음에 나는 여기서 혼자였어요. 그런데 이제는 혼자가 아니에요. 마을 사람들 이름도 다 알고, 고양이 이름도 다 알아요.",
+        "할머니가 병원에 가야 하는 날에는 내가 사장님한테 전화를 해요. 그럼 버스가 꼭 와요."
+      ],
+      "english": [
+        "“All right, village head! I’ll help you,” says Mr. Deokbae.",
+        "Early in the morning the phone rings. “Village head, I can’t find my cat!” I find the cat, and the phone rings again. “Village head, it’s raining! What do we do?” And again. “Village head, have you had your meal? Come and eat at my house!”",
+        "At first I was alone here. But I’m not alone now. I know the names of everyone in the village, and the names of all the cats too.",
+        "On days when a grandma has to go to the hospital, I phone the boss. Then the bus always comes."
+      ]
+    },
+    {
+      "id": "e_deok",
+      "text": [
+        "“정말? 내가 해도 돼?”",
+        "이제 덕배 아저씨가 산내의 이장님이에요. 아저씨는 매일 아침 일찍부터 정말 열심히 일해요. 할머니가 병원에 가야 하는 날에는 아저씨가 버스 사장님한테 전화를 해요. 그럼 버스가 꼭 와요.",
+        "나는 이제 혼자 조용히 살아요. 그런데 이장님이 다들 오라고 하면, 나는 꼭 가요. 그것도 제일 먼저 가요.",
+        "안 가면, 또 내가 이장이 될 것 같아요."
+      ],
+      "english": [
+        "“Really? I can do it?”",
+        "Now Mr. Deokbae is the village head of Sannae. He works really hard, from early every morning. On days when a grandma has to go to the hospital, he phones the bus boss. Then the bus always comes.",
+        "I live alone now, in peace and quiet. But when the head tells everyone to come, I always go. And I’m the first one there, too.",
+        "If I don’t go, I’ll probably be made the head again."
+      ]
+    },
+    {
+      "id": "e_both",
+      "text": [
+        "“같이? 좋아! 그럼 이장님이 둘이네!”",
+        "이제 산내에는 이장님이 둘이에요. 중요한 사람이 오면 덕배 아저씨가 말을 해요. 할머니가 병원에 가야 하는 날에는 내가 버스 사장님한테 전화를 해요.",
+        "저녁에는 둘이 같이 밥을 먹어요.",
+        "“이장님, 오늘도 잘했어.” 덕배 아저씨가 말해요.",
+        "“이장님도 잘했어요.”",
+        "처음에 나는 여기서 항상 혼자였어요. 지금이 더 좋아요."
+      ],
+      "english": [
+        "“Together? Great! Then we have two heads!”",
+        "Now Sannae has two village heads. When someone important comes, Mr. Deokbae does the talking. On days when a grandma has to go to the hospital, I phone the bus boss.",
+        "In the evening the two of us eat together.",
+        "“You did well again today, village head,” says Mr. Deokbae.",
+        "“So did you, village head.”",
+        "At first I was always alone here. I like it better now."
+      ]
+    }
+  ]
+}

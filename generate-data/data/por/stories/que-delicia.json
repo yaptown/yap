@@ -1,0 +1,433 @@
+{
+  "language": "por",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "Que delícia!",
+  "title_english": "Delicious!",
+  "genre": "comedy",
+  "names": [
+    "Gustavo"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "delícia"
+      ],
+      "english": "delicious thing (que delícia: how delicious)"
+    },
+    {
+      "forms": [
+        "bolo"
+      ],
+      "english": "cake"
+    },
+    {
+      "forms": [
+        "sal"
+      ],
+      "english": "salt"
+    },
+    {
+      "forms": [
+        "comer",
+        "come",
+        "comeu",
+        "comeram"
+      ],
+      "english": "to eat"
+    },
+    {
+      "forms": [
+        "bom"
+      ],
+      "english": "good (está bom: it tastes good)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "O Gustavo sempre quer fazer algo para mim. E hoje ele tem uma coisa para mim.",
+        "— Eu fiz um bolo! E é para você!",
+        "Vou comer um pouco. Ah, não! Esse bolo tem muito sal! É só sal!",
+        "— E aí? Está bom?"
+      ],
+      "english": [
+        "Gustavo always wants to do something for me. And today he has something for me.",
+        "“I made a cake! And it's for you!”",
+        "I'm going to eat a little. Oh, no! This cake has a lot of salt! It's nothing but salt!",
+        "“So? Is it good?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's delicious.",
+          "answers": [
+            "Que delícia!",
+            "É uma delícia!",
+            "Está uma delícia!"
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell him that the cake has a lot of salt.",
+          "answers": [
+            "O bolo tem muito sal.",
+            "Tem muito sal no bolo.",
+            "Tem muito sal."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Ask him if he has already eaten any.",
+          "answers": [
+            "Você já comeu?",
+            "E você, já comeu?",
+            "Já comeu?"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "— Eu não. É tudo para você! E aí, está bom ou não?"
+      ],
+      "english": [
+        "“Not me. It's all for you! So, is it good or not?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the cake has a lot of salt.",
+          "answers": [
+            "O bolo tem muito sal.",
+            "Tem muito sal no bolo.",
+            "Tem muito sal."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him to eat a little.",
+          "answers": [
+            "Come um pouco.",
+            "Então come um pouco.",
+            "Come um pouco também."
+          ],
+          "to": "taste"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "— É mesmo? Então come mais! E sabe de uma coisa? Amanhã eu vou fazer mais um para a minha mãe!",
+        "Mais um? E para a mãe dele?"
+      ],
+      "english": [
+        "“Really? Then eat more! And you know what? Tomorrow I'm going to make one more for my mother!”",
+        "One more? And for his mother?"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the cake has a lot of salt.",
+          "answers": [
+            "O bolo tem muito sal.",
+            "Tem muito sal no bolo.",
+            "Tem muito sal."
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Tell him that his mother is going to eat it all.",
+          "answers": [
+            "Sua mãe vai comer tudo.",
+            "A sua mãe vai comer tudo.",
+            "Sua mãe vai comer tudo!"
+          ],
+          "to": "mother"
+        },
+        {
+          "english": "Tell him that you want to eat at home.",
+          "answers": [
+            "Quero comer em casa.",
+            "Eu quero comer em casa."
+          ],
+          "to": "takehome"
+        }
+      ]
+    },
+    {
+      "id": "takehome",
+      "text": [
+        "— Em casa? Por que não aqui?"
+      ],
+      "english": [
+        "“At home? Why not here?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's too much cake for you.",
+          "answers": [
+            "É bolo demais para mim.",
+            "É muito bolo para mim."
+          ],
+          "to": "athome"
+        },
+        {
+          "english": "Tell him that the cake has a lot of salt.",
+          "answers": [
+            "O bolo tem muito sal.",
+            "Tem muito sal no bolo.",
+            "Tem muito sal."
+          ],
+          "to": "late"
+        }
+      ]
+    },
+    {
+      "id": "athome",
+      "text": [
+        "— Está bem! O bolo é seu.",
+        "Agora eu tenho um bolo em casa. Ninguém quer comer.",
+        "Depois, o Gustavo quer falar comigo.",
+        "— Eu fiz mais um bolo para a minha mãe! E todo mundo lá disse “que delícia”!",
+        "— E eles comeram tudo?",
+        "— Ainda não. É que todo mundo quer comer em casa!"
+      ],
+      "english": [
+        "“All right! The cake is yours.”",
+        "Now I have a cake at home. Nobody wants to eat it.",
+        "Later, Gustavo wants to talk to me.",
+        "“I made one more cake for my mother! And everybody there said ‘how delicious’!”",
+        "“And did they eat it all?”",
+        "“Not yet. It's just that everybody wants to eat it at home!”"
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Sal? Não tem sal, não!",
+        "— Tem, sim. Tem muito.",
+        "— Mas eu fiz tudo certo!"
+      ],
+      "english": [
+        "“Salt? There's no salt!”",
+        "“Yes, there is. There's a lot.”",
+        "“But I did everything right!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to eat a little.",
+          "answers": [
+            "Come um pouco.",
+            "Então come um pouco.",
+            "Come um pouco também."
+          ],
+          "to": "taste"
+        },
+        {
+          "english": "Ask him what's in the cake.",
+          "answers": [
+            "O que tem no bolo?",
+            "O que é que tem no bolo?"
+          ],
+          "to": "what"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "— Sal? Mas por que você disse “que delícia”?",
+        "— Porque você fez o bolo para mim.",
+        "— Mas eu quero fazer um para a minha mãe! Quando não está bom, você tem que me dizer!"
+      ],
+      "english": [
+        "“Salt? But why did you say ‘how delicious’?”",
+        "“Because you made the cake for me.”",
+        "“But I want to make one for my mother! When it isn't good, you have to tell me!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to eat a little.",
+          "answers": [
+            "Come um pouco.",
+            "Então come um pouco.",
+            "Come um pouco também."
+          ],
+          "to": "taste"
+        },
+        {
+          "english": "Ask him what's in the cake.",
+          "answers": [
+            "O que tem no bolo?",
+            "O que é que tem no bolo?"
+          ],
+          "to": "what"
+        }
+      ]
+    },
+    {
+      "id": "taste",
+      "text": [
+        "O Gustavo come um pouco.",
+        "— Ah, não! É só sal! Eu nunca mais vou fazer bolo!"
+      ],
+      "english": [
+        "Gustavo eats a little.",
+        "“Oh, no! It's nothing but salt! I'm never going to make a cake again!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what's in the cake.",
+          "answers": [
+            "O que tem no bolo?",
+            "O que é que tem no bolo?"
+          ],
+          "to": "what"
+        },
+        {
+          "english": "Suggest going out to eat.",
+          "answers": [
+            "Vamos sair para comer?",
+            "Vamos sair para comer."
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": [
+        "O Gustavo vai até ali. Agora está tudo aqui.",
+        "— Um pouco disso, um pouco disso, e muito disso aqui.",
+        "— Gustavo, isso aí é sal!",
+        "— É sal? Então foi isso! E agora, o que a gente vai fazer?"
+      ],
+      "english": [
+        "Gustavo goes over there. Now everything's here.",
+        "“A little of this, a little of this, and a lot of this here.”",
+        "“Gustavo, that's salt!”",
+        "“It's salt? So that was it! And now what are we going to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest making one more cake.",
+          "answers": [
+            "Vamos fazer mais um bolo?",
+            "Vamos fazer mais um bolo.",
+            "Vamos fazer mais um?"
+          ],
+          "to": "make"
+        },
+        {
+          "english": "Suggest going out to eat.",
+          "answers": [
+            "Vamos sair para comer?",
+            "Vamos sair para comer."
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "make",
+      "text": [
+        "— Mais um? Está bem. Mas esse vai ser sem sal!",
+        "Depois, já tem mais um bolo aqui. Eu vou comer um pouco.",
+        "— E aí? Tem que me dizer tudo!",
+        "— Que delícia! Come um pouco.",
+        "O Gustavo come um pouco.",
+        "— Está bom mesmo! Amanhã eu vou fazer um bolo assim para a minha mãe!"
+      ],
+      "english": [
+        "“One more? All right. But this one is going to be without salt!”",
+        "Later, there's one more cake here. I'm going to eat a little.",
+        "“So? You have to tell me everything!”",
+        "“How delicious! Eat a little.”",
+        "Gustavo eats a little.",
+        "“It really is good! Tomorrow I'm going to make a cake like this for my mother!”"
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "— Vamos! E eu quero comer um bolo sem sal!",
+        "Depois, tem um bolo sem sal para o Gustavo. Ele come um pouco.",
+        "— E aí? Está bom?",
+        "— Que delícia! E sabe de uma coisa? Eu não quero mais fazer bolo. Eu só quero comer!"
+      ],
+      "english": [
+        "“Let's! And I want to eat a cake without salt!”",
+        "Later, there's a cake without salt for Gustavo. He eats a little.",
+        "“So? Is it good?”",
+        "“How delicious! And you know what? I don't want to make cakes any more. I just want to eat them!”"
+      ]
+    },
+    {
+      "id": "mother",
+      "text": [
+        "Hoje tem mais um bolo, e eu estou com o Gustavo e a mãe dele. Ela come um pouco.",
+        "— Que delícia, meu filho!",
+        "Mas depois ela quer falar só comigo.",
+        "— Você já comeu? É só sal! Mas eu não quero falar isso para o meu filho. O que a gente vai fazer?"
+      ],
+      "english": [
+        "Today there's one more cake, and I'm with Gustavo and his mother. She eats a little.",
+        "“How delicious, my son!”",
+        "But afterwards she wants to talk to just me.",
+        "“Have you eaten any? It's nothing but salt! But I don't want to say that to my son. What are we going to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you both have to talk to him.",
+          "answers": [
+            "A gente tem que falar com ele."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Suggest eating it all.",
+          "answers": [
+            "Vamos comer tudo.",
+            "Vamos comer tudo?",
+            "Então vamos comer tudo."
+          ],
+          "to": "eaten"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "Então a gente vai falar com o Gustavo.",
+        "— Meu filho, o bolo tem muito sal.",
+        "— Mas você disse “que delícia”! E você também!",
+        "— É que você fez o bolo para a gente.",
+        "— Então amanhã eu vou fazer mais um. Sem sal!"
+      ],
+      "english": [
+        "So we go and talk to Gustavo.",
+        "“My son, the cake has a lot of salt.”",
+        "“But you said ‘how delicious’! And so did you!”",
+        "“It's just that you made the cake for us.”",
+        "“Then tomorrow I'm going to make one more. Without salt!”"
+      ]
+    },
+    {
+      "id": "eaten",
+      "text": [
+        "A gente come, e come, e come. Agora não tem mais bolo.",
+        "— Vocês comeram tudo? Então estava bom mesmo!",
+        "— Estava, sim, meu filho!",
+        "— Então amanhã eu vou fazer mais um para vocês!"
+      ],
+      "english": [
+        "We eat, and eat, and eat. Now there's no cake left.",
+        "“You ate it all? Then it really was good!”",
+        "“Yes, it was, my son!”",
+        "“Then tomorrow I'm going to make one more for you two!”"
+      ]
+    }
+  ]
+}

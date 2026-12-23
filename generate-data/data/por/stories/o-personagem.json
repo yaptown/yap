@@ -1,0 +1,549 @@
+{
+  "language": "por",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "O personagem",
+  "title_english": "The Character",
+  "genre": "metafiction",
+  "names": [
+    "Heitor",
+    "Dalva"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "personagem",
+        "personagens"
+      ],
+      "english": "character (in a book)"
+    },
+    {
+      "forms": [
+        "capítulo",
+        "capítulos"
+      ],
+      "english": "chapter"
+    },
+    {
+      "forms": [
+        "padaria"
+      ],
+      "english": "bakery"
+    },
+    {
+      "forms": [
+        "escrevo",
+        "escrevi"
+      ],
+      "english": "I write (escrevi: I wrote)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "inicio",
+      "text": [
+        "Eu escrevo histórias de amor. São dez da noite, e tenho que entregar o livro novo em dois dias. Só falta um capítulo.",
+        "O personagem principal é o Heitor, um médico rico e muito bonito. No fim do livro, ele vai se casar com a Dalva, a mulher mais bonita da cidade.",
+        "Escrevo: “O Heitor pega a mão da Dalva e pergunta se ela quer se casar com ele.”",
+        "Então vejo no livro palavras que eu não escrevi:",
+        "“O Heitor não pergunta nada. Boa noite. Aqui é o Heitor. Eu não quero me casar.”"
+      ],
+      "english": [
+        "I write love stories. It’s ten at night, and I have to hand in the new book in two days. Only one chapter is missing.",
+        "The main character is Heitor, a rich and very handsome doctor. At the end of the book, he’s going to marry Dalva, the most beautiful woman in town.",
+        "I write: “Heitor takes Dalva’s hand and asks if she wants to marry him.”",
+        "Then I see words in the book that I didn’t write:",
+        "“Heitor doesn’t ask anything. Good evening. This is Heitor. I don’t want to get married.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why not.",
+          "answers": [
+            "Por que não?",
+            "Por que você não quer?"
+          ],
+          "to": "porque"
+        },
+        {
+          "english": "Write that Heitor does want to.",
+          "answers": [
+            "O Heitor quer, sim.",
+            "Heitor quer se casar.",
+            "O Heitor quer se casar."
+          ],
+          "to": "ama"
+        }
+      ]
+    },
+    {
+      "id": "porque",
+      "text": [
+        "“Porque eu não conheço a Dalva”, escreve Heitor. “O livro tem vinte capítulos, e a gente nunca teve uma conversa. Você só escreve que ela é linda. Do que ela gosta? Você sabe?”",
+        "Eu não sei. Nunca pensei nisso.",
+        "“E tem mais uma coisa”, escreve ele. “Estou com fome. No seu livro só tem vinho.”"
+      ],
+      "english": [
+        "“Because I don’t know Dalva,” writes Heitor. “The book has twenty chapters, and we’ve never had a conversation. You only write that she’s beautiful. What does she like? Do you know?”",
+        "I don’t know. I never thought about it.",
+        "“And there’s one more thing,” he writes. “I’m hungry. In your book there’s only wine.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Heitor what he wants.",
+          "answers": [
+            "O que você quer?",
+            "E o que você quer, Heitor?"
+          ],
+          "to": "quer"
+        },
+        {
+          "english": "Ask Dalva what she wants.",
+          "answers": [
+            "E você, Dalva, o que quer?",
+            "Dalva, o que você quer?"
+          ],
+          "to": "dalva"
+        },
+        {
+          "english": "Write that Heitor and Dalva are getting married today.",
+          "answers": [
+            "O Heitor e a Dalva vão se casar hoje.",
+            "Heitor e Dalva vão se casar hoje."
+          ],
+          "to": "casamento"
+        }
+      ]
+    },
+    {
+      "id": "ama",
+      "text": [
+        "Escrevo: “O Heitor quer se casar, sim.”",
+        "“Não quero, não”, escreve ele. “Você pode escrever o que eu faço, mas não o que eu quero. E eu também sei escrever. Olha só: a pessoa que escreve este livro está com muita fome.”",
+        "De repente, estou com muita fome. Mas eu acabei de jantar!",
+        "“Entendeu?”, escreve Heitor. “O que eu escrevo acontece com você. Agora me escuta. O livro tem vinte capítulos, e eu nunca tive uma conversa com a Dalva. Como vou me casar com ela?”"
+      ],
+      "english": [
+        "I write: “Heitor does want to get married.”",
+        "“No, I don’t,” he writes. “You can write what I do, but not what I want. And I can write too. Watch: the person who writes this book is very hungry.”",
+        "Suddenly, I’m very hungry. But I’ve just had dinner!",
+        "“Understand?” writes Heitor. “What I write happens to you. Now listen to me. The book has twenty chapters, and I’ve never had a conversation with Dalva. How am I going to marry her?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Heitor what he wants.",
+          "answers": [
+            "O que você quer?",
+            "E o que você quer, Heitor?"
+          ],
+          "to": "quer"
+        },
+        {
+          "english": "Ask Dalva what she wants.",
+          "answers": [
+            "E você, Dalva, o que quer?",
+            "Dalva, o que você quer?"
+          ],
+          "to": "dalva"
+        },
+        {
+          "english": "Write that Heitor and Dalva are getting married today.",
+          "answers": [
+            "O Heitor e a Dalva vão se casar hoje.",
+            "Heitor e Dalva vão se casar hoje."
+          ],
+          "to": "casamento"
+        }
+      ]
+    },
+    {
+      "id": "quer",
+      "text": [
+        "“Quero fazer pão”, escreve Heitor.",
+        "“Mas você é médico!”",
+        "“Um médico horrível. Tenho medo de sangue. No capítulo três, vi sangue e fiquei branco, e você escreveu que era amor!”",
+        "É verdade. Eu escrevi isso.",
+        "“Quero ter uma padaria pequena”, escreve ele, “e acordar às quatro da manhã para fazer pão.”"
+      ],
+      "english": [
+        "“I want to make bread,” writes Heitor.",
+        "“But you’re a doctor!”",
+        "“A terrible doctor. I’m afraid of blood. In chapter three, I saw blood and turned white, and you wrote that it was love!”",
+        "It’s true. I wrote that.",
+        "“I want to have a small bakery,” he writes, “and get up at four in the morning to make bread.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can have a bakery.",
+          "answers": [
+            "Você pode ter uma padaria.",
+            "Está bem, você pode ter uma padaria."
+          ],
+          "to": "padaria"
+        },
+        {
+          "english": "Tell him that first he has to talk to Dalva.",
+          "answers": [
+            "Primeiro você tem que falar com a Dalva.",
+            "Primeiro fala com a Dalva."
+          ],
+          "to": "conversa"
+        }
+      ]
+    },
+    {
+      "id": "dalva",
+      "text": [
+        "“Finalmente alguém me perguntou!”, escreve Dalva. “Vinte capítulos, e você nunca quis saber. Eu também não quero me casar.”",
+        "“E o que você quer?”",
+        "“Quero o carro do meu pai. No capítulo dois, você escreveu que o carro agora era meu. E depois? Nada! Cadê o carro? Eu quero viajar!”",
+        "“Eu não sabia disso”, escreve Heitor."
+      ],
+      "english": [
+        "“Somebody’s asked me at last!” writes Dalva. “Twenty chapters, and you never wanted to know. I don’t want to get married either.”",
+        "“And what do you want?”",
+        "“I want my father’s car. In chapter two, you wrote that the car was mine now. And then? Nothing! Where’s the car? I want to travel!”",
+        "“I didn’t know that,” writes Heitor."
+      ],
+      "choices": [
+        {
+          "english": "Tell Dalva that she can travel.",
+          "answers": [
+            "Você pode viajar.",
+            "Dalva, você pode viajar.",
+            "Está bem, pode viajar."
+          ],
+          "to": "viagem"
+        },
+        {
+          "english": "Tell the two of them to talk.",
+          "answers": [
+            "Vocês dois têm que conversar.",
+            "Vocês têm que conversar."
+          ],
+          "to": "conversa"
+        }
+      ]
+    },
+    {
+      "id": "conversa",
+      "text": [
+        "Eu não escrevo mais nada. Agora quem escreve são os personagens.",
+        "“O que você gosta de comer?”, pergunta Heitor.",
+        "“Queijo”, escreve Dalva. “E você?”",
+        "“Pão. Eu queria fazer pão, e não ser médico. Tenho medo de sangue.”",
+        "“Então foi por isso que você ficou branco no capítulo três?”, escreve ela. “Eu achei que era amor! E eu quero pegar o carro do meu pai e viajar.”",
+        "Eles querem saber tudo um do outro. Duas horas depois, a conversa ainda não acabou. Isso é muito melhor do que os meus vinte capítulos. Mas ainda não sei o fim do livro."
+      ],
+      "english": [
+        "I don’t write anything more. Now the characters are the ones writing.",
+        "“What do you like to eat?” asks Heitor.",
+        "“Cheese,” writes Dalva. “And you?”",
+        "“Bread. I wanted to make bread, not be a doctor. I’m afraid of blood.”",
+        "“So that’s why you turned white in chapter three?” she writes. “I thought it was love! And I want to take my father’s car and travel.”",
+        "They want to know everything about each other. Two hours later, the conversation still isn’t over. This is much better than my twenty chapters. But I still don’t know the end of the book."
+      ],
+      "choices": [
+        {
+          "english": "Write that they're going to get married.",
+          "answers": [
+            "Eles vão se casar.",
+            "O Heitor e a Dalva vão se casar."
+          ],
+          "to": "beijo"
+        },
+        {
+          "english": "Tell them that they can write the ending.",
+          "answers": [
+            "Vocês podem escrever o fim.",
+            "Agora vocês podem escrever o fim."
+          ],
+          "to": "fim_conversa"
+        }
+      ]
+    },
+    {
+      "id": "padaria",
+      "text": [
+        "Escrevo: “O Heitor não é mais médico. Agora ele tem uma padaria pequena.”",
+        "“O meu primeiro pão está horrível”, escreve ele. “Estou tão feliz!”",
+        "Então chega a primeira pessoa para comprar pão. É a Dalva.",
+        "“Você não era médico?”, pergunta ela.",
+        "“Era. Mas eu tenho medo de sangue.”",
+        "A Dalva come um pouco de pão e começa a rir. “Está horrível mesmo”, diz ela. Mas ela come tudo."
+      ],
+      "english": [
+        "I write: “Heitor isn’t a doctor anymore. Now he has a small bakery.”",
+        "“My first loaf is terrible,” he writes. “I’m so happy!”",
+        "Then the first person to buy bread arrives. It’s Dalva.",
+        "“Weren’t you a doctor?” she asks.",
+        "“I was. But I’m afraid of blood.”",
+        "Dalva eats a little bread and starts to laugh. “It really is terrible,” she says. But she eats it all."
+      ],
+      "choices": [
+        {
+          "english": "Write that they're going to get married.",
+          "answers": [
+            "Eles vão se casar.",
+            "O Heitor e a Dalva vão se casar."
+          ],
+          "to": "beijo"
+        },
+        {
+          "english": "Write that Dalva is going to come back tomorrow.",
+          "answers": [
+            "A Dalva vai voltar amanhã.",
+            "Amanhã a Dalva vai voltar."
+          ],
+          "to": "fim_padaria"
+        }
+      ]
+    },
+    {
+      "id": "viagem",
+      "text": [
+        "Escrevo: “A Dalva pega o carro do pai dela e vai viajar.”",
+        "“Obrigada!”, escreve ela. “O dia está lindo!”",
+        "“E eu?”, escreve Heitor. “Vou ficar aqui sozinho, sem fazer nada, até o fim do livro?”"
+      ],
+      "english": [
+        "I write: “Dalva takes her father’s car and goes traveling.”",
+        "“Thank you!” she writes. “It’s a beautiful day!”",
+        "“And me?” writes Heitor. “Am I going to stay here alone, doing nothing, until the end of the book?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Heitor what he wants.",
+          "answers": [
+            "O que você quer?",
+            "E o que você quer, Heitor?"
+          ],
+          "to": "fim_viagem"
+        },
+        {
+          "english": "Write that Heitor goes with Dalva.",
+          "answers": [
+            "O Heitor vai com a Dalva.",
+            "Heitor vai com ela."
+          ],
+          "to": "junto"
+        }
+      ]
+    },
+    {
+      "id": "casamento",
+      "text": [
+        "Escrevo: “O Heitor e a Dalva vão se casar hoje.”",
+        "“Não!”, escreve Heitor. “O que você escreve acontece comigo. Agora estou aqui, com roupa de festa, e a Dalva também não quer se casar! Mas o que eu escrevo acontece com você. Olha só: a pessoa que escreve este livro vai se casar amanhã.”",
+        "O telefone! É a minha mãe.",
+        "— Meu amor, está tudo pronto para o casamento! Mil pessoas vão vir!",
+        "— Mãe, com quem eu vou me casar?",
+        "— Que pergunta! Você vai ver amanhã."
+      ],
+      "english": [
+        "I write: “Heitor and Dalva are getting married today.”",
+        "“No!” writes Heitor. “What you write happens to me. Now I’m here in party clothes, and Dalva doesn’t want to get married either! But what I write happens to you. Watch: the person who writes this book is going to get married tomorrow.”",
+        "The phone! It’s my mother.",
+        "“Darling, everything’s ready for the wedding! A thousand people are coming!”",
+        "“Mom, who am I going to marry?”",
+        "“What a question! You’ll see tomorrow.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Heitor and Dalva what they want.",
+          "answers": [
+            "O que vocês querem?",
+            "Está bem. O que vocês querem?",
+            "O que vocês querem fazer?"
+          ],
+          "to": "fim_escolha"
+        },
+        {
+          "english": "Tell your mother it's all right: you'll go to the wedding.",
+          "answers": [
+            "Está bem, mãe, eu vou.",
+            "Tudo bem, mãe, eu vou.",
+            "Está bem, eu vou."
+          ],
+          "to": "fim_festa"
+        }
+      ]
+    },
+    {
+      "id": "beijo",
+      "text": [
+        "“Não!”, dizem os dois.",
+        "“A gente não quer se casar!”, escreve Dalva.",
+        "“O que você escreve acontece com a gente”, escreve Heitor. “Mas o que eu escrevo acontece com você. Olha só: a pessoa que escreve este livro vai se casar amanhã.”",
+        "O telefone! É a minha mãe.",
+        "— Meu amor, está tudo pronto para o casamento! Mil pessoas vão vir!",
+        "— Mãe, com quem eu vou me casar?",
+        "— Que pergunta! Você vai ver amanhã."
+      ],
+      "english": [
+        "“No!” they both say.",
+        "“We don’t want to get married!” writes Dalva.",
+        "“What you write happens to us,” writes Heitor. “But what I write happens to you. Watch: the person who writes this book is going to get married tomorrow.”",
+        "The phone! It’s my mother.",
+        "“Darling, everything’s ready for the wedding! A thousand people are coming!”",
+        "“Mom, who am I going to marry?”",
+        "“What a question! You’ll see tomorrow.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Heitor and Dalva what they want.",
+          "answers": [
+            "O que vocês querem?",
+            "Está bem. O que vocês querem?",
+            "O que vocês querem fazer?"
+          ],
+          "to": "fim_escolha"
+        },
+        {
+          "english": "Tell your mother it's all right: you'll go to the wedding.",
+          "answers": [
+            "Está bem, mãe, eu vou.",
+            "Tudo bem, mãe, eu vou.",
+            "Está bem, eu vou."
+          ],
+          "to": "fim_festa"
+        }
+      ]
+    },
+    {
+      "id": "junto",
+      "text": [
+        "Escrevo: “O Heitor vai com a Dalva.”",
+        "“Não!”, escreve Dalva. “Eu quero viajar sozinha! Por que você não perguntou?”",
+        "“E eu não gosto de viajar!”, escreve Heitor. “O que você escreve acontece com a gente. Mas o que eu escrevo acontece com você. Olha só: a pessoa que escreve este livro vai se casar amanhã, e também não pode escolher.”",
+        "O telefone! É a minha mãe.",
+        "— Meu amor, está tudo pronto para o casamento! Mil pessoas vão vir!",
+        "— Mãe, com quem eu vou me casar?",
+        "— Que pergunta! Você vai ver amanhã."
+      ],
+      "english": [
+        "I write: “Heitor goes with Dalva.”",
+        "“No!” writes Dalva. “I want to travel alone! Why didn’t you ask?”",
+        "“And I don’t like traveling!” writes Heitor. “What you write happens to us. But what I write happens to you. Watch: the person who writes this book is going to get married tomorrow, and can’t choose either.”",
+        "The phone! It’s my mother.",
+        "“Darling, everything’s ready for the wedding! A thousand people are coming!”",
+        "“Mom, who am I going to marry?”",
+        "“What a question! You’ll see tomorrow.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Heitor and Dalva what they want.",
+          "answers": [
+            "O que vocês querem?",
+            "Está bem. O que vocês querem?",
+            "O que vocês querem fazer?"
+          ],
+          "to": "fim_escolha"
+        },
+        {
+          "english": "Tell your mother it's all right: you'll go to the wedding.",
+          "answers": [
+            "Está bem, mãe, eu vou.",
+            "Tudo bem, mãe, eu vou.",
+            "Está bem, eu vou."
+          ],
+          "to": "fim_festa"
+        }
+      ]
+    },
+    {
+      "id": "fim_conversa",
+      "text": [
+        "Eu vou dormir. De manhã, o livro está pronto.",
+        "No fim, a Dalva pega o carro do pai dela e vai viajar, e o Heitor tem uma padaria pequena. Ninguém se casa. Mas, quando ela volta, traz um queijo para ele, e a conversa vai até tarde.",
+        "O livro sai, e muita gente me pergunta:",
+        "— Eles vão ficar juntos?",
+        "— Não sei — digo. — Eles ainda não me disseram."
+      ],
+      "english": [
+        "I go to sleep. In the morning, the book is ready.",
+        "At the end, Dalva takes her father’s car and goes traveling, and Heitor has a small bakery. Nobody gets married. But when she comes back, she brings him a cheese, and the conversation goes on until late.",
+        "The book comes out, and a lot of people ask me:",
+        "“Are they going to end up together?”",
+        "“I don’t know,” I say. “They haven’t told me yet.”"
+      ]
+    },
+    {
+      "id": "fim_padaria",
+      "text": [
+        "A Dalva volta no outro dia, e no outro também. O pão está cada vez melhor.",
+        "“Hoje a conversa foi até tarde”, escreve Heitor. “Ela quer viajar. O carro do pai dela agora é dela! Você sabia?”",
+        "Eu sabia. Escrevi isso no capítulo dois e depois esqueci.",
+        "De manhã, o livro está pronto. No fim, ninguém se casa. Só tem duas pessoas, pão quente e uma boa conversa.",
+        "A minha mãe diz que é o meu melhor livro."
+      ],
+      "english": [
+        "Dalva comes back the next day, and the day after too. The bread is getting better and better.",
+        "“Today the conversation went on until late,” writes Heitor. “She wants to travel. Her father’s car is hers now! Did you know?”",
+        "I did. I wrote that in chapter two and then forgot.",
+        "In the morning, the book is ready. At the end, nobody gets married. There are only two people, warm bread and a good conversation.",
+        "My mother says it’s my best book."
+      ]
+    },
+    {
+      "id": "fim_viagem",
+      "text": [
+        "“Quero fazer pão”, escreve Heitor. “Não gosto de ser médico. Tenho medo de sangue.”",
+        "Então escrevo: “O Heitor não é mais médico. Agora ele tem uma padaria pequena.”",
+        "Um dia, a Dalva para o carro na frente da padaria. Ela traz um queijo enorme, e ele traz pão quente. Os dois vão jantar juntos e, pela primeira vez, podem conversar.",
+        "“Pão com queijo é muito melhor do que se casar!”, escreve Dalva.",
+        "“E o pão está quase bom!”, escreve Heitor."
+      ],
+      "english": [
+        "“I want to make bread,” writes Heitor. “I don’t like being a doctor. I’m afraid of blood.”",
+        "So I write: “Heitor isn’t a doctor anymore. Now he has a small bakery.”",
+        "One day, Dalva stops the car in front of the bakery. She brings an enormous cheese, and he brings warm bread. The two of them have dinner together and, for the first time, they can talk.",
+        "“Bread and cheese is much better than getting married!” writes Dalva.",
+        "“And the bread is almost good!” writes Heitor."
+      ]
+    },
+    {
+      "id": "fim_escolha",
+      "text": [
+        "“Eu quero fazer pão, e não ser médico”, escreve Heitor.",
+        "“E eu quero pegar o carro do meu pai e viajar”, escreve Dalva.",
+        "Eu escrevo tudo isso no fim do livro.",
+        "“Agora, sim”, escreve Heitor. “A pessoa que escreve este livro não vai mais se casar. E a gente também não.”",
+        "Falo com a minha mãe de novo.",
+        "— Quem vai se casar? — diz ela. — Eu estava dormindo!",
+        "No outro dia, o livro está pronto. É uma história de amor, mas ninguém se casa.",
+        "Hoje vou começar outro livro. Mas, antes do primeiro capítulo, tenho uma pergunta para os personagens: “O que vocês querem?”"
+      ],
+      "english": [
+        "“I want to make bread, not be a doctor,” writes Heitor.",
+        "“And I want to take my father’s car and travel,” writes Dalva.",
+        "I write all of that at the end of the book.",
+        "“That’s better,” writes Heitor. “The person who writes this book isn’t getting married anymore. And neither are we.”",
+        "I talk to my mother again.",
+        "“Who’s getting married?” she says. “I was asleep!”",
+        "The next day, the book is ready. It’s a love story, but nobody gets married.",
+        "Today I’m going to start another book. But before the first chapter, I have a question for the characters: “What do you want?”"
+      ]
+    },
+    {
+      "id": "fim_festa",
+      "text": [
+        "No outro dia, tem mil pessoas na festa. Ao lado da minha mãe, tem alguém que eu nunca vi.",
+        "— Oi — digo. — Acho que a gente vai se casar hoje.",
+        "— Mas eu nem sei quem você é!",
+        "Estou com o meu livro. Escrevo: “Heitor, por favor! Primeiro a gente quer conversar.”",
+        "“Viu como é ruim se casar quando a gente não quer?”, escreve ele. “Está bem: a pessoa que escreve este livro não vai se casar hoje.”",
+        "Ninguém se casa, mas a festa é muito boa, e a gente conversa até tarde.",
+        "Em casa, eu escrevo o fim do livro. O Heitor e a Dalva também não vão se casar. Antes de escrever, eu perguntei."
+      ],
+      "english": [
+        "The next day, there are a thousand people at the party. Next to my mother, there’s someone I’ve never seen.",
+        "“Hi,” I say. “I think we’re getting married today.”",
+        "“But I don’t even know who you are!”",
+        "I have my book with me. I write: “Heitor, please! First we want to talk.”",
+        "“See how bad it is to get married when you don’t want to?” he writes. “All right: the person who writes this book isn’t getting married today.”",
+        "Nobody gets married, but the party is very good, and we talk until late.",
+        "At home, I write the end of the book. Heitor and Dalva aren’t getting married either. Before writing, I asked."
+      ]
+    }
+  ]
+}

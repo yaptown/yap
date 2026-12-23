@@ -1,0 +1,338 @@
+{
+  "language": "jpn",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "これが私？",
+  "title_english": "Is This Me?",
+  "genre": "everyday",
+  "names": [
+    "モモ"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "先生"
+      ],
+      "english": "teacher"
+    },
+    {
+      "forms": [
+        "絵",
+        "絵を描く",
+        "絵を描いている",
+        "描く"
+      ],
+      "english": "picture, drawing (絵を描く: to draw a picture)"
+    },
+    {
+      "forms": [
+        "顔"
+      ],
+      "english": "face"
+    },
+    {
+      "forms": [
+        "青い",
+        "青く",
+        "青くない",
+        "青"
+      ],
+      "english": "blue"
+    },
+    {
+      "forms": [
+        "大好き"
+      ],
+      "english": "love, like very much"
+    },
+    {
+      "forms": [
+        "じゃあ"
+      ],
+      "english": "then, in that case"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "私は先生だ。今日は、みんな絵を描いている。",
+        "モモはいつも絵を描いている。モモは絵が好きだ。",
+        "「先生、これ！」とモモ。",
+        "モモの絵の中に、青い顔の人がいる。とても青い。",
+        "「これは誰だと思う？」"
+      ],
+      "english": [
+        "I'm a teacher. Today everyone is drawing pictures.",
+        "Momo is always drawing. Momo likes pictures.",
+        "“Teacher, look!” says Momo.",
+        "In Momo's picture there's a person with a blue face. It's very blue.",
+        "“Who do you think this is?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask if it's Momo.",
+          "answers": [
+            "モモなの？",
+            "これはモモなの？",
+            "モモかな？"
+          ],
+          "to": "wrong"
+        },
+        {
+          "english": "Ask if it's you.",
+          "answers": [
+            "私なの？",
+            "これは私なの？",
+            "私かな？"
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "wrong",
+      "text": [
+        "「モモじゃないよ！　先生だよ！」",
+        "「これが私？」",
+        "「そうだよ！　この絵が好き？」",
+        "私の顔は青くないけど……。"
+      ],
+      "english": [
+        "“It's not me! It's you, Teacher!”",
+        "“This is me?”",
+        "“Yes! Do you like this picture?”",
+        "My face isn't blue, though…"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you love her picture.",
+          "answers": [
+            "この絵、大好きだよ。",
+            "モモの絵、大好きだよ。",
+            "この絵が大好きだよ。"
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell her that your face isn't blue.",
+          "answers": [
+            "私の顔は青くないよ。",
+            "先生の顔は青くないよ。"
+          ],
+          "to": "notblue"
+        },
+        {
+          "english": "Ask her why it's blue.",
+          "answers": [
+            "どうして青いの？",
+            "どうして青い顔なの？"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "「そう！　先生だよ！　この絵が好き？」",
+        "これが私？　私の顔は青くないけど……。"
+      ],
+      "english": [
+        "“Yes! It's you, Teacher! Do you like this picture?”",
+        "This is me? My face isn't blue, though…"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you love her picture.",
+          "answers": [
+            "この絵、大好きだよ。",
+            "モモの絵、大好きだよ。",
+            "この絵が大好きだよ。"
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell her that your face isn't blue.",
+          "answers": [
+            "私の顔は青くないよ。",
+            "先生の顔は青くないよ。"
+          ],
+          "to": "notblue"
+        },
+        {
+          "english": "Ask her why it's blue.",
+          "answers": [
+            "どうして青いの？",
+            "どうして青い顔なの？"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "like",
+      "text": [
+        "「本当に？　どうして？」とモモ。"
+      ],
+      "english": [
+        "“Really? Why?” says Momo."
+      ],
+      "choices": [
+        {
+          "english": "Tell her it's because it's Momo's picture.",
+          "answers": [
+            "モモの絵だから。",
+            "モモの絵だからだよ。"
+          ],
+          "to": "gift"
+        },
+        {
+          "english": "Tell her it's because the blue face is good.",
+          "answers": [
+            "青い顔がいいから。",
+            "青い顔がいいからだよ。"
+          ],
+          "to": "all"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "「モモは青が好き。先生が好き。だから、青い先生なの！」",
+        "そうなのか。だから、私は青いのか。"
+      ],
+      "english": [
+        "“I like blue. I like you, Teacher. So it's a blue teacher!”",
+        "I see. So that's why I'm blue."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like Momo too.",
+          "answers": [
+            "私もモモが好きだよ。",
+            "先生もモモが好きだよ。"
+          ],
+          "to": "gift"
+        },
+        {
+          "english": "Ask if Momo's face is blue too.",
+          "answers": [
+            "モモの顔も青いの？",
+            "モモも青いの？"
+          ],
+          "to": "two"
+        }
+      ]
+    },
+    {
+      "id": "notblue",
+      "text": [
+        "モモは私の顔を見る。また絵を見る。",
+        "「そうだね……。じゃあ、先生の顔を青くする！」",
+        "モモは、本当に私の顔を青くするつもりだ！"
+      ],
+      "english": [
+        "Momo looks at my face. She looks at the picture again.",
+        "“You're right… Then I'll make your face blue!”",
+        "Momo really is going to make my face blue!"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that's fine.",
+          "answers": [
+            "いいよ。",
+            "そうだね、いいよ。"
+          ],
+          "to": "paint"
+        },
+        {
+          "english": "Tell her that you like your face as it is now.",
+          "answers": [
+            "今の顔が好きなんだ。",
+            "今の顔が好きだよ。"
+          ],
+          "to": "again"
+        }
+      ]
+    },
+    {
+      "id": "gift",
+      "text": [
+        "「じゃあ、この絵は先生のだよ！」",
+        "今、私の家にモモの絵がある。",
+        "絵の中の私は、とても青い。でも、私はこの絵が大好きだ。"
+      ],
+      "english": [
+        "“Then this picture is yours, Teacher!”",
+        "Now Momo's picture is at my home.",
+        "In the picture I'm very blue. But I love this picture."
+      ]
+    },
+    {
+      "id": "all",
+      "text": [
+        "「そうだよね！　みんな、先生は青い顔が好きだよ！」",
+        "みんなが絵を描く。みんな、青い私を描く。",
+        "「先生、これ！」「先生、これも！」",
+        "今日は、みんなの絵の中に青い私がいる。"
+      ],
+      "english": [
+        "“I know! Everyone, Teacher likes blue faces!”",
+        "Everyone draws. They all draw me in blue.",
+        "“Teacher, look!” “Teacher, this one too!”",
+        "Today there's a blue me in everyone's picture."
+      ]
+    },
+    {
+      "id": "two",
+      "text": [
+        "「今は青くないよ。でも、青い方がいいね！」",
+        "モモは、また絵を描く。",
+        "今、絵の中で、モモは私と一緒にいる。モモの顔も、とても青い。",
+        "「先生、これがモモだよ！」",
+        "とてもいい絵だ。"
+      ],
+      "english": [
+        "“It isn't blue now. But blue would be better!”",
+        "Momo draws again.",
+        "Now Momo is with me in the picture. Momo's face is very blue too.",
+        "“Teacher, this is me!”",
+        "It's a very good picture."
+      ]
+    },
+    {
+      "id": "paint",
+      "text": [
+        "モモは、私の顔を青くする。",
+        "今、私の顔はとても青い。",
+        "みんながモモの絵を見る。私の顔を見る。",
+        "「先生だ！　モモの絵の中の先生だ！」",
+        "そうだ。今は、本当にこの絵が私だ。"
+      ],
+      "english": [
+        "Momo makes my face blue.",
+        "Now my face is very blue.",
+        "Everyone looks at Momo's picture. They look at my face.",
+        "“It's Teacher! It's the teacher from Momo's picture!”",
+        "That's right. Now this picture really is me."
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "「そうなの？　じゃあ、青くない先生の絵を描く！」",
+        "この絵の中の私は、青くない。",
+        "みんなが絵を見る。青い私と、青くない私だ。",
+        "「青い先生の方がいいよ！」とみんな。"
+      ],
+      "english": [
+        "“Really? Then I'll draw a picture of you not blue, Teacher!”",
+        "In this picture, I'm not blue.",
+        "Everyone looks at the pictures. A blue me, and a me who isn't blue.",
+        "“The blue teacher is better!” says everyone."
+      ]
+    }
+  ]
+}

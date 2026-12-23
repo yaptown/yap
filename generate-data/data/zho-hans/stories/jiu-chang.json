@@ -1,0 +1,459 @@
+{
+  "language": "zho-hans",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "今晚谁来唱？",
+  "title_english": "Who's Singing Tonight?",
+  "genre": "workplace comedy",
+  "names": [
+    "程凤",
+    "宋"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "剧院"
+      ],
+      "english": "theater"
+    },
+    {
+      "forms": [
+        "唱戏",
+        "唱",
+        "戏",
+        "演"
+      ],
+      "english": "to sing opera (演: to play a role)"
+    },
+    {
+      "forms": [
+        "观众"
+      ],
+      "english": "audience"
+    },
+    {
+      "forms": [
+        "上台",
+        "台上"
+      ],
+      "english": "to go on stage"
+    },
+    {
+      "forms": [
+        "化了妆"
+      ],
+      "english": "did someone's makeup"
+    },
+    {
+      "forms": [
+        "打仗"
+      ],
+      "english": "to fight in a war"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "今天晚上，剧院里全是人，他们都是来听程凤唱戏的。戏马上就要开始了，可是程凤还没来。",
+        "我不唱戏，我在这里洗衣服。程凤上台之前，我帮她穿衣服。她在台上唱的时候，我就在后面听。我每天都听，所以她唱的我都会。",
+        "宋老板拿着手机跑过来。“程凤还在火车上，”他说，“一个小时后才能到！怎么办？”"
+      ],
+      "english": [
+        "Tonight the theater is full of people, and they've all come to hear Cheng Feng sing. The opera is about to start, but Cheng Feng isn't here yet.",
+        "I'm not a singer. I wash the costumes here. Before Cheng Feng goes on stage, I help her get dressed. While she sings on stage, I listen from the back. I listen every day, so I know everything she sings.",
+        "Mr. Song, who runs the theater, comes running with his cell phone in his hand. “Cheng Feng is still on the train,” he says. “She won't be here for another hour! What do we do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you can sing.",
+          "answers": [
+            "我可以唱。",
+            "我会唱，我来唱吧。",
+            "让我唱吧。"
+          ],
+          "to": "offer"
+        },
+        {
+          "english": "Tell him the audience can wait for her.",
+          "answers": [
+            "让观众等她吧。",
+            "观众可以等她。",
+            "让他们等她吧。"
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Ask him who else can sing it.",
+          "answers": [
+            "还有谁会唱？",
+            "其他人会唱吗？",
+            "别人会唱吗？"
+          ],
+          "to": "else"
+        }
+      ]
+    },
+    {
+      "id": "else",
+      "text": [
+        "“没有人会，”宋老板说，“程凤唱的，只有程凤会。”",
+        "然后他突然看着我。“不对，你也会！你洗衣服的时候总是在唱，我都听到了。你唱得很好！”"
+      ],
+      "english": [
+        "“Nobody,” says Mr. Song. “Only Cheng Feng knows Cheng Feng's part.”",
+        "Then he suddenly looks at me. “Wait, no, you know it too! You're always singing when you wash the clothes. I've heard you. You're good!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll sing.",
+          "answers": [
+            "好，我唱。",
+            "好吧，我来唱。",
+            "好，我来唱。"
+          ],
+          "to": "offer"
+        },
+        {
+          "english": "Tell him you're too scared to go on stage.",
+          "answers": [
+            "我不敢上台。",
+            "我害怕，我不敢上台。",
+            "我怕，我不敢唱。"
+          ],
+          "to": "afraid"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "“可是观众不会等程凤一个小时！”宋老板说，“他们会走，还会把钱要回去。这个月就没有钱给大家了。”",
+        "外面，观众已经在叫了：“程凤！程凤！”",
+        "程凤的衣服都在我手里。我每天都洗，每一件的故事我都知道。"
+      ],
+      "english": [
+        "“But the audience won't wait an hour for Cheng Feng!” says Mr. Song. “They'll leave, and they'll want their money back. Then there'll be no money to pay everybody this month.”",
+        "Outside, the audience is already calling, “Cheng Feng! Cheng Feng!”",
+        "I have Cheng Feng's costumes in my hands. I wash them every day, and I know the story of every one."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll sing, then.",
+          "answers": [
+            "那我来唱吧。",
+            "那我唱吧。",
+            "好吧，我唱。"
+          ],
+          "to": "offer"
+        },
+        {
+          "english": "Tell him you'll go and talk to the audience about the costumes.",
+          "answers": [
+            "我去给观众讲这些衣服。",
+            "我去跟观众讲衣服的事。",
+            "我去跟观众说她的衣服。"
+          ],
+          "to": "clothes"
+        }
+      ]
+    },
+    {
+      "id": "afraid",
+      "text": [
+        "“我也害怕！”宋老板说，“没有人唱，观众就会走，还会把钱要回去。这个月就没有钱给大家了。”",
+        "外面，观众已经在叫了：“程凤！程凤！”",
+        "我不敢在台上唱戏，可是说话我不怕。程凤的衣服都在我手里，每一件的故事我都知道。"
+      ],
+      "english": [
+        "“I'm scared, too!” says Mr. Song. “If nobody sings, the audience will leave, and they'll want their money back. Then there'll be no money to pay everybody this month.”",
+        "Outside, the audience is already calling, “Cheng Feng! Cheng Feng!”",
+        "I'm afraid to sing on stage, but I'm not afraid to talk. I have Cheng Feng's costumes in my hands, and I know the story of every one."
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll sing after all.",
+          "answers": [
+            "好吧，我唱。",
+            "好吧，我来唱。",
+            "那我唱吧。"
+          ],
+          "to": "offer"
+        },
+        {
+          "english": "Tell him you'll go and talk to the audience about the costumes.",
+          "answers": [
+            "我去给观众讲这些衣服。",
+            "我去跟观众讲衣服的事。",
+            "我去跟观众说她的衣服。"
+          ],
+          "to": "clothes"
+        }
+      ]
+    },
+    {
+      "id": "offer",
+      "text": [
+        "“太好了！我就知道你会唱！”宋老板说，“快穿上她的衣服！”",
+        "我穿上了程凤的衣服。这衣服我每天都洗，可是从来没穿过。一个朋友又给我化了妆，我看起来就跟台上的程凤一样了。",
+        "宋老板看着我，非常高兴。“谁都看不出来！我们就说你是程凤，好不好？”"
+      ],
+      "english": [
+        "“Great! I knew you could sing it!” says Mr. Song. “Quick, put on her costume!”",
+        "I put on Cheng Feng's costume. I wash it every day, but I've never worn it. Then a friend does my makeup, and I look just like Cheng Feng on stage.",
+        "Mr. Song looks at me and is delighted. “Nobody can tell! We'll just say you're Cheng Feng, OK?”"
+      ],
+      "choices": [
+        {
+          "english": "Agree not to tell the audience.",
+          "answers": [
+            "好，别告诉观众。",
+            "好，就说我是程凤。",
+            "好，我们不告诉他们。"
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell him no, the audience should know the truth.",
+          "answers": [
+            "不行，要告诉观众。",
+            "不好，我们应该告诉他们。",
+            "不，我要告诉观众我是谁。"
+          ],
+          "to": "honest"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "我走到台上。“程凤！程凤！”观众都很高兴。",
+        "这个戏讲的是一个女孩。为了父亲，她穿上男人的衣服，去打仗，没有人知道她是女孩。",
+        "我开始唱了。先是有点怕，后来就不怕了。没有人看出来我不是程凤。",
+        "休息的时候，我下来了，程凤正在后面等我。",
+        "“他们以为你是我，”她说，“我听了很久，你唱得真好。休息以后谁唱，你还是我？”"
+      ],
+      "english": [
+        "I walk out on stage. “Cheng Feng! Cheng Feng!” The audience is thrilled.",
+        "The opera is about a girl. For her father's sake she puts on men's clothes and goes to war, and nobody knows she's a girl.",
+        "I start to sing. At first I'm a little scared, and then I'm not anymore. Nobody notices that I'm not Cheng Feng.",
+        "At the break I come off, and there's Cheng Feng, waiting for me in the back.",
+        "“They think you're me,” she says. “I've been listening for a long time. You're really good. Who's singing after the break, you or me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her she should sing.",
+          "answers": [
+            "你唱吧。",
+            "你来唱吧。",
+            "你去唱吧。"
+          ],
+          "to": "half"
+        },
+        {
+          "english": "Tell her you want to sing it.",
+          "answers": [
+            "我想唱。",
+            "我来唱吧。",
+            "让我唱吧。"
+          ],
+          "to": "finish"
+        }
+      ]
+    },
+    {
+      "id": "half",
+      "text": [
+        "程凤马上穿上衣服，上台了。她唱得很好，我在后面听，跟每天一样。",
+        "戏结束后，程凤穿上了自己的衣服，跟我一起离开。走在我们前面的两个男人没有看见她。",
+        "“程凤今天唱得真好！”一个人说。",
+        "“开始的时候很好，”他的朋友说，“可是休息以后，我觉得没有那么好了。”",
+        "我看着程凤，不知道该说什么。她很生气，可是后来她笑了。",
+        "“明天我来帮你洗衣服，”她说，“你告诉我，今天你是怎么唱的。”"
+      ],
+      "english": [
+        "Cheng Feng quickly puts on the costume and goes on stage. She sings very well, and I listen from the back, just like every day.",
+        "After the opera ends, Cheng Feng puts on her own clothes and leaves with me. The two men walking in front of us don't see her.",
+        "“Cheng Feng was really good today!” says one.",
+        "“She was great at the start,” says his friend. “But after the break I didn't think she was as good.”",
+        "I look at Cheng Feng and don't know what to say. She's angry, but then she laughs.",
+        "“Tomorrow I'll come and help you wash the clothes,” she says, “and you can tell me how you sang today.”"
+      ]
+    },
+    {
+      "id": "finish",
+      "text": [
+        "“好，”程凤说，“那我在这里听。”",
+        "我又上台了，一直唱到最后。观众都不想走，叫了很久：“程凤！程凤！”",
+        "没有人叫我的名字，可是我很高兴。",
+        "程凤一直在后面听。“明天我唱，”她对我说，“可是下次我想休息的时候，就给你打电话。”",
+        "我坐车回家的时候，车上有两个女孩正在说今天的戏。",
+        "“你听过程凤唱戏吗？”一个女孩问我，“她今天唱得太好了！”",
+        "“谢谢。”我说。"
+      ],
+      "english": [
+        "“All right,” says Cheng Feng. “Then I'll listen from here.”",
+        "I go back on stage and sing right to the end. The audience don't want to leave, and they shout for a long time: “Cheng Feng! Cheng Feng!”",
+        "Nobody shouts my name, but I'm very happy.",
+        "Cheng Feng has been listening from the back the whole time. “I'm singing tomorrow,” she tells me. “But the next time I want a day off, I'll give you a call.”",
+        "On the bus home, two girls are talking about tonight's opera.",
+        "“Have you ever heard Cheng Feng sing?” one of them asks me. “She was amazing today!”",
+        "“Thank you,” I say."
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "我走到台上。“我不是程凤，”我说，“程凤还在火车上。我是给她洗衣服的，今天我来唱。”",
+        "“洗衣服的？”一个男人说。他很生气，走了。又有一些人也走了。",
+        "这个戏讲的是一个女孩。为了父亲，她穿上男人的衣服，去打仗。我开始唱，唱得还不错。",
+        "唱到她离开家的时候，我突然忘了后面是什么。所有的人都在看着我。"
+      ],
+      "english": [
+        "I walk out on stage. “I'm not Cheng Feng,” I say. “Cheng Feng is still on the train. I'm the one who washes her clothes, and today I'm singing.”",
+        "“The one who washes the clothes?” says a man. He's angry, and he leaves. Then some more people leave, too.",
+        "The opera is about a girl. For her father's sake she puts on men's clothes and goes to war. I start to sing, and it's going pretty well.",
+        "When I get to where she leaves home, I suddenly forget what comes next. Everyone is looking at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell the audience you forgot, and ask who knows it.",
+          "answers": [
+            "我忘了，谁会唱？",
+            "我忘了，谁能告诉我？",
+            "我忘了，你们知道吗？"
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Say sorry, and that you'll sing it one more time.",
+          "answers": [
+            "对不起，我再唱一次。",
+            "对不起，我再来一次。",
+            "对不起，让我再唱一次。"
+          ],
+          "to": "again"
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "text": [
+        "“我知道！”一位奶奶说，马上唱了出来。她唱得不好，可是她都记得。",
+        "“你们每天都唱这个戏，”她说，“我每天都来听！”",
+        "观众都笑了，我也笑了。我请那个奶奶到台上来，跟我一起唱。后来，会唱的人都跟着我们唱了。",
+        "程凤到的时候，全剧院的人都在唱。",
+        "“那我做什么？”她问宋老板。",
+        "“你坐下，”宋老板说，“跟大家一起唱吧。”"
+      ],
+      "english": [
+        "“I do!” says an old lady, and she sings it out right away. She doesn't sing well, but she remembers it all.",
+        "“You do this opera every day,” she says, “and every day I come to hear it!”",
+        "The audience laughs, and so do I. I invite the old lady up on stage to sing with me. After a while, everyone who knows it is singing along with us.",
+        "When Cheng Feng arrives, the whole theater is singing.",
+        "“So what do I do?” she asks Mr. Song.",
+        "“Have a seat,” says Mr. Song, “and sing along with everyone.”"
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "“没关系，再来！”一个女孩说。",
+        "我不看观众了。我告诉自己：我不在台上，我在后面洗衣服。我又唱了一次，这次我都记得。",
+        "刚才走了的人还在外面，想把钱要回去。他们听到了我的声音，就不要钱了，又进来坐下。",
+        "戏结束的时候，程凤已经到了。她走到台上，跟我站在一起。“你们应该知道她的名字。”她对观众说。然后她把我的名字告诉了大家。",
+        "现在，剧院外面写着两个名字：程凤的，和我的。",
+        "衣服还是我洗。"
+      ],
+      "english": [
+        "“That's OK, go again!” says a girl.",
+        "I stop looking at the audience. I tell myself that I'm not on stage, I'm in the back washing clothes. I sing it again, and this time I remember everything.",
+        "The people who left are still outside, trying to get their money back. When they hear my voice, they forget about the money and come back in and sit down.",
+        "By the time the opera ends, Cheng Feng has arrived. She walks out on stage and stands beside me. “You should know her name,” she tells the audience. And then she tells everyone my name.",
+        "Now there are two names written outside the theater: Cheng Feng's and mine.",
+        "I still wash the clothes."
+      ]
+    },
+    {
+      "id": "clothes",
+      "text": [
+        "我拿着衣服走到台上。“程凤一个小时后才能到，”我说，“我是给她洗衣服的。我先给你们讲讲她的衣服吧。”",
+        "有人笑了，可是没有人走。",
+        "“程凤刚刚开始唱戏的时候，穿的就是这一件。这衣服太大了，她在台上找不到自己的手！”",
+        "“演鬼的时候，程凤穿的是这一件。可是她很怕鬼，所以不敢看自己！”",
+        "观众都很喜欢听。“你也会唱吗？”一位奶奶问我。"
+      ],
+      "english": [
+        "I walk out on stage with the costumes. “Cheng Feng won't be here for another hour,” I say. “I'm the one who washes her clothes. Let me tell you about them in the meantime.”",
+        "Some people laugh, but nobody leaves.",
+        "“This is what Cheng Feng wore when she first started singing. It's much too big. She was on stage and couldn't find her own hands!”",
+        "“When Cheng Feng plays a ghost, this is what she wears. But she's very scared of ghosts, so she doesn't dare look at herself!”",
+        "The audience loves it. “Can you sing, too?” an old lady asks me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, and offer to sing something for them.",
+          "answers": [
+            "会，我给你们唱吧。",
+            "会，我唱给你们听。",
+            "我会，你们想听吗？"
+          ],
+          "to": "sing"
+        },
+        {
+          "english": "Tell her no, you'd rather go on talking about the costumes.",
+          "answers": [
+            "不会，我继续讲衣服吧。",
+            "我不会，我还是讲衣服吧。",
+            "我不会，我想继续讲衣服。"
+          ],
+          "to": "ghost"
+        }
+      ]
+    },
+    {
+      "id": "ghost",
+      "text": [
+        "我继续讲，每一件衣服都有故事。一个小时很快就过去了。",
+        "“请再讲讲鬼的那一件！”一个孩子说。",
+        "“好，”我说，“程凤很怕鬼……”",
+        "“谁说我怕鬼？”后面有人问。是程凤！她终于到了。",
+        "观众都笑了。然后程凤上台了，大家听得非常高兴。",
+        "现在，每次戏开始之前，宋老板都让我上台讲衣服。很多人就是为了听这个才来的。",
+        "“你讲什么都可以，”程凤对我说，“可是别再讲鬼了！”"
+      ],
+      "english": [
+        "I go on talking, and every costume has a story. The hour goes by fast.",
+        "“Tell us about the ghost one again, please!” says a child.",
+        "“All right,” I say. “Cheng Feng is very scared of ghosts...”",
+        "“Who says I'm scared of ghosts?” someone asks from the back. It's Cheng Feng! She's here at last.",
+        "The whole audience laughs. Then Cheng Feng goes on stage, and everyone has a wonderful time listening.",
+        "Now, every time before the opera starts, Mr. Song has me go on stage and talk about the costumes. Many people come just for that.",
+        "“You can talk about anything you like,” Cheng Feng tells me. “Just no more ghosts!”"
+      ]
+    },
+    {
+      "id": "sing",
+      "text": [
+        "我有点怕，可是大家都在等我唱，我就唱了。我唱的就是今天的戏：一个女孩为了父亲去打仗。",
+        "“再来一个！”大家说。我就又唱了一个。",
+        "我唱着唱着，看见程凤到了。她没有上台，她坐在那个奶奶的后面，听我唱。",
+        "“程凤来了，”我告诉观众，“现在请她来唱吧！”",
+        "“我去看我妈，坐了一天的火车，太累了，”程凤说，“今天你唱，我听，好不好？”",
+        "“好！”观众都说。",
+        "“她唱得好不好？”奶奶问她。",
+        "“很好，”程凤说，“可是她应该穿我的衣服。”"
+      ],
+      "english": [
+        "I'm a little scared, but everyone is waiting for me to sing, so I do. I sing from tonight's opera: a girl goes to war for her father's sake.",
+        "“One more!” they say. So I sing another one.",
+        "While I'm singing, I see that Cheng Feng has arrived. She doesn't come up on stage. She sits down behind the old lady and listens to me.",
+        "“Cheng Feng is here,” I tell the audience. “Now let's have her sing!”",
+        "“I went to see my mom and I've been on trains all day. I'm exhausted,” says Cheng Feng. “Today you sing and I'll listen, OK?”",
+        "“OK!” says the whole audience.",
+        "“Is she good?” the old lady asks her.",
+        "“Very good,” says Cheng Feng. “But she should be wearing my costume.”"
+      ]
+    }
+  ]
+}

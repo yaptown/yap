@@ -1,0 +1,290 @@
+{
+  "language": "fra",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "Où sont les clés ?",
+  "title_english": "Where Are the Keys?",
+  "genre": "everyday",
+  "names": [
+    "Claire",
+    "Paul"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "clés"
+      ],
+      "english": "keys"
+    },
+    {
+      "forms": [
+        "partir",
+        "parti",
+        "partis"
+      ],
+      "english": "to leave"
+    },
+    {
+      "forms": [
+        "sac"
+      ],
+      "english": "bag"
+    },
+    {
+      "forms": [
+        "manteau"
+      ],
+      "english": "coat"
+    },
+    {
+      "forms": [
+        "avait"
+      ],
+      "english": "was (il y avait: there was)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Je suis Claire. Je suis avec Paul. Je dois partir maintenant.",
+        "— Paul, je n'ai pas les clés !",
+        "— Tu as besoin de moi, Claire ?"
+      ],
+      "english": [
+        "I'm Claire. I'm with Paul. I have to leave now.",
+        "“Paul, I don't have the keys!”",
+        "“Do you need me, Claire?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, and ask where the keys are.",
+          "answers": [
+            "Oui. Où sont les clés ?",
+            "Oui, tu sais où sont les clés ?"
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Tell him no, you don't need him.",
+          "answers": [
+            "Non, je n'ai pas besoin de toi.",
+            "Non, j'ai pas besoin de toi."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "text": [
+        "— Je sais ! Les clés sont dans ton sac !",
+        "Dans mon sac, il y a un peu de tout, mais il n'y a pas les clés.",
+        "— Non, Paul, les clés ne sont pas dans mon sac.",
+        "Paul a son manteau avec lui. Il y a quelque chose dans son manteau."
+      ],
+      "english": [
+        "“I know! The keys are in your bag!”",
+        "In my bag there's a bit of everything, but the keys aren't there.",
+        "“No, Paul, the keys aren't in my bag.”",
+        "Paul has his coat with him. There's something in his coat."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the keys are in his coat.",
+          "answers": [
+            "Les clés sont dans ton manteau !",
+            "Paul, les clés sont dans ton manteau."
+          ],
+          "to": "coat"
+        },
+        {
+          "english": "Tell him that you have to leave now.",
+          "answers": [
+            "Je dois partir maintenant.",
+            "Je dois partir."
+          ],
+          "to": "now"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "Dans mon sac, il y a un peu de tout, mais il n'y a pas les clés.",
+        "— Claire, je vais partir, moi !",
+        "Paul a son manteau avec lui. Il y a quelque chose dans son manteau."
+      ],
+      "english": [
+        "In my bag there's a bit of everything, but the keys aren't there.",
+        "“Claire, I'm going to leave!”",
+        "Paul has his coat with him. There's something in his coat."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the keys are in his coat.",
+          "answers": [
+            "Les clés sont dans ton manteau !",
+            "Paul, les clés sont dans ton manteau."
+          ],
+          "to": "coat"
+        },
+        {
+          "english": "Tell him that you're going to leave with him.",
+          "answers": [
+            "Je vais partir avec toi.",
+            "On va partir, toi et moi."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell him yes, if he wants.",
+          "answers": [
+            "Oui, si tu veux.",
+            "Si tu veux."
+          ],
+          "to": "door"
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "text": [
+        "— Et toi, Claire ? Tu as les clés, maintenant ?"
+      ],
+      "english": [
+        "“What about you, Claire? Do you have the keys now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you don't know where the keys are.",
+          "answers": [
+            "Non, je sais pas où sont les clés.",
+            "Je sais pas où sont les clés."
+          ],
+          "to": "stuck"
+        },
+        {
+          "english": "Tell him that the keys are in his coat.",
+          "answers": [
+            "Les clés sont dans ton manteau !",
+            "Paul, les clés sont dans ton manteau."
+          ],
+          "to": "coat"
+        }
+      ]
+    },
+    {
+      "id": "now",
+      "text": [
+        "— Maintenant ? Et les clés ?",
+        "— Je n'ai pas les clés, mais je dois vraiment partir !",
+        "— Moi aussi, je dois partir."
+      ],
+      "english": [
+        "“Now? And the keys?”",
+        "“I don't have the keys, but I really have to leave!”",
+        "“I have to leave too.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the keys are in his coat.",
+          "answers": [
+            "Les clés sont dans ton manteau !",
+            "Paul, les clés sont dans ton manteau."
+          ],
+          "to": "coat"
+        },
+        {
+          "english": "Tell him that you're going to leave with him.",
+          "answers": [
+            "Je vais partir avec toi.",
+            "On va partir, toi et moi."
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "coat",
+      "text": [
+        "— Les clés ? Dans mon manteau ? Mais non… Si ! J'ai les clés !"
+      ],
+      "english": [
+        "“The keys? In my coat? Of course not… Yes, they are! I have the keys!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want the keys.",
+          "answers": [
+            "Je veux les clés !",
+            "Paul, je veux les clés."
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Ask him if he wants to leave with you.",
+          "answers": [
+            "Tu veux partir avec moi ?",
+            "Est-ce que tu veux partir avec moi ?"
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "Maintenant, j'ai les clés dans mon sac.",
+        "— Et ton manteau, Claire ? Tu as tout ?",
+        "— Oui, Paul, j'ai tout. Je peux partir !"
+      ],
+      "english": [
+        "Now I have the keys in my bag.",
+        "“And your coat, Claire? Do you have everything?”",
+        "“Yes, Paul, I have everything. I can leave!”"
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "— Avec toi ? Oui, je veux bien !",
+        "Paul a les clés, et moi, j'ai mon sac. Maintenant, on va partir."
+      ],
+      "english": [
+        "“With you? Yes, I'd like that!”",
+        "Paul has the keys, and I have my bag. Now we're going to leave."
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "On est partis, Paul et moi. Mais on n'a pas les clés !",
+        "— Claire ! Dans mon manteau, il y a… les clés !",
+        "— Dans ton manteau ? Paul !",
+        "Maintenant, on a les clés."
+      ],
+      "english": [
+        "We've left, Paul and I. But we don't have the keys!",
+        "“Claire! In my coat, there are… the keys!”",
+        "“In your coat? Paul!”",
+        "Now we have the keys."
+      ]
+    },
+    {
+      "id": "stuck",
+      "text": [
+        "— Moi non plus, Claire !",
+        "Maintenant, Paul est parti. Il n'y a que moi ici.",
+        "Mais dans son manteau, il y avait quelque chose… Je sais ! Les clés !",
+        "Je dois partir, mais c'est Paul qui a les clés."
+      ],
+      "english": [
+        "“Neither do I, Claire!”",
+        "Now Paul has left. There's only me here.",
+        "But in his coat, there was something… I know! The keys!",
+        "I have to leave, but Paul is the one who has the keys."
+      ]
+    }
+  ]
+}

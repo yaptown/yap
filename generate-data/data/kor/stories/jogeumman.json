@@ -1,0 +1,326 @@
+{
+  "language": "kor",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "조금만",
+  "title_english": "Just a Little",
+  "genre": "comedy",
+  "names": [
+    "은주"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "조금",
+        "조금만"
+      ],
+      "english": "a little (조금만: just a little)"
+    },
+    {
+      "forms": [
+        "머리"
+      ],
+      "english": "hair"
+    },
+    {
+      "forms": [
+        "짧아",
+        "짧은"
+      ],
+      "english": "short"
+    },
+    {
+      "forms": [
+        "파마"
+      ],
+      "english": "perm"
+    },
+    {
+      "forms": [
+        "보세요"
+      ],
+      "english": "look (polite)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "난 머리를 꼭 은주 씨한테 해요. 지금도 은주 씨가 내 머리를 보고 있어요.",
+        "“은주 씨, 오늘도 조금만요.”",
+        "“또 조금만요? 왜요? 짧은 머리도 괜찮아요. 파마도 괜찮아요!”"
+      ],
+      "english": [
+        "I always get my hair done by Eunju. She’s looking at my hair right now.",
+        "“Just a little again today, Eunju.”",
+        "“Just a little again? Why? Short hair is nice too. A perm is nice too!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her again: really just a little.",
+          "answers": [
+            "정말 조금만요.",
+            "진짜 조금만요.",
+            "아니요, 조금만요."
+          ],
+          "to": "little"
+        },
+        {
+          "english": "Tell her that short hair is fine.",
+          "answers": [
+            "짧은 머리도 괜찮아요.",
+            "네, 짧은 머리 괜찮아요."
+          ],
+          "to": "short"
+        },
+        {
+          "english": "Tell her that a perm is fine.",
+          "answers": [
+            "파마도 괜찮아요.",
+            "네, 파마 괜찮아요."
+          ],
+          "to": "perm"
+        }
+      ]
+    },
+    {
+      "id": "little",
+      "text": [
+        "“네, 네. 그럼 조금만… 여기 조금, 저기 조금… 자, 보세요!”",
+        "이제 머리가 조금 더 짧아요. 정말 괜찮아요!",
+        "하지만 은주 씨는 계속 내 머리를 보고 있어요. “여기 조금만 더 해요, 네?”"
+      ],
+      "english": [
+        "“OK, OK. Just a little, then… A little here, a little there… There, look!”",
+        "My hair is a little shorter now. It looks really good!",
+        "But Eunju keeps looking at my hair. “Let’s do just a little more here, OK?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, just a little more.",
+          "answers": [
+            "네, 조금만 더요.",
+            "그럼 조금만 더 해요.",
+            "네, 조금만 더 해요."
+          ],
+          "to": "more"
+        },
+        {
+          "english": "Tell her no, that’s enough now.",
+          "answers": [
+            "아니요, 이제 괜찮아요.",
+            "아니요, 더는 안 돼요."
+          ],
+          "to": "same"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "“네! 조금만 더… 조금만 더… 조금만 더…”",
+        "어? 이건 조금이 아니야! 이제 내 머리는 아주 짧아요.",
+        "“자, 보세요! 괜찮아요?”"
+      ],
+      "english": [
+        "“OK! Just a little more… Just a little more… Just a little more…”",
+        "Huh? This isn’t a little! Now my hair is very short.",
+        "“There, look! Is it OK?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it’s really nice.",
+          "answers": [
+            "정말 괜찮아요.",
+            "이 머리 정말 괜찮아요.",
+            "진짜 괜찮아요."
+          ],
+          "to": "friend"
+        },
+        {
+          "english": "Tell her that it’s too short.",
+          "answers": [
+            "너무 짧아요.",
+            "머리가 너무 짧아요."
+          ],
+          "to": "offer"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "text": [
+        "“네! 그럼 짧은 머리로 가요! 자, 여기도, 저기도, 거기도…”",
+        "이제 내 머리는 아주, 아주 짧아요.",
+        "“자, 보세요! 괜찮아요?”"
+      ],
+      "english": [
+        "“Yes! Let’s go for short hair, then! OK, here, and there, and over there too…”",
+        "Now my hair is very, very short.",
+        "“There, look! Is it OK?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it’s really nice.",
+          "answers": [
+            "정말 괜찮아요.",
+            "이 머리 정말 괜찮아요.",
+            "진짜 괜찮아요."
+          ],
+          "to": "friend"
+        },
+        {
+          "english": "Tell her that it’s too short.",
+          "answers": [
+            "너무 짧아요.",
+            "머리가 너무 짧아요."
+          ],
+          "to": "offer"
+        }
+      ]
+    },
+    {
+      "id": "offer",
+      "text": [
+        "“아… 네. 좀 짧아요. 하지만 괜찮아요! 그럼 이제 파마해요!”",
+        "“파마요?”",
+        "“네! 짧은 머리에는 파마예요!”"
+      ],
+      "english": [
+        "“Ah… Yes. It is a bit short. But it’s OK! So now let’s do a perm!”",
+        "“A perm?”",
+        "“Yes! For short hair, a perm is the thing!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you’ll have a perm.",
+          "answers": [
+            "네, 파마해요.",
+            "네, 파마도 해요.",
+            "그럼 파마해요."
+          ],
+          "to": "perm"
+        },
+        {
+          "english": "Tell her no, no perm.",
+          "answers": [
+            "아니요, 파마는 안 돼요.",
+            "파마는 안 돼요."
+          ],
+          "to": "dad"
+        }
+      ]
+    },
+    {
+      "id": "perm",
+      "text": [
+        "“네! 그럼 이제 파마예요!”",
+        "이제 내 머리는 파마 머리예요. 하지만 이 머리는… 어? 우리 엄마 머리야! 우리 엄마도 이런 파마 머리예요.",
+        "“자, 보세요! 괜찮아요?”"
+      ],
+      "english": [
+        "“Yes! Perm time, then!”",
+        "Now my hair is permed. But this hair… Huh? It’s my mom’s hair! My mom has a perm like this too.",
+        "“There, look! Is it OK?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it’s really nice.",
+          "answers": [
+            "정말 괜찮아요.",
+            "이 머리 정말 괜찮아요.",
+            "진짜 괜찮아요."
+          ],
+          "to": "mom"
+        },
+        {
+          "english": "Tell her that this is your mom’s hair.",
+          "answers": [
+            "이건 우리 엄마 머리예요.",
+            "이거 우리 엄마 머리예요."
+          ],
+          "to": "all"
+        }
+      ]
+    },
+    {
+      "id": "same",
+      "text": [
+        "집에 엄마가 있어요. “너 오늘은 은주 씨한테 안 가?”",
+        "“엄마, 이거 봐. 이제 머리가 조금 더 짧아.”",
+        "“어디?”",
+        "“여기. 그리고 여기.”",
+        "“아… 정말 조금이야!”",
+        "네, 정말 조금이에요. 그래서 난 괜찮아요!"
+      ],
+      "english": [
+        "Mom is at home. “Aren’t you going to Eunju today?”",
+        "“Mom, look at this. My hair is a little shorter now.”",
+        "“Where?”",
+        "“Here. And here.”",
+        "“Oh… It really is just a little!”",
+        "Yes, it really is just a little. That’s why I’m fine with it!"
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "이제 내 친구가 내 머리를 보고 있어요.",
+        "“야, 너 머리가 정말 짧아! 하지만 진짜 괜찮아! 너 누구한테 해?”",
+        "“은주 씨.”",
+        "“그럼 우리 은주 씨한테 같이 가자! 나도 이 머리!”"
+      ],
+      "english": [
+        "Now my friend is looking at my hair.",
+        "“Hey, your hair is really short! But it looks really good! Who do you go to?”",
+        "“Eunju.”",
+        "“Then let’s go to Eunju together! This hair for me too!”"
+      ]
+    },
+    {
+      "id": "dad",
+      "text": [
+        "이제 난 집에 있어요. 엄마가 내 머리를 보고 있어요.",
+        "“너 머리가 왜 이렇게 짧아? 이건 아빠 머리야!”",
+        "네, 아빠 머리도 이렇게 짧아요.",
+        "“엄마, 난 이제 은주 씨한테 안 가!”"
+      ],
+      "english": [
+        "Now I’m home. Mom is looking at my hair.",
+        "“Why is your hair so short? This is Dad’s hair!”",
+        "Yes, Dad’s hair is this short too.",
+        "“Mom, I’m not going to Eunju anymore!”"
+      ]
+    },
+    {
+      "id": "mom",
+      "text": [
+        "이제 난 집에 있어요. 엄마가 내 머리를 보고 있어요.",
+        "“어? 너도 이제 파마 머리야?”",
+        "“응, 엄마처럼!”",
+        "“이 머리 정말 괜찮아!”",
+        "이제 엄마도 파마 머리, 나도 파마 머리예요."
+      ],
+      "english": [
+        "Now I’m home. Mom is looking at my hair.",
+        "“Huh? You have a perm now too?”",
+        "“Yes, like you, Mom!”",
+        "“This hair looks really good!”",
+        "Now Mom has a perm, and I have a perm too."
+      ]
+    },
+    {
+      "id": "all",
+      "text": [
+        "“네! 엄마 머리도 제가 해요. 여긴 다들 파마예요. 저기 보세요!”",
+        "저 사람도 파마, 저 사람도 파마, 은주 씨도 파마예요. 그리고 이제 나도 파마예요.",
+        "여긴 다들 우리 엄마 머리야!"
+      ],
+      "english": [
+        "“Yes! I do your mom’s hair too. Everyone here has a perm. Look over there!”",
+        "That person has a perm, that other person has a perm, and Eunju has a perm too. And now I have one too.",
+        "Everyone here has my mom’s hair!"
+      ]
+    }
+  ]
+}

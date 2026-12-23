@@ -1,0 +1,527 @@
+{
+  "language": "ita",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "La pasta di mia madre",
+  "title_english": "My Mother's Pasta",
+  "genre": "workplace comedy",
+  "names": [
+    "Ugo",
+    "Falchi"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "cuoco"
+      ],
+      "english": "cook"
+    },
+    {
+      "forms": [
+        "pasta"
+      ],
+      "english": "pasta"
+    },
+    {
+      "forms": [
+        "faccio i piatti",
+        "piatti"
+      ],
+      "english": "I do the dishes"
+    },
+    {
+      "forms": [
+        "cucina"
+      ],
+      "english": "kitchen"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ho un lavoro da Ugo, un posto piccolo dove si mangia bene. Lì c'è un cuoco, e io faccio i piatti.",
+        "Stasera però il cuoco ha un problema con Ugo.",
+        "«Ugo, dove sono i miei soldi?»",
+        "«Domani» dice Ugo.",
+        "«Sempre domani!» E il cuoco va via.",
+        "Proprio adesso arriva un signore. Ugo lo guarda dalla cucina.",
+        "«Oh, no! È Falchi! Lui va a mangiare in un posto, e poi dice a tutti com'è. Se dice che da me si mangia male, qui non viene più nessuno. E io non ho un cuoco!»"
+      ],
+      "english": [
+        "I have a job at Ugo's, a small place where the food is good. There's a cook there, and I do the dishes.",
+        "But tonight the cook has a problem with Ugo.",
+        "“Ugo, where's my money?”",
+        "“Tomorrow,” says Ugo.",
+        "“It's always tomorrow!” And the cook leaves.",
+        "Right at this moment a gentleman arrives. Ugo looks at him from the kitchen.",
+        "“Oh, no! It's Falchi! He goes to eat at a place, and then he tells everyone what it's like. If he says the food is bad at my place, nobody will come here any more. And I don't have a cook!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you can make your mother's pasta.",
+          "answers": [
+            "Posso fare la pasta di mia madre.",
+            "Io posso fare la pasta di mia madre."
+          ],
+          "to": "pasta"
+        },
+        {
+          "english": "Tell him that he has to talk to the cook.",
+          "answers": [
+            "Devi parlare con il cuoco."
+          ],
+          "to": "cuoco"
+        }
+      ]
+    },
+    {
+      "id": "cuoco",
+      "text": [
+        "Ugo va fuori a parlare con il cuoco. Un minuto dopo è di nuovo in cucina con me.",
+        "«Vuole i soldi subito, o non viene più. Ma sono tutti i soldi che ho!»",
+        "Falchi guarda la porta della cucina. Vuole mangiare."
+      ],
+      "english": [
+        "Ugo goes outside to talk to the cook. A minute later he's back in the kitchen with me.",
+        "“He wants the money right now, or he won't come any more. But it's all the money I have!”",
+        "Falchi is looking at the kitchen door. He wants to eat."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the money is the cook's.",
+          "answers": [
+            "Sono i soldi del cuoco.",
+            "I soldi sono del cuoco."
+          ],
+          "to": "torna"
+        },
+        {
+          "english": "Tell him that you can make your mother's pasta.",
+          "answers": [
+            "Posso fare la pasta di mia madre.",
+            "Io posso fare la pasta di mia madre."
+          ],
+          "to": "pasta"
+        }
+      ]
+    },
+    {
+      "id": "torna",
+      "text": [
+        "«È vero» dice Ugo, e porta i soldi al cuoco.",
+        "Così il cuoco è di nuovo in cucina, e Falchi mangia tutto.",
+        "«E tu? Ugo ti ha dato i soldi?» mi dice il cuoco più tardi.",
+        "«No. Domani».",
+        "«Sempre domani! Io non voglio più lavorare così. Un mio amico ha un posto in città, e lui i soldi li ha sempre. Io vado a lavorare da lui. Vuoi venire con me?»"
+      ],
+      "english": [
+        "“That's true,” says Ugo, and he takes the money to the cook.",
+        "So the cook is back in the kitchen, and Falchi eats everything.",
+        "“And you? Has Ugo given you your money?” the cook says to me later.",
+        "“No. Tomorrow.”",
+        "“It's always tomorrow! I don't want to work like this any more. A friend of mine has a place in town, and he always has the money. I'm going to work for him. Do you want to come with me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you want to go with him.",
+          "answers": [
+            "Sì, voglio venire con te.",
+            "Voglio venire con te."
+          ],
+          "to": "fine_via"
+        },
+        {
+          "english": "Tell him no, you want to work for Ugo.",
+          "answers": [
+            "No, voglio lavorare da Ugo.",
+            "Voglio lavorare da Ugo."
+          ],
+          "to": "fine_resta"
+        }
+      ]
+    },
+    {
+      "id": "pasta",
+      "text": [
+        "«Tu?» dice Ugo. «E la pasta di tua madre è buona?»",
+        "«È la più buona del mondo».",
+        "«Allora forza! Io vado da Falchi».",
+        "Così adesso sono in cucina da solo. Amo quella pasta da quando ero piccolo. Ma la fa sempre mia madre, non io."
+      ],
+      "english": [
+        "“You?” says Ugo. “And is your mother's pasta good?”",
+        "“It's the best in the world.”",
+        "“Come on then! I'll go to Falchi.”",
+        "So now I'm in the kitchen on my own. I've loved that pasta since I was little. But my mother always makes it, not me."
+      ],
+      "choices": [
+        {
+          "english": "Decide to talk to your mother first.",
+          "answers": [
+            "Prima devo parlare con mia madre.",
+            "Devo parlare con mia madre.",
+            "Voglio parlare con mia madre."
+          ],
+          "to": "mamma"
+        },
+        {
+          "english": "Decide to do it on your own.",
+          "answers": [
+            "Posso farlo da solo.",
+            "Voglio farlo da solo."
+          ],
+          "to": "solo"
+        }
+      ]
+    },
+    {
+      "id": "solo",
+      "text": [
+        "Faccio tutto come mia madre. O almeno, così mi sembra.",
+        "Ma alla fine c'è qualcosa che non va. Non è come la pasta di mia madre.",
+        "Ugo viene in cucina. «È pronto? Falchi vuole mangiare!»"
+      ],
+      "english": [
+        "I do everything the way my mother does. Or at least I think so.",
+        "But in the end there's something wrong. It isn't like my mother's pasta.",
+        "Ugo comes into the kitchen. “Is it ready? Falchi wants to eat!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, it's ready.",
+          "answers": [
+            "Sì, è pronto.",
+            "È pronto."
+          ],
+          "to": "poco"
+        },
+        {
+          "english": "Tell him no, first you have to talk to your mother.",
+          "answers": [
+            "No, prima devo parlare con mia madre.",
+            "No, devo parlare con mia madre."
+          ],
+          "to": "mamma"
+        }
+      ]
+    },
+    {
+      "id": "mamma",
+      "text": [
+        "Mia madre è a casa. Così vado a prendere il telefono.",
+        "«Mamma, come si fa la tua pasta?»",
+        "«Perché? Da Ugo non si mangia?»",
+        "«Non è per me. Il cuoco è andato via, e qui c'è un uomo molto importante».",
+        "«Un uomo importante? Allora faccio io la pasta! Tra un minuto sono lì»."
+      ],
+      "english": [
+        "My mother is at home. So I go and get the phone.",
+        "“Mum, how do you make your pasta?”",
+        "“Why? Don't they feed you at Ugo's?”",
+        "“It isn't for me. The cook has gone, and there's a very important man here.”",
+        "“An important man? Then I'll make the pasta! I'll be there in a minute.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, she can come.",
+          "answers": [
+            "Sì, puoi venire.",
+            "Va bene, puoi venire.",
+            "Sì, vieni!"
+          ],
+          "to": "arriva"
+        },
+        {
+          "english": "Tell her no, you want to do it.",
+          "answers": [
+            "No, la voglio fare io.",
+            "Voglio fare io la pasta.",
+            "No, voglio farlo io."
+          ],
+          "to": "telefono"
+        }
+      ]
+    },
+    {
+      "id": "telefono",
+      "text": [
+        "«Tu? E va bene, ti dico io come si fa. Ma ci vuole un'ora».",
+        "«Un'ora? È troppo!»",
+        "«Vuoi la mia pasta o no?»",
+        "Così per un'ora faccio tutto quello che dice mia madre. Ugo resta con Falchi, e Falchi guarda sempre la porta della cucina.",
+        "Ma alla fine è proprio la pasta di mia madre. Falchi la mangia tutta. Poi viene in cucina.",
+        "«È la pasta più buona del mondo! È lei il cuoco?»"
+      ],
+      "english": [
+        "“You? All right then, I'll tell you how it's done. But it takes an hour.”",
+        "“An hour? That's too much!”",
+        "“Do you want my pasta or not?”",
+        "So for an hour I do everything my mother says. Ugo stays with Falchi, and Falchi keeps looking at the kitchen door.",
+        "But in the end it really is my mother's pasta. Falchi eats it all. Then he comes into the kitchen.",
+        "“It's the best pasta in the world! Are you the cook?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you're the cook.",
+          "answers": [
+            "Sì, sono il cuoco.",
+            "Sì, sono io il cuoco.",
+            "Sì, il cuoco sono io."
+          ],
+          "to": "fine_bugia"
+        },
+        {
+          "english": "Tell him the truth: you do the dishes.",
+          "answers": [
+            "No, io faccio i piatti.",
+            "La verità è che io faccio i piatti."
+          ],
+          "to": "fine_io"
+        }
+      ]
+    },
+    {
+      "id": "poco",
+      "text": [
+        "Falchi mangia, ma non mangia tutto. Poi viene in cucina.",
+        "«Questa pasta non è niente di speciale. Chi è stato?»",
+        "Ugo mi guarda. Ha paura."
+      ],
+      "english": [
+        "Falchi eats, but he doesn't eat everything. Then he comes into the kitchen.",
+        "“This pasta is nothing special. Who did this?”",
+        "Ugo looks at me. He's afraid."
+      ],
+      "choices": [
+        {
+          "english": "Tell him it was the cook.",
+          "answers": [
+            "È stato il cuoco.",
+            "Il cuoco."
+          ],
+          "to": "fine_colpa"
+        },
+        {
+          "english": "Tell him you made it.",
+          "answers": [
+            "Ho fatto io la pasta.",
+            "Ho fatto tutto io."
+          ],
+          "to": "lunedi"
+        }
+      ]
+    },
+    {
+      "id": "arriva",
+      "text": [
+        "Un minuto dopo mia madre è in cucina.",
+        "«Tu fai i piatti» mi dice. «E lei, Ugo, mi dia dell'acqua. Forza!»",
+        "«Subito, signora» dice Ugo.",
+        "Falchi deve aspettare un'ora. Ma poi mangia tutta la pasta, e viene in cucina.",
+        "«Signora, è la pasta più buona del mondo! Lo devo dire a tutti!»",
+        "Quando Falchi va via, Ugo è molto felice.",
+        "«Signora, io ho bisogno di un cuoco» dice. «Vuole lavorare qui?»",
+        "Mia madre mi guarda. «E tu? Che dici?»"
+      ],
+      "english": [
+        "A minute later my mother is in the kitchen.",
+        "“You do the dishes,” she tells me. “And you, Ugo, give me some water. Come on!”",
+        "“Right away, ma'am,” says Ugo.",
+        "Falchi has to wait an hour. But then he eats all the pasta, and comes into the kitchen.",
+        "“Ma'am, it's the best pasta in the world! I have to tell everyone!”",
+        "When Falchi leaves, Ugo is very happy.",
+        "“Ma'am, I need a cook,” he says. “Do you want to work here?”",
+        "My mother looks at me. “And you? What do you say?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's fine with you.",
+          "answers": [
+            "Per me va bene.",
+            "A me va bene."
+          ],
+          "to": "fine_mamma"
+        },
+        {
+          "english": "Tell her that you want to be the cook.",
+          "answers": [
+            "Voglio fare io il cuoco.",
+            "Voglio essere io il cuoco.",
+            "Il cuoco voglio farlo io."
+          ],
+          "to": "fine_imparo"
+        }
+      ]
+    },
+    {
+      "id": "lunedi",
+      "text": [
+        "«Lei è il cuoco?» dice Falchi.",
+        "«No, io faccio i piatti. Il cuoco è andato via stasera. Volevo fare la pasta di mia madre, ma non è facile».",
+        "«Almeno lei dice la verità. Va bene, non lo dico a nessuno. Ma lunedì sono di nuovo qui, e voglio la pasta di sua madre».",
+        "Così lunedì in cucina c'è mia madre. E Falchi mangia tutto.",
+        "«È la pasta più buona del mondo! Adesso sì che lo dico a tutti!»",
+        "«Signora, io ho bisogno di un cuoco» dice Ugo a mia madre. «Vuole lavorare qui?»",
+        "Mia madre mi guarda. «E tu? Che dici?»"
+      ],
+      "english": [
+        "“Are you the cook?” says Falchi.",
+        "“No, I do the dishes. The cook left tonight. I wanted to make my mother's pasta, but it isn't easy.”",
+        "“At least you tell the truth. All right, I won't tell anybody. But on Monday I'll be here again, and I want your mother's pasta.”",
+        "So on Monday my mother is in the kitchen. And Falchi eats everything.",
+        "“It's the best pasta in the world! Now I'll tell everyone!”",
+        "“Ma'am, I need a cook,” Ugo says to my mother. “Do you want to work here?”",
+        "My mother looks at me. “And you? What do you say?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's fine with you.",
+          "answers": [
+            "Per me va bene.",
+            "A me va bene."
+          ],
+          "to": "fine_mamma"
+        },
+        {
+          "english": "Tell her that you want to be the cook.",
+          "answers": [
+            "Voglio fare io il cuoco.",
+            "Voglio essere io il cuoco.",
+            "Il cuoco voglio farlo io."
+          ],
+          "to": "fine_imparo"
+        }
+      ]
+    },
+    {
+      "id": "fine_via",
+      "text": [
+        "Così adesso siamo tutti e due in città. Io faccio ancora i piatti, ma i miei soldi ci sono ogni lunedì.",
+        "Un giorno arriva Ugo.",
+        "«Ragazzi, dovete tornare da me! Falchi ha detto a tutti che da me si mangia bene, e io non ho un cuoco! Adesso i soldi per voi ci sono!»",
+        "«E quando li possiamo avere?» dice il cuoco.",
+        "«Domani» dice Ugo.",
+        "Così siamo ancora in città."
+      ],
+      "english": [
+        "So now we're both in town. I still do the dishes, but my money is there every Monday.",
+        "One day Ugo arrives.",
+        "“Guys, you have to come back to me! Falchi told everyone that the food is good at my place, and I don't have a cook! Now there's money for you!”",
+        "“And when can we have it?” says the cook.",
+        "“Tomorrow,” says Ugo.",
+        "So we're still in town."
+      ]
+    },
+    {
+      "id": "fine_resta",
+      "text": [
+        "Così il cuoco va via senza di me.",
+        "Falchi dice a tutti che da Ugo si mangia bene, e il giorno dopo c'è un sacco di gente. Ma non c'è il cuoco!",
+        "«E adesso?» dice Ugo.",
+        "«Mia madre fa la pasta più buona del mondo. Ma vuole i soldi subito».",
+        "«Va bene, va bene!» dice Ugo.",
+        "Così adesso in cucina c'è mia madre, e la sua pasta piace a tutti. E i soldi ci sono ogni lunedì, anche per me."
+      ],
+      "english": [
+        "So the cook leaves without me.",
+        "Falchi tells everyone that the food is good at Ugo's, and the next day there are loads of people. But there's no cook!",
+        "“What now?” says Ugo.",
+        "“My mother makes the best pasta in the world. But she wants the money right away.”",
+        "“All right, all right!” says Ugo.",
+        "So now my mother is in the kitchen, and everyone likes her pasta. And the money is there every Monday, for me too."
+      ]
+    },
+    {
+      "id": "fine_bugia",
+      "text": [
+        "«Perfetto!» dice Falchi. «Domani sono di nuovo qui con cinque amici. Ma la pasta no. Voglio mangiare qualcosa di nuovo!»",
+        "Io so fare solo la pasta! Così devo parlare di nuovo con mia madre.",
+        "«Mamma, domani devi venire qui. Ho detto che sono il cuoco».",
+        "Il giorno dopo mia madre è in cucina, e fa tutto lei. Falchi è molto felice.",
+        "«Lei è davvero un bravo cuoco» mi dice. «Ci vediamo lunedì!»",
+        "Adesso Falchi viene ogni lunedì. E ogni lunedì deve venire anche mia madre."
+      ],
+      "english": [
+        "“Perfect!” says Falchi. “Tomorrow I'll be here again with five friends. But not the pasta. I want to eat something new!”",
+        "I only know how to make the pasta! So I have to talk to my mother again.",
+        "“Mum, you have to come here tomorrow. I said that I'm the cook.”",
+        "The next day my mother is in the kitchen, and she does everything. Falchi is very happy.",
+        "“You really are a good cook,” he tells me. “See you on Monday!”",
+        "Now Falchi comes every Monday. And every Monday my mother has to come too."
+      ]
+    },
+    {
+      "id": "fine_io",
+      "text": [
+        "«I piatti?» dice Falchi. «E allora il cuoco chi è?»",
+        "«È andato via stasera. Questa è la pasta di mia madre. Io ho fatto tutto quello che mi ha detto».",
+        "«Allora adesso il cuoco è lei, ragazzo!»",
+        "Il giorno dopo dice a tutti: «Andate a mangiare la pasta da Ugo. La fa il ragazzo dei piatti!»",
+        "Adesso da noi viene tutta la città. Il cuoco sono io, e i piatti li fa Ugo."
+      ],
+      "english": [
+        "“The dishes?” says Falchi. “Then who's the cook?”",
+        "“He left tonight. This is my mother's pasta. I did everything she told me.”",
+        "“Then now the cook is you, young man!”",
+        "The next day he tells everyone: “Go and eat the pasta at Ugo's. The guy who does the dishes makes it!”",
+        "Now the whole town comes to us. I'm the cook, and Ugo does the dishes."
+      ]
+    },
+    {
+      "id": "fine_colpa",
+      "text": [
+        "Il giorno dopo Falchi dice a tutti che da Ugo il cuoco non sa fare la pasta.",
+        "Lo viene a sapere anche il cuoco, e viene subito in cucina.",
+        "«Ma io ero a casa! Chi ha fatto quella pasta?»",
+        "Non so cosa dire.",
+        "Adesso lui non vuole più neanche parlare con noi, e la gente non viene più. Non ci sono più neanche i piatti da fare."
+      ],
+      "english": [
+        "The next day Falchi tells everyone that the cook at Ugo's can't make pasta.",
+        "The cook hears about it too, and comes straight into the kitchen.",
+        "“But I was at home! Who made that pasta?”",
+        "I don't know what to say.",
+        "Now he doesn't even want to talk to us any more, and people don't come any more. There aren't even any dishes left to do."
+      ]
+    },
+    {
+      "id": "fine_mamma",
+      "text": [
+        "«E i soldi?» dice mia madre a Ugo.",
+        "«Domani» dice lui.",
+        "«No, no. Subito! E poi ogni lunedì».",
+        "«Va bene, signora» dice Ugo.",
+        "Adesso il cuoco è mia madre, e per la sua pasta viene tutta la città.",
+        "Io faccio ancora i piatti. Ma adesso qui si mangia molto meglio."
+      ],
+      "english": [
+        "“And the money?” my mother says to Ugo.",
+        "“Tomorrow,” he says.",
+        "“No, no. Right now! And after that, every Monday.”",
+        "“All right, ma'am,” says Ugo.",
+        "Now my mother is the cook, and the whole town comes for her pasta.",
+        "I still do the dishes. But now the food here is much better."
+      ]
+    },
+    {
+      "id": "fine_imparo",
+      "text": [
+        "«Tu?» dice mia madre. «Ma in cucina non sai fare niente!»",
+        "«Posso imparare».",
+        "Così adesso lei viene da Ugo ogni giorno, e mi fa vedere come si fa.",
+        "«No, così non va» mi dice sempre. «Di nuovo!»",
+        "Ma un giorno mangia la mia pasta, e non dice niente. La mangia tutta.",
+        "Adesso il cuoco sono io, e i piatti li fa Ugo."
+      ],
+      "english": [
+        "“You?” says my mother. “But you can't do anything in the kitchen!”",
+        "“I can learn.”",
+        "So now she comes to Ugo's every day, and shows me how it's done.",
+        "“No, that's no good,” she always tells me. “Again!”",
+        "But one day she eats my pasta, and doesn't say anything. She eats it all.",
+        "Now I'm the cook, and Ugo does the dishes."
+      ]
+    }
+  ]
+}

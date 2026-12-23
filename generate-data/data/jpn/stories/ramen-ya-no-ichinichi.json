@@ -1,0 +1,480 @@
+{
+  "language": "jpn",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "皿洗いのラーメン",
+  "title_english": "The Dishwasher's Ramen",
+  "genre": "workplace comedy",
+  "names": [
+    "源",
+    "ゆかり"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ラーメン",
+        "ラーメン屋"
+      ],
+      "english": "ramen (ラーメン屋: ramen shop)"
+    },
+    {
+      "forms": [
+        "皿洗い"
+      ],
+      "english": "washing dishes, dishwasher"
+    },
+    {
+      "forms": [
+        "病院"
+      ],
+      "english": "hospital"
+    },
+    {
+      "forms": [
+        "おいしい",
+        "おいしかった"
+      ],
+      "english": "good, delicious"
+    },
+    {
+      "forms": [
+        "作りましょうか"
+      ],
+      "english": "Shall I make ...?"
+    },
+    {
+      "forms": [
+        "よろしくお願いします"
+      ],
+      "english": "(said when starting to work with somebody: thank you for your help)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "僕は、源さんのラーメン屋で皿洗いをしている。源さんのラーメンは、とても有名だ。",
+        "僕もラーメンが大好きだ。毎日、仕事の後で自分のラーメンを作る。源さんは、それを知らない。",
+        "今日は、テレビの人が来る。源さんのラーメンがテレビに出るんだ。",
+        "でも、今朝、源さんが僕に電話してきた。",
+        "「今、病院にいるんだ。心配しないでくれ。来週には帰る。でも、今日は無理だ。テレビの人に電話して、来週来てくれと言ってくれ」"
+      ],
+      "english": [
+        "I wash dishes at Gen's ramen shop. Gen's ramen is very famous.",
+        "I love ramen too. Every day after work, I make my own ramen. Gen doesn't know that.",
+        "Today the TV people are coming. Gen's ramen is going to be on television.",
+        "But this morning, Gen phoned me.",
+        "“I'm in hospital right now. Don't worry. I'll be back next week. But today is impossible. Phone the TV people and tell them to come next week.”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you'll phone them.",
+          "answers": [
+            "はい、電話します。",
+            "じゃあ、電話します。"
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Offer to make the ramen yourself.",
+          "answers": [
+            "僕がラーメンを作りましょうか？",
+            "じゃあ、僕が作りましょうか？"
+          ],
+          "to": "offer"
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "僕はテレビの人に電話した。ゆかりさんという女の人だ。",
+        "「来週ですか？　それはできないんです。テレビに出るのは今夜なので、今日しかないんです」とゆかりさんは言った。",
+        "「源さんがいないなら、今日は別のラーメン屋に行くことにします」"
+      ],
+      "english": [
+        "I phoned the TV people. I spoke to a woman called Yukari.",
+        "“Next week? We can't do that. It's going to be on television tonight, so today is the only day,” said Yukari.",
+        "“If Gen isn't there, we'll go to a different ramen shop today.”"
+      ],
+      "choices": [
+        {
+          "english": "Offer to make the ramen yourself.",
+          "answers": [
+            "僕がラーメンを作りましょうか？",
+            "じゃあ、僕が作りましょうか？"
+          ],
+          "to": "known"
+        },
+        {
+          "english": "Tell her to go to the other ramen shop.",
+          "answers": [
+            "別のラーメン屋に行ってください。",
+            "じゃあ、別のラーメン屋に行ってください。"
+          ],
+          "to": "other"
+        }
+      ]
+    },
+    {
+      "id": "offer",
+      "text": [
+        "「お前が？　お前は皿洗いだぞ」",
+        "「はい。でも、毎日、源さんの仕事を見ています。仕事の後で、自分のラーメンを作るんです」",
+        "「本当に？　……わかった。じゃあ、お前がやるんだ。でも、約束してくれ。テレビで嘘をつくな。お前のラーメンを、俺のラーメンだと言うな」",
+        "「はい。約束します」",
+        "しばらくして、テレビの人が来た。カメラの人と、ゆかりさんという女の人だ。",
+        "「今日はよろしくお願いします。源さんはどこですか？」とゆかりさんが言う。"
+      ],
+      "english": [
+        "“You? You're the dishwasher.”",
+        "“Yes. But I watch you work every day. And after work, I make my own ramen too.”",
+        "“Really? ...All right. Then you do it. But promise me one thing. Don't lie on television. Don't say your ramen is my ramen.”",
+        "“Yes. I promise.”",
+        "After a while, the TV people came: a cameraman, and a woman called Yukari.",
+        "“Thank you for having us today. Where's Gen?” says Yukari."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Gen is in hospital.",
+          "answers": [
+            "源さんは病院にいます。",
+            "源さんは今、病院にいるんです。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Lie: Gen is inside.",
+          "answers": [
+            "源さんは中にいます。",
+            "源さんは中にいるんです。"
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "「病院？　それは大変ですね。じゃあ、今日は誰がラーメンを作るんですか？」",
+        "「僕です。僕は皿洗いなんですが、源さんの仕事を毎日見ています」",
+        "「皿洗いの人がラーメンを作るんですか？　面白いですね！　それで、どんなラーメンですか？」"
+      ],
+      "english": [
+        "“In hospital? That's terrible. Then who's making the ramen today?”",
+        "“Me. I'm the dishwasher, but I watch Gen work every day.”",
+        "“The dishwasher is making the ramen? That's interesting! So, what kind of ramen will it be?”"
+      ],
+      "choices": [
+        {
+          "english": "Say it'll be Gen's ramen.",
+          "answers": [
+            "源さんのラーメンです。",
+            "もちろん、源さんのラーメンです。"
+          ],
+          "to": "gen"
+        },
+        {
+          "english": "Say it'll be your own ramen.",
+          "answers": [
+            "僕のラーメンです。",
+            "自分のラーメンです。"
+          ],
+          "to": "mine"
+        }
+      ]
+    },
+    {
+      "id": "known",
+      "text": [
+        "「あなたがラーメンを作るんですか？」",
+        "「はい。僕は皿洗いなんですが、源さんの仕事を毎日見ています」",
+        "「皿洗いの人がラーメンを作るんですか？　面白いですね！　すぐに行くので、待っていてください」",
+        "ゆかりさんが来る前に、僕は源さんに電話する。「お前がやるのか？　……わかった。でも、テレビで嘘をつくなよ」と源さんは言った。「はい。約束します」",
+        "しばらくして、ゆかりさんが、カメラの人と一緒に来た。",
+        "「それで、どんなラーメンですか？」"
+      ],
+      "english": [
+        "“You're going to make the ramen?”",
+        "“Yes. I'm the dishwasher, but I watch Gen work every day.”",
+        "“The dishwasher is making the ramen? That's interesting! We'll come right away, so please wait for us.”",
+        "Before Yukari comes, I phone Gen. “You're going to do it? ...All right. But don't lie on television,” said Gen. “Yes. I promise.”",
+        "After a while, Yukari came with a cameraman.",
+        "“So, what kind of ramen will it be?”"
+      ],
+      "choices": [
+        {
+          "english": "Say it'll be Gen's ramen.",
+          "answers": [
+            "源さんのラーメンです。",
+            "もちろん、源さんのラーメンです。"
+          ],
+          "to": "gen"
+        },
+        {
+          "english": "Say it'll be your own ramen.",
+          "answers": [
+            "僕のラーメンです。",
+            "自分のラーメンです。"
+          ],
+          "to": "mine"
+        }
+      ]
+    },
+    {
+      "id": "gen",
+      "text": [
+        "僕は、源さんのラーメンを作る。源さんの仕事はよく覚えている。できるはずだ。",
+        "ゆかりさんが、カメラの前でラーメンを食べる。",
+        "「おいしいです。でも、源さんのラーメンとは少し違うと思います。私は源さんのラーメンが大好きだから、わかるんです」",
+        "何が違うのか、僕にはわからない。"
+      ],
+      "english": [
+        "I make Gen's ramen. I remember well how Gen works. I should be able to do it.",
+        "Yukari eats the ramen in front of the camera.",
+        "“It's good. But I think it's a little different from Gen's ramen. I love Gen's ramen, so I can tell.”",
+        "I don't know what's different."
+      ],
+      "choices": [
+        {
+          "english": "Say you'll phone Gen.",
+          "answers": [
+            "源さんに電話します。",
+            "じゃあ、源さんに電話します。"
+          ],
+          "to": "phone"
+        },
+        {
+          "english": "Suggest your own ramen instead.",
+          "answers": [
+            "じゃあ、僕のラーメンはどうでしょう。",
+            "僕のラーメンはどうでしょう。"
+          ],
+          "to": "mine"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "僕は、いつもの夜のように、自分のラーメンを作る。源さんのラーメンとは全然違う。",
+        "ゆかりさんが、カメラの前で食べる。僕は、それを見ている。",
+        "「おいしい！　こんなラーメンは初めてです！　これは、何というラーメンですか？」",
+        "これは、いつも僕だけのラーメンだ。だから、名前はない。どうしよう？"
+      ],
+      "english": [
+        "I make my own ramen, like I do every night. It's completely different from Gen's ramen.",
+        "Yukari eats it in front of the camera. I watch.",
+        "“Delicious! I've never had ramen like this! What is this ramen called?”",
+        "This has always been a ramen just for me. So it has no name. What should I do?"
+      ],
+      "choices": [
+        {
+          "english": "Say it's the dishwasher's ramen.",
+          "answers": [
+            "皿洗いのラーメンです。",
+            "これは皿洗いのラーメンです。"
+          ],
+          "to": "dish"
+        },
+        {
+          "english": "Say it doesn't have a name yet.",
+          "answers": [
+            "名前はまだないんです。",
+            "まだ名前がないんです。"
+          ],
+          "to": "noname"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "「源さんの所に行ってもいいですか？」",
+        "「源さんは、ラーメンを作る時は、一人でいるのが好きなんです」と僕は言う。",
+        "ゆかりさんは、カメラの人と一緒に座って待っている。僕は一人で、ラーメンを作る所に行く。もちろん、そこには誰もいない。僕は自分のラーメンを作る。",
+        "ゆかりさんが、カメラの前でそれを食べる。",
+        "「おいしい！　でも、いつもと違うラーメンですね。これは、源さんの新しいラーメンですか？」",
+        "僕は、源さんとの約束を思い出す。"
+      ],
+      "english": [
+        "“Can I go and see Gen?”",
+        "“When Gen makes ramen, he likes to be alone,” I say.",
+        "Yukari sits and waits with the cameraman. I go alone to where the ramen is made. Of course, nobody is there. I make my own ramen.",
+        "Yukari eats it in front of the camera.",
+        "“Delicious! But it's different from the usual ramen. Is this Gen's new ramen?”",
+        "I remember my promise to Gen."
+      ],
+      "choices": [
+        {
+          "english": "Tell her it's your ramen.",
+          "answers": [
+            "それは僕のラーメンなんです。",
+            "僕のラーメンなんです。"
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Say yes, it's Gen's new ramen.",
+          "answers": [
+            "はい、源さんの新しいラーメンです。",
+            "はい、新しいラーメンです。"
+          ],
+          "to": "famous"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "「源さんは病院にいるんです」と僕は言う。「中には誰もいません。僕が嘘を言ったんです」",
+        "ゆかりさんは驚いた。「嘘をつく人を信じるのは難しいです。今日は、別のラーメン屋に行くことにします」",
+        "でも、帰る時に、ゆかりさんは言った。「あのラーメンは、本当においしかったです。仕事じゃない時に、また来てもいいですか？」",
+        "僕は源さんに電話して、全部話す。",
+        "「バカだな。嘘をつくなと言ったのに」と源さんは言った。「でも、本当のことを言ったから、もういいよ。来週、俺にもそのラーメンをくれ」"
+      ],
+      "english": [
+        "“Gen is in hospital,” I say. “There's nobody inside. I told you a lie.”",
+        "Yukari was surprised. “It's hard to trust somebody who lies. We'll go to a different ramen shop today.”",
+        "But when she was leaving, Yukari said, “That ramen really was delicious. May I come again when I'm not working?”",
+        "I phone Gen and tell him everything.",
+        "“You idiot. I told you not to lie,” said Gen. “But you told the truth, so it's all right now. Next week, give me some of that ramen too.”"
+      ]
+    },
+    {
+      "id": "phone",
+      "text": [
+        "「源さん、テレビの人が、源さんのラーメンとは少し違うと言うんです！」",
+        "「じゃあ、もう一度やってくれ。俺がここから見ているから」",
+        "源さんは、電話のカメラで僕の仕事を見る。「違う！　もっとゆっくり！　そう、それでいい！」",
+        "「源さん、ここは病院ですよ！　静かにしてください！」と、病院の人が言っている。",
+        "「これです！　これが源さんのラーメンです！」とゆかりさんが言う。",
+        "そして、僕達はテレビに出ることになった。一番よかったのは、電話の中の源さんだった。",
+        "源さんは、来週まで毎日電話してくるだろう。「おい、皿洗い！　ラーメンを作る時間だぞ！」"
+      ],
+      "english": [
+        "“Gen, the TV people say it's a little different from your ramen!”",
+        "“Then do it again. I'll be watching from here.”",
+        "Gen watches me work through the phone's camera. “No! More slowly! Yes, that's good!”",
+        "“Gen, this is a hospital! Please be quiet!” somebody at the hospital is saying.",
+        "“This is it! This is Gen's ramen!” says Yukari.",
+        "And so we ended up on television. The best part was Gen, on the phone.",
+        "Gen will probably phone every day until next week. “Hey, dishwasher! It's time to make ramen!”"
+      ]
+    },
+    {
+      "id": "dish",
+      "text": [
+        "「皿洗いのラーメン」は、テレビに出ることになった。源さんも、病院でそれを見た。",
+        "病院から帰って来ると、源さんはすぐに言った。「そのラーメンを、俺にもくれ」",
+        "源さんは全部食べる。「俺のラーメンとは全然違う。……でも、おいしいな」",
+        "今、このラーメン屋には、源さんのラーメンと、皿洗いのラーメンがある。",
+        "皿洗いは、源さんと僕が一緒にしている。"
+      ],
+      "english": [
+        "“The Dishwasher's Ramen” ended up on television. Gen saw it too, in the hospital.",
+        "As soon as he came back from the hospital, Gen said, “Give me some of that ramen too.”",
+        "Gen eats it all. “It's completely different from my ramen. ...But it's good.”",
+        "Now this ramen shop has Gen's ramen and the Dishwasher's Ramen.",
+        "Gen and I wash the dishes together."
+      ]
+    },
+    {
+      "id": "noname",
+      "text": [
+        "僕のラーメンは、「名前のないラーメン」としてテレビに出ることになった。源さんも、病院でそれを見た。",
+        "病院から帰って来ると、源さんはそのラーメンを全部食べる。「おいしいな。じゃあ、名前は『息子のラーメン』だ」",
+        "僕は驚いた。源さんには、子供がいないからだ。",
+        "今では、みんなが源さんに同じことを聞く。「あの人は、源さんの息子さんですか？」",
+        "「そうだよ」と、源さんはいつも言う。"
+      ],
+      "english": [
+        "My ramen ended up on television as “the ramen with no name”. Gen saw it too, in the hospital.",
+        "When he comes back from the hospital, Gen eats all of that ramen. “It's good. All right, its name is ‘My Son's Ramen’.”",
+        "I was surprised, because Gen doesn't have any children.",
+        "Now everybody asks Gen the same thing. “Is he your son?”",
+        "“That's right,” Gen always says."
+      ]
+    },
+    {
+      "id": "famous",
+      "text": [
+        "テレビに出るのは、ラーメンだけだ。源さんがいないからだ。そして、僕のラーメンは「源さんの新しいラーメン」になった。",
+        "今では、毎日たくさんの人が来る。みんな、「テレビのラーメンをください」と言う。",
+        "病院から帰って来ると、源さんは言った。「嘘をつくなと言ったのに！　そんなラーメン、俺には無理だぞ！」",
+        "でも、みんなが「源さんはすごい！」と言うから、もう本当のことを言うのは難しい。",
+        "だから、僕が中でラーメンを作る。みんなの前にラーメンを出すのは、源さんだ。僕のラーメンは有名だ。でも、それが僕のラーメンだということは、誰も知らない。"
+      ],
+      "english": [
+        "Only the ramen is on television, because Gen isn't there. And so my ramen became “Gen's new ramen”.",
+        "Now lots of people come every day. They all say, “The ramen from television, please.”",
+        "When he came back from the hospital, Gen said, “I told you not to lie! I can't make ramen like that!”",
+        "But everyone says, “Gen is amazing!”, so it's hard to tell the truth now.",
+        "So I make the ramen inside. Gen is the one who puts it in front of everybody. My ramen is famous. But nobody knows that it's my ramen."
+      ]
+    },
+    {
+      "id": "other",
+      "text": [
+        "僕は源さんに電話して、全部話す。「今日しかないなら、それでいいよ」と源さんは言った。",
+        "今夜、テレビに出るのは、別のラーメン屋だ。僕は一人でそれを見る。とてもおいしいラーメンのようだ。",
+        "源さんがまた電話してきた。源さんも、病院でそれを見たんだ。",
+        "「あのラーメン屋、よかったな」と源さんが言う。「そうですね……」と僕は言う。",
+        "「……おい、どうした？　何かあったのか？」"
+      ],
+      "english": [
+        "I phone Gen and tell him everything. “If today is the only day, that's fine,” said Gen.",
+        "Tonight, a different ramen shop is on television. I watch it by myself. The ramen seems to be very good.",
+        "Gen phoned again. He watched it too, in the hospital.",
+        "“That ramen shop was good,” says Gen. “It was…” I say.",
+        "“...Hey, what's wrong? Did something happen?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you have your own ramen too.",
+          "answers": [
+            "僕にも、自分のラーメンがあるんです。",
+            "僕のラーメンもあるんです。"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Say it's nothing.",
+          "answers": [
+            "何でもないです。",
+            "何でもないんです。"
+          ],
+          "to": "silent"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "「お前がラーメンを作るのか？　本当に？」源さんは驚いた。",
+        "「はい。毎日、仕事の後で、自分のラーメンを作るんです。来週、作りましょうか？」",
+        "「わかった。来週、俺がそのラーメンを食べる。約束だぞ」",
+        "テレビのことは、もういい。来週、源さんが僕のラーメンを食べるんだ！"
+      ],
+      "english": [
+        "“You make ramen? Really?” Gen was surprised.",
+        "“Yes. Every day after work, I make my own ramen. Shall I make you some next week?”",
+        "“All right. Next week, I'm going to eat that ramen. That's a promise.”",
+        "Never mind the television. Next week, Gen is going to eat my ramen!"
+      ]
+    },
+    {
+      "id": "silent",
+      "text": [
+        "「そうか。じゃあ、来週な」と源さんは言った。",
+        "来週、源さんが帰って来る。源さんはまたラーメンを作る。僕はまた皿洗いをする。",
+        "今夜も、僕は自分のラーメンを作る。とてもおいしい。でも、それを知っているのは僕だけだ。"
+      ],
+      "english": [
+        "“I see. See you next week, then,” said Gen.",
+        "Next week, Gen will come back. Gen will make ramen again. I'll wash dishes again.",
+        "Tonight too, I make my own ramen. It's very good. But I'm the only one who knows that."
+      ]
+    }
+  ]
+}

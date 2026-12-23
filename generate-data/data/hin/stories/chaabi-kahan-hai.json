@@ -1,0 +1,298 @@
+{
+  "language": "hin",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "चाबी कहाँ है?",
+  "title_english": "Where is the key?",
+  "genre": "everyday",
+  "names": [
+    "नेहा"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "चाबी"
+      ],
+      "english": "key"
+    },
+    {
+      "forms": [
+        "स्कूटर"
+      ],
+      "english": "scooter"
+    },
+    {
+      "forms": [
+        "घर"
+      ],
+      "english": "house, home"
+    },
+    {
+      "forms": [
+        "बंद"
+      ],
+      "english": "closed, locked"
+    },
+    {
+      "forms": [
+        "ले गई"
+      ],
+      "english": "took (a girl or woman)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "यह घर मेरा भी है, और नेहा का भी।",
+        "मुझे अभी काम पर जाना है। मेरा स्कूटर बाहर है। लेकिन स्कूटर की चाबी कहाँ है?",
+        "“नेहा, मेरी चाबी कहाँ है?”",
+        "“मुझे पता है! यहाँ एक चाबी है!”"
+      ],
+      "english": [
+        "This is my home, and Neha's too.",
+        "I have to go to work right now. My scooter is outside. But where's the scooter key?",
+        "“Neha, where's my key?”",
+        "“I know! There's a key here!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if it's the scooter key.",
+          "answers": [
+            "क्या यह स्कूटर की चाबी है?",
+            "यह स्कूटर की चाबी है?",
+            "यह स्कूटर की चाबी है क्या?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell her that you need the scooter key.",
+          "answers": [
+            "मुझे स्कूटर की चाबी चाहिए।",
+            "नेहा, मुझे स्कूटर की चाबी चाहिए।"
+          ],
+          "to": "need"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "“नहीं, यह घर की चाबी है। लेकिन यहाँ एक और चाबी है!”",
+        "“क्या वह स्कूटर की है?”",
+        "“नहीं… मुझे नहीं पता है कि वह क्या है!”",
+        "अरे, नेहा!"
+      ],
+      "english": [
+        "“No, this is the house key. But there's another key here!”",
+        "“Is that one for the scooter?”",
+        "“No… I don't know what that one is!”",
+        "Oh, Neha!"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if the key is outside.",
+          "answers": [
+            "क्या चाबी बाहर है?",
+            "चाबी बाहर है क्या?",
+            "चाबी बाहर है?"
+          ],
+          "to": "outside"
+        },
+        {
+          "english": "Tell her that's enough.",
+          "answers": [
+            "बस, नेहा।",
+            "बस, नेहा, बस।",
+            "अब बस।"
+          ],
+          "to": "enough"
+        }
+      ]
+    },
+    {
+      "id": "need",
+      "text": [
+        "“स्कूटर की? यह तो घर की चाबी है। लेकिन यहाँ एक और है!”",
+        "“स्कूटर की?”",
+        "“नहीं… मुझे नहीं पता है कि यह क्या है!”",
+        "अरे, नेहा!"
+      ],
+      "english": [
+        "“The scooter key? This is the house key. But there's another one here!”",
+        "“For the scooter?”",
+        "“No… I don't know what this one is!”",
+        "Oh, Neha!"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if the key is outside.",
+          "answers": [
+            "क्या चाबी बाहर है?",
+            "चाबी बाहर है क्या?",
+            "चाबी बाहर है?"
+          ],
+          "to": "outside"
+        },
+        {
+          "english": "Tell her that's enough.",
+          "answers": [
+            "बस, नेहा।",
+            "बस, नेहा, बस।",
+            "अब बस।"
+          ],
+          "to": "enough"
+        }
+      ]
+    },
+    {
+      "id": "enough",
+      "text": [
+        "“लेकिन अब मुझे पता है! पहले स्कूटर मैं ले गई थी। तो चाबी स्कूटर में ही है!”",
+        "“तुम? मेरा स्कूटर?”",
+        "“हाँ, मुझे कुछ काम था।”"
+      ],
+      "english": [
+        "“But now I know! I took the scooter earlier. So the key is still in the scooter!”",
+        "“You? My scooter?”",
+        "“Yes, I had something to do.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you have to go to work.",
+          "answers": [
+            "मुझे काम पर जाना है।",
+            "अब मुझे काम पर जाना है।",
+            "नेहा, मुझे काम पर जाना है।"
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Say: come on, let's go outside.",
+          "answers": [
+            "चलो, बाहर चलो।",
+            "चलो, नेहा, बाहर चलो।"
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "outside",
+      "text": [
+        "“बाहर? चलो, बाहर चलो!”",
+        "अब हम बाहर हैं। और चाबी… चाबी स्कूटर में ही है!",
+        "“अरे हाँ! पहले स्कूटर मैं ले गई थी!”",
+        "अरे! घर तो बंद है!",
+        "“नेहा, घर की चाबी कहाँ है?”",
+        "“मुझे पता है! वह घर में है!”"
+      ],
+      "english": [
+        "“Outside? Come on, let's go outside!”",
+        "Now we're outside. And the key… the key is right there in the scooter!",
+        "“Oh yes! I took the scooter earlier!”",
+        "Oh no! The house is locked!",
+        "“Neha, where's the house key?”",
+        "“I know! It's in the house!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you have to go to work.",
+          "answers": [
+            "मुझे काम पर जाना है।",
+            "अब मुझे काम पर जाना है।",
+            "नेहा, मुझे काम पर जाना है।"
+          ],
+          "to": "left"
+        },
+        {
+          "english": "Tell her to come along too.",
+          "answers": [
+            "तुम भी चलो।",
+            "चलो, तुम भी चलो।",
+            "नेहा, तुम भी चलो।"
+          ],
+          "to": "with"
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "अब हम बाहर हैं। और हाँ, चाबी स्कूटर में ही है!",
+        "अरे! घर तो बंद है!",
+        "“नेहा, घर की चाबी कहाँ है?”",
+        "“मुझे पता है! वह घर में है!”"
+      ],
+      "english": [
+        "Now we're outside. And yes, the key is in the scooter!",
+        "Oh no! The house is locked!",
+        "“Neha, where's the house key?”",
+        "“I know! It's in the house!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you have to go to work.",
+          "answers": [
+            "मुझे काम पर जाना है।",
+            "अब मुझे काम पर जाना है।",
+            "नेहा, मुझे काम पर जाना है।"
+          ],
+          "to": "left"
+        },
+        {
+          "english": "Tell her to come along too.",
+          "answers": [
+            "तुम भी चलो।",
+            "चलो, तुम भी चलो।",
+            "नेहा, तुम भी चलो।"
+          ],
+          "to": "with"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "अब मैं बाहर हूँ। और हाँ, चाबी स्कूटर में ही है!",
+        "नेहा घर में है, और घर की चाबी भी घर में है।",
+        "और मैं? मैं अब स्कूटर पर हूँ!"
+      ],
+      "english": [
+        "Now I'm outside. And yes, the key is in the scooter!",
+        "Neha is in the house, and the house key is in the house too.",
+        "And me? I'm on the scooter now!"
+      ]
+    },
+    {
+      "id": "left",
+      "text": [
+        "“और मैं? मैं क्या करूँ?”",
+        "“मैं क्या करूँ, नेहा? मुझे अभी जाना है!”",
+        "अब मैं स्कूटर पर हूँ, और नेहा बाहर है। घर अभी भी बंद है।"
+      ],
+      "english": [
+        "“And me? What should I do?”",
+        "“What can I do, Neha? I have to go right now!”",
+        "Now I'm on the scooter, and Neha is outside. The house is still locked."
+      ]
+    },
+    {
+      "id": "with",
+      "text": [
+        "“हाँ, चलो!”",
+        "अब मैं काम पर हूँ। और नेहा भी यहाँ है।",
+        "“मैं यहाँ क्या करूँ?”",
+        "“कुछ नहीं, नेहा! कुछ भी नहीं!”",
+        "“लेकिन यहाँ एक चाबी है!”"
+      ],
+      "english": [
+        "“Yes, let's go!”",
+        "Now I'm at work. And Neha is here too.",
+        "“What should I do here?”",
+        "“Nothing, Neha! Nothing at all!”",
+        "“But there's a key here!”"
+      ]
+    }
+  ]
+}

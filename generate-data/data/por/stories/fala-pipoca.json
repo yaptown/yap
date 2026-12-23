@@ -1,0 +1,519 @@
+{
+  "language": "por",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "A Pipoca sabe falar!",
+  "title_english": "Pipoca Can Talk!",
+  "genre": "absurd comedy",
+  "names": [
+    "Pipoca",
+    "Vítor",
+    "Breno",
+    "Farofa"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "cachorro",
+        "cachorra"
+      ],
+      "english": "dog"
+    },
+    {
+      "forms": [
+        "mensagem"
+      ],
+      "english": "message"
+    },
+    {
+      "forms": [
+        "praça"
+      ],
+      "english": "square"
+    },
+    {
+      "forms": [
+        "diz"
+      ],
+      "english": "says"
+    },
+    {
+      "forms": [
+        "mandar"
+      ],
+      "english": "to send"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Esta noite, eu estou em casa com a Pipoca, a minha cachorra.",
+        "O Vítor não quer mais ficar comigo, e eu não estou nada bem.",
+        "— Pipoca, eu vou mandar uma mensagem para o Vítor: “Eu quero voltar com você.”",
+        "— Não faz isso!",
+        "Quem disse isso? Não tem mais ninguém em casa. Só a Pipoca.",
+        "— Sou eu — diz Pipoca. — Por favor, você não pode falar com o Vítor!",
+        "A minha cachorra sabe falar!"
+      ],
+      "english": [
+        "Tonight I'm at home with Pipoca, my dog.",
+        "Vítor doesn't want to be with me anymore, and I'm not at all well.",
+        "“Pipoca, I'm going to send Vítor a message: ‘I want to get back together with you.’”",
+        "“Don't do that!”",
+        "Who said that? There's nobody else at home. Only Pipoca.",
+        "“It's me,” says Pipoca. “Please, you can't talk to Vítor!”",
+        "My dog can talk!"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she never told you anything.",
+          "answers": [
+            "Por que você nunca me disse nada?",
+            "Por que você nunca disse nada?"
+          ],
+          "to": "never"
+        },
+        {
+          "english": "Ask her why you can't talk to Vítor.",
+          "answers": [
+            "Por que não posso falar com o Vítor?",
+            "Por que eu não posso falar com ele?",
+            "Por que não?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "never",
+      "text": [
+        "— Porque o Vítor sempre estava aqui, e eu não queria falar com ele — diz Pipoca. — Mas agora eu tenho que te ajudar. Ele não é bom para você, e não é bom para mim."
+      ],
+      "english": [
+        "“Because Vítor was always here, and I didn't want to talk to him,” says Pipoca. “But now I have to help you. He isn't good for you, and he isn't good for me.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why he isn't good for her.",
+          "answers": [
+            "Por que ele não é bom para você?",
+            "Por que o Vítor não é bom para você?",
+            "Por que ele não é bom pra você?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that it's your life.",
+          "answers": [
+            "É a minha vida.",
+            "A vida é minha.",
+            "Essa é a minha vida."
+          ],
+          "to": "life"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Porque ele não me quer em casa. Se o Vítor voltar, eu não vou mais dormir com você. Eu vou ter que dormir lá fora de novo! E você não vai ficar feliz. Ele nunca tem tempo para você. Ele só quer comer e dormir.",
+        "— Você também só quer comer e dormir, Pipoca.",
+        "— Mas eu sou uma cachorra!"
+      ],
+      "english": [
+        "“Because he doesn't want me in the house. If Vítor comes back, I won't sleep with you anymore. I'm going to have to sleep outside again! And you're not going to be happy. He never has time for you. He just wants to eat and sleep.”",
+        "“You just want to eat and sleep too, Pipoca.”",
+        "“But I'm a dog!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you don't want to be alone.",
+          "answers": [
+            "Eu não quero ficar sozinho.",
+            "Eu não quero ficar sozinha.",
+            "Não quero ficar só."
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Tell her that you like Vítor.",
+          "answers": [
+            "Eu gosto do Vítor.",
+            "Mas eu gosto do Vítor.",
+            "Mas eu gosto dele."
+          ],
+          "to": "like"
+        }
+      ]
+    },
+    {
+      "id": "life",
+      "text": [
+        "— É a minha vida também! Se o Vítor voltar, eu não vou mais dormir com você. Eu vou ter que dormir lá fora de novo! Ele não me quer em casa. E ele nunca tem tempo para você. Ele só quer comer e dormir.",
+        "— Você também só quer comer e dormir, Pipoca.",
+        "— Mas eu sou uma cachorra!"
+      ],
+      "english": [
+        "“It's my life too! If Vítor comes back, I won't sleep with you anymore. I'm going to have to sleep outside again! He doesn't want me in the house. And he never has time for you. He just wants to eat and sleep.”",
+        "“You just want to eat and sleep too, Pipoca.”",
+        "“But I'm a dog!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you don't want to be alone.",
+          "answers": [
+            "Eu não quero ficar sozinho.",
+            "Eu não quero ficar sozinha.",
+            "Não quero ficar só."
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Tell her that you like Vítor.",
+          "answers": [
+            "Eu gosto do Vítor.",
+            "Mas eu gosto do Vítor.",
+            "Mas eu gosto dele."
+          ],
+          "to": "like"
+        }
+      ]
+    },
+    {
+      "id": "like",
+      "text": [
+        "— Eu sei. Mas ele nunca quer saber como você está — diz Pipoca. — E eu vou ter que dormir lá fora. É isso que você quer?",
+        "Eu não sei o que dizer."
+      ],
+      "english": [
+        "“I know. But he never wants to know how you are,” says Pipoca. “And I'm going to have to sleep outside. Is that what you want?”",
+        "I don't know what to say."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going to talk to Vítor.",
+          "answers": [
+            "Eu vou falar com o Vítor.",
+            "Vou falar com o Vítor.",
+            "Eu vou falar com ele."
+          ],
+          "to": "vitor"
+        },
+        {
+          "english": "Tell her that you don't want to be alone.",
+          "answers": [
+            "Eu não quero ficar sozinho.",
+            "Eu não quero ficar sozinha.",
+            "Não quero ficar só."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "— E eu? Eu não sou ninguém? — diz Pipoca. — E tem o Breno.",
+        "— Que Breno?",
+        "— O Breno, da praça! O Farofa, o cachorro dele, é meu amigo. Sempre que a gente vai à praça, o Breno quer falar com você. Mas você só quer saber do Vítor.",
+        "— E o Breno está lá agora?",
+        "— Está. Ele e o Farofa sempre estão lá à noite."
+      ],
+      "english": [
+        "“What about me? Am I nobody?” says Pipoca. “And there's Breno.”",
+        "“What Breno?”",
+        "“Breno, from the square! Farofa, his dog, is my friend. Whenever we go to the square, Breno wants to talk to you. But you only care about Vítor.”",
+        "“And is Breno there now?”",
+        "“Yes. He and Farofa are always there at night.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her: let's go to the square.",
+          "answers": [
+            "Vamos para a praça.",
+            "Vamos à praça.",
+            "Então vamos para a praça!"
+          ],
+          "to": "square"
+        },
+        {
+          "english": "Tell her that you're going to talk to Vítor.",
+          "answers": [
+            "Eu vou falar com o Vítor.",
+            "Vou falar com o Vítor.",
+            "Eu quero falar com o Vítor."
+          ],
+          "to": "vitor"
+        }
+      ]
+    },
+    {
+      "id": "vitor",
+      "text": [
+        "O Vítor já sabe que eu quero voltar com ele, e agora tem uma mensagem dele:",
+        "“Está bem, eu vou voltar. Não tem comida aqui. Mas eu não quero a cachorra em casa à noite.”",
+        "— O que ele disse? — diz Pipoca."
+      ],
+      "english": [
+        "Vítor already knows that I want to get back together with him, and now there's a message from him:",
+        "“All right, I'm going to come back. There's no food here. But I don't want the dog in the house at night.”",
+        "“What did he say?” says Pipoca."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she's going to have to sleep outside.",
+          "answers": [
+            "Você vai ter que dormir lá fora.",
+            "Você vai dormir lá fora.",
+            "Você tem que dormir lá fora."
+          ],
+          "to": "end_out"
+        },
+        {
+          "english": "Tell her that you don't want to get back together with Vítor anymore.",
+          "answers": [
+            "Eu não quero mais voltar com o Vítor.",
+            "Não quero mais voltar com ele.",
+            "Eu não quero mais voltar com ele."
+          ],
+          "to": "end_no"
+        }
+      ]
+    },
+    {
+      "id": "square",
+      "text": [
+        "O Breno está na praça com o Farofa.",
+        "— Oi! É muito bom te ver! Tudo bem?",
+        "— Tudo bem.",
+        "Eu não sei mais o que dizer. Mas a Pipoca sabe.",
+        "— Você não está mais com o Vítor! Ele tem que saber disso!",
+        "O Breno olha para mim.",
+        "— Quem disse isso?"
+      ],
+      "english": [
+        "Breno is in the square with Farofa.",
+        "“Hi! It's so good to see you! How are you?”",
+        "“I'm fine.”",
+        "I don't know what else to say. But Pipoca does.",
+        "“You're not with Vítor anymore! He has to know that!”",
+        "Breno looks at me.",
+        "“Who said that?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it was your dog.",
+          "answers": [
+            "Foi a minha cachorra.",
+            "Foi a Pipoca.",
+            "Foi a minha cachorra, a Pipoca."
+          ],
+          "to": "dog"
+        },
+        {
+          "english": "Tell him that it was nobody.",
+          "answers": [
+            "Não foi ninguém.",
+            "Ninguém.",
+            "Ninguém disse nada."
+          ],
+          "to": "nobody"
+        }
+      ]
+    },
+    {
+      "id": "dog",
+      "text": [
+        "— A sua cachorra sabe falar?",
+        "— Eu sei, sim — diz Pipoca.",
+        "O Breno olha para o Farofa.",
+        "— E você, Farofa? Você também sabe falar?",
+        "— É, eu sei. Mas você nunca quer saber o que eu acho.",
+        "— E o que é que você acha?",
+        "— Eu acho que você quer comer com eles hoje, e não sabe como dizer isso.",
+        "O Breno olha para mim.",
+        "— É verdade. Você quer comer alguma coisa comigo?"
+      ],
+      "english": [
+        "“Your dog can talk?”",
+        "“Yes, I can,” says Pipoca.",
+        "Breno looks at Farofa.",
+        "“And you, Farofa? Can you talk too?”",
+        "“Yes, I can. But you never want to know what I think.”",
+        "“And what do you think?”",
+        "“I think you want to eat with them tonight, and you don't know how to say it.”",
+        "Breno looks at me.",
+        "“It's true. Do you want to eat something with me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you do.",
+          "answers": [
+            "Quero, sim.",
+            "Eu quero.",
+            "Sim, eu quero comer com você."
+          ],
+          "to": "end_four"
+        },
+        {
+          "english": "Tell him not tonight: you want to stay with Pipoca.",
+          "answers": [
+            "Hoje não. Eu quero ficar com a Pipoca.",
+            "Hoje eu quero ficar com a Pipoca.",
+            "Hoje não. Quero ficar com a Pipoca."
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "nobody",
+      "text": [
+        "— Ninguém? — diz Breno.",
+        "Ele olha para a Pipoca, mas ela não diz mais nada.",
+        "— Mas é verdade? Você não está mais com o Vítor?",
+        "— É verdade.",
+        "— Então, você quer comer alguma coisa comigo?"
+      ],
+      "english": [
+        "“Nobody?” says Breno.",
+        "He looks at Pipoca, but she doesn't say anything else.",
+        "“But is it true? You're not with Vítor anymore?”",
+        "“It's true.”",
+        "“Then do you want to eat something with me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you do.",
+          "answers": [
+            "Quero, sim.",
+            "Eu quero.",
+            "Sim, eu quero comer com você."
+          ],
+          "to": "end_two"
+        },
+        {
+          "english": "Tell him not tonight: you want to stay with Pipoca.",
+          "answers": [
+            "Hoje não. Eu quero ficar com a Pipoca.",
+            "Hoje eu quero ficar com a Pipoca.",
+            "Hoje não. Quero ficar com a Pipoca."
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "end_out",
+      "text": [
+        "— Lá fora? — diz Pipoca.",
+        "— É só à noite, Pipoca.",
+        "Ela não diz mais nada. Ela vai lá para fora.",
+        "Agora o Vítor está em casa de novo. Ele só quer comer e dormir, e nunca tem tempo para mim.",
+        "À noite, eu vou lá fora ver a Pipoca.",
+        "— Pipoca, você não quer falar comigo?",
+        "Mas ela só olha para mim. Não, ela não quer mais falar comigo."
+      ],
+      "english": [
+        "“Outside?” says Pipoca.",
+        "“It's only at night, Pipoca.”",
+        "She doesn't say anything else. She goes outside.",
+        "Now Vítor is at home again. He just wants to eat and sleep, and he never has time for me.",
+        "At night, I go outside to see Pipoca.",
+        "“Pipoca, don't you want to talk to me?”",
+        "But she just looks at me. No, she doesn't want to talk to me anymore."
+      ]
+    },
+    {
+      "id": "end_no",
+      "text": [
+        "— Não? — diz Pipoca.",
+        "— Não. Ele não quer você em casa, e eu quero.",
+        "Agora o Vítor também já sabe disso, e ele não vai voltar.",
+        "A Pipoca está muito feliz. À noite, ela está aqui comigo, e eu quero dormir. Mas ela não para de falar.",
+        "— Você precisa sair mais.",
+        "— Está bem, Pipoca.",
+        "— E você não pode trabalhar tanto.",
+        "— Pipoca, eu preciso dormir!",
+        "— Está bem, está bem. Mas amanhã a gente vai falar da minha comida."
+      ],
+      "english": [
+        "“No?” says Pipoca.",
+        "“No. He doesn't want you in the house, and I do.”",
+        "Now Vítor knows that too, and he isn't going to come back.",
+        "Pipoca is very happy. At night, she's here with me, and I want to sleep. But she won't stop talking.",
+        "“You need to go out more.”",
+        "“All right, Pipoca.”",
+        "“And you can't work so much.”",
+        "“Pipoca, I need to sleep!”",
+        "“All right, all right. But tomorrow we're going to talk about my food.”"
+      ]
+    },
+    {
+      "id": "end_four",
+      "text": [
+        "Tem comida na praça, e o Breno quer me dar um pouco de tudo.",
+        "— Você quer mais? — diz ele.",
+        "— Quero! — diz Pipoca.",
+        "— Ele está falando comigo, Pipoca.",
+        "Mas agora tem uma mensagem para mim.",
+        "— Quem é? — diz Pipoca.",
+        "— É o Vítor. Agora ele quer voltar comigo.",
+        "— Não, por favor!",
+        "— Está tudo bem, Pipoca. Eu estou muito bem aqui."
+      ],
+      "english": [
+        "There's food in the square, and Breno wants to give me a little of everything.",
+        "“Do you want more?” he says.",
+        "“I do!” says Pipoca.",
+        "“He's talking to me, Pipoca.”",
+        "But now there's a message for me.",
+        "“Who is it?” says Pipoca.",
+        "“It's Vítor. Now he wants to get back together with me.”",
+        "“No, please!”",
+        "“It's OK, Pipoca. I'm just fine here.”"
+      ]
+    },
+    {
+      "id": "end_two",
+      "text": [
+        "Tem comida na praça, e a gente não para de falar.",
+        "— Eu sempre quero falar com você — diz Breno. — Mas às vezes eu não sei o que dizer.",
+        "— Eu também não. Hoje foi a Pipoca que disse tudo. Ela sabe falar!",
+        "— Eu sei que foi ela. O Farofa também sabe falar. Foi ele que me disse para falar com você.",
+        "O Farofa olha para mim.",
+        "— É verdade — diz ele."
+      ],
+      "english": [
+        "There's food in the square, and we don't stop talking.",
+        "“I always want to talk to you,” says Breno. “But sometimes I don't know what to say.”",
+        "“Me neither. Tonight it was Pipoca who said everything. She can talk!”",
+        "“I know it was her. Farofa can talk too. He's the one who told me to talk to you.”",
+        "Farofa looks at me.",
+        "“It's true,” he says."
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "— Está bem — diz Breno. — Eu sempre estou aqui à noite.",
+        "Depois, em casa, a Pipoca não está feliz.",
+        "— Por que você não quer comer com ele? O Breno é um cara muito bom!",
+        "— É, eu acho que sim. Mas hoje eu quero ficar aqui com você. Eu gosto de falar com você, Pipoca.",
+        "— E como você está agora?",
+        "— Um pouco melhor.",
+        "— Muito bem! Então agora a gente vai sair de novo. O Farofa ainda está lá!"
+      ],
+      "english": [
+        "“All right,” says Breno. “I'm always here at night.”",
+        "Afterwards, at home, Pipoca isn't happy.",
+        "“Why don't you want to eat with him? Breno is a really good guy!”",
+        "“Yes, I think so. But tonight I want to stay here with you. I like talking to you, Pipoca.”",
+        "“And how are you now?”",
+        "“A little better.”",
+        "“Very good! Then now we're going out again. Farofa is still there!”"
+      ]
+    }
+  ]
+}

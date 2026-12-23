@@ -1,0 +1,336 @@
+{
+  "language": "por",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "Só um pouco",
+  "title_english": "Just a Little",
+  "genre": "comedy",
+  "names": [
+    "Cleide"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "cabelo"
+      ],
+      "english": "hair"
+    },
+    {
+      "forms": [
+        "cortar",
+        "corta",
+        "cortei"
+      ],
+      "english": "to cut"
+    },
+    {
+      "forms": [
+        "pouco"
+      ],
+      "english": "little (só um pouco: just a little)"
+    },
+    {
+      "forms": [
+        "boné"
+      ],
+      "english": "cap"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Hoje eu quero cortar o cabelo, mas só um pouco.",
+        "Quem corta é a Cleide. Tem um senhor aqui com ela.",
+        "— Cleide! Eu não tenho mais cabelo!",
+        "— Mas é bom sem cabelo! E eu tenho um boné para o senhor.",
+        "Depois dele, sou eu.",
+        "— E você? O que a gente vai fazer hoje?"
+      ],
+      "english": [
+        "Today I want to get my hair cut, but just a little.",
+        "Cleide is the one who cuts it. There's an older man here with her.",
+        "“Cleide! I don't have any hair left!”",
+        "“But it's good without hair! And I have a cap for you, sir.”",
+        "After him, it's my turn.",
+        "“And you? What are we doing today?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her: just a little, please.",
+          "answers": [
+            "Só um pouco, por favor.",
+            "Quero cortar só um pouco.",
+            "Só um pouco."
+          ],
+          "to": "little"
+        },
+        {
+          "english": "Tell her that you're not getting your hair cut today.",
+          "answers": [
+            "Hoje eu não vou cortar o cabelo.",
+            "Não vou cortar o cabelo hoje.",
+            "Eu não vou cortar o cabelo hoje."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "— Não? Mas você não quer cortar o cabelo?",
+        "— Quero, mas só um pouco.",
+        "— Então vamos cortar só um pouco!"
+      ],
+      "english": [
+        "“No? But don't you want to get your hair cut?”",
+        "“I do, but just a little.”",
+        "“Then let's cut just a little!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her all right, but just a little.",
+          "answers": [
+            "Está bem, mas só um pouco.",
+            "Tudo bem, mas só um pouco."
+          ],
+          "to": "little"
+        },
+        {
+          "english": "Tell her not today.",
+          "answers": [
+            "Hoje não.",
+            "Não, hoje não.",
+            "Hoje não, por favor."
+          ],
+          "to": "escaped"
+        }
+      ]
+    },
+    {
+      "id": "escaped",
+      "text": [
+        "— Hoje não? Então amanhã!",
+        "O senhor do boné ainda está aqui.",
+        "— Você não vai cortar o cabelo?",
+        "— Com ela, não. Nem hoje, nem amanhã!",
+        "— Isso aí! Você ainda tem cabelo. Eu, não."
+      ],
+      "english": [
+        "“Not today? Tomorrow, then!”",
+        "The man with the cap is still here.",
+        "“You're not getting your hair cut?”",
+        "“Not with her. Not today, and not tomorrow!”",
+        "“That's right! You still have hair. I don't.”"
+      ]
+    },
+    {
+      "id": "little",
+      "text": [
+        "— Só um pouco? Está bem!",
+        "A Cleide corta um pouco. É assim que eu quero.",
+        "Mas ela quer cortar mais.",
+        "— Agora vou cortar só mais um pouco, está bem?"
+      ],
+      "english": [
+        "“Just a little? All right!”",
+        "Cleide cuts a little. That's how I want it.",
+        "But she wants to cut more.",
+        "“Now I'm going to cut just a little more, all right?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her not to cut any more.",
+          "answers": [
+            "Não corta mais, por favor.",
+            "Por favor, não corta mais.",
+            "Não corta mais."
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell her all right, just a little more.",
+          "answers": [
+            "Está bem, só mais um pouco.",
+            "Tudo bem, só mais um pouco."
+          ],
+          "to": "more"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "— Não? Mas isso não é nada! Só mais um pouco, vai! Eu sei o que é bom para você."
+      ],
+      "english": [
+        "“No? But this is nothing! Just a little more, come on! I know what's good for you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that this is how you want it.",
+          "answers": [
+            "É assim que eu quero.",
+            "Eu quero assim.",
+            "Quero assim."
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell her all right, just a little more.",
+          "answers": [
+            "Está bem, só mais um pouco.",
+            "Tudo bem, só mais um pouco."
+          ],
+          "to": "more"
+        }
+      ]
+    },
+    {
+      "id": "good",
+      "text": [
+        "— Então está bem. O cabelo é seu!",
+        "Agora estou em casa com o meu pai.",
+        "— E o seu cabelo? Você vai cortar quando?",
+        "— Mas eu já cortei! Foi hoje!",
+        "— Hoje? Mas isso não é nada!",
+        "— É só um pouco. E é assim que eu quero."
+      ],
+      "english": [
+        "“All right, then. It's your hair!”",
+        "Now I'm at home with my father.",
+        "“And your hair? When are you going to get it cut?”",
+        "“But I already got it cut! It was today!”",
+        "“Today? But that's nothing!”",
+        "“It's just a little. And that's how I want it.”"
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "A Cleide corta, e corta, e corta.",
+        "Isso não é só um pouco. É muito! Agora eu só tenho um pouco de cabelo.",
+        "— Agora sim! É isso, não é?"
+      ],
+      "english": [
+        "Cleide cuts, and cuts, and cuts.",
+        "This isn't just a little. It's a lot! Now I only have a little hair.",
+        "“That's more like it! That's it, isn't it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that this isn't just a little.",
+          "answers": [
+            "Isso não é só um pouco!",
+            "Não é só um pouco!"
+          ],
+          "to": "complain"
+        },
+        {
+          "english": "Tell her yes, that's it.",
+          "answers": [
+            "É isso, sim.",
+            "Sim, é isso.",
+            "É isso mesmo."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "complain",
+      "text": [
+        "— Não? Mas você ainda tem cabelo!",
+        "— Só tenho um pouco! E agora, o que eu vou fazer?",
+        "— Vamos cortar tudo? Ou você quer um boné?"
+      ],
+      "english": [
+        "“It isn't? But you still have hair!”",
+        "“I only have a little! And now what am I going to do?”",
+        "“Shall we cut it all off? Or do you want a cap?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to cut it all off.",
+          "answers": [
+            "Quero cortar tudo.",
+            "Eu quero cortar tudo."
+          ],
+          "to": "all"
+        },
+        {
+          "english": "Tell her that you want a cap.",
+          "answers": [
+            "Quero um boné.",
+            "Eu quero um boné.",
+            "Um boné, por favor."
+          ],
+          "to": "cap"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "Mas não é isso, não. É muito!",
+        "— Então você quer mais! Vamos cortar tudo?"
+      ],
+      "english": [
+        "But that's not it at all. It's a lot!",
+        "“Then you want more! Shall we cut it all off?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her all right, let's cut it all off.",
+          "answers": [
+            "Está bem, vamos cortar tudo.",
+            "Tudo bem, vamos cortar tudo."
+          ],
+          "to": "all"
+        },
+        {
+          "english": "Tell her no, you want a cap.",
+          "answers": [
+            "Não, eu quero um boné.",
+            "Não, quero um boné.",
+            "Não, um boné, por favor."
+          ],
+          "to": "cap"
+        }
+      ]
+    },
+    {
+      "id": "all",
+      "text": [
+        "A Cleide corta tudo. Eu não tenho mais cabelo!",
+        "Agora estou em casa com o meu pai. Ele também não tem cabelo.",
+        "— Você está como eu! É bom, não é?",
+        "— É bom, sim. Mas eu ainda quero o meu cabelo!"
+      ],
+      "english": [
+        "Cleide cuts it all off. I don't have any hair left!",
+        "Now I'm at home with my father. He doesn't have any hair either.",
+        "“You're like me! It's good, isn't it?”",
+        "“It's good, yes. But I still want my hair!”"
+      ]
+    },
+    {
+      "id": "cap",
+      "text": [
+        "Agora eu também tenho um boné.",
+        "E tem mais um senhor com a Cleide.",
+        "— Só um pouco, por favor.",
+        "— Só um pouco? Está bem!",
+        "Eu sei o que vai ser: mais um boné."
+      ],
+      "english": [
+        "Now I have a cap too.",
+        "And there's one more man with Cleide.",
+        "“Just a little, please.”",
+        "“Just a little? All right!”",
+        "I know what it's going to be: one more cap."
+      ]
+    }
+  ]
+}

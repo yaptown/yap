@@ -1,0 +1,463 @@
+{
+  "language": "kor",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "두 해녀",
+  "title_english": "Two Women of the Sea",
+  "genre": "two-hander",
+  "names": [
+    "춘자",
+    "금례"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "해녀"
+      ],
+      "english": "woman diver (who dives without air)"
+    },
+    {
+      "forms": [
+        "숨비소리"
+      ],
+      "english": "the whistling breath of a woman diver"
+    },
+    {
+      "forms": [
+        "그물"
+      ],
+      "english": "net"
+    },
+    {
+      "forms": [
+        "쉬고",
+        "쉬면",
+        "쉬러"
+      ],
+      "english": "breathe (with 숨)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "나는 춘자예요. 할머니예요. 그리고 해녀예요. 해녀는 숨을 안 쉬고 바다 밑에 들어가서 일해요.",
+        "우리 섬에는 이제 해녀가 두 명만 있어요. 나하고 금례예요. 배도 하나만 있어요. 그래서 우리는 매일 같은 배를 타요. 하지만 서로 말은 안 해요.",
+        "내 동생도 해녀였어요. 옛날에 동생은 금례하고 둘이 바다에 갔어요. 그런데 금례만 혼자 집에 왔어요. 동생은 바다에서 죽었어요.",
+        "금례는 그날 일을 한 번도 말 안 했어요. 나는 정말 알고 싶어요. 하지만 금례 대답이 무서워요. 그래서 나도 아무 말 안 해요. 그날부터 우리는 계속 이래요.",
+        "오늘도 우리는 같이 배에 있어요. 강한 바람 때문에 바다가 위험해요. 그런데 금례가 바다에 들어갈 준비를 해요."
+      ],
+      "english": [
+        "I’m Chunja. I’m an old woman. And I’m a woman diver. Women divers go down to the bottom of the sea and work there without breathing.",
+        "There are only two women divers left on our island: me and Geumnye. There’s only one boat, too. So every day we take the same boat. But we don’t speak to each other.",
+        "My little sister was a diver too. Long ago, she and Geumnye went out to sea, just the two of them. But Geumnye came home alone. My sister died in the sea.",
+        "Geumnye has never once spoken about that day. I really want to know. But I’m scared of what she’d answer. So I don’t say anything, either. We’ve been like this ever since that day.",
+        "Today, too, we’re on the boat together. The sea is dangerous because of the strong wind. But Geumnye is getting ready to go in."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it’s dangerous today.",
+          "answers": [
+            "오늘은 위험해.",
+            "오늘은 너무 위험해.",
+            "오늘 바다는 위험해."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Say nothing to her.",
+          "answers": [
+            "아무 말도 안 해요.",
+            "그냥 말 안 해요."
+          ],
+          "to": "silent"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "금례가 나를 봐요. 내가 금례한테 말한 건 그날 이후로 처음이에요.",
+        "“…알아. 조금만 할게.” 금례는 그렇게 말하고 바다에 들어가요.",
+        "해녀가 물 위로 나와서 숨을 쉬면 숨비소리가 나요. 멀리 있어도 잘 들려요. ‘나는 살아 있어’라는 소리예요.",
+        "나는 배에서 기다려요. 금례는 나보다 훨씬 오래 물속에 있을 수 있어요. 하지만 오늘은 너무 오래 있어요. 아직도 숨비소리가 안 들려요."
+      ],
+      "english": [
+        "Geumnye looks at me. It’s the first time since that day that I’ve spoken to her.",
+        "“…I know. I’ll just do a little.” Geumnye says that and goes into the sea.",
+        "When a diver comes up out of the water and breathes, there’s a sumbisori. You can hear it well even if you’re far away. It’s a sound that says, ‘I’m alive.’",
+        "I wait on the boat. Geumnye can stay under water much longer than I can. But today she’s staying too long. I still can’t hear her sumbisori."
+      ],
+      "choices": [
+        {
+          "english": "Call her name.",
+          "answers": [
+            "금례야!",
+            "금례야, 어디 있어?",
+            "금례야, 괜찮아?"
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Go into the water right away.",
+          "answers": [
+            "바로 물에 들어가요.",
+            "빨리 물에 들어가요.",
+            "지금 바로 들어가요."
+          ],
+          "to": "dive"
+        }
+      ]
+    },
+    {
+      "id": "silent",
+      "text": [
+        "나는 아무 말도 안 해요. 금례도 아무 말 없이 바다에 들어가요.",
+        "해녀가 물 위로 나와서 숨을 쉬면 숨비소리가 나요. 멀리 있어도 잘 들려요. ‘나는 살아 있어’라는 소리예요.",
+        "나는 배에서 기다려요. 금례는 나보다 훨씬 오래 물속에 있을 수 있어요. 하지만 오늘은 너무 오래 있어요. 아직도 숨비소리가 안 들려요."
+      ],
+      "english": [
+        "I say nothing. Geumnye goes into the sea without a word, too.",
+        "When a diver comes up out of the water and breathes, there’s a sumbisori. You can hear it well even if you’re far away. It’s a sound that says, ‘I’m alive.’",
+        "I wait on the boat. Geumnye can stay under water much longer than I can. But today she’s staying too long. I still can’t hear her sumbisori."
+      ],
+      "choices": [
+        {
+          "english": "Call her name.",
+          "answers": [
+            "금례야!",
+            "금례야, 어디 있어?",
+            "금례야, 괜찮아?"
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Go into the water right away.",
+          "answers": [
+            "바로 물에 들어가요.",
+            "빨리 물에 들어가요.",
+            "지금 바로 들어가요."
+          ],
+          "to": "dive"
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "대답이 없어요. 바람 소리만 들려요.",
+        "내 동생이 죽은 날부터 나는 바다가 무서워요. 매일 일해도 무서워요. 그런데 여기에는 나만 있어요. 내가 안 가면, 갈 사람이 없어요.",
+        "하지만 금례는 정말 대단한 해녀예요. 혼자 나올 수도 있어요."
+      ],
+      "english": [
+        "There’s no answer. I can only hear the wind.",
+        "Ever since the day my sister died, I’ve been scared of the sea. I work in it every day, and I’m still scared. But I’m the only one here. If I don’t go, there’s nobody to go.",
+        "But Geumnye is a really great diver. She might come out by herself."
+      ],
+      "choices": [
+        {
+          "english": "Go into the water.",
+          "answers": [
+            "물에 들어가요.",
+            "이제 물에 들어가요.",
+            "지금 물에 들어가요."
+          ],
+          "to": "dive"
+        },
+        {
+          "english": "Wait a little longer on the boat.",
+          "answers": [
+            "조금만 더 기다려요.",
+            "배에서 조금 더 기다려요.",
+            "여기서 더 기다려요."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "dive",
+      "text": [
+        "나는 칼을 들고 물에 들어가요.",
+        "바다 밑에 금례가 있어요! 큰 그물이 금례 발을 꽉 잡고 있어요. 금례 칼은 멀리 떨어져 있어요. 그래서 금례는 그물을 못 끊어요. 금례가 나를 보고 손으로 말해요. ‘너는 올라가!’",
+        "나는 칼로 그물을 끊어요. 조금만 더 하면 돼요. 그런데 나는 이제 숨이 거의 없어요."
+      ],
+      "english": [
+        "I take my knife and go into the water.",
+        "There’s Geumnye, at the bottom of the sea! A big net is holding her foot tight. Her knife is lying far away. So she can’t cut the net. Geumnye sees me and says with her hand, ‘You go up!’",
+        "I cut the net with my knife. Just a little more and it’s done. But now I hardly have any breath left."
+      ],
+      "choices": [
+        {
+          "english": "Go up to breathe, and come back.",
+          "answers": [
+            "숨을 쉬고 다시 와요.",
+            "숨을 쉬고 다시 올게.",
+            "올라가요. 숨을 쉬고 다시 와요."
+          ],
+          "to": "breath"
+        },
+        {
+          "english": "Don’t go up: keep going.",
+          "answers": [
+            "안 올라가요. 계속해요.",
+            "안 가요. 계속해요.",
+            "계속해요."
+          ],
+          "to": "cut"
+        }
+      ]
+    },
+    {
+      "id": "breath",
+      "text": [
+        "나는 물 위로 올라가서 숨을 쉬어요. 그리고 바로 다시 들어가요.",
+        "금례는 아직 거기 있어요. 하지만 이제 거의 안 움직여요. 나는 빨리 남은 그물을 끊어요. 그리고 금례 손을 잡고 같이 올라가요.",
+        "이제 우리는 배에 누워 있어요. 우리 둘 다 살아 있어요.",
+        "“다시 왔네… 나는 네가 안 올 줄 알았어.” 금례가 말해요.",
+        "“숨을 쉬러 간 거야. 너를 두고 간 게 아니야.”",
+        "“그래… 그날 나도 그랬어. 그물이 네 동생 발을 꽉 잡고 있었어. 나는 숨을 쉬러 위로 갔어. 그리고 바로 다시 갔어. 그런데 너무 늦었어.”"
+      ],
+      "english": [
+        "I go up out of the water and breathe. And I go right back in.",
+        "Geumnye is still there. But now she’s hardly moving. I quickly cut the rest of the net. And I take her hand and we go up together.",
+        "Now we’re lying on the boat. We’re both alive.",
+        "“You came back… I thought you wouldn’t,” says Geumnye.",
+        "“I went to breathe. I didn’t leave you behind.”",
+        "“Yes… I did the same that day. A net was holding your sister’s foot tight. I went up to breathe. And I went right back. But it was too late.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask why she never told you.",
+          "answers": [
+            "왜 나한테 말 안 했어?",
+            "왜 말 안 했어?",
+            "왜 지금까지 말 안 했어?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that it’s not her fault.",
+          "answers": [
+            "네 잘못이 아니야.",
+            "그건 네 잘못이 아니야.",
+            "네 잘못 아니야."
+          ],
+          "to": "e_peace"
+        }
+      ]
+    },
+    {
+      "id": "cut",
+      "text": [
+        "나는 안 올라가요. 남은 그물을 끊어요. 됐어요! 그런데 이제 숨이 없어요. 아무것도 안 보여요.",
+        "그때 누가 내 손을 꽉 잡아요. 금례예요. 금례가 나를 끌고 올라가요.",
+        "이제 우리는 배에 누워 있어요. 우리 둘 다 살아 있어요.",
+        "“이 바보야! 숨이 없으면 올라가야지! 너까지 죽으면 나는 어떡해?” 금례가 말해요.",
+        "나한테 이렇게 많이 말한 건 그날 이후로 처음이에요."
+      ],
+      "english": [
+        "I don’t go up. I cut the rest of the net. Done! But now I have no breath. I can’t see anything.",
+        "Then somebody grips my hand tight. It’s Geumnye. She pulls me up with her.",
+        "Now we’re lying on the boat. We’re both alive.",
+        "“You fool! When you’ve got no breath, you have to go up! What would I do if you died too?” says Geumnye.",
+        "It’s the first time since that day that she’s said so much to me."
+      ],
+      "choices": [
+        {
+          "english": "Ask her what happened that day.",
+          "answers": [
+            "그날 무슨 일이 있었어?",
+            "그날 일을 말해 줘.",
+            "그날 무슨 일이었어?"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Just say that you should go home.",
+          "answers": [
+            "이제 집에 가자.",
+            "집에 가자.",
+            "그냥 집에 가자."
+          ],
+          "to": "e_quiet"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "나는 조금 더 기다려요. 계속 바다를 봐요.",
+        "갑자기 숨비소리가 들려요! 금례예요. 칼을 들고 있어요. 나는 금례 손을 꽉 잡고 배 위로 올려요.",
+        "“그물이 내 발을 꽉 잡고 있었어. 칼은 멀리 있었어. 그래서 그물을 끌고 가서 겨우 칼을 잡았어.” 금례가 말해요. “너는… 계속 여기 있었어?”"
+      ],
+      "english": [
+        "I wait a little longer. I keep looking at the sea.",
+        "Suddenly I hear a sumbisori! It’s Geumnye. She’s holding a knife. I grip her hand and get her up onto the boat.",
+        "“A net was holding my foot tight. My knife was far away. So I dragged the net along and just managed to get my knife,” says Geumnye. “And you… you were here the whole time?”"
+      ],
+      "choices": [
+        {
+          "english": "Say you’re sorry: you’re scared of the sea.",
+          "answers": [
+            "미안해. 나는 바다가 무서워.",
+            "미안해. 바다가 무서워.",
+            "미안해. 바다가 너무 무서워."
+          ],
+          "to": "truth2"
+        },
+        {
+          "english": "Just say that you should go home.",
+          "answers": [
+            "이제 집에 가자.",
+            "집에 가자.",
+            "그냥 집에 가자."
+          ],
+          "to": "e_quiet"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "금례는 바다를 봐요. 그리고 천천히 말해요.",
+        "“그날 그물이 네 동생 발을 꽉 잡고 있었어. 나는 칼로 그물을 끊어 주고 있었어. 그런데 숨이 없어서, 숨을 쉬러 위로 갔어. 그리고 바로 다시 갔어. 하지만 너무 늦었어.”",
+        "“그래서 오늘 너한테 올라가라고 한 거야. 너까지 죽으면 안 되니까.”"
+      ],
+      "english": [
+        "Geumnye looks at the sea. And she speaks slowly.",
+        "“That day a net was holding your sister’s foot tight. I was cutting it with my knife. But I had no breath, so I went up to breathe. And I went right back. But it was too late.”",
+        "“That’s why I told you to go up today. Because you mustn’t die too.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask why she never told you.",
+          "answers": [
+            "왜 나한테 말 안 했어?",
+            "왜 말 안 했어?",
+            "왜 지금까지 말 안 했어?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that it’s not her fault.",
+          "answers": [
+            "네 잘못이 아니야.",
+            "그건 네 잘못이 아니야.",
+            "네 잘못 아니야."
+          ],
+          "to": "e_peace"
+        }
+      ]
+    },
+    {
+      "id": "truth2",
+      "text": [
+        "“알아. 나도 바다가 무서워.” 금례가 말해요. 그리고 내 옆에 앉아요.",
+        "“그날 그물이 네 동생 발을 꽉 잡고 있었어. 나는 칼로 그물을 끊어 주고 있었어. 그런데 숨이 없어서, 숨을 쉬러 위로 갔어. 그리고 바로 다시 갔어. 하지만 너무 늦었어.”"
+      ],
+      "english": [
+        "“I know. I’m scared of the sea too,” says Geumnye. And she sits down next to me.",
+        "“That day a net was holding your sister’s foot tight. I was cutting it with my knife. But I had no breath, so I went up to breathe. And I went right back. But it was too late.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask why she never told you.",
+          "answers": [
+            "왜 나한테 말 안 했어?",
+            "왜 말 안 했어?",
+            "왜 지금까지 말 안 했어?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that it’s not her fault.",
+          "answers": [
+            "네 잘못이 아니야.",
+            "그건 네 잘못이 아니야.",
+            "네 잘못 아니야."
+          ],
+          "to": "e_peace"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“너는 나를 싫어하잖아. 동생은 죽고, 나는 살았어. 그리고 너는 나를 보지도 않았어. 매일 말하고 싶었는데, 매일 못 했어.”",
+        "금례가 울고 있어요. 이런 모습은 처음 봐요."
+      ],
+      "english": [
+        "“You hate me, don’t you? Your sister died, and I lived. And you wouldn’t even look at me. I wanted to tell you every day, and every day I couldn’t.”",
+        "Geumnye is crying. It’s the first time I’ve seen her like this."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it’s not her fault.",
+          "answers": [
+            "네 잘못이 아니야.",
+            "그건 네 잘못이 아니야.",
+            "네 잘못 아니야."
+          ],
+          "to": "e_peace"
+        },
+        {
+          "english": "Tell her that you need time.",
+          "answers": [
+            "나는 시간이 필요해.",
+            "시간이 필요해.",
+            "나는 시간이 좀 필요해."
+          ],
+          "to": "e_time"
+        }
+      ]
+    },
+    {
+      "id": "e_peace",
+      "text": [
+        "“정말? 정말 그렇게 생각해?” 금례가 말해요.",
+        "“그래. 바다는 무서운 곳이야. 그런데 너는 다시 갔어. 내 동생을 위해.”",
+        "우리는 배에 앉아서 동생 얘기를 해요. 옛날 노래도 하고, 울고, 웃고, 또 얘기해요.",
+        "이제 우리는 매일 아침 배에서 인사를 해요. 그리고 바다에 같이 안 들어가요. 내가 들어가면 금례가 기다리고, 금례가 들어가면 내가 기다려요. 금례 숨비소리가 나면 내가 크게 말해요.",
+        "“금례야, 나 여기 있어!”"
+      ],
+      "english": [
+        "“Really? Do you really think so?” says Geumnye.",
+        "“Yes. The sea is a frightening place. But you went back. For my sister.”",
+        "We sit on the boat and talk about my sister. We sing old songs, and cry, and laugh, and talk some more.",
+        "Now we say hello on the boat every morning. And we don’t go into the sea at the same time. When I go in, Geumnye waits, and when Geumnye goes in, I wait. When I hear her sumbisori, I say loudly:",
+        "“Geumnye, I’m here!”"
+      ]
+    },
+    {
+      "id": "e_time",
+      "text": [
+        "“그래. 천천히 생각해. 나는 괜찮아.” 금례가 말해요.",
+        "우리는 집으로 가요. 나는 밤에 동생 사진을 봐요. 이제 그날 일을 알아요. 하지만 마음은 아직 아파요.",
+        "우리는 다음 날도 같은 배를 타요. 금례가 먼저 말해요. “오늘은 바람이 없네.”",
+        "“응. 좋은 날이야.” 내가 말해요.",
+        "긴 얘기는 아니에요. 하지만 이제 우리는 말을 해요."
+      ],
+      "english": [
+        "“All right. Take your time. I’m OK,” says Geumnye.",
+        "We go home. At night I look at my sister’s photo. Now I know what happened that day. But my heart still hurts.",
+        "The next day we take the same boat again. Geumnye speaks first. “No wind today.”",
+        "“Mm. It’s a good day,” I say.",
+        "It isn’t a long talk. But now we talk."
+      ]
+    },
+    {
+      "id": "e_quiet",
+      "text": [
+        "“그래. 가자.” 금례가 말해요. 우리는 아무 말 없이 집에 가요.",
+        "그날 동생한테 생긴 일을 나는 아직도 몰라요. 오늘은 물어볼 수 있었는데, 못 했어요. 금례도 말하고 싶은 얼굴이었어요.",
+        "다음 날도 우리는 같은 배를 타요. 말은 안 해요. 하지만 이제 금례는 내 숨비소리를 기다리고, 나는 금례 숨비소리를 기다려요."
+      ],
+      "english": [
+        "“Yes. Let’s go,” says Geumnye. We go home without a word.",
+        "What happened to my sister that day, I still don’t know. Today I could have asked, but I couldn’t bring myself to. Geumnye looked as if she wanted to tell me, too.",
+        "The next day we take the same boat again. We don’t speak. But now Geumnye waits for my sumbisori, and I wait for hers."
+      ]
+    }
+  ]
+}

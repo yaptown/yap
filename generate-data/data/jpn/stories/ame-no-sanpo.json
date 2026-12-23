@@ -1,0 +1,306 @@
+{
+  "language": "jpn",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "雨の散歩",
+  "title_english": "A Walk in the Rain",
+  "genre": "everyday",
+  "names": [
+    "コロ",
+    "拓也"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "犬"
+      ],
+      "english": "dog"
+    },
+    {
+      "forms": [
+        "散歩",
+        "散歩したい"
+      ],
+      "english": "walk (散歩したい: want to go for a walk)"
+    },
+    {
+      "forms": [
+        "雨"
+      ],
+      "english": "rain"
+    },
+    {
+      "forms": [
+        "おしっこ"
+      ],
+      "english": "pee"
+    },
+    {
+      "forms": [
+        "番"
+      ],
+      "english": "turn (whose turn it is)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "コロは、私と拓也の犬だ。",
+        "コロは散歩がとても好きだ。でも、今日は雨だ。",
+        "「拓也、コロの散歩だよ」",
+        "「でも、雨だよ。俺は雨が好きじゃない」",
+        "私も雨が好きじゃない。"
+      ],
+      "english": [
+        "Koro is my and Takuya's dog.",
+        "Koro likes walks very much. But today it's raining.",
+        "“Takuya, it's time for Koro's walk.”",
+        "“But it's raining. I don't like rain.”",
+        "I don't like rain either."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's his turn today.",
+          "answers": [
+            "今日は拓也の番だよ。",
+            "拓也の番だよ、今日は。",
+            "今日は拓也の番。"
+          ],
+          "to": "turn"
+        },
+        {
+          "english": "Tell him that you'll go for the walk, then.",
+          "answers": [
+            "私が散歩に行く。",
+            "私が散歩に行くよ。"
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Say that it's better to be at home today.",
+          "answers": [
+            "今日は家にいる方がいいね。",
+            "今日は家にいる方がいい。"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "turn",
+      "text": [
+        "「どうして？」と拓也。",
+        "「いつも私の番だよ」",
+        "「そうだね。でも、雨だよ……」",
+        "コロが私を見る。拓也も私を見る。"
+      ],
+      "english": [
+        "“Why?” says Takuya.",
+        "“It's always my turn.”",
+        "“That's true. But it's raining…”",
+        "Koro looks at me. Takuya looks at me too."
+      ],
+      "choices": [
+        {
+          "english": "Suggest going for the walk together.",
+          "answers": [
+            "一緒に散歩に行く？",
+            "私と一緒に散歩に行く？"
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell him that you'll go for the walk, then.",
+          "answers": [
+            "私が散歩に行く。",
+            "私が散歩に行くよ。"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "「そうだね」と拓也。",
+        "でも、コロが私を見る。なぜだろう。",
+        "「おしっこかな？」と拓也。"
+      ],
+      "english": [
+        "“You're right,” says Takuya.",
+        "But Koro is looking at me. I wonder why.",
+        "“Does he need to pee?” says Takuya."
+      ],
+      "choices": [
+        {
+          "english": "Say that you don't think it's pee.",
+          "answers": [
+            "おしっこじゃないと思う。",
+            "おしっこではないと思う。"
+          ],
+          "to": "pee"
+        },
+        {
+          "english": "Suggest going for the walk together.",
+          "answers": [
+            "一緒に散歩に行く？",
+            "私と一緒に散歩に行く？"
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell him that you'll go for the walk, then.",
+          "answers": [
+            "私が散歩に行く。",
+            "私が散歩に行くよ。"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "私はコロと散歩に行く。",
+        "コロはおしっこをした。",
+        "で、雨を見る。私を見る。",
+        "コロも雨が好きじゃないのだ！"
+      ],
+      "english": [
+        "I go for a walk with Koro.",
+        "Koro peed.",
+        "Then he looks at the rain. He looks at me.",
+        "Koro doesn't like rain either!"
+      ],
+      "choices": [
+        {
+          "english": "Tell Koro that it's better to be at home.",
+          "answers": [
+            "コロ、家にいる方がいいね。",
+            "家にいる方がいいよ。"
+          ],
+          "to": "in1"
+        },
+        {
+          "english": "Ask Koro if he wants to walk more.",
+          "answers": [
+            "もっと散歩したい？",
+            "コロ、もっと散歩したい？",
+            "もっと散歩する？"
+          ],
+          "to": "more1"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "「一緒に？　いいよ」と拓也。",
+        "私たちはコロと散歩に行く。",
+        "コロはおしっこをした。で、雨を見る。また私を見る。",
+        "「コロも雨が好きじゃないんだよ」と拓也。"
+      ],
+      "english": [
+        "“Together? OK,” says Takuya.",
+        "We go for a walk with Koro.",
+        "Koro peed. Then he looks at the rain. He looks at me again.",
+        "“Koro doesn't like rain either,” says Takuya."
+      ],
+      "choices": [
+        {
+          "english": "Tell Koro that it's better to be at home.",
+          "answers": [
+            "コロ、家にいる方がいいね。",
+            "家にいる方がいいよ。"
+          ],
+          "to": "in2"
+        },
+        {
+          "english": "Ask Koro if he wants to walk more.",
+          "answers": [
+            "もっと散歩したい？",
+            "コロ、もっと散歩したい？",
+            "もっと散歩する？"
+          ],
+          "to": "more2"
+        }
+      ]
+    },
+    {
+      "id": "pee",
+      "text": [
+        "コロがまた私を見る。で、今、私の前に何かがある。",
+        "「拓也、これは何？　雨？」",
+        "「雨じゃないよ。コロのおしっこだよ」と拓也。",
+        "これより、雨の散歩の方がいい。"
+      ],
+      "english": [
+        "Koro looks at me again. And now there's something in front of me.",
+        "“Takuya, what's this? Rain?”",
+        "“It's not rain. It's Koro's pee,” says Takuya.",
+        "A walk in the rain is better than this."
+      ]
+    },
+    {
+      "id": "in1",
+      "text": [
+        "私とコロは、もう家にいる。",
+        "「もう？」と拓也。",
+        "「コロも雨が好きじゃないんだよ。おしっこはもうしたよ」",
+        "今日は、私も拓也もコロも、家にいる方がいい。"
+      ],
+      "english": [
+        "Koro and I are already at home.",
+        "“Already?” says Takuya.",
+        "“Koro doesn't like rain either. He's already peed.”",
+        "Today, it's better at home for me, for Takuya and for Koro."
+      ]
+    },
+    {
+      "id": "in2",
+      "text": [
+        "私たちは、もう家にいる。",
+        "「散歩はこれでいいね」と拓也。",
+        "「そうだね。私は家にいる方が好きだよ」",
+        "「コロもだよ」と拓也。"
+      ],
+      "english": [
+        "We're already at home.",
+        "“That's enough of a walk,” says Takuya.",
+        "“Yes. I like being at home better.”",
+        "“So does Koro,” says Takuya."
+      ]
+    },
+    {
+      "id": "more1",
+      "text": [
+        "コロは雨が好きじゃない。でも、散歩はとても好きだ。",
+        "だから、もっと散歩したいのだ！",
+        "私も雨が好きじゃない。でも、コロといるのが好きだ。"
+      ],
+      "english": [
+        "Koro doesn't like rain. But he likes walks very much.",
+        "So he wants to walk more!",
+        "I don't like rain either. But I like being with Koro."
+      ]
+    },
+    {
+      "id": "more2",
+      "text": [
+        "コロは雨が好きじゃない。でも、散歩はとても好きだ。",
+        "だから、もっと散歩したいのだ！",
+        "「一緒に散歩をするのはいいね」と拓也。",
+        "「また一緒に散歩に行く？」",
+        "「いいよ。雨でもね」"
+      ],
+      "english": [
+        "Koro doesn't like rain. But he likes walks very much.",
+        "So he wants to walk more!",
+        "“It's nice to go for a walk together,” says Takuya.",
+        "“Shall we go for a walk together again?”",
+        "“Sure. Even in the rain.”"
+      ]
+    }
+  ]
+}

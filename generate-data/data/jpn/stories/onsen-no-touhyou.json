@@ -1,0 +1,521 @@
+{
+  "language": "jpn",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "温泉の投票",
+  "title_english": "The Hot Spring Vote",
+  "genre": "social drama",
+  "names": [
+    "湯沢",
+    "徳治",
+    "早苗"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "温泉"
+      ],
+      "english": "hot spring"
+    },
+    {
+      "forms": [
+        "投票"
+      ],
+      "english": "vote"
+    },
+    {
+      "forms": [
+        "お湯"
+      ],
+      "english": "hot water"
+    },
+    {
+      "forms": [
+        "お客さん"
+      ],
+      "english": "customer, guest"
+    },
+    {
+      "forms": [
+        "ひどくて"
+      ],
+      "english": "so bad (that ...)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "私は、山の中の小さな村で店をやっている。村には、古い温泉がある。村の人達は、毎日その温泉に入る。",
+        "でも、大きなホテルが、その温泉を買うと言っている。だから今夜、村のみんなが学校に来て、投票をしている。ホテルの湯沢さんという若い女の人も来ている。",
+        "早苗さんは、温泉を売ることに賛成だ。",
+        "「新しいホテルができると、村に医者も来るんです。ホテルが約束してくれました。うちの息子はよく病気になるのに、病院はとても遠いんです」",
+        "徳治さんは反対だ。徳治さんは、若い頃からずっと、一人で温泉の世話をしている。でも、反対の理由は誰にも言わない。",
+        "村の半分が賛成で、半分が反対だ。まだ投票していないのは、私だけだ。",
+        "「少し考える時間をください」と私は言った。"
+      ],
+      "english": [
+        "I run a shop in a little village in the mountains. The village has an old hot spring. The villagers go in it every day.",
+        "But a big hotel says it will buy the hot spring. So tonight, the whole village has come to the school, and we're voting. A young woman from the hotel, Ms Yuzawa, is here too.",
+        "Sanae is in favour of selling the hot spring.",
+        "“When there's a new hotel, a doctor will come to the village too. The hotel has promised. My son often gets ill, and the hospital is very far away.”",
+        "Tokuji is against it. He's looked after the hot spring on his own ever since he was young. But he won't tell anybody why he's against it.",
+        "Half of the village is in favour, and half is against. I'm the only one who hasn't voted yet.",
+        "“Please give me a little time to think,” I said."
+      ],
+      "choices": [
+        {
+          "english": "Talk to Sanae.",
+          "answers": [
+            "早苗さんと話す。",
+            "早苗さんと話をする。"
+          ],
+          "to": "sanae"
+        },
+        {
+          "english": "Talk to Tokuji.",
+          "answers": [
+            "徳治さんと話す。",
+            "徳治さんと話をする。"
+          ],
+          "to": "tokuji"
+        }
+      ]
+    },
+    {
+      "id": "sanae",
+      "text": [
+        "早苗さんは、学校の外に一人で立っていた。",
+        "「先月、雪の夜に、息子がひどい病気になったんです」と早苗さんは言った。「でも、道の雪がひどくて、車は全然だめでした。朝まで、ただ待っていたんです。本当に怖い夜でした」",
+        "「だから、医者が必要なんですね」",
+        "「はい。医者が来ないなら、私は息子と一緒に村を出て行くつもりです」"
+      ],
+      "english": [
+        "Sanae was standing outside the school on her own.",
+        "“Last month, on a snowy night, my son got terribly ill,” said Sanae. “But the snow on the road was so bad that the car was no use at all. I just waited until morning. It was a really frightening night.”",
+        "“So that's why you need a doctor.”",
+        "“Yes. If no doctor comes, I'm going to leave the village with my son.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Tokuji for his reason.",
+          "answers": [
+            "徳治さんに理由を聞く。",
+            "徳治さんに理由を聞いてみる。"
+          ],
+          "to": "tokuji"
+        },
+        {
+          "english": "Tell her that you agree with her.",
+          "answers": [
+            "私も早苗さんに賛成です。",
+            "早苗さんに賛成です。"
+          ],
+          "to": "last"
+        }
+      ]
+    },
+    {
+      "id": "last",
+      "text": [
+        "「ありがとうございます！」と早苗さんは言った。",
+        "学校の中に戻る時、徳治さんを見かけた。一人で温泉の方へ歩いている。",
+        "もうすぐ、私が投票する時間だ。でも、私は、徳治さんの反対の理由をまだ知らない。"
+      ],
+      "english": [
+        "“Thank you so much!” said Sanae.",
+        "On my way back into the school, I saw Tokuji. He's walking towards the hot spring on his own.",
+        "It's nearly time for me to vote. But I still don't know why Tokuji is against it."
+      ],
+      "choices": [
+        {
+          "english": "Ask Tokuji for his reason.",
+          "answers": [
+            "徳治さんに理由を聞く。",
+            "徳治さんに理由を聞いてみる。"
+          ],
+          "to": "tokuji"
+        },
+        {
+          "english": "Vote in favour of selling.",
+          "answers": [
+            "温泉を売ることに賛成する。",
+            "温泉を売ることに賛成です。"
+          ],
+          "to": "end_blind"
+        }
+      ]
+    },
+    {
+      "id": "tokuji",
+      "text": [
+        "学校の隣に、温泉がある。徳治さんは、そこにいた。",
+        "「徳治さん、どうして反対なんですか？」",
+        "徳治さんは、しばらく考えて、話してくれた。",
+        "「ほら、ここから出るお湯が、これだけしかないだろう。去年は、もっとあったんだ。その前は、もっともっとあった。ここを見るのは俺だけだから、みんなはまだ知らない。でも、いつか、お湯がなくなると思う」",
+        "「どうして、みんなに言わないんですか？」",
+        "「この村には、温泉しかないんだ。みんなに言うと、若い人達は村を出て行くだろう。でも、黙って温泉を売るのは、嘘をつくのと同じだ。だから反対した。このことは、誰にも言わないでくれ」"
+      ],
+      "english": [
+        "The hot spring is next to the school. Tokuji was there.",
+        "“Tokuji, why are you against it?”",
+        "Tokuji thought for a while, and then he told me.",
+        "“Look, this is all the hot water that comes out here. Last year there was more. And before that, much, much more. I'm the only one who looks in here, so the others don't know yet. But I think that one day, the hot water will be gone.”",
+        "“Why don't you tell everybody?”",
+        "“This village has nothing but its hot spring. If I tell everybody, the young people will leave. But selling the hot spring and keeping quiet is the same as telling a lie. So I voted against. Don't tell anybody about this.”"
+      ],
+      "choices": [
+        {
+          "english": "Promise that you won't tell anybody.",
+          "answers": [
+            "誰にも言わないと約束する。",
+            "約束する。誰にも言わない。"
+          ],
+          "to": "promise"
+        },
+        {
+          "english": "Tell Yuzawa, from the hotel.",
+          "answers": [
+            "湯沢さんに話す。",
+            "ホテルの湯沢さんに話す。"
+          ],
+          "to": "yuzawa"
+        },
+        {
+          "english": "Tell the whole village.",
+          "answers": [
+            "みんなに話す。",
+            "村のみんなに話す。"
+          ],
+          "to": "hall"
+        }
+      ]
+    },
+    {
+      "id": "promise",
+      "text": [
+        "「ありがとう」と徳治さんは言った。",
+        "学校に戻ると、早苗さんが私の所に来た。",
+        "「徳治さんの所に行ったんですか？　反対の理由は、何だったんですか？」",
+        "「ごめんなさい。それは秘密なんです。約束したんです」",
+        "「そうですか……」と早苗さんは言った。とても悲しい顔をしていた。",
+        "もう時間だ。みんなが、私の投票を待っている。"
+      ],
+      "english": [
+        "“Thank you,” said Tokuji.",
+        "When I got back to the school, Sanae came over to me.",
+        "“Did you go to see Tokuji? What was his reason for being against it?”",
+        "“I'm sorry. It's a secret. I promised.”",
+        "“I see…” said Sanae. She had a very sad look on her face.",
+        "Time's up. Everybody's waiting for my vote."
+      ],
+      "choices": [
+        {
+          "english": "Vote in favour of selling.",
+          "answers": [
+            "温泉を売ることに賛成する。",
+            "温泉を売ることに賛成です。"
+          ],
+          "to": "end_for"
+        },
+        {
+          "english": "Vote against selling.",
+          "answers": [
+            "温泉を売ることに反対する。",
+            "温泉を売ることに反対です。",
+            "反対する。"
+          ],
+          "to": "end_against"
+        }
+      ]
+    },
+    {
+      "id": "yuzawa",
+      "text": [
+        "湯沢さんは、外の車の中にいた。私は、徳治さんが言ったことを話した。でも、湯沢さんは驚いた顔をしなかった。",
+        "「お湯のことなら、うちのホテルはもう知っていますよ。温泉を買う前に、お湯を調べるのは当然でしょう」",
+        "「じゃあ、どうして温泉を買うんですか？」",
+        "「お湯が足りない時は、普通のお湯を使うつもりです。お客さんには、わからないでしょう」",
+        "「それは、嘘をつくのと同じでしょう」",
+        "「でも、医者は本当に来るんですよ。だから、このことは秘密にしましょう。さあ、もう時間です」と湯沢さんは言った。"
+      ],
+      "english": [
+        "Yuzawa was outside, in her car. I told her what Tokuji had said. But she didn't look surprised.",
+        "“If it's about the hot water, our hotel already knows. You'd naturally check the water before buying a hot spring, wouldn't you?”",
+        "“Then why are you buying the hot spring?”",
+        "“When there isn't enough, we're going to use ordinary hot water. The guests won't be able to tell.”",
+        "“That's the same as telling a lie, isn't it?”",
+        "“But the doctor really will come. So let's keep this a secret. Now, it's time,” said Yuzawa."
+      ],
+      "choices": [
+        {
+          "english": "Tell the whole village what Yuzawa said.",
+          "answers": [
+            "湯沢さんの秘密をみんなに話す。",
+            "湯沢さんが言ったことを、みんなに話す。"
+          ],
+          "to": "hall_y"
+        },
+        {
+          "english": "Keep quiet, and vote in favour of selling.",
+          "answers": [
+            "黙って、温泉を売ることに賛成する。",
+            "何も言わないで、温泉を売ることに賛成する。"
+          ],
+          "to": "end_for"
+        },
+        {
+          "english": "Keep quiet, and vote against selling.",
+          "answers": [
+            "黙って、温泉を売ることに反対する。",
+            "何も言わないで、温泉を売ることに反対する。"
+          ],
+          "to": "end_against"
+        }
+      ]
+    },
+    {
+      "id": "hall",
+      "text": [
+        "少し後で、徳治さんも学校に戻ってきた。みんなの前で、私は徳治さんの秘密を話した。",
+        "「いつか、温泉のお湯がなくなるそうです。去年は、もっとあったそうです」",
+        "「徳治さん、それが反対の理由だったんですか？」と早苗さんが言った。",
+        "徳治さんは、怒った顔で私を見た。それから、みんなに言った。",
+        "「そうだ。でも、言うと、若い人達が村を出て行くと思ったんだ。許してくれ」",
+        "すると、湯沢さんが言った。",
+        "「お湯のことなら、うちのホテルはもう知っていますよ。お湯が足りない時は、普通のお湯を使うので、大丈夫です。医者も、本当に来るんですよ」",
+        "「お客さんにも、そう言うんですか？」と早苗さんが聞いた。",
+        "「いいえ。でも、お客さんには、わからないでしょう」",
+        "みんなで長い間話して、もう一度投票をすることになった。"
+      ],
+      "english": [
+        "A little later, Tokuji came back to the school too. In front of everybody, I told Tokuji's secret.",
+        "“He says that one day, the hot water will be gone. He says there was more last year.”",
+        "“Tokuji, was that why you were against it?” said Sanae.",
+        "Tokuji gave me an angry look. Then he spoke to everybody.",
+        "“Yes. But I thought that if I said so, the young people would leave the village. Forgive me.”",
+        "Then Yuzawa spoke.",
+        "“If it's about the hot water, our hotel already knows. When there isn't enough, we'll use ordinary hot water, so it's all right. And the doctor really will come.”",
+        "“Will you tell the guests that too?” asked Sanae.",
+        "“No. But the guests won't be able to tell.”",
+        "We all talked for a long time, and it was decided to vote again."
+      ],
+      "choices": [
+        {
+          "english": "Wait and see how the others vote.",
+          "answers": [
+            "みんなの投票を待つ。",
+            "みんなの投票を見る。"
+          ],
+          "to": "again"
+        },
+        {
+          "english": "Say that you're against selling.",
+          "answers": [
+            "温泉を売ることに反対だと言う。",
+            "私は、温泉を売ることに反対です。"
+          ],
+          "to": "end_keep"
+        }
+      ]
+    },
+    {
+      "id": "hall_y",
+      "text": [
+        "学校に戻ると、徳治さんもいた。",
+        "みんなの前で、私は全部話した。いつか、温泉のお湯がなくなること。そして、ホテルが普通のお湯を使って、お客さんに嘘をつくつもりだということ。",
+        "「本当ですか？」と早苗さんが湯沢さんに聞いた。",
+        "「本当です。でも、医者が来るのも本当ですよ」",
+        "「徳治さんも、お湯のことを知っていたんですか？」と早苗さんは聞いた。",
+        "徳治さんは、怒った顔で私を見た。それから、みんなに言った。",
+        "「知っていた。でも、言うと、若い人達が村を出て行くと思ったんだ。許してくれ」",
+        "みんなで長い間話して、もう一度投票をすることになった。"
+      ],
+      "english": [
+        "When I went back into the school, Tokuji was there too.",
+        "In front of everybody, I told them everything: that one day the hot spring's water will be gone, and that the hotel is going to use ordinary hot water and lie to the guests.",
+        "“Is that true?” Sanae asked Yuzawa.",
+        "“It's true. But it's also true that the doctor will come.”",
+        "“Tokuji, did you know about the water too?” asked Sanae.",
+        "Tokuji gave me an angry look. Then he spoke to everybody.",
+        "“I knew. But I thought that if I said so, the young people would leave the village. Forgive me.”",
+        "We all talked for a long time, and it was decided to vote again."
+      ],
+      "choices": [
+        {
+          "english": "Vote in favour of selling.",
+          "answers": [
+            "温泉を売ることに賛成する。",
+            "温泉を売ることに賛成です。"
+          ],
+          "to": "end_sell"
+        },
+        {
+          "english": "Vote against selling.",
+          "answers": [
+            "温泉を売ることに反対する。",
+            "温泉を売ることに反対です。",
+            "反対する。"
+          ],
+          "to": "end_keep"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "また、村の半分が賛成で、半分が反対だ。でも、早苗さんと徳治さんは、さっきとは違う。",
+        "早苗さんは反対した。",
+        "「医者は必要です。でも、お客さんに嘘をつくのは間違いです。嘘はだめだと、息子にもいつも言っているんです」",
+        "徳治さんは賛成した。",
+        "「俺も、嘘は嫌いだ。でも、お湯がなくなると、温泉は終わりだ。医者がいるなら、みんなはこの村に残るだろう」",
+        "まだ投票していないのは、また私だけだ。みんなが私を待っている。"
+      ],
+      "english": [
+        "Once again, half of the village is in favour, and half is against. But Sanae and Tokuji have changed sides.",
+        "Sanae voted against.",
+        "“I do need a doctor. But it's wrong to lie to the guests. I always tell my son, too, that lying is wrong.”",
+        "Tokuji voted in favour.",
+        "“I don't like lies either. But when the hot water's gone, that's the end of the hot spring. If there's a doctor, people will stay in this village.”",
+        "Once again, I'm the only one who hasn't voted yet. Everybody's waiting for me."
+      ],
+      "choices": [
+        {
+          "english": "Vote in favour of selling.",
+          "answers": [
+            "温泉を売ることに賛成する。",
+            "温泉を売ることに賛成です。"
+          ],
+          "to": "end_sell"
+        },
+        {
+          "english": "Vote against selling.",
+          "answers": [
+            "温泉を売ることに反対する。",
+            "温泉を売ることに反対です。",
+            "反対する。"
+          ],
+          "to": "end_keep2"
+        }
+      ]
+    },
+    {
+      "id": "end_blind",
+      "text": [
+        "私は賛成した。村は、温泉を売ることになった。徳治さんは、何も言わないで学校を出て行った。",
+        "次の夏、大きなホテルができた。医者も来た。早苗さんと息子は、今も村に住んでいる。",
+        "ある日、ホテルの温泉に行くと、徳治さんがいた。今は、そこで掃除の仕事をしている。",
+        "「これは温泉じゃない。普通のお湯だ」と徳治さんは言った。「温泉のお湯は、もうほとんどないんだ。でも、ホテルはそれを秘密にしている」",
+        "「だから、あの夜、反対したんですか？」",
+        "「そうだ。黙って温泉を売るのは、嘘をつくのと同じだからな。でも、理由を言うと、若い人達が村を出て行くと思ったんだ」",
+        "あの夜、私は早苗さんとは話した。でも、徳治さんとは話をしなかった。"
+      ],
+      "english": [
+        "I voted in favour. It was decided to sell the hot spring. Tokuji left the school without saying anything.",
+        "The next summer, the big hotel was ready. A doctor came too. Sanae and her son still live in the village.",
+        "One day, when I went to the hotel's hot spring, Tokuji was there. He works there now, as a cleaner.",
+        "“This isn't the hot spring. It's ordinary hot water,” said Tokuji. “There's hardly any water left in the hot spring. But the hotel is keeping that a secret.”",
+        "“Is that why you voted against, that night?”",
+        "“Yes. Selling the hot spring and keeping quiet is the same as telling a lie. But I thought that if I said why, the young people would leave the village.”",
+        "That night, I did talk to Sanae. But I didn't talk to Tokuji."
+      ]
+    },
+    {
+      "id": "end_for",
+      "text": [
+        "私の投票で、村は温泉を売ることになった。",
+        "次の夏、大きなホテルができた。医者も来た。早苗さんの息子は、今はとても元気だ。早苗さんは、私に会うと、いつも「ありがとう」と言ってくれる。",
+        "ホテルは、毎日お客さんでいっぱいだ。でも、温泉のお湯が足りないので、普通のお湯を使っている。",
+        "「素晴らしい温泉ですね！」と、お客さんが私の店で言う。",
+        "「ありがとうございます」と私は言う。お客さんに、本当のことは言えない。",
+        "徳治さんは、もうあの温泉には行かない。私も行かない。"
+      ],
+      "english": [
+        "My vote decided it: the village would sell the hot spring.",
+        "The next summer, the big hotel was ready. A doctor came too. Sanae's son is very well now. Whenever Sanae meets me, she thanks me.",
+        "The hotel is full of guests every day. But there isn't enough water from the hot spring, so they use ordinary hot water.",
+        "“What a wonderful hot spring!” the guests say in my shop.",
+        "“Thank you very much,” I say. I can't tell the guests the truth.",
+        "Tokuji doesn't go to that hot spring anymore. Neither do I."
+      ]
+    },
+    {
+      "id": "end_against",
+      "text": [
+        "私の投票で、村は温泉を売るのをやめた。湯沢さんは、すぐに車で帰った。",
+        "この村には、医者がいない。だから、早苗さんは、息子と一緒に村を出て行くことになった。最後の日、早苗さんは私の店に来た。",
+        "「どうして反対したんですか？」",
+        "徳治さんは「誰にも言わないでくれ」と言った。だから、私は黙っていた。早苗さんは、しばらく私の顔を見ていた。それから、息子と一緒に出て行った。",
+        "温泉は、今も村にある。徳治さんと私は、毎朝一緒に掃除をしている。",
+        "でも、お湯は、もうほとんどない。そして、早苗さんの息子は、この村の最後の子供だったのだ。"
+      ],
+      "english": [
+        "My vote decided it: the village gave up on selling the hot spring. Yuzawa drove home at once.",
+        "There's no doctor in this village. So Sanae ended up leaving the village with her son. On the last day, she came to my shop.",
+        "“Why did you vote against?”",
+        "Tokuji had said, “Don't tell anybody.” So I said nothing. Sanae looked at my face for a while. Then she left with her son.",
+        "The hot spring is still in the village. Tokuji and I clean it together every morning.",
+        "But there's hardly any hot water left. And Sanae's son was the last child in this village."
+      ]
+    },
+    {
+      "id": "end_keep",
+      "text": [
+        "「私は反対です。お客さんに嘘をつくのは間違いです」と私は言った。",
+        "「そうですね……。医者は必要です。でも、息子にも、嘘はだめだと、いつも言っているんです」と早苗さんが言った。そして、早苗さんも、ほかの人達も反対した。村は、温泉を売るのをやめた。",
+        "湯沢さんが帰った後で、みんなで考えた。お湯がなくなる前に、何ができるだろうか。",
+        "そして、早苗さんが新聞に手紙を書いた。『もうすぐ、村の温泉のお湯がなくなるでしょう。だから、今すぐ来てください！』",
+        "すると、遠い町からたくさんのお客さんが来た。そのお金で、毎週月曜日に、村に医者が来ることになった。",
+        "「じゃあ、どうせ病気になるなら、月曜日にしてほしいですね」と早苗さんは笑った。",
+        "徳治さんは、お客さんに温泉の話をするのが大好きだ。とても、とても長い話だ。"
+      ],
+      "english": [
+        "“I'm against it. It's wrong to lie to the guests,” I said.",
+        "“You're right… I do need a doctor. But I always tell my son, too, that lying is wrong,” said Sanae. And Sanae voted against, and so did others. The village gave up on selling the hot spring.",
+        "After Yuzawa had gone, we all thought about it. What can we do before the hot water is gone?",
+        "And Sanae wrote a letter to the newspaper: “Soon, the hot water in our village's hot spring will be gone. So please come right now!”",
+        "Then lots of guests came from faraway towns. With that money, a doctor now comes to the village every Monday.",
+        "“Then if he has to get ill, I'd like it to be on a Monday,” laughed Sanae.",
+        "Tokuji loves telling the guests about the hot spring. It's a very, very long story."
+      ]
+    },
+    {
+      "id": "end_keep2",
+      "text": [
+        "私の投票で、村は温泉を売るのをやめた。",
+        "湯沢さんが帰った後で、みんなで考えた。お湯がなくなる前に、何ができるだろうか。",
+        "そして、早苗さんが新聞に手紙を書いた。『もうすぐ、村の温泉のお湯がなくなるでしょう。だから、今すぐ来てください！』",
+        "すると、遠い町からたくさんのお客さんが来た。そのお金で、毎週月曜日に、村に医者が来ることになった。",
+        "「じゃあ、どうせ病気になるなら、月曜日にしてほしいですね」と早苗さんは笑った。",
+        "徳治さんは、お客さんに温泉の話をするのが大好きだ。とても、とても長い話だ。"
+      ],
+      "english": [
+        "My vote decided it: the village gave up on selling the hot spring.",
+        "After Yuzawa had gone, we all thought about it. What can we do before the hot water is gone?",
+        "And Sanae wrote a letter to the newspaper: “Soon, the hot water in our village's hot spring will be gone. So please come right now!”",
+        "Then lots of guests came from faraway towns. With that money, a doctor now comes to the village every Monday.",
+        "“Then if he has to get ill, I'd like it to be on a Monday,” laughed Sanae.",
+        "Tokuji loves telling the guests about the hot spring. It's a very, very long story."
+      ]
+    },
+    {
+      "id": "end_sell",
+      "text": [
+        "私は賛成した。そして、村は温泉を売ることになった。",
+        "次の夏、大きなホテルができた。医者も来た。早苗さんは、とても喜んだ。",
+        "徳治さんは、今も温泉の世話をしている。でも、今はホテルの仕事だ。お客さんが「いい温泉ですね」と言うと、徳治さんは正直に言う。",
+        "「今日は、温泉は半分だけだ。半分は普通のお湯だよ」",
+        "湯沢さんは、いつも怒っている。でも、お客さん達は、正直な徳治さんが大好きだ。だから、「やめてください」とは言えない。",
+        "「今日は、どのくらい温泉ですか？」と、みんなが徳治さんに聞く。"
+      ],
+      "english": [
+        "I voted in favour. And so it was decided to sell the hot spring.",
+        "The next summer, the big hotel was ready. A doctor came too. Sanae was delighted.",
+        "Tokuji still looks after the hot spring. But now it's a job for the hotel. When a guest says, “What a nice hot spring,” Tokuji is honest with them.",
+        "“Today, only half of it is hot spring. Half is ordinary hot water.”",
+        "Yuzawa is always angry. But the guests love honest Tokuji. So she can't tell him to stop.",
+        "“How much of it is hot spring today?” they all ask Tokuji."
+      ]
+    }
+  ]
+}

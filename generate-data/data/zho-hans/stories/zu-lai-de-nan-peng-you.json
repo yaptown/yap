@@ -1,0 +1,611 @@
+{
+  "language": "zho-hans",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "租来的男朋友",
+  "title_english": "The Rented Boyfriend",
+  "genre": "romantic comedy",
+  "names": [
+    "韩雪",
+    "志刚"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "租",
+        "租来"
+      ],
+      "english": "to rent"
+    },
+    {
+      "forms": [
+        "男朋友"
+      ],
+      "english": "boyfriend"
+    },
+    {
+      "forms": [
+        "过年"
+      ],
+      "english": "to celebrate Chinese New Year"
+    },
+    {
+      "forms": [
+        "咖啡"
+      ],
+      "english": "coffee"
+    },
+    {
+      "forms": [
+        "工资",
+        "发工资",
+        "发"
+      ],
+      "english": "wages (发工资: to pay wages)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "我卖咖啡，韩雪每天都来买。我很喜欢她，可是一直不敢告诉她。",
+        "昨天，她突然问我：“过年的时候，你能不能做我的男朋友？就两天，我给你钱。”",
+        "“我爸妈总是问我，什么时候带男朋友回家，什么时候结婚，”她说，“我没有男朋友，也不想再听他们问了，所以我想租一个。”"
+      ],
+      "english": [
+        "I sell coffee, and Han Xue comes to buy some every day. I like her a lot, but I've never dared to tell her.",
+        "Yesterday she suddenly asked me, “Could you be my boyfriend over New Year? Just for two days. I'll pay you.”",
+        "“My parents are always asking me when I'm going to bring a boyfriend home and when I'm getting married,” she said. “I don't have a boyfriend, and I don't want to hear them ask anymore, so I want to rent one.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she's asking you.",
+          "answers": [
+            "为什么找我？",
+            "你为什么找我？",
+            "为什么是我？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask her how much money she'll give you.",
+          "answers": [
+            "你给我多少钱？",
+            "多少钱？",
+            "给我多少钱？"
+          ],
+          "to": "money"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“因为你对谁都很好，我爸妈一定会喜欢你，”她说，“可是你别真的喜欢上我，这只是工作。”",
+        "我说好。今天，我们坐火车去她爸妈家。",
+        "“我跟他们说，你是律师，”韩雪在火车上说，“我怕他们不喜欢卖咖啡的。”",
+        "她家有很多人：她爸妈，她奶奶，还有她哥哥志刚。大家看到我都很高兴，她爸马上请我喝酒。",
+        "“韩雪说你是律师，”他说，“是吗？”"
+      ],
+      "english": [
+        "“Because you're nice to everyone. My parents are sure to like you,” she said. “But don't start liking me for real. This is just a job.”",
+        "I said OK. Today we're taking the train to her parents' home.",
+        "“I told them you're a lawyer,” Han Xue says on the train. “I'm afraid they won't like someone who sells coffee.”",
+        "Her home is full of people: her parents, her grandma, and her brother Zhigang. They're all happy to see me, and her dad offers me a drink right away.",
+        "“Han Xue says you're a lawyer,” he says. “Is that right?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you're a lawyer.",
+          "answers": [
+            "对，我是律师。",
+            "是，我是律师。",
+            "是的，我是律师。"
+          ],
+          "to": "lawyer"
+        },
+        {
+          "english": "Tell him no, you sell coffee.",
+          "answers": [
+            "不是，我卖咖啡。",
+            "不，我是卖咖啡的。",
+            "我不是律师，我卖咖啡。"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "她说要给我很多钱，我卖一个月咖啡也没有那么多。",
+        "“可是你别真的喜欢上我，”她说，“这只是工作。”",
+        "我说好。今天，我们坐火车去她爸妈家。",
+        "“我跟他们说，你是律师，”韩雪在火车上说，“我怕他们不喜欢卖咖啡的。”",
+        "她家有很多人：她爸妈，她奶奶，还有她哥哥志刚。大家看到我都很高兴，她爸马上请我喝酒。",
+        "“韩雪说你是律师，”他说，“是吗？”"
+      ],
+      "english": [
+        "She offered a lot. I don't make that much in a month of selling coffee.",
+        "“But don't start liking me for real,” she said. “This is just a job.”",
+        "I said OK. Today we're taking the train to her parents' home.",
+        "“I told them you're a lawyer,” Han Xue says on the train. “I'm afraid they won't like someone who sells coffee.”",
+        "Her home is full of people: her parents, her grandma, and her brother Zhigang. They're all happy to see me, and her dad offers me a drink right away.",
+        "“Han Xue says you're a lawyer,” he says. “Is that right?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you're a lawyer.",
+          "answers": [
+            "对，我是律师。",
+            "是，我是律师。",
+            "是的，我是律师。"
+          ],
+          "to": "lawyer"
+        },
+        {
+          "english": "Tell him no, you sell coffee.",
+          "answers": [
+            "不是，我卖咖啡。",
+            "不，我是卖咖啡的。",
+            "我不是律师，我卖咖啡。"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "lawyer",
+      "text": [
+        "“太好了，我现在就需要一个律师！”志刚说，“我的老板三个月没给我发工资了。你能帮我给他打电话吗？”",
+        "韩雪很担心，一直看着我。我根本不知道律师会怎么说。"
+      ],
+      "english": [
+        "“Great, I need a lawyer right now!” says Zhigang. “My boss hasn't paid me for three months. Can you call him for me?”",
+        "Han Xue is worried and keeps looking at me. I have no idea what a lawyer would say."
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll call his boss.",
+          "answers": [
+            "好，我给他打电话。",
+            "好，我帮你给他打电话。",
+            "可以，我给他打电话。"
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell him you're sorry, you're not really a lawyer.",
+          "answers": [
+            "对不起，其实我不是律师。",
+            "对不起，我不是律师。",
+            "其实我不是律师。"
+          ],
+          "to": "truth2"
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "“你好，我是志刚的律师，”我对他老板说，“你三个月没给他发工资了。你觉得这样对吗？”",
+        "“不对，不对！”老板马上说，“我明天就给他！”",
+        "“太好了！”志刚说，“以后再有这种事，我就找你！”",
+        "韩雪害怕了。“其实他不是律师，”她说，“他是卖咖啡的，我怕你们不喜欢他。”",
+        "“我老板相信就行！”志刚说。大家都笑了。他们还不知道，我是租来的。",
+        "晚上，奶奶叫我去她的房间，给了我很多钱。",
+        "“这是给你们结婚用的，”她说，“我等这一天，等了很久了。”"
+      ],
+      "english": [
+        "“Hello, I'm Zhigang's lawyer,” I say to his boss. “You haven't paid him for three months. Do you think that's right?”",
+        "“No, no, it isn't!” the boss says at once. “I'll pay him tomorrow!”",
+        "“Great!” says Zhigang. “From now on, whenever something like this happens, I'll come to you!”",
+        "Han Xue gets scared. “He's not really a lawyer,” she says. “He sells coffee, and I was afraid you wouldn't like him.”",
+        "“As long as my boss believes it!” says Zhigang. Everyone laughs. They still don't know that I'm rented.",
+        "In the evening, Grandma calls me to her room and gives me a lot of money.",
+        "“This is for your wedding,” she says. “I've been waiting for this day for a long time.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you can't take it.",
+          "answers": [
+            "奶奶，我不能要。",
+            "我不能要。",
+            "我不能拿这个钱。"
+          ],
+          "to": "refuse"
+        },
+        {
+          "english": "Thank her for it.",
+          "answers": [
+            "谢谢奶奶。",
+            "谢谢你，奶奶。",
+            "谢谢。"
+          ],
+          "to": "take"
+        },
+        {
+          "english": "Tell her you're not Han Xue's boyfriend.",
+          "answers": [
+            "我不是韩雪的男朋友。",
+            "奶奶，我不是她的男朋友。",
+            "其实我不是韩雪的男朋友。"
+          ],
+          "to": "confess"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“我卖咖啡，”我说，“韩雪每天都来买。”",
+        "大家都看着韩雪。“我怕你们不喜欢他。”她说。",
+        "“卖咖啡有什么不好？”她爸说，“我就喜欢他这样的人，不说谎。”",
+        "我不敢看他。他还不知道，我是租来的。",
+        "晚上，奶奶叫我去她的房间，给了我很多钱。",
+        "“这是给你们结婚用的，”她说，“我等这一天，等了很久了。”"
+      ],
+      "english": [
+        "“I sell coffee,” I say. “Han Xue comes to buy some every day.”",
+        "Everyone looks at Han Xue. “I was afraid you wouldn't like him,” she says.",
+        "“What's wrong with selling coffee?” says her dad. “He's just the kind of person I like. He doesn't lie.”",
+        "I don't dare look at him. He still doesn't know that I'm rented.",
+        "In the evening, Grandma calls me to her room and gives me a lot of money.",
+        "“This is for your wedding,” she says. “I've been waiting for this day for a long time.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you can't take it.",
+          "answers": [
+            "奶奶，我不能要。",
+            "我不能要。",
+            "我不能拿这个钱。"
+          ],
+          "to": "refuse"
+        },
+        {
+          "english": "Thank her for it.",
+          "answers": [
+            "谢谢奶奶。",
+            "谢谢你，奶奶。",
+            "谢谢。"
+          ],
+          "to": "take"
+        },
+        {
+          "english": "Tell her you're not Han Xue's boyfriend.",
+          "answers": [
+            "我不是韩雪的男朋友。",
+            "奶奶，我不是她的男朋友。",
+            "其实我不是韩雪的男朋友。"
+          ],
+          "to": "confess"
+        }
+      ]
+    },
+    {
+      "id": "truth2",
+      "text": [
+        "“那你为什么说你是？”志刚问。",
+        "“是我让他说的，”韩雪说，“他是卖咖啡的，我怕你们不喜欢他。”",
+        "“卖咖啡有什么不好？”她爸说，“他自己说出来了，这就很好。”",
+        "我不敢看他。他还不知道，我是租来的。",
+        "晚上，奶奶叫我去她的房间，给了我很多钱。",
+        "“这是给你们结婚用的，”她说，“我等这一天，等了很久了。”"
+      ],
+      "english": [
+        "“Then why did you say you were?” asks Zhigang.",
+        "“I told him to,” says Han Xue. “He sells coffee, and I was afraid you wouldn't like him.”",
+        "“What's wrong with selling coffee?” says her dad. “He told us himself, and that's good.”",
+        "I don't dare look at him. He still doesn't know that I'm rented.",
+        "In the evening, Grandma calls me to her room and gives me a lot of money.",
+        "“This is for your wedding,” she says. “I've been waiting for this day for a long time.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you can't take it.",
+          "answers": [
+            "奶奶，我不能要。",
+            "我不能要。",
+            "我不能拿这个钱。"
+          ],
+          "to": "refuse"
+        },
+        {
+          "english": "Thank her for it.",
+          "answers": [
+            "谢谢奶奶。",
+            "谢谢你，奶奶。",
+            "谢谢。"
+          ],
+          "to": "take"
+        },
+        {
+          "english": "Tell her you're not Han Xue's boyfriend.",
+          "answers": [
+            "我不是韩雪的男朋友。",
+            "奶奶，我不是她的男朋友。",
+            "其实我不是韩雪的男朋友。"
+          ],
+          "to": "confess"
+        }
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "“为什么不能要？”奶奶问，“你不想跟韩雪结婚吗？”",
+        "“想。”我说。这不是说谎。",
+        "“那这个钱先放在我这里，”奶奶说，“你们结婚的时候，我再给你。”",
+        "我到外面找到韩雪，把这件事告诉了她。",
+        "“他们太喜欢你了，”她说，“我不知道会这样。现在怎么办？”"
+      ],
+      "english": [
+        "“Why can't you?” asks Grandma. “Don't you want to marry Han Xue?”",
+        "“I do,” I say. That isn't a lie.",
+        "“Then I'll keep this money here for now,” says Grandma. “I'll give it to you when you get married.”",
+        "I find Han Xue outside and tell her about it.",
+        "“They like you too much,” she says. “I didn't know it would be like this. What do we do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like her.",
+          "answers": [
+            "我喜欢你。",
+            "其实我喜欢你。",
+            "我真的喜欢你。"
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Say that you two should tell her parents the truth.",
+          "answers": [
+            "我们告诉你爸妈吧。",
+            "我们应该告诉你爸妈。",
+            "我们把事情告诉他们吧。"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Tell her not to worry, you two are leaving soon.",
+          "answers": [
+            "别担心，我们很快就走了。",
+            "别担心，我们很快就会走。",
+            "别担心，我们很快就回去了。"
+          ],
+          "to": "train"
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "text": [
+        "我不敢说不要，就拿着钱出去找韩雪。",
+        "“这是奶奶给我们结婚用的。”我说。",
+        "“你怎么能要她的钱？”韩雪把钱拿过去，“我得把钱放回她的房间。”",
+        "然后她坐下了。“他们太喜欢你了，”她说，“我不知道会这样。现在怎么办？”"
+      ],
+      "english": [
+        "I don't dare say no, so I take the money and go out to find Han Xue.",
+        "“This is from Grandma, for our wedding,” I say.",
+        "“How could you take her money?” Han Xue takes it from me. “I have to put it back in her room.”",
+        "Then she sits down. “They like you too much,” she says. “I didn't know it would be like this. What do we do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like her.",
+          "answers": [
+            "我喜欢你。",
+            "其实我喜欢你。",
+            "我真的喜欢你。"
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Say that you two should tell her parents the truth.",
+          "answers": [
+            "我们告诉你爸妈吧。",
+            "我们应该告诉你爸妈。",
+            "我们把事情告诉他们吧。"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Tell her not to worry, you two are leaving soon.",
+          "answers": [
+            "别担心，我们很快就走了。",
+            "别担心，我们很快就会走。",
+            "别担心，我们很快就回去了。"
+          ],
+          "to": "train"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "“我是韩雪租来的，”我说，“因为你们总是问她什么时候结婚。”",
+        "“男朋友也能租？”奶奶问，“那你不喜欢她吗？”",
+        "“喜欢，可是她不知道。”",
+        "“那你在我这里做什么？快去告诉她！”奶奶把钱拿回去了。",
+        "我到外面找到韩雪。“奶奶知道了，我是租来的。”我说。",
+        "“什么？我爸妈还不知道吧？”她问，“他们那么喜欢你。现在怎么办？”"
+      ],
+      "english": [
+        "“Han Xue rented me,” I say. “Because you're all always asking her when she's getting married.”",
+        "“You can rent a boyfriend?” asks Grandma. “So you don't like her?”",
+        "“I do, but she doesn't know.”",
+        "“Then what are you doing here with me? Go and tell her!” Grandma takes the money back.",
+        "I find Han Xue outside. “Grandma knows I'm rented,” I say.",
+        "“What? My parents don't know yet, do they?” she asks. “They like you so much. What do we do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like her.",
+          "answers": [
+            "我喜欢你。",
+            "其实我喜欢你。",
+            "我真的喜欢你。"
+          ],
+          "to": "end_love"
+        },
+        {
+          "english": "Say that you two should tell her parents the truth.",
+          "answers": [
+            "我们告诉你爸妈吧。",
+            "我们应该告诉你爸妈。",
+            "我们把事情告诉他们吧。"
+          ],
+          "to": "tell"
+        }
+      ]
+    },
+    {
+      "id": "love",
+      "text": [
+        "“这里没有别人，”韩雪说，“你现在不用做我的男朋友。”",
+        "她看着我。“你是说，你真的喜欢我？”"
+      ],
+      "english": [
+        "“There's nobody else here,” says Han Xue. “You don't have to be my boyfriend right now.”",
+        "She looks at me. “You mean you really like me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you really do.",
+          "answers": [
+            "对，我真的喜欢你。",
+            "真的，我喜欢你。",
+            "是真的。"
+          ],
+          "to": "end_love"
+        },
+        {
+          "english": "Tell her no, it's just work.",
+          "answers": [
+            "不是，这只是工作。",
+            "不，这是工作。",
+            "没有，这只是工作。"
+          ],
+          "to": "train"
+        }
+      ]
+    },
+    {
+      "id": "end_love",
+      "text": [
+        "“我每天都去买咖啡，”韩雪说，“你怎么一直不告诉我？”",
+        "“我不敢。”",
+        "她笑了。“那我不能给你钱了，”她说，“男朋友是不拿钱的。”",
+        "我们去找她爸妈，把事情都告诉了他们。",
+        "“租来的？”她妈很不高兴。",
+        "“今天来的时候，他是租来的，”韩雪说，“现在不是了。”",
+        "她爸看看我们，问：“那你们什么时候结婚？”"
+      ],
+      "english": [
+        "“I go and buy coffee every day,” says Han Xue. “Why did you never tell me?”",
+        "“I didn't dare.”",
+        "She smiles. “Then I can't pay you,” she says. “Boyfriends don't get paid.”",
+        "We go to her parents and tell them everything.",
+        "“Rented?” Her mom is not happy at all.",
+        "“When we got here today, he was rented,” says Han Xue. “Now he isn't.”",
+        "Her dad looks at us both and asks, “So when are you getting married?”"
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "韩雪把我带到她爸妈那里。",
+        "“他不是我的男朋友，”她说，“他是我租来的。”",
+        "“你给他钱，让他来我们家过年？”她妈问，“为什么？”",
+        "“因为你们每次打电话，都问我什么时候结婚。我一个人很好，可是你们不相信。”",
+        "她妈很久没说话。“对不起，”她说，“我们以后不问了。”",
+        "我想走，可是她爸不让。“大家都在过年，你一个人去哪里？”他说，“可是韩雪的钱，你不能要。”",
+        "我没要她的钱，在她家跟大家一起过年。",
+        "现在，韩雪还是每天来买咖啡。她说，她妈打电话的时候，只问她工作怎么样，她很开心。",
+        "可是我还没有告诉她，我喜欢她。"
+      ],
+      "english": [
+        "Han Xue takes me to her parents.",
+        "“He isn't my boyfriend,” she says. “I rented him.”",
+        "“You paid him to come and spend New Year with us?” asks her mom. “Why?”",
+        "“Because every time you call, you ask me when I'm getting married. I'm fine on my own, but you don't believe it.”",
+        "Her mom doesn't speak for a long time. “I'm sorry,” she says. “We won't ask anymore.”",
+        "I want to leave, but her dad won't let me. “Everybody's celebrating New Year. Where would you go on your own?” he says. “But you can't take Han Xue's money.”",
+        "I didn't take her money, and I celebrated New Year with them.",
+        "Han Xue still comes to buy coffee every day. She says that when her mom calls, she only asks how work is going, and Han Xue is happy.",
+        "But I still haven't told her that I like her."
+      ]
+    },
+    {
+      "id": "train",
+      "text": [
+        "两天过去了，我们要走了。“下次你们再一起来。”她妈说。",
+        "在火车上，韩雪把钱给了我。",
+        "“你做得很好，”她说，“以后我会告诉他们，我们不在一起了。”",
+        "这个工作就要结束了。她不知道，我是真的喜欢她。"
+      ],
+      "english": [
+        "Two days go by, and it's time for us to leave. “Come again together next time,” says her mom.",
+        "On the train, Han Xue gives me the money.",
+        "“You did a good job,” she says. “Later on, I'll tell them that we're not together anymore.”",
+        "The job is almost over. She doesn't know that I like her for real."
+      ],
+      "choices": [
+        {
+          "english": "Thank her and say goodbye.",
+          "answers": [
+            "谢谢你，再见。",
+            "谢谢，再见。"
+          ],
+          "to": "end_sad"
+        },
+        {
+          "english": "Tell her you don't want money, you like her.",
+          "answers": [
+            "我不要钱，我喜欢你。",
+            "我不要你的钱，我喜欢你。",
+            "我不想要钱，我真的喜欢你。"
+          ],
+          "to": "end_movie"
+        }
+      ]
+    },
+    {
+      "id": "end_sad",
+      "text": [
+        "我拿了钱，回家了。",
+        "韩雪再也没来买过咖啡。也许她觉得，这样对我们都好。",
+        "那些钱，我一直没有用。每次有人开门进来，我都想：是她吗？",
+        "她爸妈一定又在问她了：什么时候带男朋友回家？"
+      ],
+      "english": [
+        "I took the money and went home.",
+        "Han Xue never came to buy coffee again. Maybe she felt it was better that way for both of us.",
+        "I've never used the money. Every time someone opens the door and comes in, I wonder: is it her?",
+        "Her parents must be asking her again: when are you going to bring a boyfriend home?"
+      ]
+    },
+    {
+      "id": "end_movie",
+      "text": [
+        "“你是说真的吗？”韩雪问。",
+        "“真的，”我说，“我一直都喜欢你。”",
+        "她把钱拿了回去。“让我想想。”她说。",
+        "两天后，她来买咖啡了。",
+        "“今晚去看电影吧，”她说，“这不是工作。”",
+        "“那你怎么跟你爸妈说？”",
+        "“什么都不用说，”韩雪笑了，“他们都相信，我们已经在一起了。”"
+      ],
+      "english": [
+        "“Do you mean it?” asks Han Xue.",
+        "“I do,” I say. “I've liked you all along.”",
+        "She takes the money back. “Let me think about it,” she says.",
+        "Two days later she comes to buy coffee.",
+        "“Let's go and see a movie tonight,” she says. “This isn't a job.”",
+        "“And what will you tell your parents?”",
+        "“I don't have to tell them anything.” Han Xue laughs. “They both believe we're together already.”"
+      ]
+    }
+  ]
+}

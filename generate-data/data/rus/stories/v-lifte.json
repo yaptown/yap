@@ -1,0 +1,491 @@
+{
+  "language": "rus",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "В лифте",
+  "title_english": "In the Lift",
+  "genre": "everyday",
+  "names": [
+    "Борис",
+    "Борису"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "лифт",
+        "лифте"
+      ],
+      "english": "lift, elevator"
+    },
+    {
+      "forms": [
+        "едет"
+      ],
+      "english": "is moving (a lift or a car)"
+    },
+    {
+      "forms": [
+        "торт",
+        "торта"
+      ],
+      "english": "cake"
+    },
+    {
+      "forms": [
+        "день рождения",
+        "днём рождения"
+      ],
+      "english": "birthday"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Я в лифте. Со мной ещё кто-то. Я видел его здесь и вчера, но я не знаю, кто он.",
+        "У него торт.",
+        "Лифт едет… Нет, он уже не едет!"
+      ],
+      "english": [
+        "I'm in the lift. There's somebody else with me. I saw him here yesterday too, but I don't know who he is.",
+        "He has a cake.",
+        "The lift is moving… No, it isn't moving anymore!"
+      ],
+      "choices": [
+        {
+          "english": "Shout and ask if anybody is there.",
+          "answers": [
+            "Эй! Там есть кто-нибудь?",
+            "Там есть кто-нибудь?",
+            "Есть там кто-нибудь?",
+            "Есть кто-нибудь?",
+            "Там кто-нибудь есть?"
+          ],
+          "to": "shout"
+        },
+        {
+          "english": "Ask him if the cake is for him.",
+          "answers": [
+            "Этот торт для вас?",
+            "Это торт для вас?",
+            "Торт для вас?",
+            "Это вам торт?"
+          ],
+          "to": "cake"
+        }
+      ]
+    },
+    {
+      "id": "shout",
+      "text": [
+        "Но нет, ничего.",
+        "— Сейчас здесь только мы. И что теперь?"
+      ],
+      "english": [
+        "But no, nothing.",
+        "“Right now it's only us here. So what now?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if the cake is for him.",
+          "answers": [
+            "Этот торт для вас?",
+            "Это торт для вас?",
+            "Торт для вас?",
+            "Это вам торт?"
+          ],
+          "to": "cake"
+        },
+        {
+          "english": "Tell him that you want to go home.",
+          "answers": [
+            "Я хочу домой.",
+            "А я хочу домой."
+          ],
+          "to": "gohome"
+        }
+      ]
+    },
+    {
+      "id": "gohome",
+      "text": [
+        "— А я не хочу. У меня сегодня день рождения.",
+        "— Тогда вам надо домой!",
+        "— Дома только я и торт."
+      ],
+      "english": [
+        "“Well, I don't. It's my birthday today.”",
+        "“Then you need to go home!”",
+        "“At home it's just me and the cake.”"
+      ],
+      "choices": [
+        {
+          "english": "Wish him a happy birthday.",
+          "answers": [
+            "С днём рождения!",
+            "С днём рождения вас!"
+          ],
+          "to": "wish"
+        },
+        {
+          "english": "Ask him why it's just him.",
+          "answers": [
+            "Почему только вы?",
+            "А почему только вы?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "cake",
+      "text": [
+        "— Да, для меня. У меня сегодня день рождения.",
+        "— А у вас ещё кто-нибудь будет?",
+        "— Нет. Дома только я и торт."
+      ],
+      "english": [
+        "“Yes, it's for me. It's my birthday today.”",
+        "“And will anybody else be at your place?”",
+        "“No. At home it's just me and the cake.”"
+      ],
+      "choices": [
+        {
+          "english": "Wish him a happy birthday.",
+          "answers": [
+            "С днём рождения!",
+            "С днём рождения вас!"
+          ],
+          "to": "wish"
+        },
+        {
+          "english": "Ask him why it's just him.",
+          "answers": [
+            "Почему только вы?",
+            "А почему только вы?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Мама и папа не здесь. А тут я знаю только вас.",
+        "— Меня?",
+        "— Ну да. Вчера вы были со мной в лифте."
+      ],
+      "english": [
+        "“My mum and dad aren't here. And here I know only you.”",
+        "“Me?”",
+        "“Well, yes. Yesterday you were in the lift with me.”"
+      ],
+      "choices": [
+        {
+          "english": "Wish him a happy birthday.",
+          "answers": [
+            "С днём рождения!",
+            "С днём рождения вас!"
+          ],
+          "to": "wish"
+        },
+        {
+          "english": "Tell him that today you're with him.",
+          "answers": [
+            "Сегодня я с вами.",
+            "Но сегодня я с вами!",
+            "Сегодня я с вами!"
+          ],
+          "to": "with"
+        }
+      ]
+    },
+    {
+      "id": "wish",
+      "text": [
+        "— О! Сегодня мне ещё никто не сказал «С днём рождения»!",
+        "— Я Борис. Давай на «ты»?"
+      ],
+      "english": [
+        "“Oh! Nobody has said ‘Happy birthday’ to me yet today!”",
+        "“I'm Boris. Shall we say ‘ты’?”"
+      ],
+      "choices": [
+        {
+          "english": "Agree to say “ты”.",
+          "answers": [
+            "Давай!",
+            "Да, давай!",
+            "Да, давай на «ты».",
+            "Давай на «ты»."
+          ],
+          "to": "ty"
+        },
+        {
+          "english": "Tell him that you'd rather say “вы”.",
+          "answers": [
+            "Лучше на «вы».",
+            "Нет, лучше на «вы».",
+            "Я думаю, лучше на «вы»."
+          ],
+          "to": "vy"
+        }
+      ]
+    },
+    {
+      "id": "with",
+      "text": [
+        "— Да! Вы со мной, в лифте. Так уже лучше!",
+        "— Я Борис. Давай на «ты»?"
+      ],
+      "english": [
+        "“Yes! You're with me, in the lift. That's better already!”",
+        "“I'm Boris. Shall we say ‘ты’?”"
+      ],
+      "choices": [
+        {
+          "english": "Agree to say “ты”.",
+          "answers": [
+            "Давай!",
+            "Да, давай!",
+            "Да, давай на «ты».",
+            "Давай на «ты»."
+          ],
+          "to": "ty"
+        },
+        {
+          "english": "Tell him that you'd rather say “вы”.",
+          "answers": [
+            "Лучше на «вы».",
+            "Нет, лучше на «вы».",
+            "Я думаю, лучше на «вы»."
+          ],
+          "to": "vy"
+        }
+      ]
+    },
+    {
+      "id": "ty",
+      "text": [
+        "— Ну вот, так лучше! Ты хочешь торт?",
+        "— Сейчас? В лифте?",
+        "— А почему нет?",
+        "И тут — кто-то ещё, но не в лифте:",
+        "— Эй! Кто там, в лифте?"
+      ],
+      "english": [
+        "“There, that's better! Do you want some cake?”",
+        "“Now? In the lift?”",
+        "“Why not?”",
+        "And then, somebody else, but not in the lift:",
+        "“Hey! Who's there, in the lift?”"
+      ],
+      "choices": [
+        {
+          "english": "Shout that the two of you are here.",
+          "answers": [
+            "Мы здесь!",
+            "Мы тут!",
+            "Мы здесь, в лифте!",
+            "Мы в лифте!"
+          ],
+          "to": "goTy"
+        },
+        {
+          "english": "Shout that the two of you don't need anything: you have cake.",
+          "answers": [
+            "Нам ничего не нужно, у нас торт!",
+            "Нам ничего не надо, у нас торт!",
+            "Ничего не надо, у нас есть торт!",
+            "Нам ничего не нужно, у нас есть торт!"
+          ],
+          "to": "incake"
+        }
+      ]
+    },
+    {
+      "id": "vy",
+      "text": [
+        "— Да, конечно, можно и на «вы». А торт? Вам немного торта?",
+        "— Сейчас? В лифте?",
+        "— А почему нет?",
+        "И тут — кто-то ещё, но не в лифте:",
+        "— Эй! Кто там, в лифте?"
+      ],
+      "english": [
+        "“Yes, of course, we can say ‘вы’ too. And cake? A little cake for you?”",
+        "“Now? In the lift?”",
+        "“Why not?”",
+        "And then, somebody else, but not in the lift:",
+        "“Hey! Who's there, in the lift?”"
+      ],
+      "choices": [
+        {
+          "english": "Shout that the two of you are here.",
+          "answers": [
+            "Мы здесь!",
+            "Мы тут!",
+            "Мы здесь, в лифте!",
+            "Мы в лифте!"
+          ],
+          "to": "goVy"
+        },
+        {
+          "english": "Shout that the two of you don't need anything: you have cake.",
+          "answers": [
+            "Нам ничего не нужно, у нас торт!",
+            "Нам ничего не надо, у нас торт!",
+            "Ничего не надо, у нас есть торт!",
+            "Нам ничего не нужно, у нас есть торт!"
+          ],
+          "to": "incake"
+        }
+      ]
+    },
+    {
+      "id": "goTy",
+      "text": [
+        "— Сейчас, сейчас!",
+        "И вот лифт едет!",
+        "Борис:",
+        "— Ну вот! А тебе теперь куда? Домой?"
+      ],
+      "english": [
+        "“Just a moment, just a moment!”",
+        "And now the lift is moving!",
+        "Boris:",
+        "“There we go! And where are you off to now? Home?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if you can go to his place.",
+          "answers": [
+            "Можно мне к тебе?",
+            "А можно мне к тебе?",
+            "Можно к тебе?",
+            "А можно к тебе?"
+          ],
+          "to": "his"
+        },
+        {
+          "english": "Invite him to your place: your mum and dad are home.",
+          "answers": [
+            "Давай к нам! Мама и папа дома.",
+            "Давай к нам, мама и папа дома.",
+            "Давай к нам! У нас дома мама и папа."
+          ],
+          "to": "ours"
+        },
+        {
+          "english": "Tell him that you have to go home.",
+          "answers": [
+            "Мне надо домой.",
+            "Мне нужно домой."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "goVy",
+      "text": [
+        "— Сейчас, сейчас!",
+        "И вот лифт едет!",
+        "Борис:",
+        "— Ну вот! А вам теперь куда? Домой?"
+      ],
+      "english": [
+        "“Just a moment, just a moment!”",
+        "And now the lift is moving!",
+        "Boris:",
+        "“There we go! And where are you off to now? Home?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if you can go to his place.",
+          "answers": [
+            "Можно мне к вам?",
+            "А можно мне к вам?",
+            "Можно к вам?",
+            "А можно к вам?"
+          ],
+          "to": "his"
+        },
+        {
+          "english": "Tell him that you have to go home.",
+          "answers": [
+            "Мне надо домой.",
+            "Мне нужно домой."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "his",
+      "text": [
+        "— Конечно, можно!",
+        "Теперь мы у него дома: Борис, я и торт.",
+        "— С днём рождения, Борис!",
+        "— Вот теперь это день рождения!"
+      ],
+      "english": [
+        "“Of course you can!”",
+        "Now we're at his place: Boris, me and the cake.",
+        "“Happy birthday, Boris!”",
+        "“Now it's a birthday!”"
+      ]
+    },
+    {
+      "id": "ours",
+      "text": [
+        "— К вам? А можно?",
+        "— Конечно!",
+        "Теперь у нас дома мама, папа, Борис и торт.",
+        "Мама и папа:",
+        "— С днём рождения, Борис!",
+        "Потом торта уже нет. А мама:",
+        "— Борис, завтра тоже к нам!"
+      ],
+      "english": [
+        "“To your place? Is that OK?”",
+        "“Of course!”",
+        "Now at our place there's Mum, Dad, Boris and the cake.",
+        "Mum and Dad:",
+        "“Happy birthday, Boris!”",
+        "Later there's no cake left. And Mum:",
+        "“Boris, come to our place tomorrow too!”"
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "— Да, конечно.",
+        "Теперь Борис дома. Там только он и торт.",
+        "И я дома. А у меня торта нет."
+      ],
+      "english": [
+        "“Yes, of course.”",
+        "Now Boris is at home. It's just him and the cake there.",
+        "And I'm at home. And I don't have any cake."
+      ]
+    },
+    {
+      "id": "incake",
+      "text": [
+        "— Торт?! Ну, тогда потом.",
+        "Немного торта Борису, немного мне.",
+        "— С днём рождения, Борис!",
+        "— А в лифте лучше! Дома только я, а здесь мы вместе.",
+        "Лифт уже едет, а торта больше нет!"
+      ],
+      "english": [
+        "“Cake?! Well, later then.”",
+        "A little cake for Boris, a little for me.",
+        "“Happy birthday, Boris!”",
+        "“It's better in the lift! At home it's only me, and here we're together.”",
+        "The lift is moving now, and there's no more cake!"
+      ]
+    }
+  ]
+}

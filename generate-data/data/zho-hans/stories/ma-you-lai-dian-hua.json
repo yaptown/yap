@@ -1,0 +1,440 @@
+{
+  "language": "zho-hans",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "妈妈又来电话了",
+  "title_english": "Mom's Calling Again",
+  "genre": "romantic comedy",
+  "names": [
+    "陆明远"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "相亲"
+      ],
+      "english": "to go on a blind date"
+    },
+    {
+      "forms": [
+        "电话"
+      ],
+      "english": "phone, phone call"
+    },
+    {
+      "forms": [
+        "接"
+      ],
+      "english": "to answer (a call)"
+    },
+    {
+      "forms": [
+        "听见"
+      ],
+      "english": "to hear"
+    },
+    {
+      "forms": [
+        "让"
+      ],
+      "english": "to have (someone do something), to let"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "今天我和陆明远相亲。我不想来，是我妈妈要我来的。",
+        "可是他人真好，我很喜欢他。",
+        "妈妈来电话了！今天她已经来过两个电话了。",
+        "“你的电话，”陆明远说，“你不接吗？”"
+      ],
+      "english": [
+        "Today I'm on a blind date with Lu Mingyuan. I didn't want to come. My mom wanted me to.",
+        "But he's a really nice person, and I like him a lot.",
+        "Mom's calling! She has already called twice today.",
+        "“Your phone,” says Lu Mingyuan. “Aren't you going to answer it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's your mom.",
+          "answers": [
+            "是我妈妈。",
+            "是我妈妈的电话。",
+            "我妈妈来电话了。"
+          ],
+          "to": "mama"
+        },
+        {
+          "english": "Tell him you don't want to answer it.",
+          "answers": [
+            "我不想接。",
+            "不想接。",
+            "我不接。"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“为什么不接？是谁啊？”"
+      ],
+      "english": [
+        "“Why not? Who is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's your mom.",
+          "answers": [
+            "是我妈妈。",
+            "是我妈妈的电话。",
+            "我妈妈来电话了。"
+          ],
+          "to": "mama"
+        },
+        {
+          "english": "Hand him the phone: “You answer it.”",
+          "answers": [
+            "你接吧。",
+            "你来接吧。",
+            "你帮我接吧。"
+          ],
+          "to": "blind"
+        }
+      ]
+    },
+    {
+      "id": "mama",
+      "text": [
+        "“你妈妈知道我们在相亲吗？”",
+        "“知道，就是她要我来的。”",
+        "“那她是想知道我人好不好。你接吧。”"
+      ],
+      "english": [
+        "“Does your mom know we're on a date?”",
+        "“She does. She's the one who wanted me to come.”",
+        "“Then she wants to know if I'm a nice person. Go on, answer it.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll answer it.",
+          "answers": [
+            "好，我接。",
+            "好吧，我接。",
+            "好的，我来接。"
+          ],
+          "to": "phone"
+        },
+        {
+          "english": "Tell him you won't answer it.",
+          "answers": [
+            "我不接。",
+            "不，我不接。",
+            "我不想接。"
+          ],
+          "to": "his"
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "text": [
+        "“他人好吗？”妈妈说。",
+        "妈妈的电话，大家都能听见。陆明远也听见了，他在看我呢。"
+      ],
+      "english": [
+        "“Is he nice?” says Mom.",
+        "When Mom's on the phone, everybody can hear her. Lu Mingyuan has heard her too, and he's looking at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her he's very nice.",
+          "answers": [
+            "他很好。",
+            "他人很好。",
+            "他人真好。"
+          ],
+          "to": "nice"
+        },
+        {
+          "english": "Tell her that he can hear her.",
+          "answers": [
+            "他能听见。",
+            "妈妈，他能听见！",
+            "他能听见你说的。"
+          ],
+          "to": "heard"
+        }
+      ]
+    },
+    {
+      "id": "nice",
+      "text": [
+        "“很好！那你喜欢他吗？”",
+        "陆明远不看我了，可是我知道，他也想知道。"
+      ],
+      "english": [
+        "“Great! And do you like him?”",
+        "Lu Mingyuan looks away, but I know he wants to know too."
+      ],
+      "choices": [
+        {
+          "english": "Tell her you like him.",
+          "answers": [
+            "我喜欢他。",
+            "喜欢。",
+            "我很喜欢他。"
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Tell her you'll tell her tomorrow.",
+          "answers": [
+            "我明天告诉你。",
+            "明天告诉你。",
+            "明天我告诉你。"
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "heard",
+      "text": [
+        "“他能听见？很好！那让他来接！”"
+      ],
+      "english": [
+        "“He can hear me? Great! Then have him answer it!”"
+      ],
+      "choices": [
+        {
+          "english": "Hand him the phone: “You answer it.”",
+          "answers": [
+            "你接吧。",
+            "你来接吧。",
+            "你帮我接吧。"
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Tell her not to call anymore.",
+          "answers": [
+            "妈妈，你别来电话了。",
+            "你别来电话了。",
+            "别来电话了！"
+          ],
+          "to": "off"
+        }
+      ]
+    },
+    {
+      "id": "later",
+      "text": [
+        "“明天？我今天就想知道！”妈妈说。",
+        "“我也想今天就知道。”陆明远说。"
+      ],
+      "english": [
+        "“Tomorrow? I want to know today!” says Mom.",
+        "“I want to know today too,” says Lu Mingyuan."
+      ],
+      "choices": [
+        {
+          "english": "Tell Lu Mingyuan you like him.",
+          "answers": [
+            "我喜欢你。",
+            "我很喜欢你。",
+            "陆明远，我喜欢你。"
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Tell him that you don't know yet.",
+          "answers": [
+            "我还不知道。",
+            "我还不知道呢。",
+            "现在我还不知道。"
+          ],
+          "to": "unsure"
+        }
+      ]
+    },
+    {
+      "id": "his",
+      "text": [
+        "我没接。然后陆明远的妈妈也来电话了。",
+        "他接了。“妈妈，我在相亲呢！”",
+        "“我知道。她妈妈就在我这里！”他妈妈说，“她怎么不接电话？她喜欢你吗？”",
+        "他妈妈的电话，我也能听见。"
+      ],
+      "english": [
+        "I don't answer. Then Lu Mingyuan's mom calls too.",
+        "He answers. “Mom, I'm on my date!”",
+        "“I know. Her mom is right here with me!” says his mom. “Why isn't she answering her phone? Does she like you?”",
+        "I can hear his mom on the phone too."
+      ],
+      "choices": [
+        {
+          "english": "Tell his mom that you like him.",
+          "answers": [
+            "我喜欢他。",
+            "喜欢。",
+            "我很喜欢他。"
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Tell him you're not answering any more calls today.",
+          "answers": [
+            "我今天不接电话了。",
+            "今天我不接电话了。",
+            "我今天不接了。"
+          ],
+          "to": "off"
+        }
+      ]
+    },
+    {
+      "id": "blind",
+      "text": [
+        "陆明远接了电话。“您好，您是……？”",
+        "“我是她妈妈！你是陆明远吧？”",
+        "“是我，是我！您好！”",
+        "他们说啊，说啊，陆明远都不看我了。",
+        "“你妈妈真好！”他说，“她让我明天去看她！”"
+      ],
+      "english": [
+        "Lu Mingyuan answers the phone. “Hello, who is this, please?”",
+        "“I'm her mom! You're Lu Mingyuan, aren't you?”",
+        "“Yes, yes, that's me! Hello!”",
+        "They talk and talk. Lu Mingyuan isn't even looking at me anymore.",
+        "“Your mom is so nice!” he says. “She wants me to come and see her tomorrow!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to come, then.",
+          "answers": [
+            "那你来吧。",
+            "你来吧。",
+            "好，那你来吧。"
+          ],
+          "to": "dinner"
+        },
+        {
+          "english": "Tell him he's on this date with you, not with your mom.",
+          "answers": [
+            "你是和我相亲，不是和我妈妈。",
+            "你是来和我相亲的，不是和我妈妈。",
+            "你在和我相亲，不是和我妈妈相亲。"
+          ],
+          "to": "mine"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "陆明远接了电话。“您好！我是陆明远。”",
+        "“你好，孩子！你吃了吗？你喜欢吃什么？”",
+        "他们说啊，说啊，陆明远都不看我了。",
+        "“你妈妈真好！”他说，“她让我明天去看她！”"
+      ],
+      "english": [
+        "Lu Mingyuan takes the phone. “Hello! I'm Lu Mingyuan.”",
+        "“Hello, dear! Have you eaten? What do you like to eat?”",
+        "They talk and talk. Lu Mingyuan isn't even looking at me anymore.",
+        "“Your mom is so nice!” he says. “She wants me to come and see her tomorrow!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to come, then.",
+          "answers": [
+            "那你来吧。",
+            "你来吧。",
+            "好，那你来吧。"
+          ],
+          "to": "dinner"
+        },
+        {
+          "english": "Tell him he's on this date with you, not with your mom.",
+          "answers": [
+            "你是和我相亲，不是和我妈妈。",
+            "你是来和我相亲的，不是和我妈妈。",
+            "你在和我相亲，不是和我妈妈相亲。"
+          ],
+          "to": "mine"
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "“我也喜欢你。”陆明远说。",
+        "我妈妈也听见了。“真好！那你们什么时候要孩子？”",
+        "“妈妈！我们还在相亲呢！”"
+      ],
+      "english": [
+        "“I like you too,” says Lu Mingyuan.",
+        "My mom hears that too. “Wonderful! So when are you having children?”",
+        "“Mom! We're still on our blind date!”"
+      ]
+    },
+    {
+      "id": "dinner",
+      "text": [
+        "他真的来看我妈妈了。妈妈做了吃的，他什么都喜欢。",
+        "然后他妈妈来电话了。“她妈妈喜欢你吗？”",
+        "“喜欢，喜欢！”我妈妈说。她也听见了。"
+      ],
+      "english": [
+        "He really does come to see my mom. She has made food, and he likes everything.",
+        "Then his mom calls. “Does her mom like you?”",
+        "“I do, I do!” says my mom. She heard it too."
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "“是啊，是和你！”他把电话给我，“那明天呢？你说我去不去？”",
+        "“去吧。可是今天，就我们两个人！”",
+        "“好，好，我不说了！”妈妈说。"
+      ],
+      "english": [
+        "“Right, with you!” He gives me the phone. “And tomorrow? Should I go or not?”",
+        "“Go. But today, it's just the two of us!”",
+        "“OK, OK, I'll stop talking!” says Mom."
+      ]
+    },
+    {
+      "id": "off",
+      "text": [
+        "“好，那我们都不接电话了。”陆明远说。",
+        "很快，我妈妈又来电话了。然后他妈妈也来电话了。",
+        "“你妈妈真是的！”他说。",
+        "“你妈妈也是！”",
+        "我们都没接。他看我，我也看他。"
+      ],
+      "english": [
+        "“OK, then no more calls for either of us,” says Lu Mingyuan.",
+        "Soon my mom calls again. Then his mom calls too.",
+        "“Your mom is too much!” he says.",
+        "“So is yours!”",
+        "Neither of us answers. He looks at me, and I look at him."
+      ]
+    },
+    {
+      "id": "unsure",
+      "text": [
+        "“好的。”陆明远说，“那明天，你还想来这里吗？”",
+        "“想啊。可是你别告诉我妈妈！”",
+        "“我已经听见了！”妈妈说。"
+      ],
+      "english": [
+        "“OK,” says Lu Mingyuan. “So do you want to come here again tomorrow?”",
+        "“I do. But don't tell my mom!”",
+        "“I already heard!” says Mom."
+      ]
+    }
+  ]
+}

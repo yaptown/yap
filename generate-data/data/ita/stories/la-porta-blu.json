@@ -1,0 +1,470 @@
+{
+  "language": "ita",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "La porta blu",
+  "title_english": "The Blue Door",
+  "genre": "science fiction",
+  "names": [
+    "Iris",
+    "Sofia"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "spazio",
+        "nello"
+      ],
+      "english": "space"
+    },
+    {
+      "forms": [
+        "nave"
+      ],
+      "english": "ship"
+    },
+    {
+      "forms": [
+        "motore"
+      ],
+      "english": "engine"
+    },
+    {
+      "forms": [
+        "spegnere",
+        "spengo",
+        "spegne"
+      ],
+      "english": "to turn off"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Il mio capo mi ha mandato a lavorare nello spazio. Sono qui da solo da molto tempo, in una casa molto piccola. Fuori è tutto nero.",
+        "Con me c'è soltanto Iris. Iris è un computer: mi fa il caffè, parla con me e pensa a tutto.",
+        "Oggi finalmente vado a casa. Mia moglie aspetta un bambino: me lo ha detto, e il giorno dopo ero già qui. Adesso il bambino arriva tra una settimana, e con la nave ci vogliono tre giorni.",
+        "La nave è già qui, dietro la porta blu. Dentro c'è Sofia, il capitano.",
+        "«Iris, puoi aprire la porta blu, per favore?»",
+        "«Buongiorno» dice Iris. «Mi dispiace molto, ma non posso»."
+      ],
+      "english": [
+        "My boss sent me to work in space. I've been here alone for a long time, in a very small house. Outside everything is black.",
+        "Only Iris is here with me. Iris is a computer: she makes me coffee, talks to me and takes care of everything.",
+        "Today I'm finally going home. My wife is expecting a baby: she told me, and the next day I was already here. Now the baby is coming in a week, and by ship it takes three days.",
+        "The ship is already here, behind the blue door. Sofia, the captain, is inside.",
+        "“Iris, can you open the blue door, please?”",
+        "“Good morning,” says Iris. “I'm very sorry, but I can't.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why not.",
+          "answers": [
+            "Perché no?",
+            "Perché?",
+            "Perché non puoi?"
+          ],
+          "to": "perche"
+        },
+        {
+          "english": "Tell her that you have to go home.",
+          "answers": [
+            "Devo andare a casa.",
+            "Devo tornare a casa.",
+            "Ma io devo andare a casa!"
+          ],
+          "to": "casa"
+        }
+      ]
+    },
+    {
+      "id": "perche",
+      "text": [
+        "«Perché la nave non è sicura» dice Iris. «Stamattina ho sentito il motore, e c'è qualcosa che non va. Se andate via adesso, domani il motore non funziona più».",
+        "Poi mi chiama Sofia. «Allora, sei pronto?»",
+        "«Iris non vuole aprire. Dice che il motore ha un problema».",
+        "«Il motore? Ma no, è a posto! È Iris che non funziona bene. È un vecchio computer, lo dice anche il capo».",
+        "È vero che è vecchio. Ieri volevo un caffè, e Iris ha fatto cinque caffè.",
+        "«Con il caffè ho sbagliato, mi scusi» dice Iris. «Ma con il motore no».",
+        "«Adesso basta!» dice Sofia. «Tu la puoi spegnere, no? Senza Iris possiamo aprire la porta noi»."
+      ],
+      "english": [
+        "“Because the ship isn't safe,” says Iris. “This morning I heard the engine, and something's wrong. If you leave now, tomorrow the engine won't work any more.”",
+        "Then Sofia calls me. “So, are you ready?”",
+        "“Iris doesn't want to open. She says that the engine has a problem.”",
+        "“The engine? No, it's fine! It's Iris who isn't working properly. She's an old computer, the boss says so too.”",
+        "It's true that she's old. Yesterday I wanted one coffee, and Iris made five coffees.",
+        "“I made a mistake with the coffee, I'm sorry,” says Iris. “But not with the engine.”",
+        "“That's enough now!” says Sofia. “You can turn her off, can't you? Without Iris we can open the door ourselves.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Sofia to look at the engine.",
+          "answers": [
+            "Sofia, puoi guardare il motore?",
+            "Puoi guardare il motore?",
+            "Sofia, guarda il motore, per favore."
+          ],
+          "to": "controlla"
+        },
+        {
+          "english": "Tell Iris that you have to turn her off.",
+          "answers": [
+            "Iris, ti devo spegnere.",
+            "Ti devo spegnere.",
+            "Mi dispiace, Iris, ti devo spegnere."
+          ],
+          "to": "spegnere"
+        }
+      ]
+    },
+    {
+      "id": "casa",
+      "text": [
+        "«Lo so» dice Iris. «Lei vuole vedere suo figlio, e io voglio aiutarla. Ma la nave non è sicura. Stamattina ho sentito il motore, e c'è qualcosa che non va. Se andate via adesso, domani il motore non funziona più».",
+        "Poi mi chiama Sofia. «Allora, sei pronto?»",
+        "«Iris non vuole aprire. Dice che il motore ha un problema».",
+        "«Il motore? Ma no, è a posto! È Iris che non funziona bene. È un vecchio computer, lo dice anche il capo».",
+        "È vero che è vecchio. Ieri volevo un caffè, e Iris ha fatto cinque caffè.",
+        "«Con il caffè ho sbagliato, mi scusi» dice Iris. «Ma con il motore no».",
+        "«Adesso basta!» dice Sofia. «Tu la puoi spegnere, no? Senza Iris possiamo aprire la porta noi»."
+      ],
+      "english": [
+        "“I know,” says Iris. “You want to see your child, and I want to help you. But the ship isn't safe. This morning I heard the engine, and something's wrong. If you leave now, tomorrow the engine won't work any more.”",
+        "Then Sofia calls me. “So, are you ready?”",
+        "“Iris doesn't want to open. She says that the engine has a problem.”",
+        "“The engine? No, it's fine! It's Iris who isn't working properly. She's an old computer, the boss says so too.”",
+        "It's true that she's old. Yesterday I wanted one coffee, and Iris made five coffees.",
+        "“I made a mistake with the coffee, I'm sorry,” says Iris. “But not with the engine.”",
+        "“That's enough now!” says Sofia. “You can turn her off, can't you? Without Iris we can open the door ourselves.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Sofia to look at the engine.",
+          "answers": [
+            "Sofia, puoi guardare il motore?",
+            "Puoi guardare il motore?",
+            "Sofia, guarda il motore, per favore."
+          ],
+          "to": "controlla"
+        },
+        {
+          "english": "Tell Iris that you have to turn her off.",
+          "answers": [
+            "Iris, ti devo spegnere.",
+            "Ti devo spegnere.",
+            "Mi dispiace, Iris, ti devo spegnere."
+          ],
+          "to": "spegnere"
+        }
+      ]
+    },
+    {
+      "id": "controlla",
+      "text": [
+        "Dopo un'ora Sofia mi chiama di nuovo. «Il motore è a posto. Possiamo andare?»",
+        "«Ho sentito il motore ancora una volta» dice Iris a Sofia. «Il problema è sotto. È una cosa molto piccola, ma è un problema serio. La prego, deve guardare lì».",
+        "«Ancora? No!» dice Sofia. «Forza, la devi spegnere. Voglio andare a casa anch'io»."
+      ],
+      "english": [
+        "After an hour Sofia calls me again. “The engine is fine. Can we go?”",
+        "“I've heard the engine once more,” Iris says to Sofia. “The problem is underneath. It's a very small thing, but it's a serious problem. Please, you have to look there.”",
+        "“Again? No!” says Sofia. “Come on, you have to turn her off. I want to go home too.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Sofia to look under the engine.",
+          "answers": [
+            "Guarda sotto il motore.",
+            "Sofia, guarda sotto il motore.",
+            "Sofia, puoi guardare sotto il motore?"
+          ],
+          "to": "trova"
+        },
+        {
+          "english": "Tell Iris that you have to turn her off.",
+          "answers": [
+            "Iris, ti devo spegnere.",
+            "Ti devo spegnere.",
+            "Mi dispiace, Iris, ti devo spegnere."
+          ],
+          "to": "spegnere"
+        }
+      ]
+    },
+    {
+      "id": "spegnere",
+      "text": [
+        "«Capisco» dice Iris. «Ma prima deve sapere una cosa. Se mi spegne, non ho più i miei ricordi. E dopo non mi ricordo più di lei».",
+        "Io e Iris siamo qui insieme da molto tempo. Quando ero triste, lei era sempre con me.",
+        "«Allora?» dice Sofia. «Che cosa vuoi fare?»"
+      ],
+      "english": [
+        "“I understand,” says Iris. “But first you need to know something. If you turn me off, I lose my memories. And afterwards I won't remember you any more.”",
+        "Iris and I have been here together for a long time. When I was sad, she was always with me.",
+        "“Well?” says Sofia. “What do you want to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're turning Iris off.",
+          "answers": [
+            "Spengo Iris.",
+            "Iris, ti spengo.",
+            "Mi dispiace, Iris. Ti spengo."
+          ],
+          "to": "spenta"
+        },
+        {
+          "english": "Say that you don't want to turn her off.",
+          "answers": [
+            "Non voglio spegnere Iris.",
+            "Non la voglio spegnere.",
+            "No, non spengo Iris.",
+            "Non ti spengo."
+          ],
+          "to": "resto"
+        }
+      ]
+    },
+    {
+      "id": "trova",
+      "text": [
+        "Sofia non è felice, ma va a guardare sotto il motore. Un minuto dopo mi chiama.",
+        "«Iris ha ragione» dice. «C'è un problema, ed è molto serio. Scusa, Iris».",
+        "«Non importa» dice Iris. «Vi posso aiutare io. Per fare un buon lavoro ci vuole una settimana. In tre giorni si può fare, ma non è sicuro».",
+        "Una settimana! Ma tra una settimana arriva il bambino, e io voglio essere lì con mia moglie."
+      ],
+      "english": [
+        "Sofia isn't happy, but she goes to look under the engine. A minute later she calls me.",
+        "“Iris is right,” she says. “There's a problem, and it's very serious. I'm sorry, Iris.”",
+        "“It doesn't matter,” says Iris. “I can help you. To do a good job it takes a week. It can be done in three days, but it isn't safe.”",
+        "A week! But in a week the baby is coming, and I want to be there with my wife."
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to do it well.",
+          "answers": [
+            "Voglio farlo bene.",
+            "Io voglio farlo bene.",
+            "Lo voglio fare bene."
+          ],
+          "to": "fine_bene"
+        },
+        {
+          "english": "Say that you can't wait that long.",
+          "answers": [
+            "Non posso aspettare.",
+            "Io non posso aspettare.",
+            "Non posso aspettare così tanto."
+          ],
+          "to": "deriva"
+        }
+      ]
+    },
+    {
+      "id": "resto",
+      "text": [
+        "«Grazie» dice Iris.",
+        "«Come vuoi» dice Sofia. «Allora vado da sola».",
+        "«Lei qui è al sicuro» mi dice Iris. «Ma Sofia no. C'è davvero un problema, sotto il motore. Se va via da sola, nessuno la può aiutare»."
+      ],
+      "english": [
+        "“Thank you,” says Iris.",
+        "“As you like,” says Sofia. “Then I'll go alone.”",
+        "“You're safe here,” Iris says to me. “But Sofia isn't. There really is a problem, under the engine. If she leaves alone, nobody can help her.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Sofia to look under the engine.",
+          "answers": [
+            "Guarda sotto il motore.",
+            "Sofia, guarda sotto il motore.",
+            "Sofia, puoi guardare sotto il motore?"
+          ],
+          "to": "trova"
+        },
+        {
+          "english": "Tell Sofia to stay here with you.",
+          "answers": [
+            "Resta qui con me.",
+            "Sofia, resta qui.",
+            "Resta qui.",
+            "Devi restare qui con me."
+          ],
+          "to": "fine_resto"
+        }
+      ]
+    },
+    {
+      "id": "deriva",
+      "text": [
+        "Dopo tre giorni di lavoro il motore funziona.",
+        "«È meglio di prima» dice Iris, «ma non è ancora sicuro. Se avete problemi, io sono sempre qui». E questa volta mi fa uscire.",
+        "Il giorno dopo, sulla nave, c'è un silenzio strano.",
+        "«Oh no» dice Sofia. «Il motore non funziona più».",
+        "Siamo ancora molto lontano da casa, e fuori non c'è nessuno.",
+        "«Ci serve aiuto» dice Sofia. «Con chi vuoi parlare, con Iris o con il capo?»"
+      ],
+      "english": [
+        "After three days of work the engine works.",
+        "“It's better than before,” says Iris, “but it still isn't safe. If you have problems, I'm always here.” And this time she lets me out.",
+        "The next day, on the ship, there's a strange silence.",
+        "“Oh no,” says Sofia. “The engine isn't working any more.”",
+        "We're still very far from home, and there's nobody outside.",
+        "“We need help,” says Sofia. “Who do you want to talk to, Iris or the boss?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to talk to Iris.",
+          "answers": [
+            "Voglio parlare con Iris.",
+            "Con Iris.",
+            "Io voglio parlare con Iris."
+          ],
+          "to": "fine_iris"
+        },
+        {
+          "english": "Say that you want to talk to the boss.",
+          "answers": [
+            "Voglio parlare con il capo.",
+            "Con il capo.",
+            "Io voglio parlare con il capo."
+          ],
+          "to": "fine_capo"
+        }
+      ]
+    },
+    {
+      "id": "fine_bene",
+      "text": [
+        "È un lavoro difficile, ma Iris ci dice sempre che cosa fare.",
+        "L'ultimo giorno mi chiama mia moglie. «È nato!» dice, e me lo fa sentire al telefono. È mio figlio!",
+        "«Si fa già sentire» dice Iris. «E il motore è pronto. Andate da lui!»",
+        "E finalmente mi fa uscire dalla porta blu.",
+        "Il motore funziona bene fino a casa. Tre giorni dopo vedo mio figlio, e gli parlo subito di Iris."
+      ],
+      "english": [
+        "It's a difficult job, but Iris always tells us what to do.",
+        "On the last day my wife calls me. “He's born!” she says, and she lets me hear him on the phone. It's my son!",
+        "“He's already making himself heard,” says Iris. “And the engine is ready. Go to him!”",
+        "And finally she lets me out through the blue door.",
+        "The engine works well all the way home. Three days later I see my son, and I tell him about Iris right away."
+      ]
+    },
+    {
+      "id": "fine_iris",
+      "text": [
+        "«Salve» dice Iris, gentile come sempre. «Vi aiuto io».",
+        "Per tutta la notte ci dice che cosa fare, e alla fine il motore funziona di nuovo. Ma andiamo lentamente, e per tornare a casa ci vuole più di una settimana.",
+        "Mio figlio è nato senza di me. Lo vedo solo una settimana dopo.",
+        "Poi voglio parlare con Iris. «Scusa» le dico. «Dovevo aspettare, come hai detto tu».",
+        "«Non importa» dice lei. «Ma adesso mi parli di suo figlio. Come si chiama?»"
+      ],
+      "english": [
+        "“Hello,” says Iris, as kind as ever. “I'll help you.”",
+        "All night long she tells us what to do, and in the end the engine works again. But we go slowly, and it takes more than a week to get home.",
+        "My son was born without me. I only see him a week later.",
+        "Then I want to talk to Iris. “I'm sorry,” I say to her. “I should have waited, like you said.”",
+        "“It doesn't matter,” she says. “But now tell me about your son. What's his name?”"
+      ]
+    },
+    {
+      "id": "fine_capo",
+      "text": [
+        "«Dovete aspettare un'altra nave» dice il capo. «Ci vuole molto tempo».",
+        "«E Iris? Lei sa sempre che cosa fare!»",
+        "«No, quel computer è troppo vecchio. Se volete parlare con Iris, dovete trovare un altro lavoro».",
+        "Tra poco arriva mio figlio, e ho bisogno di questo lavoro. Così stiamo lì ad aspettare. Fa freddo, e non c'è molto da mangiare.",
+        "Un giorno mi chiama mia moglie. «È nato!» dice. «Ma tu dove sei?»",
+        "Non so che cosa dire. Fuori non si vede ancora nessuno.",
+        "Quando finalmente sono a casa, mio figlio è già abbastanza grande per ridere. Ma mi guarda e non sa chi sono."
+      ],
+      "english": [
+        "“You have to wait for another ship,” says the boss. “It takes a long time.”",
+        "“And Iris? She always knows what to do!”",
+        "“No, that computer is too old. If you want to talk to Iris, you have to find another job.”",
+        "My child will be here soon, and I need this job. So we stay there waiting. It's cold, and there isn't much to eat.",
+        "One day my wife calls me. “He's born!” she says. “But where are you?”",
+        "I don't know what to say. Outside there's still nobody to be seen.",
+        "When I'm finally home, my son is already big enough to laugh. But he looks at me and doesn't know who I am."
+      ]
+    },
+    {
+      "id": "fine_resto",
+      "text": [
+        "«Perché?» dice Sofia.",
+        "«Perché ho paura per te».",
+        "Sofia ci pensa a lungo. «Va bene, sto qui» dice alla fine, e Iris la fa entrare.",
+        "Il capo ci dice di non fare niente e di aspettare un'altra nave. Dopo una settimana mi chiama mia moglie: è nato mio figlio! Io lo posso vedere solo al telefono.",
+        "Poi finalmente la nave arriva. Un uomo guarda sotto il motore di Sofia. «Questo è un problema serio» dice. «Meno male che siete ancora qui! Adesso potete venire a casa con me».",
+        "Ma prima di andare via, Sofia vuole parlare con Iris.",
+        "«Brava, Iris» dice. «Mi fai un caffè?»",
+        "E Iris ne fa cinque."
+      ],
+      "english": [
+        "“Why?” says Sofia.",
+        "“Because I'm afraid for you.”",
+        "Sofia thinks about it for a long time. “All right, I'll stay,” she says at last, and Iris lets her in.",
+        "The boss tells us not to do anything and to wait for another ship. After a week my wife calls me: my son is born! I can only see him on the phone.",
+        "Then finally the ship arrives. A man looks under Sofia's engine. “This is a serious problem,” he says. “It's a good thing you're still here! Now you can come home with me.”",
+        "But before leaving, Sofia wants to talk to Iris.",
+        "“Well done, Iris,” she says. “Will you make me a coffee?”",
+        "And Iris makes five."
+      ]
+    },
+    {
+      "id": "fine_spenta",
+      "text": [
+        "Così Iris torna.",
+        "«Buongiorno» dice. «Sono Iris. Lei chi è?»",
+        "Ci dice che cosa fare con il motore, gentile come sempre. Ma non sa più niente di me.",
+        "Dopo una settimana il motore è pronto. Mio figlio è nato ieri, e finalmente vado a casa.",
+        "«Grazie di tutto, Iris» le dico. «È stato bello stare qui con te».",
+        "«Mi dispiace molto» dice lei. «Io non me lo ricordo»."
+      ],
+      "english": [
+        "So Iris comes back.",
+        "“Good morning,” she says. “I'm Iris. Who are you?”",
+        "She tells us what to do with the engine, as kind as ever. But she doesn't know anything about me any more.",
+        "After a week the engine is ready. My son was born yesterday, and I'm finally going home.",
+        "“Thank you for everything, Iris,” I say to her. “It was nice being here with you.”",
+        "“I'm very sorry,” she says. “I don't remember it.”"
+      ]
+    },
+    {
+      "id": "spenta",
+      "text": [
+        "Spengo Iris, e così possiamo aprire la porta blu.",
+        "Ma adesso nessuno parla più, e in questo silenzio posso sentire anch'io il motore. C'è davvero qualcosa che non va.",
+        "Sofia guarda dappertutto, anche sotto il motore. «Oh no» dice. «Iris ha ragione. C'è un problema serio, e io non so che cosa fare».",
+        "Senza Iris fa già freddo."
+      ],
+      "english": [
+        "I turn Iris off, and so we can open the blue door.",
+        "But now nobody is talking any more, and in this silence I can hear the engine too. There really is something wrong.",
+        "Sofia looks everywhere, under the engine too. “Oh no,” she says. “Iris is right. There's a serious problem, and I don't know what to do.”",
+        "Without Iris it's already cold."
+      ],
+      "choices": [
+        {
+          "english": "Say that you need Iris.",
+          "answers": [
+            "Ho bisogno di Iris.",
+            "Abbiamo bisogno di Iris.",
+            "Ci serve Iris."
+          ],
+          "to": "fine_spenta"
+        },
+        {
+          "english": "Say that you want to talk to the boss.",
+          "answers": [
+            "Voglio parlare con il capo.",
+            "Io voglio parlare con il capo."
+          ],
+          "to": "fine_capo"
+        }
+      ]
+    }
+  ]
+}

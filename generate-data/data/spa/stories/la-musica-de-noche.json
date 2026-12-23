@@ -1,0 +1,352 @@
+{
+  "language": "spa",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "Otra vez la guitarra",
+  "title_english": "The Guitar Again",
+  "genre": "everyday",
+  "names": [
+    "Ortega"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "guitarra"
+      ],
+      "english": "guitar"
+    },
+    {
+      "forms": [
+        "vecino"
+      ],
+      "english": "neighbor"
+    },
+    {
+      "forms": [
+        "tocar",
+        "toca",
+        "toco",
+        "tocamos",
+        "toque"
+      ],
+      "english": "to play (music)"
+    },
+    {
+      "forms": [
+        "dormir"
+      ],
+      "english": "to sleep"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "El señor Ortega es mi vecino. Tiene una guitarra.",
+        "Esta noche toca otra vez. No toca bien, y yo no puedo dormir.",
+        "Mañana tengo mucho que hacer."
+      ],
+      "english": [
+        "Mr. Ortega is my neighbor. He has a guitar.",
+        "Tonight he's playing again. He doesn't play well, and I can't sleep.",
+        "Tomorrow I have a lot to do."
+      ],
+      "choices": [
+        {
+          "english": "Decide to talk to him.",
+          "answers": [
+            "Voy a hablar con él.",
+            "Voy a hablar con el señor Ortega."
+          ],
+          "to": "door"
+        },
+        {
+          "english": "Decide to do nothing.",
+          "answers": [
+            "No voy a hacer nada."
+          ],
+          "to": "nothing"
+        }
+      ]
+    },
+    {
+      "id": "nothing",
+      "text": [
+        "El señor Ortega toca y toca. Quiero dormir, pero no puedo.",
+        "Yo también tengo una guitarra. Toco un poco, pero no muy bien."
+      ],
+      "english": [
+        "Mr. Ortega plays and plays. I want to sleep, but I can't.",
+        "I have a guitar too. I play a little, but not very well."
+      ],
+      "choices": [
+        {
+          "english": "Decide to talk to him.",
+          "answers": [
+            "Voy a hablar con él.",
+            "Voy a hablar con el señor Ortega."
+          ],
+          "to": "door"
+        },
+        {
+          "english": "Decide to play too.",
+          "answers": [
+            "Yo también voy a tocar.",
+            "Voy a tocar también.",
+            "Voy a tocar yo también."
+          ],
+          "to": "play"
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "text": [
+        "Ahora estoy en la puerta del señor Ortega. Él está ahí con su guitarra.",
+        "—¡Hola! ¿Le gusta cómo toco?"
+      ],
+      "english": [
+        "Now I'm at Mr. Ortega's door. He's there with his guitar.",
+        "“Hello! Do you like how I play?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you like it a lot.",
+          "answers": [
+            "Sí, me gusta mucho."
+          ],
+          "to": "likes"
+        },
+        {
+          "english": "Tell him no, you don't like it.",
+          "answers": [
+            "No, no me gusta."
+          ],
+          "to": "dislikes"
+        },
+        {
+          "english": "Tell him that you can't sleep.",
+          "answers": [
+            "No puedo dormir."
+          ],
+          "to": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "likes",
+      "text": [
+        "—¿De verdad? ¡Nunca nadie me dijo eso! Ahora voy a tocar para usted.",
+        "Y toca para mí. No toca nada bien.",
+        "—¿Otra vez?"
+      ],
+      "english": [
+        "“Really? Nobody ever told me that before! Now I'm going to play for you.”",
+        "And he plays for me. He doesn't play well at all.",
+        "“Again?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, again.",
+          "answers": [
+            "Sí, otra vez.",
+            "Sí, otra vez, por favor."
+          ],
+          "to": "allnight"
+        },
+        {
+          "english": "Tell him no, you need to sleep.",
+          "answers": [
+            "No, necesito dormir.",
+            "No, gracias. Necesito dormir."
+          ],
+          "to": "honest"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "—¿No? ¡Pero a usted le gusta cómo toco!",
+        "—La verdad es que no me gusta. Lo siento.",
+        "—Está bien. Pero mañana voy a ver a mi mamá, y quiero tocar para ella. Necesito tocar para alguien antes."
+      ],
+      "english": [
+        "“No? But you like how I play!”",
+        "“The truth is that I don't like it. I'm sorry.”",
+        "“It's all right. But tomorrow I'm going to see my mom, and I want to play for her. I need to play for someone first.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him not to play any more tonight.",
+          "answers": [
+            "Por favor, no toque más esta noche.",
+            "No toque más esta noche, por favor."
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Ask him to play for you.",
+          "answers": [
+            "Toque para mí.",
+            "Toque para mí, por favor."
+          ],
+          "to": "help"
+        }
+      ]
+    },
+    {
+      "id": "dislikes",
+      "text": [
+        "—¿No? ¿Por qué no?",
+        "—Lo siento, señor, pero usted no toca bien.",
+        "—Es verdad. Pero mañana voy a ver a mi mamá, y quiero tocar para ella. Necesito tocar para alguien antes."
+      ],
+      "english": [
+        "“No? Why not?”",
+        "“I'm sorry, sir, but you don't play well.”",
+        "“It's true. But tomorrow I'm going to see my mom, and I want to play for her. I need to play for someone first.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him not to play any more tonight.",
+          "answers": [
+            "Por favor, no toque más esta noche.",
+            "No toque más esta noche, por favor."
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Ask him to play for you.",
+          "answers": [
+            "Toque para mí.",
+            "Toque para mí, por favor."
+          ],
+          "to": "help"
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "text": [
+        "—¿No? ¿Es por mi guitarra?",
+        "—Sí, señor. Es por su guitarra.",
+        "—Lo siento mucho. Es que mañana voy a ver a mi mamá, y quiero tocar para ella. Necesito tocar para alguien antes."
+      ],
+      "english": [
+        "“No? Is it because of my guitar?”",
+        "“Yes, sir. It's because of your guitar.”",
+        "“I'm very sorry. It's just that tomorrow I'm going to see my mom, and I want to play for her. I need to play for someone first.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him not to play any more tonight.",
+          "answers": [
+            "Por favor, no toque más esta noche.",
+            "No toque más esta noche, por favor."
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Ask him to play for you.",
+          "answers": [
+            "Toque para mí.",
+            "Toque para mí, por favor."
+          ],
+          "to": "help"
+        }
+      ]
+    },
+    {
+      "id": "play",
+      "text": [
+        "Toco y toco. ¡No toco bien, pero me gusta!",
+        "Ahora hay alguien en la puerta. Es el señor Ortega, con su guitarra.",
+        "—¿Qué es eso? ¡Así no puedo tocar!",
+        "—¡Y yo no puedo dormir!"
+      ],
+      "english": [
+        "I play and play. I don't play well, but I like it!",
+        "Now there's someone at the door. It's Mr. Ortega, with his guitar.",
+        "“What is that? I can't play with that going on!”",
+        "“And I can't sleep!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him not to play any more tonight.",
+          "answers": [
+            "Por favor, no toque más esta noche.",
+            "No toque más esta noche, por favor."
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Suggest that you and he play.",
+          "answers": [
+            "Vamos a tocar, usted y yo.",
+            "Vamos a tocar usted y yo."
+          ],
+          "to": "duet"
+        }
+      ]
+    },
+    {
+      "id": "allnight",
+      "text": [
+        "Y toca otra vez. Y otra vez. Y otra vez.",
+        "—¡Le gusta mucho! ¡Mañana voy a tocar para usted otra vez!",
+        "Esta noche no voy a dormir. Y mañana, otra vez la guitarra."
+      ],
+      "english": [
+        "And he plays again. And again. And again.",
+        "“You like it so much! Tomorrow I'm going to play for you again!”",
+        "Tonight I'm not going to sleep. And tomorrow, the guitar again."
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "—Está bien. Lo siento. Esta noche no toco más.",
+        "—Muy bien. Gracias, señor Ortega.",
+        "Y es verdad: ya no toca. Ahora voy a dormir."
+      ],
+      "english": [
+        "“All right. I'm sorry. I won't play any more tonight.”",
+        "“Good. Thank you, Mr. Ortega.”",
+        "And it's true: he isn't playing any more. Now I'm going to sleep."
+      ]
+    },
+    {
+      "id": "help",
+      "text": [
+        "—¿De verdad?",
+        "—Sí. Tiene que tocar bien para su mamá.",
+        "Así que toca para mí. Toca otra vez, y otra vez, y otra vez.",
+        "—¿Así está bien?",
+        "—Sí. Ahora toca mucho mejor. ¡Toque así mañana!",
+        "—¡Gracias por todo! Y ahora, ¡a dormir!"
+      ],
+      "english": [
+        "“Really?”",
+        "“Yes. You have to play well for your mom.”",
+        "So he plays for me. He plays again, and again, and again.",
+        "“Is it good like this?”",
+        "“Yes. Now you play much better. Play like that tomorrow!”",
+        "“Thank you for everything! And now, time to sleep!”"
+      ]
+    },
+    {
+      "id": "duet",
+      "text": [
+        "—¿Usted y yo? ¡Muy bien!",
+        "Así que tocamos, él y yo. No tocamos bien, pero me gusta mucho.",
+        "Esta noche no voy a dormir, y está bien."
+      ],
+      "english": [
+        "“You and I? Great!”",
+        "So we play, he and I. We don't play well, but I like it a lot.",
+        "Tonight I'm not going to sleep, and that's fine."
+      ]
+    }
+  ]
+}

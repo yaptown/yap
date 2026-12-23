@@ -1,0 +1,388 @@
+{
+  "language": "tha",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "เสียงคนตาย",
+  "title_english": "The Dead Man's Voice",
+  "genre": "con story",
+  "names": [
+    "อำไพ",
+    "วิเชียร",
+    "นวล"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ร่างทรง"
+      ],
+      "english": "spirit medium (a person the dead speak through)"
+    },
+    {
+      "forms": [
+        "ค่าเช่า"
+      ],
+      "english": "rent"
+    },
+    {
+      "forms": [
+        "หิมะ"
+      ],
+      "english": "snow"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ฉันเป็นร่างทรง แต่ฉันโกหก ฉันคุยกับคนตายไม่ได้หรอก ฉันแค่เปลี่ยนเสียง แล้วก็พูดเรื่องที่ลูกค้าอยากฟัง",
+        "นวลเป็นเพื่อนที่ทำงานกับฉัน นวลจะคุยกับลูกค้าก่อน แล้วก็มาเล่าให้ฉันฟังว่าคนตายเป็นใคร",
+        "วันนี้ลูกค้าชื่อคุณอำไพ สามีของเขาชื่อวิเชียร เพิ่งตายไปได้สามเดือน คุณอำไพเอาเงินมาห้าหมื่น เพราะนวลบอกว่า ถ้าจ่ายเงินให้ฉัน วิเชียรจะได้บ้านสวยๆ บนสวรรค์",
+        "ฉันหลับตา แล้วทำเสียงเหมือนผู้ชาย “อำไพ พี่เอง พี่สบายดี พี่แค่อยากได้บ้าน…”",
+        "แล้วปากของฉันก็พูดต่อเอง เสียงที่ออกมาเป็นเสียงผู้ชายจริงๆ “อำไพ อย่าให้เงินผู้หญิงคนนี้! เขาไม่ใช่ร่างทรง เขาโกหก!”",
+        "ฉันไม่ได้พูดเอง วิเชียรมาจริงๆ แล้วเขาก็กำลังใช้ปากของฉัน"
+      ],
+      "english": [
+        "I'm a medium, but I'm a liar. I can't really talk to the dead. I just change my voice and say what the customers want to hear.",
+        "Nuan is my friend, and we work together. She talks to the customers first, then comes and tells me who the dead person is.",
+        "Today's customer is called Amphai. Her husband, Wichian, died just three months ago. Amphai has brought fifty thousand baht, because Nuan told her that if she pays me, Wichian will get a beautiful house in heaven.",
+        "I close my eyes and put on a man's voice. “Amphai, it's me. I'm fine. I'd just like a house…”",
+        "Then my mouth goes on talking by itself. The voice that comes out really is a man's voice. “Amphai, don't give this woman any money! She's not a medium. She's lying!”",
+        "It wasn't me who said that. Wichian has really come, and he's using my mouth."
+      ],
+      "choices": [
+        {
+          "english": "Tell Amphai it's true: you're not a real medium.",
+          "answers": [
+            "จริงค่ะ ฉันไม่ใช่ร่างทรง",
+            "ฉันไม่ใช่ร่างทรงจริงๆ ค่ะ",
+            "จริงค่ะ ฉันโกหก"
+          ],
+          "to": "admit"
+        },
+        {
+          "english": "Tell Amphai that that isn't her husband.",
+          "answers": [
+            "นั่นไม่ใช่สามีคุณค่ะ",
+            "นั่นไม่ใช่คุณวิเชียรค่ะ",
+            "ไม่ใช่สามีคุณหรอกค่ะ"
+          ],
+          "to": "deny"
+        }
+      ]
+    },
+    {
+      "id": "admit",
+      "text": [
+        "คุณอำไพไม่โกรธฉันเลย เขาดีใจมาก “แต่นั่นเสียงพี่วิเชียร! ถ้าคุณไม่ใช่ร่างทรง แล้วเขาพูดกับฉันได้ยังไงคะ”",
+        "เขาวางเงินลงตรงหน้าฉัน “ฉันไปหาร่างทรงมาห้าคนแล้ว คุณเป็นคนแรกที่ทำได้จริงๆ”",
+        "“ก็บอกว่าอย่าให้เงินเขา!” วิเชียรตะโกนด้วยปากของฉัน “แต่งงานกันมาสี่สิบปี ไม่เคยฟังพี่เลย!”"
+      ],
+      "english": [
+        "Amphai isn't angry with me at all. She's delighted. “But that was Wichian's voice! If you're not a medium, how can he talk to me?”",
+        "She puts the money down in front of me. “I've been to five mediums. You're the first one who can really do it.”",
+        "“I said don't give her any money!” Wichian shouts with my mouth. “Forty years married, and you never listen to me!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Wichian what he wants to say.",
+          "answers": [
+            "คุณวิเชียรอยากบอกอะไรคะ",
+            "คุณวิเชียรอยากบอกอะไรภรรยาคะ",
+            "คุณวิเชียรอยากพูดอะไรคะ"
+          ],
+          "to": "want"
+        },
+        {
+          "english": "Ask for a short break.",
+          "answers": [
+            "ขอพักหน่อยค่ะ",
+            "ฉันขอพักก่อนค่ะ",
+            "ขอพักหน่อยได้ไหมคะ"
+          ],
+          "to": "nuan"
+        }
+      ]
+    },
+    {
+      "id": "deny",
+      "text": [
+        "“นั่นไม่ใช่คุณวิเชียรหรอกค่ะ” ฉันบอก “เป็นผีตัวอื่น ผีบางตัวก็ชอบโกหก”",
+        "“ผีตัวอื่นที่ไหน!” วิเชียรพูดด้วยปากของฉัน “อำไพ คืนวันแต่งงาน พี่ตกเตียง แล้วเธอก็หัวเราะจนถึงเช้า พี่ไม่เคยเล่าให้ใครฟังเลยนะ”",
+        "“พี่วิเชียรจริงๆ ด้วย!” คุณอำไพหัวเราะ แล้วก็วางเงินลงตรงหน้าฉัน “คุณเก่งมากเลยค่ะ”"
+      ],
+      "english": [
+        "“That isn't Wichian,” I say. “It's some other ghost. Some ghosts like to lie.”",
+        "“What other ghost?” says Wichian with my mouth. “Amphai, on our wedding night I fell out of bed, and you laughed until morning. I've never told that to anyone.”",
+        "“It really is Wichian!” Amphai laughs, and she puts the money down in front of me. “You're very good at this.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Wichian what he wants to say.",
+          "answers": [
+            "คุณวิเชียรอยากบอกอะไรคะ",
+            "คุณวิเชียรอยากบอกอะไรภรรยาคะ",
+            "คุณวิเชียรอยากพูดอะไรคะ"
+          ],
+          "to": "want"
+        },
+        {
+          "english": "Ask for a short break.",
+          "answers": [
+            "ขอพักหน่อยค่ะ",
+            "ฉันขอพักก่อนค่ะ",
+            "ขอพักหน่อยได้ไหมคะ"
+          ],
+          "to": "nuan"
+        }
+      ]
+    },
+    {
+      "id": "nuan",
+      "text": [
+        "ฉันขอพัก แล้วรีบไปหานวลในห้องข้างๆ “เมื่อกี้ทำเสียงผู้ชายเหมือนมากเลย” นวลบอก “แต่ทำไมต้องบอกเขาว่าเราโกหกล่ะ”",
+        "“ฉันไม่ได้ทำ วิเชียรมาจริงๆ เขาใช้ปากฉันพูด” ฉันบอก แต่นวลไม่เชื่อ",
+        "“ใครพูดก็ช่างเถอะ เราไม่ได้จ่ายค่าเช่ามาสองเดือนแล้วนะ คุณอำไพอยากให้เงิน ก็รับไว้สิ”",
+        "“ถ้ารับเงินเมียผม ผมจะไม่ไปไหนทั้งนั้น” วิเชียรบอกนวลด้วยปากของฉัน นวลตกใจจนตกเก้าอี้"
+      ],
+      "english": [
+        "I ask for a break and hurry to Nuan in the next room. “That man's voice you did just now was so good,” she says. “But why did you have to tell her we're lying?”",
+        "“I didn't do it. Wichian has really come. He's talking with my mouth,” I say. But Nuan doesn't believe me.",
+        "“Who cares who's talking? We haven't paid the rent for two months. Amphai wants to give us money, so take it.”",
+        "“If you take my wife's money, I'm not going anywhere,” Wichian tells Nuan with my mouth. Nuan gets such a fright that she falls off her chair."
+      ],
+      "choices": [
+        {
+          "english": "Say you want to know what Wichian wants to tell his wife.",
+          "answers": [
+            "ฉันอยากรู้ว่าวิเชียรอยากบอกอะไรเมีย",
+            "อยากรู้ว่าเขาอยากบอกอะไรเมีย",
+            "ฉันจะถามวิเชียรก่อนว่าเขาอยากบอกอะไรเมีย"
+          ],
+          "to": "want"
+        },
+        {
+          "english": "Say you'll take the money.",
+          "answers": [
+            "ฉันจะรับเงิน",
+            "ฉันจะรับเงินไว้",
+            "ฉันจะเอาเงิน"
+          ],
+          "to": "take"
+        }
+      ]
+    },
+    {
+      "id": "want",
+      "text": [
+        "ฉันถามวิเชียรต่อหน้าคุณอำไพว่า เขาอยากบอกอะไรเมีย",
+        "“พี่ไม่ต้องการบ้านบนสวรรค์หรอก” วิเชียรตอบด้วยปากของฉัน “อำไพ เธออยากเห็นหิมะ เธอพูดทุกปี แล้วพี่ก็บอกทุกปีว่ารอปีหน้าก่อน แล้วพี่ก็ตาย พี่ขอโทษนะ เอาเงินนี้ไปดูหิมะเถอะ”",
+        "คุณอำไพมองเงินบนโต๊ะ “แต่ฉันก็อยากให้พี่มีบ้านดีๆ อยู่นะ” แล้วเขาก็ถามฉัน “ฉันควรทำยังไงดีคะ”",
+        "ถ้าฉันไม่ได้เงินนี้ ฉันกับนวลก็ไม่มีเงินจ่ายค่าเช่าบ้าน"
+      ],
+      "english": [
+        "In front of Amphai, I ask Wichian what he wants to tell his wife.",
+        "“I don't need a house in heaven,” Wichian answers with my mouth. “Amphai, you want to see snow. You said so every year, and every year I said wait till next year. And then I died. I'm sorry. Take this money and go and see the snow.”",
+        "Amphai looks at the money on the table. “But I want you to have a nice house to live in too.” Then she asks me, “What should I do?”",
+        "If I don't get this money, Nuan and I won't be able to pay the rent on our house."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to use the money to go and see the snow.",
+          "answers": [
+            "เอาเงินไปดูหิมะเถอะค่ะ",
+            "เก็บเงินไว้ไปดูหิมะเถอะค่ะ",
+            "ไปดูหิมะเถอะค่ะ"
+          ],
+          "to": "give"
+        },
+        {
+          "english": "Tell her to pay for the house in heaven.",
+          "answers": [
+            "จ่ายค่าบ้านบนสวรรค์เถอะค่ะ",
+            "ให้เงินฉันเถอะค่ะ เขาจะได้มีบ้าน",
+            "ซื้อบ้านให้คุณวิเชียรเถอะค่ะ"
+          ],
+          "to": "take"
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "text": [
+        "ฉันบอกคุณอำไพว่าวิเชียรจะได้บ้านที่สวยที่สุดบนสวรรค์ วิเชียรกำลังจะตะโกน แต่ฉันเอามือปิดปากตัวเองไว้ แล้วก็รับเงินมา คุณอำไพขอบคุณฉันแล้วก็กลับบ้าน แต่วิเชียรไม่ไป",
+        "เช้าวันต่อมา ฉันไปซื้อกาแฟ แต่ปากของฉันบอกคนขายว่า “อย่ารับเงินนี้! มันเป็นเงินของเมียผม ผมไม่ต้องการบ้าน ผมอยากให้เขาไปดูหิมะ ผมเคยบอกเขาทุกปีว่ารอปีหน้าก่อน แล้วผมก็ตาย”",
+        "ตอนบ่ายมีลูกค้าใหม่มา ฉันยังไม่ทันพูดอะไร วิเชียรก็ตะโกนว่า “อย่าให้เงินเขา! เขาโกหก!”",
+        "“โอ้โห ร่างทรงตัวจริง!” ลูกค้าบอก แล้วก็จ่ายเงินให้ฉันสองเท่า นวลดีใจมาก ข้างนอกยังมีลูกค้าอีกสามคน"
+      ],
+      "english": [
+        "I tell Amphai that Wichian will get the most beautiful house in heaven. Wichian is about to shout, but I put my hand over my own mouth, and I take the money. Amphai thanks me and goes home. But Wichian doesn't go.",
+        "The next morning I go to buy coffee, but my mouth tells the seller, “Don't take this money! It's my wife's. I don't need a house. I want her to go and see snow. Every year I told her to wait till next year, and then I died.”",
+        "In the afternoon a new customer comes. Before I can say anything, Wichian shouts, “Don't give her any money! She's lying!”",
+        "“Wow, a real medium!” says the customer, and pays me double. Nuan is very happy. There are three more customers outside."
+      ],
+      "choices": [
+        {
+          "english": "Say you'll give Amphai her money back.",
+          "answers": [
+            "ฉันจะเอาเงินไปคืนคุณอำไพ",
+            "ฉันจะคืนเงินให้คุณอำไพ",
+            "ฉันจะเอาเงินไปคืนเขา"
+          ],
+          "to": "end_return"
+        },
+        {
+          "english": "Tell Nuan to call the next customer in.",
+          "answers": [
+            "เรียกคนต่อไปเลย",
+            "นวล เรียกลูกค้าคนต่อไปเข้ามา",
+            "เรียกลูกค้าเข้ามาเลย"
+          ],
+          "to": "end_famous"
+        }
+      ]
+    },
+    {
+      "id": "give",
+      "text": [
+        "“งั้นฉันจะไปค่ะ” คุณอำไพเก็บเงินใส่กระเป๋า แล้วเขาก็คิดอีกที “แต่ฉันไม่เคยขึ้นเครื่องบินเลย ฉันอยากให้พี่วิเชียรไปด้วย”",
+        "“พี่ก็อยากไป” วิเชียรบอก “แต่พี่ต้องอยู่ในตัวผู้หญิงคนนี้ ถ้าพี่ออกไป พี่ก็ต้องขึ้นสวรรค์เลย กลับมาไม่ได้อีก”",
+        "คุณอำไพหันมาหาฉัน “คุณไปกับเราได้ไหมคะ ฉันจ่ายค่าตั๋วเครื่องบินให้”"
+      ],
+      "english": [
+        "“Then I'll go.” Amphai puts the money in her bag. Then she thinks again. “But I've never been on a plane. I want Wichian to come with me.”",
+        "“I want to go too,” says Wichian. “But I have to stay in this woman's body. If I leave it, I have to go straight to heaven, and I can't come back.”",
+        "Amphai turns to me. “Can you come with us? I'll pay for your flight.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you'll go with her.",
+          "answers": [
+            "ได้ค่ะ ฉันไปด้วย",
+            "ไปค่ะ",
+            "ฉันจะไปกับคุณค่ะ"
+          ],
+          "to": "snow"
+        },
+        {
+          "english": "Tell her to go with her friends.",
+          "answers": [
+            "ไปกับเพื่อนเถอะค่ะ",
+            "คุณไปกับเพื่อนดีกว่าค่ะ",
+            "ชวนเพื่อนไปเถอะค่ะ"
+          ],
+          "to": "end_friend"
+        }
+      ]
+    },
+    {
+      "id": "snow",
+      "text": [
+        "ฉันกับนวลต้องย้ายไปอยู่ห้องเล็กๆ แต่เดือนต่อมา ฉันกับคุณอำไพก็ได้ยืนอยู่กลางหิมะ หนาวจนเจ็บจมูก",
+        "“ขาวไปหมดเลย” วิเชียรพูดด้วยปากของฉัน “สวยเหมือนที่เธอบอกเลย อำไพ พี่น่าจะพาเธอมาตั้งนานแล้ว”",
+        "คุณอำไพหัวเราะ แล้วก็วิ่งไปเล่นหิมะเหมือนเด็ก ตอนนั้นเอง ฉันรู้สึกว่าวิเชียรไปแล้ว ปากของฉันเป็นของฉันคนเดียวอีกครั้ง",
+        "คุณอำไพยังไม่รู้ เขาวิ่งกลับมาหาฉัน “พี่วิเชียร ปีหน้าเรามากันอีกนะ!” แล้วเขาก็รอฟังคำตอบ"
+      ],
+      "english": [
+        "Nuan and I have to move to a small room. But the next month, Amphai and I are standing in the middle of the snow. It's so cold that our noses hurt.",
+        "“It's white everywhere,” says Wichian with my mouth. “It's as beautiful as you said, Amphai. I should have brought you a long time ago.”",
+        "Amphai laughs and runs off to play in the snow like a child. Just then I feel that Wichian has gone. My mouth is mine alone again.",
+        "Amphai doesn't know yet. She runs back to me. “Wichian, let's come again next year!” And she waits for the answer."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Wichian has gone.",
+          "answers": [
+            "คุณวิเชียรไปแล้วค่ะ",
+            "เขาไปแล้วค่ะ",
+            "คุณอำไพคะ คุณวิเชียรไปแล้วค่ะ"
+          ],
+          "to": "end_gone"
+        },
+        {
+          "english": "Answer as Wichian: yes, let's come again.",
+          "answers": [
+            "ได้ ปีหน้ามากันอีกนะ",
+            "ได้สิ มากันอีกนะ",
+            "ได้สิอำไพ ปีหน้ามาอีก"
+          ],
+          "to": "end_voice"
+        }
+      ]
+    },
+    {
+      "id": "end_gone",
+      "text": [
+        "“ไปแล้วเหรอคะ” คุณอำไพหันไปมองหิมะ “เขาก็เป็นแบบนี้แหละ ออกจากบ้านก็ไม่เคยบอกฉันก่อนเลย”",
+        "“ที่เขาบอกว่าสวย เขาพูดเองจริงๆ นะคะ” ฉันบอก “ฉันไม่ได้โกหก”",
+        "“ฉันรู้ค่ะ ถ้าคุณอยากโกหก เมื่อกี้คุณก็ทำเสียงเขาไปแล้ว”",
+        "เราไปนั่งดื่มกาแฟร้อนๆ กัน คุณอำไพถามว่าฉันเองอยากไปเที่ยวที่ไหน นี่เป็นครั้งแรกที่ลูกค้าถามเรื่องของฉัน ไม่ใช่เรื่องของคนตาย"
+      ],
+      "english": [
+        "“He's gone?” Amphai turns to look at the snow. “That's just like him. Whenever he left the house, he never told me first.”",
+        "“When he said it was beautiful, that really was him,” I say. “I wasn't lying.”",
+        "“I know. If you'd wanted to lie, you'd have done his voice just now.”",
+        "We go and sit over some hot coffee. Amphai asks where I would like to travel to. It's the first time a customer has asked about me, and not about the dead."
+      ]
+    },
+    {
+      "id": "end_voice",
+      "text": [
+        "“ได้สิอำไพ ปีหน้ามากันอีก” ฉันทำเสียงเหมือนวิเชียร คุณอำไพยิ้มกว้าง แล้วก็จับมือฉันไว้",
+        "ปีต่อมาเขาก็ชวนฉันไปอีก ฉันก็ทำเสียงวิเชียรให้เขาฟังอีก แต่ฉันไม่รับเงินเลย",
+        "ปีที่สาม เรานั่งดูหิมะด้วยกัน คุณอำไพบอกว่า “ปีนี้ไม่ต้องทำเสียงพี่วิเชียรแล้วนะคะ ฉันรู้ตั้งแต่ปีแรกแล้ว”",
+        "“แล้วทำไมยังชวนฉันมาล่ะคะ” ฉันถามด้วยเสียงของตัวเอง “ก็ไม่มีใครอยากมาหนาวกับฉันนี่คะ” เขาตอบ"
+      ],
+      "english": [
+        "“Of course, Amphai. We'll come again next year,” I say, doing Wichian's voice. Amphai gives a big smile and takes my hand.",
+        "The next year she asks me to go again, and I do Wichian's voice for her again. But I don't take any money.",
+        "In the third year, we're sitting watching the snow together. Amphai says, “You don't have to do Wichian's voice this year. I've known since the first year.”",
+        "“Then why do you still ask me to come?” I ask in my own voice. “Well, nobody else wants to come and be cold with me,” she answers."
+      ]
+    },
+    {
+      "id": "end_friend",
+      "text": [
+        "“ไปกับเพื่อนก็ดีนะอำไพ” วิเชียรบอก “ถ่ายรูปมาเยอะๆ พี่ขึ้นสวรรค์ก่อนละ” “ไปเถอะพี่” คุณอำไพตอบ “แต่อย่าเพิ่งเลือกบ้านนะ เดี๋ยวฉันไปเลือกเอง” แล้วปากของฉันก็เป็นของฉันอีกครั้ง",
+        "เดือนต่อมา คุณอำไพส่งรูปมาให้ ในรูปมีคุณยายหกคนยืนอยู่กลางหิมะ ทุกคนใส่แว่นดำ",
+        "ฉันกับนวลไม่มีเงินจ่ายค่าเช่า เราเลยต้องย้ายออก แล้วฉันก็ไม่อยากโกหกใครอีก ตอนนี้เราขายกาแฟอยู่ข้างถนน",
+        "“กาแฟร้านนี้อร่อยไหมคะ” ลูกค้าคนแรกถาม “ไม่ค่อยอร่อยค่ะ เราเพิ่งหัดทำ” ฉันตอบ เขาก็หัวเราะ แล้วก็ซื้อสองแก้ว"
+      ],
+      "english": [
+        "“Going with your friends is good too, Amphai,” says Wichian. “Take lots of pictures. I'm off to heaven now.” “Go on, then,” Amphai answers. “But don't choose a house yet. I'll choose it myself when I get there.” And my mouth is mine again.",
+        "The next month Amphai sends me a picture. In it, six grandmothers are standing in the middle of the snow, all wearing dark glasses.",
+        "Nuan and I had no money for the rent, so we had to move out. And I don't want to lie to anybody any more. Now we sell coffee at the side of the road.",
+        "“Is the coffee good here?” asks the first customer. “Not very. We're just learning,” I answer. She laughs and buys two cups."
+      ]
+    },
+    {
+      "id": "end_return",
+      "text": [
+        "ฉันเอาเงินห้าหมื่นไปคืนคุณอำไพที่บ้าน “คุณวิเชียรไม่ต้องการบ้านค่ะ เขาอยากให้คุณไปดูหิมะ”",
+        "“งั้นฉันจะไปค่ะ” คุณอำไพบอก แล้วก็หยิบเงินให้ฉันสองร้อย “นี่ค่ารถค่ะ” “ไม่ต้องให้!” วิเชียรพูดด้วยปากของฉัน “พี่ไม่ต้องพูดเลย ฉันจะให้” คุณอำไพตอบ",
+        "วิเชียรหัวเราะ “สี่สิบปีแล้ว ไม่เคยฟังพี่เลยจริงๆ” แล้วเขาก็ไป",
+        "ฉันไม่อยากโกหกใครอีกแล้ว เราเลยเลิกทำงานนี้ แล้วก็ย้ายไปอยู่ห้องเล็กๆ นวลโกรธฉันอยู่หลายวัน แต่ตอนนี้เวลาฉันซื้อกาแฟ ไม่มีใครพูดแทนฉันแล้ว"
+      ],
+      "english": [
+        "I take the fifty thousand back to Amphai at her house. “Wichian doesn't need a house. He wants you to go and see the snow.”",
+        "“Then I'll go,” says Amphai, and she takes out two hundred for me. “This is for your fare.” “Don't give her that!” says Wichian with my mouth. “You be quiet. I'm giving it to her,” Amphai answers.",
+        "Wichian laughs. “Forty years, and you really never listen to me.” And then he's gone.",
+        "I don't want to lie to anybody any more. So we give up this job and move to a small room. Nuan is angry with me for several days. But now, when I buy coffee, nobody talks for me."
+      ]
+    },
+    {
+      "id": "end_famous",
+      "text": [
+        "วิเชียรยิ่งบอกว่าอย่าจ่าย คนก็ยิ่งจ่าย เพราะทุกคนอยากฟังเสียงผีจริงๆ ไม่นานฉันก็ดังมาก ลูกค้าต้องรอหลายเดือน",
+        "ฉันรวยแล้ว แต่ฉันแทบไม่ได้พูดเองเลย วิเชียรพูดทั้งวัน เวลาฉันสั่งข้าว เขาก็สั่งแต่ของที่เขาชอบ",
+        "วันหนึ่งคุณอำไพกลับมา เขาเอาเงินมาอีกห้าหมื่น “ฉันอยากให้พี่วิเชียรมีรถด้วยค่ะ”",
+        "“อำไพ! เอาเงินไปดูหิมะ!” วิเชียรตะโกนดังมาก คุณอำไพยิ้ม “รอปีหน้าก่อนนะคะพี่” เขาตอบ แล้วก็วางเงินลงบนโต๊ะ"
+      ],
+      "english": [
+        "The more Wichian tells people not to pay, the more they pay, because everyone wants to hear a real ghost. Before long I'm very famous. Customers have to wait for months.",
+        "I'm rich now, but I hardly ever get to talk myself. Wichian talks all day. When I order food, he only orders things he likes.",
+        "One day Amphai comes back. She's brought another fifty thousand. “I'd like Wichian to have a car as well.”",
+        "“Amphai! Take the money and go and see the snow!” Wichian shouts very loudly. Amphai smiles. “Let's wait till next year, dear,” she answers, and puts the money on the table."
+      ]
+    }
+  ]
+}

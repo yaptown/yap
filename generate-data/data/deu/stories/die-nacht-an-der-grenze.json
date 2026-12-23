@@ -1,0 +1,523 @@
+{
+  "language": "deu",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "Die Nacht an der Grenze",
+  "title_english": "The Night at the Border",
+  "genre": "historical",
+  "names": [
+    "Seidel",
+    "Conrad",
+    "Berlin",
+    "November",
+    "1989"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Grenze"
+      ],
+      "english": "border"
+    },
+    {
+      "forms": [
+        "Tor"
+      ],
+      "english": "gate"
+    },
+    {
+      "forms": [
+        "Befehl"
+      ],
+      "english": "order"
+    },
+    {
+      "forms": [
+        "Westen"
+      ],
+      "english": "west"
+    },
+    {
+      "forms": [
+        "nimmt"
+      ],
+      "english": "takes"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Berlin, November 1989. Ich bin Soldat an der Grenze. Hier ist unser Land, und auf der anderen Seite ist der Westen. Zwischen uns und dem Westen ist ein großes Tor, und das ist immer zu. Wer in den Westen will, muss vorher fragen, und die Antwort ist fast immer nein.",
+        "Es ist Abend. Ich bin mit Seidel, meinem Chef, im Büro, und wir essen. Im Fernsehen redet ein Mann, der in unserem Land viel zu sagen hat. „Ab jetzt darf jeder in den Westen reisen“, sagt er.",
+        "„Ab wann genau?“, fragt jemand.",
+        "Der Mann weiß es zuerst selbst nicht. „Ab sofort“, sagt er dann.",
+        "Seidel fällt das Brot aus der Hand."
+      ],
+      "english": [
+        "Berlin, November 1989. I’m a soldier at the border. Here is our country, and on the other side is the West. Between us and the West is a big gate, and it is always closed. Anyone who wants to go to the West has to ask first, and the answer is almost always no.",
+        "It’s evening. I’m in the office with Seidel, my boss, and we’re eating. On TV, a man who has a lot of power in our country is talking. “From now on, everybody may travel to the West,” he says.",
+        "“From when exactly?” somebody asks.",
+        "At first the man doesn’t know himself. “Starting immediately,” he says then.",
+        "The bread falls out of Seidel’s hand."
+      ],
+      "choices": [
+        {
+          "english": "Ask Seidel if it's true.",
+          "answers": [
+            "Stimmt das?",
+            "Stimmt das wirklich?",
+            "Ist das die Wahrheit?"
+          ],
+          "to": "office"
+        },
+        {
+          "english": "Go outside and see what is going on.",
+          "answers": [
+            "Ich gehe raus.",
+            "Ich gehe mal raus.",
+            "Ich will sehen, was draußen los ist."
+          ],
+          "to": "outside"
+        }
+      ]
+    },
+    {
+      "id": "office",
+      "text": [
+        "„Unsinn!“, sagt Seidel. „Das hätte man uns doch gesagt!“ Er ruft seinen Chef an, aber der hat es auch gerade erst im Fernsehen gehört.",
+        "„Wir haben keinen Befehl“, sagt Seidel zu mir. „Also bleibt das Tor zu.“",
+        "Zwei Stunden später ist die Straße voller Menschen. „Macht auf! Macht auf!“, rufen sie. Zwischen ihnen und uns ist nur das Tor.",
+        "Neben mir steht Conrad. Er ist so jung wie ich, und er hat große Angst. Er hat die Hand an der Waffe."
+      ],
+      "english": [
+        "“Nonsense!” says Seidel. “They would have told us that!” He calls his boss, but he has only just heard it on TV too.",
+        "“We have no order,” Seidel tells me. “So the gate stays closed.”",
+        "Two hours later, the street is full of people. “Open up! Open up!” they shout. Between them and us there is only the gate.",
+        "Next to me is Conrad. He’s as young as I am, and he’s very scared. He has his hand on his gun."
+      ],
+      "choices": [
+        {
+          "english": "Tell Conrad to take his hand off the gun.",
+          "answers": [
+            "Nimm die Hand da weg!",
+            "Conrad, nimm die Hand da weg!",
+            "Nimm die Hand weg!"
+          ],
+          "to": "gun"
+        },
+        {
+          "english": "Tell Seidel that he has to call his boss again.",
+          "answers": [
+            "Sie müssen noch einmal anrufen.",
+            "Sie müssen Ihren Chef noch einmal anrufen.",
+            "Sie sollten Ihren Chef noch einmal anrufen."
+          ],
+          "to": "phone"
+        }
+      ]
+    },
+    {
+      "id": "outside",
+      "text": [
+        "Draußen vor dem Tor warten schon zehn Leute. „Wir haben es im Fernsehen gehört“, sagt einer von ihnen. „Dürfen wir jetzt rüber?“",
+        "Da kommt Seidel aus dem Büro. Er hat seinen Chef angerufen, aber der weiß auch nichts. „Wir haben keinen Befehl“, sagt er zu mir. „Also bleibt das Tor zu.“",
+        "Zwei Stunden später ist die Straße voller Menschen. „Macht auf! Macht auf!“, rufen sie. Zwischen ihnen und uns ist nur das Tor.",
+        "Neben mir steht Conrad. Er ist so jung wie ich, und er hat große Angst. Er hat die Hand an der Waffe."
+      ],
+      "english": [
+        "Outside, ten people are already waiting in front of the gate. “We heard it on TV,” says one of them. “May we go across now?”",
+        "Then Seidel comes out of the office. He has called his boss, but he doesn’t know anything either. “We have no order,” he tells me. “So the gate stays closed.”",
+        "Two hours later, the street is full of people. “Open up! Open up!” they shout. Between them and us there is only the gate.",
+        "Next to me is Conrad. He’s as young as I am, and he’s very scared. He has his hand on his gun."
+      ],
+      "choices": [
+        {
+          "english": "Tell Conrad to take his hand off the gun.",
+          "answers": [
+            "Nimm die Hand da weg!",
+            "Conrad, nimm die Hand da weg!",
+            "Nimm die Hand weg!"
+          ],
+          "to": "gun"
+        },
+        {
+          "english": "Tell Seidel that he has to call his boss again.",
+          "answers": [
+            "Sie müssen noch einmal anrufen.",
+            "Sie müssen Ihren Chef noch einmal anrufen.",
+            "Sie sollten Ihren Chef noch einmal anrufen."
+          ],
+          "to": "phone"
+        }
+      ]
+    },
+    {
+      "id": "gun",
+      "text": [
+        "„Und wenn die alle auf einmal kommen?“, fragt Conrad.",
+        "„Dann kommen sie eben. Hier wird niemand erschossen.“",
+        "Conrad sieht mich lange an. Dann nimmt er die Hand von der Waffe.",
+        "Da kommt Seidel zu uns. „Endlich ein Befehl!“, sagt er. „Die Leute, die so viel Ärger machen, dürfen rüber. Vielleicht gehen die anderen dann nach Hause. Aber wer jetzt geht, darf nie wieder zurück. Und das sollen wir den Leuten nicht sagen!“",
+        "Neben dem Tor ist eine kleine Tür. Ich mache sie auf. Da steht eine Frau, die schon seit zwei Stunden ruft. „Meine Schwester wohnt gleich da drüben!“, sagt sie. „Ich will nur für eine Stunde rüber und einen Kaffee mit ihr trinken. Dann komme ich wieder. Mein kleiner Sohn liegt zu Hause im Bett und schläft.“"
+      ],
+      "english": [
+        "“And what if they all come at once?” asks Conrad.",
+        "“Then they come. Nobody is going to be shot here.”",
+        "Conrad looks at me for a long time. Then he takes his hand off his gun.",
+        "Then Seidel comes over to us. “An order at last!” he says. “The people who are making so much trouble may go across. Maybe the others will go home then. But whoever goes now may never come back. And we’re not supposed to tell people that!”",
+        "Next to the gate is a small door. I open it. There stands a woman who has been shouting for two hours. “My sister lives just over there!” she says. “I only want to go across for an hour and have a coffee with her. Then I’ll come back. My little son is at home in bed, asleep.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she won't be allowed to come back.",
+          "answers": [
+            "Sie können dann nicht mehr zurück.",
+            "Dann können Sie nie wieder zurück.",
+            "Wenn Sie jetzt gehen, können Sie nicht mehr zurück."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Let her go across.",
+          "answers": [
+            "Gut, Sie können gehen.",
+            "Sie können gehen.",
+            "In Ordnung, gehen Sie!"
+          ],
+          "to": "across"
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "text": [
+        "Ich gehe mit Seidel ins Büro, und er ruft noch einmal an. „Hier stehen so viele Menschen!“, sagt er. „Was soll ich machen?“ Dann hört er lange zu.",
+        "„Jetzt haben wir einen Befehl“, sagt er zu mir. „Die Leute, die so viel Ärger machen, dürfen rüber. Vielleicht gehen die anderen dann nach Hause. Aber wer jetzt geht, darf nie wieder zurück. Und das sollen wir den Leuten nicht sagen!“",
+        "Draußen erzählen wir es Conrad. Zum Glück hat er die Hand nicht mehr an der Waffe.",
+        "Neben dem Tor ist eine kleine Tür. Ich mache sie auf. Da steht eine Frau, die schon seit zwei Stunden ruft. „Meine Schwester wohnt gleich da drüben!“, sagt sie. „Ich will nur für eine Stunde rüber und einen Kaffee mit ihr trinken. Dann komme ich wieder. Mein kleiner Sohn liegt zu Hause im Bett und schläft.“"
+      ],
+      "english": [
+        "I go into the office with Seidel, and he calls again. “There are so many people standing here!” he says. “What am I supposed to do?” Then he listens for a long time.",
+        "“Now we have an order,” he tells me. “The people who are making so much trouble may go across. Maybe the others will go home then. But whoever goes now may never come back. And we’re not supposed to tell people that!”",
+        "Outside we tell Conrad about it. Luckily his hand isn’t on his gun anymore.",
+        "Next to the gate is a small door. I open it. There stands a woman who has been shouting for two hours. “My sister lives just over there!” she says. “I only want to go across for an hour and have a coffee with her. Then I’ll come back. My little son is at home in bed, asleep.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she won't be allowed to come back.",
+          "answers": [
+            "Sie können dann nicht mehr zurück.",
+            "Dann können Sie nie wieder zurück.",
+            "Wenn Sie jetzt gehen, können Sie nicht mehr zurück."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Let her go across.",
+          "answers": [
+            "Gut, Sie können gehen.",
+            "Sie können gehen.",
+            "In Ordnung, gehen Sie!"
+          ],
+          "to": "across"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "„Was?“, ruft die Frau. „Ich darf nicht mehr nach Hause? Zu meinem Kind?“",
+        "Die Leute hinter ihr haben alles gehört. Jetzt will niemand mehr durch die kleine Tür. „Macht das Tor auf!“, rufen sie. „Wir wollen rüber, und wir wollen auch wieder zurück!“",
+        "„Was haben Sie der Frau gesagt?“, fragt Seidel.",
+        "„Die Wahrheit.“",
+        "Seidel sagt nichts dazu. Es ist schon spät, und es kommen immer mehr Menschen. Das Tor hält das nicht mehr lange aus. Noch einmal ruft er seinen Chef an, aber der weiß auch nicht weiter.",
+        "„Niemand sagt mir, was ich jetzt tun soll“, sagt Seidel zu mir. „Was würden Sie tun?“"
+      ],
+      "english": [
+        "“What?” the woman shouts. “I’m not allowed to go home anymore? To my child?”",
+        "The people behind her have heard everything. Now nobody wants to go through the small door anymore. “Open the gate!” they shout. “We want to go across, and we want to come back again too!”",
+        "“What did you tell the woman?” asks Seidel.",
+        "“The truth.”",
+        "Seidel says nothing to that. It’s late already, and more and more people are coming. The gate won’t stand it much longer. He calls his boss one more time, but he doesn’t know what to do either.",
+        "“Nobody will tell me what to do now,” Seidel says to me. “What would you do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to open the gate.",
+          "answers": [
+            "Machen Sie das Tor auf!",
+            "Machen wir das Tor auf!"
+          ],
+          "to": "open_truth"
+        },
+        {
+          "english": "Tell him you should wait for an order.",
+          "answers": [
+            "Wir müssen auf einen Befehl warten.",
+            "Ich würde auf einen Befehl warten.",
+            "Wir warten auf einen Befehl."
+          ],
+          "to": "end_wait"
+        }
+      ]
+    },
+    {
+      "id": "across",
+      "text": [
+        "Die Frau läuft durch die Tür in den Westen. Ich sage ihr nicht, dass sie nicht mehr zurück darf.",
+        "Eine Stunde später ist sie wieder da. Sie lacht, und sie hat Blumen in der Hand. „Die sind für Sie!“, sagt sie zu mir.",
+        "Aber Conrad steht vor der Tür. „Sie dürfen nicht mehr rein“, sagt er.",
+        "„Wieso denn nicht? Ich wohne doch hier! Mein Sohn ist ganz allein zu Hause!“ Sie sieht mich an. „Warum haben Sie mir das nicht gesagt?“"
+      ],
+      "english": [
+        "The woman runs through the door into the West. I don’t tell her that she isn’t allowed to come back.",
+        "An hour later she’s back. She’s laughing, and she has flowers in her hand. “These are for you!” she says to me.",
+        "But Conrad is standing in front of the door. “You’re not allowed in anymore,” he says.",
+        "“Why not? I live here! My son is at home all alone!” She looks at me. “Why didn’t you tell me that?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Conrad to let her in.",
+          "answers": [
+            "Conrad, lass sie rein!",
+            "Lass sie rein!",
+            "Lass sie nach Hause gehen!"
+          ],
+          "to": "letin"
+        },
+        {
+          "english": "Tell her that you're sorry, but it's an order.",
+          "answers": [
+            "Es tut mir leid, aber das ist ein Befehl.",
+            "Tut mir leid, wir haben einen Befehl."
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "letin",
+      "text": [
+        "„Aber wir haben einen Befehl!“, sagt Conrad.",
+        "„Zu Hause wartet ein Kind auf sie.“",
+        "Da macht Conrad die Tür auf. Die Frau gibt mir die Blumen und läuft nach Hause.",
+        "Seidel hat alles gesehen, aber er sagt nichts dazu. Es ist schon spät, und es kommen immer mehr Menschen. Das Tor hält das nicht mehr lange aus. Noch einmal ruft er seinen Chef an, aber der weiß auch nicht weiter.",
+        "„Niemand sagt mir, was ich jetzt tun soll“, sagt er zu mir. „Was würden Sie tun?“"
+      ],
+      "english": [
+        "“But we have an order!” says Conrad.",
+        "“There’s a child at home waiting for her.”",
+        "Then Conrad opens the door. The woman gives me the flowers and runs home.",
+        "Seidel has seen everything, but he says nothing about it. It’s late already, and more and more people are coming. The gate won’t stand it much longer. He calls his boss one more time, but he doesn’t know what to do either.",
+        "“Nobody will tell me what to do now,” he says to me. “What would you do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to open the gate.",
+          "answers": [
+            "Machen Sie das Tor auf!",
+            "Machen wir das Tor auf!"
+          ],
+          "to": "open_letin"
+        },
+        {
+          "english": "Tell him you should wait for an order.",
+          "answers": [
+            "Wir müssen auf einen Befehl warten.",
+            "Ich würde auf einen Befehl warten.",
+            "Wir warten auf einen Befehl."
+          ],
+          "to": "end_wait"
+        }
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "„Ein Befehl?“, sagt sie. „Mein Sohn hat Angst, wenn er nachts allein ist! Haben Sie keine Kinder?“ Sie weint, und sie geht nicht weg.",
+        "Es ist schon spät, und auf unserer Seite kommen immer mehr Menschen. Das Tor hält das nicht mehr lange aus. Seidel ruft noch einmal seinen Chef an, aber der weiß auch nicht weiter.",
+        "„Niemand sagt mir, was ich jetzt tun soll“, sagt er zu mir. „Was würden Sie tun?“"
+      ],
+      "english": [
+        "“An order?” she says. “My son is scared when he’s alone at night! Don’t you have any children?” She cries, and she doesn’t go away.",
+        "It’s late already, and on our side more and more people are coming. The gate won’t stand it much longer. Seidel calls his boss one more time, but he doesn’t know what to do either.",
+        "“Nobody will tell me what to do now,” he says to me. “What would you do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to open the gate.",
+          "answers": [
+            "Machen Sie das Tor auf!",
+            "Machen wir das Tor auf!"
+          ],
+          "to": "end_past"
+        },
+        {
+          "english": "Ask him to at least let the woman go home.",
+          "answers": [
+            "Lassen Sie wenigstens die Frau nach Hause!",
+            "Dann lassen Sie wenigstens die Frau nach Hause!",
+            "Lassen Sie wenigstens die Frau gehen!"
+          ],
+          "to": "end_mother"
+        }
+      ]
+    },
+    {
+      "id": "open_truth",
+      "text": [
+        "„Ja“, sagt Seidel. „Sie haben recht.“ Zusammen machen wir das Tor auf.",
+        "Und dann kommen sie, alle auf einmal! Sie rufen, sie lachen und weinen, und Menschen, die sich gar nicht kennen, küssen sich. Es ist noch nicht einmal zwölf.",
+        "Dann kommt auch die Frau. Sie war noch einmal zu Hause und hat ihren kleinen Sohn mitgebracht. „Sie haben mir die Wahrheit gesagt“, sagt sie zu mir. „Kommen Sie doch mit! Meine Schwester macht uns einen Kaffee.“",
+        "Ich war noch nie auf der anderen Seite."
+      ],
+      "english": [
+        "“Yes,” says Seidel. “You’re right.” Together we open the gate.",
+        "And then they come, all at once! They shout, they laugh and cry, and people who don’t even know each other are kissing. It isn’t even twelve yet.",
+        "Then the woman comes too. She has been home again and brought her little son along. “You told me the truth,” she says to me. “Why don’t you come along! My sister will make us a coffee.”",
+        "I’ve never been on the other side."
+      ],
+      "choices": [
+        {
+          "english": "Go with her.",
+          "answers": [
+            "Ja, ich komme mit.",
+            "Gut, ich komme mit.",
+            "Ich komme gern mit."
+          ],
+          "to": "end_coffee"
+        },
+        {
+          "english": "Say that you're staying here.",
+          "answers": [
+            "Nein, ich bleibe hier.",
+            "Ich bleibe hier.",
+            "Ich kann hier nicht weg."
+          ],
+          "to": "end_stay"
+        }
+      ]
+    },
+    {
+      "id": "open_letin",
+      "text": [
+        "„Ja“, sagt Seidel. „Sie haben recht.“ Zusammen machen wir das Tor auf.",
+        "Und dann kommen sie, alle auf einmal! Sie rufen, sie lachen und weinen, und Menschen, die sich gar nicht kennen, küssen sich. Es ist noch nicht einmal zwölf.",
+        "Da kommt auch die Frau wieder, diesmal mit ihrem kleinen Sohn an der Hand. „Ich zeige ihm den Westen!“, sagt sie. „Kommen Sie doch mit! Meine Schwester macht uns einen Kaffee.“",
+        "Ich war noch nie auf der anderen Seite."
+      ],
+      "english": [
+        "“Yes,” says Seidel. “You’re right.” Together we open the gate.",
+        "And then they come, all at once! They shout, they laugh and cry, and people who don’t even know each other are kissing. It isn’t even twelve yet.",
+        "Then the woman comes back too, this time holding her little son by the hand. “I’m going to show him the West!” she says. “Why don’t you come along! My sister will make us a coffee.”",
+        "I’ve never been on the other side."
+      ],
+      "choices": [
+        {
+          "english": "Go with her.",
+          "answers": [
+            "Ja, ich komme mit.",
+            "Gut, ich komme mit.",
+            "Ich komme gern mit."
+          ],
+          "to": "end_coffee"
+        },
+        {
+          "english": "Say that you're staying here.",
+          "answers": [
+            "Nein, ich bleibe hier.",
+            "Ich bleibe hier.",
+            "Ich kann hier nicht weg."
+          ],
+          "to": "end_stay"
+        }
+      ]
+    },
+    {
+      "id": "end_coffee",
+      "text": [
+        "Ich gebe Conrad meine Waffe. „Bis morgen“, sage ich zu Seidel. Er sieht mich nur kurz an. „Ich habe nichts gesehen“, sagt er.",
+        "Auf der anderen Seite stehen die Menschen auf der Straße und singen. Jemand gibt mir ein Bier.",
+        "Die Schwester wohnt wirklich ganz in der Nähe. Aus dem Fenster in der Küche kann man unser Tor sehen. „Sie kenne ich doch!“, sagt sie zu mir. „Sie stehen jeden Tag da unten.“",
+        "Dann gibt sie mir einen Kaffee. „Mit Milch?“, fragt sie."
+      ],
+      "english": [
+        "I give Conrad my gun. “See you tomorrow,” I tell Seidel. He only looks at me briefly. “I didn’t see anything,” he says.",
+        "On the other side, people are standing in the street and singing. Somebody gives me a beer.",
+        "The sister really does live very close by. From the kitchen window you can see our gate. “But I know you!” she says to me. “You stand down there every day.”",
+        "Then she gives me a coffee. “With milk?” she asks."
+      ]
+    },
+    {
+      "id": "end_stay",
+      "text": [
+        "Ich stehe die ganze Nacht am Tor. Jetzt muss niemand mehr fragen. Die Leute geben mir Blumen, und eine alte Frau hat mich sogar geküsst.",
+        "Und viele kommen wieder zurück. Sie haben nur ein Bier getrunken oder ihre Familie besucht, und morgen früh müssen sie zur Arbeit.",
+        "Um sechs kommen auch die Frau und ihr Sohn zurück. „Hier“, sagt sie und gibt mir eine Tasse. „Kaffee von meiner Schwester. Er ist leider schon ein bisschen kalt.“",
+        "Es ist der erste Kaffee aus dem Westen, den ich trinke."
+      ],
+      "english": [
+        "I stand at the gate all night. Now nobody has to ask anymore. People give me flowers, and an old woman even kissed me.",
+        "And many come back again. They’ve only had a beer or visited their family, and tomorrow morning they have to go to work.",
+        "At six, the woman and her son come back too. “Here,” she says and gives me a cup. “Coffee from my sister. I’m afraid it’s a little cold already.”",
+        "It’s the first coffee from the West that I’ve ever drunk."
+      ]
+    },
+    {
+      "id": "end_wait",
+      "text": [
+        "Wir warten zehn Minuten, und dann noch einmal zehn Minuten. Es kommt kein Befehl.",
+        "Da fällt vor dem Tor ein alter Mann hin, und er kann nicht wieder aufstehen. Von hinten kommen immer mehr Menschen. „Hilfe!“, ruft jemand.",
+        "„Jetzt reicht es“, sagt Seidel. Conrad und ich holen den alten Mann durch die kleine Tür zu uns, und dann macht Seidel das große Tor auf.",
+        "Alle laufen in den Westen. Sie lachen und weinen, aber ich sehe es kaum. Der alte Mann hat große Schmerzen, und ich bleibe bei ihm, bis ein Arzt kommt.",
+        "„Warum ist das Tor erst jetzt offen?“, fragt er mich.",
+        "„Wir haben auf einen Befehl gewartet.“",
+        "„Und? Haben Sie ihn bekommen?“",
+        "„Nein“, sage ich."
+      ],
+      "english": [
+        "We wait ten minutes, and then another ten minutes. No order comes.",
+        "Then an old man falls down in front of the gate, and he can’t get up again. More and more people are coming from behind. “Help!” somebody shouts.",
+        "“That’s enough now,” says Seidel. Conrad and I bring the old man in to us through the small door, and then Seidel opens the big gate.",
+        "Everybody runs into the West. They laugh and cry, but I hardly see it. The old man is in a lot of pain, and I stay with him until a doctor comes.",
+        "“Why is the gate only open now?” he asks me.",
+        "“We were waiting for an order.”",
+        "“And? Did you get it?”",
+        "“No,” I say."
+      ]
+    },
+    {
+      "id": "end_past",
+      "text": [
+        "„Ja“, sagt Seidel. „Sie haben recht.“ Zusammen machen wir das Tor auf.",
+        "Alle laufen in den Westen. Sie rufen, sie lachen und weinen, und Menschen, die sich gar nicht kennen, küssen sich.",
+        "Nur eine läuft in die andere Richtung. Die Frau will zu ihrem Sohn. Sie muss an mir vorbei, aber sie sieht mich nicht an.",
+        "Ich bleibe bis zum Morgen am Tor, und alle sind nett zu mir. Jemand gibt mir ein Bier. Aber ich denke immer nur an den Jungen. Er war lange allein, und das war meine Schuld."
+      ],
+      "english": [
+        "“Yes,” says Seidel. “You’re right.” Together we open the gate.",
+        "Everybody runs into the West. They shout, they laugh and cry, and people who don’t even know each other are kissing.",
+        "Only one person runs in the other direction. The woman wants to get to her son. She has to go past me, but she doesn’t look at me.",
+        "I stay at the gate until morning, and everybody is nice to me. Somebody gives me a beer. But I keep thinking about the boy. He was alone for a long time, and that was my fault."
+      ]
+    },
+    {
+      "id": "end_mother",
+      "text": [
+        "Seidel sieht die Frau an. Dann sieht er all die Leute an, die auf unserer Seite warten.",
+        "„Nein“, sagt er. „Nicht nur die Frau. Alle! Ich warte nicht mehr.“ Und dann macht er das Tor auf.",
+        "Zuerst läuft die Frau durch das Tor, zurück nach Hause. „Danke!“, ruft sie. Dann laufen die anderen rüber, und sie lachen und weinen und singen.",
+        "„Bekommen wir jetzt Ärger?“, fragt Conrad.",
+        "„Vielleicht“, sagt Seidel. „Aber heute Nacht ist mir das egal.“"
+      ],
+      "english": [
+        "Seidel looks at the woman. Then he looks at all the people who are waiting on our side.",
+        "“No,” he says. “Not just the woman. Everybody! I’m not waiting anymore.” And then he opens the gate.",
+        "First the woman runs through the gate, back home. “Thank you!” she shouts. Then the others run across, laughing and crying and singing.",
+        "“Are we going to be in trouble now?” asks Conrad.",
+        "“Maybe,” says Seidel. “But tonight I don’t care.”"
+      ]
+    }
+  ]
+}

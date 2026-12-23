@@ -1,0 +1,600 @@
+{
+  "language": "por",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "Mais devagar, por favor",
+  "title_english": "More Slowly, Please",
+  "genre": "noir",
+  "names": [
+    "Rubens",
+    "Estela"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "devagar"
+      ],
+      "english": "slowly"
+    },
+    {
+      "forms": [
+        "prisão"
+      ],
+      "english": "prison"
+    },
+    {
+      "forms": [
+        "bolsa"
+      ],
+      "english": "bag"
+    },
+    {
+      "forms": [
+        "praia"
+      ],
+      "english": "beach"
+    },
+    {
+      "forms": [
+        "lembra"
+      ],
+      "english": "remembers"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "O meu trabalho é dirigir à noite. Você me diz para onde quer ir, e eu vou.",
+        "Hoje tem uma mulher no meu carro, a Estela. Ela tem uma bolsa grande, e quer ir para a casa de um homem, o Rubens. Não é longe. Mas ela diz:",
+        "— Vai por ali.",
+        "— Mas por ali é muito mais longe.",
+        "— Eu sei. E vai mais devagar, por favor.",
+        "Uma hora depois, ela ainda está no meu carro. Acho que ela não quer chegar."
+      ],
+      "english": [
+        "My job is driving at night. You tell me where you want to go, and I go.",
+        "Tonight there's a woman in my car, Estela. She has a big bag, and she wants to go to the house of a man, Rubens. It isn't far. But she says:",
+        "“Go that way.”",
+        "“But that way is much longer.”",
+        "“I know. And go more slowly, please.”",
+        "An hour later, she's still in my car. I think she doesn't want to arrive."
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she doesn't want to arrive.",
+          "answers": [
+            "Por que você não quer chegar?",
+            "Por que não quer chegar?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Don't ask her about it. Just ask which way to go now.",
+          "answers": [
+            "E agora, para onde?",
+            "Para onde eu vou agora?",
+            "Por onde eu vou agora?"
+          ],
+          "to": "around"
+        },
+        {
+          "english": "Tell her that it's quicker this way.",
+          "answers": [
+            "Por aqui é mais rápido.",
+            "É mais rápido por aqui."
+          ],
+          "to": "arrive"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Porque o Rubens saiu da prisão hoje — diz ela. — Ele era meu marido. Uma noite, ele entrou em uma casa para pegar dinheiro, e eu fiquei no carro. Ele me deu o dinheiro e voltou lá para pegar mais. Aí a polícia chegou, e eu fui para casa sem ele.",
+        "— E ele ficou muito tempo na prisão?",
+        "— Muito. E ele nunca disse o meu nome para a polícia. Mas eu fiquei com o dinheiro. Eu tinha medo dele, e nunca fui ver ele lá. Hoje ele falou comigo pela primeira vez depois disso. Ele só disse: “Vem para cá. Estou te esperando.”",
+        "— E o dinheiro?",
+        "— Está aqui na bolsa. Mas acho que ele não quer só o dinheiro. Acho que ele quer me matar."
+      ],
+      "english": [
+        "“Because Rubens got out of prison today,” she says. “He was my husband. One night, he went into a house to take money, and I stayed in the car. He gave me the money and went back there to get more. Then the police came, and I went home without him.”",
+        "“And was he in prison for a long time?”",
+        "“A very long time. And he never told the police my name. But I kept the money. I was afraid of him, and I never went to see him there. Today he talked to me for the first time since then. He only said, ‘Come here. I'm waiting for you.’”",
+        "“And the money?”",
+        "“It's here in the bag. But I don't think he only wants the money. I think he wants to kill me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you can talk to Rubens first.",
+          "answers": [
+            "Eu posso falar com ele primeiro.",
+            "Posso falar com o Rubens primeiro.",
+            "Eu posso falar com o Rubens primeiro."
+          ],
+          "to": "first"
+        },
+        {
+          "english": "Tell her: let's get out of here.",
+          "answers": [
+            "Vamos sair daqui.",
+            "A gente pode sair daqui."
+          ],
+          "to": "far"
+        },
+        {
+          "english": "Tell her that she has to talk to him.",
+          "answers": [
+            "Você tem que falar com ele.",
+            "Você precisa falar com ele.",
+            "Você tem que falar com o Rubens."
+          ],
+          "to": "door"
+        }
+      ]
+    },
+    {
+      "id": "around",
+      "text": [
+        "Ela me diz para onde ir. E a gente anda por mais uma hora.",
+        "— Você não quer saber por que eu não quero chegar? — diz ela.",
+        "— O meu trabalho é dirigir. Eu não preciso saber.",
+        "— Mas eu preciso falar com alguém. O Rubens saiu da prisão hoje. Ele era meu marido. Uma noite, ele entrou em uma casa para pegar dinheiro, e eu fiquei no carro. Ele me deu o dinheiro e voltou lá para pegar mais. Aí a polícia chegou, e eu fui para casa sem ele. Eu tinha medo dele, e nunca fui ver ele na prisão. Hoje ele falou comigo pela primeira vez depois disso. Ele só disse: “Vem para cá. Estou te esperando.”",
+        "— E o que tem na bolsa?",
+        "— O dinheiro. Mas acho que ele não quer só o dinheiro. Acho que ele quer me matar."
+      ],
+      "english": [
+        "She tells me where to go. And we go around for one more hour.",
+        "“Don't you want to know why I don't want to arrive?” she says.",
+        "“My job is driving. I don't need to know.”",
+        "“But I need to talk to somebody. Rubens got out of prison today. He was my husband. One night, he went into a house to take money, and I stayed in the car. He gave me the money and went back there to get more. Then the police came, and I went home without him. I was afraid of him, and I never went to see him in prison. Today he talked to me for the first time since then. He only said, ‘Come here. I'm waiting for you.’”",
+        "“And what's in the bag?”",
+        "“The money. But I don't think he only wants the money. I think he wants to kill me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you can talk to Rubens first.",
+          "answers": [
+            "Eu posso falar com ele primeiro.",
+            "Posso falar com o Rubens primeiro.",
+            "Eu posso falar com o Rubens primeiro."
+          ],
+          "to": "first"
+        },
+        {
+          "english": "Tell her: let's get out of here.",
+          "answers": [
+            "Vamos sair daqui.",
+            "A gente pode sair daqui."
+          ],
+          "to": "far"
+        },
+        {
+          "english": "Tell her that she has to talk to him.",
+          "answers": [
+            "Você tem que falar com ele.",
+            "Você precisa falar com ele.",
+            "Você tem que falar com o Rubens."
+          ],
+          "to": "door"
+        }
+      ]
+    },
+    {
+      "id": "arrive",
+      "text": [
+        "— É aqui — digo, depois de um tempo.",
+        "— Já? — Ela não sai do carro. — Essa é a casa do Rubens. Ele saiu da prisão hoje.",
+        "— E o que ele quer com você?",
+        "— Ele era meu marido. Uma noite, ele entrou em uma casa para pegar dinheiro, e eu fiquei no carro. Ele me deu o dinheiro e voltou lá para pegar mais. Aí a polícia chegou, e eu fui para casa sem ele. O dinheiro está aqui na bolsa. Eu tinha medo do Rubens, e nunca fui ver ele na prisão. Hoje ele me pediu para vir aqui. Acho que ele quer me matar.",
+        "— Então por que você veio?",
+        "— Porque eu não posso fugir para sempre."
+      ],
+      "english": [
+        "“It's here,” I say, after a while.",
+        "“Already?” She doesn't get out of the car. “This is Rubens's house. He got out of prison today.”",
+        "“And what does he want with you?”",
+        "“He was my husband. One night, he went into a house to take money, and I stayed in the car. He gave me the money and went back there to get more. Then the police came, and I went home without him. The money is here in the bag. I was afraid of Rubens, and I never went to see him in prison. Today he asked me to come here. I think he wants to kill me.”",
+        "“Then why did you come?”",
+        "“Because I can't run away forever.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you can talk to Rubens first.",
+          "answers": [
+            "Eu posso falar com ele primeiro.",
+            "Posso falar com o Rubens primeiro.",
+            "Eu posso falar com o Rubens primeiro."
+          ],
+          "to": "first"
+        },
+        {
+          "english": "Tell her that you're going to wait here.",
+          "answers": [
+            "Eu vou esperar aqui.",
+            "Vou esperar aqui.",
+            "Vou te esperar aqui."
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Tell her that you have to work.",
+          "answers": [
+            "Eu tenho que trabalhar.",
+            "Eu preciso trabalhar.",
+            "Tenho que trabalhar."
+          ],
+          "to": "bag"
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "text": [
+        "— É verdade — diz ela. — Eu não posso fugir para sempre. Vamos.",
+        "Agora a gente não vai devagar. A casa do Rubens é muito pequena.",
+        "— É aqui — digo.",
+        "Mas ela não sai do carro.",
+        "— Você vai ficar aqui? — diz ela."
+      ],
+      "english": [
+        "“That's true,” she says. “I can't run away forever. Let's go.”",
+        "Now we don't go slowly. Rubens's house is very small.",
+        "“It's here,” I say.",
+        "But she doesn't get out of the car.",
+        "“Are you going to stay here?” she says."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going to wait here.",
+          "answers": [
+            "Eu vou esperar aqui.",
+            "Vou esperar aqui.",
+            "Vou te esperar aqui."
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Tell her that you have to work.",
+          "answers": [
+            "Eu tenho que trabalhar.",
+            "Eu preciso trabalhar.",
+            "Tenho que trabalhar."
+          ],
+          "to": "bag"
+        }
+      ]
+    },
+    {
+      "id": "first",
+      "text": [
+        "A Estela fica no carro, perto da casa, e eu vou falar com o Rubens. Ele é um homem velho, e está sozinho.",
+        "— A Estela está no meu carro — digo. — Ela está com medo. Ela acha que o senhor quer matar ela.",
+        "— Eu? Vem ver uma coisa.",
+        "Na casa tem comida para dois: peixe, vinho e café.",
+        "— Eu fiz o peixe para ela — diz ele. — Eu não quero matar ninguém. Também não quero o dinheiro. Só quero ver ela de novo."
+      ],
+      "english": [
+        "Estela stays in the car, near the house, and I go to talk to Rubens. He's an old man, and he's alone.",
+        "“Estela is in my car,” I say. “She's scared. She thinks you want to kill her.”",
+        "“Me? Come and see something.”",
+        "In the house there's food for two: fish, wine and coffee.",
+        "“I made the fish for her,” he says. “I don't want to kill anybody. I don't want the money either. I only want to see her again.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to come to the car with you.",
+          "answers": [
+            "O senhor pode vir comigo.",
+            "Vem comigo.",
+            "Vem comigo para o carro."
+          ],
+          "to": "end_out"
+        },
+        {
+          "english": "Say that you're going to talk to her.",
+          "answers": [
+            "Vou falar com ela.",
+            "Eu vou falar com ela.",
+            "Vou falar com a Estela."
+          ],
+          "to": "call"
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "A Estela está no carro, com a bolsa.",
+        "— E aí? — diz ela.",
+        "— Ele está sozinho. Ele não quer te matar, e também não quer o dinheiro. Ele só quer te ver. E ele fez peixe para você.",
+        "— Peixe? — Ela começa a chorar. — Ele ainda lembra que eu adoro peixe! Mas o que eu vou dizer? Ele ficou na prisão, e eu fiquei com o dinheiro."
+      ],
+      "english": [
+        "Estela is in the car, with the bag.",
+        "“So?” she says.",
+        "“He's alone. He doesn't want to kill you, and he doesn't want the money either. He only wants to see you. And he made fish for you.”",
+        "“Fish?” She starts to cry. “He still remembers that I love fish! But what am I going to say? He stayed in prison, and I kept the money.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to go and eat with him.",
+          "answers": [
+            "Vai comer com ele.",
+            "Você tem que comer com ele.",
+            "Pode ir comer com ele."
+          ],
+          "to": "end_dinner"
+        },
+        {
+          "english": "Tell her that Rubens can come here.",
+          "answers": [
+            "O Rubens pode vir aqui.",
+            "Ele pode vir aqui.",
+            "Ele pode vir para o carro."
+          ],
+          "to": "end_out"
+        }
+      ]
+    },
+    {
+      "id": "far",
+      "text": [
+        "A gente vai para muito longe da cidade. A Estela quase não fala.",
+        "De manhã, a gente chega a uma praia. Não tem ninguém lá. O sol já está quente.",
+        "— Aqui ninguém me conhece — diz ela. — Eu vou ficar.",
+        "Depois ela me dá a bolsa.",
+        "— O dinheiro é para o Rubens. Você pode levar para ele? E diz que eu sinto muito."
+      ],
+      "english": [
+        "We go very far from the city. Estela hardly talks.",
+        "In the morning, we arrive at a beach. There's nobody there. The sun is already hot.",
+        "“Here nobody knows me,” she says. “I'm going to stay.”",
+        "Then she gives me the bag.",
+        "“The money is for Rubens. Can you take it to him? And tell him that I'm very sorry.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to give Rubens the money.",
+          "answers": [
+            "Eu vou dar o dinheiro para ele.",
+            "Vou dar o dinheiro para o Rubens.",
+            "Está bem, vou dar o dinheiro para ele."
+          ],
+          "to": "end_bag"
+        },
+        {
+          "english": "Tell her that she has to tell him that.",
+          "answers": [
+            "Você tem que dizer isso para ele.",
+            "Você precisa dizer isso para ele.",
+            "Você tem que falar com ele."
+          ],
+          "to": "end_beach"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "— Que bom — diz ela, e vai até a casa com a bolsa.",
+        "Alguém vem abrir a porta para ela.",
+        "Uma hora depois, ela ainda está lá dentro. Eu não consigo ouvir nada. Será que ela está bem?"
+      ],
+      "english": [
+        "“Good,” she says, and she goes to the house with the bag.",
+        "Somebody comes to open the door for her.",
+        "An hour later, she's still in there. I can't hear anything. I wonder if she's all right."
+      ],
+      "choices": [
+        {
+          "english": "Go and talk to Rubens.",
+          "answers": [
+            "Vou falar com o Rubens.",
+            "Eu vou falar com o Rubens.",
+            "Vou falar com ele."
+          ],
+          "to": "end_door"
+        },
+        {
+          "english": "Leave, and go back to work.",
+          "answers": [
+            "Vou trabalhar.",
+            "Eu vou trabalhar.",
+            "Tenho que ir trabalhar."
+          ],
+          "to": "end_go"
+        }
+      ]
+    },
+    {
+      "id": "bag",
+      "text": [
+        "— Está bem — diz ela. Depois de me pagar, ela vai até a casa.",
+        "Uma hora depois, já estou longe. Então eu vejo que a bolsa da Estela ainda está no carro! Lá dentro tem muito dinheiro. Com esse dinheiro, eu não preciso mais trabalhar à noite."
+      ],
+      "english": [
+        "“All right,” she says. After paying me, she goes to the house.",
+        "An hour later, I'm already far away. Then I see that Estela's bag is still in the car! There's a lot of money in it. With this money, I don't need to work at night anymore."
+      ],
+      "choices": [
+        {
+          "english": "Go back and give Estela the bag.",
+          "answers": [
+            "Vou dar a bolsa para a Estela.",
+            "Eu tenho que dar a bolsa para a Estela.",
+            "Vou voltar com a bolsa."
+          ],
+          "to": "end_return"
+        },
+        {
+          "english": "Keep the money.",
+          "answers": [
+            "Vou ficar com o dinheiro.",
+            "Eu vou ficar com o dinheiro.",
+            "O dinheiro é meu agora."
+          ],
+          "to": "end_keep"
+        }
+      ]
+    },
+    {
+      "id": "end_out",
+      "text": [
+        "O Rubens vem até o carro, muito devagar, com o peixe. A Estela olha para ele e não consegue falar.",
+        "— Ele só quer falar com você — digo. No carro, ele vai atrás, com ela.",
+        "— Por que você nunca foi me ver? — diz ele.",
+        "— Porque eu tinha medo. Você estava lá, e eu estava aqui, com o dinheiro.",
+        "— Eu não queria o dinheiro, Estela. Eu queria te ver.",
+        "Ela começa a chorar. Depois de um tempo, eu tenho que perguntar:",
+        "— E agora, para onde?",
+        "— Não importa — diz Rubens. — Mas vai devagar, por favor."
+      ],
+      "english": [
+        "Rubens comes to the car, very slowly, with the fish. Estela looks at him and can't talk.",
+        "“He only wants to talk to you,” I say. In the car, he goes in the back, with her.",
+        "“Why did you never come to see me?” he says.",
+        "“Because I was afraid. You were there, and I was here, with the money.”",
+        "“I didn't want the money, Estela. I wanted to see you.”",
+        "She starts to cry. After a while, I have to ask:",
+        "“And now, where to?”",
+        "“It doesn't matter,” says Rubens. “But go slowly, please.”"
+      ]
+    },
+    {
+      "id": "end_dinner",
+      "text": [
+        "A Estela vai até a casa, e o Rubens vem abrir a porta.",
+        "Uma hora depois, ela está de volta, com um pouco de peixe para mim.",
+        "— É do Rubens — diz ela. — Ele disse que você também tem que comer.",
+        "— E está tudo bem?",
+        "— Está. Eu disse que tinha medo dele. E sabe o que ele disse? Que ele também estava com medo. Ele fez o jantar, e eu não estava lá!",
+        "— E o dinheiro?",
+        "— Amanhã a gente vai levar de volta para aquela casa. Mas hoje a gente vai conversar.",
+        "Depois de me pagar, ela vai lá para dentro. O peixe está muito bom."
+      ],
+      "english": [
+        "Estela goes to the house, and Rubens comes to open the door.",
+        "An hour later, she's back, with a little fish for me.",
+        "“It's from Rubens,” she says. “He said that you have to eat too.”",
+        "“And is everything all right?”",
+        "“Yes. I said that I was afraid of him. And do you know what he said? That he was scared too. He made dinner, and I wasn't there!”",
+        "“And the money?”",
+        "“Tomorrow we're going to take it back to that house. But tonight we're going to talk.”",
+        "After paying me, she goes back inside. The fish is very good."
+      ]
+    },
+    {
+      "id": "end_bag",
+      "text": [
+        "À noite, eu estou na casa do Rubens. O Rubens é um homem velho, e está sozinho.",
+        "— A Estela não vem — digo. — Mas ela me pediu para te dizer uma coisa: “Sinto muito.” O dinheiro está aqui na bolsa.",
+        "Mas ele não quer ver o dinheiro.",
+        "— Ela está bem? — diz ele.",
+        "— Está. Ela está em uma praia muito bonita.",
+        "— Que bom. Eu não queria o dinheiro. Só queria ver ela.",
+        "Depois de um tempo, ele diz:",
+        "— Você está com fome? Ontem eu fiz comida para ela, e hoje eu fiz de novo.",
+        "Hoje à noite eu não vou trabalhar."
+      ],
+      "english": [
+        "In the evening, I'm at Rubens's house. Rubens is an old man, and he's alone.",
+        "“Estela isn't coming,” I say. “But she asked me to tell you something: ‘I'm very sorry.’ The money is here in the bag.”",
+        "But he doesn't want to see the money.",
+        "“Is she all right?” he says.",
+        "“Yes. She's at a very beautiful beach.”",
+        "“Good. I didn't want the money. I only wanted to see her.”",
+        "After a while, he says:",
+        "“Are you hungry? Yesterday I made food for her, and today I made it again.”",
+        "I'm not going to work tonight."
+      ]
+    },
+    {
+      "id": "end_beach",
+      "text": [
+        "A Estela está com medo, mas pega o telefone.",
+        "— Rubens? Sou eu. Eu nunca fui te ver porque tinha medo de você. Sinto muito. Sinto muito por tudo.",
+        "Eu vou até a água. Uma hora depois, ela ainda está falando com ele.",
+        "— Ele não quer o dinheiro — diz ela para mim. — Ele só quer me ver. E ele também quer ver a praia!",
+        "— E o que a gente faz agora?",
+        "— Você vai voltar para a cidade e trazer o Rubens para cá — diz ela. — E agora você pode ir rápido!"
+      ],
+      "english": [
+        "Estela is scared, but she picks up the telephone.",
+        "“Rubens? It's me. I never went to see you because I was afraid of you. I'm very sorry. I'm very sorry for everything.”",
+        "I go to the water. An hour later, she's still talking to him.",
+        "“He doesn't want the money,” she says to me. “He only wants to see me. And he wants to see the beach too!”",
+        "“And what do we do now?”",
+        "“You're going to go back to the city and bring Rubens here,” she says. “And now you can go fast!”"
+      ]
+    },
+    {
+      "id": "end_door",
+      "text": [
+        "O Rubens é um homem velho. Ele vem abrir a porta.",
+        "— É você que estava no carro? — diz ele. — Vem comer! Tem muita comida.",
+        "A Estela está lá dentro. Ela está bem.",
+        "— Ele não quer me matar — diz ela. — Ele só queria saber por que eu nunca fui ver ele. Eu disse que tinha medo.",
+        "— Eu também estava com medo — diz Rubens. — Eu fiz o jantar, e nada de você!",
+        "O dinheiro ainda está na bolsa. Amanhã eles vão levar tudo de volta para aquela casa. Hoje a gente come peixe."
+      ],
+      "english": [
+        "Rubens is an old man. He comes to open the door.",
+        "“Are you the one who was in the car?” he says. “Come and eat! There's a lot of food.”",
+        "Estela is in there. She's all right.",
+        "“He doesn't want to kill me,” she says. “He only wanted to know why I never went to see him. I said that I was afraid.”",
+        "“I was scared too,” says Rubens. “I made dinner, and no sign of you!”",
+        "The money is still in the bag. Tomorrow they're going to take it all back to that house. Tonight we eat fish."
+      ]
+    },
+    {
+      "id": "end_go",
+      "text": [
+        "Eu trabalho a noite toda. Mas não consigo parar de pensar na Estela.",
+        "De manhã, vou até a casa do Rubens. Não tem mais ninguém lá.",
+        "Será que os dois estão juntos, em outro lugar? Ou será que ele matou a Estela e ficou com o dinheiro?",
+        "Eu nunca vou saber. Eu disse que ia esperar por ela, mas fui trabalhar."
+      ],
+      "english": [
+        "I work all night. But I can't stop thinking about Estela.",
+        "In the morning, I go to Rubens's house. There's nobody there anymore.",
+        "Are the two of them together, somewhere else? Or did he kill Estela and keep the money?",
+        "I'm never going to know. I said that I was going to wait for her, but I went to work."
+      ]
+    },
+    {
+      "id": "end_return",
+      "text": [
+        "O Rubens é um homem velho. A Estela está com ele, e tem muita comida.",
+        "— A sua bolsa estava no meu carro — digo.",
+        "— Eu sei — diz ela. — Era para você. Eu pensei que ia morrer hoje, e não queria morrer com aquele dinheiro.",
+        "— Eu não quero matar ninguém — diz Rubens. — Também não quero o dinheiro. Eu só queria ver a Estela.",
+        "— Eu também não quero o dinheiro — digo. — Ele não é meu.",
+        "— Também não é nosso — diz Rubens. — Amanhã a gente vai levar de volta. Mas hoje a gente vai comer. Você gosta de peixe?"
+      ],
+      "english": [
+        "Rubens is an old man. Estela is with him, and there's a lot of food.",
+        "“Your bag was in my car,” I say.",
+        "“I know,” she says. “It was for you. I thought I was going to die tonight, and I didn't want to die with that money.”",
+        "“I don't want to kill anybody,” says Rubens. “I don't want the money either. I only wanted to see Estela.”",
+        "“I don't want the money either,” I say. “It isn't mine.”",
+        "“It isn't ours either,” says Rubens. “Tomorrow we're going to take it back. But tonight we're going to eat. Do you like fish?”"
+      ]
+    },
+    {
+      "id": "end_keep",
+      "text": [
+        "Eu não trabalho mais à noite. Comprei uma casa muito grande.",
+        "Mas eu não consigo dormir. A Estela tinha que dar aquele dinheiro para o Rubens, e o dinheiro estava comigo.",
+        "Um dia, vou até a casa do Rubens. Não tem mais ninguém lá.",
+        "Será que ele matou a Estela? Eu não sei. E não posso perguntar para ninguém."
+      ],
+      "english": [
+        "I don't work at night anymore. I bought a very big house.",
+        "But I can't sleep. Estela had to give that money to Rubens, and the money was with me.",
+        "One day, I go to Rubens's house. There's nobody there anymore.",
+        "Did he kill Estela? I don't know. And I can't ask anybody."
+      ]
+    }
+  ]
+}

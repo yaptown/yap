@@ -1,0 +1,337 @@
+{
+  "language": "deu",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "Das Handtuch",
+  "title_english": "The Towel",
+  "genre": "holiday comedy",
+  "names": [
+    "Krause"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Pool"
+      ],
+      "english": "pool"
+    },
+    {
+      "forms": [
+        "Liege",
+        "Liegen"
+      ],
+      "english": "sun lounger"
+    },
+    {
+      "forms": [
+        "Handtuch",
+        "Handtücher",
+        "Handtüchern"
+      ],
+      "english": "towel"
+    },
+    {
+      "forms": [
+        "Herr"
+      ],
+      "english": "gentleman; Mr."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Hier ist der Pool, und hier sind die Liegen. Ich möchte eine Liege haben.",
+        "Aber auf der Liege hier ist ein Handtuch. Und auf der da auch. Und auf der da auch!",
+        "Es gibt keine Liege für mich, aber es ist niemand da!"
+      ],
+      "english": [
+        "Here's the pool, and here are the loungers. I'd like to have a lounger.",
+        "But there's a towel on this lounger here. And on that one too. And on that one too!",
+        "There's no lounger for me, but there's nobody here!"
+      ],
+      "choices": [
+        {
+          "english": "Say that you'd like this lounger here.",
+          "answers": [
+            "Ich möchte diese Liege hier.",
+            "Ich möchte diese Liege haben.",
+            "Ich möchte diese Liege."
+          ],
+          "to": "take"
+        },
+        {
+          "english": "Say that you're going in the pool.",
+          "answers": [
+            "Ich gehe in den Pool.",
+            "Ich gehe jetzt in den Pool."
+          ],
+          "to": "pool"
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "text": [
+        "Jetzt ist das Handtuch auf der Liege da, und ich bin auf der Liege hier. Niemand hat mich gesehen!",
+        "Da kommt ein Herr.",
+        "„Hey! Das ist meine Liege! Hier war mein Handtuch!“"
+      ],
+      "english": [
+        "Now the towel is on that lounger there, and I'm on this lounger here. Nobody saw me!",
+        "A gentleman comes along.",
+        "“Hey! That's my lounger! My towel was here!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that nobody was here.",
+          "answers": [
+            "Aber hier war niemand.",
+            "Hier war niemand.",
+            "Aber es war niemand hier."
+          ],
+          "to": "nobody"
+        },
+        {
+          "english": "Tell him OK, it's his lounger.",
+          "answers": [
+            "Gut, das ist Ihre Liege.",
+            "Gut, es ist Ihre Liege."
+          ],
+          "to": "giveback"
+        }
+      ]
+    },
+    {
+      "id": "nobody",
+      "text": [
+        "„Ich war nicht hier, aber mein Handtuch war hier! Also ist es meine Liege!“",
+        "„Und Sie sind …?“",
+        "„Krause.“",
+        "„Gut, Herr Krause. Aber auf der Liege da ist auch ein Handtuch, und da ist auch niemand!“",
+        "„Ja, das ist auch mein Handtuch. Das sind alles meine Handtücher!“"
+      ],
+      "english": [
+        "“I wasn't here, but my towel was here! So it's my lounger!”",
+        "“And you are…?”",
+        "“Krause.”",
+        "“All right, Mr. Krause. But there's a towel on that lounger too, and there's nobody there either!”",
+        "“Yes, that's my towel too. These are all my towels!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he has all the loungers.",
+          "answers": [
+            "Warum haben Sie alle Liegen?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask him if you can please have a lounger.",
+          "answers": [
+            "Kann ich bitte eine Liege haben?",
+            "Kann ich eine Liege haben, bitte?"
+          ],
+          "to": "nice"
+        }
+      ]
+    },
+    {
+      "id": "giveback",
+      "text": [
+        "„Ja, das ist sie!“",
+        "„Und Sie sind …?“",
+        "„Krause.“",
+        "„Gut, Herr Krause. Und die Liege da? Kann ich die haben?“",
+        "„Nein! Das da ist auch mein Handtuch. Das sind alles meine Handtücher!“"
+      ],
+      "english": [
+        "“Yes, it is!”",
+        "“And you are…?”",
+        "“Krause.”",
+        "“All right, Mr. Krause. And that lounger there? Can I have that one?”",
+        "“No! That's my towel there too. These are all my towels!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he has all the loungers.",
+          "answers": [
+            "Warum haben Sie alle Liegen?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask him if you can please have a lounger.",
+          "answers": [
+            "Kann ich bitte eine Liege haben?",
+            "Kann ich eine Liege haben, bitte?"
+          ],
+          "to": "nice"
+        }
+      ]
+    },
+    {
+      "id": "pool",
+      "text": [
+        "So, das war gut! Jetzt bin ich wieder an der Liege. Das Handtuch ist noch da. Und da kommt ein Herr.",
+        "„Das ist meine Liege! Da ist mein Handtuch.“",
+        "„Und Sie sind …?“",
+        "„Krause.“",
+        "„Gut, Herr Krause. Und die Liege da? Kann ich die haben?“",
+        "„Nein! Das da ist auch mein Handtuch. Das sind alles meine Handtücher!“"
+      ],
+      "english": [
+        "There, that was good! Now I'm back at the lounger. The towel is still there. And here comes a gentleman.",
+        "“That's my lounger! There's my towel.”",
+        "“And you are…?”",
+        "“Krause.”",
+        "“All right, Mr. Krause. And that lounger there? Can I have that one?”",
+        "“No! That's my towel there too. These are all my towels!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he has all the loungers.",
+          "answers": [
+            "Warum haben Sie alle Liegen?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask him if you can please have a lounger.",
+          "answers": [
+            "Kann ich bitte eine Liege haben?",
+            "Kann ich eine Liege haben, bitte?"
+          ],
+          "to": "nice"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "„Ich bin mal hier und mal da, und dann bin ich wieder hier. Also sind alle Liegen für mich.“",
+        "„Und was ist mit mir? Ich möchte auch eine haben!“",
+        "„Ich war heute schon hier, da war noch niemand hier. So ist das!“"
+      ],
+      "english": [
+        "“Sometimes I'm here and sometimes I'm there, and then I'm here again. So all the loungers are for me.”",
+        "“And what about me? I'd like to have one too!”",
+        "“I was already here today when nobody else was here yet. That's how it is!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if you can please have a lounger.",
+          "answers": [
+            "Kann ich bitte eine Liege haben?",
+            "Kann ich eine Liege haben, bitte?"
+          ],
+          "to": "nice"
+        },
+        {
+          "english": "Tell him: into the pool with the towels!",
+          "answers": [
+            "Ab in den Pool mit den Handtüchern!",
+            "Alle Handtücher in den Pool!"
+          ],
+          "to": "wet"
+        },
+        {
+          "english": "Tell him that tomorrow you'll have all the loungers.",
+          "answers": [
+            "Morgen habe ich alle Liegen!"
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "nice",
+      "text": [
+        "„Nein! Die sind alle für mich!“",
+        "„Aber ich möchte nur eine! Dann haben Sie immer noch die da, und die da, und die da. Bitte!“",
+        "„Gut. Diese hier ist für Sie. Aber nur heute! Morgen sind wieder alle für mich.“"
+      ],
+      "english": [
+        "“No! They're all for me!”",
+        "“But I only want one! Then you still have that one, and that one, and that one. Please!”",
+        "“All right. This one here is for you. But only today! Tomorrow they're all for me again.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, only today.",
+          "answers": [
+            "Gut, nur heute.",
+            "Ja, gut, nur heute."
+          ],
+          "to": "today"
+        },
+        {
+          "english": "Tell him you'd like to have one tomorrow too.",
+          "answers": [
+            "Ich möchte morgen auch eine haben.",
+            "Ich möchte morgen auch eine Liege haben."
+          ],
+          "to": "team"
+        }
+      ]
+    },
+    {
+      "id": "today",
+      "text": [
+        "„Haben Sie ein Handtuch?“",
+        "„Nein.“",
+        "„Hier, bitte. Ich habe ja noch mehr.“",
+        "Jetzt habe ich eine Liege und ein Handtuch. Und Herr Krause? Ich glaube, ich mag ihn."
+      ],
+      "english": [
+        "“Do you have a towel?”",
+        "“No.”",
+        "“Here you are. I do have more, after all.”",
+        "Now I have a lounger and a towel. And Mr. Krause? I think I like him."
+      ]
+    },
+    {
+      "id": "team",
+      "text": [
+        "„Morgen auch? Dann machen wir das zusammen!“",
+        "Und dann ist es Morgen. Herr Krause und ich sind schon hier, mit den Handtüchern. Jetzt sind alle Liegen für uns!",
+        "Da kommt noch ein Herr. „Kann ich bitte eine Liege haben?“",
+        "Und wir: „Nein!“"
+      ],
+      "english": [
+        "“Tomorrow too? Then we'll do it together!”",
+        "And then it's morning. Mr. Krause and I are already here, with the towels. Now all the loungers are for us!",
+        "Another gentleman comes along. “Can I please have a lounger?”",
+        "And we say: “No!”"
+      ]
+    },
+    {
+      "id": "wet",
+      "text": [
+        "Und dann sind alle Handtücher im Pool!",
+        "„Nein! Meine Handtücher! Ich will sie zurück!“",
+        "Und schon ist Herr Krause auch im Pool, zusammen mit den Handtüchern. Und ich habe eine Liege."
+      ],
+      "english": [
+        "And then all the towels are in the pool!",
+        "“No! My towels! I want them back!”",
+        "And just like that, Mr. Krause is in the pool too, together with the towels. And I have a lounger."
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "Und dann ist es Morgen. Ich bin schon wieder hier, und Herr Krause ist noch nicht da. Jetzt habe ich auch Handtücher, und die sind schon auf den Liegen!",
+        "Und da kommt er.",
+        "„Hey! Und was ist mit mir? Ich habe keine Liege! Das können Sie doch nicht machen!“",
+        "„Doch, Herr Krause. So ist das!“"
+      ],
+      "english": [
+        "And then it's morning. I'm already back here, and Mr. Krause isn't here yet. Now I have towels too, and they're already on the loungers!",
+        "And here he comes.",
+        "“Hey! And what about me? I don't have a lounger! You can't do that!”",
+        "“Yes, I can, Mr. Krause. That's how it is!”"
+      ]
+    }
+  ]
+}

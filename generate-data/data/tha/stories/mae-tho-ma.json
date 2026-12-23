@@ -1,0 +1,414 @@
+{
+  "language": "tha",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "แม่โทรมา",
+  "title_english": "Mum's Calling",
+  "genre": "comedy",
+  "names": [
+    "กันต์"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "เดต"
+      ],
+      "english": "date (with someone), to be on a date"
+    },
+    {
+      "forms": [
+        "โทร",
+        "โทรมา",
+        "โทรหา"
+      ],
+      "english": "to phone (โทรมา: to phone me, โทรหา: to phone someone)"
+    },
+    {
+      "forms": [
+        "คุย",
+        "คุยกับ"
+      ],
+      "english": "to talk (คุยกับ: to talk with)"
+    },
+    {
+      "forms": [
+        "คะ",
+        "นะคะ"
+      ],
+      "english": "polite word a woman ends a question or a request with"
+    },
+    {
+      "forms": [
+        "นึกว่า"
+      ],
+      "english": "to think (something that isn't so)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "วันนี้ฉันมาเดตกับคุณกันต์ ฉันชอบเขามาก",
+        "แม่รู้ว่าฉันมาเดต แล้วก็รู้ว่าเราอยู่ไหน แต่แม่อยากรู้ทุกอย่าง แม่ก็เลยโทรมา แล้วก็โทรมาอีก",
+        "“ใครโทรมาครับ” คุณกันต์ถาม"
+      ],
+      "english": [
+        "Today I'm on a date with Kan. I like him a lot.",
+        "Mum knows that I'm on a date, and she knows where we are. But she wants to know everything, so she phones, and phones again.",
+        "“Who's calling?” Kan asks."
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's your mum.",
+          "answers": [
+            "แม่ค่ะ",
+            "แม่โทรมาค่ะ",
+            "แม่ฉันค่ะ"
+          ],
+          "to": "mum"
+        },
+        {
+          "english": "Tell him it's a friend.",
+          "answers": [
+            "เพื่อนค่ะ",
+            "เพื่อนโทรมาค่ะ",
+            "เพื่อนฉันค่ะ"
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "mum",
+      "text": [
+        "“แม่เหรอครับ งั้นคุยกับแม่ก่อนสิครับ ผมรอได้”"
+      ],
+      "english": [
+        "“Your mum? Then talk to her first. I can wait.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll talk to your mum first.",
+          "answers": [
+            "ฉันคุยกับแม่ก่อนนะคะ",
+            "งั้นฉันคุยกับแม่ก่อนนะคะ",
+            "ขอคุยกับแม่ก่อนนะคะ"
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Tell him you don't want to talk to her now.",
+          "answers": [
+            "ตอนนี้ฉันไม่อยากคุยกับแม่ค่ะ",
+            "ตอนนี้ยังไม่อยากคุยกับแม่ค่ะ",
+            "ฉันยังไม่อยากคุยกับแม่ค่ะ"
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "“เพื่อนเหรอครับ”",
+        "แล้วแม่ก็โทรมาอีก",
+        "“เพื่อนคนนี้โทรมาอีกแล้วนะครับ เขาชอบคุณหรือเปล่า”"
+      ],
+      "english": [
+        "“A friend?”",
+        "And Mum phones again.",
+        "“This friend is phoning again. Does he like you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: it's your mum.",
+          "answers": [
+            "จริงๆ แล้วแม่โทรมาค่ะ",
+            "จริงๆ แล้วเป็นแม่ค่ะ",
+            "ไม่ใช่เพื่อนค่ะ แม่โทรมา"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him it's only a friend.",
+          "answers": [
+            "แค่เพื่อนค่ะ",
+            "เขาเป็นแค่เพื่อนค่ะ",
+            "เป็นแค่เพื่อนค่ะ"
+          ],
+          "to": "gone"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“แม่เหรอครับ ผมนึกว่ามีคนชอบคุณอยู่!”",
+        "“คุยกับแม่ก่อนสิครับ ผมรอได้”"
+      ],
+      "english": [
+        "“Your mum? I thought there was somebody who likes you!”",
+        "“Talk to her first. I can wait.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll talk to your mum first.",
+          "answers": [
+            "ฉันคุยกับแม่ก่อนนะคะ",
+            "งั้นฉันคุยกับแม่ก่อนนะคะ",
+            "ขอคุยกับแม่ก่อนนะคะ"
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Tell him you don't want to talk to her now.",
+          "answers": [
+            "ตอนนี้ฉันไม่อยากคุยกับแม่ค่ะ",
+            "ตอนนี้ยังไม่อยากคุยกับแม่ค่ะ",
+            "ฉันยังไม่อยากคุยกับแม่ค่ะ"
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "gone",
+      "text": [
+        "“ผมว่าไม่ใช่แค่เพื่อนหรอกครับ คุณคุยกับเขาเถอะ ผมกลับบ้านก่อนนะครับ”",
+        "แล้วคุณกันต์ก็กลับบ้านไป แล้วแม่ก็โทรมาอีก",
+        "“เดตเป็นยังไงลูก”",
+        "“เขากลับไปแล้วค่ะ หนูไม่ได้บอกเขาว่าแม่โทรมา เขานึกว่ามีคนชอบหนูอยู่”",
+        "“งั้นให้แม่บอกเขาสิ!”",
+        "“ไม่ต้องค่ะแม่!”"
+      ],
+      "english": [
+        "“I don't think he's only a friend. You talk to him. I'm going home.”",
+        "And Kan goes home. And Mum phones again.",
+        "“How's the date?”",
+        "“He's gone. I didn't tell him it was you calling. He thinks there's somebody who likes me.”",
+        "“Then let me tell him!”",
+        "“No, Mum, don't!”"
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "“แม่คะ หนูเดตอยู่นะคะ”",
+        "“แม่รู้ แม่แค่อยากรู้ว่าเขาเป็นคนยังไง แล้วหนูชอบเขาไหม”",
+        "คุณกันต์ก็ฟังแม่อยู่ด้วย"
+      ],
+      "english": [
+        "“Mum, I'm on a date.”",
+        "“I know. I just want to know what he's like. And do you like him?”",
+        "Kan is listening to Mum too."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like him a lot.",
+          "answers": [
+            "หนูชอบเขามากค่ะ",
+            "ชอบมากค่ะ",
+            "ชอบเขามากค่ะ"
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell her you'll tell her at home.",
+          "answers": [
+            "เดี๋ยวหนูกลับไปบอกที่บ้านนะคะ",
+            "เดี๋ยวกลับบ้านแล้วหนูจะบอกนะคะ",
+            "หนูจะบอกแม่ที่บ้านค่ะ"
+          ],
+          "to": "hismum"
+        }
+      ]
+    },
+    {
+      "id": "like",
+      "text": [
+        "“ผมก็ชอบคุณครับ” คุณกันต์บอก",
+        "แม่ก็ฟังอยู่เหมือนกัน “แม่อยากเจอเขา! ให้เขามาบ้านเราสิ วันนี้เลย!”"
+      ],
+      "english": [
+        "“I like you too,” Kan says.",
+        "Mum is listening as well. “I want to meet him! Have him come to our house. Today!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Kan if he wants to go to your house.",
+          "answers": [
+            "คุณอยากไปบ้านฉันไหมคะ",
+            "อยากไปบ้านฉันไหมคะ",
+            "คุณกันต์อยากไปบ้านฉันไหมคะ"
+          ],
+          "to": "house"
+        },
+        {
+          "english": "Tell your mum no, not today.",
+          "answers": [
+            "วันนี้ไม่ได้ค่ะแม่",
+            "วันนี้ไม่ได้ค่ะ",
+            "วันนี้ยังไม่ได้ค่ะ"
+          ],
+          "to": "nottoday"
+        }
+      ]
+    },
+    {
+      "id": "house",
+      "text": [
+        "“อยากไปครับ!”",
+        "ที่บ้าน คุณกันต์กินทุกอย่างที่แม่ทำ แม่ชอบเขามาก",
+        "ตอนนี้แม่ไม่โทรหาฉันแล้ว แม่โทรหาคุณกันต์!"
+      ],
+      "english": [
+        "“I do!”",
+        "At home, Kan eats everything that Mum has made. She likes him a lot.",
+        "Mum doesn't phone me now. She phones Kan!"
+      ]
+    },
+    {
+      "id": "nottoday",
+      "text": [
+        "“ก็ได้ แต่แม่อยากเจอเขาจริงๆ นะ”",
+        "“ผมก็อยากเจอแม่คุณครับ” คุณกันต์บอก",
+        "“ได้ค่ะ แต่วันนี้ฉันอยากอยู่กับคุณ ไม่ใช่กับแม่”",
+        "แล้วแม่ก็ไม่โทรมาอีกเลย"
+      ],
+      "english": [
+        "“All right. But I really do want to meet him.”",
+        "“I want to meet your mum too,” Kan says.",
+        "“You can. But today I want to be with you, not with Mum.”",
+        "And Mum doesn't phone again."
+      ]
+    },
+    {
+      "id": "hismum",
+      "text": [
+        "“ก็ได้ แม่จะรอนะ”",
+        "แต่ตอนนี้มีคนโทรหาคุณกันต์",
+        "“ใครโทรมาคะ”",
+        "“แม่ผมครับ แม่รู้ว่าผมมาเดต ก็เลยอยากรู้ว่าคุณเป็นคนยังไง”"
+      ],
+      "english": [
+        "“All right. I'll be waiting.”",
+        "But now someone is phoning Kan.",
+        "“Who's calling?”",
+        "“My mum. She knows I'm on a date, so she wants to know what you're like.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to talk to his mum first.",
+          "answers": [
+            "คุยกับแม่ก่อนสิคะ",
+            "คุณคุยกับแม่ก่อนนะคะ",
+            "คุยกับแม่ก่อนนะคะ"
+          ],
+          "to": "hetalks"
+        },
+        {
+          "english": "Ask if you can talk to his mum.",
+          "answers": [
+            "ฉันขอคุยกับแม่คุณได้ไหมคะ",
+            "ขอฉันคุยกับแม่คุณได้ไหมคะ",
+            "ฉันคุยกับแม่คุณได้ไหมคะ"
+          ],
+          "to": "italk"
+        }
+      ]
+    },
+    {
+      "id": "hetalks",
+      "text": [
+        "“ครับแม่ ผมชอบเขามาก” คุณกันต์บอกแม่",
+        "แล้วเขาก็ถามฉันว่า “ฟังอยู่ใช่ไหมครับ”",
+        "“ค่ะ ฉันก็ชอบคุณเหมือนกัน”"
+      ],
+      "english": [
+        "“Yes, Mum, I like her a lot,” Kan tells his mum.",
+        "Then he asks me, “You're listening, aren't you?”",
+        "“Yes. I like you too.”"
+      ]
+    },
+    {
+      "id": "italk",
+      "text": [
+        "ฉันคุยกับแม่ของคุณกันต์ แม่เขาถามทุกอย่าง แล้วก็บอกทุกอย่างด้วย",
+        "ตอนนี้ฉันรู้ว่าคุณกันต์ชอบกินอะไร ชอบทำอะไร แล้วก็ไม่ชอบอะไร",
+        "“แม่ผมบอกอะไรคุณครับ”",
+        "“ทุกอย่างเลยค่ะ!”"
+      ],
+      "english": [
+        "I talk to Kan's mum. She asks me everything, and she tells me everything too.",
+        "Now I know what Kan likes to eat, what he likes to do, and what he doesn't like.",
+        "“What did my mum tell you?”",
+        "“Everything!”"
+      ]
+    },
+    {
+      "id": "later",
+      "text": [
+        "“แม่มีอะไรหรือเปล่าครับ”",
+        "“ไม่มีหรอกค่ะ แม่แค่อยากรู้ว่าคุณเป็นคนยังไง”",
+        "แม่ไม่โทรมาแล้ว แต่มีคนเดินเข้ามา แม่!",
+        "“ทำไมไม่คุยกับแม่ แม่นึกว่าหนูเป็นอะไรไป!”"
+      ],
+      "english": [
+        "“Is something the matter with your mum?”",
+        "“No, she just wants to know what you're like.”",
+        "Mum isn't phoning anymore. But someone walks in. Mum!",
+        "“Why didn't you talk to me? I thought something had happened to you!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her to go home.",
+          "answers": [
+            "แม่กลับบ้านก่อนนะคะ",
+            "แม่กลับบ้านไปก่อนนะคะ",
+            "แม่กลับบ้านเถอะค่ะ"
+          ],
+          "to": "momhome"
+        },
+        {
+          "english": "Ask her to stay with you both.",
+          "answers": [
+            "แม่อยู่กับเรานะคะ",
+            "แม่อยู่กับเราไหมคะ",
+            "แม่อยู่ที่นี่กับเรานะคะ"
+          ],
+          "to": "three"
+        }
+      ]
+    },
+    {
+      "id": "momhome",
+      "text": [
+        "“ก็ได้ แม่เห็นคุณกันต์แล้ว แม่กลับบ้านนะ”",
+        "“แม่ผมก็เป็นแบบนี้เหมือนกันครับ” คุณกันต์บอก",
+        "แล้วแม่ก็โทรมาอีก “ลูก! แม่ชอบเขานะ!”",
+        "“หนูก็ชอบค่ะแม่”"
+      ],
+      "english": [
+        "“All right. I've seen Kan now. I'm going home.”",
+        "“My mum is like that too,” Kan says.",
+        "And then Mum phones again. “Darling! I like him!”",
+        "“I like him too, Mum.”"
+      ]
+    },
+    {
+      "id": "three",
+      "text": [
+        "“ได้สิ!” แม่บอก",
+        "แม่ถามคุณกันต์ทุกอย่าง “ทำงานอะไร ชอบกินอะไร อยากมีลูกไหม”",
+        "คุณกันต์ก็บอกแม่ทุกอย่าง แล้วเขาก็ถามฉันว่า “แล้วคุณล่ะครับ อยากมีลูกไหม”",
+        "“แม่ก็อยากรู้!” แม่บอก"
+      ],
+      "english": [
+        "“Sure!” Mum says.",
+        "Mum asks Kan everything. “What's your job? What do you like to eat? Do you want to have children?”",
+        "Kan tells her everything. Then he asks me, “What about you? Do you want to have children?”",
+        "“I want to know too!” Mum says."
+      ]
+    }
+  ]
+}

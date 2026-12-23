@@ -1,0 +1,482 @@
+{
+  "language": "zho-hans",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "明天的我",
+  "title_english": "Tomorrow's Me",
+  "genre": "science fiction",
+  "names": [
+    "子涵"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "电话",
+        "哪位"
+      ],
+      "english": "telephone (请问是哪位？: who is this, please?)"
+    },
+    {
+      "forms": [
+        "借",
+        "借钱"
+      ],
+      "english": "to lend, to borrow"
+    },
+    {
+      "forms": [
+        "医院"
+      ],
+      "english": "hospital"
+    },
+    {
+      "forms": [
+        "病",
+        "病了"
+      ],
+      "english": "ill"
+    },
+    {
+      "forms": [
+        "上班"
+      ],
+      "english": "to go to work, to be at work"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "晚上，我在家里跟猫说话。突然，有人给我打电话。",
+        "“喂，请问是哪位？”",
+        "“是我，”那个人说，“我就是你，明天的你。”",
+        "他的声音跟我的一样。",
+        "“听我说，”他说，“今晚子涵会来跟你借钱。别借给他！”",
+        "子涵是我最好的朋友。"
+      ],
+      "english": [
+        "It's evening. I'm at home, talking to my cat. Suddenly somebody calls me.",
+        "“Hello, who is this, please?”",
+        "“It's me,” says the person. “I'm you. The you of tomorrow.”",
+        "His voice is the same as mine.",
+        "“Listen to me,” he says. “Tonight Zihan is going to come and ask you to lend him money. Don't lend him any!”",
+        "Zihan is my best friend."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you don't believe him.",
+          "answers": [
+            "我不相信你。",
+            "我不相信。",
+            "我不相信你说的话。"
+          ],
+          "to": "proof"
+        },
+        {
+          "english": "Ask him why you can't lend Zihan money.",
+          "answers": [
+            "为什么不能借给他？",
+            "为什么不借给他？",
+            "我为什么不能借钱给他？"
+          ],
+          "to": "reason"
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "text": [
+        "“你刚才跟猫说，它比你老板聪明，”他说，“对不对？”",
+        "对，我说过，可是只有猫听到了。他真的是我！",
+        "“那为什么不能借钱给子涵？”我问。",
+        "“我借给他了，很多钱。他说今天会给我打电话，可是他没打。我去他家找他，也没有人。他拿着我的钱跑了！”",
+        "我还想问他，可是电话里已经没有人了。",
+        "很快，子涵真的来了。他看起来很担心。“你能借我一些钱吗？”他问，“我明天给你打电话。”"
+      ],
+      "english": [
+        "“You just told the cat that it's smarter than your boss,” he says. “Didn't you?”",
+        "Yes, I did say that, but only the cat heard it. He really is me!",
+        "“Then why can't I lend Zihan money?” I ask.",
+        "“I lent him some. A lot of money. He said he'd call me today, but he didn't. I went to his home to find him, and nobody was there. He's run off with my money!”",
+        "I want to ask him more, but there's nobody on the phone anymore.",
+        "Soon Zihan really does come. He looks worried. “Can you lend me some money?” he asks. “I'll call you tomorrow.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll lend it to him.",
+          "answers": [
+            "好，我借给你。",
+            "好，我借你钱。",
+            "可以，我借给你。"
+          ],
+          "to": "lend"
+        },
+        {
+          "english": "Tell him you're sorry, you can't lend it to him.",
+          "answers": [
+            "对不起，我不能借给你。",
+            "我不能借给你。",
+            "对不起，我不能借钱给你。"
+          ],
+          "to": "refuse"
+        },
+        {
+          "english": "Ask him why he needs money.",
+          "answers": [
+            "你为什么需要钱？",
+            "你为什么要借钱？",
+            "为什么需要钱？"
+          ],
+          "to": "whym"
+        }
+      ]
+    },
+    {
+      "id": "reason",
+      "text": [
+        "“因为我借给他了，很多钱。他说今天会给我打电话，可是他没打。我去他家找他，也没有人。他拿着我的钱跑了！”",
+        "我还想问他，可是电话里已经没有人了。我不知道该不该相信他。",
+        "很快，子涵真的来了。他看起来很担心。“你能借我一些钱吗？”他问，“我明天给你打电话。”"
+      ],
+      "english": [
+        "“Because I lent him some. A lot of money. He said he'd call me today, but he didn't. I went to his home to find him, and nobody was there. He's run off with my money!”",
+        "I want to ask him more, but there's nobody on the phone anymore. I don't know whether I should believe him.",
+        "Soon Zihan really does come. He looks worried. “Can you lend me some money?” he asks. “I'll call you tomorrow.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll lend it to him.",
+          "answers": [
+            "好，我借给你。",
+            "好，我借你钱。",
+            "可以，我借给你。"
+          ],
+          "to": "lend"
+        },
+        {
+          "english": "Tell him you're sorry, you can't lend it to him.",
+          "answers": [
+            "对不起，我不能借给你。",
+            "我不能借给你。",
+            "对不起，我不能借钱给你。"
+          ],
+          "to": "refuse"
+        },
+        {
+          "english": "Ask him why he needs money.",
+          "answers": [
+            "你为什么需要钱？",
+            "你为什么要借钱？",
+            "为什么需要钱？"
+          ],
+          "to": "whym"
+        }
+      ]
+    },
+    {
+      "id": "whym",
+      "text": [
+        "“我妈病了，在医院，”子涵说，“医院今晚就要钱，可是我没有那么多。”",
+        "“你怎么没告诉我？”",
+        "“我不想让你担心。”",
+        "也许他在说谎。明天的我说，他会拿着钱跑的。"
+      ],
+      "english": [
+        "“My mom's ill. She's in the hospital,” says Zihan. “The hospital wants the money tonight, but I don't have that much.”",
+        "“Why didn't you tell me?”",
+        "“I didn't want you to worry.”",
+        "Maybe he's lying. Tomorrow's me said that he'd run off with the money."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll go to the hospital with him.",
+          "answers": [
+            "我跟你一起去医院。",
+            "我们一起去医院吧。",
+            "我和你一起去医院。"
+          ],
+          "to": "hosp2"
+        },
+        {
+          "english": "Tell him you don't believe him.",
+          "answers": [
+            "我不相信你。",
+            "我不相信。",
+            "对不起，我不相信你。"
+          ],
+          "to": "refuse2"
+        }
+      ]
+    },
+    {
+      "id": "lend",
+      "text": [
+        "“谢谢你！”子涵说。他拿着钱走了。",
+        "一天过去了，他没有给我打电话。我去他家找他，也没有人。",
+        "晚上，我给他打电话，可是我听到的是自己的声音：“喂，请问是哪位？”",
+        "是昨天的我！子涵还没有去找他借钱。",
+        "“我就是你，明天的你，”我说，“今晚子涵会来跟你借钱。”"
+      ],
+      "english": [
+        "“Thank you!” says Zihan. He leaves with the money.",
+        "A day goes by, and he doesn't call me. I go to his home to find him, and nobody's there.",
+        "In the evening I call him, but what I hear is my own voice: “Hello, who is this, please?”",
+        "It's yesterday's me! Zihan hasn't gone to ask him for money yet.",
+        "“I'm you. The you of tomorrow,” I say. “Tonight Zihan is going to come and ask you to lend him money.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him not to lend it to Zihan.",
+          "answers": [
+            "别借给他。",
+            "别借钱给他。",
+            "不要借给他。"
+          ],
+          "to": "end_dont"
+        },
+        {
+          "english": "Tell him to lend it to Zihan.",
+          "answers": [
+            "借给他吧。",
+            "你借给他吧。",
+            "你应该借给他。"
+          ],
+          "to": "end_trust"
+        }
+      ]
+    },
+    {
+      "id": "end_dont",
+      "text": [
+        "“为什么？”昨天的我问。我都告诉他了。“好，那我不借。”他说。",
+        "突然，我的钱又回来了，就在我手里。我明白了：昨天的我没借钱给子涵，所以我的今天也不一样了。",
+        "然后子涵给我打电话。“我妈昨天病了，”他说，“我一直在医院。”",
+        "“所以你昨天才来借钱？你怎么没告诉我？”",
+        "“我不想让你担心，”他说，“没事，别人借给我了。我妈现在很好。”",
+        "我的钱还在，可是我不高兴。子涵真的需要我，我没有帮他。"
+      ],
+      "english": [
+        "“Why?” asks yesterday's me. I tell him everything. “OK, then I won't,” he says.",
+        "Suddenly my money is back, right here in my hand. I understand: yesterday's me didn't lend Zihan the money, so my today is different now too.",
+        "Then Zihan calls me. “My mom got ill yesterday,” he says. “I've been at the hospital the whole time.”",
+        "“So that's why you came to borrow money yesterday? Why didn't you tell me?”",
+        "“I didn't want you to worry,” he says. “It's all right, someone else lent it to me. My mom's fine now.”",
+        "I still have my money, but I'm not happy. Zihan really needed me, and I didn't help him."
+      ]
+    },
+    {
+      "id": "end_trust",
+      "text": [
+        "“当然，”昨天的我说，“他是我最好的朋友。”",
+        "他说得对。我不找子涵了，就在家里等他。",
+        "过了很久，子涵终于来了。“对不起！”他说，“我妈病了，我一直在医院，忘了给你打电话。她现在没事了，谢谢你借钱给我！”",
+        "“她没事就好。”我说。",
+        "“你没以为我拿着你的钱跑了吧？”",
+        "猫看着我。",
+        "“没有。”我说。"
+      ],
+      "english": [
+        "“Of course,” says yesterday's me. “He's my best friend.”",
+        "He's right. I stop looking for Zihan and just wait for him at home.",
+        "A long time later, Zihan finally comes. “I'm sorry!” he says. “My mom got ill. I've been at the hospital the whole time and forgot to call you. She's all right now. Thank you for lending me the money!”",
+        "“I'm just glad she's all right,” I say.",
+        "“You didn't think I'd run off with your money, did you?”",
+        "The cat looks at me.",
+        "“No,” I say."
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "“好吧，我去找别人。”子涵说。他没说为什么需要钱，就走了。",
+        "明天的我又打电话来了。“快去找子涵！”他说，“他妈妈病了，在医院，他今晚就需要钱！”",
+        "“可是你刚才让我别借！”",
+        "“刚才我不知道。你没借给他，所以我的今天也不一样了。今天我见到子涵了，他什么都告诉我了。是我错了！”"
+      ],
+      "english": [
+        "“All right, I'll ask someone else,” says Zihan. He leaves without saying why he needs the money.",
+        "Tomorrow's me calls again. “Go and find Zihan, quick!” he says. “His mom's ill. She's in the hospital, and he needs the money tonight!”",
+        "“But you just told me not to lend it!”",
+        "“I didn't know then. You didn't lend it to him, so my today is different now too. Today I saw Zihan, and he told me everything. I was wrong!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll go to the hospital now.",
+          "answers": [
+            "好，我现在就去医院。",
+            "我现在去医院。",
+            "好，我马上去医院。"
+          ],
+          "to": "hosp1"
+        },
+        {
+          "english": "Tell him you don't believe him anymore.",
+          "answers": [
+            "我不相信你了。",
+            "我不相信你。",
+            "我不会再相信你了。"
+          ],
+          "to": "end_cold"
+        }
+      ]
+    },
+    {
+      "id": "refuse2",
+      "text": [
+        "“我没有说谎。”子涵说。他看了我很久，然后走了。",
+        "明天的我又打电话来了。“快去医院！”他说，“子涵没有说谎，他今晚就需要钱！”",
+        "“可是你刚才让我别借！”",
+        "“刚才我不知道。你没借给他，所以我的今天也不一样了。今天我去了医院，见到了他妈妈。她真的病了。是我错了！”"
+      ],
+      "english": [
+        "“I'm not lying,” says Zihan. He looks at me for a long time, and then he leaves.",
+        "Tomorrow's me calls again. “Go to the hospital, quick!” he says. “Zihan isn't lying. He needs the money tonight!”",
+        "“But you just told me not to lend it!”",
+        "“I didn't know then. You didn't lend it to him, so my today is different now too. Today I went to the hospital and saw his mom. She really is ill. I was wrong!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll go to the hospital now.",
+          "answers": [
+            "好，我现在就去医院。",
+            "我现在去医院。",
+            "好，我马上去医院。"
+          ],
+          "to": "hosp1"
+        },
+        {
+          "english": "Tell him you don't believe him anymore.",
+          "answers": [
+            "我不相信你了。",
+            "我不相信你。",
+            "我不会再相信你了。"
+          ],
+          "to": "end_cold"
+        }
+      ]
+    },
+    {
+      "id": "end_cold",
+      "text": [
+        "“你刚才说别借，现在又说要借，”我对他说，“我不听你的了。”",
+        "可是我睡不着，我一直在想子涵的事。",
+        "一天过去了，我还是去了医院。子涵的妈妈真的在那里。",
+        "“她现在没事了，”子涵说，“昨天晚上我找了很多人，他们都借给我了。”",
+        "“对不起，”我说，“我也应该借给你的。”",
+        "“可是你没有。”他说。他没有请我坐下。"
+      ],
+      "english": [
+        "“First you say don't lend it, now you say lend it,” I tell him. “I'm not listening to you anymore.”",
+        "But I can't sleep. I keep thinking about Zihan.",
+        "A day goes by, and I go to the hospital after all. Zihan's mom really is there.",
+        "“She's all right now,” says Zihan. “I asked a lot of people last night, and they all lent me money.”",
+        "“I'm sorry,” I say. “I should have lent you some too.”",
+        "“But you didn't,” he says. He doesn't ask me to sit down."
+      ]
+    },
+    {
+      "id": "hosp1",
+      "text": [
+        "我到医院的时候，子涵正在给别人打电话借钱。",
+        "“别打了，”我说，“钱在这里。”",
+        "“你怎么来了？”他问。",
+        "“有人打电话告诉我，你真的需要钱。对不起。”",
+        "他把钱给了医院，医生马上去看他妈妈了。",
+        "“谢谢你，”子涵说，“你明天还要上班，先回家睡觉吧。”"
+      ],
+      "english": [
+        "When I get to the hospital, Zihan is on the phone asking other people for money.",
+        "“You can stop calling,” I say. “Here's the money.”",
+        "“What are you doing here?” he asks.",
+        "“Someone called and told me that you really need the money. I'm sorry.”",
+        "He gives the money to the hospital, and a doctor goes to see his mom right away.",
+        "“Thank you,” says Zihan. “You have work tomorrow. Go home and sleep.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll wait here with him.",
+          "answers": [
+            "我跟你一起等。",
+            "我在这里跟你一起等。",
+            "我在这里等。"
+          ],
+          "to": "end_stay"
+        },
+        {
+          "english": "Tell him OK, you'll come again tomorrow.",
+          "answers": [
+            "好，我明天再来。",
+            "好，那我明天再来。",
+            "我明天再来。"
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "hosp2",
+      "text": [
+        "子涵没有说谎。他妈妈真的在医院，她看起来很不好。",
+        "我把钱借给他，他把钱给了医院。医生马上去看他妈妈了。",
+        "“谢谢你，”子涵说，“你明天还要上班，先回家睡觉吧。”"
+      ],
+      "english": [
+        "Zihan wasn't lying. His mom really is in the hospital, and she doesn't look well at all.",
+        "I lend him the money, and he gives it to the hospital. A doctor goes to see his mom right away.",
+        "“Thank you,” says Zihan. “You have work tomorrow. Go home and sleep.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll wait here with him.",
+          "answers": [
+            "我跟你一起等。",
+            "我在这里跟你一起等。",
+            "我在这里等。"
+          ],
+          "to": "end_stay"
+        },
+        {
+          "english": "Tell him OK, you'll come again tomorrow.",
+          "answers": [
+            "好，我明天再来。",
+            "好，那我明天再来。",
+            "我明天再来。"
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "end_stay",
+      "text": [
+        "我们坐在医院里，等了很久。子涵很害怕，我就一直跟他说话。我告诉他，我的猫比我老板聪明，他终于笑了。",
+        "后来，医生出来了。“她没事了，”医生说，“你们进去看看她吧。”",
+        "子涵高兴得一直笑。“有你在，真好。”他说。",
+        "明天的我没有再打电话来。我想，他不用打了：该做的，我都做了。"
+      ],
+      "english": [
+        "We sit in the hospital and wait for a long time. Zihan is scared, so I keep talking to him. I tell him that my cat is smarter than my boss, and at last he laughs.",
+        "Later, the doctor comes out. “She's all right now,” says the doctor. “You can go in and see her.”",
+        "Zihan is so happy that he can't stop smiling. “It's so good to have you here,” he says.",
+        "Tomorrow's me doesn't call again. I think he doesn't need to: I've done everything I should."
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "我回家了，可是一直睡不着。子涵的妈妈不会死吧？",
+        "明天的我又打电话来了。",
+        "“睡吧，”他说，“你去了医院，所以我的今天也不一样了。子涵的妈妈没事了，我今天去看过她。”",
+        "“太好了！”我说，“可是子涵明天会告诉我的，你为什么现在打电话？”",
+        "“因为昨天晚上，我也睡不着。”"
+      ],
+      "english": [
+        "I go home, but I just can't sleep. Zihan's mom isn't going to die, is she?",
+        "Tomorrow's me calls again.",
+        "“Go to sleep,” he says. “You went to the hospital, so my today is different now too. Zihan's mom is all right. I went to see her today.”",
+        "“That's great!” I say. “But Zihan will tell me tomorrow. Why are you calling now?”",
+        "“Because last night I couldn't sleep either.”"
+      ]
+    }
+  ]
+}

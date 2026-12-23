@@ -1,0 +1,319 @@
+{
+  "language": "deu",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "Auf oder zu?",
+  "title_english": "Open or Closed?",
+  "genre": "comedy",
+  "names": [
+    "Ralf",
+    "Karin"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Zug"
+      ],
+      "english": "train"
+    },
+    {
+      "forms": [
+        "Fenster"
+      ],
+      "english": "window"
+    },
+    {
+      "forms": [
+        "auf",
+        "aufmachen"
+      ],
+      "english": "open"
+    },
+    {
+      "forms": [
+        "zu",
+        "zumachen"
+      ],
+      "english": "closed"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ich bin im Zug. Ralf und Karin sind auch hier. Ich weiß nichts über sie, nur: Er ist Ralf, und sie ist Karin.",
+        "Hier bin ich, und hier ist das Fenster. Es ist zu.",
+        "Ralf hat eine Bitte an mich: „Können Sie das Fenster aufmachen? Mir geht es nicht gut, wenn es zu ist.“",
+        "Karin hat auch eine Bitte: „Nicht aufmachen! Mir geht es nicht gut, wenn es auf ist.“",
+        "Jetzt kommt es auf mich an. Auf oder zu?"
+      ],
+      "english": [
+        "I'm on the train. Ralf and Karin are here too. I don't know anything about them, only this: he's Ralf, and she's Karin.",
+        "Here I am, and here is the window. It's closed.",
+        "Ralf has a request for me: “Can you open the window? I don't feel well when it's closed.”",
+        "Karin has a request too: “Don't open it! I don't feel well when it's open.”",
+        "Now it's up to me. Open or closed?"
+      ],
+      "choices": [
+        {
+          "english": "Say you'd like to open the window.",
+          "answers": [
+            "Ich möchte das Fenster aufmachen.",
+            "Ich möchte es aufmachen."
+          ],
+          "to": "open"
+        },
+        {
+          "english": "Say you don't want to open the window.",
+          "answers": [
+            "Ich möchte das Fenster nicht aufmachen.",
+            "Ich möchte es nicht aufmachen."
+          ],
+          "to": "closed"
+        },
+        {
+          "english": "Suggest open now, and then closed again.",
+          "answers": [
+            "Jetzt auf und dann wieder zu.",
+            "Jetzt auf und dann zu."
+          ],
+          "to": "turnsclosed"
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "text": [
+        "Jetzt ist das Fenster auf, und Ralf geht es gut. „Sehr gut!“",
+        "Aber Karin geht es gar nicht gut. „Ich kann nicht mehr! Können Sie es bitte wieder zumachen?“"
+      ],
+      "english": [
+        "Now the window is open, and Ralf feels well. “Very good!”",
+        "But Karin doesn't feel well at all. “I can't take any more! Can you please close it again?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Karin no, it's good like this.",
+          "answers": [
+            "Nein, so ist es gut.",
+            "Nein, es ist gut so."
+          ],
+          "to": "shego"
+        },
+        {
+          "english": "Suggest closed now, and then open again.",
+          "answers": [
+            "Jetzt zu und dann wieder auf.",
+            "Jetzt zu und dann auf."
+          ],
+          "to": "turnsopen"
+        }
+      ]
+    },
+    {
+      "id": "closed",
+      "text": [
+        "Das Fenster ist also immer noch zu, und Karin geht es gut. „Sehr gut!“",
+        "Aber Ralf geht es gar nicht gut. „Ich kann nicht mehr! Können Sie es bitte aufmachen?“"
+      ],
+      "english": [
+        "So the window is still closed, and Karin feels well. “Very good!”",
+        "But Ralf doesn't feel well at all. “I can't take any more! Can you please open it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Ralf no, it's good like this.",
+          "answers": [
+            "Nein, so ist es gut.",
+            "Nein, es ist gut so."
+          ],
+          "to": "hego"
+        },
+        {
+          "english": "Suggest open now, and then closed again.",
+          "answers": [
+            "Jetzt auf und dann wieder zu.",
+            "Jetzt auf und dann zu."
+          ],
+          "to": "turnsclosed"
+        }
+      ]
+    },
+    {
+      "id": "shego",
+      "text": [
+        "Für Karin ist das gar nicht gut. „Dann war's das, ich gehe! Der Zug hat noch mehr Fenster, und die sind vielleicht zu.“"
+      ],
+      "english": [
+        "That's not good for Karin at all. “That's it, then, I'm going! The train has more windows, and maybe those are closed.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Karin that you're going with her.",
+          "answers": [
+            "Ich gehe mit Ihnen.",
+            "Ich gehe mit Ihnen mit."
+          ],
+          "to": "withher"
+        },
+        {
+          "english": "Tell Karin no: closed now, and then open again.",
+          "answers": [
+            "Nein! Jetzt zu und dann wieder auf.",
+            "Nein, jetzt zu und dann auf!"
+          ],
+          "to": "turnsopen"
+        }
+      ]
+    },
+    {
+      "id": "hego",
+      "text": [
+        "Für Ralf ist das gar nicht gut. „Dann war's das, ich gehe! Der Zug hat noch mehr Fenster, und die sind vielleicht auf.“"
+      ],
+      "english": [
+        "That's not good for Ralf at all. “That's it, then, I'm going! The train has more windows, and maybe those are open.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Ralf that you're going with him.",
+          "answers": [
+            "Ich gehe mit Ihnen.",
+            "Ich gehe mit Ihnen mit."
+          ],
+          "to": "withhim"
+        },
+        {
+          "english": "Tell Ralf no: open now, and then closed again.",
+          "answers": [
+            "Nein! Jetzt auf und dann wieder zu.",
+            "Nein, jetzt auf und dann zu!"
+          ],
+          "to": "turnsclosed"
+        }
+      ]
+    },
+    {
+      "id": "withher",
+      "text": [
+        "„Mit mir? Warum das denn?“",
+        "„Ich glaube, ich mag Sie.“",
+        "Jetzt haben Karin und ich ein Fenster nur für uns. Es ist zu, und Karin geht es gut. „Ist das auch für Sie gut?“",
+        "„Ja. Mit Ihnen schon.“",
+        "Und Ralf? Er ist noch dort, und dort ist das Fenster auf. Ralf geht es auch gut!"
+      ],
+      "english": [
+        "“With me? But why?”",
+        "“I think I like you.”",
+        "Now Karin and I have a window just for us. It's closed, and Karin feels well. “Is it good for you too?”",
+        "“Yes. With you it is.”",
+        "And Ralf? He's still there, and the window there is open. Ralf feels well too!"
+      ]
+    },
+    {
+      "id": "withhim",
+      "text": [
+        "„Mit mir? Warum das denn?“",
+        "„Ich glaube, ich mag Sie.“",
+        "Jetzt haben Ralf und ich ein Fenster nur für uns. Es ist auf, und Ralf geht es gut. „Ist das auch für Sie gut?“",
+        "„Ja. Mit Ihnen schon.“",
+        "Und Karin? Sie ist noch dort, und dort ist das Fenster zu. Karin geht es auch gut!"
+      ],
+      "english": [
+        "“With me? But why?”",
+        "“I think I like you.”",
+        "Now Ralf and I have a window just for us. It's open, and Ralf feels well. “Is it good for you too?”",
+        "“Yes. With you it is.”",
+        "And Karin? She's still there, and the window there is closed. Karin feels well too!"
+      ]
+    },
+    {
+      "id": "turnsclosed",
+      "text": [
+        "Gut, dann machen wir das so. Und dann noch mal, und noch mal …",
+        "Ralf ist für auf. „Jetzt bitte aufmachen!“",
+        "Karin ist für zu. „Jetzt bitte zumachen!“",
+        "Auf, zu, auf, zu, auf, zu … Und ich muss das alles machen. Ich kann nicht mehr!"
+      ],
+      "english": [
+        "Fine, then that's how we'll do it. And then once more, and once more…",
+        "Ralf is for open. “Please open it now!”",
+        "Karin is for closed. “Please close it now!”",
+        "Open, closed, open, closed, open, closed… And I have to do all of it. I can't take any more!"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going.",
+          "answers": [
+            "Ich gehe.",
+            "Ich gehe jetzt."
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Tell them they can do it themselves.",
+          "answers": [
+            "Das können Sie selbst machen."
+          ],
+          "to": "self"
+        }
+      ]
+    },
+    {
+      "id": "turnsopen",
+      "text": [
+        "Gut, dann machen wir das so. Und dann noch mal, und noch mal …",
+        "Karin ist für zu. „Jetzt bitte zumachen!“",
+        "Ralf ist für auf. „Jetzt bitte aufmachen!“",
+        "Zu, auf, zu, auf, zu, auf … Und ich muss das alles machen. Ich kann nicht mehr!"
+      ],
+      "english": [
+        "Fine, then that's how we'll do it. And then once more, and once more…",
+        "Karin is for closed. “Please close it now!”",
+        "Ralf is for open. “Please open it now!”",
+        "Closed, open, closed, open, closed, open… And I have to do all of it. I can't take any more!"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going.",
+          "answers": [
+            "Ich gehe.",
+            "Ich gehe jetzt."
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Tell them they can do it themselves.",
+          "answers": [
+            "Das können Sie selbst machen."
+          ],
+          "to": "self"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "Ich bin noch im Zug, aber Ralf und Karin sind nicht hier. Hier sind nur ich und ein Fenster.",
+        "Ich kann machen, was ich will. Auf? Ja, auf. Nein, zu. Nein, doch auf …"
+      ],
+      "english": [
+        "I'm still on the train, but Ralf and Karin aren't here. Here there's only me and a window.",
+        "I can do what I want. Open? Yes, open. No, closed. No, open after all…"
+      ]
+    },
+    {
+      "id": "self",
+      "text": [
+        "Jetzt machen Ralf und Karin das selbst. Er ist für auf, sie ist für zu. Auf, zu, auf, zu …",
+        "Und dann ist das Fenster nicht auf und nicht zu. Ralf kann es nicht mehr aufmachen, und Karin kann es nicht mehr zumachen!",
+        "Und was ist jetzt mit Ralf und Karin? Ihm geht es gut, und ihr geht es auch gut!"
+      ],
+      "english": [
+        "Now Ralf and Karin are doing it themselves. He's for open, she's for closed. Open, closed, open, closed…",
+        "And then the window is neither open nor closed. Ralf can't open it anymore, and Karin can't close it anymore!",
+        "And what about Ralf and Karin now? He feels well, and she feels well too!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,572 @@
+{
+  "language": "rus",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "Кто разбил чашку?",
+  "title_english": "Who Broke the Cup?",
+  "genre": "family comedy",
+  "names": [
+    "Настя",
+    "Насти",
+    "Насте"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "чашка",
+        "чашку",
+        "чашек",
+        "чашкой"
+      ],
+      "english": "cup"
+    },
+    {
+      "forms": [
+        "разбил",
+        "разбила"
+      ],
+      "english": "broke"
+    },
+    {
+      "forms": [
+        "сестра"
+      ],
+      "english": "sister"
+    },
+    {
+      "forms": [
+        "спит"
+      ],
+      "english": "is sleeping"
+    },
+    {
+      "forms": [
+        "давно"
+      ],
+      "english": "a long time ago"
+    },
+    {
+      "forms": [
+        "такая же",
+        "такую же"
+      ],
+      "english": "just the same, one just like it"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Мама ещё спит. Я хотел сделать ей кофе, но разбил чашку, а мама её очень любит!",
+        "Со мной сестра, Настя. Она ещё почти ничего не говорит, только «я»."
+      ],
+      "english": [
+        "Mum is still asleep. I wanted to make her coffee, but I broke a cup, and it's one Mum loves!",
+        "My sister Nastya is with me. She hardly says anything yet, only “me”."
+      ],
+      "choices": [
+        {
+          "english": "Ask Nastya who broke the cup.",
+          "answers": [
+            "Кто разбил чашку?",
+            "Настя, кто разбил чашку?"
+          ],
+          "to": "nastya"
+        },
+        {
+          "english": "Ask Dad to help you.",
+          "answers": [
+            "Папа, ты можешь мне помочь?",
+            "Ты можешь мне помочь?",
+            "Папа, ты можешь помочь?"
+          ],
+          "to": "papa"
+        },
+        {
+          "english": "Tell Mum that you broke the cup.",
+          "answers": [
+            "Мама, я разбил чашку.",
+            "Я разбил чашку.",
+            "Мама, я разбил чашку!"
+          ],
+          "to": "mama"
+        }
+      ]
+    },
+    {
+      "id": "nastya",
+      "text": [
+        "— Я! — говорит Настя.",
+        "Она всегда так говорит. Но это была не она. Это был я."
+      ],
+      "english": [
+        "“Me!” says Nastya.",
+        "She always says that. But it wasn't her. It was me."
+      ],
+      "choices": [
+        {
+          "english": "Ask Dad to help you.",
+          "answers": [
+            "Папа, ты можешь мне помочь?",
+            "Ты можешь мне помочь?",
+            "Папа, ты можешь помочь?"
+          ],
+          "to": "papa"
+        },
+        {
+          "english": "Tell Mum that you broke the cup.",
+          "answers": [
+            "Мама, я разбил чашку.",
+            "Я разбил чашку.",
+            "Мама, я разбил чашку!"
+          ],
+          "to": "mama"
+        }
+      ]
+    },
+    {
+      "id": "papa",
+      "text": [
+        "— Что тут у вас? — говорит папа. — Кофе? О нет, чашка! Мама её так любит! Кто её разбил?",
+        "— Я! — говорит Настя."
+      ],
+      "english": [
+        "“What's going on here?” says Dad. “Coffee? Oh no, the cup! Mum loves it so much! Who broke it?”",
+        "“Me!” says Nastya."
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, it was you.",
+          "answers": [
+            "Нет, это был я.",
+            "Нет, это я разбил.",
+            "Нет, это я.",
+            "Нет, я разбил чашку."
+          ],
+          "to": "papatrue"
+        },
+        {
+          "english": "Tell him yes, it was Nastya.",
+          "answers": [
+            "Да, это Настя.",
+            "Да, её разбила Настя.",
+            "Да, Настя разбила чашку."
+          ],
+          "to": "papalie"
+        }
+      ]
+    },
+    {
+      "id": "papalie",
+      "text": [
+        "— Настя, тебе сюда больше нельзя! — говорит папа.",
+        "И вот Настя у себя в комнате, без меня. А она так любит быть со мной!"
+      ],
+      "english": [
+        "“Nastya, you're not allowed in here any more!” says Dad.",
+        "And now Nastya is in her room, without me. And she so loves being with me!"
+      ],
+      "choices": [
+        {
+          "english": "Tell Dad that it was you.",
+          "answers": [
+            "Папа, это был я.",
+            "Это был я.",
+            "Папа, это я разбил.",
+            "Это я разбил чашку."
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Tell Dad that Nastya likes it in her room.",
+          "answers": [
+            "Насте нравится у себя в комнате.",
+            "Насте хорошо у себя в комнате.",
+            "Ей там нравится.",
+            "Ей там хорошо."
+          ],
+          "to": "lieon"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "— Ты? — говорит папа. — Настя, иди сюда! Тебе можно.",
+        "И вот Настя опять со мной.",
+        "— Нельзя говорить, что это Настя, если это был ты, — говорит мне папа."
+      ],
+      "english": [
+        "“You?” says Dad. “Nastya, come here! You're allowed.”",
+        "And now Nastya is with me again.",
+        "“You mustn't say it was Nastya if it was you,” Dad tells me."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you won't do it again.",
+          "answers": [
+            "Я больше не буду.",
+            "Больше не буду.",
+            "Я так больше не буду."
+          ],
+          "to": "papatrue"
+        },
+        {
+          "english": "Tell him that you know.",
+          "answers": [
+            "Я знаю.",
+            "Да, я знаю.",
+            "Папа, я знаю."
+          ],
+          "to": "papatrue"
+        }
+      ]
+    },
+    {
+      "id": "papatrue",
+      "text": [
+        "— Хорошо, — говорит папа. — Спасибо, что сказал.",
+        "А потом он говорит:",
+        "— Я тоже разбил её чашку. Это было давно. Я ей ничего не сказал, а просто купил такую же. И сейчас у меня есть ещё чашка, точно такая же!"
+      ],
+      "english": [
+        "“All right,” says Dad. “Thank you for telling me.”",
+        "And then he says:",
+        "“I broke her cup too. That was a long time ago. I didn't say anything to her, I just bought another one like it. And right now I have one more cup, exactly the same!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Mum doesn't need to be told, then.",
+          "answers": [
+            "Тогда не надо ей говорить.",
+            "Не надо ей говорить.",
+            "Ей не надо говорить.",
+            "Не надо говорить об этом."
+          ],
+          "to": "swap"
+        },
+        {
+          "english": "Tell him that Mum needs to be told.",
+          "answers": [
+            "Надо ей сказать.",
+            "Нам надо ей сказать.",
+            "Ей надо сказать.",
+            "Но надо ей сказать."
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "Папа сделал кофе. И чашка есть, точно как раньше!",
+        "Мама уже не спит.",
+        "— Что тут у вас? — говорит она. — Всё в порядке?"
+      ],
+      "english": [
+        "Dad has made coffee. And there's a cup, exactly like before!",
+        "Mum isn't asleep any more.",
+        "“What's going on here?” she says. “Is everything OK?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that everything's fine.",
+          "answers": [
+            "Да, всё в порядке.",
+            "Всё в порядке.",
+            "Да, всё хорошо.",
+            "Всё хорошо."
+          ],
+          "to": "secret"
+        },
+        {
+          "english": "Tell her that there's coffee for her.",
+          "answers": [
+            "Это кофе для тебя.",
+            "Это тебе кофе.",
+            "У нас есть кофе для тебя.",
+            "Кофе для тебя!"
+          ],
+          "to": "secret"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "Папа сделал кофе. Мама уже не спит.",
+        "— А что с чашкой? — говорит она. — О нет! Кто её разбил?",
+        "— Я! — говорит Настя."
+      ],
+      "english": [
+        "Dad has made coffee. Mum isn't asleep any more.",
+        "“What's wrong with the cup?” she says. “Oh no! Who broke it?”",
+        "“Me!” says Nastya."
+      ],
+      "choices": [
+        {
+          "english": "Tell her no, it was you.",
+          "answers": [
+            "Нет, это был я.",
+            "Нет, это я разбил.",
+            "Нет, это я.",
+            "Нет, я разбил чашку."
+          ],
+          "to": "true"
+        },
+        {
+          "english": "Tell her that you did, and so did Dad.",
+          "answers": [
+            "Я. И папа тоже!",
+            "Я, и папа тоже.",
+            "Это был я. И папа тоже!",
+            "Я разбил, и папа тоже."
+          ],
+          "to": "dad"
+        }
+      ]
+    },
+    {
+      "id": "true",
+      "text": [
+        "— Ты? — говорит мама.",
+        "— Да. Я хотел сделать тебе кофе.",
+        "— Спасибо, что сказал! Это просто чашка. А кофе есть?",
+        "— Есть! — говорит папа.",
+        "— А кто его сделал?",
+        "— Я! — говорит Настя."
+      ],
+      "english": [
+        "“You?” says Mum.",
+        "“Yes. I wanted to make you coffee.”",
+        "“Thank you for telling me! It's just a cup. And is there any coffee?”",
+        "“There is!” says Dad.",
+        "“And who made it?”",
+        "“Me!” says Nastya."
+      ]
+    },
+    {
+      "id": "dad",
+      "text": [
+        "— И папа? — говорит мама.",
+        "— Да, — говорит папа. — Но это было давно. Потом я купил такую же.",
+        "— Я знаю! — говорит мама. — Но ты мне об этом ничего не сказал. А он сказал!"
+      ],
+      "english": [
+        "“Dad too?” says Mum.",
+        "“Yes,” says Dad. “But that was a long time ago. Then I bought another one like it.”",
+        "“I know!” says Mum. “But you never told me about it. And he did!”"
+      ]
+    },
+    {
+      "id": "secret",
+      "text": [
+        "— О, кофе! Спасибо! — говорит мама.",
+        "Потом папа говорит мне:",
+        "— У меня больше нет чашек. Так что кофе без меня больше не делай!"
+      ],
+      "english": [
+        "“Oh, coffee! Thank you!” says Mum.",
+        "Later Dad says to me:",
+        "“I don't have any more cups. So don't make coffee without me again!”"
+      ]
+    },
+    {
+      "id": "lieon",
+      "text": [
+        "Мама уже не спит.",
+        "— Чашку разбила Настя, — говорит ей папа.",
+        "— Настя? — говорит мама. — А это что, кофе? Кто хотел сделать кофе?"
+      ],
+      "english": [
+        "Mum isn't asleep any more.",
+        "“Nastya broke the cup,” Dad tells her.",
+        "“Nastya?” says Mum. “And what's this, coffee? Who wanted to make coffee?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it was you.",
+          "answers": [
+            "Я.",
+            "Это был я.",
+            "Я хотел сделать кофе.",
+            "Я хотел сделать тебе кофе."
+          ],
+          "to": "caught"
+        },
+        {
+          "english": "Tell her that it was Nastya too.",
+          "answers": [
+            "Тоже Настя.",
+            "Это тоже была Настя.",
+            "И это тоже Настя.",
+            "Настя."
+          ],
+          "to": "caught"
+        }
+      ]
+    },
+    {
+      "id": "caught",
+      "text": [
+        "— Так это был ты, а не Настя! — говорит мама. — Она не может сделать кофе. И чашку разбил тоже ты!",
+        "— Настя, иди сюда! — говорит папа. — Тебе можно. А тебе, — говорит он мне, — сегодня сюда нельзя."
+      ],
+      "english": [
+        "“So it was you, and not Nastya!” says Mum. “She can't make coffee. And you're the one who broke the cup, too!”",
+        "“Nastya, come here!” says Dad. “You're allowed. And you,” he says to me, “aren't allowed in here today.”"
+      ]
+    },
+    {
+      "id": "mama",
+      "text": [
+        "— Что? — говорит мама. Она уже не спит. — Ты разбил чашку? Ты в порядке?",
+        "— Я — да. А чашка — нет.",
+        "— Это просто чашка, — говорит мама."
+      ],
+      "english": [
+        "“What?” says Mum. She isn't asleep any more. “You broke the cup? Are you OK?”",
+        "“I am. But the cup isn't.”",
+        "“It's just a cup,” says Mum."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you wanted to make her coffee.",
+          "answers": [
+            "Я хотел сделать тебе кофе.",
+            "Я хотел сделать кофе для тебя.",
+            "Я просто хотел сделать тебе кофе."
+          ],
+          "to": "mum2"
+        },
+        {
+          "english": "Tell her that you have money for a cup.",
+          "answers": [
+            "У меня есть деньги на чашку.",
+            "Мама, у меня есть деньги на чашку."
+          ],
+          "to": "mum3"
+        }
+      ]
+    },
+    {
+      "id": "mum2",
+      "text": [
+        "— Мне? Кофе? Спасибо! — говорит мама. — Но не делай этого один. Папа может тебе помочь.",
+        "А потом она говорит:",
+        "— Папа тоже разбил чашку. Это было давно. Он мне ничего не сказал, а просто купил такую же. Но я знаю!"
+      ],
+      "english": [
+        "“Coffee? For me? Thank you!” says Mum. “But don't do it on your own. Dad can help you.”",
+        "And then she says:",
+        "“Dad broke a cup too. That was a long time ago. He didn't say anything to me, he just bought another one like it. But I know!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if you can tell him that.",
+          "answers": [
+            "Можно ему это сказать?",
+            "А можно ему это сказать?",
+            "Можно сказать ему об этом?",
+            "Можно ему сказать?"
+          ],
+          "to": "many"
+        },
+        {
+          "english": "Tell her that you won't tell him anything.",
+          "answers": [
+            "Я ему ничего не буду говорить.",
+            "Я ничего ему не буду говорить.",
+            "Я не буду ему говорить."
+          ],
+          "to": "many"
+        }
+      ]
+    },
+    {
+      "id": "many",
+      "text": [
+        "Но папа уже здесь. Он уже видел чашку и сделал кофе. И чашка у него есть, точно такая же!",
+        "— Ещё чашка? — говорит мама. — Сколько их у тебя?",
+        "— Ну… — говорит папа. — А кто хочет кофе?",
+        "— Я! — говорит Настя.",
+        "— Настя, тебе кофе нельзя! — говорит мама."
+      ],
+      "english": [
+        "But Dad is already here. He has already seen the cup, and he has made coffee. And he has a cup, exactly the same!",
+        "“Another cup?” says Mum. “How many of them do you have?”",
+        "“Well…” says Dad. “And who wants coffee?”",
+        "“Me!” says Nastya.",
+        "“Nastya, you can't have coffee!” says Mum."
+      ],
+      "choices": [
+        {
+          "english": "Ask her if you can have some.",
+          "answers": [
+            "А мне можно?",
+            "Мне можно?",
+            "А мне можно кофе?",
+            "Мне можно кофе?"
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Ask her why Nastya can't.",
+          "answers": [
+            "Почему ей нельзя?",
+            "А почему ей нельзя?",
+            "Почему Насте нельзя?",
+            "А почему Насте нельзя кофе?"
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "— Кофе не для детей, — говорит мама. — Но завтра вы можете сделать кофе для меня: ты и папа, вместе!",
+        "— Конечно! — говорит папа. — Чашек у меня много!"
+      ],
+      "english": [
+        "“Coffee isn't for children,” says Mum. “But tomorrow you can make coffee for me: you and Dad, together!”",
+        "“Of course!” says Dad. “I have a lot of cups!”"
+      ]
+    },
+    {
+      "id": "mum3",
+      "text": [
+        "— Деньги? Не надо! — говорит мама.",
+        "А потом она говорит:",
+        "— Папа тоже разбил чашку. Это было давно. Он мне ничего не сказал, а просто купил такую же. Но я знаю!"
+      ],
+      "english": [
+        "“Money? There's no need!” says Mum.",
+        "And then she says:",
+        "“Dad broke a cup too. That was a long time ago. He didn't say anything to me, he just bought another one like it. But I know!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if you can tell him that.",
+          "answers": [
+            "Можно ему это сказать?",
+            "А можно ему это сказать?",
+            "Можно сказать ему об этом?",
+            "Можно ему сказать?"
+          ],
+          "to": "many"
+        },
+        {
+          "english": "Tell her that you won't tell him anything.",
+          "answers": [
+            "Я ему ничего не буду говорить.",
+            "Я ничего ему не буду говорить.",
+            "Я не буду ему говорить."
+          ],
+          "to": "many"
+        }
+      ]
+    }
+  ]
+}

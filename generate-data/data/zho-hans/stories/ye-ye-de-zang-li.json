@@ -1,0 +1,651 @@
+{
+  "language": "zho-hans",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "爷爷的葬礼",
+  "title_english": "Grandpa's Funeral",
+  "genre": "black comedy",
+  "names": [
+    "德福",
+    "袁"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "葬礼"
+      ],
+      "english": "funeral"
+    },
+    {
+      "forms": [
+        "弟弟",
+        "哥"
+      ],
+      "english": "younger brother (哥: big brother, what you call him)"
+    },
+    {
+      "forms": [
+        "二爷爷"
+      ],
+      "english": "great-uncle, Grandpa's younger brother"
+    },
+    {
+      "forms": [
+        "抓"
+      ],
+      "english": "to catch"
+    },
+    {
+      "forms": [
+        "跑步"
+      ],
+      "english": "to run, to go running"
+    },
+    {
+      "forms": [
+        "老伴"
+      ],
+      "english": "husband or wife (of an old person)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "我爷爷叫袁德福。他很老了，可是他每天早上都出去跑步，跑得比我快，吃得也比我多。",
+        "昨天，他去参加了一个老朋友的葬礼。回来以后，他很生气。",
+        "“大家都说他好，说了很久，”爷爷说，“可是他什么都没听见！太可惜了！”",
+        "“所以呢？”我问。",
+        "“所以我的葬礼现在就要办！三天以后，就在我家。我想听听大家会怎么说我。你来帮我。”"
+      ],
+      "english": [
+        "My grandpa's name is Yuan Defu. He's very old, but he goes out running every morning. He runs faster than me, and he eats more than me too.",
+        "Yesterday he went to an old friend's funeral. When he came back, he was angry.",
+        "“Everyone said how good he was, they talked for ages,” said Grandpa, “but he didn't hear any of it! What a pity!”",
+        "“So?” I asked.",
+        "“So I'm having my funeral now! In three days, right here at my place. I want to hear what people will say about me. You're going to help me.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he's gone crazy.",
+          "answers": [
+            "你疯了吗？",
+            "你是不是疯了？",
+            "你疯了吧？"
+          ],
+          "to": "crazy"
+        },
+        {
+          "english": "Tell him to just invite everyone to dinner.",
+          "answers": [
+            "请大家来吃饭就行了。",
+            "你请大家吃饭吧。",
+            "请大家来吃饭吧。"
+          ],
+          "to": "dinner"
+        },
+        {
+          "english": "Tell him OK, you'll help him.",
+          "answers": [
+            "好，我帮你。",
+            "好的，我来帮你。",
+            "好吧，我帮你。"
+          ],
+          "to": "plan"
+        }
+      ]
+    },
+    {
+      "id": "crazy",
+      "text": [
+        "“我很正常，”爷爷说，“要是等我死了再办，我就什么都听不见了。那还办什么？”",
+        "这话好像也没错。“我爸同意吗？”我问。",
+        "“他说我疯了，”爷爷说，“所以我才来找你。”"
+      ],
+      "english": [
+        "“I'm perfectly normal,” said Grandpa. “If we wait until I'm dead, I won't hear a thing. Then what's the point of having it?”",
+        "That didn't seem wrong. “Does Dad agree?” I asked.",
+        "“He says I'm crazy,” said Grandpa. “That's why I came to you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to just invite everyone to dinner.",
+          "answers": [
+            "请大家来吃饭就行了。",
+            "你请大家吃饭吧。",
+            "请大家来吃饭吧。"
+          ],
+          "to": "dinner"
+        },
+        {
+          "english": "Tell him OK, you'll help him.",
+          "answers": [
+            "好，我帮你。",
+            "好的，我来帮你。",
+            "好吧，我帮你。"
+          ],
+          "to": "plan"
+        }
+      ]
+    },
+    {
+      "id": "dinner",
+      "text": [
+        "“吃饭？”爷爷说，“吃饭的时候，大家只会说吃的，说天气，说孩子。谁会说我的事？只有在葬礼上，大家才会一直说我的事！”"
+      ],
+      "english": [
+        "“Dinner?” said Grandpa. “At dinner, people only talk about the food, the weather and their kids. Who's going to talk about me? Only at a funeral will everyone talk about me the whole time!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll help him.",
+          "answers": [
+            "好吧，我帮你。",
+            "好，我帮你。",
+            "好，我来帮你。"
+          ],
+          "to": "plan"
+        },
+        {
+          "english": "Tell him to do it himself, then.",
+          "answers": [
+            "那你自己来吧。",
+            "我不帮你，你自己来。",
+            "你自己来吧。"
+          ],
+          "to": "self"
+        }
+      ]
+    },
+    {
+      "id": "self",
+      "text": [
+        "“我自己来就自己来！”爷爷马上开始打电话，“喂？我是袁德福。我死了。三天以后，来参加我的葬礼！”",
+        "我赶紧拿走了他的电话。还好，那边还没有人说话。"
+      ],
+      "english": [
+        "“Fine, I'll do it myself!” Grandpa started making a call at once. “Hello? This is Yuan Defu. I'm dead. Come to my funeral in three days!”",
+        "I quickly took the phone away from him. Luckily, nobody had answered yet."
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK then, you'll help him.",
+          "answers": [
+            "好吧，我帮你。",
+            "好好好，我帮你。",
+            "好吧，我来帮你。"
+          ],
+          "to": "plan"
+        },
+        {
+          "english": "Tell him that you'll make the calls.",
+          "answers": [
+            "我来打电话。",
+            "我来打电话吧。",
+            "还是我来打电话吧。"
+          ],
+          "to": "plan"
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "text": [
+        "“太好了！”爷爷说，“我要音乐，要酒，还要一张大照片。不许哭。最重要的是，我弟弟一定要来。”",
+        "他弟弟就是我二爷爷。我从来没见过他。",
+        "“我们小的时候，我抓了一条特别大的鱼，”爷爷说，“可是他告诉大家，那条鱼是他抓的！我们打架了，后来就不怎么说话了。你爸出生以后，我们就再也没见过。”",
+        "“就因为一条鱼？”",
+        "“那条鱼非常大！”爷爷说，“你给他打电话，别告诉他我还活着。他以为我死了，才会来，才会承认鱼是我抓的。”"
+      ],
+      "english": [
+        "“Great!” said Grandpa. “I want music, I want drinks, and I want a big photo of me. No crying allowed. And most important of all, my younger brother has to come.”",
+        "His brother is my great-uncle. I'd never met him.",
+        "“When we were little, I caught an especially big fish,” said Grandpa. “But he told everyone that he'd caught it! We had a fight, and after that we didn't talk much. We haven't seen each other once since your dad was born.”",
+        "“Just because of a fish?”",
+        "“It was a very big fish!” said Grandpa. “Call him, and don't tell him I'm still alive. Only if he thinks I'm dead will he come, and admit that I caught the fish.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Grandpa you're going to tell his brother that he's alive.",
+          "answers": [
+            "我会告诉他你还活着。",
+            "不行，我要告诉他你还活着。",
+            "我得告诉他你没死。"
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Tell Grandpa OK, you won't tell him.",
+          "answers": [
+            "好，我不告诉他。",
+            "好的，我不会告诉他。",
+            "好，我不说。"
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "晚上，我给二爷爷打了电话。“喂，我是袁德福家的孩子，”我说，“三天以后是他的葬礼。”这是真的。",
+        "“我哥哥死了？”他问。然后我听见他哭了。“我一直想给他打电话，”他说，“可是我总觉得，以后还有时间。”"
+      ],
+      "english": [
+        "That evening I called my great-uncle. “Hello, I'm Yuan Defu's grandchild,” I said. “His funeral is in three days.” That was true.",
+        "“My brother's dead?” he asked. Then I heard him crying. “I always wanted to call him,” he said, “but I always thought there would be time later.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: Grandpa is still alive.",
+          "answers": [
+            "他还活着。",
+            "他没死，他还活着。",
+            "其实他还活着。"
+          ],
+          "to": "known"
+        },
+        {
+          "english": "Ask him if he can come to the funeral.",
+          "answers": [
+            "你能来参加葬礼吗？",
+            "你会来参加葬礼吗？",
+            "你来参加葬礼，好吗？"
+          ],
+          "to": "party_l"
+        }
+      ]
+    },
+    {
+      "id": "known",
+      "text": [
+        "“他还活着？”二爷爷不哭了，“我都哭了，你才告诉我他还活着？那他办什么葬礼？”",
+        "“他想听听大家会怎么说他，”我说，“他最想听你说。”",
+        "“我说？好，我说！那条鱼是我抓的！”"
+      ],
+      "english": [
+        "“He's alive?” My great-uncle stopped crying. “I'm in tears, and only now you tell me he's alive? Then what's he having a funeral for?”",
+        "“He wants to hear what people will say about him,” I said. “And most of all he wants to hear you.”",
+        "“Me? Fine, I'll talk! I caught that fish!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Grandpa misses him.",
+          "answers": [
+            "他很想你。",
+            "他真的很想你。",
+            "其实他很想你。"
+          ],
+          "to": "party_h"
+        },
+        {
+          "english": "Tell him not to come, then.",
+          "answers": [
+            "那你别来了。",
+            "那你不要来了。",
+            "那你就别来了。"
+          ],
+          "to": "nocome"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "“那他就不会来了！”爷爷说。可是最后，他还是同意了。",
+        "晚上，我给二爷爷打了电话。我说，爷爷要办葬礼，可是他没死，他很好。",
+        "“没死办什么葬礼？”二爷爷问。",
+        "“他想听听大家会怎么说他，”我说，“他最想听你说。”",
+        "“我说？好，我说！那条鱼是我抓的！”"
+      ],
+      "english": [
+        "“Then he won't come!” said Grandpa. But in the end he agreed.",
+        "That evening I called my great-uncle. I said that Grandpa was having a funeral, but that he wasn't dead, he was fine.",
+        "“What's he having a funeral for if he isn't dead?” asked my great-uncle.",
+        "“He wants to hear what people will say about him,” I said. “And most of all he wants to hear you.”",
+        "“Me? Fine, I'll talk! I caught that fish!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Grandpa misses him.",
+          "answers": [
+            "他很想你。",
+            "他真的很想你。",
+            "其实他很想你。"
+          ],
+          "to": "party_h"
+        },
+        {
+          "english": "Tell him not to come, then.",
+          "answers": [
+            "那你别来了。",
+            "那你不要来了。",
+            "那你就别来了。"
+          ],
+          "to": "nocome"
+        }
+      ]
+    },
+    {
+      "id": "nocome",
+      "text": [
+        "“不去就不去！”二爷爷说。",
+        "我告诉爷爷，二爷爷知道他还活着，可能不会来。我不敢说，是我叫他别来的。“他会来的。”爷爷说。",
+        "三天以后，爷爷家里来了很多人。大家都知道他还活着，可是大家都想来喝酒。爷爷坐在自己的大照片旁边，听大家说他的事。",
+        "“德福很喜欢唱歌，”一个老朋友说，“他一唱歌，我家的狗就跑了。”",
+        "“我老伴走的时候，”一位老奶奶说，“德福每天都来给我送汤。我一辈子都不会忘记。”",
+        "爷爷很高兴，可是他一直看着门。“我弟弟怎么还没来？”他问我。"
+      ],
+      "english": [
+        "“Fine, I won't!” said my great-uncle.",
+        "I told Grandpa that my great-uncle knew he was alive, and might not come. I didn't dare say that I was the one who told him not to. “He'll come,” said Grandpa.",
+        "Three days later, a lot of people came to Grandpa's. They all knew he was alive, but they all wanted to come and drink. Grandpa sat next to the big photo of himself and listened to their stories about him.",
+        "“Defu loves singing,” said an old friend. “As soon as he starts singing, my dog runs away.”",
+        "“When my husband died,” said an old lady, “Defu brought me soup every day. I'll never forget it as long as I live.”",
+        "Grandpa was happy, but he kept watching the door. “Why isn't my brother here yet?” he asked me."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll all go and find him together.",
+          "answers": [
+            "我们去找他吧。",
+            "我们一起去找他吧。",
+            "大家一起去找他吧。"
+          ],
+          "to": "e_go"
+        },
+        {
+          "english": "Tell him he isn't coming.",
+          "answers": [
+            "他不会来了。",
+            "他不来了。",
+            "他不会来的。"
+          ],
+          "to": "e_sad"
+        }
+      ]
+    },
+    {
+      "id": "e_go",
+      "text": [
+        "“现在？”爷爷问，“葬礼还没结束呢！”",
+        "“那就把葬礼也带过去。”我说。",
+        "二爷爷住在另一个城市，我爸有他的地址。我们都上了火车。爷爷拿着自己的大照片，我们带着酒和音乐。火车上的人看了看照片，又看了看爷爷，都不知道是怎么回事。",
+        "二爷爷打开门，看见了我们所有人。“你来干什么？”他问爷爷。",
+        "“你不来我的葬礼，我就把葬礼带来了。”爷爷说。",
+        "二爷爷想生气，可是他笑了。“进来吧，”他说，“今天谁也别说鱼的事。”"
+      ],
+      "english": [
+        "“Now?” asked Grandpa. “The funeral isn't over yet!”",
+        "“Then we'll take the funeral with us,” I said.",
+        "My great-uncle lives in another city, and my dad had his address. We all got on a train. Grandpa carried the big photo of himself, and we brought the drinks and the music. People on the train looked at the photo, then at Grandpa, and had no idea what was going on.",
+        "My great-uncle opened the door and saw us all. “What are you doing here?” he asked Grandpa.",
+        "“You wouldn't come to my funeral, so I've brought the funeral to you,” said Grandpa.",
+        "My great-uncle wanted to be angry, but he laughed. “Come in,” he said. “Nobody mention the fish today.”"
+      ]
+    },
+    {
+      "id": "e_sad",
+      "text": [
+        "“为什么？”爷爷问。",
+        "“他说那条鱼是他抓的，”我说，“所以我叫他别来了。”",
+        "“他还这么说？”爷爷生气地站起来，“好，那我不死了！”",
+        "“什么？”",
+        "“我要等他先死。我要去参加他的葬礼，告诉所有人，那条鱼是我抓的！”",
+        "从那天开始，爷爷早上出去跑步，晚上也出去跑步。",
+        "后来我给二爷爷打电话，告诉了他这件事。听说，他现在每天早上也出去跑步了。"
+      ],
+      "english": [
+        "“Why not?” asked Grandpa.",
+        "“He says he caught that fish,” I said, “so I told him not to come.”",
+        "“He's still saying that?” Grandpa stood up angrily. “Fine, then I'm not dying!”",
+        "“What?”",
+        "“I'm going to wait for him to die first. I'm going to go to his funeral and tell everybody that I caught that fish!”",
+        "From that day on, Grandpa went running in the morning, and in the evening too.",
+        "Later I called my great-uncle and told him about it. I hear he goes out running every morning now too."
+      ]
+    },
+    {
+      "id": "party_h",
+      "text": [
+        "“他说他想我？”二爷爷问。",
+        "“他没说。可是他最想请的人就是你。”",
+        "“那我去。”二爷爷说。",
+        "我告诉爷爷，他弟弟知道他还活着，可是会来。“太好了，”爷爷说，“我要看着他的眼睛，跟他说那条鱼！”",
+        "三天以后，爷爷家里来了很多人。大家都知道他还活着，可是大家都想来喝酒。爷爷坐在自己的大照片旁边，听大家说他的事。",
+        "“德福很喜欢唱歌，”一个老朋友说，“他一唱歌，我家的狗就跑了。”",
+        "突然，二爷爷进来了。“我也来说说我哥哥，”他说，“他人很好，就是喜欢说谎。那条鱼是我抓的！”",
+        "“是我抓的！”爷爷说。",
+        "“是我！”"
+      ],
+      "english": [
+        "“He said he misses me?” asked my great-uncle.",
+        "“He didn't say it. But you're the one he most wanted to invite.”",
+        "“Then I'll come,” said my great-uncle.",
+        "I told Grandpa that his brother knew he was alive, but was coming. “Great,” said Grandpa. “I want to look him in the eye and talk about that fish!”",
+        "Three days later, a lot of people came to Grandpa's. They all knew he was alive, but they all wanted to come and drink. Grandpa sat next to the big photo of himself and listened to their stories about him.",
+        "“Defu loves singing,” said an old friend. “As soon as he starts singing, my dog runs away.”",
+        "Suddenly my great-uncle came in. “I'll say something about my brother too,” he said. “He's a good man, but he likes to lie. I caught that fish!”",
+        "“I caught it!” said Grandpa.",
+        "“I did!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that they caught it together.",
+          "answers": [
+            "是你们一起抓的。",
+            "鱼是你们一起抓的。",
+            "你们是一起抓的。"
+          ],
+          "to": "e_both"
+        },
+        {
+          "english": "Ask them who ate the fish.",
+          "answers": [
+            "鱼是谁吃的？",
+            "是谁吃了鱼？",
+            "最后是谁吃了鱼？"
+          ],
+          "to": "e_eat"
+        }
+      ]
+    },
+    {
+      "id": "party_l",
+      "text": [
+        "“我一定去。”二爷爷说。",
+        "三天以后，爷爷家里来了很多人。大家都知道爷爷还活着，可是爷爷不许他们告诉二爷爷。爷爷坐在自己的房间里。大家在外面说什么，他都能听见。",
+        "“德福很喜欢唱歌，”一个老朋友说，“他一唱歌，我家的狗就跑了。”",
+        "“他还喜欢做汤，”一位老奶奶说，“可是他做的汤，谁都喝不下去！”",
+        "“我的汤怎么了？”爷爷在房间里叫了起来。",
+        "二爷爷马上站了起来。“这是我哥哥的声音！”他对我说。"
+      ],
+      "english": [
+        "“I'll be there, of course,” said my great-uncle.",
+        "Three days later, a lot of people came to Grandpa's. They all knew Grandpa was alive, but Grandpa wouldn't let them tell my great-uncle. Grandpa sat in his own room. He could hear everything people said outside.",
+        "“Defu loved singing,” said an old friend. “As soon as he started singing, my dog ran away.”",
+        "“He loved making soup too,” said an old lady. “But nobody could get his soup down!”",
+        "“What's wrong with my soup?” shouted Grandpa from his room.",
+        "My great-uncle stood up at once. “That's my brother's voice!” he said to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, it's the TV.",
+          "answers": [
+            "不是他，是电视。",
+            "那是电视。",
+            "不是，那是电视。"
+          ],
+          "to": "tv"
+        },
+        {
+          "english": "Tell him yes, he's still alive.",
+          "answers": [
+            "是他，他还活着。",
+            "他没死，他还活着。",
+            "对，他还活着。"
+          ],
+          "to": "alive"
+        }
+      ]
+    },
+    {
+      "id": "alive",
+      "text": [
+        "二爷爷跑过去，打开了房间的门。爷爷坐在床上，正在喝酒。",
+        "“弟弟，你来了。”爷爷说。",
+        "“你没死！”二爷爷说，“我哭了三天！”",
+        "“对不起，”爷爷说，“我只是想听你自己承认。那条鱼是谁抓的？”",
+        "二爷爷更生气了。“是我抓的！”",
+        "“是我！”"
+      ],
+      "english": [
+        "My great-uncle ran over and opened the door of the room. Grandpa was sitting on the bed, having a drink.",
+        "“Little brother, you came,” said Grandpa.",
+        "“You're not dead!” said my great-uncle. “I cried for three days!”",
+        "“I'm sorry,” said Grandpa. “I just wanted to hear you admit it yourself. Who caught that fish?”",
+        "My great-uncle got even angrier. “I caught it!”",
+        "“I did!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that they caught it together.",
+          "answers": [
+            "是你们一起抓的。",
+            "鱼是你们一起抓的。",
+            "你们是一起抓的。"
+          ],
+          "to": "e_both"
+        },
+        {
+          "english": "Ask them who ate the fish.",
+          "answers": [
+            "鱼是谁吃的？",
+            "是谁吃了鱼？",
+            "最后是谁吃了鱼？"
+          ],
+          "to": "e_eat"
+        }
+      ]
+    },
+    {
+      "id": "e_both",
+      "text": [
+        "“一起？”爷爷说，“不可能！”",
+        "“当然不可能！”二爷爷说。",
+        "“那时你爸都还没出生，”爷爷对我说，“你懂什么？”",
+        "“就是！”二爷爷说，“现在的年轻人什么都不懂，话还那么多！”",
+        "爷爷给了他一杯酒。两个人坐在一起，从我说到我爸，又从我爸说到现在的音乐。他们想的都一样。",
+        "客人都回家了，他们还在说。"
+      ],
+      "english": [
+        "“Together?” said Grandpa. “Impossible!”",
+        "“Of course it's impossible!” said my great-uncle.",
+        "“Even your dad wasn't born yet back then,” Grandpa said to me. “What do you know?”",
+        "“Exactly!” said my great-uncle. “Young people today don't know anything, and they love to talk!”",
+        "Grandpa gave him a drink. The two of them sat together and went from me to my dad, and from my dad to today's music. They thought the same about everything.",
+        "The guests had all gone home, and they were still talking."
+      ]
+    },
+    {
+      "id": "e_eat",
+      "text": [
+        "“谁吃了？”爷爷想了想，“那天妈做了鱼汤。”",
+        "“她把鱼都给了我们，”二爷爷说，“自己只喝了一点汤。她说她不喜欢吃鱼。”",
+        "“其实她很喜欢。”爷爷说。",
+        "“我知道。我长大以后才知道。”",
+        "爷爷让二爷爷坐在他旁边，给了他一杯酒。",
+        "“那条鱼到底是谁抓的？”我问。",
+        "“我不记得了。”爷爷说。",
+        "“我也不记得了。”二爷爷说。",
+        "他们都记得，可是现在，这已经不重要了。"
+      ],
+      "english": [
+        "“Who ate it?” Grandpa thought about it. “Mom made fish soup that day.”",
+        "“She gave all the fish to us,” said my great-uncle, “and only had a little soup herself. She said she didn't like fish.”",
+        "“Actually, she loved it,” said Grandpa.",
+        "“I know. I only found out when I grew up.”",
+        "Grandpa had my great-uncle sit down next to him and gave him a drink.",
+        "“So who really caught that fish?” I asked.",
+        "“I don't remember,” said Grandpa.",
+        "“I don't remember either,” said my great-uncle.",
+        "They both remembered, but now it didn't matter anymore."
+      ]
+    },
+    {
+      "id": "tv",
+      "text": [
+        "二爷爷相信了我的话。他走到爷爷的大照片前面。",
+        "“哥，”他对照片说，“那条鱼是你抓的。以前，妈总是说你厉害，从来不说我厉害。我也想听她说一次，所以我说谎了。我早就应该告诉你。”",
+        "爷爷在房间里都听见了。"
+      ],
+      "english": [
+        "My great-uncle believed me. He walked up to the big photo of Grandpa.",
+        "“Brother,” he said to the photo, “you caught that fish. When we were little, Mom always said how great you were, and never that I was great. I wanted to hear her say it too, just once, so I lied. I should have told you long ago.”",
+        "In his room, Grandpa heard it all."
+      ],
+      "choices": [
+        {
+          "english": "Tell Grandpa to come out.",
+          "answers": [
+            "你出来吧！",
+            "快出来！",
+            "你快点出来！"
+          ],
+          "to": "e_out"
+        },
+        {
+          "english": "Ask your great-uncle to say something more.",
+          "answers": [
+            "你再说一点吧。",
+            "请你再说一点。",
+            "你能再说一点吗？"
+          ],
+          "to": "e_more"
+        }
+      ]
+    },
+    {
+      "id": "e_out",
+      "text": [
+        "房间的门开了，爷爷走了出来。",
+        "“有鬼！”二爷爷叫了起来。",
+        "“我没死，”爷爷说，“你说的我都听见了。”",
+        "二爷爷拿了一只鞋子就打他。“我哭了三天！三天！”",
+        "“对不起，对不起！”爷爷跑开了，“可是那条鱼的事，你也说谎了！”",
+        "二爷爷停了下来。他想了想，把鞋子放下了。",
+        "“那你什么时候办葬礼？”爷爷问他，“我也想说说你的事。”"
+      ],
+      "english": [
+        "The door of the room opened, and Grandpa came out.",
+        "“A ghost!” shouted my great-uncle.",
+        "“I'm not dead,” said Grandpa. “I heard everything you said.”",
+        "My great-uncle grabbed a shoe and started hitting him with it. “I cried for three days! Three days!”",
+        "“I'm sorry, I'm sorry!” Grandpa ran away from him. “But you lied too, about that fish!”",
+        "My great-uncle stopped. He thought about it and put the shoe down.",
+        "“So when are you having your funeral?” Grandpa asked him. “I'd like to say a few things about you, too.”"
+      ]
+    },
+    {
+      "id": "e_more",
+      "text": [
+        "“还有，”二爷爷对照片说，“你走路太快，从来不等我。你输了比赛就生气。你唱歌……”",
+        "“是你走不快！”爷爷从房间里跑了出来。",
+        "“因为我比你小！”二爷爷说。然后他才明白自己在跟谁说话。“你……你没死？”",
+        "“没死！我唱歌怎么了？”",
+        "二爷爷生气了，可是他也有很多话要说。他们从唱歌说到走路，又从走路说到那条鱼，说了一个晚上。",
+        "“他们没事吧？”一个客人问我。",
+        "“没事，”我说，“他们很久没说话了。”"
+      ],
+      "english": [
+        "“And another thing,” my great-uncle said to the photo. “You walk too fast, and you never wait for me. You get angry when you lose a game. Your singing...”",
+        "“You're the one who can't walk fast!” Grandpa came running out of his room.",
+        "“Because I'm younger than you!” said my great-uncle. Only then did he realize who he was talking to. “You... you're not dead?”",
+        "“No! What's wrong with my singing?”",
+        "My great-uncle was angry, but he also had a lot to say. They went from singing to walking, and from walking to that fish, and talked all evening.",
+        "“Are they all right?” a guest asked me.",
+        "“They're fine,” I said. “They haven't talked for a very long time.”"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,655 @@
+{
+  "language": "por",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "A carteira",
+  "title_english": "The Wallet",
+  "genre": "moral tale",
+  "names": [
+    "Joana",
+    "Edson"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "carteira"
+      ],
+      "english": "wallet"
+    },
+    {
+      "forms": [
+        "aluguel"
+      ],
+      "english": "rent"
+    },
+    {
+      "forms": [
+        "moro",
+        "mora"
+      ],
+      "english": "I live (mora: lives)"
+    },
+    {
+      "forms": [
+        "pagar",
+        "paga",
+        "pago",
+        "paguei",
+        "pagou"
+      ],
+      "english": "to pay"
+    },
+    {
+      "forms": [
+        "dia seguinte"
+      ],
+      "english": "next day (no dia seguinte: the next day)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Eu moro aqui com a Joana, mas tudo aqui é do Edson. Hoje é o dia do aluguel: ele quer o meu e o dela. Quem não pagar hoje tem que ir embora.",
+        "Mas eu não tenho o dinheiro hoje. Só amanhã.",
+        "E o que é isso aqui? É a carteira da Joana! E tem muito dinheiro. É o aluguel dela.",
+        "A Joana não está em casa. O dinheiro não é meu, mas com ele eu já tenho o meu aluguel."
+      ],
+      "english": [
+        "I live here with Joana, but everything here is Edson's. Today is rent day: he wants mine and hers. Anyone who doesn't pay today has to leave.",
+        "But I don't have the money today. Only tomorrow.",
+        "And what's this here? It's Joana's wallet! And there's a lot of money. It's her rent.",
+        "Joana isn't home. The money isn't mine, but with it I already have my rent."
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to talk to Joana.",
+          "answers": [
+            "Vou falar com a Joana.",
+            "Eu vou falar com a Joana."
+          ],
+          "to": "joana"
+        },
+        {
+          "english": "Say that you're going to pay your rent with this money.",
+          "answers": [
+            "Vou pagar o meu aluguel com esse dinheiro.",
+            "Vou pagar o aluguel com esse dinheiro.",
+            "Eu vou pagar o meu aluguel com esse dinheiro."
+          ],
+          "to": "pay"
+        }
+      ]
+    },
+    {
+      "id": "joana",
+      "text": [
+        "Agora a Joana está em casa.",
+        "— Onde está a minha carteira? O dinheiro do aluguel está na carteira! É tudo o que eu tenho!"
+      ],
+      "english": [
+        "Now Joana is home.",
+        "“Where's my wallet? The rent money is in the wallet! It's all I have!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that her wallet is here.",
+          "answers": [
+            "Sua carteira está aqui.",
+            "A sua carteira está aqui.",
+            "Aqui está a sua carteira."
+          ],
+          "to": "given"
+        },
+        {
+          "english": "Tell her that you don't know.",
+          "answers": [
+            "Não sei.",
+            "Eu não sei."
+          ],
+          "to": "liar"
+        }
+      ]
+    },
+    {
+      "id": "given",
+      "text": [
+        "— Ainda bem! E está tudo aqui!",
+        "— E você? Já tem o dinheiro do aluguel?"
+      ],
+      "english": [
+        "“Thank goodness! And it's all here!”",
+        "“And you? Do you have the rent money yet?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her no, you don't.",
+          "answers": [
+            "Não, não tenho.",
+            "Não tenho, não.",
+            "Não tenho."
+          ],
+          "to": "needs"
+        },
+        {
+          "english": "Tell her yes, you do.",
+          "answers": [
+            "Tenho, sim.",
+            "Já tenho, sim.",
+            "Sim, já tenho."
+          ],
+          "to": "pride"
+        }
+      ]
+    },
+    {
+      "id": "needs",
+      "text": [
+        "— Não? E mesmo assim você disse que a carteira estava aqui?",
+        "— O dinheiro é seu, não é meu.",
+        "— Eu tenho o aluguel e mais um pouco. Você quer?"
+      ],
+      "english": [
+        "“No? And you still told me the wallet was here?”",
+        "“The money is yours, not mine.”",
+        "“I have the rent and a little more. Do you want it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you do.",
+          "answers": [
+            "Quero, sim.",
+            "Sim, eu quero.",
+            "Eu quero, sim."
+          ],
+          "to": "share"
+        },
+        {
+          "english": "Tell her no, you're going to talk to Edson.",
+          "answers": [
+            "Não, eu vou falar com o Edson.",
+            "Não, vou falar com o Edson."
+          ],
+          "to": "trust"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "text": [
+        "O Edson está aqui. A Joana tem um pouco de dinheiro para mim, e com ele eu pago um pouco do aluguel.",
+        "— Só isso?",
+        "— Hoje, sim. Amanhã eu pago mais.",
+        "— Está bem. Mas só até amanhã!",
+        "Hoje eu não tenho que ir embora. E amanhã eu pago o Edson e a Joana."
+      ],
+      "english": [
+        "Edson is here. Joana has a little money for me, and with it I pay a little of the rent.",
+        "“Is that all?”",
+        "“Today, yes. Tomorrow I'll pay more.”",
+        "“All right. But only until tomorrow!”",
+        "I don't have to leave today. And tomorrow I'll pay Edson and Joana."
+      ]
+    },
+    {
+      "id": "trust",
+      "text": [
+        "O Edson está aqui. A Joana paga o aluguel dela.",
+        "— Edson, eu não tenho o dinheiro hoje. Pode ser amanhã?",
+        "— Amanhã? Eu quero o dinheiro hoje!",
+        "Mas a Joana também quer falar.",
+        "— Você precisa de dinheiro, e mesmo assim você disse que a minha carteira estava aqui. Não é todo mundo que faz isso! Edson, pode ser amanhã, por favor?",
+        "— É mesmo? Então pode ser amanhã.",
+        "Hoje ninguém tem que ir embora."
+      ],
+      "english": [
+        "Edson is here. Joana pays her rent.",
+        "“Edson, I don't have the money today. Can it be tomorrow?”",
+        "“Tomorrow? I want the money today!”",
+        "But Joana wants to talk too.",
+        "“You need money, and you still told me my wallet was here. Not everybody does that! Edson, can it be tomorrow, please?”",
+        "“Really? Then it can be tomorrow.”",
+        "Nobody has to leave today."
+      ]
+    },
+    {
+      "id": "pride",
+      "text": [
+        "— Então está tudo certo!",
+        "Mas não está. Agora o Edson está aqui, e a Joana paga o aluguel dela.",
+        "— E você? Onde está o seu aluguel?"
+      ],
+      "english": [
+        "“Then everything's fine!”",
+        "But it isn't. Now Edson is here, and Joana pays her rent.",
+        "“And you? Where's your rent?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you don't have the money.",
+          "answers": [
+            "Eu não tenho o dinheiro.",
+            "Não tenho o dinheiro."
+          ],
+          "to": "offer"
+        },
+        {
+          "english": "Tell them that you have to leave, then.",
+          "answers": [
+            "Então eu tenho que ir embora.",
+            "Então tenho que ir embora."
+          ],
+          "to": "offer2"
+        }
+      ]
+    },
+    {
+      "id": "offer",
+      "text": [
+        "A Joana quer falar comigo.",
+        "— Não tem? Mas você disse que sim!",
+        "— É que eu não queria dizer que não.",
+        "— Eu tenho o aluguel e mais um pouco. Você quer?"
+      ],
+      "english": [
+        "Joana wants to talk to me.",
+        "“You don't? But you said yes!”",
+        "“It's just that I didn't want to say no.”",
+        "“I have the rent and a little more. Do you want it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you do.",
+          "answers": [
+            "Quero, sim.",
+            "Sim, eu quero.",
+            "Eu quero, sim."
+          ],
+          "to": "share"
+        },
+        {
+          "english": "Tell her that you don't want her money.",
+          "answers": [
+            "Não quero o seu dinheiro.",
+            "Eu não quero o seu dinheiro."
+          ],
+          "to": "proud"
+        }
+      ]
+    },
+    {
+      "id": "offer2",
+      "text": [
+        "A Joana quer falar comigo.",
+        "— Como assim? Você disse que tem o dinheiro!",
+        "— É que eu não queria dizer que não.",
+        "— Eu tenho o aluguel e mais um pouco. Você quer?"
+      ],
+      "english": [
+        "Joana wants to talk to me.",
+        "“What do you mean? You said you have the money!”",
+        "“It's just that I didn't want to say no.”",
+        "“I have the rent and a little more. Do you want it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you do.",
+          "answers": [
+            "Quero, sim.",
+            "Sim, eu quero.",
+            "Eu quero, sim."
+          ],
+          "to": "share"
+        },
+        {
+          "english": "Tell her that you don't want her money.",
+          "answers": [
+            "Não quero o seu dinheiro.",
+            "Eu não quero o seu dinheiro."
+          ],
+          "to": "proud"
+        }
+      ]
+    },
+    {
+      "id": "proud",
+      "text": [
+        "A Joana quer me dar um pouco de dinheiro, mas eu não quero. E o Edson quer o aluguel hoje.",
+        "— Sem aluguel, tem que ir embora.",
+        "Amanhã eu já tenho o dinheiro. Mas eu não moro mais aqui, só porque eu não queria o dinheiro dela."
+      ],
+      "english": [
+        "Joana wants to give me a little money, but I don't want it. And Edson wants the rent today.",
+        "“Without rent, you have to leave.”",
+        "Tomorrow I'll have the money. But I don't live here any more, just because I didn't want her money."
+      ]
+    },
+    {
+      "id": "liar",
+      "text": [
+        "— Não? Mas o Edson quer o aluguel hoje. Sem o dinheiro, eu tenho que ir embora!",
+        "Mas eu sei. A carteira está comigo."
+      ],
+      "english": [
+        "“No? But Edson wants the rent today. Without the money, I have to leave!”",
+        "But I know. I have the wallet."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you have the wallet.",
+          "answers": [
+            "A carteira está comigo.",
+            "A sua carteira está comigo.",
+            "Sua carteira está comigo."
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Tell her that you don't know what to do.",
+          "answers": [
+            "Não sei o que fazer.",
+            "Eu não sei o que fazer."
+          ],
+          "to": "asked"
+        }
+      ]
+    },
+    {
+      "id": "asked",
+      "text": [
+        "Agora o Edson está aqui.",
+        "— Joana, eu preciso do seu aluguel. Sem o aluguel, você tem que ir embora.",
+        "— Mas eu não tenho mais nada!",
+        "Depois, ele quer falar comigo.",
+        "— E você? Onde está o seu aluguel?",
+        "O dinheiro da Joana está aqui comigo."
+      ],
+      "english": [
+        "Now Edson is here.",
+        "“Joana, I need your rent. Without the rent, you have to leave.”",
+        "“But I don't have anything left!”",
+        "Then he wants to talk to me.",
+        "“And you? Where's your rent?”",
+        "I have Joana's money here with me."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that your rent is here.",
+          "answers": [
+            "Meu aluguel está aqui.",
+            "O meu aluguel está aqui.",
+            "Aqui está o meu aluguel."
+          ],
+          "to": "silent"
+        },
+        {
+          "english": "Tell her that you have her wallet.",
+          "answers": [
+            "A sua carteira está comigo.",
+            "Sua carteira está comigo.",
+            "Joana, a sua carteira está comigo."
+          ],
+          "to": "late2"
+        }
+      ]
+    },
+    {
+      "id": "late2",
+      "text": [
+        "— Com você? Por que você não queria me dizer?",
+        "— Porque eu também preciso de dinheiro para o aluguel. Mas eu sei que não é certo. Está tudo aí.",
+        "A Joana paga o aluguel para o Edson.",
+        "— Está certo. Mas eu ainda preciso do seu aluguel."
+      ],
+      "english": [
+        "“You do? Why didn't you want to tell me?”",
+        "“Because I need money for the rent too. But I know it isn't right. It's all there.”",
+        "Joana pays Edson her rent.",
+        "“All right. But I still need your rent.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask if it can be tomorrow.",
+          "answers": [
+            "Pode ser amanhã?",
+            "O meu pode ser amanhã?"
+          ],
+          "to": "tomorrow"
+        },
+        {
+          "english": "Tell them that you have to leave, then.",
+          "answers": [
+            "Então eu tenho que ir embora.",
+            "Então tenho que ir embora."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "— Com você? Por que você não queria me dizer?",
+        "— Porque eu também preciso de dinheiro para o aluguel. Mas eu sei que não é certo. Está tudo aí.",
+        "Agora o Edson está aqui. A Joana paga o aluguel dela.",
+        "— E você? Onde está o seu aluguel?"
+      ],
+      "english": [
+        "“You do? Why didn't you want to tell me?”",
+        "“Because I need money for the rent too. But I know it isn't right. It's all there.”",
+        "Now Edson is here. Joana pays her rent.",
+        "“And you? Where's your rent?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask if it can be tomorrow.",
+          "answers": [
+            "Pode ser amanhã?",
+            "O meu pode ser amanhã?"
+          ],
+          "to": "tomorrow"
+        },
+        {
+          "english": "Tell them that you have to leave, then.",
+          "answers": [
+            "Então eu tenho que ir embora.",
+            "Então tenho que ir embora."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "— Amanhã? Eu quero o dinheiro hoje!",
+        "— Por favor, Edson! Eu só preciso de um dia!",
+        "— Está bem. Mas só até amanhã!",
+        "Eu ainda moro aqui com a Joana. Mas ela não quer mais falar comigo, e a carteira dela está sempre com ela."
+      ],
+      "english": [
+        "“Tomorrow? I want the money today!”",
+        "“Please, Edson! I only need one day!”",
+        "“All right. But only until tomorrow!”",
+        "I still live here with Joana. But she doesn't want to talk to me any more, and she always has her wallet with her."
+      ]
+    },
+    {
+      "id": "pay",
+      "text": [
+        "O Edson está aqui, e eu pago o meu aluguel com o dinheiro da Joana.",
+        "— Muito bem! Agora só preciso do aluguel da Joana.",
+        "E agora a Joana está em casa.",
+        "— Onde está a minha carteira? O dinheiro do aluguel estava na carteira!",
+        "— Joana, eu preciso do aluguel hoje. Sem o aluguel, você tem que ir embora."
+      ],
+      "english": [
+        "Edson is here, and I pay my rent with Joana's money.",
+        "“Very good! Now I just need Joana's rent.”",
+        "And now Joana is home.",
+        "“Where's my wallet? The rent money was in the wallet!”",
+        "“Joana, I need the rent today. Without the rent, you have to leave.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the money was Joana's.",
+          "answers": [
+            "O dinheiro era da Joana.",
+            "Esse dinheiro era da Joana."
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Tell them that you don't know anything.",
+          "answers": [
+            "Não sei de nada.",
+            "Eu não sei de nada.",
+            "Eu não sei nada."
+          ],
+          "to": "asks"
+        }
+      ]
+    },
+    {
+      "id": "asks",
+      "text": [
+        "O Edson ainda está aqui. Mas a Joana quer falar comigo.",
+        "— O que aconteceu com a minha carteira? Eu não tenho mais nada! O que eu vou fazer agora?"
+      ],
+      "english": [
+        "Edson is still here. But Joana wants to talk to me.",
+        "“What happened to my wallet? I don't have anything left! What am I going to do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you paid your rent with her money.",
+          "answers": [
+            "Eu paguei o meu aluguel com o seu dinheiro.",
+            "Paguei o meu aluguel com o seu dinheiro.",
+            "Eu paguei o aluguel com o seu dinheiro."
+          ],
+          "to": "confess2"
+        },
+        {
+          "english": "Tell her that you don't know what to do.",
+          "answers": [
+            "Não sei o que fazer.",
+            "Eu não sei o que fazer."
+          ],
+          "to": "silent"
+        }
+      ]
+    },
+    {
+      "id": "confess2",
+      "text": [
+        "— O meu dinheiro? Por que você fez isso comigo?",
+        "— Porque eu não tenho o dinheiro hoje. Mas eu sei que não é certo. A sua carteira está aqui.",
+        "Agora é o Edson que quer falar comigo.",
+        "— Então esse é o aluguel da Joana. E o seu?"
+      ],
+      "english": [
+        "“My money? Why did you do that to me?”",
+        "“Because I don't have the money today. But I know it isn't right. Your wallet is here.”",
+        "Now it's Edson who wants to talk to me.",
+        "“Then that's Joana's rent. And yours?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask if it can be tomorrow.",
+          "answers": [
+            "Pode ser amanhã?",
+            "O meu pode ser amanhã?"
+          ],
+          "to": "judge"
+        },
+        {
+          "english": "Tell them that you have to leave, then.",
+          "answers": [
+            "Então eu tenho que ir embora.",
+            "Então tenho que ir embora."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "— Como assim, o dinheiro era meu?",
+        "— Eu paguei o meu aluguel com o seu dinheiro, Joana. A sua carteira está aqui.",
+        "— Por que você fez isso comigo?",
+        "— Porque eu não tenho o dinheiro hoje. Mas eu sei que não é certo.",
+        "Agora é o Edson que quer falar comigo.",
+        "— Então esse é o aluguel da Joana. E o seu?"
+      ],
+      "english": [
+        "“What do you mean, the money was mine?”",
+        "“I paid my rent with your money, Joana. Your wallet is here.”",
+        "“Why did you do that to me?”",
+        "“Because I don't have the money today. But I know it isn't right.”",
+        "Now it's Edson who wants to talk to me.",
+        "“Then that's Joana's rent. And yours?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask if it can be tomorrow.",
+          "answers": [
+            "Pode ser amanhã?",
+            "O meu pode ser amanhã?"
+          ],
+          "to": "judge"
+        },
+        {
+          "english": "Tell them that you have to leave, then.",
+          "answers": [
+            "Então eu tenho que ir embora.",
+            "Então tenho que ir embora."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "judge",
+      "text": [
+        "— Você pagou o aluguel com o dinheiro da Joana, e agora quer mais um dia? Joana, o que você acha?",
+        "Ela quer falar comigo, não com ele.",
+        "— Eu não gosto do que você fez. Mas pode ser amanhã. Ninguém tem que ir embora hoje.",
+        "Amanhã eu pago o Edson. E hoje eu preciso falar com a Joana."
+      ],
+      "english": [
+        "“You paid the rent with Joana's money, and now you want one more day? Joana, what do you think?”",
+        "She wants to talk to me, not to him.",
+        "“I don't like what you did. But it can be tomorrow. Nobody has to leave today.”",
+        "Tomorrow I'll pay Edson. And today I need to talk to Joana."
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "— É. Sem aluguel, tem que ir embora.",
+        "Amanhã eu já tenho o dinheiro. Mas eu não moro mais aqui.",
+        "A Joana ainda mora aqui, e a carteira dela está com ela."
+      ],
+      "english": [
+        "“Yes. Without rent, you have to leave.”",
+        "Tomorrow I'll have the money. But I don't live here any more.",
+        "Joana still lives here, and she has her wallet."
+      ]
+    },
+    {
+      "id": "silent",
+      "text": [
+        "O Edson já tem o meu aluguel. Mas era o dinheiro da Joana, e só eu sei disso. Ela tem que ir embora hoje.",
+        "No dia seguinte, eu já tenho o meu dinheiro. Quero pagar a Joana. Mas ela não mora mais aqui, e eu não sei onde ela está.",
+        "Eu só tenho a carteira dela."
+      ],
+      "english": [
+        "Edson has my rent now. But it was Joana's money, and only I know that. She has to leave today.",
+        "The next day, I have my money. I want to pay Joana. But she doesn't live here any more, and I don't know where she is.",
+        "All I have is her wallet."
+      ]
+    }
+  ]
+}

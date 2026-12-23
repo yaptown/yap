@@ -1,0 +1,323 @@
+{
+  "language": "por",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "O cachorro quer sair",
+  "title_english": "The Dog Wants to Go Out",
+  "genre": "everyday",
+  "names": [
+    "Bolinha",
+    "Leandro"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "cachorro"
+      ],
+      "english": "dog"
+    },
+    {
+      "forms": [
+        "sair"
+      ],
+      "english": "to go out"
+    },
+    {
+      "forms": [
+        "chovendo"
+      ],
+      "english": "raining"
+    },
+    {
+      "forms": [
+        "gosta",
+        "gosto"
+      ],
+      "english": "likes (gosto: I like)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "O Bolinha é o meu cachorro, e é do Leandro também. O Leandro está aqui comigo.",
+        "O Bolinha quer sair agora, mas está chovendo muito.",
+        "— Leandro, o Bolinha quer sair.",
+        "— Com você, não é? Ele gosta muito de você!"
+      ],
+      "english": [
+        "Bolinha is my dog, and he's Leandro's too. Leandro is here with me.",
+        "Bolinha wants to go out now, but it's raining a lot.",
+        "“Leandro, Bolinha wants to go out.”",
+        "“With you, right? He likes you a lot!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Bolinha likes him too.",
+          "answers": [
+            "Ele também gosta de você!",
+            "O Bolinha também gosta de você!",
+            "Ele gosta de você também!"
+          ],
+          "to": "flat"
+        },
+        {
+          "english": "Tell him that you don't want to go out: it's raining.",
+          "answers": [
+            "Eu não quero sair. Está chovendo.",
+            "Eu não quero sair, está chovendo!",
+            "Não quero sair. Está chovendo."
+          ],
+          "to": "noway"
+        },
+        {
+          "english": "Tell him that Bolinha is his dog too.",
+          "answers": [
+            "Ele é seu cachorro também!",
+            "O Bolinha é seu cachorro também!",
+            "Ele é o seu cachorro também!"
+          ],
+          "to": "yours"
+        }
+      ]
+    },
+    {
+      "id": "flat",
+      "text": [
+        "— Sim, mas ele gosta mais de você!",
+        "— Não, não! De você!",
+        "E o Bolinha? Ele ainda quer sair."
+      ],
+      "english": [
+        "“Yes, but he likes you more!”",
+        "“No, no! You!”",
+        "And Bolinha? He still wants to go out."
+      ],
+      "choices": [
+        {
+          "english": "Ask Bolinha who he wants to go out with.",
+          "answers": [
+            "Bolinha, com quem você quer sair?",
+            "Bolinha, você quer sair com quem?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Offer to go with him and Bolinha.",
+          "answers": [
+            "Eu vou com você e com o Bolinha.",
+            "Eu vou com vocês.",
+            "Eu vou com você e com ele."
+          ],
+          "to": "all"
+        }
+      ]
+    },
+    {
+      "id": "noway",
+      "text": [
+        "— Eu também não quero! Mas o Bolinha quer. Ele gosta quando está chovendo!",
+        "— Ele quer sair com você!",
+        "— Não, com você!"
+      ],
+      "english": [
+        "“I don't want to either! But Bolinha does. He likes it when it's raining!”",
+        "“He wants to go out with you!”",
+        "“No, with you!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Bolinha: not now.",
+          "answers": [
+            "Agora não, Bolinha.",
+            "Bolinha, agora não.",
+            "Não, Bolinha, agora não."
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Ask Bolinha who he wants to go out with.",
+          "answers": [
+            "Bolinha, com quem você quer sair?",
+            "Bolinha, você quer sair com quem?"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "yours",
+      "text": [
+        "— O meu cachorro? Só quando está chovendo, não é? E quando não está chovendo, ele é seu!"
+      ],
+      "english": [
+        "“My dog? Only when it's raining, right? And when it isn't raining, he's yours!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, that's right.",
+          "answers": [
+            "Sim, é isso.",
+            "É isso, sim.",
+            "É isso!"
+          ],
+          "to": "admit"
+        },
+        {
+          "english": "Tell him no, today you're going with Bolinha.",
+          "answers": [
+            "Não. Hoje eu vou com ele.",
+            "Não, hoje eu vou com o Bolinha.",
+            "Não, hoje eu vou sair com ele."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "Agora o Bolinha está com o Leandro. É com ele que o Bolinha quer sair!",
+        "— Não, Bolinha! Comigo não! Está chovendo!"
+      ],
+      "english": [
+        "Now Bolinha is with Leandro. He's the one Bolinha wants to go out with!",
+        "“No, Bolinha! Not with me! It's raining!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Leandro that Bolinha wants to go out with him.",
+          "answers": [
+            "Ele quer sair com você, Leandro!",
+            "Leandro, ele quer sair com você!",
+            "O Bolinha quer sair com você!"
+          ],
+          "to": "leandro"
+        },
+        {
+          "english": "Offer to go with him and Bolinha.",
+          "answers": [
+            "Eu vou com você e com o Bolinha.",
+            "Eu vou com vocês.",
+            "Eu vou com você e com ele."
+          ],
+          "to": "all"
+        }
+      ]
+    },
+    {
+      "id": "leandro",
+      "text": [
+        "— Eu vou, eu vou! Mas é só hoje!",
+        "— Só hoje, Leandro!",
+        "O Leandro não está mais aqui. Ele está com o Bolinha, e está chovendo muito. Aqui não está chovendo!",
+        "Eu gosto muito do Bolinha. E do Leandro também!"
+      ],
+      "english": [
+        "“I'm going, I'm going! But it's only today!”",
+        "“Only today, Leandro!”",
+        "Leandro isn't here anymore. He's with Bolinha, and it's raining a lot. It isn't raining here!",
+        "I like Bolinha a lot. And Leandro too!"
+      ]
+    },
+    {
+      "id": "all",
+      "text": [
+        "— Você, eu e o Bolinha? Assim eu vou!",
+        "Está chovendo muito, mas o Bolinha gosta!",
+        "— E você? Você gosta de sair assim?"
+      ],
+      "english": [
+        "“You, me and Bolinha? Then I'll go!”",
+        "It's raining a lot, but Bolinha likes it!",
+        "“What about you? Do you like going out like this?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like going out with him.",
+          "answers": [
+            "Eu gosto de sair com você.",
+            "Gosto de sair com você.",
+            "Sim, eu gosto de sair com você."
+          ],
+          "to": "warm"
+        },
+        {
+          "english": "Tell him not when it's raining.",
+          "answers": [
+            "Quando está chovendo, não.",
+            "Eu não gosto quando está chovendo."
+          ],
+          "to": "wet"
+        }
+      ]
+    },
+    {
+      "id": "warm",
+      "text": [
+        "— Eu também gosto de sair com você!",
+        "Ainda está chovendo. Mas é bom estar aqui com o Leandro e com o Bolinha!"
+      ],
+      "english": [
+        "“I like going out with you too!”",
+        "It's still raining. But it's nice to be here with Leandro and Bolinha!"
+      ]
+    },
+    {
+      "id": "wet",
+      "text": [
+        "— Eu também não gosto. Mas ele gosta!",
+        "É, o Bolinha gosta. Tudo isso é por ele!"
+      ],
+      "english": [
+        "“I don't like it either. But he does!”",
+        "Yes, Bolinha likes it. All this is for him!"
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "Está chovendo, está chovendo… e agora não está mais!",
+        "— Leandro, agora eu quero sair com o Bolinha!",
+        "— Não, eu!",
+        "Mas agora o Bolinha não quer. Ele só gosta de sair quando está chovendo!"
+      ],
+      "english": [
+        "It's raining, it's raining… and now it isn't anymore!",
+        "“Leandro, now I want to go out with Bolinha!”",
+        "“No, me!”",
+        "But now Bolinha doesn't want to. He only likes going out when it's raining!"
+      ]
+    },
+    {
+      "id": "admit",
+      "text": [
+        "— Hoje ele é o meu cachorro. Bolinha, você quer sair comigo?",
+        "O Leandro não está mais aqui. Ele está com o Bolinha, e está chovendo muito.",
+        "Mas agora não está mais chovendo. O Leandro já está aqui, e o Bolinha também.",
+        "— Agora o cachorro é seu! E ele ainda quer sair!"
+      ],
+      "english": [
+        "“Today he's my dog. Bolinha, do you want to go out with me?”",
+        "Leandro isn't here anymore. He's with Bolinha, and it's raining a lot.",
+        "But now it isn't raining anymore. Leandro is here already, and so is Bolinha.",
+        "“Now the dog is yours! And he still wants to go out!”"
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "— Você? Com ele? Agora?",
+        "— Eu, sim! Bolinha, você quer sair comigo?",
+        "Está chovendo muito, e o Bolinha gosta. E agora eu também gosto!",
+        "Amanhã eu quero sair com o Bolinha também!"
+      ],
+      "english": [
+        "“You? With him? Now?”",
+        "“Yes, me! Bolinha, do you want to go out with me?”",
+        "It's raining a lot, and Bolinha likes it. And now I like it too!",
+        "Tomorrow I want to go out with Bolinha too!"
+      ]
+    }
+  ]
+}

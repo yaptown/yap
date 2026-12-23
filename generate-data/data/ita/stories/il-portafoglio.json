@@ -1,0 +1,477 @@
+{
+  "language": "ita",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "Il portafoglio",
+  "title_english": "The Wallet",
+  "genre": "moral",
+  "names": [
+    "Donati"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "portafoglio"
+      ],
+      "english": "wallet"
+    },
+    {
+      "forms": [
+        "soldi",
+        "tanti soldi"
+      ],
+      "english": "money"
+    },
+    {
+      "forms": [
+        "foto"
+      ],
+      "english": "photo"
+    },
+    {
+      "forms": [
+        "dice",
+        "dico"
+      ],
+      "english": "says"
+    },
+    {
+      "forms": [
+        "scritto"
+      ],
+      "english": "written"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Sono fuori con papà. Ehi, ho trovato un portafoglio!",
+        "«Di chi è?» dice papà.",
+        "«Qui c'è scritto “Donati”. C'è una foto, e ci sono tanti soldi!»",
+        "«Allora adesso i soldi sono per noi» dice papà. «A casa non c'è più niente. Abbiamo bisogno di tutto»."
+      ],
+      "english": [
+        "I'm out with Dad. Hey, I've found a wallet!",
+        "“Whose is it?” says Dad.",
+        "“It says ‘Donati’ here. There's a photo, and there's a lot of money!”",
+        "“Then the money is for us now,” says Dad. “There's nothing left at home. We need everything.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, the money isn't for you two.",
+          "answers": [
+            "No, i soldi non sono per noi.",
+            "I soldi non sono per noi.",
+            "No, papà, non sono per noi."
+          ],
+          "to": "notours"
+        },
+        {
+          "english": "Tell him yes, the money is for you two now.",
+          "answers": [
+            "Sì, adesso i soldi sono per noi.",
+            "Sì, adesso sono per noi.",
+            "Sì, ora i soldi sono per noi."
+          ],
+          "to": "keep"
+        }
+      ]
+    },
+    {
+      "id": "notours",
+      "text": [
+        "«Perché no?» dice papà. «Qui non c'è nessuno!»",
+        "Ma adesso qualcuno c'è. È un signore.",
+        "«Dov'è il mio portafoglio?» dice. «Era qui!»",
+        "«È lui» mi dice papà. «Andiamo a casa, presto!»"
+      ],
+      "english": [
+        "“Why not?” says Dad. “There's nobody here!”",
+        "But now there is somebody. It's a gentleman.",
+        "“Where's my wallet?” he says. “It was here!”",
+        "“It's him,” Dad says to me. “Let's go home, quick!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the gentleman that you have his wallet.",
+          "answers": [
+            "Ho io il suo portafoglio.",
+            "Signore, ho io il suo portafoglio.",
+            "Il suo portafoglio è qui."
+          ],
+          "to": "given"
+        },
+        {
+          "english": "Tell Dad all right, let's go home.",
+          "answers": [
+            "Va bene, andiamo a casa.",
+            "Va bene, papà, andiamo a casa.",
+            "Sì, andiamo a casa."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "keep",
+      "text": [
+        "Ma adesso qui c'è anche un signore.",
+        "«Sono Donati» ci dice. «Sto cercando il mio portafoglio. Era qui!»",
+        "«Mi dispiace, non so niente» dice papà.",
+        "«E tu?» mi dice il signor Donati."
+      ],
+      "english": [
+        "But now there's a gentleman here too.",
+        "“I'm Donati,” he says to us. “I'm looking for my wallet. It was here!”",
+        "“I'm sorry, I don't know anything,” says Dad.",
+        "“And you?” Mr. Donati says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have his wallet.",
+          "answers": [
+            "Ho io il suo portafoglio.",
+            "Signore, ho io il suo portafoglio.",
+            "Il suo portafoglio è qui."
+          ],
+          "to": "given_keep"
+        },
+        {
+          "english": "Tell him you're sorry, you don't know anything.",
+          "answers": [
+            "Mi dispiace, non so niente.",
+            "Mi dispiace, io non so niente."
+          ],
+          "to": "photo"
+        }
+      ]
+    },
+    {
+      "id": "given",
+      "text": [
+        "«Sì, è il mio!» dice il signor Donati. «E c'è ancora la foto! È la mia mamma. Lei non c'è più, e io ho solo questa foto».",
+        "«Ci sono ancora anche i soldi» dico io.",
+        "«È vero, ci sono tutti! Grazie! Allora ho dei soldi anche per voi»."
+      ],
+      "english": [
+        "“Yes, it's mine!” says Mr. Donati. “And the photo is still here! It's my mom. She's no longer alive, and this photo is all I have.”",
+        "“The money is still there too,” I say.",
+        "“It's true, it's all here! Thank you! Then I have some money for you two as well.”"
+      ],
+      "choices": [
+        {
+          "english": "Thank him.",
+          "answers": [
+            "Grazie.",
+            "Grazie, signore.",
+            "Grazie, signor Donati."
+          ],
+          "to": "end_accept"
+        },
+        {
+          "english": "Tell him thank you, but you don't want it.",
+          "answers": [
+            "Grazie, ma non li voglio.",
+            "No, grazie, non li voglio."
+          ],
+          "to": "end_refuse"
+        }
+      ]
+    },
+    {
+      "id": "given_keep",
+      "text": [
+        "«Sì, è il mio!» dice il signor Donati. «E c'è ancora la foto! È la mia mamma. Lei non c'è più, e io ho solo questa foto».",
+        "«Mi dispiace, signore» dice papà. «Quello che ho detto prima non era vero. Ma abbiamo bisogno di soldi».",
+        "«Allora ho dei soldi anche per voi» dice lui. «E grazie per la foto!»"
+      ],
+      "english": [
+        "“Yes, it's mine!” says Mr. Donati. “And the photo is still here! It's my mom. She's no longer alive, and this photo is all I have.”",
+        "“I'm sorry, sir,” says Dad. “What I said before wasn't true. But we need money.”",
+        "“Then I have some money for you two as well,” he says. “And thank you for the photo!”"
+      ],
+      "choices": [
+        {
+          "english": "Thank him.",
+          "answers": [
+            "Grazie.",
+            "Grazie, signore.",
+            "Grazie, signor Donati."
+          ],
+          "to": "end_accept"
+        },
+        {
+          "english": "Tell him thank you, but you don't want it.",
+          "answers": [
+            "Grazie, ma non li voglio.",
+            "No, grazie, non li voglio."
+          ],
+          "to": "end_refuse"
+        }
+      ]
+    },
+    {
+      "id": "photo",
+      "text": [
+        "«Per me i soldi non sono niente» dice il signor Donati. «Ma c'è anche una foto. È la mia mamma. Lei non c'è più, e io ho solo quella foto»."
+      ],
+      "english": [
+        "“The money is nothing to me,” says Mr. Donati. “But there's a photo too. It's my mom. She's no longer alive, and that photo is all I have.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have his wallet.",
+          "answers": [
+            "Ho io il suo portafoglio.",
+            "Signore, ho io il suo portafoglio.",
+            "Il suo portafoglio è qui."
+          ],
+          "to": "given2"
+        },
+        {
+          "english": "Tell him that you've found only the photo.",
+          "answers": [
+            "Ho trovato solo la foto.",
+            "Io ho trovato solo la foto.",
+            "Ho trovato la foto, ma solo quella."
+          ],
+          "to": "half"
+        },
+        {
+          "english": "Tell him again that you don't know anything.",
+          "answers": [
+            "Non so niente.",
+            "Io non so niente.",
+            "Mi dispiace, non so niente."
+          ],
+          "to": "end_keep"
+        }
+      ]
+    },
+    {
+      "id": "given2",
+      "text": [
+        "«La mia mamma!» dice il signor Donati. «E ci sono ancora tutti i soldi!»",
+        "«Mi dispiace» dico io. «Quello che ho detto prima non era vero».",
+        "«Ma adesso la foto è qui con me. Grazie! Ho dei soldi anche per voi»."
+      ],
+      "english": [
+        "“My mom!” says Mr. Donati. “And all the money is still here!”",
+        "“I'm sorry,” I say. “What I said before wasn't true.”",
+        "“But now the photo is here with me. Thank you! I have some money for you two as well.”"
+      ],
+      "choices": [
+        {
+          "english": "Thank him.",
+          "answers": [
+            "Grazie.",
+            "Grazie, signore.",
+            "Grazie, signor Donati."
+          ],
+          "to": "end_accept"
+        },
+        {
+          "english": "Tell him thank you, but you don't want it.",
+          "answers": [
+            "Grazie, ma non li voglio.",
+            "No, grazie, non li voglio."
+          ],
+          "to": "end_refuse"
+        }
+      ]
+    },
+    {
+      "id": "half",
+      "text": [
+        "Adesso la foto è con lui, ma il portafoglio è ancora con me.",
+        "«La mia mamma! Grazie!» dice il signor Donati. «E il portafoglio?»"
+      ],
+      "english": [
+        "Now he has the photo, but I still have the wallet.",
+        "“My mom! Thank you!” says Mr. Donati. “And the wallet?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have the wallet too.",
+          "answers": [
+            "Ho anche il portafoglio.",
+            "Sì, ho anche il portafoglio."
+          ],
+          "to": "given3"
+        },
+        {
+          "english": "Tell him again that you've found only the photo.",
+          "answers": [
+            "Ho trovato solo la foto.",
+            "Io ho trovato solo la foto.",
+            "No, ho trovato solo la foto."
+          ],
+          "to": "end_half"
+        }
+      ]
+    },
+    {
+      "id": "given3",
+      "text": [
+        "«Sì, è questo! E ci sono ancora tutti i soldi!» dice il signor Donati.",
+        "«Mi dispiace» dico io. «Prima non ho detto tutto».",
+        "«Ma poi sì. Grazie! Ho dei soldi anche per voi»."
+      ],
+      "english": [
+        "“Yes, this is it! And all the money is still here!” says Mr. Donati.",
+        "“I'm sorry,” I say. “I didn't tell you everything before.”",
+        "“But then you did. Thank you! I have some money for you two as well.”"
+      ],
+      "choices": [
+        {
+          "english": "Thank him.",
+          "answers": [
+            "Grazie.",
+            "Grazie, signore.",
+            "Grazie, signor Donati."
+          ],
+          "to": "end_accept"
+        },
+        {
+          "english": "Tell him thank you, but you don't want it.",
+          "answers": [
+            "Grazie, ma non li voglio.",
+            "No, grazie, non li voglio."
+          ],
+          "to": "end_refuse"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "Siamo a casa con il portafoglio.",
+        "«E la foto?» dico io.",
+        "«Per noi non è niente» dice papà.",
+        "«Ma forse per il signor Donati è tutto» dico io."
+      ],
+      "english": [
+        "We're at home with the wallet.",
+        "“And the photo?” I say.",
+        "“It's nothing to us,” says Dad.",
+        "“But maybe it's everything to Mr. Donati,” I say."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you two have to talk to Mr. Donati.",
+          "answers": [
+            "Dobbiamo parlare con il signor Donati.",
+            "Papà, dobbiamo parlare con il signor Donati.",
+            "Dobbiamo parlare con lui."
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Tell him that you want the money.",
+          "answers": [
+            "Io voglio i soldi.",
+            "Voglio i soldi.",
+            "Ma io voglio i soldi."
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "«E va bene» dice papà. E adesso siamo di nuovo fuori. Il signor Donati è ancora lì.",
+        "«Ho io il suo portafoglio» gli dico.",
+        "«Sì, è il mio! E c'è ancora la foto! È la mia mamma. Lei non c'è più, e io ho solo questa foto. Grazie! Ho dei soldi anche per voi»."
+      ],
+      "english": [
+        "“Oh, all right,” says Dad. And now we're outside again. Mr. Donati is still there.",
+        "“I have your wallet,” I say to him.",
+        "“Yes, it's mine! And the photo is still here! It's my mom. She's no longer alive, and this photo is all I have. Thank you! I have some money for you two as well.”"
+      ],
+      "choices": [
+        {
+          "english": "Thank him.",
+          "answers": [
+            "Grazie.",
+            "Grazie, signore.",
+            "Grazie, signor Donati."
+          ],
+          "to": "end_accept"
+        },
+        {
+          "english": "Tell him thank you, but you don't want it.",
+          "answers": [
+            "Grazie, ma non li voglio.",
+            "No, grazie, non li voglio."
+          ],
+          "to": "end_refuse"
+        }
+      ]
+    },
+    {
+      "id": "end_accept",
+      "text": [
+        "«No, grazie a voi!» dice il signor Donati.",
+        "Poi papà mi dice: «Mi dispiace. Prima i soldi non erano per noi. Adesso sì, e così va bene»."
+      ],
+      "english": [
+        "“No, I'm the one who should thank you!” says Mr. Donati.",
+        "Then Dad says to me, “I'm sorry. Before, the money wasn't for us. Now it is, and it's all right like this.”"
+      ]
+    },
+    {
+      "id": "end_refuse",
+      "text": [
+        "«Davvero? Allora grazie di tutto» dice il signor Donati.",
+        "Ora siamo a casa. Qui non c'è niente, ma papà mi vuole parlare.",
+        "«Mi dispiace per quello che ho detto prima» dice. «I soldi nel portafoglio non erano per noi. Ti voglio bene»."
+      ],
+      "english": [
+        "“Really? Then thank you for everything,” says Mr. Donati.",
+        "Now we're at home. There's nothing here, but Dad wants to talk to me.",
+        "“I'm sorry for what I said before,” he says. “The money in the wallet wasn't for us. I love you.”"
+      ]
+    },
+    {
+      "id": "end_keep",
+      "text": [
+        "Il signor Donati è andato a casa senza la foto.",
+        "Anche noi siamo a casa. Papà ha comprato di tutto con i soldi, e c'è qualcosa anche per me.",
+        "Ma c'è anche la foto. È la mamma del signor Donati, e lui non ha più niente di lei."
+      ],
+      "english": [
+        "Mr. Donati has gone home without the photo.",
+        "We're at home too. Dad has bought all sorts of things with the money, and there's something for me too.",
+        "But the photo is here too. It's Mr. Donati's mom, and he has nothing left of her."
+      ]
+    },
+    {
+      "id": "end_half",
+      "text": [
+        "«Va bene. Per me la foto è tutto» dice lui. «Grazie ancora!»",
+        "E ora io e papà siamo a casa con i soldi.",
+        "Il signor Donati mi ha detto grazie. Ma io non gli ho detto tutto."
+      ],
+      "english": [
+        "“All right. To me the photo is everything,” he says. “Thanks again!”",
+        "And now Dad and I are at home with the money.",
+        "Mr. Donati said thank you to me. But I didn't tell him everything."
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "«Anche io» dice papà.",
+        "Stasera a casa c'è di tutto: papà ha comprato troppo!",
+        "Ma forse il signor Donati è ancora fuori. Non ha più i soldi, e non ha più la foto."
+      ],
+      "english": [
+        "“So do I,” says Dad.",
+        "Tonight there's all sorts of things at home: Dad has bought too much!",
+        "But maybe Mr. Donati is still out there. He doesn't have the money any more, and he doesn't have the photo any more."
+      ]
+    }
+  ]
+}

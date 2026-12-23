@@ -1,0 +1,302 @@
+{
+  "language": "ita",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "Solo un po'",
+  "title_english": "Just a Little",
+  "genre": "comedy",
+  "names": [
+    "Renzo"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "capelli"
+      ],
+      "english": "hair"
+    },
+    {
+      "forms": [
+        "un po'"
+      ],
+      "english": "a little"
+    },
+    {
+      "forms": [
+        "taglia",
+        "tagliare"
+      ],
+      "english": "cuts"
+    },
+    {
+      "forms": [
+        "basta"
+      ],
+      "english": "enough, stop"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Oggi sono da Renzo. Renzo taglia i capelli a tutti, ma lui non ha capelli.",
+        "Io voglio sempre solo un po', ma per Renzo un po' è molto.",
+        "«Allora, cosa vuoi fare oggi?»"
+      ],
+      "english": [
+        "Today I'm at Renzo's. Renzo cuts everybody's hair, but he has no hair himself.",
+        "I always want just a little off, but for Renzo a little is a lot.",
+        "“So, what do you want to do today?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask for just a little off.",
+          "answers": [
+            "Solo un po'.",
+            "Solo un po', per favore.",
+            "Taglia solo un po'."
+          ],
+          "to": "little"
+        },
+        {
+          "english": "Ask him what he wants to do.",
+          "answers": [
+            "Tu cosa vuoi fare?",
+            "Cosa vuoi fare tu?",
+            "E tu cosa vuoi fare?"
+          ],
+          "to": "idea"
+        }
+      ]
+    },
+    {
+      "id": "idea",
+      "text": [
+        "«Io? Io voglio tagliare tutto! Vuoi essere così anche tu, senza capelli?»"
+      ],
+      "english": [
+        "“Me? I want to cut it all off! Do you want to be like this too, with no hair?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to cut everything.",
+          "answers": [
+            "Taglia tutto!",
+            "Sì, taglia tutto."
+          ],
+          "to": "sure"
+        },
+        {
+          "english": "Tell him no, just a little.",
+          "answers": [
+            "No, solo un po'.",
+            "No, taglia solo un po'."
+          ],
+          "to": "little"
+        }
+      ]
+    },
+    {
+      "id": "sure",
+      "text": [
+        "«Davvero? Tutto? Oggi non vuoi solo un po'?»"
+      ],
+      "english": [
+        "“Really? Everything? Today you don't want just a little?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, everything.",
+          "answers": [
+            "Sì, tutto.",
+            "Sì, taglia tutto."
+          ],
+          "to": "end_all"
+        },
+        {
+          "english": "Tell him no, just a little.",
+          "answers": [
+            "No, solo un po'.",
+            "No, taglia solo un po'."
+          ],
+          "to": "little"
+        }
+      ]
+    },
+    {
+      "id": "little",
+      "text": [
+        "«Solo un po'? Tu vuoi sempre solo un po'!»",
+        "Ma lo fa: taglia solo un po'.",
+        "«Oh no, che cosa ho fatto! Qui ci sono più capelli che lì!»"
+      ],
+      "english": [
+        "“Just a little? You always want just a little!”",
+        "But he does it: he cuts just a little.",
+        "“Oh no, what have I done! There's more hair here than there!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to cut a little more.",
+          "answers": [
+            "Taglia ancora un po'.",
+            "Allora taglia ancora un po'."
+          ],
+          "to": "more"
+        },
+        {
+          "english": "Tell him that's enough.",
+          "answers": [
+            "Basta così.",
+            "Basta, Renzo.",
+            "Basta."
+          ],
+          "to": "beg"
+        }
+      ]
+    },
+    {
+      "id": "beg",
+      "text": [
+        "«Basta? Ma non posso! Qui ci sono più capelli che lì. Solo un po', per favore!»"
+      ],
+      "english": [
+        "“Enough? But I can't! There's more hair here than there. Just a little, please!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, that's enough.",
+          "answers": [
+            "No, basta così.",
+            "No, basta.",
+            "No, Renzo, basta."
+          ],
+          "to": "end_little"
+        },
+        {
+          "english": "Tell him yes, but just a little.",
+          "answers": [
+            "Sì, ma solo un po'.",
+            "Sì, ma taglia solo un po'."
+          ],
+          "to": "more"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "Renzo taglia ancora un po'.",
+        "«Oh no! Adesso ci sono più capelli lì!»"
+      ],
+      "english": [
+        "Renzo cuts a little more.",
+        "“Oh no! Now there's more hair there!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to cut a little there too.",
+          "answers": [
+            "Taglia un po' anche lì.",
+            "Allora taglia un po' anche lì."
+          ],
+          "to": "lots"
+        },
+        {
+          "english": "Tell him that's enough.",
+          "answers": [
+            "Basta così.",
+            "Basta, Renzo.",
+            "Basta."
+          ],
+          "to": "end_little"
+        }
+      ]
+    },
+    {
+      "id": "lots",
+      "text": [
+        "Renzo taglia lì. E ora ci sono più capelli qui. Allora taglia qui. E ancora lì. E ancora qui!",
+        "«Renzo, è troppo! Ho detto un po'!»",
+        "«Ma un po' ne hai ancora! Un po' qui e un po' lì»."
+      ],
+      "english": [
+        "Renzo cuts there. And now there's more hair here. So he cuts here. And there again. And here again!",
+        "“Renzo, it's too much! I said a little!”",
+        "“But you still have a little! A little here and a little there.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to cut everything.",
+          "answers": [
+            "Taglia tutto!",
+            "Allora taglia tutto."
+          ],
+          "to": "end_all"
+        },
+        {
+          "english": "Tell him to stop cutting.",
+          "answers": [
+            "Basta!",
+            "Basta, Renzo!",
+            "Non tagliare più!"
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "end_little",
+      "text": [
+        "Renzo non taglia più.",
+        "«Davvero vuoi essere così?»",
+        "«Sì, Renzo. Non è niente, e ho ancora i capelli!»",
+        "«E domani? Vuoi tagliare ancora un po' domani?»",
+        "«No, Renzo!»"
+      ],
+      "english": [
+        "Renzo stops cutting.",
+        "“You really want to be like this?”",
+        "“Yes, Renzo. It's nothing, and I still have my hair!”",
+        "“And tomorrow? Do you want to cut a little more tomorrow?”",
+        "“No, Renzo!”"
+      ]
+    },
+    {
+      "id": "end_all",
+      "text": [
+        "Renzo taglia tutto. Adesso anche io sono senza capelli.",
+        "«Allora?»",
+        "«Oh… Ma così sì! Da oggi voglio essere sempre così».",
+        "«Davvero? Non vuoi più “solo un po'”?»",
+        "«No, mai più!»"
+      ],
+      "english": [
+        "Renzo cuts everything. Now I have no hair either.",
+        "“So?”",
+        "“Oh… But now that's more like it! From today on I want to be like this always.”",
+        "“Really? You don't want ‘just a little’ anymore?”",
+        "“No, never again!”"
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "Renzo non taglia più. Ma ora ho davvero solo un po' di capelli.",
+        "E a casa c'è papà.",
+        "«Ehi! Chi sei?»",
+        "«Papà, sono io!»",
+        "«Tu? E i capelli dove sono?»",
+        "«Sono ancora da Renzo»."
+      ],
+      "english": [
+        "Renzo stops cutting. But now I really do have just a little hair.",
+        "And at home, there's Dad.",
+        "“Hey! Who are you?”",
+        "“Dad, it's me!”",
+        "“You? And where's your hair?”",
+        "“It's still at Renzo's.”"
+      ]
+    }
+  ]
+}

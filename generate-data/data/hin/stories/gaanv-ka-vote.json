@@ -1,0 +1,458 @@
+{
+  "language": "hin",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "आज रात वोटिंग है",
+  "title_english": "The Vote Is Tonight",
+  "genre": "social drama",
+  "names": [
+    "सोनपुर",
+    "दीनानाथ",
+    "मालती"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "बाँध"
+      ],
+      "english": "dam"
+    },
+    {
+      "forms": [
+        "वोट",
+        "वोटिंग"
+      ],
+      "english": "vote (वोटिंग: the voting)"
+    },
+    {
+      "forms": [
+        "आम"
+      ],
+      "english": "mango"
+    },
+    {
+      "forms": [
+        "पुल"
+      ],
+      "english": "bridge"
+    },
+    {
+      "forms": [
+        "गाँवों"
+      ],
+      "english": "villages"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "सोनपुर की नाव मेरी थी। हमारी नदी पर कोई पुल नहीं था, इसलिए सब लोग मेरी नाव से ही शहर जाते थे।",
+        "सरकार इस नदी पर एक बाँध बनाना चाहती थी, और उस रात सोनपुर में वोटिंग थी। अगर हम हाँ कहेंगे, तो हमारा गाँव पानी में डूब जाएगा और हमें सरकार से नए घर मिलेंगे। अगर हम ना कहेंगे, तो बाँध नहीं बनेगा। सबको पता था कि पचास लोग हाँ कहेंगे और पचास लोग ना। सिर्फ़ मैंने अभी तक कुछ नहीं कहा था।",
+        "शाम को मेरी नाव में एक औरत बैठी थी। वह दूर के एक गाँव से आई थी। “हमारे यहाँ नदी नहीं है,” उसने कहा। “पानी लाने में रोज़ चार घंटे लगते हैं, इसलिए मेरी बेटी स्कूल नहीं जाती। अगर बाँध बना, तो हमारे जैसे सौ गाँवों के लोगों को पानी मिलेगा। मैं आपके गाँव को यही बताने आई हूँ।”",
+        "नदी के उस पार दो लोग मेरा इंतज़ार कर रहे थे। एक मेरी दोस्त मालती थी। पिछले साल बारिश में उसका बेटा बहुत बीमार था, और मेरी नाव उसे अस्पताल नहीं ले जा पाई, क्योंकि नदी में बहुत ज़्यादा पानी था। इसलिए मालती जाना चाहती थी। दूसरे मेरे दादा के दोस्त दीनानाथ जी थे। उन्होंने सोनपुर के हर बच्चे के लिए आम का एक पेड़ लगाया था। वे यहीं रहना चाहते थे।",
+        "“वोटिंग से पहले मेरे घर चलो,” मालती ने कहा। “नहीं, पहले मेरे साथ चलो, बेटी,” दीनानाथ जी ने कहा।"
+      ],
+      "english": [
+        "The boat in Sonpur was mine. There was no bridge over our river, so everybody went to town in my boat.",
+        "The government wanted to build a dam on this river, and that night there was a vote in Sonpur. If we said yes, our village would go under the water and we'd get new houses from the government. If we said no, the dam wouldn't be built. Everybody knew that fifty people would say yes and fifty would say no. Only I hadn't said anything yet.",
+        "In the evening a woman was sitting in my boat. She had come from a village far away. “We don't have a river,” she said. “It takes four hours every day to fetch water, so my daughter doesn't go to school. If the dam is built, the people of a hundred villages like ours will get water. That's what I've come to tell your village.”",
+        "On the other side of the river, two people were waiting for me. One was my friend Malti. Last year, in the rains, her son was very ill, and my boat couldn't take him to the hospital, because there was far too much water in the river. That's why Malti wanted to go. The other was my grandfather's friend Dinanath ji. He had planted a mango tree for every child in Sonpur. He wanted to stay right here.",
+        "“Come to my house before the vote,” said Malti. “No, come with me first, my girl,” said Dinanath ji."
+      ],
+      "choices": [
+        {
+          "english": "Tell Malti that you're coming with her.",
+          "answers": [
+            "मालती, मैं तुम्हारे साथ आ रही हूँ।",
+            "चलो मालती, मैं तुम्हारे साथ हूँ।"
+          ],
+          "to": "malti"
+        },
+        {
+          "english": "Tell Dinanath ji that you're coming with him.",
+          "answers": [
+            "दीनानाथ जी, मैं आपके साथ आ रही हूँ।",
+            "चलिए दीनानाथ जी, मैं आपके साथ हूँ।"
+          ],
+          "to": "dina"
+        }
+      ]
+    },
+    {
+      "id": "malti",
+      "text": [
+        "मालती के घर में उसका छोटा बेटा सो रहा था।",
+        "“तुम्हें पिछले साल की बारिश याद है?” उसने पूछा। मुझे याद थी। हमने दो दिन इंतज़ार किया था। बच्चा बड़ी मुश्किल से बचा था।",
+        "“वह तुम्हारी गलती नहीं थी,” मालती ने कहा। “लेकिन मुझे फिर से ऐसी रात नहीं चाहिए। सरकार का आदमी कहता है कि हमारे नए घर के पास एक अस्पताल होगा।”",
+        "“क्या उसने इसके लिए कोई चिट्ठी दी है?” मैंने पूछा। “नहीं,” उसने कहा। “उसने बस बताया है।”"
+      ],
+      "english": [
+        "In Malti's house, her little boy was asleep.",
+        "“Do you remember last year's rains?” she asked. I did. We'd waited for two days. The child had only just survived.",
+        "“It wasn't your fault,” said Malti. “But I don't want a night like that again. The man from the government says that there'll be a hospital near our new home.”",
+        "“Has he given you a letter about it?” I asked. “No,” she said. “He just told me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you have to see Dinanath ji too.",
+          "answers": [
+            "मुझे दीनानाथ जी से भी मिलना है।",
+            "पहले मुझे दीनानाथ जी से मिलना है।"
+          ],
+          "to": "dina2"
+        },
+        {
+          "english": "Tell her: let's go to the vote.",
+          "answers": [
+            "चलो, वोटिंग का समय हो गया है।",
+            "चलो, वोटिंग के लिए चलते हैं।"
+          ],
+          "to": "meeting"
+        }
+      ]
+    },
+    {
+      "id": "dina",
+      "text": [
+        "दीनानाथ जी मुझे वहाँ ले गए जहाँ उनके आम के पेड़ थे।",
+        "“यह तुम्हारा पेड़ है,” उन्होंने कहा। “वह मालती का है, और वह छोटा पेड़ उसके बेटे का है। अगर बाँध बना, तो ये सब पानी के नीचे होंगे।”",
+        "“लेकिन हमें नए घर मिलेंगे,” मैंने कहा।",
+        "“कहाँ?” उन्होंने पूछा। “क्या पूरा गाँव साथ रहेगा? मैंने सरकार के आदमी से पूछा, लेकिन उसने कोई जवाब नहीं दिया।”"
+      ],
+      "english": [
+        "Dinanath ji took me to the place where his mango trees were.",
+        "“This is your tree,” he said. “That one is Malti's, and that little one is her son's. If the dam is built, all of these will be under the water.”",
+        "“But we'll get new houses,” I said.",
+        "“Where?” he asked. “Will the whole village stay together? I asked the man from the government, but he gave me no answer.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have to see Malti too.",
+          "answers": [
+            "मुझे मालती से भी मिलना है।"
+          ],
+          "to": "malti2"
+        },
+        {
+          "english": "Tell him: let's go to the vote.",
+          "answers": [
+            "चलिए, वोटिंग का समय हो गया है।",
+            "चलिए, वोटिंग के लिए चलते हैं।"
+          ],
+          "to": "meeting"
+        }
+      ]
+    },
+    {
+      "id": "dina2",
+      "text": [
+        "दीनानाथ जी आम के एक पेड़ के नीचे बैठे थे।",
+        "“यह तुम्हारा पेड़ है,” उन्होंने कहा। “वह मालती का है, और वह छोटा पेड़ उसके बेटे का है। अगर बाँध बना, तो ये सब पानी के नीचे होंगे।”",
+        "“मालती कहती है कि हमारे नए घर के पास एक अस्पताल होगा,” मैंने कहा। “कहाँ?” उन्होंने पूछा। “और क्या पूरा गाँव साथ रहेगा?” मुझे नहीं पता था।",
+        "हम वोट देने चले। रास्ते में हमें सरकार का आदमी मिला।"
+      ],
+      "english": [
+        "Dinanath ji was sitting under a mango tree.",
+        "“This is your tree,” he said. “That one is Malti's, and that little one is her son's. If the dam is built, all of these will be under the water.”",
+        "“Malti says there'll be a hospital near our new home,” I said. “Where?” he asked. “And will the whole village stay together?” I didn't know.",
+        "We set off to vote. On the way we met the man from the government."
+      ],
+      "choices": [
+        {
+          "english": "Ask the man where the new houses will be.",
+          "answers": [
+            "नए घर कहाँ होंगे?",
+            "हमारे नए घर कहाँ होंगे?"
+          ],
+          "to": "officer"
+        },
+        {
+          "english": "Say nothing to him, and tell Dinanath ji: let's go.",
+          "answers": [
+            "चलिए, सब इंतज़ार कर रहे हैं।",
+            "चलिए, दीनानाथ जी।"
+          ],
+          "to": "meeting"
+        }
+      ]
+    },
+    {
+      "id": "malti2",
+      "text": [
+        "मालती के घर में उसका छोटा बेटा सो रहा था।",
+        "“तुम्हें पिछले साल की बारिश याद है?” उसने पूछा। मुझे याद थी। हमने दो दिन इंतज़ार किया था। बच्चा बड़ी मुश्किल से बचा था।",
+        "“वह तुम्हारी गलती नहीं थी,” मालती ने कहा। “लेकिन मुझे फिर से ऐसी रात नहीं चाहिए। सरकार का आदमी कहता है कि हमारे नए घर के पास एक अस्पताल होगा।”",
+        "हम वोट देने चले। रास्ते में हमें सरकार का आदमी मिला।"
+      ],
+      "english": [
+        "In Malti's house, her little boy was asleep.",
+        "“Do you remember last year's rains?” she asked. I did. We'd waited for two days. The child had only just survived.",
+        "“It wasn't your fault,” said Malti. “But I don't want a night like that again. The man from the government says that there'll be a hospital near our new home.”",
+        "We set off to vote. On the way we met the man from the government."
+      ],
+      "choices": [
+        {
+          "english": "Ask the man where the new houses will be.",
+          "answers": [
+            "नए घर कहाँ होंगे?",
+            "हमारे नए घर कहाँ होंगे?"
+          ],
+          "to": "officer"
+        },
+        {
+          "english": "Say nothing to him, and tell Malti: let's go.",
+          "answers": [
+            "चलो, सब इंतज़ार कर रहे हैं।",
+            "चलो, मालती।"
+          ],
+          "to": "meeting"
+        }
+      ]
+    },
+    {
+      "id": "officer",
+      "text": [
+        "“एक अच्छी जगह पर,” उसने कहा।",
+        "“क्या पूरा गाँव साथ रहेगा?” मैंने पूछा। “और अस्पताल?”",
+        "“यह सब हम बाद में देखेंगे,” उसने कहा। “पहले वोटिंग, फिर बाकी बातें।”",
+        "हम साथ में मंदिर तक गए। वहाँ पूरा गाँव बैठा था। दूर के गाँव वाली औरत ने सबको अपने गाँव के बारे में बताया। फिर पचास लोगों ने हाँ कहा, और पचास लोगों ने ना। “सिर्फ़ आप बाकी हैं,” सरकार के आदमी ने मुझसे कहा। “हाँ या ना?”"
+      ],
+      "english": [
+        "“In a good place,” he said.",
+        "“Will the whole village stay together?” I asked. “And the hospital?”",
+        "“We'll see about all that later,” he said. “First the vote, then the rest.”",
+        "We went to the temple together. The whole village was sitting there. The woman from the faraway village told everybody about her village. Then fifty people said yes, and fifty people said no. “Only you are left,” the man from the government said to me. “Yes or no?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes to the dam.",
+          "answers": [
+            "मेरा जवाब हाँ है।",
+            "हाँ, हमें बाँध चाहिए।"
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Say no to the dam.",
+          "answers": [
+            "मेरा जवाब ना है।",
+            "नहीं, हमें बाँध नहीं चाहिए।"
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Ask for a letter from the government first.",
+          "answers": [
+            "पहले हमें सरकार की चिट्ठी चाहिए।",
+            "पहले हमें सरकार की चिट्ठी दीजिए।"
+          ],
+          "to": "paper"
+        }
+      ]
+    },
+    {
+      "id": "meeting",
+      "text": [
+        "मंदिर के सामने पूरा गाँव बैठा था। दूर के गाँव वाली औरत ने सबको अपने गाँव के बारे में बताया। फिर सरकार के आदमी ने कहा, “आपको अच्छे घर मिलेंगे, और पास में एक अस्पताल भी होगा।” “कहाँ?” दीनानाथ जी ने पूछा। “यह हम बाद में देखेंगे,” उसने कहा।",
+        "फिर उसने पूछा, “कौन जाना चाहता है?” पचास लोगों ने हाथ उठाया, और सबसे पहले मालती ने। “और कौन यहाँ रहना चाहता है?” दीनानाथ जी और बाकी लोगों ने हाथ उठाया।",
+        "“दोनों तरफ़ पचास लोग हैं,” उसने मुझसे कहा। “सिर्फ़ आप बाकी हैं। हाँ या ना?”"
+      ],
+      "english": [
+        "The whole village was sitting in front of the temple. The woman from the faraway village told everybody about her village. Then the man from the government said, “You'll get good houses, and there'll be a hospital nearby too.” “Where?” asked Dinanath ji. “We'll see about that later,” he said.",
+        "Then he asked, “Who wants to go?” Fifty people raised their hands, and Malti was the first. “And who wants to stay here?” Dinanath ji and the others raised their hands.",
+        "“There are fifty people on each side,” he said to me. “Only you are left. Yes or no?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes to the dam.",
+          "answers": [
+            "मेरा जवाब हाँ है।",
+            "हाँ, हमें बाँध चाहिए।"
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Say no to the dam.",
+          "answers": [
+            "मेरा जवाब ना है।",
+            "नहीं, हमें बाँध नहीं चाहिए।"
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Ask for a letter from the government first.",
+          "answers": [
+            "पहले हमें सरकार की चिट्ठी चाहिए।",
+            "पहले हमें सरकार की चिट्ठी दीजिए।"
+          ],
+          "to": "paper"
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "text": [
+        "“हमें सरकार की चिट्ठी दीजिए,” मैंने कहा। “उसमें लिखा होना चाहिए कि नए घर कहाँ होंगे और अस्पताल कहाँ होगा। उसके बाद मैं वोट दूँगी।”",
+        "“इसमें तो कई महीने लगेंगे!” सरकार के आदमी ने कहा। “मेरे पास इतना समय नहीं है। मुझे जवाब आज ही चाहिए।”"
+      ],
+      "english": [
+        "“Give us a letter from the government,” I said. “It has to say where the new houses will be, and where the hospital will be. After that I'll vote.”",
+        "“That'll take months!” said the man from the government. “I don't have that much time. I need an answer today.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll wait.",
+          "answers": [
+            "हम इंतज़ार करेंगे।",
+            "कोई बात नहीं, हम इंतज़ार करेंगे।"
+          ],
+          "to": "end_paper"
+        },
+        {
+          "english": "Say yes to the dam.",
+          "answers": [
+            "ठीक है, मेरा जवाब हाँ है।",
+            "ठीक है, हमें बाँध चाहिए।"
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Say no to the dam.",
+          "answers": [
+            "तो मेरा जवाब ना है।",
+            "तो हमें बाँध नहीं चाहिए।"
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "“तो बाँध बनेगा,” सरकार के आदमी ने कहा। दूर के गाँव वाली औरत ने मेरा हाथ पकड़ा और कहा, “शुक्रिया।” दीनानाथ जी कुछ नहीं बोले।",
+        "दो साल में बाँध तैयार हो गया। सरकार ने हमें नए घर दिए, लेकिन चार अलग-अलग जगहों पर। मालती को अस्पताल के पास घर मिला।",
+        "आखिरी दिन पानी मंदिर तक आ गया था। मैं सबको नाव से ले जा रही थी। सिर्फ़ दीनानाथ जी अपने एक पेड़ के नीचे बैठे थे। “तुम जाओ, बेटी,” उन्होंने कहा। “मैं नहीं आ रहा।”"
+      ],
+      "english": [
+        "“Then the dam will be built,” said the man from the government. The woman from the faraway village took my hand and said, “Thank you.” Dinanath ji said nothing.",
+        "In two years the dam was ready. The government gave us new houses, but in four different places. Malti got a house near the hospital.",
+        "On the last day, the water had come up to the temple. I was taking everybody away in the boat. Only Dinanath ji was sitting under one of his trees. “You go, my girl,” he said. “I'm not coming.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him: we'll take a small tree with us.",
+          "answers": [
+            "हम एक पेड़ साथ ले चलते हैं।",
+            "चलिए, एक छोटा सा पेड़ साथ ले चलते हैं।"
+          ],
+          "to": "end_tree"
+        },
+        {
+          "english": "Tell him that you're staying here with him tonight.",
+          "answers": [
+            "आज रात मैं यहीं आपके साथ हूँ।",
+            "आज रात मैं भी यहीं हूँ।"
+          ],
+          "to": "end_night"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "“तो बाँध नहीं बनेगा,” सरकार के आदमी ने कहा, और वह चला गया।",
+        "दीनानाथ जी ने मेरे सिर पर हाथ रखा। लेकिन दूर के गाँव वाली औरत खड़ी हुई और बिना कुछ बोले नदी की तरफ़ चली गई।",
+        "फिर मालती मेरे पास आई। “अगली बारिश में मेरा बेटा फिर से बीमार हुआ, तो मैं क्या करूँगी?” उसने पूछा।"
+      ],
+      "english": [
+        "“Then the dam won't be built,” said the man from the government, and he left.",
+        "Dinanath ji put his hand on my head. But the woman from the faraway village got up and walked off towards the river without a word.",
+        "Then Malti came to me. “If my boy gets ill again in the next rains, what will I do?” she asked."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you can all build a bridge together.",
+          "answers": [
+            "हम सब साथ में एक पुल बना सकते हैं।",
+            "हम साथ में पुल बना सकते हैं।"
+          ],
+          "to": "end_bridge"
+        },
+        {
+          "english": "Tell her that this time your boat will go, even in the rain.",
+          "answers": [
+            "इस बार मेरी नाव बारिश में भी जाएगी।",
+            "इस बार बारिश में भी मेरी नाव जाएगी।"
+          ],
+          "to": "end_boat"
+        }
+      ]
+    },
+    {
+      "id": "end_paper",
+      "text": [
+        "“हम भी इंतज़ार करेंगे,” मालती ने कहा। “हम भी,” दीनानाथ जी ने कहा। पहली बार पूरा गाँव एक तरफ़ था। सरकार का आदमी नाराज़ होकर चला गया।",
+        "छह महीने बाद वह वापस आया, और इस बार उसके पास सरकार की चिट्ठी थी। हमें एक ही जगह पर नए घर मिलेंगे, और पास में एक स्कूल और एक अस्पताल होगा। हमने फिर से वोट दिया, और मैंने हाँ कहा। बाँध बना, और सौ गाँवों के लोगों को पानी मिला।",
+        "दीनानाथ जी ने फिर भी ना कहा। लेकिन जाने के दिन वे सबसे पहले मेरी नाव में बैठे, और उनके पास हर बच्चे के लिए आम का एक छोटा पेड़ था।"
+      ],
+      "english": [
+        "“We'll wait too,” said Malti. “So will we,” said Dinanath ji. For the first time, the whole village was on one side. The man from the government left angry.",
+        "Six months later he came back, and this time he had a letter from the government. We'd get new houses all in one place, and there'd be a school and a hospital nearby. We voted again, and I said yes. The dam was built, and the people of a hundred villages got water.",
+        "Dinanath ji still said no. But on the day we left, he was the first to sit in my boat, and he had a little mango tree for every child."
+      ]
+    },
+    {
+      "id": "end_tree",
+      "text": [
+        "हमने मालती के बेटे का पेड़ निकाला, क्योंकि वह सबसे छोटा था। दीनानाथ जी उसे हाथों में लेकर मेरी नाव में बैठे।",
+        "अब वह पेड़ अस्पताल के पास है, मालती के घर के सामने। गाँव के लोग चार जगहों पर रहते हैं, लेकिन गर्मी में सब वहाँ आम खाने आते हैं।",
+        "मेरी नाव आज भी चलती है, लेकिन अब उसके नीचे, पानी में, सोनपुर है। और दूर के सौ गाँवों के लोगों को अब पानी मिलता है।"
+      ],
+      "english": [
+        "We dug up Malti's son's tree, because it was the smallest. Dinanath ji sat in my boat with it in his hands.",
+        "Now that tree is near the hospital, in front of Malti's house. The people of the village live in four places, but in summer everybody comes there to eat mangoes.",
+        "My boat is still running, but now Sonpur is below it, in the water. And the people of a hundred villages far away get water now."
+      ]
+    },
+    {
+      "id": "end_night",
+      "text": [
+        "पूरी रात दीनानाथ जी ने मुझे हर पेड़ और हर बच्चे की कहानी सुनाई।",
+        "सुबह पानी पेड़ तक आ गया। “अब चलो,” उन्होंने कहा, और वे खुद नाव में बैठ गए।",
+        "अब वे शहर में अपने बेटे के साथ रहते हैं। वे मुझे अक्सर फ़ोन करते हैं और सोनपुर के बारे में बात करते हैं। पिछले महीने दूर के गाँव वाली औरत की चिट्ठी आई: उसकी बेटी अब स्कूल जाती है।"
+      ],
+      "english": [
+        "All night Dinanath ji told me the story of every tree and every child.",
+        "In the morning the water reached the tree. “Let's go now,” he said, and he got into the boat himself.",
+        "Now he lives in the city with his son. He often phones me and talks about Sonpur. Last month a letter came from the woman from the faraway village: her daughter goes to school now."
+      ]
+    },
+    {
+      "id": "end_bridge",
+      "text": [
+        "पहले हम हमेशा सरकार का इंतज़ार करते थे। लेकिन सरकार ने पुल के लिए पैसे नहीं दिए, इसलिए इस बार हमने खुद काम शुरू किया। जो लोग जाना चाहते थे और जो लोग रहना चाहते थे, सबने साथ काम किया।",
+        "दो साल बाद पुल तैयार हो गया। सबसे पहले मालती का बेटा उस पार गया। अब किसी को मेरी नाव की ज़रूरत नहीं है, और मैं बहुत खुश हूँ।",
+        "लेकिन नदी को देखकर मुझे उस औरत की याद आती है। उसके गाँव में आज भी पानी नहीं है।"
+      ],
+      "english": [
+        "Before, we always waited for the government. But the government gave no money for a bridge, so this time we started work ourselves. Those who had wanted to go and those who had wanted to stay all worked together.",
+        "Two years later the bridge was ready. Malti's boy was the first to cross it. Now nobody needs my boat, and I'm very happy.",
+        "But when I look at the river, I remember that woman. There's still no water in her village."
+      ]
+    },
+    {
+      "id": "end_boat",
+      "text": [
+        "अगले साल बारिश में वह फिर से बीमार हुआ। नदी में बहुत पानी था, लेकिन मैं मालती और उसके बेटे को नाव में लेकर निकली।",
+        "नदी के बीच में मेरी नाव टूट गई। कुछ लोगों ने हमें पानी से निकाला। बच्चा बच गया, लेकिन मालती ने कहा, “अब मैं सोनपुर में नहीं रह सकती।”",
+        "अब उसका घर शहर में है। मेरे पास एक नई नाव है, और हर गर्मी में दीनानाथ जी मुझे मेरे पेड़ के आम देते हैं। लेकिन मेरी सबसे अच्छी दोस्त नदी के उस पार है।"
+      ],
+      "english": [
+        "The next year, in the rains, he got ill again. There was a lot of water in the river, but I set out with Malti and her son in the boat.",
+        "In the middle of the river, my boat broke. Some people pulled us out of the water. The child survived, but Malti said, “I can't live in Sonpur any more.”",
+        "Now her home is in the town. I have a new boat, and every summer Dinanath ji gives me mangoes from my tree. But my best friend is on the other side of the river."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "language": "spa",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "Todavía no quiero llegar",
+  "title_english": "I Don't Want to Get There Yet",
+  "genre": "noir",
+  "names": [
+    "Tomás",
+    "Vargas",
+    "Luna"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "taxi"
+      ],
+      "english": "taxi"
+    },
+    {
+      "forms": [
+        "bolsa"
+      ],
+      "english": "bag"
+    },
+    {
+      "forms": [
+        "robé",
+        "robó"
+      ],
+      "english": "stole"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "coche",
+      "text": [
+        "Trabajo por la noche, con mi taxi. El lunes por la noche, la lluvia era muy fuerte y casi no había gente en la calle. Yo necesitaba el dinero, así que fui a trabajar.",
+        "Cerca de la estación, un hombre necesitaba un taxi. Tenía una bolsa en la mano.",
+        "—A la calle Luna, por favor —me dijo.",
+        "Un rato después, ya muy cerca de la calle Luna, me dijo:",
+        "—¡No, por favor! Todavía no quiero llegar. Necesito un poco más de tiempo.",
+        "Parecía que tenía mucho miedo."
+      ],
+      "english": [
+        "I work at night, with my taxi. On Monday night, the rain was very heavy and there was almost nobody in the street. I needed the money, so I went to work.",
+        "Near the station, a man needed a taxi. He had a bag in his hand.",
+        "“To Luna Street, please,” he told me.",
+        "A while later, when we were very close to Luna Street, he told me:",
+        "“No, please! I don't want to get there yet. I need a little more time.”",
+        "He seemed to be very afraid."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he doesn't want to go there.",
+          "answers": [
+            "¿Por qué no quiere ir?",
+            "Pero ¿por qué no quiere ir?"
+          ],
+          "to": "porque"
+        },
+        {
+          "english": "Ask him what's in the bag.",
+          "answers": [
+            "¿Qué hay en la bolsa?",
+            "¿Qué tiene en la bolsa?"
+          ],
+          "to": "bolsa"
+        }
+      ]
+    },
+    {
+      "id": "porque",
+      "text": [
+        "—Porque ahí vive mi jefe, Vargas —me dijo—. Es un hombre muy malo, y siempre está con el arma en la mano. Yo le robé dinero, y ahora él lo sabe.",
+        "—¿Y dónde está el dinero?",
+        "—En esta bolsa. Hoy Vargas me dijo: «Quiero mi dinero esta noche, en mi casa. Si no, te voy a matar». Le quería dar el dinero, pero ahora tengo miedo. Creo que me va a matar igual.",
+        "—¿Y por qué le robó el dinero?",
+        "—Porque quiero vivir lejos de aquí, con mi hijo, y para eso necesito dinero. Mi hijo tiene seis años. Está muy lejos, con su mamá.",
+        "El hombre me dijo su nombre: Tomás."
+      ],
+      "english": [
+        "“Because my boss, Vargas, lives there,” he told me. “He's a very bad man, and he always has his gun in his hand. I stole money from him, and now he knows.”",
+        "“And where's the money?”",
+        "“In this bag. Today Vargas told me, 'I want my money tonight, at my house. If not, I'm going to kill you.' I wanted to give him the money, but now I'm afraid. I think he's going to kill me anyway.”",
+        "“And why did you steal the money from him?”",
+        "“Because I want to live far from here, with my son, and for that I need money. My son is six years old. He's very far away, with his mum.”",
+        "The man told me his name: Tomás."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to the police.",
+          "answers": [
+            "Vamos a la policía.",
+            "Vamos a ir a la policía."
+          ],
+          "to": "policia"
+        },
+        {
+          "english": "Tell him to go and see his son.",
+          "answers": [
+            "Tiene que ir a ver a su hijo.",
+            "Vamos a ver a su hijo."
+          ],
+          "to": "tren"
+        },
+        {
+          "english": "Tell him to go to Vargas's house.",
+          "answers": [
+            "Tiene que ir a la casa de Vargas.",
+            "Vamos a la casa de Vargas."
+          ],
+          "to": "luna"
+        }
+      ]
+    },
+    {
+      "id": "bolsa",
+      "text": [
+        "—Dinero —me dijo—. Mucho dinero. Es de mi jefe, Vargas. Yo se lo robé, y ahora él lo sabe.",
+        "—¿Y por qué tiene que ir a la calle Luna?",
+        "—Porque Vargas vive ahí. Es un hombre muy malo, y siempre está con el arma en la mano. Hoy me dijo: «Quiero mi dinero esta noche, en mi casa. Si no, te voy a matar». Le quería dar el dinero, pero ahora tengo miedo. Creo que me va a matar igual.",
+        "—¿Y por qué le robó el dinero?",
+        "—Porque quiero vivir lejos de aquí, con mi hijo, y para eso necesito dinero. Mi hijo tiene seis años. Está muy lejos, con su mamá.",
+        "El hombre me dijo su nombre: Tomás."
+      ],
+      "english": [
+        "“Money,” he told me. “A lot of money. It's my boss's, Vargas's. I stole it from him, and now he knows.”",
+        "“And why do you have to go to Luna Street?”",
+        "“Because Vargas lives there. He's a very bad man, and he always has his gun in his hand. Today he told me, 'I want my money tonight, at my house. If not, I'm going to kill you.' I wanted to give him the money, but now I'm afraid. I think he's going to kill me anyway.”",
+        "“And why did you steal the money from him?”",
+        "“Because I want to live far from here, with my son, and for that I need money. My son is six years old. He's very far away, with his mum.”",
+        "The man told me his name: Tomás."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to the police.",
+          "answers": [
+            "Vamos a la policía.",
+            "Vamos a ir a la policía."
+          ],
+          "to": "policia"
+        },
+        {
+          "english": "Tell him to go and see his son.",
+          "answers": [
+            "Tiene que ir a ver a su hijo.",
+            "Vamos a ver a su hijo."
+          ],
+          "to": "tren"
+        },
+        {
+          "english": "Tell him to go to Vargas's house.",
+          "answers": [
+            "Tiene que ir a la casa de Vargas.",
+            "Vamos a la casa de Vargas."
+          ],
+          "to": "luna"
+        }
+      ]
+    },
+    {
+      "id": "policia",
+      "text": [
+        "—¿A la policía? —dijo Tomás—. Yo también hice algo malo. Pero está bien. Vamos. Voy a decir toda la verdad.",
+        "El taxi todavía estaba muy cerca de la casa de Vargas. De repente, vi un coche negro detrás de nosotros.",
+        "—¡Es el coche de un hombre de Vargas! —dijo Tomás—. ¡Quiere el dinero!",
+        "La policía todavía estaba un poco lejos."
+      ],
+      "english": [
+        "“To the police?” said Tomás. “I did something bad too. But all right. Let's go. I'm going to tell the whole truth.”",
+        "The taxi was still very close to Vargas's house. Suddenly, I saw a black car behind us.",
+        "“It's the car of one of Vargas's men!” said Tomás. “He wants the money!”",
+        "The police were still a little far away."
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to go faster.",
+          "answers": [
+            "Voy a ir más rápido.",
+            "¡Vamos más rápido!"
+          ],
+          "to": "fin_policia"
+        },
+        {
+          "english": "Say that you have to talk to that man.",
+          "answers": [
+            "Tenemos que hablar con él.",
+            "Vamos a hablar con él."
+          ],
+          "to": "hombres"
+        }
+      ]
+    },
+    {
+      "id": "tren",
+      "text": [
+        "—Sí, eso es lo que quiero —dijo Tomás—. Vargas no sabe dónde está mi hijo. Hay que ir a la estación. El tren sale a las diez.",
+        "El taxi todavía estaba muy cerca de la casa de Vargas. De repente, vi un coche negro detrás de nosotros.",
+        "—¡Es el coche de un hombre de Vargas! —dijo Tomás—. ¡Quiere el dinero!",
+        "La estación todavía estaba un poco lejos."
+      ],
+      "english": [
+        "“Yes, that's what I want,” said Tomás. “Vargas doesn't know where my son is. We have to go to the station. The train leaves at ten.”",
+        "The taxi was still very close to Vargas's house. Suddenly, I saw a black car behind us.",
+        "“It's the car of one of Vargas's men!” said Tomás. “He wants the money!”",
+        "The station was still a little far away."
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to go faster.",
+          "answers": [
+            "Voy a ir más rápido.",
+            "¡Vamos más rápido!"
+          ],
+          "to": "estacion"
+        },
+        {
+          "english": "Say that you have to talk to that man.",
+          "answers": [
+            "Tenemos que hablar con él.",
+            "Vamos a hablar con él."
+          ],
+          "to": "hombres"
+        }
+      ]
+    },
+    {
+      "id": "hombres",
+      "text": [
+        "—Está bien —dijo Tomás—. Le voy a dar el dinero.",
+        "Tomás salió del taxi y le dio la bolsa al hombre. Pero el hombre quería algo más.",
+        "—Vargas quiere hablar contigo —le dijo a Tomás—. Ven conmigo.",
+        "El coche negro se fue con Tomás a la calle Luna, y yo fui detrás de él con mi taxi. Vi a Tomás entrar en una casa grande: la casa de Vargas.",
+        "Por la ventana vi a un hombre viejo, con el arma en la mano. Era Vargas. Tomás empezó a llorar. Yo tenía que hacer algo."
+      ],
+      "english": [
+        "“All right,” said Tomás. “I'm going to give him the money.”",
+        "Tomás got out of the taxi and gave the bag to the man. But the man wanted something else.",
+        "“Vargas wants to talk to you,” he told Tomás. “Come with me.”",
+        "The black car went off with Tomás to Luna Street, and I went behind it in my taxi. I saw Tomás go into a big house: Vargas's house.",
+        "Through the window I saw an old man, with his gun in his hand. It was Vargas. Tomás started to cry. I had to do something."
+      ],
+      "choices": [
+        {
+          "english": "Call the police.",
+          "answers": [
+            "Voy a llamar a la policía.",
+            "Tengo que llamar a la policía."
+          ],
+          "to": "fin_llamar"
+        },
+        {
+          "english": "Go to the door and talk to Vargas.",
+          "answers": [
+            "Voy a la puerta a hablar con él.",
+            "Voy a hablar con Vargas."
+          ],
+          "to": "fin_puerta"
+        }
+      ]
+    },
+    {
+      "id": "luna",
+      "text": [
+        "—Está bien —dijo Tomás—. Es su dinero, y se lo voy a dar. Quizás así puedo salir vivo de ahí.",
+        "Un minuto después, el taxi ya estaba en la calle Luna. Antes de salir, Tomás me dijo:",
+        "—Por favor, no se vaya. Tengo mucho miedo.",
+        "Luego lo vi entrar en la casa con la bolsa.",
+        "Por la ventana vi a un hombre viejo. Era Vargas. Ya tenía la bolsa, pero también tenía el arma en la mano. Tomás empezó a llorar. Yo tenía que hacer algo."
+      ],
+      "english": [
+        "“All right,” said Tomás. “It's his money, and I'm going to give it to him. Maybe that way I can get out of there alive.”",
+        "A minute later, the taxi was on Luna Street. Before getting out, Tomás told me:",
+        "“Please don't go. I'm very afraid.”",
+        "Then I saw him go into the house with the bag.",
+        "Through the window I saw an old man. It was Vargas. He had the bag now, but he also had his gun in his hand. Tomás started to cry. I had to do something."
+      ],
+      "choices": [
+        {
+          "english": "Call the police.",
+          "answers": [
+            "Voy a llamar a la policía.",
+            "Tengo que llamar a la policía."
+          ],
+          "to": "fin_llamar"
+        },
+        {
+          "english": "Go to the door and talk to Vargas.",
+          "answers": [
+            "Voy a la puerta a hablar con él.",
+            "Voy a hablar con Vargas."
+          ],
+          "to": "fin_puerta"
+        }
+      ]
+    },
+    {
+      "id": "estacion",
+      "text": [
+        "Fui muy rápido. En la estación, el coche negro ya no estaba.",
+        "—Gracias —me dijo Tomás—. Ahora puedo ir con mi hijo. Esto es para usted.",
+        "Me dio un montón de dinero de la bolsa.",
+        "Yo necesitaba dinero. Pero ese dinero era de Vargas."
+      ],
+      "english": [
+        "I went very fast. At the station, the black car wasn't there anymore.",
+        "“Thank you,” Tomás told me. “Now I can go to my son. This is for you.”",
+        "He gave me a pile of money from the bag.",
+        "I needed money. But that money was Vargas's."
+      ],
+      "choices": [
+        {
+          "english": "Say thank you, you need the money.",
+          "answers": [
+            "Gracias, necesito el dinero.",
+            "Gracias. Necesito ese dinero."
+          ],
+          "to": "fin_tren_si"
+        },
+        {
+          "english": "Say you don't want that money.",
+          "answers": [
+            "No quiero ese dinero.",
+            "No, gracias. No lo quiero."
+          ],
+          "to": "fin_tren_no"
+        }
+      ]
+    },
+    {
+      "id": "fin_policia",
+      "text": [
+        "Fui muy rápido, y el coche negro se fue.",
+        "Tomás le dio la bolsa a la policía y dijo toda la verdad. Una hora después, la policía fue a la casa de Vargas y lo encontró ahí. Ahora Vargas no le puede hacer daño a nadie.",
+        "La policía le dijo a Tomás: «Gracias por su ayuda. Puede ir con su hijo».",
+        "Tomás le dijo la verdad a la mamá de su hijo. Por la mañana fui con él a la estación. El niño ya estaba ahí, con su mamá.",
+        "—¡Papá! —dijo el niño, y salió corriendo hacia él.",
+        "Tomás ya no tenía el dinero. Pero tenía a su hijo."
+      ],
+      "english": [
+        "I went very fast, and the black car went away.",
+        "Tomás gave the bag to the police and told the whole truth. An hour later, the police went to Vargas's house and found him there. Now Vargas can't hurt anybody.",
+        "The police told Tomás, “Thank you for your help. You can go to your son.”",
+        "Tomás told his son's mum the truth. In the morning I went with him to the station. The boy was already there, with his mum.",
+        "“Dad!” said the boy, and he ran to him.",
+        "Tomás didn't have the money anymore. But he had his son."
+      ]
+    },
+    {
+      "id": "fin_llamar",
+      "text": [
+        "La policía llegó muy rápido. Un minuto después, Vargas salió de la casa con la policía.",
+        "Luego salió Tomás. ¡Estaba vivo!",
+        "—Gracias —me dijo—. Vargas me iba a matar.",
+        "La policía quería saber por qué estaba ahí. Tomás ya no tenía miedo.",
+        "—Voy a decir toda la verdad —me dijo—. Yo robé el dinero, y eso también lo voy a decir. Después quiero ir a ver a mi hijo. ¿Me puede llevar usted a la estación?",
+        "—Claro que sí —le dije."
+      ],
+      "english": [
+        "The police arrived very quickly. A minute later, Vargas came out of the house with the police.",
+        "Then Tomás came out. He was alive!",
+        "“Thank you,” he told me. “Vargas was going to kill me.”",
+        "The police wanted to know why he was there. Tomás wasn't afraid anymore.",
+        "“I'm going to tell the whole truth,” he told me. “I stole the money, and I'm going to say that too. Afterwards I want to go and see my son. Can you take me to the station?”",
+        "“Of course,” I told him."
+      ]
+    },
+    {
+      "id": "fin_puerta",
+      "text": [
+        "Vargas salió a la puerta con el arma en la mano.",
+        "—¿Quién eres? —me dijo.",
+        "—Soy un amigo de Tomás —le dije—. Usted ya tiene su dinero. Ahora Tomás se va conmigo. La policía sabe que estamos aquí.",
+        "No era verdad. La policía estaba muy lejos de ahí.",
+        "Vargas no quería problemas con la policía.",
+        "—Vete, Tomás —dijo—. Si te veo otra vez, te voy a matar.",
+        "Tomás salió corriendo. Ya no tenía dinero, pero estaba vivo.",
+        "—¿A dónde vamos? —le dije en el taxi.",
+        "—A ver a mi hijo —me dijo—. Está muy lejos, pero ahora sí quiero llegar."
+      ],
+      "english": [
+        "Vargas came to the door with his gun in his hand.",
+        "“Who are you?” he said to me.",
+        "“I'm a friend of Tomás's,” I told him. “You have your money now. Now Tomás is leaving with me. The police know that we're here.”",
+        "It wasn't true. The police were a long way from there.",
+        "Vargas didn't want problems with the police.",
+        "“Go away, Tomás,” he said. “If I see you again, I'm going to kill you.”",
+        "Tomás ran out. He didn't have any money now, but he was alive.",
+        "“Where are we going?” I asked him in the taxi.",
+        "“To see my son,” he told me. “It's very far, but now I do want to get there.”"
+      ]
+    },
+    {
+      "id": "fin_tren_si",
+      "text": [
+        "Tomás se fue en el tren, y yo fui a trabajar otra vez, con el dinero en el taxi.",
+        "Una hora después, el hombre de Vargas me encontró. Y encontró el dinero.",
+        "—Este dinero es de Vargas —me dijo—. Ahora tú vas a trabajar para él. Si no quieres, te va a matar.",
+        "Tomás ya no trabaja para Vargas, pero yo sí. Tengo que llevar a sus hombres en mi taxi toda la noche. Es un trabajo muy malo, y tengo miedo.",
+        "Yo necesitaba dinero. Pero no ese dinero."
+      ],
+      "english": [
+        "Tomás left on the train, and I went back to work with the money in the taxi.",
+        "An hour later, Vargas's man found me. And he found the money.",
+        "“This money is Vargas's,” he told me. “Now you're going to work for him. If you don't want to, he's going to kill you.”",
+        "Tomás doesn't work for Vargas anymore, but I do. I have to drive his men in my taxi all night. It's a very bad job, and I'm afraid.",
+        "I needed money. But not that money."
+      ]
+    },
+    {
+      "id": "fin_tren_no",
+      "text": [
+        "Antes de irse en el tren con la bolsa, Tomás me dijo:",
+        "—¿Dónde vive usted? Un día le voy a escribir una carta.",
+        "Una hora después, el hombre de Vargas me encontró. Pero en el taxi no había nada.",
+        "—¿Dónde está Tomás? —me dijo.",
+        "—En la playa —le dije. No era verdad, pero el hombre se fue a la playa a buscar a Tomás.",
+        "Hoy, por fin, me llegó una carta con una foto: es Tomás con su hijo.",
+        "Tomás no puede volver a la ciudad, porque Vargas lo está buscando. Pero ahora vive con su hijo, y eso es lo que quería."
+      ],
+      "english": [
+        "Before leaving on the train with the bag, Tomás told me:",
+        "“Where do you live? One day I'm going to write you a letter.”",
+        "An hour later, Vargas's man found me. But there was nothing in the taxi.",
+        "“Where's Tomás?” he said to me.",
+        "“At the beach,” I told him. It wasn't true, but the man went to the beach to look for Tomás.",
+        "Today, finally, a letter came for me with a photo: it's Tomás with his son.",
+        "Tomás can't come back to the city, because Vargas is looking for him. But now he lives with his son, and that's what he wanted."
+      ]
+    }
+  ]
+}

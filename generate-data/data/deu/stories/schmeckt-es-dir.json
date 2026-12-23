@@ -1,0 +1,569 @@
+{
+  "language": "deu",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "Schmeckt es dir?",
+  "title_english": "Do You Like It?",
+  "genre": "comedy",
+  "names": [
+    "Sabine"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "schmeckt"
+      ],
+      "english": "tastes good"
+    },
+    {
+      "forms": [
+        "Salz"
+      ],
+      "english": "salt"
+    },
+    {
+      "forms": [
+        "Restaurant"
+      ],
+      "english": "restaurant"
+    },
+    {
+      "forms": [
+        "drin"
+      ],
+      "english": "in it"
+    },
+    {
+      "forms": [
+        "probieren"
+      ],
+      "english": "to try, to taste"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Heute bin ich bei Sabine. Ich mag sie sehr, und sie hat Essen für uns gemacht.",
+        "„Hier, du musst das probieren! Und? Schmeckt es dir?“",
+        "Oh nein. Da ist viel zu viel Salz drin! Das kann man nicht essen."
+      ],
+      "english": [
+        "Today I'm at Sabine's place. I like her a lot, and she's made food for us.",
+        "“Here, you have to try this! So? Do you like it?”",
+        "Oh no. There's way too much salt in it! You can't eat this."
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you like it a lot.",
+          "answers": [
+            "Ja, es schmeckt mir sehr gut.",
+            "Ja, das schmeckt mir sehr gut.",
+            "Ja, es schmeckt sehr gut."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell her no, you don't like it.",
+          "answers": [
+            "Nein, es schmeckt mir nicht.",
+            "Nein, das schmeckt mir nicht.",
+            "Es schmeckt mir nicht."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Ask her if she doesn't want to eat too.",
+          "answers": [
+            "Willst du nicht auch essen?",
+            "Willst du nicht auch etwas essen?",
+            "Möchtest du nicht auch etwas essen?"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "„Später! Ich muss dir etwas sagen: Es gibt da ein Restaurant, und ich möchte es haben! Morgen kann ich es bekommen. Dann habe ich kein Geld mehr, aber ein Restaurant!“",
+        "Oh nein. Wer will denn so etwas im Restaurant essen?",
+        "„Also, schmeckt es dir?“"
+      ],
+      "english": [
+        "“Later! I have to tell you something: There's this restaurant, and I want to have it! I can get it tomorrow. Then I won't have any money left, but I'll have a restaurant!”",
+        "Oh no. Who wants to eat something like this in a restaurant?",
+        "“So, do you like it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you like it a lot.",
+          "answers": [
+            "Ja, es schmeckt mir sehr gut.",
+            "Ja, das schmeckt mir sehr gut.",
+            "Ja, es schmeckt sehr gut."
+          ],
+          "to": "sure"
+        },
+        {
+          "english": "Tell her no, you don't like it.",
+          "answers": [
+            "Nein, es schmeckt mir nicht.",
+            "Nein, das schmeckt mir nicht.",
+            "Es schmeckt mir nicht."
+          ],
+          "to": "truth2"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "„Wirklich? Sehr gut! Weißt du was? Es gibt da ein Restaurant, und ich möchte es haben! Morgen kann ich es bekommen. Dann habe ich kein Geld mehr, aber ein Restaurant!“",
+        "Oh nein. Wer will denn so etwas im Restaurant essen?"
+      ],
+      "english": [
+        "“Really? Very good! You know what? There's this restaurant, and I want to have it! I can get it tomorrow. Then I won't have any money left, but I'll have a restaurant!”",
+        "Oh no. Who wants to eat something like this in a restaurant?"
+      ],
+      "choices": [
+        {
+          "english": "Tell her there's too much salt.",
+          "answers": [
+            "Da ist zu viel Salz drin.",
+            "Aber da ist zu viel Salz drin."
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Tell her you'll be glad to come to her restaurant.",
+          "answers": [
+            "Ich komme gern in dein Restaurant.",
+            "Ich komme gerne in dein Restaurant."
+          ],
+          "to": "opening"
+        },
+        {
+          "english": "Tell her she should try some herself.",
+          "answers": [
+            "Du solltest selbst mal probieren.",
+            "Du solltest es selbst mal probieren.",
+            "Du solltest es selbst probieren.",
+            "Du solltest selbst etwas davon probieren."
+          ],
+          "to": "tasteLie"
+        }
+      ]
+    },
+    {
+      "id": "sure",
+      "text": [
+        "„Wirklich? Sehr gut! Dann mache ich es. Morgen habe ich ein Restaurant!“",
+        "Oh nein. Das wollte ich nicht."
+      ],
+      "english": [
+        "“Really? Very good! Then I'll do it. Tomorrow I'll have a restaurant!”",
+        "Oh no. I didn't want that."
+      ],
+      "choices": [
+        {
+          "english": "Tell her there's too much salt.",
+          "answers": [
+            "Da ist zu viel Salz drin.",
+            "Aber da ist zu viel Salz drin."
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Tell her you'll be glad to come to her restaurant.",
+          "answers": [
+            "Ich komme gern in dein Restaurant.",
+            "Ich komme gerne in dein Restaurant."
+          ],
+          "to": "opening"
+        },
+        {
+          "english": "Tell her she should try some herself.",
+          "answers": [
+            "Du solltest selbst mal probieren.",
+            "Du solltest es selbst mal probieren.",
+            "Du solltest es selbst probieren.",
+            "Du solltest selbst etwas davon probieren."
+          ],
+          "to": "tasteLie"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "„Zu viel Salz? Aber du hast doch gesagt, dass es dir schmeckt!“",
+        "„Das war nicht wahr. Du hast das Essen für mich gemacht, und da wollte ich nichts sagen.“",
+        "„Du musst mir so was doch sagen! Es geht um mein Geld.“"
+      ],
+      "english": [
+        "“Too much salt? But you said that you liked it!”",
+        "“That wasn't true. You made the food for me, so I didn't want to say anything.”",
+        "“You have to tell me things like that! This is about my money.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to help her.",
+          "answers": [
+            "Ich will dir helfen.",
+            "Ich möchte dir helfen."
+          ],
+          "to": "cook"
+        },
+        {
+          "english": "Tell her she should try some herself.",
+          "answers": [
+            "Du solltest selbst mal probieren.",
+            "Du solltest es selbst mal probieren.",
+            "Du solltest es selbst probieren.",
+            "Du solltest selbst etwas davon probieren."
+          ],
+          "to": "tasteLate"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "„Nein? Aber es gibt da ein Restaurant, und ich möchte es haben! Morgen kann ich es bekommen. Warum schmeckt es dir denn nicht?“"
+      ],
+      "english": [
+        "“No? But there's this restaurant, and I want to have it! I can get it tomorrow. Why don't you like it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her there's too much salt.",
+          "answers": [
+            "Da ist zu viel Salz drin."
+          ],
+          "to": "salt"
+        },
+        {
+          "english": "Tell her she should try some herself.",
+          "answers": [
+            "Du solltest selbst mal probieren.",
+            "Du solltest es selbst mal probieren.",
+            "Du solltest es selbst probieren.",
+            "Du solltest selbst etwas davon probieren."
+          ],
+          "to": "taste"
+        }
+      ]
+    },
+    {
+      "id": "truth2",
+      "text": [
+        "„Nein? Aber warum denn nicht?“"
+      ],
+      "english": [
+        "“No? But why not?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her there's too much salt.",
+          "answers": [
+            "Da ist zu viel Salz drin."
+          ],
+          "to": "salt"
+        },
+        {
+          "english": "Tell her she should try some herself.",
+          "answers": [
+            "Du solltest selbst mal probieren.",
+            "Du solltest es selbst mal probieren.",
+            "Du solltest es selbst probieren.",
+            "Du solltest selbst etwas davon probieren."
+          ],
+          "to": "taste"
+        }
+      ]
+    },
+    {
+      "id": "salt",
+      "text": [
+        "„Zu viel Salz? Wirklich? So kann ich ja kein Restaurant haben!“"
+      ],
+      "english": [
+        "“Too much salt? Really? I can't have a restaurant like this!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her she should try some herself.",
+          "answers": [
+            "Du solltest selbst mal probieren.",
+            "Du solltest es selbst mal probieren.",
+            "Du solltest es selbst probieren.",
+            "Du solltest selbst etwas davon probieren."
+          ],
+          "to": "taste"
+        },
+        {
+          "english": "Suggest that you two make it again together.",
+          "answers": [
+            "Machen wir es noch mal zusammen!",
+            "Wir können es noch mal zusammen machen.",
+            "Wir machen es noch mal zusammen."
+          ],
+          "to": "cook"
+        }
+      ]
+    },
+    {
+      "id": "taste",
+      "text": [
+        "„Ich? Gut.“",
+        "Jetzt essen wir zusammen etwas davon.",
+        "„Oh nein! Was ist das denn? Da ist ja viel zu viel Salz drin! Das kann niemand essen! Und ich möchte ein Restaurant haben!“",
+        "Und jetzt haben wir nichts zu essen."
+      ],
+      "english": [
+        "“Me? All right.”",
+        "Now we eat some of it together.",
+        "“Oh no! What is this? There's way too much salt! Nobody can eat this! And I want to have a restaurant!”",
+        "And now we have nothing to eat."
+      ],
+      "choices": [
+        {
+          "english": "Suggest that you two make it again together.",
+          "answers": [
+            "Machen wir es noch mal zusammen!",
+            "Wir können es noch mal zusammen machen.",
+            "Wir machen es noch mal zusammen."
+          ],
+          "to": "cook"
+        },
+        {
+          "english": "Suggest going out to eat.",
+          "answers": [
+            "Gehen wir essen!",
+            "Wir können essen gehen.",
+            "Wir gehen essen."
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "tasteLie",
+      "text": [
+        "„Ich? Gut.“",
+        "Jetzt essen wir zusammen etwas davon.",
+        "„Oh nein! Was ist das denn? Da ist ja viel zu viel Salz drin! Das kann niemand essen! Und du hast gesagt, dass es dir schmeckt!“",
+        "„Das war nicht wahr. Du hast das Essen für mich gemacht, und da wollte ich nichts sagen.“",
+        "Und jetzt haben wir nichts zu essen."
+      ],
+      "english": [
+        "“Me? All right.”",
+        "Now we eat some of it together.",
+        "“Oh no! What is this? There's way too much salt! Nobody can eat this! And you said that you liked it!”",
+        "“That wasn't true. You made the food for me, so I didn't want to say anything.”",
+        "And now we have nothing to eat."
+      ],
+      "choices": [
+        {
+          "english": "Suggest that you two make it again together.",
+          "answers": [
+            "Machen wir es noch mal zusammen!",
+            "Wir können es noch mal zusammen machen.",
+            "Wir machen es noch mal zusammen."
+          ],
+          "to": "cook"
+        },
+        {
+          "english": "Suggest going out to eat.",
+          "answers": [
+            "Gehen wir essen!",
+            "Wir können essen gehen.",
+            "Wir gehen essen."
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "tasteLate",
+      "text": [
+        "„Ich? Gut.“",
+        "Jetzt essen wir zusammen etwas davon.",
+        "„Oh nein! Ja, da ist wirklich viel zu viel Salz drin! Das kann niemand essen! Und ich möchte ein Restaurant haben!“",
+        "Und jetzt haben wir nichts zu essen."
+      ],
+      "english": [
+        "“Me? All right.”",
+        "Now we eat some of it together.",
+        "“Oh no! Yes, there really is way too much salt! Nobody can eat this! And I want to have a restaurant!”",
+        "And now we have nothing to eat."
+      ],
+      "choices": [
+        {
+          "english": "Suggest that you two make it again together.",
+          "answers": [
+            "Machen wir es noch mal zusammen!",
+            "Wir können es noch mal zusammen machen.",
+            "Wir machen es noch mal zusammen."
+          ],
+          "to": "cook"
+        },
+        {
+          "english": "Suggest going out to eat.",
+          "answers": [
+            "Gehen wir essen!",
+            "Wir können essen gehen.",
+            "Wir gehen essen."
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "cook",
+      "text": [
+        "„Gut, dann machen wir es noch mal, du und ich.“",
+        "Wir machen das Essen, und dann kommt das Salz dazu. Wir reden und reden. Und dann will Sabine noch mal Salz in das Essen tun!",
+        "„Nein, Sabine! Da ist doch schon Salz drin!“",
+        "„Oh! Das habe ich vergessen. Ich glaube, das habe ich heute schon mal vergessen.“",
+        "Jetzt essen wir. Und jetzt schmeckt es wirklich!",
+        "„Dann kann ich also doch ein Restaurant haben, oder?“"
+      ],
+      "english": [
+        "“All right, then we'll make it again, you and I.”",
+        "We make the food, and then the salt goes in. We talk and talk. And then Sabine wants to put salt in the food again!",
+        "“No, Sabine! There's already salt in it!”",
+        "“Oh! I forgot that. I think I already forgot that once today.”",
+        "Now we eat. And now it really tastes good!",
+        "“So I can have a restaurant after all, right?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, but you'll do the salt.",
+          "answers": [
+            "Ja, aber das Salz mache ich.",
+            "Ja, aber ich mache das Salz.",
+            "Ja, aber das Salz kommt von mir."
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell her no, not yet.",
+          "answers": [
+            "Nein, noch nicht.",
+            "Noch nicht."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "Jetzt haben wir ein Restaurant, Sabine und ich. Wir machen das Essen zusammen, aber das Salz kommt nur von mir.",
+        "Und alle sagen, dass es ihnen schmeckt.",
+        "„Ist da schon Salz drin?“",
+        "„Ja, Sabine! Da ist schon Salz drin!“"
+      ],
+      "english": [
+        "Now we have a restaurant, Sabine and I. We make the food together, but the salt only comes from me.",
+        "And everybody says that they like it.",
+        "“Is there salt in it already?”",
+        "“Yes, Sabine! There's salt in it already!”"
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "„Gut. Machen wir das dann morgen noch mal?“",
+        "„Gern!“",
+        "Jetzt machen wir oft zusammen Essen. Mal ist da zu viel Salz drin, mal vergessen wir das Salz, und mal schmeckt es sehr gut.",
+        "Und das Restaurant? Das kommt später."
+      ],
+      "english": [
+        "“All right. Shall we do this again tomorrow, then?”",
+        "“Gladly!”",
+        "Now we often make food together. Sometimes there's too much salt, sometimes we forget the salt, and sometimes it tastes very good.",
+        "And the restaurant? That comes later."
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "„Ja, gern!“",
+        "Und jetzt sind wir im Restaurant, Sabine und ich.",
+        "„Das schmeckt! Und da ist nicht zu viel Salz drin.“",
+        "„Ja, es ist sehr gut.“",
+        "„Weißt du was? Ich glaube, ich will kein Restaurant mehr haben. Ich will nur im Restaurant essen!“",
+        "Und das machen wir jetzt oft."
+      ],
+      "english": [
+        "“Yes, gladly!”",
+        "And now we're at a restaurant, Sabine and I.",
+        "“This tastes good! And there isn't too much salt.”",
+        "“Yes, it's very good.”",
+        "“You know what? I don't think I want to have a restaurant any more. I just want to eat in a restaurant!”",
+        "And we do that often now."
+      ]
+    },
+    {
+      "id": "opening",
+      "text": [
+        "„Danke! Du bist wirklich gut zu mir.“",
+        "Und dann hat Sabine ein Restaurant. Ich bin da. Aber sonst ist niemand da.",
+        "„Gestern waren noch ein paar da. Warum kommt denn heute niemand?“"
+      ],
+      "english": [
+        "“Thank you! You're really good to me.”",
+        "And then Sabine has a restaurant. I'm there. But nobody else is there.",
+        "“Yesterday there were still a few people here. Why is nobody coming today?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her there's too much salt.",
+          "answers": [
+            "Da ist zu viel Salz drin."
+          ],
+          "to": "helpout"
+        },
+        {
+          "english": "Tell her they'll come later.",
+          "answers": [
+            "Sie kommen später.",
+            "Die kommen später."
+          ],
+          "to": "nobody"
+        }
+      ]
+    },
+    {
+      "id": "helpout",
+      "text": [
+        "„Zu viel Salz? Warum hast du mir das nicht gesagt? Jetzt habe ich kein Geld mehr!“",
+        "„Ich weiß. Ich werde dir helfen.“",
+        "Und so machen wir es. Ich bin jetzt oft im Restaurant, und wir machen das Essen zusammen. Das Salz kommt nur noch von mir.",
+        "Und endlich ist hier was los! Alle sagen, dass es ihnen schmeckt."
+      ],
+      "english": [
+        "“Too much salt? Why didn't you tell me that? Now I have no money left!”",
+        "“I know. I'm going to help you.”",
+        "And that's what we do. I'm often at the restaurant now, and we make the food together. The salt only comes from me now.",
+        "And finally the place is busy! Everybody says that they like it."
+      ]
+    },
+    {
+      "id": "nobody",
+      "text": [
+        "Aber niemand kommt, auch später nicht.",
+        "„Willst du noch etwas essen? Es ist genau so, wie du es gern hast!“",
+        "Und so muss ich jetzt immer wieder bei Sabine im Restaurant essen. Und immer ist da zu viel Salz drin."
+      ],
+      "english": [
+        "But nobody comes, not later either.",
+        "“Do you want something more to eat? It's just the way you like it!”",
+        "And so now I have to eat at Sabine's restaurant again and again. And there's always too much salt."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "language": "por",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "Cadê a chave?",
+  "title_english": "Where's the Key?",
+  "genre": "everyday",
+  "names": [
+    "Renata"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "chave"
+      ],
+      "english": "key"
+    },
+    {
+      "forms": [
+        "cadê"
+      ],
+      "english": "where is…?"
+    },
+    {
+      "forms": [
+        "sair",
+        "sai"
+      ],
+      "english": "to go out (sai: goes out, go out)"
+    },
+    {
+      "forms": [
+        "bolsa"
+      ],
+      "english": "bag, handbag"
+    },
+    {
+      "forms": [
+        "dentro"
+      ],
+      "english": "inside (lá dentro: inside, in there)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Eu quero sair agora, mas não quero sair sem a chave. E a chave não está aqui!",
+        "A Renata não está aqui comigo. Ela está lá dentro.",
+        "— Renata, cadê a chave?",
+        "— Não está com você?"
+      ],
+      "english": [
+        "I want to go out now, but I don't want to go out without the key. And the key isn't here!",
+        "Renata isn't right here with me. She's further inside.",
+        "“Renata, where's the key?”",
+        "“Don't you have it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her no, you don't have it.",
+          "answers": [
+            "Não, não está comigo.",
+            "Não está comigo."
+          ],
+          "to": "bag"
+        },
+        {
+          "english": "Ask her if she has it.",
+          "answers": [
+            "Está com você?",
+            "A chave está com você?"
+          ],
+          "to": "hers"
+        }
+      ]
+    },
+    {
+      "id": "bag",
+      "text": [
+        "— Não? Mas a chave está na bolsa!",
+        "— Na bolsa? Por que na bolsa?",
+        "— Porque você sempre sai sem a chave. Mas com a chave na bolsa, nunca mais!",
+        "Só que a bolsa não está aqui."
+      ],
+      "english": [
+        "“No? But the key is in your bag!”",
+        "“In my bag? Why in my bag?”",
+        "“Because you always go out without the key. But with the key in your bag, never again!”",
+        "But the bag isn't here."
+      ],
+      "choices": [
+        {
+          "english": "Ask her where the bag is.",
+          "answers": [
+            "E cadê a bolsa?",
+            "Cadê a bolsa?",
+            "Renata, cadê a bolsa?"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Tell her that you're not going out anymore.",
+          "answers": [
+            "Eu não vou mais sair.",
+            "Não vou mais sair."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "hers",
+      "text": [
+        "— Está na bolsa! Você sempre sai sem a chave. Mas com a chave na bolsa, nunca mais!",
+        "Só que a bolsa não está aqui."
+      ],
+      "english": [
+        "“It's in your bag! You always go out without the key. But with the key in your bag, never again!”",
+        "But the bag isn't here."
+      ],
+      "choices": [
+        {
+          "english": "Ask her where the bag is.",
+          "answers": [
+            "E cadê a bolsa?",
+            "Cadê a bolsa?",
+            "Renata, cadê a bolsa?"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Tell her that you're going out without the key.",
+          "answers": [
+            "Eu vou sair sem a chave.",
+            "Vou sair sem a chave."
+          ],
+          "to": "without"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "— Está aqui comigo!",
+        "— Com você? Mas por que a bolsa está com você?",
+        "— Porque você também sempre sai sem a bolsa. Mas com a bolsa aqui comigo, nunca mais!"
+      ],
+      "english": [
+        "“I have it right here!”",
+        "“You do? But why do you have my bag?”",
+        "“Because you always go out without your bag too. But with your bag here with me, never again!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her for the bag.",
+          "answers": [
+            "A bolsa, por favor.",
+            "Eu quero a bolsa, por favor.",
+            "A bolsa, por favor, Renata."
+          ],
+          "to": "leave"
+        },
+        {
+          "english": "Ask her if she wants to go out with you.",
+          "answers": [
+            "Você quer sair comigo?",
+            "Quer sair comigo?"
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "— Aqui está! Tem a chave e tem muito mais!",
+        "— Muito mais? O que é tudo isso, Renata?",
+        "— É tudo o que você nunca tem quando sai!",
+        "— Mas eu quero só a chave!"
+      ],
+      "english": [
+        "“Here it is! There's the key, and there's a lot more!”",
+        "“A lot more? What's all this, Renata?”",
+        "“It's everything you never have when you go out!”",
+        "“But I just want the key!”"
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "— Com você? Eu quero, sim! Eu já vou!",
+        "A chave está na bolsa, e a bolsa está com a Renata.",
+        "Agora eu não vou mais sair sem a Renata!"
+      ],
+      "english": [
+        "“With you? Yes, I do! I'm coming!”",
+        "The key is in the bag, and Renata has the bag.",
+        "Now I'm never going out without Renata again!"
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "— Não? Só porque a bolsa não está com você? Mas ela está aqui comigo!",
+        "— Com você? Mas por que está com você?",
+        "— Porque você também sempre sai sem a bolsa!",
+        "— Renata! A chave na bolsa, a bolsa com você… Assim eu não quero mais sair!",
+        "— Assim é bom! Hoje é só eu e você aqui!"
+      ],
+      "english": [
+        "“No? Just because you don't have the bag? But I have it right here!”",
+        "“You do? But why do you have it?”",
+        "“Because you always go out without your bag too!”",
+        "“Renata! The key in the bag, the bag with you… Like this, I don't want to go out anymore!”",
+        "“That's nice! Today it's just me and you here!”"
+      ]
+    },
+    {
+      "id": "without",
+      "text": [
+        "— Sem a chave? Não, não, não! A bolsa está aqui comigo!",
+        "— Com você? A bolsa, por favor, Renata!",
+        "— Aqui está! É que você também sempre sai sem ela.",
+        "A chave está na bolsa, e a bolsa está comigo. Com a Renata aqui, ninguém sai sem chave!"
+      ],
+      "english": [
+        "“Without the key? No, no, no! I have your bag here!”",
+        "“You do? The bag, please, Renata!”",
+        "“Here it is! It's just that you always go out without it too.”",
+        "The key is in the bag, and I have the bag. With Renata here, nobody goes out without a key!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,567 @@
+{
+  "language": "spa",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "Una sola persona",
+  "title_english": "Just One Person",
+  "genre": "whodunit",
+  "names": [
+    "Vidal",
+    "Berta",
+    "Germán"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "huellas"
+      ],
+      "english": "footprints"
+    },
+    {
+      "forms": [
+        "maleta"
+      ],
+      "english": "suitcase"
+    },
+    {
+      "forms": [
+        "hotel"
+      ],
+      "english": "hotel"
+    },
+    {
+      "forms": [
+        "siguiente"
+      ],
+      "english": "next, following"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "inicio",
+      "text": [
+        "Tengo un hotel pequeño en la montaña. Anoche, durante la tormenta, sólo había tres personas conmigo: Berta, que trabaja en la cocina, y dos hombres de la ciudad, Vidal y Germán.",
+        "Esta mañana falta el dinero del hotel. Anoche estaba en la caja, en la oficina. Ahora la caja no está.",
+        "Y también falta Vidal. No está en la cocina, y su habitación está en silencio.",
+        "Voy a la puerta. La tormenta terminó a las cinco, y ahora todo está blanco. En la nieve hay huellas de una sola persona. Van desde el hotel hacia el bosque. Al otro lado está el pueblo.",
+        "Vidal es mi amigo. Viene aquí todos los años. ¿Se llevó mi dinero?"
+      ],
+      "english": [
+        "I have a small hotel in the mountains. Last night, during the storm, there were only three people with me: Berta, who works in the kitchen, and two men from the city, Vidal and Germán.",
+        "This morning the hotel's money is missing. Last night it was in the box, in the office. Now the box is gone.",
+        "And Vidal is missing too. He isn't in the kitchen, and his room is silent.",
+        "I go to the door. The storm ended at five, and now everything is white. In the snow there are the footprints of just one person. They go from the hotel towards the forest. On the other side is the town.",
+        "Vidal is my friend. He comes here every year. Did he take my money?"
+      ],
+      "choices": [
+        {
+          "english": "Go into Vidal's room.",
+          "answers": [
+            "Voy a la habitación de Vidal.",
+            "Quiero ver la habitación de Vidal."
+          ],
+          "to": "cuarto"
+        },
+        {
+          "english": "Talk to Berta and Germán.",
+          "answers": [
+            "Voy a hablar con Berta y Germán.",
+            "Quiero hablar con ellos."
+          ],
+          "to": "cocina"
+        }
+      ]
+    },
+    {
+      "id": "cuarto",
+      "text": [
+        "En la habitación de Vidal no hay nadie. Su maleta está al lado de la cama, con toda su ropa dentro. En la mesa hay una carta para mí:",
+        "«Buenos días. Mi hija está en el hospital del pueblo. ¡Va a tener un bebé hoy! No se puede ir en coche por la nieve, así que voy caminando por el bosque. Voy a volver mañana por mi maleta. Vidal».",
+        "Entonces las huellas son de Vidal. Se fue para estar con su hija.",
+        "Pero la carta no dice nada de mi dinero."
+      ],
+      "english": [
+        "There's nobody in Vidal's room. His suitcase is next to the bed, with all his clothes inside. On the table there's a letter for me:",
+        "“Good morning. My daughter is in the hospital in town. She's going to have a baby today! It isn't possible to go by car because of the snow, so I'm walking through the forest. I'll come back for my suitcase tomorrow. Vidal.”",
+        "So the footprints are Vidal's. He left to be with his daughter.",
+        "But the letter says nothing about my money."
+      ],
+      "choices": [
+        {
+          "english": "Call Vidal on the phone.",
+          "answers": [
+            "Voy a llamar a Vidal.",
+            "Quiero hablar con Vidal."
+          ],
+          "to": "llamar"
+        },
+        {
+          "english": "Talk to Berta and Germán.",
+          "answers": [
+            "Voy a hablar con Berta y Germán.",
+            "Quiero hablar con ellos."
+          ],
+          "to": "contar"
+        }
+      ]
+    },
+    {
+      "id": "cocina",
+      "text": [
+        "Berta y Germán están en la cocina. Les digo que falta el dinero y que Vidal no está.",
+        "—Fue Vidal —dice Germán—. Yo lo vi. A las seis salió del hotel con su maleta. Seguro que el dinero estaba dentro.",
+        "—No lo creo —dice Berta—. Vidal es un buen hombre.",
+        "—Hay huellas de una sola persona —dice Germán—. Vidal se fue, y el dinero se fue con él."
+      ],
+      "english": [
+        "Berta and Germán are in the kitchen. I tell them that the money is missing and that Vidal isn't here.",
+        "“It was Vidal,” says Germán. “I saw him. At six he left the hotel with his suitcase. The money was in it for sure.”",
+        "“I don't believe it,” says Berta. “Vidal is a good man.”",
+        "“There are footprints of just one person,” says Germán. “Vidal left, and the money left with him.”"
+      ],
+      "choices": [
+        {
+          "english": "Go into Vidal's room.",
+          "answers": [
+            "Voy a la habitación de Vidal.",
+            "Quiero ver la habitación de Vidal."
+          ],
+          "to": "subir"
+        },
+        {
+          "english": "Follow the footprints into the forest.",
+          "answers": [
+            "Voy a seguir las huellas.",
+            "Quiero seguir las huellas."
+          ],
+          "to": "huellas"
+        },
+        {
+          "english": "Call the police.",
+          "answers": [
+            "Voy a llamar a la policía.",
+            "Tengo que llamar a la policía."
+          ],
+          "to": "denuncia"
+        }
+      ]
+    },
+    {
+      "id": "denuncia",
+      "text": [
+        "—Falta el dinero de mi hotel —le digo a la policía—. Creo que lo tiene un hombre que se llama Vidal. Va caminando hacia el pueblo.",
+        "—¿Usted lo vio? —me pregunta el policía.",
+        "—Yo no. Germán lo vio salir con su maleta.",
+        "—¿Y usted ya fue a ver la habitación de Vidal?",
+        "—No. Todavía no.",
+        "—Entonces, ¿está seguro de que fue él?"
+      ],
+      "english": [
+        "“The money from my hotel is missing,” I tell the police. “I think a man called Vidal has it. He's walking towards the town.”",
+        "“Did you see him?” the policeman asks me.",
+        "“I didn't. Germán saw him leave with his suitcase.”",
+        "“And have you gone to see Vidal's room yet?”",
+        "“No. Not yet.”",
+        "“Then are you sure it was him?”"
+      ],
+      "choices": [
+        {
+          "english": "Say you want to see his room first.",
+          "answers": [
+            "Primero quiero ver la habitación.",
+            "Antes quiero ver la habitación de Vidal."
+          ],
+          "to": "subir"
+        },
+        {
+          "english": "Say yes, it was Vidal.",
+          "answers": [
+            "Sí, fue Vidal.",
+            "Sí, fue él.",
+            "Sí, fue Vidal, estoy seguro de que fue él."
+          ],
+          "to": "preso"
+        }
+      ]
+    },
+    {
+      "id": "subir",
+      "text": [
+        "En la habitación de Vidal no hay nadie. Pero su maleta está aquí, al lado de la cama, con toda su ropa dentro.",
+        "En la mesa hay una carta para mí:",
+        "«Buenos días. Mi hija está en el hospital del pueblo. ¡Va a tener un bebé hoy! No se puede ir en coche por la nieve, así que voy caminando por el bosque. Voy a volver mañana por mi maleta. Vidal».",
+        "Germán me dijo que vio a Vidal con su maleta. No es verdad. Vidal se fue sin ella."
+      ],
+      "english": [
+        "There's nobody in Vidal's room. But his suitcase is here, next to the bed, with all his clothes inside.",
+        "On the table there's a letter for me:",
+        "“Good morning. My daughter is in the hospital in town. She's going to have a baby today! It isn't possible to go by car because of the snow, so I'm walking through the forest. I'll come back for my suitcase tomorrow. Vidal.”",
+        "Germán told me he saw Vidal with his suitcase. It isn't true. Vidal left without it."
+      ],
+      "choices": [
+        {
+          "english": "Ask Berta to show you her things.",
+          "answers": [
+            "Berta, quiero ver sus cosas.",
+            "Berta, ¿puedo ver sus cosas?"
+          ],
+          "to": "berta"
+        },
+        {
+          "english": "Tell Germán that you want to see his suitcase.",
+          "answers": [
+            "Quiero ver su maleta, Germán.",
+            "Germán, quiero ver su maleta.",
+            "Germán, ¿puedo ver su maleta?"
+          ],
+          "to": "maleta"
+        }
+      ]
+    },
+    {
+      "id": "llamar",
+      "text": [
+        "—¡Buenos días! —dice Vidal—. ¿Vio la carta?",
+        "—Sí. ¿Está usted bien?",
+        "—Sí, un poco cansado. El pueblo ya está muy cerca.",
+        "—Vidal, falta el dinero del hotel.",
+        "—¿El dinero? Yo no lo tengo. Sólo tengo el teléfono y un regalo para el bebé. Hable con Germán. Cuando me fui, él estaba en la oficina.",
+        "Vidal es mi amigo, y le creo. Sólo él salió del hotel, y no tiene mi dinero. Entonces el dinero todavía está aquí."
+      ],
+      "english": [
+        "“Good morning!” says Vidal. “Did you see the letter?”",
+        "“Yes. Are you all right?”",
+        "“Yes, a bit tired. The town is very close now.”",
+        "“Vidal, the hotel's money is missing.”",
+        "“The money? I don't have it. I only have my phone and a present for the baby. Talk to Germán. When I left, he was in the office.”",
+        "Vidal is my friend, and I believe him. Only he left the hotel, and he doesn't have my money. So the money is still here."
+      ],
+      "choices": [
+        {
+          "english": "Talk to Berta and Germán.",
+          "answers": [
+            "Voy a hablar con Berta y Germán.",
+            "Quiero hablar con ellos."
+          ],
+          "to": "contar"
+        },
+        {
+          "english": "Tell Germán that you want to see his suitcase.",
+          "answers": [
+            "Quiero ver su maleta, Germán.",
+            "Germán, quiero ver su maleta.",
+            "Germán, ¿puedo ver su maleta?"
+          ],
+          "to": "maleta"
+        }
+      ]
+    },
+    {
+      "id": "contar",
+      "text": [
+        "Berta y Germán están en la cocina. Les digo que falta el dinero y que Vidal no está. No les digo nada de la carta.",
+        "—Yo no vi nada —dice Berta—. Estaba en la cama.",
+        "—Yo sí —dice Germán—. A las seis vi salir a Vidal con su maleta. Seguro que el dinero estaba dentro.",
+        "Pero la maleta de Vidal está en su habitación. Yo la acabo de ver. Lo que dice Germán no es verdad."
+      ],
+      "english": [
+        "Berta and Germán are in the kitchen. I tell them that the money is missing and that Vidal isn't here. I don't tell them anything about the letter.",
+        "“I didn't see anything,” says Berta. “I was in bed.”",
+        "“I did,” says Germán. “At six I saw Vidal leave with his suitcase. The money was in it for sure.”",
+        "But Vidal's suitcase is in his room. I've just seen it. What Germán says isn't true."
+      ],
+      "choices": [
+        {
+          "english": "Ask Berta to show you her things.",
+          "answers": [
+            "Berta, quiero ver sus cosas.",
+            "Berta, ¿puedo ver sus cosas?"
+          ],
+          "to": "berta"
+        },
+        {
+          "english": "Tell Germán that you want to see his suitcase.",
+          "answers": [
+            "Quiero ver su maleta, Germán.",
+            "Germán, quiero ver su maleta.",
+            "Germán, ¿puedo ver su maleta?"
+          ],
+          "to": "maleta"
+        }
+      ]
+    },
+    {
+      "id": "huellas",
+      "text": [
+        "Las huellas van por el bosque, hacia el pueblo. Después de una hora, por fin veo a Vidal. Está sentado en la nieve, y no tiene ninguna maleta.",
+        "—¡Buenos días! —me dice—. ¿Qué hace usted aquí? ¿No vio la carta?",
+        "—No. ¿Dónde está?",
+        "—En mi habitación. Es que mi hija va a tener un bebé hoy, y está en el hospital del pueblo. No se puede ir en coche por la nieve, así que voy caminando. Mañana voy a volver al hotel."
+      ],
+      "english": [
+        "The footprints go through the forest, towards the town. After an hour, at last I see Vidal. He's sitting in the snow, and he doesn't have any suitcase.",
+        "“Good morning!” he says to me. “What are you doing here? Didn't you see the letter?”",
+        "“No. Where is it?”",
+        "“In my room. The thing is, my daughter is going to have a baby today, and she's in the hospital in town. It isn't possible to go by car because of the snow, so I'm walking. Tomorrow I'm going to come back to the hotel.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he has the hotel's money.",
+          "answers": [
+            "¿Tiene usted el dinero del hotel?",
+            "¿Tiene el dinero del hotel?",
+            "¿Tiene mi dinero?"
+          ],
+          "to": "dinero"
+        },
+        {
+          "english": "Ask him where his suitcase is.",
+          "answers": [
+            "¿Dónde está su maleta?",
+            "Vidal, ¿dónde está su maleta?"
+          ],
+          "to": "visto"
+        }
+      ]
+    },
+    {
+      "id": "dinero",
+      "text": [
+        "—¿Yo? No —dice Vidal—. Sólo tengo el teléfono y un regalo para el bebé. Mire.",
+        "Es verdad. No tiene nada más.",
+        "—Germán dice que usted se llevó el dinero en su maleta —le digo.",
+        "—¡Pero si mi maleta está en el hotel! Cuando me fui, Germán estaba en la oficina.",
+        "Ahora lo entiendo todo. Fue Germán. Y todavía está en el hotel, porque en la nieve no hay más huellas.",
+        "Pero Vidal está muy cansado, y el hospital está a una hora de aquí."
+      ],
+      "english": [
+        "“Me? No,” says Vidal. “I only have my phone and a present for the baby. Look.”",
+        "It's true. He doesn't have anything else.",
+        "“Germán says you took the money in your suitcase,” I tell him.",
+        "“But my suitcase is at the hotel! When I left, Germán was in the office.”",
+        "Now I understand everything. It was Germán. And he's still at the hotel, because there are no more footprints in the snow.",
+        "But Vidal is very tired, and the hospital is an hour from here."
+      ],
+      "choices": [
+        {
+          "english": "Go with Vidal to the hospital.",
+          "answers": [
+            "Voy con usted al hospital.",
+            "Quiero ir al hospital con usted."
+          ],
+          "to": "hospital"
+        },
+        {
+          "english": "Go back to the hotel and talk to Germán.",
+          "answers": [
+            "Voy a volver al hotel.",
+            "Quiero volver al hotel y hablar con Germán.",
+            "Tengo que hablar con Germán."
+          ],
+          "to": "maleta"
+        }
+      ]
+    },
+    {
+      "id": "visto",
+      "text": [
+        "—En mi habitación también —dice Vidal—. ¿Por qué?",
+        "—Porque falta el dinero del hotel. Germán dice que usted lo tiene en su maleta.",
+        "—¡No es verdad! Yo sólo tengo el teléfono y un regalo para el bebé. Y cuando me fui, Germán estaba en la oficina.",
+        "Ahora lo entiendo todo. Fue Germán. Y todavía está en el hotel, porque en la nieve no hay más huellas.",
+        "Pero Vidal está muy cansado, y el hospital está a una hora de aquí."
+      ],
+      "english": [
+        "“In my room too,” says Vidal. “Why?”",
+        "“Because the hotel's money is missing. Germán says you have it in your suitcase.”",
+        "“That's not true! I only have my phone and a present for the baby. And when I left, Germán was in the office.”",
+        "Now I understand everything. It was Germán. And he's still at the hotel, because there are no more footprints in the snow.",
+        "But Vidal is very tired, and the hospital is an hour from here."
+      ],
+      "choices": [
+        {
+          "english": "Go with Vidal to the hospital.",
+          "answers": [
+            "Voy con usted al hospital.",
+            "Quiero ir al hospital con usted."
+          ],
+          "to": "hospital"
+        },
+        {
+          "english": "Go back to the hotel and talk to Germán.",
+          "answers": [
+            "Voy a volver al hotel.",
+            "Quiero volver al hotel y hablar con Germán.",
+            "Tengo que hablar con Germán."
+          ],
+          "to": "maleta"
+        }
+      ]
+    },
+    {
+      "id": "berta",
+      "text": [
+        "—El dinero todavía está en el hotel —le digo a Berta—. Vidal no lo tiene.",
+        "—¿Y usted piensa que fui yo? —dice ella—. ¡Trabajo aquí desde hace diez años!",
+        "Voy con ella a su habitación. Berta abre su maleta. Hay ropa, libros y fotos de sus hijos. No hay dinero.",
+        "—¿Ya lo ve? —me dice—. No fui yo. Fue Germán."
+      ],
+      "english": [
+        "“The money is still in the hotel,” I tell Berta. “Vidal doesn't have it.”",
+        "“And you think it was me?” she says. “I've worked here for ten years!”",
+        "I go with her to her room. Berta opens her suitcase. There are clothes, books and photos of her children. There's no money.",
+        "“You see?” she says to me. “It wasn't me. It was Germán.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Germán that you want to see his suitcase.",
+          "answers": [
+            "Quiero ver su maleta, Germán.",
+            "Germán, quiero ver su maleta.",
+            "Germán, ¿puedo ver su maleta?"
+          ],
+          "to": "maleta"
+        },
+        {
+          "english": "Tell Berta that you still think it was her.",
+          "answers": [
+            "Creo que fue usted, Berta.",
+            "Fue usted, Berta.",
+            "Todavía creo que fue usted."
+          ],
+          "to": "sinberta"
+        }
+      ]
+    },
+    {
+      "id": "maleta",
+      "text": [
+        "Le digo a Germán que falta el dinero y que quiero ver su maleta. Voy con él a su habitación.",
+        "—¿Por qué? —dice él—. El dinero lo tiene Vidal.",
+        "—No. Vidal se fue sin su maleta y sin mi dinero.",
+        "Germán abre la maleta muy despacio. Dentro está la caja, con todo el dinero.",
+        "—Lo siento —dice—. Hace tres meses perdí mi trabajo y mi casa, y no puedo pagar la habitación. Cuando vi salir a Vidal, pensé que todo el mundo iba a creer que fue él."
+      ],
+      "english": [
+        "I tell Germán that the money is missing and that I want to see his suitcase. I go with him to his room.",
+        "“Why?” he says. “Vidal has the money.”",
+        "“No. Vidal left without his suitcase and without my money.”",
+        "Germán opens the suitcase very slowly. Inside is the box, with all the money.",
+        "“I'm sorry,” he says. “Three months ago I lost my job and my house, and I can't pay for the room. When I saw Vidal leave, I thought that everybody would believe it was him.”"
+      ],
+      "choices": [
+        {
+          "english": "Call the police.",
+          "answers": [
+            "Voy a llamar a la policía.",
+            "Tengo que llamar a la policía."
+          ],
+          "to": "policia"
+        },
+        {
+          "english": "Tell him he can work in the hotel to pay for the room.",
+          "answers": [
+            "Puede trabajar aquí para pagar.",
+            "Va a trabajar aquí para pagar la habitación."
+          ],
+          "to": "trabajo"
+        }
+      ]
+    },
+    {
+      "id": "policia",
+      "text": [
+        "Por la tarde ya se puede salir en coche, y llega la policía. Germán se va con ellos.",
+        "Al día siguiente vuelve Vidal por su maleta. Está muy feliz. Llegó a tiempo al hospital, su hija está bien, y el bebé es una niña.",
+        "—El dinero del hotel lo tenía Germán —le digo—. Dijo que fue usted.",
+        "—¿Yo? ¿Y por qué lo hizo?",
+        "—Perdió su trabajo, y no podía pagar la habitación.",
+        "—Pobre hombre —dice Vidal. Después me da una foto de la niña."
+      ],
+      "english": [
+        "In the afternoon it's possible to go out by car again, and the police arrive. Germán leaves with them.",
+        "The next day Vidal comes back for his suitcase. He's very happy. He got to the hospital in time, his daughter is well, and the baby is a girl.",
+        "“Germán had the hotel's money,” I tell him. “He said it was you.”",
+        "“Me? And why did he do it?”",
+        "“He lost his job, and he couldn't pay for the room.”",
+        "“Poor man,” says Vidal. Then he gives me a photo of the girl."
+      ]
+    },
+    {
+      "id": "trabajo",
+      "text": [
+        "—¿Aquí? —dice Germán—. ¿No va a llamar a la policía?",
+        "—No. Pero mañana vuelve Vidal, y usted tiene que decirle la verdad.",
+        "Al día siguiente vuelve Vidal por su maleta. Está muy feliz. Llegó a tiempo al hospital, su hija está bien, y el bebé es una niña.",
+        "—El dinero del hotel lo tenía yo —le dice Germán—. Y dije que fue usted. Perdón.",
+        "Vidal lo mira un momento. Después le da la mano.",
+        "—Está bien —dice—. Hoy sólo quiero hablar de la niña.",
+        "Germán trabaja dos meses en la cocina, con Berta. Ya no tiene que pagar nada, pero no se quiere ir."
+      ],
+      "english": [
+        "“Here?” says Germán. “You aren't going to call the police?”",
+        "“No. But tomorrow Vidal is coming back, and you have to tell him the truth.”",
+        "The next day Vidal comes back for his suitcase. He's very happy. He got to the hospital in time, his daughter is well, and the baby is a girl.",
+        "“I had the hotel's money,” Germán tells him. “And I said it was you. I'm sorry.”",
+        "Vidal looks at him for a moment. Then he shakes his hand.",
+        "“It's all right,” he says. “Today I only want to talk about the girl.”",
+        "Germán works in the kitchen with Berta for two months. He doesn't have to pay anything anymore, but he doesn't want to leave."
+      ]
+    },
+    {
+      "id": "hospital",
+      "text": [
+        "Hablo con la policía por teléfono y les digo que fue Germán. Pero ellos tampoco pueden llegar al hotel por la nieve.",
+        "Vidal me da el brazo y vamos juntos, muy despacio. A las diez estamos en el hospital. Una hora después, el bebé ya está aquí. Es una niña.",
+        "—Gracias —me dice Vidal—. Sin usted, yo todavía estaría en la nieve.",
+        "Por la tarde ya se puede salir en coche. Pero cuando la policía llega al hotel, Germán ya no está. En su habitación está la caja, sin el dinero.",
+        "Perdí mi dinero. Pero Vidal estaba con su hija, y yo tengo una foto con la niña."
+      ],
+      "english": [
+        "I talk to the police on the phone and tell them it was Germán. But they can't get to the hotel either, because of the snow.",
+        "Vidal gives me his arm and we go together, very slowly. At ten we're at the hospital. An hour later, the baby is here. It's a girl.",
+        "“Thank you,” Vidal tells me. “Without you, I'd still be out in the snow.”",
+        "In the afternoon it's possible to go out by car again. But when the police get to the hotel, Germán is gone. In his room is the box, without the money.",
+        "I lost my money. But Vidal was with his daughter, and I have a photo with the girl."
+      ]
+    },
+    {
+      "id": "preso",
+      "text": [
+        "Dos horas después, la policía habla conmigo por teléfono. Vidal estaba en el hospital del pueblo, porque su hija va a tener un bebé. No tiene mi dinero, pero ahora está con la policía.",
+        "Entonces voy a la habitación de Vidal. Su maleta está allí, con toda su ropa. Germán no me dijo la verdad.",
+        "Busco a Germán, pero ya es tarde. Ya se puede salir en coche, y él se ha ido. En su habitación está la caja, sin el dinero.",
+        "Por la noche hablo con Vidal por teléfono.",
+        "—El bebé nació hoy —me dice—, y yo no estaba allí. Usted era mi amigo. No voy a volver nunca más a su hotel."
+      ],
+      "english": [
+        "Two hours later, the police talk to me on the phone. Vidal was at the hospital in town, because his daughter is going to have a baby. He doesn't have my money, but now he's with the police.",
+        "Then I go to Vidal's room. His suitcase is there, with all his clothes. Germán didn't tell me the truth.",
+        "I look for Germán, but it's too late. It's possible to go out by car again, and he's gone. The box is in his room, without the money.",
+        "At night I talk to Vidal on the phone.",
+        "“The baby was born today,” he tells me, “and I wasn't there. You were my friend. I'm never going to come back to your hotel again.”"
+      ]
+    },
+    {
+      "id": "sinberta",
+      "text": [
+        "—Entonces no puedo trabajar más con usted —dice Berta.",
+        "Por la tarde ya se puede salir en coche. Berta se va a la casa de su hermana. Germán se va también, y yo no le digo nada.",
+        "Después voy a su habitación. Allí está la caja, sin el dinero. Berta tenía razón. Fue Germán.",
+        "Le digo a Berta que lo siento, pero ella ya no quiere hablar conmigo.",
+        "Al día siguiente vuelve Vidal por su maleta. Su hija está bien, y el bebé es una niña.",
+        "—¿Y Berta? —me pregunta—. ¿Quién va a hacer la comida?",
+        "—Yo —le digo. Y no sé cocinar."
+      ],
+      "english": [
+        "“Then I can't work with you anymore,” says Berta.",
+        "In the afternoon it's possible to go out by car again. Berta goes to her sister's house. Germán leaves too, and I don't say anything to him.",
+        "Afterwards I go to his room. The box is there, without the money. Berta was right. It was Germán.",
+        "I tell Berta I'm sorry, but she doesn't want to talk to me anymore.",
+        "The next day Vidal comes back for his suitcase. His daughter is well, and the baby is a girl.",
+        "“And Berta?” he asks me. “Who's going to make the food?”",
+        "“Me,” I tell him. And I don't know how to cook."
+      ]
+    }
+  ]
+}

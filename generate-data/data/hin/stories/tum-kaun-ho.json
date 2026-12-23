@@ -1,0 +1,546 @@
+{
+  "language": "hin",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "तुम कौन हो?",
+  "title_english": "Who Are You?",
+  "genre": "psychological",
+  "names": [
+    "निखिल"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "अस्पताल"
+      ],
+      "english": "hospital"
+    },
+    {
+      "forms": [
+        "पति"
+      ],
+      "english": "husband"
+    },
+    {
+      "forms": [
+        "एक्सीडेंट"
+      ],
+      "english": "accident"
+    },
+    {
+      "forms": [
+        "झगड़ा"
+      ],
+      "english": "quarrel, fight"
+    },
+    {
+      "forms": [
+        "लेने"
+      ],
+      "english": "to get (गाड़ी लेने गई थीं: had gone to get a car)"
+    },
+    {
+      "forms": [
+        "पूछा"
+      ],
+      "english": "asked"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "मुझे नहीं पता था कि मैं कहाँ हूँ। कमरे में एक आदमी था, और मुझे नहीं पता था कि वह कौन है।",
+        "“तुम ठीक हो!” उसने कहा। वह बहुत खुश था।"
+      ],
+      "english": [
+        "I didn't know where I was. There was a man in the room, and I didn't know who he was.",
+        "“You're all right!” he said. He was very happy."
+      ],
+      "choices": [
+        {
+          "english": "Ask him who he is.",
+          "answers": [
+            "आप कौन हैं?",
+            "कौन हैं आप?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Ask him where you are.",
+          "answers": [
+            "मैं कहाँ हूँ?",
+            "अभी मैं कहाँ हूँ?"
+          ],
+          "to": "where"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "“मैं निखिल हूँ। तुम्हारा पति।”",
+        "“मेरा पति? मेरी शादी नहीं हुई है।”",
+        "“हुई है,” निखिल ने कहा। “तुम्हें याद नहीं है? अभी तुम अस्पताल में हो। तीन दिन पहले तुम्हारा एक्सीडेंट हुआ था। लेकिन डॉक्टर ने कहा कि तुम ठीक हो। तुम्हारी माँ भी यहाँ थीं, लेकिन आज उन्हें वापस गाँव जाना था।”"
+      ],
+      "english": [
+        "“I'm Nikhil. Your husband.”",
+        "“My husband? I'm not married.”",
+        "“You are,” said Nikhil. “Don't you remember? You're in hospital now. Three days ago you had an accident. But the doctor said that you're all right. Your mother was here too, but today she had to go back to her village.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it isn't true.",
+          "answers": [
+            "यह सच नहीं है।",
+            "नहीं, यह सच नहीं है।"
+          ],
+          "to": "knows"
+        },
+        {
+          "english": "Ask him where the doctor is.",
+          "answers": [
+            "डॉक्टर कहाँ हैं?",
+            "डॉक्टर कहाँ है?"
+          ],
+          "to": "doctor"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "“तुम अस्पताल में हो,” उसने कहा। “तीन दिन पहले तुम्हारा एक्सीडेंट हुआ था। लेकिन डॉक्टर ने कहा कि तुम ठीक हो। तुम्हारी माँ भी यहाँ थीं, लेकिन आज उन्हें वापस गाँव जाना था।”",
+        "“और आप कौन हैं?” मैंने पूछा।",
+        "“मैं निखिल हूँ! तुम्हारा पति। तुम्हें याद नहीं है?”",
+        "“नहीं। मेरी शादी नहीं हुई है।”"
+      ],
+      "english": [
+        "“You're in hospital,” he said. “Three days ago you had an accident. But the doctor said that you're all right. Your mother was here too, but today she had to go back to her village.”",
+        "“And who are you?” I asked.",
+        "“I'm Nikhil! Your husband. Don't you remember?”",
+        "“No. I'm not married.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it isn't true.",
+          "answers": [
+            "यह सच नहीं है।",
+            "नहीं, यह सच नहीं है।"
+          ],
+          "to": "knows"
+        },
+        {
+          "english": "Ask him where the doctor is.",
+          "answers": [
+            "डॉक्टर कहाँ हैं?",
+            "डॉक्टर कहाँ है?"
+          ],
+          "to": "doctor"
+        }
+      ]
+    },
+    {
+      "id": "knows",
+      "text": [
+        "“यह सच है,” निखिल ने कहा। “तुम्हारी नौकरी स्कूल में है। तुम्हें चाय बहुत पसंद है। तुम्हें बात करना भी बहुत पसंद है, लेकिन अपने बारे में नहीं।”",
+        "यह सब सही था। उसे मेरे बारे में सब कुछ याद था, और मुझे उसके बारे में कुछ नहीं।"
+      ],
+      "english": [
+        "“It is true,” said Nikhil. “You have a job at a school. You like tea very much. You like talking very much too, but not about yourself.”",
+        "That was all correct. He remembered everything about me, and I remembered nothing about him."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to phone your mother.",
+          "answers": [
+            "मुझे माँ को फ़ोन करना है।",
+            "मुझे अपनी माँ को फ़ोन करना है।"
+          ],
+          "to": "mother"
+        },
+        {
+          "english": "Ask him where the doctor is.",
+          "answers": [
+            "डॉक्टर कहाँ हैं?",
+            "डॉक्टर कहाँ है?"
+          ],
+          "to": "doctor"
+        }
+      ]
+    },
+    {
+      "id": "doctor",
+      "text": [
+        "डॉक्टर अंदर आए।",
+        "“डॉक्टर साहब, क्या यह आदमी मेरा पति है?” मैंने पूछा।",
+        "“हाँ, निखिल जी आपके पति हैं,” डॉक्टर ने कहा। “वे तीन दिन से यहीं हैं। एक्सीडेंट के बाद आपको बहुत कुछ याद नहीं है। लेकिन अब आप ठीक हैं, और आप घर जा सकती हैं।”",
+        "तो निखिल ने मुझे सच बताया था।"
+      ],
+      "english": [
+        "The doctor came in.",
+        "“Doctor, is this man my husband?” I asked.",
+        "“Yes, Nikhil-ji is your husband,” said the doctor. “He's been right here for three days. After the accident there's a lot you don't remember. But you're all right now, and you can go home.”",
+        "So Nikhil had told me the truth."
+      ],
+      "choices": [
+        {
+          "english": "Ask Nikhil if you were happy.",
+          "answers": [
+            "क्या मैं खुश थी?",
+            "क्या मैं पहले खुश थी?"
+          ],
+          "to": "happy"
+        },
+        {
+          "english": "Tell Nikhil that you want to go home.",
+          "answers": [
+            "मुझे घर जाना है।",
+            "मुझे अपने घर जाना है।"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "mother",
+      "text": [
+        "निखिल ने मुझे अपना फ़ोन दिया।",
+        "“बेटा! तू ठीक है!” माँ ने कहा।",
+        "“माँ, निखिल कौन है?”",
+        "“वह तेरा पति है। डॉक्टर ने मुझे बताया था कि तुझे सब कुछ याद नहीं होगा। लेकिन अब तू ठीक है, और तू घर जा सकती है।”",
+        "तो निखिल ने मुझे सच बताया था।"
+      ],
+      "english": [
+        "Nikhil gave me his phone.",
+        "“My child! You're all right!” said my mother.",
+        "“Mother, who is Nikhil?”",
+        "“He's your husband. The doctor told me that you wouldn't remember everything. But you're all right now, and you can go home.”",
+        "So Nikhil had told me the truth."
+      ],
+      "choices": [
+        {
+          "english": "Ask Nikhil if you were happy.",
+          "answers": [
+            "क्या मैं खुश थी?",
+            "क्या मैं पहले खुश थी?"
+          ],
+          "to": "happy"
+        },
+        {
+          "english": "Tell Nikhil that you want to go home.",
+          "answers": [
+            "मुझे घर जाना है।",
+            "मुझे अपने घर जाना है।"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "happy",
+      "text": [
+        "“पहले तुम बहुत खुश थीं,” निखिल ने कहा। “लेकिन बाद में नहीं। एक्सीडेंट से पहले हमारा झगड़ा हुआ था।”",
+        "“क्यों?”",
+        "“क्योंकि मेरे पास काम बहुत था, और तुम्हारे लिए कभी समय नहीं था। उस दिन तुम्हें अपनी माँ के घर जाना था, हमेशा के लिए। तुम गाड़ी लेने बाहर गई थीं, और तब तुम्हारा एक्सीडेंट हो गया।”"
+      ],
+      "english": [
+        "“At first you were very happy,” said Nikhil. “But later you weren't. Before the accident we had a fight.”",
+        "“Why?”",
+        "“Because I had a lot of work, and never any time for you. That day you were going to go to your mother's house, for good. You had gone out to get a car, and then you had the accident.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he told you this.",
+          "answers": [
+            "आपने मुझे यह क्यों बताया?",
+            "आपने यह क्यों बताया?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that you want to go to your mother's house.",
+          "answers": [
+            "मुझे माँ के घर जाना है।",
+            "मुझे अपनी माँ के घर जाना है।"
+          ],
+          "to": "end_mother"
+        },
+        {
+          "english": "Tell him that you want to live alone.",
+          "answers": [
+            "मुझे अकेले रहना है।",
+            "मुझे अब अकेले रहना है।"
+          ],
+          "to": "end_alone"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“क्योंकि तुम्हें यह याद नहीं है, और यह सच है,” निखिल ने कहा। “मैं गलत था। अब मुझे घर पर रहना है, तुम्हारे साथ। लेकिन तुम्हें क्या चाहिए?”"
+      ],
+      "english": [
+        "“Because you don't remember it, and it's the truth,” said Nikhil. “I was wrong. Now I want to be at home, with you. But what do you want?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to go home, to the house you share.",
+          "answers": [
+            "मुझे हमारे घर जाना है।",
+            "मुझे अपने घर जाना है।",
+            "मुझे घर जाना है।"
+          ],
+          "to": "home_truth"
+        },
+        {
+          "english": "Tell him that you want to go to your mother's house.",
+          "answers": [
+            "मुझे माँ के घर जाना है।",
+            "मुझे अपनी माँ के घर जाना है।"
+          ],
+          "to": "end_mother"
+        },
+        {
+          "english": "Ask him if you two can start again.",
+          "answers": [
+            "क्या हम फिर से शुरू कर सकते हैं?",
+            "हम फिर से शुरू कर सकते हैं?"
+          ],
+          "to": "end_start"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "निखिल मुझे घर ले गया। घर अच्छा था, लेकिन मुझे कुछ याद नहीं आया। एक कमरे में बहुत सामान था, जाने के लिए तैयार।"
+      ],
+      "english": [
+        "Nikhil took me home. The house was nice, but I didn't remember anything. In one room there was a lot of luggage, ready to go."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why this luggage is here.",
+          "answers": [
+            "यह सामान यहाँ क्यों है?",
+            "ये सामान यहाँ क्यों है?"
+          ],
+          "to": "bags"
+        },
+        {
+          "english": "Tell him that you want tea.",
+          "answers": [
+            "मुझे चाय चाहिए।",
+            "मुझे एक चाय चाहिए।"
+          ],
+          "to": "tea"
+        }
+      ]
+    },
+    {
+      "id": "bags",
+      "text": [
+        "“यह तुम्हारा सामान है,” निखिल ने कहा। “एक्सीडेंट से पहले हमारा झगड़ा हुआ था, क्योंकि मेरे पास काम बहुत था, और तुम्हारे लिए कभी समय नहीं था। उस दिन तुम्हें अपनी माँ के घर जाना था, हमेशा के लिए। तुम गाड़ी लेने बाहर गई थीं, और तब तुम्हारा एक्सीडेंट हो गया।”",
+        "“मैं गलत था,” उसने कहा। “लेकिन अब तुम्हें क्या चाहिए?”"
+      ],
+      "english": [
+        "“It's your luggage,” said Nikhil. “Before the accident we had a fight, because I had a lot of work, and never any time for you. That day you were going to go to your mother's house, for good. You had gone out to get a car, and then you had the accident.”",
+        "“I was wrong,” he said. “But what do you want now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to stay here.",
+          "answers": [
+            "मुझे यहीं रहना है।",
+            "मुझे यहाँ रहना है।"
+          ],
+          "to": "evening"
+        },
+        {
+          "english": "Tell him that you want to go to your mother's house.",
+          "answers": [
+            "मुझे माँ के घर जाना है।",
+            "मुझे अपनी माँ के घर जाना है।"
+          ],
+          "to": "end_mother"
+        }
+      ]
+    },
+    {
+      "id": "tea",
+      "text": [
+        "निखिल चाय लेकर आया। चाय बहुत अच्छी थी। उसे मेरी चाय के बारे में सब कुछ याद था।",
+        "“मुझे तुम्हें कुछ बताना है,” उसने कहा। “उस कमरे में तुम्हारा सामान है। एक्सीडेंट से पहले हमारा झगड़ा हुआ था, क्योंकि मेरे पास काम बहुत था, और तुम्हारे लिए कभी समय नहीं था। उस दिन तुम्हें अपनी माँ के घर जाना था, हमेशा के लिए। तुम गाड़ी लेने बाहर गई थीं, और तब तुम्हारा एक्सीडेंट हो गया।”",
+        "“मैं गलत था। लेकिन अब तुम्हें क्या चाहिए?”"
+      ],
+      "english": [
+        "Nikhil brought tea. The tea was very good. He remembered everything about my tea.",
+        "“I have to tell you something,” he said. “The luggage in that room is yours. Before the accident we had a fight, because I had a lot of work, and never any time for you. That day you were going to go to your mother's house, for good. You had gone out to get a car, and then you had the accident.”",
+        "“I was wrong. But what do you want now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to stay here.",
+          "answers": [
+            "मुझे यहीं रहना है।",
+            "मुझे यहाँ रहना है।"
+          ],
+          "to": "evening"
+        },
+        {
+          "english": "Tell him that you want to go to your mother's house.",
+          "answers": [
+            "मुझे माँ के घर जाना है।",
+            "मुझे अपनी माँ के घर जाना है।"
+          ],
+          "to": "end_mother"
+        }
+      ]
+    },
+    {
+      "id": "evening",
+      "text": [
+        "“ठीक है!” निखिल ने कहा। वह बहुत खुश था।",
+        "तब किसी ने निखिल को फ़ोन किया।",
+        "“नहीं, मैं आज काम पर नहीं आ रहा हूँ,” उसने कहा। “मुझे घर पर रहना है।”",
+        "फिर वह मेरे लिए खाना लेकर आया।"
+      ],
+      "english": [
+        "“All right!” said Nikhil. He was very happy.",
+        "Then somebody phoned Nikhil.",
+        "“No, I'm not coming to work today,” he said. “I want to be at home.”",
+        "Then he brought me some food."
+      ],
+      "choices": [
+        {
+          "english": "Say तुम to him for the first time: tell him that he's a good man.",
+          "answers": [
+            "तुम अच्छे आदमी हो।",
+            "निखिल, तुम अच्छे आदमी हो।"
+          ],
+          "to": "end_tum"
+        },
+        {
+          "english": "Tell him that you need a little time.",
+          "answers": [
+            "मुझे थोड़ा समय चाहिए।",
+            "मुझे समय चाहिए।"
+          ],
+          "to": "end_time"
+        }
+      ]
+    },
+    {
+      "id": "home_truth",
+      "text": [
+        "निखिल मुझे घर ले गया। घर अच्छा था, लेकिन मुझे कुछ याद नहीं आया।",
+        "तब किसी ने निखिल को फ़ोन किया।",
+        "“नहीं, मैं आज काम पर नहीं आ रहा हूँ,” उसने कहा। “मुझे घर पर रहना है।”",
+        "फिर वह मेरे लिए खाना लेकर आया।"
+      ],
+      "english": [
+        "Nikhil took me home. The house was nice, but I didn't remember anything.",
+        "Then somebody phoned Nikhil.",
+        "“No, I'm not coming to work today,” he said. “I want to be at home.”",
+        "Then he brought me some food."
+      ],
+      "choices": [
+        {
+          "english": "Say तुम to him for the first time: tell him that he's a good man.",
+          "answers": [
+            "तुम अच्छे आदमी हो।",
+            "निखिल, तुम अच्छे आदमी हो।"
+          ],
+          "to": "end_tum"
+        },
+        {
+          "english": "Tell him that you need a little time.",
+          "answers": [
+            "मुझे थोड़ा समय चाहिए।",
+            "मुझे समय चाहिए।"
+          ],
+          "to": "end_time"
+        }
+      ]
+    },
+    {
+      "id": "end_tum",
+      "text": [
+        "“तुमने मुझे ‘तुम’ कहा!” निखिल ने कहा। वह बहुत खुश था। “एक्सीडेंट के बाद पहली बार!”",
+        "“मुझे पहले की बात याद नहीं है,” मैंने कहा। “लेकिन आज मैं तुम्हारे साथ खुश हूँ।”",
+        "अब निखिल के पास मेरे लिए समय है। मुझे हमारी शादी अभी भी याद नहीं है, लेकिन यह ठीक है।"
+      ],
+      "english": [
+        "“You called me ‘tum’!” said Nikhil. He was very happy. “For the first time since the accident!”",
+        "“I don't remember how it was before,” I said. “But today I'm happy with you.”",
+        "Now Nikhil has time for me. I still don't remember our wedding, but that's all right."
+      ]
+    },
+    {
+      "id": "end_time",
+      "text": [
+        "“ठीक है,” निखिल ने कहा। “हमारे पास बहुत समय है।”",
+        "मुझे उससे प्यार नहीं था। लेकिन उसने मुझे सच बताया था, और वह मेरे साथ घर पर था।",
+        "“कल आप काम पर जा रहे हैं?” मैंने पूछा।",
+        "“नहीं,” उसने कहा। “कल भी नहीं।”"
+      ],
+      "english": [
+        "“All right,” said Nikhil. “We have plenty of time.”",
+        "I didn't love him. But he had told me the truth, and he was at home with me.",
+        "“Are you going to work tomorrow?” I asked.",
+        "“No,” he said. “Not tomorrow either.”"
+      ]
+    },
+    {
+      "id": "end_mother",
+      "text": [
+        "“ठीक है,” निखिल ने कहा, और उसने मुझे जाने दिया।",
+        "माँ का घर मुझे याद था, और वहाँ मैं खुश थी। लेकिन निखिल मुझे अभी भी याद नहीं था।",
+        "फिर एक दिन निखिल का फ़ोन आया। मैंने उससे कहा, “आप यहाँ आ सकते हैं। माँ का खाना बहुत अच्छा है।”",
+        "“मैं अभी आ रहा हूँ!” उसने कहा।"
+      ],
+      "english": [
+        "“All right,” said Nikhil, and he let me go.",
+        "I remembered my mother's house, and I was happy there. But I still didn't remember Nikhil.",
+        "Then one day Nikhil phoned. I said to him, “You can come here. My mother's cooking is very good.”",
+        "“I'm coming right now!” he said."
+      ]
+    },
+    {
+      "id": "end_alone",
+      "text": [
+        "“ठीक है। माफ़ करना,” निखिल ने कहा। फिर वह बाहर गया, और वह वापस नहीं आया।",
+        "मुझे लगता है कि वह अच्छा आदमी है। लेकिन मुझे उससे प्यार नहीं है, और वह मुझे याद भी नहीं है।",
+        "अब मेरा अपना घर है। वहाँ बस मैं हूँ, और मैं खुश हूँ।"
+      ],
+      "english": [
+        "“All right. I'm sorry,” said Nikhil. Then he went out, and he didn't come back.",
+        "I think he's a good man. But I don't love him, and I don't remember him, either.",
+        "Now I have my own house. There's only me there, and I'm happy."
+      ]
+    },
+    {
+      "id": "end_start",
+      "text": [
+        "“फिर से?” निखिल ने कहा। “हाँ!”",
+        "वह बाहर गया, और फिर अंदर आया।",
+        "“हैलो। मेरा नाम निखिल है,” उसने कहा। मैंने भी उसे अपना नाम बताया।",
+        "“क्या आपको चाय पसंद है?” अब वह भी मुझे ‘आप’ बोल रहा था।",
+        "“हाँ, बहुत। और आपको?”",
+        "“मुझे भी!”",
+        "अब मुझे उसके बारे में एक अच्छी बात पता है: उसे चाय पसंद है।"
+      ],
+      "english": [
+        "“Again?” said Nikhil. “Yes!”",
+        "He went out, and then he came in.",
+        "“Hello. My name is Nikhil,” he said. I told him my name too.",
+        "“Do you like tea?” Now he was saying ‘aap’ to me too.",
+        "“Yes, very much. And you?”",
+        "“Me too!”",
+        "Now I know one good thing about him: he likes tea."
+      ]
+    }
+  ]
+}

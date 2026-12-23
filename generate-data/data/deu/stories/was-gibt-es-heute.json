@@ -1,0 +1,478 @@
+{
+  "language": "deu",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "Was gibt es heute?",
+  "title_english": "What Is There Today?",
+  "genre": "comedy",
+  "names": [
+    "Rosi"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Karte"
+      ],
+      "english": "menu (in a restaurant)"
+    },
+    {
+      "forms": [
+        "Suppe"
+      ],
+      "english": "soup"
+    },
+    {
+      "forms": [
+        "Fisch"
+      ],
+      "english": "fish"
+    },
+    {
+      "forms": [
+        "Wasser"
+      ],
+      "english": "water"
+    },
+    {
+      "forms": [
+        "stehen",
+        "steht"
+      ],
+      "english": "to be written (on a menu)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "„Hier ist die Karte. Ich bin Rosi.“",
+        "Auf der Karte stehen Suppe und Fisch.",
+        "„Was gibt es denn heute?“",
+        "„Heute gibt es alles!“"
+      ],
+      "english": [
+        "“Here's the menu. I'm Rosi.”",
+        "There's soup and fish on the menu.",
+        "“What is there today?”",
+        "“Today there's everything!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'd like the soup.",
+          "answers": [
+            "Ich möchte die Suppe.",
+            "Ich möchte die Suppe, bitte."
+          ],
+          "to": "soup"
+        },
+        {
+          "english": "Tell her that you'd like the fish.",
+          "answers": [
+            "Ich möchte den Fisch.",
+            "Ich möchte den Fisch, bitte."
+          ],
+          "to": "fish"
+        }
+      ]
+    },
+    {
+      "id": "soup",
+      "text": [
+        "„Gut! Die Suppe ist einfach. In der Suppe ist Wasser.“",
+        "„Und was ist noch in der Suppe?“",
+        "„Heute nichts. Nur Wasser.“"
+      ],
+      "english": [
+        "“Good! The soup is simple. There's water in the soup.”",
+        "“And what else is in the soup?”",
+        "“Today, nothing. Just water.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'd like the soup.",
+          "answers": [
+            "Ich möchte die Suppe.",
+            "Ich möchte die Suppe, bitte."
+          ],
+          "to": "bowlK"
+        },
+        {
+          "english": "Tell her that you'd like the fish.",
+          "answers": [
+            "Ich möchte den Fisch.",
+            "Ich möchte den Fisch, bitte."
+          ],
+          "to": "fishK"
+        }
+      ]
+    },
+    {
+      "id": "fish",
+      "text": [
+        "„Fisch? Ja, wir haben einen. Da ist er, im Wasser!“",
+        "Da ist wirklich ein Fisch im Wasser. Ich glaube, er hat mich gesehen.",
+        "„Das ist mein Fisch. Er ist immer für mich da. Ich habe nur ihn.“"
+      ],
+      "english": [
+        "“Fish? Yes, we have one. There he is, in the water!”",
+        "There really is a fish in the water. I think he saw me.",
+        "“That's my fish. He's always there for me. He's all I have.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'd like the fish.",
+          "answers": [
+            "Ich möchte den Fisch.",
+            "Ich möchte ihn."
+          ],
+          "to": "want"
+        },
+        {
+          "english": "Tell her that you don't want the fish.",
+          "answers": [
+            "Ich möchte den Fisch nicht.",
+            "Ich möchte ihn nicht."
+          ],
+          "to": "spare"
+        }
+      ]
+    },
+    {
+      "id": "want",
+      "text": [
+        "„Nein! Das ist doch mein Fisch! Das können Sie nicht machen!“",
+        "„Aber auf der Karte steht Fisch!“",
+        "„Jetzt nicht mehr!“",
+        "Auf der Karte steht jetzt nur noch Suppe.",
+        "„Morgen haben wir einen Fisch für Sie. Aber nicht den hier!“"
+      ],
+      "english": [
+        "“No! That's my fish! You can't do that!”",
+        "“But there's fish on the menu!”",
+        "“Not anymore!”",
+        "Now there's only the soup left on the menu.",
+        "“Tomorrow we'll have a fish for you. But not this one!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'd like the soup.",
+          "answers": [
+            "Ich möchte die Suppe.",
+            "Ich möchte die Suppe, bitte."
+          ],
+          "to": "bowl"
+        },
+        {
+          "english": "Tell her that you'll be back tomorrow.",
+          "answers": [
+            "Ich bin morgen wieder da.",
+            "Ich bin morgen wieder hier.",
+            "Dann bin ich morgen wieder da."
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "spare",
+      "text": [
+        "„Das ist gut für den Fisch!“",
+        "„Und wie ist die Suppe?“",
+        "„Nicht so gut. In der Suppe ist heute nur Wasser. Aber morgen ist sie wieder gut!“"
+      ],
+      "english": [
+        "“That's good for the fish!”",
+        "“And how is the soup?”",
+        "“Not so good. Today there's only water in the soup. But tomorrow it'll be good again!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'd like the soup.",
+          "answers": [
+            "Ich möchte die Suppe.",
+            "Ich möchte die Suppe, bitte."
+          ],
+          "to": "bowlK"
+        },
+        {
+          "english": "Tell her that you'll be back tomorrow.",
+          "answers": [
+            "Ich bin morgen wieder da.",
+            "Ich bin morgen wieder hier.",
+            "Dann bin ich morgen wieder da."
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "fishK",
+      "text": [
+        "„Fisch? Ja, wir haben einen. Da ist er, im Wasser! Aber nicht in der Suppe!“",
+        "Da ist wirklich ein Fisch im Wasser. Ich glaube, er hat mich gesehen.",
+        "„Das ist mein Fisch. Er ist immer für mich da. Ich habe nur ihn.“"
+      ],
+      "english": [
+        "“Fish? Yes, we have one. There he is, in the water! But not in the soup!”",
+        "There really is a fish in the water. I think he saw me.",
+        "“That's my fish. He's always there for me. He's all I have.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'd like the fish.",
+          "answers": [
+            "Ich möchte den Fisch.",
+            "Ich möchte ihn."
+          ],
+          "to": "wantK"
+        },
+        {
+          "english": "Tell her that you don't want the fish.",
+          "answers": [
+            "Ich möchte den Fisch nicht.",
+            "Ich möchte ihn nicht."
+          ],
+          "to": "spareK"
+        }
+      ]
+    },
+    {
+      "id": "wantK",
+      "text": [
+        "„Nein! Das ist doch mein Fisch! Das können Sie nicht machen!“",
+        "„Aber auf der Karte steht Fisch!“",
+        "„Jetzt nicht mehr!“",
+        "Auf der Karte steht jetzt nur noch Suppe.",
+        "„Morgen haben wir einen Fisch für Sie. Aber nicht den hier!“"
+      ],
+      "english": [
+        "“No! That's my fish! You can't do that!”",
+        "“But there's fish on the menu!”",
+        "“Not anymore!”",
+        "Now there's only the soup left on the menu.",
+        "“Tomorrow we'll have a fish for you. But not this one!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'd like just water.",
+          "answers": [
+            "Ich möchte nur Wasser.",
+            "Nur Wasser, bitte.",
+            "Ich möchte nur Wasser, bitte."
+          ],
+          "to": "water"
+        },
+        {
+          "english": "Tell her that you'll be back tomorrow.",
+          "answers": [
+            "Ich bin morgen wieder da.",
+            "Ich bin morgen wieder hier.",
+            "Dann bin ich morgen wieder da."
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "spareK",
+      "text": [
+        "„Das ist gut für den Fisch!“",
+        "„Und was haben Sie noch?“",
+        "„Heute haben wir nur noch die Suppe. Aber morgen haben wir alles!“"
+      ],
+      "english": [
+        "“That's good for the fish!”",
+        "“And what else do you have?”",
+        "“Today we only have the soup left. But tomorrow we'll have everything!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'd like just water.",
+          "answers": [
+            "Ich möchte nur Wasser.",
+            "Nur Wasser, bitte.",
+            "Ich möchte nur Wasser, bitte."
+          ],
+          "to": "water"
+        },
+        {
+          "english": "Tell her that you'll be back tomorrow.",
+          "answers": [
+            "Ich bin morgen wieder da.",
+            "Ich bin morgen wieder hier.",
+            "Dann bin ich morgen wieder da."
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "bowl",
+      "text": [
+        "Jetzt habe ich die Suppe. Aber das ist ja nur Wasser!",
+        "„Und? Wie ist die Suppe?“"
+      ],
+      "english": [
+        "Now I have the soup. But this is just water!",
+        "“Well? How is the soup?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the soup is very good.",
+          "answers": [
+            "Die Suppe ist sehr gut.",
+            "Sie ist sehr gut."
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell her that this isn't soup.",
+          "answers": [
+            "Das ist keine Suppe.",
+            "Das hier ist keine Suppe."
+          ],
+          "to": "honest"
+        }
+      ]
+    },
+    {
+      "id": "bowlK",
+      "text": [
+        "Jetzt habe ich die Suppe. Es ist wirklich nur Wasser.",
+        "„Und? Wie ist die Suppe?“"
+      ],
+      "english": [
+        "Now I have the soup. It really is just water.",
+        "“Well? How is the soup?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the soup is very good.",
+          "answers": [
+            "Die Suppe ist sehr gut.",
+            "Sie ist sehr gut."
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell her that this isn't soup.",
+          "answers": [
+            "Das ist keine Suppe.",
+            "Das hier ist keine Suppe."
+          ],
+          "to": "honest"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "text": [
+        "„Wasser? Das haben wir immer!“",
+        "Jetzt habe ich Wasser.",
+        "„Ist das die Suppe oder das Wasser?“",
+        "„Das ist das Wasser. In der Suppe ist auch nur Wasser, aber die ist nicht so gut!“",
+        "Und ja, das Wasser ist wirklich gut."
+      ],
+      "english": [
+        "“Water? We always have that!”",
+        "Now I have water.",
+        "“Is this the soup or the water?”",
+        "“That's the water. There's only water in the soup too, but the soup isn't as good!”",
+        "And yes, the water is really good."
+      ]
+    },
+    {
+      "id": "good",
+      "text": [
+        "„Wirklich? Dann habe ich noch etwas für Sie!“",
+        "Es ist wieder Suppe. Und es ist wieder nur Wasser.",
+        "„Und das hier ist auch für Sie!“",
+        "Ja, das ist auch Suppe."
+      ],
+      "english": [
+        "“Really? Then I have something more for you!”",
+        "It's soup again. And it's only water again.",
+        "“And this is for you too!”",
+        "Yes, that's soup too."
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "„Ich weiß. Ich habe hier alles für die Suppe, aber ich kann einfach keine Suppe machen. Können Sie das?“"
+      ],
+      "english": [
+        "“I know. I have everything for the soup here, but I just can't make soup. Can you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you can do that.",
+          "answers": [
+            "Ja, ich kann das.",
+            "Ja, das kann ich."
+          ],
+          "to": "cook"
+        },
+        {
+          "english": "Tell her no, you can't do that either.",
+          "answers": [
+            "Nein, ich kann das auch nicht.",
+            "Nein, das kann ich auch nicht."
+          ],
+          "to": "nocook"
+        }
+      ]
+    },
+    {
+      "id": "cook",
+      "text": [
+        "Und dann machen wir die Suppe, Rosi und ich. Jetzt ist wirklich alles in der Suppe. Nur der Fisch nicht!",
+        "„Die ist ja wirklich gut!“",
+        "„Ja, Rosi. Das ist jetzt nicht mehr nur Wasser.“",
+        "„Sind Sie morgen auch wieder hier? Bitte!“"
+      ],
+      "english": [
+        "And then we make the soup, Rosi and I. Now there really is everything in the soup. Just not the fish!",
+        "“This is really good!”",
+        "“Yes, Rosi. It isn't just water anymore.”",
+        "“Will you be here again tomorrow too? Please!”"
+      ]
+    },
+    {
+      "id": "nocook",
+      "text": [
+        "„Dann machen wir es so: Das ist keine Suppe. Das ist Wasser!“",
+        "Und jetzt steht auf der Karte auch Wasser.",
+        "„Und? Wie ist das Wasser?“",
+        "„Das Wasser ist sehr gut, Rosi.“"
+      ],
+      "english": [
+        "“Then let's do it this way: this isn't soup. It's water!”",
+        "And now there's water on the menu too.",
+        "“Well? How is the water?”",
+        "“The water is very good, Rosi.”"
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "„Gut! Morgen haben wir wirklich alles!“",
+        "Und dann bin ich wieder da.",
+        "„Was gibt es denn heute, Rosi?“",
+        "„Heute gibt es Fisch! Hier, der ist für Sie.“",
+        "„Und der Fisch im Wasser?“",
+        "„Der ist noch da. Alles gut!“",
+        "Und ja, da ist er. Er hat mich schon wieder gesehen."
+      ],
+      "english": [
+        "“Good! Tomorrow we really will have everything!”",
+        "And then I'm back again.",
+        "“What is there today, Rosi?”",
+        "“Today there's fish! Here, this one is for you.”",
+        "“And the fish in the water?”",
+        "“He's still here. Everything's fine!”",
+        "And yes, there he is. He's seen me again."
+      ]
+    }
+  ]
+}

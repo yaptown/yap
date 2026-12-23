@@ -1,0 +1,603 @@
+{
+  "language": "por",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "A carta na prova",
+  "title_english": "The Letter in the Exam",
+  "genre": "school",
+  "names": [
+    "Priscila",
+    "Igor"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "prova",
+        "provas"
+      ],
+      "english": "exam, test"
+    },
+    {
+      "forms": [
+        "carta"
+      ],
+      "english": "letter"
+    },
+    {
+      "forms": [
+        "hospital"
+      ],
+      "english": "hospital"
+    },
+    {
+      "forms": [
+        "diretora"
+      ],
+      "english": "headmistress"
+    },
+    {
+      "forms": [
+        "contei",
+        "contou",
+        "conta"
+      ],
+      "english": "told (eu contei: I told; ela conta: she tells)"
+    },
+    {
+      "forms": [
+        "perceber"
+      ],
+      "english": "to notice"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Eu sou professor. É noite, e estou em casa com as provas da escola.",
+        "Esta é a prova do Igor. Ela está muito boa, mas tem uma carta lá dentro:",
+        "“Professor, minha mãe está no hospital, e eu estou sozinha em casa com o meu irmão pequeno. Eu tenho que fazer tudo, e não consigo estudar. Por favor, não fale com ninguém. Eu tenho medo: eles podem levar o meu irmão para outra casa.”",
+        "A carta não tem nome. Mas quem escreveu é uma garota, porque ela diz “sozinha”. Então não foi o Igor."
+      ],
+      "english": [
+        "I'm a teacher. It's night, and I'm at home with the exams from school.",
+        "This is Igor's exam. It's very good, but there's a letter in it:",
+        "“Sir, my mother is in the hospital, and I'm alone at home with my little brother. I have to do everything, and I can't study. Please don't talk to anyone. I'm afraid: they could take my brother to another home.”",
+        "The letter has no name. But the person who wrote it is a girl, because she says “sozinha.” So it wasn't Igor."
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to look at more exams.",
+          "answers": [
+            "Quero ver mais provas.",
+            "Eu quero ver mais provas."
+          ],
+          "to": "exams"
+        },
+        {
+          "english": "Say that you're going to talk to Igor.",
+          "answers": [
+            "Vou falar com o Igor.",
+            "Eu vou falar com o Igor."
+          ],
+          "to": "igor"
+        }
+      ]
+    },
+    {
+      "id": "exams",
+      "text": [
+        "A prova da Priscila não tem quase nada, e isso é muito estranho. Ela é sempre a melhor da escola. Só tem o nome dela, e ela escreveu: “Desculpe, professor. Eu não consigo estudar em casa.”",
+        "É como na carta. Então a carta é dela! Mas por que ela está na prova do Igor?"
+      ],
+      "english": [
+        "There's almost nothing in Priscila's exam, and that's very strange. She's always the best in the school. There's just her name, and she wrote: “I'm sorry, sir. I can't study at home.”",
+        "It's like in the letter. So the letter is hers! But why is it in Igor's exam?"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to talk to Priscila.",
+          "answers": [
+            "Vou falar com a Priscila.",
+            "Eu vou falar com a Priscila."
+          ],
+          "to": "priscila"
+        },
+        {
+          "english": "Say that you're going to talk to Igor.",
+          "answers": [
+            "Vou falar com o Igor.",
+            "Eu vou falar com o Igor."
+          ],
+          "to": "igor"
+        }
+      ]
+    },
+    {
+      "id": "igor",
+      "text": [
+        "No outro dia, depois da aula, eu vou falar com o Igor.",
+        "— A carta não é minha, professor — diz ele. — É da Priscila. A mãe dela caiu no trabalho e está no hospital. A Priscila tinha medo de dizer que era dela. Então eu disse: “A carta pode ir com a minha prova.”",
+        "— E quem mais sabe disso?",
+        "— Só eu. Ela não vai ficar feliz comigo, porque eu contei tudo para o senhor. Mas ela precisa de ajuda, professor!"
+      ],
+      "english": [
+        "The next day, after class, I go to talk to Igor.",
+        "“The letter isn't mine, sir,” he says. “It's Priscila's. Her mother fell at work and is in the hospital. Priscila was afraid to say that it was hers. So I said, ‘The letter can go with my exam.’”",
+        "“And who else knows about this?”",
+        "“Only me. She isn't going to be happy with me, because I've told you everything. But she needs help, sir!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to talk to Priscila.",
+          "answers": [
+            "Vou falar com a Priscila.",
+            "Eu vou falar com a Priscila."
+          ],
+          "to": "priscila2"
+        },
+        {
+          "english": "Say that you're going to talk to the headmistress.",
+          "answers": [
+            "Vou falar com a diretora.",
+            "Eu vou falar com a diretora."
+          ],
+          "to": "head"
+        }
+      ]
+    },
+    {
+      "id": "priscila",
+      "text": [
+        "No outro dia, depois da aula, eu vou falar com a Priscila.",
+        "— A carta que estava na prova do Igor é sua? — digo.",
+        "— É. Eu tinha medo de dizer que era minha, e o Igor disse: “A carta pode ir com a minha prova.”",
+        "Ela começa a chorar. A mãe dela caiu no trabalho, e ainda vai ficar muito tempo no hospital. A Priscila faz a comida, e fica com o irmão à noite.",
+        "— A sua mãe sabe que vocês não têm ninguém?",
+        "— Não. Eu disse que o meu pai está com a gente. Por favor, professor, não fale nada! Eu conheço uma garota que ficou sozinha assim. Ela foi para uma casa, e o irmão dela foi para outra."
+      ],
+      "english": [
+        "The next day, after class, I go to talk to Priscila.",
+        "“Is the letter that was in Igor's exam yours?” I say.",
+        "“Yes. I was afraid to say that it was mine, and Igor said, ‘The letter can go with my exam.’”",
+        "She starts to cry. Her mother fell at work, and is still going to be in the hospital for a long time. Priscila makes the food, and stays with her brother at night.",
+        "“Does your mother know that you don't have anybody?”",
+        "“No. I said that my father is with us. Please, sir, don't say anything! I know a girl who was left alone like that. She went to one home, and her brother went to another.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her where her father is.",
+          "answers": [
+            "Onde está o seu pai?",
+            "E onde está o seu pai?",
+            "Mas onde está o seu pai?"
+          ],
+          "to": "aunt"
+        },
+        {
+          "english": "Promise her you won't talk to anyone.",
+          "answers": [
+            "Eu não vou falar com ninguém.",
+            "Não vou falar com ninguém.",
+            "Está bem, não vou falar com ninguém."
+          ],
+          "to": "silent"
+        },
+        {
+          "english": "Tell her that you two have to talk to the headmistress.",
+          "answers": [
+            "Temos que falar com a diretora.",
+            "A gente tem que falar com a diretora."
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "priscila2",
+      "text": [
+        "No outro dia, na aula, a Priscila está dormindo. Depois da aula, eu vou falar com ela.",
+        "— O Igor me disse que a carta é sua — digo.",
+        "Ela começa a chorar. A mãe dela ainda vai ficar muito tempo no hospital. A Priscila faz a comida, e fica com o irmão à noite.",
+        "— A sua mãe sabe que vocês não têm ninguém?",
+        "— Não. Eu disse que o meu pai está com a gente. Por favor, professor, não fale nada! Eu conheço uma garota que ficou sozinha assim. Ela foi para uma casa, e o irmão dela foi para outra."
+      ],
+      "english": [
+        "The next day, in class, Priscila is asleep. After class, I go to talk to her.",
+        "“Igor told me that the letter is yours,” I say.",
+        "She starts to cry. Her mother is still going to be in the hospital for a long time. Priscila makes the food, and stays with her brother at night.",
+        "“Does your mother know that you don't have anybody?”",
+        "“No. I said that my father is with us. Please, sir, don't say anything! I know a girl who was left alone like that. She went to one home, and her brother went to another.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her where her father is.",
+          "answers": [
+            "Onde está o seu pai?",
+            "E onde está o seu pai?",
+            "Mas onde está o seu pai?"
+          ],
+          "to": "aunt"
+        },
+        {
+          "english": "Promise her you won't talk to anyone.",
+          "answers": [
+            "Eu não vou falar com ninguém.",
+            "Não vou falar com ninguém.",
+            "Está bem, não vou falar com ninguém."
+          ],
+          "to": "silent"
+        },
+        {
+          "english": "Tell her that you two have to talk to the headmistress.",
+          "answers": [
+            "Temos que falar com a diretora.",
+            "A gente tem que falar com a diretora."
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "head",
+      "text": [
+        "— Duas crianças sem ninguém em casa? — diz a diretora. — É perigoso! Tem um pessoal só para isso. Vou ligar para eles agora.",
+        "— E o que eles vão fazer?",
+        "— Eles vão encontrar uma casa para a Priscila, e uma para o irmão dela.",
+        "— Não vai ser a mesma casa?",
+        "— Às vezes não dá."
+      ],
+      "english": [
+        "“Two children with nobody at home?” says the headmistress. “It's dangerous! There are people just for that. I'm going to call them now.”",
+        "“And what are they going to do?”",
+        "“They're going to find a home for Priscila, and one for her brother.”",
+        "“It won't be the same home?”",
+        "“Sometimes it isn't possible.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her: first we have to talk to Priscila.",
+          "answers": [
+            "Primeiro temos que falar com a Priscila.",
+            "Primeiro a gente tem que falar com a Priscila.",
+            "Vamos falar com a Priscila primeiro."
+          ],
+          "to": "together2"
+        },
+        {
+          "english": "Tell her all right, she can call them.",
+          "answers": [
+            "Está bem, pode ligar para eles.",
+            "Tudo bem, você pode ligar para eles.",
+            "Pode ligar para eles."
+          ],
+          "to": "end_call"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "A Priscila está com medo, mas vem comigo. Ela conta tudo à diretora, e começa a chorar de novo.",
+        "— Eu não quero perder o meu irmão — diz ela.",
+        "— Ninguém quer isso — diz a diretora. — Mas duas crianças não podem viver assim. Cadê o seu pai?",
+        "— Ele mora muito longe, e a minha mãe não fala mais com ele.",
+        "O Igor estava lá fora, e ouviu tudo. Ele vem falar com a gente.",
+        "— A minha mãe pode ajudar! — diz ele. — Ela já tem quatro filhos. Com mais dois, ela nem vai perceber!"
+      ],
+      "english": [
+        "Priscila is afraid, but she comes with me. She tells the headmistress everything, and starts to cry again.",
+        "“I don't want to lose my brother,” she says.",
+        "“Nobody wants that,” says the headmistress. “But two children can't live like that. Where's your father?”",
+        "“He lives very far away, and my mother doesn't talk to him anymore.”",
+        "Igor was outside, and heard everything. He comes to talk to us.",
+        "“My mother can help!” he says. “She already has four children. With two more, she won't even notice!”"
+      ],
+      "choices": [
+        {
+          "english": "Say: let's call your father.",
+          "answers": [
+            "Vamos ligar para o seu pai.",
+            "A gente pode ligar para o seu pai."
+          ],
+          "to": "end_aunt"
+        },
+        {
+          "english": "Say: let's talk to Igor's mother.",
+          "answers": [
+            "Vamos falar com a mãe do Igor.",
+            "A gente pode falar com a mãe do Igor."
+          ],
+          "to": "end_igor"
+        }
+      ]
+    },
+    {
+      "id": "together2",
+      "text": [
+        "A diretora quer ver a Priscila. Ela vem, e o Igor vem com ela.",
+        "— O Igor me disse que a carta é sua — digo. — A gente quer te ajudar.",
+        "— Eu não quero perder o meu irmão — diz ela, e começa a chorar.",
+        "— Ninguém quer isso — diz a diretora. — Mas duas crianças não podem viver assim. Cadê o seu pai?",
+        "— Ele mora muito longe, e a minha mãe não fala mais com ele.",
+        "— A minha mãe pode ajudar! — diz Igor. — Ela já tem quatro filhos. Com mais dois, ela nem vai perceber!"
+      ],
+      "english": [
+        "The headmistress wants to see Priscila. She comes, and Igor comes with her.",
+        "“Igor told me that the letter is yours,” I say. “We want to help you.”",
+        "“I don't want to lose my brother,” she says, and starts to cry.",
+        "“Nobody wants that,” says the headmistress. “But two children can't live like that. Where's your father?”",
+        "“He lives very far away, and my mother doesn't talk to him anymore.”",
+        "“My mother can help!” says Igor. “She already has four children. With two more, she won't even notice!”"
+      ],
+      "choices": [
+        {
+          "english": "Say: let's call your father.",
+          "answers": [
+            "Vamos ligar para o seu pai.",
+            "A gente pode ligar para o seu pai."
+          ],
+          "to": "end_aunt"
+        },
+        {
+          "english": "Say: let's talk to Igor's mother.",
+          "answers": [
+            "Vamos falar com a mãe do Igor.",
+            "A gente pode falar com a mãe do Igor."
+          ],
+          "to": "end_igor"
+        }
+      ]
+    },
+    {
+      "id": "aunt",
+      "text": [
+        "— Ele mora muito longe — diz ela. — A minha mãe não quer mais falar com ele. Ele não sabe de nada. Acho que ele não vai querer vir.",
+        "O Igor estava lá fora, e ouviu tudo. Ele vem falar com a gente.",
+        "— A minha mãe pode ajudar! — diz ele. — Ela já tem quatro filhos. Com mais dois, ela nem vai perceber!"
+      ],
+      "english": [
+        "“He lives very far away,” she says. “My mother doesn't want to talk to him anymore. He doesn't know anything. I don't think he'll want to come.”",
+        "Igor was outside, and heard everything. He comes to talk to us.",
+        "“My mother can help!” he says. “She already has four children. With two more, she won't even notice!”"
+      ],
+      "choices": [
+        {
+          "english": "Say: let's call your father.",
+          "answers": [
+            "Vamos ligar para o seu pai.",
+            "A gente pode ligar para o seu pai."
+          ],
+          "to": "end_aunt"
+        },
+        {
+          "english": "Say: let's talk to Igor's mother.",
+          "answers": [
+            "Vamos falar com a mãe do Igor.",
+            "A gente pode falar com a mãe do Igor."
+          ],
+          "to": "end_igor"
+        }
+      ]
+    },
+    {
+      "id": "silent",
+      "text": [
+        "— Que bom, professor — diz ela, e consegue parar de chorar.",
+        "Todos os dias, eu faço comida para ela e para o irmão. Mas isso não ajuda muito. Ela ainda está sozinha, e quase não consegue dormir.",
+        "O Igor quer falar com a mãe dele, que tem quatro filhos e sabe o que fazer. Mas a Priscila não quer.",
+        "Um dia, ela não vem para a escola."
+      ],
+      "english": [
+        "“Good, sir,” she says, and she manages to stop crying.",
+        "Every day, I make food for her and her brother. But that doesn't help much. She's still alone, and she can hardly sleep.",
+        "Igor wants to talk to his mother, who has four children and knows what to do. But Priscila doesn't want him to.",
+        "One day, she doesn't come to school."
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to Priscila's house.",
+          "answers": [
+            "Vou para a casa da Priscila.",
+            "Eu vou para a casa dela.",
+            "Vou até a casa da Priscila."
+          ],
+          "to": "house"
+        },
+        {
+          "english": "Ask Igor where Priscila is.",
+          "answers": [
+            "Onde está a Priscila?",
+            "Igor, onde está a Priscila?"
+          ],
+          "to": "igor2"
+        }
+      ]
+    },
+    {
+      "id": "igor2",
+      "text": [
+        "— Em casa — diz Igor. — O irmão dela está doente. A minha mãe pode ajudar! Mas eu disse para a Priscila que não ia falar nada. Professor, o que eu faço?"
+      ],
+      "english": [
+        "“At home,” says Igor. “Her brother is ill. My mother can help! But I told Priscila that I wasn't going to say anything. Sir, what do I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to talk to his mother.",
+          "answers": [
+            "Você tem que falar com a sua mãe.",
+            "Você deve falar com a sua mãe."
+          ],
+          "to": "end_mother"
+        },
+        {
+          "english": "Say that you're going to Priscila's house.",
+          "answers": [
+            "Vou para a casa da Priscila.",
+            "Eu vou para a casa dela.",
+            "Vou até a casa da Priscila."
+          ],
+          "to": "house"
+        }
+      ]
+    },
+    {
+      "id": "house",
+      "text": [
+        "A Priscila vem abrir a porta com o irmão. Ele está muito quente, e só quer dormir.",
+        "— Ele está doente desde ontem à noite — diz ela. — Eu não sei o que fazer!",
+        "— Ele tem que ir para o hospital — digo.",
+        "— Mas a minha mãe está no hospital! Ela vai me ver lá, e vai saber de tudo!"
+      ],
+      "english": [
+        "Priscila comes to open the door with her brother. He's very hot, and he only wants to sleep.",
+        "“He's been ill since last night,” she says. “I don't know what to do!”",
+        "“He has to go to the hospital,” I say.",
+        "“But my mother is at the hospital! She's going to see me there, and she's going to find out about everything!”"
+      ],
+      "choices": [
+        {
+          "english": "Say: let's go to the hospital now.",
+          "answers": [
+            "Vamos para o hospital agora.",
+            "Vamos para o hospital.",
+            "A gente tem que ir para o hospital."
+          ],
+          "to": "end_hospital"
+        },
+        {
+          "english": "Say that you're going to call Igor's mother.",
+          "answers": [
+            "Vou ligar para a mãe do Igor.",
+            "Eu vou ligar para a mãe do Igor.",
+            "A mãe do Igor pode ajudar. Vou ligar para ela."
+          ],
+          "to": "end_mother2"
+        }
+      ]
+    },
+    {
+      "id": "end_aunt",
+      "text": [
+        "A Priscila pega o telefone.",
+        "— Pai? Sou eu. A mamãe está no hospital.",
+        "Ele quer saber mais, mas ela só consegue chorar.",
+        "— Estou indo para aí — diz ele.",
+        "À noite, ele chega de carro. Os dois filhos já estão lá fora, esperando por ele.",
+        "Um tempo depois, eu estou de novo com as provas da escola. A prova da Priscila é a melhor. E tem uma carta lá dentro:",
+        "“Professor, minha mãe já está em casa, e o meu pai vai ficar com a gente! Os dois só querem conversar, o dia todo. Agora eu não consigo estudar por causa deles!”"
+      ],
+      "english": [
+        "Priscila picks up the telephone.",
+        "“Dad? It's me. Mum's in the hospital.”",
+        "He wants to know more, but she can only cry.",
+        "“I'm on my way there,” he says.",
+        "In the evening, he arrives by car. His two children are already outside, waiting for him.",
+        "Some time later, I'm with the exams from school again. Priscila's exam is the best one. And there's a letter in it:",
+        "“Sir, my mother is home now, and my father is going to stay with us! The two of them only want to talk, all day long. Now I can't study because of them!”"
+      ]
+    },
+    {
+      "id": "end_igor",
+      "text": [
+        "A mãe do Igor nem pensa muito.",
+        "— Quatro ou seis, para mim é a mesma coisa — diz ela. — Podem vir hoje.",
+        "Ela também vai ao hospital, para falar com a mãe da Priscila.",
+        "No outro dia, a aula já começou quando a Priscila chega.",
+        "— Desculpe, professor! — diz ela. — Eu só queria dormir mais um pouco!",
+        "— E está melhor agora?",
+        "— Muito melhor!",
+        "— Que bom — digo. É a melhor coisa que eu ouvi hoje."
+      ],
+      "english": [
+        "Igor's mother hardly thinks about it.",
+        "“Four or six, it's all the same to me,” she says. “You can come today.”",
+        "She also goes to the hospital, to talk to Priscila's mother.",
+        "The next day, class has already started when Priscila arrives.",
+        "“I'm sorry, sir!” she says. “I only wanted to sleep a little more!”",
+        "“And are you better now?”",
+        "“Much better!”",
+        "“Good,” I say. It's the best thing I've heard today."
+      ]
+    },
+    {
+      "id": "end_mother",
+      "text": [
+        "Uma hora depois, eu vou para a casa da Priscila com o Igor e a mãe dele. Ela trouxe o médico da família.",
+        "— Não é nada — diz o médico. — Ele só precisa dormir.",
+        "— Então ele vai dormir na minha casa — diz a mãe do Igor. — E você também, Priscila.",
+        "— Você contou tudo para a sua mãe! — diz ela para o Igor.",
+        "— Alguém tinha que fazer isso — digo. — E eu não fiz. Me desculpe, Priscila.",
+        "Ela não diz nada. Mas ela vai para o carro com o irmão. Uma hora depois, ela já está dormindo na casa do Igor, e o irmão também."
+      ],
+      "english": [
+        "An hour later, I go to Priscila's house with Igor and his mother. She's brought the family doctor.",
+        "“It's nothing,” says the doctor. “He only needs to sleep.”",
+        "“Then he's going to sleep at my house,” says Igor's mother. “And so are you, Priscila.”",
+        "“You told your mother everything!” she says to Igor.",
+        "“Somebody had to do it,” I say. “And I didn't. I'm sorry, Priscila.”",
+        "She doesn't say anything. But she goes to the car with her brother. An hour later, she's already asleep at Igor's house, and so is her brother."
+      ]
+    },
+    {
+      "id": "end_mother2",
+      "text": [
+        "Uma hora depois, a mãe do Igor já está aqui. Ela trouxe o médico da família.",
+        "— Não é nada — diz o médico. — Ele só precisa dormir.",
+        "— Então ele vai dormir na minha casa — diz a mãe do Igor. — E você também, Priscila.",
+        "— O senhor disse que não ia falar com ninguém — diz ela para mim.",
+        "— Eu sei. Me desculpe, Priscila. Mas você não pode fazer tudo sozinha.",
+        "Ela não diz nada. Mas ela vai para o carro com o irmão. Uma hora depois, ela já está dormindo na casa do Igor, e o irmão também."
+      ],
+      "english": [
+        "An hour later, Igor's mother is already here. She's brought the family doctor.",
+        "“It's nothing,” says the doctor. “He only needs to sleep.”",
+        "“Then he's going to sleep at my house,” says Igor's mother. “And so are you, Priscila.”",
+        "“You said that you weren't going to talk to anyone,” she says to me.",
+        "“I know. I'm sorry, Priscila. But you can't do everything alone.”",
+        "She doesn't say anything. But she goes to the car with her brother. An hour later, she's already asleep at Igor's house, and so is her brother."
+      ]
+    },
+    {
+      "id": "end_hospital",
+      "text": [
+        "— Não é nada — diz o médico. — Ele só precisa dormir.",
+        "Depois a gente vai ver a mãe da Priscila.",
+        "— O papai não está com a gente — diz Priscila, e começa a chorar. — Eu estava sozinha. Eu não queria te ver triste.",
+        "— Minha filha! — diz a mãe. — Você não tem que fazer tudo sozinha. Eu ainda sou a sua mãe!",
+        "Ela pega o telefone. Ela não fala com o pai da Priscila há um ano, mas agora fala:",
+        "— Você tem que vir para cá. Você tem dois filhos aqui, e eu não posso ajudar.",
+        "No outro dia, ele já está lá."
+      ],
+      "english": [
+        "“It's nothing,” says the doctor. “He only needs to sleep.”",
+        "Then we go to see Priscila's mother.",
+        "“Dad isn't with us,” says Priscila, and she starts to cry. “I was alone. I didn't want to see you sad.”",
+        "“My girl!” says her mother. “You don't have to do everything alone. I'm still your mother!”",
+        "She picks up the telephone. She hasn't talked to Priscila's father for a year, but now she does:",
+        "“You have to come here. You have two children here, and I can't help.”",
+        "The next day, he's already there."
+      ]
+    },
+    {
+      "id": "end_call",
+      "text": [
+        "À noite, duas mulheres vão até a casa da Priscila. A Priscila vai para uma casa, e o irmão dela vai para outra.",
+        "Depois de um tempo, a diretora consegue falar com o pai deles. Ele mora muito longe, e não sabia de nada. Ele vem morar aqui com os dois, até a mãe sair do hospital.",
+        "Agora a Priscila está bem. Ela consegue dormir e estudar, e tem o irmão com ela. Mas ela não fala mais comigo.",
+        "Um dia, eu tenho que perguntar por quê.",
+        "— Eu perdi o meu irmão — diz ela. — Foi só por um tempo, mas eu perdi ele. E o senhor nem falou comigo antes.",
+        "A prova dela está muito boa. Mas não tem mais nenhuma carta para mim."
+      ],
+      "english": [
+        "In the evening, two women go to Priscila's house. Priscila goes to one home, and her brother goes to another.",
+        "After some time, the headmistress manages to talk to their father. He lives very far away, and he didn't know anything. He comes to live here with the two of them, until their mother gets out of the hospital.",
+        "Now Priscila is all right. She can sleep and study, and she has her brother with her. But she doesn't talk to me anymore.",
+        "One day, I have to ask why.",
+        "“I lost my brother,” she says. “It was only for a while, but I lost him. And you didn't even talk to me first.”",
+        "Her exam is very good. But there are no more letters for me."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,473 @@
+{
+  "language": "por",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "A casa da tia Neusa",
+  "title_english": "Aunt Neusa's House",
+  "genre": "black comedy",
+  "names": [
+    "Neusa",
+    "Osvaldo"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "caixão"
+      ],
+      "english": "coffin"
+    },
+    {
+      "forms": [
+        "mar"
+      ],
+      "english": "sea"
+    },
+    {
+      "forms": [
+        "metade"
+      ],
+      "english": "half"
+    },
+    {
+      "forms": [
+        "morar",
+        "mora"
+      ],
+      "english": "to live (in a place)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "A minha tia Neusa morreu, e agora a casa dela é minha. Eu preciso muito de dinheiro, então vou vender a casa. Já tem uma mulher que quer comprar. Ela vem hoje.",
+        "Eu tenho a chave da casa. Mas lá dentro um velho está comendo pão com carne. Ao lado dele tem um caixão muito grande.",
+        "— Bom dia! — diz ele. — Eu sou o Osvaldo. Eu moro aqui. Quer um pouco de pão?"
+      ],
+      "english": [
+        "My aunt Neusa died, and now her house is mine. I really need money, so I'm going to sell the house. A woman already wants to buy it. She's coming today.",
+        "I have the key to the house. But inside, an old man is eating bread with meat. Beside him there's a very big coffin.",
+        "“Good morning!” he says. “I'm Osvaldo. I live here. Do you want some bread?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the house is yours.",
+          "answers": [
+            "A casa é minha.",
+            "A casa agora é minha.",
+            "Agora a casa é minha."
+          ],
+          "to": "minha"
+        },
+        {
+          "english": "Ask him who the coffin is for.",
+          "answers": [
+            "Para quem é o caixão?",
+            "Para quem é esse caixão?",
+            "O caixão é para quem?"
+          ],
+          "to": "caixao"
+        }
+      ]
+    },
+    {
+      "id": "minha",
+      "text": [
+        "— Você é da família da Neusa, né? Então é sua, sim — diz Osvaldo. — Mas a Neusa me disse: “Osvaldo, você pode ficar aqui até morrer”. Então eu vou ficar aqui até morrer.",
+        "— E quando vai ser isso?",
+        "— Logo! O médico disse que eu só tenho um ano de vida. Já comprei até o caixão.",
+        "— E quando ele disse isso?",
+        "— Dez anos atrás."
+      ],
+      "english": [
+        "“You're from Neusa's family, right? Then yes, it is yours,” says Osvaldo. “But Neusa told me, ‘Osvaldo, you can stay here until you die.’ So I'm going to stay here until I die.”",
+        "“And when will that be?”",
+        "“Soon! The doctor said I only have a year to live. I've even bought the coffin already.”",
+        "“And when did he say that?”",
+        "“Ten years ago.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you two should talk to the doctor.",
+          "answers": [
+            "Vamos falar com o médico.",
+            "A gente tem que falar com o médico."
+          ],
+          "to": "medico"
+        },
+        {
+          "english": "Tell him that a woman wants to buy the house.",
+          "answers": [
+            "Uma mulher quer comprar a casa.",
+            "Tem uma mulher que quer comprar a casa."
+          ],
+          "to": "visita"
+        },
+        {
+          "english": "Say that you'll give him money to leave.",
+          "answers": [
+            "Vou te dar dinheiro para você sair daqui.",
+            "Vou dar dinheiro para o senhor sair daqui."
+          ],
+          "to": "dinheiro"
+        }
+      ]
+    },
+    {
+      "id": "caixao",
+      "text": [
+        "— É para mim! — diz Osvaldo. — O médico disse que eu só tenho um ano de vida. É um belo caixão, né?",
+        "— Sinto muito. E quando o médico disse isso?",
+        "— Dez anos atrás.",
+        "— Olha, a Neusa era minha tia, e agora esta casa é minha.",
+        "— Eu sei, ela me disse. Mas ela também me disse: “Osvaldo, você pode ficar aqui até morrer”. Então eu vou ficar aqui até morrer."
+      ],
+      "english": [
+        "“It's for me!” says Osvaldo. “The doctor said I only have a year to live. It's a beautiful coffin, isn't it?”",
+        "“I'm so sorry. And when did the doctor say that?”",
+        "“Ten years ago.”",
+        "“Look, Neusa was my aunt, and now this house is mine.”",
+        "“I know, she told me. But she also told me, ‘Osvaldo, you can stay here until you die.’ So I'm going to stay here until I die.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you two should talk to the doctor.",
+          "answers": [
+            "Vamos falar com o médico.",
+            "A gente tem que falar com o médico."
+          ],
+          "to": "medico"
+        },
+        {
+          "english": "Tell him that a woman wants to buy the house.",
+          "answers": [
+            "Uma mulher quer comprar a casa.",
+            "Tem uma mulher que quer comprar a casa."
+          ],
+          "to": "visita"
+        },
+        {
+          "english": "Say that you'll give him money to leave.",
+          "answers": [
+            "Vou te dar dinheiro para você sair daqui.",
+            "Vou dar dinheiro para o senhor sair daqui."
+          ],
+          "to": "dinheiro"
+        }
+      ]
+    },
+    {
+      "id": "medico",
+      "text": [
+        "O médico olha para o Osvaldo por muito tempo.",
+        "— Eu disse que o senhor só tinha um ano de vida? — diz ele. — Eu estava errado. O senhor está ótimo! Vai viver mais dez anos, com certeza.",
+        "O Osvaldo não fica feliz.",
+        "— Dez anos? — ele me diz lá fora. — Mas eu já estou pronto para morrer! Fiquei dez anos esperando, e não fiz mais nada. Eu queria ver o mar, mas pensei que ia morrer logo, e não fui. E agora, o que eu faço?"
+      ],
+      "english": [
+        "The doctor looks at Osvaldo for a long time.",
+        "“I said that you only had a year to live?” he says. “I was wrong. You're in excellent shape! You'll live another ten years, for sure.”",
+        "Osvaldo isn't happy.",
+        "“Ten years?” he says to me outside. “But I'm all ready to die! I spent ten years waiting, and I didn't do anything else. I wanted to see the sea, but I thought that I was going to die soon, and I didn't go. And now what do I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can go and see the sea now.",
+          "answers": [
+            "Agora o senhor pode ir ver o mar.",
+            "O senhor pode ver o mar agora.",
+            "Agora você pode ir ver o mar."
+          ],
+          "to": "fim_mar"
+        },
+        {
+          "english": "Tell him that he can live with you in the house.",
+          "answers": [
+            "O senhor pode morar na casa comigo.",
+            "O senhor pode morar comigo.",
+            "Você pode morar comigo."
+          ],
+          "to": "fim_juntos2"
+        }
+      ]
+    },
+    {
+      "id": "visita",
+      "text": [
+        "— Comprar a casa? — diz Osvaldo. — Quando?",
+        "— Hoje. Ela já vai chegar.",
+        "— Ninguém vai comprar uma casa com um morto dentro — diz ele, e entra no caixão.",
+        "A mulher chega um minuto depois. Ela vê o Osvaldo no caixão. Ele parece morto mesmo.",
+        "— Que horrível! — diz ela. — Esse homem está morto?"
+      ],
+      "english": [
+        "“Buy the house?” says Osvaldo. “When?”",
+        "“Today. She'll be here any minute.”",
+        "“Nobody's going to buy a house with a dead man in it,” he says, and gets into the coffin.",
+        "The woman arrives a minute later. She sees Osvaldo in the coffin. He really does look dead.",
+        "“How awful!” she says. “Is that man dead?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, he's dead.",
+          "answers": [
+            "Sim, ele está morto.",
+            "Está morto, sim.",
+            "Ele morreu."
+          ],
+          "to": "morto"
+        },
+        {
+          "english": "Say no, he lives here.",
+          "answers": [
+            "Não, ele mora aqui.",
+            "Não está morto. Ele mora aqui."
+          ],
+          "to": "vivo"
+        }
+      ]
+    },
+    {
+      "id": "dinheiro",
+      "text": [
+        "— Dinheiro? — diz Osvaldo. — E o que eu vou fazer com dinheiro? Eu vou morrer logo.",
+        "— Mas eu preciso vender a casa! Uma mulher quer comprar, e ela já vai chegar!",
+        "— Ninguém vai comprar uma casa com um morto dentro — diz ele, e entra no caixão.",
+        "A mulher chega um minuto depois. Ela vê o Osvaldo no caixão. Ele parece morto mesmo.",
+        "— Que horrível! — diz ela. — Esse homem está morto?"
+      ],
+      "english": [
+        "“Money?” says Osvaldo. “And what am I going to do with money? I'm going to die soon.”",
+        "“But I need to sell the house! A woman wants to buy it, and she'll be here any minute!”",
+        "“Nobody's going to buy a house with a dead man in it,” he says, and gets into the coffin.",
+        "The woman arrives a minute later. She sees Osvaldo in the coffin. He really does look dead.",
+        "“How awful!” she says. “Is that man dead?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, he's dead.",
+          "answers": [
+            "Sim, ele está morto.",
+            "Está morto, sim.",
+            "Ele morreu."
+          ],
+          "to": "morto"
+        },
+        {
+          "english": "Say no, he lives here.",
+          "answers": [
+            "Não, ele mora aqui.",
+            "Não está morto. Ele mora aqui."
+          ],
+          "to": "vivo"
+        }
+      ]
+    },
+    {
+      "id": "morto",
+      "text": [
+        "— Sinto muito — diz a mulher. — Ele era da sua família?",
+        "— Não. Era um amigo da minha tia.",
+        "Ela olha para o Osvaldo.",
+        "— Pobre homem. Mas ele está tão bonito!",
+        "— Obrigado — diz Osvaldo.",
+        "A mulher sai correndo da casa, e não vai mais voltar.",
+        "— Desculpa — diz Osvaldo. — Ninguém me diz isso há muito tempo."
+      ],
+      "english": [
+        "“I'm so sorry,” says the woman. “Was he family?”",
+        "“No. He was a friend of my aunt's.”",
+        "She looks at Osvaldo.",
+        "“Poor man. But he looks so handsome!”",
+        "“Thank you,” says Osvaldo.",
+        "The woman runs out of the house, and she isn't coming back.",
+        "“Sorry,” says Osvaldo. “Nobody's told me that in a long time.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to live here with him.",
+          "answers": [
+            "Vou morar aqui com o senhor.",
+            "Vou ficar aqui com o senhor.",
+            "Vou morar aqui com você."
+          ],
+          "to": "fim_juntos"
+        },
+        {
+          "english": "Say that he can stay, and you're going home.",
+          "answers": [
+            "O senhor pode ficar. Eu vou para casa.",
+            "Você pode ficar. Eu vou para casa.",
+            "Pode ficar. Eu vou para casa."
+          ],
+          "to": "fim_espera"
+        }
+      ]
+    },
+    {
+      "id": "vivo",
+      "text": [
+        "— Bom dia! — diz Osvaldo.",
+        "— Ele está vivo! — diz a mulher. — E mora aqui?",
+        "— Eu vou ficar aqui até morrer — diz ele. — A Neusa disse que eu posso. O médico disse que eu só tenho um ano de vida.",
+        "— Só um ano? — diz a mulher. — Então eu posso morar aqui com ele e esperar. Mas com ele aqui, eu só vou pagar metade.",
+        "Metade ainda é muito dinheiro. Mas ela não sabe que o médico disse isso dez anos atrás."
+      ],
+      "english": [
+        "“Good morning!” says Osvaldo.",
+        "“He's alive!” says the woman. “And he lives here?”",
+        "“I'm going to stay here until I die,” he says. “Neusa said I can. The doctor said I only have a year to live.”",
+        "“Only a year?” says the woman. “Then I can live here with him and wait. But with him here, I'm only going to pay half.”",
+        "Half is still a lot of money. But she doesn't know that the doctor said that ten years ago."
+      ],
+      "choices": [
+        {
+          "english": "Say all right, she can buy it.",
+          "answers": [
+            "Tudo bem, pode comprar.",
+            "Está bem, você pode comprar a casa.",
+            "Tudo bem, a casa é sua."
+          ],
+          "to": "fim_metade"
+        },
+        {
+          "english": "Tell her that the doctor said that a long time ago.",
+          "answers": [
+            "O médico disse isso há muito tempo.",
+            "Ele disse isso há muito tempo.",
+            "O médico falou isso há muito tempo."
+          ],
+          "to": "nunca"
+        }
+      ]
+    },
+    {
+      "id": "nunca",
+      "text": [
+        "— Quanto tempo?",
+        "— Dez anos.",
+        "— Dez anos? — diz a mulher. — Então esse homem não vai morrer nunca!",
+        "E ela sai sem comprar a casa.",
+        "O Osvaldo sai do caixão.",
+        "— Você perdeu muito dinheiro — diz ele.",
+        "— Eu sei.",
+        "— Mas você disse a verdade. A Neusa era assim também."
+      ],
+      "english": [
+        "“How long ago?”",
+        "“Ten years.”",
+        "“Ten years?” says the woman. “Then that man is never going to die!”",
+        "And she leaves without buying the house.",
+        "Osvaldo gets out of the coffin.",
+        "“You lost a lot of money,” he says.",
+        "“I know.”",
+        "“But you told the truth. Neusa was like that too.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to live here with him.",
+          "answers": [
+            "Vou morar aqui com o senhor.",
+            "Vou ficar aqui com o senhor.",
+            "Vou morar aqui com você."
+          ],
+          "to": "fim_juntos"
+        },
+        {
+          "english": "Say that he can stay, and you're going home.",
+          "answers": [
+            "O senhor pode ficar. Eu vou para casa.",
+            "Você pode ficar. Eu vou para casa.",
+            "Pode ficar. Eu vou para casa."
+          ],
+          "to": "fim_espera"
+        }
+      ]
+    },
+    {
+      "id": "fim_mar",
+      "text": [
+        "O Osvaldo não precisa mais do caixão. Ele vai viajar para ver o mar.",
+        "A casa agora é da mulher, e o dinheiro é meu.",
+        "Um dia chega uma carta: “O mar é lindo. Todo dia eu vou nadar. Conheci uma mulher aqui, e vou me casar com ela. O médico daqui disse que o meu coração é forte. Obrigado por tudo. Osvaldo”."
+      ],
+      "english": [
+        "Osvaldo doesn't need the coffin anymore. He goes off to see the sea.",
+        "The house is the woman's now, and the money is mine.",
+        "One day a letter arrives: “The sea is beautiful. I go swimming every day. I met a woman here, and I'm going to marry her. The doctor here said that my heart is strong. Thank you for everything. Osvaldo.”"
+      ]
+    },
+    {
+      "id": "fim_juntos",
+      "text": [
+        "Agora eu moro na casa da tia Neusa, com o Osvaldo. Não tenho muito dinheiro, mas também não preciso pagar nada para morar aqui.",
+        "O caixão ainda está aqui. Agora ele está cheio de livros.",
+        "— Eu queria me casar com a sua tia — me diz Osvaldo uma noite. — Mas ela disse que não.",
+        "— Por que não?",
+        "— Porque eu ia morrer logo."
+      ],
+      "english": [
+        "Now I live in Aunt Neusa's house, with Osvaldo. I don't have much money, but I don't have to pay anything to live here either.",
+        "The coffin is still here. Now it's full of books.",
+        "“I wanted to marry your aunt,” Osvaldo tells me one night. “But she said no.”",
+        "“Why not?”",
+        "“Because I was going to die soon.”"
+      ]
+    },
+    {
+      "id": "fim_juntos2",
+      "text": [
+        "A mulher chega, e eu digo que não quero mais vender a casa.",
+        "Agora eu moro na casa da tia Neusa, com o Osvaldo. Não tenho muito dinheiro, mas também não preciso pagar nada para morar aqui.",
+        "O caixão ainda está aqui. Agora ele está cheio de livros.",
+        "— Eu queria me casar com a sua tia — me diz Osvaldo uma noite. — Mas ela disse que não.",
+        "— Por que não?",
+        "— Porque eu ia morrer logo."
+      ],
+      "english": [
+        "The woman arrives, and I say that I don't want to sell the house anymore.",
+        "Now I live in Aunt Neusa's house, with Osvaldo. I don't have much money, but I don't have to pay anything to live here either.",
+        "The coffin is still here. Now it's full of books.",
+        "“I wanted to marry your aunt,” Osvaldo tells me one night. “But she said no.”",
+        "“Why not?”",
+        "“Because I was going to die soon.”"
+      ]
+    },
+    {
+      "id": "fim_espera",
+      "text": [
+        "Eu vou para casa sem dinheiro e espero.",
+        "Um ano depois, chega uma carta: “Eu ainda estou vivo. Mas agora vou morrer logo, com certeza. Osvaldo”.",
+        "Dez anos depois, eu vou lá outra vez.",
+        "— O senhor ainda está vivo?",
+        "— Ainda! Mas acho que vou morrer logo — diz Osvaldo. — Quer um pouco de pão?"
+      ],
+      "english": [
+        "I go home without any money, and I wait.",
+        "A year later, a letter arrives: “I'm still alive. But now I'm going to die soon, for sure. Osvaldo.”",
+        "Ten years later, I go there again.",
+        "“You're still alive?”",
+        "“Still alive! But I think I'm going to die soon,” says Osvaldo. “Do you want some bread?”"
+      ]
+    },
+    {
+      "id": "fim_metade",
+      "text": [
+        "Eu vou para casa com o dinheiro. A mulher vai morar com o Osvaldo e fica esperando.",
+        "Ela espera um ano. Depois espera mais um. Depois, mais dez.",
+        "Hoje o Osvaldo me ligou:",
+        "— Ela morreu ontem à noite. Pobre mulher! Ela era muito boa comigo.",
+        "— Sinto muito. E o que o senhor vai fazer?",
+        "— Vou dar o meu caixão para ela. Eu ainda não preciso dele."
+      ],
+      "english": [
+        "I go home with the money. The woman goes to live with Osvaldo, and waits.",
+        "She waits a year. Then she waits one more. Then ten more.",
+        "Today Osvaldo called me:",
+        "“She died last night. Poor woman. She was very good to me.”",
+        "“I'm so sorry. And what are you going to do?”",
+        "“I'm going to give her my coffin. I don't need it yet.”"
+      ]
+    }
+  ]
+}

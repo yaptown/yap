@@ -1,0 +1,494 @@
+{
+  "language": "hin",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "तोता बोल रहा है",
+  "title_english": "The Parrot Is Talking",
+  "genre": "absurd comedy",
+  "names": [
+    "मिट्ठू",
+    "प्रिया"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "तोता",
+        "तोते"
+      ],
+      "english": "parrot"
+    },
+    {
+      "forms": [
+        "मिर्च"
+      ],
+      "english": "chilli"
+    },
+    {
+      "forms": [
+        "अकेला"
+      ],
+      "english": "alone"
+    },
+    {
+      "forms": [
+        "चली"
+      ],
+      "english": "went away (a girl or woman: चली गई)"
+    },
+    {
+      "forms": [
+        "पूछा"
+      ],
+      "english": "asked"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "मेरे घर में बस दो लोग हैं: मैं, और मेरा तोता मिट्ठू। आज तक मिट्ठू ने बस अपना नाम बोला था: “मिट्ठू! मिट्ठू!”",
+        "आज मैं काम से घर आया। मैं खाना खा रहा था, और मिट्ठू अपनी मिर्च खा रहा था।",
+        "“तुम आज भी अकेले खाना खा रहे हो,” मिट्ठू ने कहा।",
+        "मेरे तोते ने मुझसे बात की!"
+      ],
+      "english": [
+        "There are just two of us in my house: me, and my parrot Mitthu. Until today, Mitthu had only ever said his own name: “Mitthu! Mitthu!”",
+        "Today I came home from work. I was eating, and Mitthu was eating his chilli.",
+        "“You're eating alone again today,” said Mitthu.",
+        "My parrot had talked to me!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he's talking.",
+          "answers": [
+            "तू बात कर रहा है!",
+            "तू बोल रहा है!"
+          ],
+          "to": "since"
+        },
+        {
+          "english": "Tell him that you're not alone.",
+          "answers": [
+            "मैं अकेला नहीं हूँ।",
+            "नहीं, मैं अकेला नहीं हूँ।"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "since",
+      "text": [
+        "“हाँ,” मिट्ठू ने कहा।",
+        "“तो पहले क्यों नहीं बोला?”",
+        "“पहले तुम खुश थे। अब तुम खुश नहीं हो। कई दिन से तुम बस एक ही लड़की के बारे में बात कर रहे हो: प्रिया। लेकिन वह यहाँ नहीं है।”"
+      ],
+      "english": [
+        "“Yes,” said Mitthu.",
+        "“Then why didn't you say anything before?”",
+        "“Before, you were happy. Now you aren't. For days you've been talking about just one girl: Priya. But she isn't here.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Priya is just your friend.",
+          "answers": [
+            "प्रिया बस मेरी दोस्त है।",
+            "वह बस मेरी दोस्त है।"
+          ],
+          "to": "friend"
+        },
+        {
+          "english": "Tell him that you're in love with Priya.",
+          "answers": [
+            "मुझे प्रिया से प्यार है।",
+            "मुझे उससे प्यार है।"
+          ],
+          "to": "admit"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "“नहीं?” मिट्ठू ने कहा। “तो यहाँ और कौन है?”",
+        "“तू है।”",
+        "“मैं तोता हूँ। कई दिन से तुम बस एक ही लड़की के बारे में बात कर रहे हो: प्रिया। लेकिन वह यहाँ नहीं है।”"
+      ],
+      "english": [
+        "“No?” said Mitthu. “Then who else is here?”",
+        "“You are.”",
+        "“I'm a parrot. For days you've been talking about just one girl: Priya. But she isn't here.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Priya is just your friend.",
+          "answers": [
+            "प्रिया बस मेरी दोस्त है।",
+            "वह बस मेरी दोस्त है।"
+          ],
+          "to": "friend"
+        },
+        {
+          "english": "Tell him that you're in love with Priya.",
+          "answers": [
+            "मुझे प्रिया से प्यार है।",
+            "मुझे उससे प्यार है।"
+          ],
+          "to": "admit"
+        }
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "“बस दोस्त?” मिट्ठू ने कहा। “हर दिन वही बात: प्रिया ने यह कहा, प्रिया ने वह कहा, प्रिया कितनी अच्छी है! तुम्हें उससे प्यार है।”",
+        "“शायद,” मैंने कहा।",
+        "“तो उसे फ़ोन करो!”"
+      ],
+      "english": [
+        "“Just a friend?” said Mitthu. “Every day it's the same thing: Priya said this, Priya said that, Priya is so nice! You're in love with her.”",
+        "“Maybe,” I said.",
+        "“Then phone her!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him all right, you're phoning her now.",
+          "answers": [
+            "ठीक है, मैं उसे फ़ोन कर रहा हूँ।",
+            "ठीक है, अभी फ़ोन कर रहा हूँ।"
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell him no, you won't phone her.",
+          "answers": [
+            "नहीं, मैं उसे फ़ोन नहीं करूँगा।",
+            "मैं फ़ोन नहीं करूँगा।"
+          ],
+          "to": "trick"
+        }
+      ]
+    },
+    {
+      "id": "admit",
+      "text": [
+        "“मुझे पता है,” मिट्ठू ने कहा। “और प्रिया को? क्या उसे पता है?”",
+        "“नहीं। मैंने उसे नहीं बताया।”",
+        "“तो उसे फ़ोन करो!”"
+      ],
+      "english": [
+        "“I know,” said Mitthu. “And Priya? Does she know?”",
+        "“No. I haven't told her.”",
+        "“Then phone her!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him all right, you're phoning her now.",
+          "answers": [
+            "ठीक है, मैं उसे फ़ोन कर रहा हूँ।",
+            "ठीक है, अभी फ़ोन कर रहा हूँ।"
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell him no, you won't phone her.",
+          "answers": [
+            "नहीं, मैं उसे फ़ोन नहीं करूँगा।",
+            "मैं फ़ोन नहीं करूँगा।"
+          ],
+          "to": "trick"
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "“हैलो?” प्रिया ने कहा। “अरे, तुम! सब ठीक है?”",
+        "मिट्ठू मुझे देख रहा था।"
+      ],
+      "english": [
+        "“Hello?” said Priya. “Oh, it's you! Is everything all right?”",
+        "Mitthu was watching me."
+      ],
+      "choices": [
+        {
+          "english": "Ask her if you two can meet today.",
+          "answers": [
+            "क्या हम आज मिल सकते हैं?",
+            "हम आज मिल सकते हैं?"
+          ],
+          "to": "meet"
+        },
+        {
+          "english": "Tell her yes, everything is all right.",
+          "answers": [
+            "हाँ, सब ठीक है।",
+            "सब ठीक है।"
+          ],
+          "to": "shout"
+        }
+      ]
+    },
+    {
+      "id": "trick",
+      "text": [
+        "“ठीक है,” मिट्ठू ने कहा। फिर उसने मेरे फ़ोन से कहा, “प्रिया को कॉल करो!”",
+        "और फ़ोन ने प्रिया को कॉल कर दिया!",
+        "“हैलो?” प्रिया ने कहा।"
+      ],
+      "english": [
+        "“All right,” said Mitthu. Then he said to my phone, “Call Priya!”",
+        "And the phone called Priya!",
+        "“Hello?” said Priya."
+      ],
+      "choices": [
+        {
+          "english": "Ask her if you two can meet today.",
+          "answers": [
+            "क्या हम आज मिल सकते हैं?",
+            "हम आज मिल सकते हैं?"
+          ],
+          "to": "meet"
+        },
+        {
+          "english": "Tell her that it was your parrot who phoned.",
+          "answers": [
+            "मेरे तोते ने फ़ोन किया था।",
+            "फ़ोन मेरे तोते ने किया था।"
+          ],
+          "to": "parrot"
+        }
+      ]
+    },
+    {
+      "id": "shout",
+      "text": [
+        "“अच्छा,” प्रिया ने कहा। “तो तुमने फ़ोन क्यों किया?”",
+        "“क्योंकि वह अकेला है!” मिट्ठू ने कहा।",
+        "“यह कौन बोल रहा है?” प्रिया ने पूछा।"
+      ],
+      "english": [
+        "“OK,” said Priya. “So why did you phone?”",
+        "“Because he's alone!” said Mitthu.",
+        "“Who's that talking?” asked Priya."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's your parrot.",
+          "answers": [
+            "यह मेरा तोता है।",
+            "मेरा तोता बोल रहा है।"
+          ],
+          "to": "parrot"
+        },
+        {
+          "english": "Tell her to come and see.",
+          "answers": [
+            "आओ और देखो।",
+            "मेरे घर आओ और देखो।"
+          ],
+          "to": "visit"
+        }
+      ]
+    },
+    {
+      "id": "parrot",
+      "text": [
+        "“तुम्हारा तोता?” प्रिया ने कहा।",
+        "“हाँ। वह बात करता है। बहुत ज़्यादा!”",
+        "“सच में? मुझे उसे देखना है! क्या आज हो सकता है?”"
+      ],
+      "english": [
+        "“Your parrot?” said Priya.",
+        "“Yes. He talks. Far too much!”",
+        "“Really? I want to see him! Would today be possible?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, come over.",
+          "answers": [
+            "हाँ, आ जाओ।",
+            "हाँ, मेरे घर आ जाओ।"
+          ],
+          "to": "visit"
+        },
+        {
+          "english": "Tell her not today.",
+          "answers": [
+            "आज नहीं।",
+            "नहीं, आज नहीं।"
+          ],
+          "to": "end_no"
+        }
+      ]
+    },
+    {
+      "id": "meet",
+      "text": [
+        "“आज? हाँ, ठीक है!” प्रिया ने कहा। “कहाँ?”"
+      ],
+      "english": [
+        "“Today? Yes, OK!” said Priya. “Where?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to come to your house.",
+          "answers": [
+            "मेरे घर आ जाओ।",
+            "तुम मेरे घर आ जाओ।"
+          ],
+          "to": "visit"
+        },
+        {
+          "english": "Say out somewhere, for tea.",
+          "answers": [
+            "कहीं बाहर, चाय के लिए।",
+            "बाहर, चाय के लिए।"
+          ],
+          "to": "outside"
+        }
+      ]
+    },
+    {
+      "id": "visit",
+      "text": [
+        "प्रिया मेरे घर आई।",
+        "“तो तुम प्रिया हो!” मिट्ठू ने कहा। “यह हर दिन मुझसे तुम्हारे बारे में बात करता है। इसे तुमसे प्यार है।”",
+        "“अरे, यह तोता बात करता है!” प्रिया ने कहा।",
+        "फिर उसने मुझसे कहा, “क्या यह सच है? तुम्हें मुझसे प्यार है?” वह बहुत खुश थी।"
+      ],
+      "english": [
+        "Priya came to my house.",
+        "“So you're Priya!” said Mitthu. “He talks to me about you every day. He's in love with you.”",
+        "“Oh, this parrot talks!” said Priya.",
+        "Then she said to me, “Is it true? Are you in love with me?” She was very happy."
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, it's true.",
+          "answers": [
+            "हाँ, यह सच है।",
+            "हाँ, सच है।"
+          ],
+          "to": "end_love"
+        },
+        {
+          "english": "Tell her no, it isn't true.",
+          "answers": [
+            "नहीं, यह सच नहीं है।",
+            "यह सच नहीं है।"
+          ],
+          "to": "end_lie"
+        }
+      ]
+    },
+    {
+      "id": "outside",
+      "text": [
+        "हम दोनों बाहर गए। प्रिया ने मुझे अपने परिवार के बारे में बताया, और मैंने उसे मिट्ठू के बारे में बताया। सब कुछ बहुत अच्छा था।",
+        "फिर मैं घर आया।",
+        "“तुम खुश हो,” मिट्ठू ने कहा। “यह अच्छा है। लेकिन आज मैं यहाँ अकेला था।”"
+      ],
+      "english": [
+        "The two of us went out. Priya told me about her family, and I told her about Mitthu. Everything was very nice.",
+        "Then I came home.",
+        "“You're happy,” said Mitthu. “That's good. But today I was alone here.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to come with you two.",
+          "answers": [
+            "तू हमारे साथ आ।",
+            "तू भी हमारे साथ चल।"
+          ],
+          "to": "end_three"
+        },
+        {
+          "english": "Ask him if he wants to go outside.",
+          "answers": [
+            "क्या तुझे बाहर जाना है?",
+            "तुझे बाहर जाना है?"
+          ],
+          "to": "end_free"
+        }
+      ]
+    },
+    {
+      "id": "end_no",
+      "text": [
+        "“ठीक है,” प्रिया ने कहा, और बात खत्म हो गई।",
+        "“आज क्यों नहीं?” मिट्ठू ने पूछा।",
+        "“पता नहीं। मैं तैयार नहीं हूँ।”",
+        "“प्रिया तो तैयार थी,” मिट्ठू ने कहा।",
+        "वह सही था। मैंने अपना खाना खत्म किया, अकेले।"
+      ],
+      "english": [
+        "“OK,” said Priya, and that was the end of the conversation.",
+        "“Why not today?” asked Mitthu.",
+        "“I don't know. I'm not ready.”",
+        "“Priya was ready,” said Mitthu.",
+        "He was right. I finished my food, alone."
+      ]
+    },
+    {
+      "id": "end_love",
+      "text": [
+        "“तो तुमने मुझे पहले क्यों नहीं बताया?” प्रिया ने पूछा। “मुझे भी तुमसे प्यार है!”",
+        "अब प्रिया, मैं और मिट्ठू, हम सब हर दिन यहीं खाना खाते हैं। और मिट्ठू बहुत ज़्यादा बात करता है।",
+        "“प्रिया, इसका खाना अच्छा नहीं है!” मिट्ठू ने कहा। “मेरी मिर्च ले लो!”"
+      ],
+      "english": [
+        "“Then why didn't you tell me before?” asked Priya. “I'm in love with you too!”",
+        "Now Priya, Mitthu and I all eat here every day. And Mitthu talks far too much.",
+        "“Priya, his cooking isn't good!” said Mitthu. “Take my chilli!”"
+      ]
+    },
+    {
+      "id": "end_lie",
+      "text": [
+        "“अच्छा,” प्रिया ने कहा। वह खुश नहीं थी। फिर वह वापस अपने घर चली गई।",
+        "“तूने उसे यह क्यों बताया?” मैंने मिट्ठू से पूछा।",
+        "“क्योंकि यह सच है। मेरी बात के बाद प्रिया खुश थी। तुम्हारी बात के बाद वह खुश नहीं थी।”",
+        "मेरा तोता सही था, और मैं गलत।"
+      ],
+      "english": [
+        "“OK,” said Priya. She wasn't happy. Then she went back to her house.",
+        "“Why did you tell her that?” I asked Mitthu.",
+        "“Because it's true. After what I said, Priya was happy. After what you said, she wasn't.”",
+        "My parrot was right, and I was wrong."
+      ]
+    },
+    {
+      "id": "end_three",
+      "text": [
+        "“मैं? बाहर?” मिट्ठू बहुत खुश था।",
+        "फिर एक दिन प्रिया, मैं और मिट्ठू बाहर गए। वहाँ मिट्ठू ने सबको हैलो बोला।",
+        "“यह मेरा दोस्त है,” मिट्ठू ने उन्हें मेरे बारे में बताया। “पहले यह अकेला था। अब यह अकेला नहीं है।”"
+      ],
+      "english": [
+        "“Me? Outside?” Mitthu was very happy.",
+        "Then one day Priya, Mitthu and I went out. There, Mitthu said hello to everybody.",
+        "“This is my friend,” Mitthu told them about me. “Before, he was alone. Now he isn't alone.”"
+      ]
+    },
+    {
+      "id": "end_free",
+      "text": [
+        "“हाँ,” मिट्ठू ने कहा। “मुझे देखना है कि बाहर क्या है।”",
+        "मैं उसे बाहर ले गया। वह ऊपर गया, बहुत ऊपर, और वह वापस नहीं आया।",
+        "मैं घर आया। अब घर में बस मैं था।",
+        "तब बाहर से किसी ने कहा, “मेरी मिर्च कहाँ है?”",
+        "“मिट्ठू! तू वापस आ गया!”",
+        "“हाँ। बाहर बहुत अच्छा है, लेकिन वहाँ मिर्च नहीं है,” मिट्ठू ने कहा। “कल तुम फिर से प्रिया के साथ बाहर जाना। मैं भी बाहर जा रहा हूँ!”"
+      ],
+      "english": [
+        "“Yes,” said Mitthu. “I want to see what's outside.”",
+        "I took him outside. He went up, very high up, and he didn't come back.",
+        "I went home. Now there was only me in the house.",
+        "Then from outside somebody said, “Where's my chilli?”",
+        "“Mitthu! You came back!”",
+        "“Yes. It's very nice outside, but there's no chilli there,” said Mitthu. “Tomorrow you go out with Priya again. I'm going out too!”"
+      ]
+    }
+  ]
+}

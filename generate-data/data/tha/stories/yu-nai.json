@@ -1,0 +1,305 @@
+{
+  "language": "tha",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "เธออยู่ไหน",
+  "title_english": "Where Are You?",
+  "genre": "everyday",
+  "names": [
+    "แนน"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ไหน"
+      ],
+      "english": "where"
+    },
+    {
+      "forms": [
+        "เซเว่น"
+      ],
+      "english": "7-Eleven (the shop)"
+    },
+    {
+      "forms": [
+        "สองที่",
+        "อีกที่"
+      ],
+      "english": "two places (อีกที่: the other one)"
+    },
+    {
+      "forms": [
+        "โทรมา"
+      ],
+      "english": "to phone (someone phones me)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "แนนเป็นเพื่อนฉัน แนนจะมาบ้านฉัน แต่ไม่รู้ว่าบ้านอยู่ไหน",
+        "ฉันบอกแนนว่า “มาที่เซเว่นนะ”",
+        "ตอนนี้ฉันอยู่ที่เซเว่น แล้วแนนก็โทรมา",
+        "“ฉันมาแล้ว เธออยู่ไหน”"
+      ],
+      "english": [
+        "Nan is my friend. She's coming to my house, but she doesn't know where it is.",
+        "I told Nan, “Come to the 7-Eleven.”",
+        "Now I'm at the 7-Eleven, and Nan phones.",
+        "“I'm here. Where are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're at the 7-Eleven.",
+          "answers": [
+            "ฉันอยู่ที่เซเว่น",
+            "อยู่ที่เซเว่น"
+          ],
+          "to": "here"
+        },
+        {
+          "english": "Ask her where she is.",
+          "answers": [
+            "เธออยู่ไหน",
+            "แล้วเธออยู่ไหน",
+            "แล้วเธอล่ะ อยู่ไหน"
+          ],
+          "to": "where"
+        }
+      ]
+    },
+    {
+      "id": "here",
+      "text": [
+        "“ฉันก็อยู่ที่เซเว่น แต่ไม่เห็นเธอเลย”",
+        "“ฉันก็ไม่เห็นเธอ”",
+        "ที่นี่มีเซเว่นสองที่ แต่ฉันไม่ได้บอกแนน",
+        "แนนอยู่ที่เซเว่นอีกที่แน่ๆ"
+      ],
+      "english": [
+        "“I'm at the 7-Eleven too, but I don't see you at all.”",
+        "“I don't see you either.”",
+        "There are two 7-Elevens here, but I didn't tell Nan.",
+        "Nan must be at the other 7-Eleven."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that there are two 7-Elevens.",
+          "answers": [
+            "ที่นี่มีเซเว่นสองที่",
+            "มีเซเว่นสองที่"
+          ],
+          "to": "two"
+        },
+        {
+          "english": "Tell her that you'll go to her.",
+          "answers": [
+            "เดี๋ยวฉันไปนะ",
+            "ฉันจะไปที่นั่น"
+          ],
+          "to": "swap"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "“อยู่ที่เซเว่นไง”",
+        "“ฉันก็อยู่ที่เซเว่น แต่ไม่เห็นเธอเลย”",
+        "ที่นี่มีเซเว่นสองที่ แต่ฉันไม่ได้บอกแนน",
+        "แนนอยู่ที่เซเว่นอีกที่แน่ๆ"
+      ],
+      "english": [
+        "“At the 7-Eleven, of course.”",
+        "“I'm at the 7-Eleven too, but I don't see you at all.”",
+        "There are two 7-Elevens here, but I didn't tell Nan.",
+        "Nan must be at the other 7-Eleven."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that there are two 7-Elevens.",
+          "answers": [
+            "ที่นี่มีเซเว่นสองที่",
+            "มีเซเว่นสองที่"
+          ],
+          "to": "two"
+        },
+        {
+          "english": "Tell her that you'll go to her.",
+          "answers": [
+            "เดี๋ยวฉันไปนะ",
+            "ฉันจะไปที่นั่น"
+          ],
+          "to": "swap"
+        }
+      ]
+    },
+    {
+      "id": "two",
+      "text": [
+        "“สองที่เหรอ ทำไมไม่บอกล่ะ”",
+        "“แล้วเธอจะมา หรือฉันต้องไป”"
+      ],
+      "english": [
+        "“Two? Why didn't you say so?”",
+        "“So are you coming here, or do I have to go there?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll go to her.",
+          "answers": [
+            "เดี๋ยวฉันไปนะ",
+            "ฉันจะไปที่นั่น"
+          ],
+          "to": "met"
+        },
+        {
+          "english": "Tell her to come to you.",
+          "answers": [
+            "เธอมาสิ",
+            "เธอมาที่นี่สิ",
+            "มาที่นี่เลย"
+          ],
+          "to": "lost"
+        }
+      ]
+    },
+    {
+      "id": "met",
+      "text": [
+        "“ได้ ฉันอยู่ที่นี่นะ ไม่ไปไหนหรอก”",
+        "ฉันไปที่เซเว่นอีกที่ แล้วแนนก็อยู่ที่นั่นจริงๆ",
+        "“แนน! ฉันมาแล้ว”",
+        "“เห็นแล้ว! ไปบ้านเธอกันเถอะ”"
+      ],
+      "english": [
+        "“OK. I'm staying here. I'm not going anywhere.”",
+        "I go to the other 7-Eleven, and Nan really is there.",
+        "“Nan! I'm here.”",
+        "“I see you! Let's go to your house.”"
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "“ไปไหน เธอบอกว่าอยู่ที่เซเว่นแล้วไม่ใช่เหรอ”",
+        "ฉันไปที่เซเว่นอีกที่ แต่แนนไม่อยู่ แล้วแนนก็โทรมา",
+        "“ฉันไม่รู้ว่าเธอไปไหน ก็เลยออกไปดู ที่นี่มีเซเว่นอีกที่ แต่เธอก็ไม่อยู่”",
+        "ตอนนี้แนนอยู่ที่เซเว่นของฉัน!"
+      ],
+      "english": [
+        "“Go where? Didn't you say you're at the 7-Eleven already?”",
+        "I go to the other 7-Eleven, but Nan isn't there. Then Nan phones.",
+        "“I didn't know where you went, so I went out to look. There's another 7-Eleven here, but you aren't here either.”",
+        "Now Nan is at my 7-Eleven!"
+      ],
+      "choices": [
+        {
+          "english": "Tell her not to go anywhere.",
+          "answers": [
+            "อย่าไปไหนนะ",
+            "เธออย่าไปไหนนะ"
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Tell her to come back.",
+          "answers": [
+            "กลับมาสิ",
+            "กลับมาที่นี่สิ",
+            "เธอกลับมานะ"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "“ก็ได้ ฉันอยู่นี่นะ”",
+        "ฉันกลับมา แล้วแนนก็อยู่ที่เซเว่นจริงๆ",
+        "“แนน ไปบ้านฉันกันเถอะ”",
+        "“ได้ แต่บ้านเธอน่ะ ไม่ได้มีสองที่ใช่ไหม”"
+      ],
+      "english": [
+        "“All right. I'm staying here.”",
+        "I come back, and Nan really is at the 7-Eleven.",
+        "“Nan, let's go to my house.”",
+        "“OK. But your house… there aren't two of it, are there?”"
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "“ไม่เอา! ฉันต้องไปๆ มาๆ แบบนี้เหรอ ทำไมไม่บอกว่ามีเซเว่นสองที่!”",
+        "“ฉันไม่ไปบ้านเธอแล้ว!”",
+        "แนนไม่ได้มาบ้านฉัน"
+      ],
+      "english": [
+        "“No! Do I have to go back and forth like this? Why didn't you say that there are two 7-Elevens!”",
+        "“I'm not going to your house anymore!”",
+        "Nan didn't come to my house."
+      ]
+    },
+    {
+      "id": "lost",
+      "text": [
+        "แล้วแนนก็โทรมา “ฉันไม่เห็นเซเว่นอีกที่เลย แต่มีคนเห็นฉัน เขาบอกว่า ‘แนนใช่ไหม มาที่บ้านสิ’ ตอนนี้ฉันอยู่บ้านเขา แต่ฉันไม่รู้ว่าเขาเป็นใคร!”",
+        "แม่ฉันอยู่บ้าน แม่รู้ว่าแนนเป็นใคร แล้วก็รู้ว่าแนนจะมา แนนอยู่ที่บ้านฉันแน่ๆ!"
+      ],
+      "english": [
+        "Then Nan phones. “I don't see the other 7-Eleven at all. But somebody saw me and said, ‘You're Nan, right? Come to my house.’ Now I'm at her house, but I don't know who she is!”",
+        "My mum is at home. She knows who Nan is, and she knows that Nan is coming. Nan is at my house for sure!"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that's your mother.",
+          "answers": [
+            "นั่นแม่ฉัน",
+            "เขาเป็นแม่ฉัน",
+            "นั่นแม่ของฉัน"
+          ],
+          "to": "mum"
+        },
+        {
+          "english": "Tell her not to go anywhere.",
+          "answers": [
+            "อย่าไปไหนนะ",
+            "เธออย่าไปไหนนะ"
+          ],
+          "to": "surprise"
+        }
+      ]
+    },
+    {
+      "id": "mum",
+      "text": [
+        "“แม่เธอเหรอ! งั้นนี่ก็บ้านเธอน่ะสิ”",
+        "ฉันกลับมาที่บ้าน แนนอยู่กับแม่จริงๆ",
+        "แม่บอกว่า “มาแล้วเหรอลูก มากินด้วยกันสิ”"
+      ],
+      "english": [
+        "“Your mum! Then this is your house!”",
+        "I come back home. Nan really is with Mum.",
+        "Mum says, “You're back, dear? Come and eat with us.”"
+      ]
+    },
+    {
+      "id": "surprise",
+      "text": [
+        "“ทำไมล่ะ เธอรู้ว่าฉันอยู่ไหนเหรอ”",
+        "ฉันกลับมาที่บ้าน “แนน นี่แม่ฉัน”",
+        "“แม่เธอเหรอ! ทำไมไม่บอกล่ะ!”",
+        "แม่บอกว่า “แม่คิดว่าแนนรู้ว่านี่บ้านใคร”"
+      ],
+      "english": [
+        "“Why? Do you know where I am?”",
+        "I come back home. “Nan, this is my mum.”",
+        "“Your mum! Why didn't you say so!”",
+        "Mum says, “I thought Nan knew whose house this was.”"
+      ]
+    }
+  ]
+}
