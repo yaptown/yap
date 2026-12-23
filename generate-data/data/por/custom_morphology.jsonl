@@ -3,3 +3,5 @@
 [{"word":"houve","lemma":"haver","pos":"VERB"},[{"tense":"Past","mood":"Indicative"}]]
 [{"word":"vocês","lemma":"você","pos":"PRON"},[{"person":"Second","number":"Plural"}]]
 [{"word":"vocês","lemma":"vocês","pos":"PRON"},[{"person":"Second","number":"Plural"}]]
+[{"word":"pokémon","lemma":"pokémon","pos":"NOUN"},[{"gender":"Masculine","number":"Singular"}]]
+[{"word":"sms","lemma":"sms","pos":"NOUN"},[{"gender":"Masculine","number":"Singular"}]]

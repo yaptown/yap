@@ -1092,8 +1092,22 @@ pub struct SentenceInfo {
     /// into the decoded word sequence (one word per `Tok` atom, in order).
     pub multiword_terms: MultiwordTerms<MultiwordTermMatch<TaggedGram<Gram<String>>>>,
     /// Indices into `sentence.tokens` of grams used in a meaning the course
-    /// doesn't teach. They carry the gram's usual sense so the sentence stays
-    /// readable, but the sentence can't be used to practise that sense.
+    /// doesn't teach, whose sense tag is therefore only a guess.
+    ///
+    /// In "Das Bett ist zu breit", "zu" means "too", which matches none of the
+    /// senses we teach for it. A tag can't say "none", so the token gets the
+    /// gram's most common sense: the "zu" that introduces an infinitive. Left
+    /// alone, the pack's sentence index would list the sentence under that
+    /// sense, and the app would offer it to practise the infinitive. So the
+    /// pack builder skips the positions listed here when it builds the index.
+    /// The sentence stays in the pack, and is still listed under "Bett" and
+    /// "breit".
+    ///
+    /// The pack doesn't store these positions, so the app can't tell a guessed
+    /// tag from a real one. In "Das Bett ist zu breit, um durch die Tür zu
+    /// passen", the second "zu" does introduce an infinitive. It keeps the
+    /// sentence listed under that sense, and the app then treats both the same.
+    /// That does little harm, so we accept it.
     #[serde(default)]
     pub untaught_meanings: Vec<usize>,
 }

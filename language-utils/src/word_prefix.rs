@@ -139,8 +139,23 @@ mod tests {
             gender: Some(crate::features::Gender::Feminine),
             ..Default::default()
         };
-        assert_eq!(front("agua", Noun, SpanishLatinAmerican, &[feminine]), "el");
-        assert_eq!(front("casa", Noun, SpanishLatinAmerican, &[feminine]), "la");
+        for (article, nouns) in [
+            ("el", "agua acta aura asma álgebra águila hambre haya alza"),
+            ("la", "casa abuela aguja amistad actriz alianza anchoa app"),
+        ] {
+            for noun in nouns.split(' ') {
+                assert_eq!(
+                    front(noun, Noun, SpanishLatinAmerican, &[feminine]),
+                    article,
+                    "{noun}"
+                );
+            }
+        }
+        let plural_only = Morphology {
+            number: Some(Number::PluraleTantum),
+            ..Default::default()
+        };
+        assert_eq!(front("Eltern", Noun, German, &[plural_only]), "die");
         assert_eq!(front("chat", Noun, French, &[Morphology::default()]), "le");
     }
 }

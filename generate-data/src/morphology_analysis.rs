@@ -2176,10 +2176,11 @@ pub mod gold_morphology {
             };
 
             // Modals have no infinitive or -s form, whatever their table says.
-            if matches!(
-                infinitive,
-                "can" | "may" | "must" | "shall" | "should" | "will"
-            ) {
+            // They are sometimes tagged as full verbs, but only "will" really is
+            // one too: "to will yourself to stay calm".
+            if matches!(infinitive, "can" | "may" | "must" | "shall" | "should")
+                || (infinitive == "will" && pos == PartOfSpeech::Aux)
+            {
                 add_morph(
                     infinitive,
                     Morphology {

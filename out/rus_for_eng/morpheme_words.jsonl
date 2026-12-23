@@ -2877,6 +2877,7 @@
 [{"surface":"и","canonical":"и","tag":"pl.f.acc/nom/sg.f.dat/gen/loc"},["мощности"],1]
 [{"surface":"и","canonical":"и","tag":"pl.f.acc/nom/sg.f.gen"},["груши","реки"]]
 [{"surface":"и","canonical":"и","tag":"pl.f.acc/nom/sg.gen"},["семьи"]]
+[{"surface":"и","canonical":"и","tag":"pl.f.acc/nom; sg.f.dat/gen/loc"},["аудитории"],1]
 [{"surface":"и","canonical":"и","tag":"pl.f.acc/pl.f.nom/sg.f.dat/sg.f.gen/sg.f.loc"},["армии","верфи","грязи","демонстрации","депрессии","должности","злости","комиссии","ладони","мэрии"]]
 [{"surface":"и","canonical":"и","tag":"pl.f.acc/pl.f.nom/sg.f.gen"},["верёвки","водки","кишки","клавиши","конюшни","морковки","нитки","норки","опеки","открытки"]]
 [{"surface":"и","canonical":"и","tag":"pl.f.nom"},["консьержки"]]

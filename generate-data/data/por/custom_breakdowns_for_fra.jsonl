@@ -122,3 +122,4 @@
 [[{"Tok":{"text":"o","word_type":{"type":"Heteronym","word":"o","lemma":"o","pos":"PRON"}}},{"Tok":{"text":"que","word_type":{"type":"Heteronym","word":"que","lemma":"que","pos":"PRON"}}},{"Tok":{"text":"há","word_type":{"type":"Heteronym","word":"há","lemma":"haver","pos":"VERB"}}}],["ce","que","il y a"]]
 [[{"Tok":{"text":"vamos","word_type":{"type":"Heteronym","word":"vamos","lemma":"ir","pos":"VERB"}}},{"Tok":{"text":"para","word_type":{"type":"Heteronym","word":"para","lemma":"para","pos":"ADP"}}},{"Tok":{"text":"o","word_type":{"type":"Heteronym","word":"o","lemma":"o","pos":"DET"}}}],["allons","à","le"]]
 [[{"Tok":{"text":"sobre","word_type":{"type":"Heteronym","word":"sobre","lemma":"sobre","pos":"ADP"}}}],[]]
+[[{"Tok":{"text":"morrer","word_type":{"type":"Heteronym","word":"morrer","lemma":"morrer","pos":"VERB"}}}],["mourir","infinitif"]]

@@ -74,3 +74,4 @@
 [[{"Tok":{"text":"ficar","word_type":{"type":"Heteronym","word":"ficar","lemma":"ficar","pos":"AUX"}}}],["stay; keep","infinitive ending"]]
 [[{"Tok":{"text":"ficar","word_type":{"type":"Heteronym","word":"ficar","lemma":"ficar","pos":"VERB"}}}],["stay; become","infinitive ending"]]
 [[{"Tok":{"text":"não","word_type":{"type":"Heteronym","word":"não","lemma":"não","pos":"ADV"}}},{"Tok":{"text":"sei","word_type":{"type":"Heteronym","word":"sei","lemma":"saber","pos":"VERB"}}},{"Tok":{"text":"o","word_type":{"type":"Heteronym","word":"o","lemma":"o","pos":"PRON"}}},{"Tok":{"text":"que","word_type":{"type":"Heteronym","word":"que","lemma":"que","pos":"PRON"}}}],["not","I know","the (thing)","that"]]
+[[{"Tok":{"text":"morrer","word_type":{"type":"Heteronym","word":"morrer","lemma":"morrer","pos":"VERB"}}}],["die","infinitive ending"]]

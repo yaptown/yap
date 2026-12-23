@@ -2061,6 +2061,14 @@ impl Morphology {
         pos: PartOfSpeech,
         language: Language,
     ) -> Option<WordPrefix> {
+        // Plural-only nouns take the plural article: "las gafas", "die Eltern".
+        if self.number == Some(Number::PluraleTantum) {
+            let plural = Self {
+                number: Some(Number::Plural),
+                ..*self
+            };
+            return plural.get_prefix(word, pos, language);
+        }
         match self.mood {
             // "tu viens", but the command is just "viens".
             Some(Mood::Imperative) => return None,
@@ -2502,28 +2510,40 @@ impl Morphology {
 /// Feminine Spanish nouns that take "el" in the singular because they start
 /// with a stressed a sound: "el agua fría".
 fn starts_with_stressed_a(word: &str) -> bool {
-    matches!(
-        word.to_lowercase().as_str(),
-        "agua"
-            | "águila"
-            | "ala"
-            | "alba"
-            | "alga"
-            | "alma"
-            | "ancla"
-            | "ansia"
-            | "arca"
-            | "área"
-            | "arma"
-            | "arpa"
-            | "asa"
-            | "aula"
-            | "ave"
-            | "habla"
-            | "hacha"
-            | "hada"
-            | "hambre"
-    )
+    let word = word.to_lowercase();
+    // Letter names, women ("la árabe") and "app" keep "la".
+    if matches!(
+        word.as_str(),
+        "a" | "hache" | "alfa" | "app" | "árabe" | "ácrata" | "árbitra"
+    ) {
+        return false;
+    }
+    let sound = word.strip_prefix('h').unwrap_or(&word);
+    if sound.starts_with('á') {
+        return true;
+    }
+    if !sound.starts_with('a') || sound.contains(['á', 'é', 'í', 'ó', 'ú']) {
+        return false;
+    }
+    // With no written accent, stress falls on the second-to-last syllable of
+    // a word ending in a vowel, n or s, and on the last syllable otherwise.
+    let mut syllables = 0;
+    let mut previous = None;
+    for c in sound.chars() {
+        let strong = matches!(c, 'a' | 'e' | 'o');
+        let vowel = strong || matches!(c, 'i' | 'u' | 'ü');
+        // Neighbouring vowels share a syllable unless both are strong.
+        if vowel && previous.is_none_or(|previous_strong| previous_strong && strong) {
+            syllables += 1;
+        }
+        previous = vowel.then_some(strong);
+    }
+    let stressed_from_end = if sound.ends_with(['a', 'e', 'i', 'o', 'u', 'n', 's']) {
+        2
+    } else {
+        1
+    };
+    syllables == stressed_from_end || syllables == 1
 }
 
 /// Returns true if the word starts with a sound that triggers French elision.

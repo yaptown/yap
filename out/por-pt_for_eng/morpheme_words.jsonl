@@ -482,6 +482,7 @@
 [{"surface":"ansi","canonical":"ânsia"},["ansioso"]]
 [{"surface":"ansios","canonical":"ansioso"},["ansiosa","ansiosos"]]
 [{"surface":"ansiosa","canonical":"ansioso"},["ansiosamente"]]
+[{"surface":"anta","canonical":"ante","tag":"f.sg"},["governanta"],1]
 [{"surface":"ante","canonical":"ante"},["amante","aniversariante","comediante","emocionante","entediante","falante","frustrante","gratificante","humilhante","ignorante"]]
 [{"surface":"anterior","canonical":"anterior"},["anterior","anteriormente"]]
 [{"surface":"anti","canonical":"anti"},["antibióticos","anticongelante","antipático","antiético"]]

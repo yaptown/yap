@@ -83,10 +83,13 @@ pub struct NounGender {
 /// Parse noun gender from Wiktionary headword markup.
 /// Works for any language. Extracts all genders from `<span class="gender"><abbr title="...">` elements
 /// and any qualifier (e.g. "by sense", "same meaning").
+///
+/// Only the headword line counts: other words on the page carry genders too,
+/// such as the Latin "arborem f" in the etymology of Spanish "árbol m".
 pub fn parse_headword_gender(document: &Html) -> anyhow::Result<HeadwordGender> {
     use language_utils::features::Gender;
 
-    let gender_span_selector = Selector::parse("span.gender").unwrap();
+    let gender_span_selector = Selector::parse("span.headword-line span.gender").unwrap();
     let abbr_selector = Selector::parse("abbr").unwrap();
 
     for span in document.select(&gender_span_selector) {

@@ -128,3 +128,4 @@
 [[{"Tok":{"text":"o","word_type":{"type":"Heteronym","word":"o","lemma":"o","pos":"PRON"}}},{"Tok":{"text":"teu","word_type":{"type":"Heteronym","word":"teu","lemma":"teu","pos":"PRON"}}}],["the","yours"]]
 [[{"Tok":{"text":"certeza","word_type":{"type":"Heteronym","word":"certeza","lemma":"certeza","pos":"NOUN"}}},{"Tok":{"text":"de","word_type":{"type":"Heteronym","word":"de","lemma":"de","pos":"ADP"}}},{"Tok":{"text":"que","word_type":{"type":"Heteronym","word":"que","lemma":"que","pos":"SCONJ"}}}],["certainty","of","that"]]
 [[{"Tok":{"text":"é","word_type":{"type":"Heteronym","word":"é","lemma":"ser","pos":"VERB"}}},{"Tok":{"text":"que","word_type":{"type":"Heteronym","word":"que","lemma":"que","pos":"SCONJ"}}}],["is","that"]]
+[[{"Tok":{"text":"morrer","word_type":{"type":"Heteronym","word":"morrer","lemma":"morrer","pos":"VERB"}}}],["die","infinitive ending"]]
