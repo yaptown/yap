@@ -309,6 +309,7 @@ mod sense_tests {
                     from_song: true,
                     movie_ids: vec!["film-without-metadata".into(), "other-film".into()],
                     book_ids: vec!["training-book".into(), "reader-book".into()],
+                    story_ids: vec!["story".into()],
                 },
             )],
             source_gram_frequencies: [(

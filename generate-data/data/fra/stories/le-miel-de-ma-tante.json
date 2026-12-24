@@ -231,7 +231,7 @@
           "english": "Tell Léonie that she has to eat some honey herself.",
           "answers": [
             "Vous devez manger du miel vous-même.",
-            "Il faut manger du miel vous-même."
+            "Vous aussi, vous devez manger du miel."
           ],
           "to": "end_stay"
         }

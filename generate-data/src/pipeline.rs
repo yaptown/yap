@@ -194,11 +194,15 @@ pub fn load_banned_words(
         .collect())
 }
 
+/// The fewest occurrences a taught gram has. Training respects it too: a sentence
+/// containing an untaught chunk is dropped, so a rarer chunk only costs sentences.
+pub const MIN_TAUGHT_COUNT: u32 = 4;
+
 /// Whether a course teaches a gram this frequent in its corpus. Each one
 /// becomes a card and a dictionary entry, and what occurs in three sentences or
 /// fewer is often not a real word, unless a manual sentence uses it.
 pub fn teaches(gram: &Gram<String>, count: u32, manual_grams: &HashSet<Gram<String>>) -> bool {
-    count > 3 || manual_grams.contains(gram)
+    count >= MIN_TAUGHT_COUNT || manual_grams.contains(gram)
 }
 
 /// The learnable grams of the sentences someone added by hand (`manual.txt`).

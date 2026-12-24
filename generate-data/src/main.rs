@@ -1138,7 +1138,9 @@ async fn main() -> anyhow::Result<()> {
         )
         .context("Failed to generate homophones")?;
 
-        // Generate homophone practice sentences
+        // Sentences that ship without training the unigram model: homophone
+        // practice, and the sample answers to story choices, which are too alike
+        // to count as evidence of what people say.
         let homophone_stage = async {
             let homophone_practice: BTreeMap<
                 language_utils::HomophoneWordPair<String>,
@@ -1159,6 +1161,12 @@ async fn main() -> anyhow::Result<()> {
                             .iter()
                             .flat_map(|s| [s.sentence1.clone(), s.sentence2.clone()])
                     })
+                    .chain(
+                        sentence_corpus
+                            .stories
+                            .iter()
+                            .flat_map(|story| story.answers().cloned()),
+                    )
                     .filter(|sentence| {
                         readings.includes_sentence(sentence)
                             && !course.target_language.contains_wrong_han_script(sentence)
@@ -1171,33 +1179,33 @@ async fn main() -> anyhow::Result<()> {
                     course.target_language,
                 )
                 .await
-                .context("Failed to process homophone practice sentences tokenization")?;
+                .context("Failed to tokenize homophone practice and story answers")?;
 
-                let homophone_literals = generate_data::nlp::convert_tokens_to_literals(
+                let minted_literals = generate_data::nlp::convert_tokens_to_literals(
                     &tokenizations,
                     course.target_language,
                 );
 
-                let mut homophone_matches = generate_data::nlp::generate_nlp_sentences(
-                    &homophone_literals,
+                let mut minted_matches = generate_data::nlp::generate_nlp_sentences(
+                    &minted_literals,
                     &tokenizations,
                     &contiguous_lemma_patterns,
                     &discontinuous_lemma_patterns,
                     &tree_patterns,
                 )
                 .await
-                .context("Failed to generate NLP for homophone practice sentences")?;
+                .context("Failed to generate NLP for homophone practice and story answers")?;
                 // Same rewrite the corpus matches got: a variant that fires here
                 // records the phrase, not the instantiation.
-                generate_data::pipeline::apply_citations(&citations, &mut homophone_matches);
+                generate_data::pipeline::apply_citations(&citations, &mut minted_matches);
 
-                // Homophone practice sentences are minted after unigram training,
+                // These sentences are minted after unigram training,
                 // so encode them with the trained encoder; a sentence containing
                 // an atom the corpus never saw can't be expressed in the gram
                 // system and is dropped (its practice pair falls away below).
                 let mut unencodable = 0usize;
                 let mut new_sentences = BTreeMap::new();
-                for (text, words) in &homophone_literals {
+                for (text, words) in &minted_literals {
                     if nlp_sentences.contains_key(text) {
                         continue;
                     }
@@ -1211,7 +1219,7 @@ async fn main() -> anyhow::Result<()> {
                         language_utils::SentenceInfo {
                             untaught_meanings: Vec::new(),
                             sentence,
-                            multiword_terms: homophone_matches
+                            multiword_terms: minted_matches
                                 .remove(text)
                                 .unwrap_or(language_utils::MultiwordTerms {
                                     high_confidence: Vec::new(),
@@ -1228,7 +1236,7 @@ async fn main() -> anyhow::Result<()> {
                 }
                 if unencodable > 0 {
                     println!(
-                        "Dropped {unencodable} homophone practice sentences that could not be encoded"
+                        "Dropped {unencodable} homophone practice sentences and story answers that could not be encoded"
                     );
                 }
 
@@ -1274,7 +1282,7 @@ async fn main() -> anyhow::Result<()> {
                         .retain(|term| ranked.contains(&term.gram));
                 }
                 println!(
-                    "Homophone sentences: {} encodable, {} with ranked readings/senses to translate",
+                    "Homophone sentences and story answers: {} encodable, {} with ranked readings/senses to translate",
                     new_encoded.len(),
                     new_grams.len()
                 );
@@ -1309,7 +1317,7 @@ async fn main() -> anyhow::Result<()> {
                             &token_counts,
                         )
                         .await
-                        .context("Failed to translate homophone practice sentences")?,
+                        .context("Failed to translate homophone practice and story answers")?,
                     );
                 }
 
@@ -1524,6 +1532,19 @@ async fn main() -> anyhow::Result<()> {
             .into_iter()
             .filter(|(sentence, _)| kept_sentences.contains(sentence))
             .collect::<Vec<_>>();
+
+        // The stories' own translations are in English.
+        if course.native_language == language_utils::Language::English {
+            let stories = generate_data::stories::prune_all(
+                std::mem::take(&mut sentence_corpus.stories),
+                &kept_sentences,
+            );
+            let mut file = BufWriter::new(File::create(native_specific_dir.join("stories.jsonl"))?);
+            for story in &stories {
+                writeln!(file, "{}", serde_json::to_string(story)?)?;
+            }
+            file.flush()?;
+        }
 
         // Validate that all learnable grams in kept sentences have definitions
         {

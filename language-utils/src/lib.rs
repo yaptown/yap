@@ -497,6 +497,9 @@ pub struct SentenceSource {
     pub book_ids: Vec<String>,
     /// Movie IDs if this sentence appears in movies (e.g., ["tt0211915", "tt0241527"])
     pub movie_ids: Vec<String>,
+    /// Slugs of the choose-your-own-adventure stories that contain it
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub story_ids: Vec<String>,
 }
 
 impl SentenceSource {
@@ -509,6 +512,7 @@ impl SentenceSource {
             from_song: false,
             book_ids: Vec::new(),
             movie_ids: Vec::new(),
+            story_ids: Vec::new(),
         }
     }
 
@@ -525,6 +529,7 @@ impl SentenceSource {
             && !self.from_manual
             && !self.from_song
             && self.movie_ids.is_empty()
+            && self.story_ids.is_empty()
     }
 
     /// Merge two sources together (OR operation on all fields)
@@ -543,6 +548,12 @@ impl SentenceSource {
         for movie_id in &other.movie_ids {
             if !self.movie_ids.contains(movie_id) {
                 self.movie_ids.push(movie_id.clone());
+            }
+        }
+        // Merge story IDs, avoiding duplicates
+        for story_id in &other.story_ids {
+            if !self.story_ids.contains(story_id) {
+                self.story_ids.push(story_id.clone());
             }
         }
     }

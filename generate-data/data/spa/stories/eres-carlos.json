@@ -248,13 +248,13 @@
     {
       "id": "swap",
       "text": [
-        "—¿Eres Carlos? Soy Laura.",
+        "—Hola. Soy Laura. ¿Eres Carlos?",
         "—Sí, soy Carlos. ¿Tú eres Laura? ¡Yo tengo que hablar con Laura! Pero ella es Sara.",
         "—Entonces, ella tiene que hablar con el Carlos que está ahí.",
         "Ahora Sara está con su Carlos, y yo estoy con mi Carlos. Todo está bien."
       ],
       "english": [
-        "“Are you Carlos? I'm Laura.”",
+        "“Hi. I'm Laura. Are you Carlos?”",
         "“Yes, I'm Carlos. You're Laura? I have to talk to Laura! But she's Sara.”",
         "“Then she has to talk to the Carlos who is over there.”",
         "Now Sara is with her Carlos, and I'm with my Carlos. Everything is fine."

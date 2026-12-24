@@ -2499,6 +2499,7 @@ mod tests {
             app_sentences: rows(),
             book_sentences: rows(),
             restricted_sentences: vec![("keep".into(), vec![]), ("drop".into(), vec![])],
+            stories: vec![],
         };
         let nlp = || {
             ["keep", "drop"]

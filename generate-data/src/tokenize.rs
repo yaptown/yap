@@ -135,7 +135,7 @@ pub fn train_supertokens_and_write_diagnostics(
         target_multiword_tokens,
         max_piece_length: 8,
         shrinking_factor: 0.75,
-        min_frequency: 3,
+        min_frequency: crate::pipeline::MIN_TAUGHT_COUNT,
         em_iterations: 10,
         initial_candidate_multiplier: 20,
         merge_alpha: 0.0,

@@ -34,14 +34,17 @@ pub struct TargetSentences {
     /// Restricted sentences (e.g. Pimsleur) — used for frequency/tokenization only, not in the app.
     /// Each entry is (target_sentence, list of lessons it appears in).
     pub restricted_sentences: Vec<(String, Vec<PimsleurLesson>)>,
+    /// Stories, as written. Their sentences are also in `app_sentences`.
+    pub stories: Vec<crate::stories::Story>,
 }
 
 impl TargetSentences {
-    /// The app sentences someone added by hand.
+    /// The app sentences someone added by hand, or wrote for a story. The course
+    /// teaches their words however rare, which includes those a story introduces.
     pub fn manual_texts(&self) -> HashSet<&str> {
         self.app_sentences
             .iter()
-            .filter(|(_, _, source)| source.is_manual())
+            .filter(|(_, _, source)| source.is_manual() || !source.story_ids.is_empty())
             .map(|(text, _, _)| text.as_str())
             .collect()
     }
@@ -76,6 +79,7 @@ pub struct RoutingCandidates {
     pub book_catalog: crate::books::BookCatalog,
     pub sentences: Vec<(String, Option<String>, SentenceSource)>,
     pub restricted_sentences: Vec<(String, Vec<PimsleurLesson>)>,
+    pub stories: Vec<crate::stories::Story>,
 }
 
 impl RoutingCandidates {
@@ -153,12 +157,26 @@ pub async fn load_routing_candidates(course: Course) -> anyhow::Result<RoutingCa
         course.target_language,
     )?;
 
+    let stories = crate::stories::load(
+        std::path::Path::new("./generate-data/data"),
+        course.target_language,
+    )?;
+    // No length or shape filter: a story needs every sentence it was written with.
+    let story_sentences = stories.iter().flat_map(|story| {
+        story.sentences().map(|sentence| {
+            let mut source = SentenceSource::none();
+            source.story_ids.push(story.id.clone());
+            (sentence.clone(), None, source)
+        })
+    });
+
     println!(
-        "  Loaded sentences: Anki: {}, Tatoeba: {}, Movies: {}, Books: {}, Manual: {}",
+        "  Loaded sentences: Anki: {}, Tatoeba: {}, Movies: {}, Books: {}, Stories: {} files, Manual: {}",
         anki_sentences.len(),
         tatoeba_sentences.len(),
         movie_sentences.len(),
         book_sentences.len(),
+        stories.len(),
         manual_sentences.len(),
     );
 
@@ -178,6 +196,7 @@ pub async fn load_routing_candidates(course: Course) -> anyhow::Result<RoutingCa
                 .into_iter()
                 .map(|(sentence, source)| (sentence, None, source)),
         )
+        .chain(story_sentences)
         .chain(manual_sentences_iter)
         .map(|(sentence, native, source)| {
             (
@@ -220,6 +239,7 @@ pub async fn load_routing_candidates(course: Course) -> anyhow::Result<RoutingCa
         book_catalog,
         sentences: result,
         restricted_sentences: load_pimsleur_sentences(&source_data_path, course)?,
+        stories,
     };
     candidates.retain_script(course.target_language);
     Ok(candidates)
@@ -230,6 +250,7 @@ pub async fn get_target_sentences(course: Course) -> anyhow::Result<TargetSenten
         book_catalog,
         sentences: mut result,
         mut restricted_sentences,
+        stories,
     } = load_routing_candidates(course).await?;
     let mut movie_varieties = HashMap::new();
     if !course.target_language.sibling_dialects().is_empty() {
@@ -270,6 +291,7 @@ pub async fn get_target_sentences(course: Course) -> anyhow::Result<TargetSenten
         app_sentences,
         book_sentences,
         restricted_sentences,
+        stories,
     })
 }
 
@@ -335,6 +357,7 @@ fn retain_dialect(
             ("Song", source.from_song),
             ("Movie", !source.movie_ids.is_empty()),
             ("Book", !source.book_ids.is_empty()),
+            ("Story", !source.story_ids.is_empty()),
             ("All unrestricted", true),
         ] {
             if present {
@@ -363,6 +386,15 @@ fn ban_key(sentence: &str) -> String {
     sentence
         .trim_end_matches(|c: char| !c.is_alphanumeric())
         .to_lowercase()
+}
+
+/// Whether cleanup already makes the correction an AI ban asked for. The ban was
+/// for a spelling like "Dónde está?" that no longer reaches the course, and
+/// keeping it would block the correct "¿Dónde está?".
+fn cleanup_repairs(banned: &str, corrected: &str, language: Language) -> bool {
+    let cleanup =
+        |raw: &str| language_utils::text_cleanup::cleanup_sentence(raw.trim().into(), language);
+    banned != corrected && cleanup(banned) == cleanup(corrected)
 }
 
 /// Load banned sentences from both manual and AI-generated files, as `ban_key`s.
@@ -419,6 +451,9 @@ fn load_banned_sentences(
         for line in content.lines() {
             if let Ok(banned_entry) = serde_json::from_str::<serde_json::Value>(line)
                 && let Some(sentence) = banned_entry.get("sentence").and_then(|s| s.as_str())
+                && !banned_entry["corrected_sentence"]
+                    .as_str()
+                    .is_some_and(|corrected| cleanup_repairs(sentence, corrected, language))
             {
                 banned_sentences.insert(normalize(sentence));
             }
@@ -833,6 +868,21 @@ mod tests {
     use super::*;
 
     #[test]
+    fn a_ban_lapses_only_when_cleanup_makes_its_correction() {
+        for (banned, corrected, repaired) in [
+            ("Dónde está?", "¿Dónde está?", true),
+            ("Que hago aquí?", "¿Qué hago aquí?", false),
+            ("Está todo.", "Está todo.", false),
+        ] {
+            assert_eq!(
+                cleanup_repairs(banned, corrected, Language::SpanishLatinAmerican),
+                repaired,
+                "{banned}"
+            );
+        }
+    }
+
+    #[test]
     fn script_boundary_applies_to_every_source_in_both_directions() {
         let mut sources = vec![SentenceSource::none(); 5];
         sources[0].from_anki = true;
@@ -859,6 +909,7 @@ mod tests {
                     .flat_map(|source| [good, bad].map(|text| (text.into(), None, source.clone())))
                     .collect(),
                 restricted_sentences: vec![(good.into(), vec![]), (bad.into(), vec![])],
+                stories: vec![],
             };
             candidates.retain_script(language);
             assert_eq!(candidates.sentences.len(), sources.len());

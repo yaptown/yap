@@ -147,7 +147,7 @@
         "Óscar entra en la sala, y yo voy detrás de él. Felipe ya está allí con su mujer, Mónica. Ella está muy triste.",
         "—¿Vio usted al hombre que se llevó el dinero? —dice la jueza.",
         "—Sí, lo vi.",
-        "—¿Fue Felipe?"
+        "—Diga la verdad. ¿Fue Felipe?"
       ],
       "english": [
         "“But we're friends,” says Óscar.",
@@ -156,7 +156,7 @@
         "Óscar goes into the courtroom, and I go in behind him. Felipe is already there with his wife, Mónica. She's very sad.",
         "“Did you see the man who took the money?” says the judge.",
         "“Yes, I saw him.”",
-        "“Was it Felipe?”"
+        "“Tell me the truth. Was it Felipe?”"
       ],
       "choices": [
         {
@@ -194,7 +194,7 @@
         "Después voy a la sala con ella. Felipe ya está allí, delante de la jueza.",
         "—¿Vio usted al hombre que se llevó el dinero? —dice la jueza.",
         "—Sí, lo vi.",
-        "—¿Fue Felipe?"
+        "—Diga la verdad. ¿Fue Felipe?"
       ],
       "english": [
         "“Thank you,” says Óscar. “You're a good friend.”",
@@ -203,7 +203,7 @@
         "Then I go to the courtroom with her. Felipe is already there, in front of the judge.",
         "“Did you see the man who took the money?” says the judge.",
         "“Yes, I saw him.”",
-        "“Was it Felipe?”"
+        "“Tell me the truth. Was it Felipe?”"
       ],
       "choices": [
         {

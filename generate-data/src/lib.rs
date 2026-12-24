@@ -209,6 +209,7 @@ pub mod sense_labels;
 pub mod sense_redundancy;
 pub mod sentence_phonemes;
 pub mod slot_analysis;
+pub mod stories;
 pub mod strokes;
 pub mod target_sentences;
 pub mod tatoeba;

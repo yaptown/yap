@@ -139,11 +139,11 @@
     {
       "id": "cash",
       "text": [
-        "—Aquí está el dinero —me dice Rubén—. Está todo. Era para mi madre, que no estaba bien. Lo siento mucho.",
+        "—Aquí está el dinero —me dice Rubén—. Está todo aquí. Era para mi madre, que no estaba bien. Lo siento mucho.",
         "Ahora lo sé: por eso está aquí."
       ],
       "english": [
-        "“Here's the money,” Rubén tells me. “It's all there. It was for my mother, who wasn't well. I'm very sorry.”",
+        "“Here's the money,” Rubén tells me. “It's all here. It was for my mother, who wasn't well. I'm very sorry.”",
         "Now I know: that's why he's here."
       ],
       "choices": [
@@ -245,12 +245,12 @@
       "text": [
         "—No tengo a dónde ir esta noche —me dice—. Y esto es todo lo que tengo.",
         "Es mucho dinero.",
-        "—Es tu dinero. Está todo. Era para mi madre, que no estaba bien. Lo siento mucho."
+        "—Es tu dinero. Está todo aquí. Era para mi madre, que no estaba bien. Lo siento mucho."
       ],
       "english": [
         "“I have nowhere to go tonight,” he tells me. “And this is all I have.”",
         "It's a lot of money.",
-        "“It's your money. It's all there. It was for my mother, who wasn't well. I'm very sorry.”"
+        "“It's your money. It's all here. It was for my mother, who wasn't well. I'm very sorry.”"
       ],
       "choices": [
         {
