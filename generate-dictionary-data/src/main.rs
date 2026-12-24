@@ -380,7 +380,8 @@ fn extract_pages(language_pack: &LanguagePack, course: &Course) -> CourseData {
         // Extract morphology for single-word dictionary entries
         let morphology = if !is_phrase {
             if let GramDefinition::Dictionary(dict) = gram_def {
-                let label = language_utils::morphology_label::morphology_label(&dict.morphology);
+                let label =
+                    language_utils::morphology_label::morphology_label(&dict.taught_readings);
                 (!label.is_empty()).then_some(label)
             } else {
                 None

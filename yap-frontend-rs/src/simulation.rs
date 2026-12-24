@@ -87,6 +87,7 @@ impl DailySimulationIterator {
             event_index: self.event_index,
             new_cards_per_day: self.new_cards_per_day,
             banned_challenge_types: self.banned_challenge_types,
+            previous: None,
             include_locked: self.include_locked,
             done: false,
         }
@@ -103,6 +104,7 @@ pub struct DayChallengeIterator {
     event_index: usize,
     new_cards_per_day: Option<usize>,
     banned_challenge_types: Vec<crate::ChallengeRequirements>,
+    previous: Option<Challenge<Gram<String>>>,
     include_locked: bool,
     done: bool,
 }
@@ -266,7 +268,12 @@ impl Iterator for DayChallengeIterator {
                 }
             };
 
-            if let Some(event) = event {
+            // Time stands still within a day, so answering a challenge always
+            // makes way for another one. The same one again means its answer
+            // credited nothing, and it would come back forever.
+            let stuck = self.previous.as_ref() == Some(&to_return);
+
+            if let Some(event) = event.filter(|_| !stuck) {
                 let ts = Timestamped {
                     timestamp: self.current_time,
                     within_device_events_index: self.event_index,
@@ -276,18 +283,18 @@ impl Iterator for DayChallengeIterator {
                 let deck = self.take_deck();
                 self.deck = Some(apply_event(deck, &ts));
                 self.event_index += 1;
+                self.previous = Some(to_return.clone());
             } else {
-                // No event means the deck state didn't change (e.g. sentence
-                // not found after cleanup). Stop to avoid an infinite loop.
-                eprintln!(
-                    "BUG: Simulation produced a challenge that returned no event: {to_return:?}"
-                );
+                // Stop to avoid an infinite loop.
                 #[cfg(debug_assertions)]
                 panic!(
-                    "Simulation produced a challenge that returned no event when answered — this would cause an infinite loop"
+                    "Simulation produced a challenge that answering doesn't resolve — this would cause an infinite loop: {to_return:?}"
                 );
                 #[cfg(not(debug_assertions))]
                 {
+                    eprintln!(
+                        "BUG: Simulation produced a challenge that answering doesn't resolve: {to_return:?}"
+                    );
                     self.done = true;
                     return None;
                 }

@@ -16,3 +16,4 @@
 [{"word":"softball","lemma":"softball","pos":"NOUN"},[{"gender":"Masculine","number":"Singular"}]]
 [{"word":"tour","lemma":"tour","pos":"NOUN"},[{"gender":"Masculine","number":"Singular"},{"gender":"Masculine","number":"Plural"}]]
 [{"word":"waffle","lemma":"waffle","pos":"NOUN"},[{"gender":"Masculine","number":"Singular"},{"gender":"Masculine","number":"Plural"}]]
+[{"word":"un'","lemma":"uno","pos":"DET"},[{"gender":"Feminine","number":"Singular"}]]

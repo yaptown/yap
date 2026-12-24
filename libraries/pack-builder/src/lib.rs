@@ -533,8 +533,8 @@ pub fn build(
             })
             .collect();
 
-        let breakdown_overrides = language_data
-            .breakdown_overrides
+        let breakdown_glosses = language_data
+            .breakdown_glosses
             .iter()
             .filter_map(|(gram, glosses)| {
                 let gram = gram.get_interned(&rodeo)?.get_interned(&gram_rodeo)?;
@@ -817,7 +817,7 @@ pub fn build(
             prefixed_text,
             grams_with_prefixed_text,
             redundant_senses,
-            breakdown_overrides,
+            breakdown_glosses,
             target_language: course.target_language,
             translation_rodeo,
             translations,

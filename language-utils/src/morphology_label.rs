@@ -7,8 +7,9 @@ pub fn morphology_label(readings: &[Morphology]) -> String {
 
 /// Hosts localize display labels without changing course content or card identity.
 pub fn morphology_label_with(readings: &[Morphology], label: impl Fn(&str) -> String) -> String {
-    let mut rows: Vec<[String; 4]> = Morphology::ordinary_readings(readings)
-        .into_iter()
+    let mut rows: Vec<[String; 4]> = readings
+        .iter()
+        .copied()
         .map(|m| match m.verb_form {
             // Hindi declines its infinitives, but the name says enough.
             Some(VerbForm::Infinitive) => Morphology {
@@ -21,7 +22,7 @@ pub fn morphology_label_with(readings: &[Morphology], label: impl Fn(&str) -> St
             let mut agreement = Vec::new();
             if let Some(person) = m.person {
                 agreement.push(label(match person {
-                    Person::Zeroth => "0th-person",
+                    Person::Zeroth => "impersonal",
                     Person::First => "1st-person",
                     Person::Second => "2nd-person",
                     Person::Third => "3rd-person",
@@ -193,11 +194,6 @@ mod tests {
             tense,
             ..Default::default()
         };
-        let falar = [
-            non_finite(VerbForm::Infinitive, None),
-            finite(Person::First, Some(Tense::Future), Mood::Subjunctive),
-        ];
-        assert_eq!(morphology_label(&falar), "infinitive");
         let fosse = [finite(
             Person::Third,
             Some(Tense::Imperfect),
@@ -207,11 +203,14 @@ mod tests {
             morphology_label(&fosse),
             "3rd-person singular, imperfect tense, subjunctive"
         );
-        let karo = [
-            finite(Person::Second, Some(Tense::Future), Mood::Subjunctive),
-            finite(Person::Second, Some(Tense::Present), Mood::Imperative),
+        let espera = [
+            finite(Person::Third, Some(Tense::Present), Mood::Indicative),
+            finite(Person::Second, None, Mood::Imperative),
         ];
-        assert_eq!(morphology_label(&karo), "2nd-person singular, imperative");
+        assert_eq!(
+            morphology_label(&espera),
+            "3rd-person singular, present tense / 2nd-person singular, imperative"
+        );
         let come = [
             non_finite(VerbForm::Infinitive, None),
             non_finite(VerbForm::Participle, Some(Tense::Past)),

@@ -348,7 +348,7 @@ mod tests {
         let pack = pack_builder::build(
             ConsolidatedLanguageData {
                 redundant_senses,
-                breakdown_overrides: Default::default(),
+                breakdown_glosses: Default::default(),
                 strokes: Default::default(),
                 target_language_sentences: vec![],
                 translations: vec![],
@@ -412,6 +412,7 @@ mod tests {
                                     })
                                     .collect(),
                                 morphology: vec![],
+                                taught_readings: vec![],
                                 segments: vec![],
                             },
                         )
@@ -744,6 +745,7 @@ mod translation_sense_tests {
                                 false_cognate: false,
                             }],
                             morphology: vec![],
+                            taught_readings: vec![],
                             segments: vec![],
                         },
                     )

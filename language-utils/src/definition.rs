@@ -14,7 +14,7 @@ impl<S, D, M, G> GramDefinition<S, D, M, G> {
     pub fn map_lists<D2, M2, G2>(
         self,
         definitions: impl FnOnce(D) -> D2,
-        morphology: impl FnOnce(M) -> M2,
+        mut morphology: impl FnMut(M) -> M2,
         segments: impl FnOnce(G) -> G2,
     ) -> GramDefinition<S, D2, M2, G2> {
         match self {
@@ -22,6 +22,7 @@ impl<S, D, M, G> GramDefinition<S, D, M, G> {
                 target_language_word: entry.target_language_word,
                 definitions: definitions(entry.definitions),
                 morphology: morphology(entry.morphology),
+                taught_readings: morphology(entry.taught_readings),
                 segments: segments(entry.segments),
             }),
             Self::Phrasebook(entry) => GramDefinition::Phrasebook(entry),
@@ -66,6 +67,7 @@ where
                     })
                     .collect(),
                 morphology: entry.morphology.as_ref().to_vec(),
+                taught_readings: entry.taught_readings.as_ref().to_vec(),
                 segments: entry
                     .segments
                     .as_ref()

@@ -398,7 +398,7 @@ pub struct DictionaryDefinition {
     rkyv::Deserialize,
 )]
 #[serde(bound(
-    deserialize = "S: serde::Deserialize<'de>, D: serde::Deserialize<'de>, M: serde::Deserialize<'de>, G: serde::Deserialize<'de> + Default"
+    deserialize = "S: serde::Deserialize<'de>, D: serde::Deserialize<'de>, M: serde::Deserialize<'de> + Default, G: serde::Deserialize<'de> + Default"
 ))]
 pub enum GramDefinition<
     S = String,
@@ -427,10 +427,10 @@ pub enum GramDefinition<
 )]
 #[schemars(
     rename = "DictionaryEntry",
-    bound = "S: schemars::JsonSchema, D: schemars::JsonSchema, M: schemars::JsonSchema, G: schemars::JsonSchema + Default"
+    bound = "S: schemars::JsonSchema, D: schemars::JsonSchema, M: schemars::JsonSchema + Default, G: schemars::JsonSchema + Default"
 )]
 #[serde(bound(
-    deserialize = "S: serde::Deserialize<'de>, D: serde::Deserialize<'de>, M: serde::Deserialize<'de>, G: serde::Deserialize<'de> + Default"
+    deserialize = "S: serde::Deserialize<'de>, D: serde::Deserialize<'de>, M: serde::Deserialize<'de> + Default, G: serde::Deserialize<'de> + Default"
 ))]
 pub struct DictionaryEntry<
     S = String,
@@ -440,7 +440,12 @@ pub struct DictionaryEntry<
 > {
     pub target_language_word: S,
     pub definitions: D,
+    /// Every reading of the spelling.
     pub morphology: M,
+    /// The readings this entry teaches, which its label and prefix describe:
+    /// "écoute" (listen!) is a command here, though it is also "j'écoute".
+    #[serde(default)]
+    pub taught_readings: M,
     /// Etymological segmentation of the word. Each entry pairs the surface
     /// substring with its canonical / lemma form — e.g. `destabilize` →
     /// `[(de, de), (stabl, stable), (ize, ize)]`.
@@ -455,6 +460,7 @@ impl From<(DictionaryDefinition, Vec<Morphology>)> for DictionaryEntry {
             target_language_word: entry.target_language_word,
             definitions: entry.definitions,
             morphology,
+            taught_readings: Vec::new(),
             segments: Vec::new(),
         }
     }

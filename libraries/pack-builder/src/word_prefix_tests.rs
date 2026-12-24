@@ -39,7 +39,8 @@ fn cross_gram_pages_and_prefixed_text_survive_split() {
                     target_language_word: entry.gram.to_display_string(Language::French),
                     definitions: vec![],
                     segments: vec![],
-                    morphology: if *entry == est {
+                    morphology: vec![],
+                    taught_readings: if *entry == est {
                         vec![Morphology {
                             person: Some(Person::Third),
                             ..Default::default()

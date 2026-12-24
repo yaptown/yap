@@ -620,3 +620,10 @@ Ne y aller !
 Où et quoi tu fais ?
 Quel est ce ?
 Quelqu'un est en train.
+
+# Card review, 2026-12, cards 501-1000
+"Pourquoi ne viens tu pas ?"
+C'est ça qui me faut.
+Missa crois pas.
+Ou mal.
+Vous bientôt.

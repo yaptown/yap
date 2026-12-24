@@ -74,6 +74,7 @@
 [{"surface":"Vermelh","canonical":"vermelho"},["Vermelho"]]
 [{"surface":"a","canonical":"a"},["acertar","acostumou","adiante","afinal","afundar","ajeitar","amadurecer","as","aterrorizada","atormentar"]]
 [{"surface":"a","canonical":"a","tag":"1.SG.PRS.SBJV/3.SG.IMP/3.SG.PRS.SBJV"},["defenda","defina","dirija"]]
+[{"surface":"a","canonical":"a","tag":"1sg.impf/3sg.impf"},["ia"],1]
 [{"surface":"a","canonical":"a","tag":"1sg.ipfv/3sg.ipfv"},["punha"]]
 [{"surface":"a","canonical":"a","tag":"1sg.prs.sbjn/3sg.imp/3sg.prs.sbjn"},["perceba"]]
 [{"surface":"a","canonical":"a","tag":"1sg.prs.sbjv/3sg.imp/3sg.prs.sbjv"},["abra","aprenda","atenda","chova","construa","cresça","devolva","diga","durma","encha"]]

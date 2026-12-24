@@ -2,3 +2,4 @@
 [{"word":"había","lemma":"haber","pos":"VERB"},[{"tense":"Imperfect","mood":"Indicative"}]]
 [{"word":"hubo","lemma":"haber","pos":"VERB"},[{"tense":"Past","mood":"Indicative"}]]
 [{"word":"app","lemma":"app","pos":"NOUN"},[{"gender":"Feminine"}]]
+[{"word":"quisiera","lemma":"querer","pos":"VERB"},[{"number":"Singular","tense":"Imperfect","person":"First","mood":"Subjunctive"},{"number":"Singular","tense":"Imperfect","person":"Third","mood":"Subjunctive"}]]

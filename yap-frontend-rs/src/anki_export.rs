@@ -2110,6 +2110,7 @@ mod tests {
                                 false_cognate: false,
                             }],
                             morphology: vec![],
+                            taught_readings: vec![],
                             segments: vec![],
                         },
                     )
@@ -2157,6 +2158,7 @@ mod tests {
                     false_cognate: false,
                 }],
                 morphology: vec![],
+                taught_readings: vec![],
                 segments: vec![],
             }))
         };

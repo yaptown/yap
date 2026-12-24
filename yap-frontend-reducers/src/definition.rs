@@ -7,7 +7,7 @@ use language_utils::features::Morphology;
 #[bridgerton::bridge]
 pub fn morphology_label(morphology: Vec<Morphology>) -> String {
     language_utils::morphology_label::morphology_label_with(&morphology, |label| match label {
-        "0th-person" => yap_i18n::tr!("morphology-0th-person"),
+        "impersonal" => yap_i18n::tr!("morphology-impersonal"),
         "1st-person" => yap_i18n::tr!("morphology-1st-person"),
         "2nd-person" => yap_i18n::tr!("morphology-2nd-person"),
         "3rd-person" => yap_i18n::tr!("morphology-3rd-person"),
@@ -140,7 +140,7 @@ pub fn definition_view(definition: GramDefinition) -> DefinitionView {
         GramDefinition::Dictionary(entry) => DefinitionView {
             headword: entry.target_language_word,
             is_phrase: false,
-            morphology_label: morphology_label(entry.morphology),
+            morphology_label: morphology_label(entry.taught_readings),
             senses: entry
                 .definitions
                 .into_iter()
@@ -235,7 +235,8 @@ mod tests {
                     false_cognate: false,
                 },
             ],
-            morphology: vec![
+            morphology: vec![],
+            taught_readings: vec![
                 Morphology {
                     person: Some(Person::First),
                     ..Default::default()
@@ -275,12 +276,12 @@ mod tests {
         let GramDefinition::Dictionary(mut entry) = definition else {
             unreachable!()
         };
-        entry.morphology[0] = Morphology::default();
+        entry.taught_readings[0] = Morphology::default();
         assert_eq!(
             definition_view(GramDefinition::Dictionary(entry.clone())).morphology_label,
             "past tense"
         );
-        entry.morphology.clear();
+        entry.taught_readings.clear();
         entry.definitions[0].note = None;
         let view = definition_view(GramDefinition::Dictionary(entry));
         assert!(view.morphology_label.is_empty());

@@ -10,3 +10,6 @@
 [{"word":"Tropfen","lemma":"Tropfen","pos":"NOUN"},[{"gender":"Masculine","number":"Singular"},{"gender":"Masculine","number":"Plural"}]]
 [{"word":"Vorhaben","lemma":"Vorhaben","pos":"NOUN"},[{"gender":"Neuter","number":"Singular"},{"gender":"Neuter","number":"Plural"}]]
 [{"word":"Üben","lemma":"Üben","pos":"NOUN"},[{"gender":"Neuter","number":"Singular"}]]
+[{"word":"worden","lemma":"werden","pos":"AUX"},[{"tense":"Past","verb_form":"Participle"}]]
+[{"word":"welche","lemma":"welcher","pos":"DET"},[{"gender":"Feminine","number":"Singular"},{"number":"Plural"}]]
+[{"word":"gibt","lemma":"geben","pos":"VERB"},[{"number":"Singular","tense":"Present","mood":"Indicative"}]]

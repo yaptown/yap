@@ -183,10 +183,20 @@ pub fn cleanup_sentence(sentence: String, language: Language) -> String {
     match language {
         Language::French => cleanup_french_sentence(sentence),
         Language::SpanishLatinAmerican | Language::SpanishPeninsular => {
-            restore_opening_mark(&sentence.split_whitespace().collect::<Vec<_>>().join(" "))
+            restore_opening_mark(&collapse_whitespace(&sentence))
         }
-        _ => sentence.split_whitespace().collect::<Vec<_>>().join(" "),
+        // Lookalike typing: two เ for one แ, and a split ำ.
+        Language::Thai => collapse_whitespace(&sentence)
+            .replace("เเ", "แ")
+            .replace("\u{e4d}า", "ำ"),
+        // A traditional form that also turns up in simplified subtitles.
+        Language::ChineseSimplified => collapse_whitespace(&sentence).replace('麽', "么"),
+        _ => collapse_whitespace(&sentence),
     }
+}
+
+fn collapse_whitespace(sentence: &str) -> String {
+    sentence.split_whitespace().collect::<Vec<_>>().join(" ")
 }
 
 /// Give a Spanish question or exclamation the "¿" or "¡" that subtitles often

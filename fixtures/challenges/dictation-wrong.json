@@ -118,6 +118,18 @@
                     "aspect": null
                   }
                 ],
+                "taught_readings": [
+                  {
+                    "gender": "Feminine",
+                    "number": null,
+                    "politeness": null,
+                    "tense": null,
+                    "person": null,
+                    "case": null,
+                    "mood": null,
+                    "aspect": null
+                  }
+                ],
                 "segments": [
                   {
                     "surface": "merci",
@@ -140,6 +152,18 @@
                   }
                 ],
                 "morphology": [
+                  {
+                    "gender": null,
+                    "number": null,
+                    "politeness": null,
+                    "tense": null,
+                    "person": null,
+                    "case": null,
+                    "mood": null,
+                    "aspect": null
+                  }
+                ],
+                "taught_readings": [
                   {
                     "gender": null,
                     "number": null,

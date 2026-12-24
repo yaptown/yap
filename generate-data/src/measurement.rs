@@ -657,6 +657,7 @@ async fn later_stages(
                     target_language_word: definition.target_language_word,
                     definitions: definition.definitions,
                     morphology: morphology.get(&heteronym)?.clone(),
+                    taught_readings: Vec::new(),
                     segments: etymology.get(&heteronym.word).cloned().unwrap_or_default(),
                 };
                 Some((heteronym, entry))
@@ -676,6 +677,7 @@ async fn later_stages(
                     target_language_word: heteronym.word.clone(),
                     definitions: vec![definition],
                     morphology: morphology.get(heteronym)?.clone(),
+                    taught_readings: Vec::new(),
                     segments: etymology.get(&heteronym.word).cloned().unwrap_or_default(),
                 };
                 Some((gram, entry))
@@ -706,6 +708,10 @@ async fn later_stages(
             })
             .collect();
         keyed.extend(sense_dictionary);
+        measure!(
+            "taught-readings",
+            crate::taught_readings::choose(course, &mut keyed)
+        );
         measure!(
             "sense-redundancy",
             crate::sense_redundancy::find_redundant_senses(

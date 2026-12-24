@@ -3288,6 +3288,7 @@
 [{"surface":"ит","canonical":"ит","tag":"3sg.prs/3sg.fut.ind"},["помнит"]]
 [{"surface":"ит","canonical":"ит","tag":"3sg.prs/fut.ind"},["уходит"]]
 [{"surface":"ит","canonical":"ит","tag":"prs.ind.3sg/fut.ind.3sg"},["спешит"]]
+[{"surface":"ит","canonical":"ит","tag":"sg.fut.ind"},["хватит"],1]
 [{"surface":"ит","canonical":"ить","tag":"3sg.fut"},["причинит"]]
 [{"surface":"ит","canonical":"ить","tag":"3sg.fut.ind"},["вспомнит","заметит","заставит","сравнится"]]
 [{"surface":"ит","canonical":"ить","tag":"3sg.prs"},["беспокоит","заботится","заводит","нравится","превосходит","садится","торопится"]]

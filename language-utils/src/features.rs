@@ -1959,26 +1959,6 @@ impl Polite {
 }
 
 impl Morphology {
-    /// The readings a learner should see for one spelling, in data order.
-    /// Commands and subjunctives often share their spelling with a more
-    /// ordinary form (Portuguese "falar" is both the infinitive and a future
-    /// subjunctive), so they only count when there is nothing more ordinary.
-    pub fn ordinary_readings(readings: &[Morphology]) -> Vec<Morphology> {
-        let rank = |reading: &Morphology| match reading.mood {
-            Some(Mood::Subjunctive) => 2,
-            Some(Mood::Imperative) => 1,
-            _ => 0,
-        };
-        let known = readings
-            .iter()
-            .filter(|reading| **reading != Morphology::default());
-        let best = known.clone().map(rank).min();
-        known
-            .filter(|reading| Some(rank(reading)) == best)
-            .copied()
-            .collect()
-    }
-
     /// Leipzig-glossing-style summary of this Morphology, joining populated
     /// features with dots in a conventional order:
     /// `PERSON.NUMBER.GENDER.CASE.TENSE.MOOD.ASPECT.POLITENESS`.
@@ -2087,6 +2067,13 @@ impl Morphology {
                 ("allez", PartOfSpeech::Verb) | ("allons", PartOfSpeech::Aux)
             ),
             Language::PortugueseBrazilian | Language::PortugueseEuropean => word == "vamos",
+            // First of all "Ms.", as in "Frau Müller".
+            Language::German => word == "Frau",
+            // "il lunedì" is "on Mondays".
+            Language::Italian => matches!(
+                word,
+                "lunedì" | "martedì" | "mercoledì" | "giovedì" | "venerdì" | "sabato" | "domenica"
+            ),
             _ => false,
         };
         if stands_alone {

@@ -806,6 +806,7 @@ async fn main() -> anyhow::Result<()> {
                             target_language_word: def.target_language_word,
                             definitions: def.definitions,
                             morphology: morph,
+                            taught_readings: Vec::new(),
                             segments,
                         },
                     ))
@@ -853,6 +854,7 @@ async fn main() -> anyhow::Result<()> {
                     target_language_word: heteronym.word.clone(),
                     definitions: vec![definition],
                     morphology: morphology.get(heteronym)?.clone(),
+                    taught_readings: Vec::new(),
                     segments: etymology_segmentations
                         .get(&heteronym.word)
                         .cloned()
@@ -919,6 +921,8 @@ async fn main() -> anyhow::Result<()> {
         };
 
         gram_keyed_dictionary.extend(sense_dictionary);
+        // Before anything that looks at card fronts, which the choice affects.
+        generate_data::taught_readings::choose(*course, &mut gram_keyed_dictionary).await?;
         let redundancy_stage = async {
             let redundant_senses = generate_data::sense_redundancy::find_redundant_senses(
                 *course,
@@ -1946,13 +1950,18 @@ async fn main() -> anyhow::Result<()> {
             segment_ruby,
         )?;
 
-        let breakdown_overrides =
-            generate_data::custom_breakdowns::load(Path::new("generate-data/data"), *course)?;
+        // From the finished phrases, corrections included.
+        let mut breakdown_glosses =
+            generate_data::phrase_glosses::gloss_phrases(*course, &phrasebook).await?;
+        breakdown_glosses.extend(generate_data::custom_breakdowns::load(
+            Path::new("generate-data/data"),
+            *course,
+        )?);
 
         // Create consolidated data structure
         let consolidated_data = pack_builder::ConsolidatedLanguageData {
             redundant_senses,
-            breakdown_overrides,
+            breakdown_glosses,
             strokes,
             target_language_sentences,
             translations,

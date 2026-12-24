@@ -1,6 +1,6 @@
 term	realization	matches	good	total	precision	kept	example_failure	example_failure_bound_words
 dar algo	filled	8642	12	12	1.00	yes		
-ser alguien	filled	5172	7	12	0.58	no	"El paraíso es esto."	es … esto
+ser alguien	filled	5170	7	12	0.58	no	"El paraíso es esto."	es … esto
 dar algo	clitic	417	11	12	0.92	yes	Lo que le da sentido a la vida.	Lo … da
 necesito su ayuda	clitic	95	12	12	1.00	yes		
 su gracia	filled	54	4	12	0.33	no	Al contrario, muchas gracias a usted.	gracias … usted

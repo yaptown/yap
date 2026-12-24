@@ -4576,7 +4576,7 @@ impl Regressions {
 }
 
 #[bridgerton::bridge(transparent)]
-#[derive(serde::Serialize, serde::Deserialize, Debug, Clone)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub struct FlashcardMeaning {
     /// Every Added card this row stands for (a redundancy set collapses into
     /// one row); the row's rating applies to all of them.
@@ -4588,7 +4588,7 @@ pub struct FlashcardMeaning {
 }
 
 #[bridgerton::bridge(transparent)]
-#[derive(serde::Serialize, serde::Deserialize, Debug, Clone)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 #[serde(tag = "type")]
 pub enum CardContent {
     Gram {
@@ -4683,7 +4683,7 @@ pub struct ReviewInfo {
 }
 
 #[bridge(transparent)]
-#[derive(serde::Serialize, serde::Deserialize, Debug, Clone)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub struct FlashCard {
     pub content: CardContent,
     pub audio: Option<AudioRequest>,
@@ -4712,7 +4712,7 @@ pub struct CueSegment {
 }
 
 #[bridge(transparent)]
-#[derive(serde::Serialize, serde::Deserialize, Debug, Clone)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 #[serde(tag = "type")]
 pub enum Challenge<G> {
     FlashCardReview {

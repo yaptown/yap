@@ -1,4 +1,4 @@
-use crate::features::{Case, Morphology, WordPrefix};
+use crate::features::{Case, Mood, Morphology, WordPrefix};
 use crate::{
     Atom, Gram, GramDefinition, Language, Literal, OtherWord, OtherWordType, PartOfSpeech,
     Whitespace, Word, WordType, atoms_to_literals, literals_to_text,
@@ -105,10 +105,11 @@ pub fn front_literals(gram: &Gram<String>, language: Language) -> Vec<Literal<St
     literals
 }
 
-/// Grammatical context displayed before a written gram.
+/// Grammatical context displayed before a written gram. A spelling taught as a
+/// command takes none: "écoute" (listen!) is not "j'écoute".
 pub fn compute_word_prefix(
     gram: &Gram<String>,
-    morphology: &[Morphology],
+    taught_readings: &[Morphology],
     language: Language,
 ) -> Option<WordPrefix> {
     match gram.atoms() {
@@ -116,15 +117,17 @@ pub fn compute_word_prefix(
             let WordType::Heteronym(h) = &word.word_type else {
                 return None;
             };
-            let readings = Morphology::ordinary_readings(morphology);
-            let nominative = readings.iter().find(|reading| {
+            if taught_readings
+                .iter()
+                .any(|reading| reading.mood == Some(Mood::Imperative))
+            {
+                return None;
+            }
+            let nominative = taught_readings.iter().find(|reading| {
                 h.pos == PartOfSpeech::Noun && reading.case == Some(Case::Nominative)
             });
             nominative
-                .or(readings.first())
-                .copied()
-                // An all-unknown noun still gets its language's default article.
-                .or((!morphology.is_empty()).then(Morphology::default))?
+                .or(taught_readings.first())?
                 .get_prefix(&h.word, h.pos, language)
         }
         [] | [_] => None,
@@ -139,11 +142,11 @@ pub fn prefixed_text(
     language: Language,
 ) -> String {
     let display = literals_to_text(&front_literals(gram, language));
-    let morphology = match definition {
-        GramDefinition::Dictionary(entry) => entry.morphology.as_slice(),
+    let readings = match definition {
+        GramDefinition::Dictionary(entry) => entry.taught_readings.as_slice(),
         GramDefinition::Phrasebook(_) => &[],
     };
-    match compute_word_prefix(gram, morphology, language) {
+    match compute_word_prefix(gram, readings, language) {
         Some(prefix) => format!("{}{}{display}", prefix.prefix, prefix.separator),
         None => display,
     }
@@ -180,7 +183,8 @@ mod tests {
             target_language_word: "est".into(),
             definitions: vec![],
             segments: vec![],
-            morphology: vec![Morphology {
+            morphology: vec![],
+            taught_readings: vec![Morphology {
                 person: Some(Person::Third),
                 number: Some(Number::Singular),
                 ..Default::default()
@@ -228,8 +232,8 @@ mod tests {
     }
 
     #[test]
-    fn prefix_follows_the_most_ordinary_reading() {
-        use crate::features::{Mood, Tense, VerbForm};
+    fn prefix_follows_the_taught_reading() {
+        use crate::features::{Tense, VerbForm};
         let front = |word: &str, pos, language, readings: &[Morphology]| {
             let gram = Gram(vec![Atom::Tok(Word {
                 text: word.into(),
@@ -261,16 +265,16 @@ mod tests {
         use PartOfSpeech::{Noun, Verb};
         assert_eq!(front("said", Verb, English, &[past]), "");
         assert_eq!(front("come", Verb, English, &[infinitive, past]), "to");
-        let venha = [
-            finite(Person::First, Mood::Subjunctive),
-            finite(Person::Third, Mood::Imperative),
-        ];
-        assert_eq!(front("venha", Verb, PortugueseBrazilian, &venha), "");
-        let reste = [
-            finite(Person::Second, Mood::Imperative),
-            finite(Person::First, Mood::Indicative),
-        ];
-        assert_eq!(front("reste", Verb, French, &reste), "je");
+        let command = finite(Person::Second, Mood::Imperative);
+        let indicative = finite(Person::First, Mood::Indicative);
+        let subjunctive = finite(Person::First, Mood::Subjunctive);
+        assert_eq!(front("reste", Verb, French, &[indicative]), "je");
+        assert_eq!(front("reste", Verb, French, &[command]), "");
+        assert_eq!(front("reste", Verb, French, &[indicative, command]), "");
+        assert_eq!(
+            front("venha", Verb, PortugueseBrazilian, &[subjunctive]),
+            ""
+        );
         let waere = [finite(Person::First, Mood::Subjunctive)];
         assert_eq!(front("wäre", Verb, German, &waere), "ich");
         let feminine = Morphology {

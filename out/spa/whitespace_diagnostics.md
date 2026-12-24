@@ -1,7 +1,7 @@
 # Whitespace Prediction Diagnostics
 
-Total predictions: 4403351
-Total errors: 5597
+Total predictions: 4403249
+Total errors: 5596
 Accuracy: 99.87%
 
 ## Error Patterns (sorted by frequency)
@@ -30,7 +30,7 @@ Accuracy: 99.87%
   - "Cautivos del Rayo Cósmico", "La Gran Helada" y otros.
   - "Criterio" viene del latín, "criterium."
 
-### "de" + """ (131 occurrences)
+### "de" + """ (130 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:

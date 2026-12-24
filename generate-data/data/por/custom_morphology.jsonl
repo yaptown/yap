@@ -5,3 +5,4 @@
 [{"word":"vocês","lemma":"vocês","pos":"PRON"},[{"person":"Second","number":"Plural"}]]
 [{"word":"pokémon","lemma":"pokémon","pos":"NOUN"},[{"gender":"Masculine","number":"Singular"}]]
 [{"word":"sms","lemma":"sms","pos":"NOUN"},[{"gender":"Masculine","number":"Singular"}]]
+[{"word":"ia","lemma":"ir","pos":"AUX"},[{"number":"Singular","tense":"Imperfect","person":"First","mood":"Indicative"},{"number":"Singular","tense":"Imperfect","person":"Third","mood":"Indicative"}]]

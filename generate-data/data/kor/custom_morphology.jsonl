@@ -44,3 +44,7 @@
 [{"word":"하겠다","lemma":"하다","pos":"VERB"},[{"tense":"Future","mood":"Indicative","aspect":"Prospective","politeness":"Informal"}]]
 [{"word":"하는가","lemma":"하다","pos":"VERB"},[{"mood":"Interrogative","aspect":"Progressive","politeness":"Informal"}]]
 [{"word":"해야","lemma":"하다","pos":"VERB"},[{"mood":"Necessitative"}]]
+[{"word":"데리고","lemma":"데리다","pos":"VERB"},[{"mood":"Indicative"}]]
+[{"word":"데리러","lemma":"데리다","pos":"VERB"},[{"mood":"Purposive"}]]
+[{"word":"죠","lemma":"이다","pos":"AUX"},[{"politeness":"Formal"}]]
+[{"word":"니까","lemma":"이다","pos":"AUX"},[{}]]

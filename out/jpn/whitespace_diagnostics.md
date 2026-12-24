@@ -1,7 +1,7 @@
 # Whitespace Prediction Diagnostics
 
-Total predictions: 2922700
-Total errors: 63728
+Total predictions: 2922656
+Total errors: 63724
 Accuracy: 97.82%
 
 ## Error Patterns (sorted by frequency)
@@ -2462,14 +2462,6 @@ Accuracy: 97.82%
   - " ニグロ " は友人、ブラザーですよ
   - "あ" はアヒルの "あ"
 
-### "?" + "→" (9 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - “自殺しようと思いました”→“ごめんなさい”か? →
-  - あ ? →
-  - えッ ホント? →
-
 ### "…" + "ああ" (9 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2909,6 +2901,14 @@ Accuracy: 97.82%
   - でも私 この服しか持ってないもん
   - もう 私 この町いやや
   - 私 このほうが好き。
+
+### "?" + "→" (8 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - “自殺しようと思いました”→“ごめんなさい”か? →
+  - えッ ホント? →
+  - えッ? →
 
 ### "”" + "だ" (8 occurrences)
 - Predicted: None
@@ -3781,14 +3781,6 @@ Accuracy: 97.82%
   - 〈 毎週 火曜日にいるって 言ってたなあ…〉→
   - お前 鐘と槍と それに弓も欲しいって 言ってたじゃねえか
   - さっき確か･･･キッドとは隣人だって 言ってたよね
-
-### "ついて" + "何" (7 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - この選手たちしかいないクリケットについて 何も知らないんだろうな
-  - そのことについて 何て書いてあるの？
-  - ショーン・ケーシーについて 何か知っている?
 
 ### "で" + "いつも" (7 occurrences)
 - Predicted: None
@@ -4901,6 +4893,14 @@ Accuracy: 97.82%
   - おれは 批判的に聞いてるが どうって ことはない
   - これで終わりって ことなのか？
   - どうって ことない
+
+### "ついて" + "何" (6 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - この選手たちしかいないクリケットについて 何も知らないんだろうな
+  - そのことについて 何て書いてあるの？
+  - ショーン・ケーシーについて 何か知っている?
 
 ### "で" + "あんな" (6 occurrences)
 - Predicted: None
@@ -42366,12 +42366,6 @@ Accuracy: 97.82%
 - Examples:
   - ? ええ
 
-### "?" + "すばらしい" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - ? すばらしい
-
 ### "?" + "そんな" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -46739,12 +46733,6 @@ Accuracy: 97.82%
 - Actual: Space
 - Examples:
   - 〝詩の理解〟について〝詩の理解〟 Ｊ･エバンス･ プリチャード博士
-
-### "あ" + "?" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - あ ? →
 
 ### "あ" + "あそこ" (1 occurrences)
 - Predicted: None

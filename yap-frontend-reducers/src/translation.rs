@@ -290,7 +290,7 @@ pub fn get_translation_review_feedback(
 }
 
 #[bridgerton::bridge(transparent)]
-#[derive(serde::Serialize, serde::Deserialize, Debug, Clone)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub struct TranslateComprehensibleSentence {
     pub audio: AudioRequest,
     pub target_language: String,
@@ -1274,6 +1274,7 @@ mod reducer_tests {
                         target_language_word: word.into(),
                         definitions: vec![],
                         morphology: vec![],
+                        taught_readings: vec![],
                         segments: vec![],
                     },
                 ))
@@ -1508,6 +1509,7 @@ mod reducer_tests {
                 target_language_word: "chat".into(),
                 definitions: vec![],
                 morphology: vec![],
+                taught_readings: vec![],
                 segments: vec![],
             },
         ))];

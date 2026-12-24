@@ -1,7 +1,7 @@
 # Whitespace Prediction Diagnostics
 
-Total predictions: 1977051
-Total errors: 21008
+Total predictions: 1976752
+Total errors: 21012
 Accuracy: 98.94%
 
 ## Error Patterns (sorted by frequency)
@@ -462,6 +462,14 @@ Accuracy: 98.94%
   - 你不介意的话 我们可以去散个步
   - 你们吃完了的话 我们走吧
 
+### "," + "但" (11 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - "人们说忘了她, 但做不到"
+  - "是很痛, 但伙计这就是生活"
+  - 他将自己的灵魂撕开, 但不之于其他人他是严肃的他很清楚自己想要什么
+
 ### "不" + "是" (11 occurrences)
 - Predicted: None
 - Actual: Space
@@ -541,14 +549,6 @@ Accuracy: 98.94%
   - 不对， 是罗马人干的
   - 不， 是他的侄子在大战前被暗杀的
   - 不， 是你 自己…
-
-### "," + "但" (10 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "人们说忘了她, 但做不到"
-  - "是很痛, 但伙计这就是生活"
-  - 即使我们很自豪, 但这不是很容易的事
 
 ### "," + "有" (10 occurrences)
 - Predicted: None
@@ -652,7 +652,7 @@ Accuracy: 98.94%
 - Examples:
   - “好的 就说这些吧”
   - “这是我们的房子“挺有趣的 就像《放大》里那样
-  - 他的新朋友出于嫉妒或者什麽的 就跟他告我的状
+  - 他的新朋友出于嫉妒或者什么的 就跟他告我的状
 
 ### "知道" + "我" (10 occurrences)
 - Predicted: None
@@ -1036,7 +1036,7 @@ Accuracy: 98.94%
 - Examples:
   - 好, "妈妈"
   - 巴里会说, "负面的想法会导致负面的结果."
-  - 抓阄说明不了什麽在螺母的指引下, "区"让你提早通过
+  - 抓阄说明不了什么在螺母的指引下, "区"让你提早通过
 
 ### "," + "一" (7 occurrences)
 - Predicted: None
@@ -1459,7 +1459,7 @@ Accuracy: 98.94%
 - Actual: Space
 - Examples:
   - 一找到她 我就会乖乖回来…
-  - 为什麽那个人可以见她 我不可以？
+  - 为什么那个人可以见她 我不可以？
   - 如果我杀了她 我应该要认罪
 
 ### "实际上" + "我" (6 occurrences)
@@ -1684,7 +1684,7 @@ Accuracy: 98.94%
 - Examples:
   - 即使你们能够忘记自己的污点, 但是你们的地位呢？
   - 尽管争吵不已, 但是他们都是深爱着对方
-  - 我没在抱怨, 但是为什麽他们就要打我?
+  - 我没在抱怨, 但是为什么他们就要打我?
 
 ### "," + "可是" (5 occurrences)
 - Predicted: None
@@ -1715,7 +1715,7 @@ Accuracy: 98.94%
 - Actual: Space
 - Examples:
   - 不, 当然不是.
-  - 人们寻找陨石, 当然什麽也没找着
+  - 人们寻找陨石, 当然什么也没找着
   - 如果你想, 当然可以
 
 ### "," + "感受" (5 occurrences)
@@ -1764,7 +1764,7 @@ Accuracy: 98.94%
 - Examples:
   - "我跳跃所触及到的, 都是梦想"
   - 不管他离开还是跟我们在一起, 都可以。
-  - 你每天搞什麽鬼, 都跑哪儿去了?
+  - 你每天搞什么鬼, 都跑哪儿去了?
 
 ### "-" + "我" (5 occurrences)
 - Predicted: None
@@ -2205,6 +2205,14 @@ Accuracy: 98.94%
   - 是真的 你个小东西
   - 看来是真的 你要走了
   - 真的 你这么觉得
+
+### "知道" + "什么" (5 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 不知道 什么
+  - 为什么我们要让上帝知道 什么人到屋子里来?
+  - 你知道 什么吸引着我吗?
 
 ### "知道" + "这" (5 occurrences)
 - Predicted: None
@@ -3114,7 +3122,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 但你这麽说的话 一定是很好也很安全
+  - 但你这么说的话 一定是很好也很安全
   - 你需要什么的话 一定要让我知道
   - 准备盖个房子院长，如果有什么好地方的话 一定要介绍给我哦
 
@@ -3133,14 +3141,6 @@ Accuracy: 98.94%
   - 快看 是蓝天呢
   - 看 是什么
   - 看 是你爸爸！
-
-### "知道" + "什么" (4 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - 不知道 什么
-  - 你知道 什么吸引着我吗?
-  - 布加我怀疑他故意…昨天，我看到他…他搞破坏，我知道 什么？
 
 ### "知道" + "他们" (4 occurrences)
 - Predicted: None
@@ -3412,7 +3412,7 @@ Accuracy: 98.94%
 - Examples:
   - "红色条规"仍被军官--我的问题在於我是个上校, 所以我得去洗个冷水澡…
   - 他很会教育人, 所以他的孩子都很听话.
-  - 圣地亚哥是唯一的目击者我没来得及询问他, 所以不知道他看到了什麽
+  - 圣地亚哥是唯一的目击者我没来得及询问他, 所以不知道他看到了什么
 
 ### "," + "把" (3 occurrences)
 - Predicted: None
@@ -3812,7 +3812,7 @@ Accuracy: 98.94%
 - Examples:
   - 你也知道 这房间里一半的人 还欠着跛豪的钱他们以为我会忘了
   - 等我醒来发现只有我一个人 还在接近海面的上空那是天上的神明 还不想带你走喽
-  - 难道像他们这样的人 还会相信什麽吗?
+  - 难道像他们这样的人 还会相信什么吗?
 
 ### "什" + "么" (3 occurrences)
 - Predicted: None
@@ -3941,6 +3941,14 @@ Accuracy: 98.94%
   - 他要找你 有什么事？
   - 你 有一些三明治给 孩子们的 伙计
   - 原来是你 有消息吗？
+
+### "你" + "爸爸" (3 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 我爱你 爸爸
+  - 给什么你 爸爸?
+  - 谢谢你 爸爸
 
 ### "你" + "等" (3 occurrences)
 - Predicted: None
@@ -4379,8 +4387,8 @@ Accuracy: 98.94%
 - Actual: Space
 - Examples:
   - 你爸爸去世那天 你是因为这才出门的吗
-  - 天 你为什麽不死了算了?
-  - 天 你想干什麽?
+  - 天 你为什么不死了算了?
+  - 天 你想干什么?
 
 ### "天" + "我们" (3 occurrences)
 - Predicted: None
@@ -4394,7 +4402,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 天啊 你什麽也没做!
+  - 天啊 你什么也没做!
   - 天啊 你怎么了？
   - 天啊 你是认真的吗
 
@@ -5050,7 +5058,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 是我自己要这么做的 还有什麽话要说吗?
+  - 是我自己要这么做的 还有什么话要说吗?
   - 珠圆玉润的 还能有谁?
   - 读书什么的 还顺利吗
 
@@ -5116,7 +5124,7 @@ Accuracy: 98.94%
 - Examples:
   - 我是这所学校的门卫我知道 但是以前呢?
   - 我知道 但是她向你问好呢
-  - 这我知道 但是为什麽他会上吊自杀?
+  - 这我知道 但是为什么他会上吊自杀?
 
 ### "知道" + "那" (3 occurrences)
 - Predicted: None
@@ -5642,7 +5650,7 @@ Accuracy: 98.94%
 - Actual: Space
 - Examples:
   - 尘世的财富让灵魂堕落, 使心灵枯萎
-  - 是什麽原因让我们 把它当作极乐的源泉以至使自己震撼, 使众人归一?
+  - 是什么原因让我们 把它当作极乐的源泉以至使自己震撼, 使众人归一?
 
 ### "," + "做" (2 occurrences)
 - Predicted: None
@@ -7324,13 +7332,6 @@ Accuracy: 98.94%
   - 你 爱她吗，伊恩？
   - 你 爱我爱你
 
-### "你" + "爸爸" (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - 我爱你 爸爸
-  - 谢谢你 爸爸
-
 ### "你" + "看" (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -7398,7 +7399,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 也许这麽做 你才不会继续犯错
+  - 也许这么做 你才不会继续犯错
   - 别那么做 你不明白吗?
 
 ### "做" + "才" (2 occurrences)
@@ -9428,7 +9429,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 是什麽原因让我们 把它当作极乐的源泉以至使自己震撼, 使众人归一?
+  - 是什么原因让我们 把它当作极乐的源泉以至使自己震撼, 使众人归一?
   - 让我们 把会开完
 
 ### "我们" + "都" (2 occurrences)
@@ -11573,12 +11574,19 @@ Accuracy: 98.94%
   - 参宿快 过 来
   - 过 来 吧
 
+### "过" + "这么" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 对，有多年没吃过 这么好吃的黄瓜全日本最好的黄瓜她的面也是她的面？
+  - 我前两天才来过 这么快就搬了?
+
 ### "过去" + "你" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - 即使你把这些都遮掩过去 你想干什么？
-  - 过去 你并不觉得有什麽困扰你妻子还在世的时候 我就有口臭
+  - 过去 你并不觉得有什么困扰你妻子还在世的时候 我就有口臭
 
 ### "过去" + "现在" (2 occurrences)
 - Predicted: None
@@ -11879,7 +11887,7 @@ Accuracy: 98.94%
 - Actual: Space
 - Examples:
   - …如果你妈妈问 你什么时候回来呢？
-  - 为什麽这样问 你梦到什麽了?
+  - 为什么这样问 你梦到什么了?
 
 ### "问题" + "也" (2 occurrences)
 - Predicted: None
@@ -12508,7 +12516,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - "好啦" 是什麽意思?
+  - "好啦" 是什么意思?
 
 ### """ + "现在" (1 occurrences)
 - Predicted: None
@@ -12544,7 +12552,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 是什麽原因让我们与"噪音" 达到和谐共鸣的呢?
+  - 是什么原因让我们与"噪音" 达到和谐共鸣的呢?
 
 ### """ + "还是" (1 occurrences)
 - Predicted: None
@@ -14088,11 +14096,11 @@ Accuracy: 98.94%
 - Examples:
   - 是被珍娜甩掉的, 爱嫉妒男友
 
-### "," + "爲什麽" (1 occurrences)
+### "," + "爲什么" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 是你们自己要来的, 爲什麽你们却要试图去摧毁自己的信念?
+  - 是你们自己要来的, 爲什么你们却要试图去摧毁自己的信念?
 
 ### "," + "牙签" (1 occurrences)
 - Predicted: None
@@ -16810,7 +16818,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 如果她一言不发 我怎麽可能知道
+  - 如果她一言不发 我怎么可能知道
 
 ### "一起" + "好" (1 occurrences)
 - Predicted: None
@@ -20586,6 +20594,12 @@ Accuracy: 98.94%
 - Examples:
   - 我不明白你为什么 突然变得那么不讲道理
 
+### "为什么" + "箭猪" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 你觉得为什么 箭猪会上吊自杀的?
+
 ### "为什么" + "这儿" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -20603,12 +20617,6 @@ Accuracy: 98.94%
 - Actual: Space
 - Examples:
   - 为什么 难道你们知道了会说出来吗
-
-### "为什麽" + "箭猪" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - 你觉得为什麽 箭猪会上吊自杀的?
 
 ### "为何" + "你" (1 occurrences)
 - Predicted: None
@@ -22486,7 +22494,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 怎麽了 父亲和儿子就不能独处一段时间吗?
+  - 怎么了 父亲和儿子就不能独处一段时间吗?
 
 ### "了" + "玛露莎" (1 occurrences)
 - Predicted: None
@@ -24126,6 +24134,12 @@ Accuracy: 98.94%
 - Examples:
   - 选择自己心爱的人 用自己的方式去爱他
 
+### "人" + "的" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 只知道他叫什么名字那两个对令郎之死负有责任的人 的审判很快就有结果了
+
 ### "人" + "真" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -24390,6 +24404,12 @@ Accuracy: 98.94%
 - Examples:
   - 天地玄宗 万炁本根广修亿劫 证吾神通
 
+### "什么" + "…" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 就是什么 …
+
 ### "什么" + "不" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -24450,6 +24470,12 @@ Accuracy: 98.94%
 - Examples:
   - 什么 你…关于什么 关于什么
 
+### "什么" + "凯瑟琳" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 你要什么 凯瑟琳?
+
 ### "什么" + "可" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -24504,6 +24530,12 @@ Accuracy: 98.94%
 - Examples:
   - 如果谁想说点什么 就到前面来签字
 
+### "什么" + "居然" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 她到底发现了什么 居然不敢公布?
+
 ### "什么" + "巴克" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -24551,6 +24583,12 @@ Accuracy: 98.94%
 - Actual: Space
 - Examples:
   - 我可以做些什么 爸爸？
+
+### "什么" + "狗狗" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 那是什么 狗狗?
 
 ### "什么" + "看见" (1 occurrences)
 - Predicted: None
@@ -24659,30 +24697,6 @@ Accuracy: 98.94%
 - Actual: Space
 - Examples:
   - 他什么样 坐着还是躺着？
-
-### "什麽" + "…" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - 就是什麽 …
-
-### "什麽" + "凯瑟琳" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - 你要什麽 凯瑟琳?
-
-### "什麽" + "居然" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - 她到底发现了什麽 居然不敢公布?
-
-### "什麽" + "狗狗" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - 那是什麽 狗狗?
 
 ### "仇哥" + "你" (1 occurrences)
 - Predicted: None
@@ -24802,7 +24816,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 今天 那个女的怎麽了?
+  - 今天 那个女的怎么了?
 
 ### "今天晚上" + "彗星" (1 occurrences)
 - Predicted: None
@@ -25222,7 +25236,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 你说不埋葬他们 是什麽意思？
+  - 你说不埋葬他们 是什么意思？
 
 ### "他们" + "算" (1 occurrences)
 - Predicted: None
@@ -26916,6 +26930,12 @@ Accuracy: 98.94%
 - Examples:
   - 叫我佐佐木 知道
 
+### "体" + "为何" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 河岸有这么多具 体 为何只埋葬这两具？
+
 ### "体恤" + "像" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -27250,7 +27270,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 我问你 凯瑟琳 你现在能为他做些什麽?
+  - 我问你 凯瑟琳 你现在能为他做些什么?
 
 ### "你" + "刘师傅" (1 occurrences)
 - Predicted: None
@@ -27454,7 +27474,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 或许我可以过来找你 对了，我的可可怎麽样了？
+  - 或许我可以过来找你 对了，我的可可怎么样了？
 
 ### "你" + "小子" (1 occurrences)
 - Predicted: None
@@ -30720,6 +30740,12 @@ Accuracy: 98.94%
 - Examples:
   - 其次 离厨房和人类远点
 
+### "具" + "体" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 河岸有这么多具 体 为何只埋葬这两具？
+
 ### "典当铺" + "你" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -31636,7 +31662,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 我问你 凯瑟琳 你现在能为他做些什麽?
+  - 我问你 凯瑟琳 你现在能为他做些什么?
 
 ### "凶手" + "一周" (1 occurrences)
 - Predicted: None
@@ -34318,7 +34344,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 是什麽原因 加速了圣地亚哥肌肉的这种反应?
+  - 是什么原因 加速了圣地亚哥肌肉的这种反应?
 
 ### "原因" + "它" (1 occurrences)
 - Predicted: None
@@ -42670,7 +42696,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 你究竟怎麽回事 托马辛?
+  - 你究竟怎么回事 托马辛?
 
 ### "回去" + "分切" (1 occurrences)
 - Predicted: None
@@ -43631,12 +43657,6 @@ Accuracy: 98.94%
 - Actual: Space
 - Examples:
   - 关于你爸借钱，可跑了多少趟这儿，那儿，凡是他不错地 有词儿的人，他都张罗去借去
-
-### "地" + "苦苦" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - 我们在这苦寒之地 苦苦追寻的是什麽?
 
 ### "地" + "被" (1 occurrences)
 - Predicted: None
@@ -47998,7 +48018,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 妈咪 那上面是什麽
+  - 妈咪 那上面是什么
 
 ### "妈妈" + "-" (1 occurrences)
 - Predicted: None
@@ -54022,7 +54042,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 席娃伽弥 你搞什麽
+  - 席娃伽弥 你搞什么
 
 ### "席琳" + "很" (1 occurrences)
 - Predicted: None
@@ -54124,7 +54144,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 你们古比兄弟时常帮衬 我怎会不知你们要什麽！
+  - 你们古比兄弟时常帮衬 我怎会不知你们要什么！
 
 ### "常常" + "出去" (1 occurrences)
 - Predicted: None
@@ -57528,11 +57548,11 @@ Accuracy: 98.94%
 - Examples:
   - 那为什么看到我们俊儿死得那么惨 都不救救他呢
 
-### "惩罚" + "为什麽" (1 occurrences)
+### "惩罚" + "为什么" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 他们明显是受了惩罚 为什麽呢?
+  - 他们明显是受了惩罚 为什么呢?
 
 ### "想" + """ (1 occurrences)
 - Predicted: None
@@ -57676,7 +57696,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 我还以为你又想 跟我们展示点什麽
+  - 我还以为你又想 跟我们展示点什么
 
 ### "想" + "还是" (1 occurrences)
 - Predicted: None
@@ -57802,7 +57822,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 既然雕像是我儿子搬去泡水照理湿婆要帮他实现攻顶的心愿怎麽是顺他妈的意 不让他上山
+  - 既然雕像是我儿子搬去泡水照理湿婆要帮他实现攻顶的心愿怎么是顺他妈的意 不让他上山
 
 ### "意义" + "到底" (1 occurrences)
 - Predicted: None
@@ -57850,7 +57870,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 不管出现什麽意外 都要让人感觉胸有成竹
+  - 不管出现什么意外 都要让人感觉胸有成竹
 
 ### "意大利" + "噢" (1 occurrences)
 - Predicted: None
@@ -60592,7 +60612,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 为什麽这份报告 会给道森如此可怜的等级?
+  - 为什么这份报告 会给道森如此可怜的等级?
 
 ### "报告" + "你" (1 occurrences)
 - Predicted: None
@@ -69496,7 +69516,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 什麽放下武器 跟巴特帮和平共处？
+  - 什么放下武器 跟巴特帮和平共处？
 
 ### "武大人" + "你" (1 occurrences)
 - Predicted: None
@@ -70612,7 +70632,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 这不关我的--为什麽道森准下士触犯了军规却没有 因为无故向敌方开枪受到起诉呢?
+  - 这不关我的--为什么道森准下士触犯了军规却没有 因为无故向敌方开枪受到起诉呢?
 
 ### "没有" + "国家" (1 occurrences)
 - Predicted: None
@@ -70788,11 +70808,11 @@ Accuracy: 98.94%
 - Examples:
   - 法乐 不要
 
-### "法乐" + "怎麽" (1 occurrences)
+### "法乐" + "怎么回事" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 法乐 怎麽回事?
+  - 法乐 怎么回事?
 
 ### "法兰克" + "你" (1 occurrences)
 - Predicted: None
@@ -72358,7 +72378,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 我现在明白为什麽你们这帮潜行者 从来不进入"房间"
+  - 我现在明白为什么你们这帮潜行者 从来不进入"房间"
 
 ### "潮州人" + "最" (1 occurrences)
 - Predicted: None
@@ -79626,12 +79646,6 @@ Accuracy: 98.94%
 - Examples:
   - 你怎么会知道 人们会成为什么…你难道没读过圣经?
 
-### "知道" + "什麽" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - 为什麽我们要让上帝知道 什麽人到屋子里来?
-
 ### "知道" + "今天" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -79798,7 +79812,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 难道你不知道 潜行者的孩子都是什麽模样吗?
+  - 难道你不知道 潜行者的孩子都是什么模样吗?
 
 ### "知道" + "现在" (1 occurrences)
 - Predicted: None
@@ -79876,7 +79890,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 那你为什麽知道 这样的奇迹真的存在?
+  - 那你为什么知道 这样的奇迹真的存在?
 
 ### "知道" + "选举" (1 occurrences)
 - Predicted: None
@@ -80134,7 +80148,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 祖丽 你在这里做什麽？
+  - 祖丽 你在这里做什么？
 
 ### "祝" + "你" (1 occurrences)
 - Predicted: None
@@ -84448,7 +84462,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 三个人是没有能力 在一天之内玷污这片土地为什麽?
+  - 三个人是没有能力 在一天之内玷污这片土地为什么?
 
 ### "能够" + "把" (1 occurrences)
 - Predicted: None
@@ -85228,7 +85242,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 我还在纠结玛利亚和艾森尼 之间到底发生了什麽事
+  - 我还在纠结玛利亚和艾森尼 之间到底发生了什么事
 
 ### "艾玛" + "你" (1 occurrences)
 - Predicted: None
@@ -88072,7 +88086,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 他很清楚的记得 谁几时点了什麽对吗？
+  - 他很清楚的记得 谁几时点了什么对吗？
 
 ### "记得" + "这次" (1 occurrences)
 - Predicted: None
@@ -89104,7 +89118,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 她的内向和直率再次让我欣喜这麽说来 也不是特别糟糕?
+  - 她的内向和直率再次让我欣喜这么说来 也不是特别糟糕?
 
 ### "说来" + "他" (1 occurrences)
 - Predicted: None
@@ -90430,7 +90444,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 大家来看这个都走开 那里有什麽好看的?
+  - 大家来看这个都走开 那里有什么好看的?
 
 ### "走来走去" + "无家可归" (1 occurrences)
 - Predicted: None
@@ -91380,18 +91394,6 @@ Accuracy: 98.94%
 - Examples:
   - 你知道从我有记忆以来我爷爷就跟我讲过 这地方的故事
 
-### "过" + "这么" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - 我前两天才来过 这么快就搬了?
-
-### "过" + "这麽" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - 对，有多年没吃过 这麽好吃的黄瓜全日本最好的黄瓜她的面也是她的面？
-
 ### "过去" + "听见" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -91990,7 +91992,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 不在这 是什麽意思?
+  - 不在这 是什么意思?
 
 ### "这" + "谁" (1 occurrences)
 - Predicted: None
@@ -92021,6 +92023,12 @@ Accuracy: 98.94%
 - Actual: Space
 - Examples:
   - 这下子 我的名声可是愈来愈响亮了
+
+### "这么" + "挂" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 就这么 挂在单车上?
 
 ### "这么" + "道貌岸然" (1 occurrences)
 - Predicted: None
@@ -92723,12 +92731,6 @@ Accuracy: 98.94%
 - Actual: Space
 - Examples:
   - 还有消息传说要在这附近 设个电子公司呢
-
-### "这麽" + "挂" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - 就这麽 挂在单车上?
 
 ### "进一步" + "我" (1 occurrences)
 - Predicted: None
@@ -95728,7 +95730,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 阿凡提 你肩膀那是什麽
+  - 阿凡提 你肩膀那是什么
 
 ### "阿列谢" + "朗德" (1 occurrences)
 - Predicted: None
@@ -97816,7 +97818,7 @@ Accuracy: 98.94%
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 没有马 我们怎麽去村子里?
+  - 没有马 我们怎么去村子里?
 
 ### "马" + "都" (1 occurrences)
 - Predicted: None

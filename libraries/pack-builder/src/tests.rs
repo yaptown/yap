@@ -566,7 +566,7 @@ mod sense_tests {
         };
         ConsolidatedLanguageData {
             redundant_senses: BTreeMap::new(),
-            breakdown_overrides: BTreeMap::new(),
+            breakdown_glosses: BTreeMap::new(),
             strokes: language_utils::StrokeTable::from_iter([(
                 "一".into(),
                 vec![language_utils::StrokeGlyph {

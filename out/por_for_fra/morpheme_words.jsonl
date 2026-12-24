@@ -94,6 +94,7 @@
 [{"surface":"a","canonical":"a"},["acertar","acostuma","acostumou","adiante","afinal","afundar","ajeitar","amadurecer","anoitecer","as"]]
 [{"surface":"a","canonical":"a","tag":"1.SG.PRS.SBJV/3.SG.IMP/3.SG.PRS.SBJV"},["defenda","defina","dirija"]]
 [{"surface":"a","canonical":"a","tag":"1sg.impf.ind/3sg.impf.ind/2sg.imp/3sg.prs.ind"},["cria"]]
+[{"surface":"a","canonical":"a","tag":"1sg.impf/3sg.impf"},["ia"],1]
 [{"surface":"a","canonical":"a","tag":"1sg.ipfv/3sg.ipfv"},["punha"]]
 [{"surface":"a","canonical":"a","tag":"1sg.plpf/3sg.plpf"},["viera"]]
 [{"surface":"a","canonical":"a","tag":"1sg.prs.sbjn/3sg.imp/3sg.prs.sbjn"},["perceba"]]

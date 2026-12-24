@@ -502,9 +502,9 @@ impl LanguagePack {
         gram: SpurGram,
         language: crate::Language,
     ) -> Option<crate::features::WordPrefix> {
-        let morphology = match self.definition_metadata(self.senses_of(gram).first()?)? {
+        let readings = match self.definition_metadata(self.senses_of(gram).first()?)? {
             GramDefinition::Dictionary(entry) => entry
-                .morphology
+                .taught_readings
                 .iter()
                 .map(|value| {
                     rkyv::deserialize::<crate::features::Morphology, rkyv::rancor::Error>(value)
@@ -513,7 +513,7 @@ impl LanguagePack {
                 .collect(),
             GramDefinition::Phrasebook(_) => vec![],
         };
-        crate::compute_word_prefix(&self.resolve_gram(&gram), &morphology, language)
+        crate::compute_word_prefix(&self.resolve_gram(&gram), &readings, language)
     }
 
     pub fn reading_gram(&self, key: GramKey) -> &SpurReadingGram {
@@ -943,82 +943,78 @@ impl LanguagePack {
 
     /// Learner-facing breakdown of a gram. Each entry is
     /// `(surface, canonical, gloss)`; `canonical` is `Some` only when it differs
-    /// from the surface, and `gloss` is optional so punctuation atoms in
-    /// multi-word grams can render with an empty native-language cell.
+    /// from the surface.
     ///
     /// - Single-heteronym grams → **morpheme-level** decomposition (all glosses
-    ///   required, all-or-nothing).
-    /// - Multi-atom grams → **word-level** decomposition, but only when the
+    ///   required, all-or-nothing), unless `breakdown_glosses` replaces them.
+    /// - Multi-atom grams → **word-level** decomposition with the glosses
+    ///   chosen for this phrase, punctuation left out, but only when the
     ///   phrase has a `Phrasebook` entry flagged `compositional` (for idiomatic
     ///   phrases, per-word glosses are misleading).
-    ///
-    /// Glosses are each piece's most common sense, whatever the phrase;
-    /// `breakdown_overrides` corrects the ones where that misleads.
     #[allow(clippy::type_complexity)]
     pub fn compute_breakdown(
         &self,
         gram_spur: SpurGram,
     ) -> Option<Vec<(String, Option<String>, Option<String>)>> {
-        let mut breakdown = self.generated_breakdown(gram_spur)?;
-        if let Some(glosses) = self.sentences.breakdown_overrides.get(&gram_spur) {
-            if glosses.is_empty() {
-                return None;
-            }
-            for ((_, _, gloss), custom) in breakdown.iter_mut().zip(glosses.iter()) {
-                *gloss = Some(custom.to_string());
-            }
+        let glosses = self.sentences.breakdown_glosses.get(&gram_spur);
+        if glosses.is_some_and(|glosses| glosses.is_empty()) {
+            return None;
         }
-        Some(breakdown)
-    }
-
-    #[allow(clippy::type_complexity)]
-    fn generated_breakdown(
-        &self,
-        gram_spur: SpurGram,
-    ) -> Option<Vec<(String, Option<String>, Option<String>)>> {
         let gram = self.gram_rodeo.resolve(&gram_spur);
-        match gram.atoms() {
-            [Atom::Tok(word)] => match &word.word_type {
-                WordType::Heteronym(het) => {
-                    let inner = self.compute_morpheme_breakdown(het)?;
-                    Some(inner.into_iter().map(|(s, c, g)| (s, c, Some(g))).collect())
-                }
-                _ => None,
-            },
-            atoms => {
-                let is_compositional = matches!(
-                    self.gram_definitions.get(self.senses_of(gram_spur).first()?),
-                    Some(crate::ArchivedGramDefinition::Phrasebook(entry)) if entry.compositional
-                );
-                if !is_compositional {
-                    return None;
-                }
-                let rodeo = &self.string_rodeo;
-                let out: Vec<(String, Option<String>, Option<String>)> = atoms
-                    .iter()
-                    .filter_map(|atom| match atom {
-                        Atom::Tok(word) => {
-                            let surface = rodeo.resolve(&word.text).to_string();
-                            let (canonical, gloss) = match &word.word_type {
-                                WordType::Heteronym(het) => {
-                                    let lemma = rodeo.resolve(&het.lemma);
-                                    let canonical = if lemma == surface {
-                                        None
-                                    } else {
-                                        Some(lemma.to_string())
-                                    };
-                                    (canonical, self.heteronym_gloss(het))
-                                }
-                                _ => (None, None),
-                            };
-                            Some((surface, canonical, gloss))
-                        }
-                        _ => None,
-                    })
-                    .collect();
-                if out.len() < 2 { None } else { Some(out) }
+        if let [Atom::Tok(word)] = gram.atoms() {
+            let WordType::Heteronym(heteronym) = &word.word_type else {
+                return None;
+            };
+            let mut breakdown = self.compute_morpheme_breakdown(heteronym)?;
+            for ((_, _, gloss), custom) in breakdown
+                .iter_mut()
+                .zip(glosses.into_iter().flat_map(|glosses| glosses.iter()))
+            {
+                *gloss = custom.to_string();
             }
+            return Some(
+                breakdown
+                    .into_iter()
+                    .map(|(surface, canonical, gloss)| (surface, canonical, Some(gloss)))
+                    .collect(),
+            );
         }
+        let is_compositional = matches!(
+            self.gram_definitions.get(self.senses_of(gram_spur).first()?),
+            Some(crate::ArchivedGramDefinition::Phrasebook(entry)) if entry.compositional
+        );
+        if !is_compositional {
+            return None;
+        }
+        let words = gram.atoms().iter().filter_map(|atom| match atom {
+            Atom::Tok(word) => Some(word),
+            _ => None,
+        });
+        let pieces: Vec<_> = words
+            .zip(glosses?.iter())
+            .filter(|(word, _)| {
+                !matches!(
+                    &word.word_type,
+                    WordType::Other(other) if other.other_tag == crate::OtherWordType::Punct
+                )
+            })
+            .map(|(word, gloss)| {
+                let surface = self.string_rodeo.resolve(&word.text);
+                let canonical = match &word.word_type {
+                    WordType::Heteronym(heteronym) => {
+                        Some(self.string_rodeo.resolve(&heteronym.lemma))
+                            .filter(|lemma| *lemma != surface)
+                    }
+                    _ => None,
+                };
+                (
+                    surface.to_string(),
+                    canonical.map(str::to_string),
+                    Some(gloss.to_string()).filter(|gloss| !gloss.is_empty()),
+                )
+            })
+            .collect();
+        (pieces.len() > 1).then_some(pieces)
     }
 }
 
@@ -1075,9 +1071,10 @@ pub struct LanguagePackSentences {
     pub ruby_segmentations: BTreeMap<(String, String), Vec<crate::readings::RubySegment>>,
     /// Cross-gram redundancy sets keyed by exact prefixed text, judged per course.
     pub redundant_senses: FxHashMap<Spur, Vec<Vec<TaggedGram<SpurGram>>>>,
-    /// Hand-written glosses replacing a gram's generated breakdown, in piece
-    /// order; empty hides the breakdown.
-    pub breakdown_overrides: FxHashMap<SpurGram, Vec<String>>,
+    /// A gloss for each piece of a gram's breakdown, in order. Phrases have no
+    /// others; for single words they replace the generated ones. Empty hides
+    /// the breakdown.
+    pub breakdown_glosses: FxHashMap<SpurGram, Vec<String>>,
     pub prefixed_text: FxHashMap<SpurGram, Spur>,
     pub grams_with_prefixed_text: FxHashMap<Spur, Vec<TaggedGram<SpurGram>>>,
     /// Downloaded stroke forms; not needed by the placement-test core.
@@ -1130,7 +1127,7 @@ impl LanguagePackSentences {
             gram_readings: FxHashMap::default(),
             ruby_segmentations: BTreeMap::new(),
             redundant_senses: FxHashMap::default(),
-            breakdown_overrides: FxHashMap::default(),
+            breakdown_glosses: FxHashMap::default(),
             prefixed_text: FxHashMap::default(),
             grams_with_prefixed_text: FxHashMap::default(),
             strokes: crate::StrokeTable::default(),
