@@ -1,0 +1,334 @@
+{
+  "0": [
+    {
+      "after": 0,
+      "file": "00-statue.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "At nightfall a dusty traveler, hat in hand, stands alone under the trees of a square and looks up at a bronze statue of Bolívar on a rearing horse"
+    },
+    {
+      "after": 1,
+      "file": "00-llama.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A llama lies on a mountain path under a huge load of bundles and will not get up"
+    },
+    {
+      "after": 3,
+      "file": "00-island.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Bolívar stands alone on the rocks of an island, his red cape blowing, and looks across the sea to the blue line of his own country"
+    },
+    {
+      "after": 4,
+      "file": "00-three-hundred.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Bolívar, arm raised, rides a white horse toward the sunrise at the head of young barefoot soldiers in patched clothes"
+    },
+    {
+      "after": 5,
+      "file": "00-dolores.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Father Hidalgo sits among the people of his village, who are learning to raise silk and bees and to play the guitar"
+    },
+    {
+      "after": 6,
+      "file": "00-andes.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "San Martín, in a poncho, rides up a narrow ledge high in the snowy Andes with a line of soldiers climbing behind him, far above a valley with a torrent"
+    }
+  ],
+  "1": [
+    {
+      "after": 4,
+      "file": "01-boot.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Tiny Meñique laughs from inside his father's big old boot, his arms hanging over the edge"
+    },
+    {
+      "after": 5,
+      "file": "01-dark-palace.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A gigantic oak leaves the king's wooden palace in the dark at midday, with lamps lit in every window"
+    },
+    {
+      "after": 10,
+      "file": "01-road.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On the road, Meñique hops along pointing at a bee in a flower; Pedro laughs and Pablo shrugs"
+    },
+    {
+      "after": 17,
+      "file": "01-axe.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Tiny Meñique looks up at an axe that is chopping down a thick pine all by itself"
+    },
+    {
+      "after": 30,
+      "file": "01-pick.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A pickaxe digs into the rock by itself while Meñique peeps over the edge"
+    },
+    {
+      "after": 45,
+      "file": "01-walnut.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Kneeling by the stream, Meñique wraps a walnut shell full of sparkling water in moss"
+    },
+    {
+      "after": 62,
+      "file": "01-cut.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Meñique holds up an axe bigger than himself and points at the giant oak, while the little king looks on, unconvinced"
+    },
+    {
+      "after": 71,
+      "file": "01-well.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Water gushes up from a walnut shell in a basin of flowers and pours into the new well, as the king and the princess stare"
+    },
+    {
+      "after": 80,
+      "file": "01-brothers.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Meñique, candle in hand, leads his two bandaged brothers to a good soft bed"
+    },
+    {
+      "after": 85,
+      "file": "01-king-asleep.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The king sleeps in his big carved bed, smiling under his nightcap, his crown hung on the bedpost"
+    },
+    {
+      "after": 93,
+      "file": "01-giant.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "In the forest, a huge puzzled giant bends down and discovers tiny Meñique sitting calmly on a log"
+    },
+    {
+      "after": 105,
+      "file": "01-giant-house.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The giant meekly leads the way to his enormous house, with tiny Meñique strolling behind eating cheese"
+    },
+    {
+      "after": 117,
+      "file": "01-supper.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The stuffed giant holds his belly while Meñique tips a whole cabbage into the leather bag hidden under his jacket"
+    },
+    {
+      "after": 128,
+      "file": "01-balcony.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The giant stands as tall as the royal balcony with a sack of gold, while Meñique kneels before the princess"
+    },
+    {
+      "after": 134,
+      "file": "01-throne-room.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The giant sits squeezed under the ceiling of the throne room behind little Meñique, facing the princess on her throne"
+    },
+    {
+      "after": 142,
+      "file": "01-tall-tale.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Meñique climbs a pine that grows from a mare's back up past the clouds, where a lady in white braids a cord of sea foam"
+    },
+    {
+      "after": 156,
+      "file": "01-hand.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The princess bends down, blushing and smiling, and gives her hand to Meñique, who stands on tiptoe"
+    },
+    {
+      "after": 163,
+      "file": "01-carriage.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The cheering giant runs with the bridal carriage and its four white horses on his head; a tree wears his hat"
+    },
+    {
+      "after": 165,
+      "file": "01-king-menique.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Tiny Meñique, wearing his crown, sits happily on an enormous carved throne, his feet far from the floor, holding a posy"
+    }
+  ],
+  "2": [
+    {
+      "after": 0,
+      "file": "02-africa.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Bebé sits with his chin in his hands while an old servant tells him of his land in Africa, and its elephants and long-horned cattle appear above them"
+    },
+    {
+      "after": 1,
+      "file": "02-butterfly.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Bebé in his nightshirt, red stockings fallen around his ankles, jumps on the bed with both arms up toward a blue butterfly painted on the ceiling"
+    },
+    {
+      "after": 2,
+      "file": "02-steamer.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A big steamer with three red funnels and tall masts sails over a calm blue sea"
+    },
+    {
+      "after": 4,
+      "file": "02-don-pomposo.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Don Pomposo, tall and thin as a telegraph pole, bends over Bebé's mother to tuck a cushion behind her back; she sits on a red sofa, embarrassed, with her feet on a stool"
+    },
+    {
+      "after": 5,
+      "file": "02-saber.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Bebé, a golden saber at his waist, turns from the mirror toward Raúl, who sits sunk in an armchair with his hat in his hand and sad, very big eyes; Don Pomposo admires only Bebé"
+    },
+    {
+      "after": 6,
+      "file": "02-pillow.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At night a small boy on tiptoe, laughing to himself, lays a golden saber on the pillow of his sleeping cousin"
+    }
+  ],
+  "3": [
+    {
+      "after": 0,
+      "file": "03-meringue.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A little girl with a blue bow holds a big pink meringue in both hands, delighted, crumbs on her cheek"
+    },
+    {
+      "after": 1,
+      "file": "03-stars.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "By a window full of stars, a father looks sadly and tenderly at his little girl, asleep in his arms"
+    },
+    {
+      "after": 2,
+      "file": "03-under-the-book.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "An enormous old book has fallen on a little girl: only her surprised face sticks out on one side and her black shoes on the other"
+    },
+    {
+      "after": 3,
+      "file": "03-study.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A little girl walks very seriously, hands behind her back, toward a huge old book lying open on a chair in her father's study"
+    },
+    {
+      "after": 4,
+      "file": "03-bearded-giant.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A little girl kneels over an old book on the floor, looking at a painted one-eyed giant whose beard flows down a mountain"
+    },
+    {
+      "after": 6,
+      "file": "03-monkeys.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Nené kneels by the old book, waving two torn pages, and painted monkeys spill out of them, swinging in a chain by their tails and leaping toward a river"
+    },
+    {
+      "after": 7,
+      "file": "03-sorry.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Nené, pale, hugs her father's knees; he towers almost to the ceiling, and lowers a hand to her head with a sad face"
+    }
+  ],
+  "4": [
+    {
+      "after": 0,
+      "file": "04-daydream.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At his desk by the garden window a father daydreams: his little girl, on a cloud of light, tugs his blond beard and holds his pen out of reach"
+    },
+    {
+      "after": 1,
+      "file": "04-kitchen.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "In the kitchen, the cook carves a carrot into a flower beside a tall birthday cake"
+    },
+    {
+      "after": 2,
+      "file": "04-tiptoe.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Piedad sleeps with her black doll on her arm; her parents tiptoe in hand in hand, holding back their laughter, as he knocks over the toy dressing table"
+    },
+    {
+      "after": 2,
+      "file": "04-parlor.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The dolls' parlor: a shell table on a cotton reel with a tiny jug, a painted piano, and a stiff doll in lilac silk with her feet up on her chair"
+    },
+    {
+      "after": 3,
+      "file": "04-comb.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Sitting on her bed in the morning, a girl in a nightgown combs the black doll on her knees while two birds sing at the window"
+    },
+    {
+      "after": 3,
+      "file": "04-surprise.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A father carries his daughter on one arm and hides a new doll behind his back, but she has seen it in the mirror and stretches over his shoulder"
+    },
+    {
+      "after": 4,
+      "file": "04-garden.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A girl sits alone in the garden with her face in her hands; behind her the new doll has been left facing a tree"
+    },
+    {
+      "after": 5,
+      "file": "04-leonor.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At night, kneeling on her bed in the light of the lamp, a girl hugs her old black doll cheek to cheek"
+    }
+  ]
+}

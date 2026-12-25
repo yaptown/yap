@@ -1,6 +1,6 @@
 ---
 name: add-book
-description: Add a book (or a batch, e.g. "one more per language") to Yap's Books reader end to end. Covers choosing learner-friendly public-domain books and checking copyright; importing into books/<slug>/source.json; modernizing spelling (luna proposes, a Sonnet reviewer per book checks and applies); teasers; a riso cover via the yap-icons harness; publishing to Supabase; verifying the catalog; committing. Use whenever the user wants more books, a specific book, covers, teasers or spelling fixes for books, or asks which public-domain works suit a course language.
+description: Add a book (or a batch, e.g. "one more per language") to Yap's Books reader end to end. Covers choosing learner-friendly public-domain books and checking copyright; importing into books/<slug>/source.json; modernizing spelling (luna proposes, a Sonnet reviewer per book checks and applies); teasers; a riso cover via the yap-icons harness; illustrations inside the chapters; publishing to Supabase; verifying the catalog; committing. Use whenever the user wants more books, a specific book, covers, teasers or spelling fixes for books, or asks which public-domain works suit a course language.
 ---
 
 # Add a book to Yap's reader
@@ -10,8 +10,9 @@ This records how the first two batches (Oct 2026, 29 books) were done. **What An
 ## Where things live
 
 - `books/<slug>/source.json` is a `language_utils::book::Book`, plus an optional `cover.webp`. `books/*/build/` is generated and gitignored.
+- Illustrations are `books/<slug>/pictures.json` (chapter position → the pictures in it, each with the paragraph it follows, its size and English alt text) and the animated SVGs in `books/<slug>/pictures/`. Both are written by the import in section 6, never by hand.
 - *Mistress of the Waves* is the exception: a git-crypt'd `source.doc` plus `metadata.json` `{"translate": true}`, machine-translated into every course language. Public-domain (PD) books are not translated.
-- Pipeline: `cargo run -p generate-data --bin build_book` (editions and teasers) → `--bin publish_book` (Supabase tables, cover to the packs R2 bucket) → the apps call `book_catalog(requested_language, native_language)`. A new book needs no app change.
+- Pipeline: `cargo run -p generate-data --bin build_book` (editions and teasers) → `--bin publish_book` (Supabase tables, cover and pictures to the packs R2 bucket) → the apps call `book_catalog(requested_language, native_language)`. A new book needs no app change.
 
 ## What Andre asked for
 
@@ -70,20 +71,33 @@ In `/Volumes/T7/coding/yap-icons`: add `covers/<slug>.mjs` (paper colour, title 
 
 The first round of covers had thin, small titles and floating motifs. Bolder titles, motifs filling the space, and the icons' soft patch behind the motif made them read as book covers. Look at both sheets before shipping.
 
-## 6. Publishing and verifying
+## 6. Illustrations
+
+The drawings are made outside the repo, in `/data/coding/yap-book-art` on the NixOS box (`GUIDE.md` there has the rules). Import them, as often as the art changes:
+
+```bash
+node scripts/import-book-pictures.mjs /data/coding/yap-book-art [slug...]
+```
+
+It checks each picture's quote against the paragraph it says it follows, lists any it can't place (with where the quote does occur) and exits 1 if there are some. **Run it again after changing a book's text**: a picture is tied to a paragraph index. `build_book` isn't involved, so a picture-only change needs just the import and a publish.
+
+How they travel: pictures sit beside the paragraphs, never among them, because paragraph indices are saved reading positions. Publishing puts the list on `book_chapters.pictures`, shared by every language, and `book_edition` returns it in `structure`, where older apps ignore it. The SVGs are separate files on the packs CDN; the app downloads a chapter's when it is opened (`book_picture`) and keeps them for offline.
+
+## 7. Publishing and verifying
 
 ```bash
 YAP_CACHE_BUCKET= cargo run --release -p generate-data --bin build_book
 YAP_CACHE_BUCKET= cargo run --release -p generate-data --bin publish_book   # loads .env, which is PRODUCTION
 ```
 - `.env` holds the production Supabase key and R2 credentials. Variables already set in the environment win over `.env`. For a local test, point `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` at `pnpm dlx supabase status -o env` values.
-- Verify each language with the public anon key (in `yap-frontend-rs/src/supabase.rs`): `POST https://eearwzqotpfoderpfrqx.supabase.co/rest/v1/rpc/book_catalog` with `{"requested_language":"fra","native_language":"eng"}`. Each book should come back with a teaser and a cover, and the cover URL on packs.yap.town should return 200.
+- Covers and pictures always go to the production bucket in `CLOUDFLARE_ACCOUNT_ID`, even with a local Supabase. `--check` prints each book's picture count and makes no network calls.
+- Verify each language with the public anon key (in `yap-frontend-rs/src/supabase.rs`): `POST https://eearwzqotpfoderpfrqx.supabase.co/rest/v1/rpc/book_catalog` with `{"requested_language":"fra","native_language":"eng"}`. Each book should come back with a teaser and a cover, and the cover URL on packs.yap.town should return 200. For pictures, `book_edition` with `{"requested_language":"eng","requested_slug":"…"}` should list them under `structure`, and one of their `file` keys on packs.yap.town should return 200 as `image/svg+xml`, compressed.
 - Migrations: `pnpm dlx supabase db push --dry-run`, then `--yes`. It works non-interactively through the keychain login, but the first linked command can take minutes.
 
-## 7. Course corpus
+## 8. Course corpus
 
 Book sentences also feed the course corpus. `cargo run --release -p generate-data --bin segment_reader_books -- --only <code> --book <slug>` writes `generate-data/data/<code>/sentence-sources/reader-books/<slug>.jsonl` (the local lexide segmenter; Thai goes through luna with an exact-reproduction check, and a paragraph that fails four times is dropped and logged). A course regeneration then picks the file up. Sentences go through the same filter as subtitles, except that dangling edge quotes and an untagged leading dialogue dash are stripped first. In Oct 2026 about 64% of book sentences passed that filter, mostly losing to the length cap, and later stages (rare words, missing definitions) dropped more, especially in Korean, Russian and Hindi.
 
-## 8. Committing
+## 9. Committing
 
-We staged only `books/<slug>/source.json` and `cover.webp` (never `build/`), deleted the proposal and review files and the one-off tools first, and committed yap-icons separately. Model cost was about $0.05–0.10 per batch of 14 books.
+We staged only `books/<slug>/source.json`, `cover.webp`, `pictures.json` and `pictures/` (never `build/`), deleted the proposal and review files and the one-off tools first, and committed yap-icons separately. Model cost was about $0.05–0.10 per batch of 14 books.

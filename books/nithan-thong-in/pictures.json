@@ -1,0 +1,955 @@
+{
+  "0": [
+    {
+      "after": 1,
+      "file": "00-buffalo-pen.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Two buffalo thieves run off across a moonlit field, looking back at a long-haired woman standing by the pen"
+    },
+    {
+      "after": 15,
+      "file": "00-just-a-man.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Thong-in, lying back in his cane chair, raises a finger and smiles while Wat leans in to listen"
+    },
+    {
+      "after": 22,
+      "file": "00-morning-train.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Thong-in and Wat lean out of the windows of a little train crossing the rice fields"
+    },
+    {
+      "after": 47,
+      "file": "00-off-into-the-night.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Prem stands in the lamplight at the top of his house ladder and watches two boys walk off with a lantern"
+    },
+    {
+      "after": 55,
+      "file": "00-offerings.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Three banana-leaf cups of rice and sweets, with incense sticks, set out in the corner of a wooden room"
+    },
+    {
+      "after": 74,
+      "file": "00-water-in-the-ditch.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "From his dark window Phan Chot stares at a long-haired woman filling a tin from the ditch below"
+    },
+    {
+      "after": 93,
+      "file": "00-the-ghost-doctor.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On the platform of a wooden house, an older man bows with his palms together to Wat, who smiles stiffly, while Thong-in gazes innocently up at a gecko on the roof beam"
+    },
+    {
+      "after": 104,
+      "file": "00-the-plank-path.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Wat hangs far out of a bedroom window, staring at a narrow plank walkway fixed along the outside wall, while Thong-in laughs behind him"
+    },
+    {
+      "after": 108,
+      "file": "00-ceremony.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "By candlelight Wat mumbles over a bowl of water with white thread strung around the room; Phan Chot and his two sons sit with palms together, and the elder boy peeps with one eye"
+    },
+    {
+      "after": 112,
+      "file": "00-over-the-ditch.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "By moonlight Wat charges over three planks across a ditch after a fleeing boy dressed as a ghost woman, while Thong-in sits by the water jars holding a second one by the wrist"
+    },
+    {
+      "after": 128,
+      "file": "00-a-promise.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Chom and Prik, still dressed as ghost women, press their palms together with sheepish faces"
+    }
+  ],
+  "1": [
+    {
+      "after": 7,
+      "file": "01-mui-runs-in.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A panting boy, Mui, reaches the top of the stairs and begs for help; Wat, on his way to the office, stands surprised with his hat in his hand"
+    },
+    {
+      "after": 11,
+      "file": "01-the-open-safe.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a jeweller's shop, beside an iron safe standing ajar, a tall ginger police inspector with a stiff smile holds out a key to Thong-in, while Wat, a constable and a crowd at the door look on"
+    },
+    {
+      "after": 23,
+      "file": "01-muddy-footprint.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A single neat muddy footprint on a window sill, below a shutter with a round hole cut in it, and a magnifying glass beside it"
+    },
+    {
+      "after": 33,
+      "file": "01-the-drunk.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a street of shophouses a grinning man in a red sarong staggers into Thong-in, who grips his arm and murmurs something; behind them Wat is shocked"
+    },
+    {
+      "after": 63,
+      "file": "01-which-pocket.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "At the police station Kon, thinking hard, pats the lower right pocket of his white jacket, while Thong-in sits opposite with his eyes on that pocket"
+    },
+    {
+      "after": 88,
+      "file": "01-lottery-clerk.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The spectacled lottery clerk, brush in hand, chats across his street counter with Thong-in and Wat, under strings of written paper slips"
+    },
+    {
+      "after": 120,
+      "file": "01-suwan-squirms.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Behind his shop counter plump Suwan tugs at his collar and looks away, sweating, while Thong-in watches him with a very small smile"
+    },
+    {
+      "after": 156,
+      "file": "01-a-note-by-hug.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A drunk hugs Wat round the neck and slips a folded paper into his hand while a constable pulls at him"
+    },
+    {
+      "after": 159,
+      "file": "01-maung-ongs-bundle.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Thong-in holds up a gold bangle and frowns at it, while Wat stares at the jewels on Maung Ong's cloth"
+    },
+    {
+      "after": 162,
+      "file": "01-suwan-turns-pale.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Suwan sits white-faced, his spectacles slipping, as Thong-in talks to him and the Police Chief listens"
+    }
+  ],
+  "2": [
+    {
+      "after": 7,
+      "file": "02-a-great-visitor.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A worried, silver-haired nobleman leans forward in his chair and talks to Thong-in and Wat"
+    },
+    {
+      "after": 15,
+      "file": "02-the-missing-draft.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A tidy desk seen from above, with papers all round and one empty space in the middle"
+    },
+    {
+      "after": 25,
+      "file": "02-who-is-this.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Wat doubles up laughing at Thong-in, who comes out of his room in rags with a club and a smelly cigarette"
+    },
+    {
+      "after": 44,
+      "file": "02-burglars-tools.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A cloth bundle lies unrolled on a neat table beside an oil lamp, showing a jemmy, two hand drills and a ring of keys"
+    },
+    {
+      "after": 52,
+      "file": "02-caught-in-the-study.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At night in a dark study, two men dressed as toughs freeze at an open desk as the owner bursts in with a pistol, the stair light behind him"
+    },
+    {
+      "after": 71,
+      "file": "02-the-old-gentleman.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A bent, white-haired old man with an untidy paper parcel comes into the sitting room, and Wat gets up politely from his chair"
+    },
+    {
+      "after": 89,
+      "file": "02-the-accident.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "An old man sitting in the road shakes his fist at a gentleman beside a dogcart, while a kind lady hurries out of her gate with her hands held out"
+    },
+    {
+      "after": 95,
+      "file": "02-fire.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Wat crouches in a bush with a burning match as fire and smoke pour from the study window above him; through another window a man's shadow runs downstairs"
+    },
+    {
+      "after": 99,
+      "file": "02-wig-off.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Thong-in laughs as he pulls off his white wig, the false whiskers still on his face, with three sealed envelopes on the table in front of him"
+    }
+  ],
+  "3": [
+    {
+      "after": 0,
+      "file": "03-foul-mood.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Thong-in scowls in his cane chair with his back to Wat, who sits stiffly by the window and says nothing"
+    },
+    {
+      "after": 16,
+      "file": "03-asleep-on-watch.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "By lamplight Sawat has fallen asleep in a chair, an empty medicine cup tipped over in his lap, beside his father's netted bed"
+    },
+    {
+      "after": 23,
+      "file": "03-no-more-questions.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The Police Chief, hands behind his back and chin in the air, turns away from Wat, who goes red with anger"
+    },
+    {
+      "after": 40,
+      "file": "03-the-printing-house.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A big iron hand press at the printing works, with fresh sheets hung on a line to dry"
+    },
+    {
+      "after": 80,
+      "file": "03-counting-reasons.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Thong-in, smiling again at last, turns a coin between his fingers while Wat leans across the table, begging him to go on"
+    },
+    {
+      "after": 96,
+      "file": "03-court-opens.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Three judges look down from the high bench on a packed court, where Wat sorts his papers beside pale Sawat and Thong-in"
+    },
+    {
+      "after": 99,
+      "file": "03-the-prosecutor.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "In court, the prosecutor flings out an arm and points at Sawat, who sits with bowed head beside Wat"
+    },
+    {
+      "after": 107,
+      "file": "03-he-was-drugged.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Wat, on his feet in his black gown, raises a hand and makes his point; Sawat looks up at him and the whole court gasps"
+    },
+    {
+      "after": 145,
+      "file": "03-chai-falters.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Chai, in the witness stand, looks away and pulls at his collar with one finger"
+    },
+    {
+      "after": 159,
+      "file": "03-behind-the-works.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "By lantern light in a small wooden shed, Thong-in finds a screw press and a spill of silvery coins"
+    },
+    {
+      "after": 177,
+      "file": "03-that-bottle.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Wat holds up three medicine bottles and Em the maid points at the middle one, while Chai turns grey behind her"
+    },
+    {
+      "after": 182,
+      "file": "03-free.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Sawat, free at last, grips Wat's hand in both of his, his eyes shining, while Thong-in smiles behind them"
+    }
+  ],
+  "4": [
+    {
+      "after": 1,
+      "file": "04-yi-of-the-turf.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Yi, a very fat and cheerful man in spotless white with yellow shoes and a red bow, holds up his binoculars in front of the racecourse stand"
+    },
+    {
+      "after": 2,
+      "file": "04-the-gold-cup.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A black horse gallops past the winning post while the chestnut favourite trails far behind with his head low, and the crowd gapes in dismay"
+    },
+    {
+      "after": 6,
+      "file": "04-the-sick-horse.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a busy racecourse stable a kneeling horse doctor listens to a drooping chestnut horse's side through a wooden listening tube while Yi wrings his hands and a bearded foreign gentleman strokes his beard"
+    },
+    {
+      "after": 19,
+      "file": "04-a-warm-welcome.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "In a grand sitting room fat, beaming Yi pumps a startled Wat's hand in both of his; Thong-in, hat in hand, looks on amused"
+    },
+    {
+      "after": 29,
+      "file": "04-the-fee.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Yi has gone red and tugs at his collar; across the table Thong-in calmly holds his cigar, and between them Wat hides a smile behind his hand"
+    },
+    {
+      "after": 47,
+      "file": "04-two-by-the-door.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Two grooms sleep on their mats right across a shut stable door while a horse looks out over them"
+    },
+    {
+      "after": 61,
+      "file": "04-two-brothers.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Fat Yi and his thin brother stand back to back with folded arms and their noses in the air, while a horse looks on"
+    },
+    {
+      "after": 64,
+      "file": "04-the-locked-stable.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In the narrow gap between a barbed-wire fence and a stable, Thong-in looks up at a barred window far above his head while Yi and Wat wait at the corner"
+    },
+    {
+      "after": 93,
+      "file": "04-doctor-iao.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Doctor Iao rises behind his desk with a wry smile, a hand on his chest, as Thong-in sits watching him from the visitor's chair"
+    },
+    {
+      "after": 117,
+      "file": "04-the-chemist.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A young dispenser in a white coat reads out a recipe from a big book while Thong-in leans on the pharmacy counter and Wat listens"
+    },
+    {
+      "after": 126,
+      "file": "04-thick-as-thieves.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At the races Wat stares in astonishment as Thong-in laughs with the turbaned bookmaker like an old friend"
+    },
+    {
+      "after": 150,
+      "file": "04-the-cheque.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A crestfallen Yi, head hanging, hands a cheque to Thong-in, who bows politely as he takes it"
+    },
+    {
+      "after": 159,
+      "file": "04-ten-baht.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Silver coins drop from a hand with a neat white cuff into a groom's open palm"
+    }
+  ],
+  "5": [
+    {
+      "after": 4,
+      "file": "05-temperatures.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Rot, a big young man in a pink shirt, reads aloud from a tiny slip of paper while Thong-in listens in his long chair with his eyes shut and Wat scratches his head"
+    },
+    {
+      "after": 20,
+      "file": "05-the-upstairs-door.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At the top of the stairs, beside a closed door, the grey-moustached Police Chief and the spectacled Deputy speak softly to Thong-in and Wat, who are coming up with their hats in their hands"
+    },
+    {
+      "after": 35,
+      "file": "05-on-hands-and-knees.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Thong-in, in his spotless white jacket, crawls across a bedroom carpet sweeping it with his hand, while Wat holds the bolt of the door and stares"
+    },
+    {
+      "after": 40,
+      "file": "05-the-needle.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A hand in a white sleeve holds up a long rusty iron needle with a dark lump of lac at its blunt end"
+    },
+    {
+      "after": 48,
+      "file": "05-under-the-microscope.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Through a doorway a European doctor bends over his microscope; in the front room Thong-in smokes and Wat peeps over a newspaper, both pretending to be calm"
+    },
+    {
+      "after": 71,
+      "file": "05-five-names.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "By lamplight the Deputy hands a list across the table to Thong-in, while Wat cranes over his friend's shoulder to read it"
+    },
+    {
+      "after": 95,
+      "file": "05-the-young-widow.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Liap, in white mourning with a black sash, sits very straight on her mat with her hands in her lap and lowers her eyes, while Thong-in listens"
+    },
+    {
+      "after": 99,
+      "file": "05-doctor-siri.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Tall Doctor Siri, suddenly ashen, licks his lips and grips the edge of his desk, while Thong-in watches him calmly from a chair"
+    },
+    {
+      "after": 105,
+      "file": "05-handcuffs.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Doctor Siri bows his head and holds out both wrists to the Deputy's handcuffs, while Thong-in turns away to the window"
+    },
+    {
+      "after": 111,
+      "file": "05-how-he-saw-it.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Thong-in smiles behind his magnifying glass, which makes one amused eye enormous"
+    },
+    {
+      "after": 117,
+      "file": "05-an-ordinary-man.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Outside at night the Deputy holds Thong-in by the arm, but Thong-in smiles and lifts his panama to say goodbye"
+    }
+  ],
+  "6": [
+    {
+      "after": 1,
+      "file": "06-in-every-paper.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Three people in the street crowd open-mouthed over one newspaper"
+    },
+    {
+      "after": 3,
+      "file": "06-iron-hand.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A huge bandit blocks a forest road with an iron club on his shoulder; two travellers stop at the bend behind him"
+    },
+    {
+      "after": 5,
+      "file": "06-the-stolen-horse.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The bandit gallops away on Headman Khong's horse, leaving Khong on the road with empty hands"
+    },
+    {
+      "after": 13,
+      "file": "06-thap-kwang-station.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The jolly District Officer opens his arms to Thong-in and Wat on the platform of a small forest station"
+    },
+    {
+      "after": 38,
+      "file": "06-four-stout-men.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Four sturdy villagers stand in a row; the oldest shows Thong-in and Wat the protective cloth tied on his arm"
+    },
+    {
+      "after": 49,
+      "file": "06-into-the-forest.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Thong-in and Wat stroll ahead of an ox-cart along a shady road under enormous trees"
+    },
+    {
+      "after": 55,
+      "file": "06-the-purse.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Thong-in sets a fat money bag on the mat; big Khong leans in and stares at it, and Wat, behind them, watches Khong"
+    },
+    {
+      "after": 65,
+      "file": "06-bait.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Under water a fat money bag hangs on a fishing hook, and a big whiskered catfish stares up at it"
+    },
+    {
+      "after": 85,
+      "file": "06-wake-up.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "At night Khong bends over two sleepers with a lamp and shakes Wat by the shoulder; Thong-in opens one wakeful eye at Wat"
+    },
+    {
+      "after": 99,
+      "file": "06-three-in-the-yard.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Thong-in, gun in hand, presses against the house wall and peers round the corner at three dark figures in the moonlit yard"
+    },
+    {
+      "after": 108,
+      "file": "06-sitting-on-khong.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Khong lies flat on his back, scowling, with Thong-in sitting calmly on his chest while Wat ties his wrists with a yellow sash; two villagers with a torch stare in at the door"
+    },
+    {
+      "after": 120,
+      "file": "06-riding-away.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a bright morning Thong-in and Wat ride away on two ponies, leaving the dark forest, and a shadowy man with a club in it, behind them"
+    }
+  ],
+  "7": [
+    {
+      "after": 8,
+      "file": "07-late-breakfast.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On the veranda Wat, just out of bed with his hair on end, scratches his head and asks about the small letter in Thong-in's hand. Thong-in lies back in his cane chair, a hand on his empty stomach, and behind them the servant hurries off for breakfast"
+    },
+    {
+      "after": 32,
+      "file": "07-the-tower.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "At night a narrow two-storey tower stands all alone among big trees, a lamp in its open bedroom window; the main house is small and dark far behind"
+    },
+    {
+      "after": 40,
+      "file": "07-manila-rope.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A thick Manila rope knotted round a rain pipe close to an open window, its long end hanging down out of sight"
+    },
+    {
+      "after": 63,
+      "file": "07-long-feet.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Crouching by the back fence, Boonchoed points in wonder at a trail of very long, thin bare footprints with long toes; an ordinary pair of feet has walked beside them"
+    },
+    {
+      "after": 91,
+      "file": "07-to-bang-khun-phrom.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Boonchoed salutes at a garden gate as Thong-in drives up with Wat in the carriage; far across the garden stand a big house and, well apart from it, a narrow tower among trees"
+    },
+    {
+      "after": 111,
+      "file": "07-on-top-of-the-cupboard.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Standing on a chair, Boonchoed stares in amazement at the razor he has just found on top of the wardrobe, while Thong-in smiles up at him with a knowing look"
+    },
+    {
+      "after": 125,
+      "file": "07-a-bitten-nut.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A green areca nut on Thong-in's open palm, whole on one side and bitten through to the kernel on the other"
+    },
+    {
+      "after": 133,
+      "file": "07-in-high-spirits.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "On the sunny veranda Thong-in leans on the rail with a cigarette, beaming"
+    },
+    {
+      "after": 152,
+      "file": "07-the-culprit.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "An orangutan with a sad old face sits chained to a garden tree and looks up at Wat, who starts back so hard that his hat flies off, while Thong-in laughs"
+    },
+    {
+      "after": 162,
+      "file": "07-the-owner.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On the veranda a thick-set European sits on the edge of his chair with his sun helmet on his knees and asks an anxious question; Thong-in, in his cane chair, and Wat listen politely"
+    },
+    {
+      "after": 176,
+      "file": "07-the-sailors-night.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Moonlight in the orchard: a frightened barefoot sailor holds an empty noose while the orangutan swings away through the palms; beyond the fence a tower stands dark"
+    },
+    {
+      "after": 182,
+      "file": "07-home-again.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Seen from behind, the European leads the orangutan off by the hand; it looks back and waves a banana"
+    }
+  ],
+  "8": [
+    {
+      "after": 2,
+      "file": "08-jaroen.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A sad young man with a black armband sits stiffly beside a writing desk, eyes cast down, while Thong-in glances up from behind it"
+    },
+    {
+      "after": 10,
+      "file": "08-ready-to-listen.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Thong-in leans back in his cane chair to listen, fingertips together, eyes half shut and one eyebrow up"
+    },
+    {
+      "after": 11,
+      "file": "08-the-rich-brother.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Stout Jaroon, cigar in hand, shows off a long row of shophouses to his showy wife, her scowling father close behind her; his young brother stands apart"
+    },
+    {
+      "after": 30,
+      "file": "08-the-medicine.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A small bottle of brown medicine on a tray by a sickbed, with a spoon and a glass of water"
+    },
+    {
+      "after": 43,
+      "file": "08-what-shall-i-do.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Jaroen, white with fear, has jumped up clutching his chest; Thong-in holds him firmly by the shoulders while Wat half rises behind the desk"
+    },
+    {
+      "after": 59,
+      "file": "08-thong-in-jumps-aboard.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Thong-in already sits on the driving seat of Wat's own carriage with the reins in his hands, while Wat scrambles up after him"
+    },
+    {
+      "after": 75,
+      "file": "08-the-will.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Wat holds a will up under his nose and searches every line of it, down to the two signatures and the red seal"
+    },
+    {
+      "after": 99,
+      "file": "08-get-out-of-my-house.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Phun, purple with rage, throws out an arm toward the stairs, while Thong-in calmly picks up his hat and Wat clutches his chair"
+    },
+    {
+      "after": 104,
+      "file": "08-the-man-at-the-gate.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Smiling, Thong-in leans toward a good-looking young man at the gatepost, whose sly look has frozen and whose cigarette hangs forgotten"
+    },
+    {
+      "after": 122,
+      "file": "08-mueons-evening-call.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "By lamplight Mueon sits on the floor with his eyes down, while Thong-in leans back with a cigar and Wat listens"
+    },
+    {
+      "after": 143,
+      "file": "08-a-walk-at-night.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Phun hurries down a sleeping street, looking back over his shoulder, with his servant Mak and a lantern beside him; only a cat is awake"
+    },
+    {
+      "after": 148,
+      "file": "08-set-free.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Jaroen steps out through the opened rail and bows his thanks to the judge, while Wat in his gown and Thong-in wait for him"
+    },
+    {
+      "after": 149,
+      "file": "08-a-rich-man-now.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Jaroen, still with a black band on his arm, smiles at last and holds up a ring of keys in front of a row of shophouses"
+    }
+  ],
+  "9": [
+    {
+      "after": 3,
+      "file": "09-two-at-the-gate.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "From their upstairs veranda Thong-in, bored, chin in hand, and Wat, pointing, look down at a stylish young woman with a parasol and a young man hesitating at the gate"
+    },
+    {
+      "after": 14,
+      "file": "09-a-lovely-smile.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Cham, a white flower in her hair, smiles from the visitor's chair with her brother beside her, and Wat gazes at her with his mouth open"
+    },
+    {
+      "after": 28,
+      "file": "09-the-fish-falls.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At their meal on the veranda Wong stares, wide-eyed, as a piece of fish drops from his fingers, while his wife looks at him and waits"
+    },
+    {
+      "after": 32,
+      "file": "09-gardening.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Cham waters her garden without looking, so that the water runs over the path and misses the flowers, while far away her husband rides off with his back to her"
+    },
+    {
+      "after": 47,
+      "file": "09-trust-me.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Wong bends over his wife's hand, stroking it and talking sweetly; above his head her face says she does not believe a word"
+    },
+    {
+      "after": 53,
+      "file": "09-the-beggar.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At dusk a ragged, limping beggar with a scarred face carries his fiddle past, shouting children behind him, while Cham and Chuan watch from a shopfront; a panama sits on a hat stand in the lamplit house across the way"
+    },
+    {
+      "after": 68,
+      "file": "09-left-in-the-alley.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Wong marches off down the darkening alley with his panama jammed on his head, leaving Cham clutching her closed parasol; her brother waits behind her"
+    },
+    {
+      "after": 91,
+      "file": "09-thinking.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Thong-in sits so still with his eyes shut that a sparrow has settled on his head; his tea stands untouched"
+    },
+    {
+      "after": 99,
+      "file": "09-the-photograph.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Thong-in beams over his camera at the beggar, who squirms on his mat with his fiddle in his lap; to one side Wat scratches his chin, and a few people stay to watch"
+    },
+    {
+      "after": 107,
+      "file": "09-the-shop-opposite.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Perched on a stool at a little shop by the canal, Thong-in listens to the stout shop woman, who points at the upstairs room across the lane; Wat looks up at it too"
+    },
+    {
+      "after": 119,
+      "file": "09-face-at-the-window.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "At dusk the beggar's scarred face peeps round the shutter of an upstairs window, while down in the lane two men in hats look up at him"
+    },
+    {
+      "after": 127,
+      "file": "09-the-floating-hat.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A panama hat with a red band floats away down a dark canal, past the broken reflection of a lighted window"
+    },
+    {
+      "after": 152,
+      "file": "09-two-photographs.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "On a lamplit desk Thong-in's hand lays down a brown studio portrait of a handsome gentleman in a panama hat"
+    },
+    {
+      "after": 175,
+      "file": "09-paint.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In the police office Thong-in laughs and holds up a palm smeared with red; the beggar stares, a hand to his smudged cheek, while the officer and Wat gape"
+    },
+    {
+      "after": 191,
+      "file": "09-wongs-steamer.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A steamer heads down the river to the sea with one man in a panama alone at its stern rail; the landing stage behind it is empty"
+    },
+    {
+      "after": 193,
+      "file": "09-wat-and-cham.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Wat and Cham, now married, lean together, beaming, arm in arm; the flower in his buttonhole matches the one in her hair"
+    }
+  ],
+  "10": [
+    {
+      "after": 1,
+      "file": "10-monk-thet.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At the temple Thet, a long thin monk in saffron, tells a story from the raised floor of his quarters; on the porch below, Thong-in and Wat laugh helplessly"
+    },
+    {
+      "after": 5,
+      "file": "10-choi-on-stage.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "On a lamplit stage Choi dances in a tall golden crown, her fingers bent back, while Thet gazes up at her from the front row"
+    },
+    {
+      "after": 10,
+      "file": "10-thet-is-angry.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Thet, all elbows, leaps from his chair and shouts across the tea table at Wat, who leans back with his hands up as the cups jump"
+    },
+    {
+      "after": 12,
+      "file": "10-at-the-jewellers.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A diamond necklace glitters in its open case, and the jeweller's hand pats the lid: it is already sold"
+    },
+    {
+      "after": 18,
+      "file": "10-a-grand-wedding.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At a grand wedding Thet beams at his bride Choi, his elbow upsetting a stand of flowers; she is glancing at an elegant young guest, while Thong-in and Wat do their best to smile"
+    },
+    {
+      "after": 21,
+      "file": "10-for-her-to-keep.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "In a darkened bedroom Thet, sitting up in bed, clutches Thong-in's hand and points to the diamond necklace in its case; Wat waits at the door, hat in hand"
+    },
+    {
+      "after": 23,
+      "file": "10-someone-was-here.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Under the temple trees Thong-in and Wat stop short, stunned, their servant behind them: the earth has been freshly dug up"
+    },
+    {
+      "after": 39,
+      "file": "10-ten-years-older.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Thet, hollow-eyed and suddenly old, his hair on end, beckons his two friends closer from his chair, and they glance at each other"
+    },
+    {
+      "after": 50,
+      "file": "10-suwans-counter.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Suwan spreads a diamond necklace on his shop counter, and Thong-in and Wat bend over it from both sides"
+    },
+    {
+      "after": 70,
+      "file": "10-on-his-knees.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Among his bales and boxes the merchant goes down on his knees with his palms together before Thong-in, while Wat looks back with one foot already out of the door"
+    },
+    {
+      "after": 88,
+      "file": "10-by-the-giant-swing.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "By the Giant Swing in the evening Jaeng, chest out and straw hat pushed back, claps the disguised Thong-in on the shoulder and laughs at Wat, dressed as a farmer"
+    },
+    {
+      "after": 103,
+      "file": "10-two-necklaces.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Two identical necklaces lie side by side on the table. Thong-in points to one, Thet reaches out with trembling hands, and Fueang, to one side, has gone pale"
+    },
+    {
+      "after": 109,
+      "file": "10-laughing-and-crying.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Thet sits holding a necklace in each hand and looks from one to the other, laughing with tears on his cheeks, while Thong-in rests a hand on his shoulder and Wat stands in the doorway"
+    },
+    {
+      "after": 110,
+      "file": "10-half-each.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Two open hands reach toward each other, one from a white sleeve and one from a straw-colored sleeve, each holding half of a diamond necklace"
+    }
+  ]
+}

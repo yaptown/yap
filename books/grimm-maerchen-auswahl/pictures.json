@@ -1,0 +1,773 @@
+{
+  "0": [
+    {
+      "after": 0,
+      "file": "00-ball.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Under an old linden at the edge of a dark wood, a young princess sits on the rim of a well and throws a golden ball into the sunlight"
+    },
+    {
+      "after": 1,
+      "file": "00-frog.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A fat green frog stretches his head out of the well and looks up; far below him a golden ball glimmers in the dark water"
+    },
+    {
+      "after": 3,
+      "file": "00-stairs.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A small wet frog has climbed the marble stairs and knocks at a very tall door"
+    },
+    {
+      "after": 5,
+      "file": "00-table.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On the royal table a frog eats from a golden plate; the princess leans away with her lips pressed together while her father looks at her sternly"
+    },
+    {
+      "after": 6,
+      "file": "00-coach.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In the morning sun a coach with white, plumed horses drives off with the young prince and the princess; faithful Heinrich stands beaming on the back"
+    }
+  ],
+  "1": [
+    {
+      "after": 0,
+      "file": "01-goodbye.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "An old goat with a basket on her arm stops at the door and raises a hoof in warning; her seven kids crowd around and promise to be careful"
+    },
+    {
+      "after": 1,
+      "file": "01-flour.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The frightened miller shakes white flour over the wolf's outstretched black paw"
+    },
+    {
+      "after": 3,
+      "file": "01-clock.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "In a ransacked room, the mother goat finds her youngest kid inside the case of the clock"
+    },
+    {
+      "after": 7,
+      "file": "01-dance.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Seven little goats and their mother dance hand in hand around the well"
+    }
+  ],
+  "2": [
+    {
+      "after": 0,
+      "file": "02-garden.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At dusk, a man caught at the foot of the garden wall shrinks back from the sorceress"
+    },
+    {
+      "after": 3,
+      "file": "02-tower.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The sorceress climbs up the tower by Rapunzel's long golden plaits"
+    },
+    {
+      "after": 4,
+      "file": "02-song.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The king's son listens behind a tree, his eyes nearly closed"
+    },
+    {
+      "after": 9,
+      "file": "02-shears.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Two long golden plaits with green ribbons lie cut off on a stone floor, beside an open pair of shears"
+    },
+    {
+      "after": 12,
+      "file": "02-tears.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a stony wilderness, short-haired Rapunzel throws her arms round the blind prince; her tears fall on his closed eyes while their twins look on"
+    }
+  ],
+  "3": [
+    {
+      "after": 1,
+      "file": "03-pebbles.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In bright moonlight outside the woodcutter's hut, Hansel crouches and fills his jacket pockets with shining white pebbles"
+    },
+    {
+      "after": 3,
+      "file": "03-fire.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The children sit close to a high brushwood fire in the forest; behind them their father looks back as he and his wife walk off among the trees"
+    },
+    {
+      "after": 4,
+      "file": "03-moon-path.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Under a full moon, Hansel and Gretel walk hand in hand through the dark forest, following a trail of shining pebbles"
+    },
+    {
+      "after": 8,
+      "file": "03-crumbs.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A little forest bird on the path swallows the last crumb of bread"
+    },
+    {
+      "after": 9,
+      "file": "03-house.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Hansel breaks a piece off the cake roof of a little bread house while Gretel nibbles at its sugar window; a white bird sits on the ridge"
+    },
+    {
+      "after": 13,
+      "file": "03-old-woman.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A very old woman on a crutch comes out of the bread house and holds out her hand; the startled children drop their food"
+    },
+    {
+      "after": 15,
+      "file": "03-bone.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Hansel pokes a thin bone through the bars of his stall and the half-blind old witch feels it, while Gretel waits with a water bucket"
+    },
+    {
+      "after": 16,
+      "file": "03-oven.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Gretel stands breathless before the bolted iron door of the oven, her hands on her cheeks; a crutch lies on the ground"
+    },
+    {
+      "after": 19,
+      "file": "03-duck.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A white duck carries Gretel over the wide water, her apron full of pearls; Hansel waits on the bank with open arms"
+    }
+  ],
+  "4": [
+    {
+      "after": 0,
+      "file": "04-belt.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The little tailor sits cross-legged on his table by the window and proudly holds up his new belt; flies lie beside his bread and jam"
+    },
+    {
+      "after": 1,
+      "file": "04-tree.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A giant groans under a felled oak on his shoulders; behind him, where he can't see, the little tailor sits in its branches, whistling and swinging his legs"
+    },
+    {
+      "after": 2,
+      "file": "04-cherry.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The cherry tree springs up and flings the little tailor high through the air, arms and legs wide, while the giant gapes with cherries in his hand"
+    },
+    {
+      "after": 4,
+      "file": "04-sleep.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The little tailor sleeps in the palace grass while courtiers bend over him from every side, staring in awe at his embroidered belt"
+    },
+    {
+      "after": 6,
+      "file": "04-stones.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Two giants lie snoring under a tree; on a branch above them sits the little tailor, his pockets full of stones, dropping one onto a giant's chest"
+    },
+    {
+      "after": 7,
+      "file": "04-unicorn.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The unicorn's horn is stuck fast in a tree trunk; the little tailor peeps out from behind the tree with a rope in his hand"
+    },
+    {
+      "after": 8,
+      "file": "04-boar.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The little tailor leaps neatly out of the window of a small chapel just as the wild boar's hind end disappears through its open door"
+    },
+    {
+      "after": 9,
+      "file": "04-dream.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "In bed at night the little tailor, crown askew, shouts as if in his sleep but keeps one eye open; his wife has sat up in astonishment"
+    }
+  ],
+  "5": [
+    {
+      "after": 1,
+      "file": "05-ashes.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Aschenputtel, in a grey smock and wooden shoes, sits by the hearth and picks peas and lentils out of the ashes"
+    },
+    {
+      "after": 2,
+      "file": "05-hazel.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Aschenputtel stands with folded hands under the hazel tree on her mother's grave, and a white bird looks down at her from a branch"
+    },
+    {
+      "after": 5,
+      "file": "05-doves.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "White doves, turtledoves and a crowd of small birds have flown in at the kitchen window and pick lentils from the ashes into a bowl, while Aschenputtel kneels among them, amazed"
+    },
+    {
+      "after": 10,
+      "file": "05-dance.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a candlelit hall the king's son dances with Aschenputtel in her gold and silver dress, holding her hand fast, while the stepmother and stepsisters stare from the side"
+    },
+    {
+      "after": 14,
+      "file": "05-pear.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "At night Aschenputtel, in a rose and gold dress, hides high in a pear tree full of fruit; far below the king's son looks about for her in vain"
+    },
+    {
+      "after": 18,
+      "file": "05-slipper.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A small golden slipper stuck fast in black pitch on a moonlit staircase"
+    },
+    {
+      "after": 22,
+      "file": "05-fits.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The golden slipper fits Aschenputtel; the king's son kneels and recognizes her, while her stepfamily turns pale"
+    },
+    {
+      "after": 24,
+      "file": "05-shoulders.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Aschenputtel smiles with a white dove sitting on each of her shoulders"
+    }
+  ],
+  "6": [
+    {
+      "after": 0,
+      "file": "06-snow.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A girl shakes a featherbed out of Frau Holle's window and the feathers fall as snow on a village far below"
+    },
+    {
+      "after": 1,
+      "file": "06-rooster.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The rooster crows on the rim of the well as the girl comes home, golden from head to foot"
+    },
+    {
+      "after": 3,
+      "file": "06-apples.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The lazy sister strolls past an oven full of bread and a loaded apple tree with her nose in the air"
+    },
+    {
+      "after": 5,
+      "file": "06-pitch.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A girl black with pitch from head to foot holds her dripping, sticky arms away from her sides and stares at them in dismay"
+    }
+  ],
+  "7": [
+    {
+      "after": 0,
+      "file": "07-cap.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A little girl in a small red velvet cap beams as her mother's hands put a piece of cake and a bottle of wine on the table before her"
+    },
+    {
+      "after": 1,
+      "file": "07-wolf.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a sunny forest path a little girl in a red cap, cake and wine in her apron, chats with a wolf who trots beside her and points his nose at the flowers"
+    },
+    {
+      "after": 3,
+      "file": "07-ears.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Her arm full of flowers, the girl in the red cap holds back the bed curtain and wonders at the grandmother in the lace bonnet, whose ears, eyes and mouth are very large"
+    },
+    {
+      "after": 5,
+      "file": "07-cake.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The grandmother enjoys her cake and wine with Rotkäppchen snuggled against her, while the huntsman waves goodbye at the open door"
+    },
+    {
+      "after": 6,
+      "file": "07-roof.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "On the roof a grey wolf stretches his neck far down towards the steam from a big stone trough, and his paws begin to slip; Rotkäppchen and her grandmother watch from the window"
+    }
+  ],
+  "8": [
+    {
+      "after": 0,
+      "file": "08-road.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "An old donkey strides ahead along a country road, singing; behind him come a hound, a cat with a very sour face and a crowing rooster"
+    },
+    {
+      "after": 1,
+      "file": "08-window.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "At night a donkey stands with his front hooves on a bright window sill, a hound on his back, a cat on the hound and a rooster on top, all making a din; inside, a robber throws up his hands"
+    },
+    {
+      "after": 2,
+      "file": "08-eyes.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a dark kitchen a robber leans towards the hearth and holds a match to two glowing coals, which are the eyes of a cat"
+    }
+  ],
+  "9": [
+    {
+      "after": 0,
+      "file": "09-thirteenth.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At a royal feast a wise woman in dark violet stands in the doorway with her hand raised; the king and queen and the wise women in bright gowns shrink back around the cradle"
+    },
+    {
+      "after": 1,
+      "file": "09-spindle.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "In a little tower room a girl of fifteen reaches out for a spindle dancing on its thread, while the old woman who is spinning nods to her"
+    },
+    {
+      "after": 2,
+      "file": "09-asleep.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In the castle kitchen the cook has fallen asleep with his hand stretched towards the kitchen boy's hair; the boy sleeps too, still ducking, and so do the flies and the fire under the roast"
+    },
+    {
+      "after": 3,
+      "file": "09-hedge.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A king's son, very small, looks up unafraid at a hedge of thorns as high as a hill"
+    },
+    {
+      "after": 4,
+      "file": "09-awake.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Dornröschen, awake, sits up in bed and smiles at the king's son; roses fill the window"
+    }
+  ],
+  "10": [
+    {
+      "after": 0,
+      "file": "10-snow.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A queen sewing at a black-framed window gazes at three red drops in the snow on the sill"
+    },
+    {
+      "after": 9,
+      "file": "10-mirror.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The proud queen before her golden mirror; in the glass her face is stunned"
+    },
+    {
+      "after": 11,
+      "file": "10-seven-plates.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Alone in a tiny tidy house, a small girl takes a crumb from one of seven little plates"
+    },
+    {
+      "after": 12,
+      "file": "10-seven-lights.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Seven dwarfs hold up their lanterns, delighted, over a child asleep in the smallest bed"
+    },
+    {
+      "after": 18,
+      "file": "10-laces.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "An old pedlar woman holds up a bright silk lace, and Sneewittchen leans out of the window, delighted"
+    },
+    {
+      "after": 24,
+      "file": "10-comb.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A dwarf holds a pretty comb at arm's length and eyes it with suspicion"
+    },
+    {
+      "after": 29,
+      "file": "10-apple.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "At the open window a farmer's wife bites into the white half of an apple and holds out the red half; Sneewittchen reaches for it"
+    },
+    {
+      "after": 34,
+      "file": "10-coffin.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a hilltop Sneewittchen lies in a glass coffin as if asleep, watched over by a dwarf, an owl, a raven and a dove"
+    },
+    {
+      "after": 35,
+      "file": "10-awake.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Sneewittchen sits up in the glass coffin, wide awake, and the king's son joyfully takes her hand"
+    }
+  ],
+  "11": [
+    {
+      "after": 1,
+      "file": "11-straw.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At night in a chamber full of straw a tiny man spins gold at the wheel while the miller's daughter watches, a hand at her bare neck"
+    },
+    {
+      "after": 4,
+      "file": "11-fire.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "At night on a hilltop a tiny man with a long beard hops on one leg beside a fire, arms in the air, in front of a little house; a fox and a hare watch from the dark"
+    },
+    {
+      "after": 7,
+      "file": "11-name.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The little man, scarlet with rage, has stamped one leg right through the floorboards; the queen sits in her chair with her baby in her arms and smiles calmly"
+    }
+  ],
+  "12": [
+    {
+      "after": 2,
+      "file": "12-share.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In the wood a young man in a straw hat shares his pancake and wine with a little old grey man beside him on a log; an axe leans against an old tree"
+    },
+    {
+      "after": 3,
+      "file": "12-goose.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A goose with feathers of pure gold sits among the roots of a felled tree"
+    },
+    {
+      "after": 4,
+      "file": "12-parade.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A young man trots across the fields with a golden goose under his arm; stuck fast behind him in a stumbling line come three girls, a parson, a sexton and two farmers with hoes"
+    },
+    {
+      "after": 5,
+      "file": "12-ship.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A ship on wheels sails over the green meadow with a young man and his golden goose at the mast; on the palace steps the princess laughs out loud beside her astonished father"
+    }
+  ],
+  "13": [
+    {
+      "after": 1,
+      "file": "13-goat.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A white goat with a belly as round as a barrel looks innocent, a blade of grass still hanging from her mouth"
+    },
+    {
+      "after": 4,
+      "file": "13-yardstick.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The furious old tailor swings his wooden yardstick and chases his son out of the house, while the goat watches over the stable door"
+    },
+    {
+      "after": 19,
+      "file": "13-shave.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The goat, her head shaved bald and foam behind her ear, bolts away in great leaps"
+    },
+    {
+      "after": 20,
+      "file": "13-table.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The young joiner spreads his arms behind his little table, suddenly full of roast, dishes and red wine; the guests crowd in, and the innkeeper broods in the corner"
+    },
+    {
+      "after": 21,
+      "file": "13-donkey.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Gold pieces rain down round a donkey standing on a white cloth; the young miller gathers them in a white bag, and an eye peeps through a knothole in the door"
+    },
+    {
+      "after": 22,
+      "file": "13-sack.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A stout cudgel dances in the air above an open sack; the innkeeper runs for it with his hands up, his nightcap flying, while the young turner grins on his bench"
+    },
+    {
+      "after": 23,
+      "file": "13-feast.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Evening in the tailor's house: around a richly laid little table the old tailor, his three sons and their relations raise their glasses, beside a donkey standing in gold coins"
+    },
+    {
+      "after": 24,
+      "file": "13-bee.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Two big fiery eyes glow out of the black mouth of a foxhole, and a tiny bee flies bravely towards them"
+    }
+  ],
+  "14": [
+    {
+      "after": 0,
+      "file": "14-hollow-tree.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "At night in the wet forest, a boy and a girl sleep leaning against each other inside a hollow tree"
+    },
+    {
+      "after": 1,
+      "file": "14-spring.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Beside a glittering spring lies a small spotted fawn; the girl kneels by it in tears and reaches out to it"
+    },
+    {
+      "after": 2,
+      "file": "14-pillow.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "In the little forest house the girl sleeps on leaves and moss, her head on the back of the fawn, who wears a golden band round its neck"
+    },
+    {
+      "after": 3,
+      "file": "14-hunt.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Far ahead of the huntsmen and their hounds, the fawn with the golden collar springs happily over a bush"
+    },
+    {
+      "after": 4,
+      "file": "14-king.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "At dusk a king with a golden crown has stepped into the little forest house and holds out his hand to a surprised young woman, while the fawn bounds in to her side"
+    },
+    {
+      "after": 7,
+      "file": "14-midnight.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "By the light of one lamp a pale, silent queen bends over the cradle and tucks the baby in; the nurse sits stiff with wide eyes, and the fawn lifts its head in the corner"
+    },
+    {
+      "after": 14,
+      "file": "14-together.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Brother and sister, both grown up, hug each other tight; an open golden collar lies in the grass at their feet"
+    }
+  ],
+  "15": [
+    {
+      "after": 0,
+      "file": "15-apple-tree.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "In the moonlight a bird all of gold flies off from the tree with an apple in its beak; below, the young prince has just shot his arrow, and one golden feather drifts down"
+    },
+    {
+      "after": 1,
+      "file": "15-fox.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A fox sits at the edge of the wood and raises one paw, as if to give good advice"
+    },
+    {
+      "after": 3,
+      "file": "15-tail.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The young prince rides on the fox's stretched-out tail, racing over stumps and stones with his hair whistling in the wind"
+    },
+    {
+      "after": 4,
+      "file": "15-saddles.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At night in the stable, the prince stands between a plain saddle and a golden one, and reaches for the gold, while the golden horse looks on and the grooms sleep outside"
+    },
+    {
+      "after": 6,
+      "file": "15-mountain.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "By moonlight the fox digs away a whole mountain, earth flying behind him in a high arc, while the tired prince sleeps at a window with his shovel stuck in the earth outside"
+    },
+    {
+      "after": 8,
+      "file": "15-ride.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The prince and the princess gallop away on the golden horse with the golden bird in its cage, and the fox races along with them"
+    },
+    {
+      "after": 11,
+      "file": "15-well.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The fox stands at the edge of a dry well with his long tail hanging down inside, and the prince climbs up by it toward the light"
+    },
+    {
+      "after": 12,
+      "file": "15-brother.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A young man with fox-red hair and a princess with the same red hair hold each other's hands, overjoyed"
+    }
+  ],
+  "16": [
+    {
+      "after": 0,
+      "file": "16-lost.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "An old woman leads a lost king out of the dark forest into her hut, where her beautiful daughter sits by the fire as if she had been expecting him"
+    },
+    {
+      "after": 1,
+      "file": "16-swans.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "From the little window of a lonely forest castle a girl reaches out after six white swans flying away over the trees; feathers drift down into the yard"
+    },
+    {
+      "after": 2,
+      "file": "16-hut.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At sunset, in a hut with six small beds, the girl hugs her smallest brother; the other five, boys again, crowd round her among white feathers"
+    },
+    {
+      "after": 3,
+      "file": "16-sewing.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "High in a tree the girl sews a little shirt of starflowers and does not look up; far below two huntsmen call to her"
+    },
+    {
+      "after": 5,
+      "file": "16-shirts.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The young queen throws the shirts over the swans sweeping down to her; some are already young men again, the youngest with a wing for an arm, and the king comes running"
+    }
+  ],
+  "17": [
+    {
+      "after": 0,
+      "file": "17-suitors.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The proud princess walks along the row of suitors and laughs at a king with a crooked chin; behind her, her father frowns"
+    },
+    {
+      "after": 1,
+      "file": "17-minstrel.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A ragged minstrel fiddles and sings under a palace window"
+    },
+    {
+      "after": 5,
+      "file": "17-meadow.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The minstrel strides ahead with a staff, his fiddle slung on his back; the princess trails behind with a small bundle and looks back at a wide green meadow full of flowers"
+    },
+    {
+      "after": 10,
+      "file": "17-pots.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On the market square a hussar on a galloping horse crashes through rows of earthenware; shards fly, and the pot seller throws up her hands"
+    },
+    {
+      "after": 11,
+      "file": "17-wedding.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "King Drosselbart, with golden chains and his crooked red beard, holds the hand of his splendidly dressed bride; a fiddle and a hussar's tall cap lean against a pillar beside them"
+    }
+  ]
+}

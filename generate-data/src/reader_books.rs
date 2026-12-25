@@ -1,10 +1,13 @@
 //! Canonical reader sources and manuscript metadata, shared by publishing and corpora.
-use std::path::{Path, PathBuf};
+use std::{
+    collections::BTreeMap,
+    path::{Path, PathBuf},
+};
 
 use anyhow::{Context, ensure};
 use language_utils::{
     BookMetadata, Language,
-    book::{Book, BookChapter, BookParagraph},
+    book::{Book, BookChapter, BookParagraph, BookPicture},
 };
 use serde::Deserialize;
 
@@ -120,6 +123,43 @@ impl Source {
             self.slug
         );
         Ok(chapters)
+    }
+
+    /// The book's illustrations by chapter position, as `scripts/import-book-pictures.mjs`
+    /// wrote them. A book without any has no `pictures.json`.
+    pub fn pictures(&self, book: &Book) -> anyhow::Result<BTreeMap<usize, Vec<BookPicture>>> {
+        let path = self.directory.join("pictures.json");
+        if !path.is_file() {
+            return Ok(BTreeMap::new());
+        }
+        let pictures: BTreeMap<usize, Vec<BookPicture>> =
+            serde_json::from_slice(&std::fs::read(path)?)?;
+        for (chapter, picture) in pictures
+            .iter()
+            .flat_map(|(chapter, pictures)| pictures.iter().map(move |p| (chapter, p)))
+        {
+            let paragraph = book
+                .chapters
+                .get(*chapter)
+                .and_then(|c| c.paragraphs.get(picture.after));
+            ensure!(
+                matches!(paragraph, Some(BookParagraph::Paragraph(_))),
+                "{}: {} follows no paragraph",
+                self.slug,
+                picture.file
+            );
+            ensure!(
+                self.picture_path(picture).is_file(),
+                "{}: {} is missing",
+                self.slug,
+                picture.file
+            );
+        }
+        Ok(pictures)
+    }
+
+    pub fn picture_path(&self, picture: &BookPicture) -> PathBuf {
+        self.directory.join("pictures").join(&picture.file)
     }
 
     pub fn validate(&self, book: &Book) -> anyhow::Result<()> {
@@ -288,6 +328,7 @@ mod tests {
             )
             .unwrap();
             source.validate(&book).unwrap();
+            source.pictures(&book).unwrap();
             let language = language_utils::Language::from_code(&book.original_language).unwrap();
             for chapter in &book.chapters {
                 assert!(!chapter.title.trim().is_empty());
@@ -381,6 +422,23 @@ mod tests {
         assert!(!sources[0].translate);
         assert!(sources[1].translate);
         sources[0].validate(&book).unwrap();
+        assert!(sources[0].pictures(&book).unwrap().is_empty());
+        let place = |after: usize| {
+            let pictures = serde_json::json!({"0": [
+                {"after": after, "file": "a.svg", "width": 320, "height": 200, "alt": "A house"}
+            ]});
+            std::fs::write(directory.join("pictures.json"), pictures.to_string()).unwrap();
+        };
+        place(0);
+        assert!(
+            sources[0].pictures(&book).is_err(),
+            "the drawing is missing"
+        );
+        std::fs::create_dir(directory.join("pictures")).unwrap();
+        std::fs::write(directory.join("pictures/a.svg"), "<svg/>").unwrap();
+        assert_eq!(sources[0].pictures(&book).unwrap()[&0][0].alt, "A house");
+        place(1);
+        assert!(sources[0].pictures(&book).is_err(), "no such paragraph");
         book.chapters[0].machine_translated = true;
         assert!(sources[0].validate(&book).is_err());
         book.chapters[0].machine_translated = false;

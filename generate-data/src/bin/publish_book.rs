@@ -3,6 +3,7 @@
 //! only prints what would be published.
 use anyhow::{Context, ensure};
 use clap::Parser;
+use futures::{StreamExt, TryStreamExt};
 use language_utils::book::{Book, BookChapter};
 use serde_json::{Value, json};
 use std::{collections::BTreeSet, path::PathBuf, time::Duration};
@@ -69,18 +70,26 @@ impl Catalog {
     }
 }
 
-/// Uploads the book's cover (`cover.webp` beside the build directory) to the packs
-/// bucket under a content-hashed key, so a changed cover never meets a stale cached one.
-async fn upload_cover(
+/// Uploads one of the book's images to the packs bucket under a content-hashed key, so a
+/// changed image never meets a stale cached one.
+async fn upload_image(
     http: &reqwest::Client,
     path: &std::path::Path,
     slug: &str,
 ) -> anyhow::Result<String> {
     let bytes = std::fs::read(path)?;
+    let part = |part: Option<&std::ffi::OsStr>| part.and_then(|s| s.to_str()).unwrap().to_owned();
+    let extension = part(path.extension());
     let key = format!(
-        "books/{slug}/cover-{:016x}.webp",
+        "books/{slug}/{}-{:016x}.{extension}",
+        part(path.file_stem()),
         xxhash_rust::xxh3::xxh3_64(&bytes)
     );
+    let content_type = match extension.as_str() {
+        "webp" => "image/webp",
+        "svg" => "image/svg+xml",
+        _ => anyhow::bail!("unknown image type: {}", path.display()),
+    };
     let var = |name| std::env::var(name).with_context(|| format!("{name} required"));
     let bucket = rusty_s3::Bucket::new(
         format!(
@@ -99,7 +108,7 @@ async fn upload_cover(
         Duration::from_secs(600),
     );
     http.put(url)
-        .header(reqwest::header::CONTENT_TYPE, "image/webp")
+        .header(reqwest::header::CONTENT_TYPE, content_type)
         .header(
             reqwest::header::CACHE_CONTROL,
             "public, max-age=31536000, immutable",
@@ -160,13 +169,15 @@ async fn main() -> anyhow::Result<()> {
             teasers.values().all(|t| !t.trim().is_empty()),
             "empty teaser"
         );
+        let mut pictures = entry.pictures(&book)?;
         let languages: BTreeSet<_> = chapters.iter().map(|c| c.language.as_str()).collect();
         println!(
-            "{}: {} complete chapter texts in {} languages; {} structural chapters",
+            "{}: {} complete chapter texts in {} languages; {} structural chapters; {} pictures",
             book.slug,
             chapters.len(),
             languages.len(),
-            book.chapters.len()
+            book.chapters.len(),
+            pictures.values().map(Vec::len).sum::<usize>()
         );
         for language in &languages {
             println!(
@@ -181,10 +192,20 @@ async fn main() -> anyhow::Result<()> {
         let catalog = catalog.as_ref().unwrap();
         let cover_path = entry.directory.join("cover.webp");
         let cover = if cover_path.is_file() {
-            Some(upload_cover(&catalog.http, &cover_path, &book.slug).await?)
+            Some(upload_image(&catalog.http, &cover_path, &book.slug).await?)
         } else {
             None
         };
+        // Every drawing is up before any chapter points at it.
+        futures::stream::iter(pictures.values_mut().flatten())
+            .map(async |picture| {
+                let path = entry.picture_path(picture);
+                picture.file = upload_image(&catalog.http, &path, &book.slug).await?;
+                anyhow::Ok(())
+            })
+            .buffer_unordered(16)
+            .try_collect::<()>()
+            .await?;
         // IDs are allocated only on insert, retained on conflict. NULLS NOT DISTINCT
         // lets PostgREST infer this unique constraint for official (ownerless) books.
         let rows = catalog
@@ -221,7 +242,8 @@ async fn main() -> anyhow::Result<()> {
                     "book_chapters",
                     "book_id,position",
                     json!({
-                        "book_id":book_id,"position":original.position,"part_start":part_start
+                        "book_id":book_id,"position":original.position,"part_start":part_start,
+                        "pictures":pictures.remove(&original.position).unwrap_or_default()
                     }),
                 )
                 .await?;

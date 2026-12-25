@@ -1,0 +1,1273 @@
+{
+  "0": [
+    {
+      "after": 2,
+      "file": "00-fogg.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Phileas Fogg, very straight in a night-blue coat and top hat, on the doorstep of his brick house while an autumn leaf drifts past"
+    },
+    {
+      "after": 9,
+      "file": "00-whist.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A gentleman's hand holds a fan of playing cards over a green cloth, with three neat tricks stacked beside it"
+    },
+    {
+      "after": 13,
+      "file": "00-clock.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Phileas Fogg sits bolt upright in his armchair, hands on his knees, watching a complicated clock with many dials"
+    },
+    {
+      "after": 19,
+      "file": "00-tightrope.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A younger Passepartout, in spangled tights, dances on a tightrope high above a circus ring where a white horse waits"
+    },
+    {
+      "after": 23,
+      "file": "00-watch.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Passepartout, his round hat in one hand, proudly holds up an enormous silver watch"
+    }
+  ],
+  "1": [
+    {
+      "after": 5,
+      "file": "01-comb.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Passepartout grins into a small mirror as he runs a big comb through his wild brown hair"
+    },
+    {
+      "after": 7,
+      "file": "01-house.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A tidy gas-lit house cut open from cellar to attic, with Passepartout happily climbing the stairs"
+    },
+    {
+      "after": 10,
+      "file": "01-wardrobe.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "An open wardrobe with identical coats and trousers in a perfect row, boots below, and a tag on every one"
+    }
+  ],
+  "2": [
+    {
+      "after": 1,
+      "file": "02-lunch.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Phileas Fogg lunches alone, very upright, with tea and pie, beside tall windows on a garden of golden trees"
+    },
+    {
+      "after": 14,
+      "file": "02-newspaper.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Phileas Fogg's calm head rises out of a sea of open newspapers"
+    },
+    {
+      "after": 18,
+      "file": "02-bank.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A bank counter under a big clock at five: a tray with an empty space where bank notes should be, and a dropped quill"
+    },
+    {
+      "after": 22,
+      "file": "02-game.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Four club members argue over their whist table by the fire, a fifth standing behind; Fogg stays calm"
+    },
+    {
+      "after": 40,
+      "file": "02-globe.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A small globe stands on a green card table, a playing card leaning against it, while a gentleman's hand calmly lays another card down"
+    },
+    {
+      "after": 71,
+      "file": "02-bet.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At the whist table Fogg, perfectly calm, lays his hand on the cloth and makes his bet; the five other club members stare at him, one half out of his chair"
+    }
+  ],
+  "3": [
+    {
+      "after": 13,
+      "file": "03-stupor.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Passepartout stands speechless, eyes enormous, eyebrows high, his arms hanging limp and his big watch dangling from its chain"
+    },
+    {
+      "after": 36,
+      "file": "03-beggar.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Outside the station in the evening drizzle, Fogg takes off his hat and puts gold coins in the hand of a ragged woman with a barefoot child; Passepartout watches with a hand on his heart"
+    },
+    {
+      "after": 52,
+      "file": "03-gas.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "An empty little bedroom at night, the bed neatly made and nobody there, with a gas jet burning brightly on the wall"
+    }
+  ],
+  "4": [
+    {
+      "after": 3,
+      "file": "04-news.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A London street where everyone has their nose in a newspaper: a cabman on his seat, a lady, a baker's boy with loaves on his head and an old gentleman"
+    },
+    {
+      "after": 8,
+      "file": "04-albermale.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "An old lord in a wheelchair, a rug over his knees, lays his hand on a big globe and gazes at it with shining eyes"
+    },
+    {
+      "after": 14,
+      "file": "04-telegram.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A telegram lies in bright lamplight on a desk, with a policeman's helmet and a pair of handcuffs beside it"
+    }
+  ],
+  "5": [
+    {
+      "after": 4,
+      "file": "05-fix.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A small thin man in a mustard check coat paces up and down a quay, hands behind his back and brow twitching, his footprints going round and round, while a bearded man in white waits calmly"
+    },
+    {
+      "after": 19,
+      "file": "05-suez.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A port in pale morning sun: minarets over flat roofs, a very long jetty, high-prowed boats, and porters waiting on the quay"
+    },
+    {
+      "after": 32,
+      "file": "05-mongolia.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "An enormous steamer lies at anchor, letting off clouds of steam, while small rowing boats hurry out to meet her"
+    },
+    {
+      "after": 41,
+      "file": "05-passport.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A tense man in a check coat stares at a passport, a large folded sheet he grips in both hands, while a cheerful man in a red jacket and round hat waits beside him, one hand raised"
+    }
+  ],
+  "6": [
+    {
+      "after": 25,
+      "file": "06-visa.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The consul stamps a passport at his desk while Fogg calmly pays the fee, hat in hand; Fix stares at him from the corner"
+    },
+    {
+      "after": 42,
+      "file": "06-itinerary.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Fogg's hand fills in a small notebook ruled in neat columns, a ticket beside it on the cabin table"
+    }
+  ],
+  "7": [
+    {
+      "after": 25,
+      "file": "07-sun.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a Suez street Passepartout proudly holds his big watch up against the noon sun; Fix looks on, unconvinced"
+    },
+    {
+      "after": 51,
+      "file": "07-bazaar.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At a bazaar stall Passepartout tries a striped shirt against his chest and chats with the shopkeeper; Fix hurries away"
+    },
+    {
+      "after": 64,
+      "file": "07-aboard.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Fix strides up the gangway of the Mongolia with a light bag in his hand"
+    }
+  ],
+  "8": [
+    {
+      "after": 5,
+      "file": "08-roll.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The Mongolia rolls heavily in a steep green swell on the Red Sea, her smoke torn sideways, her decks empty"
+    },
+    {
+      "after": 9,
+      "file": "08-partners.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Fogg sits bolt upright at a card table with a stout tax collector, a clergyman and a brigadier, all silent over their cards while the ship rolls and the lamp swings"
+    },
+    {
+      "after": 32,
+      "file": "08-moka.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The round ruined walls of Mocha seen from the sea, with date palms above them and an old fort sticking out like the handle of a giant coffee cup"
+    },
+    {
+      "after": 43,
+      "file": "08-bombay.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The steamer Mongolia glides into Bombay harbor in warm afternoon light, past a fishing boat, with hills, palms and pale houses along the shore"
+    }
+  ],
+  "9": [
+    {
+      "after": 3,
+      "file": "09-travel.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On an Indian road go a bullock cart, a palanquin with two bearers and a man on horseback, while a train crosses a viaduct above them"
+    },
+    {
+      "after": 18,
+      "file": "09-rabbit.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "At the station restaurant Fogg gravely examines a morsel of stew on his fork, while a cat beside the table looks the other way"
+    },
+    {
+      "after": 24,
+      "file": "09-festival.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Passepartout, parcels under his arm, stares in delight at a Parsi festival in Bombay: dancers in rose gauze and gold, a drummer, a viol player and a crowd in many kinds of hat"
+    },
+    {
+      "after": 30,
+      "file": "09-flight.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Passepartout races barefoot out of the temple gate; one priest runs after him with his shoe, two others are tangled in their long robes"
+    }
+  ],
+  "10": [
+    {
+      "after": 3,
+      "file": "10-cromarty.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "In the railway carriage at night, Sir Francis Cromarty leans forward and studies Phileas Fogg, who sits bolt upright and notices nothing"
+    },
+    {
+      "after": 17,
+      "file": "10-plantations.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "From the edge of the forest an elephant and her calf watch the little green train steam past palms and plantations"
+    },
+    {
+      "after": 19,
+      "file": "10-slippers.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Passepartout stretches out his legs to admire his new yellow slippers, with curled toes and false pearls"
+    },
+    {
+      "after": 38,
+      "file": "10-end.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The rails stop dead in the grass before a wall of forest; Sir Francis Cromarty throws up his arms at the conductor while Fogg stands perfectly calm"
+    },
+    {
+      "after": 50,
+      "file": "10-carts.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A little cart like a painted temple rolls away down the road behind two humped zebus"
+    },
+    {
+      "after": 58,
+      "file": "10-kiouni.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Passepartout stares up, open-mouthed, at an enormous elephant in a palisade"
+    },
+    {
+      "after": 72,
+      "file": "10-departure.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The four men ride the elephant out of the village, into a forest of fan palms"
+    }
+  ],
+  "11": [
+    {
+      "after": 2,
+      "file": "11-sugar.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Passepartout, bounced high off the elephant's back, laughs and holds out a lump of sugar to its trunk"
+    },
+    {
+      "after": 11,
+      "file": "11-night.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The travelers sleep around a small fire in a ruined bungalow; outside, their guide watches beside the sleeping elephant"
+    },
+    {
+      "after": 23,
+      "file": "11-hiding.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The guide listens, a finger to his lips, in front of the elephant hidden among the leaves"
+    },
+    {
+      "after": 32,
+      "file": "11-procession.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Seen through leaves, two richly robed brahmins lead a weary young woman in gold and muslin through the forest"
+    },
+    {
+      "after": 65,
+      "file": "11-decision.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "In the forest, Phileas Fogg calmly holds his watch while Sir Francis holds out his hand to him; Passepartout beams, and the guide looks down from the elephant"
+    }
+  ],
+  "12": [
+    {
+      "after": 10,
+      "file": "12-aouda.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Years earlier: a girl sits in a garden in Bombay with an open book on her knees and looks up at a peacock on the wall"
+    },
+    {
+      "after": 17,
+      "file": "12-approach.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At night four men creep in single file through tall grass towards a temple lit by torches"
+    },
+    {
+      "after": 33,
+      "file": "12-bricks.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "On a dark, cloudy night the guide and Passepartout loosen bricks from the temple wall with their pocket knives"
+    },
+    {
+      "after": 48,
+      "file": "12-branch.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "In the dark, Passepartout slides head first down a low branch, with an idea in his eyes"
+    },
+    {
+      "after": 60,
+      "file": "12-ghost.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Out of golden smoke comes a figure in a golden robe and a jeweled turban, carrying a sleeping young woman; the crowd lies face down"
+    },
+    {
+      "after": 64,
+      "file": "12-escape.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The elephant races through the dark forest with everyone hanging on: the young woman asleep in a basket, Passepartout laughing, and Fogg quite calm with a round bullet hole in his top hat"
+    }
+  ],
+  "13": [
+    {
+      "after": 2,
+      "file": "13-halt.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Early morning on a wide plain: the guide kneels and holds a cup to the lips of the young woman, who lies wrapped in travelling rugs, while the elephant grazes behind them"
+    },
+    {
+      "after": 10,
+      "file": "13-shopping.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Passepartout marches back beaming, half hidden behind his purchases: a green tartan dress, a plum cape and an otter fur coat"
+    },
+    {
+      "after": 25,
+      "file": "13-farewell.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The elephant has wrapped his trunk round Passepartout's waist and lifted him up to his great head; Passepartout pats him fondly while the guide looks on, delighted"
+    },
+    {
+      "after": 33,
+      "file": "13-offer.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In the train Aouda, in her new tartan dress, smiles through a tear, her hands in her lap, as Fogg, bolt upright in his pierced hat, coolly makes his offer; the general looks on"
+    },
+    {
+      "after": 37,
+      "file": "13-ganges.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The valley of the Ganges in clear morning light: green hills, a town with steps down to the river, an elephant bathing, gulls, and ripe barley beside the railway"
+    }
+  ],
+  "14": [
+    {
+      "after": 11,
+      "file": "14-carriage.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "An open four-wheeled carriage with two horses trots along a palm-lined avenue of Calcutta; Fogg sits bolt upright, Aouda watches him anxiously, Passepartout sulks opposite, and a policeman on the box turns round to keep an eye on them"
+    },
+    {
+      "after": 31,
+      "file": "14-wigs.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Over the bench the round judge and his thin clerk, each in the other's wig, pull them off one another's heads; Passepartout squirms on his seat with his eyes on the big clock"
+    },
+    {
+      "after": 57,
+      "file": "14-shoes.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The clerk's two hands set a pair of ordinary black shoes on the desk with great ceremony"
+    },
+    {
+      "after": 77,
+      "file": "14-bail.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Fogg, hat in hand and perfectly calm, lays a thick wad of banknotes on the desk; the clerk's spectacles slide down his nose"
+    },
+    {
+      "after": 86,
+      "file": "14-stamp.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "On the quay Fix clenches his fists and stamps his foot; out on the water a rowing boat carries Fogg, Aouda and Passepartout to a waiting steamer"
+    }
+  ],
+  "15": [
+    {
+      "after": 3,
+      "file": "15-lake.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At the ship's rail Aouda raises her large shining dark eyes to Fogg, who stands beside her buttoned up to the chin and looks straight ahead"
+    },
+    {
+      "after": 6,
+      "file": "15-andaman.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The green steamer Rangoon passes close to a wooded island; tree ferns and a palm frame her, blue mountains rise behind and swallows wheel over the beach"
+    },
+    {
+      "after": 10,
+      "file": "15-cabin.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Fix sits shut up in his cabin under a round porthole, chin on his fists, scowling at nothing"
+    },
+    {
+      "after": 20,
+      "file": "15-surprise.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "At the bow of the Rangoon, Passepartout flings his arms wide in amazement as Fix hurries up to him, looking just as astonished"
+    }
+  ],
+  "16": [
+    {
+      "after": 3,
+      "file": "16-spy.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Passepartout, a finger beside his nose, grins with pride at his own cleverness while Fix paces the deck far behind him"
+    },
+    {
+      "after": 9,
+      "file": "16-singapore.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Aouda enjoys the palms of Singapore from an open carriage behind two horses, while Fogg beside her looks straight ahead; a second small carriage follows far back on the road"
+    },
+    {
+      "after": 12,
+      "file": "16-mangosteens.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A basket heaped with dark round mangosteens; one lies cut open, its thick rind bright red around the white fruit"
+    },
+    {
+      "after": 27,
+      "file": "16-wink.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "On the deck of the steamer, Passepartout claps a hand on Fix's shoulder and gives him an enormous wink; Fix tugs at his collar, worried"
+    },
+    {
+      "after": 40,
+      "file": "16-engine.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Leaning over the engine-room rail with his sleeves rolled up, Passepartout shakes his fist at a brass valve that is letting steam escape above the great pistons"
+    }
+  ],
+  "17": [
+    {
+      "after": 1,
+      "file": "17-storm.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a howling gale the steamer Rangoon, her sails furled, climbs a wave as big as a hill while spray breaks over her bow"
+    },
+    {
+      "after": 6,
+      "file": "17-barometer.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "On the pitching deck in the storm, Passepartout shakes the barometer with both hands and scolds it, while a sailor laughs behind him"
+    },
+    {
+      "after": 23,
+      "file": "17-harbor.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In the early morning the Rangoon threads her way into Hong Kong harbor, crowded with junks, covered rowing boats and fishing boats, under green hills"
+    },
+    {
+      "after": 27,
+      "file": "17-palanquin.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Aouda looks out of a green palanquin carried by two bearers through a Hong Kong street; Fogg walks ahead and Passepartout follows with the bag"
+    }
+  ],
+  "18": [
+    {
+      "after": 2,
+      "file": "18-barber.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Passepartout, soap on his chin and a towel round his neck, is shaved by a careful Chinese barber in a blue jacket"
+    },
+    {
+      "after": 9,
+      "file": "18-laugh.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "On the quay Passepartout roars with laughter and tows Fix along by the arm; Fix digs in his heels and grits his teeth"
+    },
+    {
+      "after": 20,
+      "file": "18-port.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a harbor tavern Passepartout is up and on his way out, but Fix leans across from his seat and holds him by the sleeve; two port bottles stand empty on the cane table"
+    },
+    {
+      "after": 60,
+      "file": "18-commission.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Fix holds an official paper with a red seal out over the table and stares hard above it"
+    },
+    {
+      "after": 68,
+      "file": "18-doubt.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Under a hanging oil lamp Passepartout clutches his head in both hands at the table and looks away, while Fix leans in close behind him"
+    },
+    {
+      "after": 80,
+      "file": "18-asleep.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Passepartout fast asleep with his cheek on the cane table beside an empty glass, his big silver watch dangling on its chain"
+    }
+  ],
+  "19": [
+    {
+      "after": 1,
+      "file": "19-shops.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Fogg waits outside a shop, perfectly stiff and calm, his arms full of parcels and hat boxes piled up past his chin"
+    },
+    {
+      "after": 10,
+      "file": "19-quay.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Early morning on an empty quay: a gangway leads up to no ship at all. Aouda looks anxiously at Fogg, who has not turned a hair. Some way off, Fix rubs his hands"
+    },
+    {
+      "after": 38,
+      "file": "19-bunsby.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A sunburnt sailor stands with his arms hanging, his straw hat in his hand and his eyes wide open, staring at a gentleman in a top hat; behind him lies his very small boat"
+    },
+    {
+      "after": 78,
+      "file": "19-tankadere.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The Tankadère at her moorings, slim as a racing yacht, with two masts leaning back, a white deck and gleaming brass; her skipper stands proudly at the stern"
+    }
+  ],
+  "20": [
+    {
+      "after": 6,
+      "file": "20-dusk.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Dusk at sea: the schooner leaps over the swell under white sails like wings. Fogg stands upright on deck, legs apart, looking ahead; Aouda sits at the stern"
+    },
+    {
+      "after": 17,
+      "file": "20-supper.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A tin of meat, ship's biscuits and forks on an upturned crate. Fix eats his share standing up, vexed, looking the other way"
+    },
+    {
+      "after": 35,
+      "file": "20-signs.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Under a heavy copper-colored sky, the skipper Bunsby frowns and taps his barometer with one finger"
+    },
+    {
+      "after": 42,
+      "file": "20-typhoon.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The little Tankadère, with one scrap of sail, runs before a wave as tall as a mountain"
+    },
+    {
+      "after": 55,
+      "file": "20-shelter.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "At night in the storm Fogg, bareheaded, throws himself between Aouda and a great wave breaking over the deck"
+    },
+    {
+      "after": 74,
+      "file": "20-gun.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The Tankadère, her flag at half-mast, fires her little bronze gun to signal a paddle steamer far away"
+    }
+  ],
+  "21": [
+    {
+      "after": 2,
+      "file": "21-groggy.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Passepartout, his hair on end and his eyes half shut, totters out of a hatch and hangs on to a rope while two sailors stare"
+    },
+    {
+      "after": 17,
+      "file": "21-list.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Passepartout, dismayed, runs his finger down the passenger list that the purser holds out to him"
+    },
+    {
+      "after": 26,
+      "file": "21-pockets.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "In a ship's cabin Passepartout pulls both his pockets inside out; there is nothing in them at all"
+    },
+    {
+      "after": 35,
+      "file": "21-street.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Passepartout strolls down a crowded street in Yokohama, looking around him; monks beat small drums, women pass in wide silk sashes, children stroke a cat, and an officer with two swords walks by"
+    },
+    {
+      "after": 37,
+      "file": "21-cranes.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Passepartout sits hungry on the bank of a rice field under a flowering camellia tree, watched by a tall white crane"
+    },
+    {
+      "after": 43,
+      "file": "21-lanterns.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "At night under strings of colored lanterns, Passepartout stands alone with his hands in his pockets while people gather round an astrologer's telescope"
+    }
+  ],
+  "22": [
+    {
+      "after": 4,
+      "file": "22-robe.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Passepartout walks out of an old-clothes shop in a Japanese robe and a faded turban, tossing a few small coins, while the shopkeeper admires his red jacket"
+    },
+    {
+      "after": 18,
+      "file": "22-batulcar.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Batulcar strokes his thick grey goatee and shows off a mighty forearm"
+    },
+    {
+      "after": 41,
+      "file": "22-tops.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Three Japanese acrobats on a stage: one fans paper butterflies through the air, one runs a spinning top along a sword, one juggles lighted candles"
+    },
+    {
+      "after": 46,
+      "file": "22-pyramid.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Winged acrobats with long bamboo noses balance on one another's noses in a pyramid that reaches the top of the stage; Passepartout lies in the bottom row"
+    },
+    {
+      "after": 53,
+      "file": "22-boarding.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Fogg leads Aouda up a steamer's gangway at dusk, and Passepartout runs after them with wings on his back and a long bamboo nose on his face"
+    }
+  ],
+  "23": [
+    {
+      "after": 6,
+      "file": "23-grant.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A large paddle steamer under full sail crosses a calm blue ocean, smoke trailing behind her"
+    },
+    {
+      "after": 9,
+      "file": "23-confidence.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "On a sunny ship's deck, Aouda leans forward in a deck chair to listen while Passepartout, on a coil of rope, talks with his hand on his heart"
+    },
+    {
+      "after": 14,
+      "file": "23-agree.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Passepartout blissfully kisses his big silver watch, which shows the same time as the ship's clock on the wall"
+    },
+    {
+      "after": 23,
+      "file": "23-blows.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "On the foredeck Passepartout, calm again, blows on his sore knuckles while Fix gets up off the planks, his hat over one ear and a hand to his head"
+    },
+    {
+      "after": 39,
+      "file": "23-golden-gate.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The paddle steamer General-Grant, all sails set, enters San Francisco Bay between brown hills as pelicans fly past"
+    }
+  ],
+  "24": [
+    {
+      "after": 1,
+      "file": "24-leap.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Passepartout lands from a somersault with one leg through a rotten plank of the San Francisco quay, and his yell sends pelicans and cormorants flying"
+    },
+    {
+      "after": 6,
+      "file": "24-bar.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The hotel's free buffet: a steaming tureen of oyster soup, a big wheel of cheese with a fork stuck in it, dried meat and a tower of biscuits, from which a hand in a red sleeve is helping itself"
+    },
+    {
+      "after": 17,
+      "file": "24-crowd.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "From the top of a flight of steps Fogg, Aouda and Fix look down on a huge excited crowd with banners filling a San Francisco street, with people on the roofs and up a lamp-post"
+    },
+    {
+      "after": 34,
+      "file": "24-proctor.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The huge red-bearded Colonel Proctor glares nose to nose at Phileas Fogg, who looks back with calm contempt; below them Fix rubs the bump under his flattened hat"
+    },
+    {
+      "after": 40,
+      "file": "24-torn.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Outside a tailor's window full of neat new coats, Fix nurses a bump under his crushed hat and holds up a torn-off piece of his overcoat, while Fogg, in rags too, calmly straightens his cravat"
+    }
+  ],
+  "25": [
+    {
+      "after": 3,
+      "file": "25-rails.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On the open prairie a locomotive rolls up behind a load of rails, while workmen lower the next rail onto the wooden sleepers and hammer it down"
+    },
+    {
+      "after": 11,
+      "file": "25-sleeper.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Bedtime in the sleeping car: a steward carries a wobbling pile of pillows down the aisle, Passepartout beams from his upper bunk, and a pair of boots waits outside drawn curtains while it snows"
+    },
+    {
+      "after": 13,
+      "file": "25-sierra.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "High in the snowy Sierra Nevada a red and yellow train climbs a narrow ledge, its big lamp shining, above a waterfall and a gorge full of dark firs"
+    },
+    {
+      "after": 19,
+      "file": "25-bison.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A halted locomotive waits with its nose against an endless brown river of bison, who come down from the horizon and walk calmly across the rails"
+    }
+  ],
+  "26": [
+    {
+      "after": 2,
+      "file": "26-hitch.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "On the platform of a railway car, a tall man all in black with a white cravat and tan gloves presses a handwritten notice onto the door, watched by a curious Passepartout"
+    },
+    {
+      "after": 15,
+      "file": "26-lecture.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A preacher in black throws up his arms in an empty railway carriage; Passepartout, the only listener left, has sunk low on his bench"
+    },
+    {
+      "after": 19,
+      "file": "26-lake.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A small red and yellow train runs along the shore of a wide blue lake, between white rocks and snowy mountains"
+    },
+    {
+      "after": 24,
+      "file": "26-city.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Passepartout pulls up his collar in a snowy street as three women in shawls glance at him"
+    },
+    {
+      "after": 30,
+      "file": "26-one.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A breathless, ruffled man on a train bench throws both arms to heaven while Passepartout listens with respect"
+    }
+  ],
+  "27": [
+    {
+      "after": 6,
+      "file": "27-window.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Aouda shrinks back behind the train curtain; outside, a huge man in a wide hat strolls on the snowy platform"
+    },
+    {
+      "after": 27,
+      "file": "27-train-whist.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Fogg, Aouda and Fix play whist around a cloth-covered board in the train, a fourth hand laid out face up, snowy hills outside"
+    },
+    {
+      "after": 40,
+      "file": "27-bridge.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A shaky wooden suspension bridge crosses a deep ravine in the snow, several of its cables snapped and dangling; far away on the other side the train is waiting"
+    },
+    {
+      "after": 76,
+      "file": "27-nobody.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Passepartout holds up one finger and tries to speak, but wherever he turns he finds only broad backs and big hats"
+    },
+    {
+      "after": 86,
+      "file": "27-collapse.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The train has just shot across to the far bank with its smoke lying flat, and behind it the whole bridge crashes down into the river"
+    }
+  ],
+  "28": [
+    {
+      "after": 14,
+      "file": "28-diamonds.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In the railway car, Colonel Proctor reaches a huge arm over the bench to snatch the card Fogg has just played; Fogg looks up at him coolly while Aouda and Fix shrink back"
+    },
+    {
+      "after": 41,
+      "file": "28-platform.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "On the icy platform between two railway cars, Fogg calmly turns his back on a crimson, shouting Colonel Proctor and reaches for the door"
+    },
+    {
+      "after": 58,
+      "file": "28-duel.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A long empty railway carriage: at the far end of the aisle stands Fogg, small, straight and calm; close to us looms the broad back of Colonel Proctor, facing him"
+    },
+    {
+      "after": 67,
+      "file": "28-brave.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Aouda kneels beneath the broken window of the carriage, one hand on the sill and her face set, while cold light and wind pour in"
+    },
+    {
+      "after": 74,
+      "file": "28-under.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Passepartout crawls forward beneath the speeding carriages, hanging on to rods and chains just above the rails as sparks and snow fly past"
+    },
+    {
+      "after": 77,
+      "file": "28-stopped.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The carriages stand still in the snow near a small wooden station; blue-coated soldiers come running from the fort, their captain in front"
+    }
+  ],
+  "29": [
+    {
+      "after": 6,
+      "file": "29-hands.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "On the snowy station platform Aouda, in tears, clasps both of Phileas Fogg's hands; he stands straight and looks calmly down at her"
+    },
+    {
+      "after": 22,
+      "file": "29-volunteers.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Every soldier of the company steps forward in the snow at once; the captain, an old sergeant beside him, turns to Phileas Fogg"
+    },
+    {
+      "after": 37,
+      "file": "29-fog.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In thick falling snow Fix stares from the platform at an enormous dim shape with one tawny light that is slowly coming nearer along the rails"
+    },
+    {
+      "after": 53,
+      "file": "29-staying.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Aouda, in her fur hood, folds her arms and turns her back on the waiting train; Fix hesitates beside the carriage steps"
+    },
+    {
+      "after": 59,
+      "file": "29-vigil.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At night Aouda stands alone in the snow at the edge of the prairie, peering into the dark; far behind her one station window is lit"
+    },
+    {
+      "after": 63,
+      "file": "29-return.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At sunrise Fogg walks calmly at the head of a small column across the snow, with Passepartout waving, two rescued travelers and the soldiers behind"
+    }
+  ],
+  "30": [
+    {
+      "after": 13,
+      "file": "30-sledge.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "In a wooden hut Fogg studies a sledge with a tall mast and furled sails, while its owner Mudge proudly pats the mast"
+    },
+    {
+      "after": 21,
+      "file": "30-sailing.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The sledge flies across the frozen plain with every sail full, the five travelers huddled under blankets and Mudge at the rudder"
+    },
+    {
+      "after": 28,
+      "file": "30-red-face.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Passepartout, his face red as the setting sun, grins into the icy wind with his scarf flying behind him"
+    },
+    {
+      "after": 31,
+      "file": "30-wolves.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The sledge flies over the snow under full sail, past a bare white tree. Behind it, a pack of thin wolves is falling back, and Passepartout looks round at them"
+    },
+    {
+      "after": 41,
+      "file": "30-china.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Night on a New York pier. The four travelers, seen from behind, watch the river, where a steamer is only a few tiny lights far away; Passepartout holds his head in his hands"
+    }
+  ],
+  "31": [
+    {
+      "after": 8,
+      "file": "31-ferry.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On the night ferry, Fogg looks calmly ahead at the lamps of New York. Behind him Passepartout droops over the rail, and Aouda lays a hand on his shoulder"
+    },
+    {
+      "after": 13,
+      "file": "31-henrietta.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A boatman rows Fogg, sitting up very straight, to the ladder of a red steamer at anchor. Thick smoke is already pouring from her funnel"
+    },
+    {
+      "after": 55,
+      "file": "31-speedy.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The red-haired captain scratches his forehead hard, cap in hand, dreaming of a pile of banknotes. Beside him Fogg waits without moving a muscle"
+    }
+  ],
+  "32": [
+    {
+      "after": 1,
+      "file": "32-sextant.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "On the ship's bridge a gentleman in a top hat measures the height of the noon sun with a sextant: it is Phileas Fogg. A sailor below looks up at him"
+    },
+    {
+      "after": 10,
+      "file": "32-tray.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Passepartout, dish cover in one hand, slips a dinner tray through a cabin door open just a crack, where one furious eye looks out"
+    },
+    {
+      "after": 13,
+      "file": "32-swell.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A mountain of water lifts the stern of the Henrietta so high that her screw spins in the air, while her bow smashes into the next wave"
+    },
+    {
+      "after": 38,
+      "file": "32-bomb.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Captain Speedy, purple with rage, shoots out onto the deck like a bomb; by the rail Fogg, sextant in hand, politely turns his head"
+    },
+    {
+      "after": 68,
+      "file": "32-timber.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Sleeves rolled up, Passepartout and a sailor saw the ship's own mast into logs, while another sailor carries planks to the fire under the funnel"
+    },
+    {
+      "after": 73,
+      "file": "32-queenstown.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Night. The Henrietta, nothing left of her but an iron hull and a funnel, drifts near a town of twinkling lights; on her bare deck the captain points it out to Fogg"
+    },
+    {
+      "after": 86,
+      "file": "32-arrest.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "On the quay at Liverpool Fix lays his hand on Fogg's shoulder and holds out a warrant. Fogg does not flinch; Aouda and Passepartout are aghast"
+    }
+  ],
+  "33": [
+    {
+      "after": 7,
+      "file": "33-cell.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Phileas Fogg sits bolt upright on a wooden bench in a bare room with a barred window, his eyes fixed on the gold watch lying on the table before him"
+    },
+    {
+      "after": 22,
+      "file": "33-well-hit.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Fix sits on the floor with his legs stretched out and his hat rolling away, more surprised than hurt, while the tail of a night-blue coat leaves the picture"
+    },
+    {
+      "after": 31,
+      "file": "33-late.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Three small travelers stand on the platform of a dark London station under an enormous lit clock showing ten minutes to nine"
+    }
+  ],
+  "34": [
+    {
+      "after": 1,
+      "file": "34-shut.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "At night Passepartout carries a basket of food up to a dark house with all its shutters closed; only one small window glows, at the top left"
+    },
+    {
+      "after": 5,
+      "file": "34-gas-off.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Passepartout, downcast, turns the tap of the gas jet until only a tiny flame is left, holding a very long bill in his other hand"
+    },
+    {
+      "after": 19,
+      "file": "34-keyhole.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Passepartout kneels on the landing with a hand cupped to his ear against his master's closed door, sick with worry"
+    },
+    {
+      "after": 40,
+      "file": "34-fireside.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "By the evening fire Fogg sits bolt upright in his chair; across the hearth Aouda leans towards him, a hand on her heart"
+    },
+    {
+      "after": 45,
+      "file": "34-hand.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Fogg holds Aouda's hand in his and they look at each other; in the doorway behind them Passepartout beams like the sun"
+    }
+  ],
+  "35": [
+    {
+      "after": 5,
+      "file": "35-pall-mall.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At night an excited crowd waving hats and betting slips presses towards the lit windows of the Reform-Club while two policemen hold it back"
+    },
+    {
+      "after": 23,
+      "file": "35-players.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Five club members sit over their cards, but every head is turned to the tall clock above the fireplace"
+    },
+    {
+      "after": 32,
+      "file": "35-here.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The doors burst open: Phileas Fogg stands on the threshold, perfectly calm, hat in hand, a cheering crowd behind him"
+    }
+  ],
+  "36": [
+    {
+      "after": 3,
+      "file": "36-running.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Hatless and wild-haired, Passepartout tears down a gaslit London street as passers-by leap out of his way and a hat flies through the air"
+    },
+    {
+      "after": 24,
+      "file": "36-sun-globe.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A tiny gentleman in a top hat strides over the top of a globe, bag in hand, to meet a round smiling sun"
+    },
+    {
+      "after": 33,
+      "file": "36-wedding.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Aouda, in white with flowers in her dark hair, comes out of the church on Mr. Fogg's arm, while Passepartout, a flower in his buttonhole, beams and presents them with a sweep of his arm"
+    },
+    {
+      "after": 43,
+      "file": "36-happy.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Mr. Fogg and Aouda lean together at an open window of the brick house, the old carpet bag on the sill between them, and for once he smiles"
+    }
+  ]
+}

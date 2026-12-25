@@ -1,0 +1,233 @@
+{
+  "0": [
+    {
+      "after": 1,
+      "file": "00-house.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "An old woman smiles in her chair outside a small white house in green hills; a girl runs across the yard hugging a rag doll, and a woman in a white kerchief stands in the doorway"
+    },
+    {
+      "after": 3,
+      "file": "00-stream.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The girl sits on a big tree root and drops crumbs into a clear stream, where little fish of four kinds hurry toward her with their heads up; her rag doll leans on the trunk"
+    },
+    {
+      "after": 5,
+      "file": "00-nose.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The girl lies on her back in the grass, huge, one wide eye looking down her nose; on its very tip stands a tiny silver fish in a red coat and top hat, peering at her, puzzled"
+    },
+    {
+      "after": 14,
+      "file": "00-eyebrows.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "On the girl's forehead, a beetle in spectacles leans back and tugs a hair out of her eyebrow with both hands, while the fish holds a small bundle of them under his arm"
+    },
+    {
+      "after": 25,
+      "file": "00-sneeze.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The girl sneezes with her eyes squeezed shut, and the little fish and the beetle fly head over heels through the air, with their hats, umbrella and walking stick"
+    },
+    {
+      "after": 37,
+      "file": "00-walk.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Arm in arm, the fish prince and the girl, now the same size, walk beside the stream among giant grass and flowers; the rag doll marches stiffly behind them"
+    },
+    {
+      "after": 40,
+      "file": "00-tunnel.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a dark stone tunnel the fish prince holds up a live firefly; its light shows Narizinho a closed door and a striped toad guard fast asleep against it"
+    },
+    {
+      "after": 49,
+      "file": "00-mirror.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The toad stares into a mirror and sees himself in a dotted skirt and a frilly cap; Narizinho holds her mouth to keep from laughing"
+    },
+    {
+      "after": 55,
+      "file": "00-court.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On his throne the fish prince holds a little silver hammer; the grasshopper captain stands at attention before him, and a row of cricket guards behind"
+    },
+    {
+      "after": 66,
+      "file": "00-carriage.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The pink shell carriage shoots off over the river sand, pulled by six little fish; a shrimp cracks the whip and Narizinho and the prince look out"
+    }
+  ],
+  "1": [
+    {
+      "after": 0,
+      "file": "01-hospital.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Two big pale catfish sweat in one hospital bed under three blankets; the fish prince feels a pulse while the snail doctor, a nurse and Narizinho look on"
+    },
+    {
+      "after": 12,
+      "file": "01-wink.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The fish prince winks at Narizinho behind the snail doctor's back, and she bites back a smile"
+    }
+  ],
+  "2": [
+    {
+      "after": 6,
+      "file": "02-dinner.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At a palace dinner served on pink shells, Narizinho claps and laughs beside the prince at a tiny jester balancing a plate on his nose"
+    },
+    {
+      "after": 20,
+      "file": "02-gown.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Dona Aranha puffs shimmering blue powder over Narizinho in her spider-web gown, and the silver mirror's own mouth falls open"
+    },
+    {
+      "after": 28,
+      "file": "02-guests.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The court in its best clothes along the ballroom wall: bee, mouse, butterfly, frog, beetle, snail, and an old turtle with a gleaming shell"
+    },
+    {
+      "after": 32,
+      "file": "02-waltz.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The prince whirls Narizinho round so fast that her gown flies out like a spinning top, while the turtle and the snail watch"
+    },
+    {
+      "after": 36,
+      "file": "02-polka.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A crab bounces through a polka with a very fat red caterpillar in a wide sash, who is sweating and can hardly keep up"
+    },
+    {
+      "after": 44,
+      "file": "02-scorpion.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The huge Black Scorpion crosses the empty ballroom, grinning at Narizinho, who has climbed onto the back of the throne in fright"
+    },
+    {
+      "after": 49,
+      "file": "02-emilia.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The tired prince holds off the giant scorpion's claws with his sword as Emilia the rag doll charges out of the kitchen with a long roasting spit"
+    },
+    {
+      "after": 52,
+      "file": "02-hug.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Narizinho, in her ball gown, hugs her rag doll tight, a tear on her cheek; Emilia stiffly holds on to the roasting spit"
+    }
+  ],
+  "3": [
+    {
+      "after": 3,
+      "file": "03-lake.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Narizinho and Dona Aranha stop at the edge of a small lake in the palace garden, each lost in thought above her own reflection, while an ant sweeps the path"
+    },
+    {
+      "after": 14,
+      "file": "03-return.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The prince, home at the head of his cricket guards with drum and bugle, sweeps off his hat and bows to a blushing Narizinho in the garden"
+    },
+    {
+      "after": 19,
+      "file": "03-doctor.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Doctor Caramujo the snail, spectacles pushed up on his forehead, taps the toad's huge belly full of pebbles; the toad rolls up his eyes"
+    }
+  ],
+  "4": [
+    {
+      "after": 1,
+      "file": "04-gondola.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At night, seahorses row Narizinho and the prince over the lake in a mother-of-pearl gondola while a dragonfly recites and a praying mantis plays a tiny harp"
+    },
+    {
+      "after": 6,
+      "file": "04-aerocricket.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Narizinho rides high above the clouds in a basket on a flying green cricket's back and touches the moon with her fingertip"
+    }
+  ],
+  "5": [
+    {
+      "after": 4,
+      "file": "05-window.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "In her nightdress, Narizinho opens the window at night; the toad sits on the sill in the moonlight with a finger to his mouth"
+    },
+    {
+      "after": 8,
+      "file": "05-door.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In his nightshirt, sword in hand, the prince stares in surprise at Narizinho, who stands tearful in his doorway"
+    }
+  ],
+  "6": [
+    {
+      "after": 2,
+      "file": "06-trap.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Three crickets sit in a heap in a cage under the open window, mouths open, while the prince looks on with folded arms"
+    },
+    {
+      "after": 5,
+      "file": "06-message.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "At night, by a barred prison window, a small cricket in a red cap whispers in the captain's ear, and the captain's eyes open wide"
+    },
+    {
+      "after": 12,
+      "file": "06-ring.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "In the morning light the prince, hat off, bows and holds out a gold ring for Narizinho's finger; she holds her cheek for joy"
+    },
+    {
+      "after": 15,
+      "file": "06-awake.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Narizinho sits up in the grass by the stream, rubbing one eye, her doll flopped beside her. Far off at the orchard gate an old woman in a white kerchief is calling, and a little silver fish looks up from the water"
+    }
+  ]
+}

@@ -1,0 +1,463 @@
+{
+  "0": [
+    {
+      "after": 1,
+      "file": "00-elephant.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A proud dog presents a cat with an arched back to the other animals, who all burst out laughing"
+    },
+    {
+      "after": 4,
+      "file": "00-bamboo-pole.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At night a man leans out of his lamplit window with a long bamboo pole, trying to reach two yowling cats on a roof"
+    },
+    {
+      "after": 6,
+      "file": "00-osmanthus.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a summer night a boy lies on a low table under a big tree beside his grandmother; two shining eyes look down from the leaves"
+    },
+    {
+      "after": 7,
+      "file": "00-tiger-below.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A cat sits safe on a high branch while a tiger squats at the foot of the tree and stares up at it"
+    },
+    {
+      "after": 9,
+      "file": "00-mouse-wedding.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "While a boy sleeps at the edge of his bed, mice in red coats and green trousers carry a sedan chair in a wedding procession out from under it"
+    },
+    {
+      "after": 11,
+      "file": "00-ink-licker.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A tiny mouse licks fresh ink from an inkstone beside a huge writing brush"
+    },
+    {
+      "after": 17,
+      "file": "00-shoo.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "At night a man in a grey-blue gown stands in his lit doorway, pointing a grey cat away; it strolls off with its tail up"
+    }
+  ],
+  "1": [
+    {
+      "after": 4,
+      "file": "01-big-character.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Seen from above on a hot night, a stout woman sleeps with arms and legs flung across the whole bed, one arm over the neck of a boy squeezed wide awake into the corner"
+    },
+    {
+      "after": 10,
+      "file": "01-new-year-orange.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "New Year's morning: a beaming woman pops a piece of orange into the mouth of an astonished boy sitting up in bed, a red paper packet by his pillow"
+    },
+    {
+      "after": 16,
+      "file": "01-awe.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "As the boy now sees her: the nurse, hands on her hips, towers like a mountain above the clouds, and he gazes up at her from her feet"
+    },
+    {
+      "after": 18,
+      "file": "01-great-uncle.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Among his potted flowers a stout white-bearded old man with a book on his knees tells a boy about strange creatures: a man-faced beast, a nine-headed snake and a three-legged bird float in a cloud"
+    },
+    {
+      "after": 23,
+      "file": "01-parcel.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Back from her holiday in a new blue jacket, the nurse holds out a paper parcel with a huge smile, and the boy stares, thunderstruck"
+    },
+    {
+      "after": 27,
+      "file": "01-four-books.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A small boy sits on the floor reading a little yellow book, while its strange beasts, cut in rough straight lines, stand all around him"
+    }
+  ],
+  "2": [
+    {
+      "after": 3,
+      "file": "02-ivory-tower.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A man in a long gown tumbles head first from a tall ivory tower, still making his speech in mid-air, while two gentlemen below cover their ears"
+    },
+    {
+      "after": 5,
+      "file": "02-secret-picture.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Three schoolboys with shining eyes bend over a picture of a dancing figure with a brush, while the master's back is turned"
+    },
+    {
+      "after": 6,
+      "file": "02-underworld-guards.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Two warders of the underworld from an old picture book, one with an ox's head and one with a horse's, side by side with steel forks"
+    },
+    {
+      "after": 11,
+      "file": "02-thin-ice.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A boy in a red padded jacket lies on a frozen pond, the thin ice cracking under him, while a carp far off at the edge has only begun to turn his way"
+    },
+    {
+      "after": 14,
+      "file": "02-old-laizi.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A page of an old book: a bearded man of seventy in a many-colored coat sprawls on the floor with a rattle drum before his ancient parents, who smile politely"
+    },
+    {
+      "after": 18,
+      "file": "02-worried-boy.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "At dusk a boy hides behind a pillar with a thin book, glancing at his white-haired grandmother while his parents look into an almost empty rice jar"
+    }
+  ],
+  "3": [
+    {
+      "after": 1,
+      "file": "03-whistle.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A boy blows with all his might on a homemade whistle of mud, colored paper, bamboo and chicken feathers"
+    },
+    {
+      "after": 3,
+      "file": "03-tall-banner.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A big sweating man, arms spread, balances a towering bamboo banner on the tip of his nose behind a child on a horse, while a small crowd holds its breath"
+    },
+    {
+      "after": 5,
+      "file": "03-morning-boat.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At dawn men load chairs, food and a tea stove onto a big boat; a boy jumps for joy, not noticing his father standing right behind him"
+    },
+    {
+      "after": 14,
+      "file": "03-recitation.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A small boy sits alone at a big table, sweating over his book; his mother, the workman and Ah Chang wait silently in the doorway"
+    }
+  ],
+  "4": [
+    {
+      "after": 1,
+      "file": "04-ghost-soldiers.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Barefoot villagers with blue painted faces march down the road as ghost soldiers and ghost king, while an old woman and her grandson bow to them"
+    },
+    {
+      "after": 2,
+      "file": "04-white-hat.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Over a crowd in the street rise a very tall white paper hat and a tattered palm-leaf fan, and every face lights up"
+    },
+    {
+      "after": 5,
+      "file": "04-rub-his-back.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "In a dim temple room a boy on tiptoe rubs the back of a tall black clay figure that stands with its chest against the wall"
+    },
+    {
+      "after": 9,
+      "file": "04-abacus.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A picture in an old book: a white ghost in a tall hat, with an iron chain and a big abacus, bends his head to a farmer and a rich man who both show empty hands"
+    },
+    {
+      "after": 11,
+      "file": "04-night-stage.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Deep night by the river: people crowd the boats below a bright stage, and beside it a man lifts a thin trumpet taller than himself"
+    },
+    {
+      "after": 14,
+      "file": "04-dance.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Alone on the stage the white ghost in the tall hat bends his sorrowful face to the ground and dances like a swimming duck, a torn fan tight in his hand"
+    },
+    {
+      "after": 18,
+      "file": "04-no-supper.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a procession the white ghost reaches for a tray of food and a clown swings it away; the ghost's wife and small son follow behind"
+    }
+  ],
+  "5": [
+    {
+      "after": 1,
+      "file": "05-garden.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a green summer garden with a well, a tall tree and yellow flowers, a boy squats by a low mud wall and lifts a broken brick; a centipede hurries out from under it"
+    },
+    {
+      "after": 3,
+      "file": "05-face-on-the-wall.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "On a hot night a young scholar looks up from his book: a beautiful woman's face is smiling down at him over the top of the wall, and a scaly tail shows behind it"
+    },
+    {
+      "after": 7,
+      "file": "05-bird-trap.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Sparrows hop under a bamboo sieve propped up on a stick in the snow; far off, a boy grips the string impatiently while a farmer beside him smiles"
+    },
+    {
+      "after": 10,
+      "file": "05-first-bow.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Under a painting of a fat spotted deer, a boy bows deeply, and a tall, thin old teacher in big spectacles kindly bows back"
+    },
+    {
+      "after": 22,
+      "file": "05-head-back.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The old teacher reads aloud from a book, eyes closed, smiling, his head thrown far back"
+    },
+    {
+      "after": 23,
+      "file": "05-paper-helmets.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "While the old teacher reads with his head thrown back, one schoolboy makes two fingers in paper helmets fight, and another traces a picture of a warrior through thin paper"
+    }
+  ],
+  "6": [
+    {
+      "after": 0,
+      "file": "06-famous-doctor.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At night outside the city wall, a round, well-fed doctor sits at ease in a sedan chair while two bearers hurry along behind a man with a lantern"
+    },
+    {
+      "after": 4,
+      "file": "06-reed-roots.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On the river bank the boy, sleeves rolled up, leans back with all his weight to pull a long white reed root out of the mud; a piece of sugar cane sticks out of his basket"
+    },
+    {
+      "after": 6,
+      "file": "06-red-berries.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Among his flower pots the white-bearded great-uncle bends down and points to a tiny plant hung with red berries; beside him the boy clasps his hands in relief"
+    },
+    {
+      "after": 8,
+      "file": "06-no.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Stout, long-faced Doctor Chen sits by the bed with one finger raised, making a proposal; the swollen, tired father, propped on his pillow, shakes his head"
+    },
+    {
+      "after": 18,
+      "file": "06-call-him.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Early in the morning, in grey light, the boy kneels beside the curtained bed and calls out; Mrs. Yan bends over him from behind, urging him on, and the lamp burns low"
+    }
+  ],
+  "7": [
+    {
+      "after": 2,
+      "file": "07-eating-ice.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a winter morning three children crunch pieces of ice from the big water jar while Mrs. Yan, smiling sweetly, counts on her fingers"
+    },
+    {
+      "after": 6,
+      "file": "07-whispers.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The youth walks down a narrow white lane with his head bowed while neighbors whisper and peer at him from the doorways"
+    },
+    {
+      "after": 11,
+      "file": "07-crab-walk.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Two older students stride down the corridor with thick foreign books and their elbows stuck out like crabs, while the new boy behind them can't get past"
+    },
+    {
+      "after": 12,
+      "file": "07-mast.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "High up a tall mast the young man looks out over hills and a lake; crows and magpies sit on the platform below him, and a net is spread far beneath"
+    },
+    {
+      "after": 21,
+      "file": "07-new-book.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The young man lies on his plank bed, feet in the air, deep in a thick book, a red chili in his hand and flat bread and peanuts beside him"
+    },
+    {
+      "after": 22,
+      "file": "07-coal-mine.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Students with a lamp stand ankle-deep in water in a dark mine, looking at a turning pump and a few miners working like ghosts in the shadows"
+    },
+    {
+      "after": 27,
+      "file": "07-white-socks.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A tall, neat stack of ten pairs of white cloth socks beside one pair of shiny leather shoes"
+    }
+  ],
+  "8": [
+    {
+      "after": 0,
+      "file": "08-cherry-blossom.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Under pink cherry trees, students stroll in caps pushed up into little mountains by the plaits coiled inside; one has taken his cap off to show his glossy hair, and the narrator watches from the side"
+    },
+    {
+      "after": 4,
+      "file": "08-mosquitoes.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "At night someone lies rolled up from head to foot in a quilt and clothes with only his nose showing, while puzzled mosquitoes circle"
+    },
+    {
+      "after": 9,
+      "file": "08-fujino-enters.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A thin professor in spectacles, his collar bare of a tie, sets down a pile of books at his desk; high in the back row some students laugh, and the narrator looks at his collar"
+    },
+    {
+      "after": 18,
+      "file": "08-blood-vessel.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Professor Fujino points kindly at a drawing of an arm in a notebook full of red corrections; the narrator looks away, unconvinced"
+    },
+    {
+      "after": 30,
+      "file": "08-lantern-slides.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a dark lecture room under the beam of a slide projector, all the students are on their feet clapping and cheering, and one sits quite still"
+    },
+    {
+      "after": 34,
+      "file": "08-farewell.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "At his front door the professor, looking sad, holds out a small photograph of himself in both hands, and the narrator bows to take it"
+    },
+    {
+      "after": 37,
+      "file": "08-night-desk.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Late at night, a tired man at his desk, cigarette and brush in hand, looks up at a photograph of his old teacher in the lamplight"
+    }
+  ],
+  "9": [
+    {
+      "after": 6,
+      "file": "09-cold-eyes.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a crowded Tokyo room a student is on his feet, speaking hotly; in the corner a tall long-haired man squats and gives him a cold sideways look"
+    },
+    {
+      "after": 14,
+      "file": "09-recognition.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a friend's sitting room two men point at each other and laugh a little sadly; the tall one has white in his hair and a patched old jacket"
+    },
+    {
+      "after": 20,
+      "file": "09-polite-train.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a railway carriage, students in long gowns are still bowing each other into the seats when the train jolts and they topple like skittles; one in uniform by the window shakes his head"
+    },
+    {
+      "after": 28,
+      "file": "09-white-flags.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "White flags hang all along the street; a tall man in a farmer's felt cap strides ahead beaming, his friend beside him"
+    },
+    {
+      "after": 33,
+      "file": "09-mothers-plea.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "At the gate an old mother clings to her grown son's sleeve and begs him not to go out; he turns back to calm her, one foot already over the threshold"
+    },
+    {
+      "after": 42,
+      "file": "09-go-quickly.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Fan Ainong, sad-eyed, stands behind a desk with a bunch of keys and a pile of copybooks and points his friend to the door"
+    },
+    {
+      "after": 49,
+      "file": "09-telegram.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Fan Ainong sits alone over a cup of wine and looks toward the open door, where light falls into the bare room"
+    },
+    {
+      "after": 50,
+      "file": "09-storm-boat.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A boat with three glowing windows comes home through wind and rain at night; one tall man stands alone in the bow"
+    }
+  ]
+}

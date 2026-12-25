@@ -32,6 +32,22 @@ pub enum BookParagraph {
     SceneBreak,
 }
 
+/// An illustration, shown after a paragraph. It belongs to a place in the original, so
+/// every edition shares it, and it sits beside the paragraphs rather than among them:
+/// their indices are saved reading positions.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct BookPicture {
+    /// Index of the paragraph it follows. Several pictures can follow one paragraph.
+    pub after: usize,
+    /// An animated SVG: a file in the book's `pictures` directory, or once published its
+    /// content-addressed key on the packs CDN.
+    pub file: String,
+    pub width: u32,
+    pub height: u32,
+    /// What it shows, in English.
+    pub alt: String,
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;

@@ -1,0 +1,907 @@
+{
+  "0": [
+    {
+      "after": 3,
+      "file": "00-legno.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "An ordinary log with its bark still on, lying on top of a small pile of firewood"
+    },
+    {
+      "after": 10,
+      "file": "00-ascia.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "An old carpenter, hatchet forgotten in his hand, crawls on all fours to look under his workbench; there is nobody there"
+    },
+    {
+      "after": 24,
+      "file": "00-spavento.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The old carpenter sits on the floor, dumbstruck, the tip of his nose blue with fright"
+    }
+  ],
+  "1": [
+    {
+      "after": 2,
+      "file": "01-geppetto.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A sprightly old man in a patched coat and a bright yellow wig steps in at the workshop door"
+    },
+    {
+      "after": 25,
+      "file": "01-parrucche.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Two bald old men glare at each other after a scuffle, each with the other's wig"
+    }
+  ],
+  "2": [
+    {
+      "after": 9,
+      "file": "02-naso.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Geppetto, knife in hand, stares in dismay at the wooden head on his table, whose nose keeps on growing"
+    },
+    {
+      "after": 18,
+      "file": "02-parrucca.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The half-carved puppet grins from under a big yellow wig that has slipped down over his eyes"
+    },
+    {
+      "after": 31,
+      "file": "02-carabiniere.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The wooden puppet races down the street toward a carabiniere standing with his legs wide apart, while Geppetto runs after him"
+    }
+  ],
+  "3": [
+    {
+      "after": 6,
+      "file": "03-grillo.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Sitting on the floor, the puppet turns his head and stares at a big cricket climbing the wall"
+    },
+    {
+      "after": 13,
+      "file": "03-farfalle.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The puppet leaps through a meadow after a yellow butterfly, past a tree where a bird sits on its nest"
+    }
+  ],
+  "4": [
+    {
+      "after": 2,
+      "file": "04-pentola.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The hungry puppet reaches for the lid of a steaming pot and finds only a picture painted on the wall"
+    },
+    {
+      "after": 12,
+      "file": "04-pulcino.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A cheerful chick steps out of a broken egg held in two wooden hands and makes a deep bow"
+    }
+  ],
+  "5": [
+    {
+      "after": 11,
+      "file": "05-catinella.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "On a stormy night, an old man in a nightcap empties a basin of water from his window onto Pinocchio's bare head"
+    },
+    {
+      "after": 12,
+      "file": "05-caldano.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Dripping wet and worn out, Pinocchio nods off on a stool with his feet propped on a brazier of glowing coals"
+    }
+  ],
+  "6": [
+    {
+      "after": 11,
+      "file": "06-abbraccio.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Geppetto kneels and hugs Pinocchio, who has lost his feet, and weeps, while the cat plays with wood shavings"
+    },
+    {
+      "after": 25,
+      "file": "06-pere.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Three pear cores in a row beside a heap of peel and a small penknife on the corner of a table"
+    }
+  ],
+  "7": [
+    {
+      "after": 12,
+      "file": "07-piedi.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Pinocchio lies on the table pretending to sleep while Geppetto glues on his second new foot, the glue in half an eggshell"
+    },
+    {
+      "after": 19,
+      "file": "07-specchio.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Pinocchio, in his new paper suit and bread cap, proudly admires himself in a basin of water"
+    },
+    {
+      "after": 31,
+      "file": "07-neve.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "In falling snow, Geppetto walks home in his shirt sleeves, hugging a new schoolbook to his chest"
+    }
+  ],
+  "8": [
+    {
+      "after": 6,
+      "file": "08-bivio.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At a fork in a snowy road, Pinocchio stops with his book under his arm and listens to music from a village by the sea"
+    },
+    {
+      "after": 9,
+      "file": "08-baraccone.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Pinocchio, seen from behind in a crowd, gazes up at a huge booth of painted canvas hung with flags"
+    },
+    {
+      "after": 31,
+      "file": "08-libro.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The new schoolbook lies on a ragman's barrow among old coats and odd shoes"
+    }
+  ],
+  "9": [
+    {
+      "after": 12,
+      "file": "09-fratelli.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a little stage lit by footlights, Harlequin and Pulcinella throw their arms around a laughing Pinocchio"
+    },
+    {
+      "after": 15,
+      "file": "09-burattinaio.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "An enormous man with red eyes, a black beard down to the floor and a whip looms over three trembling puppets"
+    }
+  ],
+  "10": [
+    {
+      "after": 2,
+      "file": "10-etci.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "By the kitchen fire the huge puppet master throws his head back in a sneeze, while Arlecchino whispers happily to Pinocchio"
+    },
+    {
+      "after": 32,
+      "file": "10-bacio.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Pinocchio has climbed the giant's black beard and kisses him on the tip of the nose"
+    }
+  ],
+  "11": [
+    {
+      "after": 9,
+      "file": "11-incontro.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a country road Pinocchio meets a limping Fox who leans on a Cat with closed eyes"
+    },
+    {
+      "after": 23,
+      "file": "11-occhi.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Five gold coins on Pinocchio's wooden palm; behind them the blind Cat's eyes have popped wide open, green as lanterns"
+    },
+    {
+      "after": 31,
+      "file": "11-merlo.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A white blackbird on the roadside hedge raises a wing and calls out a warning"
+    },
+    {
+      "after": 56,
+      "file": "11-albero.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Pinocchio leaps for joy; in the air, where the Fox is pointing, he pictures a tree hung with gold coins"
+    }
+  ],
+  "12": [
+    {
+      "after": 6,
+      "file": "12-cena.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At the inn table the Cat and the Fox sit among towers of empty dishes, while Pinocchio daydreams of gold coins over one bit of walnut and a crust"
+    },
+    {
+      "after": 27,
+      "file": "12-ombra.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "In the pitch-dark night a small cricket glows on a tree trunk, and Pinocchio looks up at it from the path"
+    }
+  ],
+  "13": [
+    {
+      "after": 2,
+      "file": "13-fruscio.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a dark road Pinocchio looks over his shoulder: two black figures in coal sacks come leaping after him on tiptoe"
+    },
+    {
+      "after": 20,
+      "file": "13-pino.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Pinocchio sits at the very top of a tall pine, holding tight, while far below the two figures in sacks slip down the trunk"
+    },
+    {
+      "after": 23,
+      "file": "13-fosso.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "At dawn two figures in sacks sit up to their eyes in a ditch of coffee-colored water, and Pinocchio laughs from the far bank"
+    }
+  ],
+  "14": [
+    {
+      "after": 3,
+      "file": "14-casina.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Out of breath, Pinocchio runs up to the door of a little snow-white house among dark trees"
+    },
+    {
+      "after": 10,
+      "file": "14-bambina.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A pale girl with turquoise hair stands at the upper window of a white house with her eyes closed, while Pinocchio begs her from the doorstep"
+    },
+    {
+      "after": 28,
+      "file": "14-vento.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The Great Oak at night, its crown bent by a raging wind and its leaves flying"
+    }
+  ],
+  "15": [
+    {
+      "after": 14,
+      "file": "15-carrozza.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A poodle in livery cracks his whip on the box of a sky-colored coach pulled by a long double line of white mice"
+    },
+    {
+      "after": 22,
+      "file": "15-medici.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A crow, an owl and a cricket consult around the bed where Pinocchio lies stiff, while the Fairy waits at its foot"
+    }
+  ],
+  "16": [
+    {
+      "after": 7,
+      "file": "16-medicina.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Pinocchio shrinks back into his pillow and pulls a face at the glass of medicine the Fairy holds out to him"
+    },
+    {
+      "after": 41,
+      "file": "16-conigli.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Four ink-black rabbits march in at the door with a small coffin on their shoulders, and Pinocchio sits bolt upright in bed"
+    },
+    {
+      "after": 60,
+      "file": "16-bugia.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Pinocchio squints at his nose, which has just grown longer, while the Fairy watches him with an amused smile"
+    },
+    {
+      "after": 67,
+      "file": "16-naso.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Pinocchio's nose stretches right across the bedroom to the window pane, and the Fairy laughs on the bed below it"
+    }
+  ],
+  "17": [
+    {
+      "after": 0,
+      "file": "17-picchi.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A row of woodpeckers pecks at Pinocchio's enormous nose while he holds still, his face wet with tears"
+    },
+    {
+      "after": 22,
+      "file": "17-lagrima.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The Fox dabs at a dry eye with a handkerchief while the Cat covers his bandaged paw"
+    },
+    {
+      "after": 39,
+      "file": "17-citrulli.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Pinocchio stares as he walks down a street of ragged animals: a yawning dog, a hen, a shorn sheep, a butterfly without wings and a peacock without a tail"
+    },
+    {
+      "after": 47,
+      "file": "17-semina.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "In a lonely field Pinocchio waters a patch of bare earth from his own shoe while the Fox and the Cat look on"
+    }
+  ],
+  "18": [
+    {
+      "after": 4,
+      "file": "18-pappagallo.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Pinocchio, scratching his head beside a bare patch of earth, looks up at a big, nearly featherless parrot laughing in a tree"
+    },
+    {
+      "after": 22,
+      "file": "18-giudice.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "From his high bench an old gorilla judge with a white beard and gold spectacles points at a startled Pinocchio, as two mastiffs in gendarme uniform come up behind him"
+    }
+  ],
+  "19": [
+    {
+      "after": 11,
+      "file": "19-serpente.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a muddy road Pinocchio, cap in hand, makes a polite bow to a huge green serpent with fiery eyes and a smoking tail that blocks the way"
+    },
+    {
+      "after": 18,
+      "file": "19-gambe.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Pinocchio is stuck head first in the mud with his legs kicking in the air, while the serpent rears up beside him and roars with laughter"
+    }
+  ],
+  "20": [
+    {
+      "after": 4,
+      "file": "20-lucciola.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "At night among the vines a tiny glowing firefly stops above Pinocchio, who sits in the long grass with tears on his cheeks"
+    },
+    {
+      "after": 22,
+      "file": "20-cuccia.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At night in the farmyard Pinocchio huddles beside a wooden kennel, tugging at a spiked brass collar that is chained to the wall of the house"
+    }
+  ],
+  "21": [
+    {
+      "after": 9,
+      "file": "21-faine.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "By moonlight a marten talks to Pinocchio at the door of the kennel, while three others wait behind her"
+    },
+    {
+      "after": 26,
+      "file": "21-bau.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On all fours by the shut henhouse, Pinocchio barks like a watchdog, and the farmer looks out of his window"
+    }
+  ],
+  "22": [
+    {
+      "after": 4,
+      "file": "22-lapide.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "At first light Pinocchio weeps over a small marble stone, alone in an empty meadow"
+    },
+    {
+      "after": 26,
+      "file": "22-volo.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "High above the fields, Pinocchio clings in fright to the neck of a great dove"
+    },
+    {
+      "after": 45,
+      "file": "22-scoglio.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "From the top of a rock Pinocchio waves his cap to Geppetto, far out in a tiny boat among great waves"
+    }
+  ],
+  "23": [
+    {
+      "after": 11,
+      "file": "23-delfino.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a sunny beach Pinocchio, his clothes spread out to dry, talks with a friendly dolphin"
+    },
+    {
+      "after": 27,
+      "file": "23-api.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a busy village street a man hauls two carts of coal, a mason and a woman hurry past with their loads, and Pinocchio alone lounges against a post"
+    },
+    {
+      "after": 59,
+      "file": "23-brocca.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Pinocchio totters along with a heavy water jug on his head, behind a woman in a white kerchief who carries another"
+    },
+    {
+      "after": 64,
+      "file": "23-forchetta.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At table, fork in the air and cheeks full, Pinocchio stares at the laughing woman: a lock of turquoise hair shows under her kerchief"
+    }
+  ],
+  "24": [
+    {
+      "after": 6,
+      "file": "24-alto.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Pinocchio stands on tiptoe beside the grown-up Fairy, a hand flat on his head, and is still a whole head shorter than she is"
+    },
+    {
+      "after": 28,
+      "file": "24-mamma.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Pinocchio, on his knees, covers the Fairy's hands with kisses, and she smiles down at him"
+    }
+  ],
+  "25": [
+    {
+      "after": 1,
+      "file": "25-scuola.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In the schoolroom the boys tease Pinocchio: one waves his cap, one tugs his jacket, one dangles strings tied to his hands"
+    },
+    {
+      "after": 31,
+      "file": "25-corsa.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Pinocchio races through the fields to the sea, books under his arm, far ahead of a pack of panting schoolboys"
+    }
+  ],
+  "26": [
+    {
+      "after": 22,
+      "file": "26-cucu.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Pinocchio cheekily taps the tip of his nose with one finger"
+    },
+    {
+      "after": 34,
+      "file": "26-libri.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On the beach Pinocchio ducks as schoolbooks fly over him into the sea, where fish taste the pages and pull faces"
+    },
+    {
+      "after": 44,
+      "file": "26-eugenio.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Alone on the beach, Pinocchio kneels in tears and bathes the forehead of a schoolmate who lies on the sand with his eyes closed"
+    },
+    {
+      "after": 73,
+      "file": "26-berretto.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "His cap between his teeth, Pinocchio shoots off toward the sea in a cloud of dust, leaving two carabinieri staring"
+    }
+  ],
+  "27": [
+    {
+      "after": 11,
+      "file": "27-coda.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In the sea Pinocchio swims for the shore, towing a big half-drowned mastiff by the tail with both hands"
+    },
+    {
+      "after": 18,
+      "file": "27-pescatore.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A huge green fisherman with grass for hair stands before a smoking cave, hauling up a net full of fish; Pinocchio stares out from among them"
+    },
+    {
+      "after": 39,
+      "file": "27-conca.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "In a smoky cave the green fisherman holds Pinocchio up in one huge hand and stares at him, the other hand on his beard; the puppet protests"
+    },
+    {
+      "after": 50,
+      "file": "27-farina.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Pinocchio, tied up and white with flour from head to foot, begs with his eyes from a wooden tray"
+    }
+  ],
+  "28": [
+    {
+      "after": 9,
+      "file": "28-fagotto.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The big dog Alidoro races out of the cave with floury Pinocchio held gently in his teeth; the green fisherman grabs for him too late"
+    },
+    {
+      "after": 34,
+      "file": "28-naso.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Pinocchio, still white with flour, touches his nose in alarm: it has grown long"
+    },
+    {
+      "after": 46,
+      "file": "28-lumaca.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "On a rainy night a big Snail with a small light on her head looks out of a top-floor window; far below, wet Pinocchio waits at the door"
+    },
+    {
+      "after": 68,
+      "file": "28-piede.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "At dawn Pinocchio, dressed in a sack, balances on one leg with his other foot stuck through the front door, while a big snail smiles at him from the doorway"
+    },
+    {
+      "after": 77,
+      "file": "28-vassoio.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The snail carries a silver tray on her head with a loaf, a roast chicken and four apricots"
+    },
+    {
+      "after": 87,
+      "file": "28-colazione.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Pinocchio leaps for joy beside a long table full of cups of milky coffee and a pyramid of buttered rolls, as the Fairy looks on"
+    }
+  ],
+  "29": [
+    {
+      "after": 14,
+      "file": "29-lucignolo.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At sunset Pinocchio leans round a pillar and finds lanky Lucignolo crouching under a farmhouse porch"
+    },
+    {
+      "after": 36,
+      "file": "29-giochi.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A floating heap of toys on a cloud: a wooden horse, a hoop, a ball, a spinning top and a kite"
+    },
+    {
+      "after": 86,
+      "file": "29-lumicino.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "On a dark night Lucignolo, on his feet beside Pinocchio, points at one tiny light moving far down the road"
+    }
+  ],
+  "30": [
+    {
+      "after": 7,
+      "file": "30-carro.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A wagon packed with cheerful boys rolls through the night, drawn by little donkeys in white boots, with a round, smiling man on the box"
+    },
+    {
+      "after": 32,
+      "file": "30-capitombolo.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Pinocchio lands on a heap of gravel with his legs in the air, while the donkey that threw him looks the other way"
+    },
+    {
+      "after": 43,
+      "file": "30-piange.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Pinocchio holds his donkey's muzzle in both hands and sees that it is crying like a boy"
+    },
+    {
+      "after": 51,
+      "file": "30-balocchi.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A square full of boys at play: one on a high-wheeled velocipede, one on a wooden horse, one walking on his hands, one in a paper general's hat; Pinocchio and Lucignolo jump for joy in the middle"
+    }
+  ],
+  "31": [
+    {
+      "after": 4,
+      "file": "31-catinella.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Pinocchio bends over a washbasin and sees himself in the water with a magnificent pair of donkey's ears"
+    },
+    {
+      "after": 14,
+      "file": "31-marmottina.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A marmot takes Pinocchio's pulse with a sigh; his long donkey ears droop"
+    },
+    {
+      "after": 30,
+      "file": "31-porta.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "At his door, Pinocchio blushes and pulls a big cotton cap down hard with both hands"
+    },
+    {
+      "after": 49,
+      "file": "31-berretti.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Pinocchio and Lucignolo, both in big cotton caps pulled down low, eye each other up in silence"
+    },
+    {
+      "after": 73,
+      "file": "31-orecchi.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Their caps fly into the air: Pinocchio and Lucignolo both have donkey's ears, and they point at each other and roar with laughter"
+    },
+    {
+      "after": 81,
+      "file": "31-ragli.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Two young grey donkeys, one with a brown tuft and one with an orange one, bray together in tears"
+    }
+  ],
+  "32": [
+    {
+      "after": 4,
+      "file": "32-striglia.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The round little man smiles as he curries two unhappy donkeys until their coats shine"
+    },
+    {
+      "after": 19,
+      "file": "32-greppia.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Alone in the stable, a little grey donkey shuts his eyes and chews a mouthful of hay"
+    },
+    {
+      "after": 34,
+      "file": "32-circo.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a packed circus ring, the director bows and sweeps out an arm as a little donkey trots in, decked with ribbons, camellias and a gold sash"
+    },
+    {
+      "after": 48,
+      "file": "32-palco.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "In a box at the circus sits a beautiful lady with turquoise hair, a puppet's portrait hanging from her gold chain; below, two donkey ears prick up"
+    },
+    {
+      "after": 55,
+      "file": "32-cerchio.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The director cracks his whip in the air and holds out a hoop; the donkey faces it with eyes full of tears"
+    },
+    {
+      "after": 66,
+      "file": "32-tamburo.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A plump man in a green hat, his arm around a donkey, dreams of a big drum; the donkey stares at it in horror"
+    }
+  ],
+  "33": [
+    {
+      "after": 3,
+      "file": "33-fune.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a rock, the buyer gapes: his rope has pulled up, by one leg, a live wooden puppet wriggling out of the sea"
+    },
+    {
+      "after": 24,
+      "file": "33-pesci.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Under the sea a great shoal of fish swirls round; a wooden face, a hand and a roped foot stick out, and one polite fish swims off with a donkey's tail"
+    },
+    {
+      "after": 34,
+      "file": "33-caprettina.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "On a white rock in the middle of the sea a little goat with bright turquoise wool calls and beckons to Pinocchio, who swims toward her"
+    },
+    {
+      "after": 44,
+      "file": "33-pescecane.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A huge sea monster rises with gaping jaws behind Pinocchio, who swims for the rock where the turquoise goat stretches out her forelegs to him"
+    },
+    {
+      "after": 64,
+      "file": "33-tonno.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In the dark belly of the monster, Pinocchio, beside a stout and placid tuna, points at a speck of light far, far away"
+    }
+  ],
+  "34": [
+    {
+      "after": 2,
+      "file": "34-tavola.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "By the light of a candle in a green bottle, a little old man all white eats tiny live fish that jump away from him; Pinocchio stops short at the edge of the light"
+    },
+    {
+      "after": 4,
+      "file": "34-abbraccio.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "By candlelight Pinocchio hangs from the neck of his white-haired father, and both weep for joy"
+    },
+    {
+      "after": 13,
+      "file": "34-bastimento.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The ship's provisions: a wooden crate with a bottle of wine and candles, a cheese, ship's biscuit, raisins and a box of matches"
+    },
+    {
+      "after": 26,
+      "file": "34-stelle.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Deep in the monster's throat Pinocchio and Geppetto, small with their candle, look out through the open jaws at the moon and stars"
+    },
+    {
+      "after": 37,
+      "file": "34-spalle.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a calm moonlit sea Pinocchio swims with his white-haired father on his shoulders; behind them the monster sleeps with his mouth open"
+    }
+  ],
+  "35": [
+    {
+      "after": 20,
+      "file": "35-tonno.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Pinocchio and Geppetto ride toward the shore on the Tuna's broad back as the sky grows pale"
+    },
+    {
+      "after": 30,
+      "file": "35-ceffi.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Two ragged beggars, a blind cat and a mangy fox with no tail, sit by the road holding out a bowl; Pinocchio, his father on his arm, walks on"
+    },
+    {
+      "after": 52,
+      "file": "35-travicello.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Inside a straw hut Pinocchio and Geppetto look up in surprise at the Talking Cricket, sitting on a little beam"
+    },
+    {
+      "after": 80,
+      "file": "35-bindolo.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a kitchen garden Pinocchio, dripping with sweat, pushes the wooden bar that turns a waterwheel, while the gardener watches"
+    },
+    {
+      "after": 91,
+      "file": "35-lucignolo.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Pinocchio kneels in the straw beside a worn-out donkey with an orange tuft and dries a tear with a handful of straw"
+    },
+    {
+      "after": 98,
+      "file": "35-carrettino.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a sunny day Pinocchio pulls a neat little cart with old Geppetto sitting in it, enjoying the air"
+    },
+    {
+      "after": 112,
+      "file": "35-soldi.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Pinocchio's hands set a knotted handkerchief full of copper coins on the shell of a big snail"
+    },
+    {
+      "after": 125,
+      "file": "35-specchio.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "In a bright little room a boy with chestnut curls and light blue eyes looks at himself in a mirror, amazed and happy"
+    },
+    {
+      "after": 135,
+      "file": "35-burattino.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The boy laughs beside his healthy father as they look at an old wooden puppet slumped against a chair"
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "0": [
+    {
+      "after": 2,
+      "file": "00-laugh.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a sunny front room, Rita tells her story with one hand in the air while Camilo, on the sofa, throws his head back and laughs"
+    },
+    {
+      "after": 13,
+      "file": "00-on-board.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On the deck of a ship, Rita holds out her hand to Camilo, who has taken off his hat; Vilela stands behind her, pleased"
+    },
+    {
+      "after": 17,
+      "file": "00-chess.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "In the evening, Camilo studies the chessboard while Rita watches him; behind them Vilela reads his newspaper"
+    },
+    {
+      "after": 24,
+      "file": "00-note.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Camilo, in his round hat, stops in the street and stares wide-eyed at a short note"
+    },
+    {
+      "after": 28,
+      "file": "00-closed-house.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The hired carriage is stuck behind an overturned cart; Camilo leans out to stare at a house with every shutter closed while neighbors watch from the windows next door"
+    },
+    {
+      "after": 35,
+      "file": "00-cards.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a dim attic, the fortune-teller lays out long worn cards and watches Camilo from under her lids as he leans in anxiously"
+    },
+    {
+      "after": 39,
+      "file": "00-raisins.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The fortune-teller stands by her chest of drawers, picking raisins from a sprig and eating them with a wide, white-toothed grin"
+    },
+    {
+      "after": 48,
+      "file": "00-sea.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The tilbury trots along the shore while Camilo, smiling, looks far out to where the sea meets the sky"
+    }
+  ],
+  "1": [
+    {
+      "after": 1,
+      "file": "01-theater.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Meneses strides off in his silk hat while young Nogueira asks to come along; the mother-in-law pulls a face and two women laugh in the doorway"
+    },
+    {
+      "after": 6,
+      "file": "01-musketeers.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Nogueira reads by the lamp, and out of the lamplight above him gallops d'Artagnan in his plumed hat, on a skinny horse"
+    },
+    {
+      "after": 23,
+      "file": "01-chat.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Across the lamplit table Nogueira has been counting off novels on his fingers; Conceição rests her chin on her folded hands, her eyes on him"
+    },
+    {
+      "after": 31,
+      "file": "01-sideboard.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Conceição straightens the vase on the sideboard and looks back over her shoulder, smiling, in the lamplight of the dark room"
+    },
+    {
+      "after": 45,
+      "file": "01-hush.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a lamplit room at night, a woman in a white dressing gown sits on a sofa with a finger to her lips; the young man beside her stops mid-story, his hand in the air"
+    },
+    {
+      "after": 52,
+      "file": "01-oratory.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A small wooden oratory with its doors open: a carved Our Lady in a blue mantle, a vase of flowers and a lit candle"
+    },
+    {
+      "after": 61,
+      "file": "01-knock.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a silent starlit street, a big lad in a cap and striped scarf raps on the shutter of the one lit window and calls out; behind the curtain a surprised face looks out"
+    }
+  ],
+  "2": [
+    {
+      "after": 3,
+      "file": "02-dinner.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At the dinner table a stout, red-faced man shouts and shakes his fork at a boy who keeps his eyes on his plate, while the woman between them looks at the man, wishing he would stop"
+    },
+    {
+      "after": 8,
+      "file": "02-cigars.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A stout, bald man, content after dinner, compares four cigars fanned out in his hand; a cup of coffee steams in front of him"
+    },
+    {
+      "after": 11,
+      "file": "02-bay.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Seen from behind, a boy in an orange jacket leans on his window sill and looks out at the water, the far mountains and the evening sky"
+    },
+    {
+      "after": 19,
+      "file": "02-lamplight.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a dark front room Borges sleeps stretched out on the sofa with his mouth open, while D. Severina sits awake and thoughtful by the window, in the pale light of the street lamp"
+    },
+    {
+      "after": 22,
+      "file": "02-errands.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Inácio stands lost in a busy street at a shoemaker's door, scratching his head, court papers slipping from under his arm"
+    },
+    {
+      "after": 27,
+      "file": "02-hammock.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a bright afternoon Inácio dozes in his hammock, smiling, a booklet fallen to the floor under his hand; gulls fly over the sea outside the window"
+    },
+    {
+      "after": 32,
+      "file": "02-cat.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "An orange cat sits beside a broken bowl on the floor, looking the other way as if it had nothing to do with it"
+    },
+    {
+      "after": 35,
+      "file": "02-shawl.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At dinner Inácio sits down cheerfully; D. Severina, wrapped in a wine-red shawl, looks away sternly, and Borges scowls into his glass"
+    }
+  ],
+  "3": [
+    {
+      "after": 1,
+      "file": "03-shore-leave.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At the navy yard gate a beaming sailor sets off for town while his laughing shipmates wave; their ship lies moored behind them"
+    },
+    {
+      "after": 9,
+      "file": "03-old-door.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "An old woman opens the cracked door of a small dark house, arms thrown up in joy, while a young sailor with a bulging pocket looks past her into the room"
+    },
+    {
+      "after": 18,
+      "file": "03-window.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A young woman sewing at the window of a freshly painted house looks up, astonished, at a sailor who has stopped outside"
+    },
+    {
+      "after": 30,
+      "file": "03-cap.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The sailor sits with his cap in his hands and his head low, trying to understand"
+    },
+    {
+      "after": 37,
+      "file": "03-mirror.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Seen from behind, the young woman admires her big gold and blue earrings in a cheap little mirror on the wall"
+    },
+    {
+      "after": 41,
+      "file": "03-stories.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At nightfall, a young woman on her doorstep and a neighbor on a chair listen spellbound to the sailor's stories by the light of a candle"
+    },
+    {
+      "after": 46,
+      "file": "03-walk-home.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The sailor walks away along the beach at night, head bowed, small under a big moon, a lit window far behind him"
+    },
+    {
+      "after": 54,
+      "file": "03-smile.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "On deck the next morning, a laughing shipmate claps Deolindo on the shoulder; Deolindo looks aside with a small, discreet smile"
+    }
+  ]
+}

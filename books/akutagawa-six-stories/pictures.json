@@ -1,0 +1,343 @@
+{
+  "0": [
+    {
+      "after": 1,
+      "file": "00-lotus-pond.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "White lotuses with golden hearts open on a still, clear pond in the morning light"
+    },
+    {
+      "after": 3,
+      "file": "00-one-good-deed.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a deep forest, a big ragged robber stops with his bare foot raised over a tiny spider on the path"
+    },
+    {
+      "after": 7,
+      "file": "00-thread-in-the-dark.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Chest-deep in a dark red pool, the robber claps his hands for joy as one thin silver thread comes down to him out of the blackness"
+    },
+    {
+      "after": 10,
+      "file": "00-a-line-of-climbers.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "High on the thread, the robber gapes down at an endless line of sinners climbing up after him like ants"
+    },
+    {
+      "after": 13,
+      "file": "00-the-short-thread.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The broken end of a silver thread hangs short and glittering in an empty dark sky"
+    }
+  ],
+  "1": [
+    {
+      "after": 5,
+      "file": "01-west-gate.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At a busy city gate in the golden evening, a young man in a patched robe leans on the wall and gazes up at a thin white moon"
+    },
+    {
+      "after": 14,
+      "file": "01-one-eyed-old-man.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "By the city gate at sunset, a one-eyed old man points to the ground where the young man's shadow falls"
+    },
+    {
+      "after": 20,
+      "file": "01-the-feast.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The young man, now rich, raises a gold cup at his feast while two women play music beside peonies and a white peacock"
+    },
+    {
+      "after": 36,
+      "file": "01-no-more-gold.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The young man, poor again, holds up his hand to say he wants no more gold"
+    },
+    {
+      "after": 52,
+      "file": "01-bamboo-flight.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The old man and Du Zichun fly over blue mountains on a green bamboo; Du Zichun looks down in fright while the old man sings"
+    },
+    {
+      "after": 65,
+      "file": "01-alone-on-the-rock.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Du Zichun sits alone at night on a great rock above a deep valley, looking up at the huge stars of the Big Dipper"
+    },
+    {
+      "after": 72,
+      "file": "01-tiger-and-serpent.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Du Zichun sits perfectly calm on the rock while a tiger glares from one side and a huge white serpent slides down from the other"
+    },
+    {
+      "after": 78,
+      "file": "01-golden-general.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A giant in golden armour points his three-pronged halberd down at Du Zichun, who sits small and silent on a rock under the stars"
+    },
+    {
+      "after": 90,
+      "file": "01-king-enma.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "King Enma raises his iron tablet at the top of the steps; below, two demons hold Du Zichun down, and he bows his head and says nothing"
+    },
+    {
+      "after": 95,
+      "file": "01-baffled-demons.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A blue demon scratches his head over Du Zichun, who sits with his eyes shut and will not say a word"
+    },
+    {
+      "after": 109,
+      "file": "01-mother.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Du Zichun, in tears, throws his arms round the neck of a thin horse lying on the ground, and cries out; she looks up at him gently"
+    },
+    {
+      "after": 123,
+      "file": "01-peach-blossom.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A small house with its own field at the foot of a great mountain, with peach trees in full bloom all round it"
+    }
+  ],
+  "2": [
+    {
+      "after": 2,
+      "file": "02-the-meal.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "An old priest eats his rice while a young monk across the tray holds up his enormously long nose with a narrow board"
+    },
+    {
+      "after": 4,
+      "file": "02-the-mirror.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The bald old priest props his chin on his hand and studies his long nose in a round mirror"
+    },
+    {
+      "after": 5,
+      "file": "02-looking-at-noses.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On the temple veranda the long-nosed priest turns to gaze gloomily at the ordinary noses of the people passing by"
+    },
+    {
+      "after": 13,
+      "file": "02-hot-water.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "With a wry smile the priest sits with his long nose dipped through a tray into a pail of steaming water"
+    },
+    {
+      "after": 18,
+      "file": "02-treading.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The old priest lies on the floor while the young monk, looking sorry for him, treads on his long nose"
+    },
+    {
+      "after": 27,
+      "file": "02-a-short-nose.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The young monk holds up a mirror and the priest, touching his new short nose, blinks at himself, pleased"
+    },
+    {
+      "after": 29,
+      "file": "02-laughing-behind.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The short-nosed priest walks past with dignity; behind his back a boy and two monks splutter with laughter"
+    },
+    {
+      "after": 34,
+      "file": "02-boy-and-dog.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A boy runs after a thin shaggy dog, waving a narrow board, while the priest with the short nose watches crossly from the veranda"
+    },
+    {
+      "after": 43,
+      "file": "02-autumn-dawn.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At dawn the priest stands happily on the veranda, his long nose swaying in the wind above a garden gold with fallen leaves"
+    }
+  ],
+  "3": [
+    {
+      "after": 1,
+      "file": "03-gate-in-the-rain.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "One small man waits alone under a huge ruined gate in the evening rain"
+    },
+    {
+      "after": 4,
+      "file": "03-nowhere-to-go.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The servant sits on the top step beside a red pillar, fingering the pimple on his cheek and staring at the rain"
+    },
+    {
+      "after": 9,
+      "file": "03-the-ladder.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Halfway up a broad red ladder the servant crouches and holds his breath, watching a yellow light move in the loft above"
+    },
+    {
+      "after": 13,
+      "file": "03-old-woman.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A tiny white-haired old woman crouches in the dark with a burning pine splinter, peering down"
+    },
+    {
+      "after": 17,
+      "file": "03-up-from-the-ladder.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The servant leaps from the ladder into the dark loft, hand on his sword, and an old woman crouching by a torch starts back in alarm"
+    },
+    {
+      "after": 25,
+      "file": "03-the-answer.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "By torchlight the old woman holds up a few long black hairs and explains herself; the servant stands over her, his sword lowered, listening"
+    },
+    {
+      "after": 29,
+      "file": "03-hand-on-the-pimple.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The servant listens coldly in the torchlight, his right hand at the pimple on his cheek, his left on the hilt of his sheathed sword"
+    },
+    {
+      "after": 33,
+      "file": "03-into-the-night.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The servant rushes down the steep ladder into the dark with a bark-brown robe bundled under his arm"
+    }
+  ],
+  "4": [
+    {
+      "after": 0,
+      "file": "04-waiting-to-leave.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a gloomy winter evening a tired man slumps in the corner of an empty train carriage; outside the window a puppy sits alone in a cage"
+    },
+    {
+      "after": 2,
+      "file": "04-the-girl.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A country girl with burning red cheeks sits holding a big cloth bundle on her lap, a red ticket gripped tight in her chapped hand"
+    },
+    {
+      "after": 4,
+      "file": "04-smoke.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a tunnel, black smoke pours through the open carriage window; a man doubles over coughing while the girl leans out into the wind, looking ahead"
+    },
+    {
+      "after": 5,
+      "file": "04-mandarins.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At a level crossing three small boys throw up their arms and shout as a girl leans from the train window and tosses bright mandarins down to them"
+    },
+    {
+      "after": 7,
+      "file": "04-another-person.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The man in the brown hat sits by the train window with his head up, his newspaper put aside, and a small, gentle smile"
+    }
+  ],
+  "5": [
+    {
+      "after": 1,
+      "file": "05-earth-trolley.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Two workmen ride a trolley full of earth down the hill, coats flapping, while a small boy beside the track watches with longing"
+    },
+    {
+      "after": 5,
+      "file": "05-the-ride.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Three small boys fly down the track toward us on an empty trolley at dusk, sleeves and hair streaming, thrilled"
+    },
+    {
+      "after": 10,
+      "file": "05-straw-hat.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A tall workman in an old coat stands shouting with his fist raised in the half-dark, his small yellow straw hat glowing"
+    },
+    {
+      "after": 22,
+      "file": "05-mandarin-groves.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Ryohei pushes with all his might between two smiling young workmen, heaving a trolley of railway sleepers uphill through groves of yellow mandarins"
+    },
+    {
+      "after": 25,
+      "file": "05-the-sea.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Seen from behind, small Ryohei stands still beside the trolley at the top of a cliff, looking out over a wide, cold sea"
+    },
+    {
+      "after": 30,
+      "file": "05-the-teahouse.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "As the sun sinks behind a thatched teahouse and a blossoming plum tree, Ryohei sits alone on the end of the trolley, kicking at its wheel and worrying"
+    },
+    {
+      "after": 36,
+      "file": "05-running-home.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Without jacket or sandals, Ryohei runs along the track past a bamboo grove at dusk, fighting back tears; his jacket lies behind him by the rails"
+    },
+    {
+      "after": 40,
+      "file": "05-home.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Under the lamp at his own gate, Ryohei bawls at last, struggling in his mother's arms while his worried father leans over them and women from next door gather behind"
+    }
+  ]
+}

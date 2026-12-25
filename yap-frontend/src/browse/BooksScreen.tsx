@@ -1,4 +1,4 @@
-import { type CSSProperties, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { type CSSProperties, Fragment, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { flushSync } from "react-dom";
 import { useTheme } from "@/components/theme-provider";
 import { startPageTurn, type PageSnapshot, type PageTurn } from "./page-turn";
@@ -6,6 +6,7 @@ import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover
 import { Link, useNavigate, useOutletContext, useParams } from "react-router-dom";
 import { ArrowLeft, ArrowUp, ChevronRight, List, LoaderCircle, X } from "lucide-react";
 import {
+  book_picture,
   book_sentence_start,
   book_sentence_transition,
   book_sentence_view,
@@ -13,6 +14,7 @@ import {
   chat_book_sentence,
   explain_book_sentence,
   type BookCardView,
+  type BookPictureView,
   type BookPosition,
   type BookSentenceEvent,
   type BookSentenceHighlight,
@@ -207,19 +209,43 @@ function textAt(x: number, y: number): { paragraph: number; offset: number } | u
   }
 }
 
-/** Where the character at a UTF-16 offset into a paragraph ends, clamped to the paragraph. */
-function characterRect(paragraph: HTMLElement, offset = 0): DOMRect {
+/** Where the character at a UTF-16 offset into a block's text ends, clamped to the block.
+ * A picture has no text, so any offset gives its box. */
+function characterRect(block: HTMLElement, offset = 0): DOMRect {
   const range = document.createRange();
-  range.selectNodeContents(paragraph);
-  const texts = document.createTreeWalker(paragraph, NodeFilter.SHOW_TEXT);
+  range.selectNodeContents(block);
+  const texts = document.createTreeWalker(block, NodeFilter.SHOW_TEXT);
   let left = offset + 1;
   for (let node = texts.nextNode() as Text | null; node; node = texts.nextNode() as Text | null) {
     if (left <= node.length) { range.setEnd(node, left); break; }
     left -= node.length;
   }
-  // Measured from the paragraph's start, since a space swallowed by a line break has no box itself.
+  // Measured from the block's start, since a space swallowed by a line break has no box itself.
   const rects = range.getClientRects();
-  return rects[rects.length - 1] ?? paragraph.getBoundingClientRect();
+  return rects[rects.length - 1] ?? block.getBoundingClientRect();
+}
+
+/** An animated drawing, in an `img` so its styles stay its own. Its space is held until it loads. */
+function BookPicture({ picture, scale }: { picture: BookPictureView; scale: number }) {
+  const [svg, setSvg] = useState<string>();
+  useEffect(() => {
+    let cancelled = false;
+    book_picture(picture.key).then(
+      (svg) => !cancelled && setSvg(svg),
+      () => {}, // Offline and never downloaded: the space stays, tinted.
+    );
+    return () => { cancelled = true; };
+  }, [picture.key]);
+  const size = { width: picture.width * scale, height: picture.height * scale };
+  // The keyframes are all a drawing's `<style>` holds, and Chrome plays them in an `img`
+  // whatever the reader's motion setting.
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  return svg === undefined ? (
+    <div role="img" aria-label={picture.alt} lang={picture.alt_lang} style={size} className="rounded-2xl bg-current/5" />
+  ) : (
+    // A data URL also works in the copies a page turn makes, even after this unmounts.
+    <img src={`data:image/svg+xml,${encodeURIComponent(still ? svg.replace(/<style>.*?<\/style>/s, "") : svg)}`} alt={picture.alt} lang={picture.alt_lang} style={size} draggable={false} decoding="sync" />
+  );
 }
 
 /** A turn under way: the sheet, if one is drawn, and what finishing it does. */
@@ -280,25 +306,30 @@ function ChapterPages({
 
   const width = layout.page_width * layout.columns + layout.gap * (layout.columns - 1);
   const stride = width + layout.gap;
+  /** Everything a page can start with: paragraphs, and the pictures after them. `data-start` is
+   * the offset where a block begins, as `BookPosition.offset` counts. */
   const blocks = useCallback(() => [...flow.current!.querySelectorAll<HTMLElement>("[data-paragraph]")], []);
   const pageOf = useCallback((rect: DOMRect) =>
     Math.floor((rect.left - flow.current!.getBoundingClientRect().left + 1) / stride), [stride]);
   /** The reading position of a page: its first character. */
   const startOf = useCallback((page: number): BookPosition | undefined => {
-    const paragraph = blocks().findIndex((block) => {
+    const block = blocks().find((block) => {
       const rects = block.getClientRects();
       return pageOf(rects[rects.length - 1]) >= page;
     });
-    if (paragraph < 0) return;
-    const block = blocks()[paragraph];
+    if (!block) return;
     let [low, high] = [0, block.textContent!.length - 1];
     while (low < high) {
       const middle = (low + high) >> 1;
       if (pageOf(characterRect(block, middle)) >= page) high = middle;
       else low = middle + 1;
     }
-    return { chapter: view.position.chapter, paragraph, offset: low };
+    return { chapter: view.position.chapter, paragraph: Number(block.dataset.paragraph), offset: Number(block.dataset.start) + low };
   }, [blocks, pageOf, view]);
+  const rectAt = useCallback(({ paragraph, offset = 0 }: BookPosition): DOMRect | undefined => {
+    const block = blocks().filter((block) => Number(block.dataset.paragraph) === paragraph && Number(block.dataset.start) <= offset).pop();
+    return block && characterRect(block, offset - Number(block.dataset.start));
+  }, [blocks]);
   const rememberRef = useRef(remember);
   useLayoutEffect(() => { rememberRef.current = remember; });
 
@@ -314,9 +345,9 @@ function ChapterPages({
       const total = Math.ceil(leaves / layout.columns);
       setLeafCount(leaves);
       const target = anchor.current;
-      const block = target === "end" ? undefined : blocks()[target.paragraph];
+      const rect = target === "end" ? undefined : rectAt(target);
       setPages(total);
-      const next = target === "end" ? total - 1 : block ? Math.min(pageOf(characterRect(block, target.offset)), total - 1) : 0;
+      const next = target === "end" ? total - 1 : rect ? Math.min(pageOf(rect), total - 1) : 0;
       setPage(next);
       const position = target === "end" ? startOf(next) : target;
       if (position) rememberRef.current(position);
@@ -333,7 +364,7 @@ function ChapterPages({
     place();
     document.fonts.ready.then(() => place(true));
     return () => { cancelled = true; cancelTurn.current?.(); cancelTurn.current = undefined; };
-  }, [layout, view, blocks, pageOf, startOf]);
+  }, [layout, view, pageOf, rectAt, startOf]);
 
   /** Lifts the page toward `direction`, or nothing while another turn is under way.
    * Past the first or last page there is no sheet, and finishing changes chapter. */
@@ -468,36 +499,48 @@ function ChapterPages({
               <h1 className="max-w-[90%] font-serif text-[1.7em] font-semibold leading-tight"><TargetLanguageText language={language}>{view.chapter_title}</TargetLanguageText></h1>
             )}
           </header>
-          {view.paragraphs.map((block, i) =>
-            block.text == null ? (
-              <div
-                key={i}
-                data-paragraph={i}
-                role="separator"
-                className="break-inside-avoid py-[0.5em] text-center text-neutral-400"
-              >
-                ⁂
-              </div>
-            ) : (
-              <p
-                key={i}
-                data-paragraph={i}
-                className={i > 0 && view.paragraphs[i - 1].text != null ? "indent-[1.5em]" : ""}
-              >
-                <TargetLanguageText language={language}>
-                  {highlight?.paragraph === i ? (
-                    <>
-                      {block.text.slice(0, highlight.range.start)}
-                      <mark className="rounded-[0.2em] bg-[var(--reader-highlight)] text-inherit [box-decoration-break:clone]">
-                        {block.text.slice(highlight.range.start, highlight.range.end)}
-                      </mark>
-                      {block.text.slice(highlight.range.end)}
-                    </>
-                  ) : block.text}
-                </TargetLanguageText>
-              </p>
-            ),
-          )}
+          {view.paragraphs.map((block, i) => (
+            <Fragment key={i}>
+              {block.text == null ? (
+                <div
+                  data-paragraph={i}
+                  data-start={0}
+                  role="separator"
+                  className="break-inside-avoid py-[0.5em] text-center text-neutral-400"
+                >
+                  ⁂
+                </div>
+              ) : (
+                <p
+                  data-paragraph={i}
+                  data-start={0}
+                  className={i > 0 && view.paragraphs[i - 1].text != null ? "indent-[1.5em]" : ""}
+                >
+                  <TargetLanguageText language={language}>
+                    {highlight?.paragraph === i ? (
+                      <>
+                        {block.text.slice(0, highlight.range.start)}
+                        <mark className="rounded-[0.2em] bg-[var(--reader-highlight)] text-inherit [box-decoration-break:clone]">
+                          {block.text.slice(highlight.range.start, highlight.range.end)}
+                        </mark>
+                        {block.text.slice(highlight.range.end)}
+                      </>
+                    ) : block.text}
+                  </TargetLanguageText>
+                </p>
+              )}
+              {block.pictures.map((picture, n) => (
+                <figure
+                  key={picture.key}
+                  data-paragraph={i}
+                  data-start={(block.text?.length ?? 0) + n}
+                  className="flex break-inside-avoid justify-center py-[0.75em]"
+                >
+                  <BookPicture picture={picture} scale={layout.picture_scale} />
+                </figure>
+              ))}
+            </Fragment>
+          ))}
           {view.copyright && view.next == null && (
             <p className="mt-10 whitespace-pre-line text-center text-[0.6em] text-neutral-500">{view.copyright}</p>
           )}

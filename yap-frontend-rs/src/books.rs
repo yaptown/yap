@@ -4,7 +4,7 @@ use bridgerton::Error;
 use chrono::{DateTime, Utc};
 use language_utils::{
     Course, Language,
-    book::{Book, BookParagraph},
+    book::{Book, BookParagraph, BookPicture},
     book_sentence::{
         BookContext, ExplainSentenceRequest, SentenceChatReply, SentenceChatRequest,
         SentenceExplanation,
@@ -59,6 +59,9 @@ struct Structure {
     position: usize,
     part_start: Option<usize>,
     part: Option<String>,
+    /// Absent from editions cached on the device before books had pictures.
+    #[serde(default)]
+    pictures: Vec<BookPicture>,
 }
 #[derive(Clone, Debug, Serialize, Deserialize)]
 struct Edition {
@@ -105,7 +108,9 @@ pub struct BookPosition {
     pub chapter: usize,
     pub paragraph: usize,
     /// UTF-16 offset into the paragraph of the page's first character, since a
-    /// page can start partway through a paragraph. Absent from older events.
+    /// page can start partway through a paragraph. A page that starts with a picture
+    /// counts on past the text: its length for the first picture after the paragraph,
+    /// one more for the next. Absent from older events.
     #[serde(default)]
     pub offset: usize,
 }
@@ -126,6 +131,21 @@ pub struct BookPartView {
 #[derive(Clone, Debug, Serialize, Deserialize)]
 pub struct BookBlockView {
     pub text: Option<String>,
+    /// Shown one below another after the text.
+    pub pictures: Vec<BookPictureView>,
+}
+/// Hosts draw it `ReaderLayout::picture_scale` times this size, and hold that space from
+/// the start so pages don't move when `book_picture` delivers the drawing.
+#[bridgerton::bridge(transparent)]
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+pub struct BookPictureView {
+    /// For `book_picture`.
+    pub key: String,
+    pub width: f64,
+    pub height: f64,
+    pub alt: String,
+    /// BCP 47 tag for `alt`, which isn't in the book's language.
+    pub alt_lang: String,
 }
 #[bridgerton::bridge(transparent)]
 #[derive(Clone, Debug, Serialize, Deserialize)]
@@ -225,6 +245,8 @@ pub struct ReaderLayout {
     pub line_height: f64,
     /// Justifying a phone-width column leaves rivers of space; ragged right reads better.
     pub justified: bool,
+    /// Scales every picture alike, so lines are equally bold in all of them.
+    pub picture_scale: f64,
     /// The text size step this layout uses, and the neighbouring steps if any.
     pub text_size: u32,
     pub smaller: Option<u32>,
@@ -245,15 +267,19 @@ pub fn reader_layout(width: f64, height: f64, text_size: Option<u32>) -> ReaderL
     };
     let spread = (width - 2.0 * margin).min(max_width);
     let page_width = (spread - gap * (columns as f64 - 1.0)) / columns as f64;
+    let page_height = (height - 144.0).max(48.0);
     ReaderLayout {
         columns,
         page_width,
-        page_height: (height - 144.0).max(48.0),
+        page_height,
         gap,
         top: 80.0,
         font_size: TEXT_SIZES[step as usize],
         line_height: 1.5,
         justified: page_width >= 480.0,
+        // The widest picture is 320 across and the tallest 280. One that doesn't fit below
+        // the text moves to the next page, so half a page is the most it can leave empty.
+        picture_scale: (page_width / 320.0).min(page_height / 2.0 / 280.0),
         text_size: step,
         smaller: step.checked_sub(1),
         larger: Some(step + 1).filter(|&s| (s as usize) < TEXT_SIZES.len()),
@@ -340,6 +366,12 @@ fn reader(edition: Edition, language: Language, position: BookPosition) -> BookR
             }
         })
         .unwrap_or_default();
+    let pictures: Vec<&BookPicture> = edition
+        .structure
+        .iter()
+        .filter(|item| item.position == position.chapter)
+        .flat_map(|item| &item.pictures)
+        .collect();
     let mut parts: Vec<BookPartView> = vec![];
     let mut previous_part = None;
     for item in &edition.structure {
@@ -382,11 +414,23 @@ fn reader(edition: Edition, language: Language, position: BookPosition) -> BookR
             .map(|c| {
                 c.paragraphs
                     .iter()
-                    .map(|p| BookBlockView {
+                    .enumerate()
+                    .map(|(index, p)| BookBlockView {
                         text: match p {
                             BookParagraph::Paragraph(text) => Some(text.clone()),
                             BookParagraph::SceneBreak => None,
                         },
+                        pictures: pictures
+                            .iter()
+                            .filter(|picture| picture.after == index)
+                            .map(|picture| BookPictureView {
+                                key: picture.file.clone(),
+                                width: picture.width.into(),
+                                height: picture.height.into(),
+                                alt: picture.alt.clone(),
+                                alt_lang: "en".into(),
+                            })
+                            .collect(),
                     })
                     .collect()
             })
@@ -562,6 +606,27 @@ pub(crate) async fn load_book(
     Ok(reader(edition, language, position))
 }
 
+/// A picture's SVG, by its `BookPictureView::key`. Keys are content-addressed, so a picture
+/// is downloaded once and then kept for reading offline.
+#[bridgerton::bridge]
+pub async fn book_picture(key: String) -> Result<String, Error> {
+    let file = key.replace('/', "-");
+    if let Some(svg) = read(&file).await {
+        return Ok(svg);
+    }
+    let svg = fetch_happen::Client
+        .get(format!("{}/{key}", crate::utils::packs_origin()))
+        .send()
+        .await
+        .and_then(|response| response.error_for_status())
+        .map_err(error)?
+        .text()
+        .await
+        .map_err(error)?;
+    write(&file, &svg).await?;
+    Ok(svg)
+}
+
 pub(crate) async fn legacy_position(language: Language, slug: &str) -> BookPosition {
     // Delete this fallback once existing readers have reopened their books.
     read(&key(language, slug, "position"))
@@ -657,9 +722,49 @@ mod tests {
                     position,
                     part_start: None,
                     part: None,
+                    pictures: vec![],
                 })
                 .collect(),
         }
+    }
+    #[test]
+    fn pictures_follow_their_paragraph_without_moving_the_others() {
+        let mut edition = edition();
+        let picture = |after, file: &str| BookPicture {
+            after,
+            file: file.into(),
+            width: 320,
+            height: 200,
+            alt: "A house".into(),
+        };
+        edition.structure[2].pictures = vec![picture(0, "a"), picture(0, "b")];
+        let keys = |chapter| {
+            let position = BookPosition {
+                chapter,
+                ..Default::default()
+            };
+            reader(edition.clone(), Language::French, position)
+                .paragraphs
+                .iter()
+                .map(|p| p.pictures.iter().map(|p| p.key.clone()).collect())
+                .collect::<Vec<Vec<String>>>()
+        };
+        assert_eq!(keys(2), [vec!["a", "b"], vec![]]);
+        assert_eq!(keys(0), [vec![], Vec::<String>::new()]);
+    }
+    #[test]
+    fn editions_cached_before_pictures_still_read() {
+        let mut cached = serde_json::to_value(edition()).unwrap();
+        for item in cached["structure"].as_array_mut().unwrap() {
+            item.as_object_mut().unwrap().remove("pictures").unwrap();
+        }
+        let edition: Edition = serde_json::from_value(cached).unwrap();
+        assert!(
+            edition
+                .structure
+                .iter()
+                .all(|item| item.pictures.is_empty())
+        );
     }
     #[test]
     fn edition_part_titles_are_retained() {
@@ -773,6 +878,16 @@ mod tests {
         assert_eq!((desktop.columns, desktop.justified), (2, true));
         assert_eq!((desktop.smaller, desktop.larger), (Some(4), None));
         assert_eq!(reader_layout(390.0, 844.0, Some(0)).smaller, None);
+        for (width, height) in [
+            (320.0, 568.0),
+            (390.0, 844.0),
+            (844.0, 390.0),
+            (1920.0, 1080.0),
+        ] {
+            let layout = reader_layout(width, height, None);
+            assert!(320.0 * layout.picture_scale <= layout.page_width);
+            assert!(280.0 * layout.picture_scale <= layout.page_height / 2.0);
+        }
     }
     #[test]
     fn position_clamped_and_missing_chapter_recovers() {

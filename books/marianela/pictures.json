@@ -1,0 +1,998 @@
+{
+  "0": [
+    {
+      "after": 1,
+      "file": "00-path.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At dusk, a sturdy traveler in a bowler hat strides up a hill path, knocking a bramble aside with his stick"
+    },
+    {
+      "after": 6,
+      "file": "00-lost.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In the dark, the traveler stops short at the edge of a steep red slope, among tangled paths that break off"
+    },
+    {
+      "after": 10,
+      "file": "00-voice.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The traveler sits on a stone in the night, an unlit cigar in one hand and the other to his ear, listening to a song far away"
+    },
+    {
+      "after": 20,
+      "file": "00-choto.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A big black dog growls out of the blue dark"
+    },
+    {
+      "after": 32,
+      "file": "00-guide.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In the moonlight, a blind young man with a stick walks surely ahead behind his black dog, and the traveler follows"
+    }
+  ],
+  "1": [
+    {
+      "after": 3,
+      "file": "01-giants.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Two tiny walkers and a dog among huge stones like monsters frozen in mid-gesture, under the moon"
+    },
+    {
+      "after": 9,
+      "file": "01-gallery.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Seen from inside a dark mine tunnel framed by three thick beams: a black dog comes in first, sniffing the ground, a young blind man follows calmly with his stick, and a big man in a bowler hat ducks in behind them, uneasy"
+    },
+    {
+      "after": 26,
+      "file": "01-calling.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The young blind man calls out into the night with his hands cupped round his mouth"
+    },
+    {
+      "after": 30,
+      "file": "01-ship.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Two small figures on the edge of a deep moonlit chasm, whose walls curve up like the ribs and broken decks of a great wrecked ship"
+    },
+    {
+      "after": 39,
+      "file": "01-chasm.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A dark crack in the moonlit rock, with ferns at its lips and thin curls of breath coming out of it"
+    },
+    {
+      "after": 58,
+      "file": "01-stars.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The young blind man lifts his sad face to a sky full of stars, a small piece of crystal in his open hand"
+    },
+    {
+      "after": 66,
+      "file": "01-coat.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a moonlit meadow a very small barefoot girl, seen from behind, stretches up to put a cape round the blind youth's shoulders while his black dog wags his tail"
+    }
+  ],
+  "2": [
+    {
+      "after": 3,
+      "file": "02-match.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "In the dark, Golfín bends down with a lit match; it shows Nela's small freckled face and a spark in her black eyes"
+    },
+    {
+      "after": 9,
+      "file": "02-barefoot.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Nela walks barefoot and very straight beside the big traveler, two quick steps for each of his"
+    },
+    {
+      "after": 24,
+      "file": "02-lamplighter.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Long ago, a lamplighter on his ladder cleans the lamp on the bridge; in his basket on the parapet, a tiny curly girl peeps out among the glass tubes"
+    },
+    {
+      "after": 57,
+      "file": "02-telling.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Nela draws in the air with both hands for blind Pablo: a star, a butterfly, a snail and a cloud float above them"
+    },
+    {
+      "after": 74,
+      "file": "02-furnaces.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Nela shows Golfín the works at night: black buildings wrapped in smoke, furnace mouths glowing, the moon behind"
+    }
+  ],
+  "3": [
+    {
+      "after": 1,
+      "file": "03-house.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The Centenos' room is crammed to the ceiling with mule collars, pots, baskets, a guitar, a cage and an altar; Nela is squeezed in at the edge"
+    },
+    {
+      "after": 7,
+      "file": "03-bowl.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Nela sits on the floor against a chest, eating from a bowl, while the cat sits contentedly by its own dish"
+    },
+    {
+      "after": 14,
+      "file": "03-money.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "By lamplight Señana adds up coins on her fingers while Centeno follows a line of the newspaper with one finger"
+    },
+    {
+      "after": 19,
+      "file": "03-clam.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At night Nela peeps out between two big baskets, like a pearl in a shell, and holds out a silver coin to Celipín, who lies in rags on the floor"
+    },
+    {
+      "after": 30,
+      "file": "03-crying.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Celipín sits up in his rags with clenched fists, furious and sobbing"
+    },
+    {
+      "after": 41,
+      "file": "03-pots.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Years ago: a poor couple sit by a country road with a few clay pots for sale on a cloth"
+    },
+    {
+      "after": 44,
+      "file": "03-sisters.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Mariuca and Pepina stand strong and straight as columns, red with ore from head to foot, one with a pan of ore on her head"
+    },
+    {
+      "after": 48,
+      "file": "03-cat.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A hand strokes a contented cat in the lamplight, while Nela watches from the dark corner behind"
+    }
+  ],
+  "4": [
+    {
+      "after": 0,
+      "file": "04-dawn.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The sun comes up behind the red hills; smoke turns silver over the works, and yawning miners and two mules come out to a new day"
+    },
+    {
+      "after": 3,
+      "file": "04-forge.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Three smiths black with coal work a glowing bar on the anvil: two grip it with long tongs, the third lifts his hammer, and sparks fly"
+    },
+    {
+      "after": 4,
+      "file": "04-wagons.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Mules pull long trains of wagons heaped with red earth along the terraces of the mine, one train coming, another going into a tunnel"
+    },
+    {
+      "after": 6,
+      "file": "04-house.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Nela climbs up from the red mine eating a crust of bread; on the green meadow, behind a low wall, stands a big white house with a front like a jolly smoking face"
+    },
+    {
+      "after": 9,
+      "file": "04-pablo.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Pablo, upright as a statue, comes out of the door with one hand on the stone frame, his face grave and his eyes fixed ahead; Nela waits for him on tiptoe, beaming"
+    },
+    {
+      "after": 12,
+      "file": "04-reading.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "By lamplight don Francisco reads aloud from a big book, and his son listens with his chin raised"
+    }
+  ],
+  "5": [
+    {
+      "after": 4,
+      "file": "05-pocket.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Nela digs in Pablo's jacket pocket and finds chocolate, walnuts and a wrapped sweet, while the black dog stares at them"
+    },
+    {
+      "after": 32,
+      "file": "05-dance.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Nela gathers up her skirt and dances barefoot in the meadow"
+    },
+    {
+      "after": 46,
+      "file": "05-flowers.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Pablo holds a bunch of wild flowers up to his face, and Nela, kneeling beside him, watches"
+    },
+    {
+      "after": 55,
+      "file": "05-world.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A round sea dotted with green islands, with the sun coming up on one side and going down on the other"
+    },
+    {
+      "after": 65,
+      "file": "05-star.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Nela sweeps her arm to show Pablo how a star falls, and the sky above them turns from day to night"
+    },
+    {
+      "after": 74,
+      "file": "05-question.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Pablo, smiling, puts out a hand to Nela's shoulder and waits for an answer; she has turned away from him with her hand on her heart"
+    }
+  ],
+  "6": [
+    {
+      "after": 1,
+      "file": "06-spring.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Pablo sits on a walnut root beside a stone pool, one arm on its edge, and lifts a hand to the leaves that hang over his forehead; far off there is a strip of sea"
+    },
+    {
+      "after": 12,
+      "file": "06-swing.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Nela swings by both hands from a walnut branch, her bare feet off the ground, laughing as she talks; Pablo sits below and listens with a smile"
+    },
+    {
+      "after": 17,
+      "file": "06-listening.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Nela leans on Pablo's shoulder and listens hard to him, puzzled, with her mouth hanging open; on a branch a small bird opens its beak the same way"
+    },
+    {
+      "after": 27,
+      "file": "06-garland.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Nela kneels in the grass and winds little half-withered meadow flowers into her curls, blushing, with a small hopeful smile"
+    },
+    {
+      "after": 39,
+      "file": "06-pool.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Nela lies on her front at the edge of the pool, flowers in her hair, and looks down at her face in the trembling water; Pablo waits beside her, smiling"
+    },
+    {
+      "after": 56,
+      "file": "06-truth.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Nela's sad face reflected in a green pool, broken by ripples, with the flowers from her hair floating on it"
+    },
+    {
+      "after": 63,
+      "file": "06-visitors.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In the courtyard don Francisco holds his blind son by the hand and presents him to the doctor; the engineer looks on, and Nela watches from behind"
+    }
+  ],
+  "7": [
+    {
+      "after": 3,
+      "file": "07-exam.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "By a bright window the doctor cups Pablo's face in his big hands and looks closely into his eyes, while the father waits behind"
+    },
+    {
+      "after": 24,
+      "file": "07-trascava.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Choto bounds down into a green hollow full of flowers, birds and butterflies, and Nela calls him back from the edge"
+    },
+    {
+      "after": 27,
+      "file": "07-strata.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Tiny between towering walls striped in red, cream and black, Nela leads Pablo by the hand down earthen steps toward a rust-red brook"
+    },
+    {
+      "after": 34,
+      "file": "07-lap.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Pablo lies among the rocks with his head in Nela's lap, talking eagerly with a hand in the air, and she looks down at him"
+    },
+    {
+      "after": 43,
+      "file": "07-sigh.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Nela presses her ear to a dark crack in the rock and holds a finger to her lips, listening"
+    },
+    {
+      "after": 50,
+      "file": "07-shard.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A small hand holds up a scrap of broken mirror, just big enough to show one black eye"
+    },
+    {
+      "after": 71,
+      "file": "07-lullaby.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Pablo sleeps smiling with his head in Nela's lap, while she lifts her head toward a dark crack in the rock, listening, afraid"
+    }
+  ],
+  "8": [
+    {
+      "after": 0,
+      "file": "08-piano.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Evening in a drawing room: Sofía plays the piano by candlelight, and Teodoro listens in an armchair with his eyes shut, one hand beating time"
+    },
+    {
+      "after": 3,
+      "file": "08-lion.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Teodoro in the middle of a grand sentence, his black mane bristling and his eyes sparkling, one finger in the air"
+    },
+    {
+      "after": 10,
+      "file": "08-lili.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A thin little dog in a blue coat lies on a tasseled cushion with his nose in the air, very pleased with himself"
+    },
+    {
+      "after": 12,
+      "file": "08-walk.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a narrow path along the edge of a grassy hollow, a thin little dog in a blue coat runs ahead and starts down the slope, followed in single file by a lady with a parasol, a burly man carrying his hat on the end of his stick, and a bearded man"
+    },
+    {
+      "after": 24,
+      "file": "08-rescue.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "One hand on a big pale rock and one bare foot on the brambles, a small girl reaches down and catches the tail of a little dog in a blue coat who is stuck head first in the bushes, while a lady on the rim above watches in terror"
+    },
+    {
+      "after": 32,
+      "file": "08-shoes.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A tiny barefoot girl walks ahead with a little dog in a fine blue coat in her arms; behind her on the meadow a burly man, his hat on the end of the stick over his shoulder, argues with a lady under a parasol while a bearded man listens"
+    },
+    {
+      "after": 42,
+      "file": "08-alone.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A small girl sits alone on the flowery grass near a dark hole half hidden by plants, a hand beside her mouth, talking to it softly"
+    },
+    {
+      "after": 46,
+      "file": "08-hat.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The burly doctor shouts in the heat of his speech and brandishes his stick with his hat still on its tip, while the lady beside him covers her ears"
+    },
+    {
+      "after": 64,
+      "file": "08-thorn.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A burly man in spectacles kneels before a small girl sitting on a stone wall, holds her bare foot in one hand and draws out a thorn with tweezers; she watches him in wonder. Behind, a lady walks away with her little dog"
+    },
+    {
+      "after": 70,
+      "file": "08-shoulder.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The burly doctor strides along a hilltop path with tiny Nela on his shoulder, a handkerchief round her foot; she holds up his stick with the bowler hat on its end like a banner"
+    }
+  ],
+  "9": [
+    {
+      "after": 2,
+      "file": "09-brothers.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a city street at night, a barefoot boy with bristling black hair carries his sleepy little brother on his back past tall shut doors, toward the light of a street lamp"
+    },
+    {
+      "after": 4,
+      "file": "09-barber.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Late at night in a barber's shop, a lad in a white apron studies by candlelight: he holds up his own forearm and feels for the bones he sees drawn in his big book"
+    },
+    {
+      "after": 9,
+      "file": "09-legacy.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "An odd little inheritance on a table: a walking stick, a curled hunting horn, a small machine for rolling cigarettes, and a purse with stacks of coins beside it"
+    }
+  ],
+  "10": [
+    {
+      "after": 2,
+      "file": "10-patio.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In the courtyard of the house with the smiling front, the big doctor bends to settle Nela on a stone bench; she sits stiff as a post, gazing up at him in amazement, while a cow looks out of the stable"
+    },
+    {
+      "after": 15,
+      "file": "10-milk.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Nela with an empty glass in her hand and a white mustache of milk on her upper lip"
+    },
+    {
+      "after": 27,
+      "file": "10-wipe.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Golfín holds Nela's chin and wipes the milk from her lip with a fine handkerchief, like a barber, while Sofía stares"
+    },
+    {
+      "after": 32,
+      "file": "10-dream.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Don Francisco's wish: old and white-haired, he smiles in his armchair while small grandchildren climb all over him"
+    },
+    {
+      "after": 39,
+      "file": "10-eye.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "An eye drawn as a little palace: sunlight waits at the gate of the pupil, but the door has clouded over like a wall and its doorkeeper folds his arms"
+    },
+    {
+      "after": 50,
+      "file": "10-stairs.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "By moonlight don Francisco stops on the wooden stairs and bends to question Choto, his shadow climbing the steps ahead of him, broken at every one"
+    }
+  ],
+  "11": [
+    {
+      "after": 3,
+      "file": "11-coins.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In the dark kitchen Nela's hand comes out from between her baskets with two big silver coins, and Celipín feels them, struck dumb"
+    },
+    {
+      "after": 13,
+      "file": "11-gentleman.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Celipín in his rags pictures himself above as a gentleman: tall hat, frock coat, gloves and a gold-knobbed cane, with the same snub freckled nose"
+    },
+    {
+      "after": 21,
+      "file": "11-parcels.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A station porter staggers along on bent knees under a mountain of parcels, with a tall hat on the very top"
+    },
+    {
+      "after": 29,
+      "file": "11-swans.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In his dream Celipín, in a tall hat and gloves, bows from a golden coach drawn through the clouds by two swans, while hands wave to him from below"
+    }
+  ],
+  "12": [
+    {
+      "after": 3,
+      "file": "12-beauty.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Seen from behind, a very small Nela opens her arms to the stars, great slow clouds, snowy mountains, a stream and flowers taller than she is, wet with dew"
+    },
+    {
+      "after": 8,
+      "file": "12-basket.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Seen from above, Nela lies awake in her basket and weeps with her hands joined, and a thread of moonlight falls across her"
+    },
+    {
+      "after": 12,
+      "file": "12-asleep.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Nela asleep in her basket, smiling with tears on her cheeks, her arms curled round nobody"
+    }
+  ],
+  "13": [
+    {
+      "after": 8,
+      "file": "13-water.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "From behind Nela's shoulder we see her freckled face looking back at her from the water of a stone trough"
+    },
+    {
+      "after": 16,
+      "file": "13-lane.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Nela walks slowly down a flowery lane between big oaks, eyes closed and smiling, with a hand on her heart"
+    },
+    {
+      "after": 17,
+      "file": "13-stunned.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Nela stops dead in the middle of a step, wide-eyed, with warm light on her face"
+    },
+    {
+      "after": 19,
+      "file": "13-lady.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A lovely girl in a rose dress and a blue tie stands in a tall bramble bush, picking blackberries and eating them"
+    },
+    {
+      "after": 32,
+      "file": "13-butterfly.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Florentina runs after a butterfly with her skirt flying while her father throws up his hands"
+    },
+    {
+      "after": 45,
+      "file": "13-chocolate.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At the table Florentina holds out a big steaming cup of chocolate to a shy Nela, while don Manuel looks on sideways, not pleased"
+    }
+  ],
+  "14": [
+    {
+      "after": 2,
+      "file": "14-flowers.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Under the oaks, Florentina sits in the grass and puts flowers in Nela's hair, while Pablo stands by with flowers in his buttonholes"
+    },
+    {
+      "after": 11,
+      "file": "14-rocks.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Sitting on the slope between Pablo and Nela, Florentina laughs and points at rocks that look like faces, one with a plant for a toothpick"
+    },
+    {
+      "after": 22,
+      "file": "14-friend.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Nela bursts into tears, and Florentina, sitting beside her on the grass, bends over her with an arm round her shoulders"
+    },
+    {
+      "after": 35,
+      "file": "14-hands.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Pablo, blind, holds both of Nela's hands and speaks earnestly, while she weeps and looks up at his eyes"
+    }
+  ],
+  "15": [
+    {
+      "after": 6,
+      "file": "15-bandage.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a shuttered room Pablo sits with his eyes bandaged, his father grips his shoulder, and Golfín watches them with an unreadable face"
+    },
+    {
+      "after": 13,
+      "file": "15-promise.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Florentina takes Nela's head between her hands and kisses her on the forehead"
+    },
+    {
+      "after": 14,
+      "file": "15-road.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Nela sits motionless at the edge of an empty road, her arms round her knees"
+    },
+    {
+      "after": 21,
+      "file": "15-news.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Carlos bursts in at the door with both arms in the air; Sofía turns to him in delight and the little dog barks, while Nela stands apart, very pale, her hands clasped"
+    }
+  ],
+  "16": [
+    {
+      "after": 4,
+      "file": "16-far.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Seen from behind, Nela stands on a hillside and looks across the red valley at the white house, small and far away"
+    },
+    {
+      "after": 12,
+      "file": "16-cap.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Celipín struts along at dusk like the great doctor, one fist on his hip, holding up a stick with his cap on the end"
+    },
+    {
+      "after": 23,
+      "file": "16-led.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Florentina strides ahead over the meadow, radiant, pulling Nela by the hand; Nela lets herself be led, hanging back with her head down"
+    },
+    {
+      "after": 29,
+      "file": "16-frog.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A stick of bright red sealing wax beside a round wax seal, a black lump of coal, and a small green frog"
+    },
+    {
+      "after": 34,
+      "file": "16-hem.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "On her knees in the lane, Nela presses the hem of Florentina's dress to her lips; Florentina looks down, startled"
+    },
+    {
+      "after": 50,
+      "file": "16-gone.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At noon Florentina stands alone in the meadow, one hand still held out toward a thicket where the tall grass is swinging shut"
+    }
+  ],
+  "17": [
+    {
+      "after": 0,
+      "file": "17-lights.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At night a tiny girl sits on top of a huge stone giant in the bottom of the mine, looking up at the lit windows of a house on the edge"
+    },
+    {
+      "after": 4,
+      "file": "17-traveler.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A barefoot boy in a cap strides along a moonlit path, grinning, with a bundle on a stick over his shoulder"
+    },
+    {
+      "after": 15,
+      "file": "17-stay.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Nela sits on a stone, her head sunk on her chest, while the boy with the bundle stands over her and talks and talks"
+    },
+    {
+      "after": 33,
+      "file": "17-goodbye.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The boy marches away down a forking road into the dark with his bundle on his shoulder, while Nela, seen from behind, watches him go"
+    },
+    {
+      "after": 36,
+      "file": "17-choto.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At the garden gate at night the big black dog pulls away and barks back over his shoulder, and Golfín stops, a hand to his chin, and listens"
+    },
+    {
+      "after": 52,
+      "file": "17-hand.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At night, on the grassy rim of the hollow, Golfín leans out and holds Nela's small hand fast as she climbs up to him, while Choto sits by"
+    }
+  ],
+  "18": [
+    {
+      "after": 3,
+      "file": "18-stones.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Among three huge pale stones like old bones, Golfín sits and holds both of Nela's hands while she stands before him with her head down"
+    },
+    {
+      "after": 19,
+      "file": "18-laugh.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Golfín laughs kindly and rests his big hand on Nela's curls"
+    },
+    {
+      "after": 27,
+      "file": "18-harp.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Two big clumsy hands clutch a small delicate harp, and one of its strings has snapped"
+    },
+    {
+      "after": 43,
+      "file": "18-faces.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Seen from behind, small Nela stands in a night where the trees, the stones, the flowers and the stars all have gentle faces turned to her"
+    },
+    {
+      "after": 65,
+      "file": "18-defiant.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Nela has sprung up, small and fierce, with her fists clenched and her eyes flashing, and Golfín looks up at her, amazed"
+    },
+    {
+      "after": 80,
+      "file": "18-walks.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Nela, flowers in her hair, pulls Pablo along by the hand as the two of them run laughing across a sunny meadow"
+    },
+    {
+      "after": 82,
+      "file": "18-sun.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A small scrap of broken mirror lies in the grass while an enormous sun comes up behind it"
+    },
+    {
+      "after": 88,
+      "file": "18-sprout.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Two big brown hands cup a little earth with a small green shoot growing in it"
+    },
+    {
+      "after": 90,
+      "file": "18-shoulder.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Worn out, Nela rests her head on Golfín's shoulder as they sit on the pale stones; Choto sleeps at their feet and the night is beginning to pale"
+    },
+    {
+      "after": 98,
+      "file": "18-carry.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Seen from behind, Golfín climbs the path toward the sleeping house at night with Nela in his arms, flushed with fever and limp as an uprooted plant"
+    },
+    {
+      "after": 102,
+      "file": "18-room.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "By a guttering candle Florentina, just risen from her prayers at a chair, stares in surprise; Golfín proudly shows her Nela, whom he has laid on the straw sofa"
+    }
+  ],
+  "19": [
+    {
+      "after": 1,
+      "file": "19-light.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The bandage is off: Pablo starts back with both hands out as hills, a window and faces seem to rush at him, and Golfín watches closely"
+    },
+    {
+      "after": 11,
+      "file": "19-florentina.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Florentina as Pablo first sees her, smiling and holding out a hand, with the sun behind her and light streaming from her in every color"
+    },
+    {
+      "after": 18,
+      "file": "19-butterfly.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A bright butterfly hovers in the light beside a squat, dribbling black inkwell"
+    },
+    {
+      "after": 22,
+      "file": "19-mirror.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Pablo reaches out and touches his own delighted reflection in a mirror that Golfín holds up for him"
+    },
+    {
+      "after": 24,
+      "file": "19-ship.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At sunrise a little caravel sails over a shining sea towards a first green island"
+    },
+    {
+      "after": 38,
+      "file": "19-bedside.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At night Pablo, bandaged and restless, sits up on his bed listening, while Florentina, in a chair beside him, pats the cover to show she is there"
+    },
+    {
+      "after": 62,
+      "file": "19-sail.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A lone sailing boat, small and far away, slips over the horizon of a calm sea"
+    }
+  ],
+  "20": [
+    {
+      "after": 1,
+      "file": "20-rainbow.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A perfect rainbow stands over wet green hills, one foot in the woods and the other by the sea"
+    },
+    {
+      "after": 5,
+      "file": "20-sewing.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Florentina sits on the floor among heaps of cloth, cutting out a dress, while Nela sleeps uneasily on a straw sofa behind her"
+    },
+    {
+      "after": 12,
+      "file": "20-manuel.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Don Manuel, hands in his pockets, holds forth about raffles, bullfights and masked balls while Florentina smiles and keeps sewing on the floor"
+    },
+    {
+      "after": 23,
+      "file": "20-unseen.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At nightfall, children stand in the fields and at the mouth of a mine, each holding a small light against the chest"
+    },
+    {
+      "after": 39,
+      "file": "20-choose.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "From the sofa Nela smiles faintly and stretches a thin hand to Florentina, while Golfín laughs beside them"
+    },
+    {
+      "after": 43,
+      "file": "20-door.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Pablo, his bandage pushed up on his forehead, opens the door and walks straight in, laughing"
+    },
+    {
+      "after": 55,
+      "file": "20-kneel.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Pablo kneels before Florentina, hugging himself; behind him Nela's dark eyes watch over the edge of a blanket"
+    },
+    {
+      "after": 74,
+      "file": "20-kiss.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Lying ill on the sofa, Nela holds Pablo's hand to her lips; he stares at her, white with shock"
+    },
+    {
+      "after": 92,
+      "file": "20-hands.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "On a blanket, two thin hands press a young man's hand and a young woman's together"
+    },
+    {
+      "after": 104,
+      "file": "20-bottles.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Medicine bottles and a spoon pushed aside on a tray, one bottle tipped over"
+    },
+    {
+      "after": 133,
+      "file": "20-doctor.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Golfín stands at the window, his back half turned, both hands buried in his black mane"
+    },
+    {
+      "after": 151,
+      "file": "20-quiet.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In the last evening light Florentina kneels on the floor and weeps into her hands, beside a dress she has not finished sewing"
+    }
+  ],
+  "21": [
+    {
+      "after": 6,
+      "file": "21-tomb.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Two foreign travelers stop in amazement before a splendid white marble tomb among the plain wooden crosses of a village graveyard; one of them takes notes"
+    },
+    {
+      "after": 7,
+      "file": "21-tourists.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "An imaginary grand lady in a rich but tattered cloak strolls along the road, singing and playing a guitar"
+    },
+    {
+      "after": 9,
+      "file": "21-celipin.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Far away on a long winding road, under an enormous morning sky, a tiny boy walks off with his bundle on a stick"
+    }
+  ]
+}

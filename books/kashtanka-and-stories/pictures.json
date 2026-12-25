@@ -1,0 +1,357 @@
+{
+  "0": [
+    {
+      "after": 1,
+      "file": "00-lost.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A young rusty dog with a fox's face stands alone on a snowy pavement at dusk, one paw lifted, looking back down the empty street"
+    },
+    {
+      "after": 5,
+      "file": "00-workbench.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a crowded workshop a bearded carpenter with a red bundle under his arm calls his dog, who stretches as she comes out from under the workbench"
+    },
+    {
+      "after": 11,
+      "file": "00-soldiers.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A military band marches down a winter street; the tipsy carpenter salutes, beaming, while his dog lifts her nose and howls"
+    },
+    {
+      "after": 14,
+      "file": "00-doorway.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "On a dark snowy night the little dog huddles against a closed door and cries"
+    },
+    {
+      "after": 20,
+      "file": "00-stranger.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "In a lit doorway a short stout man in a top hat and open fur coat bends down to a small dog covered in snow, who looks up at him"
+    },
+    {
+      "after": 25,
+      "file": "00-dinner.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a bright, bare room a stout man sitting at his dinner tosses a morsel to a thin dog, who watches it eagerly"
+    },
+    {
+      "after": 27,
+      "file": "00-cigar.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The stranger lolls in an armchair with a cigar while the thin dog lies stretched out on the floor before him"
+    },
+    {
+      "after": 30,
+      "file": "00-fedyushka.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "At home by the workbench, a laughing boy holds the dog's front paws and walks her on her hind legs"
+    },
+    {
+      "after": 36,
+      "file": "00-goose-and-cat.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a little room a grey goose, wings spread, hisses at the barking dog, and a white cat arches his back"
+    },
+    {
+      "after": 46,
+      "file": "00-goose-speech.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The goose makes a fiery speech over his trough while the dog eats his rye crusts"
+    },
+    {
+      "after": 57,
+      "file": "00-fire-bell.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The goose rings a bell with a cord in his beak while the master clutches his head in pretended horror"
+    },
+    {
+      "after": 64,
+      "file": "00-sow.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A cheerful black sow nudges the bored white cat with her snout as an old woman looks on"
+    },
+    {
+      "after": 69,
+      "file": "00-pyramid.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A goose balances with spread wings on a black sow's back, and on the goose a yawning white cat stands on his hind legs, starting to tip over; the dog watches, delighted"
+    },
+    {
+      "after": 76,
+      "file": "00-idle-cat.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The old white cat lies on his mattress with his eyes shut while the goose bends over him, talking"
+    },
+    {
+      "after": 78,
+      "file": "00-evening-alone.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The dog lies alone on her mattress in the dusk, and two soft, blurry, friendly shapes float in the gloom above her"
+    },
+    {
+      "after": 81,
+      "file": "00-sugar.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The dog, sleek and well fed, dances on her hind legs for a lump of sugar her delighted master holds high above her nose"
+    },
+    {
+      "after": 87,
+      "file": "00-chicken-leg.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A chicken leg hidden among dust and cobwebs in the gap between a cupboard and the wall"
+    },
+    {
+      "after": 92,
+      "file": "00-candle.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At night the master, in dressing gown and slippers, holds up a candle at the door; the goose sits worn out with wings spread and beak open, and the dog and the cat are awake"
+    },
+    {
+      "after": 97,
+      "file": "00-green-sparks.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "In a pitch-dark room a dog lying down lifts her nose to a white cat whose green eyes glow"
+    },
+    {
+      "after": 107,
+      "file": "00-bedside.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "By candlelight a man in a dressing gown sits on his bed, head in hands; a dog looks up at him and a cat rubs against his leg"
+    },
+    {
+      "after": 116,
+      "file": "00-under-sofa.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A sad dog's face and front paws show in the dark gap under a sofa"
+    },
+    {
+      "after": 128,
+      "file": "00-lanterns.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a snowy night a sleigh with a worried man and a dog pulls up at a huge round building with three blazing glass doors"
+    },
+    {
+      "after": 129,
+      "file": "00-under-the-coat.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A startled dog pokes her head out of a fur coat, green eyes glowing in the dark below her, and sees strange beasts looming behind a fence"
+    },
+    {
+      "after": 131,
+      "file": "00-white-face.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A dog stares up at her master, changed by a horned wig, a white face and huge flowered trousers, while the cat dozes under a stool"
+    },
+    {
+      "after": 142,
+      "file": "00-out-of-the-trunk.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Auntie leaps barking out of an open trunk on the sand beside her master in his clown costume; two white ears show over the trunk's edge"
+    },
+    {
+      "after": 148,
+      "file": "00-kamarinsky.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The clown kicks up his heels, holding the paw of the white cat, who dances on his hind legs looking bored; Auntie sits on a chair with her nose in the air"
+    },
+    {
+      "after": 157,
+      "file": "00-gallery.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Raised hands pass Auntie up over the spectators' heads to the top gallery, where a bearded man and a red-cheeked boy lean over the rail with open arms"
+    },
+    {
+      "after": 160,
+      "file": "00-homeward.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Kashtanka trots happily through the snow at night behind the swaying carpenter and Fedyushka, who wears his father's big cap"
+    }
+  ],
+  "1": [
+    {
+      "after": 0,
+      "file": "01-sneeze.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In the theatre stalls a little official has just sneezed, opera glasses in hand; the bald old gentleman in front of him wipes his head with a glove"
+    },
+    {
+      "after": 13,
+      "file": "01-wife.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "By the lamp at home, the worried official wrings his hands while his wife calmly drinks her tea"
+    },
+    {
+      "after": 26,
+      "file": "01-get-out.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The general, purple with rage, points a frightened little clerk to the door"
+    }
+  ],
+  "2": [
+    {
+      "after": 0,
+      "file": "02-before-the-magistrate.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A tiny barefoot peasant with a huge shock of hair stands sullenly before an official at his desk"
+    },
+    {
+      "after": 14,
+      "file": "02-sinker.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Under the water a big iron nut holds a fishing line down, and a perch noses up to the worm on the hook"
+    },
+    {
+      "after": 21,
+      "file": "02-the-nut.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The magistrate leans over his desk and holds a big nut under the peasant's nose; the peasant scratches his head"
+    },
+    {
+      "after": 38,
+      "file": "02-net-maker.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a summer riverbank an old man makes a big net weighted with nuts, and a barefoot peasant hands him one more"
+    },
+    {
+      "after": 56,
+      "file": "02-led-away.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Two big soldiers lead the little peasant out; he turns back to the desk, still explaining"
+    }
+  ],
+  "3": [
+    {
+      "after": 3,
+      "file": "03-old-friends.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a station platform a fat man in a red coat and a thin man in a bowler embrace, tears of joy in their eyes; the thin man's wife, son and luggage wait behind him"
+    },
+    {
+      "after": 9,
+      "file": "03-cigarette-case.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A neat home-made wooden cigarette case, half open, with a small knife and curls of wood shavings beside it"
+    },
+    {
+      "after": 14,
+      "file": "03-shrunk.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The thin man, folded up small and beaming, bows low and presents his stiff, bareheaded son and long-chinned wife to the fat man, who winces; even the bags have crumpled"
+    }
+  ],
+  "4": [
+    {
+      "after": 0,
+      "file": "04-letter.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At night in a dark workshop lined with wooden shoe lasts, a small boy kneels at a bench writing by one candle and glances fearfully at the black window"
+    },
+    {
+      "after": 7,
+      "file": "04-grandfather.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a starry frosty night above a snowy village, a laughing old man in a big sheepskin holds out his snuffbox; a brown dog sneezes and turns away while a long black dog wags its tail"
+    },
+    {
+      "after": 9,
+      "file": "04-cradle.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A tired boy has nodded off on his feet, one hand still on the hanging cradle he should be rocking; the baby in it is wide awake"
+    },
+    {
+      "after": 14,
+      "file": "04-hare.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "In a snowy forest grandfather, with his axe and pipe, and little Vanka in red mittens turn to see a hare shoot past across the drifts"
+    },
+    {
+      "after": 21,
+      "file": "04-postbox.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "On an empty snowy street at night Vanka, in his shirt and cap, stands on tiptoe to push his letter into a postbox"
+    },
+    {
+      "after": 22,
+      "file": "04-stove.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a golden dream grandfather sits barefoot on the big stove reading the letter to two cooks while black Vyun trots past, wagging his tail"
+    }
+  ],
+  "5": [
+    {
+      "after": 4,
+      "file": "05-bitten-finger.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "By the timber-yard gate a big man holds up a bitten finger over a trembling white puppy as the police superintendent and his constable stride up"
+    },
+    {
+      "after": 9,
+      "file": "05-coat-off.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The constable pulls the grey overcoat off the sweating superintendent, who sternly looks a big man with a raised finger up and down"
+    },
+    {
+      "after": 19,
+      "file": "05-tender-creature.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The white puppy sits trembling with splayed paws and wet eyes in front of a grey overcoat and a big pair of boots"
+    },
+    {
+      "after": 27,
+      "file": "05-off-with-the-cook.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The cook in his white hat walks away with the puppy trotting at his heels, while the crowd laughs at the goldsmith, who still holds up his finger"
+    }
+  ]
+}

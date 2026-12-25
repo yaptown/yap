@@ -1,0 +1,876 @@
+{
+  "0": [
+    {
+      "after": 1,
+      "file": "00-prairie.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Dorothy stands in the doorway of a small gray house, alone on a flat gray prairie"
+    },
+    {
+      "after": 8,
+      "file": "00-storm.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Under a dark sky, Uncle Henry runs toward the sheds while Dorothy watches from the doorway with Toto in her arms"
+    },
+    {
+      "after": 14,
+      "file": "00-cyclone.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The little house rides on the very top of a huge curling cyclone, high above the prairie"
+    },
+    {
+      "after": 17,
+      "file": "00-trapdoor.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Dorothy kneels at the open trap door and pulls Toto up by one ear as the wind holds him in the air"
+    }
+  ],
+  "1": [
+    {
+      "after": 2,
+      "file": "01-doorway.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Dorothy opens the door on a bright country of green lawns, fruit trees, flowers, birds and a sparkling brook"
+    },
+    {
+      "after": 6,
+      "file": "01-visitors.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A little old woman in white bows low to Dorothy on the doorstep while three men in blue hang back shyly"
+    },
+    {
+      "after": 20,
+      "file": "01-good-witch.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Dorothy, wide-eyed, faces a small wrinkled old woman in a tall white hat with bells, who beams at her"
+    },
+    {
+      "after": 33,
+      "file": "01-shoes.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The Good Witch of the North holds out a pair of pointed silver shoes and shakes the dust from them"
+    },
+    {
+      "after": 42,
+      "file": "01-slate.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The Good Witch balances her tall white cap upside down on the end of her nose, while Dorothy and a Munchkin dry their tears"
+    },
+    {
+      "after": 55,
+      "file": "01-kiss.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The Good Witch of the North kisses Dorothy on the forehead, where a small round mark begins to shine"
+    }
+  ],
+  "2": [
+    {
+      "after": 6,
+      "file": "02-new-shoes.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Dorothy, in blue-and-white gingham and a pink sunbonnet, sits on her bed and holds out her feet in the silver shoes"
+    },
+    {
+      "after": 11,
+      "file": "02-road.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Dorothy walks along the road of yellow brick with her basket, Toto behind her, past blue fences and round blue houses"
+    },
+    {
+      "after": 14,
+      "file": "02-feast.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Dorothy and Toto sit on a settee in the evening and watch people in blue dance to five fiddlers beside a table full of pies and fruit"
+    },
+    {
+      "after": 28,
+      "file": "02-wink.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Dorothy sits on a blue fence with her back to us and looks up at a Scarecrow on a pole in the corn, who winks at her"
+    },
+    {
+      "after": 53,
+      "file": "02-together.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The Scarecrow walks along the yellow road beside Dorothy, carries her basket and tells her a secret, while Toto sniffs at his ankle"
+    }
+  ],
+  "3": [
+    {
+      "after": 7,
+      "file": "03-lunch.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Dorothy and the Scarecrow sit by a little brook; she tells him about home, and a gray house floats in her thoughts"
+    },
+    {
+      "after": 17,
+      "file": "03-paint.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A Munchkin farmer paints a second blue eye on a small round sack; the first eye is already looking at him"
+    },
+    {
+      "after": 21,
+      "file": "03-old-crow.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "An old crow perches by the Scarecrow's shoulder and looks him in the face, while other crows eat the corn below"
+    },
+    {
+      "after": 31,
+      "file": "03-forest.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a dark forest, Dorothy holds the Scarecrow's arm as he leads her along the yellow road, and Toto trots ahead with shining eyes"
+    }
+  ],
+  "4": [
+    {
+      "after": 10,
+      "file": "04-tin-man.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "In a ray of sunshine by a half-chopped tree stands a man made of rusty tin, his axe in the air, while Dorothy, Toto and the Scarecrow stare up at him"
+    },
+    {
+      "after": 18,
+      "file": "04-oil.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Dorothy oils the Tin Woodman's elbow while the Scarecrow gently bends his other arm, and the tin face begins to smile"
+    },
+    {
+      "after": 32,
+      "file": "04-path.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The Tin Woodman swings his axe through a thick branch that blocks the yellow road, and chips fly"
+    },
+    {
+      "after": 43,
+      "file": "04-sweetheart.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A young woodman with an axe on his shoulder gives flowers to a smiling Munchkin girl by a half-built house, while an old woman scowls from a window"
+    },
+    {
+      "after": 46,
+      "file": "04-rain.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Rain pours down on the Tin Woodman, who stands stiff and alone among the trees with his axe in the air"
+    }
+  ],
+  "5": [
+    {
+      "after": 7,
+      "file": "05-slap.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Dorothy slaps a great Lion hard on the nose while Toto barks behind her; the Scarecrow sits where he was knocked down and the Tin Woodman lies flat on the road"
+    },
+    {
+      "after": 25,
+      "file": "05-tear.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The great Lion sits in the road and wipes a tear from his eye with the tip of his tail"
+    },
+    {
+      "after": 42,
+      "file": "05-company.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The Lion strides along the yellow road beside Dorothy, with the Tin Woodman and the Scarecrow; Toto follows well behind"
+    },
+    {
+      "after": 45,
+      "file": "05-ant.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The Tin Woodman lifts one tin foot high to step over a tiny ant"
+    }
+  ],
+  "6": [
+    {
+      "after": 3,
+      "file": "06-campfire.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "By the campfire at night, Dorothy laughs as the Scarecrow, far from the flames, drops nuts all around the basket"
+    },
+    {
+      "after": 16,
+      "file": "06-leap.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The Lion sails over a deep, wide ditch with the Scarecrow clinging to his mane, while the others watch from the edge"
+    },
+    {
+      "after": 30,
+      "file": "06-kalidahs.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a fallen tree across a deep gulf, the Lion turns and roars at two big beasts with bears' bodies and tigers' heads, while Dorothy runs across with Toto, the Tin Woodman hurries after her and the Scarecrow falls over backward"
+    },
+    {
+      "after": 36,
+      "file": "06-river.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "From the dark edge of the forest, Dorothy on the Lion's back looks across a broad river to sunny meadows and the road of yellow brick"
+    }
+  ],
+  "7": [
+    {
+      "after": 2,
+      "file": "07-raft.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The current sweeps the raft away: Dorothy sits in the middle with Toto, the Lion stands at one end, and the Scarecrow and the Tin Woodman cannot reach the bottom with their long poles"
+    },
+    {
+      "after": 11,
+      "file": "07-pole.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The Scarecrow clings to his pole in the middle of the wide river and looks after the raft, already small in the distance"
+    },
+    {
+      "after": 14,
+      "file": "07-tow.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The Lion swims for the shore with all his might, pulling the raft by his tail, which the Tin Woodman holds fast; Dorothy pushes with the long pole"
+    },
+    {
+      "after": 33,
+      "file": "07-stork.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A big stork carries the Scarecrow by one arm over the river to the bank, where Dorothy, the Tin Woodman, the Lion and Toto cheer"
+    },
+    {
+      "after": 43,
+      "file": "07-poppies.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Dorothy yawns, half asleep, as she wades through a great field of red poppies, with Toto drooping behind her"
+    },
+    {
+      "after": 51,
+      "file": "07-carry.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The Scarecrow and the Tin Woodman carry Dorothy, fast asleep, on a chair made of their hands, with Toto asleep in her lap"
+    }
+  ],
+  "8": [
+    {
+      "after": 1,
+      "file": "08-wildcat.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A big yellow wildcat with red eyes bounds after a tiny gray mouse, and the Tin Woodman turns to look down at them"
+    },
+    {
+      "after": 8,
+      "file": "08-queen.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The Queen of the Field Mice, in a tiny crown, stands very straight while the Tin Woodman bows down to her"
+    },
+    {
+      "after": 15,
+      "file": "08-hold-toto.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The Tin Woodman holds wriggling Toto tight while the little Queen of the Mice peeps out from under the grass"
+    },
+    {
+      "after": 32,
+      "file": "08-curtsy.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The Scarecrow introduces Dorothy to the Queen of the Field Mice, who curtsies, with mice holding bits of string all around"
+    },
+    {
+      "after": 35,
+      "file": "08-truck.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Hundreds of mice on strings pull a wooden truck with the sleeping Lion on it, while the Scarecrow and the Tin Woodman push from behind"
+    }
+  ],
+  "9": [
+    {
+      "after": 6,
+      "file": "09-green-country.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A farmer in a peaked green hat peeps out of his door as the travelers walk past the green houses on the yellow road"
+    },
+    {
+      "after": 14,
+      "file": "09-knock.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A farm woman peeps round her green door at Dorothy and the great Lion, who is trying to look harmless"
+    },
+    {
+      "after": 25,
+      "file": "09-rumors.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A man with a bandaged leg lies on a couch and imagines a bird, an elephant, a cat and a fairy"
+    },
+    {
+      "after": 38,
+      "file": "09-supper.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Dorothy eats supper at the farmhouse table while the Lion looks doubtfully at a bowl of porridge and two children stare at him"
+    },
+    {
+      "after": 43,
+      "file": "09-gate.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Dorothy and her friends stand dazzled before a huge gate covered with emeralds in a high green wall"
+    },
+    {
+      "after": 55,
+      "file": "09-spectacles.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A little man in green locks a tiny pair of green spectacles on a very surprised Toto with a key"
+    }
+  ],
+  "10": [
+    {
+      "after": 2,
+      "file": "10-street.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "People in a shining green street stare at Dorothy and her friends, and a child hides from the Lion"
+    },
+    {
+      "after": 13,
+      "file": "10-room.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A green-haired girl shows Dorothy, with Toto in her arms, a pretty green bedroom with a little fountain"
+    },
+    {
+      "after": 16,
+      "file": "10-spider.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "At night the Scarecrow stands and stares at a little spider weaving its web in a corner"
+    },
+    {
+      "after": 25,
+      "file": "10-head.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a marble throne in a hall of emeralds an enormous bald Head looks down at small Dorothy"
+    },
+    {
+      "after": 50,
+      "file": "10-crying.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Dorothy lies crying on a green bed while Toto sits close beside her, worried"
+    },
+    {
+      "after": 54,
+      "file": "10-lady.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The Scarecrow makes a wobbly bow to a lovely winged Lady in green silk, who sits crowned on the emerald throne"
+    },
+    {
+      "after": 68,
+      "file": "10-beast.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The Tin Woodman stands disappointed before a huge woolly Beast with a rhinoceros's head, five eyes, five arms and five legs, which spills over the throne"
+    },
+    {
+      "after": 79,
+      "file": "10-fire.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The Lion, his whiskers singed and curled, creeps backward from a fierce Ball of Fire that glows before the throne"
+    },
+    {
+      "after": 99,
+      "file": "10-ready.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Dorothy carefully puts fresh blue paint on the Scarecrow's eyes; new straw sticks out of his collar"
+    }
+  ],
+  "11": [
+    {
+      "after": 10,
+      "file": "11-witch.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The one-eyed Wicked Witch of the West sits in the door of her yellow castle, glares at tiny travelers far away, and blows a silver whistle"
+    },
+    {
+      "after": 17,
+      "file": "11-guard.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At night the Tin Woodman stands with his axe between his sleeping friends and many pairs of shining wolves' eyes, the Scarecrow close behind him"
+    },
+    {
+      "after": 26,
+      "file": "11-crows.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The Scarecrow stands with his arms stretched wide and the crows swerve away, while Dorothy, Toto, the Lion and the Tin Woodman lie flat on the grass"
+    },
+    {
+      "after": 33,
+      "file": "11-straw.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Black bees buzz angrily around the calm Tin Woodman, who stands beside a big heap of straw and the Scarecrow's empty clothes"
+    },
+    {
+      "after": 45,
+      "file": "11-cap.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The Witch, wearing the Golden Cap, raises her arms as the sun breaks through a dark sky and laughing Winged Monkeys wheel around her"
+    },
+    {
+      "after": 52,
+      "file": "11-mark.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The leader of the Winged Monkeys, his long arms stretched out, stops short in the air before the shining mark on Dorothy's forehead; she hugs Toto tight"
+    },
+    {
+      "after": 60,
+      "file": "11-kitchen.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Dorothy sweeps the big kitchen floor by the fire, and the shadow of the Witch with her umbrella falls across the boards"
+    },
+    {
+      "after": 65,
+      "file": "11-lion-night.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At night in the castle yard Dorothy lies with her head on the Lion's shaggy mane, Toto beside them, with the moon behind the high iron fence"
+    },
+    {
+      "after": 70,
+      "file": "11-one-shoe.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The Witch admires the silver shoe on her own skinny foot, while Dorothy sits on the floor with one shoe gone"
+    },
+    {
+      "after": 75,
+      "file": "11-water.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Dorothy angrily throws a bucket of water over the Wicked Witch, who throws up her hands"
+    }
+  ],
+  "12": [
+    {
+      "after": 1,
+      "file": "12-holiday.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The Winkies dance around Dorothy, who rides the Lion through the castle yard; one carries a pie, another a mug"
+    },
+    {
+      "after": 10,
+      "file": "12-tinsmiths.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Three Winkie tinsmiths polish, solder and hammer the Tin Woodman, who lies on a long bench"
+    },
+    {
+      "after": 17,
+      "file": "12-tree.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The Tin Woodman chops a tall tree with the Scarecrow's clothes in its top, while Dorothy holds out her arms"
+    },
+    {
+      "after": 27,
+      "file": "12-new-cap.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Dorothy tries on the Golden Cap by the cupboard, and Toto looks up at her with his head to one side"
+    }
+  ],
+  "13": [
+    {
+      "after": 7,
+      "file": "13-lost.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Lost in endless fields of flowers, Dorothy and her friends sit on the grass looking at each other, and Toto is too tired to chase a butterfly"
+    },
+    {
+      "after": 13,
+      "file": "13-whistle.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The Queen of the Field Mice stands on a flower and points at Dorothy's Golden Cap"
+    },
+    {
+      "after": 23,
+      "file": "13-charm.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Dorothy, in the Golden Cap, holds out her arms as a band of Winged Monkeys comes flapping down out of the sky"
+    },
+    {
+      "after": 28,
+      "file": "13-flight.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "High above gardens and woods, two Winged Monkeys carry Dorothy in a chair made of their hands; others follow with her friends"
+    },
+    {
+      "after": 35,
+      "file": "13-quelala.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A handsome young man in pink silk and purple velvet comes up laughing in a river while Winged Monkeys giggle overhead and a princess runs from her ruby palace"
+    }
+  ],
+  "14": [
+    {
+      "after": 10,
+      "file": "14-news.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In the Emerald City a happy crowd in green spectacles gathers around Dorothy and her friends, and people bow to her"
+    },
+    {
+      "after": 18,
+      "file": "14-empty.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Dorothy, the Scarecrow, the Tin Woodman and the Lion huddle together by the door of a huge green hall, looking in every direction, while the great throne stands empty"
+    },
+    {
+      "after": 32,
+      "file": "14-screen.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A screen has crashed to the floor with Toto on top of it, and where it stood is a startled little old man; the Tin Woodman runs at him with his axe while Dorothy, the Scarecrow and the Lion stare"
+    },
+    {
+      "after": 45,
+      "file": "14-humbug.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The little old man smiles with his eyes shut and rubs his hands together, as if he were pleased"
+    },
+    {
+      "after": 57,
+      "file": "14-tricks.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a small back room Oz shows how he fooled everyone: a huge paper head in the corner, a lady's mask on a stick, her empty dress on a hanger, an empty woolly beast skin on wooden slats, and a ball of cotton hanging from the ceiling"
+    },
+    {
+      "after": 68,
+      "file": "14-balloonist.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A young man in a striped waistcoat floats down in a red and cream circus balloon over green hills, while people below point up at him in wonder"
+    },
+    {
+      "after": 71,
+      "file": "14-green-glass.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Two hands hold a big pair of green spectacles up in front of a street of plain white houses, which look green only through the glasses"
+    },
+    {
+      "after": 84,
+      "file": "14-courage.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Oz holds the worried Lion's big paw and pats it kindly"
+    }
+  ],
+  "15": [
+    {
+      "after": 12,
+      "file": "15-brains.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Hat in hand, the Scarecrow beams; his head bulges and bristles with pins and needles, and his friends stare"
+    },
+    {
+      "after": 24,
+      "file": "15-heart.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Oz holds up a red silk heart, and the Tin Woodman, a small square hole cut in his chest, gazes at it"
+    },
+    {
+      "after": 37,
+      "file": "15-drink.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The Lion laps from a carved green-gold dish while Oz looks on, holding a square green bottle"
+    }
+  ],
+  "16": [
+    {
+      "after": 0,
+      "file": "16-hearts-ease.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The Tin Woodman strolls along with a hand on his chest, happily listening to his heart"
+    },
+    {
+      "after": 16,
+      "file": "16-sewing.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Dorothy sews and Oz cuts among waves of green silk, with Toto tangled in a strip"
+    },
+    {
+      "after": 20,
+      "file": "16-fire.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A green silk balloon swells with hot air above a wood fire that the Tin Woodman is feeding, its basket just touching the ground"
+    },
+    {
+      "after": 29,
+      "file": "16-away.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The balloon carries Oz up over the Palace while Dorothy, holding Toto, reaches after it and the crowd waves goodbye"
+    }
+  ],
+  "17": [
+    {
+      "after": 3,
+      "file": "17-tears.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Dorothy wipes the weeping Tin Woodman's cheek with a towel while he holds his jeweled oilcan ready"
+    },
+    {
+      "after": 6,
+      "file": "17-ruler.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The Scarecrow sits proudly on the big green throne, holding his gold-headed stick, as his friends stand before him"
+    },
+    {
+      "after": 20,
+      "file": "17-monkey-king.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The Monkey King looks back as he flies out through the tall Palace window after his band; Dorothy is left holding the Golden Cap"
+    },
+    {
+      "after": 33,
+      "file": "17-soldier.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The soldier with the green whiskers, shy and worried, points out of the window toward the far South"
+    }
+  ],
+  "18": [
+    {
+      "after": 8,
+      "file": "18-last-look.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a flowery green hill the friends turn back for a last look at the far-off towers and dome of the Emerald City, while Toto jumps at butterflies"
+    },
+    {
+      "after": 15,
+      "file": "18-fighting-tree.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A big tree has wrapped a branch around the Scarecrow and swings him upside down high above Dorothy and Toto"
+    },
+    {
+      "after": 24,
+      "file": "18-wall.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At the edge of the wood the travelers look up at a high, smooth, shining wall of white china"
+    }
+  ],
+  "19": [
+    {
+      "after": 10,
+      "file": "19-on-the-wall.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Sitting in a row on top of the wall, the friends look down on a tiny, shining white country of china houses, animals and people"
+    },
+    {
+      "after": 19,
+      "file": "19-milkmaid.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A cross little china milkmaid leads her three-legged china cow away with the broken leg under her arm, frowning back over her shoulder"
+    },
+    {
+      "after": 27,
+      "file": "19-princess.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Dorothy crouches down to talk to a tiny, beautiful china Princess, who keeps a safe distance away"
+    },
+    {
+      "after": 35,
+      "file": "19-joker.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A little china clown in red, yellow and green, covered all over with mended cracks, balances on his head and grins"
+    },
+    {
+      "after": 42,
+      "file": "19-church.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The Lion leaps onto the white china wall, and his swinging tail smashes a little china church to pieces"
+    }
+  ],
+  "20": [
+    {
+      "after": 9,
+      "file": "20-beasts.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a forest clearing crowded with elephants, bears, wolves and foxes, a big tiger bows low to the astonished Lion, while Dorothy peeps over his back and Toto keeps close to his paws"
+    },
+    {
+      "after": 20,
+      "file": "20-lion-goes.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The Lion marches off alone between huge mossy trees, head held high, his mouth a little wobbly"
+    },
+    {
+      "after": 24,
+      "file": "20-king.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The Lion sits proudly on a high rock in a beam of sunlight while a tiger, an elephant, a bear, a wolf and a fox all bow down around him"
+    }
+  ],
+  "21": [
+    {
+      "after": 8,
+      "file": "21-hammer-heads.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a rocky hill a stout man with no arms shoots out his long wrinkled neck, and his flat head knocks the Scarecrow head over heels; Dorothy, the Tin Woodman and the Lion watch in shock from below"
+    },
+    {
+      "after": 18,
+      "file": "21-over-the-hill.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Winged Monkeys carry Dorothy, Toto, the Scarecrow, the Lion and the Tin Woodman through the air, just out of reach of the Hammer-Heads, whose long necks shoot up from the rocky hill"
+    },
+    {
+      "after": 25,
+      "file": "21-red-country.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The travelers walk up a road through ripe grain and over a red bridge to a beautiful castle, where three girls in red and gold uniforms stand guard"
+    }
+  ],
+  "22": [
+    {
+      "after": 2,
+      "file": "22-glinda.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Glinda, with long red ringlets and a pure white dress, looks down kindly from her throne of rubies at Dorothy"
+    },
+    {
+      "after": 10,
+      "file": "22-cap.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Dorothy holds out the Golden Cap in both hands, and Glinda leans forward, smiling, to take it"
+    },
+    {
+      "after": 16,
+      "file": "22-woodman.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The Tin Woodman leans on his golden-handled axe and thinks, while Glinda listens from her ruby throne"
+    },
+    {
+      "after": 30,
+      "file": "22-goodbye.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Dorothy, crying, hugs the soft Scarecrow tightly, while the Tin Woodman weeps and the Lion wipes his eye with the tip of his tail"
+    },
+    {
+      "after": 33,
+      "file": "22-heels.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Dorothy knocks the heels of her silver shoes together, and sparks fly"
+    },
+    {
+      "after": 39,
+      "file": "22-prairie.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Back on the Kansas prairie, Dorothy looks down in surprise at her stocking feet while Uncle Henry milks a cow and Toto runs barking toward the barn"
+    }
+  ],
+  "23": [
+    {
+      "after": 1,
+      "file": "23-home.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Aunt Em, in tears, folds Dorothy in her arms among the cabbages, her watering can dropped beside her"
+    },
+    {
+      "after": 2,
+      "file": "23-toto.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Toto sits happily among the cabbages with his tongue out, wagging his tail"
+    }
+  ]
+}

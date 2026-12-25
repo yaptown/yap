@@ -1,0 +1,397 @@
+{
+  "0": [
+    {
+      "after": 12,
+      "file": "00-doctor.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "An old doctor in red velvet stands in a lit doorway with his eyes lowered, while the worried viceroy leans toward him and a friend lays a hand on the viceroy's shoulder"
+    },
+    {
+      "after": 23,
+      "file": "00-jesuita.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "By candlelight, a calm Jesuit holds out his hand over the sleeping countess in her canopied bed while the viceroy kneels at its foot"
+    },
+    {
+      "after": 27,
+      "file": "00-galeon.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A Spanish galleon sails away from the fort of Callao, low in the water, with chests of coins on its deck"
+    },
+    {
+      "after": 34,
+      "file": "00-tapadas.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Two veiled ladies of Lima stroll arm in arm past a torn edict on a pink wall; one shows a single amused eye, the other wears scraps of the edict as curl-papers"
+    },
+    {
+      "after": 37,
+      "file": "00-fiesta.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At a candlelit party in the palace, the countess stands smiling in a blue court dress, her hand in the happy viceroy's, while guests look on"
+    },
+    {
+      "after": 39,
+      "file": "00-quina.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Pedro de Leyva, feverish, kneels at the edge of a still pool and lifts water in his hand beneath slender red-barked quina trees"
+    }
+  ],
+  "1": [
+    {
+      "after": 1,
+      "file": "01-viejo.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A smiling old lay brother with a long white beard waters a pot of flowers at the convent door"
+    },
+    {
+      "after": 5,
+      "file": "01-cincho.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A sick man propped up in a hospital bed shows the steward the money-belt round his waist, and the steward leans in"
+    },
+    {
+      "after": 11,
+      "file": "01-monedas.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The miserly steward bends over a heap of gold coins and studies one by candlelight"
+    },
+    {
+      "after": 15,
+      "file": "01-farol.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "At dusk a lamplighter on a ladder lights an oil lantern by a balcony"
+    },
+    {
+      "after": 17,
+      "file": "01-naranja.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A hand in a black sleeve squeezes half an orange, and the last drops fall on a little pile of gold coins"
+    },
+    {
+      "after": 23,
+      "file": "01-corre.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The man who was to be buried strides off toward the gate while the gravedigger lies flat on his back in a faint"
+    },
+    {
+      "after": 25,
+      "file": "01-mortaja.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "In the hospital ward, the steward guards the sugar bowl as an orderly sweetens a cup; a pale hand settles on his shoulder, and behind him stands the man he thought was buried"
+    },
+    {
+      "after": 27,
+      "file": "01-limosna.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "At a convent door, the man, healthy again and with a folded brown habit over his arm, puts his last gold coins into an old woman's open hands while a barefoot man looks at the one he was given"
+    }
+  ],
+  "2": [
+    {
+      "after": 3,
+      "file": "02-buhonero.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a Lima street, a stout, fair-haired young peddler draws a long red ribbon from his tray for two ladies, one of them hidden in a black mantle but for one eye"
+    },
+    {
+      "after": 7,
+      "file": "02-torres.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "Lima cathedral with one tower finished and the other wrapped in cane scaffolding, a stone going up on a rope, while two men cobble the square below"
+    },
+    {
+      "after": 15,
+      "file": "02-capitanes.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "The white-haired viceroy stands at his desk with a raised finger; four captains of the watch study their shoes, hats in hand, and the fifth, a tall one with a black moustache, looks straight back at him"
+    },
+    {
+      "after": 24,
+      "file": "02-cortesias.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At night a captain of the watch bows low, hat off, and steps aside; the viceroy walks on, muffled to the nose, one white eyebrow up, while a patrolman with a lantern looks the other way"
+    },
+    {
+      "after": 28,
+      "file": "02-farol.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At night a stern captain holds a lantern up to the face of a man wrapped in a cloak, while two men of the patrol stand by"
+    },
+    {
+      "after": 32,
+      "file": "02-celda.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The viceroy sits upright on a stone bench in a bare cell, his hat on his knee, looking quietly pleased as dawn comes through the bars"
+    }
+  ],
+  "3": [
+    {
+      "after": 3,
+      "file": "03-cacique.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "On a hill above thatched roofs, a chief in a red tunic and blue mantle holds up a clay bowl and speaks bitterly to his people"
+    },
+    {
+      "after": 13,
+      "file": "03-arroyo.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At daybreak two women and two children with empty jars stare at a stream bed that holds nothing but dry stones"
+    }
+  ],
+  "4": [
+    {
+      "after": 3,
+      "file": "04-banquete.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At a candlelit banquet a beaming host spreads his hands: on each guest's great silver plate lies one single olive"
+    },
+    {
+      "after": 5,
+      "file": "04-tercera.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A silver plate with two olive stones and one last olive; a hand in a ruffled cuff hovers over it and does not dare"
+    },
+    {
+      "after": 8,
+      "file": "04-cerezo.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "An old olive-seller in a straw hat sits by a stone bridge, holding out an olive on a wooden spoon; a glass of aguardiente waits on the wall"
+    }
+  ],
+  "5": [
+    {
+      "after": 5,
+      "file": "05-barrita.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At his desk the archbishop asks a small favor, his hands a few inches apart, while a priest in a patched cassock bows eagerly, hat in hand"
+    },
+    {
+      "after": 10,
+      "file": "05-traje.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "The priest leaps for joy in his bare little room, dressed from hat to buckled shoes in brand-new clothes, his old rags on the floor"
+    }
+  ],
+  "6": [
+    {
+      "after": 10,
+      "file": "06-amigos.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Two friars in white habits, one tall and thin, one short and round, stroll home down a cloister at dusk, deep in talk"
+    },
+    {
+      "after": 20,
+      "file": "06-deposito.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In a cloth shop a tall friar slides piles of gold coins across the counter; the merchant takes them with a hand on his heart"
+    },
+    {
+      "after": 27,
+      "file": "06-aparecido.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "By candlelight a startled friar in a nightcap stares at a pale, see-through friend sitting in the leather chair beside his bed"
+    },
+    {
+      "after": 42,
+      "file": "06-guruceta.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Pale, his wig askew, the merchant offers up six bags of money and glances at the empty doorway, while Fray Antolín waits calmly at the counter"
+    }
+  ],
+  "7": [
+    {
+      "after": 4,
+      "file": "07-almacen.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "In her courtyard store, among sacks of flour, sugar loaves and oil jars, doña Feliciana points out to a porter where his sack should go"
+    },
+    {
+      "after": 7,
+      "file": "07-carta.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Doña Feliciana reads an unsigned letter, one eyebrow raised"
+    },
+    {
+      "after": 13,
+      "file": "07-puerta.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "By moonlight, barefoot and in her nightgown, doña Feliciana levels a long iron-tipped lance at her bedroom door, where a round patch of the wood glows red"
+    },
+    {
+      "after": 19,
+      "file": "07-ica.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "On a sunny morning in Ica, doña Feliciana, in a red travelling cloak with her lance planted beside her, orders her startled little husband home; her mule looks on"
+    }
+  ],
+  "8": [
+    {
+      "after": 4,
+      "file": "08-perro.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A street dog looks up, worried, at an official's hand holding out a tax paper to him"
+    },
+    {
+      "after": 10,
+      "file": "08-carcelero.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "At the open door of a cell a smooth prisoner drops gold coins into the jailer's palm, while the jailer stares at the ceiling"
+    },
+    {
+      "after": 19,
+      "file": "08-embozado.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A man muffled in a brown cloak waits in a candlelit study, a hand to his hat, as a stern official stops in the doorway"
+    },
+    {
+      "after": 31,
+      "file": "08-argumento.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "A big gold coin shining between a thumb and forefinger"
+    },
+    {
+      "after": 35,
+      "file": "08-tresillo.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Three card players stare at a fourth, who gazes at nothing lost in thought, a glint of gold in his eyes, and holds out a card"
+    }
+  ],
+  "9": [
+    {
+      "after": 7,
+      "file": "09-tapadas.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A crowd of veiled ladies in bright skirts presses round a friar at a convent gate; one counts on her fingers, another, eyes down, has a round belly"
+    },
+    {
+      "after": 14,
+      "file": "09-barriga.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Behind a pillar a laughing lady with a finger to her lips stuffs a roll of rags under the band of her skirt"
+    },
+    {
+      "after": 20,
+      "file": "09-arzobispo.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "From his high chair an elderly archbishop raises his palm in a firm no to a veiled lady with a round belly, who pleads with one eye"
+    },
+    {
+      "after": 23,
+      "file": "09-cajamarca.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A burly friar holds out his arm at the convent gate and welcomes in three women, one of them with a round belly"
+    },
+    {
+      "after": 31,
+      "file": "09-idea.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "The burly grey friar slaps his forehead and grins, wide-eyed: he has it"
+    }
+  ],
+  "10": [
+    {
+      "after": 4,
+      "file": "10-cututeo.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A young man with a gold earring leans on a pillar of the convent courtyard, one foot up behind him, playing the guitar"
+    },
+    {
+      "after": 15,
+      "file": "10-refectorio.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "At a table with wine and cups a young man sketches a row of flasks in the air with his hands, and a rosy-cheeked friar gazes at them, chin on fist"
+    },
+    {
+      "after": 22,
+      "file": "10-botica.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A new pharmacy: four flasks of colored water and a bowl of little fish on the counter, the young man in an apron behind it and the friar beaming in front"
+    },
+    {
+      "after": 29,
+      "file": "10-peces.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Outside the empty shop, the furious friar hurls the fishbowl; water and two startled fish fly toward the ditch in the street"
+    }
+  ],
+  "11": [
+    {
+      "after": 6,
+      "file": "11-zamacueca.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "A couple dances the cueca with handkerchiefs raised, a little jug on the floor between them, while friends play guitar, clap and drink"
+    },
+    {
+      "after": 18,
+      "file": "11-ola.svg",
+      "width": 320,
+      "height": 200,
+      "alt": "Andueza gallops away at night, looking back in terror at a gigantic foaming wave rearing over the roofs of Callao"
+    },
+    {
+      "after": 22,
+      "file": "11-merced.svg",
+      "width": 220,
+      "height": 280,
+      "alt": "A horseman has burst into a candlelit church; his horse rears before the altar as friars and people draw back"
+    },
+    {
+      "after": 29,
+      "file": "11-lego.svg",
+      "width": 160,
+      "height": 160,
+      "alt": "Andueza, now a bearded lay brother in a white habit, quietly holds up a pail of water for a brown horse"
+    }
+  ]
+}

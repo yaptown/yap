@@ -1,5 +1,6 @@
 import CoreText
 import SwiftUI
+import WebKit
 
 struct BooksScreen: View {
     let session: YapSession
@@ -392,6 +393,10 @@ private struct ChapterPages: View {
         .onChange(of: highlight?.paragraph, initial: true) { _, _ in pagination?.highlight(highlight, color: paper.highlight) }
         .onChange(of: highlight?.range) { _, _ in pagination?.highlight(highlight, color: paper.highlight) }
         .onChange(of: layout, initial: true) { _, layout in place(layout) }
+        .task {
+            // Keeps the whole chapter's pictures on the device, as web does by mounting them all.
+            for picture in view.paragraphs.flatMap(\.pictures) { _ = try? await book_picture(key: picture.key) }
+        }
         .onChange(of: spread) { old, new in
             if new < 0 || new >= spreads {
                 turned()
@@ -597,6 +602,11 @@ private struct CurlPages: UIViewControllerRepresentable {
     private let starts: [Int]
     /// Each paragraph's text, nil for scene breaks.
     private let texts: [NSRange?]
+    /// A picture's place: its attachment character in the text, and the position a page starting with it has.
+    struct Picture { let view: BookPictureView; let character: Int; let paragraph: Int; let offset: Int }
+    private let placed: [Picture]
+    /// Fills a picture's space until it loads.
+    let tint: UIColor
     /// The canvases drawing these pages, to redraw when the highlight moves.
     let canvases = NSHashTable<PageCanvas.Canvas>.weakObjects()
     let lang: String
@@ -628,10 +638,12 @@ private struct CurlPages: UIViewControllerRepresentable {
         ]
         var starts: [Int] = []
         var texts: [NSRange?] = []
+        var pictures: [Picture] = []
         for (index, paragraph) in view.paragraphs.enumerated() {
             starts.append(text.length)
             texts.append(paragraph.text.map { NSRange(location: text.length, length: ($0 as NSString).length) })
-            let last = index == view.paragraphs.count - 1
+            let closing = index == view.paragraphs.count - 1
+            let last = closing && paragraph.pictures.isEmpty
             if let string = paragraph.text {
                 let indented = index > 0 && view.paragraphs[index - 1].text != nil
                 append(string + (last ? "" : "\n"), body.merging([.paragraphStyle: style {
@@ -647,6 +659,18 @@ private struct CurlPages: UIViewControllerRepresentable {
                     $0.paragraphSpacingBefore = lineHeight / 2; $0.paragraphSpacing = lineHeight / 2
                 }]) { $1 })
             }
+            for (n, picture) in paragraph.pictures.enumerated() {
+                pictures.append(Picture(view: picture, character: text.length, paragraph: index, offset: (texts[index]?.length ?? 0) + n))
+                // An empty image: the attachment only holds the space, and `PageCanvas` puts the drawing there.
+                let attachment = NSTextAttachment(image: UIImage())
+                attachment.bounds = CGRect(x: 0, y: 0, width: picture.width * layout.picture_scale, height: picture.height * layout.picture_scale)
+                text.append(NSAttributedString(attachment: attachment))
+                if !(closing && n == paragraph.pictures.count - 1) { append("\n", [:]) }
+                text.addAttributes([.font: font, .paragraphStyle: style {
+                    $0.alignment = .center
+                    $0.paragraphSpacingBefore = size * 0.75; $0.paragraphSpacing = size * 0.75
+                }], range: NSRange(location: pictures.last!.character, length: text.length - pictures.last!.character))
+            }
         }
         if let copyright = view.copyright, view.next == nil {
             append("\n" + copyright, [.font: Self.serif(size * 0.6), .foregroundColor: paper.mutedInk,
@@ -654,6 +678,8 @@ private struct CurlPages: UIViewControllerRepresentable {
         }
         self.starts = starts
         self.texts = texts
+        placed = pictures
+        tint = paper.ink.withAlphaComponent(0.05)
         lang = view.lang
         storage = NSTextStorage(attributedString: text)
         storage.addLayoutManager(layoutManager)
@@ -669,14 +695,31 @@ private struct CurlPages: UIViewControllerRepresentable {
         (containers.count + Int(layout.columns) - 1) / Int(layout.columns)
     }
     func page(of position: BookPosition) -> Int {
-        guard starts.indices.contains(Int(position.paragraph)) else { return 0 }
-        let character = min(starts[Int(position.paragraph)] + Int(position.offset), storage.length - 1)
+        let paragraph = Int(position.paragraph), offset = Int(position.offset)
+        guard starts.indices.contains(paragraph) else { return 0 }
+        let picture = placed.last { $0.paragraph == paragraph && $0.offset <= offset }
+        return page(ofCharacter: picture?.character ?? min(starts[paragraph] + offset, storage.length - 1))
+    }
+    private func page(ofCharacter character: Int) -> Int {
         let glyph = layoutManager.glyphIndexForCharacter(at: character)
         return layoutManager.textContainer(forGlyphAt: glyph, effectiveRange: nil).flatMap { containers.firstIndex(of: $0) } ?? 0
+    }
+    /// The pictures on a page, and where they go on it.
+    func pictures(onPage page: Int) -> [(picture: BookPictureView, frame: CGRect)] {
+        placed.filter { self.page(ofCharacter: $0.character) == page }.map { picture in
+            let glyph = layoutManager.glyphIndexForCharacter(at: picture.character)
+            let line = layoutManager.lineFragmentRect(forGlyphAt: glyph, effectiveRange: nil)
+            let baseline = layoutManager.location(forGlyphAt: glyph)
+            let size = layoutManager.attachmentSize(forGlyphAt: glyph)
+            return (picture.view, CGRect(origin: CGPoint(x: line.minX + baseline.x, y: line.minY + baseline.y - size.height), size: size))
+        }
     }
     /// The reading position of a page: its first character.
     func position(atPage page: Int, chapter: UInt64) -> BookPosition {
         let start = layoutManager.characterRange(forGlyphRange: layoutManager.glyphRange(for: containers[page]), actualGlyphRange: nil).location
+        if let picture = placed.first(where: { $0.character == start }) {
+            return BookPosition(chapter: chapter, paragraph: UInt64(picture.paragraph), offset: UInt64(picture.offset))
+        }
         // The heading comes before the first paragraph.
         guard let paragraph = starts.lastIndex(where: { $0 <= start }) else { return BookPosition(chapter: chapter, paragraph: 0, offset: 0) }
         return BookPosition(chapter: chapter, paragraph: UInt64(paragraph), offset: UInt64(start - starts[paragraph]))
@@ -706,11 +749,16 @@ private struct CurlPages: UIViewControllerRepresentable {
         canvases.allObjects.forEach { $0.setNeedsDisplay() }
     }
 
-    /// A page's text, for VoiceOver, since pages are drawn as glyphs.
-    func text(onPage page: Int) -> String {
-        guard containers.indices.contains(page) else { return "" }
+    /// A page's text, for VoiceOver, since pages are drawn as glyphs. Pictures read as their descriptions.
+    func spokenText(onPage page: Int) -> NSAttributedString {
+        guard containers.indices.contains(page) else { return NSAttributedString() }
         let range = layoutManager.characterRange(forGlyphRange: layoutManager.glyphRange(for: containers[page]), actualGlyphRange: nil)
-        return storage.attributedSubstring(from: range).string
+        let text = NSMutableAttributedString(string: storage.attributedSubstring(from: range).string, attributes: [.accessibilitySpeechLanguage: lang])
+        for picture in placed.reversed() where NSLocationInRange(picture.character, range) {
+            text.replaceCharacters(in: NSRange(location: picture.character - range.location, length: 1),
+                                   with: NSAttributedString(string: picture.view.alt, attributes: [.accessibilitySpeechLanguage: picture.view.alt_lang]))
+        }
+        return text
     }
 
     private static func serif(_ size: CGFloat, weight: UIFont.Weight = .regular) -> UIFont {
@@ -723,16 +771,57 @@ private struct CurlPages: UIViewControllerRepresentable {
 private extension Notification.Name { static let debugReaderTap = Notification.Name("yap-debug-reader-tap") }
 #endif
 
-/// Draws one page's glyphs from the shared layout manager.
+/// An animated drawing, played by WebKit since it's an SVG that moves with CSS. That also
+/// stills it under Reduce Motion. Its space is tinted until it loads.
+private final class PictureView: UIView, WKNavigationDelegate {
+    private let web: WKWebView
+    init(picture: BookPictureView, frame: CGRect, tint: UIColor) {
+        let configuration = WKWebViewConfiguration()
+        configuration.defaultWebpagePreferences.allowsContentJavaScript = false
+        web = WKWebView(frame: CGRect(origin: .zero, size: frame.size), configuration: configuration)
+        super.init(frame: frame)
+        // Taps belong to the page.
+        isUserInteractionEnabled = false
+        backgroundColor = tint
+        layer.cornerRadius = 16
+        web.isOpaque = false
+        web.backgroundColor = .clear
+        web.scrollView.backgroundColor = .clear
+        web.scrollView.contentInsetAdjustmentBehavior = .never
+        web.alpha = 0
+        web.navigationDelegate = self
+        addSubview(web)
+        let key = picture.key
+        Task { [weak self] in
+            guard let svg = try? await book_picture(key: key) else { return }
+            self?.web.loadHTMLString("""
+                <meta name="viewport" content="width=device-width"><style>body{margin:0;background:transparent}svg{display:block;width:100vw}</style>\(svg)
+                """, baseURL: nil)
+        }
+    }
+    required init?(coder: NSCoder) { fatalError() }
+    func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
+        web.alpha = 1
+        backgroundColor = .clear
+    }
+}
+
+/// Draws one page's glyphs from the shared layout manager, with its pictures on top.
 private struct PageCanvas: UIViewRepresentable {
     let pagination: Pagination
     let page: Int
     func makeUIView(context: Context) -> Canvas { Canvas() }
     func updateUIView(_ canvas: Canvas, context: Context) {
+        if canvas.pagination !== pagination || canvas.page != page {
+            canvas.subviews.forEach { $0.removeFromSuperview() }
+            for (picture, frame) in pagination.pictures(onPage: page) {
+                canvas.addSubview(PictureView(picture: picture, frame: frame, tint: pagination.tint))
+            }
+        }
         canvas.pagination = pagination
         canvas.page = page
         pagination.canvases.add(canvas)
-        canvas.accessibilityLabel = pagination.text(onPage: page)
+        canvas.accessibilityAttributedLabel = pagination.spokenText(onPage: page)
         canvas.accessibilityLanguage = pagination.lang
         canvas.setNeedsDisplay()
     }
