@@ -67,7 +67,7 @@ fn main() {
         grams_with_prefixed_text, strokes, spur_space_fingerprint, target_language,
         translation_rodeo, translations, source_gram_frequencies, homophone_practice,
         movies, books, sentence_sources, encoded_sentences, sentence_index,
-        human_audio, pronunciation_audio,
+        human_audio, pronunciation_audio, stories,
     ));
     rows.sort_by_key(|&(_, _, n)| std::cmp::Reverse(n));
 

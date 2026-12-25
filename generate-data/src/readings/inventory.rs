@@ -101,6 +101,7 @@ fn materialize(
     raw_labels: &BTreeMap<(String, usize), occurrence::Label>,
 ) {
     data.rejected_sentences.clear();
+    data.untaught.clear();
     // Keep old anchors until each gram has been matched against fresh C labels.
     let mut materialized = BTreeSet::new();
     let indices: BTreeMap<_, _> = rows
@@ -182,8 +183,23 @@ fn materialize(
                 continue;
             };
             if !remap.contains_key(&raw[0].sense) {
-                data.rejected_sentences.insert(o.text.clone());
-                data.labels.remove(&key);
+                if data.manual_sentences.contains(&o.text) {
+                    let reading = raw[0].reading.clone();
+                    data.labels.insert(
+                        key.clone(),
+                        occurrence::Label::Escape {
+                            missing_meaning: None,
+                            proposed_reading: reading.clone(),
+                            reading: Some(reading),
+                        },
+                    );
+                    if !after.is_empty() {
+                        data.untaught.insert(key);
+                    }
+                } else {
+                    data.rejected_sentences.insert(o.text.clone());
+                    data.labels.remove(&key);
+                }
                 continue;
             }
             let choices = raw
@@ -495,6 +511,23 @@ mod tests {
                 .values()
                 .all(|c| c.first() == Some(&leaf(0, "a")))
         );
+    }
+    #[test]
+    fn a_manual_sentence_with_a_pruned_meaning_keeps_its_reading_and_teaches_nothing() {
+        let mut choices = vec![vec![leaf(1, "ほう")]; 3];
+        choices.extend(vec![vec![leaf(2, "かた")]; 2]);
+        let (mut data, groups) = fixture(vec![s(1, &["ほう"]), s(2, &["かた"])], choices);
+        data.manual_sentences.insert("sentence 3".into());
+        let raw = data.labels.clone();
+        materialize(&mut data, &mut vec![], &groups, Language::Japanese, &raw);
+        assert!(data.includes_sentence("sentence 3"));
+        assert!(!data.includes_sentence("sentence 4"));
+        assert_eq!(data.reading("sentence 3", 0), Some("かた"));
+        assert_eq!(data.sense("sentence 3", 0), None);
+        assert!(matches!(
+            data.sense_labels().get("sentence 3", 0),
+            Some(crate::sense_labels::Label::Untaught)
+        ));
     }
     #[test]
     fn unresolved_meaning_escapes_stay_unresolved_without_sentence_rejection() {

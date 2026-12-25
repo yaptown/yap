@@ -282,14 +282,20 @@
     {
       "id": "why",
       "text": [
-        "“คุณตาห้ามไว้ แล้วแม่ก็กลัวคุณตา ลุงส่งจดหมายมาทุกปี แม่อ่านแล้วก็เก็บไว้ แต่ไม่เคยตอบเลย”",
+        "“คุณตาห้ามไว้ แล้วแม่ก็กลัวคุณตา”",
+        "“ลุงส่งจดหมายมาทุกปี แม่อ่านแล้วก็เก็บไว้ แต่ไม่เคยตอบเลย”",
         "“ตอนนี้คุณตาไม่อยู่แล้ว แม่ก็คุยกับลุงได้แล้วนี่คะ”",
-        "“สามปีก่อน ลุงเขียนมาบอกว่ามีบ้านแล้ว แล้วก็ให้เบอร์มา เขาบอกว่าจะรอแม่โทรหา แต่แม่กลัวว่าเขาจะโกรธที่แม่ไม่เคยตอบ ก็เลยไม่ได้โทรหา แล้วลุงก็ไม่ส่งจดหมายมาอีกเลย เขาคงโกรธแม่จริงๆ”"
+        "“สามปีก่อน ลุงเขียนมาบอกว่ามีบ้านแล้ว แล้วก็ให้เบอร์มา เขาบอกว่าจะรอแม่โทรหา”",
+        "“แต่แม่กลัวว่าเขาจะโกรธที่แม่ไม่เคยตอบ ก็เลยไม่ได้โทรหา”",
+        "“แล้วลุงก็ไม่ส่งจดหมายมาอีกเลย เขาคงโกรธแม่จริงๆ”"
       ],
       "english": [
-        "“Grandpa wouldn't let me, and I was afraid of him. Your uncle sent a letter every year. I read them and kept them, but I never answered.”",
+        "“Grandpa wouldn't let me, and I was afraid of him.”",
+        "“Your uncle sent a letter every year. I read them and kept them, but I never answered.”",
         "“Grandpa isn't alive any more. So you can talk to him, can't you?”",
-        "“Three years ago he wrote that he had a house now, and gave me his number. He said he'd wait for me to call. But I was afraid he'd be angry that I'd never answered, so I didn't. And he never sent another letter. He must really be angry with me.”"
+        "“Three years ago he wrote that he had a house now, and gave me his number. He said he'd wait for me to call.”",
+        "“But I was afraid he'd be angry that I'd never answered, so I didn't.”",
+        "“And he never sent another letter. He must really be angry with me.”"
       ],
       "choices": [
         {
@@ -325,12 +331,16 @@
       "text": [
         "“คิดถึงสิ ลุงส่งจดหมายมาทุกปี แม่ก็อ่าน แล้วก็เก็บไว้ แต่แม่ไม่เคยตอบเลย คุณตาห้ามไว้ แล้วแม่ก็กลัวคุณตา”",
         "“ตอนนี้คุณตาไม่อยู่แล้ว แม่ก็คุยกับลุงได้แล้วนี่คะ”",
-        "“สามปีก่อน ลุงเขียนมาบอกว่ามีบ้านแล้ว แล้วก็ให้เบอร์มา เขาบอกว่าจะรอแม่โทรหา แต่แม่กลัวว่าเขาจะโกรธที่แม่ไม่เคยตอบ ก็เลยไม่ได้โทรหา แล้วลุงก็ไม่ส่งจดหมายมาอีกเลย เขาคงโกรธแม่จริงๆ”"
+        "“สามปีก่อน ลุงเขียนมาบอกว่ามีบ้านแล้ว แล้วก็ให้เบอร์มา เขาบอกว่าจะรอแม่โทรหา”",
+        "“แต่แม่กลัวว่าเขาจะโกรธที่แม่ไม่เคยตอบ ก็เลยไม่ได้โทรหา”",
+        "“แล้วลุงก็ไม่ส่งจดหมายมาอีกเลย เขาคงโกรธแม่จริงๆ”"
       ],
       "english": [
         "“Of course I do. He sent a letter every year. I read them and kept them, but I never answered. Grandpa wouldn't let me, and I was afraid of him.”",
         "“Grandpa isn't alive any more. So you can talk to him, can't you?”",
-        "“Three years ago he wrote that he had a house now, and gave me his number. He said he'd wait for me to call. But I was afraid he'd be angry that I'd never answered, so I didn't. And he never sent another letter. He must really be angry with me.”"
+        "“Three years ago he wrote that he had a house now, and gave me his number. He said he'd wait for me to call.”",
+        "“But I was afraid he'd be angry that I'd never answered, so I didn't.”",
+        "“And he never sent another letter. He must really be angry with me.”"
       ],
       "choices": [
         {

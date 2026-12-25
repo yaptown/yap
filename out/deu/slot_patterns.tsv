@@ -1,6 +1,6 @@
 term	realization	matches	good	total	precision	kept	example_failure	example_failure_bound_words
-bei jemandem sein	filled	854	8	12	0.67	yes	Bei meinem Eintreffen war das komplette Operationsteam da.	Bei … Eintreffen … war
-zeit jemandes Lebens	filled	317	0	12	0.00	no	Aber die Zeit mit diesen Jungs hat mir etwas klargemacht.	Zeit … Jungs
+bei jemandem sein	filled	901	8	12	0.67	yes	Bei meinem Eintreffen war das komplette Operationsteam da.	Bei … Eintreffen … war
+zeit jemandes Lebens	filled	321	0	12	0.00	no	Aber die Zeit mit diesen Jungs hat mir etwas klargemacht.	Zeit … Jungs
 jemandem Bescheid sagen	filled	103	12	12	1.00	yes		
 auf etwas achten	filled	101	12	12	1.00	yes		
 jemandem etwas ausmachen	filled	85	12	12	1.00	yes		
@@ -8,7 +8,7 @@ jemandem Bescheid sagen	clitic	77	12	12	1.00	yes
 jemanden Bescheid geben	clitic	59	12	12	1.00	yes		
 auf jemanden zählen	filled	55	10	12	0.83	yes	Ich zähle auf Deutsch.	zähle … auf … Deutsch
 weg mit jemandem!	filled	50	10	12	0.83	yes	Also, mit wem wollte sie weg?	mit … wem … weg
-jemandem nach!	filled	41	2	12	0.17	no	"Und nach Sommerwind."	nach … Sommerwind
+jemandem nach!	filled	45	2	12	0.17	no	"Und nach Sommerwind."	nach … Sommerwind
 sich über jemanden lustig machen	filled	38	12	12	1.00	yes		
 jemanden mal können	filled	31	7	12	0.58	no	Da kann er ja noch nicht mal eine anständige Ehrenbezeugung.	kann … mal … Ehrenbezeugung
 jemanden mal können	clitic	23	9	12	0.75	yes	Du kannst es ja nicht mal.	kannst … es … mal

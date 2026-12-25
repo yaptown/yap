@@ -1,6 +1,6 @@
 # Whitespace Prediction Diagnostics
 
-Total predictions: 5376815
+Total predictions: 5427094
 Total errors: 3699
 Accuracy: 99.93%
 

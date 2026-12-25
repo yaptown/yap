@@ -5,6 +5,7 @@ pub mod minimal_pairs;
 mod phonemes;
 mod sentence_codec;
 mod sources;
+mod stories;
 mod unigram_splitter;
 use unigram_splitter::UnigramSplitter;
 pub mod word_prefix;
@@ -12,6 +13,7 @@ pub mod word_prefix;
 pub use data::ConsolidatedLanguageData;
 pub use frequencies::{GramFrequencyList, aggregate_sense_frequencies};
 use frequencies::{ease_orders, sense_index};
+pub use stories::pack_stories;
 
 use language_utils::indexmap::IndexMap;
 use language_utils::language_pack::*;
@@ -810,6 +812,9 @@ pub fn build(
         }
         let sentence_index =
             language_utils::sentence_index::SentenceIndex::new(encoded_sentences.len(), &by_key);
+        let stories = pack_stories(language_data.stories, sentence_key, |sentence| {
+            encoded_sentences.try_resolve(&sentence).unwrap().copied()
+        });
         let sentences = LanguagePackSentences {
             spur_space_fingerprint: fingerprint,
             ruby_segmentations,
@@ -832,6 +837,7 @@ pub fn build(
             human_audio,
             pronunciation_audio,
             strokes: language_data.strokes,
+            stories,
         };
         let sentences =
             PackSentences::from_bytes(rkyv::to_bytes::<rkyv::rancor::Error>(&sentences).unwrap())

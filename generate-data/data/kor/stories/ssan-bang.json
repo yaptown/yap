@@ -313,7 +313,7 @@
         "“알았어. 근데 걔 앞에는 안 나가. 대신 불이 다 나갈 거야. 그건 내가 잘해.”",
         "밤에 사장님이 다시 와요. “자, 저 왔어요!” 바로 방에 들어와요. 신발도 안 벗어요. 빨리 집에 가고 싶은 것 같아요.",
         "그때 불이 다 나가요. 그리고 할머니가 말해요. “신발!”",
-        "사장님이 천천히 말해요. “…엄마? 우리 엄마도 항상 그렇게 말했어!”",
+        "사장님이 천천히 말해요. “엄마? 우리 엄마도 항상 그렇게 말했어!”",
         "할머니가 나한테 조용히 말해요. “어떡해! 쟤 신발 때문에… 말을 안 할 수가 없었어!”",
         "불이 다시 들어와요. 할머니가 사장님 앞에 서 있어요. “그래, 엄마야.”"
       ],
@@ -322,7 +322,7 @@
         "“All right. But I won’t show myself to him. Instead, all the lights will go out. I’m good at that.”",
         "At night the landlord comes again. “Well, here I am!” He comes straight into the room. He doesn’t even take off his shoes. I think he wants to go home quickly.",
         "Then all the lights go out. And the old lady says, “Shoes!”",
-        "The landlord says slowly, “…Mom? My mom always said that too!”",
+        "The landlord says slowly, “Mom? My mom always said that too!”",
         "The old lady says to me quietly, “Oh no! Because of his shoes… I couldn’t not say it!”",
         "The lights come on again. The old lady is standing in front of the landlord. “Yes, it’s Mom.”"
       ],
@@ -355,7 +355,7 @@
         "밤에 사장님이 다시 와요. “자, 저 왔어요!” 바로 방에 들어와요. 신발도 안 벗어요. 빨리 집에 가고 싶은 것 같아요.",
         "할머니는 문 뒤에 숨어 있어요. 그리고 나한테 조용히 말해요. “나 못 해. 그냥 안 할래.”",
         "그런데 할머니가 사장님 신발을 봐요. “신발!”",
-        "사장님이 천천히 말해요. “…엄마? 우리 엄마도 항상 그렇게 말했어!”",
+        "사장님이 천천히 말해요. “엄마? 우리 엄마도 항상 그렇게 말했어!”",
         "할머니가 천천히 문 뒤에서 나와요. “그래, 엄마야.”"
       ],
       "english": [
@@ -364,7 +364,7 @@
         "At night the landlord comes again. “Well, here I am!” He comes straight into the room. He doesn’t even take off his shoes. I think he wants to go home quickly.",
         "The old lady is hiding behind the door. And she says to me quietly, “I can’t do it. I’m just not going to.”",
         "But the old lady sees the landlord’s shoes. “Shoes!”",
-        "The landlord says slowly, “…Mom? My mom always said that too!”",
+        "The landlord says slowly, “Mom? My mom always said that too!”",
         "The old lady slowly comes out from behind the door. “Yes, it’s Mom.”"
       ],
       "choices": [
@@ -459,12 +459,12 @@
       "text": [
         "나는 친구 집까지 뛰어가요. 친구 집은 아주 작은 집이에요. 그런데 애들은 아주 많아요.",
         "애들은 밤에도 안 자요. 신발도 안 벗어요. 집에서 막 뛰어요. 그리고 내 밥까지 다 먹어요. 친구는 매일 물어봐요. “언제 갈 거야?”",
-        "나는 옥자 할머니 생각이 나요. 그 집에는 애들도 없어요. 그리고 할머니는 나한테 “밥은?”이라고 했어요. 그래서 사장님한테 전화를 해요. 하지만 사장님이 말해요. “그 방에는 벌써 다른 사람이 있어요.”"
+        "나는 옥자 할머니 생각이 나요. 그 집에는 애들도 없어요. 그리고 할머니는 나한테 “밥은?” 하고 물었어요. 그래서 사장님한테 전화를 해요. 하지만 사장님이 말해요. “그 방에는 벌써 다른 사람이 있어요.”"
       ],
       "english": [
         "I run to my friend’s house. My friend’s house is a very small house. But there are a lot of children.",
         "The children don’t sleep even at night. They don’t even take off their shoes. They run all around the house. And they even eat all my food. My friend asks me every day, “When are you going to leave?”",
-        "I think of Okja. There are no children in that house. And she said to me, “Have you eaten?” So I call the landlord. But he says, “There’s already another person in that room.”"
+        "I think of Okja. There are no children in that house. And she asked me, “Have you eaten?” So I call the landlord. But he says, “There’s already another person in that room.”"
       ]
     }
   ]

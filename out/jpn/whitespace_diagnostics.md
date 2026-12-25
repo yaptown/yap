@@ -1,8 +1,8 @@
 # Whitespace Prediction Diagnostics
 
-Total predictions: 2922656
-Total errors: 63724
-Accuracy: 97.82%
+Total predictions: 2981187
+Total errors: 64077
+Accuracy: 97.85%
 
 ## Error Patterns (sorted by frequency)
 
@@ -1430,6 +1430,14 @@ Accuracy: 97.82%
   - そう 愛しい しと 出来るね
   - そしたら 愛しい しと…わしらがご主人様ね！
 
+### "？" + "いい" (14 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「これは、ゆいのもの？ いいプレゼントだね！」
+  - 「じゃんけん？ いいね！」と大輔。
+  - 「もう一度？ いいのか？」と鉄平は言った。
+
 ### "、" + "あなた" (13 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1902,6 +1910,14 @@ Accuracy: 97.82%
   - すべてのバランスが取れるようになる早く 早く 早く！
   - すべてのバランスが取れるようになる早く 早く 早く！
 
+### "？" + "それ" (12 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「『雨の日の人』？ それは私のことですか？」
+  - 「ああ、そのお金？ それは、テレビを直す人のお金なの。
+  - 「いいの？ それなら、本は明日ね！」と恵。
+
 ### "か" + "教えて" (11 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2157,6 +2173,14 @@ Accuracy: 97.82%
   - しかし 今 私は それが 依然として存在するのを知った
   - ついに今 私の手は 柔らかいでしょう？
   - でも今 私たちには 克服する手段があります
+
+### "！" + "私" (11 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「ああ、テレビを直す人ね！ 私はキヨよ。
+  - 「いいね！ 私はカフェの前にいるね」
+  - 「いないよ！ 私、いい子になる！ ママを手伝う！」
 
 ### """ + "だ" (10 occurrences)
 - Predicted: None
@@ -2453,6 +2477,14 @@ Accuracy: 97.82%
   - ダメ ダメ ダメ ダメ！
   - ダメ ダメ ダメ ダメ！
   - ダメ ダメ ダメ ダメ！
+
+### "？" + "どうして" (10 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「あなたが？ どうして『ここにはない』って言ったんですか？」
+  - 「あの会社をやめた？ どうしてだ？」
+  - 「あの男の部屋？ どうして？」
 
 ### """ + "は" (9 occurrences)
 - Predicted: None
@@ -2901,6 +2933,30 @@ Accuracy: 97.82%
   - でも私 この服しか持ってないもん
   - もう 私 この町いやや
   - 私 このほうが好き。
+
+### "！" + "ありがとう" (9 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「いい仕事をしたわね！ ありがとう！」とキヨさん。
+  - 「うん、切る！ ありがとう！」
+  - 「そうか！ ありがとう！ ありがとう！」
+
+### "？" + "じゃあ" (9 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「いいの？ じゃあ、あなたの家に入るね」
+  - 「いいの？ じゃあ、すぐに捨てるね！」と友達。
+  - 「お母さんが病気？ じゃあ、香織さんとテニスをするのもダメでしょう？」と夫は言った。
+
+### "？" + "本当に" (9 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「お前がラーメンを作るのか？ 本当に？」
+  - 「お母さんが病気？ 本当に？」
+  - 「はい。……悠真なの？ 本当に、明日の悠真？」
 
 ### "?" + "→" (8 occurrences)
 - Predicted: None
@@ -4430,6 +4486,30 @@ Accuracy: 97.82%
   - こうも言う “死が二人を分かつまで”
   - つまり 俗に言う “戦地妻”だったのね
 
+### "！" + "これ" (7 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「これです！ これが源さんのラーメンです！」とゆかりさんが言う。
+  - 「すごい！ これは本当にうちの犬なの？」と母は言った。
+  - 「そうですか！ これは石川さんの財布ですね」と交番の人。
+
+### "！" + "で" (7 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「いいね！ でも、この鍵は？」
+  - 「いいね！ でも、北海道に来るお金はあるの？」と亮。
+  - 「おいしい！ でも、いつもと違うラーメンですね。
+
+### "！" + "俺" (7 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「これは俺じゃないです！ 俺は、誰の答えも見ていません」
+  - 「でも、もう知っているぞ！ 俺は何でも知っている！」
+  - 「はい！ 俺、たくさん勉強しました！
+
 ### "？" + "➡" (7 occurrences)
 - Predicted: None
 - Actual: Space
@@ -5773,6 +5853,14 @@ Accuracy: 97.82%
   - 彼女を読んで行け 行け 行け
   - 彼女を読んで行け 行け 行け
   - 行け 行け
+
+### "！" + "先生" (6 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「えっ！ 先生は、知っていますか？」
+  - 「そう！ 先生だよ！ この絵が好き？」
+  - 「だから、夜の公園で、二人で『先生！ 先生！』と呼んでいました」
 
 ### "”" + "“" (5 occurrences)
 - Predicted: None
@@ -7661,6 +7749,38 @@ Accuracy: 97.82%
   - こんな不思議な話 聞いたこともねえ
   - そんなひどい話 聞いたことがないわ！
   - そんなバカげた話 聞いた事がない
+
+### "！" + "ゆい" (5 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「する！ ゆいはおばあちゃんが好き！ だから、これはおばあちゃんのにする！」
+  - 「ゆいの！ ゆいのだと思う！ ゆいのだよね？」
+  - 「ゆいの！ ゆいのだと思う！ ゆいのだよね？」
+
+### "？" + "だから" (5 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「でも、手紙は本当にあったでしょう？ だから、天心さんを信じることにしました。
+  - 「で？ だから？」→
+  - でも、『箱の会社です』という手紙だと、面接には誰も来ないだろう？ だから『明日を作る会社です』にしたんだ」
+
+### "？" + "で" (5 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「いいんですか？ では……」とおばあさん。
+  - 「この鍵が？ でも、鍵はかばんの中だよ」
+  - 「何？ でも、仕事は楽しいって言ったじゃないか」と父は言った。
+
+### "？" + "仕事" (5 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「まだいるの？ 仕事は？
+  - 「大丈夫？ 仕事はどう？」
+  - 「旅行？ 仕事じゃない旅行は、したことがないです」と女の人は言った。
 
 ### """ + """ (4 occurrences)
 - Predicted: None
@@ -11302,6 +11422,70 @@ Accuracy: 97.82%
   - でも壊さない限りエルモは言った “全て大丈夫”ほらね
   - ムスカの言った “封印が解けた” ってこれなんだよ きっと
 
+### "！" + "いい" (4 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「じゃあ、パーティーの後で、私が行くよ！ いい？」と真由が言う。
+  - 「剛！ 今日からは、みんなで山を見るの！ いい？」
+  - 「赤ちゃんだ！ いいな！
+
+### "！" + "この" (4 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「そうだよ！ この絵が好き？」
+  - 「そう！ 先生だよ！ この絵が好き？」
+  - 「鍵はかばんの中だよ。……ここにも鍵がある！ この鍵は？」
+
+### "！" + "もっと" (4 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「おい、水を持って来い！ もっと早く！」とそば屋が言う。
+  - 「早く！ もっと早く！」と節子さんが言う。
+  - 「温かい！ これが温かいそばか！ すごいぞ！ もっとくれ！」
+
+### "！" + "一枚" (4 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「……八枚、九枚。……ない！ 一枚ない！ どこなの？！」
+  - 「一枚、二枚、三枚……八枚、九枚……。ない！ 一枚ない！」
+  - 「八枚、九枚……。ない！ 一枚ない！ ねえ、私の皿はどこなの？」
+
+### "！" + "一緒" (4 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「いいね！ 一緒に何をする？」
+  - 「じゃあ、私も！ 一緒に行く！」
+  - 「そうだね！ 一緒にできるね！」と亮。
+
+### "！" + "今" (4 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「だったら図書館で本を読んでなさい！ 今すぐ行きなさい！」
+  - 「ちょっと！ 今、それはいいから！」と圭介さん。
+  - 「ミオの父です！ 今、ミオと話したんです。
+
+### "！" + "今日" (4 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「そうだよ！ 今日だけ、先生だよ！」とアオイ。
+  - 「入りたくない！ 今日も一緒に家にいる方がいい！」とアオイ。
+  - 「剛！ 今日からは、みんなで山を見るの！ いい？」
+
+### "！" + "仕事" (4 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「じゃあ、この家で仕事をして！ 仕事がたくさんあるのよ」
+  - 「ずっとここにいるって言ったのに！ 仕事はダメだよ！」
+  - 「アオイ、入りたくない！ 仕事に行くより、一緒に家にいる方がいい！」
+
 ### "？" + "―" (4 occurrences)
 - Predicted: None
 - Actual: Space
@@ -11309,6 +11493,30 @@ Accuracy: 97.82%
   - ― いびきを？ ― かわいく
   - ― ねえ寒くない？ ― ああ
   - ― 彼女 だれ？ ― 知らない
+
+### "？" + "……" (4 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「お前がやるのか？ ……わかった。
+  - 「そう、それでいいです。……女の子は？ ……よかった！」
+  - 「ライト？ ……ああ！ なんだ、小屋はすぐそこにあるのか！」と剛が言う。
+
+### "？" + "そんな" (4 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「本当に？ そんなことを言う人は、初めてだよ」とお菊さんは言った。
+  - 「箱を？ そんなことをした人は、まだ誰もいないですよ。
+  - お母さんが神戸に？ そんな話は知らないよ」
+
+### "？" + "私" (4 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「嘘？ 私、ずっと信じてたのに！ 早く言ってよ！」
+  - 「本当に？ 私もです！」と圭介さん。
+  - 「私が？ 私はカフェの方がいいな。
 
 ### "!" + "→" (3 occurrences)
 - Predicted: None
@@ -19190,6 +19398,62 @@ Accuracy: 97.82%
   - お前も一緒にやってたじゃん！ ➡
   - ホントのことしか 言ってねえよ！ ➡
 
+### "！" + "それ" (3 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「いいな！ それなら、駅の人は、もういいな！」
+  - 「恥ずかしい！ それは映画の写真なの。
+  - 「皿洗いの人がラーメンを作るんですか？ 面白いですね！ それで、どんなラーメンですか？」
+
+### "！" + "だから" (3 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「する！ ゆいはおばあちゃんが好き！ だから、これはおばあちゃんのにする！」
+  - 「彼、また食べたいって！ だから、また一緒に作って！」
+  - 「猫？！ 私の大事な皿なのに！ だから、ここにはないのね！」
+
+### "！" + "どう" (3 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「……本当においしくない！ どうする？
+  - って言うの！ 私は何もしていないのに！ どうすればいい？」
+  - 彼にもこれを作るって言ったの！ どうする？」
+
+### "！" + "どうして" (3 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「……おいしくない！ どうして『おいしい』と言ったの？」
+  - 「……おいしくない！ どうして？ 家にあるもの全部なのに！」
+  - 「すごい！ どうして今まで、その話をしなかったの？」
+
+### "！" + "ねえ" (3 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「ほら、私よ！ ねえ、何もしないで！ ずっとテレビを持ち上げていて！」とキヨさんが俺に言う。
+  - 「八枚、九枚……。ない！ 一枚ない！ ねえ、私の皿はどこなの？」
+  - 「嫌だ！ ねえ、待って！」と私の声が言う。
+
+### "！" + "みんな" (3 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「いいね！ みんなで本を買いに行こう！」と恵。
+  - 「そうだろう！ みんな、そう言うんだよ」と社長は言った。
+  - それなら、明日、来てください！ みんなも来るんです！」
+
+### "！" + "何" (3 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「剛！ 何をしてるんだ！」
+  - 「新之助！ 何をしているんだ？ その男は誰だ？」
+  - 「私ではありません！ 何もしていません！」
+
 ### "？" + "”" (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -19198,6 +19462,46 @@ Accuracy: 97.82%
   - “誰なのか？ ”
   - “賞金一万マルク 犯人は一体誰か？ ”
 
+### "？" + "ありがとう" (3 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「これ、プレゼント」「え、私に？ ありがとう！」
+  - 「スピーチ良かったよ」「ほんと？ ありがとう！」
+  - 「来てくれたの？ ありがとう」と彼女は言った。
+
+### "？" + "お母さん" (3 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「あれ？ お母さん、『毎日、少しだけ食べる』と言ったよね？」と夫は言った。
+  - 「病気？ お母さんが？ 本当に？」と夫は言った。
+  - 「病気？ お母さんが？」と夫は言った。
+
+### "？" + "これ" (3 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「あれ？ これは、お母さんにあげたお菓子じゃないの？」
+  - 「一緒に？ これを？」と由美。
+  - ヤバくね？ これ
+
+### "？" + "まだ" (3 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「ねえ、剛は？ まだなの？」と春奈が言う。
+  - 「もう？ まだ帰りたくない！」とアオイ。
+  - 「本当に？ まだあるよ！ 全部食べて！」
+
+### "？" + "もう" (3 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「これだけ？ もういい、私が剛を探す！ 一人でも行く！」と春奈が言う。
+  - 「そうなの！？ もう誕生日なの！？」と恵。
+  - 「どう？ もう時間がないの！」とキヨさんが言う。
+
 ### "？" + "ー" (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -19205,6 +19509,14 @@ Accuracy: 97.82%
   - ーおかしい？ ー皮肉だな
   - ーそれに噛まれたの？ ーそうじゃない
   - ー真実よね？ ー落ち着け
+
+### "？" + "面白い" (3 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「俺が仕事をするのか？ 面白いな！」と新之助様が言う。
+  - 「皿洗いの人がラーメンを作るんですか？ 面白いですね！
+  - 「皿洗いの人がラーメンを作るんですか？ 面白いですね！ それで、どんなラーメンですか？」
 
 ### "？" + "－" (3 occurrences)
 - Predicted: None
@@ -19908,6 +20220,13 @@ Accuracy: 97.82%
 - Examples:
   - 「ケーキは誰が作ったの？」「 アレッサンドロよ」
   - 「ケーキは誰が焼いたの？」「 アレッサンドロが焼いたのよ」
+
+### "」" + "そして" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「ここです！」 そして、みんなと話をした。
+  - 「頭が痛いけど、声は大丈夫だ」 そして、「悪い子はいるか！」と言った。
 
 ### "あ" + "うん" (2 occurrences)
 - Predicted: None
@@ -41532,6 +41851,97 @@ Accuracy: 97.82%
   - 弐 カギなんて…黒桐 芽見浜の 小川マンションを知っているか
   - 黒桐 芽見浜の 小川マンションを知っているか
 
+### "！" + "じゃあ" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「いいね！ じゃあ、家の中から、その傘を、外にいる人に見せて」
+  - 「本当に？ 仕事はもういいの？ やった！ じゃあ、明日ね！」と真由が言う。
+
+### "！" + "すごい" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「温かい！ これが温かいそばか！ すごいぞ！ もっとくれ！」
+  - 「温かい！ これが温かいそばか！ すごいぞ！」
+
+### "！" + "どこ" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「……八枚、九枚。……ない！ 一枚ない！ どこなの？！」
+  - 「財布がない！ どこにもない！
+
+### "！" + "もう" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「救急車の音がする！ もう近くにいるよ！」
+  - 駅が見える！ もうすぐだ！
+
+### "！" + "ソウタ" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「トイレじゃないよ！ ソウタだよ！」
+  - 「見つけた！ ソウタじゃないね！」
+
+### "！" + "ママ" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「いないよ！ 私、いい子になる！ ママを手伝う！」
+  - 「ママが起きた！ ママが起きたよ！」
+
+### "！" + "全部" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「一枚、二枚、三枚……八枚、九枚……十枚！ 全部ある！ ありがとう。
+  - 「本当に？ まだあるよ！ 全部食べて！」
+
+### "！" + "家" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「そう！ 家にあるもの全部！
+  - 「みかん！ 家にみかんがないの！」
+
+### "！" + "早く" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「おい、新しい話を考えたぞ！ 早く描いてくれ！」
+  - 「嘘？ 私、ずっと信じてたのに！ 早く言ってよ！」
+
+### "！" + "明日" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「いいですね！ 明日はどうですか？」と節子さんは言った。
+  - 「素晴らしい！ 明日から、うちの会社に来てください」
+
+### "！" + "本当に" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「和子さん！ 本当に来てくれた！ ありがとう！」
+  - 私は食べる。……おいしい！ 本当に、本当においしい！
+
+### "！" + "駅" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「そうだ、あっちだ！ 駅はいつもあっちだ！」
+  - 「俺は何でも知っている！ 駅のことも知っている！」
+
+### "！" + "鬼" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「ママ！ 鬼が来た！」
+  - 「ママ！ 鬼が来た！」と女の子は泣いた。
+
 ### "－" + "ダニーラ" (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -41560,12 +41970,138 @@ Accuracy: 97.82%
   - イワノビッチ - 中央局？ -
   - 保安官は？ - 知らないわ
 
-### "？" + "ありがとう" (2 occurrences)
+### "？" + "…" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 「これ、プレゼント」「え、私に？ ありがとう！」
-  - 「スピーチ良かったよ」「ほんと？ ありがとう！」
+  - …毎日？ ……そうか。
+  - 「お母さん、あのお菓子、どうだった？ …
+
+### "？" + "『" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「傘があるんですか？ 『ない』と言ったのに！
+  - 「傘があるんですか？ 『ない』と言ったのに？」
+
+### "？" + "ああ" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「この人は？ ああ、『雨の日の人』だね！」
+  - 「声だけ？ ああ、いいよ。
+
+### "？" + "あなた" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「何？ あなた、泥棒なの？」
+  - ねえ、今夜のこと、本当にわかった？ あなたは鬼になるのよ」
+
+### "？" + "あの" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「お母さん、病気なの？ あのお菓子も、全部うちにあるよ！ 今夜は、早く来て！」
+  - 「犬の学校？ あの大きな会社より、犬の方がいいのか？」
+
+### "？" + "お前" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「早くしろって？ お前よりも、俺の方が早くできるよ！」と亮。
+  - 「浩、どうしたんだ？ お前は本当に先生なのか？」と父は言った。
+
+### "？" + "ここ" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「私の皿だ！ ……え、家賃？ ここは私の部屋なのに、どうしてあの男にお金を払うの？」とお菊さんは言った。
+  - 『迷子か？ ここはヴィリディアン港だ、トーフリートじゃないぞ！』
+
+### "？" + "この" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「お母さんが映画に？ この男は誰だ？」と父は言った。
+  - 「恥ずかしい？ この映画で、お母さんが一番いいよ！」と父は言った。
+
+### "？" + "また" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「どうしたの？ またお風呂の中？」と真由が言う。
+  - 「何？ またお風呂の中なの？」と真由が言う。
+
+### "？" + "やった" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「俺の答えが正しい？ やった！」と陸は言った。
+  - 「本当に？ 仕事はもういいの？ やった！ じゃあ、明日ね！」と真由が言う。
+
+### "？" + "ゆい" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「おばあちゃんから？ ゆいのはないの？
+  - 「おばあちゃんの？ ゆいのは？」
+
+### "？" + "今" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「……大丈夫ですか？ 今すぐ会いに行きます」
+  - お前は、毎日相撲を取っているんだろう？ 今のお前には勝てないよ」
+
+### "？" + "今日" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「ハチ公？ 今日はカフェじゃないの？
+  - 「ハチ公？ 今日はカフェじゃないの？」
+
+### "？" + "俺" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「どうして俺の答えを見たの？ 俺、いつもは間違いばかりだよ」
+  - その時、テレビが直った！ なんで？ 俺は何もしていないのに！
+
+### "？" + "僕" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「もう仕事に行くの？ 僕は、今日は家にいるよ。
+  - 「鬼？ 僕がですか？」
+
+### "？" + "家" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「……おいしくない！ どうして？ 家にあるもの全部なのに！」
+  - 「どうして電話に出なかったの？ 家にみかんがないの！」と母。
+
+### "？" + "必ず" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「お父さん、どうして勝たなかったの？ 必ず勝つと言ったのに」
+  - 「どうして？ 必ず勝つと約束したのに！」
+
+### "？" + "明日" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「じゃあ、この傘を返すのは、明日でもいいですか？ 明日は雨の日じゃないですけど」
+  - 「誕生日？ 明日じゃないの？」と恵。
+
+### "？" + "誰" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - "誰だ？ 誰なんだ？"
+  - 「えっ？ 誰がそう言ったの？」
 
 ### "Ａｈ" + "何" (2 occurrences)
 - Predicted: None
@@ -46398,6 +46934,18 @@ Accuracy: 97.82%
 - Examples:
   - 《 僕と 友達に なってくれませんか？》
 
+### "」" + "こんな" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「八枚、九枚……。ない！ 一枚ない！」 こんなに声が大きいと、寝るのは無理だ。
+
+### "」" + "すぐ" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「春奈！」 すぐに剛を見つけた！
+
 ### "」" + "って" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -46428,6 +46976,18 @@ Accuracy: 97.82%
 - Examples:
   - 「赤い血 赤い襲撃」 ロケ地 アルメリア
 
+### "」" + "俺" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「ありがとうございます！」 俺は、男の言うとおりにする。
+
+### "」" + "医者" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「本物だったのか……」 医者は、ポンタにお花の病気のことを聞いて、薬を渡してくれた。
+
 ### "」" + "又は" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -46445,6 +47005,12 @@ Accuracy: 97.82%
 - Actual: Space
 - Examples:
   - 「ふむ」 武田先生は口ひげを捻りながらうなった。
+
+### "」" + "遠野" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「私と一緒に？」 遠野さんは驚いた。
 
 ### "』" + "-" (1 occurrences)
 - Predicted: None
@@ -293094,6 +293660,30 @@ Accuracy: 97.82%
 - Examples:
   - “愛する父さんへ アロハ！ ―フランクより”
 
+### "！" + "……" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「私の皿だ！ ……え、家賃？ ここは私の部屋なのに、どうしてあの男にお金を払うの？」とお菊さんは言った。
+
+### "！" + "『" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「本当に、あの夜の人だ！ 『先生』は、今、どうしていますか？」
+
+### "！" + "あの" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「赤い傘を見つけた！ あの家だ！」と、救急車の人が言った。
+
+### "！" + "ありがとうございます" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - うちの会社は、ただの箱の会社なんです！ ありがとうございます！」
+
 ### "！" + "いうて" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -293105,6 +293695,12 @@ Accuracy: 97.82%
 - Actual: Space
 - Examples:
   - 西宮〜！ おう 今日は結弦も一緒だな→
+
+### "！" + "おばあちゃん" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「ゆいがプレゼントなの？ いいね！ おばあちゃんは、ゆいがいい！」
 
 ### "！" + "お会い" (1 occurrences)
 - Predicted: None
@@ -293118,11 +293714,71 @@ Accuracy: 97.82%
 - Examples:
   - 〈おい！ お前に客だぞ〉
 
+### "！" + "お母さん" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「ああ！ お母さんは、一緒に仕事をしてくれるんですか？」
+
+### "！" + "お父さん" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「素晴らしい！ お父さんも、一緒に仕事をしてくれませんか？」
+
+### "！" + "お金" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「私の財布だ！ お金も全部ある！
+
+### "！" + "かばん" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - でも、私の鍵がない！ かばんの中にはない。
+
 ### "！" + "ぐううッ" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - ふいっ！ ぐううッ→
+
+### "！" + "こんな" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「おいしい！ こんなラーメンは初めてです！
+
+### "！" + "しっぽ" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「ありがとうございます！ しっぽに気をつけます！」
+
+### "！" + "すぐ" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - すると、小屋が見える！ すぐそこに！
+
+### "！" + "すごく" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「昨日の夜、鬼が来たの！ すごく怖かった！
+
+### "！" + "ずっと" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「ほら、私よ！ ねえ、何もしないで！ ずっとテレビを持ち上げていて！」とキヨさんが俺に言う。
+
+### "！" + "そう" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「違う！ もっとゆっくり！ そう、それでいい！」
 
 ### "！" + "そういう" (1 occurrences)
 - Predicted: None
@@ -293130,11 +293786,65 @@ Accuracy: 97.82%
 - Examples:
   - 「そういうこと……ああ！ そういうことね」
 
+### "！" + "その" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「あなたが？！ その人を探すために、何度もあの公園に行ったんですよ。
+
+### "！" + "そんな" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「嘘をつくなと言ったのに！ そんなラーメン、俺には無理だぞ！」
+
+### "！" + "たぬき" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - あの若い男は、たぬきだったのか！ たぬきは、みんな同じだ！」
+
+### "！" + "だ" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「えっ？！ だ、誰だ？！」
+
+### "！" + "なんだ" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「ライト？ ……ああ！ なんだ、小屋はすぐそこにあるのか！」と剛が言う。
+
+### "！" + "なんで" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - その時、テレビが直った！ なんで？ 俺は何もしていないのに！
+
+### "！" + "また" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 『おいしい！ また作って！』
+
+### "！" + "まだ" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「私が作ったカレーも、この中に！ まだあるから！」と千夏。
+
 ### "！" + "アンコール" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - 口々に叫ぶ “いいぞ！ アンコール！”
+
+### "！" + "カイ" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「ダメだよ！ カイは僕のだよ！」
 
 ### "！" + "キラスドトル" (1 occurrences)
 - Predicted: None
@@ -293142,11 +293852,53 @@ Accuracy: 97.82%
 - Examples:
   - 「キラスドトル船長！ キラスドトル船長！」
 
+### "！" + "デート" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「デート？ いいね！ デートは誰と？」
+
+### "！" + "ハチ公" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 美咲はカフェの前にいる！ ハチ公の前じゃない！
+
+### "！" + "ヒナ" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「私じゃない！ ヒナだよ！」
+
 ### "！" + "ボンビータ" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - " 助けて！ ボンビータ "
+
+### "！" + "ミオ" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「あるよ！ ミオ、赤い傘を持ってる！」
+
+### "！" + "メイ" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「私じゃない！ メイだよ！」
+
+### "！" + "モモ" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「先生だ！ モモの絵の中の先生だ！」
+
+### "！" + "ラーメン" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「おい、皿洗い！ ラーメンを作る時間だぞ！」
 
 ### "！" + "ー" (1 occurrences)
 - Predicted: None
@@ -293154,11 +293906,41 @@ Accuracy: 97.82%
 - Examples:
   - ー悪魔よ！ ー違うだろ
 
-### "！" + "今" (1 occurrences)
+### "！" + "一人" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 「だったら図書館で本を読んでなさい！ 今すぐ行きなさい！」
+  - 「これだけ？ もういい、私が剛を探す！ 一人でも行く！」と春奈が言う。
+
+### "！" + "主人公" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「何ですか、これは！ 主人公が、敵と一緒に釣りをしているだけじゃないですか。
+
+### "！" + "交番" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「そうですね！ 交番ですね！」
+
+### "！" + "今夜" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「お母さん、病気なの？ あのお菓子も、全部うちにあるよ！ 今夜は、早く来て！」
+
+### "！" + "大丈夫" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「船長！ 大丈夫ですか？」
+
+### "！" + "女の子" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「やったよ、お母さん！ 女の子は大丈夫だよ！」
 
 ### "！" + "学友" (1 occurrences)
 - Predicted: None
@@ -293172,17 +293954,83 @@ Accuracy: 97.82%
 - Examples:
   - 「みんなもよ！ 完璧だった！」
 
+### "！" + "彼女" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「来た！ 彼女だよ！」と私の声が言う。
+
+### "！" + "新之助" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「町の料理には、毒があるかもしれないんだぞ！ 新之助を守るのが、お前の仕事だ。
+
+### "！" + "昨日" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「本当だ、冷たい！ 昨日も、合言葉を言う人がいました。
+
 ### "！" + "殺せ" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - 「あの女だ！ 殺せ！」
 
+### "！" + "泥棒" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - それを今日、テレビでやるの！ 泥棒でもいいから、一緒にテレビを直して！」
+
+### "！" + "父" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 駅がある！ 父はまだそこにいる！
+
 ### "！" + "申し訳" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - チェコフ！ 申し訳ありません、提督
+
+### "！" + "病気" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「ダメよ！ 病気なのに、雪の中に出て行くなんて！」と竹山さんが言う。
+
+### "！" + "短い" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「いいね！ 短い方がいいよ！」とみんな。
+
+### "！" + "素晴らしい" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「先生か！ 素晴らしい！」
+
+### "！" + "絵" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「えっ！ 絵が話している！」
+
+### "！" + "美津子" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 止まっているはずの時計だ！ 美津子さんも達也さんも、とても驚いた。
+
+### "！" + "見つけた" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「見つけた！ 見つけた！」
 
 ### "！" + "誰" (1 occurrences)
 - Predicted: None
@@ -293195,6 +294043,24 @@ Accuracy: 97.82%
 - Actual: Space
 - Examples:
   - 「船尾の兵員！ 長槍を取れ！」
+
+### "！" + "静か" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「源さん、ここは病院ですよ！ 静かにしてください！」と、病院の人が言っている。
+
+### "！" + "食べて" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - さあ、これは今日のカレー！ 食べて！」
+
+### "！" + "香織" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - これは、私が書いた手紙だ！ 香織さんは、まだ手紙を見ていない。
 
 ### "！" + "－" (1 occurrences)
 - Predicted: None
@@ -293334,23 +294200,59 @@ Accuracy: 97.82%
 - Examples:
   - 「で また“ごめんなさい”？ 」➡
 
+### "？" + "いつも" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「え、そうなの？ いつも『大丈夫』と言っていたのに。
+
+### "？" + "うち" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「明日も来ていいか？ うちの犬は、まだ悪い犬だから」
+
+### "？" + "おいしい" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「どう？ おいしい？」と母が言う。
+
+### "？" + "おいしくない" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「本当に？ おいしくない？」
+
+### "？" + "お父さん" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「どうして本当の話をしないの？ お父さんの友達の息子は、あの会社に入るつもりだよ！」
+
+### "？" + "お菓子" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「お母さん、今日はどう？ 何を食べるの？ お菓子はダメだよ！」
+
 ### "？" + "からかう" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - 「私が？ からかう？」
 
-### "？" + "ここ" (1 occurrences)
+### "？" + "こんな" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 『迷子か？ ここはヴィリディアン港だ、トーフリートじゃないぞ！』
+  - 「刑務所？ こんな時間に？ 朝に行く方がいいと思いますよ」
 
-### "？" + "これ" (1 occurrences)
+### "？" + "さあ" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - ヤバくね？ これ
+  - 「何を？ さあ……。
 
 ### "？" + "じゃ" (1 occurrences)
 - Predicted: None
@@ -293358,17 +294260,29 @@ Accuracy: 97.82%
 - Examples:
   - 医者が患者に 半年の命と宣告“金が払えん？ じゃ もう半年”
 
-### "？" + "それ" (1 occurrences)
+### "？" + "すごい" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 「もう腹いっぱいか？ それとも腹ぺこか？」
+  - 「どう？ すごいでしょ？」とキヨさん。
 
-### "？" + "だから" (1 occurrences)
+### "？" + "ずっと" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 「で？ だから？」→
+  - 「え、本当に？ ずっと話がしたかったの！」
+
+### "？" + "そう" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「もっといい仕事？ そうか、よかった！」と父は言った。
+
+### "？" + "その" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「新之助！ 何をしているんだ？ その男は誰だ？」
 
 ### "？" + "どういう" (1 occurrences)
 - Predicted: None
@@ -293376,11 +294290,29 @@ Accuracy: 97.82%
 - Examples:
   - " 言いたい事？ どういうつもりだ？"
 
-### "？" + "どうして" (1 occurrences)
+### "？" + "どうぞ" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - 「船の本も？ どうしてそんなに安く売れるの？」
+  - 「お母さん、お菓子が大好きだよね？ どうぞ！」
+
+### "？" + "まあ" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「また、テレビを直す人？ まあ、誰でもいいわ。
+
+### "？" + "もちろん" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「お父さんも？ もちろん、いいですよ！」
+
+### "？" + "アオイ" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「それなら、アオイは？ アオイは保育園に住むの？
 
 ### "？" + "キス" (1 occurrences)
 - Predicted: None
@@ -293394,6 +294326,12 @@ Accuracy: 97.82%
 - Examples:
   - 〈どうして涙が出るの？ ソン・ソレ〉
 
+### "？" + "ミオ" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「ミオちゃん？ ミオちゃん？」
+
 ### "？" + "ートレイ・ティパーノ" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -293406,11 +294344,29 @@ Accuracy: 97.82%
 - Examples:
   - 「違法じゃないの？ 不適切なこと？」
 
+### "？" + "亮" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 明日？ 北海道？ 亮は何も言わなかった。
+
+### "？" + "何" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「お母さん、今日はどう？ 何を食べるの？ お菓子はダメだよ！」
+
 ### "？" + "信じられん" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - "マジか？ 信じられん！"
+
+### "？" + "北海道" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 明日？ 北海道？ 亮は何も言わなかった。
 
 ### "？" + "地球儀" (1 occurrences)
 - Predicted: None
@@ -293424,11 +294380,59 @@ Accuracy: 97.82%
 - Examples:
   - 「考え？ 変わった考え？」
 
+### "？" + "大丈夫" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「ねえ、どうしたの？ 大丈夫？」
+
+### "？" + "大変" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「お正月なのに？ 大変だな」と父は言った。
+
 ### "？" + "専門士" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - スキャンの結果はどうだ？ 専門士ヒギンボサム
+
+### "？" + "座って" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「大丈夫ですか？ 座ってください」と、若い女の人が言う。
+
+### "？" + "恥ずかしい" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「その写真、まだあったの？ 恥ずかしい！」と母は言った。
+
+### "？" + "悠真" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「一緒に？ 悠真の仕事はどうするの？」
+
+### "？" + "指輪" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 今夜、彼女に『結婚しよう』と言うんだろう？ 指輪もあるんだろう？」
+
+### "？" + "新しい" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「この人は誰？ 新しい先生？」
+
+### "？" + "朝" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「刑務所？ こんな時間に？ 朝に行く方がいいと思いますよ」
 
 ### "？" + "本" (1 occurrences)
 - Predicted: None
@@ -293436,11 +294440,29 @@ Accuracy: 97.82%
 - Examples:
   - 「本を書く？ 本を印刷するってことですか？」
 
+### "？" + "楓" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「誰にも言うなと言ったのに、お前、楓に言っただろう？ 楓が、うちの息子に全部言ったんだ。
+
+### "？" + "泥棒" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「何？ 泥棒なの？」とキヨさん。
+
 ### "？" + "父親" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - ショーン、焼くつもりか？ 父親ならわかるよ
+
+### "？" + "生きてる" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「今、どこにいるの？ 生きてるの？」
 
 ### "？" + "話" (1 occurrences)
 - Predicted: None
@@ -293448,11 +294470,23 @@ Accuracy: 97.82%
 - Examples:
   - 船長はどこだ？ 話がしたい
 
-### "？" + "誰" (1 occurrences)
+### "？" + "財布" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - "誰だ？ 誰なんだ？"
+  - 「あの、交番はどこですか？ 財布がないんです！
+
+### "？" + "道" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「五郎さん、また『こっちだ』ですか？ 道を知らないのに」
+
+### "？" + "遠い" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「亮は明日、北海道に引っ越すんだって？ 遠いね」
 
 ### "？" + "金" (1 occurrences)
 - Predicted: None
@@ -293465,6 +294499,18 @@ Accuracy: 97.82%
 - Actual: Space
 - Examples:
   - 悔しいか？ 金田
+
+### "？" + "雨" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「拓也、これは何？ 雨？」
+
+### "？" + "駅" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 「駅か？ 駅はここにあるぞ！」
 
 ### "ＡＰＰ" + "使えない" (1 occurrences)
 - Predicted: None

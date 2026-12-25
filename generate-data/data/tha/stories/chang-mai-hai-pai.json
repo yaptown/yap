@@ -221,11 +221,13 @@
     {
       "id": "down",
       "text": [
-        "ฉันลงไปในหลุม ลุงหล้ามองฉัน “ขอบคุณนะ แต่ตอนนี้เราอยู่ในหลุมกันสองคนแล้ว ใครจะโยนเชือกลงมาล่ะ”",
+        "ฉันลงไปหาลุงหล้าในหลุม",
+        "“ขอบคุณนะ แต่ตอนนี้เราอยู่ในหลุมกันสองคนแล้ว ใครจะโยนเชือกลงมาล่ะ”",
         "“พลายงาม! มานี่” ลุงเรียก ช้างเดินมาใกล้หลุม ฉันยกลุงขึ้น ลุงก็ดึงเชือกลงมาได้ แต่ต้องมีคนหนึ่งขึ้นไปก่อน"
       ],
       "english": [
-        "I climb down into the hole. Uncle La looks at me. “Thank you. But now there are two of us in the hole. Who's going to throw us the rope?”",
+        "I climb down to Uncle La in the hole.",
+        "“Thank you. But now there are two of us in the hole. Who's going to throw us the rope?”",
         "“Phlai Ngam! Come here!” he calls. The elephant comes up to the hole. I lift Uncle La up, and he manages to pull the rope down. But one of us has to go up first."
       ],
       "choices": [
@@ -255,11 +257,15 @@
       "id": "pull",
       "text": [
         "ฉันโยนเชือกลงไปให้ลุงหล้า",
-        "“ฟังนะ” ลุงบอก “อยู่ในนี้ลุงมองไม่เห็น ไม่รู้ว่าต้องให้มันหยุดตอนไหน ช่วยบอกมันให้ลุงหน่อย ถ้าอยากให้มันเดิน พูดว่า ‘ไป’ ถ้าอยากให้หยุด พูดว่า ‘พอแล้ว’ แต่อย่าพูดว่า ‘เร็ว’ นะ มันจะวิ่ง”"
+        "“ฟังนะ” ลุงบอก “อยู่ในนี้ลุงมองไม่เห็น ไม่รู้ว่าต้องให้มันหยุดตอนไหน ช่วยบอกมันให้ลุงหน่อย”",
+        "“ถ้าอยากให้มันเดิน พูดว่า ‘ไป’ ถ้าอยากให้หยุด พูดว่า ‘พอแล้ว’”",
+        "“แต่อย่าพูดว่า ‘เร็ว’ นะ มันจะวิ่ง”"
       ],
       "english": [
         "I throw the rope down to Uncle La.",
-        "“Listen,” he says. “From in here I can't see when he has to stop, so please tell him what to do for me. If you want him to walk, say ‘go’. If you want him to stop, say ‘enough’. But don't say ‘quick’, or he'll run.”"
+        "“Listen,” he says. “From in here I can't see when he has to stop, so please tell him what to do for me.”",
+        "“If you want him to walk, say ‘go’. If you want him to stop, say ‘enough’.”",
+        "“But don't say ‘quick’, or he'll run.”"
       ],
       "choices": [
         {
@@ -286,11 +292,15 @@
       "id": "pull_after",
       "text": [
         "ลุงบอกให้พลายงามดึงฉันขึ้นไปก่อน ตอนนี้ฉันยืนอยู่กับช้าง แต่ลุงหล้ายังอยู่ในหลุม ฉันโยนเชือกลงไปให้เขา",
-        "“ฟังนะ” ลุงบอก “อยู่ในนี้ลุงมองไม่เห็น ไม่รู้ว่าต้องให้มันหยุดตอนไหน ช่วยบอกมันให้ลุงหน่อย ถ้าอยากให้มันเดิน พูดว่า ‘ไป’ ถ้าอยากให้หยุด พูดว่า ‘พอแล้ว’ แต่อย่าพูดว่า ‘เร็ว’ นะ มันจะวิ่ง”"
+        "“ฟังนะ” ลุงบอก “อยู่ในนี้ลุงมองไม่เห็น ไม่รู้ว่าต้องให้มันหยุดตอนไหน ช่วยบอกมันให้ลุงหน่อย”",
+        "“ถ้าอยากให้มันเดิน พูดว่า ‘ไป’ ถ้าอยากให้หยุด พูดว่า ‘พอแล้ว’”",
+        "“แต่อย่าพูดว่า ‘เร็ว’ นะ มันจะวิ่ง”"
       ],
       "english": [
         "Uncle La tells Phlai Ngam to pull me up first. Now I'm standing with the elephant, but Uncle La is still in the hole. I throw the rope down to him.",
-        "“Listen,” he says. “From in here I can't see when he has to stop, so please tell him what to do for me. If you want him to walk, say ‘go’. If you want him to stop, say ‘enough’. But don't say ‘quick’, or he'll run.”"
+        "“Listen,” he says. “From in here I can't see when he has to stop, so please tell him what to do for me.”",
+        "“If you want him to walk, say ‘go’. If you want him to stop, say ‘enough’.”",
+        "“But don't say ‘quick’, or he'll run.”"
       ],
       "choices": [
         {

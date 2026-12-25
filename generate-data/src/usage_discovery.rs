@@ -3034,19 +3034,24 @@ pub async fn assign_senses(
     // Uses that match none of the meanings we teach. A gram with no attested
     // meaning at all keeps its sentences: its card shows the dictionary entry.
     let taught: HashSet<_> = attested.iter().map(|&(gram, _)| gram).collect();
-    if !language_utils::readings::supports_readings(language) {
-        for (text, info) in app.iter_mut().chain(restricted.iter_mut()) {
-            for (index, token) in info.sentence.tokens.iter().enumerate() {
-                let untaught = match labels.get(text, index) {
-                    Some(crate::sense_labels::Label::Untaught) => true,
-                    Some(crate::sense_labels::Label::Ranked(senses)) => !senses
-                        .iter()
-                        .any(|&sense| attested.contains(&(token.gram, sense))),
-                    Some(crate::sense_labels::Label::Unanswered) | None => false,
-                };
-                if untaught && taught.contains(&token.gram) {
-                    info.untaught_meanings.push(index);
+    let supports_readings = language_utils::readings::supports_readings(language);
+    for (text, info) in app.iter_mut().chain(restricted.iter_mut()) {
+        for (index, token) in info.sentence.tokens.iter().enumerate() {
+            let untaught = match labels.get(text, index) {
+                // The readings pipeline names only words with a taught meaning.
+                Some(crate::sense_labels::Label::Untaught) => {
+                    supports_readings || taught.contains(&token.gram)
                 }
+                Some(crate::sense_labels::Label::Ranked(senses)) => {
+                    taught.contains(&token.gram)
+                        && !senses
+                            .iter()
+                            .any(|&sense| attested.contains(&(token.gram, sense)))
+                }
+                Some(crate::sense_labels::Label::Unanswered) | None => false,
+            };
+            if untaught {
+                info.untaught_meanings.push(index);
             }
         }
     }

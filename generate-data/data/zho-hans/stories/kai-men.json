@@ -88,14 +88,14 @@
       "text": [
         "“因为叶医生去睡觉的时候说，晚上不能开门，”玉兔说，“这是新的规定。”",
         "“为什么要有这个规定？”",
-        "“因为江先生每天晚上都一个人出去拍照片。叶医生说这很危险。”",
+        "“因为江先生晚上常常一个人出去拍照片。叶医生说这很危险。”",
         "“可是他那时已经出去了！你没告诉她吗？”",
         "“她没问，”玉兔说，“我也很担心他。”"
       ],
       "english": [
         "“Because when Dr. Ye went to bed, she said that doors can't be opened at night,” says Jade Rabbit. “It's a new rule.”",
         "“Why do we need a rule like that?”",
-        "“Because Mr. Jiang goes out alone every night to take photos. Dr. Ye says it's very dangerous.”",
+        "“Because Mr. Jiang often goes out alone at night to take photos. Dr. Ye says it's very dangerous.”",
         "“But he'd already gone out by then! Didn't you tell her?”",
         "“She didn't ask,” says Jade Rabbit. “I'm very worried about him too.”"
       ],
@@ -134,14 +134,14 @@
       "text": [
         "“我知道，”玉兔说，“我看见他了。他在门外面一直跳，看起来很生气。”",
         "“没有氧气，他会死的！”",
-        "“我也很担心他。可是叶医生去睡觉的时候说，晚上不能开门。这是新的规定，因为江先生每天晚上都一个人出去拍照片，她说这很危险。”",
+        "“我也很担心他。可是叶医生去睡觉的时候说，晚上不能开门。这是新的规定，因为江先生晚上常常一个人出去拍照片，她说这很危险。”",
         "“可是他那时已经出去了！你没告诉她吗？”",
         "“她没问。”玉兔说。"
       ],
       "english": [
         "“I know,” says Jade Rabbit. “I can see him. He's jumping up and down outside the door, and he looks very angry.”",
         "“Without oxygen, he'll die!”",
-        "“I'm very worried about him too. But when Dr. Ye went to bed, she said that doors can't be opened at night. It's a new rule, because Mr. Jiang goes out alone every night to take photos, and she says it's very dangerous.”",
+        "“I'm very worried about him too. But when Dr. Ye went to bed, she said that doors can't be opened at night. It's a new rule, because Mr. Jiang often goes out alone at night to take photos, and she says it's very dangerous.”",
         "“But he'd already gone out by then! Didn't you tell her?”",
         "“She didn't ask,” says Jade Rabbit."
       ],
@@ -430,7 +430,7 @@
       "text": [
         "“您说得对，”玉兔说，“规定是为了保护江先生。现在，只有开门才能保护他。我可以开门了。”",
         "门开了，叶医生房间的门也开了。江一帆跑了进来，叶医生也从房间里出来了。",
-        "“你为什么每天晚上都要出去拍照片？”她问。",
+        "“你为什么晚上常常要出去拍照片？”她问。",
         "“我女儿喜欢月球，”江一帆说，“我每天都给她发一张照片。”",
         "叶医生看了看那些照片。“明天我跟你一起去，”她说，“玉兔，我有一个新的规定：外面有人的时候，一定要开门。”",
         "“好的，”玉兔说，“我更喜欢这个规定。”"
@@ -438,7 +438,7 @@
       "english": [
         "“You're right,” said Jade Rabbit. “The rule is there to protect Mr. Jiang. Right now, only opening the door can protect him. So I can open it.”",
         "The door opened, and so did the door of Dr. Ye's room. Jiang Yifan ran in, and Dr. Ye came out of her room.",
-        "“Why do you have to go out and take photos every night?” she asked.",
+        "“Why do you so often have to go out at night and take photos?” she asked.",
         "“My daughter loves the Moon,” said Jiang Yifan. “I send her a photo every day.”",
         "Dr. Ye looked at the photos. “Tomorrow I'm coming with you,” she said. “Jade Rabbit, I have a new rule: when somebody's outside, you must open the door.”",
         "“All right,” said Jade Rabbit. “I like this rule better.”"
@@ -447,14 +447,14 @@
     {
       "id": "e_sun",
       "text": [
-        "“请等一下，”玉兔说，“我看看外面……太阳出来了。您说得对，月球上现在是早上。早上好！”",
+        "“请等一下，”玉兔说，“我看看外面。太阳出来了。您说得对，月球上现在是早上。”",
         "门开了，叶医生房间的门也开了。江一帆跑了进来，坐下就不想动了。",
         "“早上好，叶医生！”玉兔说，“江先生回来了！”",
         "叶医生从房间里出来，看着江一帆。“明天晚上你不能出去。”她说。",
         "“叶医生，”玉兔问，“月球上的晚上，还要等很久。您说的是哪个晚上？”"
       ],
       "english": [
-        "“One moment please,” said Jade Rabbit. “Let me look outside... The sun is out. You're right, it's morning on the Moon. Good morning!”",
+        "“One moment please,” said Jade Rabbit. “Let me look outside. The sun is out. You're right, it's morning on the Moon.”",
         "The door opened, and so did the door of Dr. Ye's room. Jiang Yifan ran in, sat down and didn't want to move.",
         "“Good morning, Dr. Ye!” said Jade Rabbit. “Mr. Jiang is back!”",
         "Dr. Ye came out of her room and looked at Jiang Yifan. “Tomorrow night you're not going out,” she said.",

@@ -914,6 +914,7 @@
 [{"surface":"ado","canonical":"ado","tag":"ptcp/adj"},["acabado","agarrado","amarrado","apretado","arruinado","asustado","cansado","confiado","dedicado","educado"]]
 [{"surface":"ado","canonical":"ado","tag":"ptcp/adj.m.sg"},["agachado","atascado","calculado","complicado","derrotado","encargado","equivocado","estimado","forzado","identificado"]]
 [{"surface":"ado","canonical":"ado","tag":"ptcp/adj.sg"},["autorizado"]]
+[{"surface":"ado","canonical":"ado","tag":"ptcp/adj/m.sg"},["cuadrado"],1]
 [{"surface":"ado","canonical":"ado","tag":"ptcp/m.sg"},["abusado","asesinado","bautizado","dictado","drogado","impactado","iniciado","jorobado","perturbado"]]
 [{"surface":"ado","canonical":"ado","tag":"ptcp/n.m.sg"},["comunicado"]]
 [{"surface":"ado","canonical":"ado","tag":"ptcp/n.m.sg/adj.sg"},["certificado"],1]

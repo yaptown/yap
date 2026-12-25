@@ -263,6 +263,7 @@ async fn main() -> anyhow::Result<()> {
             course.target_language,
             &nlp_sentences,
             &restricted_nlp_sentences,
+            &sentence_corpus.manual_texts(),
             &interners,
             &embedding_store,
             None,
@@ -1534,7 +1535,7 @@ async fn main() -> anyhow::Result<()> {
             .collect::<Vec<_>>();
 
         // The stories' own translations are in English.
-        if course.native_language == language_utils::Language::English {
+        let stories = if course.native_language == language_utils::Language::English {
             let stories = generate_data::stories::prune_all(
                 std::mem::take(&mut sentence_corpus.stories),
                 &kept_sentences,
@@ -1544,7 +1545,10 @@ async fn main() -> anyhow::Result<()> {
                 writeln!(file, "{}", serde_json::to_string(story)?)?;
             }
             file.flush()?;
-        }
+            stories
+        } else {
+            Vec::new()
+        };
 
         // Validate that all learnable grams in kept sentences have definitions
         {
@@ -2009,6 +2013,7 @@ async fn main() -> anyhow::Result<()> {
             morphemes,
             human_audio,
             pronunciation_audio,
+            stories,
         };
 
         let language_pack = pack_builder::build(

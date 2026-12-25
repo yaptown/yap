@@ -405,7 +405,7 @@
         "그런데 나는 엄마한테 전화를 해요.",
         "“엄마, 시우 지금도 울어?”",
         "“응, 많이 울어. 너를 찾아.”",
-        "“그럼 시우한테 말해 줘. ‘나 내일 집에 갈게. 울지 마.’”"
+        "“그럼 시우한테 말해 줘. 나는 내일 집에 갈 거야.”"
       ],
       "english": [
         "“Then let's go together, you and me.”",
@@ -413,7 +413,7 @@
         "But I phone Mum.",
         "“Mum, is Siwu still crying?”",
         "“Yes, he's crying a lot. He's looking for you.”",
-        "“Then tell Siwu, ‘I'm coming home tomorrow. Don't cry.’”"
+        "“Then tell Siwu. I'm coming home tomorrow.”"
       ]
     },
     {
@@ -441,7 +441,7 @@
         "다음 날이에요! 나는 시우한테 가요.",
         "“시우야, 이제 가야 해.”",
         "그런데 시우가 나를 보고 웃어요.",
-        "“…그럼 또 내일까지만.”"
+        "“그럼 또 내일까지만.”"
       ],
       "english": [
         "“Just until tomorrow?” It's Dad.",
@@ -449,7 +449,7 @@
         "It's the next day! I go to Siwu.",
         "“Siwu, you have to go now.”",
         "But Siwu looks at me and smiles.",
-        "“…Then just until tomorrow again.”"
+        "“Then just until tomorrow again.”"
       ]
     },
     {

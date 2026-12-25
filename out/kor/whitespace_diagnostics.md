@@ -1,12 +1,12 @@
 # Whitespace Prediction Diagnostics
 
-Total predictions: 1867173
-Total errors: 94336
-Accuracy: 94.95%
+Total predictions: 1920438
+Total errors: 96141
+Accuracy: 94.99%
 
 ## Error Patterns (sorted by frequency)
 
-### "거" + "야" (8190 occurrences)
+### "거" + "야" (8277 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
@@ -14,7 +14,7 @@ Accuracy: 94.95%
   - "구원자"의 송곳니로 만들어진 거야.
   - "그건 잠을 못 자게 하려는 거야"
 
-### "거" + "예요" (2635 occurrences)
+### "거" + "예요" (2688 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
@@ -22,7 +22,7 @@ Accuracy: 94.95%
   - "절 믿는 거예요?"
   - "치킨 온 어 스틱"이라면 아무도 안 올 거 같아서 이거 음표 따서 만든 거예요?
 
-### "여기" + "서" (1097 occurrences)
+### "여기" + "서" (1136 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
@@ -30,7 +30,7 @@ Accuracy: 94.95%
   - “그런 것들은 여기서는 범죄가 아닌 것 같아요.”
   - “나도 사람들에게 여기서 들은 얘기를 해 주지.”
 
-### "거" + "지" (1038 occurrences)
+### "거" + "지" (1041 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
@@ -38,7 +38,7 @@ Accuracy: 94.95%
   - "왜 우리 목소리는 다 똑같은 거지?"
   - "젭 감바르델라가 뭐라고 한 거지?"
 
-### "말" + "이야" (1026 occurrences)
+### "말" + "이야" (1029 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
@@ -54,7 +54,7 @@ Accuracy: 94.95%
   - “친구란 서로 도우라고 있는 거죠.”
   - 가격은 얼마나 쳐주실 거죠?
 
-### "나" + "한테" (749 occurrences)
+### "나" + "한테" (862 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
@@ -70,13 +70,13 @@ Accuracy: 94.95%
   - “바를로 상점에서만 하는 거요.”
   - 가끔은 당신도 광대가 될 거요
 
-### "뭐" + "야" (725 occurrences)
+### "뭐" + "야" (735 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - "이봐, 저쪽 지령은 뭐야?"
-  - 가방 속엔 뭐야?
-  - 가방 안에 든 게 뭐야?
+  - “그럼 방금 ‘맛있어’는 뭐야?”
+  - “뭐야?
 
 ### "것" + "이다" (546 occurrences)
 - Predicted: Space
@@ -86,13 +86,13 @@ Accuracy: 94.95%
   - "그래서 우린 삶을 견딜 수 없는 것이다"
   - "생명은 풀과 같으니 거두고 나면 대지는 회복될 것이다"
 
-### "거" + "라고" (512 occurrences)
+### "거" + "라고" (516 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - “구매자가 둘이니 입찰 경쟁이 벌어질 거라고.”
+  - 가게 앞에 새 역을 만들 거라고 해요.
   - 가장 위대한 것은 사랑하고 또 사랑을 받는 거라고
-  - 간단한 일은 아닐 거라고 내가 그랬죠?
 
 ### "거" + "다" (450 occurrences)
 - Predicted: Space
@@ -102,13 +102,21 @@ Accuracy: 94.95%
   - "자 이제 다시 결혼하기로 하는거다?"
   - (요리사를 말하는 거다.
 
-### "어디" + "서" (426 occurrences)
+### "어디" + "서" (430 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
+  - 119에서는 전화가 어디서 오는지 조금 알 수 있어요.
   - “기금은 어디서 구하는데?”
   - “어디서 빌렸는데?”
-  - 가엾은 것, 어디서 들었니?
+
+### "나" + "랑" (383 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “나랑 아빠요!
+  - “나랑 잠깐 얘기 좀 해.”
+  - “먼저 나랑 산에 가자.
 
 ### "내" + "게" (378 occurrences)
 - Predicted: Space
@@ -118,14 +126,6 @@ Accuracy: 94.95%
   - "내게 부탁할 게 있는 모양인데"
   - "내게 심사숙고의 시간은 끝났네"
 
-### "나" + "랑" (367 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 강력계랑 나랑 무슨 상관이냐고요?
-  - 걔 나랑 잘 아는 애야
-  - 거기 나랑 좀 닮은 남자가 나온다던데 엄청 섹시하다나 뭐라나,
-
 ### "새끼" + "야" (347 occurrences)
 - Predicted: Space
 - Actual: None
@@ -134,37 +134,45 @@ Accuracy: 94.95%
   - 가, 이 새끼야
   - 가, 이 새끼야!
 
-### "거기" + "서" (299 occurrences)
+### "거기" + "서" (309 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
+  - “거기서 부처님을 받고 병원비를 줄 거예요.
   - “여기서 만들어서 거기서 팔면 돈을 꽤 벌 수 있어.”
   - “장작은 거기서 가져와요.”
-  - 간디는 거기서 안 먹혀
 
-### "은" + "요" (297 occurrences)
+### "은" + "요" (300 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - "유태인 소식"은요?
-  - “도서관에서 찾던 책들은요?”
-  - “비소설은요?”
+  - “그럼 사장님은요?”
+  - “다른 사람들은요?”
 
-### "일" + "이야" (267 occurrences)
+### "너" + "한테" (274 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그래서 오늘 너한테 올라가라고 한 거야.
+  - “내일의 나도 너한테 고마워해.”
+  - “너한테 말을 안 했어?
+
+### "일" + "이야" (269 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - "어떻든 알 수 없는 일이야."
   - "집 밖을 나서는 건 아주 위험한 일이야, 프로도" "길에 발을 디디는 순간 신중하지 않으면"
-  - 가슴에서 떨쳐낼 수 없는 일이야
+  - “도윤아, 무슨 일이야?”
 
-### "너" + "한테" (264 occurrences)
+### "는" + "요" (247 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 걔가 너한테 뭐라고 했어?
-  - 관객들 한 명 한 명이 다 너한테 반하게 만들 거라고.
-  - 국수는 잘 만드는데 너한테 잘해주지는 않네
+  - “전화는요?”
+  - 감사해요, 직원 배지는요?
+  - 감자튀김이나 음료수는요?
 
 ### "뿐" + "이야" (246 occurrences)
 - Predicted: Space
@@ -182,13 +190,29 @@ Accuracy: 94.95%
   - “신문은 게시판을 잔뜩 모아 한곳에 둔 것 같은 건가요?”
   - “제 건가요?”
 
-### "는" + "요" (240 occurrences)
+### "도" + "요" (193 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 감사해요, 직원 배지는요?
-  - 감자튀김이나 음료수는요?
-  - 갑각류나 견과류 과일 알레르기는요?
+  - "수많은 다른 것들도요"
+  - “단 한 푼도요.”
+  - “우리가 운반하는 물건들도요.”
+
+### "너" + "랑" (191 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - "사랑하는 엘사. 이런 말하기 미안하지만" "이제 너랑 결혼하고 싶지 않아"
+  - "생각해보니 너랑 헤어지지 않는게 낫겠어" "나때문에 혹시 너가 자살할까봐 내 결심을 바꾼 거야"
+  - “나도 너랑 영화 보고 싶어.
+
+### "누구" + "야" (187 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - "가방 안에 누구야?"겠지.
+  - "누구야?" "나다"
+  - "저 여잔 누구야?"
 
 ### "말" + "이다" (187 occurrences)
 - Predicted: Space
@@ -198,29 +222,13 @@ Accuracy: 94.95%
   - 가욋돈이 더 쏠쏠하다 이 말이다
   - 거기 대던 배들 가운데 절반이 폭풍에 침몰했으니 말이다.
 
-### "도" + "요" (184 occurrences)
+### "엄마" + "한테" (176 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - "수많은 다른 것들도요"
-  - “단 한 푼도요.”
-  - “우리가 운반하는 물건들도요.”
-
-### "너" + "랑" (182 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - "사랑하는 엘사. 이런 말하기 미안하지만" "이제 너랑 결혼하고 싶지 않아"
-  - "생각해보니 너랑 헤어지지 않는게 낫겠어" "나때문에 혹시 너가 자살할까봐 내 결심을 바꾼 거야"
-  - “다만 그런 맨손 격투 기술은 대개 탐정 소설에서나 통하고, 너랑 체격이 비슷한 사람을 상대할 때나 쓸 만해.”
-
-### "누구" + "야" (180 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - "가방 안에 누구야?"겠지.
-  - "누구야?" "나다"
-  - "저 여잔 누구야?"
+  - “그럼 우리는 둘 다 엄마한테 말을 못 했어!”
+  - “선생님, 엄마한테 말씀 안 하신다고 하셨잖아요…”
+  - “엄마한테 가야지.”
 
 ### "우리" + "에게" (173 occurrences)
 - Predicted: Space
@@ -238,7 +246,7 @@ Accuracy: 94.95%
   - "그들은 피마자기름을 나에게 다시 먹였지만"
   - "아아, 나에게 위안을 주고 원조를 주는 천사여!"
 
-### "말" + "이에요" (166 occurrences)
+### "말" + "이에요" (167 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
@@ -246,7 +254,15 @@ Accuracy: 94.95%
   - “도서관 화물 말이에요.”
   - “아마를 두고 하는 말이에요?”
 
-### "것" + "입니다" (165 occurrences)
+### "우리" + "한테" (167 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그 사람이 한 말은 아직 우리한테 말하지 마세요.
+  - “사장님한테는 거짓말을 하고, 우리한테는 진실을 말합니까?”
+  - 간호사가 정기 검사를 했는데 우리한테 대박이 터진 거지
+
+### "것" + "입니다" (166 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
@@ -286,13 +302,13 @@ Accuracy: 94.95%
   - 그 선장들은 모두 그에게 거액을 빌려준 사람들이었다.
   - 그가 우시토라 무리들과 싸울 동안 어서 도망가세 네가 그에게 말했나?
 
-### "사람" + "이야" (159 occurrences)
+### "사람" + "이야" (160 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
+  - “난 아랫집 사람이야.
   - 가정이 있는 사람이야.
   - 강가 사람이야
-  - 걔 아버지는 뭐 하는 사람이야?
 
 ### "거" + "냐" (158 occurrences)
 - Predicted: Space
@@ -310,21 +326,21 @@ Accuracy: 94.95%
   - 감정만으론 이해할 수도 - 설명할 수도 없는 거니까 -
   - 강 반대쪽으로 가는 거니까 괜찮을 거다
 
-### "우리" + "한테" (151 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 간호사가 정기 검사를 했는데 우리한테 대박이 터진 거지
-  - 갑자기 우리한테 이러는 이유가 뭐예요, 대체?
-  - 거기 아니라 여기 있기만 하면 그건 우리한테 맡겨요
-
-### "뭐" + "지" (148 occurrences)
+### "뭐" + "지" (149 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - 가게 이름이 뭐지?
   - 가만, 이게 뭐지?
   - 가문 전체를 위험에 빠뜨릴 수도 있어, 그 이유가 뭐지?
+
+### "나" + "야" (145 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “가온아, 나야.
+  - “그래, 나야.
+  - “나야, 나!
 
 ### "뭐" + "죠" (140 occurrences)
 - Predicted: Space
@@ -334,14 +350,6 @@ Accuracy: 94.95%
   - 가진 카드가 뭐죠?
   - 개 이름이 뭐죠?
 
-### "엄마" + "한테" (136 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 가서 우리 엄마한테 내가 찾는다고 해줘
-  - 갑자기 그런 얘기나 꺼내고 애 엄마한테 실례죠
-  - 그 애 엄마한테 한 짓이 있는데 죽을 때까지 돌보기라도 해야지
-
 ### "중" + "이야" (136 occurrences)
 - Predicted: Space
 - Actual: None
@@ -350,13 +358,13 @@ Accuracy: 94.95%
   - 가만히 있는 건 제 체질이 아니라서 노는 게 아니라 상황 파악 중이야
   - 걔 지금 탈출 중이야
 
-### "나" + "야" (131 occurrences)
+### "저" + "한테" (130 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 건담, 나야
-  - 게임하는 건 나야!
-  - 고마워, 맨 위는 나야
+  - “선생님, 왜 저한테 거짓말을 하셨어요?
+  - “어제 도진 스님이 저한테 전화를 했어요.
+  - “엄마가 저한테 ‘밥은?’
 
 ### "중" + "입니다" (127 occurrences)
 - Predicted: Space
@@ -366,13 +374,21 @@ Accuracy: 94.95%
   - 경찰들과 함께 이 씨는 현장 검증을 하고 있는 중입니다
   - 경찰에 따르면 극히 위험하며 순찰차 여러 대가 추격 중입니다
 
-### "뭐" + "예요" (119 occurrences)
+### "뭐" + "예요" (126 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
+  - “그 돈은 뭐예요?”
   - “그런데…저건 뭐예요?”
-  - “저 들판들은 뭐예요?”
-  - “종이 시험이 뭐예요?”
+  - “선생님, 이건 뭐예요?”
+
+### "엄마" + "랑" (122 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “엄마랑 저만 있어요.
+  - “우리 집은… 엄마랑 사는 집이요.”
+  - 거기서 엄마랑 오래 얘기를 해요.
 
 ### "터" + "였다" (118 occurrences)
 - Predicted: Space
@@ -398,6 +414,14 @@ Accuracy: 94.95%
   - …전부 너에게… 실망했다
   - 걔들이 너에게도 그랬니?
 
+### "소리" + "야" (113 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - "누구세요"라니 무슨 소리야?
+  - "댁의 집은 연결됐습니다" 무슨 귀신 씨나락 까먹는 소리야?
+  - “이게 무슨 소리야?”
+
 ### "말" + "이지" (112 occurrences)
 - Predicted: Space
 - Actual: None
@@ -406,13 +430,13 @@ Accuracy: 94.95%
   - 가족 사업 말이지.
   - 강한 마기 그거 말이지 당연히 석기가 낸 거지
 
-### "소리" + "야" (111 occurrences)
+### "사람" + "이에요" (109 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - "누구세요"라니 무슨 소리야?
-  - "댁의 집은 연결됐습니다" 무슨 귀신 씨나락 까먹는 소리야?
-  - 갑자기 또 무슨 소리야?
+  - 3층 사람이에요.
+  - “아, 또 그 사람이에요?”
+  - “아, 텔레비전 고치는 사람이에요?
 
 ### "사람들" + "에게" (106 occurrences)
 - Predicted: Space
@@ -422,13 +446,21 @@ Accuracy: 94.95%
   - “나는 한 달 동안 마을 사람들에게 무기 쓰는 법을 가르쳤어.”
   - “나도 사람들에게 여기서 들은 얘기를 해 주지.”
 
-### "저" + "한테" (102 occurrences)
+### "친구" + "야" (99 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - “저한테 부탁하실 일은 없었나요?”
-  - “저한테 쓸 수 있는 돈이 좀 있으니 술값을 미리 치르고, 돌아왔을 때 치즈를 팔아드릴 수도 있어요.”
-  - 계속 일하기, 더 강해지기 저한테 복종하기 그게 전부일 텐데요
+  - 걔는 친구야
+  - 결이 고운 친구야, 이 친구
+  - 경찰이 친구야?
+
+### "아빠" + "한테" (98 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그 밥솥이 아빠한테 계속 ‘일 좀 해요’라고 했어.
+  - 괜찮아, 아빠한테 와
+  - 그건 기억하겠다고 아빠한테 약속해줘
 
 ### "당신" + "한테" (97 occurrences)
 - Predicted: Space
@@ -438,29 +470,13 @@ Accuracy: 94.95%
   - 그거 당신한테 줬잖아
   - 그건 우리 일이고 당신한테는 좋은 일이죠
 
-### "친구" + "야" (96 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 걔는 친구야
-  - 결이 고운 친구야, 이 친구
-  - 경찰이 친구야?
-
-### "때문" + "이야" (95 occurrences)
+### "때문" + "이야" (96 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - 곧 시작할 일 때문이야 몇 달 동안 기다렸던 일이야
   - 그 녀석 때문이야!!
   - 그 새끼들 때문이야
-
-### "엄마" + "랑" (95 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 게임은 엄마랑 꼬마 인디언이 도망치는 거부터 시작해
-  - 그럼 엄마랑 노래 부르면서 갈까?
-  - 그럼 엄마랑 할머니 집으로 갈 거야
 
 ### "개새끼" + "야" (94 occurrences)
 - Predicted: Space
@@ -478,13 +494,21 @@ Accuracy: 94.95%
   - 괜찮아질 거에요
   - 괜찮을 거에요.
 
-### "일" + "이죠" (92 occurrences)
+### "일" + "이죠" (93 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - “무슨 일이죠?”
   - 가엾은 사람, 대체 무슨 일이죠?
   - 경쟁이 치열하니 어쩔 수 없는 일이죠
+
+### "우리" + "랑" (92 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - ‘우리랑 같이 일해요!’
+  - “그럼 우리랑 같이 살아요!
+  - 가서 우리랑 다른 놈은 그냥 쏴버려.
 
 ### "짓" + "이야" (92 occurrences)
 - Predicted: Space
@@ -509,14 +533,6 @@ Accuracy: 94.95%
   - 가끔 자러 올 뿐이에요
   - 거미가 무서운 것뿐이에요
   - 거짓말과 속임수의 악취 놈의 관심은 반지 뿐이에요
-
-### "아빠" + "한테" (90 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 괜찮아, 아빠한테 와
-  - 그건 기억하겠다고 아빠한테 약속해줘
-  - 그는 충치 치료할 시간도 지정해 줬고 아빠한테 맞춤형 인형 세트도 팔았죠
 
 ### "네" + "게" (89 occurrences)
 - Predicted: Space
@@ -558,13 +574,13 @@ Accuracy: 94.95%
   - 괜찮니, 꼬마야?
   - 그래 꼬마야
 
-### "사람" + "이에요" (85 occurrences)
+### "말" + "인지" (84 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - “좋은 사람이에요.”
-  - 가슴이 없는 사람이에요
-  - 고통이 싫은 사람이에요
+  - “무슨 말인지 알겠어.”
+  - “무슨 말인지 잘 모르겠어.
+  - “사장님, 솔직히 무슨 말인지 잘 모르겠어요.”
 
 ### "사람" + "에게" (84 occurrences)
 - Predicted: Space
@@ -574,21 +590,29 @@ Accuracy: 94.95%
   - 결코 당신 같은 사람에게 우그웨이의 지팡이를 기꺼이 넘기진 않았을텐데
   - 계급주의 관료들이 다 그렇지 나 같은 사람에게 권한이 없는 걸 알면서 여기까지 부른 이유가 뭡니까?
 
-### "우리" + "랑" (84 occurrences)
+### "사람" + "한테" (83 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 가서 우리랑 다른 놈은 그냥 쏴버려.
-  - 같이 가 우리랑 가야 해 무조건 가는 거야!
-  - 걔 우리랑 같은 과네, 응?
+  - “그 사람한테 돈을 먼저 내라고 하면 안 되나요?”
+  - “어떤 사람한테 줬어요.
+  - “저는 이 가방을 어떤 사람한테 꼭 줘야 해요.
 
-### "말" + "인지" (81 occurrences)
+### "중" + "이에요" (83 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - “무슨 말인지 알겠어.”
-  - 감춰진 진실들을 알려 줘야 할 거라고 뭔 말인지 다들 알지?
-  - 그게 무슨 말인지 압니까?
+  - 1950년, 전쟁 중이에요. 우리 아들은 군인이에요.
+  - “저희는 진열창 구경 중이에요.”
+  - 가는 중이에요
+
+### "어디" + "야" (82 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그런데 집이 어디야?”
+  - 가 저기가 어디야?
+  - 거기 어디야?
 
 ### "말" + "입니다" (81 occurrences)
 - Predicted: Space
@@ -598,14 +622,6 @@ Accuracy: 94.95%
   - 가란 말입니다!
   - 가시 돋친 그의 말입니다
 
-### "중" + "이에요" (81 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - “저희는 진열창 구경 중이에요.”
-  - 가는 중이에요
-  - 가는 중이에요!
-
 ### "그들" + "에게" (79 occurrences)
 - Predicted: Space
 - Actual: None
@@ -613,14 +629,6 @@ Accuracy: 94.95%
   - "그들에게 이 영화를 바친다"
   - "크리스 칼"이라고 하는 건데, 그들에게는 신성시되는 물건입니다.
   - 가끔 가서 친구들을 만나는 것 모두 모르는 사람들인데 난 그들에게 관심도 없다 곧 다들 사라질 테니까 나가세요?
-
-### "어디" + "야" (79 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 가 저기가 어디야?
-  - 거기 어디야?
-  - 고향이 어디야?
 
 ### "끝" + "이야" (78 occurrences)
 - Predicted: Space
@@ -662,13 +670,13 @@ Accuracy: 94.95%
   - 가능한 일이지.
   - 거기, 이게 무슨 일이지?
 
-### "사람" + "한테" (74 occurrences)
+### "누구" + "한테" (74 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - “그 사람한테 돈을 먼저 내라고 하면 안 되나요?”
-  - 거짓말은 끝까지 뻔뻔하게 그게 거짓말인지 알고 있는 사람한테도 아… 저, 저, 저…
-  - 구한 게 아니라 다른 사람한테 안 죽게 한 거요
+  - “누구한테 얘기하면 되죠?”
+  - “루이즈, 부두 사용 허가는 누구한테 돈을 내면 되나요?”
+  - 감독님이요, 이렇게 오랫동안 누구한테 자상하게 구는 건 무슨 말이냐?
 
 ### "자기" + "야" (74 occurrences)
 - Predicted: Space
@@ -678,21 +686,13 @@ Accuracy: 94.95%
   - 가 고마워 자기야
   - 가서 혁명 잘해, 자기야
 
-### "누구" + "한테" (72 occurrences)
+### "문제" + "야" (73 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - “누구한테 얘기하면 되죠?”
-  - “루이즈, 부두 사용 허가는 누구한테 돈을 내면 되나요?”
-  - 감독님이요, 이렇게 오랫동안 누구한테 자상하게 구는 건 무슨 말이냐?
-
-### "문제" + "야" (72 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
+  - “그건 네 문제야.
   - “그럼 뭐가 문제야?”
   - 감정이 얽힌 문제야 사랑이 됐든 증오가 됐든 오랫동안 떨어져 있진 못할 테니까 둘이라서 두 배로 안전하다고 생각할 테지만 어림없는 소리
-  - 고칠 돈이 없거든 돈이 문제야
 
 ### "놈" + "이야" (71 occurrences)
 - Predicted: Space
@@ -725,6 +725,14 @@ Accuracy: 94.95%
   - "대체 누구지?"
   - “그럼 여기 있는 분들은 누구지?”
   - 강력한 전사는 누구지?
+
+### "일" + "이에요" (68 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “이게 우리 일이에요?
+  - “크리스, 이건 당신을 위해 하는 일이에요.”
+  - 개인적인 일이에요
 
 ### "데" + "서" (67 occurrences)
 - Predicted: Space
@@ -774,14 +782,6 @@ Accuracy: 94.95%
   - 개처럼 일해서 빚이나 갚으며 그저 평화롭게 살고 싶었을 뿐입니다
   - 겪어야 할 현실일 뿐입니다.
 
-### "일" + "이에요" (62 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - “크리스, 이건 당신을 위해 하는 일이에요.”
-  - 개인적인 일이에요
-  - 고된 일이에요.
-
 ### "거" + "면" (59 occurrences)
 - Predicted: Space
 - Actual: None
@@ -806,7 +806,7 @@ Accuracy: 94.95%
   - 가장 전설적인 쿵푸 동작을 나에게 가르쳐 주기위해 여기로 소환했어요 내 기술을 누구에게도 공유하지 않아
   - 경극 배우의 기본 철칙, 누구에게나 재능은 있다 깨끗한 마음은 재능을 더욱 키운다
 
-### "시간" + "이야" (58 occurrences)
+### "시간" + "이야" (59 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
@@ -830,6 +830,22 @@ Accuracy: 94.95%
   - 갖고 싶은 게 뭐냐?
   - 걔 별자리는 뭐냐?
 
+### "바보" + "야" (57 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - "쇰을 잡아채지 그냥 둬, 이 바보야!"
+  - “이 바보야!
+  - 감탄하고 있을 때가 아니잖아, 바보야!
+
+### "최고" + "야" (57 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - "단순한 게 최고야"
+  - “역시 우리 지민이가 최고야!”
+  - 과묵한 남자가 최고야
+
 ### "거" + "라는" (56 occurrences)
 - Predicted: Space
 - Actual: None
@@ -838,13 +854,13 @@ Accuracy: 94.95%
   - 각하, 종이 울리지 않는다면 대공님께서 목 베어버릴 거라는 걸 저들은 충분히 이해합니다
   - 곤드족이 반란할 거라는 뜻인가요?
 
-### "바보" + "야" (56 occurrences)
+### "너" + "야" (56 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - "쇰을 잡아채지 그냥 둬, 이 바보야!"
-  - 감탄하고 있을 때가 아니잖아, 바보야!
-  - 그것도 모르는 형이 바보야
+  - “나는 너야.
+  - “정말 너야?”
+  - “칠복아, 분이를 끌고 간 사람이 너야?”
 
 ### "생각" + "이야" (56 occurrences)
 - Predicted: Space
@@ -854,21 +870,29 @@ Accuracy: 94.95%
   - “정말 좋은 생각이야!”
   - “좋은 생각이야!”
 
-### "최고" + "야" (56 occurrences)
+### "아빠" + "랑" (56 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - "단순한 게 최고야"
-  - 과묵한 남자가 최고야
-  - 그냥 디테일이 본 것 중 최고야
+  - “그럼 난 언제 아빠랑 뛰어요?”
+  - “그럼 아빠랑 같이 가자.”
+  - “도윤아, 이제 밤에 아빠랑 뭐 해?”
 
-### "여자" + "야" (55 occurrences)
+### "여자" + "야" (56 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - "난 헤픈 여자야!"
   - 가끔 찾아가는 여자야
   - 걔는 내 여자야!
+
+### "누구" + "랑" (55 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그럼 방금 누구랑 얘기했어?”
+  - 거짓말쟁이 코를 잴 수도 있고 누구랑 얘기 중이었어요?
+  - 계속 같은 사람이랑 있었을 텐데요 누구랑 있었어요?
 
 ### "일" + "인지" (55 occurrences)
 - Predicted: Space
@@ -886,23 +910,7 @@ Accuracy: 94.95%
   - 게다가 나는 그녀에게 신세를 졌다.
   - 그 드레스는 그녀에게 잘 어울린다.
 
-### "너" + "야" (53 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 거짓말하는 건 너야 어제 양봉장에 갔었지?
-  - 괜히 끼여들어 헛되이 죽는 건 바로 너야!
-  - 그걸 하지 말라고 톰한테 말한 게 너야?
-
-### "누구" + "랑" (53 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 거짓말쟁이 코를 잴 수도 있고 누구랑 얘기 중이었어요?
-  - 계속 같은 사람이랑 있었을 텐데요 누구랑 있었어요?
-  - 그래서 누구랑 결혼하려고?
-
-### "누구" + "죠" (53 occurrences)
+### "누구" + "죠" (54 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
@@ -917,6 +925,14 @@ Accuracy: 94.95%
   - "두려워 마라" "심판을 내릴 뿐이다"
   - 가운데땅에 남으면 돌아오는 건 죽음 뿐이다
   - 감정은 약점일 뿐이다.
+
+### "씨" + "한테" (53 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그럼 우리 은주 씨한테 같이 가자!
+  - “너 오늘은 은주 씨한테 안 가?”
+  - “엄마, 난 이제 은주 씨한테 안 가!”
 
 ### "거" + "라면" (52 occurrences)
 - Predicted: Space
@@ -934,7 +950,15 @@ Accuracy: 94.95%
   - 곰곰이 따져 보면 돛은 거의 영원히 쓸 수 있으니, 누구든 돛용 아마를 심을 땅은 한정되어 있었다.
   - 그 학생들이 누구든 퇴학을 안 당하려면 지금이 유일한 기회다
 
-### "진짜" + "야" (51 occurrences)
+### "저" + "랑" (52 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “‘다음에 저랑 둘이 영화 봐요.’
+  - 걘 저랑 아주 가까워요
+  - 그건 선생님 스타일이지 저랑은 안 맞아요
+
+### "진짜" + "야" (52 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
@@ -942,7 +966,23 @@ Accuracy: 94.95%
   - 거짓말 진짜야
   - 그건 진짜야 방어해!
 
-### "곳" + "이야" (49 occurrences)
+### "사람들" + "한테" (51 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그 사람들한테 유머 감각을 잃지 말라고 하시다니, 믿을 수가 없어요
+  - 그 사람들한테 필요한 건 의원이 아니야 다들 그리스도와 오빠한테 기도하는데 양쪽 다 기도에 응답하지 않지
+  - 그는 정치 얘기를 했는데 사람들한테 인기가 많아서 사람들이 맥주도 사주면서 격려를 해줬대
+
+### "친구" + "예요" (51 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “마리카와 나는 둘도 없는 친구예요.”
+  - 같은 과 친구예요.
+  - 그 친구예요, 료샤
+
+### "곳" + "이야" (50 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
@@ -950,13 +990,21 @@ Accuracy: 94.95%
   - 거기가 남자들이 사냥하는 곳이야
   - 거기가 집이 있는 곳이야?
 
-### "아빠" + "랑" (49 occurrences)
+### "여자" + "한테" (50 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 가기 전에 아빠랑 뭐, 하고 싶은 건 없어요?
-  - 그래도 아빠랑 집에서 같이 밥 먹으니까 기분이 너무 좋아 - 우리 은혜가 호주 가서 공부 잘 하고 오면은, 어?
-  - 그럼 아빠랑 할아버지랑 할아버지 형제들이 모두 과거로 돌아갈 수 있었다고요?
+  - “그 여자한테 그렇게 전해.”
+  - 겨우 엄마 품에서 나왔는데 또 여자한테 들볶이고 살 순 없지
+  - 경찰서의 어떤 여자한테 통화 내역 확인해달랬어
+
+### "애" + "야" (49 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 걔 나랑 잘 아는 애야
+  - 걔 몸만 컸지 아직 애야.
+  - 걔 아주 험하다, 아주 흉악한 애야
 
 ### "차례" + "야" (49 occurrences)
 - Predicted: Space
@@ -974,13 +1022,13 @@ Accuracy: 94.95%
   - 경주는 참 좋은 곳이에요.
   - 그런데 좋은 곳이에요.
 
-### "애" + "야" (48 occurrences)
+### "어디" + "예요" (48 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 걔 나랑 잘 아는 애야
-  - 걔 몸만 컸지 아직 애야.
-  - 걔 아주 험하다, 아주 흉악한 애야
+  - “아저씨, 여기가 어디예요?”
+  - “아저씨, 역이 어디예요?
+  - “저, 역이 어디예요?
 
 ### "여자" + "랑" (48 occurrences)
 - Predicted: Space
@@ -989,14 +1037,6 @@ Accuracy: 94.95%
   - 강간당한 여자랑 원숭이랑 같다는 거야?
   - 그 여자랑 같이 갔잖아요 로사하고도 그랬어요?
   - 그 여자랑 결혼하고 싶은 거냐?
-
-### "저" + "랑" (48 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 걘 저랑 아주 가까워요
-  - 그건 선생님 스타일이지 저랑은 안 맞아요
-  - 그게 저랑 무슨 상관이죠?
 
 ### "거" + "라고요" (47 occurrences)
 - Predicted: Space
@@ -1054,14 +1094,6 @@ Accuracy: 94.95%
   - 같은 의자, 같은 발찌 같은 향수 말이죠?
   - 게다가 고클레 부인은 저에게 손을 댄단 말이죠 아바 고클레가?
 
-### "여자" + "한테" (46 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - “그 여자한테 그렇게 전해.”
-  - 겨우 엄마 품에서 나왔는데 또 여자한테 들볶이고 살 순 없지
-  - 경찰서의 어떤 여자한테 통화 내역 확인해달랬어
-
 ### "중" + "인" (46 occurrences)
 - Predicted: Space
 - Actual: None
@@ -1086,6 +1118,22 @@ Accuracy: 94.95%
   - 강철 못은 아주 드물고 엄청나게 비싸서, 분별 있는 사람들은 모두 나무못과 목공풀을 썼지만, 그 교훈이 무슨 뜻인지는 여전히 분명했다.
   - 그게 무슨 뜻인지 아나?
 
+### "애" + "한테" (45 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그 담배 연기가 애한테 닿는 거 싫어.
+  - 그 애한테 문제가 있었잖아
+  - 그 애한테 손대지 마.
+
+### "경찰" + "한테" (44 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 가족들은 경찰한테 살해당했어요
+  - 경찰한테 돈 받고 넘어갔다 함
+  - 경찰한테 맞아라!
+
 ### "뭐" + "요" (44 occurrences)
 - Predicted: Space
 - Actual: None
@@ -1101,14 +1149,6 @@ Accuracy: 94.95%
   - 그는 내가 만났었던 사람중에 가장 멋진 사람입니다.
   - 그는 좋은 사람입니다.
   - 그는 지적인 사람입니다.
-
-### "애" + "한테" (44 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그 담배 연기가 애한테 닿는 거 싫어.
-  - 그 애한테 문제가 있었잖아
-  - 그 애한테 손대지 마.
 
 ### "정도" + "야" (44 occurrences)
 - Predicted: Space
@@ -1126,13 +1166,13 @@ Accuracy: 94.95%
   - "해방시켜 준다"는 게 무슨 뜻이야?
   - 개구리는 길을 건널 때 양쪽을 안 살핀다는 뜻이야
 
-### "어디" + "예요" (43 occurrences)
+### "집" + "이야" (43 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 거긴 어디예요?
-  - 고향이 어디예요?
-  - 그게 어디예요?
+  - "우리 집이야" "정말 그리웠어요!"
+  - 그러니까 여기는 아직 우리 집이야.
+  - 나 어릴 때 살던 집이야
 
 ### "처음" + "이야" (43 occurrences)
 - Predicted: Space
@@ -1142,21 +1182,13 @@ Accuracy: 94.95%
   - 그렇게 참혹한 광경은 처음이야
   - 나도 너희들처럼 못돼먹고 버르장머리 없는 애들 처음이야
 
-### "일" + "입니다" (41 occurrences)
+### "일" + "입니다" (42 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - 각하 지시에 토를 달 수는 없는 일입니다!
   - 국민 모두가 강한 의지를 갖고 함께 노력해야만 실현 가능한 일입니다
   - 그건 안 될 일입니다
-
-### "집" + "이야" (41 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - "우리 집이야" "정말 그리웠어요!"
-  - 나 어릴 때 살던 집이야
-  - 난 로코랑 에바 집이야.
 
 ### "거" + "겠지" (40 occurrences)
 - Predicted: Space
@@ -1166,6 +1198,14 @@ Accuracy: 94.95%
   - 국가 귀빈이 오면 항상 그러더라고 조심하려는 거겠지
   - 그냥 자기 나름대로 정리하려는 거겠지
 
+### "거" + "군요" (40 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “소설은 어떻게 써요…… 그래서 책 쓰는 법에 관한 책이 있는 거군요?”
+  - “하지만 우리가 믿을 만한지 몰라서, 그들을 지키려고 말하지 않은 거군요.”
+  - 결국 황송하게도 우리를 찾아오기로 결심한 거군요
+
 ### "거" + "란다" (40 occurrences)
 - Predicted: Space
 - Actual: None
@@ -1173,14 +1213,6 @@ Accuracy: 94.95%
   - 귀에 가만히 대고 잘 들어보렴 바다의 노래가 들릴 거란다
   - 그 벌레는 말이지, 유바바가 제자를 맘대로 조종하기 위해 용의 뱃속에 넣어둔 거란다!
   - 그거 네 엄마 거란다 가져가지 않아서 거기에 놔뒀어
-
-### "사람들" + "한테" (40 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그 사람들한테 유머 감각을 잃지 말라고 하시다니, 믿을 수가 없어요
-  - 그 사람들한테 필요한 건 의원이 아니야 다들 그리스도와 오빠한테 기도하는데 양쪽 다 기도에 응답하지 않지
-  - 그는 정치 얘기를 했는데 사람들한테 인기가 많아서 사람들이 맥주도 사주면서 격려를 해줬대
 
 ### "우리" + "끼리" (40 occurrences)
 - Predicted: Space
@@ -1198,6 +1230,14 @@ Accuracy: 94.95%
   - 괜찮아, 케이시 무슨 일인데?
   - 그게 언제 적 일인데, 아이고
 
+### "친구" + "한테" (40 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그럼 친구한테 다시 전화해요.”
+  - “그럼 회사 친구한테 전화해 봐!
+  - “왜 친구한테 ‘우리 집에 와’라고 안 했어요?”
+
 ### "개인적" + "인" (39 occurrences)
 - Predicted: Space
 - Actual: None
@@ -1205,14 +1245,6 @@ Accuracy: 94.95%
   - “우리의 개인적인 생활을 공개하기로 했네”
   - 개인적인 감정은 없어
   - 개인적인 글이라서 수줍어하네?
-
-### "거" + "군요" (39 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - “소설은 어떻게 써요…… 그래서 책 쓰는 법에 관한 책이 있는 거군요?”
-  - “하지만 우리가 믿을 만한지 몰라서, 그들을 지키려고 말하지 않은 거군요.”
-  - 결국 황송하게도 우리를 찾아오기로 결심한 거군요
 
 ### "뿐" + "이죠" (39 occurrences)
 - Predicted: Space
@@ -1222,13 +1254,21 @@ Accuracy: 94.95%
   - 가족분께 숨기는 거 없어요 아직 여러 가능성을 배제하는 중일 뿐이죠
   - 개연성이 낮을 뿐이죠
 
-### "친구" + "예요" (39 occurrences)
+### "사실" + "이야" (39 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - “마리카와 나는 둘도 없는 친구예요.”
-  - 같은 과 친구예요.
-  - 그 친구예요, 료샤
+  - “그런데 밥솥 말이 사실이야?
+  - “그런데 세영아, 밥솥 말이 사실이야?
+  - 거미가 곤충이 아니라는 것은 잘 알려진 사실이야.
+
+### "선물" + "이야" (39 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “내 선물이야?
+  - “선물이야!
+  - 귀한 손님께 주는 선물이야 기념으로 평생 소중히 간직해
 
 ### "거" + "냐고" (38 occurrences)
 - Predicted: Space
@@ -1286,14 +1326,6 @@ Accuracy: 94.95%
   - 그 새끼 전에도 두 번씩이나 그랬대더만
   - 그들은 매월 한 번씩 연극을 보러 간다.
 
-### "사실" + "이야" (37 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 거미가 곤충이 아니라는 것은 잘 알려진 사실이야.
-  - 결혼했다는 게 사실이야?
-  - 그 말 사실이야?
-
 ### "일" + "이었다" (37 occurrences)
 - Predicted: Space
 - Actual: None
@@ -1318,6 +1350,22 @@ Accuracy: 94.95%
   - 그 일이 있었을 때 내가 가까이 있어서 다행이야
   - 그 친구가 마음에 들어서 다행이야
 
+### "뭐" + "라도" (36 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 가끔은 뭐라도 느끼고 싶어
+  - 가서 뭐라도 좀 먹자
+  - 경찰이 뭐라도 되는 줄 아시오?
+
+### "아무" + "한테" (36 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 귀해서 아무한테나 안 주는 건데
+  - 그럼 아무한테도 소개 안 했어?
+  - 그리고 너 아무한테나 함부로 웃어 주고 잘해 주지 마
+
 ### "얼마" + "예요" (36 occurrences)
 - Predicted: Space
 - Actual: None
@@ -1326,6 +1374,14 @@ Accuracy: 94.95%
   - 감자는 얼마예요?
   - 금 한 돈에 얼마예요?
 
+### "여기" + "야" (36 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “죽은 사람 말을 전해 주는 집이 여기야?
+  - 고로, 여기야 와서 같이 먹자
+  - 그래, 여기야
+
 ### "일" + "이다" (36 occurrences)
 - Predicted: Space
 - Actual: None
@@ -1333,6 +1389,14 @@ Accuracy: 94.95%
   - 개인적인 일이다?
   - 그것은 부차적인 일이다.
   - 그래, 돛은 바람을 더 많이 받게 하려고 물에 적시기도 하지만, 그건 돛을 올리고 난 뒤의 일이다.
+
+### "친구" + "랑" (36 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그, 혹시 친구랑 연락되셨어요?
+  - 그냥 남자 친구랑 보러 가세요
+  - 그래서 나도 예준이 친구랑 같이 놀아요.
 
 ### "톰" + "에게" (36 occurrences)
 - Predicted: Space
@@ -1382,14 +1446,6 @@ Accuracy: 94.95%
   - 그 말뜻을 알아듣지 못한 모양이었다.
   - 그 부분은 몇 년이고 걸린다고 했는데, 어쩌면 변화가 시작된 모양이었다.
 
-### "뭐" + "라도" (35 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 가끔은 뭐라도 느끼고 싶어
-  - 가서 뭐라도 좀 먹자
-  - 경찰이 뭐라도 되는 줄 아시오?
-
 ### "부탁" + "이야" (35 occurrences)
 - Predicted: Space
 - Actual: None
@@ -1405,6 +1461,14 @@ Accuracy: 94.95%
   - 교통사고로 휠체어 신세인 아버지한테 차마 얘길 못 하겠어
   - 그 다음에는 원하는 대로 아버지한테 말씀드려요
   - 그래, 불났으니까 어서 풀어 아버지한테 혼날 텐데
+
+### "저" + "예요" (35 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그 사람이… 저예요?”
+  - “네, 그게 저예요.”
+  - “사실 진짜 암행어사는 저예요.”
 
 ### "," + """ (34 occurrences)
 - Predicted: None
@@ -1438,6 +1502,14 @@ Accuracy: 94.95%
   - 그 남자는 많은 대출업자에게서 돈을 빌리는 사람이다.
   - 그 사람이다
 
+### "사람" + "인" (34 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그가 사람인 이상 도망칠 수 없어
+  - 그러나 정욕을 가진 사람인 벙어리도 그의 피가 차디찰 리는 없었다.
+  - 그런 사람인 줄 알았다면 초대 안 했을 거예요
+
 ### "수" + "밖에" (34 occurrences)
 - Predicted: Space
 - Actual: None
@@ -1445,14 +1517,6 @@ Accuracy: 94.95%
   - 경찰서에 가 봤는데 기다리는 수밖에 없다고 해서 로메리투는 괜찮아?
   - 그 이타적이던 집단은 멸망할 수밖에 없나?
   - 그게 사실이면 캐내는 수밖에!
-
-### "여기" + "야" (34 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 고로, 여기야 와서 같이 먹자
-  - 그래, 여기야
-  - 꼭 여기야 뭐였어?
 
 ### "우리" + "에겐" (34 occurrences)
 - Predicted: Space
@@ -1493,14 +1557,6 @@ Accuracy: 94.95%
   - 계속 통화할 수가 없어서 내가 어디 있든 무슨 상관이야?
   - 공주가 죽든 말든 네가 뭔 상관이야?
   - 그게 그거와 무슨 상관이야
-
-### "아무" + "한테" (33 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 귀해서 아무한테나 안 주는 건데
-  - 그럼 아무한테도 소개 안 했어?
-  - 그리고 너 아무한테나 함부로 웃어 주고 잘해 주지 마
 
 ### "애들" + "한테" (33 occurrences)
 - Predicted: Space
@@ -1558,6 +1614,22 @@ Accuracy: 94.95%
   - 그것은 나를 바꿀 것이고, 우리를 바꿀 거예요.
   - 그년한테 잡아 죽을 사람들을 살릴라는 것이고
 
+### "누구" + "예요" (32 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그런데 이 사람은 누구예요?”
+  - “누구예요?”
+  - 구 박사가 누구예요?
+
+### "다" + "야" (32 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 가끔은 그게 다야?
+  - 거기까지가 다야
+  - 거짓말은 나빠 거짓말이 아니라 함께 가다가 한잔한 게 다야
+
 ### "다행" + "이다" (32 occurrences)
 - Predicted: Space
 - Actual: None
@@ -1565,14 +1637,6 @@ Accuracy: 94.95%
   - “다행이다.”
   - 그래도 다행이다
   - 그렇구나, 다행이다
-
-### "사람" + "인" (32 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그가 사람인 이상 도망칠 수 없어
-  - 그러나 정욕을 가진 사람인 벙어리도 그의 피가 차디찰 리는 없었다.
-  - 그런 사람인 줄 알았다면 초대 안 했을 거예요
 
 ### "자네" + "한테" (32 occurrences)
 - Predicted: Space
@@ -1638,13 +1702,13 @@ Accuracy: 94.95%
   - 그 낯선 두 아이가 누구인지 알아냈어?
   - 그 세 명이 누구인지는 중요하지 않아
 
-### "다" + "야" (31 occurrences)
+### "때문" + "이에요" (31 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 가끔은 그게 다야?
-  - 거기까지가 다야
-  - 거짓말은 나빠 거짓말이 아니라 함께 가다가 한잔한 게 다야
+  - 골룸 때문이고 여기 악의 땅 때문이에요
+  - 그 반지 때문이에요
+  - 그건 여자 때문이에요
 
 ### "명" + "씩" (31 occurrences)
 - Predicted: Space
@@ -1686,22 +1750,6 @@ Accuracy: 94.95%
   - 그래도 내가 태구 니 체면 봐서 내주는 거여
   - 내일 밤 술시에 그 귀신놈헌티 살을 날릴 거여
 
-### "경찰" + "한테" (30 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 가족들은 경찰한테 살해당했어요
-  - 경찰한테 돈 받고 넘어갔다 함
-  - 경찰한테 맞아라!
-
-### "때문" + "이에요" (30 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 골룸 때문이고 여기 악의 땅 때문이에요
-  - 그 반지 때문이에요
-  - 그건 여자 때문이에요
-
 ### "때문" + "이죠" (30 occurrences)
 - Predicted: Space
 - Actual: None
@@ -1742,6 +1790,14 @@ Accuracy: 94.95%
   - 그럼 아버지께 전화하렴
   - 그의 아버지께 말해줄래?
 
+### "여자" + "예요" (30 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “저 여자예요?
+  - 괜찮은 여자예요
+  - 근사한 여자예요
+
 ### "잘못" + "이야" (30 occurrences)
 - Predicted: Space
 - Actual: None
@@ -1749,14 +1805,6 @@ Accuracy: 94.95%
   - 감기 걸려 죽어도 다 네 잘못이야
   - 그래 죽였다고 치자 그래도 그게 어떻게 내 잘못이야?
   - 그래서 툴쿤들을 사냥하고 우리 아이들을 데려갔어요 이건 네 잘못이야!
-
-### "저" + "예요" (30 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - “네, 그게 저예요.”
-  - 경감님, 저예요
-  - 그림 속의 여인이 바로 저예요
 
 ### "조금" + "이라도" (30 occurrences)
 - Predicted: Space
@@ -1766,13 +1814,13 @@ Accuracy: 94.95%
   - 그가 노래한 것은 유명한 곤곡 목단정과 유원의 한 소절이요 조금이라도 고전의 지식을 가지고 있는 사람이라면 누구나 알고 있는 노래요
   - 내 해적 행위 고발이 이후 일에 조금이라도 영향을 미쳤다고 자랑스럽게 말할 수 있으면 좋겠지만, 실제로 그랬는지는 모르겠다.
 
-### "친구" + "랑" (30 occurrences)
+### "집" + "이에요" (30 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 그, 혹시 친구랑 연락되셨어요?
-  - 그냥 남자 친구랑 보러 가세요
-  - 그래서 어느 날 그 친구랑 마음 푹 놓고 술도 별로 안 취했는데 여관에 갔거든요
+  - “이장님, 지금 엄마 집이에요.
+  - 그건 모르겠지만 지금은 폴의 집이에요
+  - 그럼요, 어떤 경찰들은요 저기 저 집이에요
 
 ### "기분" + "이야" (29 occurrences)
 - Predicted: Space
@@ -1789,14 +1837,6 @@ Accuracy: 94.95%
   - 그럼 모두 다 끝장이야
   - 그럼 이 짓도 끝장이야
   - 끝장이야
-
-### "누구" + "예요" (29 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 구 박사가 누구예요?
-  - 그 가발 사용법을 가르쳐 준 사람이 누구예요?
-  - 그 땅콩은 누구예요?
 
 ### "말" + "인데" (29 occurrences)
 - Predicted: Space
@@ -1822,13 +1862,29 @@ Accuracy: 94.95%
   - 그럼요, 물론이죠
   - 그야 물론이죠
 
-### "여자" + "예요" (29 occurrences)
+### "별로" + "야" (29 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 괜찮은 여자예요
-  - 근사한 여자예요
-  - 나도 여자예요
+  - “대근이도 이제 별로야.”
+  - 국장은 나보다 별로야?
+  - 그거야 그냥 학교 애들 얘기고 거기는 액티비티가 별로야
+
+### "사람" + "이지" (29 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - "우린 사람이지, 짐승이 아닙니다"
+  - 가난하고 뻔뻔하고 못돼먹은 사람이지
+  - 그건 사납게 생긴 사람이지
+
+### "사장님" + "한테" (29 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “사장님한테 ‘아파요’라고 했어요.
+  - “사장님한테 들었어요.
+  - “사장님한테는 거짓말을 하고, 우리한테는 진실을 말합니까?”
 
 ### "것" + "이라고" (28 occurrences)
 - Predicted: Space
@@ -1854,22 +1910,6 @@ Accuracy: 94.95%
   - 같은 남자야
   - 검은 옷 입은 남자야
 
-### "사람" + "이지" (28 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - "우린 사람이지, 짐승이 아닙니다"
-  - 가난하고 뻔뻔하고 못돼먹은 사람이지
-  - 그건 사납게 생긴 사람이지
-
-### "선물" + "이야" (28 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 귀한 손님께 주는 선물이야 기념으로 평생 소중히 간직해
-  - 그 친구 선물이야
-  - 깜짝 선물이야
-
 ### "셈" + "이야" (28 occurrences)
 - Predicted: Space
 - Actual: None
@@ -1885,6 +1925,14 @@ Accuracy: 94.95%
   - "아들아."
   - 그래, 아들아
   - 기다려라, 아들아!
+
+### "아이" + "야" (28 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그래도 시우도 우리 아이야.”
+  - 굉장한 아이야
+  - 그건 아이야
 
 ### "테" + "고" (28 occurrences)
 - Predicted: Space
@@ -1910,6 +1958,14 @@ Accuracy: 94.95%
   - 그게 함정일 거란 생각은 못 해 봤어요?
   - 그녀의 빛나는 입술 첫눈에 느낀 사랑 그래서 당신을 부른 거란 의심은 안 들던가?
 
+### "나" + "예요" (27 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그 사람은 나예요.
+  - 그 사람이 바로 나예요!
+  - 그 천방지축 이게 나예요
+
 ### "나" + "한텐" (27 occurrences)
 - Predicted: Space
 - Actual: None
@@ -1917,6 +1973,14 @@ Accuracy: 94.95%
   - 걘 나한텐 딱이란 말이야
   - 그래도 나한텐 잘해 줘
   - 그런데 나한텐 생애 최고의 행운이었지
+
+### "돈" + "이야" (27 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “이게 다 돈이야!”
+  - 그래, 돈이야 꼬박꼬박 받지
+  - 그리고 미시 블레이크스도트르는 돈이야 많지만, 술로 무덤을 파고 있지.
 
 ### "모양" + "이야" (27 occurrences)
 - Predicted: Space
@@ -1926,13 +1990,21 @@ Accuracy: 94.95%
   - 경찰에선 아무래도 그 네 명을 가장 유력한 용의자라고 보는 모양이야
   - 공산군이 들어올 모양이야
 
-### "별로" + "야" (27 occurrences)
+### "살" + "이에요" (27 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 국장은 나보다 별로야?
-  - 그거야 그냥 학교 애들 얘기고 거기는 액티비티가 별로야
-  - 그건 별로야.
+  - 그래, 몇 살이에요?
+  - 나는 5살이에요.
+  - 따님은 몇 살이에요?
+
+### "소리" + "예요" (27 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - ‘나는 살아 있어’라는 소리예요.
+  - 그게 무슨 소리예요?
+  - 그런데 피 묻은 칼을 보낸다는 게 무슨 소리예요?
 
 ### "이름" + "이야" (27 occurrences)
 - Predicted: Space
@@ -1957,14 +2029,6 @@ Accuracy: 94.95%
   - “모어레이크 연못 때처럼요.”
   - 걔 아버지처럼요
   - 나처럼요?
-
-### "친구" + "한테" (27 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 가서 네 친구한테 전해 그놈이 나한테서 훔쳐 간 거 전부 다 돌려받고 싶다고 엉?
-  - 그 부인은 바로 그 사진관에 다시 들르게 됐죠 자기 사진을 찍어 친구한테 주려고요
-  - 그 사진기사 친구한테 그 교외에 있다는 숯불구이 식당 주소 나부랭이는 붕대로나 쓰라고 해
 
 ### "거" + "거든" (26 occurrences)
 - Predicted: Space
@@ -2014,21 +2078,21 @@ Accuracy: 94.95%
   - 그날 밤 더블 데이트엔 세 사람뿐이었다
   - 그리고 그 사람들이 샌드위치와 함께 맥주를 마시러 그랜니 레비아타네에 들렀다면, 그건 그저 점심시간을 보내고 있었다는 증거일 뿐이었다.
 
-### "살" + "이에요" (26 occurrences)
+### "사람" + "이랑" (26 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 그래, 몇 살이에요?
-  - 따님은 몇 살이에요?
-  - 따님이 몇 살이에요?
+  - “다른 사람이랑 같이 먹어요.
+  - 계속 같은 사람이랑 있었을 텐데요 누구랑 있었어요?
+  - 그 사람이랑 손끝 하나 스치지 않았어.
 
-### "아이" + "야" (26 occurrences)
+### "사람" + "인데" (26 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 굉장한 아이야
-  - 그건 아이야
-  - 그건 평범한 거미고 난 평범한 아이야!
+  - 난 선로 놓는 사람인데 수용소에서 나오려고 인쇄공이라고 했어 신분증이 러시아어라 못 읽기에 알았네
+  - 내가 관을 만드는 사람인데 미리 치수를 재 놓을려고 고맙군요
+  - 내가 네 소를 끌고 간 사람인데?”
 
 ### "여자" + "에게" (26 occurrences)
 - Predicted: Space
@@ -2046,6 +2110,14 @@ Accuracy: 94.95%
   - 아이, 장호야
   - 야, 장호야
 
+### "친구" + "요" (26 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “친구요?
+  - 고용한 게 아닌 진짜 친구요
+  - 그 친구요?
+
 ### "편" + "이야" (26 occurrences)
 - Predicted: Space
 - Actual: None
@@ -2061,14 +2133,6 @@ Accuracy: 94.95%
   - "그것 보아 돈푼이나 있으면 다 그런 것이야."
   - "이런 것이야!"
   - 그 비밀은 모두 내 것이 될 것이야!
-
-### "돈" + "이야" (25 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그래, 돈이야 꼬박꼬박 받지
-  - 그리고 미시 블레이크스도트르는 돈이야 많지만, 술로 무덤을 파고 있지.
-  - 기금은 사람들이 오랜 세월에 걸쳐 너희에게 준 거액의 돈이야.
 
 ### "무엇" + "입니까" (25 occurrences)
 - Predicted: Space
@@ -2110,29 +2174,13 @@ Accuracy: 94.95%
   - 그 사람은 죄가 없소, 누구도 고자질한 적이 없는 사람이라고 십자가 맹세를 할 수도 있소
   - 그런 사람을 어떻게 악한 사람이라고 할 수 있겠어?
 
-### "사람" + "이랑" (25 occurrences)
+### "아들" + "이야" (25 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 계속 같은 사람이랑 있었을 텐데요 누구랑 있었어요?
-  - 그 사람이랑 손끝 하나 스치지 않았어.
-  - 그 사람이랑 잤냐고?
-
-### "사람" + "인데" (25 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 난 선로 놓는 사람인데 수용소에서 나오려고 인쇄공이라고 했어 신분증이 러시아어라 못 읽기에 알았네
-  - 내가 관을 만드는 사람인데 미리 치수를 재 놓을려고 고맙군요
-  - 내가 좋은 사람인데 총 버리고 전부 뒤돌아 무릎 꿇어
-
-### "소리" + "예요" (25 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그게 무슨 소리예요?
-  - 그런데 피 묻은 칼을 보낸다는 게 무슨 소리예요?
-  - 그리고 고졸 어쩌고 하는 건 말도 안 되는 소리예요
+  - “걔는 내 아들이야.”
+  - 그는 촌장의 아들이야
+  - 내 아들이야
 
 ### "어디" + "든" (25 occurrences)
 - Predicted: Space
@@ -2141,6 +2189,14 @@ Accuracy: 94.95%
   - “그냥 어디든 배를 몰고 가서 밧줄이랑 돛천을 산 다음, 곧장 돌아왔겠지.”
   - 가고 싶은 곳은 어디든 가지
   - 그래서 가는 거고 내가 항상 데리고 다녔지 어디든 데리고 갔으니까 내가 뭔가를 설명해 주면 마치 자기 눈으로 본 것 같다고 말하곤 했었지
+
+### "에" + "요" (25 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “다음에요?
+  - 거기에요
+  - 거기에요?
 
 ### "여러분" + "께" (25 occurrences)
 - Predicted: Space
@@ -2166,14 +2222,6 @@ Accuracy: 94.95%
   - 그거야 뭐, 네가 구한 일이니까
   - 그건 당신 같은 수도자가 할 일이니까 보리스, 일어나게
 
-### "친구" + "요" (25 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 고용한 게 아닌 진짜 친구요
-  - 그 친구요?
-  - 그냥 친구요 엄마 생일이니까 같이 오면 좋을 것 같아서
-
 ### "탓" + "이야" (25 occurrences)
 - Predicted: Space
 - Actual: None
@@ -2181,6 +2229,14 @@ Accuracy: 94.95%
   - 걔가 죽은 건 그놈 탓이야
   - 그가 죽은 건 우리 탓이야 알아들어?
   - 내 탓이야
+
+### "하나" + "밖에" (25 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 길은 하나밖에 없는걸
+  - 내한테 하나밖에 없는 조카다
+  - 넌 이 세상에 하나밖에 없는 내 손녀니까
 
 ### "가족" + "에게" (24 occurrences)
 - Predicted: Space
@@ -2230,6 +2286,14 @@ Accuracy: 94.95%
   - 그게 뭐니?
   - 그게 부끄럽지만 이거 뭐니?
 
+### "선물" + "이에요" (24 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 가방은 선물이에요.
+  - 그들의 사고, 행동, 모습을 담은 총통님을 위한 선물이에요.
+  - 나한테 주는 생일 선물이에요
+
 ### "시간" + "이다" (24 occurrences)
 - Predicted: Space
 - Actual: None
@@ -2238,14 +2302,6 @@ Accuracy: 94.95%
   - 문 닫을 시간이다
   - 벌써 일어날 시간이다
 
-### "씨" + "한테" (24 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그 당시에는 금자 씨한테 맡기자 카더만 인자는 마, 혼자 빠지겠다고?
-  - 그, 제 말은, 어, 그니까… 파피루스에는 남구 씨가 먼저 왔으니까 남구 씨한테 배우셔야겠죠?
-  - 그때 그 에노모토 씨한테
-
 ### "애" + "랑" (24 occurrences)
 - Predicted: Space
 - Actual: None
@@ -2253,6 +2309,14 @@ Accuracy: 94.95%
   - 걘 아직 어린애거든 완전 애지 너 같은 애랑 결혼하는 건 그 애 가문에 큰 수치야 널 받아줄 거라 생각한다면 오산이라고
   - 구 책임님 상사 임현모 수석 키우던 애랑 같이 급류에 휩쓸렸어요
   - 그 나이에 애랑 놀다니 부끄럽지도 않아요?
+
+### "어디" + "지" (24 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 가장 가까운 다리는 어디지?
+  - 거기가 어디지?
+  - 고향이 로마가 아닌 것 같은데, 어디지?
 
 ### "정상적" + "인" (24 occurrences)
 - Predicted: Space
@@ -2270,13 +2334,13 @@ Accuracy: 94.95%
   - 그냥 친구라고 네가 소개한 친구잖아
   - 그냥 페이스북 친구라고.
 
-### "하나" + "밖에" (24 occurrences)
+### "끝" + "이에요" (23 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 길은 하나밖에 없는걸
-  - 내한테 하나밖에 없는 조카다
-  - 넌 이 세상에 하나밖에 없는 내 손녀니까
+  - 걔가 돌아가면 내 인생은 그걸로 끝이에요
+  - 그걸로 끝이에요
+  - 그러면 오늘은 이게 그냥 끝이에요?
 
 ### "누구" + "라도" (23 occurrences)
 - Predicted: Space
@@ -2310,14 +2374,6 @@ Accuracy: 94.95%
   - 그 경찰들은 압델을 지킬 뿐이라고!
   - 그것만 빼고 다 메이어는 아무도 안 괴롭히는데 다 메이어를 괴롭히는 건 당신뿐이라고 다 메이어는 자기 앞가림만 해
 
-### "아들" + "이야" (23 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그는 촌장의 아들이야
-  - 내 아들이야
-  - 내 아들이야.
-
 ### "아무" + "에게" (23 occurrences)
 - Predicted: Space
 - Actual: None
@@ -2326,21 +2382,13 @@ Accuracy: 94.95%
   - 그게, 어쩌다 보니 아무에게도 알리지 않고 둘이 도망쳤단다
   - 그는 아무에게도 말하지 않겠다고 내게 약속했다.
 
-### "어디" + "지" (23 occurrences)
+### "정말" + "이야" (23 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 가장 가까운 다리는 어디지?
-  - 거기가 어디지?
-  - 고향이 로마가 아닌 것 같은데, 어디지?
-
-### "에" + "요" (23 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 거기에요
-  - 거기에요?
-  - 그래요, 나중에요, 뭐야?
+  - “도진아, 정말이야?”
+  - “정말이야.
+  - 그 구시내에서 사고 낸 녀석이 갑작스런 얘기라 안 믿을지도 모르지만 정말이야 나도 같이 달렸다구!
 
 ### "중" + "이잖아" (23 occurrences)
 - Predicted: Space
@@ -2358,13 +2406,13 @@ Accuracy: 94.95%
   - 그 말 진심이야?
   - 그곳에 나타나길 바래 진심이야
 
-### "집" + "이에요" (23 occurrences)
+### "차" + "예요" (23 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 그건 모르겠지만 지금은 폴의 집이에요
-  - 그럼요, 어떤 경찰들은요 저기 저 집이에요
-  - 낡은 집이에요
+  - "이 차량들 소유자분이십니까?" "네. 전부 제 차예요."
+  - 구급차는 정말 멋진 차예요!
+  - 내 차예요
 
 ### "참" + "이었다" (23 occurrences)
 - Predicted: Space
@@ -2438,6 +2486,22 @@ Accuracy: 94.95%
   - 그가 아내에게 깊이 정을 붙이고 있어서 그런 일은 절대로 생각조차 하지 않으리라는 걸 나는 잘 알고 있었다.
   - 급여 일부를 써서 조수를 고용하는 건 어떻겠느냐고 제게 물었는데, 사실은 아내에게 먼저 물어봤더니 아내가 정말 불평을 늘어놓기 시작했대요.
 
+### "아저씨" + "한테" (22 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “아저씨한테 다 들었어!
+  - 그 아줌마가 아저씨한테 문제가 있다고 했어요.
+  - 그래서 난 다시 봉수 아저씨한테 가요.
+
+### "어머니" + "한테" (22 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “꼭 살아서 이 편지를 네가 직접 어머니한테 줘.”
+  - “어머니한테 쓴 편지예요.
+  - 가끔은 어머니가 막말을 하실 때 어머니한테 욕설을 하고 영원히 떠나고 싶은 기분이 들어요
+
 ### "일" + "이라도" (22 occurrences)
 - Predicted: Space
 - Actual: None
@@ -2494,13 +2558,13 @@ Accuracy: 94.95%
   - 경찰이야 치타 같은 속도로 날 쫓아왔어
   - 경찰이야, 가자고!
 
-### "끝" + "이에요" (21 occurrences)
+### "남편" + "한테" (21 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 걔가 돌아가면 내 인생은 그걸로 끝이에요
-  - 그걸로 끝이에요
-  - 그러면 오늘은 이게 그냥 끝이에요?
+  - “남편한테 직접 듣고 싶어요.
+  - 가고 싶어요, 남편한테?
+  - 그래서 남편한테 얘기를 꺼냈는데 그길로 전남편이 됐죠
 
 ### "다행" + "이에요" (21 occurrences)
 - Predicted: Space
@@ -2558,6 +2622,22 @@ Accuracy: 94.95%
   - 고맙구나 얘야
   - 고맙다, 얘야
 
+### "얘기" + "예요" (21 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “무슨 얘기예요?”
+  - “아니면 그런 건 야한 연애소설에만 나오는 얘기예요?”
+  - 국장님한테서 들은 얘기예요
+
+### "얘기" + "지" (21 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 관공서의 기강이라는 걸 모르는 한 예를 들면 쿠로에동의 공원만 해도 세간에서는 와타나베 씨가 지었다는 소리가 있던데 정말 웃기는 얘기지
+  - 굉장한 얘기지, 우리가 고용한 기자한테 흘리면 그들도 좋아할 거야
+  - 그 책에 나온 얘기지?
+
 ### "어머니" + "께" (21 occurrences)
 - Predicted: Space
 - Actual: None
@@ -2566,6 +2646,14 @@ Accuracy: 94.95%
   - 그대의 어머니께는 실례가 될지 모르지만, 그들은 그들만의 신념을 따를 뿐입니다.
   - 그리고 내려가서 녀석 어머니께 말씀드렸지 나와 녀석에게 요리를 해주시던 분이었는데 내가 녀석의 죽음을 알렸더니 날 물끄러미 보시더라
 
+### "엄마" + "야" (21 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그래, 엄마야.”
+  - “이 아기가 네 엄마야.
+  - 그건 우리 엄마야
+
 ### "엄마" + "에게" (21 occurrences)
 - Predicted: Space
 - Actual: None
@@ -2573,6 +2661,14 @@ Accuracy: 94.95%
   - “엄마에게” “끝”
   - 가르쳐줄 테니 나를 따라 엄마에게 사다 줘, 사리 여기 동전, 이거나 받아
   - 그가 누구든 어떤 사람이든 엄마에게 어땠든지 내겐 상관없음을 엄마에게 이해시켜야 한다
+
+### "여기" + "예요" (21 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - "세상만사 잘 돌아가는 빈티지 골본 델리" 여기예요
+  - ‘여기예요!’라고요.”
+  - “여기예요!
 
 ### "일" + "이니" (21 occurrences)
 - Predicted: Space
@@ -2589,6 +2685,22 @@ Accuracy: 94.95%
   - “교수들이 돈을 버는 방법은 그게 전부야?”
   - “노란색 염료 세 가지와 과실 리큐어가 페이즈도트르 부인의 수입 전부야.”
   - 그게 그들이 보는 전부야 나는 네가 보여
+
+### "지금" + "이야" (21 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “지금이야!
+  - “지금이야.
+  - 기회는 지금이야
+
+### "할머니" + "한테" (21 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그럼 할머니한테 직접 말해 봐.”
+  - “할머니한테?”
+  - 그래서 나는 할머니한테 전화를 해요.
 
 ### "걔" + "한테" (20 occurrences)
 - Predicted: Space
@@ -2614,13 +2726,13 @@ Accuracy: 94.95%
   - 그렇게 되면 티끌로 된 몸은 땅에서 왔으니 땅으로 돌아가고 숨은 하느님께 받은 것이니 하느님께로 돌아가리라
   - 꺼지지 않는 불과 같이 우주에 성전이 번질 것이니!
 
-### "나" + "예요" (20 occurrences)
+### "날" + "이야" (20 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 그 천방지축 이게 나예요
-  - 그것도 나예요
-  - 그게 나예요
+  - 그날 밤엔 분명 내기에서 딴 돈을 받으러 클럽에 처음 들른 날이야
+  - 그리고 지은이 며칠 있으면 무슨 날이야?
+  - 내 결혼식 날이야,
 
 ### "너" + "라면" (20 occurrences)
 - Predicted: Space
@@ -2629,6 +2741,22 @@ Accuracy: 94.95%
   - 내가 너라면 가장 붐비는 곳을 찾아서 군중 속에 사라질 거야.
   - 내가 너라면 그러지 않을 거야.
   - 내가 너라면 난 네 땅을 안 팔텐데.
+
+### "다" + "예요" (20 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그게 다예요?”
+  - 강력한 새 무기가 있다는 언급만 했어요 스탈린은 그걸 일본에 써줬으면 좋겠다고 했고 그게 다예요?
+  - 그게 다예요
+
+### "돈" + "이에요" (20 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “돈이에요.”
+  - “아니요, 우리 회사 돈이에요.
+  - “어머니, 이건 제가 오늘 드린 돈이에요!”
 
 ### "비밀" + "이야" (20 occurrences)
 - Predicted: Space
@@ -2645,6 +2773,14 @@ Accuracy: 94.95%
   - 거기 들어간 사람이라면 누구든 그 아래에 또 다른 비밀 수납공간이 숨겨져 있다는 사실을 눈치채지 못하고 지나칠 만큼이었다.
   - 결백한 사람이라면, 숨길 것도 없지 않겠습니까.
   - 그가 그런 사람이라면 아무것도 불지 않겠지
+
+### "사실" + "이에요" (20 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그가 한 말은 다 사실이에요
+  - 그게 사실이에요
+  - 그게 사실이에요?
 
 ### "상태" + "입니다" (20 occurrences)
 - Predicted: Space
@@ -2670,14 +2806,6 @@ Accuracy: 94.95%
   - 고문기술자로서 제 아버지랑 일했군요
   - 그, 어머니가 아버지랑 저만 놔두고 그냥 도망가신 거 아니었어요?
 
-### "얘기" + "지" (20 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 관공서의 기강이라는 걸 모르는 한 예를 들면 쿠로에동의 공원만 해도 세간에서는 와타나베 씨가 지었다는 소리가 있던데 정말 웃기는 얘기지
-  - 굉장한 얘기지, 우리가 고용한 기자한테 흘리면 그들도 좋아할 거야
-  - 그 책에 나온 얘기지?
-
 ### "이유" + "야" (20 occurrences)
 - Predicted: Space
 - Actual: None
@@ -2693,6 +2821,14 @@ Accuracy: 94.95%
   - 가엾은 인간, 그는 자기 자신에게 문제를 만들었어
   - 그 나이에 과거의 자신에게 반항하려 하고 있어요
   - 그들은 자신에게 거짓말하고 우리에게도 거짓말했지.
+
+### "진짜" + "예요" (20 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “아니에요, 진짜예요!
+  - 경찰이 쫓고 있다는 소문 진짜예요?
+  - 네, 진짜예요
 
 ### "하나" + "라도" (20 occurrences)
 - Predicted: Space
@@ -2710,14 +2846,6 @@ Accuracy: 94.95%
   - 과연 보란 듯이 승리할 것인가 압박감에 패배할 것인가!
   - 그는 집에 금방 올 것인가?
 
-### "남편" + "한테" (19 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 가고 싶어요, 남편한테?
-  - 그래서 남편한테 얘기를 꺼냈는데 그길로 전남편이 됐죠
-  - 그래서 남편한테 협박 편지를 보냈어요?
-
 ### "너희" + "에게" (19 occurrences)
 - Predicted: Space
 - Actual: None
@@ -2726,6 +2854,14 @@ Accuracy: 94.95%
   - 그들에게 편지가 모두 전달되면 너희에게도 편지를 줄게
   - 그렇지 않으면, 천지가 넓어도 너희에게 도망칠 곳이 없을 것이다.
 
+### "누구" + "세요" (19 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - "누구세요"라니 무슨 소리야?
+  - “누구세요?
+  - “누구세요?”
+
 ### "당신" + "에겐" (19 occurrences)
 - Predicted: Space
 - Actual: None
@@ -2733,6 +2869,14 @@ Accuracy: 94.95%
   - 당신에겐 과거뿐 미래는 없잖아요
   - 당신에겐 귀빈대접을 해야 할 것 같군
   - 당신에겐 그럴 자격이 없어요
+
+### "딸" + "이에요" (19 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 글로리아는 우리 딸이에요
+  - 글로리아는 제 딸이에요
+  - 난 엄마 딸이에요
 
 ### "말" + "로는" (19 occurrences)
 - Predicted: Space
@@ -2774,14 +2918,6 @@ Accuracy: 94.95%
   - 난 내 방식대로 살았어 내 방식대로 죽을 거야
   - 난 내 방식대로 살았어 내 방식대로 죽을 거야
 
-### "사실" + "이에요" (19 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그가 한 말은 다 사실이에요
-  - 그게 사실이에요
-  - 그게 사실이에요?
-
 ### "상황" + "이야" (19 occurrences)
 - Predicted: Space
 - Actual: None
@@ -2789,14 +2925,6 @@ Accuracy: 94.95%
   - 그게 지금 우리가 처한 상황이야
   - 긴급 상황이야
   - 긴급 상황이야!
-
-### "선물" + "이에요" (19 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그들의 사고, 행동, 모습을 담은 총통님을 위한 선물이에요.
-  - 나한테 주는 생일 선물이에요
-  - 당신은 하늘이 내게 주신 가장 소중한 선물이에요
 
 ### "성하" + "께서" (19 occurrences)
 - Predicted: Space
@@ -2806,6 +2934,14 @@ Accuracy: 94.95%
   - 교황 성하께서 봉쇄 수도원 수녀들도 초대하셨어요
   - 교황 성하께서 빈민가 옆에서 묵겠다고 하면 장관은 어떤 반응을 보일까?
 
+### "시간" + "입니다" (19 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “한 시간입니다.
+  - 가실 시간입니다
+  - 교대 시간입니다
+
 ### "시작" + "이야" (19 occurrences)
 - Predicted: Space
 - Actual: None
@@ -2813,6 +2949,22 @@ Accuracy: 94.95%
   - 거기서부터 시작이야
   - 곧 행사 시작이야
   - 그놈이 총을 잡으면, 그때가 시작이야.
+
+### "씨" + "랑" (19 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그럼 전 맛있는 음식 먹으면서 아오야마 씨랑 얘기만 하면 되나요?
+  - 난 미정 씨랑 아이슬란드에 갈 거야
+  - 내 생일 말인데 크랍라트 씨랑 내 제자들도 몇 명 초대했으면 해
+
+### "씨" + "예요" (19 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그럼 이 사람이 철호 씨예요!
+  - 네, 나호코 씨예요
+  - 네, 스미스 씨예요.
 
 ### "아버지" + "에게" (19 occurrences)
 - Predicted: Space
@@ -2822,13 +2974,21 @@ Accuracy: 94.95%
   - 가라, 아버지에게 가라, 마리솔!
   - 그래서 한 번은 아버지에게 왜 아이스크림 차를 몰지 않는지 물은 적이 있었다
 
-### "얘기" + "예요" (19 occurrences)
+### "아빠" + "야" (19 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - “아니면 그런 건 야한 연애소설에만 나오는 얘기예요?”
-  - 국장님한테서 들은 얘기예요
-  - 그건 옛날 얘기예요
+  - “아, 이게 아빠야?”
+  - “아니야, 아빠야!”
+  - “아빠야!”
+
+### "언제" + "야" (19 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “다음이 언제야?
+  - “다음이 언제야?”
+  - 가장 최근에 카누를 탄 적이 언제야?
 
 ### "얼마" + "야" (19 occurrences)
 - Predicted: Space
@@ -2862,14 +3022,6 @@ Accuracy: 94.95%
   - 걔들도 인간이야!
   - 나는 인간이야.
 
-### "정말" + "이야" (19 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그 구시내에서 사고 낸 녀석이 갑작스런 얘기라 안 믿을지도 모르지만 정말이야 나도 같이 달렸다구!
-  - 그게 정말이야?
-  - 그리고 플로레트의 빗도 정말이야
-
 ### "중" + "이라" (19 occurrences)
 - Predicted: Space
 - Actual: None
@@ -2878,14 +3030,6 @@ Accuracy: 94.95%
   - 근무 중이라 토마토 주스와 닭고기로 하겠어요
   - 난 거기 가서 쌍돛대선들을 보고, 물어봤다가 전부 운항 중이라 팔 수 없다는 대답을 들었다.
 
-### "지금" + "이야" (19 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 기회는 지금이야
-  - 뛰어, 지금이야!
-  - 신경 쓰지 말고 너 자신한테 집중해 평생 남 신경 쓰면서 살 수도 있지만 너의 시간은 바로 지금이야
-
 ### "처음" + "이라" (19 occurrences)
 - Predicted: Space
 - Actual: None
@@ -2893,6 +3037,14 @@ Accuracy: 94.95%
   - 경찰 일은 처음이라 그 정도 판단은 상식이야!
   - 네, 우린 처음이라… 개별?
   - 네가 처음이라 몰라서 그래
+
+### "처음" + "이에요" (19 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “진짜 귀신 목소리는 이번이 처음이에요.
+  - 감사합니다, 저도 박사님처럼 교양 있는 손님은 처음이에요
+  - 그런 질문 하는 건 당신이 처음이에요
 
 ### "치명적" + "인" (19 occurrences)
 - Predicted: Space
@@ -2918,6 +3070,14 @@ Accuracy: 94.95%
   - 경찰이다
   - 경찰이다 꼼짝 마!
 
+### "경찰" + "입니다" (18 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “경찰입니다.
+  - 경찰입니다
+  - 경찰입니다 더 이상 갈 곳이 없으니 천천히 돌아서 손을 바닥에 대십시오
+
 ### "그대로" + "야" (18 occurrences)
 - Predicted: Space
 - Actual: None
@@ -2925,14 +3085,6 @@ Accuracy: 94.95%
   - "알려진 그대로야"
   - 그대로야
   - 그대로야?
-
-### "날" + "이야" (18 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그날 밤엔 분명 내기에서 딴 돈을 받으러 클럽에 처음 들른 날이야
-  - 그리고 지은이 며칠 있으면 무슨 날이야?
-  - 내 결혼식 날이야,
 
 ### "남편" + "에게" (18 occurrences)
 - Predicted: Space
@@ -2957,14 +3109,6 @@ Accuracy: 94.95%
   - 나의 유일한 사랑은 내 딸이야
   - 난 내 엄마의 딸이야.
   - 내 딸이야
-
-### "딸" + "이에요" (18 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 글로리아는 우리 딸이에요
-  - 글로리아는 제 딸이에요
-  - 난 엄마 딸이에요
 
 ### "메리" + "에게" (18 occurrences)
 - Predicted: Space
@@ -3006,6 +3150,14 @@ Accuracy: 94.95%
   - 경찰과 군대도 지휘체계가 무너져 통제 불능 상황입니다
   - 그런데 그 정보가 지금 필요한 상황입니다
 
+### "생각" + "이에요" (18 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그 배를 살 생각이에요?”
+  - 『스펜서포트 규정집』에 우리 주소에는 상점을 내야 한다고 되어 있으니, 잡화점을 열 생각이에요.
+  - 곧 거기 갈 생각이에요
+
 ### "서로" + "에게" (18 occurrences)
 - Predicted: Space
 - Actual: None
@@ -3013,14 +3165,6 @@ Accuracy: 94.95%
   - 가족들을 팽개치고 서로에게 땀이나 흘려대는 자들?
   - 그때는 엄한 논리에 따라 끊임없이 서로에게 앙갚음을 했어요
   - 네트워크는 우리에게 복음을 줄 생각이 없었으니, 우린 서로에게 전하는 법을 배웠습니다.
-
-### "시간" + "입니다" (18 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 가실 시간입니다
-  - 교대 시간입니다
-  - 그리드로 돌아갈 시간입니다.
 
 ### "얼마" + "죠" (18 occurrences)
 - Predicted: Space
@@ -3118,6 +3262,14 @@ Accuracy: 94.95%
   - 그 사케티랑 짜고 한 짓이지?
   - 그럼 난 놀란 척하고 다 부질없는 짓이지
 
+### "최고" + "예요" (18 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “최고예요!
+  - 그 사람이 최고예요
+  - 나사의 튜브와 오래된 원자력 전지가 최고예요
+
 ### "친구들" + "한테" (18 occurrences)
 - Predicted: Space
 - Actual: None
@@ -3125,6 +3277,14 @@ Accuracy: 94.95%
   - 근데 보통 그런 얘기는 친구들한테 하잖아요
   - 내 친구들한테 뭐 하는 거야?
   - 내가 게이라면 말이야 너 같은 놈은 친구들한테도 안 던져 줘
+
+### "혼자" + "야" (18 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “엄마, 나 혼자야.
+  - 나 혼자야
+  - 나 혼자야, 왠지 알아?
 
 ### "-" + "-" (17 occurrences)
 - Predicted: None
@@ -3149,14 +3309,6 @@ Accuracy: 94.95%
   - 가장 힘든 것은 내가 좋아하던 생활을 포기하는 거였다
   - 고향에서 하는 식으로 미국에서도 상납을 하는 거였다
   - 그들은 뭐랄까, 무언가를 해본 경험을 모으는 거였다.
-
-### "경찰" + "입니다" (17 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 경찰입니다
-  - 경찰입니다 더 이상 갈 곳이 없으니 천천히 돌아서 손을 바닥에 대십시오
-  - 경찰입니다!
 
 ### "녀석" + "이야" (17 occurrences)
 - Predicted: Space
@@ -3222,6 +3374,14 @@ Accuracy: 94.95%
   - 계획이 뭐였지?
   - 그 다음에 뭐였지?
 
+### "배" + "야" (17 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - "가두 좋아유, 아이구 배야!"
+  - "관격이 났어유, 아이구 배야!"
+  - “아이구 배야!”
+
 ### "번" + "이라도" (17 occurrences)
 - Predicted: Space
 - Actual: None
@@ -3254,14 +3414,6 @@ Accuracy: 94.95%
   - 그는 죽음이 본 중 가장 고독한 사람이었다 요하네스가 있는 방에 들어갔다 공처럼 둥글게 몸을 말고 있어서 내가 누울 자리는 없었다
   - 그렇다고 그랬으면 뭐가 달라졌을 거라는 뜻은 아니지만, 그는 혼자 내버려 두면 속을 끓이는 사람이었다.
 
-### "생각" + "이에요" (17 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - “그 배를 살 생각이에요?”
-  - 『스펜서포트 규정집』에 우리 주소에는 상점을 내야 한다고 되어 있으니, 잡화점을 열 생각이에요.
-  - 곧 거기 갈 생각이에요
-
 ### "셈" + "이었다" (17 occurrences)
 - Predicted: Space
 - Actual: None
@@ -3270,37 +3422,13 @@ Accuracy: 94.95%
   - 그녀는 파란색을 좋아하고, 파란색이 잘 어울리는데, 이제 새 옷감도 생긴 셈이었다.
   - 그러니 산딸기 술을 여분으로 싣고 다니다가 로리컴까지 떠밀려가더라도, 쓸 수 있는 로리컴 돈이 생기는 셈이었다.
 
-### "아저씨" + "한테" (17 occurrences)
+### "아저씨" + "랑" (17 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 그 아줌마가 아저씨한테 문제가 있다고 했어요.
-  - 그럼 토토가 알프레도 아저씨한테 이렇게 대답을 해
-  - 나 아저씨한테 잘해 주고 싶어서 그래
-
-### "언제" + "야" (17 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 가장 최근에 카누를 탄 적이 언제야?
-  - 그날이 언제야, 어?
-  - 그런데도 미처 못 자랐다니까 이 키는 언제야 자라는 겐지 짜장 영문 모른다.
-
-### "엄마" + "야" (17 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그건 우리 엄마야
-  - 내가 왜 네 엄마야!
-  - 너의 엄마야
-
-### "여기" + "예요" (17 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - "세상만사 잘 돌아가는 빈티지 골본 델리" 여기예요
-  - 고마워요, 여기예요
-  - 네, 여기예요.
+  - 광수 아저씨랑 얘기하고 싶어요.
+  - 내가 아저씨랑 하기에 너무 어린 게 아니라 아저씨가 나랑 하기에 너무 늙은 거야
+  - 내가 왜 아저씨랑
 
 ### "역사적" + "인" (17 occurrences)
 - Predicted: Space
@@ -3318,6 +3446,14 @@ Accuracy: 94.95%
   - “우리 가족 친구 이야기야.”
   - 게다가 고도는 끝까지 나타나지도 않고 기다리는 자가 그에 대해 끝없이 말만 하는 이야기야
 
+### "자리" + "야" (17 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그래, 여기는 네 자리야.
+  - “나비야, 내 자리도 네 자리야.”
+  - “나비야, 여기는 내 자리야!”
+
 ### "잔" + "씩" (17 occurrences)
 - Predicted: Space
 - Actual: None
@@ -3334,6 +3470,14 @@ Accuracy: 94.95%
   - 농담은 트라우마 있는 어린 시절을 보낸 이들에게 전형적인 방어기제다.
   - 당신은 전형적인 지식인이라 별로 보여줄 게 없겠죠?
 
+### "전화" + "예요" (17 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그리고 또 전화예요.
+  - 그리고 지금 또 전화예요.
+  - 놀란 교장 선생님 전화 왔습니다 하느님의 전화예요
+
 ### "중" + "이었어" (17 occurrences)
 - Predicted: Space
 - Actual: None
@@ -3341,22 +3485,6 @@ Accuracy: 94.95%
   - 그냥 노래방 연습 중이었어
   - 나는 밤새 일하던 중이었어.
   - 나는 톰이 프랑스어를 배우도록 설득하던 중이었어.
-
-### "진짜" + "예요" (17 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 경찰이 쫓고 있다는 소문 진짜예요?
-  - 네, 진짜예요
-  - 도둑이 아녜요 제 지갑이 헌금함에 빠져서 집어주려고 한 거죠 진짜예요
-
-### "차" + "예요" (17 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - "이 차량들 소유자분이십니까?" "네. 전부 제 차예요."
-  - 내 차예요
-  - 당신 차예요?
 
 ### "친구" + "에게" (17 occurrences)
 - Predicted: Space
@@ -3374,6 +3502,14 @@ Accuracy: 94.95%
   - 난 애비 로드 근처의 세인트 존스 우드에서 아빠의 극작가 친구인 해리와 살게 되었다
   - 내가 널 아는 거랑 우리가 친구인 거 전부.
 
+### "친구" + "잖아" (17 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “우리는 친구잖아.”
+  - “우린 친구잖아.
+  - “친구잖아.
+
 ### "하나" + "요" (17 occurrences)
 - Predicted: Space
 - Actual: None
@@ -3381,14 +3517,6 @@ Accuracy: 94.95%
   - 곱빼기 하나요
   - 꼬치 찜 하나요!
   - 네, 하나요
-
-### "혼자" + "야" (17 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 나 혼자야
-  - 나 혼자야, 왠지 알아?
-  - 나도 완전히 혼자야
 
 ### "환상적" + "인" (17 occurrences)
 - Predicted: Space
@@ -3421,6 +3549,14 @@ Accuracy: 94.95%
   - 거짓말이야
   - 거짓말이야!
   - 내가 거기에 가는 이유에 대해 말한 것 전부 거짓말이야
+
+### "거짓말" + "이에요" (16 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “거짓말이에요!”
+  - 거짓말, 거짓말이에요!
+  - 거짓말이에요
 
 ### "걸" + "까" (16 occurrences)
 - Predicted: Space
@@ -3462,6 +3598,14 @@ Accuracy: 94.95%
   - 그 노놈이 나더러 너 같은 쓰레기와 함께 일해서 후계자를 나누라고 했어!
   - 그는 늘 나더러 조타 지휘를 계속하라고 하지만, 나는 그가 탁 트인 바다에서 항해하는 걸 얼마나 좋아하는지 안다.
 
+### "남자" + "한테" (16 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “저는 안에서 어떤 남자한테 ‘커피가 차가워요’라고 했어요.
+  - 같이 살았던 남자한테 아들 있다는 걸 방금 알았는데 지금 여기 와 있잖아!
+  - 그 여자가 그 남자한테 시계를 줬어요
+
 ### "놈" + "한테" (16 occurrences)
 - Predicted: Space
 - Actual: None
@@ -3469,14 +3613,6 @@ Accuracy: 94.95%
   - 경찰 엉덩이에 키스하는 놈한테?
   - 그럼, 나도 내 변호사가 필요해 네놈들이 나한테 장난치는 모든 서류를 지켜볼 사람 말이야 그리고 그 회장 놈한테 진짜 사과를 받아내겠어
   - 난 적군 세 놈한테 쫓기고 있었고 동료들에겐 신경도 못 썼지
-
-### "다" + "예요" (16 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 강력한 새 무기가 있다는 언급만 했어요 스탈린은 그걸 일본에 써줬으면 좋겠다고 했고 그게 다예요?
-  - 그게 다예요
-  - 그게 다예요, 더 없어요
 
 ### "둘" + "이서" (16 occurrences)
 - Predicted: Space
@@ -3510,14 +3646,6 @@ Accuracy: 94.95%
   - 그게 비행기 타는 방법이야
   - 그게 유일한 방법이야
 
-### "배" + "야" (16 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - "가두 좋아유, 아이구 배야!"
-  - "관격이 났어유, 아이구 배야!"
-  - “아이구 배야!”
-
 ### "부탁" + "이에요" (16 occurrences)
 - Predicted: Space
 - Actual: None
@@ -3550,6 +3678,14 @@ Accuracy: 94.95%
   - 둘이 아는 사이야?
   - 사랑하는 사이야?
 
+### "사진" + "이야" (16 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “응, 그래서 좋은 사진이야!”
+  - 그냥 평범한 사진이야.
+  - 그때 찍은 사진이야
+
 ### "소리" + "지" (16 occurrences)
 - Predicted: Space
 - Actual: None
@@ -3558,6 +3694,14 @@ Accuracy: 94.95%
   - 그게 무슨 소리지?
   - 그냥 하는 소리지
 
+### "손님" + "이에요" (16 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “이 사람은 그냥 손님이에요!”
+  - “진짜 손님이에요.
+  - 그냥 삼촌 손님이에요
+
 ### "신" + "에게" (16 occurrences)
 - Predicted: Space
 - Actual: None
@@ -3565,22 +3709,6 @@ Accuracy: 94.95%
   - 그럼 신에게 맡기자
   - 기독교 신자와 보통 사람의 차이점은 영원한 희망을 가지고 있을 뿐 아니라 신에게 의지한다는 점입니다
   - 난 신에게 고개를 숙여 용서를 구하네
-
-### "씨" + "랑" (16 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그럼 전 맛있는 음식 먹으면서 아오야마 씨랑 얘기만 하면 되나요?
-  - 난 미정 씨랑 아이슬란드에 갈 거야
-  - 내 생일 말인데 크랍라트 씨랑 내 제자들도 몇 명 초대했으면 해
-
-### "씨" + "예요" (16 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 네, 나호코 씨예요
-  - 네, 스미스 씨예요.
-  - 네, 피터 스미스 씨예요.
 
 ### "씨" + "입니다" (16 occurrences)
 - Predicted: Space
@@ -3646,21 +3774,13 @@ Accuracy: 94.95%
   - 그녀한테 모이를 받아먹은 새는 땅에 떨어져 죽었고 그녀가 방문한 집에선 애가 죽었지
   - 당신 옛날 집에선 난 줄 알았다며 이젠 누구지?
 
-### "처음" + "이에요" (16 occurrences)
+### "편지" + "예요" (16 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 감사합니다, 저도 박사님처럼 교양 있는 손님은 처음이에요
-  - 그런 질문 하는 건 당신이 처음이에요
-  - 그럼요, 처음이에요
-
-### "최고" + "예요" (16 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그 사람이 최고예요
-  - 나사의 튜브와 오래된 원자력 전지가 최고예요
-  - 당신 최고예요!
+  - “네, 제 편지예요.
+  - “다른 하나는 누구 편지예요?”
+  - “어르신 아들 편지예요.”
 
 ### "폐하" + "께서" (16 occurrences)
 - Predicted: Space
@@ -3677,6 +3797,14 @@ Accuracy: 94.95%
   - 뛰지 마, 현우야
   - 미수야, 나 현우야
   - 아, 현우야, 이거 트리 박스인데 그거 꺼내서 먼지만 좀 털어 줘
+
+### "”" + "라고" (15 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그 학생은 다짜고짜로, “남대문 정거장까지 얼마요?”라고, 물었다.
+  - 그들이 서로의 품에 뛰어들기 전에 내가 겨우 “서로 아는 사이신가 봐요.”라고 말했을 정도였다.
+  - 그래서 나는 승기 씨한테 “이 빵 드세요”라고 했어요.
 
 ### "개" + "한테" (15 occurrences)
 - Predicted: Space
@@ -3718,6 +3846,14 @@ Accuracy: 94.95%
   - 그냥 허풍 떠는 것뿐이야
   - 그들이 하는 거라곤 씹어 먹는 것뿐이야
 
+### "경찰" + "이에요" (15 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 경찰이에요
+  - 경찰이에요?
+  - 괜찮아요, 경찰이에요
+
 ### "나" + "라고" (15 occurrences)
 - Predicted: Space
 - Actual: None
@@ -3742,14 +3878,6 @@ Accuracy: 94.95%
   - 감옥에 있더라도 기억하세요 나도 당신 속에 갇혀 있다는 걸 배은망덕한 놈에게 한자 보내 주슈
   - 구태여 쓰려면 못 쓸 바도 아니로되 그는 병이란 놈에게 약을 주어 보내면 재미를 붙여서 자꾸 온다는 자기의 신조(信條)에 어디까지 충실하였다.
 
-### "누구" + "세요" (15 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - "누구세요"라니 무슨 소리야?
-  - 나도 누구세요?
-  - 네, 그런데요, 누구세요?
-
 ### "누구" + "요" (15 occurrences)
 - Predicted: Space
 - Actual: None
@@ -3773,6 +3901,14 @@ Accuracy: 94.95%
   - 고통 때문인가?
   - 그래서 놈들도 상륙할 수 있었고 내 주문 때문인가?
   - 나 때문인가?
+
+### "명" + "이야" (15 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 너는 지금 우리 중 한 명이야
+  - 두 명이야!
+  - 마흔 명 중에 한 명이야
 
 ### "뭐" + "냐고" (15 occurrences)
 - Predicted: Space
@@ -3846,13 +3982,13 @@ Accuracy: 94.95%
   - 실례지만 구조 작업 안 합니까?
   - 실례지만 누구시죠?
 
-### "아저씨" + "랑" (15 occurrences)
+### "아들" + "한테" (15 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 내가 아저씨랑 하기에 너무 어린 게 아니라 아저씨가 나랑 하기에 너무 늙은 거야
-  - 내가 왜 아저씨랑
-  - 네가 황소 아저씨랑 친한데 왜 나한테 해달라고 하니?
+  - 그걸 무식한 네 아들한테 물어?
+  - 그리고 들어가셔서 신발을 신고 아들한테 데려다 달라고 하셨어
+  - 나는 아들한테도 졌어요.
 
 ### "앞" + "에선" (15 occurrences)
 - Predicted: Space
@@ -3918,6 +4054,14 @@ Accuracy: 94.95%
   - 노력 중이죠
   - 드레스 얘길 하던 중이죠
 
+### "차" + "야" (15 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그거 내 차야!
+  - 그건 내 차야!”
+  - 그건 내 차야.
+
 ### "최고" + "지" (15 occurrences)
 - Predicted: Space
 - Actual: None
@@ -3974,14 +4118,6 @@ Accuracy: 94.95%
   - 그들이 하는 거라곤 씹어 먹는 것뿐이야
   - 내가 널 좋은데 데려갈 거라곤 생각하지 마라
 
-### "경찰" + "이에요" (14 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 경찰이에요
-  - 경찰이에요?
-  - 괜찮아요, 경찰이에요
-
 ### "그거" + "예요" (14 occurrences)
 - Predicted: Space
 - Actual: None
@@ -4030,6 +4166,14 @@ Accuracy: 94.95%
   - 내 머리를 숙인 채 당신께 가고 있어
   - 당신께 감사합니다
 
+### "동생" + "한테" (14 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - "내 동생한테 전화 좀 보라고 해"
+  - 그날 동생한테 생긴 일을 나는 아직도 몰라요.
+  - 내 동생한테 말조심해
+
 ### "때" + "면" (14 occurrences)
 - Predicted: Space
 - Actual: None
@@ -4070,13 +4214,13 @@ Accuracy: 94.95%
   - 그 계약 말인데요 책 쓰기로 한 건 맞지만 그건 쓰러지기 전에 계약대로 책을 쓰고 싶대요
   - 그 소설 말인데요
 
-### "명" + "이야" (14 occurrences)
+### "머리" + "야" (14 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 너는 지금 우리 중 한 명이야
-  - 두 명이야!
-  - 마흔 명 중에 한 명이야
+  - 개 머리 나 말이야 내 코드 네임이 개 머리야
+  - 너도 이제 파마 머리야?”
+  - 머리야
 
 ### "모양" + "이군" (14 occurrences)
 - Predicted: Space
@@ -4126,14 +4270,6 @@ Accuracy: 94.95%
   - 난 그저 보통 사람이고 사장님이 좋을 뿐이에요
   - 난 원칙을 지키는 사람이고 어떻게 해야 스스로가 즐겁게 사는지 안다
 
-### "사진" + "이야" (14 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그냥 평범한 사진이야.
-  - 그때 찍은 사진이야
-  - 내가 제일 좋아하는 사진이야
-
 ### "살" + "이야" (14 occurrences)
 - Predicted: Space
 - Actual: None
@@ -4166,6 +4302,14 @@ Accuracy: 94.95%
   - 고등학교 선생님이세요?
   - 고모가 고등학교 선생님이세요.
 
+### "소리" + "죠" (14 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “잠깐, 이게 무슨 소리죠?”
+  - 가보란 소리죠?
+  - 그게 무슨 소리죠?
+
 ### "수도" + "입니다" (14 occurrences)
 - Predicted: Space
 - Actual: None
@@ -4182,6 +4326,14 @@ Accuracy: 94.95%
   - 나는 배 한 척에 여섯 사람을 고용해 짧은 시간씩 일하게 했다.
   - 돈벌이에 보탬도 안 되는 일 가운데 하나가 매주 몇 시간씩 내 사적인 방들을 청소하는 거였지만, 그래도 계속했다.
 
+### "시간" + "이에요" (14 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - "네, 시뮬레이터 가동 사상 최장 시간이에요"
+  - 다른 노예들과 함께할 시간이에요
+  - 됐어요, 커피와 도넛 먹기엔 너무 늦은 시간이에요
+
 ### "신" + "한테" (14 occurrences)
 - Predicted: Space
 - Actual: None
@@ -4190,13 +4342,13 @@ Accuracy: 94.95%
   - 다들 신한테 물어보라는데 대체 누구죠?
   - 당신 신한테 가서 말해 아내를 다시 데리고 오지 않으면 내 생애 당신 볼 일 없을 거라구 말야
 
-### "아빠" + "야" (14 occurrences)
+### "아내" + "한테" (14 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 글로리아, 아빠야
-  - 나타야 저분은 네 아빠야!
-  - 난 페트라의 아빠야
+  - “아내한테 물어봤다고?”
+  - “아내한테 식칼이 여러 자루 있거든.”
+  - 그러곤 아내한테 뽀뽀할 거야
 
 ### "아이들" + "에게" (14 occurrences)
 - Predicted: Space
@@ -4205,6 +4357,14 @@ Accuracy: 94.95%
   - 나는 내 아이들에게 감사한다.
   - 내 가슴으로 꽉 껴안은 그 사랑을 고스란히 간직해서 내 아이들에게 돌려주는 거야
   - 네 집을 다른 농부에게 세를 놓을 수도 있고 아이들에게 남겨줄 수도 있으니 그러려면 아내가 필요한데요
+
+### "얘기" + "요" (14 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “제 얘기요?”
+  - 그게 무슨 얘기요?
+  - 내 말은 눈앞의 실체를 착각할 수도 있단 얘기요
 
 ### "얘기" + "죠" (14 occurrences)
 - Predicted: Space
@@ -4318,14 +4478,6 @@ Accuracy: 94.95%
   - 그들 모두 지옥에나 떨어져라!
   - 머리값과 목에 감긴 로프와 함께 지옥에나 가겠지
 
-### "차" + "야" (14 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그거 내 차야!
-  - 그건 내 차야.
-  - 내 차야 내 차라고!
-
 ### "친구들" + "에게" (14 occurrences)
 - Predicted: Space
 - Actual: None
@@ -4414,13 +4566,13 @@ Accuracy: 94.95%
   - 나야말로 그놈을 쏘기 일보 직전까지 갔다니까
   - 나야말로 기뻐해줘서 고마웠어
 
-### "남자" + "한테" (13 occurrences)
+### "날" + "이에요" (13 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 같이 살았던 남자한테 아들 있다는 걸 방금 알았는데 지금 여기 와 있잖아!
-  - 그 여자가 그 남자한테 시계를 줬어요
-  - 그러니까 소한테 해도 괜찮다고 생각되는 일이라면 이 남자한테 해도 괜찮은 거야.
+  - 끔찍한 날이에요
+  - 내일은 엄마하고 같이 밥을 먹는 날이에요.
+  - 다음 날이에요!
 
 ### "냄새" + "야" (13 occurrences)
 - Predicted: Space
@@ -4469,14 +4621,6 @@ Accuracy: 94.95%
   - 거긴 버스 대는 데예요
   - 경주는 어떤 데예요?
   - 근사한 데예요
-
-### "동생" + "한테" (13 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - "내 동생한테 전화 좀 보라고 해"
-  - 내 동생한테 말조심해
-  - 내 동생한테 전화할게
 
 ### "딸" + "에게" (13 occurrences)
 - Predicted: Space
@@ -4550,6 +4694,14 @@ Accuracy: 94.95%
   - 그 사람요?
   - 내 아들을 죽인 사람요?
 
+### "선생님" + "한테" (13 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “선생님, 그 편지는 선생님한테만 쓴 거예요.
+  - 봐, 얼마나 황당하고 모호한지 의사 선생님한테 화났어요
+  - 선생님한테 다 얘기해 줬으면 좋겠는데
+
 ### "셈" + "이지" (13 occurrences)
 - Predicted: Space
 - Actual: None
@@ -4557,30 +4709,6 @@ Accuracy: 94.95%
   - 고구마 소시지인 셈이지
   - 그 꼴에 우리들과 한몫 보자는 셈이지.
   - 그래, 뭐 그런 셈이지
-
-### "소리" + "죠" (13 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 가보란 소리죠?
-  - 그게 무슨 소리죠?
-  - 당신의 아동 학대에 대해… 무슨 소리죠?
-
-### "아내" + "한테" (13 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - “아내한테 물어봤다고?”
-  - “아내한테 식칼이 여러 자루 있거든.”
-  - 그러곤 아내한테 뽀뽀할 거야
-
-### "아들" + "한테" (13 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그걸 무식한 네 아들한테 물어?
-  - 그리고 들어가셔서 신발을 신고 아들한테 데려다 달라고 하셨어
-  - 나는 우리 아들한테 잘 먹고 잘 사는 세상을 물려주고 싶나?
 
 ### "아래" + "서" (13 occurrences)
 - Predicted: Space
@@ -4598,14 +4726,6 @@ Accuracy: 94.95%
   - 거, 아버지께서 지어 주신 겁니다
   - 그게 아버지께서 내리시는 명령입니까?
 
-### "얘기" + "요" (13 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그게 무슨 얘기요?
-  - 내 말은 눈앞의 실체를 착각할 수도 있단 얘기요
-  - 녹음하는지 몰랐죠 그게 아니라 사고 전날 싸웠다는 얘기요
-
 ### "어디" + "에요" (13 occurrences)
 - Predicted: Space
 - Actual: None
@@ -4621,6 +4741,22 @@ Accuracy: 94.95%
   - 게안타, 어버이랑 언니랑 민재 다 게안타
   - 난 언니랑 달라
   - 네가 언니랑 너무 닮았어.
+
+### "엄마" + "예요" (13 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “네… 우리 엄마예요.”
+  - “현우 씨, 우리 엄마예요.”
+  - 그 아이의 엄마예요
+
+### "에" + "서" (13 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 경찰관들 중에서도 최고의 실력을 지녔지
+  - 그게 잔인하게 채찍을 맞을 때도 두려움에 떨지 않았으니 죽음 앞에서도 마찬가지일 테죠
+  - 그중에서도 가장 중요한 건 주 급수통을 평소처럼 비워 두지 않고 가득 채우는 일이었다.
 
 ### "연두" + "야" (13 occurrences)
 - Predicted: Space
@@ -4710,13 +4846,13 @@ Accuracy: 94.95%
   - 미술 학원 끝나고 친구들이랑 좀만 놀다 가도 돼?
   - 사촌들한테 얻어맞으면서 이상한 친구들이랑 어울렸는데 술도 마시고
 
-### "할머니" + "한테" (13 occurrences)
+### "할머니" + "랑" (13 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 내가 어릴 때 할머니 댁에서 큰 이유가 있어 할머니께서 엄마를 탐탁지 않게 여기셨거든 그래서 난 할머니한테 사랑받을 수 있게 보내신 거지
-  - 돈은 할머니한테 다 바쳤죠
-  - 성당 할머니한테 네 얘기 한 걸 평생 용서하지 않았지?
+  - 그 애 할머니랑 똑같이 생겼어
+  - 나는 설거지도 하고, 할머니랑 국밥도 해요.
+  - 나는 할머니랑 같이 영화를 봐요.
 
 ### "거" + "네요" (12 occurrences)
 - Predicted: Space
@@ -4878,6 +5014,14 @@ Accuracy: 94.95%
   - 그거 약간 기차 탈 때랑 비슷한 거 아닌가?
   - 그럼 공룡 때랑 똑같은 거네요
 
+### "마지막" + "이야" (12 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그게 마지막이야?
+  - 마지막이야
+  - 마지막이야!
+
 ### "말씀" + "입니다" (12 occurrences)
 - Predicted: Space
 - Actual: None
@@ -4926,6 +5070,14 @@ Accuracy: 94.95%
   - 내가 뭐든지 할게!
   - 네, 그냥 상식선에서 소화에 나쁘지 않은 건 뭐든지 드셔도 됩니다
 
+### "별로" + "예요" (12 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 건포도 초코볼은 별로예요
+  - 과일도 별로예요
+  - 그래서 별로예요?
+
 ### "부인" + "한테" (12 occurrences)
 - Predicted: Space
 - Actual: None
@@ -4933,6 +5085,14 @@ Accuracy: 94.95%
   - 그 부인한테 안 줬어?
   - 그리고 그 일이 있기 며칠 전은 그 사람 부인한테 붙잡혀서 머리, 머리가 이만큼 뽑히고 쥐어뜯기고
   - 그자의 부인한테도 잘 보여야 해 아몬드나 개똥지빠귀 무화과 같은 걸 갖다 주는 거야
+
+### "부터" + "요" (12 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “아, 오늘부터요?
+  - 바람이 당신을 데려왔을 때부터요
+  - 반시간 전부터요
 
 ### "분" + "께" (12 occurrences)
 - Predicted: Space
@@ -4950,6 +5110,22 @@ Accuracy: 94.95%
   - 내가 파키스탄 사람이라 싫어요?
   - 딸 정혼자가 밀라노 사람이라 초상화가 흡족하면
 
+### "사람들" + "이랑" (12 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그 사람들이랑 가도 똑같아요
+  - 그냥 문도 보고, 다른 사람들이랑 얘기도 해요.
+  - 그럼 내가 보통 사람들이랑 달라요?
+
+### "사진" + "이에요" (12 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그 식당 카메라에서 나온 사진이에요.
+  - 그냥 여배우 사진이에요
+  - 내 아들 사진이에요
+
 ### "생각" + "이었어" (12 occurrences)
 - Predicted: Space
 - Actual: None
@@ -4957,6 +5133,14 @@ Accuracy: 94.95%
   - 게랄트 생각이었어, 대학 때 이런 걸 해봤다나 봐
   - 그 말은 언제 할 생각이었어?
   - 내 입에 죽은 다람쥐 넣은 거 누구 생각이었어?
+
+### "선생님" + "이에요" (12 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “이게 선생님이에요.”
+  - “저는 내일부터 선생님이에요!”
+  - 그녀는 선생님이에요.
 
 ### "셈" + "이죠" (12 occurrences)
 - Predicted: Space
@@ -4998,6 +5182,14 @@ Accuracy: 94.95%
   - 나는 만년필 하나를 우리 아빠에게 드렸다.
   - 담배는 만디, 시가는 네 아빠에게, 그리고 엄마에게 초콜렛을 드려라.
 
+### "아빠" + "예요" (12 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 난 내 딸 지키는 게 제일 중요한 아빠예요
+  - 난 다은이 아빠예요.
+  - 베니치오 아빠예요
+
 ### "아이" + "였을" (12 occurrences)
 - Predicted: Space
 - Actual: None
@@ -5006,13 +5198,13 @@ Accuracy: 94.95%
   - 아이가 아이였을 때
   - 아이가 아이였을 때 낯선 침대에서 잠을 깼다
 
-### "어머니" + "한테" (12 occurrences)
+### "어머니" + "랑" (12 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 가끔은 어머니가 막말을 하실 때 어머니한테 욕설을 하고 영원히 떠나고 싶은 기분이 들어요
-  - 그리고 어머니한테 그딴 식으로 말하지 마.
-  - 당신 어머니한테 돌아가
+  - 넌 카를로타 어머니랑 살 수 있겠어?
+  - 됐어, 어머니랑은 상관없는 일이니까
+  - 어머니랑 가족이랑 완전히 연을 끊겠대요
 
 ### "언니" + "한테" (12 occurrences)
 - Predicted: Space
@@ -5021,14 +5213,6 @@ Accuracy: 94.95%
   - 가족들 전부 우리 언니한테 물어봐
   - 그 언니한테도 없었고요
   - 나 영희 언니한테 못할 짓 한 사람이야
-
-### "에" + "서" (12 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 경찰관들 중에서도 최고의 실력을 지녔지
-  - 그게 잔인하게 채찍을 맞을 때도 두려움에 떨지 않았으니 죽음 앞에서도 마찬가지일 테죠
-  - 그중에서도 가장 중요한 건 주 급수통을 평소처럼 비워 두지 않고 가득 채우는 일이었다.
 
 ### "오랜만" + "이다" (12 occurrences)
 - Predicted: Space
@@ -5078,6 +5262,14 @@ Accuracy: 94.95%
   - 그것은 "불영속성 코드"라고 불렸어야 했습니다.
   - 그들은 "용"이나 "전사"에 어울리지 않아요
 
+### "이거" + "예요" (12 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 내 말이 이거예요
+  - 내가 원한 게 바로 이거예요
+  - 바로 이거예요
+
 ### "일" + "이군" (12 occurrences)
 - Predicted: Space
 - Actual: None
@@ -5093,14 +5285,6 @@ Accuracy: 94.95%
   - 도데체 무슨 일이냐?
   - 무슨 일이냐?
   - 뭔 일이냐 이거?
-
-### "자리" + "야" (12 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 거긴 내 자리야
-  - 거긴 내 자리야, 비켜
-  - 그 일 자체가 여기저기 가야 하는 자리야
 
 ### "작정" + "이야" (12 occurrences)
 - Predicted: Space
@@ -5174,14 +5358,6 @@ Accuracy: 94.95%
   - 남편은 숫자 안에 들었으니 다음 차례다 이건 바꾸기 힘들지
   - 네 차례다
 
-### "친구" + "잖아" (12 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그냥 친구라고 네가 소개한 친구잖아
-  - 그래도 우리 친구잖아 어떤 상황이든지 존은 우리 친구라고 정말 그렇게 믿어?
-  - 날 위해서 내 친구잖아, 사랑해
-
 ### "하나뿐" + "이야" (12 occurrences)
 - Predicted: Space
 - Actual: None
@@ -5222,13 +5398,13 @@ Accuracy: 94.95%
   - 그건 설리먼 선생이 보낸 거로군
   - 그래서 자네는 떠나는 거로군.
 
-### "거짓말" + "이에요" (11 occurrences)
+### "걱정" + "이야" (11 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 거짓말, 거짓말이에요!
-  - 거짓말이에요
-  - 거짓말이에요!
+  - 가끔, 잠이 안 올 때 뭐가 걱정이야?
+  - 그런데 뭐가 걱정이야?
+  - 난 다 참을 수 있지만 당신이 걱정이야 당신한테 힘든 상황일 거요
 
 ### "것" + "조차" (11 occurrences)
 - Predicted: Space
@@ -5262,6 +5438,14 @@ Accuracy: 94.95%
   - 그분께 말하시오
   - 그분께 말해!
 
+### "길" + "이에요" (11 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그게 사루만한테 안 들키는 길이에요
+  - 네, 가는 길이에요
+  - 마을까지 십 리 길이에요.
+
 ### "꺼" + "야" (11 occurrences)
 - Predicted: Space
 - Actual: None
@@ -5277,6 +5461,14 @@ Accuracy: 94.95%
   - 그래, 하지만 누가 널 나만큼 돌봐 주냐
   - 그렇지 않다고 당신이 나만큼 똑똑하지 않다고 생각하는 건 내 잘못이 아니야
   - 나만큼 그를 잘 안다면 고개를 끄덕일 거예요
+
+### "나비" + "야" (11 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “나비야, 나도 내 자리에서 잘 거야.”
+  - “나비야, 내 자리도 네 자리야.”
+  - “나비야, 여기 간식 있어!”
 
 ### "남" + "한테" (11 occurrences)
 - Predicted: Space
@@ -5309,6 +5501,14 @@ Accuracy: 94.95%
   - 그리고 갈대밭에 숨어서 여자가 지나가길 기다려 비까지 흠뻑 맞으면서 그래도 너한텐 그 모든 게 즐겁지 짜릿하고 즐겁지
   - 너한텐 내가 죽은 걸로 하기로 했다
   - 너한텐 무리야
+
+### "노래" + "야" (11 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - ‘바다’는 우리가 같이 만든 노래야.
+  - 그들은 서로를 많이 사랑했다네 비록 아직 나이는 어렸지만 가끔 맹세도 하면서 절대 서로 잊지 않겠다고 누가 쓴 노래야?
+  - 그래 근데 무슨 노래야?
 
 ### "놈" + "인지" (11 occurrences)
 - Predicted: Space
@@ -5373,14 +5573,6 @@ Accuracy: 94.95%
   - 그 말은 토스트 오브 스펜서가 일주일에 두 번이 아니라 네 번 나가고, 나는 매번 잡은 고기에서 내 몫을 받는다는 뜻이었다.
   - 그녀와 데이비드는 자신들이 그 리더가 되겠다고 나섰고, 이는 아주 많은 사람이 같은 일을 맡긴 대가로 두 사람에게 돈을 지불한다는 뜻이었다.
   - 더 중요한 건 값을 치르겠다는 뜻이었다.
-
-### "마지막" + "이야" (11 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그게 마지막이야?
-  - 마지막이야
-  - 마지막이야!
 
 ### "말" + "이군" (11 occurrences)
 - Predicted: Space
@@ -5454,14 +5646,6 @@ Accuracy: 94.95%
   - 꿈은 스물네 번쯤 있었다.
   - 나도 일 년에 한 번쯤은 좀 즐길 수도 있지 않나?
 
-### "별로" + "예요" (11 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 건포도 초코볼은 별로예요
-  - 과일도 별로예요
-  - 그래서 별로예요?
-
 ### "부인" + "께서" (11 occurrences)
 - Predicted: Space
 - Actual: None
@@ -5477,6 +5661,14 @@ Accuracy: 94.95%
   - 그렇게 빈정대는 걸 보니 정신은 멀쩡한 분이군요
   - 로즈를 곤경에서 구하다니 정말 멋진 분이군요
   - 아름다운 분이군요
+
+### "분" + "이에요" (11 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그분은 좋은 분이에요.
+  - 독일 사회주의 여성 운동에 앞장선 분이에요
+  - 아빠는 세계 최고의 아빠이자 진짜 좋은 분이에요
 
 ### "뿐" + "이니까" (11 occurrences)
 - Predicted: Space
@@ -5510,6 +5702,30 @@ Accuracy: 94.95%
   - 그거야말로 당신 생각이지 경찰을 불러야겠소?
   - 그건 댁 생각이지!
 
+### "생각" + "입니다" (11 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “우리 자신인 척하는 법을 열심히 배울 생각입니다.”
+  - “좋은 생각입니다.”
+  - 가장 명백한 방식으로 시연을 할 생각입니다
+
+### "생신" + "이에요" (11 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 네, 외삼촌 생신이에요.
+  - 네, 토요일은 외삼촌 생신이에요.
+  - 네, 할아버지 생신이에요.
+
+### "생일" + "이야" (11 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - "당장 증거를 없애게, 잊지 마 오늘은 예고르의 생일이야"
+  - ‘오늘은 내 생일이야.
+  - 나 오늘 생일이야
+
 ### "선생님" + "이야" (11 occurrences)
 - Predicted: Space
 - Actual: None
@@ -5517,14 +5733,6 @@ Accuracy: 94.95%
   - 실력도 대단했고 볼드모트가 더 강했지만… 넌 좋은 선생님이야
   - 아빤, 예승아 우리 선생님이야
   - 여기에 있는 사람 중 몇명이 선생님이야?
-
-### "선생님" + "한테" (11 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 봐, 얼마나 황당하고 모호한지 의사 선생님한테 화났어요
-  - 선생님한테 다 얘기해 줬으면 좋겠는데
-  - 선생님한테 대든 벌로 베껴쓰기를 해
 
 ### "선원들" + "에게" (11 occurrences)
 - Predicted: Space
@@ -5542,6 +5750,14 @@ Accuracy: 94.95%
   - 대체 그게 뭔 소리냐?
   - 또 그 소리냐
 
+### "손님" + "한테" (11 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그리고 손님한테 내일은 없어요.
+  - 다음 날 아침에 나는 사장님이랑 손님한테 발표를 해요.
+  - 손님한테 개기다 맞았겠죠
+
 ### "시" + "야" (11 occurrences)
 - Predicted: Space
 - Actual: None
@@ -5558,14 +5774,6 @@ Accuracy: 94.95%
   - 대전까지 한 시간이면 가는데
   - 두 시간이면 돼
 
-### "시간" + "이에요" (11 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - "네, 시뮬레이터 가동 사상 최장 시간이에요"
-  - 다른 노예들과 함께할 시간이에요
-  - 됐어요, 커피와 도넛 먹기엔 너무 늦은 시간이에요
-
 ### "시간" + "인데" (11 occurrences)
 - Predicted: Space
 - Actual: None
@@ -5581,6 +5789,14 @@ Accuracy: 94.95%
   - 김진수 씨세요.
   - 댈러스 씨세요?
   - 리디아 다비드 만나러 왔어요 벨라스케스 씨세요?
+
+### "씨" + "요" (11 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “규리 씨요?
+  - 그 실없는 친구가 말하기를 콩, 올리브 구운 멜론 씨요
+  - 모랄레스 씨요
 
 ### "아들" + "인" (11 occurrences)
 - Predicted: Space
@@ -5621,14 +5837,6 @@ Accuracy: 94.95%
   - 그녀는 의사에게 갈 돈이 없는 거야
   - 담당 의사에게 전화했습니다
   - 따라서 의사에게 보인 적이 없으니 무슨 병인지는 알 수 없으되 반듯이 누워 가지고, 일어나기는새로 모로도 못 눕는 걸 보면 중증은 중증인 듯.
-
-### "이거" + "예요" (11 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 내 말이 이거예요
-  - 내가 원한 게 바로 이거예요
-  - 바로 이거예요
 
 ### "일" + "이고" (11 occurrences)
 - Predicted: Space
@@ -5718,13 +5926,13 @@ Accuracy: 94.95%
   - 그것은 올바른 일을 하기 위한 전형적인 방법 중 하나입니다.
   - 독서는 제 취미 중 하나입니다.
 
-### "할머니" + "랑" (11 occurrences)
+### "혼자" + "예요" (11 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 그 애 할머니랑 똑같이 생겼어
-  - 마크는 할머니랑 지내면 돼
-  - 아무리 그래도 린, 너도 너도 할머니랑 헤어지기 싫지?
+  - 그 친구도 혼자예요.
+  - 네, 저는 혼자예요.
+  - 네, 혼자예요.
 
 ### "황제" + "께서" (11 occurrences)
 - Predicted: Space
@@ -5757,14 +5965,6 @@ Accuracy: 94.95%
   - 거기 지사도 새로 낼 거라서 지멘스 매니저들과 회의했대요 새로운 고객들 임원진들도요
   - 게다가 그 돌은 사람이 만든 거라서 걱정이 되는구나
   - 그냥 네가 다른 사람 거라서.
-
-### "걱정" + "이야" (10 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 가끔, 잠이 안 올 때 뭐가 걱정이야?
-  - 그런데 뭐가 걱정이야?
-  - 난 다 참을 수 있지만 당신이 걱정이야 당신한테 힘든 상황일 거요
 
 ### "것" + "이여" (10 occurrences)
 - Predicted: Space
@@ -5838,14 +6038,6 @@ Accuracy: 94.95%
   - 그렇게 오래 참은 건 기적이야
   - 기적이야
 
-### "길" + "이에요" (10 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그게 사루만한테 안 들키는 길이에요
-  - 네, 가는 길이에요
-  - 마을까지 십 리 길이에요.
-
 ### "꿈" + "이야" (10 occurrences)
 - Predicted: Space
 - Actual: None
@@ -5869,6 +6061,14 @@ Accuracy: 94.95%
   - 구름 한 점 없는 날이었다.
   - 기묘한 날이었다.
   - 다행히 그날은 캣과 내가 그물을 다루는 법을 알아낸 날이었다.
+
+### "남편" + "이랑" (10 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 개떡같이 생긴 게 남편이랑 통화하게 전화 좀 쓸 수 있을까요?
+  - 나는 남편이랑 같이 시어머니 댁에 왔어요.
+  - 남편이랑 내가 무슨 말이에요?
 
 ### "너" + "만큼" (10 occurrences)
 - Predicted: Space
@@ -5901,14 +6101,6 @@ Accuracy: 94.95%
   - 결국 농담처럼 녀석에게 말해 버렸다
   - 그 친절한 녀석에게 알리지 않으면!
   - 그리고 내려가서 녀석 어머니께 말씀드렸지 나와 녀석에게 요리를 해주시던 분이었는데 내가 녀석의 죽음을 알렸더니 날 물끄러미 보시더라
-
-### "노래" + "야" (10 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그들은 서로를 많이 사랑했다네 비록 아직 나이는 어렸지만 가끔 맹세도 하면서 절대 서로 잊지 않겠다고 누가 쓴 노래야?
-  - 그래 근데 무슨 노래야?
-  - 또 이 노래야?
 
 ### "누구" + "든지" (10 occurrences)
 - Predicted: Space
@@ -5990,14 +6182,6 @@ Accuracy: 94.95%
   - 물론, 그 방법을 써먹을 만큼 오래 살아남는다면 말이지만.
   - 뭐, 어차피 죽은 사람들한테는 미안한 말이지만 그래, 네가 원하는 게 뭐야?
 
-### "머리" + "야" (10 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 개 머리 나 말이야 내 코드 네임이 개 머리야
-  - 머리야
-  - 못 봤는데 귀여운 얼굴에 땋은 검은 머리야 대장님!
-
 ### "모양" + "이에요" (10 occurrences)
 - Predicted: Space
 - Actual: None
@@ -6014,6 +6198,14 @@ Accuracy: 94.95%
   - 그걸 문제 삼는 세상이 문제인 거 아니야, 씨
   - 그게 인생의 문제인 것 같아요.
 
+### "물" + "이야" (10 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그냥 물이야
+  - 그냥 물인 줄 알았는데 수영은 못 할 거 같은 물이야
+  - 물이야, 블론디?
+
 ### "뭐" + "래요" (10 occurrences)
 - Predicted: Space
 - Actual: None
@@ -6021,6 +6213,30 @@ Accuracy: 94.95%
   - 경찰은 뭐래요?
   - 미국인들은 뭐래요?
   - 손님이 뭐래요?
+
+### "밤" + "이에요" (10 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 내 평생 제일 멋진 밤이에요
+  - 밤이에요
+  - 여기는 항상 오늘 밤이에요.”
+
+### "방" + "이에요" (10 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 귀신이 있으면, 이 방은 계속 싼 방이에요.”
+  - 네, 끝에 있는 방이에요
+  - 다시 내 방이에요!
+
+### "배우" + "야" (10 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 나는 배우야
+  - 넌 훌륭한 배우야,
+  - 당신 배우야?
 
 ### "법" + "이다" (10 occurrences)
 - Predicted: Space
@@ -6030,21 +6246,13 @@ Accuracy: 94.95%
   - 무슨 말인지 영 알 수 없었지만, 누군가 그렇게 진지하게 말하면 중요한 얘기라고 생각하는 법이다.
   - 세상엔 말이지, 규칙이라는 게 있는 법이다!
 
-### "부터" + "요" (10 occurrences)
+### "분" + "입니다" (10 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 바람이 당신을 데려왔을 때부터요
-  - 반시간 전부터요
-  - 선생님 식사를 만들러요 부인의 사망 후 제가 돕고 있죠 언제부터요?
-
-### "분" + "이에요" (10 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그분은 좋은 분이에요.
-  - 독일 사회주의 여성 운동에 앞장선 분이에요
-  - 아빠는 세계 최고의 아빠이자 진짜 좋은 분이에요
+  - “사장님, 오늘 면접 보는 분입니다.”
+  - 공주님 이 사가미 님은 공주님을 고귀한 아가씨로 키우기 위해 궁에서 특별히 모셔온 분입니다
+  - 그래서 할머니는 저희에게 소중한 분입니다
 
 ### "불법" + "이야" (10 occurrences)
 - Predicted: Space
@@ -6061,6 +6269,14 @@ Accuracy: 94.95%
   - 경찰뿐이었어
   - 국민 투표는 군주제를 구하기 위한 미봉책일 뿐이었어
   - 그 당시 나는 열세살일 뿐이었어.
+
+### "사람" + "이군요" (10 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “평양 사람이군요.
+  - 그럼 당신은 여자들을 갖고 노는 사람이군요?
+  - 당신은 정말 끈질긴 사람이군요, 사용자님.
 
 ### "사람" + "이라는" (10 occurrences)
 - Predicted: Space
@@ -6094,14 +6310,6 @@ Accuracy: 94.95%
   - 그게 사실입니까?
   - 대령님, 코드 레드를 명령하신 게 사실입니까?
 
-### "사진" + "이에요" (10 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그냥 여배우 사진이에요
-  - 내 아들 사진이에요
-  - 당신이 동료에게 보여주려고 한 사진이에요.
-
 ### "새끼" + "랑" (10 occurrences)
 - Predicted: Space
 - Actual: None
@@ -6117,22 +6325,6 @@ Accuracy: 94.95%
   - 검을 돌려줄 생각인가?
   - 그 많은 사람 중에 어떻게 찾을 생각인가?
   - 그게 자네의 생각인가?
-
-### "생각" + "입니다" (10 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - “우리 자신인 척하는 법을 열심히 배울 생각입니다.”
-  - 가장 명백한 방식으로 시연을 할 생각입니다
-  - 단언컨대 창호랑 싸워야 된다면 저도 전력을 다할 생각입니다
-
-### "생신" + "이에요" (10 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 네, 외삼촌 생신이에요.
-  - 네, 토요일은 외삼촌 생신이에요.
-  - 네, 할아버지 생신이에요.
 
 ### "스스로" + "에게" (10 occurrences)
 - Predicted: Space
@@ -6158,13 +6350,29 @@ Accuracy: 94.95%
   - 그건 실수였어.
   - 나도 실수였어.
 
-### "씨" + "요" (10 occurrences)
+### "아들" + "이랑" (10 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 그 실없는 친구가 말하기를 콩, 올리브 구운 멜론 씨요
-  - 모랄레스 씨요
-  - 비라 씨요
+  - 그래, 아들이랑 이야기하고 싶어 하네
+  - 그리고 우리 아들이랑 같이 밥을 먹어요.
+  - 내 아들이랑 얘기하는 거예요 아시겠죠?
+
+### "아들" + "이에요" (10 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그런데 얼굴은… 우리 아들이에요!
+  - 내 아들이에요!
+  - 내 아들이에요.
+
+### "아직" + "이야" (10 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “아직이야.”
+  - 나츠코 씨가 아직이야
+  - 선장은 아직이야?
 
 ### "애들" + "에게" (10 occurrences)
 - Predicted: Space
@@ -6173,14 +6381,6 @@ Accuracy: 94.95%
   - 그녀가 케이크를 여섯 조각으로 잘라서 애들에게 한조각씩 줬다.
   - 난 애들에게 있어선 자기 인생은 자기 스스로 책임지게 키우면서도 손찌검은 안 했지
   - 내가 애들에게 그 멍청이가 됐구나
-
-### "어머니" + "랑" (10 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 넌 카를로타 어머니랑 살 수 있겠어?
-  - 됐어, 어머니랑은 상관없는 일이니까
-  - 어머니랑 가족이랑 완전히 연을 끊겠대요
 
 ### "언제" + "죠" (10 occurrences)
 - Predicted: Space
@@ -6342,13 +6542,13 @@ Accuracy: 94.95%
   - 발 맞춰가 빨리 안 뛰면 적에게 뒤쳐진다
   - 사방에서 그 노래가… 우리나라는 적에게 점령된 거야
 
-### "전화" + "예요" (10 occurrences)
+### "제" + "가요" (10 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 놀란 교장 선생님 전화 왔습니다 하느님의 전화예요
-  - 렘지 씨 전화예요
-  - 루시 양, 엄마 전화예요
+  - “제가요?
+  - “제가요?”
+  - 아, 제가요?
 
 ### "주님" + "께" (10 occurrences)
 - Predicted: Space
@@ -6574,14 +6774,6 @@ Accuracy: 94.95%
   - 놔 봐요… 너 말 다 했니? -
   - 뭐 드릴까요? -
 
-### "”" + "라고" (9 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그 학생은 다짜고짜로, “남대문 정거장까지 얼마요?”라고, 물었다.
-  - 그들이 서로의 품에 뛰어들기 전에 내가 겨우 “서로 아는 사이신가 봐요.”라고 말했을 정도였다.
-  - 김 첨지는 입술과 수염에 붙은 술을 빨아들이고 나서 매우 만족한 듯이 그 솔잎 송이 수염을 쓰다듬으며, “또 부어, 또 부어.”라고, 외쳤다.
-
 ### "…" + "…" (9 occurrences)
 - Predicted: None
 - Actual: Space
@@ -6597,6 +6789,14 @@ Accuracy: 94.95%
   - 낚싯바늘 여섯 개면 증류주만큼이나 값이 나갔다.
   - 날 죽이려면 칼날 하나론 안 돼 여섯 개면?
   - 돌 네 개면 무기 상자도 네 개 돌 빵 개면 무기 상자도 빵 개야!
+
+### "개" + "예요" (9 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 드 윈터 씨 개예요
+  - 마약이 아니라 돈을 탐지하는 개예요
+  - 심전도 심장 박동이 두 개예요
 
 ### "거" + "라고는" (9 occurrences)
 - Predicted: Space
@@ -6638,6 +6838,14 @@ Accuracy: 94.95%
   - 너는 대사형의 가르침에 이렇게 보답하는 것이냐?
   - 람 저 바위에서 쏜 것이냐?
 
+### "것" + "일" (9 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 글쎄, 어쩌면 당신은 단지 배우고 있는 것일 수도 있습니다.
+  - 내 것일 수도 있었어!
+  - 내가 갖고 있는 게 어쩌면 네가 원하는 것일 수도 있어.
+
 ### "길" + "입니다" (9 occurrences)
 - Predicted: Space
 - Actual: None
@@ -6662,14 +6870,6 @@ Accuracy: 94.95%
   - 그게 나다!
   - 그래, 나다
 
-### "날" + "이에요" (9 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 끔찍한 날이에요
-  - 마지막 날이에요
-  - 아뇨, 세계 여성의 날이에요
-
 ### "날" + "입니다" (9 occurrences)
 - Predicted: Space
 - Actual: None
@@ -6677,14 +6877,6 @@ Accuracy: 94.95%
   - 못 잊을 날입니다
   - 사랑하는 부모님 형제자매님들 오늘은 한없이 기쁜 날입니다
   - 역사적인 날입니다
-
-### "남편" + "이랑" (9 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 개떡같이 생긴 게 남편이랑 통화하게 전화 좀 쓸 수 있을까요?
-  - 남편이랑 내가 무슨 말이에요?
-  - 남편이랑 맞교환해
 
 ### "너" + "냐" (9 occurrences)
 - Predicted: Space
@@ -6750,6 +6942,22 @@ Accuracy: 94.95%
   - 그녀가 접힌 종이 한 장을 데이비드에게 건넸다.
   - 나는 데이비드에게 가져갈 두둑한 돈주머니와 캣에게 넘길 기록들, 캣이 지불할 대금 목록을 챙겨야 했다.
 
+### "돈" + "이요" (9 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “돈이요?
+  - 그거 내 돈이요
+  - 당신 거 아니고 어머니 돈이요
+
+### "동생" + "이야" (9 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “네 동생이야.
+  - 내 동생이야!”
+  - 내 동생이야.”
+
 ### "딸" + "아" (9 occurrences)
 - Predicted: Space
 - Actual: None
@@ -6798,6 +7006,14 @@ Accuracy: 94.95%
   - 그럴 리가요
   - 그럴 리가요!
 
+### "마지막" + "이에요" (9 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 떨이로 얻은 시간의 마지막이에요
+  - 마지막이에요
+  - 마지막이에요.
+
 ### "말씀" + "이신지" (9 occurrences)
 - Predicted: Space
 - Actual: None
@@ -6830,6 +7046,14 @@ Accuracy: 94.95%
   - 네 명이에요
   - 네 명이에요?
 
+### "모자" + "야" (9 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “이거 누구 모자야?”
+  - “지우야, 이건 엄마 모자야.
+  - 그냥 모자야!”
+
 ### "몫" + "이야" (9 occurrences)
 - Predicted: Space
 - Actual: None
@@ -6837,14 +7061,6 @@ Accuracy: 94.95%
   - 기도 다 자네 몫이야
   - 나머지는 전부 직원들 몫이야.
   - 내 몫이야
-
-### "물" + "이야" (9 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그냥 물이야
-  - 그냥 물인 줄 알았는데 수영은 못 할 거 같은 물이야
-  - 물이야, 블론디?
 
 ### "뭐" + "에요" (9 occurrences)
 - Predicted: Space
@@ -6862,6 +7078,14 @@ Accuracy: 94.95%
   - 네 계획은 뭐였어?
   - 대체 뭐였어?
 
+### "바다" + "야" (9 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그래, 여기는 바다야.
+  - 바다야
+  - 바다야!
+
 ### "바보" + "라고" (9 occurrences)
 - Predicted: Space
 - Actual: None
@@ -6878,14 +7102,6 @@ Accuracy: 94.95%
   - 내 평생 최악의 밤이었어
   - 늦은 밤이었어
 
-### "배우" + "야" (9 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 나는 배우야
-  - 넌 훌륭한 배우야,
-  - 당신 배우야?
-
 ### "부자" + "야" (9 occurrences)
 - Predicted: Space
 - Actual: None
@@ -6894,13 +7110,13 @@ Accuracy: 94.95%
   - 너 부자야?
   - 넌 부자야, 무키
 
-### "분" + "입니다" (9 occurrences)
+### "비밀" + "이에요" (9 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 공주님 이 사가미 님은 공주님을 고귀한 아가씨로 키우기 위해 궁에서 특별히 모셔온 분입니다
-  - 그래서 할머니는 저희에게 소중한 분입니다
-  - 리처드 홀 씨였습니다 메리디언 모기지 사장이자 토니 키리티스에게 인질로 잡혔던 분입니다
+  - 그건 비밀이에요
+  - 그건 비밀이에요.
+  - 그런데 그건 비밀이에요.
 
 ### "뿐" + "이잖아" (9 occurrences)
 - Predicted: Space
@@ -6926,13 +7142,21 @@ Accuracy: 94.95%
   - 사고라고 우겼대
   - 애슐랜드 선생이 말한 거요 자전거 사고라고 아이가 직접 말했어요
 
-### "사람" + "이군요" (9 occurrences)
+### "사람" + "이었어요" (9 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 그럼 당신은 여자들을 갖고 노는 사람이군요?
-  - 당신은 정말 끈질긴 사람이군요, 사용자님.
-  - 당신이 그 사람이군요.
+  - “그 여자가 우리 사람이었어요!”
+  - 네, 멋있는 사람이었어요
+  - 다디나 비범하고 신비로운 사람이었어요
+
+### "사람" + "이요" (9 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그 사람이요?
+  - 수수께끼 같은 사람이요
+  - 아니, 한국 사람이요
 
 ### "사람" + "인가요" (9 occurrences)
 - Predicted: Space
@@ -6942,21 +7166,13 @@ Accuracy: 94.95%
   - 난 아직도 은주 씨에겐 모르는 사람인가요?
   - 두 분의 아내가 같은 사람인가요?
 
-### "사람들" + "이랑" (9 occurrences)
+### "생일" + "이에요" (9 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 그 사람들이랑 가도 똑같아요
-  - 그럼 내가 보통 사람들이랑 달라요?
-  - 나는 저 사람들이랑 달라 바로 알아듣겠지만 재즈 같은 건 치지 않았으면 하니까 네, 네
-
-### "선생님" + "이에요" (9 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그녀는 선생님이에요.
-  - 그는 선생님이에요.
-  - 그분은 제 선생님이에요.
+  - 그 사고 이후 처음 맞는… …생일이에요.
+  - 그리고 오늘은 내 생일이에요.
+  - 근데 오늘은 제 생일이에요
 
 ### "세계" + "에선" (9 occurrences)
 - Predicted: Space
@@ -7022,21 +7238,13 @@ Accuracy: 94.95%
   - 네 아버지야
   - 아버지야
 
-### "아빠" + "예요" (9 occurrences)
+### "아침" + "이에요" (9 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 난 내 딸 지키는 게 제일 중요한 아빠예요
-  - 베니치오 아빠예요
-  - 브루노가 그쪽 아빠예요?
-
-### "아직" + "이야" (9 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 나츠코 씨가 아직이야
-  - 선장은 아직이야?
-  - 시간 지나면 잊길 바랐는데, 아직이야
+  - 벌써 아침이에요.
+  - 상쾌한 아침이에요, 코클리
+  - 아침이에요!
 
 ### "안중" + "에도" (9 occurrences)
 - Predicted: Space
@@ -7061,6 +7269,14 @@ Accuracy: 94.95%
   - 경관님한테만 하는 얘기지만 제가 들은 얘기들을 전부 보고했다가는 리우에는 경찰관이 남아나지 않았을 거예요
   - 물론 복수 얘기지만 주인공은 여자고 배경도 현대고요 몬테크리스토 백작 부인
   - 물론, 어른 취급을 해 줬을 때의 얘기지만 그럼 카츠시로오를 어른 취급해 주기로 하고 그럼, 나머지는 두 명
+
+### "언제" + "예요" (9 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “작가님, 우리 휴가는 언제예요?”
+  - 다음 관광 여행이 언제예요?
+  - 다음 시합은 언제예요?
 
 ### "여자" + "다" (9 occurrences)
 - Predicted: Space
@@ -7158,6 +7374,14 @@ Accuracy: 94.95%
   - 그런데 나도 이기적인 게 애 때문에 일을 포기하기는 싫은 거야
   - 네 이기적인 욕심 때문이잖아.
 
+### "이름" + "이에요" (9 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 결혼하기 전 이름이에요
+  - 그게 약 이름이에요
+  - 그게 진짜 이름이에요
+
 ### "이름" + "인데" (9 occurrences)
 - Predicted: Space
 - Actual: None
@@ -7246,13 +7470,13 @@ Accuracy: 94.95%
   - 그렇게 통과하면 레인저 견장과 황갈색 베레모를 받을 자격을 얻고 미 육군 역사상 가장 전설적인 연대에 합류한다
   - 나쁜 쪽으로 전설적인 인물이죠
 
-### "제" + "가요" (9 occurrences)
+### "조금" + "밖에" (9 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - “제가요?”
-  - 아, 제가요?
-  - 아침에 제가요
+  - 내 가방 안에는 아직도 조금밖에 없어!
+  - 물이 조금밖에 안 나와요
+  - 시간이 단지 조금밖에 없어요.
 
 ### "죄" + "야" (9 occurrences)
 - Predicted: Space
@@ -7334,6 +7558,22 @@ Accuracy: 94.95%
   - 그래서 나는 그대의 눈을 사랑하네, 내 친구여
   - 나의 오랜 친구여 사루만
 
+### "친구" + "였어" (9 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 내 친구였어.
+  - 넌 여기서 유일한 친구였어
+  - 네 아버진 좋은 친구였어 보드카가 천한 술이라고 가르쳐 주기도 했고 쓰잘데기 없는 것들은 많이 아시죠
+
+### "친구" + "였어요" (9 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 가온이 없는 한 달 동안, 누리는 내 친구였어요.
+  - 내 친구였어요
+  - 릴리아나는 어릴 적부터 알고 지내던 친구였어요
+
 ### "탓" + "이에요" (9 occurrences)
 - Predicted: Space
 - Actual: None
@@ -7349,6 +7589,14 @@ Accuracy: 94.95%
   - 당신의 열렬한 팬이에요
   - 선생님 팬이에요
   - 완전 팬이에요
+
+### "하나" + "예요" (9 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “오늘 지금까지 먹은 건 스콘 하나예요.”
+  - 그러니 내게 주어진 선택은 단 하나예요
+  - 그럼 그냥 연변에서 사람 하나 쓰지 말입니다 여자애 하나예요, 그냥
 
 ### "해고" + "야" (9 occurrences)
 - Predicted: Space
@@ -7397,14 +7645,6 @@ Accuracy: 94.95%
   - 고양이는 목숨이 아홉 개다.
   - 그래 우린 개다
   - 내가 개다!
-
-### "개" + "예요" (8 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 드 윈터 씨 개예요
-  - 마약이 아니라 돈을 탐지하는 개예요
-  - 심전도 심장 박동이 두 개예요
 
 ### "거" + "랍니다" (8 occurrences)
 - Predicted: Space
@@ -7462,6 +7702,14 @@ Accuracy: 94.95%
   - 금색이 좀 있는데요 금발령이랑 무슨 관계죠?
   - 루치아와는 어떤 관계죠?
 
+### "광수" + "야" (8 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “광수야, 그 영화는 안 찍어도 돼.
+  - “광수야, 그때 일은 정말 미안해.
+  - “광수야, 나도 이 영화가 좋아.
+
 ### "교수님" + "께서" (8 occurrences)
 - Predicted: Space
 - Actual: None
@@ -7477,6 +7725,14 @@ Accuracy: 94.95%
   - 강물이 흘러 바다로 향하듯이 당연한 순리처럼 자꾸만 그대에게 끌려요
   - 구름이 하늘을 가득 덮고 신령한 부적이 그대에게 명하노라 비를 내리고 바람을 움직여라
   - 그대에게 닿은 기쁨이 깊이, 더 깊이 내 몸의 구석구석으로 스며들어 가네
+
+### "그대로" + "예요" (8 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 귀신이 정말 있으면, 월세는 그대로예요.”
+  - 그날부터 월세는 그대로예요.
+  - 그대로예요
 
 ### "그때쯤" + "이면" (8 occurrences)
 - Predicted: Space
@@ -7541,6 +7797,14 @@ Accuracy: 94.95%
   - 그 집에 전화한 건 너였어
   - 날 만든 건 바로 너였어
   - 내가 죽기 전에 마지막으로 본 게 너였어
+
+### "노래" + "예요" (8 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - ‘바다’는 유리하고 같이 만든 노래예요.
+  - “‘바다’는 저 혼자 만든 노래예요.”
+  - 두 사람이 같이 만든 노래예요.
 
 ### "놈" + "이냐" (8 occurrences)
 - Predicted: Space
@@ -7622,14 +7886,6 @@ Accuracy: 94.95%
   - 내가 그 힘든 시간을 버틴 건 니 덕분이야.
   - 당신이 있어 준 덕분이야
 
-### "돈" + "이에요" (8 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - “돈이에요.”
-  - 당당히 번 돈이에요
-  - 설마요, 진짜 돈이에요?
-
 ### "뜻" + "이다" (8 occurrences)
 - Predicted: Space
 - Actual: None
@@ -7645,14 +7901,6 @@ Accuracy: 94.95%
   - 구덩이에선 뭘 해도 자기 마음이야
   - 그리프, 나도 딱 그 마음이야
   - 내가 네 기억이고 네 마음이야
-
-### "마지막" + "이에요" (8 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 떨이로 얻은 시간의 마지막이에요
-  - 마지막이에요
-  - 마지막이에요.
 
 ### "마찬가지" + "다" (8 occurrences)
 - Predicted: Space
@@ -7758,14 +8006,6 @@ Accuracy: 94.95%
   - 레이철, 미국에선 무슨 일을 하니?
   - 미국에선 그런 거 신경 안 써 이름에 의미 따위 부여 안 한다고 그런 게 뭐가 중요해?
 
-### "바다" + "야" (8 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 바다야
-  - 바다야!
-  - 바다야, 바다!
-
 ### "바운티" + "로" (8 occurrences)
 - Predicted: None
 - Actual: Space
@@ -7781,14 +8021,6 @@ Accuracy: 94.95%
   - 넬슨 박사야
   - 비하이브 박사야
   - 아더 박사야, 외과의사
-
-### "방" + "이에요" (8 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 네, 끝에 있는 방이에요
-  - 맨 끝 방이에요
-  - 아 이 방이에요
 
 ### "부모님" + "한테" (8 occurrences)
 - Predicted: Space
@@ -7814,14 +8046,6 @@ Accuracy: 94.95%
   - 나한텐 아버지 같은 분이셨어
   - 아버지는 훌륭한 분이셨어
 
-### "비밀" + "이에요" (8 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그건 비밀이에요
-  - 그건 비밀이에요.
-  - 내 얘긴 비밀이에요
-
 ### "사람" + "이면" (8 occurrences)
 - Predicted: Space
 - Actual: None
@@ -7829,14 +8053,6 @@ Accuracy: 94.95%
   - 그 사람이면…
   - 다른 사람이면 메시지 남겨요
   - 여기 있어 봐야 핫도그 취급인데 책을 선택한 사람이면 동물도 아껴주겠지 했더니 책 가져온 사람은 처음이에요
-
-### "사람" + "이요" (8 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그 사람이요?
-  - 수수께끼 같은 사람이요
-  - 아니, 한국 사람이요
 
 ### "사람" + "이잖아" (8 occurrences)
 - Predicted: Space
@@ -7878,14 +8094,6 @@ Accuracy: 94.95%
   - 범인과 어떻게 아는 사이죠?
   - 아는 사이죠?
 
-### "사장님" + "한테" (8 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그래서 뭐, 어떻게 우리 사장님한테 그렇게 전해 드릴까요?
-  - 그러면 제가 사장님한테 한번 말씀드려 볼게요
-  - 그럼 사장님한테 오후는 그냥 쉬겠다고 전화해 어차피 금요일이고 덥잖아
-
 ### "상관" + "이죠" (8 occurrences)
 - Predicted: Space
 - Actual: None
@@ -7917,14 +8125,6 @@ Accuracy: 94.95%
   - 그 새끼여
   - 그 새끼여!
   - 그 새끼여?
-
-### "생일" + "이야" (8 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - "당장 증거를 없애게, 잊지 마 오늘은 예고르의 생일이야"
-  - 나 오늘 생일이야
-  - 내 생일이야
 
 ### "선택" + "이야" (8 occurrences)
 - Predicted: Space
@@ -8070,14 +8270,6 @@ Accuracy: 94.95%
   - 강남 어디요?
   - 그리고 뒤에 보이는 섬은 어디요?
 
-### "언제" + "예요" (8 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 다음 관광 여행이 언제예요?
-  - 다음 시합은 언제예요?
-  - 마지막 우승이 언제예요?
-
 ### "얼마" + "면" (8 occurrences)
 - Predicted: Space
 - Actual: None
@@ -8126,6 +8318,14 @@ Accuracy: 94.95%
   - 그 진실은 선배 정도면 충분히 좋은 엄마라는 거 응?
   - 내가 자인이만 할 때 내 엄마라는 사람이 딱 그랬어요
 
+### "영화" + "예요" (8 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그래도 이건 우리 가족 영화예요.
+  - 무슨 영화예요?
+  - 수입 영화예요?
+
 ### "예전" + "만큼" (8 occurrences)
 - Predicted: Space
 - Actual: None
@@ -8157,14 +8357,6 @@ Accuracy: 94.95%
   - 거의 의사야
   - 난 의사야, 삼손
   - 네가 의사야?
-
-### "이름" + "이에요" (8 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 결혼하기 전 이름이에요
-  - 그게 약 이름이에요
-  - 그게 진짜 이름이에요
 
 ### "이유" + "라도" (8 occurrences)
 - Predicted: Space
@@ -8238,6 +8430,14 @@ Accuracy: 94.95%
   - 아저씨, 아저씨, 저요!
   - 아저씨, 저요!
 
+### "정희" + "야" (8 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - ‘정희야, 빨리 와.
+  - “정희야!
+  - “정희야, 나야.
+
 ### "주인님" + "께서" (8 occurrences)
 - Predicted: Space
 - Actual: None
@@ -8261,6 +8461,14 @@ Accuracy: 94.95%
   - 건강하다는 증거야, 그렇지!
   - 그게 늙는다는 증거야
   - 내가 증거야
+
+### "진짜" + "요" (8 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “아이고, 진짜요?
+  - 그러시구나 진짜요?
+  - 세상에, 진짜요?
 
 ### "차" + "라도" (8 occurrences)
 - Predicted: Space
@@ -8294,22 +8502,6 @@ Accuracy: 94.95%
   - 그리고 우리 부모님은 북조선이 아니라 한국 출신입니다
   - 대가족 출신입니다
 
-### "친구" + "였어" (8 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 넌 여기서 유일한 친구였어
-  - 네 아버진 좋은 친구였어 보드카가 천한 술이라고 가르쳐 주기도 했고 쓰잘데기 없는 것들은 많이 아시죠
-  - 당신 언니는 금봉의 친구였어
-
-### "친구" + "였어요" (8 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 내 친구였어요
-  - 릴리아나는 어릴 적부터 알고 지내던 친구였어요
-  - 서쪽 마녀와 정말 친구였어요?
-
 ### "크리스" + "에게" (8 occurrences)
 - Predicted: Space
 - Actual: None
@@ -8341,6 +8533,22 @@ Accuracy: 94.95%
   - “난 정말 멍청한 토끼야.”
   - “멍청한 토끼야.”
   - 그래 그래, 토끼야.
+
+### "편지" + "야" (8 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “지민아, 이거 네가 쓴 편지야?”
+  - 개인적 편지야
+  - 군대에서 보낸 편지야
+
+### "편지" + "요" (8 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “어르신, 편지요!
+  - “편지요!”
+  - “편지요.
 
 ### "폴리" + "에게" (8 occurrences)
 - Predicted: Space
@@ -8390,13 +8598,13 @@ Accuracy: 94.95%
   - 난 영어와 불어를 할 줄 아는 현대적인 부인을 원해요!
   - 사람들이 있는데 사랑을 나누는 게 구식 같으시다면 현대적인 부부가 될 수 있어요
 
-### "혼자" + "예요" (8 occurrences)
+### "회사" + "예요" (8 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 네, 저는 혼자예요.
-  - 네, 혼자예요.
-  - 아니요, 혼자예요.
+  - “여기는 문 회사예요!
+  - “여기는 문 회사예요.
+  - “여기는 진짜 문 회사예요!
 
 ### "후" + "에야" (8 occurrences)
 - Predicted: Space
@@ -8413,6 +8621,14 @@ Accuracy: 94.95%
   - 『십만 권의 책』에 나오지 않는 제품을 들여온 사람도 처분 대상이었다.
   - 『십만 권의 책』에는 스펜서포트에 제분소가 스물네 곳 있다고 나와 있을지 모르지만, 실제로는 그렇지 않았다.
   - 『십만 권의 책』에는 우리가 제재소며 곡물 방앗간이며 축융 공장 같은 곳이 줄줄이 있는 주요 제분 중심지라고 되어 있다.
+
+### "가방" + "이야" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “이거 내 가방이야.
+  - 내 가방이 아니라 자네 가방이야
+  - 누구 가방이야?
 
 ### "가족" + "끼리" (7 occurrences)
 - Predicted: Space
@@ -8485,14 +8701,6 @@ Accuracy: 94.95%
   - 거기서 말이다, 놈들을 마을로 들어오게 하는 것이네
   - 딱 그 한 집뿐인 게 나 없어도 될 것이네,
   - 며칠 후에, 기병대가 여길 통과할 것이네
-
-### "것" + "일" (7 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 글쎄, 어쩌면 당신은 단지 배우고 있는 것일 수도 있습니다.
-  - 내 것일 수도 있었어!
-  - 내가 갖고 있는 게 어쩌면 네가 원하는 것일 수도 있어.
 
 ### "것들" + "이지" (7 occurrences)
 - Predicted: Space
@@ -8646,6 +8854,22 @@ Accuracy: 94.95%
   - 나에게서 도망칠 수 없어!
   - 나에게서 떨어져요!
 
+### "날" + "이었어" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그날이 내 인생 최고의 날이었어
+  - 그런데 내일은 무슨 날이었어?”
+  - 뭣 같은 날이었어
+
+### "남편" + "이에요" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “제 남편이에요.”
+  - 규리 남편이에요.
+  - 남편이에요.
+
 ### "너희" + "한테" (7 occurrences)
 - Predicted: Space
 - Actual: None
@@ -8749,14 +8973,6 @@ Accuracy: 94.95%
   - 그건 엄청난 돈이었다.
   - 그건 정말 어마어마한 돈이었다.
   - 내가 몇 년을 벌어도 못 모을 돈이었다.
-
-### "돈" + "이요" (7 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그거 내 돈이요
-  - 당신 거 아니고 어머니 돈이요
-  - 돈이요!
 
 ### "동감" + "이야" (7 occurrences)
 - Predicted: Space
@@ -8886,6 +9102,14 @@ Accuracy: 94.95%
   - 무슨 말씀인지 모르겠습니다
   - 무슨 말씀인지 알겠군요
 
+### "머리" + "예요" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 군대에 가는 사람은 다 짧은 머리예요.
+  - 그런데 이제 아주 짧은 머리예요!
+  - 근사한 백발 머리예요
+
 ### "명" + "에게" (7 occurrences)
 - Predicted: Space
 - Actual: None
@@ -8933,6 +9157,22 @@ Accuracy: 94.95%
   - 내가 진짜 미안한데 그거 무리야, 진짜
   - 너한텐 무리야
   - 안에 아재들이 깔려있는데에 내는 게 아닙니다 자넨 더 이상 무리야!
+
+### "문" + "이에요" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그것도 문이에요, 성식 씨.”
+  - 같은 문인 줄 알았는데 그건 찬장이고 이게 진짜 문이에요
+  - 그냥 문이에요.
+
+### "문" + "이요" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그 문이요?
+  - “네, 문이요!
+  - “문이요?”
 
 ### "문제" + "니까" (7 occurrences)
 - Predicted: Space
@@ -9038,14 +9278,6 @@ Accuracy: 94.95%
   - 누군가 다른 사람이라도 저들을 내보내
   - 마음에 드는 사람이라도 있니?
 
-### "사람" + "이었어요" (7 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 네, 멋있는 사람이었어요
-  - 다디나 비범하고 신비로운 사람이었어요
-  - 모르는 사람이었어요?
-
 ### "사람" + "일" (7 occurrences)
 - Predicted: Space
 - Actual: None
@@ -9093,6 +9325,14 @@ Accuracy: 94.95%
   - 가족 같은 사이예요
   - 결혼한 사이예요
   - 네, 아버지예요 생전에 알던 사이예요?
+
+### "사장님" + "이랑" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그럼 오늘 사장님이랑도 얘기해 보세요.”
+  - 나는 사장님이랑 성식 씨한테 말해요.
+  - 다음 날 아침에 나는 사장님이랑 손님한테 발표를 해요.
 
 ### "사진" + "입니다" (7 occurrences)
 - Predicted: Space
@@ -9157,14 +9397,6 @@ Accuracy: 94.95%
   - 그럴 생각이다
   - 날 도와주겠다는 그의 제안은 거절할 생각이다.
   - 받아들일 생각이다
-
-### "생일" + "이에요" (7 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그 사고 이후 처음 맞는… …생일이에요.
-  - 근데 오늘은 제 생일이에요
-  - 내일이 예고르 생일이에요 기억하고 있어요?
 
 ### "생일" + "이잖아" (7 occurrences)
 - Predicted: Space
@@ -9302,14 +9534,6 @@ Accuracy: 94.95%
   - 그리고 넌 위대한 전사의 아들이다.
   - 아들엔 아들이다
 
-### "아들" + "이랑" (7 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그래, 아들이랑 이야기하고 싶어 하네
-  - 내 아들이랑 얘기하는 거예요 아시겠죠?
-  - 아들이랑 방을 쓰라고 했어요
-
 ### "아들" + "입니다" (7 occurrences)
 - Predicted: Space
 - Actual: None
@@ -9326,13 +9550,13 @@ Accuracy: 94.95%
   - 내일부터 아빠라고 불러요?
   - 니가 아빠라고 불러줬으면 좋겠구나
 
-### "아침" + "이에요" (7 occurrences)
+### "아줌마" + "한테" (7 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 상쾌한 아침이에요, 코클리
-  - 아침이에요!
-  - 좋은 아침이에요
+  - 그 아줌마한테 무슨 짓을 했을까요?
+  - 살벌 아줌마한테 일러바치면 우린 끝장이야
+  - 아뇨, 아줌마한테 말씀은 많이 들었어요
 
 ### "애" + "라고" (7 occurrences)
 - Predicted: Space
@@ -9373,14 +9597,6 @@ Accuracy: 94.95%
   - 그 때가 언제인지 알아?
   - 나는 언젠가는 프랑스에 꼭 가야되는데, 그게 언제인지는 모르겠어.
   - 다음번은 언제인지 묻는 전화지
-
-### "엄마" + "예요" (7 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그 아이의 엄마예요
-  - 당신은… 라스텔 엄마예요
-  - 엄마 무덤에 들어간 유해가 아구스티나 엄마예요?
 
 ### "엉망진창" + "이야" (7 occurrences)
 - Predicted: Space
@@ -9526,6 +9742,14 @@ Accuracy: 94.95%
   - 당장 이반에게 전화해!
   - 병원에서 나왔을 때 이반에게 돌아가고 싶어 했는데 당신과 계셨으니까요
 
+### "이야기" + "예요" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - ‘너무 슬픈 이야기예요.’
+  - “긴 항해를 한다 해도, 이건 꽤 긴 이야기예요.”
+  - 다 지어낸 이야기예요
+
 ### "이야기" + "입니다" (7 occurrences)
 - Predicted: Space
 - Actual: None
@@ -9565,6 +9789,14 @@ Accuracy: 94.95%
   - 드문 일이네
   - 멋진 일이네
   - 아침마다 애들 깨우는 것도 일이네
+
+### "일" + "이네요" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “와, 정말 좋은 일이네요!”
+  - 그래요, 옛날 일이네요
+  - 끔찍한 일이네요
 
 ### "일" + "이든" (7 occurrences)
 - Predicted: Space
@@ -9686,14 +9918,6 @@ Accuracy: 94.95%
   - 나침반도 작동하고 소나도 정상입니다
   - 내부 기능은 정상입니다
 
-### "조금" + "밖에" (7 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 물이 조금밖에 안 나와요
-  - 시간이 단지 조금밖에 없어요.
-  - 우리는 조금밖에 시간이 없네
-
 ### "중" + "이래" (7 occurrences)
 - Predicted: Space
 - Actual: None
@@ -9726,14 +9950,6 @@ Accuracy: 94.95%
   - 믿기지 않겠지만 진심이에요
   - 의지 없어 보이고 당신이 원하는 수준의 현실감이 없을지 몰라도 내가 하는 말은 정말 진심이에요
 
-### "진짜" + "요" (7 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그러시구나 진짜요?
-  - 세상에, 진짜요?
-  - 아, 진짜요, 진짜?
-
 ### "진희" + "야" (7 occurrences)
 - Predicted: Space
 - Actual: None
@@ -9757,6 +9973,14 @@ Accuracy: 94.95%
   - 그것은 완전히 터무니없는 짓이다.
   - 리우 같은 도시에서 경찰관이 법을 집행하겠다며 섣불리 빈민가로 들어가는 것은 미친 짓이다
   - 못 할 짓이다, 진짜
+
+### "짓" + "이었어" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그건 샤이엔 짓이었어
+  - 그나저나 그쪽 보스들 짓이었어
+  - 미친 짓이었어
 
 ### "짓" + "이오" (7 occurrences)
 - Predicted: Space
@@ -9878,6 +10102,14 @@ Accuracy: 94.95%
   - 난 하울에게 힘이 되고 싶어
   - 너밖에 없어 하울에게 갈 수 있게 성을 움직여 줘
 
+### "할머니" + "예요" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “저 할머니예요?
+  - 우리 할머니예요
+  - 이 마을에서 밥을 제일 잘하는 할머니예요.
+
 ### "할아버지" + "께" (7 occurrences)
 - Predicted: Space
 - Actual: None
@@ -9934,6 +10166,14 @@ Accuracy: 94.95%
   - 경찰은 톰이 혼자인 척 했다고 생각하고 있어.
   - 경찰은 톰이 혼자인 척 했던 것이라고 믿고 있어.
 
+### "회사" + "야" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그런데 거기는 뭘 하는 회사야?”
+  - 거기는 정말 좋은 회사야!”
+  - 그게 무슨 회사야?”
+
 ### "회사원" + "이에요" (7 occurrences)
 - Predicted: Space
 - Actual: None
@@ -9949,14 +10189,6 @@ Accuracy: 94.95%
   - 《십만 권의 책》과는 달랐다.
   - 《십만 권의 책》은 항아리를 만드는 법은 알려 줬지만, 아름다운 항아리를 만드는 법까지 가르쳐 주지는 않았다.
   - 나는 각 건물에 적용되는 규칙, 즉 《십만 권의 책》에 실린 건축 조건에 대해 꺼냈다.
-
-### "가방" + "이야" (6 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 내 가방이 아니라 자네 가방이야
-  - 누구 가방이야?
-  - 돈 가방이야 관광객들하고 미군들이 프랑스 돈으로 바꿔서 여기로 다시 보낸다구
 
 ### "가족" + "한테" (6 occurrences)
 - Predicted: Space
@@ -10014,6 +10246,22 @@ Accuracy: 94.95%
   - 미나스 티리스까진 먼 거리야
   - 여긴 나의 거리야
 
+### "거짓말" + "이라고" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 거짓말 아니라고 거짓말이라고 생각 안 한단다
+  - 거짓말이라고 말이야
+  - 거짓말이라고, 이 쓰레기 자식아!
+
+### "거짓말" + "이잖아" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 거짓말이잖아 네 말 다.
+  - 그거 거짓말이잖아.
+  - 그건 거짓말이잖아
+
 ### "거짓말" + "이죠" (6 occurrences)
 - Predicted: Space
 - Actual: None
@@ -10021,6 +10269,14 @@ Accuracy: 94.95%
   - 거부감이 없었다면 거짓말이죠
   - 거짓말이죠?
   - 그것도 거짓말이죠 왜 거짓말했어요?
+
+### "거짓말" + "인" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 거짓말인 거 알아요
+  - 그게 거짓말인 건 나만 알아요.
+  - 그러니까 저 한국인 승객은 거짓말인 거죠?
 
 ### "거짓말쟁이" + "예요" (6 occurrences)
 - Predicted: Space
@@ -10166,6 +10422,14 @@ Accuracy: 94.95%
   - 고작 넉 달째라 공식적인 사이인진 모르지만 제일 환상적인 키스라던데
   - 그건 공식적인 이유지.
 
+### "광수" + "한테" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “광수한테 너무 미안해.
+  - “광수한테 전화는 내가 할게.
+  - “광수한테는 말도 못 하고 왔어.
+
 ### "광호" + "야" (6 occurrences)
 - Predicted: Space
 - Actual: None
@@ -10213,6 +10477,14 @@ Accuracy: 94.95%
   - 그거랑 무슨 상관이에요?
   - 그거랑은 달라
   - 네 괴물도 그거랑 비슷한 거냐?
+
+### "그림" + "이에요" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 얼굴이 많은 그림이에요
+  - 엄마를 그린 그림이에요.
+  - 정말 잘 그린 그림이에요!
 
 ### "기회" + "란" (6 occurrences)
 - Predicted: Space
@@ -10318,14 +10590,6 @@ Accuracy: 94.95%
   - 날씨가 좋은 날이면 햇볕이 물을 기분 좋게 데워 준다.
   - 다음 날이면 물을 흘려보내 깨끗이 씻어 낼 수 있을 만큼이었다.
 
-### "날" + "이었어" (6 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그날이 내 인생 최고의 날이었어
-  - 뭣 같은 날이었어
-  - 안 좋은 날이었어
-
 ### "남자" + "다" (6 occurrences)
 - Predicted: Space
 - Actual: None
@@ -10357,6 +10621,14 @@ Accuracy: 94.95%
   - 그는 정말 비참하고 갈 길 잃은 남자였어
   - 난 항상 규칙을 따르는 남자였어.
   - 내가 더 괜찮은 남자였어
+
+### "남자" + "예요" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 귀엽고 사랑스런 나만의 강아지 날 사랑하는 남자예요 아내를 버, 범하기라도 했다면, 맙소사!
+  - 그 남자예요
+  - 그게 서베를린 남자예요?
 
 ### "내용" + "입니다" (6 occurrences)
 - Predicted: Space
@@ -10550,14 +10822,6 @@ Accuracy: 94.95%
   - 내 동생에게.
   - 동생에게 옛날 얘기 하나 해주렴 그럼 얌전해질 거야
 
-### "동생" + "이야" (6 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 내 사촌 동생이야, 여러분.
-  - 내 사촌 동생이야.
-  - 동생이야
-
 ### "둘" + "인" (6 occurrences)
 - Predicted: Space
 - Actual: None
@@ -10605,6 +10869,14 @@ Accuracy: 94.95%
   - 공기 때문인 것 같아
   - 난 언니 때문인 줄 알았는데 먹어라
   - 시차 때문인 것 같아요
+
+### "를" + "요" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그런 곳을 당신과 함께 친구들과 함께 걷는 거죠 지도가 없는 대지를요
+  - 당신들 모두를요
+  - 왜 이 나라의 대다수 과학자들이 스트로스 씨를 관직에서 퇴출시키고 싶어 하는지를요
 
 ### "마녀" + "에게" (6 occurrences)
 - Predicted: Space
@@ -10702,6 +10974,14 @@ Accuracy: 94.95%
   - 그러다 로잔의 말에 넘어갈 때가 제일 문제다
   - 네가 역사에 남게 될지 아니면 이름 모를 사막에 뿌려진 한줌의 모래처럼 흔적도 없이 사라질지는 네가 결정할 문제다.
 
+### "문제" + "일" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 머리를 말리거나 빗는 게 문제일 만큼 길게 길러 본 적은 없었다.
+  - 밑에선 배짱이 없어 문제일 테고 무슨 배짱요?
+  - 어떻게 생각하느냐가 문제일 거야
+
 ### "물" + "이라도" (6 occurrences)
 - Predicted: Space
 - Actual: None
@@ -10709,6 +10989,14 @@ Accuracy: 94.95%
   - 내가 물이라도 좀 사 올게
   - 물이라도 마셔
   - 아니면 물이라도?
+
+### "물고기" + "야" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “물고기야!
+  - 물고기야
+  - 물고기야!
 
 ### "뭐" + "였죠" (6 occurrences)
 - Predicted: Space
@@ -10742,14 +11030,6 @@ Accuracy: 94.95%
   - 난 반대야
   - 난 반대야.
 
-### "밤" + "이에요" (6 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 내 평생 제일 멋진 밤이에요
-  - 밤이에요
-  - 오늘 밤은 사랑을 하는 밤이에요
-
 ### "밥맛" + "이야" (6 occurrences)
 - Predicted: Space
 - Actual: None
@@ -10773,6 +11053,22 @@ Accuracy: 94.95%
   - 구닥다리 방법이지
   - 서두르는 방법이지, 친구 고마워 빚을 졌어.
   - 아니면 어려운 방법이지.
+
+### "배" + "예요" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 값은 또 우리보다 두세 배예요
+  - 네, 아일랜드 배예요
+  - 이건 진짜 우리 아빠 배예요!”
+
+### "배우" + "였어" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “엄마가 배우였어?
+  - “엄마가 배우였어?”
+  - 그래, 난 배우였어.
 
 ### "번" + "이면" (6 occurrences)
 - Predicted: Space
@@ -10949,6 +11245,14 @@ Accuracy: 94.95%
   - 그의 모친은 매우 의존적이고 괴팍한 사람이었는데 수년 동안 세상과 담을 쌓고 아들과 단둘이서 살았습니다
   - 아이, 네 엄마가 얼마나 착한 사람이었는데 아니, 뭐
   - 열받아 해 우리 같은 평범한 사람이었는데 교수로 일하다 갑자기 회까닥했지 가족을 버리고 게릴라가 됐어
+
+### "사람" + "이었어" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 광수는 영화를 찍는 사람이었어.”
+  - 그의 형제는 매우 감수성 풍부하고 재능 있는 사람이었어
+  - 네 아버지는 자상한 사람이었어
 
 ### "사람" + "이었죠" (6 occurrences)
 - Predicted: Space
@@ -11198,6 +11502,14 @@ Accuracy: 94.95%
   - 셋이서 가면, 열 정돈 수월히 손볼 수 있지
   - 셋이서 가서 후딱 해치우고 오자
 
+### "소" + "랑" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그럼 내일 소랑 같이 너희 집에 갈게.
+  - 그럼 내가 이기면, 내가 매일 소랑 같이 너희 집에 갈게.
+  - 나는 소랑 아이를 데리고 만석이 집에 가요.
+
 ### "소용" + "이야" (6 occurrences)
 - Predicted: Space
 - Actual: None
@@ -11294,13 +11606,13 @@ Accuracy: 94.95%
   - 아, 일어나 봐 일어나 봐, 이 씹새끼야!
   - 야 너 그것만 가르쳐 줘 씹새끼야, 일루 와!
 
-### "아들" + "이에요" (6 occurrences)
+### "아내" + "야" (6 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 내 아들이에요!
-  - 내 아들이에요.
-  - 아들이에요, 딸이에요?
+  - “우리 아내야.
+  - 난 아내야
+  - 내 아내야
 
 ### "아들" + "이지" (6 occurrences)
 - Predicted: Space
@@ -11358,14 +11670,6 @@ Accuracy: 94.95%
   - 그럼 아줌마랑 같이 계란빵 먹는 모습만 찍을게요
   - 아줌마랑 같은 처지군요
 
-### "아줌마" + "한테" (6 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그 아줌마한테 무슨 짓을 했을까요?
-  - 살벌 아줌마한테 일러바치면 우린 끝장이야
-  - 아뇨, 아줌마한테 말씀은 많이 들었어요
-
 ### "악마" + "에게" (6 occurrences)
 - Predicted: Space
 - Actual: None
@@ -11389,6 +11693,14 @@ Accuracy: 94.95%
   - 나는 안토니오에게 개점 점심 메뉴는 간단하게 하라고 했지만, 그는 정반대로 했다.
   - 나는 안토니오에게 엄마 이름을 붙여 팔라고 꼭 당부했다.
   - 돈 안토니오에게 가서 부두로 갈 마차 준비하라 해, 가라
+
+### "암호" + "예요" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그게 우리 암호예요!
+  - 그게 우리 암호예요!”
+  - 그래서 이제 그 말은 아주 좋은 암호예요.
 
 ### "애" + "잖아" (6 occurrences)
 - Predicted: Space
@@ -11445,6 +11757,14 @@ Accuracy: 94.95%
   - 고아원을 찾고 있는데 어디인지 아세요?
   - 내가 나중에 그게 어디인지 이야기해 줄게.
   - 어디인지 알겠어요
+
+### "어머니" + "예요" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “아, 어머니예요?”
+  - “어머니예요?
+  - 그녀는 내 언니가 아니라 어머니예요.
 
 ### "언니" + "에게" (6 occurrences)
 - Predicted: Space
@@ -11518,6 +11838,22 @@ Accuracy: 94.95%
   - 그리고 이게 그 일기들을 쓴 여자죠
   - 연기력이 대단한 여자죠
 
+### "열쇠" + "예요" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 내 열쇠예요!
+  - 두려움이 열쇠예요
+  - 사라진 아틀란티스를 찾아낼 열쇠예요
+
+### "영화" + "야" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그건 광수 영화야.
+  - 다 영화야 영화!
+  - 또 영화야?
+
 ### "영화" + "에선" (6 occurrences)
 - Predicted: Space
 - Actual: None
@@ -11525,14 +11861,6 @@ Accuracy: 94.95%
   - 내 영화에선 온갖 일들이 다 일어나요
   - 영화에선 가상이 현실과 똑같은 현실이잖아
   - 영화에선 되던데?
-
-### "영화" + "예요" (6 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 무슨 영화예요?
-  - 수입 영화예요?
-  - 어느 나라 영화예요?
 
 ### "예술" + "이야" (6 occurrences)
 - Predicted: Space
@@ -11581,6 +11909,14 @@ Accuracy: 94.95%
   - 검은여우단 걔네들이 꽃님이한테 무슨 짓을 할지도 모르는… 내가 왜 사는 줄 알아?
   - 그거를 임호신이한테 맡긴 기죠
   - 소영이는 우성이한테 말을 안 걸더라
+
+### "이거" + "죠" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “아, 이거죠?”
+  - 그러니까 우리가 이거를 해결해서 쪽바리들한테 생색을 좀 내고 양키들한테는 아양을 좀 떨자, 이거죠?
+  - 근데 내일 안 나온다 이거죠?
 
 ### "이름" + "이랑" (6 occurrences)
 - Predicted: Space
@@ -11750,6 +12086,14 @@ Accuracy: 94.95%
   - 샷 한 잔요
   - 슈납스 한 잔요
 
+### "재하" + "한테" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “나는 재하한테 할 말 없어.”
+  - “재하한테 말해 줘.
+  - 그리고 재하한테 말해요.
+
 ### "저" + "야말로" (6 occurrences)
 - Predicted: Space
 - Actual: None
@@ -11894,14 +12238,6 @@ Accuracy: 94.95%
   - 사퍼의 집에서요
   - 언젠가 집에서요 처음엔 계약을 못 했어요
 
-### "짓" + "이었어" (6 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그건 샤이엔 짓이었어
-  - 그나저나 그쪽 보스들 짓이었어
-  - 미친 짓이었어
-
 ### "짓" + "입니까" (6 occurrences)
 - Predicted: Space
 - Actual: None
@@ -12038,6 +12374,22 @@ Accuracy: 94.95%
   - 들어가서 커피라도 한잔 하시겠어요
   - 미리 전화를 주셨으면 커피라도 준비했을 텐데요
 
+### "커피" + "야" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “아이고, 이게 커피야?
+  - 내가 지금 원하는 건 따끈한 커피야.
+  - 아주 좋은 커피야!”
+
+### "콩" + "이야" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그래, 콩이야.
+  - “콩이야, 산책 가자!
+  - “콩이야, 왜 그래?
+
 ### "탈" + "이야" (6 occurrences)
 - Predicted: Space
 - Actual: None
@@ -12069,30 +12421,6 @@ Accuracy: 94.95%
   - 그래, 행복한 편이지
   - 그런 편이지
   - 너도 저 자식들 편이지?
-
-### "편지" + "야" (6 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 개인적 편지야
-  - 군대에서 보낸 편지야
-  - 너한테 온 편지야
-
-### "편지" + "예요" (6 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그들은 남의 편지를 태연히 보지 약혼자 편지예요
-  - 마지막 편지예요
-  - 베로카의 편지예요
-
-### "하나" + "예요" (6 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - “오늘 지금까지 먹은 건 스콘 하나예요.”
-  - 그러니 내게 주어진 선택은 단 하나예요
-  - 그럼 그냥 연변에서 사람 하나 쓰지 말입니다 여자애 하나예요, 그냥
 
 ### "하나" + "인" (6 occurrences)
 - Predicted: Space
@@ -12238,6 +12566,14 @@ Accuracy: 94.95%
   - 당신은 환영이야
   - 언제든 환영이야
 
+### "회사" + "요" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “문 회사요?”
+  - 그 회사요?
+  - 새로운 회사요
+
 ### "휴일" + "이니까요" (6 occurrences)
 - Predicted: Space
 - Actual: None
@@ -12254,6 +12590,14 @@ Accuracy: 94.95%
   - 근데 내일은 휴일이에요.
   - 근데 수요일은 휴일이에요.
 
+### "," + "‘" (5 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - “네, ‘좋은 회사’입니다.”
+  - “아니야, ‘네’라고 써 줘!”
+  - 다음 달에 ‘네’라고 할까요, ‘아니요’라고 할까요?
+
 ### "-" + "아" (5 occurrences)
 - Predicted: None
 - Actual: Space
@@ -12269,6 +12613,14 @@ Accuracy: 94.95%
   - 고객이 전화를 받지 않아 삐 소리 후… - -
   - 마이너스… - -
   - 아, 저… - -
+
+### "가방" + "이에요" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “자, 이 가방이에요.
+  - 그런데 왜 ‘제 가방이에요’라고 했어요?”
+  - 이건 누구 가방이에요?
 
 ### "가족" + "이에요" (5 occurrences)
 - Predicted: Space
@@ -12301,6 +12653,14 @@ Accuracy: 94.95%
   - "보텍스"를 막을 방법은 두 가지야 저주 건 자가 직접 저주를 풀거나 여자가 죽는 거지
   - 괴로운 건 한 가지야
   - 내가 무서워하는 게 딱 두 가지야 혼자 있는 거랑 글을 못 쓰는 건데
+
+### "가짜" + "예요" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “이 여자는 가짜예요!
+  - 가짜예요
+  - 모두 가짜예요!
 
 ### "감동적" + "이야" (5 occurrences)
 - Predicted: Space
@@ -12382,14 +12742,6 @@ Accuracy: 94.95%
   - 그래서 내가 거기에 적어 놓은 거잖니?
   - 다만 사람들의 편견에 맘이 상했고 그래서 사람들을 싫어하는 거잖니?
 
-### "거짓말" + "이라고" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 거짓말 아니라고 거짓말이라고 생각 안 한단다
-  - 거짓말이라고 말이야
-  - 거짓말이라고, 이 쓰레기 자식아!
-
 ### "거짓말" + "이었어" (5 occurrences)
 - Predicted: Space
 - Actual: None
@@ -12397,22 +12749,6 @@ Accuracy: 94.95%
   - 거짓말이었어
   - 내 누이는 사랑한다는 얘기는 거짓말이었어
   - 너에게 일을 해달라고 한 건 거짓말이었어
-
-### "거짓말" + "이잖아" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 거짓말이잖아 네 말 다.
-  - 그건 거짓말이잖아
-  - 그럼 그것도 거짓말이잖아
-
-### "거짓말" + "인" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 거짓말인 거 알아요
-  - 그러니까 저 한국인 승객은 거짓말인 거죠?
-  - 다 거짓말인 거 아시죠?
 
 ### "걸" + "지도" (5 occurrences)
 - Predicted: Space
@@ -12630,14 +12966,6 @@ Accuracy: 94.95%
   - 난 그놈이랑 먼저 이야기하고 싶은데 아니, 토니 리처드의 목소리를 들어야 하네
   - 너 그놈이랑 붙어먹고 있었잖아
 
-### "그대로" + "예요" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그대로예요
-  - 들은 대로 말했고 그 증언은 그대로예요 심리학자와 시각 장애 전문가 모두 청각 기억력은 뛰어나다고 했습니다
-  - 말씀하신 그대로예요
-
 ### "그대로" + "입니다" (5 occurrences)
 - Predicted: Space
 - Actual: None
@@ -12709,6 +13037,14 @@ Accuracy: 94.95%
   - 기적이에요
   - 놀라운 기적이에요
   - 머리를 움직이다니 기적이에요
+
+### "기태" + "야" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “기태야!
+  - “기태야, 그런데 눈 사진은?”
+  - “기태야, 아무것도 안 보여.”
 
 ### "까지" + "라도" (5 occurrences)
 - Predicted: Space
@@ -12861,14 +13197,6 @@ Accuracy: 94.95%
   - 남편께서 담요를 빌려줬어요
   - 남편께서 의사이시니 모든 책임을 져야 합니다
   - 남편께서 절 안 좋아하셔서 알겠어요
-
-### "남편" + "이에요" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 남편이에요.
-  - 남편이에요?
-  - 다비드 오르티스는 제 남편이에요
 
 ### "낭비" + "라고" (5 occurrences)
 - Predicted: Space
@@ -13214,14 +13542,6 @@ Accuracy: 94.95%
   - 레스토랑에서요?
   - 아니면 레스토랑에서요.
 
-### "를" + "요" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그런 곳을 당신과 함께 친구들과 함께 걷는 거죠 지도가 없는 대지를요
-  - 당신들 모두를요
-  - 왜 이 나라의 대다수 과학자들이 스트로스 씨를 관직에서 퇴출시키고 싶어 하는지를요
-
 ### "마련" + "이다" (5 occurrences)
 - Predicted: Space
 - Actual: None
@@ -13237,6 +13557,14 @@ Accuracy: 94.95%
   - 누구나 언젠가는 죽게 마련이야!
   - 문명과 양심은 쉽게 무너지기 마련이야
   - 봄에 비가 많이 오면 그해 여름은 엄청 뜨겁기 마련이야
+
+### "마을" + "이에요" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 산 밑에 있는 아주 작은 마을이에요.
+  - 산내는 아주 작은 마을이에요.
+  - 옛날, 어느 작은 마을이에요.
 
 ### "마지막" + "입니다" (5 occurrences)
 - Predicted: Space
@@ -13301,6 +13629,14 @@ Accuracy: 94.95%
   - 내 맘이야
   - 내 맘이야 너나 잘해!
   - 내가 앞자리니까 내 맘이야
+
+### "맛" + "이야" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “이 맛이야!
+  - 번쩍, 우르르꽝 하는 맛이야, 그렇지?
+  - 순순히 내주면 그게 무슨 맛이야?
 
 ### "망정" + "이지" (5 occurrences)
 - Predicted: Space
@@ -13406,14 +13742,6 @@ Accuracy: 94.95%
   - 내 자세가 문제인가?
   - 대체 뭐가 문제인가?
 
-### "문제" + "일" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 머리를 말리거나 빗는 게 문제일 만큼 길게 길러 본 적은 없었다.
-  - 밑에선 배짱이 없어 문제일 테고 무슨 배짱요?
-  - 어떻게 생각하느냐가 문제일 거야
-
 ### "문제" + "입니다" (5 occurrences)
 - Predicted: Space
 - Actual: None
@@ -13518,6 +13846,14 @@ Accuracy: 94.95%
   - 미끼를 던지고 유인했어요 한 번도 본 적 없는 엄청나고 특별한 트릭을 가능케 할 최고의 인재들로 말이죠 그 결과가 오늘 밤입니다
   - 좋은 밤입니다, 정문 안 닫힌 거 아셨는지요?
 
+### "밥" + "이야" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그건 내 밥이야!”
+  - 나 밥이야
+  - 모두, 여긴 밥이야
+
 ### "뱀" + "이야" (5 occurrences)
 - Predicted: Space
 - Actual: None
@@ -13541,6 +13877,14 @@ Accuracy: 94.95%
   - 나도 모르는 번호야.
   - 새 이름하고 사회 보장 번호야
   - 아까부터 계속 호출했는데 아, 그게… 근데 이거 무슨 번호야?
+
+### "범인" + "이에요" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “승기 씨가 범인이에요.”
+  - 그가 범인이에요
+  - 배심원들도 이제 ‘승기 씨가 범인이에요’라고 해요.
 
 ### "범죄" + "야" (5 occurrences)
 - Predicted: Space
@@ -13662,6 +14006,14 @@ Accuracy: 94.95%
   - 불행한 사고였어
   - 뺑소니 사고였어
 
+### "사고" + "였어요" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “다리는 사고였어요.”
+  - 그 학생의 죽음은 비극적인 사고였어요
+  - 그건 사고였어요
+
 ### "사람" + "으로서" (5 occurrences)
 - Predicted: Space
 - Actual: None
@@ -13677,14 +14029,6 @@ Accuracy: 94.95%
   - 그 신부는 매우 훌륭한 사람이었습니다, 적도 없고요
   - 늘 합리적인 사람이었습니다
   - 빠트리스는 이 시대의 위대한 작곡가 중 한 사람이었습니다
-
-### "사람" + "이었어" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그의 형제는 매우 감수성 풍부하고 재능 있는 사람이었어
-  - 네 아버지는 자상한 사람이었어
-  - 미네기시는 잔인한 인간이었지만 고지식해서 전통과 의리에 죽고 사는 사람이었어
 
 ### "사람" + "한테서" (5 occurrences)
 - Predicted: Space
@@ -13838,6 +14182,14 @@ Accuracy: 94.95%
   - 생일이라고 드셨어요 큰형님께 술 깨는 약을 가져오시라고 전해
   - 생일이라고 치지, 뭐
 
+### "선물" + "이라고" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “이게 네 선물이라고?
+  - 그리고 막강한 힘을 줄 선물이라고 전해라 전쟁에서 우리의 운명을 바꿀 무기라고 보로미르가 죽은 이유 아세요?
+  - 깜짝 선물이라고?
+
 ### "선물" + "이지" (5 occurrences)
 - Predicted: Space
 - Actual: None
@@ -13854,6 +14206,14 @@ Accuracy: 94.95%
   - 생일 선물입니다
   - 선물입니다
 
+### "설탕" + "이야" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “엄마 찌개도 이렇게 다 설탕이야?”
+  - 근데 ‘이거 다 설탕이야’라고 해.
+  - 난 친구한테 그런 말을 잘 못해… 이거 다 설탕이야.”
+
 ### "셈" + "이냐" (5 occurrences)
 - Predicted: Space
 - Actual: None
@@ -13869,6 +14229,14 @@ Accuracy: 94.95%
   - 드디어 왔군 일본의 소년이여 카프로니 백작님
   - 일본의 소년이여 내 꿈과 네 꿈이 달라붙었다는 거냐?
   - 일본의 소년이여 네, 엄청난 바람이 불고 있어요
+
+### "소라" + "야" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그래, 소라야.
+  - “나 왔어, 소라야.”
+  - “소라야, 너 어디 있어?”
 
 ### "소리" + "군" (5 occurrences)
 - Predicted: Space
@@ -13909,22 +14277,6 @@ Accuracy: 94.95%
   - 속임수야, 어떻게 한 거죠?
   - 속임수야?
   - 속임수일 뿐이라고 다 속임수야
-
-### "손님" + "이에요" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그냥 삼촌 손님이에요
-  - 엄마, 그냥 손님이에요
-  - 저기 아빠 손님이에요?
-
-### "손님" + "한테" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 손님한테 개기다 맞았겠죠
-  - 손님한테 물어봐
-  - 손님한테 받은 거예요
 
 ### "손님들" + "한테" (5 occurrences)
 - Predicted: Space
@@ -14070,14 +14422,6 @@ Accuracy: 94.95%
   - 예 우리 아가씨요
   - 이 아가씨요
 
-### "아내" + "야" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 난 아내야
-  - 내 아내야
-  - 네 여자 친구가 나를 가위로 찔렀잖아 이제는 내 아내야
-
 ### "아들" + "이라고" (5 occurrences)
 - Predicted: Space
 - Actual: None
@@ -14102,6 +14446,14 @@ Accuracy: 94.95%
   - 아빠라는 게 머리도 못 쓰다듬고 볼도 못 만지고 부드럽고 따뜻한 녀석들을 안아주지도 못 해
   - 톰이 막장 아빠라는 것은 알고 있어.
 
+### "아빠" + "요" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “나랑 아빠요!
+  - 사파라즈 그리고 아빠요 매일 밤마다 그의 행성을 보며 손을 흔들 거예요
+  - 아기 아빠요
+
 ### "아이" + "라고" (5 occurrences)
 - Predicted: Space
 - Actual: None
@@ -14125,6 +14477,14 @@ Accuracy: 94.95%
   - 그가 생부란 거 알았잖아 그의 아이였어
   - 그녀는 정말 착한 아이였어.
   - 난 기쁨이 넘치는 아이였어
+
+### "아이" + "예요" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 기타는 지도만 잘 받으면 국제 대회에서 메달을 딸 아이예요
+  - 똑똑한 아이예요
+  - 어리고 경험 없는 아이예요
 
 ### "아이" + "일" (5 occurrences)
 - Predicted: Space
@@ -14326,14 +14686,6 @@ Accuracy: 94.95%
   - 영광이야
   - 영광이야!
 
-### "영화" + "야" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 다 영화야 영화!
-  - 또 영화야?
-  - 똥꼬 따이는 게 처음은 아니지만 이건 디즈니 영화야
-
 ### "영화" + "죠" (5 occurrences)
 - Predicted: Space
 - Actual: None
@@ -14357,6 +14709,14 @@ Accuracy: 94.95%
   - 나는… 마블의 예수야
   - 난 마블의 예수야
   - 네가 예수야?
+
+### "오늘" + "이야" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그냥 오늘이야.”
+  - 그럼 오늘이야.
+  - 아냐 오늘이야
 
 ### "오랜만" + "이네" (5 occurrences)
 - Predicted: Space
@@ -14486,6 +14846,22 @@ Accuracy: 94.95%
   - 분명 유령이야
   - 에드거, 유령이야!
 
+### "유리" + "한테" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그럼 유리한테 그렇게 말해.”
+  - “나도 유리한테 할 말 없어.”
+  - “유리한테 말해 줘.
+
+### "은호" + "야" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “미안해, 은호야.
+  - “은호야!
+  - “은호야!”
+
 ### "의미" + "인지" (5 occurrences)
 - Predicted: Space
 - Actual: None
@@ -14517,14 +14893,6 @@ Accuracy: 94.95%
   - 어디 보자 이거랑 저건… 실례하겠습니다
   - 이거랑 다른 거야!
   - 이거랑 똑같은 영양제가 피해자랑 같이 묻혀 있었다?
-
-### "이거" + "죠" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그러니까 우리가 이거를 해결해서 쪽바리들한테 생색을 좀 내고 양키들한테는 아양을 좀 떨자, 이거죠?
-  - 근데 내일 안 나온다 이거죠?
-  - 멋진 건 이거죠
 
 ### "이들" + "에게" (5 occurrences)
 - Predicted: Space
@@ -14558,6 +14926,14 @@ Accuracy: 94.95%
   - 아니, 자기 이름이잖아
   - 이거 일본 이름이잖아, 이거
 
+### "이모" + "한테" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 얼른 이모한테 가자
+  - 영호가 이모한테 말해요.
+  - 이거 이모한테 줘
+
 ### "이상" + "이에요" (5 occurrences)
 - Predicted: Space
 - Actual: None
@@ -14581,14 +14957,6 @@ Accuracy: 94.95%
   - 되도록 많은 여자를 만나서 이상적인 여자를 고르고 싶어
   - 사실 교도소야말로 기도를 배우기에 이상적인 장소입니다
   - 이상적인 세상이에요.
-
-### "이야기" + "예요" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - “긴 항해를 한다 해도, 이건 꽤 긴 이야기예요.”
-  - 다 지어낸 이야기예요
-  - 세 사람, 세 가지 이야기예요
 
 ### "이야기" + "죠" (5 occurrences)
 - Predicted: Space
@@ -14645,14 +15013,6 @@ Accuracy: 94.95%
   - 그래, 나를 그렇게 데려간 건 이상한 일이긴 했지만, 그들은 나를 해치지 않았다.
   - 그래도 정말 안타까운 일이긴 하지!
   - 나랑 상관없는 일이긴 한데 그래도 박살을 내버려
-
-### "일" + "이네요" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그래요, 옛날 일이네요
-  - 끔찍한 일이네요
-  - 모를 일이네요
 
 ### "일" + "이니까요" (5 occurrences)
 - Predicted: Space
@@ -14757,6 +15117,14 @@ Accuracy: 94.95%
   - 누구에게도 방해가 되지 않을 자리였다.
   - 다른 배들과는 넉넉히 떨어진 자리였다.
   - 벽난로 가까이에 있어 따뜻하고 조명도 환한 자리였다.
+
+### "자리" + "예요" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그건 내 자리예요
+  - 내가 차지한 자리예요
+  - 여기는 이제 우리 자리예요.
 
 ### "자리" + "인데" (5 occurrences)
 - Predicted: Space
@@ -14926,6 +15294,14 @@ Accuracy: 94.95%
   - 앞으로 조금이면 돼
   - 조금이라도 괜찮아, 앞으로 조금이면 돼
 
+### "조금" + "이에요" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그런데 할머니, 조금이 얼마나 조금이에요?”
+  - “아, 이게 조금이에요?
+  - “조금이 얼마나 조금이에요?”
+
 ### "존재" + "였어" (5 occurrences)
 - Predicted: Space
 - Actual: None
@@ -14966,6 +15342,14 @@ Accuracy: 94.95%
   - 녹음 중인가?
   - 카티레 일광욕 중인가?
 
+### "지갑" + "이에요" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그거 제 지갑이에요!”
+  - 그럼 그건 이 사람 지갑이에요!
+  - 당신 지갑이에요
+
 ### "지경" + "이었다" (5 occurrences)
 - Predicted: Space
 - Actual: None
@@ -14973,6 +15357,14 @@ Accuracy: 94.95%
   - 그렇긴 해도 배가 고파 죽을 지경이었다.
   - 서장은 범죄를 막을 생각이 아예 없는 사람처럼 보일 지경이었다
   - 안토니오는 얼굴이 새빨개져 아무 말도 하지 못할 지경이었다.
+
+### "지금" + "요" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “지금요.”
+  - “지금요?
+  - 네, 지금요
 
 ### "지랄들" + "이야" (5 occurrences)
 - Predicted: Space
@@ -15062,6 +15454,14 @@ Accuracy: 94.95%
   - 복잡한 질문입니다.
   - 유도성 질문입니다
 
+### "집" + "에요" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “집에요.
+  - 내일 저녁까지는 집에 있어야 해 잉글랜드에 있는 집에요
+  - 이브 집에요, 왜요?
+
 ### "집" + "이고" (5 occurrences)
 - Predicted: Space
 - Actual: None
@@ -15085,6 +15485,14 @@ Accuracy: 94.95%
   - 내가 기억하기로는 크고 담장이 아주 튼튼한 집이었다.
   - 숲은 마법과 놀라움으로 가득한 생명체들의 집이었다
   - 이제 그 오두막은 내 집이었다.
+
+### "집" + "이요" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “우리 집은… 엄마랑 사는 집이요.”
+  - 그네 달린 이 집이요?
+  - 아이가 아버지와 같은 이름과 집을 가졌으면 해요 바로 이 집이요
 
 ### "집" + "이잖아요" (5 occurrences)
 - Predicted: Space
@@ -15262,6 +15670,14 @@ Accuracy: 94.95%
   - 이번에는 캐시에게 그럼 나한테 잘해
   - 친구 이사벨라가 사랑을 담아 캐시에게 어느 날 본 언니의 아름다운 옆모습이에요
 
+### "커피" + "랑" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 에밀, 커피랑 캐비아 부탁해!
+  - 영호가 커피랑 물을 가져와요.
+  - 커피랑 샌드위치예요
+
 ### "크리스마스" + "야" (5 occurrences)
 - Predicted: Space
 - Actual: None
@@ -15285,6 +15701,14 @@ Accuracy: 94.95%
   - 박 씨, 업동아, 태호야
   - 야, 태호야
   - 어, 태호야
+
+### "파마" + "예요" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그럼 이제 파마예요!”
+  - 그리고 이제 나도 파마예요.
+  - 여긴 다들 파마예요.
 
 ### "판" + "이야" (5 occurrences)
 - Predicted: Space
@@ -15317,14 +15741,6 @@ Accuracy: 94.95%
   - 같은 편이다
   - 시간은 언제나 내 편이다.
   - 신은 우리의 편이다
-
-### "편지" + "요" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 당신 딸에게 품고 있는 연정에 대한 편지요
-  - 당신이 답장을 했어야만 했던 편지요
-  - 무슨 편지요?
 
 ### "표정" + "이었다" (5 occurrences)
 - Predicted: Space
@@ -15397,6 +15813,14 @@ Accuracy: 94.95%
   - 그것도 단 하루 만에?
   - 문을 연 지 하루 만에 노끈과 돛천을 빼고는 거의 모든 물건이 동났다.
   - 뭐 사람 셋이서 하루 만에 여기를 망쳐놓을 수는 없겠지
+
+### "학생" + "이었어요" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “학생이었어요.
+  - 이 아이는 학생이었어요.
+  - 하지만 옛날에는 판수 아저씨하고 미숙 아줌마도 여기 학생이었어요.
 
 ### "할아버지" + "랑" (5 occurrences)
 - Predicted: Space
@@ -15502,13 +15926,13 @@ Accuracy: 94.95%
   - 선생님, 응급 환자예요
   - 아구스티나는 암 환자예요
 
-### "회사" + "요" (5 occurrences)
+### "회사" + "입니다" (5 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 그 회사요?
-  - 새로운 회사요
-  - 이벤트 회사요?
+  - “네, 문 회사입니다!
+  - “네, 문 회사입니다!”
+  - “우리 회사는 아주 좋은 회사입니다.
 
 ### "흑인" + "이야" (5 occurrences)
 - Predicted: Space
@@ -15670,6 +16094,22 @@ Accuracy: 94.95%
   - 거기야 늘 그렇잖아요
   - 아니, 들어가, 바로 거기야
 
+### "거짓말" + "이지" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그거 또 거짓말이지?”
+  - 거짓말이지
+  - 거짓말이지?
+
+### "거짓말" + "입니다" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 거짓말입니다
+  - 거짓말입니다.”
+  - 그 여자가 나라오 분명 거짓말입니다!
+
 ### "거짓말쟁이" + "라고" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -15701,6 +16141,14 @@ Accuracy: 94.95%
   - 그 자식, "마을이 걱정이다"라고 해놓곤 지 딸 걱정만 하고 있잖아!
   - 나는 새 직장에서 잘 할 수 있을지 걱정이다.
   - 아… 근데 우리 학교 편집기가 너무 오래돼서 걱정이다
+
+### "걱정" + "입니다" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “저도 가온 씨가 걱정입니다.
+  - 걱정입니다
+  - 손권과 유비 역적이 강남을 차지하고 조정을 무시하니 제때 치지 않으면 한 황실이 넘어갈까 걱정입니다
 
 ### "걸작" + "이야" (4 occurrences)
 - Predicted: Space
@@ -16070,6 +16518,22 @@ Accuracy: 94.95%
   - 그때까진 이 정의를 내 딸의 결혼 선물로 치지 감사합니다, 대부
   - 그때까진 입 다물게
 
+### "그림" + "이야" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 내 그림이야!”
+  - 멋진 그림이야
+  - 이거 정말 멋진 그림이야 멋진 그림이라 점점 더 좋아지고 있어
+
+### "그림" + "이요" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그림이요?
+  - 단순하면서도 순수한 그림이요
+  - 수백 장의 그림이요
+
 ### "그뿐" + "이에요" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -16302,6 +16766,14 @@ Accuracy: 94.95%
   - 그러는 동안에도 나는 여전히 나였다.
   - 하지만 나는 여전히 나였다.
 
+### "나" + "와" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “아이고, 나와!
+  - 그래, 나와 가자구
+  - 나와!
+
 ### "나" + "조차도" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -16334,14 +16806,6 @@ Accuracy: 94.95%
   - 나무예요
   - 아빠 아주 큰 나무예요
 
-### "나비" + "야" (4 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 나비야
-  - 나비야, 나비야, 이리 오렴
-  - 나비야, 나비야, 이리 오렴
-
 ### "나치" + "야" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -16373,14 +16837,6 @@ Accuracy: 94.95%
   - 그래도 남자니까
   - 난 간섭할 자격도 없어 스쳐 지나가는 남자니까 스쳐 지나가는 남자?
   - 뜨거울 대로 뜨거운 남자니까
-
-### "남자" + "예요" (4 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 귀엽고 사랑스런 나만의 강아지 날 사랑하는 남자예요 아내를 버, 범하기라도 했다면, 맙소사!
-  - 그 남자예요
-  - 그게 서베를린 남자예요?
 
 ### "남자" + "입니다" (4 occurrences)
 - Predicted: Space
@@ -16525,6 +16981,14 @@ Accuracy: 94.95%
   - 나는 당신의 뻔뻔함과 중상모략을 용서해 그리고 나에게 보여준 노골적인 무례함을 용서합니다
   - 노골적인 인종차별 우생학 신봉 나치들 민주주의는 잘 시간이야, 동지들
   - 노골적인 침묵이 흘렀다.
+
+### "노래" + "라고" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그런데 재하는 라디오에서 자기 혼자 만든 노래라고 했어.
+  - 당신에게 줄 선물은 오직 이 노래뿐 모두에게 말해요 이건 당신 노래라고 가사는 단순하고 멋이 없을지라도 그대여, 너무 책하지 마오
+  - 모두에게 말해요 이건 당신 노래라고 가사는 단순하고 멋없을지라도 그대여 너무 책하지 마오
 
 ### "노래" + "지" (4 occurrences)
 - Predicted: Space
@@ -16885,6 +17349,22 @@ Accuracy: 94.95%
   - 둘이라고 하는 것의 놀라움 남과 여에 대한 놀라움
   - 애가 둘이라고?
   - 지원이 너 애가 둘이라고 그랬나?
+
+### "둘" + "이에요" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 배심원은 남자 일곱에 여자 둘이에요
+  - 아무것도 안 쓴 아이는 둘이에요.
+  - 이제 산내에는 이장님이 둘이에요.
+
+### "둘" + "한테" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그래서 마을 사람들은 둘한테 매일 밥을 줘요.
+  - 난 항상 너희 둘한테 일부러 졌어
+  - 둘한테도 너랑 똑같은 배가 있어.
 
 ### "둘뿐" + "이야" (4 occurrences)
 - Predicted: Space
@@ -17318,6 +17798,14 @@ Accuracy: 94.95%
   - 낫으로 목이라도 베어 봐라
   - 제 남편이 입버릇처럼 말해요 해고할 생각이 없으면 목이라도 조르라고요
 
+### "목소리" + "야" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “우리 엄마 목소리야…”
+  - 누구 목소리야?
+  - 엄마 목소리야
+
 ### "무기" + "야" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -17382,6 +17870,14 @@ Accuracy: 94.95%
   - 뜨거운 물이에요, 면도기도 찾았고요
   - 캐서린 물이에요
 
+### "물고기" + "요" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “물고기요?
+  - 돌 물고기요?
+  - 물고기요.
+
 ### "뭐" + "였어요" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -17397,6 +17893,14 @@ Accuracy: 94.95%
   - 난 진짜 미마야
   - 넌 더러운 가짜 미마야
   - 미마는 하나면 돼 내가 미마야!
+
+### "민지" + "야" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “민지야!
+  - “민지야, 그건 또 뭐야?”
+  - “민지야, 내 열쇠 어디 있어?”
 
 ### "바보" + "였어요" (4 occurrences)
 - Predicted: Space
@@ -17470,14 +17974,6 @@ Accuracy: 94.95%
   - 밥이랑 먹는 거예요
   - 밥이랑 윌라 퍼거슨 출산 중에 죽은 아이와 엄마야
 
-### "밥" + "이야" (4 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 나 밥이야
-  - 모두, 여긴 밥이야
-  - 여긴 밥이야
-
 ### "방" + "에서요" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -17518,14 +18014,6 @@ Accuracy: 94.95%
   - 어느 방향이에요?
   - 이쪽 방향이에요!
 
-### "배" + "예요" (4 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 값은 또 우리보다 두세 배예요
-  - 네, 아일랜드 배예요
-  - 저기 있는 배가 제 배예요.
-
 ### "배우" + "라면" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -17533,6 +18021,14 @@ Accuracy: 94.95%
   - 그래, 하지만 배우라면 무대 밖에서도 사람들 기대를 저버리면 안 되지.
   - 만약 엄마가 배우라면 엄마에 대한 작품을 쓸 거예요
   - 배우라면 당연하지
+
+### "배우" + "예요" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그리고 엄마는 아주 멋진 배우예요.
+  - 둘 다 정말 멋진 배우예요.
+  - 배우예요?
 
 ### "번" + "만이라도" (4 occurrences)
 - Predicted: Space
@@ -17621,6 +18117,14 @@ Accuracy: 94.95%
   - 난 내 총을 벽에다 걸어 놓기로 했지
   - 또 벽에다 소변을 봤어요
   - 왜 벽에다 이렇게 하지 않았지?
+
+### "별로" + "인가" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - ‘어머니는 내가 별로인가?’
+  - 냄새가 별로인가?
+  - 별로인가 보죠
 
 ### "병" + "이야" (4 occurrences)
 - Predicted: Space
@@ -17869,14 +18373,6 @@ Accuracy: 94.95%
   - 무슨 사고라도?
   - 사고라도 나면 어떻게 합니까?
   - 사고라도 났나요?
-
-### "사고" + "였어요" (4 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그 학생의 죽음은 비극적인 사고였어요
-  - 그건 사고였어요
-  - 사고였어요
 
 ### "사기꾼" + "이에요" (4 occurrences)
 - Predicted: Space
@@ -18182,6 +18678,14 @@ Accuracy: 94.95%
   - 다음 주 화요일이 오빠 생일인 거 알지?
   - 아이 생일인 거 잊었어?
 
+### "서" + "요" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “여기서요?
+  - 스스로 밝히라고 하죠 지금 여기서요
+  - 어떻게 여기서요
+
 ### "서비스" + "입니다" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -18206,14 +18710,6 @@ Accuracy: 94.95%
   - 내 생애 최고의 생일 선물이군
   - 엄청난 생일 선물이군.
 
-### "선물" + "이라고" (4 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그리고 막강한 힘을 줄 선물이라고 전해라 전쟁에서 우리의 운명을 바꿀 무기라고 보로미르가 죽은 이유 아세요?
-  - 깜짝 선물이라고?
-  - 마후라 고맙다고 저기요, 결혼 선물이라고 좀 해 주세요 남편이 준 거라고 그 마후라 남편이 준 거예요
-
 ### "선생님" + "이라고" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -18221,6 +18717,14 @@ Accuracy: 94.95%
   - 난 조야, 자네만 그렇게 부르게 다른 사람들은 선생님이라고 해야지, 알았지?
   - 당신이 졸업하고 베라 로이 선생님이라고 불리는 걸 생각만 해도 늘 자극적이더라
   - 미스터 휘트모어나 선생님이라고 불러요
+
+### "선생님" + "이랑" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “네… 선생님이랑 놀래요.”
+  - 난 사발라 선생님이랑 얘기할 게 더 있어서 안토니오한테 말 좀 해주세요
+  - 선생님이랑 같이 놀자!”
 
 ### "선장" + "에게" (4 occurrences)
 - Predicted: Space
@@ -18237,6 +18741,14 @@ Accuracy: 94.95%
   - 그런데 돌이켜보니 성하께서는 당신의 죽음을 예상하신 것 같아요
   - 성하께서는 우리 모두를 감시하셨던 거야
   - 성하께서는 재임 기간 내내 매일같이 그와 싸우셨어 선종하시니까 이제는 성하께서 이룬 것을 파괴하고 싶어해
+
+### "소" + "한테" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 검은 소한테 흰깨로 만든 과자를 옥수수빵에 싸서 동트기 전에 먹이면 아들을 얻어 마하비르, 아들을 얻는 특별한 기도문이에요
+  - 그러니까 소한테 해도 괜찮다고 생각되는 일이라면 이 남자한테 해도 괜찮은 거야.
+  - 내가 하려는 건 정육점에서 돼지나 소한테 하는 거랑 비슷한 거야.
 
 ### "소리" + "였다" (4 occurrences)
 - Predicted: Space
@@ -18342,6 +18854,14 @@ Accuracy: 94.95%
   - 그래, 나 술주정뱅이야
   - 네 아빤 술주정뱅이야 술주정뱅이!
 
+### "스님" + "한테" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그리고 아직도 혜광 스님한테 사실을 말 못 했어요.’
+  - 나는 혜광 스님한테 가서 말해요.
+  - 도진 스님이 혜광 스님한테 말해요.
+
 ### "스타일" + "이지" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -18365,6 +18885,14 @@ Accuracy: 94.95%
   - 그래, 너 스피커폰이야.
   - 말해, 지금 스피커폰이야
   - 조심해, 너 스피커폰이야.
+
+### "승우" + "야" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “승우야!
+  - “승우야, 뭐 해?
+  - “승우야, 여기가 달라졌어!
 
 ### "시간" + "이라고" (4 occurrences)
 - Predicted: Space
@@ -18437,6 +18965,14 @@ Accuracy: 94.95%
   - 그냥 심리적인 거예요
   - 그냥 심리적인 효과예요
   - 심리적인 거죠
+
+### "쌀" + "이에요" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “쌀이에요.”
+  - “이게 우리 집 마지막 쌀이에요.
+  - 그래도 루브리쿰 쌀은 거의 전부 비리디안 쌀이에요.
 
 ### "씨" + "군요" (4 occurrences)
 - Predicted: Space
@@ -18550,14 +19086,6 @@ Accuracy: 94.95%
   - 너는 네 아비랑 똑같아
   - 네 아비랑 그럼 저더러 그만두라고 하세요
 
-### "아빠" + "요" (4 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 사파라즈 그리고 아빠요 매일 밤마다 그의 행성을 보며 손을 흔들 거예요
-  - 아기 아빠요
-  - 아빠요
-
 ### "아빠" + "잖아" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -18598,14 +19126,6 @@ Accuracy: 94.95%
   - 니하드에겐 소질이 있었어 아주 특출한 아이였지 빠른 속도로 놀라운 사격수가 됐다네
   - 이상한 아이였지
 
-### "아이" + "예요" (4 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 기타는 지도만 잘 받으면 국제 대회에서 메달을 딸 아이예요
-  - 똑똑한 아이예요
-  - 어리고 경험 없는 아이예요
-
 ### "아이스크림" + "이요" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -18621,6 +19141,14 @@ Accuracy: 94.95%
   - 그리고 기관사 아저씨에게 깁스에 사인받는 거였어요.
   - 멋지게 차려입고 히틀러 아저씨에게 인사하러 가자꾸나.
   - 아저씨에게 꼭 맞아요
+
+### "아직" + "이요" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “아직이요.
+  - 그건 아직이요
+  - 아뇨, 아직이요
 
 ### "아침" + "입니다" (4 occurrences)
 - Predicted: Space
@@ -18677,6 +19205,14 @@ Accuracy: 94.95%
   - 그래 맞아요 스튜, 안정적인 생활을 포기해야죠.
   - 복잡하지만 안정적인 생태계를 소유한 경이로운 생명체 하지만 우리가 사고로 바이러스를 퍼뜨렸어
   - 언제까지 철부지로 있을 수도 없고 안정적인 직장도 있고
+
+### "암행어사" + "예요" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “사또, 제가 암행어사예요!
+  - “사실 저는 암행어사예요.
+  - 그럼 둘 다 암행어사예요?”
 
 ### "앞" + "입니다" (4 occurrences)
 - Predicted: Space
@@ -18814,6 +19350,14 @@ Accuracy: 94.95%
   - 당신 어머니야
   - 우리 어머니야
 
+### "어머니" + "요" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “어머니요?
+  - 그리스도의 어머니요
+  - 살인자의 어머니요!
+
 ### "어제" + "요" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -18853,6 +19397,14 @@ Accuracy: 94.95%
   - 뭐, 뻔한 얼굴인데 어떻게?
   - 이건 그 광대 얼굴인데
   - 처음 보는 얼굴인데 이런 사람 보신 적 있으신가요?
+
+### "엄마" + "다" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “엄마다!
+  - 네 엄마다 어쩔래?
+  - 엄마다
 
 ### "엄마" + "라면" (4 occurrences)
 - Predicted: Space
@@ -19005,14 +19557,6 @@ Accuracy: 94.95%
   - 당신도 연기 연습이야?
   - 도킹 시스템 상태 확인하고 빅토르 그냥 연습이야
   - 연습이야 좋지만 너무 무리하진 말게
-
-### "열쇠" + "예요" (4 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 두려움이 열쇠예요
-  - 사라진 아틀란티스를 찾아낼 열쇠예요
-  - 이것은 당신의 열쇠예요?
 
 ### "열정적" + "인" (4 occurrences)
 - Predicted: Space
@@ -19270,6 +19814,14 @@ Accuracy: 94.95%
   - 유감입니다만 말씀드려야겠습니다
   - 유감입니다만 어쩔 수 없어요
 
+### "유리" + "야" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “유리야, 미안해.
+  - “유리야.”
+  - 유리야, 정말 미안해.
+
 ### "유분수" + "지" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -19462,14 +20014,6 @@ Accuracy: 94.95%
   - 내가 주는 작은 선물이야 네 어머니를 죽인 사람 이름이지
   - 빌 카슨은 날조한 이름이지, 그렇지?
 
-### "이모" + "한테" (4 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 얼른 이모한테 가자
-  - 이거 이모한테 줘
-  - 이모한테 연락 왔었어요
-
 ### "이야기" + "요" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -19493,6 +20037,14 @@ Accuracy: 94.95%
   - 그건 공식적인 이유지.
   - 그게 바로 정상적인 남자가 진정한 형제, 시민인 이유지
   - 너랑 같은 이유지
+
+### "이장님" + "이에요" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “맞아요, 우리 새 이장님이에요!”
+  - 내일부터는 누가 이장님이에요?
+  - 우리 마을 이장님이에요.
 
 ### "이쪽" + "요" (4 occurrences)
 - Predicted: Space
@@ -19894,6 +20446,14 @@ Accuracy: 94.95%
   - 선생님 말씀 정말이니?
   - 에디, 정말이니?
 
+### "정말" + "입니까" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “정말입니까?
+  - 정말입니까, 아주머니?
+  - 정말입니까?
+
 ### "정보" + "야" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -19957,6 +20517,14 @@ Accuracy: 94.95%
   - 당신은 왜… 제정신이에요?
   - 전 제정신이에요!
   - 제정신이에요?
+
+### "조금" + "이야" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “아… 정말 조금이야!”
+  - 넌 조금이야.
+  - 이게 조금이야!”
 
 ### "조카" + "야" (4 occurrences)
 - Predicted: Space
@@ -20045,6 +20613,14 @@ Accuracy: 94.95%
   - 다들 돈 밖에 모르니 금광 주인인 척하면 다들 환영해줄 거예요
   - 엄마가 아빠의 주인인 것처럼 구셨죠
   - 이 카페 주인인 수잔은 다리를 절지만 음료를 쏟진 않는다
+
+### "주인공" + "이에요" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그럼 이제 작가님이 주인공이에요.
+  - “제 주인공이에요.
+  - 난 주인공이에요
 
 ### "줄" + "밖에" (4 occurrences)
 - Predicted: Space
@@ -20158,14 +20734,6 @@ Accuracy: 94.95%
   - 여긴 지구야
   - 저게 지구야?
 
-### "지금" + "요" (4 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - “지금요.”
-  - 네, 지금요
-  - 아, 지금요?
-
 ### "지금" + "으로선" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -20197,6 +20765,14 @@ Accuracy: 94.95%
   - 그분께서 기다리신다, 지미들아
   - 반격했단다, 지미들아
   - 일어나라, 지미들아
+
+### "지민이" + "한테" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그런데 나는 지민이한테 도움이 안 됐어요.
+  - 그리고 지민이한테 편지 얘기를 했어요.
+  - 나는 지민이한테 편지를 보여 줘요.
 
 ### "직설적" + "인" (4 occurrences)
 - Predicted: Space
@@ -20286,14 +20862,6 @@ Accuracy: 94.95%
   - 집에나 가
   - 집에나 가자
 
-### "집" + "에요" (4 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 내일 저녁까지는 집에 있어야 해 잉글랜드에 있는 집에요
-  - 이브 집에요, 왜요?
-  - 집에요
-
 ### "집" + "이란" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -20301,14 +20869,6 @@ Accuracy: 94.95%
   - 그 집이야말로 우리가 살 집이란 생각이 들었지
   - 보통은 손님이 오시면 집 구경시켜 드리는데 이미 다 아는 거 같군 비밀 많은 집이란 걸 태디어스!
   - 여기에 양동이 놔두면 우리 집이란 걸 알 수 있겠지?
-
-### "집" + "이요" (4 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그네 달린 이 집이요?
-  - 아이가 아버지와 같은 이름과 집을 가졌으면 해요 바로 이 집이요
-  - 집이요
 
 ### "짓" + "이군" (4 occurrences)
 - Predicted: Space
@@ -20606,21 +21166,13 @@ Accuracy: 94.95%
   - 그리고 돌아오면 캐런한테 돌아가는 거야
   - 내가 캐런한테 말하겠네 내가 처리해 줄게
 
-### "커피" + "랑" (4 occurrences)
+### "커피" + "예요" (4 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 에밀, 커피랑 캐비아 부탁해!
-  - 커피랑 샌드위치예요
-  - 커피랑 와인요?
-
-### "커피" + "야" (4 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 내가 지금 원하는 건 따끈한 커피야.
-  - 역시 다방 커피야
-  - 커피야
+  - “세영 씨, 또 커피예요?
+  - 또 그 커피예요!
+  - 오늘은 그냥 커피예요.
 
 ### "콜라" + "야" (4 occurrences)
 - Predicted: Space
@@ -20661,6 +21213,14 @@ Accuracy: 94.95%
   - 사시 황후 마마, 사시에 드실 탕약이옵니다
   - 황후 마마, 인시에 드실 탕약이옵니다
   - 황후 마마, 자시에 드실 탕약이옵니다
+
+### "태오" + "야" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “응, 태오야.
+  - “태오야, 안 돼!”
+  - “태오야, 할머니는 자리가 없어.
 
 ### "탠저린" + "이야" (4 occurrences)
 - Predicted: Space
@@ -20942,6 +21502,14 @@ Accuracy: 94.95%
   - 소위 자비로움이란 종교적인 헛소리지.
   - 텔아비브에서 식당을 한다는 말도 있던데 다 헛소리지
 
+### "호랑이" + "예요" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그게 이 호랑이예요!
+  - 그런데 다른 호랑이예요!
+  - 아주 큰 호랑이예요.
+
 ### "혼자" + "잖아" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -20997,6 +21565,14 @@ Accuracy: 94.95%
   - 그는 몇 달 후, 아주 획기적인 마이크로프로세서를 발명할 거요
   - 모든 최후의 심판 시나리오에 대해 의학적 획기적인 발전이 있었고, 과학적 발견.
   - 여보, 이건 아주 획기적인 거야
+
+### "휴가" + "예요" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그럼 나도 드디어 휴가예요.
+  - 오늘 나는 휴가예요.
+  - 오늘부터 나는 휴가예요!
 
 ### "," + "『" (3 occurrences)
 - Predicted: None
@@ -21086,6 +21662,14 @@ Accuracy: 94.95%
   - 모리블 부인, 제가— 저희가 옆에서 도와 드릴까요?
   - 제가—정말 사흘이나 없었던 거예요?
 
+### "가게" + "예요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 거기는 커피 가게예요.
+  - 고양이 그림이 있는 가게예요!”
+  - 치즈 가게예요
+
 ### "가리발디" + "에게" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -21101,6 +21685,14 @@ Accuracy: 94.95%
   - 다음 역에서 가방이랑 아들 데리고 내려
   - 야, 이거 가방이랑 싹 다 챙겨 가지고 와
   - 여행 가방이랑 깨끗한 외투가 잔뜩 있었어
+
+### "가방" + "이죠" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 값도 적당하고 이 가방이죠?
+  - 운동 가방이죠
+  - 자, 이건 손님 가방이죠?”
 
 ### "가수" + "예요" (3 occurrences)
 - Predicted: Space
@@ -21165,14 +21757,6 @@ Accuracy: 94.95%
   - 모두 가짜였어
   - 모두 가짜였어 우릴 여기에 버렸어
   - 수염이 가짜였어!
-
-### "가짜" + "예요" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 가짜예요
-  - 모두 가짜예요!
-  - 이런 정원은 가짜예요!
 
 ### "가짜" + "인" (3 occurrences)
 - Predicted: Space
@@ -21358,6 +21942,14 @@ Accuracy: 94.95%
   - 이건 나 땜에 한 거잖소
   - 해놓고 이러면 날 속인 거잖소
 
+### "거짓말" + "이었어요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 거짓말이었어요.
+  - 거짓말이었어요.”
+  - 그건 거짓말이었어요.
+
 ### "거짓말" + "이잖아요" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -21365,30 +21957,6 @@ Accuracy: 94.95%
   - 거짓말이잖아요
   - 끔찍한 거짓말이잖아요
   - 맨날 다음이라고만 하고 또 거짓말이잖아요
-
-### "거짓말" + "이지" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 거짓말이지
-  - 거짓말이지?
-  - 너 거짓말이지?
-
-### "거짓말" + "입니다" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 거짓말입니다
-  - 그 여자가 나라오 분명 거짓말입니다!
-  - 다 거짓말입니다, 이 두 사람이 프라모드 시나를 죽였어요 시신을 가방에 넣고 손가락을 부러뜨려 반지를 뺐어요
-
-### "걱정" + "입니다" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 걱정입니다
-  - 손권과 유비 역적이 강남을 차지하고 조정을 무시하니 제때 치지 않으면 한 황실이 넘어갈까 걱정입니다
-  - 저도 걱정입니다
 
 ### "건곤권" + "이여" (3 occurrences)
 - Predicted: Space
@@ -21622,6 +22190,14 @@ Accuracy: 94.95%
   - 당신 경찰이요?
   - 미혼에 직업은 경찰이요
 
+### "경찰" + "이죠" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “경찰이죠?
+  - 경찰이죠
+  - 이 사람들이 강압적인 경찰이죠
+
 ### "경찰들" + "한테" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -21725,6 +22301,14 @@ Accuracy: 94.95%
   - 그 고양이에게 저주를 받은 것 같아.
   - 그렇게 누웠다가는 크고 심술궂은 고양이에게 붙잡힌 쥐처럼 이리저리 내던져질 게 뻔했다.
   - 힘든 일과 후 집에 와서 고양이에게 먹이도 주고 싶고 아파 봤으면 좋겠어
+
+### "고양이" + "요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “고양이요?
+  - 고양이요, 며칠만 좀 빌려주시면 안 될까요?
+  - 고양이요?
 
 ### "고전적" + "인" (3 occurrences)
 - Predicted: Space
@@ -21942,6 +22526,14 @@ Accuracy: 94.95%
   - 괴물이다!
   - 그 괴물이다
 
+### "괴물" + "이에요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - ‘정말 귀여운 괴물이에요!’
+  - “작가님, 정말 큰 괴물이에요.
+  - 괴물이에요!
+
 ### "교수님" + "께" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -21957,6 +22549,14 @@ Accuracy: 94.95%
   - 교장한테 걸렸어
   - 교장한테 얘기해야겠군
   - 교장한테 잔소리 듣게 생겼다
+
+### "구급대원" + "한테" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 나는 구급대원한테 병원 이름을 물어봐요.
+  - 나는 바로 구급대원한테 말해요.
+  - 나는 바로 구급대원한테 주소를 말해요.
 
 ### "구역" + "이지" (3 occurrences)
 - Predicted: Space
@@ -21990,6 +22590,14 @@ Accuracy: 94.95%
   - 우리는 국민들에게 강요하지 않았소.
   - 전문가들이니 국민들에게 통역해서 해결하라고 강요할 수도 없습니다
 
+### "국밥" + "이야" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 이게 내 국밥이야!
+  - 이게 할머니 국밥이야!”
+  - 자, 이게 내 국밥이야!”
+
 ### "국제적" + "인" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -22021,6 +22629,14 @@ Accuracy: 94.95%
   - 아니면 오늘이 내 인생에서 가장 굴욕적인 날이 될까?
   - 이스탄불 세계 선수권에서 굴욕적인 패배를 맛보는군요
   - 좀 굴욕적인 제안이로군요
+
+### "귀신" + "이야" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “네가 죽으면, 너도 귀신이야.
+  - 귀신이야!
+  - 그런데 이제 엄마가 귀신이야.
 
 ### "규정집" + "』" (3 occurrences)
 - Predicted: Space
@@ -22149,22 +22765,6 @@ Accuracy: 94.95%
   - 머리가 그렇게밖에 안 돌아가나?
   - 아니, 뭘 그렇게밖에 못 기뻐해, 어?
   - 지금은 그렇게밖에는 얘기 못 해요
-
-### "그림" + "이야" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 멋진 그림이야
-  - 이거 정말 멋진 그림이야 멋진 그림이라 점점 더 좋아지고 있어
-  - 전부 그림이야
-
-### "그림" + "이요" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 단순하면서도 순수한 그림이요
-  - 수백 장의 그림이요
-  - 전시회 그림이요?
 
 ### "그림" + "이죠" (3 occurrences)
 - Predicted: Space
@@ -22566,14 +23166,6 @@ Accuracy: 94.95%
   - 나였으면 내 친구들을 해하게 하려 하지 않았을 거야.
   - 나였으면 회장 협박해서 돈 존나 땡겼겠다
 
-### "나" + "와" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그래, 나와 가자구
-  - 나와!
-  - 죽여 버릴 거야, 나와!
-
 ### "나" + "입니다" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -22629,6 +23221,14 @@ Accuracy: 94.95%
   - 나는 앙글라드 마당에 있는 체리 나무랑 비슷해 꽃은 많이 피는데 열매는 하나도 안 열렸지
   - 올리브 나무랑 야생 로즈메리도 있어
   - 특히 나무랑 전봇대 그림이 훌륭해
+
+### "나비" + "예요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 나비예요
+  - 나비예요.
+  - 아니, 나비예요
 
 ### "나뿐" + "이야" (3 occurrences)
 - Predicted: Space
@@ -22798,6 +23398,14 @@ Accuracy: 94.95%
   - 내일부턴 언니도 집안일 나눠서 할 거야
   - 내일부턴 여름방학이 시작됩니다
 
+### "내일" + "이요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “내일이요?”
+  - 내일이요?
+  - 네, 그럼 내일이요.”
+
 ### "냄새" + "죠" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -22965,22 +23573,6 @@ Accuracy: 94.95%
   - 나쁜 년이야
   - 넌 나쁜 년이야!
   - 베키랑 사귄 지도 벌써 삼 년이야
-
-### "노래" + "라고" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 당신에게 줄 선물은 오직 이 노래뿐 모두에게 말해요 이건 당신 노래라고 가사는 단순하고 멋이 없을지라도 그대여, 너무 책하지 마오
-  - 모두에게 말해요 이건 당신 노래라고 가사는 단순하고 멋없을지라도 그대여 너무 책하지 마오
-  - 요정 노래라고 하셨어요
-
-### "노래" + "예요" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 어제 노래도 아빠한테 들려주고 싶어서 연습했던 노래예요
-  - 좋은 노래예요
-  - 한이 서린 노래예요.
 
 ### "노래" + "입니다" (3 occurrences)
 - Predicted: Space
@@ -23190,6 +23782,14 @@ Accuracy: 94.95%
   - 누나라고 불러도 되죠?
   - 누나라고 불러야지
 
+### "누리" + "야" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “누리야, 들었어?
+  - “누리야, 문 열어 줘.”
+  - “누리야, 약 좀 줘.”
+
 ### "눈" + "이다" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -23269,6 +23869,14 @@ Accuracy: 94.95%
   - 남편의 이미지도 그렇고 다니엘에게도 안 좋고요
   - 다니엘에게도 상관없는 언어인데 다른 모든 것처럼 언어마저 강요해서 늘 당신 영역이야 근데 여긴 당신 나라잖아
   - 자기 고통을 다니엘에게 투사하는 게 미웠습니다
+
+### "다음" + "이라고" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “아빠는 늘 다음이라고 해!”
+  - 벤 리차드가 다음이라고.
+  - 아빠는 늘 다음이라고 해!”
 
 ### "다행" + "이지만" (3 occurrences)
 - Predicted: Space
@@ -23574,6 +24182,14 @@ Accuracy: 94.95%
   - 너도 이제 도끼파야
   - 우리 상대는 도끼파야
 
+### "도둑" + "이에요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그것도 도둑이에요
+  - 나는 도둑이에요.
+  - 우린 도둑이에요
+
 ### "도면" + "이에요" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -23605,6 +24221,14 @@ Accuracy: 94.95%
   - 금방 몰래 물잔 두 개를 여기에 두셨는데 독이라도 탔나요?
   - 독이라도 마신 줄 알았다고요
   - 저는 독이라도 마신 줄 알았네요
+
+### "돈" + "요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “돈요?
+  - 거액의 돈요 데인, 솔직히 말할게
+  - 여기 남은 돈요
 
 ### "돈" + "이니까" (3 occurrences)
 - Predicted: Space
@@ -24126,6 +24750,14 @@ Accuracy: 94.95%
   - 무슨 뜻인 줄 알아?
   - 이 문장이 무슨 뜻인 것 같아?
 
+### "라디오" + "요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “라디오요?
+  - “라디오요?”
+  - 라디오요?
+
 ### "런던" + "에선" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -24438,14 +25070,6 @@ Accuracy: 94.95%
   - 내 집에서 누구랑 협조하든 내 맘이지
   - 네 맘이지
 
-### "맛" + "이야" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 번쩍, 우르르꽝 하는 맛이야, 그렇지?
-  - 순순히 내주면 그게 무슨 맛이야?
-  - 죽을 맛이야
-
 ### "멍청이" + "야" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -24598,13 +25222,13 @@ Accuracy: 94.95%
   - 우릴 잡아갈 모양이오
   - 유품은 찾았지만 사람들이 그를 해친 모양이오
 
-### "모자" + "야" (3 occurrences)
+### "모자" + "예요" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 멋있지만 내 모자야
-  - 비욘디 씨 모자야
-  - 킹스베리에서 유행하는 모자야
+  - 그냥 모자예요.
+  - 모자예요.
+  - 행운의 모자예요
 
 ### "모친" + "께서" (3 occurrences)
 - Predicted: Space
@@ -24622,14 +25246,6 @@ Accuracy: 94.95%
   - 그게 내 언니의 목소리란 걸 알았어.
   - 그게 내 여동생의 목소리란 걸 알았어.
 
-### "목소리" + "야" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 누구 목소리야?
-  - 엄마 목소리야
-  - 저거 네 엄마 목소리야?
-
 ### "목소리" + "였다" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -24637,6 +25253,14 @@ Accuracy: 94.95%
   - 마치 나를 모르는 사람처럼 말하는 목소리였다.
   - 빈센트는 훨씬 자신감 있는 목소리였다.
   - 이제는 정말 궁금해하는 목소리였다.
+
+### "목소리" + "예요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 교수님 목소리예요
+  - 아주 작은 목소리예요.
+  - 이 우주선의 목소리예요.
 
 ### "목소리" + "요" (3 occurrences)
 - Predicted: Space
@@ -24742,22 +25366,6 @@ Accuracy: 94.95%
   - 톰은 무죄라고 주장했어.
   - 피고가 무죄라고 생각하시는 분?
 
-### "문" + "이에요" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 같은 문인 줄 알았는데 그건 찬장이고 이게 진짜 문이에요
-  - 복도 끝 문이에요
-  - 아, 배 얘기라면, 화물용 이대돛배는 키라와 케빈, 브라이트 스카이, 실버 문이에요.
-
-### "문" + "이요" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 나가는 길이요 사하이 씨 뒤에 있는 저 문이요 들어오셨던 그 문
-  - 문이요!
-  - 왼쪽 끝에 있는 문이요
-
 ### "문제" + "라" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -24806,21 +25414,13 @@ Accuracy: 94.95%
   - 네가 문학적인 대화를 할 수는 있어?
   - 문학적인 거요
 
-### "물고기" + "야" (3 occurrences)
+### "물건" + "이에요" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 물고기야
-  - 엄마, 물고기야!
-  - 작은 베바램치 물고기야
-
-### "물고기" + "요" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 돌 물고기요?
-  - 물고기요.
-  - 위쪽이 사람이고, 아래쪽이 물고기요
+  - 놓고 가신 물건이에요
+  - 부처님은 그냥 물건이에요.
+  - 참 좋은 물건이에요
 
 ### "물론" + "이에요" (3 occurrences)
 - Predicted: Space
@@ -24886,6 +25486,14 @@ Accuracy: 94.95%
   - 누가 미셸에게 깡통을 달았죠?
   - 어쩌면 마법사처럼 미셸에게 빛을 줄 수 있는 교사가 있을지 몰라요
 
+### "미역국" + "이에요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 아, 이게 진짜 미역국이에요!
+  - 이건 진짜 미역국이에요!
+  - 이게 다 미역국이에요!
+
 ### "미용실" + "이에요" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -24950,6 +25558,14 @@ Accuracy: 94.95%
   - 진짜 바보라니까 쇼코는 나 이길 수 있는 놈 있음?
   - 파일럿은 다 바보라니까
 
+### "바보" + "였어" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 내 부모님은 믿을 수 없을 만큼 바보였어.
+  - 내가 바보였어.
+  - 네가 받으려고 하지 않았으니까 난 정말 바보였어
+
 ### "바보들" + "아" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -24997,6 +25613,14 @@ Accuracy: 94.95%
   - 반지는 이제 우리의 한계 밖이야
   - 자네 이야기는 상식 밖이야
   - 좋아, 이제 궤도 밖이야
+
+### "반" + "이에요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 같은 반이에요.
+  - 몇 반이에요?
+  - 지금은 ‘네’가 반, ‘아니요’가 반이에요.
 
 ### "반말" + "이야" (3 occurrences)
 - Predicted: Space
@@ -25342,14 +25966,6 @@ Accuracy: 94.95%
   - 사모님은 별로라고 안 사시더군요
   - 이전엔 키이스가 별로라고 했다가 지금은 몇 년 동안은 같이 투어를 하겠다고 하니까 당신은 뭘 하고 있는데요?
 
-### "별로" + "인가" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 냄새가 별로인가?
-  - 별로인가 보죠
-  - 예쁜 옷인데 별로인가?
-
 ### "별미" + "예요" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -25549,6 +26165,14 @@ Accuracy: 94.95%
   - 레인저가 발견할 당시 산소량이 고작 몇 분밖에 없었거든요
   - 몇 분밖에 안 걸릴 테니까
   - 시간이 십 분밖에 안 남았어요.
+
+### "분" + "이네요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “마지막 분이네요.
+  - 박동이 고르니 정직한 분이네요
+  - 참 운 좋은 분이네요
 
 ### "분" + "이라고" (3 occurrences)
 - Predicted: Space
@@ -25862,6 +26486,14 @@ Accuracy: 94.95%
   - 나는 다른 음식을 찾는 사냥꾼이었으면 좋겠어 나는 그런 분위기에 맞는 안녕, 야거
   - 내가 사냥꾼이었으면 좋겠어
 
+### "사또" + "랑" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그러니까 사또랑 같이 가야 합니다.”
+  - 사또랑 같이 밥을 먹어 주세요.
+  - 하지만 나는 이제 사또랑 같이 작은 방에 있어요.
+
 ### "사람" + "밖에" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -25941,6 +26573,14 @@ Accuracy: 94.95%
   - 그 선장들은 모두 그에게 거액을 빌려준 사람들이었다.
   - 물가를 살피고, 새로운 제품을 찾고, 『책에 적힌 대로』가 아닌 것을 찾아내도록 월급을 받는 사람들이었다.
   - 별항해자들이었고, 우리 방식을 몰랐으며, 별의 지혜를 따르는 사람들이었다.
+
+### "사람들" + "이요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “우리 사람들이요?
+  - 사람들이요
+  - 사람들이요?
 
 ### "사람들" + "이잖아요" (3 occurrences)
 - Predicted: Space
@@ -26126,6 +26766,22 @@ Accuracy: 94.95%
   - 저자는 사이코야
   - 전 남편인데 완전 사이코야
 
+### "사장" + "이에요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “저는 빵 가게 사장이에요.
+  - 빈이 사장이에요?
+  - 사장이에요?
+
+### "사장님" + "이에요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 사장님이에요.
+  - 손님은… 그 사장님이에요!
+  - 이해 못 하고 있는 건 사장님이에요
+
 ### "사전" + "입니까" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -26141,6 +26797,14 @@ Accuracy: 94.95%
   - 가다 보문 심사대가 나오는데 사진이랑 손도장을 찍소
   - 공돌이 짓 때려치고 사진이랑 결혼해 네 재능을 따라가란 말야
   - 아이 사진이랑 사진만 가져오랬지 누가 죽이랬어?
+
+### "사진" + "이요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “우리 사람들 사진이요.”
+  - 무슨 사진이요?
+  - 인물 사진이요
 
 ### "산" + "이야" (3 occurrences)
 - Predicted: Space
@@ -26422,6 +27086,14 @@ Accuracy: 94.95%
   - 생일이라서 그래요
   - 아, 이거 다른 지역 사는 조카애야 태그 생일이라서 놀러 왔거든
 
+### "생일" + "이지" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 곧 네 생일이지?
+  - 누가 오늘 생일이지, 우리 딸
+  - 오늘 네 생일이지?
+
 ### "생일" + "인가요" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -26453,14 +27125,6 @@ Accuracy: 94.95%
   - 거기서부턴 도보로 추적해
   - 여기서부턴 별로 유쾌하지 않을 걸세
   - 전 부서에 알릴 테니 여기서부턴 우리가 맡지
-
-### "서" + "요" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 스스로 밝히라고 하죠 지금 여기서요
-  - 어떻게 여기서요
-  - 여기서요
 
 ### "서류" + "예요" (3 occurrences)
 - Predicted: Space
@@ -26557,6 +27221,14 @@ Accuracy: 94.95%
   - 별명이 애꾸 선장이라고 중국 밀항은 이 양반이 꽉 잡고 있습니다
   - 선장이라고 안 봐줘 나이도 제일 어린 게!
   - 자길 금발수염 선장이라고 불러달래요
+
+### "설날" + "이에요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 내일은 설날이에요.
+  - 오늘은 설날이에요.
+  - 이제 다시 설날이에요.
 
 ### "설리" + "가족" (3 occurrences)
 - Predicted: Space
@@ -26661,14 +27333,6 @@ Accuracy: 94.95%
   - 아빠가 하이 스트리트에서 가장 근사한 저택을 갖고 있었으니, 줄곧 알고 있었던 셈이다.
   - 이제 다시 기억해 낸 셈이다.
   - 죄업을 진 무리를 줄이는 것은 많은 이들에겐 득이 되니 결국 우린 같은 길을 걷는 셈이다
-
-### "소" + "한테" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 검은 소한테 흰깨로 만든 과자를 옥수수빵에 싸서 동트기 전에 먹이면 아들을 얻어 마하비르, 아들을 얻는 특별한 기도문이에요
-  - 그러니까 소한테 해도 괜찮다고 생각되는 일이라면 이 남자한테 해도 괜찮은 거야.
-  - 내가 하려는 건 정육점에서 돼지나 소한테 하는 거랑 비슷한 거야.
 
 ### "소녀" + "야" (3 occurrences)
 - Predicted: Space
@@ -26886,6 +27550,14 @@ Accuracy: 94.95%
   - 손님이라고 규칙에 어긋나요
   - 손님이라고 남자들이 안 건드려?
 
+### "손님" + "이요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “진짜 손님이요?”
+  - 이유야 어떻든 돈 내면 손님이요 뭘 보고 있어?
+  - 진짜 손님이요?
+
 ### "손님" + "인데" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -27101,6 +27773,22 @@ Accuracy: 94.95%
   - 시도조차 하지마.
   - 아빤 시도조차 하지 않았어!
   - 어쨌든 시도조차 불가능합니다
+
+### "시우" + "랑" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 시우랑 닮았어, 이 녀석
+  - 이제 나는 시우랑 할머니 집에 있어요.
+  - 이제 엄마는 시우랑 있어요.
+
+### "시우" + "야" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “시우야, 우리 집에 가자.”
+  - “시우야, 이제 가야 해.”
+  - 이름은 시우야.”
 
 ### "시인" + "이야" (3 occurrences)
 - Predicted: Space
@@ -27494,6 +28182,22 @@ Accuracy: 94.95%
   - 제 아이들이랑 당신 아버지 앞으로 많은 시간을 함께 보낼 거잖아요
   - 진짜 아이들이랑 말이야
 
+### "아저씨" + "야" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “엄마, 광수 아저씨야.
+  - 성당 같이 다니는 아저씨야 이 상황에도 남자… 왜?
+  - 엄마랑 같이 일하는 아저씨야
+
+### "아저씨" + "예요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그리고 그다음에는 덕배 아저씨예요.
+  - 어떤 아저씨예요.
+  - 어떤 아저씨예요. 4층에는 이 아저씨 혼자 있어요.
+
 ### "아줌마" + "에게" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -27502,14 +28206,6 @@ Accuracy: 94.95%
   - 과거는 뭐, 별거 없는데 엄청 사랑하는 아줌마가 있고 그 아줌마에게 지적 장애가 있다는 거지
   - 둘이선 다 못 먹으니까 리에 아줌마에게 나눠 주자꾸나
 
-### "아직" + "이요" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그건 아직이요
-  - 아뇨, 아직이요
-  - 아직이요
-
 ### "아직" + "인가요" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -27517,6 +28213,14 @@ Accuracy: 94.95%
   - 남편은 아직인가요?
   - 명령은 아직인가요
   - 슈타이너의 공격은 아직인가요?
+
+### "아침" + "이요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 매일 아침이요?
+  - 아침이요?
+  - 좋은 아침이요
 
 ### "아키라" + "라는" (3 occurrences)
 - Predicted: Space
@@ -27678,6 +28382,14 @@ Accuracy: 94.95%
   - 약이랑 주사기 같은 건 있어?
   - 약이랑 필요한 것 좀 더 사 오마
 
+### "약" + "이에요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 갈아입을 옷이랑 약이에요
+  - 약이에요
+  - 이건 나도 먹는 약이에요.
+
 ### "약과" + "야" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -27790,22 +28502,6 @@ Accuracy: 94.95%
   - 어머니라고?
   - 웬 여자가 코벤 어머니라고 하네요
 
-### "어머니" + "예요" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그녀는 내 언니가 아니라 어머니예요.
-  - 어머니예요, 어서 숨으세요!
-  - 정확히는 소년의 어머니예요
-
-### "어머니" + "요" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그리스도의 어머니요
-  - 살인자의 어머니요!
-  - 어머니요!
-
 ### "어미" + "랑" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -27854,6 +28550,22 @@ Accuracy: 94.95%
   - 솔레는 엄청 뚱한 얼굴이네
   - 예쁜 얼굴이네
 
+### "얼굴" + "이었어요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그놈 얼굴이었어요
+  - 금례도 말하고 싶은 얼굴이었어요.
+  - 처음 본 얼굴이었어요
+
+### "얼굴" + "이에요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그거 사람 얼굴이에요
+  - 아는 얼굴이에요!
+  - 우리한테 딱 필요한 얼굴이에요
+
 ### "얼마" + "만" (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -27877,14 +28589,6 @@ Accuracy: 94.95%
   - 강우고 엄마고 다 죽여 버리겠다고!
   - 버스는 우리 엄마고 택시는 새 여자란 뜻이었어
   - 아 엄마고 딸내미고 내 안 볼라 카는 거는 당연한 기다
-
-### "엄마" + "다" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 네 엄마다 어쩔래?
-  - 엄마다
-  - 엄마다!
 
 ### "엄마" + "면" (3 occurrences)
 - Predicted: Space
@@ -28118,6 +28822,14 @@ Accuracy: 94.95%
   - 야, 야, 영규야, 여기 폼나게 해봐
   - 영규야
 
+### "영수" + "야" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “아니야, 영수야.
+  - “영수야, 너도?
+  - 영수야
+
 ### "영역" + "이야" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -28213,14 +28925,6 @@ Accuracy: 94.95%
   - 원래 작년에 돌아와서 가업을 이을 예정이었는데 갑자기 말을 바꿔서 부모님이 펄쩍 뛰셨죠
   - 원래 주말 동안 손톱, 발톱 관리받고 칵테일이나 마실 예정이었는데 이런 건 예정에 없었어요
   - 저는 이 버스를 탈 예정이었는데, 근데 너무 가득 차 있어요.
-
-### "오늘" + "이야" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 아냐 오늘이야
-  - 오늘이야
-  - 오늘이야!
 
 ### "오늘" + "이요" (3 occurrences)
 - Predicted: Space
@@ -28782,6 +29486,14 @@ Accuracy: 94.95%
   - 네, 전 당신에게 동생과 같다는 의미죠
   - 지식은 당신에게 어떤 의미죠?
 
+### "의사" + "랑" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 아직 의사랑 말 안했어?
+  - 칼리 때문에 의사한테 갔더니 병원은 휴업 중이고 의사랑 애들은 떠났더군요
+  - 할머니는 의사랑 같이 나가요.
+
 ### "의사" + "요" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -29118,6 +29830,22 @@ Accuracy: 94.95%
   - 우린 인질이에요?
   - 전 인질이에요
 
+### "인철" + "이에요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - ‘어르신, 저 인철이에요.
+  - ‘어머니, 저 인철이에요.
+  - “저는 인철이에요.
+
+### "인철이" + "한테" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그리고 인철이한테 다시 말해요.
+  - 나는 인철이한테 편지를 돌려줘요.
+  - 순임이가 인철이한테 밥을 줘요.
+
 ### "인형" + "이네" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -29366,14 +30094,6 @@ Accuracy: 94.95%
   - 아직 전 주인들의 규칙을 따릅니다, 충직한 자들이죠.
   - 저 사람은 순찰자 중 한 명인데 거친 숲을 떠도는 위험한 자들이죠
 
-### "자리" + "예요" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그건 내 자리예요
-  - 내가 차지한 자리예요
-  - 제 자리예요
-
 ### "자리" + "입니다" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -29565,6 +30285,14 @@ Accuracy: 94.95%
   - 그럼 그게 문자를 읽는 그녀 잘못이라는 거야?
   - 내 인생과 일, 모든 게 잘못이라는 생각이 들어요
   - 내가 다 망쳤다고 내 잘못이라는 거 알아
+
+### "잘못" + "인" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “내 잘못인 건 알아.
+  - 분명히 당신 잘못인 일이 몇 가지 있지
+  - 엄마 잘못인 거네
 
 ### "잠" + "이라도" (3 occurrences)
 - Predicted: Space
@@ -29926,6 +30654,14 @@ Accuracy: 94.95%
   - 이 정도쯤이야
   - 이 정도쯤이야!
 
+### "정말" + "요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “정말요?
+  - 설마, 정말요?
+  - 와, 정말요?
+
 ### "정말" + "이세요" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -29989,6 +30725,14 @@ Accuracy: 94.95%
   - 예전의 미국은 자유의 나라라 불렸지만 지금은 유럽이 조금이나마 더 자유로운 것 같네요
   - 이제 조금이나마 진정되면 좋을 텐데
   - 지금은 유럽이 조금이나마 더 자유로운 것 같네요
+
+### "조금" + "이요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “얼마나 조금이요?”
+  - 네, 조금이요
+  - 양념 조금이요
 
 ### "조수" + "예요" (3 occurrences)
 - Predicted: Space
@@ -30790,6 +31534,14 @@ Accuracy: 94.95%
   - 철구야 나는 죽는다
   - 철구야!
 
+### "철호" + "예요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “철호예요.
+  - 이름은 철호예요.
+  - 제 이름은 철호예요.
+
 ### "첩자" + "일지도" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -30878,6 +31630,14 @@ Accuracy: 94.95%
   - 워즈니악 대주교가 추기경님께 드릴 말씀이 있답니다
   - 추기경님께 먼저 연락을 했어야 했는데..
 
+### "추석" + "이잖아" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “추석이잖아.
+  - 추석이잖아!”
+  - 추석이잖아.
+
 ### "추측" + "일" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -30893,6 +31653,14 @@ Accuracy: 94.95%
   - 무슨 축제라도 있나요?
   - 복잡하네 축제라도 하나?
   - 축제라도 하는 거야?
+
+### "출구" + "야" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 아, 여기는 2번 출구야!”
+  - 아니, 여기가 출구야
+  - 이제 진짜 1번 출구야!”
 
 ### "출신" + "이고" (3 occurrences)
 - Predicted: Space
@@ -31229,6 +31997,14 @@ Accuracy: 94.95%
   - 정말 큰일이야
   - 큰일이야
   - 큰일이야!
+
+### "큰일" + "이에요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “큰일이에요!
+  - 선생님, 큰일이에요!
+  - 큰일이에요!
 
 ### "키쿠오" + "입니다" (3 occurrences)
 - Predicted: Space
@@ -31758,6 +32534,14 @@ Accuracy: 94.95%
   - 벙어리는 눈을 크게 뜨고 계집 하인에게 한 발자국 가까이 들어서며 놀래는 듯이 멀거니 한참이나 있었다.
   - 아내의 인사하는 소리가 들리더니 처형이 계집 하인에게 무엇을 들리고 들어온다.
 
+### "학교" + "요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “학교요?”
+  - 무슨 학교요?
+  - 학교요, 다녀오겠습니다
+
 ### "학생" + "이라" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -31805,6 +32589,14 @@ Accuracy: 94.95%
   - 할머니께 안녕히 주무세요 해야지.
   - 할머니께 잘해 드려
   - 할머니께도 드릴게요
+
+### "할머니" + "야" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - ‘할머니야.
+  - 대단한 할머니야
+  - 이 집을 돌보는 이웃집 할머니야 이사를 도우러 오셨단다
 
 ### "할머니" + "한테서" (3 occurrences)
 - Predicted: Space
@@ -31998,6 +32790,14 @@ Accuracy: 94.95%
   - 왜 이리 호들갑이야?
   - 왜 호들갑이야?
 
+### "호랑이" + "다" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “호랑이… 호랑이다!”
+  - 그리고… 호랑이… 호랑이다!
+  - 자극을 주려던 건데 호랑이다!
+
 ### "호랑이" + "야" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -32045,6 +32845,14 @@ Accuracy: 94.95%
   - 너희가 빠지겠다면 혼자라도 죽든 살든 잠입해 보겠어
   - 아제를 안 드가면 지 혼자라도 드갈랍니다!
   - 원래부터 그랬는데 혼자라도 괜찮아
+
+### "혼자" + "요" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그자는 혼자요
+  - 도윤이 혼자요?
+  - 우린 혼자요
 
 ### "화가" + "예요" (3 occurrences)
 - Predicted: Space
@@ -32101,14 +32909,6 @@ Accuracy: 94.95%
   - 우리 회사랑 계약만 하면 난 거물이 된다
   - 전기 많이 쓰면 보너스 받기로 전기 회사랑 약속이라도 한 거야?
   - 형네 회사랑 엠케이랑 뭐, 같아요?
-
-### "회사" + "예요" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 거긴 케이터링 회사예요
-  - 큰 회사예요
-  - 하야시 무역은 일본계 지주회사들이 소유한 회사예요 무슨 뜻인지 알죠?
 
 ### "효율적" + "이고" (3 occurrences)
 - Predicted: Space
@@ -32350,6 +33150,34 @@ Accuracy: 94.95%
   - 딱 한 달 - 한 달 뒤에는 내가 그냥 존나 깔끔하게 끝내줄게 당연히 내가 너 까는 거로 그게 대체 무슨 의미가 있는데?
   - 존 윅 전 세계 - 한 시간
 
+### "119" + "입니다" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “119입니다!
+  - “네, 119입니다.
+
+### "302호" + "예요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “찾았어요! 302호예요!”
+  - 할머니는 주소를 바로 말해 줘요. 302호예요.
+
+### "4층" + "이에요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “여기는 4층이에요.
+  - 또 4층이에요.
+
+### "5층" + "이에요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 벌써 5층이에요.
+  - 이제 5층이에요.
+
 ### "<" + "왜" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -32391,6 +33219,20 @@ Accuracy: 94.95%
 - Examples:
   - 그동안 범죄자들은—내가 아는 한 아무 죄도 짓지 않은 사람들인데—땅에 숨어 고다드에 잠복해 있는 거죠.
   - 나는 어쩐지 그보다도 못한 상태였는데, 강사는—끝내 자기 이름은 알려 주지 않았다—내 말을 들었다.
+
+### "’" + "하자" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 빨리 ‘바다’ 하자.
+  - 우리 ‘바다’ 하자.”
+
+### "’" + "해요" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - “그럼 왜 항상 ‘삼각김밥 하나 주세요’ 해요?”
+  - 그럼 왜 항상 ‘삼각김밥 하나 주세요’ 해요?”
 
 ### "”" + "라는" (2 occurrences)
 - Predicted: Space
@@ -32539,12 +33381,12 @@ Accuracy: 94.95%
   - 돈 봉투 넣어둔 가방요
   - 안나 가방요
 
-### "가방" + "이죠" (2 occurrences)
+### "가방" + "이요" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 값도 적당하고 이 가방이죠?
-  - 운동 가방이죠
+  - 이 가방이요!”
+  - 커다란 검은색 가방이요
 
 ### "가슴" + "아" (2 occurrences)
 - Predicted: Space
@@ -32839,6 +33681,13 @@ Accuracy: 94.95%
 - Examples:
   - 도박장이 털렸어요, 무장 강도한테
   - 새벽에 도박장이 무장 강도한테 털렸습니다
+
+### "강림이" + "한테" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 나는 강림이한테 그걸 읽어 줘요.
+  - 한 달 뒤에 나는 강림이한테 말해요.
 
 ### "강아지" + "랑" (2 occurrences)
 - Predicted: Space
@@ -33231,6 +34080,13 @@ Accuracy: 94.95%
 - Examples:
   - 뭐가 진실인지 거짓인지 알 수가 없잖아
   - 서로 대화에 맞장구를 쳤지만 그게 진짜인지 거짓인지 알 방법이 없었죠
+
+### "거짓말" + "이라고요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “거짓말이라고요?”
+  - 거짓말이라고요
 
 ### "거짓말" + "이면" (2 occurrences)
 - Predicted: Space
@@ -33855,13 +34711,6 @@ Accuracy: 94.95%
   - 난 자부심 있는 경찰이었어요
   - 잠깐 경찰이었어요?
 
-### "경찰" + "이죠" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 경찰이죠
-  - 이 사람들이 강압적인 경찰이죠
-
 ### "경찰" + "이지" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -34106,13 +34955,6 @@ Accuracy: 94.95%
 - Examples:
   - 난 고아잖아, 론
   - 샘이 정서적으로 불안하긴 하지만 불우한 고아잖아
-
-### "고양이" + "요" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 고양이요, 며칠만 좀 빌려주시면 안 될까요?
-  - 고양이요?
 
 ### "고양이" + "인가" (2 occurrences)
 - Predicted: Space
@@ -34407,6 +35249,13 @@ Accuracy: 94.95%
 - Examples:
   - 신참 요리사에겐 좋은 공부야
   - 이게 무슨 공부야?
+
+### "공연" + "이에요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 오늘 밤은 우리 밴드의 마지막 공연이에요.
+  - 정말 최고의 공연이에요.
 
 ### "공정" + "한" (2 occurrences)
 - Predicted: Space
@@ -34758,6 +35607,13 @@ Accuracy: 94.95%
   - 리바이어던의 그림이며 아틀란티스의 수문장 괴물입니다
   - 제 친구 케니의 말을 인용하자면 뱀은 하나의 은유로서 꿈을 이루지 못한 채 살아가는 우리 모두를 덮쳐 오는 괴물입니다
 
+### "괴물" + "한테" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 강림이가 라면을 들고 괴물한테 가요.
+  - 네 괴물한테?
+
 ### "교사" + "다" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -35010,6 +35866,13 @@ Accuracy: 94.95%
   - 군인이라는 새끼가 자기 꼬추도 못 볼 정도로 배가 나와서요?
   - 대한민국 군인이라는 새끼가 이 새끼가, 이게 그, 당신 지금 헌 말로 그거 즉결 처분 될 수도 있는 거여
 
+### "군인" + "이에요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 1950년, 전쟁 중이에요. 우리 아들은 군인이에요.
+  - 우리 형은 군인이에요.
+
 ### "군인" + "인" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -35086,6 +35949,13 @@ Accuracy: 94.95%
 - Examples:
   - 그럼 귀신이라도 되어 영원히 내 곁에 있어 줘
   - 뭐야, 귀신이라도 봤단 표정이군
+
+### "귀신" + "이에요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - ‘진짜 귀신이에요!’라고 했어요.
+  - 진짜 귀신이에요!
 
 ### "귀신" + "이여" (2 occurrences)
 - Predicted: Space
@@ -35233,6 +36103,13 @@ Accuracy: 94.95%
 - Examples:
   - 변하지 않는 건 로마의 길뿐 지금도 그곳에선 태곳적 흔적만이 계속된다
   - 하지만 그곳에선 엄청나게 싸요.
+
+### "그날" + "요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그날요?
+  - 네, 그날요
 
 ### "그날" + "이구나" (2 occurrences)
 - Predicted: Space
@@ -35437,13 +36314,6 @@ Accuracy: 94.95%
   - 그림이라니?
   - 배경 그림이라니 그건 구시대적 발상이야
 
-### "그림" + "이에요" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 얼굴이 많은 그림이에요
-  - 제 그림이에요
-
 ### "그림" + "이지" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -35576,6 +36446,13 @@ Accuracy: 94.95%
 - Examples:
   - 그거 진짜 금이에요?
   - 이거 진짜 금이에요?
+
+### "금례" + "예요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 금례예요.
+  - 나하고 금례예요.
 
 ### "금발령" + "이야" (2 occurrences)
 - Predicted: Space
@@ -36109,6 +36986,13 @@ Accuracy: 94.95%
   - 어, 요새 꼬맹이랑 배드민턴 치거든 야, 인사해, 바다
   - 저런 꼬맹이랑?
 
+### "꼭" + "이야" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 꼭이야
+  - 꼭이야!”
+
 ### "꼴" + "이라니" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -36431,13 +37315,6 @@ Accuracy: 94.95%
   - 오르지 못할 나무지
   - 왕의 나무지
 
-### "나비" + "예요" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 나비예요
-  - 아니, 나비예요
-
 ### "나뿐" + "이에요" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -36458,6 +37335,13 @@ Accuracy: 94.95%
 - Examples:
   - 차와라 구역 찬드 나왑인데요 인도 스파이가 이 버스에 있어요
   - 찬드 나왑인데요
+
+### "나은" + "한테" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 나는 나은한테 전화를 해요.
+  - 할머니가 나은한테 말해요.
 
 ### "나이" + "인데" (2 occurrences)
 - Predicted: Space
@@ -36893,12 +37777,26 @@ Accuracy: 94.95%
   - 무슨 내용이죠?
   - 유명한 과학자들이 발표한 민족 선언과 관련된 내용이죠 우리 민족이 왜 세계 최고인지 과학자들이 밝혀낸 그 이유를 장학사님께 들어보도록 합시다
 
+### "내일" + "요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 내일요?”
+  - 아니요, 내일요
+
 ### "내일" + "이라도" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - 나한테 물어보면 내일이라도 집에 간다고 할 거야 당신만 원한다면 갈 수 없는 거 잘 알잖아
   - 내일이라도 당장 그만둘 수 있어요
+
+### "내일" + "이야" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “여기는 지금 내일이야.
+  - 내일이야
 
 ### "내일" + "이에요" (2 occurrences)
 - Predicted: Space
@@ -38552,6 +39450,13 @@ Accuracy: 94.95%
   - 이건 데이트야
   - 파즈 일 안 하고 데이트야?
 
+### "데이트" + "예요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 이건 우리 데이트예요.”
+  - 이제 이건 엄마 데이트예요!
+
 ### "도" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -38586,13 +39491,6 @@ Accuracy: 94.95%
 - Examples:
   - 그들은 스타랜딩 도둑이라고 외치기 시작했습니다.
   - 도둑이라고 소리친 게 바로 나야
-
-### "도둑" + "이에요" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그것도 도둑이에요
-  - 우린 도둑이에요
 
 ### "도라" + "라고" (2 occurrences)
 - Predicted: Space
@@ -38642,6 +39540,13 @@ Accuracy: 94.95%
 - Examples:
   - 재스퍼 마스켈린 나치와 싸운 마술사 가짜 도시랑 탱크를 만들었잖아요
   - 주토피아가 세워질 때 이 동네 전체가 도시랑 완전히 분리됐거든.
+
+### "도윤이" + "예요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “이게 다 우리 도윤이예요?
+  - 난 도윤이예요!”
 
 ### "도적들" + "에게" (2 occurrences)
 - Predicted: Space
@@ -38727,13 +39632,6 @@ Accuracy: 94.95%
   - 네 돈엔 피가 묻었어.
   - 모든 돈엔 피가 묻어, 자기야.
 
-### "돈" + "요" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 거액의 돈요 데인, 솔직히 말할게
-  - 여기 남은 돈요
-
 ### "돈" + "이고" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -38796,6 +39694,13 @@ Accuracy: 94.95%
 - Examples:
   - 내 형이다, 돌대가리야
   - 돌대가리야 뭐야?
+
+### "돌쇠" + "야" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 돌쇠야, 가지 마.
+  - 돌쇠야, 빨리 집 뒤에 가서 쌀 좀 가져와!”
 
 ### "동감" + "입니다" (2 occurrences)
 - Predicted: Space
@@ -38909,6 +39814,13 @@ Accuracy: 94.95%
   - 네 동생이니?
   - 쟤는 동생이니?
 
+### "동생" + "이잖아" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “네 동생이잖아.”
+  - 그냥 좀 들여보내 줘, 동생이잖아!
+
 ### "동생" + "이지" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -38964,6 +39876,20 @@ Accuracy: 94.95%
 - Examples:
   - 우리 우리 동창이잖아!
   - 우린 동창이잖아 내가 뭘 해주면 돼?
+
+### "동현" + "이예요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 동현이예요!
+  - 동현이예요.
+
+### "동현이" + "한테" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 나는 동현이한테 ‘잘 갔다 와’라고 말을 못 했어요.
+  - 동현이한테 직접 얘기를 해 봐.
 
 ### "돼지" + "일" (2 occurrences)
 - Predicted: Space
@@ -39049,13 +39975,6 @@ Accuracy: 94.95%
   - 남편이 둘이었는데 다 죽었어요
   - 둘이었는데…
 
-### "둘" + "이에요" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 배심원은 남자 일곱에 여자 둘이에요
-  - 하지만 대답하자면, 피오트르, 물에 띄운 배가 두 척이고 교대조가 둘이에요.
-
 ### "둘" + "이요" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -39083,13 +40002,6 @@ Accuracy: 94.95%
 - Examples:
   - 위증이 둘입니다
   - 이곳의 핏자국을 설명할 방법은 둘입니다
-
-### "둘" + "한테" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 난 항상 너희 둘한테 일부러 졌어
-  - 둘한테도 너랑 똑같은 배가 있어.
 
 ### "둘뿐" + "이었다" (2 occurrences)
 - Predicted: Space
@@ -40113,12 +41025,12 @@ Accuracy: 94.95%
   - 사무라이를 고용한 그 마을뿐 이였어!
   - 우리의 조국은 도시와 마을뿐이 아니지요 어머니는 많은 에너지를 우리 아이들에게 쏟아부으셨다
 
-### "마을" + "이에요" (2 occurrences)
+### "마을" + "이라" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 오언스포트에 불이 났을 때—해안선을 따라 북서쪽으로 백 마일 떨어진 작은 마을이에요—도서관에서 누군가에게 공고문을 작성하게 해 게시했어요.
-  - 저 마을이 내 마을이에요
+  - 알았어요, 마지 작은 마을이라 심심해서 그런가 보군요
+  - 작은 마을이라 투표 얘기는 서로 다 해요.
 
 ### "마음" + "이에요" (2 occurrences)
 - Predicted: Space
@@ -40301,6 +41213,13 @@ Accuracy: 94.95%
 - Examples:
   - 그 유명한 파충류 습격 사건 이후, 한 세기 만입니다.
   - 지금은 여자만입니다
+
+### "만두" + "야" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “이게 마지막 만두야?
+  - 왜 항상 만두야?
 
 ### "만섭" + "아" (2 occurrences)
 - Predicted: Space
@@ -41037,6 +41956,13 @@ Accuracy: 94.95%
   - 덤블도어의 비밀 무기요
   - 이건 전쟁에서 가장 강력한 무기요!
 
+### "무당" + "이에요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 무당이에요.
+  - 이제 나는 진짜 무당이에요.
+
 ### "무당" + "한테" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -41170,6 +42096,13 @@ Accuracy: 94.95%
   - 무키한테 월급은 왜 주죠?
   - 아빠는 무키한테 속았으니 우리가 지켜줘야지
 
+### "문" + "이다" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “아, 문이다!
+  - 네놈들 문이다
+
 ### "문니" + "한테" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -41282,12 +42215,26 @@ Accuracy: 94.95%
   - 나와 판사가 문제면 왜… 그 의자에 앉히고 싶었어 죄가 없으면서도 고통받도록 내 동생처럼 말이야
   - 신경 안 쓸 문제면 그냥 말씀해 주실 수 있잖아요
 
+### "문제" + "였습니다" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 역시 피자가 문제였습니다.
+  - 피자가 문제였습니다.”
+
 ### "문제" + "이다" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - 그것은 도덕적인 문제이다.
   - 생사가 달린 문제이다.
+
+### "문제" + "입니까" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 무엇이 문제입니까?
+  - 정말 피자가 문제입니까?
 
 ### "문제" + "잖아" (2 occurrences)
 - Predicted: Space
@@ -41358,13 +42305,6 @@ Accuracy: 94.95%
 - Examples:
   - 그건 무척 비싼 물건이었다.
   - 류워너 사람들에게 파괴당한 니컬러스의 유니컴프는 별난 물건이었다.
-
-### "물건" + "이에요" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 놓고 가신 물건이에요
-  - 참 좋은 물건이에요
 
 ### "물건" + "이지" (2 occurrences)
 - Predicted: Space
@@ -41674,6 +42614,13 @@ Accuracy: 94.95%
   - 그래도 이 바다라면 예상할 법한 양을 넘지는 않았다.
   - 해진이가 바다라면 우성이는 저기 하늘 넘어서 별까지 이렇게?
 
+### "바다" + "에서요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “바다에서요?”
+  - 아… 그… 옛날에 저 바다에서요 제가 일생일대의 고백을 준비했던 게 막 생각나서요
+
 ### "바다" + "예요" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -41750,13 +42697,6 @@ Accuracy: 94.95%
 - Examples:
   - 난 어리석은 바보였나 봐
   - 어리석은 바보였나 봐
-
-### "바보" + "였어" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 내 부모님은 믿을 수 없을 만큼 바보였어.
-  - 네가 받으려고 하지 않았으니까 난 정말 바보였어
 
 ### "바보" + "죠" (2 occurrences)
 - Predicted: Space
@@ -41883,13 +42823,6 @@ Accuracy: 94.95%
 - Examples:
   - 시작이 반이다.
   - 인사가 반이다.
-
-### "반" + "이에요" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 같은 반이에요.
-  - 몇 반이에요?
 
 ### "반값" + "이에요" (2 occurrences)
 - Predicted: Space
@@ -42142,6 +43075,13 @@ Accuracy: 94.95%
 - Examples:
   - 다 된 밥이지
   - 사고가 끊이지 않으니 당신 같은 사람은 밥이지
+
+### "밥솥" + "이에요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “나는 세영 씨 밥솥이에요!”
+  - “나는 큰 밥솥이에요.
 
 ### "밧줄" + "이랑" (2 occurrences)
 - Predicted: Space
@@ -42415,6 +43355,13 @@ Accuracy: 94.95%
 - Examples:
   - 버섯이다!
   - 좋은 버섯이다
+
+### "버스" + "예요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 이제 나는 산내의 버스예요.
+  - 저것이 버스예요?
 
 ### "버스" + "요" (2 occurrences)
 - Predicted: Space
@@ -43417,13 +44364,6 @@ Accuracy: 94.95%
   - 둘 중 한 분이겠지
   - 멋진 분이겠지
 
-### "분" + "이네요" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 박동이 고르니 정직한 분이네요
-  - 참 운 좋은 분이네요
-
 ### "분" + "이니" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -43437,6 +44377,13 @@ Accuracy: 94.95%
 - Examples:
   - 이 배가 어떻게 되는지 봐야죠…… 그리고 일감이 쌓여 있는 운 좋은 분이라는 것도 알아요.
   - 특별한 분이라는 걸 말씀드리려 모셨습니다
+
+### "분" + "이랑" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그 사장이라는 분이랑 뭔 일이 있었어요?
+  - 일이 있을 때는 분이랑 같이 해.
 
 ### "분" + "이면" (2 occurrences)
 - Predicted: Space
@@ -43564,6 +44511,13 @@ Accuracy: 94.95%
   - 당내에서는 아주 강력하게 저번처럼 휘둘리지 말자는 분위기입니다
   - 영장 나오는데 한 달은 걸릴 분위기입니다
 
+### "분이" + "한테" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그 남자가 분이한테 말했어요.
+  - 아니면, 지금 저랑 같이 분이한테 가셔도 돼요.
+
 ### "분자" + "야" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -43598,6 +44552,13 @@ Accuracy: 94.95%
 - Examples:
   - 넌 너무 어려 필름에 불이라도 붙으면,
   - 불이라도 뿜을 수 있을 거 같은 걸!
+
+### "불" + "이에요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 기태 핸드폰 불이에요!
+  - 불이에요
 
 ### "불가" + "로군" (2 occurrences)
 - Predicted: Space
@@ -44362,13 +45323,6 @@ Accuracy: 94.95%
   - 그건 사람들이었어.
   - 북부 사람들이었어
 
-### "사람들" + "이요" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 사람들이요
-  - 사람들이요?
-
 ### "사람들" + "인지" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -44726,13 +45680,6 @@ Accuracy: 94.95%
   - 류 사장께서 갑자기 소나를 끄자고 하는데요 뭘 쌀 뻔했다면서요
   - 살려달라고 매달려도 부족할 판에 류 사장께서 오늘 로마네 꽁띠까지 대접하겠다는데 이런 분위기라면 삐쳐서 접대도 취소하시겠어요
 
-### "사장" + "이에요" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 빈이 사장이에요?
-  - 사장이에요?
-
 ### "사장" + "인데" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -44768,19 +45715,19 @@ Accuracy: 94.95%
   - 이건 부분적으로 확대한 사진이고요 부도 수표에 했던 서명의 사진입니다
   - 이건 서명을 확대한 사진이고요 사이먼 부인에게 보낸 편지 서명과 정확히 일치합니다
 
+### "사진" + "이네" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 사진이네!
+  - 오펜하이머 사진이네
+
 ### "사진" + "이다" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - 봐, 당신 어릴 적 사진이다
   - 크리스 때문이다 여기 크리스 사진이다, 여기!
-
-### "사진" + "이요" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 무슨 사진이요?
-  - 인물 사진이요
 
 ### "사진" + "이잖아" (2 occurrences)
 - Predicted: Space
@@ -45230,6 +46177,13 @@ Accuracy: 94.95%
   - 아직 결혼한 상태지?
   - 잠재된 증상들도 불확실하고 미안한 얘기네만 아직 위험한 상태지
 
+### "상호" + "예요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “저는 상호예요.
+  - 저는 상호예요.
+
 ### "상황" + "이거든" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -45475,6 +46429,13 @@ Accuracy: 94.95%
   - 너 딴생각할 생각일랑 마라
   - 무기 꺼낼 생각일랑 말고요 이분으로 말씀드리자면 토미 셸비예요
 
+### "생각" + "입니까" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “배심원들은 정말 다 같은 생각입니까?”
+  - 학교를 마친 뒤에는 무엇을 할 생각입니까?
+
 ### "생각대로" + "야" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -45566,6 +46527,13 @@ Accuracy: 94.95%
   - 어제가 생일이었어
   - 어제는 내 열일곱째 생일이었어.
 
+### "생일" + "이었어요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그 사람 덕분에 좋은 생일이었어요.”
+  - 그날은 제 생일이었어요.
+
 ### "생일" + "이오" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -45579,13 +46547,6 @@ Accuracy: 94.95%
 - Examples:
   - 곧 네 생일이잖니
   - 앙헬 생일이잖니
-
-### "생일" + "이지" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 곧 네 생일이지?
-  - 누가 오늘 생일이지, 우리 딸
 
 ### "생존자" + "라고" (2 occurrences)
 - Predicted: Space
@@ -45642,6 +46603,13 @@ Accuracy: 94.95%
 - Examples:
   - 자네 서명인가?
   - 존칭은 빼도 돼, 자네 서명인가?
+
+### "서연이" + "한테" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 콩이가 서연이한테 가요.
+  - 하지만 콩이는 서연이한테 가요.
 
 ### "서장" + "에게" (2 occurrences)
 - Predicted: Space
@@ -45727,6 +46695,13 @@ Accuracy: 94.95%
   - “친구들 선물로요.”
   - 생일 선물로요
 
+### "선물" + "이었어요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “원래는 저한테 온 선물이었어요.
+  - 오래는 안 걸려요 어딜 가는데 못 돌아올 것 같아서 알려 주고 싶었어요 당신과 베니치오 곁에 있었던 게 내 생애 최고의 선물이었어요
+
 ### "선물" + "이오" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -45747,6 +46722,13 @@ Accuracy: 94.95%
 - Examples:
   - 별건 아니지만 노고에 대한 회사의 선물이죠
   - 첫 손님이 부인이시니 정말 멋진 선물이죠?
+
+### "선물" + "인" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그런데 엄마는 이게 네 선물인 걸 아직 몰라.”
+  - 별로 안 좋은 선물인 것 같다
 
 ### "선물" + "일세" (2 occurrences)
 - Predicted: Space
@@ -45803,6 +46785,13 @@ Accuracy: 94.95%
 - Examples:
   - 그레이스 조셉 선생한테 타자기 드려
   - 제가 그… 제 레슨비를 왜 다른 선생한테 넘기려고 할까요?
+
+### "선생님" + "이다" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 119 선생님이다!”
+  - 그들은 선생님이다.
 
 ### "선생님" + "이셔" (2 occurrences)
 - Predicted: Space
@@ -46238,12 +47227,19 @@ Accuracy: 94.95%
   - 그럼 네게 이 종을 매달고 널 소라고 부를 거야, 소!
   - 아, 그럼 소라고 치자.
 
-### "소" + "랑" (2 occurrences)
+### "소" + "였어" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 소랑 붙지 그러냐?
-  - 어젯밤 건물 뒤로 토꼈을 때 소랑 팍! 부딪힌 거야
+  - “저 소는 원래 우리 집 소였어.
+  - 저 소는 원래 우리 집 소였어.
+
+### "소" + "예요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 분이는 아주 착한 소예요.
+  - 이제 이 큰 소는 우리 집 소예요.
 
 ### "소녀" + "에게" (2 occurrences)
 - Predicted: Space
@@ -46735,6 +47731,13 @@ Accuracy: 94.95%
   - 사냥꾼 수법이지
   - 사루만의 오래된 수법이지
 
+### "수빈" + "이랑" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그리고 수빈이랑 난 미역국을 더 먹어요.
+  - 수빈이랑 재민 씨는 부엌에 가요.
+
 ### "수안" + "이랑" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -47064,6 +48067,13 @@ Accuracy: 94.95%
   - 맨손 승부다!
   - 이미 끝난 승부다
 
+### "승우" + "예요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “사장님, 저 승우예요.
+  - 나는 승우예요.
+
 ### "승자" + "야" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -47245,6 +48255,13 @@ Accuracy: 94.95%
 - Examples:
   - 선량한 시민한테 다시 한번 사과드리겠습니다
   - 아, 예 그, 신고가 들어와서 왔는데 용의자로 착각을 해 가지고 그렇다고 이렇게 총을 들이밀고 그럼 어떡해요, 일반 시민한테
+
+### "시우" + "한테" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그럼 시우한테 말해 줘.
+  - 나는 시우한테 가요.
 
 ### "시작" + "이니까" (2 occurrences)
 - Predicted: Space
@@ -47743,13 +48760,6 @@ Accuracy: 94.95%
   - 시끌벅적 밤마다 싸움판인 곳
   - 진은 차갑지만 피아노는 뜨거운 곳 시끌벅적 밤마다 싸움판인 곳 재즈의 모든 걸 느껴봐
 
-### "쌀" + "이에요" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - “쌀이에요.”
-  - 그래도 루브리쿰 쌀은 거의 전부 비리디안 쌀이에요.
-
 ### "쌍둥이" + "인" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -47784,6 +48794,13 @@ Accuracy: 94.95%
 - Examples:
   - 항공 기술자 프레드 털리 씨고요 프랭크 테일러입니다
   - 회계의 권은수 씨고요 그리고 김현숙 씨
+
+### "씨" + "인" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그 집 백 씨가 무슨 백 씨인 줄 알아?
+  - 그래서 승기 씨인 줄 알았어요.
 
 ### "씨" + "입니까" (2 occurrences)
 - Predicted: Space
@@ -48008,6 +49025,27 @@ Accuracy: 94.95%
 - Examples:
   - 아래예요.
   - 최근 건 아래예요
+
+### "아랫집" + "이요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “아, 아랫집이요?
+  - “아랫집이요?
+
+### "아린" + "이예요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 아린이예요!
+  - 아린이예요.”
+
+### "아린이" + "한테" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 구급대원이 아린이한테 말해요.
+  - 나는 바로 아린이한테 돌아와요.
 
 ### "아마존강" + "-" (2 occurrences)
 - Predicted: None
@@ -48282,13 +49320,6 @@ Accuracy: 94.95%
   - 야, 여우 아저씨다!
   - 투덜이 아저씨다
 
-### "아저씨" + "야" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 성당 같이 다니는 아저씨야 이 상황에도 남자… 왜?
-  - 엄마랑 같이 일하는 아저씨야
-
 ### "아저씨" + "야말로" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -48365,13 +49396,6 @@ Accuracy: 94.95%
 - Examples:
   - 오늘 아침이라고 말해요.
   - 오늘 아침이라고?
-
-### "아침" + "이요" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 아침이요?
-  - 좋은 아침이요
 
 ### "아트레이유" + "다" (2 occurrences)
 - Predicted: Space
@@ -48610,6 +49634,27 @@ Accuracy: 94.95%
 - Examples:
   - 교황 암살인가?
   - 암살인가?
+
+### "암행어사" + "요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “다른 암행어사요?
+  - 진짜 암행어사요?”
+
+### "암행어사" + "인" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그런데 다들 선생님이 암행어사인 줄 알아요.
+  - 사또는 아직도 내가 암행어사인 줄 알아요.
+
+### "암호" + "요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “암호요?”
+  - 네, 다른 암호요.
 
 ### "앙뜨완느" + "입니다" (2 occurrences)
 - Predicted: Space
@@ -48904,13 +49949,6 @@ Accuracy: 94.95%
 - Examples:
   - 아씨의 약이라면 하루쯤 지나 괜찮아질 겁니다
   - 약이라면 사양 안 해
-
-### "약" + "이에요" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 갈아입을 옷이랑 약이에요
-  - 약이에요
 
 ### "약" + "이요" (2 occurrences)
 - Predicted: Space
@@ -49241,12 +50279,26 @@ Accuracy: 94.95%
   - 하… 이분이 저희 어머니라고요?
   - 하울의 어머니라고요?
 
+### "어머니" + "만요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 어머니만요.
+  - 어머니만요?”
+
 ### "어미" + "에게" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - 그러지 말고… 어미에게도 털어놓을 수 없는 거니?
   - 네 어미에게도 부족했는데 너한텐 더하겠지
+
+### "어사님" + "이네요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 어사님은 정말 좋은 어사님이네요!”
+  - 정말 좋은 어사님이네요!
 
 ### "어제" + "랑" (2 occurrences)
 - Predicted: Space
@@ -49408,20 +50460,6 @@ Accuracy: 94.95%
 - Examples:
   - 내 얼굴이랑 내 람보르기니를 가져갔어요
   - 내 얼굴이랑 내 람보르기니를요
-
-### "얼굴" + "이었어요" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그놈 얼굴이었어요
-  - 처음 본 얼굴이었어요
-
-### "얼굴" + "이에요" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그거 사람 얼굴이에요
-  - 우리한테 딱 필요한 얼굴이에요
 
 ### "얼마" + "라고" (2 occurrences)
 - Predicted: Space
@@ -50004,12 +51042,33 @@ Accuracy: 94.95%
   - 귀도 웃기는 상황에 참을 수 없을 만큼 웃기는 역이군
   - 자네가 착한 형사 역이군
 
+### "역" + "이야" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 어린 소녀 역이야 그렇지, 마티?
+  - 여기가 역이야!”
+
 ### "역" + "이었어요" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - 네, 망을 보는 역이었어요
   - 당신에게 어울리는 역이었어요
+
+### "역" + "이에요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 아, 역이에요!
+  - 좋은 역이에요
+
+### "역" + "이요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “가게 앞에 새 역이요?
+  - “역이요?
 
 ### "역" + "이죠" (2 occurrences)
 - Predicted: Space
@@ -50263,6 +51322,13 @@ Accuracy: 94.95%
   - 당신이 영웅인 게 분명한데.
   - 자기 엄마가 영웅인 줄 알아
 
+### "영호" + "야" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그래, 영호야.
+  - “영호야, 너 이 일이 그렇게 좋아?”
+
 ### "영혼" + "에게" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -50297,6 +51363,27 @@ Accuracy: 94.95%
 - Examples:
   - 대단한 영화란다!
   - 세상에서 가장 멋진 영화란다!
+
+### "영화" + "였어" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “정말 좋은 영화였어!”
+  - 좋은 영화였어
+
+### "영화" + "였어요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 정말 좋은 영화였어요.
+  - 좋은 영화였어요.
+
+### "영화" + "인데" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 마지막이 없는 영화인데?”
+  - 이건 우리 영화인데
 
 ### "영화" + "일" (2 occurrences)
 - Predicted: Space
@@ -50437,6 +51524,13 @@ Accuracy: 94.95%
 - Examples:
   - 꿈이 아니라 예지야
   - 예지야
+
+### "오늘" + "만요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “오늘만요?
+  - 오늘만요.”
 
 ### "오늘" + "에서야" (2 occurrences)
 - Predicted: Space
@@ -50591,6 +51685,13 @@ Accuracy: 94.95%
 - Examples:
   - 그럴 거면 들어와서 옷이라도 갈아입고 나갈 것이지
   - 옷이라도 한 번 벗어보던지!
+
+### "옷" + "이요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “제 남편 옷이요?
+  - 살인할 때 입은 옷이요!
 
 ### "옷" + "이죠" (2 occurrences)
 - Predicted: Space
@@ -50949,6 +52050,13 @@ Accuracy: 94.95%
   - 봐, 이게 당신 우주야 광활한 우주 속의 하나의 원에 불과해
   - 우리 존재 자체가 애초에 무생물이었던 우주야
 
+### "우주" + "예요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 여기는 우주예요.
+  - 이번엔 내 귀에 이게 당신의 우주예요
+
 ### "우희" + "야" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -51208,6 +52316,13 @@ Accuracy: 94.95%
   - 또 윌리엄 윌리엄슨이었다.
   - 윌리엄 윌리엄슨이었다.
 
+### "윗집" + "이에요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 또 윗집이에요.
+  - 아… 우리도 윗집이에요.
+
 ### "유감" + "이구나" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -51334,6 +52449,13 @@ Accuracy: 94.95%
   - 나는 이제 주토피아에 있는 모든 육식동물에게 이 총을 쏠 거야.
   - 나는 이제 주토피아에 있는 모든 육식동물에게 이 총을 쏠 거야..
 
+### "윤아" + "랑" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 나는 윤아랑 같이 나가요.
+  - 나는 친구 기태, 윤아랑 같이 산에 왔어요.
+
 ### "으로" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -51396,6 +52518,27 @@ Accuracy: 94.95%
 - Examples:
   - 아, 여보, 잠깐만, 잠깐 잠깐만, 잠깐만 은혜야, 아빠가, 어?
   - 어, 은혜야
+
+### "은호" + "랑" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “은호랑 같이요?
+  - 은호랑 아빠가 배로 가요.
+
+### "은호" + "예요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “저는 은호예요.
+  - 저한테 제일 중요한 건 은호예요.”
+
+### "은호" + "한테" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그리고 제일 큰 물고기를 은호한테 줘요.
+  - 나는 은호한테 밥을 줘요.
 
 ### "음료수" + "라도" (2 occurrences)
 - Predicted: Space
@@ -51501,13 +52644,6 @@ Accuracy: 94.95%
 - Examples:
   - 공안 관계의 의사라면 특히 더 그렇지.
   - 의사라면 진저리가 나
-
-### "의사" + "랑" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 아직 의사랑 말 안했어?
-  - 칼리 때문에 의사한테 갔더니 병원은 휴업 중이고 의사랑 애들은 떠났더군요
 
 ### "의사" + "입니다" (2 occurrences)
 - Predicted: Space
@@ -51901,6 +53037,20 @@ Accuracy: 94.95%
   - 바로 그게 당신이 이 게임에서 이길 수 있는 이유입니다.
   - 어쨌든 그게 배가 가라앉은 이유입니다
 
+### "이장님" + "이세요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 누가 이장님이세요?”
+  - 이장님이세요?”
+
+### "이장님" + "이야" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “이제 이장님이야.
+  - 그래서 그 사람이 이장님이야!”
+
 ### "이쪽" + "이란다" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -52019,6 +53169,13 @@ Accuracy: 94.95%
 - Examples:
   - 오도노번은 귀관께서도 찾고 계신 인물입니다
   - 재미있다고 하면 큰 실례겠지만 당신 정말 희귀한 인물입니다
+
+### "인민군" + "이에요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 인민군이에요!
+  - 할머니의 아들은 둘 다 인민군이에요.
 
 ### "인생" + "이라고" (2 occurrences)
 - Predicted: Space
@@ -52881,13 +54038,6 @@ Accuracy: 94.95%
   - 내가 무슨 잘못이라도 한 것처럼 굴지 마라구
   - 내가 무슨 잘못이라도 했니?
 
-### "잘못" + "인" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 분명히 당신 잘못인 일이 몇 가지 있지
-  - 엄마 잘못인 거네
-
 ### "잘못" + "일" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -53195,6 +54345,13 @@ Accuracy: 94.95%
 - Examples:
   - 멋진 저녁이었지
   - 이상한 저녁이었지
+
+### "저녁" + "이에요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 좋은 저녁이에요
+  - 지금은 저녁이에요.
 
 ### "저놈" + "이다" (2 occurrences)
 - Predicted: Space
@@ -53763,13 +54920,6 @@ Accuracy: 94.95%
   - 그는 정령이야
   - 그들은 나즈굴… 반지의 정령이야
 
-### "정말" + "요" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 설마, 정말요?
-  - 와, 정말요?
-
 ### "정말" + "이다" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -53811,13 +54961,6 @@ Accuracy: 94.95%
 - Examples:
   - 그녀는 정말이지 아름답다.
   - 정말이지?
-
-### "정말" + "입니까" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 정말입니까, 아주머니?
-  - 정말입니까?
 
 ### "정반대" + "였다" (2 occurrences)
 - Predicted: Space
@@ -54113,12 +55256,12 @@ Accuracy: 94.95%
   - 이게… 내 재계약 조건이에요
   - 이상적인 조건이에요.
 
-### "조금" + "이요" (2 occurrences)
+### "조금" + "만요" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 네, 조금이요
-  - 양념 조금이요
+  - “또 조금만요?
+  - “은주 씨, 오늘도 조금만요.”
 
 ### "조니" + "랑" (2 occurrences)
 - Predicted: Space
@@ -54596,13 +55739,6 @@ Accuracy: 94.95%
   - 내가 데려다 살게 해 주고 싶어도, 난 그저 가난한 여관 주인일 뿐이니까.
   - 하지만 난 가게 주인일 뿐이오
 
-### "주인공" + "이에요" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 난 주인공이에요
-  - 이 쥐가 요리를 한 주인공이에요
-
 ### "주인공" + "이지" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -54925,6 +56061,13 @@ Accuracy: 94.95%
   - 투표한 적도 세금 내본 적도 없고 출생 증명서와 체포장만이 내가 살아있다는 증거였다
   - 한가운데 자란 떡갈나무가 그 증거였다.
 
+### "증거" + "요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “증거요?
+  - 해외 계좌, 부동산 등 마약 팔아 얻은 재산도 증거요
+
 ### "증거" + "일" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -54959,13 +56102,6 @@ Accuracy: 94.95%
 - Examples:
   - “당연히 범죄지요!”
   - 특수지요
-
-### "지갑" + "이에요" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 당신 지갑이에요
-  - 지갑이에요
 
 ### "지경" + "이었어요" (2 occurrences)
 - Predicted: Space
@@ -55141,6 +56277,13 @@ Accuracy: 94.95%
 - Examples:
   - 안은 아주 지옥입니다, 지옥
   - 지옥입니다, 지옥!
+
+### "지우" + "야" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “지우야, 이건 엄마 모자야.
+  - 지우야, 엄마는 모자가 없어.”
 
 ### "지적" + "이야" (2 occurrences)
 - Predicted: Space
@@ -56353,6 +57496,13 @@ Accuracy: 94.95%
   - 유키코와 레이랑 사무실 사람들이 파티를 열어줘서 기분 최고였다
   - 하지만 나는 경영 산수와 측량에서 반에서 늘 최고였다.
 
+### "최고" + "인" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그때는 내가 최고인 줄 알았어.
+  - 아무 데도 못 가기 때문에 최고인 거지
+
 ### "최고" + "인지" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -56843,6 +57993,13 @@ Accuracy: 94.95%
   - 잭슨이 쓰고 있는 가명은 빌 카슨이오
   - 카슨 빌 카슨이오 지금 그가 쓰고 있는 이름이오
 
+### "카페" + "예요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 여긴 내 카페예요.
+  - 여의도의 모닝이라는 카페예요
+
 ### "칸" + "씩" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -57018,6 +58175,13 @@ Accuracy: 94.95%
   - 콩이랑 기장 먹어, 알았지?
   - 콩이랑 쌀밖에 없는데
 
+### "쿵쿵쿵" + "이에요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “밤에 계속 쿵쿵쿵이에요.
+  - 밤에 계속 쿵쿵쿵이에요.
+
 ### "크리스마스" + "라" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -57059,13 +58223,6 @@ Accuracy: 94.95%
 - Examples:
   - 과장님은 혹시 큰일이라도 당하셨으면 후임은 서두를 필요 없잖아요
   - 큰일이라도 난 것처럼 말야
-
-### "큰일" + "이에요" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 선생님, 큰일이에요!
-  - 큰일이에요!
 
 ### "큰일" + "인데" (2 occurrences)
 - Predicted: Space
@@ -57697,6 +58854,13 @@ Accuracy: 94.95%
   - “당신은 판사이자 집행관이군요.”
   - 이제 그가 우리의 판사이자 배심원이지
 
+### "판사님" + "한테" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “빨리 판사님한테 가요!”
+  - 우리 배심원들은 사람들 얘기를 다 듣고, 판사님한테 우리 생각을 말해야 해요.
+
 ### "팔자" + "야" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -58096,6 +59260,13 @@ Accuracy: 94.95%
   - 네놈들의 피로써.
   - 수백 년 동안 우리는 피는 피로써 갚아왔지.
 
+### "피" + "죠" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “이건 누구 피죠?”
+  - 그것도 신선한 피만 먹고 사는데 대개는 사람의 피죠
+
 ### "피부" + "야말로" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -58137,6 +59308,13 @@ Accuracy: 94.95%
 - Examples:
   - 피에로한테 말했어?
   - 피에로한테 물어볼까?
+
+### "피자" + "야" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 패션과 피자야
+  - 한 달 전 피자야.
 
 ### "피조물" + "이란" (2 occurrences)
 - Predicted: Space
@@ -58348,6 +59526,13 @@ Accuracy: 94.95%
   - 그래도 멋진 하루였어
   - 정말 피곤한 하루였어.
 
+### "하루" + "요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 하루요.
+  - 하루요?
+
 ### "하루" + "쯤" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -58390,12 +59575,12 @@ Accuracy: 94.95%
   - 무슨 학교예요?
   - 학교예요.
 
-### "학교" + "요" (2 occurrences)
+### "학교" + "입니다" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 무슨 학교요?
-  - 학교요, 다녀오겠습니다
+  - “네, 광수 영화 학교입니다.”
+  - 그것은 학교입니다.
 
 ### "학교" + "죠" (2 occurrences)
 - Predicted: Space
@@ -58544,13 +59729,6 @@ Accuracy: 94.95%
   - 사고란 사고는 다 치고 다닐 것 같은데요 할레예요, 조니 할레 할레?
   - 전 레일라 할레예요
 
-### "할머니" + "야" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 대단한 할머니야
-  - 이 집을 돌보는 이웃집 할머니야 이사를 도우러 오셨단다
-
 ### "할머니" + "였어" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -58613,6 +59791,13 @@ Accuracy: 94.95%
 - Examples:
   - 다음은 해군이야
   - 해군이야!
+
+### "해녀" + "예요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그리고 해녀예요.
+  - 하지만 금례는 정말 대단한 해녀예요.
 
 ### "해리" + "에게" (2 occurrences)
 - Predicted: Space
@@ -58866,6 +60051,13 @@ Accuracy: 94.95%
   - 전 매우 현실적입니다
   - 화면 너머의 세상은 마치 우리 세상처럼 현실적입니다.
 
+### "현우" + "예요" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 네, 누나, 저 현우예요
+  - 제가 현우예요.”
+
 ### "현재" + "로서는" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -59041,6 +60233,13 @@ Accuracy: 94.95%
   - 나, 나 호구야
   - 완전 호구야
 
+### "호랑이" + "한테" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 이제 호랑이한테도 일자리가 있어요.
+  - 호랑이한테 코끼리처럼 싸우라는 겁니다
+
 ### "호모" + "야" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -59089,13 +60288,6 @@ Accuracy: 94.95%
 - Examples:
   - 재영 엄마는 혼자라서 더 힘들겠다
   - 혼자라서 입맛도 없나 봐요
-
-### "혼자" + "요" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그자는 혼자요
-  - 우린 혼자요
 
 ### "혼자" + "일" (2 occurrences)
 - Predicted: Space
@@ -59250,13 +60442,6 @@ Accuracy: 94.95%
 - Examples:
   - 폐하는 영원히 황제시옵니다
   - 폐하는 자금성 안에서만 황제시옵니다
-
-### "회사" + "입니다" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 가장 원하는 회사입니다
-  - 삼성은 큰 회사입니다.
 
 ### "회원" + "이야" (2 occurrences)
 - Predicted: Space
@@ -59530,6 +60715,12 @@ Accuracy: 94.95%
 - Examples:
   - 이곳, 칼라단에선 바람의 힘이며 바다의 힘이며 다 우리가 지배하고 있지.
   - 이곳, 칼라단에선 바람의 힘이며 바다의 힘이며 다 우리가 지배하고 있지.
+
+### "!" + "…" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 빨리 나가 주세요! …저도 하나 주세요.”
 
 ### """ + "가족" (1 occurrences)
 - Predicted: None
@@ -61235,6 +62426,24 @@ Accuracy: 94.95%
 - Examples:
   - 나도 십이금선이 될 최..최고 인재임을 증명하겠소
 
+### "119" + "예요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “119예요.
+
+### "119" + "죠" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “119죠?
+
+### "5" + "살" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 나는 5살이에요.
+
 ### ";" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -61264,6 +62473,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 뒤에서 <인력거!
+
+### "TV" + "야" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “아이고, TV야?
 
 ### "[" + "들어가서" (1 occurrences)
 - Predicted: None
@@ -61571,6 +62786,36 @@ Accuracy: 94.95%
 - Examples:
   - 아, 그렇지 굳게 믿고 있는 참에 대단히 미안한데 나, 쇼코의― ..거든
 
+### "’" + "때문에" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 사람들은 다 ‘바다’ 때문에 오는 거야.”
+
+### "’" + "사람" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 이제 나는 ‘좋은 회사’ 사람이에요.
+
+### "’" + "아침" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 그런데 ‘내일’ 아침이 아니에요.
+
+### "’" + "이" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 엄마는 매일 ‘큰 회사, 큰 회사’ 이 말만 해.
+
+### "’" + "했어요" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 제가 계속 ‘엄마, 엄마’ 했어요.
+
 ### "”" + "…" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -61625,6 +62870,12 @@ Accuracy: 94.95%
 - Examples:
   - 가난이 죄인지, 죄를 지어 가난한 건지 다 굶어 죽으면 이 배의 등기는 내 앞으로 해 놓고… "경고, 주유구"
 
+### "…" + "‘" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 그리고 이쪽도… ‘이 빵 드세요’!”
+
 ### "…" + "가" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -61678,6 +62929,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - ……그래서 이렇게 지분 보유자와 어음 보유자가 길게 늘어서 있고, 저마다 기대하는 바가 있어요.
+
+### "…" + "그럼" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “…그럼 나도 좀 더 줘.”
 
 ### "…" + "그리고" (1 occurrences)
 - Predicted: Space
@@ -61835,6 +63092,12 @@ Accuracy: 94.95%
 - Examples:
   - 어떤 날은 좋고, 어떤 날은, 음… …애비는 그들을 정말 그리워해—
 
+### "…" + "어떻게" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “…어떻게 알았어?”
+
 ### "…" + "여기" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -61888,6 +63151,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 그…잠들 때, 스스로 교실로 가세요.
+
+### "…" + "저" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 빨리 나가 주세요! …저도 하나 주세요.”
 
 ### "…" + "저건" (1 occurrences)
 - Predicted: Space
@@ -62290,12 +63559,6 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 은행인 동시에 옷 가게였죠
-
-### "가게" + "예요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 치즈 가게예요
 
 ### "가게" + "인데" (1 occurrences)
 - Predicted: Space
@@ -62723,18 +63986,6 @@ Accuracy: 94.95%
 - Examples:
   - 근데 한 가지 기차니까 가방이라고 하면 대부분은 짐가방을 생각할 텐데 너는 서류 가방이랬지
 
-### "가방" + "이에요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 이건 누구 가방이에요?
-
-### "가방" + "이요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 커다란 검은색 가방이요
-
 ### "가방" + "이잖아" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -63076,6 +64327,24 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 연못 속의 송어들은 사실은 가오리야
+
+### "가온" + "아" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “미안해, 가온아.
+
+### "가온" + "한테" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 나는 가온한테 말해요.
+
+### "가온이" + "랑" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그리고 아침까지 가온이랑 얘기를 해요.
 
 ### "가을" + "아" (1 occurrences)
 - Predicted: Space
@@ -63616,6 +64885,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 에메랄드가 가짜였대요
+
+### "가짜" + "였어요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 지금까지 저는 가짜였어요.
 
 ### "가짜" + "인가요" (1 occurrences)
 - Predicted: Space
@@ -65092,6 +66367,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 아키라 님의 강림이다!
+
+### "강림" + "이에요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 내 웹툰의 주인공은 강림이에요.
 
 ### "강박증" + "인가" (1 occurrences)
 - Predicted: Space
@@ -67223,6 +68504,12 @@ Accuracy: 94.95%
 - Examples:
   - 거짓말이군
 
+### "거짓말" + "이군요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “거짓말이군요.”
+
 ### "거짓말" + "이니까" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -67240,12 +68527,6 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 경찰은 거짓말이라 했죠
-
-### "거짓말" + "이라고요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 거짓말이라고요
 
 ### "거짓말" + "이라면" (1 occurrences)
 - Predicted: Space
@@ -67858,6 +69139,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 검사관 구하려고 올 거라고 검사관이라뇨?
+
+### "검사님" + "한테" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그런데 그날 왜 검사님한테 거짓말을 했어요?”
 
 ### "검사증" + "이야" (1 occurrences)
 - Predicted: Space
@@ -73463,6 +74750,12 @@ Accuracy: 94.95%
 - Examples:
   - 멋진 공연이었지?
 
+### "공연" + "이잖아" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “마지막 공연이잖아.
+
 ### "공연" + "이지" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -75167,6 +76460,18 @@ Accuracy: 94.95%
 - Examples:
   - 자네가 가기를 두려워하는 광산이지
 
+### "광수" + "랑" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 부산에서 광수랑 같이 영화를 찍고 있었어.
+
+### "광수" + "예요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “제가 광수예요.
+
 ### "광신도" + "셨고" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -75329,12 +76634,6 @@ Accuracy: 94.95%
 - Examples:
   - 그러고 보니 금 찾아다니는 아일랜드 괴물이랑 꽤 닮았어 럭비선수 플래너리도 닮았고 꺼져!
 
-### "괴물" + "이에요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 괴물이에요!
-
 ### "괴물" + "이잖아" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -75347,11 +76646,11 @@ Accuracy: 94.95%
 - Examples:
   - 나도 괴물이지만 널 겁주지 않을 거야
 
-### "괴물" + "한테" (1 occurrences)
+### "괴물" + "하고" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 네 괴물한테?
+  - 나는 칼을 들고 괴물하고 싸워요.
 
 ### "괴물들" + "아" (1 occurrences)
 - Predicted: Space
@@ -76103,6 +77402,12 @@ Accuracy: 94.95%
 - Examples:
   - 구급낭이랑 기동 장비 빼고 다 버려
 
+### "구급대원" + "한테서" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그때 구급대원한테서 전화가 와요.
+
 ### "구급차" + "랑" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -76763,6 +78068,18 @@ Accuracy: 94.95%
 - Examples:
   - 어디를 가도, 어느 길에도 국경투성이야
 
+### "국군" + "이에요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “제 아들도 국군이에요.”
+
+### "국군" + "한테" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 국군한테 빨리 말해야 해요!”
+
 ### "국내선" + "이라" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -76828,6 +78145,24 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 전 총리의 역사적인 세금 정책 실패 때문에 우리 국회 위원들이 직접 국민들한테 머리 숙이고 있는 이 마당에!
+
+### "국밥" + "도" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 나는 설거지도 하고, 할머니랑 국밥도 해요.
+
+### "국밥" + "이에요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “할머니, 국밥이에요.”
+
+### "국밥집" + "이에요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 여기는 복희 할머니의 국밥집이에요.
 
 ### "국보" + "라더니" (1 occurrences)
 - Predicted: Space
@@ -77248,12 +78583,6 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 할아버지가 군인이었어요?
-
-### "군인" + "이에요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 우리 형은 군인이에요.
 
 ### "군인" + "이여" (1 occurrences)
 - Predicted: Space
@@ -77813,12 +79142,6 @@ Accuracy: 94.95%
 - Examples:
   - 귀신이세요?
 
-### "귀신" + "이야" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 귀신이야!
-
 ### "귀신" + "이어" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -77968,6 +79291,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 귓구멍이면 어때
+
+### "규리" + "한테" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “제가 죽은 날 아침에 규리한테 인사도 못 했어요.
 
 ### "규모" + "인" (1 occurrences)
 - Predicted: Space
@@ -78418,12 +79747,6 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 대전 출장 다녀온 그날에요
-
-### "그날" + "요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 네, 그날요
 
 ### "그날" + "이겠어" (1 occurrences)
 - Predicted: Space
@@ -80261,6 +81584,12 @@ Accuracy: 94.95%
 - Examples:
   - 사제님 걸어 다니는 금광이신데 왜 헌금을 요구해요?
 
+### "금례" + "한테" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 내가 금례한테 말한 건 그날 이후로 처음이에요.
+
 ### "금메달" + "인" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -81713,6 +83042,12 @@ Accuracy: 94.95%
 - Examples:
   - 우리 먼 길 오신 서울 택시 기사님께도 이거 박수 한번 줍시다!
 
+### "기사님" + "이요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “대리운전 기사님이요…”
+
 ### "기사님" + "한테" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -82541,6 +83876,18 @@ Accuracy: 94.95%
 - Examples:
   - 오늘밤 무대에서 쓸 기타좀 빌려줄래?
 
+### "기태" + "예요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 기태예요!
+
+### "기태" + "한테" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “기태한테 전화를 했어.
+
 ### "기폭제" + "고" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -83080,6 +84427,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 김치찌개랑 제육볶음까지 왜, 오므라이스도 해, 나 할 수 있어
+
+### "김치찌개" + "야" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “자, 내 김치찌개야!
 
 ### "김풍사님" + "께서는" (1 occurrences)
 - Predicted: Space
@@ -83638,12 +84991,6 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 꼭이다
-
-### "꼭" + "이야" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 꼭이야
 
 ### "꼭대기" + "라서" (1 occurrences)
 - Predicted: Space
@@ -85427,6 +86774,18 @@ Accuracy: 94.95%
 - Examples:
   - 나우시카였군
 
+### "나은" + "이에요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 방송국에서 온 나은이에요.
+
+### "나은이" + "랑" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 나는 방송국에서 온 나은이랑 같이 병원에 가요.
+
 ### "나이" + "든" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -86327,6 +87686,12 @@ Accuracy: 94.95%
 - Examples:
   - 근데 오늘이 안젤리나의 장례식 날이었소
 
+### "날" + "이었습니다" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그날은 다들 회사에 가는 날이었습니다.
+
 ### "날" + "이었어요" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -86861,6 +88226,12 @@ Accuracy: 94.95%
 - Examples:
   - 왜 남자아이에게 쇼타라는 이름을 붙였죠?
 
+### "남자아이" + "예요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 어린 남자아이예요!
+
 ### "남자애" + "겠지" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -87088,6 +88459,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 전 남편인데 완전 사이코야
+
+### "남편" + "입니까" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 이 사람이 남편입니까?”
 
 ### "남편" + "하고요" (1 occurrences)
 - Predicted: Space
@@ -87623,12 +89000,6 @@ Accuracy: 94.95%
 - Examples:
   - 부모에게 적용되는 따분한 내용들이야
 
-### "내일" + "요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 아니요, 내일요
-
 ### "내일" + "이고" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -87676,18 +89047,6 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 내일이래요!
-
-### "내일" + "이야" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 내일이야
-
-### "내일" + "이요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 내일이요?
 
 ### "내일" + "이잖아" (1 occurrences)
 - Predicted: Space
@@ -90533,6 +91892,12 @@ Accuracy: 94.95%
 - Examples:
   - 네가 누나야?
 
+### "누나" + "예요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 유나는 준서 누나예요.
+
 ### "누나" + "인" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -90574,6 +91939,18 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 네, 형님과 누님들께 인사 전하고요 형님들, 누님들, 안녕!
+
+### "누리" + "입니다" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 저는 누리입니다.
+
+### "누리" + "한테" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그리고 나는 누리한테 우리가 좋아하는 음악 얘기를 처음부터 다시 해 줘요.
 
 ### "누마" + "랑" (1 occurrences)
 - Predicted: Space
@@ -91835,6 +93212,12 @@ Accuracy: 94.95%
 - Examples:
   - 다운비트예요 음악이 끊기죠?
 
+### "다은" + "이랑" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 다은이랑 같이 있어요.
+
 ### "다음" + "번" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -91846,12 +93229,6 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 다음예요
-
-### "다음" + "이라고" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 벤 리차드가 다음이라고.
 
 ### "다음" + "이라고만" (1 occurrences)
 - Predicted: Space
@@ -92524,6 +93901,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 청문회 기간은 한 달이었소
+
+### "달" + "이었어요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “정말 힘든 한 달이었어요.”
 
 ### "달" + "인데" (1 occurrences)
 - Predicted: Space
@@ -93682,6 +95065,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 아무래도 너무 지나치고 방어적인 전략은, 보안에 문제가 있는 것 같군요, 조금 대규모라 더욱 그렇군요.
+
+### "대근" + "이에요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 나는 대근이에요.
 
 ### "대기" + "인가" (1 occurrences)
 - Predicted: Space
@@ -96311,6 +97700,12 @@ Accuracy: 94.95%
 - Examples:
   - 차량 도둑이군
 
+### "도둑" + "이네" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그럼 넌 좋은 도둑이네.
+
 ### "도둑" + "이라도" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -96334,6 +97729,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 옛날 방식의 도둑이랬죠
+
+### "도둑" + "이요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “도둑이요?
 
 ### "도둑" + "이죠" (1 occurrences)
 - Predicted: Space
@@ -96856,6 +98257,18 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 도움이라뇨?
+
+### "도윤" + "이랑" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그럼 도윤이랑 언제 뛰어요?”
+
+### "도윤이" + "랑" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그리고 곧 도윤이랑 같이 다시 와요.
 
 ### "도일" + "-" (1 occurrences)
 - Predicted: None
@@ -97727,6 +99140,24 @@ Accuracy: 94.95%
 - Examples:
   - 그 애 엄마한테 한 짓이 있는데 죽을 때까지 돌보기라도 해야지
 
+### "돌쇠" + "랑" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 나는 돌쇠랑 같이 사또한테 가요.
+
+### "돌쇠" + "예요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 저는 돌쇠예요.
+
+### "돌쇠" + "한테" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 암행어사가 돌쇠한테 그 작은 물건을 보여 줘요.
+
 ### "돌싱" + "이에요" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -98338,12 +99769,6 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 걔 동생이요..
-
-### "동생" + "이잖아" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그냥 좀 들여보내 줘, 동생이잖아!
 
 ### "동생" + "이죠" (1 occurrences)
 - Predicted: Space
@@ -99196,6 +100621,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 너희 둘에겐 새로운 사건이 필요할 뿐이야.
+
+### "둘" + "이네" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그럼 이장님이 둘이네!”
 
 ### "둘" + "이니" (1 occurrences)
 - Predicted: Space
@@ -101387,6 +102818,12 @@ Accuracy: 94.95%
 - Examples:
   - 레즈 떼들이지
 
+### "또" + "요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “또요?
+
 ### "또라이" + "겠지" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -101849,12 +103286,6 @@ Accuracy: 94.95%
 - Examples:
   - 그 멋진 침실 중 하나라도요?
 
-### "라디오" + "요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 라디오요?
-
 ### "라디오" + "입니까" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -101866,6 +103297,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 라떼요?
+
+### "라면" + "이에요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “이게 라면이에요?
 
 ### "라모나" + "라고" (1 occurrences)
 - Predicted: Space
@@ -106163,12 +107600,6 @@ Accuracy: 94.95%
 - Examples:
   - 손바닥만한 마을이니까요
 
-### "마을" + "이라" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 알았어요, 마지 작은 마을이라 심심해서 그런가 보군요
-
 ### "마을" + "이오" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -107261,11 +108692,11 @@ Accuracy: 94.95%
 - Examples:
   - 이 분이 만두라면 저 분은 두꺼운 면 시나치쿠 라면
 
-### "만두" + "야" (1 occurrences)
+### "만두" + "예요" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 왜 항상 만두야?
+  - 이제 이게 마지막 만두예요.
 
 ### "만드는" + "거" (1 occurrences)
 - Predicted: Space
@@ -107296,6 +108727,18 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 손님이 올 때까지가 정말 곤란하거든 난 만삭이고 하니까
+
+### "만석" + "이도" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 지금까지 만석이도 한 번, 나도 한 번 이겼어요.
+
+### "만석" + "이랑" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 마지막 씨름은 만석이랑 해요.
 
 ### "만석" + "이었지" (1 occurrences)
 - Predicted: Space
@@ -109456,12 +110899,6 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 안경을 썼고 긴 머리였지
-
-### "머리" + "예요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 근사한 백발 머리예요
 
 ### "머리" + "요" (1 occurrences)
 - Predicted: Space
@@ -111779,12 +113216,6 @@ Accuracy: 94.95%
 - Examples:
   - 모자라고 말해요.
 
-### "모자" + "예요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 행운의 모자예요
-
 ### "모자" + "요" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -112246,12 +113677,6 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 빌어먹게 아름다운 목소리였죠.
-
-### "목소리" + "예요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 교수님 목소리예요
 
 ### "목소리" + "지" (1 occurrences)
 - Predicted: Space
@@ -113657,6 +115082,12 @@ Accuracy: 94.95%
 - Examples:
   - 쿠바와는 무역금지잖아요
 
+### "무영" + "이에요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 저는 무영이에요.
+
 ### "무용" + "인데" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -113926,12 +115357,6 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 성의 문이네
-
-### "문" + "이다" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 네놈들 문이다
 
 ### "문" + "이라는" (1 occurrences)
 - Predicted: Space
@@ -114329,6 +115754,12 @@ Accuracy: 94.95%
 - Examples:
   - 그게 문제였어
 
+### "문제" + "였어요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 피자가 문제였어요.
+
 ### "문제" + "였잖아요" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -114370,12 +115801,6 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 뭐가 문제일까 싶었죠
-
-### "문제" + "입니까" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 무엇이 문제입니까?
 
 ### "문제" + "잖아요" (1 occurrences)
 - Predicted: Space
@@ -116069,6 +117494,12 @@ Accuracy: 94.95%
 - Examples:
   - 지난번에 갖다 놓은 미역이랑 해서 국 끓여 먹어
 
+### "미역국" + "이야" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 아빠 미역국이야!
+
 ### "미완성" + "이네요" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -116657,6 +118088,12 @@ Accuracy: 94.95%
 - Examples:
   - 아뇨 난 민주주의자예요
 
+### "민지" + "예요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 아, 또 민지예요!
+
 ### "민초파" + "냐" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -116962,12 +118399,6 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 조용한 바다로군
-
-### "바다" + "에서요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 아… 그… 옛날에 저 바다에서요 제가 일생일대의 고백을 준비했던 게 막 생각나서요
 
 ### "바다" + "에선" (1 occurrences)
 - Predicted: Space
@@ -119063,6 +120494,12 @@ Accuracy: 94.95%
 - Examples:
   - 마녀 발자국이야!
 
+### "발자국" + "이에요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 딱 한 사람 발자국이에요.
+
 ### "발작" + "이래" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -119135,6 +120572,12 @@ Accuracy: 94.95%
 - Examples:
   - 저건 발톱자국인데, 너 저렇게 생긴 거 본 적 있어?
 
+### "발표" + "였어요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 사장님이 ‘최고의 발표였어요!’라고 했어!
+
 ### "발표" + "이며" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -119158,6 +120601,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 한 번 당하고도 또 남들처럼 이치에 밝지가 않다니까
+
+### "밤" + "만요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 하지만 오늘 밤만요.”
 
 ### "밤" + "밖에" (1 occurrences)
 - Predicted: Space
@@ -119375,6 +120824,18 @@ Accuracy: 94.95%
 - Examples:
   - 간단하게 말해 원자로는 장작이고 증기발생기는 물 끓이는 밥솥이라고 생각하시면 됩니다
 
+### "밥솥" + "이랑" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 이제 밥솥이랑 핸드폰은 친구예요.
+
+### "밥솥" + "이야" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “진짜 밥솥이야?
+
 ### "밥술" + "이라고" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -119386,6 +120847,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 밥줄이기도 하고요
+
+### "밥집" + "인데요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 밥집인데요.
 
 ### "밧줄" + "이라" (1 occurrences)
 - Predicted: Space
@@ -119422,6 +120889,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 덤블도어 교수님 방에선 충동적으로… 저와 어둠의 마왕이 생각을 공유하는 게 제가 그자처럼 돼 가는 거라면요?
+
+### "방" + "에요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 내 방에요!
 
 ### "방" + "예요" (1 occurrences)
 - Predicted: Space
@@ -120551,11 +122024,29 @@ Accuracy: 94.95%
 - Examples:
   - 그들은 살인자며 배신자들입니다
 
+### "배심원" + "이에요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 나는 오늘 배심원이에요.
+
+### "배심원" + "이죠" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “아, 그때 배심원이죠?
+
 ### "배심원" + "이지" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - 이제 그가 우리의 판사이자 배심원이지
+
+### "배심원" + "입니까" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그 사람이 배심원입니까?”
 
 ### "배심원" + "한테" (1 occurrences)
 - Predicted: Space
@@ -120653,23 +122144,11 @@ Accuracy: 94.95%
 - Examples:
   - 제 이모가 배우였는데
 
-### "배우" + "였어" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 셋째는 유명한 배우였어
-
 ### "배우" + "였지만" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - 동생은 배운 사람이고 난 배우였지만 결국 우린 다 같은 처지야
-
-### "배우" + "예요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 배우예요?
 
 ### "배우" + "인데" (1 occurrences)
 - Predicted: Space
@@ -121409,12 +122888,6 @@ Accuracy: 94.95%
 - Examples:
   - 택시 없어요, 곤돌라나 버스밖에 곤돌라는 얼마죠?
 
-### "버스" + "예요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 저것이 버스예요?
-
 ### "버스" + "지" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -122015,6 +123488,12 @@ Accuracy: 94.95%
 - Examples:
   - 그 자가 곧 범인이니라
 
+### "범인" + "이라고요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “제가 범인이라고요?
+
 ### "범인" + "이라면" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -122026,12 +123505,6 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 그 변소 밑에 미친 남자가 숨어 사는데 그게 바로 범인이래요
-
-### "범인" + "이에요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그가 범인이에요
 
 ### "범인" + "이여" (1 occurrences)
 - Predicted: Space
@@ -125747,6 +127220,12 @@ Accuracy: 94.95%
 - Examples:
   - 봉쇄란 아무 데도 가지 말라는 거잖아
 
+### "봉수" + "야" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 나 봉수야!
+
 ### "봉양" + "이야" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -127433,12 +128912,6 @@ Accuracy: 94.95%
 - Examples:
   - 잠파노 씨는 좋은 분이란다
 
-### "분" + "이랑" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그 사장이라는 분이랑 뭔 일이 있었어요?
-
 ### "분" + "이셔요" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -127528,6 +129001,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 우리 엄만 사랑스러운 분이었지만 보통 엄마들과는 다른 면이 많았다
+
+### "분" + "이예요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그 소가 우리 분이예요!
 
 ### "분" + "이오" (1 occurrences)
 - Predicted: Space
@@ -127840,12 +129319,6 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 정신을 차리고 보니 사방에 불이었대요
-
-### "불" + "이에요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 불이에요
 
 ### "불" + "이잖소" (1 occurrences)
 - Predicted: Space
@@ -128920,6 +130393,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 완전 인생의 블랙박스라니까.
+
+### "블랙박스" + "요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “블랙박스요?
 
 ### "블랙박스" + "잖아" (1 occurrences)
 - Predicted: Space
@@ -130673,6 +132152,12 @@ Accuracy: 94.95%
 - Examples:
   - 역시나 빵이었군요
 
+### "빵" + "이에요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 이번에는 아주 큰 빵이에요.
+
 ### "빵" + "인데요" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -131758,6 +133243,18 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 난 사디아예요
+
+### "사또" + "예요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 저는 아주 좋은 사또예요.
+
+### "사또" + "한테" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 나는 돌쇠랑 같이 사또한테 가요.
 
 ### "사라" + "예요" (1 occurrences)
 - Predicted: Space
@@ -133997,12 +135494,6 @@ Accuracy: 94.95%
 - Examples:
   - 우린 친구지만 남들 앞에선 사장님이라고 불러, 알겠나?
 
-### "사장님" + "이랑" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 쓰읍 뭔가 일이 있긴 - 했던 것 같은데 우리 사장님이랑 어,
-
 ### "사장님" + "이시다" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -134021,11 +135512,11 @@ Accuracy: 94.95%
 - Examples:
   - 사장님이야 사장님 보스!
 
-### "사장님" + "이에요" (1 occurrences)
+### "사장님" + "이요" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 이해 못 하고 있는 건 사장님이에요
+  - “사장님이요?
 
 ### "사장님" + "이잖아요" (1 occurrences)
 - Predicted: Space
@@ -134170,12 +135661,6 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 무슨 사진이냐구요?
-
-### "사진" + "이네" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 오펜하이머 사진이네
 
 ### "사진" + "이라고" (1 occurrences)
 - Predicted: Space
@@ -135106,6 +136591,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 구와바타케 산주로면 족하네
+
+### "산책" + "이야" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 산책이야!”
 
 ### "산체스" + "였습니다" (1 occurrences)
 - Predicted: Space
@@ -137999,12 +139490,6 @@ Accuracy: 94.95%
 - Examples:
   - 피상적이고 꼴사나운 생각일지 모르지만 그렇진 않아요
 
-### "생각" + "입니까" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 학교를 마친 뒤에는 무엇을 할 생각입니까?
-
 ### "생각들" + "이었어요" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -138341,6 +139826,18 @@ Accuracy: 94.95%
 - Examples:
   - 곽 사부 대부님 생신이시오 식당을 전세 냈으니 술을 드시려면 다른 곳으로 가시지요
 
+### "생신" + "이었어요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그날이 할머니의 마지막 생신이었어요.
+
+### "생신" + "이요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 할머니 생신이요.”
+
 ### "생신" + "이잖아" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -138454,6 +139951,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 베라의 생일이었을걸
+
+### "생일" + "이요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “제 생일이요!”
 
 ### "생일" + "이죠" (1 occurrences)
 - Predicted: Space
@@ -138808,6 +140311,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 서대산입니다
+
+### "서로" + "한테" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “저한테 한 얘기를 지금 서로한테 해 주세요.”
 
 ### "서류" + "니까" (1 occurrences)
 - Predicted: Space
@@ -139403,12 +140912,6 @@ Accuracy: 94.95%
 - Examples:
   - 이건 우리 파트너십을 상징하는 선물이었어.
 
-### "선물" + "이었어요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 오래는 안 걸려요 어딜 가는데 못 돌아올 것 같아서 알려 주고 싶었어요 당신과 베니치오 곁에 있었던 게 내 생애 최고의 선물이었어요
-
 ### "선물" + "이었지" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -139420,12 +140923,6 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 선물이예요
-
-### "선물" + "인" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 별로 안 좋은 선물인 것 같다
 
 ### "선물" + "인가" (1 occurrences)
 - Predicted: Space
@@ -139637,23 +141134,11 @@ Accuracy: 94.95%
 - Examples:
   - 난 아직 팔팔한 선생님이고 넌 나만큼은 아니어도 쓸만한 학생이지
 
-### "선생님" + "이다" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그들은 선생님이다.
-
 ### "선생님" + "이란" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - 그래서 교장 선생님이란 걸 아는 거야
-
-### "선생님" + "이랑" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 난 사발라 선생님이랑 얘기할 게 더 있어서 안토니오한테 말 좀 해주세요
 
 ### "선생님" + "이면" (1 occurrences)
 - Predicted: Space
@@ -140363,12 +141848,6 @@ Accuracy: 94.95%
 - Examples:
   - 내일이 설날이네요.
 
-### "설날" + "이에요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 내일은 설날이에요.
-
 ### "설득용" + "이야" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -140458,6 +141937,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 그리고 하나 더 있어요 설탕이다!
+
+### "설탕" + "이에요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 이 김치찌개는 다 설탕이에요.
 
 ### "설탕" + "이잖아" (1 occurrences)
 - Predicted: Space
@@ -140999,6 +142484,12 @@ Accuracy: 94.95%
 - Examples:
   - 자네 관점에선 그게 정상적인 성생활인가?
 
+### "성식" + "입니다" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 저는 성식입니다.
+
 ### "성애" + "라니" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -141533,6 +143024,12 @@ Accuracy: 94.95%
 - Examples:
   - 미안한데 세연이한테 해 줄 말이 없어
 
+### "세영" + "이에요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 나는 세영이에요.
+
 ### "세오덴" + "이오" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -141676,6 +143173,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 뭐, 식용유 선물 세트라도 보내 줄까?
+
+### "세트" + "야" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “아주 큰 커피 선물 세트야.”
 
 ### "세트" + "요" (1 occurrences)
 - Predicted: Space
@@ -141965,6 +143468,12 @@ Accuracy: 94.95%
 - Examples:
   - 마흔 아마 마흔둘이나 셋이었지
 
+### "셋" + "이에요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 다음 주에는 괴물이 셋이에요.”
+
 ### "셋" + "이지" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -142096,6 +143605,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 취직을 하려면 소에게 먹이를 주라는데 소가 무슨 헤드헌터라도 돼요?
+
+### "소" + "였어요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그건 제 소였어요.
 
 ### "소각장" + "이오" (1 occurrences)
 - Predicted: Space
@@ -142517,6 +144032,12 @@ Accuracy: 94.95%
 - Examples:
   - 사소한 소동입니다
 
+### "소들" + "한테" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 밤에 호랑이는 소들한테 노래를 해 줘요.
+
 ### "소등" + "이요" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -142534,6 +144055,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 소총이 소똥이랑 운율이 맞죠
+
+### "소라" + "에게" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 소라에게 전화해요.
 
 ### "소란" + "이라니요" (1 occurrences)
 - Predicted: Space
@@ -144197,12 +145724,6 @@ Accuracy: 94.95%
 - Examples:
   - 저 인간도 손님이었어
 
-### "손님" + "이요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 이유야 어떻든 돈 내면 손님이요 뭘 보고 있어?
-
 ### "손님" + "이지" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -144232,6 +145753,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 또 항구 마을 손님인가?
+
+### "손님" + "인데요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 저는 손님인데요.
 
 ### "손님들" + "껜" (1 occurrences)
 - Predicted: Space
@@ -146423,6 +147950,12 @@ Accuracy: 94.95%
 - Examples:
   - 맞아, 순식간이었지
 
+### "순임이" + "한테" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 중위가 순임이한테 말해요.
+
 ### "순정파" + "냐" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -146998,6 +148531,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 스님이란 소문도 들었고
+
+### "스님" + "한테서" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 한 달 뒤에 도진 스님한테서 문자가 와요.
 
 ### "스님들" + "한테" (1 occurrences)
 - Predicted: Space
@@ -149638,12 +151177,6 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 아, 저, 시내입니까, 시외입니까?
-
-### "시우" + "랑" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 시우랑 닮았어, 이 녀석
 
 ### "시의회" + "요" (1 occurrences)
 - Predicted: Space
@@ -152843,6 +154376,12 @@ Accuracy: 94.95%
 - Examples:
   - 알고 있었습니다 이길 수 없는 싸움이란 걸 사지를 찢어 죽이시든 뜻대로 하십시오
 
+### "싸움" + "이에요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 아주 힘든 싸움이에요.
+
 ### "싸움" + "이죠" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -152926,6 +154465,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 흰 쌀이야
+
+### "쌀" + "이요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “쌀이요?
 
 ### "쌀" + "이잖아요" (1 occurrences)
 - Predicted: Space
@@ -153431,12 +154976,6 @@ Accuracy: 94.95%
 - Examples:
   - 어제 당직 동수 씨였죠?
 
-### "씨" + "인" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그 집 백 씨가 무슨 백 씨인 줄 알아?
-
 ### "씨" + "일세" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -153460,6 +154999,18 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 여자는 씨도둑이었습니다
+
+### "씨름" + "이었어" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 이 손만 잡아도 네가 이기는 씨름이었어.
+
+### "씨름" + "이에요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 이제 마지막 씨름이에요.
 
 ### "씨바닥들" + "아" (1 occurrences)
 - Predicted: Space
@@ -154295,6 +155846,12 @@ Accuracy: 94.95%
 - Examples:
   - 우시토라의 부하가 그녀를 지키고 있고 그녀는 아들조차 맘대로 못 보네
 
+### "아들" + "한테서" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그런데 벌써 오랫동안 아들한테서 편지가 안 와요.
+
 ### "아들" + "한테요" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -154552,6 +156109,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 푸른 눈에 금발일 것이다 비달 사순 모델 같은 머릿결의 아리아인이다
+
+### "아린" + "이요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “아린이요.
 
 ### "아마추어" + "고" (1 occurrences)
 - Predicted: Space
@@ -157901,6 +159464,24 @@ Accuracy: 94.95%
 - Examples:
   - 넌 닥쳐, 늙은 암탉아!
 
+### "암행어사" + "야" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - ‘내가 암행어사야.’
+
+### "암행어사" + "인지" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그래서 누가 암행어사인지 아무도 몰라요.
+
+### "암행어사" + "한테" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그래서 돌쇠는 암행어사한테 사또 돈을 줘요.
+
 ### "암호" + "니" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -160085,6 +161666,12 @@ Accuracy: 94.95%
 - Examples:
   - 우리 둘만의 얘기로요.
 
+### "얘기" + "를요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 매일 내 얘기를요?
+
 ### "얘기" + "면" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -160841,12 +162428,6 @@ Accuracy: 94.95%
 - Examples:
   - 자기네들은 내 어머니라지만 절대로 아니야!
 
-### "어머니" + "만요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 어머니만요.
-
 ### "어머니" + "뿐" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -161044,6 +162625,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 루즈, 글래디스, 로즈메리 어빙이란 남자까지 꼬셨더군
+
+### "어사님" + "이죠" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그게 어사님이죠?”
 
 ### "어선들" + "이었고" (1 occurrences)
 - Predicted: Space
@@ -161998,6 +163585,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 엄마일지도 몰라
+
+### "엄마" + "잖아요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “그래도 엄마는 엄마잖아요.
 
 ### "엄마" + "조차" (1 occurrences)
 - Predicted: Space
@@ -164717,23 +166310,11 @@ Accuracy: 94.95%
 - Examples:
   - 그래, 여섯 번째 역이다!
 
-### "역" + "이야" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 어린 소녀 역이야 그렇지, 마티?
-
 ### "역" + "이었는데" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - 전에도 암울한 역이었는데 지금은 더하겠지
-
-### "역" + "이에요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 좋은 역이에요
 
 ### "역" + "이지" (1 occurrences)
 - Predicted: Space
@@ -165371,6 +166952,12 @@ Accuracy: 94.95%
 - Examples:
   - 난 농부들을 착취하고 그들은 저 애를 착취해 끊임없는 연쇄작용이지
 
+### "연수" + "예요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “저는 연수예요.
+
 ### "연습" + "이라고" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -165551,6 +167138,12 @@ Accuracy: 94.95%
 - Examples:
   - 연하곤란이에요
 
+### "연화" + "예요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 나는 연화예요.
+
 ### "연화봉" + "(" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -165724,6 +167317,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 방 탈출 게임 해봤으면 별의별 퍼즐이 있단 거 알 텐데 열쇠랑 자물쇠만 있는 게 아니에요
+
+### "열쇠" + "야" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “아니, 그건 가방 열쇠야.”
 
 ### "열쇠" + "였어요" (1 occurrences)
 - Predicted: Space
@@ -166301,12 +167900,6 @@ Accuracy: 94.95%
 - Examples:
   - "그 영생이야말로 무간지옥의 가장 큰 고통이다"
 
-### "영수" + "야" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 영수야
-
 ### "영수증" + "이라도" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -166739,6 +168332,12 @@ Accuracy: 94.95%
 - Examples:
   - 인턴 선발 토론 주제는 인간의 삶, 더 넓은 사회와 환경에 끼치는 산업화의 영향입니다
 
+### "영호" + "예요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 네, 이름은 영호예요.
+
 ### "영혼" + "아" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -166853,29 +168452,11 @@ Accuracy: 94.95%
 - Examples:
   - 무슨 영화였더라?
 
-### "영화" + "였어" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 좋은 영화였어
-
-### "영화" + "였어요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 좋은 영화였어요.
-
 ### "영화" + "인가요" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - 어떤 영화인가요?
-
-### "영화" + "인데" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 이건 우리 영화인데
 
 ### "영화" + "인데다" (1 occurrences)
 - Predicted: Space
@@ -167584,6 +169165,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 출산 예정일이에요.
+
+### "예준이" + "랑" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그래서 예준이랑 같이 못 놀아요.
 
 ### "예지력" + "만으로" (1 occurrences)
 - Predicted: Space
@@ -168845,6 +170432,12 @@ Accuracy: 94.95%
 - Examples:
   - 옥허궁 보물창고에 한 가지 법보가 있는데 이름은 옥액경상이야 법기의 신력을 회복시킬 수 있지 그걸 칠색보련에 뿌리면 분명히 다시 피어날 거야
 
+### "옥자" + "야" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “나는 옥자야.
+
 ### "옥중일기" + "이자" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -169061,12 +170654,6 @@ Accuracy: 94.95%
 - Examples:
   - 우리 행성엔 옷이란 게 없어서 홀랑 벗고 다녀요
 
-### "옷" + "이요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 살인할 때 입은 옷이요!
-
 ### "옷" + "이지만" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -169084,6 +170671,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 옷장이랑 선반은 비어 있으니까 사용해
+
+### "옷장" + "이야" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 여기는 그냥 옷장이야!”
 
 ### "옷조각" + "입니다" (1 occurrences)
 - Predicted: Space
@@ -171977,12 +173570,6 @@ Accuracy: 94.95%
 - Examples:
   - 집으로 간 경우의 우주로구만
 
-### "우주" + "예요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 이번엔 내 귀에 이게 당신의 우주예요
-
 ### "우주비행사" + "라고" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -172018,6 +173605,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 나는 토성을 날아다니는 우주선이었으면 좋겠어
+
+### "우주선" + "이에요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 첫 번째 문 뒤에 있는 작은 방도 이 우주선이에요!
 
 ### "우주역학팀" + "이죠" (1 occurrences)
 - Predicted: Space
@@ -174515,6 +176108,12 @@ Accuracy: 94.95%
 - Examples:
   - 별 볼 일 없는 존재라고 죽으면 썩을 유기체일 뿐이지
 
+### "유나" + "야" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “유나야!
+
 ### "유난" + "이야" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -175601,6 +177200,12 @@ Accuracy: 94.95%
 - Examples:
   - 윤아죠?
 
+### "윤아" + "한테" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그런데 나는 윤아한테 ‘그냥 기다려’라고만 했어요.
+
 ### "윤우" + "야" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -175906,6 +177511,18 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 주님 은혜로이 내려주신 이 음식과 저희에게 강복하소서
+
+### "은호" + "입니다" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 이름은 은호입니다.
+
+### "은호" + "지" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “너 은호지?
 
 ### "을" + """ (1 occurrences)
 - Predicted: None
@@ -179249,11 +180866,23 @@ Accuracy: 94.95%
 - Examples:
   - 이자벨이 그랬던 것은 사실이지만 이 책을 쓰기 전의 이자벨이었죠
 
-### "이장님" + "이에요" (1 occurrences)
+### "이장" + "이" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 우리 마을 이장님이에요.
+  - 나는 산내의 이장이 아니에요.
+
+### "이장" + "이에요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 나는 아직도 이장이에요.
+
+### "이장" + "입니다" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “네… 제가 이장입니다.
 
 ### "이재민" + "입니다" (1 occurrences)
 - Predicted: Space
@@ -180232,6 +181861,24 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 우리 인민에겐 알 권리가 있어요
+
+### "인민군" + "이었어요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “저는 인민군이었어요.
+
+### "인민군" + "이잖아요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “인민군이잖아요!
+
+### "인민군" + "이죠" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 인민군이죠?”
 
 ### "인민들" + "에게" (1 occurrences)
 - Predicted: Space
@@ -182717,6 +184364,12 @@ Accuracy: 94.95%
 - Examples:
   - 결투의 입회인으로서 존 윅이 승리할 시 제 파문의 철회와 직위에 대한 복위 제 호텔의 재건과 재성역화를 원합니다 모두 최고회의의 자금으로 좋아
 
+### "있" + "어요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 말도 할 수 있어요.
+
 ### "있고" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -184606,6 +186259,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 이분이 이 작품의 작가님이세요
+
+### "작가님" + "한테요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “네, 작가님한테요.
 
 ### "작곡가" + "세요" (1 occurrences)
 - Predicted: Space
@@ -187271,6 +188930,12 @@ Accuracy: 94.95%
 - Examples:
   - 재판장님께서 판결 이전에 충분한 토론을 들으실 것을 강력히 요구합니다
 
+### "재하" + "랑" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 내가 어떻게 재하랑 같이 그 노래를 해?”
+
 ### "재해" + "지" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -187769,6 +189434,12 @@ Accuracy: 94.95%
 - Examples:
   - 여기서 코냑 한 잔 저기선 맥주 한 잔…
 
+### "저기" + "인" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “저기인 것 같아.
+
 ### "저기" + "인가" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -187840,12 +189511,6 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 잊지 못할 저녁이었습니다
-
-### "저녁" + "이에요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 좋은 저녁이에요
 
 ### "저녁" + "이예요" (1 occurrences)
 - Predicted: Space
@@ -191639,6 +193304,24 @@ Accuracy: 94.95%
 - Examples:
   - 아니면 수학적 정확성일까?
 
+### "정희" + "랑" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 전 정희랑 그 마지막을 꼭 찍고 싶어요.”
+
+### "정희" + "예요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 우리 엄마 이름이 정희예요.”
+
+### "정희" + "한테" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 이걸 정희한테 주세요.”
+
 ### "젖" + "이라" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -193079,11 +194762,11 @@ Accuracy: 94.95%
 - Examples:
   - 조금은요 조금이라 샤르헨또?
 
-### "조금" + "이야" (1 occurrences)
+### "조금" + "이지" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 넌 조금이야.
+  - “조금이 조금이지!
 
 ### "조금씩" + "이나마" (1 occurrences)
 - Predicted: Space
@@ -196241,11 +197924,23 @@ Accuracy: 94.95%
 - Examples:
   - 과한 준비란 건 없어.
 
+### "준비" + "야" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 이거, 네가 지금 하는 발표 준비야!
+
 ### "준뿐" + "이야" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - 난 친구라곤 찰리랑 준뿐이야
+
+### "준서" + "야" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 준서야!
 
 ### "준영" + "이에요" (1 occurrences)
 - Predicted: Space
@@ -197165,6 +198860,12 @@ Accuracy: 94.95%
 - Examples:
   - 샘 와인버그 중위입니다
 
+### "중위" + "한테" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 나는 중위한테 아들 이름을 말해요.
+
 ### "중위권" + "인" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -197482,12 +199183,6 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 증거랑 그 유튜브 영상 전부 내가 가졌어
-
-### "증거" + "요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 해외 계좌, 부동산 등 마약 팔아 얻은 재산도 증거요
 
 ### "증거" + "이죠" (1 occurrences)
 - Predicted: Space
@@ -198316,6 +200011,12 @@ Accuracy: 94.95%
 - Actual: Space
 - Examples:
   - 지미마 - 지미
+
+### "지민" + "이요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “지민이요!
 
 ### "지방" + "이야" (1 occurrences)
 - Predicted: Space
@@ -199301,6 +201002,12 @@ Accuracy: 94.95%
 - Examples:
   - 전 셸 직원입니다
 
+### "직원" + "한테" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 나는 종이를 그냥 직원한테 줘요.
+
 ### "직원들" + "한테" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -199894,6 +201601,18 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 이게 뭔 과잉 진압이고, 이게?
+
+### "진영" + "이에요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 나는 진영이에요.
+
+### "진영이" + "한테" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “엄마가 작년에 ‘진영이한테 미안해.
 
 ### "진작용" + "이지" (1 occurrences)
 - Predicted: Space
@@ -200729,6 +202448,12 @@ Accuracy: 94.95%
 - Examples:
   - 여기가 존슨네 집인가요?
 
+### "집" + "인지" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 어느 집인지는 몰라요.
+
 ### "집" + "조차도" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -201562,6 +203287,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 지금 몇 시쯤일까요?
+
+### "찌개" + "야" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 오늘은 우리 엄마 찌개야.
 
 ### "찌끄러기들" + "이야" (1 occurrences)
 - Predicted: Space
@@ -202690,6 +204421,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 관장님, 전에 본 창문입니다
+
+### "창민" + "이에요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 저는 창민이에요.
 
 ### "창부" + "야" (1 occurrences)
 - Predicted: Space
@@ -206069,12 +207806,6 @@ Accuracy: 94.95%
 - Examples:
   - 조각 실력도 최고이고 비슷한가 봐봐
 
-### "최고" + "인" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 아무 데도 못 가기 때문에 최고인 거지
-
 ### "최고" + "일걸" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -206699,6 +208430,18 @@ Accuracy: 94.95%
 - Examples:
   - 추석이라 도로가 차로 꽉 막혔다.
 
+### "추석" + "이에요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 오늘은 추석이에요.
+
+### "추석" + "이잖아요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 오늘은 추석이잖아요.
+
 ### "추수날" + "부터" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -206975,6 +208718,18 @@ Accuracy: 94.95%
 - Examples:
   - 생일 축하합니다 - 생일 축하합니다
 
+### "춘삼" + "이에요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 저는 춘삼이에요.
+
+### "춘삼" + "한테" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 나는 춘삼한테 그 돈을 다 줘요.
+
 ### "춘성" + "이랑" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -206987,17 +208742,17 @@ Accuracy: 94.95%
 - Examples:
   - 제 이름은 춘유예요
 
+### "춘자" + "예요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 나는 춘자예요.
+
 ### "춘호" + "야" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - 야, 춘호야
-
-### "출구" + "야" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 아니, 여기가 출구야
 
 ### "출구" + "예요" (1 occurrences)
 - Predicted: Space
@@ -208481,6 +210236,12 @@ Accuracy: 94.95%
 - Examples:
   - 하지만 그 둘은 서로에게 나직이 속삭이는 내 친구들이었다.
 
+### "친구들" + "이잖아요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 제 친구들이잖아요.”
+
 ### "친구들" + "이죠" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -208744,6 +210505,24 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - “칠백만이야!”
+
+### "칠복" + "이라는" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 칠복이라는 사람 소였어요.
+
+### "칠복" + "이예요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그 남자는 칠복이예요!
+
+### "칠복이" + "한테" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그럼 사람들은 칠복이한테 돈을 줘요.
 
 ### "침대" + "라고요" (1 occurrences)
 - Predicted: Space
@@ -209381,12 +211160,6 @@ Accuracy: 94.95%
 - Examples:
   - 뭐가 카페야
 
-### "카페" + "예요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 여의도의 모닝이라는 카페예요
-
 ### "카페" + "이니" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -209992,6 +211765,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 남자 커플인 적 있었잖아
+
+### "커피" + "네" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 정말 좋은 커피네!
 
 ### "커피" + "라면" (1 occurrences)
 - Predicted: Space
@@ -210845,12 +212624,6 @@ Accuracy: 94.95%
 - Examples:
   - 무슨 콩요?
 
-### "콩" + "이야" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 템포 콩이야
-
 ### "콩" + "이어야" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -211060,6 +212833,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 니가 바로 쿱이구나 여기에 좀 앉아 줄래?
+
+### "쿵쿵쿵" + "이야" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 밤에 계속 쿵쿵쿵이야.
 
 ### "퀘넬" + "이라는" (1 occurrences)
 - Predicted: Space
@@ -213239,6 +215018,12 @@ Accuracy: 94.95%
 - Examples:
   - 저흰 걱정 말고 놈들을 감시하세요 뭐든 들고 갈 태세예요
 
+### "태식" + "이에요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 손님 이름은 태식이에요.
+
 ### "태아" + "라든가" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -213946,6 +215731,18 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 텔레비전이랑 신문이랑 떠들어 내고 있다구요
+
+### "텔레비전" + "이야" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 자, 이게 우리 텔레비전이야.
+
+### "텔레비전" + "이요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 텔레비전이요?”
 
 ### "텔레비전" + "입니다" (1 occurrences)
 - Predicted: Space
@@ -220019,12 +221816,6 @@ Accuracy: 94.95%
 - Examples:
   - 내 이럴 줄 알았어 이거 아줌마 피잖아!
 
-### "피" + "죠" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그것도 신선한 피만 먹고 사는데 대개는 사람의 피죠
-
 ### "피고인" + "이고" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -220295,11 +222086,11 @@ Accuracy: 94.95%
 - Examples:
   - 피자라면 바로 달려갈 거면서 인정
 
-### "피자" + "야" (1 occurrences)
+### "피자" + "였어" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 패션과 피자야
+  - 냄새가 이상한 피자였어.
 
 ### "피자" + "입니다" (1 occurrences)
 - Predicted: Space
@@ -221387,11 +223178,11 @@ Accuracy: 94.95%
 - Examples:
   - 자려고 나도 피곤하거든 긴 하루였으니까
 
-### "하루" + "요" (1 occurrences)
+### "하루" + "예요" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 하루요?
+  - 하지만 딱 하루예요.
 
 ### "하루" + "이다" (1 occurrences)
 - Predicted: Space
@@ -221729,6 +223520,18 @@ Accuracy: 94.95%
 - Examples:
   - 하일 "히털러"
 
+### "하준" + "이야" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 하준이야!
+
+### "하준이" + "예요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 하준이예요.
+
 ### "하쿠" + "에게" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -221866,12 +223669,6 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 그러니까 전국 챔피언은 전부 파티알라에서 훈련하잖아요 국립 체육 학교에서요
-
-### "학교" + "입니다" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 그것은 학교입니다.
 
 ### "학교" + "잖아요" (1 occurrences)
 - Predicted: Space
@@ -222467,6 +224264,18 @@ Accuracy: 94.95%
 - Examples:
   - 이분은 한세월 걸려서 깨달았거든요 한세월까진 아니죠
 
+### "한솔이" + "예요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 지민이하고 한솔이예요.
+
+### "한솔이" + "한테" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 아침에 나는 한솔이한테 편지를 보여 줘요.
+
 ### "한수케" + "에게" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -222598,6 +224407,12 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 당신한테야 아무렇지 않겠지만 아들이 죽었다는 얘기를 어떻게 하죠?
+
+### "한테" + "요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 누구한테요?”
 
 ### "한테" + "조차" (1 occurrences)
 - Predicted: Space
@@ -222874,12 +224689,6 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 지독한 할머니였지만 불쌍하긴 하죠
-
-### "할머니" + "예요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 우리 할머니예요
 
 ### "할머니" + "죠" (1 occurrences)
 - Predicted: Space
@@ -223787,6 +225596,12 @@ Accuracy: 94.95%
 - Examples:
   - 해군입니다
 
+### "해녀" + "였어요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 내 동생도 해녀였어요.
+
 ### "해답" + "이거든" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -224248,6 +226063,18 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 내가 요 핸드폰에다가 위치 추적 앱을 깔아놨거든예
+
+### "핸드폰" + "으로는" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 그런데 이 옛날 핸드폰으로는 전화를 못 해요.
+
+### "핸드폰" + "이요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 옛날 핸드폰이요?
 
 ### "핸드폰" + "인가요" (1 occurrences)
 - Predicted: Space
@@ -225785,12 +227612,6 @@ Accuracy: 94.95%
 - Examples:
   - 현우니?
 
-### "현우" + "예요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 네, 누나, 저 현우예요
-
 ### "현우" + "한테" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -226391,6 +228212,12 @@ Accuracy: 94.95%
 - Examples:
   - 다른 세계의 한 도시에 사는 탐정을 묘사하고 있었으며, 탐정의 조수가 이야기를 기록한 형식이었다.
 
+### "형식" + "이에요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - “저는 형식이에요.
+
 ### "형식" + "이죠" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -226601,6 +228428,12 @@ Accuracy: 94.95%
 - Examples:
   - 클라크는 별이 아니라 혜성이었어
 
+### "혜진" + "이예요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 친구 이름은 혜진이예요.
+
 ### "호" + "가면" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -226691,23 +228524,17 @@ Accuracy: 94.95%
 - Examples:
   - 호랑이다!
 
-### "호랑이" + "다" (1 occurrences)
+### "호랑이" + "가요" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - 자극을 주려던 건데 호랑이다!
+  - 호랑이가요?”
 
 ### "호랑이" + "라는" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - 이름이 뽀삐라 할지라도 저 애가 히말라야 순종 호랑이라는 사실엔 변함이 없습니다
-
-### "호랑이" + "한테" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 호랑이한테 코끼리처럼 싸우라는 겁니다
 
 ### "호래자식들" + "이니라" (1 occurrences)
 - Predicted: Space
@@ -228833,6 +230660,12 @@ Accuracy: 94.95%
 - Examples:
   - 지구가 자전축을 벗어난 게 이유래요 극지대의 시추 작업 때문에 당국과 에너지 회사에선 그게 사실이 아니라잖아
 
+### "회사" + "였어요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 여기는 원래 우리 아버지 회사였어요.
+
 ### "회사" + "인데" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -228844,6 +230677,18 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 자기 회사인데요 뭐
+
+### "회사" + "인지도" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 사실 난 그 회사가 뭘 하는 회사인지도 몰라!”
+
+### "회사" + "잖아요" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - 거기는 문 회사잖아요!
 
 ### "회사" + "죠" (1 occurrences)
 - Predicted: Space
@@ -229612,12 +231457,6 @@ Accuracy: 94.95%
 - Actual: None
 - Examples:
   - 짧은 휴가였지만 굉장했어
-
-### "휴가" + "예요" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - 첫 휴가예요?
 
 ### "휴가" + "요" (1 occurrences)
 - Predicted: Space

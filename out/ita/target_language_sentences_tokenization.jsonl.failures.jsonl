@@ -341,6 +341,12 @@
 {"sentence":"Litigarono con l'autista dell'autobus.","failure_count":3}
 {"sentence":"Liusia non voleva neanche venire.","failure_count":3}
 {"sentence":"Liusia.","failure_count":3}
+{"sentence":"Livio mi guarda.","failure_count":2}
+{"sentence":"Livio è andato fuori.","failure_count":2}
+{"sentence":"Livio è in macchina: nella neve si è fatto male, e non può camminare.","failure_count":2}
+{"sentence":"Livio è nella sua macchina.","failure_count":2}
+{"sentence":"Livio è un ragazzo che parla poco.","failure_count":2}
+{"sentence":"Livio, dove sono i soldi?","failure_count":1}
 {"sentence":"Lo conosci vero..?","failure_count":3}
 {"sentence":"Lo dissi a mio padre, ma non volle ascoltare una ragazzina.","failure_count":3}
 {"sentence":"Lo so, lo so,.","failure_count":3}
@@ -394,6 +400,7 @@
 {"sentence":"Nemmeno a me ?","failure_count":3}
 {"sentence":"Nemmeno così la posso bere.","failure_count":3}
 {"sentence":"Nemmeno di te stesso.","failure_count":3}
+{"sentence":"Nemmeno gli altri due.","failure_count":2}
 {"sentence":"Nemmeno il cellulare.","failure_count":3}
 {"sentence":"Nemmeno il più saggio può dirlo.","failure_count":3}
 {"sentence":"Nemmeno il tempo di passare in banca.","failure_count":3}
@@ -471,6 +478,7 @@
 {"sentence":"O Frank's.","failure_count":3}
 {"sentence":"Odiavo vivere da solo.","failure_count":1}
 {"sentence":"Odio posti come Boston, Chicago, ecc..","failure_count":3}
+{"sentence":"Oggi Stefano è con Giulia, e io sono a casa da sola!»","failure_count":2}
 {"sentence":"Oggi non ho molto appetito.","failure_count":3}
 {"sentence":"Oh merda..!","failure_count":3}
 {"sentence":"Oh, accidenti..!","failure_count":3}
@@ -771,6 +779,8 @@
 {"sentence":"Và pure.","failure_count":3}
 {"sentence":"Yanni ha iniziato ad imparare l'alfabeto berbero.","failure_count":3}
 {"sentence":"«Che cosa significa “testate su carta”?» chiesi.","failure_count":3}
+{"sentence":"«Luca, io non sapevo niente del Canada, e tu non sapevi niente di mia madre.","failure_count":2}
+{"sentence":"«Perché non mi ha chiamato nemmeno per dire “mi dispiace”».","failure_count":2}
 {"sentence":"«Polly’s la conosco molto meglio».","failure_count":3}
 {"sentence":"¿Te importa que vada yo?","failure_count":3}
 {"sentence":"È I'OM che preferisco.","failure_count":3}

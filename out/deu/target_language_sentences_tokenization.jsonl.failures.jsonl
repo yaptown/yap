@@ -55,6 +55,7 @@
 {"sentence":"Alleine wär mir vieles entgangen.","failure_count":3}
 {"sentence":"Alleine.","failure_count":3}
 {"sentence":"Alles bis zum Midsommertag«, sagte ich.","failure_count":1}
+{"sentence":"Alles gut!“","failure_count":3}
 {"sentence":"Alles, was er sieht, erregt seine Neugier.","failure_count":1}
 {"sentence":"Alpha Zwei, ich brauche den Wohnort von einem Sergio St.","failure_count":3}
 {"sentence":"Als es ihr besser ging, saß sie draußen und spielte auf der Trompete.","failure_count":3}
@@ -1275,7 +1276,11 @@
 {"sentence":"Übergib mir die Gefangenen!","failure_count":1}
 {"sentence":"Übernächstes Jahr geht Tom in Rente.","failure_count":1}
 {"sentence":"Übernächstes Jahr geht Tom in den Ruhestand.","failure_count":1}
+{"sentence":"‚Hör auf‘, das war zu viel.“","failure_count":3}
+{"sentence":"„Aber er wollte es doch gar nicht tun!“ Niemand hört mir zu.","failure_count":3}
+{"sentence":"„Aber morgen ist der Hund nicht mehr da, und dann will ich in den Schuppen schauen!“ Dann geht er.","failure_count":3}
 {"sentence":"„Abgesehen wovon?“ Jetzt war er sehr interessiert.","failure_count":3}
+{"sentence":"„Dann geht er doch sofort!“ Aber ich gehe schon zu ihm hin.","failure_count":3}
 {"sentence":"„Dem Ding will ich einen Riegel vorschieben,“ sagte das Schneiderlein.","failure_count":3}
 {"sentence":"„Du schreist einem durch Mark und Bein,“ sprach der Esel, „was hast du vor?“","failure_count":3}
 {"sentence":"„Du träumst,“ sagte der andere, „ich schlage dich nicht.“","failure_count":3}
@@ -1287,3 +1292,4 @@
 {"sentence":"„Spar nur dein Geblärre,“ sagte die Alte, „es hilft dir alles nichts.“","failure_count":3}
 {"sentence":"„Und noch eine.“ Jetzt hatten wir ordentlich Abstand zum Dock.","failure_count":3}
 {"sentence":"„Unser Bestatter.“ Er legte die Hände zusammen.","failure_count":3}
+{"sentence":"„Wir bezahlen dich dafür.“ Also bin ich jetzt jeden Tag im Wald.","failure_count":3}

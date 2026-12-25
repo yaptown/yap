@@ -67,6 +67,8 @@ pub struct ConsolidatedLanguageData {
     /// Phonemizer-verified TTS clips for pronunciation challenges, keyed by
     /// the cue's spoken text — the same string the frontend requests.
     pub pronunciation_audio: FxHashMap<String, PronunciationClip>,
+    /// Every sentence they use must be in `encoded_sentences`.
+    pub stories: Vec<story::Story<String>>,
 }
 
 impl ConsolidatedLanguageData {

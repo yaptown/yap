@@ -10,8 +10,19 @@
 {"sentence":"\"히털러\"는 누구야?","failure_count":3}
 {"sentence":"בהצלחה!","failure_count":3}
 {"sentence":"למה?","failure_count":2}
+{"sentence":"“…그래, 그만!","failure_count":3}
+{"sentence":"“…그럼 또 내일까지만.”","failure_count":3}
+{"sentence":"“…네.","failure_count":3}
+{"sentence":"“…뭐?","failure_count":3}
+{"sentence":"“…아뇨.","failure_count":3}
+{"sentence":"“…알아.","failure_count":3}
+{"sentence":"“…알았어.","failure_count":3}
+{"sentence":"“…엄마?","failure_count":3}
 {"sentence":"“…이 필요하지 않을 것입니다.”","failure_count":3}
+{"sentence":"“…지금이야.","failure_count":3}
 {"sentence":"“그……” 뒤이어 나온 말은 꽤 험했지만, 생선 내장을 빼는 도구를 이용한 참신한 욕설이 몇 가지 들어 있었다.","failure_count":3}
+{"sentence":"“꼭 살아.","failure_count":3}
+{"sentence":"“꼭 살아야 해.","failure_count":1}
 {"sentence":"“난 합리적인 회의를 하러 왔지, 억지 질문으로 괴롭힘을 당하러 온 게 아니오……” 마르코퍼슨이 말했다.","failure_count":3}
 {"sentence":"“당신은 스펜서포트의 돛과 밧줄 생산을 전부 당신의 허접한 계획에 묶어 놨잖소……” 윌리엄슨이 말을 끊었다.","failure_count":3}
 {"sentence":"“들어가시면 안 된다고…….”","failure_count":3}
@@ -185,6 +196,7 @@
 {"sentence":"그리고 술을 붓는 열 다섯 살 됨직한 중대가리에게로 달려들며, “이놈, 오라질 놈, 왜 술을 붓지 않어.”라고 야단을 쳤다.","failure_count":3}
 {"sentence":"그리고 어두워지면 함께 자는 거요 어둠 속에서 모두 함께 말이요","failure_count":3}
 {"sentence":"그리고 저 같은 조수한테도 일일이 고개를 숙여가며 부탁하시는데 정말 어떻게 좀 잘 잘 좀 부탁드립니다","failure_count":3}
+{"sentence":"그리고 할머니는 나한테 “밥은?”이라고 했어요.","failure_count":3}
 {"sentence":"그리고, 당신 형이 지금 당장은 내가 할 일이 없다고 했소","failure_count":3}
 {"sentence":"그분이… 최고득점자인데 구… 구, 구, 구, 구… 범모 내가 이 이름을 어디서 본 거 같더라","failure_count":3}
 {"sentence":"그앨 잘 봐줘야 해","failure_count":3}
@@ -270,6 +282,7 @@
 {"sentence":"너나 나나 모르는 건 똑같아","failure_count":3}
 {"sentence":"너는 고블린 사이에서도 유명해","failure_count":3}
 {"sentence":"너랑 나랑 이지구가 혼자 와서 작년에 산 선불권 환불해 달라고 네, 그죠","failure_count":3}
+{"sentence":"너무 늦었어요.’”","failure_count":3}
 {"sentence":"너야말로 누군데","failure_count":3}
 {"sentence":"너희는 이를 기술로 행하고 난 태곳적부터 전해오는 언어의 힘으로 행하는 거지","failure_count":3}
 {"sentence":"너희도 나처럼 빈털터리지 자원병 중에서도 많은 수가 토지나 가축을 압류당했어","failure_count":3}
@@ -330,6 +343,7 @@
 {"sentence":"다수의 막돼먹은 불량배들이 주위를 돌아다닌다고","failure_count":3}
 {"sentence":"다시 만날 수 있을지 없을지 모릅니다","failure_count":3}
 {"sentence":"다시 만났을 때 그녀가 오래 헤어졌던 자매라도 만난 듯 반겨 줄 줄은 몰랐다.","failure_count":3}
+{"sentence":"다음 이야기는 언제 나와요?’”","failure_count":3}
 {"sentence":"다음 주에..!","failure_count":3}
 {"sentence":"다음은 누구지!?","failure_count":3}
 {"sentence":"다친 사람은 없겠지!?","failure_count":3}
@@ -570,6 +584,7 @@
 {"sentence":"뭘 이제 와서 망설여","failure_count":3}
 {"sentence":"뭘 이제와서 망설여","failure_count":3}
 {"sentence":"뭘 잃어버렸어요","failure_count":3}
+{"sentence":"뭘 잃어버리셨어요?”","failure_count":3}
 {"sentence":"뭘 입었는지","failure_count":3}
 {"sentence":"뭘 잔뜩 실어서 버리고 오거든","failure_count":3}
 {"sentence":"뭘 잘라야 할지 모르겠어 아무거나 선택해서 자르는 수밖에 담요 가져와!","failure_count":3}
@@ -597,6 +612,7 @@
 {"sentence":"뭘 찾았는지 봐","failure_count":3}
 {"sentence":"뭘 투여했는지 몰라도 그것 때문에 부작용이 온 거라고요 대체 무슨 약을 쓴 거죠?","failure_count":3}
 {"sentence":"뭘 팔러 오셨다면","failure_count":3}
+{"sentence":"뭘 하고 싶어?","failure_count":3}
 {"sentence":"뭘 하고 있어도 “어디 있지?”만 생각하게 돼.","failure_count":3}
 {"sentence":"뭘 하고 있었는지 알아야겠어","failure_count":3}
 {"sentence":"뭘 하나 사주면 풀어질 거야","failure_count":3}
@@ -633,6 +649,7 @@
 {"sentence":"뭘요, 제가 좋아서 이런 거예요 하지만 얘야, 어디 그렇겠니","failure_count":3}
 {"sentence":"미래는 오를 수 있는 산일 수도 있고 근데 우리한텐 아니에요 알겠어요?","failure_count":3}
 {"sentence":"미신을 잘 믿는 동네라서 정말 다행이었지 진실을 말하는 것보다 그 믿음에 따르는 게 내게는 훨씬 쉬웠어","failure_count":3}
+{"sentence":"미정이가 영수를 봐요.","failure_count":3}
 {"sentence":"민디, 머릴 잘라야 돼요","failure_count":3}
 {"sentence":"바꿀 수 없습니다","failure_count":3}
 {"sentence":"바로 그 영향을 받은 겁니다","failure_count":3}
@@ -916,6 +933,7 @@
 {"sentence":"예전에 감시 시스템이 없었을 때는 경찰이 어떻게 범인을 잡았지?","failure_count":3}
 {"sentence":"오늘 아침에 이 사실을 알게 되었을 때 말씀드렸어야 했는데 정황상 베니테즈 추기경이 교황이 되실 줄은 꿈에도..","failure_count":3}
 {"sentence":"오늘 아침에 이 사실을 알게 되었을 때 말씀드렸어야 했는데 정황상 베니테즈 추기경이 교황이 되실 줄은 꿈에도… 레이, 왜 그러는지 말씀해 보세요","failure_count":3}
+{"sentence":"오늘 우리 집에 영수와 미정이가 있어요.","failure_count":3}
 {"sentence":"오늘 저녁 미국 대사관 환영 행사에요","failure_count":3}
 {"sentence":"오늘까진 내가 가장 바보인 줄 알았는데 너희가 있었군","failure_count":3}
 {"sentence":"오늘까진 봐주겠어","failure_count":3}
@@ -957,6 +975,7 @@
 {"sentence":"우린 혹독한 훈련을 받았습니다 아무리 웃긴 얘기를 들어도 웃지 않는다고요","failure_count":3}
 {"sentence":"우스운 이야기나, 그러기 때문에 지금까지 아버지 얼굴도 본 적 없고 있는 고장도 모르고 지내와요.","failure_count":3}
 {"sentence":"우회전, 거기서 거기 오른쪽에 오른쪽, 오른쪽, 오른쪽 어디?","failure_count":3}
+{"sentence":"울지 마.’”","failure_count":3}
 {"sentence":"울지 말라니깐..!","failure_count":3}
 {"sentence":"움직일 수 있다","failure_count":3}
 {"sentence":"원갑, 이날을 기다렸네","failure_count":3}
@@ -1024,6 +1043,8 @@
 {"sentence":"이야기들을 고쳐 써야 했다.","failure_count":3}
 {"sentence":"이제 다시 매이라는 여자의 근처에도 가지 않을 것이다","failure_count":3}
 {"sentence":"이제 문제는 뭘 먹을 것인가야","failure_count":3}
+{"sentence":"이제 미정이가 영수를 봐요.","failure_count":3}
+{"sentence":"이제 손님이 다들 와서 사진을 봐요.","failure_count":3}
 {"sentence":"이제 좀 먹어보자 게가 저절로 없어지진 않을 테니까 뭐부터 먹어볼까?","failure_count":3}
 {"sentence":"이제 챰은 둘 만으로 완벽해","failure_count":3}
 {"sentence":"이제까진 몰라도 앞으론 어림없소","failure_count":3}

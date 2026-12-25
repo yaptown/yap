@@ -213,18 +213,15 @@ pub(super) fn select_requests<'a>(
     data: &CorpusReadings,
     groups: &'a Groups,
     selected: &'a BTreeSet<Gram<String>>,
-    reconsider: &BTreeSet<Gram<String>>,
+    reconsider: &BTreeSet<(String, usize)>,
 ) -> Vec<(&'a Gram<String>, &'a Occurrence)> {
     selected
         .iter()
         .filter(|gram| !data.corrections_dropped.contains(*gram))
         .flat_map(|gram| groups[gram].iter().map(move |o| (gram, o)))
-        .filter(|(gram, o)| {
-            reconsider.contains(*gram)
-                || data
-                    .labels
-                    .get(&(o.text.clone(), o.gram_index))
-                    .is_none_or(|l| l.choices().is_none())
+        .filter(|(_, o)| {
+            let key = (o.text.clone(), o.gram_index);
+            reconsider.contains(&key) || data.labels.get(&key).is_none_or(|l| l.choices().is_none())
         })
         .collect()
 }
@@ -263,12 +260,59 @@ fn retry_label(
     label
 }
 
+fn client() -> ChatClient {
+    crate::apply_cache_only(crate::base_chat_client("gpt-6-luna").with_reasoning_effort("medium"))
+}
+
+/// The full question about one use of a word.
+fn request(
+    data: &CorpusReadings,
+    language: Language,
+    gram: &Gram<String>,
+    o: &Occurrence,
+) -> String {
+    let hierarchy = occurrence_hierarchy(
+        data.hierarchies.get(gram).map_or(&[][..], Vec::as_slice),
+        o,
+        language,
+    );
+    let mut prompt: serde_json::Value =
+        serde_json::from_str(&prompts::occurrence_prompt(o, &hierarchy, language)).unwrap();
+    if let Some(candidates) = data.candidates.get(gram) {
+        prompt["dictionary_evidence"] = serde_json::json!(candidates.evidence);
+        prompt["atoms"] = serde_json::json!(candidates.atoms);
+        prompts::add_coverings(&mut prompt, candidates);
+    }
+    prompt.to_string()
+}
+
+/// For each use, whether its full question already has a saved answer. Never asks anything.
+pub(super) async fn already_answered(
+    data: &CorpusReadings,
+    language: Language,
+    uses: &[(&Gram<String>, &Occurrence)],
+) -> Result<Vec<bool>> {
+    let answers = client()
+        .with_cached_only()
+        .batch_chat_with_system_prompt_fn::<_, _, OccurrenceAnswer>(
+            &prompts::occurrence_system_prompt(language),
+            uses,
+            |(gram, o)| request(data, language, gram, o),
+            |_| {},
+        )
+        .await?;
+    Ok(answers
+        .into_iter()
+        .map(|(_, answer)| answer.is_ok())
+        .collect())
+}
+
 pub(super) async fn annotate(
     data: &mut CorpusReadings,
     language: Language,
     groups: &Groups,
     selected: &BTreeSet<Gram<String>>,
-    reconsider: &BTreeSet<Gram<String>>,
+    reconsider: &BTreeSet<(String, usize)>,
     verifier: &kanjidic::Verifier,
     round: &str,
 ) -> Result<Escapes> {
@@ -315,28 +359,12 @@ pub(super) async fn annotate(
                 .is_some_and(|l| l.choices().is_some())
         })
         .count();
-    // A changed menu invalidates earlier choices for that gram. Unchanged menus
-    // retain their successful labels and retry only unresolved occurrences.
+    // Settled uses keep their labels unless they are in `reconsider`; unresolved
+    // ones are always tried again.
     let mut retry_escapes = prepare_rerun(data, &requests);
-    let client = crate::apply_cache_only(
-        crate::base_chat_client("gpt-6-luna").with_reasoning_effort("medium"),
-    );
+    let client = client();
     let system = &prompts::occurrence_system_prompt(language);
-    let prompt = |(gram, o): &(&Gram<String>, &Occurrence)| {
-        let hierarchy = occurrence_hierarchy(
-            data.hierarchies.get(*gram).map_or(&[][..], Vec::as_slice),
-            o,
-            language,
-        );
-        let mut prompt: serde_json::Value =
-            serde_json::from_str(&prompts::occurrence_prompt(o, &hierarchy, language)).unwrap();
-        if let Some(candidates) = data.candidates.get(*gram) {
-            prompt["dictionary_evidence"] = serde_json::json!(candidates.evidence);
-            prompt["atoms"] = serde_json::json!(candidates.atoms);
-            prompts::add_coverings(&mut prompt, candidates);
-        }
-        prompt.to_string()
-    };
+    let prompt = |(gram, o): &(&Gram<String>, &Occurrence)| request(data, language, gram, o);
     println!(
         "readings[{}]: occurrence requests={}, reconsidered_ranked={reconsidered}, round={round}",
         language.code(),
@@ -1305,7 +1333,7 @@ mod tests {
         }
     }
     #[test]
-    fn changed_menus_reconsider_ranked_rows_while_unchanged_menus_keep_them() {
+    fn ranked_rows_keep_their_labels_unless_reconsidered() {
         let g = gram("一日");
         let escaped = occurrence("四月一日");
         let ranked = occurrence("一日働いた");
@@ -1335,7 +1363,12 @@ mod tests {
         assert_eq!(data.reading(&ranked.text, 0), Some("いちにち"));
         assert_eq!(data.sense(&ranked.text, 0).unwrap().get(), 7);
         data.labels.extend(retained);
-        let changed = select_requests(&data, &groups, &selected, &selected);
+        let changed = select_requests(
+            &data,
+            &groups,
+            &selected,
+            &BTreeSet::from([(ranked.text.clone(), 0)]),
+        );
         assert_eq!(changed.len(), 2);
         let retained = prepare_rerun(&mut data, &changed);
         assert_eq!(data.reading(&ranked.text, 0), None);

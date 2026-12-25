@@ -23,19 +23,26 @@
 {"sentence":"“女士，”他挤出一句。","failure_count":3}
 {"sentence":"“女士，”詹姆斯·维克托森喘着气说，“世界尽头客栈发来信号。”","failure_count":3}
 {"sentence":"“她又有魅力又风趣！” “那她会做饭吗？” “谁在乎？”","failure_count":3}
+{"sentence":"“她在这里工作，每天晚上打扫车站下面的房间。","failure_count":2}
 {"sentence":"“她透露了勇者证据藏匿之处”","failure_count":3}
 {"sentence":"“安……”","failure_count":3}
+{"sentence":"“开饭店很难，可是有你帮我，我就不怕，”思雨说，“你在家看电影，我需要你的时候，再给你打电话。”","failure_count":2}
 {"sentence":"“很好，”他对校长说，“我会在图书馆笔记里留下最简略的记录。”","failure_count":3}
 {"sentence":"“怎么了？” “我找不到我的钥匙了。” “什么钥匙？” “我的自行车钥匙。”","failure_count":3}
 {"sentence":"“我……”","failure_count":3}
+{"sentence":"“我不想在门外面说，”她说，“等他愿意见我，我再告诉他。”","failure_count":2}
 {"sentence":"“我为她而活”那首歌安德罗 波切利的 我这儿有有二重唱的那个版本吗","failure_count":3}
 {"sentence":"“我们直接聊聊不就行了吗？”","failure_count":3}
 {"sentence":"“我喜欢旅游。“ ”我也是。“","failure_count":3}
 {"sentence":"“我就是叫作藤野严九郎的……。”","failure_count":3}
+{"sentence":"“我很久没听你说过这样的话了，”她说，“那我问你一件事。","failure_count":2}
+{"sentence":"“我画过山里所有的动物，就是没画过狐狸，”我说，“这是我心里最想要的。”","failure_count":2}
 {"sentence":"“我的姐夫，马克，很高的小子 你认识他吗？”","failure_count":3}
 {"sentence":"“我的小胖仔”“你让我寄一包吃的过来”“四份香肠和猪油在路上了”","failure_count":3}
 {"sentence":"“我的车不需要排队阿，”他提议。","failure_count":3}
 {"sentence":"“找个抄写员，至少会让人发现我有一台尤尼布克，”我说。","failure_count":3}
+{"sentence":"“没办法，只能等，”孟婆说，“等她会说话了，以前的事也就慢慢忘了。","failure_count":2}
+{"sentence":"“爸爸给你买的蛋糕，我看了看，然后吃了一口，又吃了一口，又吃了一口……","failure_count":2}
 {"sentence":"“现在是睡觉的时候了 你能不能不打扰我们睡觉？”","failure_count":3}
 {"sentence":"“的确是有点滑稽…”“…此刻我内心的感受”“我是个不善掩饰的人”可以吗？","failure_count":3}
 {"sentence":"“瞧瞧你这个样子”","failure_count":3}
@@ -43,6 +50,7 @@
 {"sentence":"“老虎和猎人之间”“在头和断头台之间”“野火之间”“和一场风暴”","failure_count":3}
 {"sentence":"“船长，”珍妮弗大声喊道，“他们挂的是黑旗。”","failure_count":3}
 {"sentence":"“蛋白广场，名字：鲁信”，是这样写的但也写着：“性别：男，鞋：小丑鞋”","failure_count":3}
+{"sentence":"“请等一下，”玉兔说，“我看看外面……","failure_count":2}
 {"sentence":"“还没有，夫人，我是说，我没……”","failure_count":3}
 {"sentence":"“这不是股本……。”","failure_count":3}
 {"sentence":"“这些是谁的裤子？”“它们是肯的.”","failure_count":3}
@@ -188,7 +196,6 @@
 {"sentence":"不，我要的多得多","failure_count":3}
 {"sentence":"不，算了吧。","failure_count":3}
 {"sentence":"不，马可斯，这简直就像送给我只管拿去好了，别问太多了","failure_count":3}
-{"sentence":"世上没有什么事情比你一大早就得给一个女人敬礼更性感","failure_count":1}
 {"sentence":"世界就在外面，只隔着一块跳扳你只需要走上几小步一切都在跳板的另一头等着你呢","failure_count":3}
 {"sentence":"世界的另一端，也是地龙存在的地方是所有时空同时存在的地方","failure_count":3}
 {"sentence":"世界级爸爸 我我想知道 你的教练教了你什么是我不知道的","failure_count":3}
@@ -205,7 +212,7 @@
 {"sentence":"为什么你要干涉一件跟你完全不相干的事呢？","failure_count":3}
 {"sentence":"为什么因诺拉塔一个人都没有了","failure_count":3}
 {"sentence":"为什么当他从贝鲁特回来后我没有打电话给他?","failure_count":3}
-{"sentence":"为什么要?","failure_count":1}
+{"sentence":"为什么要?","failure_count":3}
 {"sentence":"为什么要偏偏挑这个时候","failure_count":3}
 {"sentence":"为什么那里会长这么多骨头？","failure_count":3}
 {"sentence":"为什麽生来就比其他人还要强壮吗？","failure_count":1}
@@ -260,6 +267,7 @@
 {"sentence":"人们最后一次坐在森林里 被布谷鸟的歌声和树叶的沙沙声环绕","failure_count":3}
 {"sentence":"人家说得对，你总不能说…现在有两名死者，都是遭受到暴力袭击的非正常死亡。","failure_count":3}
 {"sentence":"人是生而自由的，但却无往不在枷锁之中。","failure_count":3}
+{"sentence":"人死了以后，都要过桥。","failure_count":2}
 {"sentence":"人民突击队归戈培尔博士直接领导","failure_count":3}
 {"sentence":"人生地不熟 我们哥儿俩 帮你调查调查地面儿","failure_count":3}
 {"sentence":"人生地不熟，我们哥儿俩，帮你调查调查地面儿","failure_count":2}
@@ -401,6 +409,7 @@
 {"sentence":"他真是个白痴","failure_count":3}
 {"sentence":"他真是太无礼了！","failure_count":3}
 {"sentence":"他真的是他是吗？","failure_count":3}
+{"sentence":"他站了一会儿，把手放进那个洞里，拿出了手镯。","failure_count":2}
 {"sentence":"他精神奕奕，有谁想得到肯定他自己想不到呼吸舒畅得像以前一样舒畅过以前","failure_count":3}
 {"sentence":"他经常放那首歌","failure_count":3}
 {"sentence":"他能画出那些我们想找来吃的动物有一天我们打猎毫无所获","failure_count":3}
@@ -646,7 +655,6 @@
 {"sentence":"你必需独行丢下你所有武器是 一回凶险之旅","failure_count":3}
 {"sentence":"你必须使你自己理解。","failure_count":3}
 {"sentence":"你必须使你自己理解。 否则那有什么用？","failure_count":1}
-{"sentence":"你怎么会有这个因为你们的人混进马西马帝想要营救提婆犀那","failure_count":1}
 {"sentence":"你怎么让警方相信丹尼尔加里多是逃跑了","failure_count":3}
 {"sentence":"你怎麽会有这个因为你们的人混进马西马帝想要营救提婆犀那","failure_count":3}
 {"sentence":"你总算还像个人类","failure_count":3}
@@ -948,6 +956,7 @@
 {"sentence":"别装模作祥，你很高兴吧","failure_count":3}
 {"sentence":"别让他人干你自己不喜欢的事。","failure_count":3}
 {"sentence":"别跟钱过不去了","failure_count":3}
+{"sentence":"别跳！”","failure_count":2}
 {"sentence":"到了下午这里就会下起孢子雪","failure_count":3}
 {"sentence":"到了今时今日你当然不勉强我啦","failure_count":3}
 {"sentence":"到了傍晚，我已经累得没法好好拖钓捕鱼了。","failure_count":3}
@@ -1048,10 +1057,13 @@
 {"sentence":"可我现在不想把布泽乌那边包括在内","failure_count":3}
 {"sentence":"可我看来看去这飞刀门中无人能比大侠更合适","failure_count":2}
 {"sentence":"可我确实知道自己在做什么，而且特意挑了个风不太大的日子。","failure_count":3}
+{"sentence":"可是以前他一个月来看我一次，现在他每天来两次。”","failure_count":2}
 {"sentence":"可是如果拉普达 真是个可怕的地方我们更不能 把它交给穆斯卡那种人啊","failure_count":3}
 {"sentence":"可是我不能跟你们说我什么都不能跟你们说","failure_count":3}
 {"sentence":"可是我们下了决心费了这么大的力气都已经混进了易家我们难道就这样放手吗？","failure_count":3}
+{"sentence":"可是我怕回家一商量，我就去不了了。","failure_count":2}
 {"sentence":"可是浑身酒味那家伙居然大白天就喝酒","failure_count":3}
+{"sentence":"可是现在，秀兰阿姨每天晚上都下来，就坐在音响旁边。","failure_count":2}
 {"sentence":"可是跟其他两人的行程表 不是都已经接不上了吗？","failure_count":3}
 {"sentence":"可是，在我跟他之间…有着一根无形的绳索牵引着我","failure_count":3}
 {"sentence":"可要是斯潘瑟港人人都穷了，那所有这些买卖都会同时减少。","failure_count":3}
@@ -1095,7 +1107,6 @@
 {"sentence":"咱们可以去我的度假小屋 待上一两天甚至三天","failure_count":3}
 {"sentence":"咱们多搬几次不就行了嘛","failure_count":3}
 {"sentence":"咱们得立点基本的规矩想和妈住","failure_count":3}
-{"sentence":"咱们警卫这么能干就好了","failure_count":1}
 {"sentence":"咱们还不能去，我得带你看样东西","failure_count":3}
 {"sentence":"哈斯科在车子里等赛门有朋友啊？","failure_count":3}
 {"sentence":"哈里……怎么样？","failure_count":3}
@@ -1511,6 +1522,8 @@
 {"sentence":"忠浩，到了那里怎么样都随你","failure_count":3}
 {"sentence":"快 快快抓住他","failure_count":3}
 {"sentence":"快到隔壁的房间去","failure_count":3}
+{"sentence":"快去找工作！”","failure_count":2}
+{"sentence":"快坐！”","failure_count":2}
 {"sentence":"快快快回去换件衣裳","failure_count":3}
 {"sentence":"快把其它的钱都交出来","failure_count":3}
 {"sentence":"快把门锁上闭上眼睛，想着从前住在这里的人们钥匙孔就会出现你现在才跟我说这些!?","failure_count":3}
@@ -1591,7 +1604,6 @@
 {"sentence":"我什么都没看见","failure_count":3}
 {"sentence":"我什么都没说","failure_count":3}
 {"sentence":"我什么都没说!","failure_count":3}
-{"sentence":"我什么都没说。","failure_count":1}
 {"sentence":"我今天早上到了罗马一来到就到处找你打听你你的一位朋友叫我在这里等你","failure_count":3}
 {"sentence":"我从你小时候就认识你了","failure_count":3}
 {"sentence":"我从几乎空空的钱袋里数出饭钱，仔细挑了新一些的钞票。","failure_count":3}
@@ -1628,7 +1640,6 @@
 {"sentence":"我们和外婆想去罗马玩顺便看一下舅舅的工作好哇","failure_count":3}
 {"sentence":"我们在哪儿会合?","failure_count":1}
 {"sentence":"我们在意大利的时候，租车用了一个礼拜 。","failure_count":3}
-{"sentence":"我们在这苦寒之地 苦苦追寻的是什么?","failure_count":1}
 {"sentence":"我们在这苦寒之地 苦苦追寻的是什麽?","failure_count":1}
 {"sentence":"我们在这里装怪不得不走桥，不怕直升机","failure_count":3}
 {"sentence":"我们头上这个时候有好多人在飞啊","failure_count":3}
@@ -1695,7 +1706,6 @@
 {"sentence":"我保证你就不用去侍奉提尔登或者别人","failure_count":3}
 {"sentence":"我保证我不得不告诉你…我能告诉你，电影的真相吗？","failure_count":3}
 {"sentence":"我信守诺言 如今回来了","failure_count":3}
-{"sentence":"我做什么了吗?","failure_count":1}
 {"sentence":"我做的食物无法引起她的食欲或者要我自己告诉她，孩子","failure_count":3}
 {"sentence":"我做过的事可多了","failure_count":3}
 {"sentence":"我儿子还一个人在家","failure_count":3}
@@ -1980,6 +1990,7 @@
 {"sentence":"我说都是一个共产党领导的地方移民补助政策都是一个是一样的呀","failure_count":3}
 {"sentence":"我读完三卷《资本论》 这算不算？","failure_count":3}
 {"sentence":"我走了之后要多点照顾爸爸！","failure_count":3}
+{"sentence":"我走了以后，曹队长的女儿每天帮建国教孩子们。","failure_count":2}
 {"sentence":"我走了对大家都好","failure_count":2}
 {"sentence":"我跟你说哦这种尖酸的题目就算解得出来对人生还是一点帮助都没有啦","failure_count":3}
 {"sentence":"我跟您实话说大部分人来了以后都撑不过一个星期","failure_count":3}
@@ -2000,7 +2011,6 @@
 {"sentence":"我迫不及待地等着让你再一次变成寡妇","failure_count":3}
 {"sentence":"我那会就知道你发生了什么事","failure_count":3}
 {"sentence":"我那美丽的妻子在她无助的丈夫前面对那个强盗的反映是什么样的呢？","failure_count":3}
-{"sentence":"我都已经分配到那么多血居然还是远远不及上弦","failure_count":1}
 {"sentence":"我都已经分配到那麽多血居然还是远远不及上弦","failure_count":3}
 {"sentence":"我都已经怀孕了","failure_count":3}
 {"sentence":"我都已经成年了怎么还要拔牙呢","failure_count":3}
@@ -2094,6 +2104,7 @@
 {"sentence":"日本比加拿大小。","failure_count":3}
 {"sentence":"日本非常容易遭受到地震。","failure_count":3}
 {"sentence":"日记的后续妳不是说妳下次再看我…有点记不太起来了","failure_count":3}
+{"sentence":"早上好！”","failure_count":2}
 {"sentence":"时光易逝啦咪啦哆啦哆","failure_count":3}
 {"sentence":"明天天氣可能很好。","failure_count":3}
 {"sentence":"明天我让你从威尔顿退学帮你到布莱登军事学校注册","failure_count":3}
@@ -2196,7 +2207,6 @@
 {"sentence":"村里的意思是想用拖拉机半天也就拉回来了","failure_count":3}
 {"sentence":"来 深呼吸你要还能打就多还还手你要再消极进攻裁判可就叫停了","failure_count":3}
 {"sentence":"来了东京觉得如何","failure_count":3}
-{"sentence":"来了这里又有什么用?","failure_count":1}
 {"sentence":"来了这里又有什麽用?","failure_count":1}
 {"sentence":"来互相鼓励与支持然后你们会将婴儿慢慢地浸入水中直到河水完全淹没他们","failure_count":3}
 {"sentence":"杰佛，你要把这故事引以为戒该丹蒂了","failure_count":3}
@@ -2349,6 +2359,7 @@
 {"sentence":"现在青罗湾方圆五十海哩","failure_count":3}
 {"sentence":"现在，别说话匹芝保，费城，特兰顿，纽途经波士顿的七号公路马科","failure_count":3}
 {"sentence":"现在，把你的眼镜拉到鼻子上再往下一点，再稍稍往下一点","failure_count":3}
+{"sentence":"现在，石桥已经在水下面了。","failure_count":2}
 {"sentence":"球再一次过线了","failure_count":3}
 {"sentence":"球杆真是太棒了","failure_count":3}
 {"sentence":"琼你要我来我很高兴我来了","failure_count":3}
@@ -2630,6 +2641,7 @@
 {"sentence":"跟您想的一样，蜜雪儿能够独立生活要实现这个，需要时间","failure_count":3}
 {"sentence":"跟我一个样","failure_count":3}
 {"sentence":"跟我外婆一个样","failure_count":3}
+{"sentence":"跟我来！”","failure_count":2}
 {"sentence":"跟我求婚的时候…偷我皮夹里的东西","failure_count":3}
 {"sentence":"跟我要问你的事有关","failure_count":3}
 {"sentence":"跟整个宇宙比起来 这世界真的很小","failure_count":3}
@@ -2725,6 +2737,7 @@
 {"sentence":"这是我们之间的交易只要付出足够的代价这个世界一切都可以交换","failure_count":3}
 {"sentence":"这是我们的电台节目最后一个电台最受欢迎的电台","failure_count":3}
 {"sentence":"这是抄袭中的抄袭中的抄袭中的抄袭中的抄袭什么都混在里面","failure_count":3}
+{"sentence":"这是新的规定，因为江先生每天晚上都一个人出去拍照片，她说这很危险。”","failure_count":2}
 {"sentence":"这样一切就会回归原状了吧","failure_count":3}
 {"sentence":"这样做你能节约几个小时。","failure_count":3}
 {"sentence":"这样吧，我请你看电影？","failure_count":1}
@@ -2857,7 +2870,6 @@
 {"sentence":"闫先生的闫先生","failure_count":3}
 {"sentence":"闭嘴!..","failure_count":3}
 {"sentence":"闭嘴，我们在谈论南娜","failure_count":3}
-{"sentence":"问问当时在现场的卫兵就知道到底是什么情况了","failure_count":1}
 {"sentence":"问问当时在现场的卫兵就知道到底是什麽情况了","failure_count":3}
 {"sentence":"阳菜就是在那里…压低身子阳菜说她就是在那里变成晴女的她是在那里跟天空连系起来的","failure_count":3}
 {"sentence":"阿发一面跳，一面说道，『且慢，让我来看一看罢。』","failure_count":3}

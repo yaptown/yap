@@ -367,6 +367,7 @@ mod tests {
                 homophone_practice: BTreeMap::new(),
                 movies: FxHashMap::default(),
                 books: FxHashMap::default(),
+                stories: vec![],
                 sentence_sources: vec![],
                 gram_vocabulary: ["bank", "river", "banked", "embankment", "missing"]
                     .into_iter()

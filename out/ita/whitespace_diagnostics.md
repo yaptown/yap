@@ -1,8 +1,8 @@
 # Whitespace Prediction Diagnostics
 
-Total predictions: 3604199
-Total errors: 6381
-Accuracy: 99.82%
+Total predictions: 3652094
+Total errors: 7682
+Accuracy: 99.79%
 
 ## Error Patterns (sorted by frequency)
 
@@ -29,6 +29,14 @@ Accuracy: 99.82%
   - "Aix-la-Chapelle" in tedesco si dice Aachen.
   - "Hasami" significa "servo" in urdu.
   - "Liberarti" in che senso?
+
+### "," + "«" (66 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - A proposito», dissi, «ho provato ad attraccare a Torfleet e a Castlefleet.
+  - A proposito», risposi, «potremmo promuovere Tina Tinasdotr.
+  - Abbiamo avuto altri visitatori», dissi, «perciò capisco le vostre domande.
 
 ### "di" + """ (65 occurrences)
 - Predicted: None
@@ -110,6 +118,14 @@ Accuracy: 99.82%
   - A lei non piace la parola "studio".
   - A me non piace la parola "confessione".
 
+### "bene" + "»" (41 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Adesso sì, e così va bene».
+  - Adesso è di nuovo tutta una bugia: «Sta bene», «È felice», «È qui con noi».
+  - Dille che sto bene».
+
 ### """ + "non" (40 occurrences)
 - Predicted: None
 - Actual: Space
@@ -117,14 +133,6 @@ Accuracy: 99.82%
   - "A casa" non è sicuro.
   - "Barba" non approverà, vero?
   - "Bene" non fa parte del tuo vocabolario.
-
-### "," + "«" (38 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - A proposito», dissi, «ho provato ad attraccare a Torfleet e a Castlefleet.
-  - A proposito», risposi, «potremmo promuovere Tina Tinasdotr.
-  - Abbiamo avuto altri visitatori», dissi, «perciò capisco le vostre domande.
 
 ### "del" + """ (37 occurrences)
 - Predicted: None
@@ -149,6 +157,22 @@ Accuracy: 99.82%
   - Adesso con "dove sei?"
   - Bombardo il bunker con "la ex moglie".
   - Che cosa intendi con "Va bene"?
+
+### "te" + "»" (33 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Chiamo perché mi piace parlare con te».
+  - Con te».
+  - E amo te».
+
+### "io" + "»" (32 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Anch'io».
+  - E anch'io».
+  - Ines sono io».
 
 ### "dice" + """ (29 occurrences)
 - Predicted: None
@@ -214,6 +238,14 @@ Accuracy: 99.82%
   - Adesso vengo su io, ma a me non lo tirare, eh ?
   - Adesso, zio, ve lo spiego in macchina, eh ?
 
+### "no" + "»" (23 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E adesso… no».
+  - Io sono morto, lei no».
+  - Ma un'altra Federica, no».
+
 ### "o" + """ (23 occurrences)
 - Predicted: None
 - Actual: Space
@@ -221,6 +253,14 @@ Accuracy: 99.82%
   - "La terra dei giganti" o "FBI", ma le altre, sì.
   - "Ti arresteranno" o "Ti manderanno in prigione".
   - Come fanno alcuni con Vonnegut o "Il Grande Lebowski"?
+
+### "po'" + "di" (23 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - A quel giovane manca solo un po' di esperienza, il talento ce l'ha di sicuro.
+  - Abbiamo una bella casa ma ci manca un po' di spazio per lo studio.
+  - Aggiungi un po' di bianco al colore per schiarirlo e ottenere la tonalità giusta.
 
 ### "scritto" + """ (23 occurrences)
 - Predicted: None
@@ -238,13 +278,13 @@ Accuracy: 99.82%
   - Beh, non si chiamano "Cazzi" si chiamano "Buzzcocks".
   - Dove hai conosciuto quella donna che tutti chiamano "mamma"?
 
-### "po'" + "di" (21 occurrences)
-- Predicted: None
-- Actual: Space
+### "noi" + "»" (22 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - A quel giovane manca solo un po' di esperienza, il talento ce l'ha di sicuro.
-  - Abbiamo una bella casa ma ci manca un po' di spazio per lo studio.
-  - Aggiungi un po' di bianco al colore per schiarirlo e ottenere la tonalità giusta.
+  - Adesso ci siamo solo noi».
+  - Adesso è di nuovo tutta una bugia: «Sta bene», «È felice», «È qui con noi».
+  - Lunedì mia madre viene a vivere con noi».
 
 ### "per" + """ (20 occurrences)
 - Predicted: None
@@ -253,6 +293,14 @@ Accuracy: 99.82%
   - "WHO" sta per "World Health Organization".
   - Anna, cosa intendi per "normale"?
   - Che cosa intende per "supporto"?
+
+### "qui" + "»" (20 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Adesso sei qui».
+  - E Viola non è qui».
+  - Ma stasera sei qui».
 
 ### "è" + "?" (20 occurrences)
 - Predicted: None
@@ -285,6 +333,46 @@ Accuracy: 99.82%
   - Capo mastro, vero ?
   - Ci sono state le SS vero ?
   - Credo di non sbagliare vero ?
+
+### "me" + "»" (17 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Adesso potete venire a casa con me».
+  - Anche per me».
+  - Anna sono io, e il libro è per me».
+
+### "casa" + "»" (16 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Domani vado a casa».
+  - Domani viene una signora a vedere la casa».
+  - E io non ho nemmeno i soldi per la casa».
+
+### "lei" + "»" (15 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Adesso amo lei».
+  - E dopo non mi ricordo più di lei».
+  - Qui canta solo lei».
+
+### "mamma" + "»" (15 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E tu sei la sua mamma».
+  - Lì davanti c'è l'albero della mamma».
+  - Ti voglio bene, mamma».
+
+### "soldi" + "»" (15 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Così Bianca torna a casa, e tu puoi avere i soldi».
+  - Dieci anni fa ho fatto una cosa molto stupida, per i soldi».
+  - Ernesto ha i soldi».
 
 ### """ + "con" (14 occurrences)
 - Predicted: None
@@ -326,6 +414,30 @@ Accuracy: 99.82%
   - "Pedia" come enciclopedia, e "Wiki" come i tanti ricercatori vichinghi.
   - Basta con quello di "farai" e "non farai"!
 
+### "lui" + "»" (14 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Faccio quello che vuole lui».
+  - Il regalo è per lui».
+  - Il sole lo può portare lui».
+
+### "niente" + "»" (14 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E non sa niente».
+  - Lui dice che non so fare niente».
+  - Per Nico, un regalo non è «niente»!
+
+### "più" + "»" (14 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Allora questa notte non suono più».
+  - Da sola non ce la faccio più».
+  - Dobbiamo parlare di più».
+
 ### """ + "!" (13 occurrences)
 - Predicted: None
 - Actual: Space
@@ -341,6 +453,14 @@ Accuracy: 99.82%
   - "Il Re del Biliardino" che prende?
   - "Nessuno ti crederà" che razza di risposta scontata mi dai, nonna!
   - "Senti che solfa" che stanno facendo in piazza da stamattina alle otto.
+
+### "No" + "»" (13 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - No» dice Massimo.
+  - «No» dice Alfredo.
+  - «No» dice Anna.
 
 ### "casa" + "!" (13 occurrences)
 - Predicted: None
@@ -374,6 +494,14 @@ Accuracy: 99.82%
   - Aurelio, senti, salgo io, ci parlo io !
   - Con le tedesche sono sempre andato tranquillo io !
 
+### "so" + "»" (13 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Così, quando la polizia mi ha chiesto chi guidava, ho detto: «Non lo so».
+  - Lo so».
+  - Non lo so» dice la voce.
+
 ### "È" + """ (13 occurrences)
 - Predicted: None
 - Actual: Space
@@ -390,6 +518,22 @@ Accuracy: 99.82%
   - "Pedia" come enciclopedia, e "Wiki" come i tanti ricercatori vichinghi.
   - "Pedia" come enciclopedia, e "Wiki" come i tanti ricercatori vichinghi.
 
+### "Grazie" + "»" (12 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Grazie».
+  - «Grazie» dice Iris.
+  - «Grazie» dice Irma.
+
+### "Sì" + "»" (12 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Sì», dissi, «purché chi ci deve tredici paghi.
+  - «Sì» dice Alfredo.
+  - «Sì» dice Carmela.
+
 ### "detto" + "?" (12 occurrences)
 - Predicted: None
 - Actual: Space
@@ -397,6 +541,14 @@ Accuracy: 99.82%
   - A chi lo hai detto ?
   - Ai tuoi genitori l'hai detto ?
   - Che avrebbe detto ?
+
+### "dice" + ":" (12 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - A scuola, poi, mi dice: «Buongiorno, professoressa», come se niente fosse.
+  - Alla fine Silvia mi dice: «E lei che cosa ne pensa?»
+  - Dopo, in macchina, Stella dice: «E adesso?
 
 ### "in" + """ (12 occurrences)
 - Predicted: None
@@ -414,6 +566,14 @@ Accuracy: 99.82%
   - Come sta la tua mamma ?
   - Come ti chiama, mamma ?
 
+### "papà" + "»" (12 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E domani voglio fare papà».
+  - «Anch'io, papà» dice Silvia.
+  - «Certo, papà».
+
 ### "sempre" + """ (12 occurrences)
 - Predicted: None
 - Actual: Space
@@ -422,6 +582,14 @@ Accuracy: 99.82%
   - Dici sempre "più tardi".
   - Dicono sempre "splendido" qualunque cosa faccia.
 
+### "Mirko" + ":" (11 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Mirko: «Davvero?»
+  - Mirko: «E per noi niente?»
+  - Mirko: «Io?
+
 ### "chiamarmi" + """ (11 occurrences)
 - Predicted: None
 - Actual: Space
@@ -429,6 +597,14 @@ Accuracy: 99.82%
   - Dovresti chiamarmi "Superiore".
   - E poi non chiamarmi "Ciccia"!
   - Finiscila di chiamarmi "amore mio" per rimediare, cazzo.
+
+### "così" + "»" (11 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Da oggi voglio essere sempre così».
+  - Il Montalto vuole vincere così».
+  - Io sto bene così».
 
 ### "era" + """ (11 occurrences)
 - Predicted: None
@@ -453,6 +629,54 @@ Accuracy: 99.82%
   - Avete letto "Romeo e Giulietta"?
   - Avete mai letto "I viaggi di Gulliver"?
   - Ha letto "Alice nel Paese delle Meraviglie"?
+
+### "lì" + "»" (11 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dobbiamo andare a vivere lì».
+  - Il ponte è ancora lì».
+  - Io voglio restare lì».
+
+### "nessuno" + "»" (11 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Deve dire una cosa che non ha mai detto a nessuno».
+  - Dopo, la macchina era di nuovo davanti a casa di Franco, e io non ho detto niente a nessuno».
+  - Lì non conosco nessuno».
+
+### "tu" + "»" (11 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ci sei tu».
+  - Ha paura, e vuole che ci sia anche tu».
+  - Non sono più tua sorella, l'hai detto tu».
+
+### "tutto" + "»" (11 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Abbiamo bisogno di tutto».
+  - Allora grazie di tutto» dice il signor Donati.
+  - Per me la foto è tutto» dice lui.
+
+### "vero" + "»" (11 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Adesso è vero».
+  - Adesso, quando mi dici una cosa, non so più se è vero».
+  - Non so se è vero» dice lei.
+
+### "via" + "»" (11 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Forse è meglio andare via».
+  - Lui non può, e allora deve andare via».
+  - Mi dispiace, ma lo dobbiamo portare via».
 
 ### """ + "." (10 occurrences)
 - Predicted: None
@@ -502,6 +726,14 @@ Accuracy: 99.82%
   - Ma che face da "patacca"!
   - Mi piacevano le sue prime canzoni, ma da "Papa Don't Preach" è finito tutto.
 
+### "male" + "»" (10 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Così non le ho detto che sto male».
+  - La mamma non vuole dire a nessuno che sta male».
+  - «Corrado sta male» dice.
+
 ### "me" + "?" (10 occurrences)
 - Predicted: None
 - Actual: Space
@@ -517,6 +749,14 @@ Accuracy: 99.82%
   - Ah, no ?
   - Bello, no ?
   - Come no ?
+
+### "paura" + "»" (10 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ho ancora paura».
+  - Io ho paura».
+  - Lui lo fa sempre, quando ha paura».
 
 ### "." + "—" (9 occurrences)
 - Predicted: None
@@ -534,6 +774,14 @@ Accuracy: 99.82%
   - E Szilárd al "Met Lab" a Chicago.
   - Il secondo premio va al "Goethe".
 
+### "lavoro" + "»" (9 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ho trovato un lavoro».
+  - Ma adesso ho un nuovo lavoro».
+  - Ma questo ragazzo può fare il mio lavoro».
+
 ### "lei" + "?" (9 occurrences)
 - Predicted: None
 - Actual: Space
@@ -541,6 +789,14 @@ Accuracy: 99.82%
   - Allora il cattivo è lei ?
   - Chi è lei ?
   - Come immaginare che avrebbero provato a violentarla mentre stava con lei ?
+
+### "mare" + "»" (9 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dormi, mangi, guardi il mare».
+  - Siamo sempre da Massimo, e io non ho mai visto il mare».
+  - Va in pensione, e va a vivere con un gatto in un piccolo paese da dove si vede il mare».
 
 ### "più" + """ (9 occurrences)
 - Predicted: None
@@ -565,6 +821,14 @@ Accuracy: 99.82%
   - Che cosa fate qui ?
   - Come osi venire qui ?
   - Come sapevi che eravamo qui ?
+
+### "signora" + "»" (9 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Così io dico sempre la stessa cosa: «Dice di sì, signora».
+  - «Buongiorno, signora» dice.
+  - «Grazie per quella notte, signora» mi dice.
 
 ### "sono" + """ (9 occurrences)
 - Predicted: None
@@ -597,6 +861,14 @@ Accuracy: 99.82%
   - "Chi lo sa dove ci porterà questo?" ?
   - "Ed ecco perché loro hanno bisogno di noi" ?
   - "Per darci nuovi colori da vedere" ?
+
+### "Capisco" + "»" (8 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Capisco» dice Alfredo.
+  - «Capisco» dice Iris.
+  - «Capisco» dice la signora, e va via.
 
 ### "Spegni" + "la" (8 occurrences)
 - Predicted: Space
@@ -638,6 +910,30 @@ Accuracy: 99.82%
   - Mi puoi chiamare "comandante di bordo".
   - Nessuno mi può chiamare "maschiaccio" e credere di cavarsela.
 
+### "detto" + ":" (8 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Così, quando la polizia mi ha chiesto chi guidava, ho detto: «Non lo so».
+  - Gli ho detto: “Mi puoi portare via?”
+  - Io le ho detto: «Tu non sei più mia sorella».
+
+### "dispiace" + "»" (8 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Mi dispiace».
+  - «Mi dispiace» dice Bianca.
+  - «Mi dispiace» dice Luca.
+
+### "dottore" + "»" (8 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Come il dottore» dice, e va via.
+  - «Anche mio fratello aveva bisogno di un dottore» dice.
+  - «Grazie, dottore».
+
 ### "non" + """ (8 occurrences)
 - Predicted: None
 - Actual: Space
@@ -645,6 +941,14 @@ Accuracy: 99.82%
   - "Per una soluzione completa," non "una soluzione finale".
   - "Proprietà" non "Possesso."
   - Allora si chiama "Juri", non "Yuri".
+
+### "problema" + "»" (8 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dice che il motore ha un problema».
+  - I soldi non sono un problema».
+  - «C’è un piccolo problema», disse Plaitonos Euripideson.
 
 ### "qui" + "!" (8 occurrences)
 - Predicted: None
@@ -662,6 +966,14 @@ Accuracy: 99.82%
   - Che ne sai ?
   - Comunque abitava lì, sai ?
 
+### "sorella" + "»" (8 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Guido è morto, e io ho bisogno di mia sorella».
+  - Io le ho detto: «Tu non sei più mia sorella».
+  - Sono davvero Anna, e mi piace cantare solo con mia sorella».
+
 ### "suo" + """ (8 occurrences)
 - Predicted: None
 - Actual: Space
@@ -669,6 +981,22 @@ Accuracy: 99.82%
   - Ah, io sono il suo "prossimo marito".
   - Eccole, il suo "principe"!
   - Ha detto che anche lui ha il suo "piccolo annuncio" da fare.
+
+### "ufficio" + "»" (8 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Una persona è andata fuori, e un'altra era ancora in ufficio».
+  - «Ecco il suo ufficio» mi dice il signor Mazza.
+  - «Ma i soldi devono tornare in ufficio» gli dico.
+
+### "verità" + "»" (8 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Avevo paura di dire la verità».
+  - La prego, deve dire la verità».
+  - Ma questa è la verità».
 
 ### """ + "ha" (7 occurrences)
 - Predicted: None
@@ -718,6 +1046,14 @@ Accuracy: 99.82%
   - Mi passi il sale? — Prego, eccolo, vuoi anche il pepe macinato fresco?
   - Posso sedermi qui? — Ma certo, prego, il posto è libero da stamattina.
 
+### "Ada" + ":" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ada: «Davvero?
+  - Ada: «E io?
+  - Ada: «Mirko!
+
 ### "Amanda" + "»" (7 occurrences)
 - Predicted: Space
 - Actual: None
@@ -742,13 +1078,29 @@ Accuracy: 99.82%
   - Non "Squadra della Squadra Tattica".
   - Non "cosa", ma "chi"!
 
-### "bene" + "»" (7 occurrences)
+### "cosa" + "»" (7 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «E la paga bene», intervenne Kat.
-  - «Pranzare fa sempre bene», rispose Vicki.
-  - «Sto bene», risposi.
+  - Le devo dire una cosa».
+  - «C’è un’altra cosa», disse.
+  - «Federica, ti devo dire una cosa» dice Luca.
+
+### "dormire" + "»" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Di notte sono sempre da solo e non riesco a dormire».
+  - La mia stanza è lì sopra, e di notte non riesco a dormire».
+  - «Adesso che c'è Nadia, finalmente posso dormire».
+
+### "due" + "»" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Anche questi due», disse Keith.
+  - «Fra un anno, o magari due», risposi.
+  - «Keith ne ha uccisi due», disse David.
 
 ### "essere" + """ (7 occurrences)
 - Predicted: None
@@ -758,6 +1110,14 @@ Accuracy: 99.82%
   - Devono essere "Mak-kuro Kurosuke."
   - E il coma che le hanno indotto, quello farmacologico, pare essere "buono".
 
+### "fare" + "»" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - C'è un problema serio, e io non so che cosa fare».
+  - Ho sempre molto da fare».
+  - Il naso non lo so fare».
+
 ### "fatto" + "?" (7 occurrences)
 - Predicted: None
 - Actual: Space
@@ -765,6 +1125,14 @@ Accuracy: 99.82%
   - Che cosa ho fatto ?
   - Che diavolo ho fatto ?
   - Che mi hanno fatto ?
+
+### "giorno" + "»" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - L'ho riparata il primo giorno» dice Alfredo.
+  - Lo voglio vedere ogni giorno».
+  - Ma io lo amo ancora, e voglio andare da lui ogni giorno».
 
 ### "giù" + "!" (7 occurrences)
 - Predicted: None
@@ -782,6 +1150,14 @@ Accuracy: 99.82%
   - Guido, ti sei fatto male ?
   - Le ho fatto male ?
 
+### "me" + ":" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dario non parla più con me: Irma sa la verità, e lui è in pace.
+  - Davide parla solo con me: «È Tobia.
+  - Ma stasera non è per me: è per mio padre».
+
 ### "niente" + "!" (7 occurrences)
 - Predicted: None
 - Actual: Space
@@ -798,6 +1174,14 @@ Accuracy: 99.82%
   - Dovete restare con noi !
   - La cosa più incredibile sono le donne che vengono da noi !
 
+### "pesce" + "»" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - O la barca o il pesce».
+  - Qui c'è solo un pesce».
+  - «Anche al pesce».
+
 ### "sarebbe" + """ (7 occurrences)
 - Predicted: None
 - Actual: Space
@@ -813,6 +1197,22 @@ Accuracy: 99.82%
   - A partire da ora, potrà conoscere solo "l'opinione ufficiale".
   - Dì solo "sì" come una persona normale!
   - E quindi suo padre prima ha detto solo "no"?
+
+### "tempo" + "»" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ci vuole tempo».
+  - «Ci vuole molto tempo».
+  - «Ci vuole tempo» dice.
+
+### "voi" + "»" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Allora ho dei soldi anche per voi».
+  - Ernesto ha già i soldi per voi».
+  - Ho dei soldi anche per voi».
 
 ### """ + "cosa" (6 occurrences)
 - Predicted: None
@@ -910,6 +1310,14 @@ Accuracy: 99.82%
   - E il mondo sta dicendo "Lasciatelo morire, ha avuto il suo tempo".
   - Sta dicendo "stupro"?
 
+### "domani" + "»" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Pronunciò «domani» con un finto ringhio.
+  - «A domani», risposi.
+  - «Allora devo dirglielo io, domani» dice Luca.
+
 ### "fa" + "?" (6 occurrences)
 - Predicted: None
 - Actual: Space
@@ -918,13 +1326,13 @@ Accuracy: 99.82%
   - Che tempo fa ?
   - Cosa fa ?
 
-### "io" + "»" (6 occurrences)
+### "lavorare" + "»" (6 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «Ci penso io», rispose.
-  - «Le riscuoto io», disse.
-  - «Questo non lo so neanch’io», rispose Nicholas.
+  - Così non devi più lavorare».
+  - Devo lavorare».
+  - Devo sempre lavorare».
 
 ### "lo" + """ (6 occurrences)
 - Predicted: None
@@ -933,6 +1341,14 @@ Accuracy: 99.82%
   - Continua a spedirmi lettere, lo "Sfianca".
   - Ha portato lo "Storpio".
   - Ogni guardia americana ha un equivalente cubano, lo "specchio".
+
+### "mangiare" + "»" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Adesso posso andare a mangiare».
+  - Adesso puoi andare a mangiare».
+  - E non ti piace parlare prima di mangiare».
 
 ### "me" + "!" (6 occurrences)
 - Predicted: None
@@ -998,6 +1414,30 @@ Accuracy: 99.82%
   - Che cos'è questo ?
   - Chi ha fatto questo ?
 
+### "ragione" + "»" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Hai ragione», disse Dietrich.
+  - «Il ragazzo ha ragione» dice Aldo.
+  - «Iris ha ragione» dice.
+
+### "scrive" + ":" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Lui non può parlare, e allora scrive: “Lei canta molto bene.
+  - Ma alla fine di ogni libro Vera mi scrive: «E il libro su tuo padre?»
+  - Non può parlare, e allora scrive: “Sono tutti qui per me, e io non posso cantare.
+
+### "solo" + "»" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Adesso il gatto è a casa con lei, e non è più da solo».
+  - Io non sono mai a casa, e il gatto è sempre da solo».
+  - Ma non sei da solo».
+
 ### "su" + """ (6 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1005,6 +1445,14 @@ Accuracy: 99.82%
   - Ce n'era una buona su "Paperino" la settimana scorsa.
   - Colpisci su "Yunmen e Tianchi".
   - Come la malattia di Lyme, di quella tizia su "The Real World".
+
+### "subito" + "»" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - L'ho capito subito».
+  - Ma ho paura di dire tutto al capitano: forse vuole tornare a casa subito».
+  - Ma vuole i soldi subito».
 
 ### "successo" + "?" (6 occurrences)
 - Predicted: None
@@ -1014,6 +1462,14 @@ Accuracy: 99.82%
   - Cos'è che è successo ?
   - Di quello che è successo ?
 
+### "sì" + "»" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Adesso sì».
+  - E lui ha detto di sì».
+  - «Eh, sì» dice.
+
 ### "te" + "?" (6 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1021,6 +1477,14 @@ Accuracy: 99.82%
   - Hai ragione, non mi innamorerei affatto di te ?
   - L’ho sentito dal primo abbraccio che ho condiviso con te ?
   - Non ho mai pensato che avrei incontrato una ragazza come te ?
+
+### "tutto" + ":" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Allora le dice tutto: i reni, il dottore, la paura.
+  - E poi gli dice tutto: di suo figlio e della paura di quella notte.
+  - E questa sera anche mia moglie sa tutto: il lavoro, il negozio, il ragazzo.
 
 ### "va" + "?" (6 occurrences)
 - Predicted: None
@@ -1078,13 +1542,13 @@ Accuracy: 99.82%
   - I giapponesi credono che "Zanzara" sia una delle alunne.
   - Mi sembra che per "Non si nascondono neppure" sia migliore la terza.
 
-### "Capisco" + "»" (5 occurrences)
+### "Certo" + "»" (5 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «Capisco», dissi, ammutolita.
-  - «Capisco», dissi.
-  - «Capisco», rispose.
+  - «Certo» dice Sergio.
+  - «Certo» dice Stefano.
+  - «Certo» scrive Vera.
 
 ### "Cosa" + """ (5 occurrences)
 - Predicted: None
@@ -1102,13 +1566,21 @@ Accuracy: 99.82%
   - Niente "beh" con me, quante volte te lo devo ripetere!
   - Niente "file", niente tesserini, solo un tatuaggio.
 
-### "No" + "»" (5 occurrences)
+### "Olga" + ":" (5 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «No», disse Kat.
-  - «No», disse Keith.
-  - «No», dissi.
+  - La signora Olga: «Anche lei?
+  - La signora Olga: «Io non voglio più parlare con lei!»
+  - La signora Olga: «Ma io sono molto stanca!»
+
+### "Signora" + "»" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Signora» dice, «chi guidava la macchina quella notte?»
+  - «Signora» mi dice il giudice, «quella notte lei era per strada.
+  - «Signora», disse James Victorson, ancora senza fiato.
 
 ### "Spencerport" + "»" (5 occurrences)
 - Predicted: Space
@@ -1118,14 +1590,6 @@ Accuracy: 99.82%
   - «Non si vede molto traffico da Spencerport», disse Piotr.
   - «Posso far portare un messaggio al balivo di Spencerport», dissi.
 
-### "Sì" + "»" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Sì», dissi, «purché chi ci deve tredici paghi.
-  - «Sì», disse Kat.
-  - «Sì», disse Williamson.
-
 ### "Tv" + "?" (5 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1134,6 +1598,14 @@ Accuracy: 99.82%
   - Lavora da molto alla Tv ?
   - Lavora da molto in Tv ?
 
+### "amici" + "»" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma stasera siamo due vecchi amici».
+  - Per lui siamo ancora amici».
+  - «Certo che siamo amici» dice Stefano.
+
 ### "anche" + """ (5 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1141,6 +1613,14 @@ Accuracy: 99.82%
   - E ha fatto anche "ll dottor Dolittle".
   - In "Buzz" non cè niente di male ma si chiamano anche "cocks" .
   - Potresti intitolarlo anche "Chi sei, ebreo?"
+
+### "ancora" + "»" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E grazie ancora».
+  - Era piccolo, stava male senza di te, e io non volevo farlo piangere ancora».
+  - Non ancora».
 
 ### "andare" + "?" (5 occurrences)
 - Predicted: None
@@ -1198,6 +1678,22 @@ Accuracy: 99.82%
   - Basta individuarne uno, farsi vedere e il gioco è fatto !
   - E il gioco è fatto !
 
+### "fratello" + "»" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Se lo sa, arriva qualcuno a portare via mio fratello».
+  - Voglio aiutare te e tuo fratello».
+  - Voglio prendere il treno e andare a vivere da mio fratello».
+
+### "gente" + "»" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Assumo gente», dissi, «e la pago.
+  - Dico anche alla gente», continuò Clyde, «quello che ho sentito qui.
+  - Non ho mai cantato davanti alla gente».
+
 ### "io" + "?" (5 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1221,6 +1717,14 @@ Accuracy: 99.82%
   - E lui ?
   - Hai pregato per lui ?
   - Se lasciassi perdere il tuo orgoglio e corressi da lui ?
+
+### "lunedì" + "»" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E poi ogni lunedì».
+  - E ti ha scritto ogni lunedì».
+  - «Mi ha scritto ogni lunedì» mi dice, «ma io non ho mai visto le sue lettere.
 
 ### "là" + "?" (5 occurrences)
 - Predicted: None
@@ -1262,14 +1766,6 @@ Accuracy: 99.82%
   - Da qui in poi saremo nel "kakuyiro".
   - E loro non mi prendono nel "Gabinetto Governativo"?
 
-### "no" + "»" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Io no», disse Kat.
-  - «Io no», dissi.
-  - «Oh, no», disse Lee.
-
 ### "oggi" + "?" (5 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1277,6 +1773,14 @@ Accuracy: 99.82%
   - Com'è andata oggi ?
   - Hai giocato con i bambini oggi ?
   - Quanti punti abbiamo fatto oggi ?
+
+### "polizia" + "»" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Sono Anna, della polizia».
+  - «Alla fine è arrivato qualcuno: era la polizia».
+  - «Allora ci va la polizia».
 
 ### "prego" + "!" (5 occurrences)
 - Predicted: None
@@ -1294,14 +1798,6 @@ Accuracy: 99.82%
   - Eccolo qua !
   - Io sono qua !
 
-### "qui" + "»" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Intanto siamo bloccati qui», disse Vincent.
-  - «Magari la prossima volta che sarò qui» risposi.
-  - «Non abbiamo libri qui», dissi.
-
 ### "roba" + "!" (5 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1317,6 +1813,14 @@ Accuracy: 99.82%
   - Come sei "in regola"?!
   - Non sei "in regola" con me, compare!
   - Se non sei Cavalcanti, sei "Cavalcato".
+
+### "sempre" + "»" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Chiama sempre».
+  - Ma è difficile, non posso farlo sempre».
+  - «Lo faccio sempre», risposi.
 
 ### "senso" + """ (5 occurrences)
 - Predicted: None
@@ -1350,6 +1854,14 @@ Accuracy: 99.82%
   - Nikita, vengo con te !
   - Non me lo aspettavo da te !
 
+### "tre" + ":" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Adesso a letto siamo in tre: io, Davide e Tobia.
+  - Così adesso in macchina siamo in tre: io, mia madre e Stella.
+  - E adesso siamo fuori tutti e tre: io, papà e la nonna.
+
 ### "tutti" + "?" (5 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1357,6 +1869,14 @@ Accuracy: 99.82%
   - Ci vuoi ammazzare tutti ?
   - Perché me lo chiedete tutti ?
   - Verranno tutti ?
+
+### "tutti" + "»" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Aveva avuto per conto suo la mia idea di «perquisirli tutti».
+  - Dopo la canzone, avevo tutti».
+  - «E poi lo ha detto a tutti».
 
 ### "va" + "!" (5 occurrences)
 - Predicted: None
@@ -1413,6 +1933,22 @@ Accuracy: 99.82%
   - E restare lì morta per giorni, perché hai messo "non disturbare" sulla porta.
   - Gabor ha scritto la parola "SOS" sulla sabbia.
   - Io sì, ma loro non mi onorano a me, mi danno certe "tozze" sulla testa.
+
+### "Anna" + "»" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Io sono Anna» dice la donna.
+  - «E va bene, non sono Anna» dice la donna.
+  - «Io sono Anna» mi dice la signora.
+
+### "Canada" + "»" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Andiamo in Canada» dice Federica.
+  - «Luca, so del Canada» dice Federica.
+  - «Ma mia madre non sa niente del Canada» dice Federica.
 
 ### "Dì" + """ (4 occurrences)
 - Predicted: None
@@ -1486,6 +2022,38 @@ Accuracy: 99.82%
   - D'accordo ?
   - Sei d'accordo ?
 
+### "adesso" + "»" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «E adesso» dice Carmela, «finalmente… la canzone!»
+  - «Sì, adesso».
+  - «Voglio scrivere io a lui, adesso» dice.
+
+### "amico" + "»" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Il drago è un mio amico».
+  - Mi portavo dietro Keith come mio «caro amico».
+  - Sandro ha bisogno di un amico».
+
+### "amo" + "»" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E lo amo».
+  - Stefano è felice con lei, e non sa che io lo amo».
+  - «Perché ti amo».
+
+### "andare" + "»" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Così vi dico dove andare».
+  - «Allora io posso andare» scrive Vera.
+  - «Devo andare» dice Enrico.
+
 ### "capitana" + "»" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -1510,6 +2078,14 @@ Accuracy: 99.82%
   - Fermi così !
   - Ma no, non così !
 
+### "così" + ":" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Adesso nel paese si fa così: prima il medico, e poi la minestra.
+  - Adesso va tutto bene, ma ogni giorno è così: ti ricordi di tua madre, di quando eri a scuola, e di me no.
+  - Ed è sempre così: siamo lì fuori in macchina, tu non fai niente, e poi andiamo a casa».
+
 ### "così" + "?" (4 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1517,6 +2093,14 @@ Accuracy: 99.82%
   - Lei esce sempre di casa così ?
   - Perché le mogli dei generali sono così ?
   - Secondo te perché è vestito così ?
+
+### "cuoco" + "»" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ho detto che sono il cuoco».
+  - «Lei è davvero un bravo cuoco» mi dice.
+  - «Signora, io ho bisogno di un cuoco» dice Ugo a mia madre.
 
 ### "davvero" + "?" (4 occurrences)
 - Predicted: None
@@ -1534,6 +2118,14 @@ Accuracy: 99.82%
   - Ma quella è la ragazza de "La valle delle bambole".
   - Non si è ancora accorto di fare già parte de "La Storia Infinita".
 
+### "detto" + "»" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Io ho fatto tutto quello che mi ha detto».
+  - Ma alle due lei era a letto, ha detto».
+  - «Ben detto», riuscì a dire.
+
 ### "dici" + "?" (4 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1541,6 +2133,14 @@ Accuracy: 99.82%
   - Come dici ?
   - Cosa dici ?
   - Ma che cosa dici ?
+
+### "dire" + ":" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E Anna deve dire: “Solo con mia sorella”.
+  - E se qualcuno ha bisogno di qualcosa, devi solo dire: “Non è questo l'ufficio”.
+  - Prima devi dire: “Le piace cantare?”
 
 ### "dire" + "?" (4 occurrences)
 - Predicted: None
@@ -1550,14 +2150,6 @@ Accuracy: 99.82%
   - Che gli devo dire ?
   - Che vuoi dire ?
 
-### "due" + "»" (4 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Anche questi due», disse Keith.
-  - «Fra un anno, o magari due», risposi.
-  - «Keith ne ha uccisi due», disse David.
-
 ### "dì" + """ (4 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1566,21 +2158,21 @@ Accuracy: 99.82%
   - Ora dì "Ahh".
   - Sorella dì "Sì".
 
-### "fare" + "»" (4 occurrences)
+### "farlo" + "»" (4 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Quello che voglio fare», dissi, «è aggiungere qualche novità.
-  - «Di certo mi hai dato abbastanza da fare», disse.
-  - «Non si può fare», riferì.
+  - «Ho diversi modi per farlo», rispose il Bibliotecario.
+  - «Posso farlo», disse.
+  - «Potrei farlo», dissi.
 
-### "gente" + "»" (4 occurrences)
+### "favore" + "»" (4 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Assumo gente», dissi, «e la pago.
-  - Dico anche alla gente», continuò Clyde, «quello che ho sentito qui.
-  - «Fai scrivere la gente», dissi.
+  - La verità, per favore».
+  - «A Monteverde, per favore» dice.
+  - «Dobbiamo chiederti un favore», disse infine Clorinda.
 
 ### "giorno" + "?" (4 occurrences)
 - Predicted: None
@@ -1589,6 +2181,22 @@ Accuracy: 99.82%
   - Com'è possibile che abbiamo il ciclo lo stesso giorno ?
   - Inventate il lavoro giorno per giorno ?
   - Li sento ogni giorno ?
+
+### "importa" + "»" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Il lavoro non importa» dice mia moglie.
+  - «Il lavoro non importa» mi dice.
+  - «Non importa» dice Iris.
+
+### "insieme" + "»" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Allora adesso lo dobbiamo fare di nuovo, tu e io insieme».
+  - «Allora cantiamo insieme».
+  - «Quando sto meglio, ragazzo, andiamo a pescare insieme» mi dice ogni notte.
 
 ### "lassù" + "!" (4 occurrences)
 - Predicted: None
@@ -1614,6 +2222,14 @@ Accuracy: 99.82%
   - Sì, è proprio lei !
   - Vada seduta, lei !
 
+### "loro" + "»" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - I soldi sono per loro».
+  - «Ma è uno di loro».
+  - «Sei una di loro», disse Bombastico.
+
 ### "là" + "!" (4 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1630,6 +2246,14 @@ Accuracy: 99.82%
   - L'ha punta lì ?
   - Oh, Teo, tu cosa fai, rimani lì ?
 
+### "macchina" + "»" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Devo andare da lui stasera, e non ho la macchina».
+  - Sapevo che si chiamava «scrivere a macchina», ma non l’avevo mai visto farlo.
+  - Sono le chiavi della macchina».
+
 ### "madre" + "!" (4 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1637,6 +2261,14 @@ Accuracy: 99.82%
   - Aprila di più, madre !
   - Non immischiare mia madre !
   - Non parlare di mia madre !
+
+### "madre" + "»" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Adesso è dentro, e vuole sapere la verità da sua madre».
+  - Devo parlare con mia madre».
+  - Ma lunedì sono di nuovo qui, e voglio la pasta di sua madre».
 
 ### "male" + "!" (4 occurrences)
 - Predicted: None
@@ -1662,13 +2294,21 @@ Accuracy: 99.82%
   - Hai calpestato le mie "Air Jordan".
   - Le mie "complimentazioni" per essere stati accettati alla Shiz.
 
-### "noi" + "»" (4 occurrences)
+### "molto" + "»" (4 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «Clark, sei il benvenuto, se vuoi unirti a noi», dissi.
-  - «La Campana chiama tutti noi», rispose lui.
-  - «Merce che trasportiamo noi».
+  - Sì, molto» dice la donna.
+  - «Mi dispiace molto» dice lei.
+  - «Per diventare generale deve mangiare ancora molto».
+
+### "morto" + "»" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Poi è morto».
+  - «Non c'è nessun morto».
+  - «Qui non c'è nemmeno un morto» mi scrive.
 
 ### "nome" + """ (4 occurrences)
 - Predicted: None
@@ -1677,6 +2317,14 @@ Accuracy: 99.82%
   - Che mi dici del nome "Gesù"?
   - Mi piace il nome "Tampopo".
   - Sami pronunciava il suo nome "Shami".
+
+### "parlare" + "»" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Forse non c'era bisogno di parlare».
+  - «Adesso non so con chi parlare».
+  - «Dobbiamo parlare», disse.
 
 ### "piace" + """ (4 occurrences)
 - Predicted: None
@@ -1694,6 +2342,22 @@ Accuracy: 99.82%
   - Non so qual è il tuo nome ma mi piace ?
   - Non ti piace ?
 
+### "piace" + "»" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Poi vediamo se mi piace».
+  - «Mi piace», dissi.
+  - «Tuo padre mi piace» dice.
+
+### "porta" + "»" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Sono qui per riparare la porta».
+  - Vera apre la porta».
+  - Vera non apre la porta».
+
 ### "prezzo" + "»" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -1701,14 +2365,6 @@ Accuracy: 99.82%
   - «Abbastanza da giustificare il prezzo» disse Kat.
   - «Allo stesso prezzo», risposi.
   - «Il prezzo», disse.
-
-### "problema" + "»" (4 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «C’è un piccolo problema», disse Plaitonos Euripideson.
-  - «E il mio secondo problema», disse.
-  - «Ho un problema», disse.
 
 ### "provare" + "?" (4 occurrences)
 - Predicted: None
@@ -1734,14 +2390,6 @@ Accuracy: 99.82%
   - Cambierà qualcosa ?
   - Ha già pubblicato qualcosa ?
 
-### "ragione" + "»" (4 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Hai ragione», disse Dietrich.
-  - «La signorina ha ragione», dichiarò Maurice.
-  - «Non l’avevo vista da questo punto di vista, ma hai ragione», dissi.
-
 ### "ricordi" + "?" (4 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1758,13 +2406,29 @@ Accuracy: 99.82%
   - Come si scrive "cipolla"?
   - Si scrive "scrivere con le mani" ma si pronuncia "Shu-wa".
 
-### "soldi" + "»" (4 occurrences)
+### "sola" + ":" (4 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «Chris mi deve i miei soldi», ripeté Williamson.
-  - «Con i soldi», risposi.
-  - «Quando era vivo, ti doveva dei soldi», lo corresse Brunel.
+  - Il giorno dopo vado a comprare il pane, e la bocca parla di nuovo da sola: «Mi manca mia moglie».
+  - Ma la bocca parla da sola: «Quella notte non dormivo».
+  - Ma la bocca parla di nuovo da sola: «Irma, volevo vivere al mare.
+
+### "sola" + "»" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Voglio vivere da sola».
+  - «Allora vado da sola».
+  - «Lei deve cantare da sola».
+
+### "sono" + "»" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E ogni giorno te lo dico io chi sono».
+  - Lui sa dove sono».
+  - Ma domani te lo dico di nuovo chi sono».
 
 ### "terra" + "?" (4 occurrences)
 - Predicted: None
@@ -1781,6 +2445,14 @@ Accuracy: 99.82%
   - Aspetta, tipo "dividerci" dividerci?
   - Loro adorano quando diciamo cose tipo "Allah al akbar".
   - Qualcosa tipo "huh".
+
+### "tornare" + "»" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Non l'ho visto tornare».
+  - «Io non voglio tornare» dice Bianca.
+  - «No, non voglio tornare» dice Bianca.
 
 ### "tu" + "!" (4 occurrences)
 - Predicted: None
@@ -1822,6 +2494,14 @@ Accuracy: 99.82%
   - Lui parla di uno "scrupolo patologico".
   - Non credete a una cosa solo perché uno "pseudo scienziato" ha detto che è vera.
 
+### "uscire" + "»" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma ha davvero bisogno di uscire».
+  - Ma piove, e io non voglio uscire».
+  - Non deve lavorare, non deve cucinare, non deve neanche uscire».
+
 ### "vai" + "?" (4 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1830,6 +2510,14 @@ Accuracy: 99.82%
   - Dove vai ?
   - Katia, dove vai ?
 
+### "vero" + ":" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ma il prezzo è un segreto, uno vero: una cosa che non ha mai detto a nessuno».
+  - È vero: adesso dentro c'è solo un papà, e ci guarda.
+  - È vero: della lettera so solo io.
+
 ### "visto" + """ (4 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1837,6 +2525,14 @@ Accuracy: 99.82%
   - Già, anch'io ho visto "Doppio legame".
   - Ho visto "Apocalypse Now" al cinema.
   - Non è colpa mia, Sweetu, se non ho mai visto "DiI Chahta Hai".
+
+### "è" + "»" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E non so dov'è».
+  - Gli dico sempre: «Marta non c'è».
+  - Il mare ha detto che domani c'è».
 
 ### "!" + "—" (3 occurrences)
 - Predicted: None
@@ -1966,6 +2662,38 @@ Accuracy: 99.82%
   - Dicono "Voliamo più in alto".
   - Dicono "non è necessaria esperienza nel settore".
 
+### "Domani" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Domani».
+  - «Domani» dice Ugo.
+  - «Domani» dice lui.
+
+### "Ettore" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Però devi guardare quello che fai, Ettore».
+  - «Bravo Ettore».
+  - «Bravo, Ettore».
+
+### "Franco" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Mi dispiace, Franco».
+  - «Allora abbiamo solo la macchina» dice il giudice, «e la macchina è di Franco».
+  - «Ho paura per Franco» mi dice.
+
+### "Iris" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Scusa, Iris».
+  - «Brava, Iris» dice.
+  - «Grazie di tutto, Iris» le dico.
+
 ### "Kat" + "»" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -1973,6 +2701,22 @@ Accuracy: 99.82%
   - Kat», le chiesi infine, «perché non hai voluto comprare nessuno dei gialli?
   - «Andare dal Giustiziere è una faccenda tua, Kat», risposi alla fine.
   - «Hai contrattato davvero benissimo, Kat», dissi.
+
+### "Molto" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Molto».
+  - «Molto» dice Alfredo.
+  - «Molto».
+
+### "Nessuno" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Nessuno» dice Carmela.
+  - «Nessuno» dice lei.
+  - «Nessuno» dico.
 
 ### "Questo" + """ (3 occurrences)
 - Predicted: None
@@ -1990,13 +2734,13 @@ Accuracy: 99.82%
   - Operarti, Robert ?
   - Ti manda Robert ?
 
-### "Signora" + "»" (3 occurrences)
+### "Salve" + "»" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «Signora», disse James Victorson, ancora senza fiato.
-  - «Signora», riuscì a dire.
-  - «Sono uscita come avevamo stabilito, Signora», disse Chiang.
+  - «Salve» dice Iris, gentile come sempre.
+  - «Salve» dico io.
+  - «Salve», riuscii a rispondere.
 
 ### "Spara" + "gli" (3 occurrences)
 - Predicted: Space
@@ -2053,6 +2797,14 @@ Accuracy: 99.82%
   - Che adesivi ?
   - E ci sono gli adesivi ?
   - Gli adesivi ?
+
+### "aiuto" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ha bisogno di aiuto».
+  - «Ci serve aiuto» dice Sofia.
+  - «Professoressa» dice, «sono io che ho bisogno di aiuto».
 
 ### "altro" + """ (3 occurrences)
 - Predicted: None
@@ -2118,6 +2870,38 @@ Accuracy: 99.82%
   - Dov'è la bambina ?
   - Hai qualche foto di quando eri bambina ?
 
+### "bambini" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - A scuola ci sono i bambini».
+  - Tu hai due bambini».
+  - «Perché tu hai due bambini».
+
+### "bambino" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E anche il bambino».
+  - Ma ho paura per il bambino».
+  - «È per il bambino» mi ha detto.
+
+### "cane" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E forse neanche il cane».
+  - «Sì, ma è il nostro cane».
+  - «Voglio solo vedere il cane».
+
+### "casa" + ":" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Così andiamo a casa: io, il cane e Stella.
+  - Così ora siamo a casa: un pesce e la mamma del pesce.
+  - E mia madre è sempre a casa: forse lo vuole lei, quando io non ci sono.
+
 ### "chi" + "?" (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2174,6 +2958,14 @@ Accuracy: 99.82%
   - Fuori dai coglioni !
   - Sono quattro giorni che rompe i coglioni !
 
+### "colombe" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E non ho ancora fatto le colombe».
+  - «Ma io non so fare le colombe» dice.
+  - «È successo all'una, e ho fatto solo dieci colombe».
+
 ### "corpo" + "?" (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2181,14 +2973,6 @@ Accuracy: 99.82%
   - Che ne hai fatto del corpo ?
   - E il corpo ?
   - Non so perché sto continuando a muovere il mio corpo ?
-
-### "cosa" + "»" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «C’è un’altra cosa», disse.
-  - «Posso spiegarti ogni cosa», disse, «se mi darai la possibilità di farlo.»
-  - «Un’ultima cosa», disse Sparhawk.
 
 ### "cose" + "?" (3 occurrences)
 - Predicted: None
@@ -2213,6 +2997,14 @@ Accuracy: 99.82%
   - Il suo nome è davvero "Non giocare d'azzardo"?
   - È davvero "recchione"!
   - È davvero "tutta questa strada"?
+
+### "davvero" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Suo marito è il primo morto che sento davvero».
+  - «Adesso ho finito davvero».
+  - «Sì, davvero».
 
 ### "dice" + "?" (3 occurrences)
 - Predicted: None
@@ -2254,6 +3046,22 @@ Accuracy: 99.82%
   - Sto parlando di quello che ci ha fatto quella donna !
   - Voglio una donna !
 
+### "drago" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma viene anche il drago».
+  - «Neanche io, papà, prima del drago» dice Bianca.
+  - «Va bene, puoi vivere qui e lavorare con il drago» dice lui alla fine.
+
+### "entrare" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Io voglio entrare» dice Gioia.
+  - «Papà, io non voglio entrare».
+  - «Signora, tra un minuto può entrare» mi dice, e va via.
+
 ### "era" + "?" (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2278,6 +3086,14 @@ Accuracy: 99.82%
   - L'ossigeno ti fa "sballare"!
   - Mi fa "sbroccare"!
 
+### "fa" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Lo sai: non si fa».
+  - «Dieci anni fa» dice Alfredo.
+  - «L’ultima astronave è arrivata vent’anni fa», rispose Chiang.
+
 ### "fare" + """ (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2294,13 +3110,29 @@ Accuracy: 99.82%
   - Ma comunque ho fatto quello che dovevo fare ?
   - Robert, hai pensato bene a cosa stiamo per fare ?
 
-### "farlo" + "»" (3 occurrences)
+### "fatto" + "»" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «Ho diversi modi per farlo», rispose il Bibliotecario.
-  - «Posso farlo», disse.
-  - «Potrei farlo», dissi.
+  - Tu l'hai fatto».
+  - «Già fatto», annunciò lei.
+  - «L’ho fatto», risposi.
+
+### "felice" + ":" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Davide è con noi, e sembra felice: adesso non è più l'unico che sa la verità.
+  - Il signor Mazza è molto felice: non dobbiamo più lavorare!
+  - Mia madre è felice: ho un posto fisso.
+
+### "felice" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Adesso è di nuovo tutta una bugia: «Sta bene», «È felice», «È qui con noi».
+  - Ma poi lui è con te, e tu sei felice».
+  - «Non voglio disturbare una coppietta felice», rispose Clark.
 
 ### "fiori" + "?" (3 occurrences)
 - Predicted: None
@@ -2326,6 +3158,14 @@ Accuracy: 99.82%
   - Patate fritte "a caballo", vuoi che te lo scriva?
   - Patate fritte "a caballo".
 
+### "fuori" + ":" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E il giorno dopo la gente è già qui fuori: tutti hanno bisogno di un timbro!
+  - Luca è lì fuori: non può vedere Federica prima del matrimonio, ma può parlare con lei.
+  - Poi, da fuori: «Ragazzi, sono la mamma!
+
 ### "fuori" + "?" (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2333,6 +3173,14 @@ Accuracy: 99.82%
   - Che fai qui fuori ?
   - Ma da dove l'hai tirato fuori ?
   - Vedi laggiù, dove c'è quel grosso tubo di scarico che sbuca fuori ?
+
+### "gentile" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Sei molto gentile», disse.
+  - «È molto gentile», rispose.
+  - È molto gentile».
 
 ### "guarda" + "!" (3 occurrences)
 - Predicted: None
@@ -2366,6 +3214,30 @@ Accuracy: 99.82%
   - Stai indietro !
   - Torni indietro !
 
+### "letto" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - I soldati sono dieci, ma a quest'ora saranno quasi tutti a letto».
+  - «Di sopra, a letto».
+  - «Torna a letto» mi dice Tommaso.
+
+### "libri" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E penso che non abbia mai letto i miei libri».
+  - Voleva sempre parlare di suo figlio e dei suoi libri».
+  - «Ho trovato l'assassino in dieci libri» scrive Vera, «e lo trovo anche adesso.
+
+### "libro" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Allora ecco il libro».
+  - «Di notte non riesco a dormire» dice lei, «e ho sempre bisogno di un altro libro».
+  - «Grazie per il libro».
+
 ### "lotteria" + "!" (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2390,13 +3262,13 @@ Accuracy: 99.82%
   - I ritmi nei canyon che non scompariranno mai ?
   - Ma che dice mai ?
 
-### "mare" + "»" (3 occurrences)
+### "mano" + "»" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «All’amico assente, sceso in fondo al mare».
-  - «Come pesci nel mare», rispose Vincent.
-  - «Sono riuscita a portare Shadows in mare», annunciai.
+  - L'uomo è davanti a lei, con la pistola in mano».
+  - «Mi sono bruciata la mano» dico a Teresa al telefono.
+  - È uscito alle due, con la scatola in mano».
 
 ### "marito" + "?" (3 occurrences)
 - Predicted: None
@@ -2422,6 +3294,14 @@ Accuracy: 99.82%
   - Il mio "hasami" Chris ve lo farà assaggiare tra un attimo.
   - Vi piace il mio "albo"?
 
+### "niente" + ":" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Nessuno sa niente: né il preside, né la loro mamma.
+  - Oggi, invece, niente: a scuola voleva solo dormire.
+  - Poi, più niente: al telefono non c'è più nessuno.
+
 ### "noi" + "?" (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2429,6 +3309,38 @@ Accuracy: 99.82%
   - Che ne sappiamo noi ?
   - Che se ne fanno di due come noi ?
   - Vuole mangiare qualcosa con noi ?
+
+### "notte" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ci ho pensato ogni notte» mi dice.
+  - «Mi dicono che potrebbe bastare una notte», rispose Saunders.
+  - «Voglio dormire di notte» dico.
+
+### "nuovo" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma io sono di qui, e qui canta solo chi è nuovo».
+  - «Assunta, lui è il medico nuovo» dice Cesare.
+  - «Ho un problema grave, e ho bisogno di un rene nuovo».
+
+### "ora" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma ci vuole un'ora».
+  - Per ora».
+  - «Un'ora».
+
+### "padre" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma stasera non è per me: è per mio padre».
+  - «Ho una lettera di tuo padre».
+  - «È proprio tuo padre».
 
 ### "pare" + "?" (3 occurrences)
 - Predicted: None
@@ -2462,6 +3374,22 @@ Accuracy: 99.82%
   - Fateci passare !
   - Fatemi passare !
 
+### "perdono" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ti perdono» dice Ines.
+  - Ti perdono».
+  - «Sì, Rosa, ti perdono».
+
+### "persone" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «A volte i viaggiatori stellari fanno cose terribili alle persone», disse.
+  - «Ho perso il lavoro» dice Galli, «e devo dei soldi a molte persone».
+  - «Ho perso il lavoro» dice, «e devo dei soldi a molte persone».
+
 ### "più" + "!" (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2494,6 +3422,22 @@ Accuracy: 99.82%
   - Sarebbe stato meglio aspettare un altro po' prima di decidere.
   - Vogliamo restare qui ancora un po' prima di andare via.
 
+### "prima" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Che probabilmente dovreste finire prima», dissi.
+  - «Mi dispiace per quello che ho detto prima» dice.
+  - «È meglio di prima» dice Iris, «ma non è ancora sicuro.
+
+### "problema" + ":" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E ho un problema: non so cantare.
+  - Il lavoro mi piace, ma c'è un problema: da me non viene mai nessuno.
+  - Però abbiamo un problema: quando arriva lui, la gente ha paura, e nessuno vuole aprire la porta.
+
 ### "pronuncia" + """ (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2510,6 +3454,14 @@ Accuracy: 99.82%
   - Va in tour con loro, ma non proprio "con loro".
   - È proprio "fuori".
 
+### "qualcosa" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Non è tutto, ma è qualcosa».
+  - «Forse ha bisogno di qualcosa» dice Fabio.
+  - «Ma se è qui, deve mangiare qualcosa».
+
 ### "qualcuno" + "?" (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2525,6 +3477,14 @@ Accuracy: 99.82%
   - Brucia anche questa !
   - Nessuno può riposarsi in una casa come questa !
   - Sentite questa !
+
+### "questo" + ":" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E dentro il libro c'è questo:
+  - Ma il prezzo è questo: il ragazzo lo perde».
+  - Tua madre è morta per questo: è arrivata troppo tardi.
 
 ### "ramen" + """ (3 occurrences)
 - Predicted: None
@@ -2550,6 +3510,22 @@ Accuracy: 99.82%
   - Si risponde "Ti voglio bene".
   - Si risponde "presente".
 
+### "sa" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E Federica non lo sa».
+  - E Luca non lo sa».
+  - La spia questo non lo sa».
+
+### "sapere" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma la gente non lo deve sapere».
+  - Se Dario è qui, lui sa che cosa voglio sapere».
+  - «Va bene, non lo voglio sapere» dice lei.
+
 ### "scendere" + "»" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -2557,6 +3533,30 @@ Accuracy: 99.82%
   - Martina aveva detto «scendere», e ora ero qui.
   - «Continuano a scendere», disse.
   - «I prezzi delle cambiali continuano a scendere», disse.
+
+### "scuola" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Io insozzo i muri della scuola».
+  - «Ma domani devi andare a scuola» le dico.
+  - «Tu vai a scuola» dice suo padre.
+
+### "sempre" + ":" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Gli dico sempre: «Marta non c'è».
+  - Qui si fa così da sempre: chi è nuovo canta la canzone del paese, e dopo è uno di noi.
+  - Qui si fa così da sempre: chi è nuovo canta la canzone, e dopo è uno di noi.
+
+### "serio" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ma sul serio».
+  - «Questo è un problema serio» dice.
+  - «Sul serio».
 
 ### "sia" + """ (3 occurrences)
 - Predicted: None
@@ -2574,14 +3574,6 @@ Accuracy: 99.82%
   - Serve qualcosa, signora ?
   - Va bene qui, signora ?
 
-### "signora" + "»" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Sì, signora», rispose Henrison.
-  - «Sì, signora».
-  - «È molto più del necessario, signora», rispose.
-
 ### "sopra" + "?" (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2589,6 +3581,14 @@ Accuracy: 99.82%
   - Avete già pulito anche il piano di sopra ?
   - Dove tieni la chiave di sopra ?
   - Lo lascio là sopra ?
+
+### "sparato" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Non vuole più combattere, e così un altro soldato gli ha sparato».
+  - Per questo un altro tedesco gli ha sparato».
+  - «Non ci hanno sparato», rispose il comandante anziano Parsons.
 
 ### "sporche" + "!" (3 occurrences)
 - Predicted: None
@@ -2614,6 +3614,14 @@ Accuracy: 99.82%
   - Chi è stato ?
   - Dove sei stato ?
 
+### "stesso" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ciao, e grazie lo stesso».
+  - Ma è bello lo stesso».
+  - «Ma la gente la dobbiamo portare via lo stesso».
+
 ### "storia" + "»" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -2621,6 +3629,14 @@ Accuracy: 99.82%
   - «In realtà sono un esperto della sua storia», disse Nicholas.
   - «È una lunga storia», annunciai.
   - «È una lunga storia», disse Plaitonos.
+
+### "strada" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Io le faccio vedere la strada».
+  - «Signora, lei quella notte era per strada» mi dice.
+  - «Tu conosci la strada» dice.
 
 ### "su" + "!" (3 occurrences)
 - Predicted: None
@@ -2646,22 +3662,6 @@ Accuracy: 99.82%
   - Eh, sì !
   - Sì, sì !
 
-### "te" + "»" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Ho dei soldi depositati da te», dissi.
-  - «Non per te», rispose David.
-  - «Pagare è una questione di famiglia, non una cosa che riguarda te», rispose.
-
-### "tempo" + "»" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Mi dispiace doverti far perdere tempo», disse.
-  - «Non vogliamo farle perdere tempo», dissi.
-  - «Raddoppiate la guardia al tempo», ordinai.
-
 ### "termine" + """ (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2678,13 +3678,21 @@ Accuracy: 99.82%
   - La testa !
   - Tu "la bua" ce l'hai nella testa !
 
-### "tutti" + "»" (3 occurrences)
+### "tutti" + ":" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Aveva avuto per conto suo la mia idea di «perquisirli tutti».
-  - «Fermi tutti», annunciò infine Vickisdotr da prua.
-  - «Quasi tutti» rispose.
+  - Allora il padre di Bianca dice a tutti: «Sono il re, e questo drago è un mio amico!»
+  - E poi lo dice a tutti:
+  - Il giorno dopo dice a tutti: «Andate a mangiare la pasta da Ugo.
+
+### "uomo" + ":" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dopo dieci giorni di lavoro abbiamo trovato l'uomo: è scappato da sua moglie, e adesso vive in un'altra città.
+  - Dopo un attimo alla porta c'è un uomo: «Che succede?
+  - Ma un giorno mi scrive un uomo: «Ho preso l'autobus con suo padre per otto anni.
 
 ### "vede" + "?" (3 occurrences)
 - Predicted: None
@@ -2701,6 +3709,14 @@ Accuracy: 99.82%
   - Piangeva vedendo "Caffè Müller".
   - State vedendo "Il mondo della gente".
   - È stato vedendo "Caffè Müller".
+
+### "vendere" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Per questo lo volevo vendere».
+  - «Abbiamo ogni genere di cose da vendere», disse Kat.
+  - «Ma allora tu devi imparare a vendere».
 
 ### "venite" + "!" (3 occurrences)
 - Predicted: None
@@ -2726,6 +3742,14 @@ Accuracy: 99.82%
   - Ti ricordi questo vestito ?
   - Un vestito ?
 
+### "vita" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ho già avuto una bella vita».
+  - «Wanda era la donna della mia vita».
+  - È la mia vita».
+
 ### "vivo" + "!" (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2741,6 +3765,14 @@ Accuracy: 99.82%
   - Che ora fate voi ?
   - Cosa può essere peggio di restare qui con voi ?
   - Non avete paura voi ?
+
+### "volta" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ho la lista delle riparazioni dell’ultima volta», dissi.
+  - «Ho sentito il motore ancora una volta» dice Iris a Sofia.
+  - «Lo voglio anche la prossima volta».
 
 ### "zio" + "!" (3 occurrences)
 - Predicted: None
@@ -2983,12 +4015,33 @@ Accuracy: 99.82%
   - "Mai senza il mio permesso. "
   - "È vero, è vero!", gridò Pinocchio in lacrime. "Non lo farò mai più."
 
+### "Acquafredda" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Vogliamo lavorare insieme, e portare le cose della gente ad Acquafredda».
+  - Vogliamo portare le cose della gente ad Acquafredda».
+
 ### "Antonio" + "»" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - Per poco non dissi «Antonio», ma non erano affari suoi.
   - «Vado a chiamare Antonio», sussurrò.
+
+### "Arrivo" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Arrivo» dice Teresa.
+  - «Arrivo».
+
+### "BENE" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E così il bar della signora «VA BENE»!
+  - E il timbro dice: «VA BENE».
 
 ### "Baffone" + "“" (2 occurrences)
 - Predicted: Space
@@ -3004,6 +4057,27 @@ Accuracy: 99.82%
   - Bene ?
   - Bene ?!
 
+### "Bene" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Bene» dice lei, e va a dormire.
+  - «Bene», disse.
+
+### "Bianca" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ciao, sono Bianca» mi dice.
+  - «Un drago ha portato via mia figlia, la principessa Bianca» mi dice.
+
+### "Buongiorno" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Buongiorno» dice Iris.
+  - «Buongiorno» dice.
+
 ### "Cameriere" + "?" (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -3017,13 +4091,6 @@ Accuracy: 99.82%
 - Examples:
   - Capitana», gridò Jennifer, «quelle barche sono piene di uomini.
   - «Capitana», disse Saunders, «guarda attentamente la lampada sul tavolo.»
-
-### "Certo" + "»" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Certo», disse Gunther.
-  - «Certo», dissi.
 
 ### "Chiamami" + """ (2 occurrences)
 - Predicted: None
@@ -3045,6 +4112,13 @@ Accuracy: 99.82%
 - Examples:
   - “Coso“ hai presente no?
   - “Coso“.
+
+### "Dario" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ciao, Dario» dice lei.
+  - «Sono Dario» dice.
 
 ### "David" + "»" (2 occurrences)
 - Predicted: Space
@@ -3088,12 +4162,26 @@ Accuracy: 99.82%
   - Esperanto - perché lei capisca il mondo.
   - Esperanto - perché tu capisca il mondo.
 
+### "Giada" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Giada» le dice sua madre, «adesso so tutto».
+  - «No, sono la professoressa di Giada».
+
 ### "Gina" + "!" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Gina !
   - Ma lì manca un cucchiaio, Gina !
+
+### "Gino" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Siamo ladri, Gino».
+  - «È così che si fa, Gino».
 
 ### "Gradisca" + "!" (2 occurrences)
 - Predicted: None
@@ -3116,6 +4204,13 @@ Accuracy: 99.82%
   - Guarda "babbu" cosa ti ha mandato.
   - Guarda "il barba"!
 
+### "Guido" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E mi ha parlato di Guido».
+  - «Mi dispiace per quello che ho detto a Guido» dice la nonna.
+
 ### "Gurin" + "!" (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -3136,6 +4231,13 @@ Accuracy: 99.82%
 - Examples:
   - Io "imparo a vedere"?
   - Io "passo".
+
+### "Irma" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ciao, Irma».
+  - «Devi dire la verità a Irma» dice lui.
 
 ### "Jeff" + """ (2 occurrences)
 - Predicted: None
@@ -3206,6 +4308,13 @@ Accuracy: 99.82%
 - Examples:
   - Come puoi affermare che Nihad di Maggio è il figlio di Nawal Marwan ?
   - Marwan ?
+
+### "Massimo" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Non da Massimo».
+  - Oggi non andiamo a casa di Massimo».
 
 ### "Mettete" + """ (2 occurrences)
 - Predicted: None
@@ -3312,6 +4421,13 @@ Accuracy: 99.82%
   - Dov'è il Re ?
   - Lo ha detto anche al Re ?
 
+### "Scusa" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Scusa» dice Stefano.
+  - «Scusa» le dico.
+
 ### "Sergheij" + "?" (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -3333,6 +4449,13 @@ Accuracy: 99.82%
   - Tipo "Psycho", con i bungalow separati?
   - Tipo "Shark".
 
+### "Tobia" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E non mi ricordo di te, Tobia».
+  - Ma ho te, e ho Tobia».
+
 ### "Toccate" + "lo" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -3346,6 +4469,13 @@ Accuracy: 99.82%
 - Examples:
   - In Tv !
   - Non serve a niente la Tv !
+
+### "Vera" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «L'ha scritto Vera» gli dico.
+  - «Sono Vera».
 
 ### "a" + "»" (2 occurrences)
 - Predicted: Space
@@ -3403,13 +4533,6 @@ Accuracy: 99.82%
   - Mettilo in quell'altro !
   - Zio, fai te quell'altro !
 
-### "amico" + "»" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Mi portavo dietro Keith come mio «caro amico».
-  - «Sei un amico», risposi.
-
 ### "amo" + "!" (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -3417,12 +4540,33 @@ Accuracy: 99.82%
   - Io non mi amo !
   - Perché l'amo !
 
+### "amore" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Buongiorno, amore».
+  - «È qui, amore».
+
 ### "andato" + "?" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Il sole se n’è quasi andato ?
   - Ma Titta dov'è andato ?
+
+### "anni" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Vengo qui da otto anni».
+  - «Mio padre è morto da quasi due anni», risposi.
+
+### "aprire" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma da solo non può aprire: deve aprire uno di noi».
+  - Vuole essere qui dentro con noi, ma da solo non può aprire: deve aprire uno di noi».
 
 ### "argomento" + """ (2 occurrences)
 - Predicted: None
@@ -3444,6 +4588,13 @@ Accuracy: 99.82%
 - Examples:
   - Aspetta, aspetta !
   - Kolia, aspetta !
+
+### "aspettare" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Posso aspettare».
+  - «Può aspettare» dico io.
 
 ### "auguri" + "!" (2 occurrences)
 - Predicted: None
@@ -3480,6 +4631,20 @@ Accuracy: 99.82%
   - Allegro, è nata una bambina !
   - Avrete tempo per spupazzare la bambina !
 
+### "bar" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E se un giorno non vuole più il posto fisso, io ho un lavoro per lei al bar».
+  - «Comincia col saldare tutti i conti più grossi del bar», suggerii.
+
+### "basta" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Cantare davanti a tutti è bello, ma una volta basta».
+  - Deve pensare a stare meglio, e basta».
+
 ### "bello" + "?" (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -3487,12 +4652,26 @@ Accuracy: 99.82%
   - È stato bello ?
   - È stato più che bello ?
 
+### "bello" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Il libro su suo padre è bello» dice.
+  - «Questo è molto bello».
+
 ### "ben" + "venuti" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - Siete più che i benvenuti a venire.
   - Siete più che i benvenuti.
+
+### "benissimo" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Vera è ancora fuori, e sta benissimo».
+  - «Agnello e cavolo vanno benissimo», dissi.
 
 ### "botti" + "!" (2 occurrences)
 - Predicted: None
@@ -3508,12 +4687,26 @@ Accuracy: 99.82%
   - Gep, bravo !
   - L'hai preso in testa, bravo !
 
+### "bravo" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ma prima era più bravo».
+  - «È bravo» dice una signora alla fine.
+
 ### "bruscolini" + "!" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Fave, balose, lupini e bruscolini !
   - Fave, balose, lupini, bruscolini !
+
+### "caffè" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Lo guardo ogni mattina, mentre prendo il caffè».
+  - «Perché in città nessuno mi fa il caffè».
 
 ### "campanile" + "!" (2 occurrences)
 - Predicted: None
@@ -3528,6 +4721,13 @@ Accuracy: 99.82%
 - Examples:
   - La sua ragazza era una canaglia !
   - Vieni qui, canaglia !
+
+### "canta" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Chi non canta».
+  - «È lei che canta».
 
 ### "canzone" + """ (2 occurrences)
 - Predicted: None
@@ -3655,6 +4855,13 @@ Accuracy: 99.82%
   - Chiudo la porta a chiave !
   - Maria, la chiave !
 
+### "cibo" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «E così ha mangiato lui il nostro cibo».
+  - «Il cuoco può barattare le scorte speciali della nave con del cibo», dissi.
+
 ### "cielo" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -3725,12 +4932,26 @@ Accuracy: 99.82%
   - Li conosci ?
   - Non ne conosci ?
 
+### "conosco" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - La conosco» dice Aldo.
+  - «Ti conosco».
+
 ### "cosa" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Che cosa "è comodo"?
   - È solo una cosa "sospesa"?
+
+### "cosa" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Così io dico sempre la stessa cosa: «Dice di sì, signora».
+  - Ma con il treno è un'altra cosa: adesso la donna è andata via, e io canto per lei, da solo.
 
 ### "cosi" + "'" (2 occurrences)
 - Predicted: Space
@@ -3745,13 +4966,6 @@ Accuracy: 99.82%
 - Examples:
   - La cosiddetta "quadratura".
   - Tom comprò una cosiddetta "pietra magica".
-
-### "così" + "»" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Proprio così», dissi.
-  - «Va bene così», rispose.
 
 ### "creato" + """ (2 occurrences)
 - Predicted: None
@@ -3795,13 +5009,6 @@ Accuracy: 99.82%
   - Quando ti ho vista così depressa, oggi, mi sono detta "Ecco!".
   - È detta "Ipotesi Gaia".
 
-### "detto" + "»" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Ben detto», riuscì a dire.
-  - «Dimentichi quello che ho detto».
-
 ### "dico" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -3822,6 +5029,13 @@ Accuracy: 99.82%
 - Examples:
   - Palla difficile !
   - Sarà difficile !
+
+### "dire" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Adesso lo vuole dire».
+  - «Ma questo a Tommaso lo devo dire».
 
 ### "dirmi" + """ (2 occurrences)
 - Predicted: None
@@ -3858,12 +5072,12 @@ Accuracy: 99.82%
   - Mi porti in aeroporto domani ?
   - Non ti dispiace se rinviamo a domani ?
 
-### "domani" + "»" (2 occurrences)
+### "dormivo" + "»" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Pronunciò «domani» con un finto ringhio.
-  - «A domani», risposi.
+  - Ma la bocca parla da sola: «Quella notte non dormivo».
+  - Voglio dire qualcos'altro, ma la bocca parla da sola: «Quella notte non dormivo».
 
 ### "due" + "!" (2 occurrences)
 - Predicted: None
@@ -3885,6 +5099,13 @@ Accuracy: 99.82%
 - Examples:
   - Perché due ?
   - Siamo capitati su un panorama che è fatto su misura per due ?
+
+### "entra" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Amanda, entra», disse.
+  - «Ma non entra» scrive qualcuno.
 
 ### "entrare" + "?" (2 occurrences)
 - Predicted: None
@@ -3956,13 +5177,6 @@ Accuracy: 99.82%
   - Eddie Murphy ha fatto "Shrek".
   - Ha fatto "Un piedipiatti a Beverly Hills", "Una poltrona per due".
 
-### "fatto" + "»" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Già fatto», annunciò lei.
-  - «L’ho fatto», risposi.
-
 ### "felice" + "!" (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -3998,12 +5212,33 @@ Accuracy: 99.82%
   - Ma è mio figlio !
   - Quel lazzarone camorra di tuo figlio !
 
+### "figlio" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Perché a Monteverde c'è mio figlio» dice.
+  - «Qui c'è mio figlio» mi dice Sergio.
+
+### "fine" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Così scrivo la fine: «Vera non entra in quella casa.
+  - Scrivo la fine: «Vera non entra in quella casa.
+
 ### "finestre" + "!" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Aprite le finestre !
   - Chiudete le finestre !
+
+### "finito" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ma il lavoro non è finito» dice Alfredo.
+  - «Quando il lavoro è finito» dice Alfredo.
 
 ### "fiori" + "!" (2 occurrences)
 - Predicted: None
@@ -4026,12 +5261,26 @@ Accuracy: 99.82%
   - Bella forza !
   - La forza !
 
+### "foto" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Lei non c'è più, e io ho solo quella foto».
+  - Lei non c'è più, e io ho solo questa foto».
+
 ### "funzionato" + "»" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - «Ha funzionato», disse Vincent.
   - «Mi chiedevo proprio come avrebbe funzionato», disse Maurice.
+
+### "fuori" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Quando sono andato fuori» mi dice, «c'era qualcuno in ufficio».
+  - «È qui fuori».
 
 ### "gamba" + "!" (2 occurrences)
 - Predicted: None
@@ -4047,13 +5296,6 @@ Accuracy: 99.82%
   - Dove incontri questa gente ?
   - Ma dove va tutta questa gente ?
 
-### "gentile" + "»" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Sei molto gentile», disse.
-  - «È molto gentile», rispose.
-
 ### "gioco" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -4068,12 +5310,40 @@ Accuracy: 99.82%
   - «Forse un giorno metterai perfino delle notizie nel tuo giornale», aggiunse.
   - «Sono cronista e editorialista per un giornale», disse Maurice.
 
+### "giorni" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Non mangiamo da due giorni» mi dice Tommaso, «e siamo in tanti.
+  - «Proviamo per tre giorni», dissi.
+
+### "già" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ah, già» dice lui.
+  - «E mia madre lo sa già».
+
 ### "gli" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Siamo gli "Shane Elite Electronic Thunderbolts".
   - Sin dagli albori dell'umanità, coloro detti gli "Altri" vivono tra noi.
+
+### "grande" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ma te la stai cavando alla grande», dissi.
+  - «È bello grande» dice uno degli altri.
+
+### "grazie" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Anch'io ho un messaggio per Teresa: «Meglio, grazie».
+  - «No, grazie» dice lui.
 
 ### "guardare" + """ (2 occurrences)
 - Predicted: None
@@ -4096,6 +5366,13 @@ Accuracy: 99.82%
   - Lo prendono anche i bambini quando hanno "la bua" al pancino.
   - Ma hanno "prescritto" due settimane in prigione.
 
+### "importante" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Il cuoco è andato via, e qui c'è un uomo molto importante».
+  - Qui è già domani, e ti chiamo per dire una cosa importante».
+
 ### "inglese" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -4103,12 +5380,26 @@ Accuracy: 99.82%
   - Come si dice in inglese "Saigen"?
   - Come si dice in inglese "marganets"?
 
+### "insieme" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E un giorno andiamo a pescare tutti insieme: Aldo, Silvia, i bambini e io.
+  - Siamo tutti e tre insieme: io, papà e Lampo.
+
 ### "insieme" + "?" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Le guardiamo insieme ?
   - Non ricordate le cose che abbiamo fatto insieme ?
+
+### "io" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E poi sul computer vedo delle parole che non ho scritto io:
+  - Ho fatto tutto io: ora il pesce è in cucina.
 
 ### "ipnotizzano" + "?" (2 occurrences)
 - Predicted: None
@@ -4159,6 +5450,13 @@ Accuracy: 99.82%
   - Che respiri grazie a lui !
   - È lui !
 
+### "lui" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Allora non è stato lui: in ufficio c'era un altro, e quella persona è ancora qui!
+  - Il letto non è tutto per lui: ora è per tutti.
+
 ### "m" + "»" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -4208,12 +5506,26 @@ Accuracy: 99.82%
   - Andiamo a vedere la neve sul mare ?
   - Visto il mare ?
 
+### "marito" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Io sono Davide, tuo marito».
+  - «Sono Davide, tuo marito».
+
 ### "matrimonio" + "?" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Cardinale, si ricorda quando ci siamo conosciuti a quel matrimonio ?
   - Cosa c'entra il matrimonio ?
+
+### "matrimonio" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Dopo il matrimonio».
+  - «Ecco che cosa significavano le battute al matrimonio», dissi.
 
 ### "me" + """ (2 occurrences)
 - Predicted: None
@@ -4222,12 +5534,33 @@ Accuracy: 99.82%
   - Chiama me "ladro", poi distrugge mia merce.
   - Hanno chiamato me "perdente" e Babita "strega".
 
+### "meglio" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - La gente mangia, parla con lei, e poi sta meglio».
+  - «Molto meglio», rispose.
+
 ### "merenda" + "?" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Ci danno la merenda ?
   - La merenda ?
+
+### "mese" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Può restare qui» mi dice, «ma non deve camminare per un mese».
+  - «Qualche mese», disse Nicholas.
+
+### "mia" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Voi andate, e io posso restare a casa mia».
+  - «Allora è colpa mia» dice Irma.
 
 ### "mica" + "!" (2 occurrences)
 - Predicted: None
@@ -4243,6 +5576,13 @@ Accuracy: 99.82%
   - Aurelio mio !
   - Figlio mio !
 
+### "mio" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Il tuo mondo non è come il mio», disse Arthur.
+  - «Ti do il mio» dice subito lei.
+
 ### "modalità" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -4256,6 +5596,13 @@ Accuracy: 99.82%
 - Examples:
   - Prenda mia moglie - per favore!
   - Prendi mia moglie - per favore!
+
+### "moglie" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Il giorno dopo vado a comprare il pane, e la bocca parla di nuovo da sola: «Mi manca mia moglie».
+  - «Non posso scegliere tra mio padre e mia moglie».
 
 ### "moli" + "»" (2 occurrences)
 - Predicted: Space
@@ -4278,12 +5625,26 @@ Accuracy: 99.82%
   - Andrei da lui fino in capo al mondo !
   - Neanche se dovesse cadere il mondo !
 
+### "mondo" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Questo è il vostro mondo», spiegò il capitano Gunther.
+  - «È la più buona del mondo».
+
 ### "morta" + "!" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Sono stanca morta !
   - Su-yeon è morta !
+
+### "nave" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Bella nave», disse.
+  - «Dovete aspettare un'altra nave» dice il capo.
 
 ### "ne" + """ (2 occurrences)
 - Predicted: None
@@ -4320,13 +5681,6 @@ Accuracy: 99.82%
   - Non ho finito, niente "the question is".
   - Non è per niente "cozza".
 
-### "niente" + "»" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Per niente», risposi.
-  - «Quelle cambiali non valgono quasi niente», risposi.
-
 ### "noi" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -4334,12 +5688,26 @@ Accuracy: 99.82%
   - E chiamano noi "selvaggi".
   - È il compito di noi "Chiudiporta".
 
+### "noi" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E adesso lui è qui dentro con noi: ci sono due papà!
+  - E poi, a noi: «Va bene.
+
 ### "nome" + "?" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Com'è il suo nome ?
   - La bella persona ha un nome ?
+
+### "nonna" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Rosa è mia nonna».
+  - «Ines non è qui, nonna».
 
 ### "notte" + "?" (2 occurrences)
 - Predicted: None
@@ -4361,6 +5729,27 @@ Accuracy: 99.82%
 - Examples:
   - Appena entrò nella mia équipe prese parte nell'operazione "Giovanni Paolo II".
   - È l'ultimo rapporto sull'operazione "Lazlo".
+
+### "parlato" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Lì c'è una cosa di cui nessuno mi ha parlato: un timbro!
+  - Nel mio ufficio c'è una cosa di cui nessuno mi ha parlato: un timbro!
+
+### "parliamo" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Nemmeno se non ci parliamo».
+  - «Perché non ci parliamo».
+
+### "parole" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ecco le parole».
+  - «Io so tutte le parole» dico, e canto per lui.
 
 ### "particolare" + "?" (2 occurrences)
 - Predicted: None
@@ -4390,6 +5779,13 @@ Accuracy: 99.82%
   - «Ci stavo pensando», dissi.
   - «Stavo pensando», dissi.
 
+### "pensato" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E dopo la sua morte ho pensato: “Qui non c'è niente di mio”».
+  - Ho pensato: “Dorme”.
+
 ### "pensato" + "?" (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -4411,6 +5807,13 @@ Accuracy: 99.82%
   - Ieri sono arrivati degli ospiti e ora chiama casa nostra un pensionato !
   - Sono arrivati degli ospiti e dice che casa nostra è un pensionato !
 
+### "perdona" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma forse lei non mi perdona».
+  - «Forse Ines non mi perdona» dice la nonna.
+
 ### "permesso" + "!" (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -4418,12 +5821,12 @@ Accuracy: 99.82%
   - Io ho il permesso !
   - Per quel distintivo ci vuole il permesso !
 
-### "pesce" + "»" (2 occurrences)
+### "pescare" + "»" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «C’è carenza di pesce», annunciò.
-  - «Presto prenderò molto più pesce» dissi.
+  - «Di andare a pescare» dice Aldo.
+  - «Mio padre dice che va a pescare» mi dice.
 
 ### "piangere" + "!" (2 occurrences)
 - Predicted: None
@@ -4495,6 +5898,13 @@ Accuracy: 99.82%
   - A posto ?
   - Tutto a posto ?
 
+### "prigione" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma è in prigione».
+  - «Non voglio che vada in prigione».
+
 ### "prima" + "?" (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -4502,12 +5912,26 @@ Accuracy: 99.82%
   - Le ballate nelle sale da ballo lasciate da quelli che c’erano prima ?
   - Ma se passiamo di là non facciamo prima ?
 
+### "professoressa" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - A scuola, poi, mi dice: «Buongiorno, professoressa», come se niente fosse.
+  - «Mi scusi, professoressa» mi dice.
+
 ### "programma" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Inserirò Hitler nel programma "Fuori controllo".
   - È terminato il programma "I grandi pensatori del mondo, Albert Einstein".
+
+### "pronta" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Io sono pronta».
+  - «Sul serio, quando lavori per me sei sempre sveglia e pronta», dissi.
 
 ### "proposito" + "»" (2 occurrences)
 - Predicted: Space
@@ -4529,6 +5953,13 @@ Accuracy: 99.82%
 - Examples:
   - Ma quale "Maestro", è "Mein Führer".
   - Ma quale "finita"!
+
+### "quattro" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - A bordo siamo in quattro: io, due uomini e il capitano, che è mio fratello.
+  - Adesso viviamo in città in quattro: mio padre, Nora, la bambina e io.
 
 ### "quello" + "?" (2 occurrences)
 - Predicted: None
@@ -4565,6 +5996,13 @@ Accuracy: 99.82%
   - «Sarò felice di venderti una quota», disse Christopher.
   - «Una quota», disse Johanna.
 
+### "reni" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Fa il lavoro dei reni» dice Aldo.
+  - «Io ho due reni» mi dice.
+
 ### "ricordo" + "!" (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -4572,12 +6010,26 @@ Accuracy: 99.82%
   - Certo che mi ricordo !
   - Certo che ricordo !
 
+### "rigore" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Allora non era un vero rigore».
+  - «Ancora un rigore» dice.
+
 ### "rispondi" + "?" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Che rispondi ?
   - Perché non rispondi ?
+
+### "risposta" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Devo sapere la risposta».
+  - «Ha diritto a una risposta», intervenne Pavelson.
 
 ### "saluto" + "!" (2 occurrences)
 - Predicted: None
@@ -4607,12 +6059,26 @@ Accuracy: 99.82%
   - I sassi !
   - Ma sono molto belli, i sassi !
 
+### "sbagliato" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ho fatto acquisti nel modo sbagliato», disse Kat.
+  - «Ho sbagliato» dico.
+
 ### "sbrigati" + "!" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Devi andare da Don Pietro sbrigati !
   - Presto sbrigati !
+
+### "scritto" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - C'è scritto: “Un giorno andiamo a mangiare fuori, io e te”».
+  - Questa mattina ti ha scritto: “Voglio altri cinque libri su Vera!
 
 ### "scritto" + "?" (2 occurrences)
 - Predicted: None
@@ -4621,12 +6087,26 @@ Accuracy: 99.82%
   - Ma dov'è che è scritto ?
   - Perché non l'ha scritto ?
 
+### "scritto" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Mi ha chiesto perché non gli ho mai scritto» dice Sergio.
+  - «Non mi ha mai scritto» dice.
+
 ### "scrivere" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Non sa nemmeno scrivere "Ranger"!
   - Sofi, dovevi aiutarlo a scrivere "Mi manchi molto, papà".
+
+### "scrivo" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Non è facile, ma scrivo:
+  - Sono al computer, e scrivo:
 
 ### "scuola" + "!" (2 occurrences)
 - Predicted: None
@@ -4641,6 +6121,13 @@ Accuracy: 99.82%
 - Examples:
   - Che giorno è oggi, scusa ?
   - Palazzo cosa, scusa ?
+
+### "segreto" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma adesso tra noi non c'è più nessun segreto».
+  - «Va bene, è arrivato il momento di svelare il mio piano segreto», dissi.
 
 ### "sei" + "?" (2 occurrences)
 - Predicted: None
@@ -4663,12 +6150,33 @@ Accuracy: 99.82%
   - Mi è sembrato di aver sentito "tutti e quattro".
   - No, ho sentito "Spider, Spider".
 
+### "sentito" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ho chiamato aiuto, ma nessuno mi ha sentito».
+  - «Sì, l'ho sentito».
+
+### "settimana" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Corrado non può cantare per una settimana» mi dice.
+  - «I soldi li potete avere tra una settimana» dice.
+
 ### "si" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Come si "sì"?
   - Dopo la lotta, ogni altra cosa si "abbassava di volume".
+
+### "sicuro" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - In tre giorni si può fare, ma non è sicuro».
+  - «Lei qui è al sicuro» mi dice Iris.
 
 ### "siete" + "?" (2 occurrences)
 - Predicted: None
@@ -4683,6 +6191,20 @@ Accuracy: 99.82%
 - Examples:
   - Sono certo che però prima dell'alba ci metteremo d'accordo una sigaretta ?
   - Una sigaretta ?
+
+### "signore" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Il signore: «E io sono più stanco di tutti!»
+  - Il signore: «E io?
+
+### "signore" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Mi dispiace, signore» dice la maestra.
+  - «Mi dispiace, signore» dice papà.
 
 ### "simpatico" + "!" (2 occurrences)
 - Predicted: None
@@ -4704,6 +6226,13 @@ Accuracy: 99.82%
 - Examples:
   - L'hai riparata da sola ?
   - Perché vuoi allevare il bambino da sola ?
+
+### "soldi" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E quando voglio pagare, Carmela non vuole i miei soldi: «No, no!
+  - E quel signore ha chiesto i suoi soldi: io non ho più niente per la casa.
 
 ### "solito" + "!" (2 occurrences)
 - Predicted: None
@@ -4782,12 +6311,26 @@ Accuracy: 99.82%
   - Mi sentirò bene stanotte ?
   - Se non rientrassimo stanotte ?
 
+### "stanza" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «C’è un’altra stanza», disse l’uomo.
+  - «La scatola è nella mia stanza» dice.
+
 ### "stasera" + "?" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Devi uscire stasera ?
   - Dovevo aspettare il tecnico fino a stasera ?
+
+### "stasera" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Io capisco solo «stasera» e «alla festa».
+  - «Non deve decidere stasera».
 
 ### "statura" + "?" (2 occurrences)
 - Predicted: None
@@ -4810,12 +6353,12 @@ Accuracy: 99.82%
   - Per favore, la strada "F".
   - Sai dov'è la strada "F"?
 
-### "subito" + "»" (2 occurrences)
+### "subito" + ":" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «Ci aspetta un viaggio molto lungo e preferiamo partire subito», disse Gunther.
-  - «La cena sarà servita subito», annunciai.
+  - Anche mia madre, al telefono, dice subito: “E Vera?
+  - E Karl ce lo dice subito: «Sono qui vicino, e domani mattina vogliono far saltare il ponte.
 
 ### "sveglia" + "?" (2 occurrences)
 - Predicted: None
@@ -4844,6 +6387,34 @@ Accuracy: 99.82%
 - Examples:
   - Cosi tanto ?
   - Tuo marito è morto da tanto ?
+
+### "tanto" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Mi dispiace tanto».
+  - «Mi dispiace tanto» dice la nonna.
+
+### "tardi" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Avevo paura per mio figlio, e quell'uomo l'ho visto troppo tardi».
+  - Sono qui fino a tardi».
+
+### "tavolo" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Due giorni dopo, al forno, c'è un messaggio sul tavolo: «Come va la mano?»
+  - Due giorni dopo, al forno, c'è un messaggio sul tavolo: «Voglio vendere la mia parte del forno.
+
+### "taxi" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Io ho il taxi».
+  - Non vuole neanche scendere dal taxi».
 
 ### "teatro" + "?" (2 occurrences)
 - Predicted: None
@@ -4922,12 +6493,19 @@ Accuracy: 99.82%
   - Quando dico «tre», le tue mani diventano immobili.
   - «Numero tre», dissi.
 
-### "tu" + "»" (2 occurrences)
+### "treno" + "»" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «Comincia tu», disse Nicholas, indicando Vincent.
-  - «Quanto dormi tu», risposi.
+  - Ha preso il treno».
+  - «Voglio prendere il treno» mi dice Sergio in macchina.
+
+### "tuo" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Perché mi sembrava solo tuo» dice Teresa.
+  - «Tu sei mia sorella, e questo forno è anche tuo».
 
 ### "tuoi" + """ (2 occurrences)
 - Predicted: None
@@ -4943,12 +6521,26 @@ Accuracy: 99.82%
   - Lo chiamavano tutti "Solo Ray" ma Val, qui, lo chiamava "Ray a Sonagli".
   - Mi chiamano tutti "Fabietto".
 
+### "ultimo" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E poi c'è l'ultimo: «Vera è sempre sola.
+  - Io sono l'ultimo: arrivo adesso dal lavoro.
+
 ### "umano" + "!" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Inseguitela Un intruso umano !
   - Odore di umano !
+
+### "uomo" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Non è un uomo» dice papà.
+  - «È un brav’uomo», disse Agatha.
 
 ### "urlare" + """ (2 occurrences)
 - Predicted: None
@@ -4978,6 +6570,20 @@ Accuracy: 99.82%
   - Cos'hanno a che vedere "i tempi" con tutto questo?
   - Voglio vedere "Abbandonati nello spazio".
 
+### "vedere" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dalla porta lo posso vedere: è lì fuori, da solo, con la mia lettera.
+  - Vado a vedere: in strada c'è tutto il paese!
+
+### "vedere" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Forse mi odia, e non mi vuole vedere».
+  - È qui, nel mio taxi, e ti vuole vedere».
+
 ### "vedi" + "?" (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -4998,6 +6604,13 @@ Accuracy: 99.82%
 - Examples:
   - CLACSON Ora vengo !
   - Io ci vengo !
+
+### "verità" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - La gente viene ancora, ma adesso dico la verità: «Qui ci siamo solo io e lei.
+  - Va davanti a tutti e dice la verità: Corrado ha perso la voce, e stasera non canta nessuno.
 
 ### "verso" + """ (2 occurrences)
 - Predicted: None
@@ -5020,6 +6633,13 @@ Accuracy: 99.82%
   - Comunque tu vieni ?
   - Liusia, vieni ?
 
+### "visto" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - L'ho visto» dice Galli.
+  - «L’ho visto», dissi sorridendo.
+
 ### "vita" + "!" (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -5033,6 +6653,13 @@ Accuracy: 99.82%
 - Examples:
   - Posso, comando e voglio !
   - Smetto di bere quando voglio !
+
+### "voglio" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Io non voglio» dice Federica.
+  - «Non voglio».
 
 ### "volta" + "!" (2 occurrences)
 - Predicted: None
@@ -5055,12 +6682,26 @@ Accuracy: 99.82%
   - Che vuoi ?
   - Cosa vuoi ?
 
+### "vuole" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Anche Ada lo vuole: «E per me ancora niente!»
+  - Mirko lo vuole: «Ho fatto io la torta!»
+
 ### "vuole" + "?" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Che vuole ?
   - Chi vuole ?
+
+### "vuole" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma finché ci sei tu, la gente non lo vuole».
+  - Può guardare dove vuole».
 
 ### "zio" + "?" (2 occurrences)
 - Predicted: None
@@ -6085,6 +7726,12 @@ Accuracy: 99.82%
 - Examples:
   - «Accidenti», dissi.
 
+### "Acquafredda" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - La gente di qui ha sempre qualcosa per la gente di Acquafredda: il pane, i vestiti, i libri.
+
 ### "Addio" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -6102,6 +7749,18 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - In Africa !
+
+### "Agnese" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Sono Agnese».
+
+### "Ah" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ah» dice Alfredo.
 
 ### "Ahh" + "!" (1 occurrences)
 - Predicted: None
@@ -6175,11 +7834,23 @@ Accuracy: 99.82%
 - Examples:
   - È morto anche don Amedeo ?
 
+### "Amedeo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Salve, sono Amedeo» dice.
+
 ### "Amen" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Amen !
+
+### "Amici" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Amici» dice la signora.
 
 ### "Ana Paula" + "?" (1 occurrences)
 - Predicted: None
@@ -6198,6 +7869,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Andiamo ?
+
+### "Andiamo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Poi dice agli altri: «Andiamo».
 
 ### "Appunto" + "!" (1 occurrences)
 - Predicted: None
@@ -6270,6 +7947,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Aspetti !
+
+### "Assunta" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Era bello parlare con Assunta» dice.
 
 ### "Atterraggio" + "»" (1 occurrences)
 - Predicted: Space
@@ -6409,12 +8092,6 @@ Accuracy: 99.82%
 - Examples:
   - Bellucci ?
 
-### "Bene" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Bene», disse.
-
 ### "Benissimo" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -6474,6 +8151,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Brava !
+
+### "Brava" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Brava» dice la mia bocca, da sola.
 
 ### "Bravi" + "!" (1 occurrences)
 - Predicted: None
@@ -6805,6 +8488,12 @@ Accuracy: 99.82%
 - Examples:
   - Codice "urgente".
 
+### "Colonnello" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Colonnello» dice Karl.
+
 ### "Comandante" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -6919,6 +8608,12 @@ Accuracy: 99.82%
 - Examples:
   - Cucù !
 
+### "D'accordo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «D'accordo» dice lui.
+
 ### "Da" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -6967,6 +8662,12 @@ Accuracy: 99.82%
 - Examples:
   - Darlene ?
 
+### "Davide" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Adesso parla Davide: «Tobia è di là.
+
 ### "Davvero" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -7002,6 +8703,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Dice "no" .
+
+### "Dice" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dice: “Ti do il mio rene”, e basta.
 
 ### "Dici" + """ (1 occurrences)
 - Predicted: None
@@ -7081,6 +8788,12 @@ Accuracy: 99.82%
 - Examples:
   - «Domattina», dissi.
 
+### "Donati" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Sono Donati» ci dice.
+
 ### "Dongho" + "." (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -7129,6 +8842,12 @@ Accuracy: 99.82%
 - Examples:
   - Ecco !
 
+### "Ecco" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ecco» dice poi.
+
 ### "Eccola" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -7152,6 +8871,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Eia !
+
+### "Elisa" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Da te, Elisa».
 
 ### "Emporio Universale dell’Onesta Amanda" + "»" (1 occurrences)
 - Predicted: Space
@@ -7219,6 +8944,12 @@ Accuracy: 99.82%
 - Examples:
   - Fai "sì" o "no" con la testa.
 
+### "Falchi" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Io vado da Falchi».
+
 ### "Farhan" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -7236,6 +8967,18 @@ Accuracy: 99.82%
 - Actual: None
 - Examples:
   - «Fatto», disse.
+
+### "Fausto" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Non lo so, Fausto».
+
+### "Federica" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Un giorno mi arriva una lettera di Federica:
 
 ### "Felipe" + "!" (1 occurrences)
 - Predicted: None
@@ -7327,6 +9070,12 @@ Accuracy: 99.82%
 - Examples:
   - È possibile che io ami il nemico della Francia ?
 
+### "Franco" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Allora ho pensato a quella di Franco: so dov'è la chiave.
+
 ### "Fu" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -7387,6 +9136,18 @@ Accuracy: 99.82%
 - Examples:
   - «Gemelli», disse Clorinda.
 
+### "Generale" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - È Generale: lo fa sempre quando ha fame.
+
+### "Generale" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Nessuno aveva il coraggio di uccidere Generale» mi dice.
+
 ### "Gentili" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -7422,6 +9183,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Gigliozzi !
+
+### "Gioia" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Adesso non posso, Gioia».
 
 ### "Giorgio" + "?" (1 occurrences)
 - Predicted: None
@@ -7512,12 +9279,6 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Grazie !
-
-### "Grazie" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Grazie», dissi.
 
 ### "Greco" + "!" (1 occurrences)
 - Predicted: None
@@ -7645,6 +9406,12 @@ Accuracy: 99.82%
 - Examples:
   - No, venga lei con me a cercare Mc Intosh !
 
+### "Io" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Io» dico.
+
 ### "Iole" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -7668,6 +9435,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Italiani !
+
+### "Ivana" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Mi dispiace, Ivana».
 
 ### "Jack" + """ (1 occurrences)
 - Predicted: None
@@ -7735,6 +9508,12 @@ Accuracy: 99.82%
 - Examples:
   - «Siamo nel mese di Junimonth», disse Borea.
 
+### "Karim" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Mi chiamo Karim» dice.
+
 ### "Karitonov" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -7795,6 +9574,12 @@ Accuracy: 99.82%
 - Examples:
   - Lallo !
 
+### "Lampo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma il suo amico deve sempre lavorare, e dice: «Non adesso, Lampo».
+
 ### "Largo" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -7849,11 +9634,23 @@ Accuracy: 99.82%
 - Examples:
   - Cominciò facendo il commerciante e finì al regale Louvre !
 
+### "Luca" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Signora, lunedì Federica va a vivere in Canada con Luca».
+
 ### "Lumatov" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Lumatov !
+
+### "Lunedì" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Lunedì».
 
 ### "Lyrica" + "!" (1 occurrences)
 - Predicted: None
@@ -7945,6 +9742,12 @@ Accuracy: 99.82%
 - Examples:
   - Una vittoria a decisione unanime per Mark "The Hammer" Coleman.
 
+### "Marta" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Io non so chi sia Marta».
+
 ### "Martina Parker" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -7962,6 +9765,18 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Meglio !
+
+### "Mimì" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Adesso a casa ci sono i disegni di Mimì: qui, lì e anche lì.
+
+### "Mimì" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Anche io ti voglio bene, Mimì».
 
 ### "Minghino" + "!" (1 occurrences)
 - Predicted: None
@@ -7986,6 +9801,18 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Muovetevi !
+
+### "Nadia" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «C'è mia sorella, Nadia» dice la mamma.
+
+### "Nascondino" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Nascondino».
 
 ### "Naso" + "!" (1 occurrences)
 - Predicted: None
@@ -8059,6 +9886,12 @@ Accuracy: 99.82%
 - Examples:
   - Niente !
 
+### "Niente" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Niente» dice papà.
+
 ### "Niko" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -8070,6 +9903,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Entra, Nikolai !
+
+### "Nives" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Nives» dico dopo un'ora, «hai provato a guardare dietro la porta?»
 
 ### "No" + "," (1 occurrences)
 - Predicted: None
@@ -8167,6 +10006,12 @@ Accuracy: 99.82%
 - Examples:
   - Ordinami del cibo.
 
+### "Oreste" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Oreste: «Sempre dritto!
+
 ### "Orietta" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -8203,6 +10048,12 @@ Accuracy: 99.82%
 - Examples:
   - Sa quanti individui soli ci sono nel Paese ?
 
+### "Paolo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ma prima deve chiedere scusa a Paolo».
+
 ### "Papà" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -8214,6 +10065,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Papà ?
+
+### "Papà" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Papà».
 
 ### "Parigi" + "!" (1 occurrences)
 - Predicted: None
@@ -8335,6 +10192,12 @@ Accuracy: 99.82%
 - Examples:
   - Pianterà "Autentici" ovunque!
 
+### "Piero" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Niente, Piero» dico io.
+
 ### "Pina" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -8352,6 +10215,12 @@ Accuracy: 99.82%
 - Actual: None
 - Examples:
   - «Plancia» è un’esagerazione.
+
+### "Poco" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Poco» dico io.
 
 ### "Poi" + "?" (1 occurrences)
 - Predicted: None
@@ -8424,6 +10293,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Buongiorno, Principessa !
+
+### "Professoressa" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Professoressa» dice, «sono io che ho bisogno di aiuto».
 
 ### "Pronto" + "?" (1 occurrences)
 - Predicted: None
@@ -8545,6 +10420,12 @@ Accuracy: 99.82%
 - Examples:
   - «Ah, quella Relnovo», disse William.
 
+### "Renzo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Sono ancora da Renzo».
+
 ### "Responsabile" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -8599,6 +10480,12 @@ Accuracy: 99.82%
 - Examples:
   - Rispondi "presente"!
 
+### "Riva" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - È per me, la professoressa Riva:
+
 ### "Roberval" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -8628,6 +10515,18 @@ Accuracy: 99.82%
 - Actual: None
 - Examples:
   - «Rory», dissi, «questo dovrebbe bastare per la cena».
+
+### "Rosa" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - So che cosa ha fatto Rosa: un giorno Guido mi ha detto tutto.
+
+### "Rosa" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma adesso lui è morto, e io ho solo Rosa».
 
 ### "Rossa" + "“" (1 occurrences)
 - Predicted: Space
@@ -8677,11 +10576,11 @@ Accuracy: 99.82%
 - Examples:
   - Sai "Whiplash" a memoria?
 
-### "Salve" + "»" (1 occurrences)
+### "Sandro" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «Salve», riuscii a rispondere.
+  - «Non oggi, Sandro».
 
 ### "Santa Fe" + "?" (1 occurrences)
 - Predicted: None
@@ -8796,6 +10695,18 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Sembro "The Elephant Man".
+
+### "Sempre" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Sempre».
+
+### "Senti" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Senti» gli dice il capitano.
 
 ### "Senz’altro" + "»" (1 occurrences)
 - Predicted: Space
@@ -8917,6 +10828,12 @@ Accuracy: 99.82%
 - Examples:
   - Stanotte ?
 
+### "Stefano" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Per me è già domani, e ieri sera, alla festa, ho dato la lettera a Stefano».
+
 ### "Stoccolma" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -9006,6 +10923,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Stai bene con noi, Teo ?
+
+### "Teresa" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Anch'io ho un messaggio per Teresa: «Meglio, grazie».
 
 ### "Tesoro" + "!" (1 occurrences)
 - Predicted: None
@@ -9205,6 +11128,12 @@ Accuracy: 99.82%
 - Examples:
   - Via !
 
+### "Via" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Via».
+
 ### "Vieni" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -9282,6 +11211,18 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Vuoi "Le mille e una notte"?
+
+### "Wanda" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E Wanda: “È tardi, resta qui a dormire!”
+
+### "Wanda" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Non la riparo, perché è un ricordo di Wanda».
 
 ### "Westmoreland" + "?" (1 occurrences)
 - Predicted: None
@@ -9427,6 +11368,12 @@ Accuracy: 99.82%
 - Examples:
   - Eppure eravamo d'accordo !
 
+### "accordo" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Su una cosa sono sempre d'accordo: io dovevo votare.
+
 ### "acqua" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -9529,11 +11476,23 @@ Accuracy: 99.82%
 - Examples:
   - Dovete aiutarci !
 
+### "aiutare" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Se va via da sola, nessuno la può aiutare».
+
 ### "aiutarti" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - E come posso aiutarti ?
+
+### "aiuti" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Mi aiuti: che cosa posso rompere?»
 
 ### "aiuto" + "!" (1 occurrences)
 - Predicted: None
@@ -9589,11 +11548,23 @@ Accuracy: 99.82%
 - Examples:
   - Ma io ne ho scritto un'altra !
 
+### "altri" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Poi dice agli altri: «Andiamo».
+
 ### "altri" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Desideri la roba degli altri ?
+
+### "altro" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Stasera canta un altro».
 
 ### "alzati" + "!" (1 occurrences)
 - Predicted: None
@@ -9606,6 +11577,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Ahmed ti ama !
+
+### "ama" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Poi dico quello che la gente vuole sentire: «Sta bene», «La ama», «È qui con noi».
 
 ### "amanda" + "»" (1 occurrences)
 - Predicted: Space
@@ -9667,11 +11644,11 @@ Accuracy: 99.82%
 - Examples:
   - Le persone che incontro in ogni volo sono gli amici "porzione singola".
 
-### "amici" + "»" (1 occurrences)
+### "amici" + ":" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «I Beller hanno ucciso un mucchio di miei amici», disse Rudolph.
+  - Anche per mio padre siamo ancora amici: non gli ho detto dei soldi.
 
 ### "amico" + "!" (1 occurrences)
 - Predicted: None
@@ -9733,12 +11710,6 @@ Accuracy: 99.82%
 - Examples:
   - Dormi ancora ?
 
-### "ancora" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Devo scusarmi ancora», dissi.
-
 ### "andarcene" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -9750,12 +11721,6 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Non ti lascio andare !
-
-### "andare" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Ma ora dobbiamo andare», disse.
 
 ### "andato" + "!" (1 occurrences)
 - Predicted: None
@@ -9774,6 +11739,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Dai, attacca il cavallo che ce ne andiamo !
+
+### "andiamo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Allora andiamo» dice agli altri.
 
 ### "andrete" + "?" (1 occurrences)
 - Predicted: None
@@ -9804,12 +11775,6 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Lo spogliarello a cinquant'anni ?
-
-### "anni" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Mio padre è morto da quasi due anni», risposi.
 
 ### "anno" + "!" (1 occurrences)
 - Predicted: None
@@ -9883,6 +11848,18 @@ Accuracy: 99.82%
 - Examples:
   - Mi sto preparando per il mio appuntamento "cieco".
 
+### "aprire" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «No, non deve aprire» dice papà.
+
+### "aprirla" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Non ho mai avuto il coraggio di aprirla».
+
 ### "apro" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -9918,6 +11895,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Questa è la tua arma , Mitsuko?
+
+### "armadio" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma ora Viola non è nell'armadio: è qui.
 
 ### "armato" + "!" (1 occurrences)
 - Predicted: None
@@ -9960,6 +11943,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Il mattino arriva ?
+
+### "arrivano" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E allora non so se i soldi arrivano».
 
 ### "arrivare" + "?" (1 occurrences)
 - Predicted: None
@@ -10038,6 +12027,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Potrebbe essere quello che stavi aspettando ?
+
+### "aspettando" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Mia sorella mi sta aspettando».
 
 ### "aspettato" + "!" (1 occurrences)
 - Predicted: None
@@ -10159,6 +12154,12 @@ Accuracy: 99.82%
 - Examples:
   - Ehi, noi al ritorno prendiamo l’autobus !
 
+### "autobus" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Va a prendere l'autobus».
+
 ### "avanguardia" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -10188,6 +12189,12 @@ Accuracy: 99.82%
 - Actual: None
 - Examples:
   - «Mio padre li aveva» disse Kat.
+
+### "avevi" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ci hai dato tutto quello che avevi» dice Tommaso alla fine.
 
 ### "avvenimento" + "!" (1 occurrences)
 - Predicted: None
@@ -10273,6 +12280,12 @@ Accuracy: 99.82%
 - Examples:
   - E poi, non chiamerò il bambino "Pablito".
 
+### "bambino" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Mia moglie aspetta un bambino: me lo ha detto, e il giorno dopo ero già qui.
+
 ### "bamboccio" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -10290,12 +12303,6 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Qui nei bar ?
-
-### "bar" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Comincia col saldare tutti i conti più grossi del bar», suggerii.
 
 ### "bara" + "?" (1 occurrences)
 - Predicted: None
@@ -10374,12 +12381,6 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Lo conosco benissimo !
-
-### "benissimo" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Agnello e cavolo vanno benissimo», dissi.
 
 ### "bere" + "?" (1 occurrences)
 - Predicted: None
@@ -10507,6 +12508,12 @@ Accuracy: 99.82%
 - Examples:
   - Dai, lascialo bruciare ?
 
+### "bugia" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Adesso è di nuovo tutta una bugia: «Sta bene», «È felice», «È qui con noi».
+
 ### "bugiarda" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -10548,6 +12555,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Vitia, stai buono !
+
+### "buono" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma c'è troppo sale, e non è buono».
 
 ### "busone" + "!" (1 occurrences)
 - Predicted: None
@@ -10615,6 +12628,12 @@ Accuracy: 99.82%
 - Examples:
   - Sei stata nella mia camera ?
 
+### "camion" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Oggi siamo i due del camion».
+
 ### "cammelli" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -10626,6 +12645,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Struzzi e cammelli ?
+
+### "camminare" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - La gamba mi fa molto male, e non posso più camminare».
 
 ### "campagna" + "!" (1 occurrences)
 - Predicted: None
@@ -10681,11 +12706,23 @@ Accuracy: 99.82%
 - Examples:
   - A cantare "Tanti auguri" alla zia.
 
+### "cantare" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Non l'ho visto, ma l'ho sentito cantare».
+
 ### "canzone" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - E un giorno mentre canterò questa canzone ?
+
+### "canzone" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E io amo quella canzone».
 
 ### "canzoni" + "?" (1 occurrences)
 - Predicted: None
@@ -10699,11 +12736,29 @@ Accuracy: 99.82%
 - Examples:
   - Non ne sei capace !
 
+### "capisco" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Adesso capisco» scrive Vera.
+
 ### "capiscono" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - E se non le capiscono ?
+
+### "capitano" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma ho paura di dire tutto al capitano: forse vuole tornare a casa subito».
+
+### "capitano" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Anche il mio capitano» dice il re.
 
 ### "capito" + "»" (1 occurrences)
 - Predicted: Space
@@ -10711,11 +12766,23 @@ Accuracy: 99.82%
 - Examples:
   - «Ho capito», dissi.
 
+### "capo" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Vuole parlare con me, ma al telefono c'è il capo: «Suo marito?
+
 ### "capo" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - L'ingegnere capo ?
+
+### "capo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - È un vecchio computer, lo dice anche il capo».
 
 ### "cappello" + "!" (1 occurrences)
 - Predicted: None
@@ -10824,12 +12891,6 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - No, vado a casa "casa"!
-
-### "casa" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «È come per una casa», dissi.
 
 ### "cascato" + "!" (1 occurrences)
 - Predicted: None
@@ -10999,6 +13060,12 @@ Accuracy: 99.82%
 - Examples:
   - Dovremmo chiamarci "Cicogne"?
 
+### "chiamare" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E io non devo più chiamare».
+
 ### "chiamarono" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -11022,6 +13089,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - E se la chiamassimo "polizza anti-morte solitaria"?
+
+### "chiamato" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma la gente aveva paura, e nessuno l'ha chiamato».
 
 ### "chiamava" + "?" (1 occurrences)
 - Predicted: None
@@ -11077,11 +13150,29 @@ Accuracy: 99.82%
 - Examples:
   - È chiaro ?
 
+### "chiave" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ecco la chiave».
+
 ### "chiavi" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Ha le chiavi ?
+
+### "chiavi" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma se tu sei a casa, non ho bisogno di chiavi».
+
+### "chiede" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Poi mi chiede: «Tuo padre è arrabbiato con me?»
 
 ### "chiede" + "?" (1 occurrences)
 - Predicted: None
@@ -11119,6 +13210,12 @@ Accuracy: 99.82%
 - Examples:
   - Non ha chiesto "per cosa".
 
+### "chiesto" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «L'ultima notte, a letto, gli ho chiesto: “Sei felice?”» dice.
+
 ### "chirurgo" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -11130,12 +13227,6 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - E va bene, ciao !
-
-### "cibo" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Il cuoco può barattare le scorte speciali della nave con del cibo», dissi.
 
 ### "cicatrice" + "?" (1 occurrences)
 - Predicted: None
@@ -11227,6 +13318,12 @@ Accuracy: 99.82%
 - Examples:
   - E abbiamo due nuovi colleghi "scollegati".
 
+### "combattere" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Allora non andiamo a combattere» dice Tommaso.
+
 ### "come" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -11275,6 +13372,12 @@ Accuracy: 99.82%
 - Examples:
   - Salvagli la vita e io ti compenserò !
 
+### "compleanno" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Domani non è più il mio compleanno».
+
 ### "complesse" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -11311,11 +13414,23 @@ Accuracy: 99.82%
 - Examples:
   - Si può comprare ?
 
+### "comprare" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «La casa mi piace, e la voglio comprare» mi dice.
+
 ### "comprendere" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Perché solo io devo comprendere ?
+
+### "computer" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Iris è un computer: mi fa il caffè, parla con me e pensa a tutto.
 
 ### "concerto" + "!" (1 occurrences)
 - Predicted: None
@@ -11455,6 +13570,12 @@ Accuracy: 99.82%
 - Examples:
   - Per favore mi da quella coperta ?
 
+### "coraggio" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Allora adesso devi avere coraggio» scrive Vera.
+
 ### "coriandoli" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -11514,6 +13635,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Quelle sì che erano cose "temporanee"!
+
+### "cose" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Era Wanda che rompeva le cose».
 
 ### "costa" + "?" (1 occurrences)
 - Predicted: None
@@ -11610,6 +13737,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Guarda dove hanno messo la cucina !
+
+### "cucinare" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Sì, ma so anche cucinare».
 
 ### "cugino" + """ (1 occurrences)
 - Predicted: None
@@ -12013,6 +14146,12 @@ Accuracy: 99.82%
 - Examples:
   - C'è bisogno di dirlo ?
 
+### "dirlo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma lui aveva paura di dirlo».
+
 ### "dirti" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -12048,12 +14187,6 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Centro di disintossicazione ??
-
-### "dispiace" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Mi dispiace», dissi.
 
 ### "disse" + """ (1 occurrences)
 - Predicted: None
@@ -12102,6 +14235,12 @@ Accuracy: 99.82%
 - Actual: None
 - Examples:
   - «Temo che usiamo titoli diversi», disse Saunders.
+
+### "diverso" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «È tutto così diverso» dice.
 
 ### "divertiti" + "!" (1 occurrences)
 - Predicted: None
@@ -12157,6 +14296,12 @@ Accuracy: 99.82%
 - Examples:
   - Questa è per i cuori che provano dolore ?
 
+### "domanda" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Prima domanda: che tipo di uomo era tuo padre?»
+
 ### "domande" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -12181,6 +14326,12 @@ Accuracy: 99.82%
 - Examples:
   - Sei una donna "cazzuta".
 
+### "donna" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ma ieri lui era lì fuori con una donna».
+
 ### "donne" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -12199,6 +14350,12 @@ Accuracy: 99.82%
 - Examples:
   - Poi, tre giorni dopo --oggi-- fui chiamato per testimoniare.
 
+### "dopo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Allora posso dirglielo dopo».
+
 ### "doppio" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -12210,6 +14367,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Non dormi ?
+
+### "dormo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Così suono io, e non dormo».
 
 ### "doti" + "?" (1 occurrences)
 - Predicted: None
@@ -12228,6 +14391,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - E dove ?
+
+### "dove" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ma non so dove».
 
 ### "dovrei" + "?" (1 occurrences)
 - Predicted: None
@@ -12379,12 +14548,6 @@ Accuracy: 99.82%
 - Examples:
   - Cosa c'entra ?
 
-### "entra" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Amanda, entra», disse.
-
 ### "entrare" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -12463,6 +14626,18 @@ Accuracy: 99.82%
 - Examples:
   - Come vi è parsa la mia esibizione ?
 
+### "esiste" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma non esiste: è solo una mia idea.
+
+### "esiste" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Vera non esiste».
+
 ### "esorcista" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -12487,23 +14662,35 @@ Accuracy: 99.82%
 - Examples:
   - Ma chi è, quella dentona di quest'estate ?
 
+### "età" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Aveva la tua età».
+
 ### "evitare" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - E alle malformazioni genetiche che si potrebbero evitare ?
 
-### "fa" + "»" (1 occurrences)
+### "fa" + ":" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «L’ultima astronave è arrivata vent’anni fa», rispose Chiang.
+  - Ma lo fa: taglia solo un po'.
 
 ### "facciamo" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Mentre voi al Comune, non sapete neanche cosa facciamo !
+
+### "faccio" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Da solo non ce la faccio» mi dice.
 
 ### "facendo" + "?" (1 occurrences)
 - Predicted: None
@@ -12516,6 +14703,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - E cosa facevano ?
+
+### "facile" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Volevo fare la pasta di mia madre, ma non è facile».
 
 ### "facilmente" + "»" (1 occurrences)
 - Predicted: Space
@@ -12601,6 +14794,12 @@ Accuracy: 99.82%
 - Examples:
   - Che altro mi farà ?
 
+### "farà" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ce la farà» mi dice.
+
 ### "farò" + "." (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -12649,23 +14848,11 @@ Accuracy: 99.82%
 - Examples:
   - Fermi così, per favore !
 
-### "favore" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Dobbiamo chiederti un favore», disse infine Clorinda.
-
 ### "federale" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Per il camerata federale !
-
-### "felice" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Non voglio disturbare una coppietta felice», rispose Clark.
 
 ### "felicità" + "!" (1 occurrences)
 - Predicted: None
@@ -12703,6 +14890,12 @@ Accuracy: 99.82%
 - Examples:
   - Stai fermo !
 
+### "festa" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Io capisco solo «stasera» e «alla festa».
+
 ### "fiamminghi" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -12726,6 +14919,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Non parlare dei miei figli !
+
+### "figli" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «E i bambini sono i suoi figli» le dico.
 
 ### "figlia" + "!" (1 occurrences)
 - Predicted: None
@@ -12775,6 +14974,12 @@ Accuracy: 99.82%
 - Examples:
   - «Sono felice di conoscerla, finalmente» dissi.
 
+### "finire" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ma voglio sapere come va a finire».
+
 ### "finisce" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -12786,6 +14991,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Allora è finita !
+
+### "finita" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «La guerra è finita» dice poi.
 
 ### "finta" + "!" (1 occurrences)
 - Predicted: None
@@ -12853,6 +15064,12 @@ Accuracy: 99.82%
 - Examples:
   - Parla francese ?
 
+### "francese" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma adesso lo fa in francese».
+
 ### "francesi" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -12901,6 +15118,12 @@ Accuracy: 99.82%
 - Examples:
   - In fretta !
 
+### "fretta" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E adesso non parla più in fretta: «Vuoi cantare la canzone del paese?
+
 ### "fu" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -12937,6 +15160,12 @@ Accuracy: 99.82%
 - Examples:
   - Effetto garantito !
 
+### "gatto" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Mi dispiace per il gatto».
+
 ### "generale" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -12961,6 +15190,12 @@ Accuracy: 99.82%
 - Examples:
   - Chiderle una cosa del genere ?
 
+### "genere" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «In trent'anni Dario non mi ha mai detto una cosa del genere» dice Irma.
+
 ### "generosità" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -12972,6 +15207,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Se è vero che Dio ha creato tutti noi, dovrebbe essere più generoso !
+
+### "gente" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma soprattutto c'è la gente: adesso vogliono venire tutti.
 
 ### "geometrico" + "?" (1 occurrences)
 - Predicted: None
@@ -13027,18 +15268,6 @@ Accuracy: 99.82%
 - Examples:
   - Suor Maria, in quale convento alloggiate in questi giorni ?
 
-### "giorni" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Proviamo per tre giorni», dissi.
-
-### "giorno" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Ci siamo sposate lo stesso giorno», disse.
-
 ### "giovani" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -13074,6 +15303,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - È vero quello che si dice in giro ?
+
+### "giudice" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Stamattina una donna ha detto al giudice: “Quella notte guidavo io”».
 
 ### "giunto" + "?" (1 occurrences)
 - Predicted: None
@@ -13111,6 +15346,12 @@ Accuracy: 99.82%
 - Examples:
   - E quando ti buttano giù ?
 
+### "governo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Allora deve decidere il governo» dice il sindaco.
+
 ### "grammofono" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -13128,12 +15369,6 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - La grande "cacciatrice".
-
-### "grande" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Ma te la stai cavando alla grande», dissi.
 
 ### "grande" + "“" (1 occurrences)
 - Predicted: Space
@@ -13273,6 +15508,12 @@ Accuracy: 99.82%
 - Examples:
   - E ho "FBI" che viene programmato questa domenica.
 
+### "ho" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - In cucina mangiano tutto quello che ho: il pane, le uova, il pesce.
+
 ### "identità" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -13302,6 +15543,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Vieni qui immediatamente !
+
+### "imparare" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Posso imparare».
 
 ### "impazzire" + "»" (1 occurrences)
 - Predicted: Space
@@ -13356,6 +15603,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Questo ancora prima di arrivare all'incidente "Chevalier".
+
+### "incidente" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - È per l'incidente».
 
 ### "incontrati" + "?" (1 occurrences)
 - Predicted: None
@@ -13627,6 +15880,12 @@ Accuracy: 99.82%
 - Examples:
   - La terza lettera più frequente nell'esperanto è la "e".
 
+### "ladri" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dice che sono sempre da sola, e che qui ci sono i ladri».
+
 ### "laggiù" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -13669,17 +15928,17 @@ Accuracy: 99.82%
 - Examples:
   - Ma, signor Aurelio, lo lasciate lassù ?
 
+### "latte" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Non c'è più latte».
+
 ### "lavorando" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - E non stiamo lavorando ?
-
-### "lavorare" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Chi vuole mangiare, deve lavorare», annunciai.
 
 ### "lavori" + "!" (1 occurrences)
 - Predicted: None
@@ -13770,6 +16029,18 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - La lettera "A" è rotta.
+
+### "lettera" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Poi, un giorno, tra i compiti c'è di nuovo una lettera: «Mamma è a casa.
+
+### "lettera" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ho letto di nuovo la tua lettera» dice.
 
 ### "letto" + "?" (1 occurrences)
 - Predicted: None
@@ -13867,11 +16138,11 @@ Accuracy: 99.82%
 - Examples:
   - E mi misi a correre Corsi così lontano ?
 
-### "loro" + "»" (1 occurrences)
+### "lontano" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «Sei una di loro», disse Bombastico.
+  - «Molto lontano».
 
 ### "luce" + "?" (1 occurrences)
 - Predicted: None
@@ -13879,11 +16150,11 @@ Accuracy: 99.82%
 - Examples:
   - Ma chi ha spento la luce ?
 
-### "lui" + "»" (1 occurrences)
+### "lungo" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «Non c’è molto che non sia legato a lui», rispose David.
+  - Senza un rene nuovo non posso vivere a lungo».
 
 ### "macchia" + "?" (1 occurrences)
 - Predicted: None
@@ -13891,11 +16162,11 @@ Accuracy: 99.82%
 - Examples:
   - Può farla trionfare solo con soldati senza macchia ?
 
-### "macchina" + "»" (1 occurrences)
+### "macchina" + ":" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Sapevo che si chiamava «scrivere a macchina», ma non l’avevo mai visto farlo.
+  - Paolo è in macchina: nella neve si è fatto male, e non può camminare.
 
 ### "madre" + """ (1 occurrences)
 - Predicted: None
@@ -13920,12 +16191,6 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Grazie, sei magnifica !
-
-### "male" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Meno male», disse Clorinda.
 
 ### "maledetto" + """ (1 occurrences)
 - Predicted: None
@@ -13963,6 +16228,12 @@ Accuracy: 99.82%
 - Examples:
   - E tu non mangi ?
 
+### "mangia" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Fa la minestra per tutti, ma lei non la mangia».
+
 ### "mangiando" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -13975,17 +16246,17 @@ Accuracy: 99.82%
 - Examples:
   - Spiacente, non lo posso mangiare - sono diabetica.
 
+### "mangiare" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Stasera siamo fuori a mangiare: Ivana, il suo papà e io.
+
 ### "mangiare" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - C'è da mangiare ?
-
-### "mangiare" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Però servono da mangiare» dissi.
 
 ### "mangiarlo" + "!" (1 occurrences)
 - Predicted: None
@@ -14083,12 +16354,6 @@ Accuracy: 99.82%
 - Examples:
   - La matrigna ?
 
-### "matrimonio" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Ecco che cosa significavano le battute al matrimonio», dissi.
-
 ### "matta" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -14119,6 +16384,18 @@ Accuracy: 99.82%
 - Examples:
   - Which part of that means "mouth"?
 
+### "medicina" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Assunta sta male, e ha bisogno di una medicina».
+
+### "medium" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Non sono una vera medium» dico.
+
 ### "meglio" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -14130,12 +16407,6 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Vi sentite meglio ?
-
-### "meglio" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Molto meglio», rispose.
 
 ### "memoria" + "?" (1 occurrences)
 - Predicted: None
@@ -14209,12 +16480,6 @@ Accuracy: 99.82%
 - Examples:
   - Una merdosa "tana di coniglio" che hai letto sul Times?
 
-### "mese" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Qualche mese», disse Nicholas.
-
 ### "mesi" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -14226,6 +16491,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Bella roba, e ci vai a messa ?
+
+### "messaggio" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Se serve qualcosa, sul tavolo c'è un messaggio: «Più pane».
 
 ### "messo" + """ (1 occurrences)
 - Predicted: None
@@ -14287,6 +16558,12 @@ Accuracy: 99.82%
 - Examples:
   - I miei "matzos" li hai trovati?
 
+### "miei" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «È stato uno dei miei» dice.
+
 ### "miglior" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -14335,17 +16612,17 @@ Accuracy: 99.82%
 - Examples:
   - «Ci vorranno alcuni minuti», dissi.
 
+### "mio" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma Ada vuole il mio: «Tu hai più torta di me!»
+
 ### "mio" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Norma, amore mio ?
-
-### "mio" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Il tuo mondo non è come il mio», disse Arthur.
 
 ### "mischiò" + """ (1 occurrences)
 - Predicted: None
@@ -14370,6 +16647,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Per questo dobbiamo fare qualcosa, lottare in qualche modo !
+
+### "moglie" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dopo una settimana mi chiama mia moglie: è nato mio figlio!
 
 ### "moglie" + "?" (1 occurrences)
 - Predicted: None
@@ -14425,11 +16708,11 @@ Accuracy: 99.82%
 - Examples:
   - Bene, pronto per il mio gran momento "FBI".
 
-### "mondo" + "»" (1 occurrences)
+### "morire" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «Questo è il vostro mondo», spiegò il capitano Gunther.
+  - Wanda l'ha rotta il giorno prima di morire».
 
 ### "morti" + "!" (1 occurrences)
 - Predicted: None
@@ -14497,11 +16780,11 @@ Accuracy: 99.82%
 - Examples:
   - Mi fai morire, Gradisca, Greta Garbo si deve andare a nascondere !
 
-### "nave" + "»" (1 occurrences)
+### "nascondino" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «Bella nave», disse.
+  - «Niente nascondino».
 
 ### "navi" + "»" (1 occurrences)
 - Predicted: Space
@@ -14551,12 +16834,6 @@ Accuracy: 99.82%
 - Examples:
   - Non avete sensibilità, nessuna !
 
-### "nessuno" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Non la chiede quasi nessuno» rispose.
-
 ### "nette" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -14568,6 +16845,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Il pic-nic !
+
+### "no" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Mio padre, Pietro, ha votato no: non vuole lasciare la sua casa.
 
 ### "nobili" + "!" (1 occurrences)
 - Predicted: None
@@ -14586,6 +16869,18 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - I nobili a noleggio ?
+
+### "nome" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - In un compito non c'è niente, solo il nome: Giada.
+
+### "nome" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma adesso mi serve il nome».
 
 ### "nominato" + """ (1 occurrences)
 - Predicted: None
@@ -14653,12 +16948,6 @@ Accuracy: 99.82%
 - Examples:
   - Andavamo a vederlo tutti i giorni, e io me lo sognavo anche la notte !
 
-### "notte" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Mi dicono che potrebbe bastare una notte», rispose Saunders.
-
 ### "novità" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -14682,6 +16971,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Perché non vuoi che ti dia il suo numero ?
+
+### "nuove" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dopo una settimana, sul computer ci sono delle parole nuove:
 
 ### "nuovo" + """ (1 occurrences)
 - Predicted: None
@@ -14851,6 +17146,12 @@ Accuracy: 99.82%
 - Examples:
   - «Ho salvato queste due dalla sgualdrina dell’orrore» annunciò Piotr.
 
+### "ospedale" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Siamo all'ospedale: io, Giada e Matteo.
+
 ### "ospite" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -14887,17 +17188,35 @@ Accuracy: 99.82%
 - Examples:
   - Lasciaci in pace !
 
+### "padre" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Il nome l'ha scelto mio padre: diceva che mangia tutto il giorno e non fa niente, proprio come un generale.
+
 ### "paese" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Uno così lo trovavi anche al paese !
 
+### "paese" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Stasera, alla festa, da sola, davanti a tutto il paese».
+
 ### "pagare" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Quando hai intenzione di pagare ?
+
+### "pagare" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «La stanza non la deve pagare».
 
 ### "paghi" + "!" (1 occurrences)
 - Predicted: None
@@ -14910,6 +17229,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - L'informazione è disponibile alla pagina "Direzione del Traffico".
+
+### "palco" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Il mio lavoro è portare le cose sul palco: la casa, la porta, il treno, il sole.
 
 ### "palla" + "?" (1 occurrences)
 - Predicted: None
@@ -14934,6 +17259,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Passami il pane !
+
+### "pane" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Se serve qualcosa, sul tavolo c'è un messaggio: «Più pane».
 
 ### "panico" + "»" (1 occurrences)
 - Predicted: Space
@@ -14983,6 +17314,12 @@ Accuracy: 99.82%
 - Examples:
   - «Credo che andremo in pari», dissi.
 
+### "parla" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Anna è qui, ma non mi parla: la spia non deve sapere chi è.
+
 ### "parla" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -14994,12 +17331,6 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Non me ne parlare !
-
-### "parlare" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Dobbiamo parlare», disse.
 
 ### "parlarti" + "»" (1 occurrences)
 - Predicted: Space
@@ -15024,6 +17355,12 @@ Accuracy: 99.82%
 - Actual: None
 - Examples:
   - «Dovete avere un’altra parola», disse Arthur.
+
+### "parole" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Sulla porta ci sono queste parole: «Il negozio delle cose perse».
 
 ### "parta" + "»" (1 occurrences)
 - Predicted: Space
@@ -15247,6 +17584,12 @@ Accuracy: 99.82%
 - Examples:
   - «Non capisco perché», disse Sparhawk.
 
+### "perde" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma il prezzo è questo: il ragazzo lo perde».
+
 ### "perdere" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -15265,11 +17608,23 @@ Accuracy: 99.82%
 - Examples:
   - «Sono criminali molto pericolosi», sottolineò Saunders.
 
+### "pericoloso" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Fuori è pericoloso».
+
 ### "permetterebbero" + "." (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Ma te lo permetterebbero .
+
+### "perse" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Sulla porta ci sono queste parole: «Il negozio delle cose perse».
 
 ### "persona" + "!" (1 occurrences)
 - Predicted: None
@@ -15282,6 +17637,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Che io sono una persona "sì" e tu ci allevi in un ambiente "no".
+
+### "persona" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Qui canta solo una persona: il signor Galli.
 
 ### "persona" + "?" (1 occurrences)
 - Predicted: None
@@ -15307,17 +17668,17 @@ Accuracy: 99.82%
 - Examples:
   - I bottoni e il sapone con le persone ?
 
-### "persone" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «A volte i viaggiatori stellari fanno cose terribili alle persone», disse.
-
 ### "pesante" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - «Capitana, il timone è pesante», cominciò.
+
+### "pescare" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Aldo le dice come si fa a pescare: dove, quando, con che cosa.
 
 ### "pescato" + "»" (1 occurrences)
 - Predicted: Space
@@ -15331,6 +17692,12 @@ Accuracy: 99.82%
 - Examples:
   - Non fare il selvaggio, adopera il coltello da pesce !
 
+### "pesce" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E oggi ho fatto il pesce: è in cucina.
+
 ### "pesi" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -15342,12 +17709,6 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Hey, piccole pesti !
-
-### "piace" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Mi piace», dissi.
 
 ### "piaceranno" + "!" (1 occurrences)
 - Predicted: None
@@ -15367,11 +17728,29 @@ Accuracy: 99.82%
 - Examples:
   - Perché piange ?
 
+### "piangere" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Stanotte ho sentito Giada piangere» mi dice.
+
+### "piano" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Più piano» le dico.
+
 ### "piatti" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - I piatti ?
+
+### "piatti" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Tu fai i piatti» mi dice.
 
 ### "pic-nic" + "!" (1 occurrences)
 - Predicted: None
@@ -15427,12 +17806,6 @@ Accuracy: 99.82%
 - Examples:
   - Siete interessato alla pittura !
 
-### "più" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Avremo a bordo quattro persone in più», dissi.
-
 ### "po'" + "a" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -15451,6 +17824,12 @@ Accuracy: 99.82%
 - Examples:
   - Non vorresti cambiare idea e restare ancora un po' con noi?
 
+### "po'" + "domani" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Vuoi tagliare ancora un po' domani?»
+
 ### "po'" + "e" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -15463,17 +17842,41 @@ Accuracy: 99.82%
 - Examples:
   - Sto a casa oggi, mi sento un po' giù.
 
+### "po'" + "lì" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Un po' qui e un po' lì».
+
+### "po'" + "ne" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - «Ma un po' ne hai ancora!
+
 ### "po'" + "più" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Poteva essere evitato con un po' più di attenzione.
 
+### "po'" + "qui" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Un po' qui e un po' lì».
+
 ### "po'" + "stanca" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Stai bene? Hai una faccia un po' stanca oggi.
+
+### "po'" + "è" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Io voglio sempre solo un po', ma per Renzo un po' è molto.
 
 ### "pochissimo" + "»" (1 occurrences)
 - Predicted: Space
@@ -15516,6 +17919,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - E poi "l'allegria sta arrivando".
+
+### "poi" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E poi: «Ernesto, è tutto qui grazie a loro.
 
 ### "poi" + "»" (1 occurrences)
 - Predicted: Space
@@ -15583,6 +17992,18 @@ Accuracy: 99.82%
 - Examples:
   - "Prima l'ho incontrato sulla porta "E ora, ragazze, sono in lutto!
 
+### "porta" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Alle due ho sentito la porta: qualcuno è uscito.
+
+### "portafoglio" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ho io il suo portafoglio» gli dico.
+
 ### "portano" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -15631,11 +18052,29 @@ Accuracy: 99.82%
 - Examples:
   - Come è possibile ?
 
+### "possibile" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Non è possibile» scrivo.
+
 ### "possibilità" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - E non abbiamo nessuna possibilità ?
+
+### "posso" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma non posso: il gatto è qui, e il letto è tutto per lui!
+
+### "posso" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Mi dispiace molto, ma non posso».
 
 ### "post" + """ (1 occurrences)
 - Predicted: None
@@ -15702,6 +18141,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Questo dice i suoi difetti, non i suoi pregi !
+
+### "prego" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ti prego» dice, «non chiamare nessuno».
 
 ### "premere" + """ (1 occurrences)
 - Predicted: None
@@ -15793,23 +18238,29 @@ Accuracy: 99.82%
 - Examples:
   - Perché mi hai svegliato presto ?
 
+### "presto" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «È ancora fuori, ma sarà qui presto» dice papà.
+
 ### "preziose" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - In effetti sono due mani d'oro, due mani preziose !
 
+### "prezzo" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma qui tutto ha un prezzo: oggi devi mangiare con me».
+
 ### "prigione" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Ha aiutato nostra madre a partorire in prigione ?
-
-### "prima" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Che probabilmente dovreste finire prima», dissi.
 
 ### "primo" + "?" (1 occurrences)
 - Predicted: None
@@ -15895,12 +18346,6 @@ Accuracy: 99.82%
 - Examples:
   - Sei pronta ?
 
-### "pronta" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Sul serio, quando lavori per me sei sempre sveglia e pronta», dissi.
-
 ### "pronti" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -15954,6 +18399,12 @@ Accuracy: 99.82%
 - Actual: None
 - Examples:
   - «Non proprio», risposi.
+
+### "prossimo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «L'anno prossimo» le dico.
 
 ### "protesta" + "?" (1 occurrences)
 - Predicted: None
@@ -16081,11 +18532,29 @@ Accuracy: 99.82%
 - Examples:
   - Che sapete di questo quadro ?
 
+### "qualcosa" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E alla fine di ogni libro mio padre ha scritto qualcosa: «L'assassino è il dottore.
+
 ### "qualcun" + "'" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - Non riesce a fare qualcun'altro questo?
+
+### "qualcuno" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Alla fine è arrivato qualcuno: era la polizia».
+
+### "qualcuno" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ha bisogno di qualcuno».
 
 ### "quale" + "?" (1 occurrences)
 - Predicted: None
@@ -16128,6 +18597,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Da quanto ?
+
+### "quattro" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Tra tre mesi saremo in quattro» dice.
 
 ### "quella" + """ (1 occurrences)
 - Predicted: None
@@ -16183,6 +18658,12 @@ Accuracy: 99.82%
 - Examples:
   - Ogni giorno dai un dollaro a questo "azzupepe".
 
+### "questo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Non posso dire alla nonna che ho rotto anche questo».
+
 ### "qui" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -16218,6 +18699,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Che cosa vi devo raccontare ?
+
+### "radio" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «C'è ancora la radio».
 
 ### "ragazza" + """ (1 occurrences)
 - Predicted: None
@@ -16261,6 +18748,12 @@ Accuracy: 99.82%
 - Examples:
   - Un’altra ragazza e un ragazzo ?
 
+### "ragazzo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ascoltami, ragazzo» dice Aldo.
+
 ### "ragione" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -16291,11 +18784,23 @@ Accuracy: 99.82%
 - Examples:
   - In realtà», dissi, «sono stati fatti molti progressi, solo che non si vedono.
 
+### "regalo" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma adesso ho il mio regalo: un cane tutto per me!
+
 ### "regalo" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Le ha comprato il regalo ?
+
+### "regalo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Sì, papà, è il tuo regalo» dice Piero.
 
 ### "relazione" + """ (1 occurrences)
 - Predicted: None
@@ -16314,6 +18819,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Quel trucco lo ha reso "l'Asso dell'Adriatico"!
+
+### "restare" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Io qui non voglio restare» mi dice Nora più tardi, a casa.
 
 ### "resterò" + """ (1 occurrences)
 - Predicted: None
@@ -16363,6 +18874,18 @@ Accuracy: 99.82%
 - Examples:
   - Non si sa cosa faccia, ma è ricco -- questi giovani misteriosi.
 
+### "ricordi" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Lui non sa che non ti ricordi: quando è con te, ci sono sempre anch'io».
+
+### "ricordo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Io non me lo ricordo».
+
 ### "ridi" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -16374,6 +18897,12 @@ Accuracy: 99.82%
 - Actual: None
 - Examples:
   - «È ridicolo», rispose.
+
+### "ridono" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ancora oggi, quando sono per strada, i bambini cantano male come me, e ridono».
 
 ### "riesco" + """ (1 occurrences)
 - Predicted: None
@@ -16435,6 +18964,12 @@ Accuracy: 99.82%
 - Examples:
   - Non rinnoviamo "disperato dolor che il cor mi preme".
 
+### "riparare" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Perché ci sono ancora molte cose da riparare».
+
 ### "riparazione" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -16483,6 +19018,12 @@ Accuracy: 99.82%
 - Examples:
   - Non può rispondere "sì" o "no"?
 
+### "rispondere" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Quella notte ho avuto paura di rispondere».
+
 ### "risponderà" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -16512,12 +19053,6 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - E rispose "Weh".
-
-### "risposta" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Ha diritto a una risposta», intervenne Pavelson.
 
 ### "ritardo" + "?" (1 occurrences)
 - Predicted: None
@@ -16555,6 +19090,12 @@ Accuracy: 99.82%
 - Examples:
   - E com'è che non saluti romanamente ?
 
+### "rotta" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «È ancora rotta» mi dice.
+
 ### "rublo" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -16590,6 +19131,18 @@ Accuracy: 99.82%
 - Actual: None
 - Examples:
   - «Un sacco», rispose Kat.
+
+### "sai" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Lo sai: non si fa».
+
+### "sai" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Lo sai».
 
 ### "sala" + "?" (1 occurrences)
 - Predicted: None
@@ -16705,12 +19258,6 @@ Accuracy: 99.82%
 - Examples:
   - Non so se questo è giusto o sbagliato ?
 
-### "sbagliato" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Ho fatto acquisti nel modo sbagliato», disse Kat.
-
 ### "sballo" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -16740,6 +19287,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Guardate, sono scappati !
+
+### "scatola" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «E allora adesso apri la scatola» scrive Vera.
 
 ### "scelto" + """ (1 occurrences)
 - Predicted: None
@@ -16873,17 +19426,23 @@ Accuracy: 99.82%
 - Examples:
   - Lei domattina deve andare in quella scuola ?
 
-### "scuola" + "»" (1 occurrences)
+### "scusa" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «Io insozzo i muri della scuola».
+  - «Perché non mi ha chiamato nemmeno per chiedermi scusa».
 
 ### "scuse" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - «Le mie scuse», diceva il biglietto nella cassetta della posta.
+
+### "scusi" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Con il caffè ho sbagliato, mi scusi» dice Iris.
 
 ### "scuso" + "»" (1 occurrences)
 - Predicted: Space
@@ -16951,12 +19510,6 @@ Accuracy: 99.82%
 - Examples:
   - «Ora la parte segreta», dissi.
 
-### "segreto" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Va bene, è arrivato il momento di svelare il mio piano segreto», dissi.
-
 ### "sei" + "??" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -17005,12 +19558,6 @@ Accuracy: 99.82%
 - Examples:
   - Non sono semplici "pirati"!
 
-### "sempre" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Lo faccio sempre», risposi.
-
 ### "senato" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -17040,6 +19587,18 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Non lo posso più sentire !
+
+### "sentire" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Poi dico quello che la gente vuole sentire: «Sta bene», «La ama», «È qui con noi».
+
+### "sentire" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Si fa già sentire» dice Iris.
 
 ### "sentito" + "?" (1 occurrences)
 - Predicted: None
@@ -17149,6 +19708,12 @@ Accuracy: 99.82%
 - Examples:
   - Sei sicura ?
 
+### "sicura" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Perché la nave non è sicura» dice Iris.
+
 ### "sicuro" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -17172,6 +19737,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Il signor "facciamoci dei ricordi".
+
+### "signora" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ieri ho detto a una signora: «O compra qualcosa, o va a casa».
 
 ### "signorino" + "!" (1 occurrences)
 - Predicted: None
@@ -17233,6 +19804,12 @@ Accuracy: 99.82%
 - Examples:
   - Ma, non lo so !
 
+### "so" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Adesso lo so: è lei la spia!
+
 ### "soci" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -17281,11 +19858,23 @@ Accuracy: 99.82%
 - Examples:
   - E anche quando la risposta è no o quando sto finendo i soldi ?
 
+### "sole" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «E voglio vedere il sole».
+
 ### "solo" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Vorrei che ci stesse da solo !
+
+### "solo" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Il gatto non è più da solo: è sempre con me.
 
 ### "soluzione" + "»" (1 occurrences)
 - Predicted: Space
@@ -17305,17 +19894,17 @@ Accuracy: 99.82%
 - Examples:
   - Sempre dalla Collezione Robert “Il bianco sonno“ di Susan Scott.
 
-### "sono" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Certo che lo sono», dissi.
-
 ### "sopra" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Mettila là sopra !
+
+### "sopra" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - La mia stanza è proprio lì sopra».
 
 ### "soprannome" + """ (1 occurrences)
 - Predicted: None
@@ -17364,12 +19953,6 @@ Accuracy: 99.82%
 - Actual: None
 - Examples:
   - «Continuate a sparare», ordinai agli addetti alle balestre navali.
-
-### "sparato" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Non ci hanno sparato», rispose il comandante anziano Parsons.
 
 ### "sparo" + "!" (1 occurrences)
 - Predicted: None
@@ -17455,6 +20038,12 @@ Accuracy: 99.82%
 - Examples:
   - Questa è per i cuori che si spezzano ?
 
+### "spie" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Niente spie».
+
 ### "spingere" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -17527,6 +20116,12 @@ Accuracy: 99.82%
 - Examples:
   - Come stai ?
 
+### "stalla" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Quella notte era nella stalla».
+
 ### "stampatrice" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -17545,6 +20140,18 @@ Accuracy: 99.82%
 - Examples:
   - "Forse è stanco "di avere sempre cura degli altri.
 
+### "stanco" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - A volte sono stanco: ogni giorno, per te, non sono nessuno.
+
+### "stanco" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Dopo dieci libri sono stanco» scrivo.
+
 ### "standard" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -17556,12 +20163,6 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Le orche si stanno "orcanizzando".
-
-### "stanza" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «C’è un’altra stanza», disse l’uomo.
 
 ### "stanza" + "—" (1 occurrences)
 - Predicted: Space
@@ -17731,6 +20332,12 @@ Accuracy: 99.82%
 - Examples:
   - Perché non hai continuato a studiare ?
 
+### "studiare" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Non ho più tempo per studiare».
+
 ### "stupida" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -17785,6 +20392,12 @@ Accuracy: 99.82%
 - Examples:
   - Chiedi a papà di portarti a fare un giro sulla "nave da crociera".
 
+### "suo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Se Silvia lo sa, mi vuole dare il suo».
+
 ### "suocera" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -17802,6 +20415,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Mentre stavo venendo qui, suonavano "The Night The Lights Went Out In Georgia".
+
+### "suono" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E quando non riesco a dormire, suono».
 
 ### "supporre" + "?" (1 occurrences)
 - Predicted: None
@@ -17833,11 +20452,11 @@ Accuracy: 99.82%
 - Examples:
   - «È per questo che è una svendita» rispose.
 
-### "sì" + "»" (1 occurrences)
+### "sì" + ":" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «Io sì», disse Nonna.
+  - Mia moglie, Nora, ha votato sì: è incinta, e qui non c'è un medico.
 
 ### "tacchi" + "?" (1 occurrences)
 - Predicted: None
@@ -17929,6 +20548,12 @@ Accuracy: 99.82%
 - Examples:
   - È tedesco ?
 
+### "tedesco" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Cerco un soldato tedesco» dice Tommaso.
+
 ### "telefonate" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -17983,6 +20608,12 @@ Accuracy: 99.82%
 - Examples:
   - «I cavi sono fissati e tesati», disse infine.
 
+### "tesoro" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Va bene così, tesoro» dice Aldo.
+
 ### "ti" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -18025,17 +20656,17 @@ Accuracy: 99.82%
 - Examples:
   - Capisci, tonta ?
 
-### "tornare" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Potrebbero tornare», replicò Nicholas.
-
 ### "tornata" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - «Sono appena tornata», risposi.
+
+### "tornato" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma Stefano non è tornato».
 
 ### "torni" + "?" (1 occurrences)
 - Predicted: None
@@ -18054,6 +20685,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Ti dispiace respirare più tranquillamente ?
+
+### "tranquillo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Con un drago davanti alla porta, sto più tranquillo».
 
 ### "transgenesi" + "?" (1 occurrences)
 - Predicted: None
@@ -18097,11 +20734,23 @@ Accuracy: 99.82%
 - Examples:
   - Sembra un treno !
 
+### "treno" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - La donna vuole andare via, ma siamo su un treno: dove può andare?
+
 ### "troppi" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Ci sono troppi "diversi", Chris.
+
+### "troppo" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ma è troppo: io non ci sono più, c'è solo il naso!
 
 ### "troppo" + "?" (1 occurrences)
 - Predicted: None
@@ -18277,6 +20926,12 @@ Accuracy: 99.82%
 - Examples:
   - Solo un "Kamonanban" (anatra in brodo) e una tempura di "Soba".
 
+### "una" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Tu ne hai una».
+
 ### "undici" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -18306,12 +20961,6 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Ah, era un gran bell'uomo !
-
-### "uomo" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «È un brav’uomo», disse Agatha.
 
 ### "urlassi" + """ (1 occurrences)
 - Predicted: None
@@ -18367,6 +21016,12 @@ Accuracy: 99.82%
 - Examples:
   - «Dicevano tutti cose carine sull’uvetta», rispose.
 
+### "va" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «No, così non va» mi dice sempre.
+
 ### "vada" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -18378,6 +21033,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Vuoi che me ne vada ?
+
+### "vado" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Allora vado» dice.
 
 ### "vai" + "!" (1 occurrences)
 - Predicted: None
@@ -18451,6 +21112,12 @@ Accuracy: 99.82%
 - Examples:
   - «Ho interrogato le vedette», disse Henrison.
 
+### "vedo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Lo vedo» dice Teresa.
+
 ### "vedrai" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -18480,12 +21147,6 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Che altro puoi vendere ?
-
-### "vendere" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Abbiamo ogni genere di cose da vendere», disse Kat.
 
 ### "venerdì" + "“" (1 occurrences)
 - Predicted: Space
@@ -18583,12 +21244,6 @@ Accuracy: 99.82%
 - Examples:
   - La Madonna vi "strascini" tutti quanti !
 
-### "via" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Non volevo mandarti via» disse.
-
 ### "viaggio" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -18600,6 +21255,12 @@ Accuracy: 99.82%
 - Actual: Space
 - Examples:
   - Cammino lungo il viale ?
+
+### "vicino" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Sono qui vicino» dice Karl, «e domani mattina vogliono far saltare il ponte.
 
 ### "vie" + "," (1 occurrences)
 - Predicted: None
@@ -18679,12 +21340,6 @@ Accuracy: 99.82%
 - Examples:
   - «Non li ho visti», disse Sparhawk.
 
-### "visto" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «L’ho visto», dissi sorridendo.
-
 ### "viva" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -18703,11 +21358,29 @@ Accuracy: 99.82%
 - Examples:
   - La cosa più semplice non sarebbe vivere ?
 
+### "vivere" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Io voglio solo vivere».
+
+### "vivo" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - L'uomo è vivo: è scappato da sua moglie, e adesso lavora in un'altra città.
+
 ### "vivo" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - "Perché è ancora vivo ?"
+
+### "vivo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Sono vivo» mi dice, «e sono vivo grazie a te».
 
 ### "vodka" + "?" (1 occurrences)
 - Predicted: None
@@ -18775,12 +21448,6 @@ Accuracy: 99.82%
 - Examples:
   - Per caso l'ho ripresa un'altra volta ?
 
-### "volta" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Ho la lista delle riparazioni dell’ultima volta», dissi.
-
 ### "volte" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -18823,11 +21490,23 @@ Accuracy: 99.82%
 - Examples:
   - Abbiamo tutti un motivo per votare "no".
 
+### "votare" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Non voglio votare» dico.
+
 ### "vuoi" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Chiedimi quello che vuoi !
+
+### "vuoi" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Come vuoi» dice Sofia.
 
 ### "vuole" + "!" (1 occurrences)
 - Predicted: None

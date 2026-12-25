@@ -568,6 +568,7 @@ mod sense_tests {
         ConsolidatedLanguageData {
             redundant_senses: BTreeMap::new(),
             breakdown_glosses: BTreeMap::new(),
+            stories: vec![],
             strokes: language_utils::StrokeTable::from_iter([(
                 "一".into(),
                 vec![language_utils::StrokeGlyph {
@@ -764,6 +765,39 @@ mod sense_tests {
             renumbered.resolve_entry(&card(4)).unwrap().sense,
             NonZeroU32::new(4)
         );
+    }
+
+    #[test]
+    fn stories_name_pack_sentences_and_list_their_grams() {
+        use language_utils::story::{Line, Scene, Story};
+        let mut data = data_with_surface(&[(0, 30)], "bank");
+        data.stories = vec![Story {
+            id: "story".into(),
+            title: "Bank".into(),
+            title_english: "Bank".into(),
+            genre: "crime".into(),
+            names: vec![],
+            extra_words: vec![],
+            scenes: vec![Scene {
+                id: "start".into(),
+                lines: vec![Line {
+                    sentences: vec!["bank".into(), "bank".into()],
+                    english: "Bank. Bank.".into(),
+                }],
+                choices: vec![],
+            }],
+        }];
+        let pack = build(data, fixture_course(), None);
+        let story = &pack.sentences.stories[0];
+        let sentence = story.story.scenes[0].lines[0].sentences[0];
+        assert_eq!(pack.sentence_text(sentence), "bank");
+        let grams: Vec<_> = story
+            .grams
+            .iter()
+            .map(|key| pack.resolve_gram(&pack.reading_gram(*key).sense.gram))
+            .collect();
+        // The sentence's word and its phrase, once each however often they occur.
+        assert_eq!(grams, [gram("bank"), gram("bank")]);
     }
 
     #[test]

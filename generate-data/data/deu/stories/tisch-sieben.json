@@ -86,14 +86,16 @@
     {
       "id": "tell",
       "text": [
-        "„Die Wahrheit?“, sagt Fatma. „Dann geht er doch sofort!“ Aber ich gehe schon zu ihm hin.",
+        "„Die Wahrheit?“, sagt Fatma. „Dann geht er doch sofort!“",
+        "Aber ich gehe schon zu ihm hin.",
         "„Es tut mir leid. Unser Koch ist weg. Ich mache hier nur den Abwasch.“",
         "„Ach so“, sagt der Mann. „Und was essen Sie so, wenn Sie zu Hause sind?“",
         "„Oft eine Suppe, die von meiner Mutter. Die kann ich auch kochen.“",
         "„Gut“, sagt er. „Die möchte ich auch.“"
       ],
       "english": [
-        "“The truth?” says Fatma. “But then he’ll leave right away!” But I’m already going over to him.",
+        "“The truth?” says Fatma. “But then he’ll leave right away!”",
+        "But I’m already going over to him.",
         "“I’m sorry. Our cook is gone. I only do the washing-up here.”",
         "“I see,” says the man. “And what do you eat when you’re at home?”",
         "“Often a soup, my mother’s. I can make it too.”",

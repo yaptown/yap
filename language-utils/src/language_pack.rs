@@ -1096,6 +1096,7 @@ pub struct LanguagePackSentences {
     pub sentence_index: crate::sentence_index::SentenceIndex,
     pub human_audio: FxHashMap<VoiceActor, FxHashMap<String, Audio>>,
     pub pronunciation_audio: FxHashMap<String, PronunciationClip>,
+    pub stories: Vec<crate::story::PackStory>,
 }
 
 impl ArchivedLanguagePackSentences {
@@ -1142,6 +1143,7 @@ impl LanguagePackSentences {
             sentence_index: crate::sentence_index::SentenceIndex::default(),
             human_audio: FxHashMap::default(),
             pronunciation_audio: FxHashMap::default(),
+            stories: Vec::new(),
         }
     }
 }

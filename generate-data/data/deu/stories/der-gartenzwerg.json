@@ -209,12 +209,14 @@
       "id": "dog",
       "text": [
         "Pohl bleibt draußen. Er hat Angst, wenn irgendwo ein Hund ist.",
-        "„Na gut“, sagt er. „Aber morgen ist der Hund nicht mehr da, und dann will ich in den Schuppen schauen!“ Dann geht er.",
+        "„Na gut“, sagt er. „Aber morgen ist der Hund nicht mehr da, und dann will ich in den Schuppen schauen!“",
+        "Dann geht er.",
         "„Und was machen wir morgen?“, sagt Mama. „Wir haben doch keinen Hund!“"
       ],
       "english": [
         "Pohl stays outside. He's scared whenever there's a dog somewhere.",
-        "“All right,” he says. “But tomorrow the dog won't be here anymore, and then I want to look in the shed!” Then he leaves.",
+        "“All right,” he says. “But tomorrow the dog won't be here anymore, and then I want to look in the shed!”",
+        "Then he leaves.",
         "“And what do we do tomorrow?” says Mom. “We don't have a dog!”"
       ],
       "choices": [

@@ -2,7 +2,7 @@ use anyhow::{Context, Result};
 use futures::StreamExt;
 use indicatif::{ProgressBar, ProgressStyle};
 use language_utils::{Gram, Language};
-use lexide::{Lexide, Tokenization};
+use lexide::{Lexide, RemoteClient, RemoteConfig, Tokenization};
 use serde::{Deserialize, Serialize};
 use std::collections::{BTreeMap, HashSet};
 use std::io::{BufRead, BufReader, Write};
@@ -75,8 +75,11 @@ fn load_failures(failure_file: &Path) -> Result<BTreeMap<String, u32>> {
 /// container, a momentary refusal — so a single failure must not be permanent.
 const MAX_TOKENIZATION_ATTEMPTS: u32 = 3;
 
-/// Attempts within a single run before a sentence counts as failed for that run.
-const IN_RUN_ATTEMPTS: usize = 3;
+/// The sampling temperature of each attempt within a run, before a sentence
+/// counts as failed for that run. The model must copy the sentence exactly, and
+/// at temperature 0 it repeats the same slip ("Livio" as "Lvio") every time. An
+/// analysis is only accepted if it spells the sentence, so sampling is safe.
+const ATTEMPT_TEMPERATURES: [f64; 6] = [0.0, 0.2, 0.4, 0.6, 0.8, 1.0];
 
 /// Attempts within a single run when the endpoint itself fails to answer (a
 /// 5xx or 429 while Modal scales, a timeout, a dropped connection) before the
@@ -286,7 +289,17 @@ pub async fn process_sentences(
         return Ok(result);
     }
 
-    let lexide = Lexide::from_server("https://anchpop--lexide-gemma-4-31b-vllm-serve.modal.run")
+    let lexides = ATTEMPT_TEMPERATURES
+        .iter()
+        .map(|&temperature| {
+            Ok(Lexide::Remote(RemoteClient::new(RemoteConfig {
+                endpoint_url: "https://anchpop--lexide-gemma-4-31b-vllm-serve.modal.run".into(),
+                max_tokens: 1024,
+                temperature,
+                ..Default::default()
+            })?))
+        })
+        .collect::<Result<Vec<_>>>()
         .context("Failed to initialize lexide")?;
 
     // Open output file in append mode
@@ -312,44 +325,39 @@ pub async fn process_sentences(
     let mut endpoint_failures = 0usize;
     let mut results = futures::stream::iter(sentences_to_process)
         .map(|sentence| {
-            let lexide = &lexide;
+            let lexides = &lexides;
             let pb = pb.clone();
             async move {
-                let mut attempts = 0;
+                let (mut slips, mut outages) = (0, 0);
                 loop {
-                    let error = match lexide.analyze(&sentence, lexide_language).await {
+                    let error = match lexides[slips].analyze(&sentence, lexide_language).await {
                         Ok(tokenization) => {
                             pb.inc(1);
                             return Ok(tokenization);
                         }
                         Err(error) => error,
                     };
-                    attempts += 1;
                     let verdict = is_models_verdict(&error);
-                    let budget = if verdict {
-                        IN_RUN_ATTEMPTS
+                    if verdict {
+                        slips += 1;
                     } else {
-                        ENDPOINT_ATTEMPTS
-                    };
-                    if attempts >= budget {
+                        outages += 1;
+                    }
+                    if slips == lexides.len() || outages == ENDPOINT_ATTEMPTS {
                         eprintln!(
-                            "Warning: Failed to analyze sentence '{sentence}' after {attempts} attempts: {error:?}"
+                            "Warning: Failed to analyze sentence '{sentence}' after {} attempts: {error:?}",
+                            slips + outages
                         );
                         pb.inc(1);
                         return Err((sentence, !verdict));
                     }
-                    // Back off before retrying: briefly for the model's own
-                    // failures (it runs at temperature 0, so these rarely
-                    // change), for up to half a minute when the endpoint is
-                    // the problem.
-                    let delay = if verdict {
-                        std::time::Duration::from_millis(500u64 << attempts)
-                    } else {
-                        std::time::Duration::from_secs(1u64 << attempts).min(
-                            std::time::Duration::from_secs(30),
-                        )
-                    };
-                    tokio::time::sleep(delay).await;
+                    // Back off, for up to half a minute, when the endpoint is the
+                    // problem; the model's own slips are worth resampling at once.
+                    if !verdict {
+                        let delay = std::time::Duration::from_secs(1u64 << outages)
+                            .min(std::time::Duration::from_secs(30));
+                        tokio::time::sleep(delay).await;
+                    }
                 }
             }
         })

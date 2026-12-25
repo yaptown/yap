@@ -44,7 +44,7 @@ impl TargetSentences {
     pub fn manual_texts(&self) -> HashSet<&str> {
         self.app_sentences
             .iter()
-            .filter(|(_, _, source)| source.is_manual() || !source.story_ids.is_empty())
+            .filter(|(_, _, source)| source.is_manual())
             .map(|(text, _, _)| text.as_str())
             .collect()
     }
@@ -349,7 +349,8 @@ fn retain_dialect(
     // Counts overlap when one sentence has several sources.
     let mut counts = std::collections::BTreeMap::<&str, [usize; 2]>::new();
     sentences.retain(|(text, _, source)| {
-        let keep = labels[text].keeps(language);
+        // A story is written for the one edition whose folder it is in.
+        let keep = !source.story_ids.is_empty() || labels[text].keeps(language);
         for (name, present) in [
             ("Anki", source.from_anki),
             ("Tatoeba", source.from_tatoeba),

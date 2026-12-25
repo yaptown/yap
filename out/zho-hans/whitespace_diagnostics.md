@@ -1,8 +1,8 @@
 # Whitespace Prediction Diagnostics
 
-Total predictions: 1976752
-Total errors: 21012
-Accuracy: 98.94%
+Total predictions: 2035320
+Total errors: 21013
+Accuracy: 98.97%
 
 ## Error Patterns (sorted by frequency)
 
@@ -43657,6 +43657,12 @@ Accuracy: 98.94%
 - Actual: Space
 - Examples:
   - 关于你爸借钱，可跑了多少趟这儿，那儿，凡是他不错地 有词儿的人，他都张罗去借去
+
+### "地" + "苦苦" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - 我们在这苦寒之地 苦苦追寻的是什么?
 
 ### "地" + "被" (1 occurrences)
 - Predicted: None

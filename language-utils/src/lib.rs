@@ -81,6 +81,7 @@ pub mod morphology_label;
 pub mod profile;
 pub mod pronunciation_pattern;
 pub mod readings;
+pub mod story;
 pub mod strokes;
 pub use readings::{ReadingTaggedGram, RubySegment};
 pub type SpurReadingGram = ReadingTaggedGram<SpurGram, lasso::Spur>;
@@ -516,9 +517,10 @@ impl SentenceSource {
         }
     }
 
-    /// Returns true if the sentence came from a manual source (should never be filtered)
+    /// Whether someone wrote this sentence for the course, by hand or for a story
+    /// (should never be filtered)
     pub fn is_manual(&self) -> bool {
-        self.from_manual
+        self.from_manual || !self.story_ids.is_empty()
     }
 
     /// Returns true if book prose is this sentence's *only* source.

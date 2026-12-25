@@ -8,14 +8,38 @@ struct PhraseRequest {
     examples: Vec<String>,
 }
 
+/// A headword's combinations of part readings multiply with its length, and one
+/// long proverb has thousands. Past this many, the prompt lists each part once.
+const MAX_LISTED_COVERINGS: usize = 256;
+
+fn dictionary_candidates(mut candidates: Candidates) -> serde_json::Value {
+    let coverings = std::mem::take(&mut candidates.coverings);
+    if coverings.values().map(Vec::len).sum::<usize>() <= MAX_LISTED_COVERINGS {
+        candidates.coverings = coverings;
+        return serde_json::json!(candidates);
+    }
+    candidates.readings = candidates.whole_word_readings.clone();
+    let parts: BTreeMap<_, _> = coverings
+        .into_values()
+        .flatten()
+        .flatten()
+        .map(|part| ((part.start, part.end, part.entry.reading.clone()), part))
+        .collect();
+    let mut value = serde_json::json!(candidates);
+    value["parts"] = serde_json::json!(parts.into_values().collect::<Vec<_>>());
+    value
+}
+
 impl PhraseRequest {
     fn prompt(&self, language: Language, dictionary: &Dictionary) -> String {
+        let candidates = candidates(&self.gram, language, dictionary);
         serde_json::json!({
             "headword": self.gram.to_display_string(language),
             "sense_gloss": self.gloss,
-            "dictionary_candidates": indexed_candidates(&self.gram, language, dictionary, &inflections::Index::default()),
+            "dictionary_candidates": dictionary_candidates(candidates),
             "matched_sentences": self.examples,
-        }).to_string()
+        })
+        .to_string()
     }
 }
 
@@ -192,6 +216,24 @@ impl CorpusReadings {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn a_long_headword_lists_its_parts_instead_of_every_combination() {
+        let dictionary: Dictionary = ["甲", "乙", "丙", "丁"]
+            .map(|c| (c.to_owned(), vec!["yī".into(), "èr".into(), "sān".into()]))
+            .into();
+        let shown = |words: &[&str]| {
+            let gram = super::super::tests::gram(words);
+            dictionary_candidates(candidates(&gram, Language::ChineseSimplified, &dictionary))
+        };
+        let short = shown(&["甲", "乙"]);
+        assert_eq!(short["coverings"].as_object().unwrap().len(), 9);
+        assert!(short.get("parts").is_none());
+        let long = shown(&["甲", "乙", "丙", "丁", "甲", "乙", "丙"]);
+        assert_eq!(long["parts"].as_array().unwrap().len(), 21);
+        assert!(long.get("coverings").is_none());
+        assert_eq!(long["readings"], serde_json::json!([]));
+    }
 
     #[tokio::test]
     async fn token_evidence_prefers_the_phrase_sense_without_inference() {

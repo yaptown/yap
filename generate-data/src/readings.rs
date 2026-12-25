@@ -1,6 +1,6 @@
 //! Dictionary candidates -> persistent sense/reading hierarchies -> occurrence labels.
 //! Corpus grams share one hierarchy; occurrence labels never change word identity.
-use std::collections::{BTreeMap, BTreeSet};
+use std::collections::{BTreeMap, BTreeSet, HashSet};
 use std::io::Write;
 use std::num::NonZeroU32;
 
@@ -32,6 +32,7 @@ mod repair_samples;
 mod review;
 mod sample;
 pub mod sample_run;
+mod screen;
 mod validation;
 use validation::{Rejections, prepare_proposal};
 
@@ -188,8 +189,13 @@ pub struct CorpusReadings {
     corrections_dropped: BTreeSet<Gram<String>>,
     /// Keep every ordered alternative, not just the choice that goes in the pack.
     labels: BTreeMap<(String, usize), occurrence::Label>,
-    /// Any pruned first-choice sense excludes its entire sentence everywhere.
+    /// Any pruned first-choice sense excludes its entire sentence everywhere,
+    /// unless someone added the sentence by hand or wrote it for a story.
     rejected_sentences: BTreeSet<String>,
+    manual_sentences: BTreeSet<String>,
+    /// Occurrences in manual sentences whose meaning was pruned. They keep
+    /// their reading, and the sentence never teaches that word.
+    untaught: BTreeSet<(String, usize)>,
     sample: Option<sample_run::Sample>,
 }
 
@@ -467,7 +473,6 @@ fn raw_atom_readings(
     }
 }
 
-#[cfg(test)]
 fn candidates(gram: &Gram<String>, language: Language, dictionary: &Dictionary) -> Candidates {
     indexed_candidates(gram, language, dictionary, &inflections::Index::default())
 }
@@ -884,6 +889,7 @@ impl CorpusReadings {
         language: Language,
         app: &BTreeMap<String, SentenceInfo>,
         restricted: &BTreeMap<String, SentenceInfo>,
+        manual_sentences: &HashSet<&str>,
         interners: &GramInterners,
         store: &osmo::Store,
         sample: Option<sample_run::Sample>,
@@ -907,6 +913,7 @@ impl CorpusReadings {
         let mut data = Self {
             dictionary: serde_json::from_reader(std::fs::File::open(path)?)?,
             sample,
+            manual_sentences: manual_sentences.iter().map(|&s| s.to_owned()).collect(),
             ..Default::default()
         };
         let groups = corpus_groups(language, app, restricted, interners);
@@ -1185,19 +1192,26 @@ impl CorpusReadings {
             }
             let previous_menus: BTreeMap<_, _> = escapes
                 .keys()
-                .map(|g| (g.clone(), self.hierarchies.get(g).cloned()))
+                .map(|g| {
+                    (
+                        g.clone(),
+                        self.hierarchies.get(g).cloned().unwrap_or_default(),
+                    )
+                })
                 .collect();
             hierarchy::install(self, accepted, language, "escape-repair", occurrence_groups)?;
             if language == Language::Japanese {
                 hierarchy::expand_variants(self, &kanji);
             }
             let repair_grams = escapes.keys().cloned().collect();
-            let reconsider = previous_menus
+            let changed = previous_menus
                 .into_iter()
-                .filter_map(|(gram, before)| {
-                    (self.hierarchies.get(&gram) != before.as_ref()).then_some(gram)
+                .filter(|(gram, before)| {
+                    self.hierarchies.get(gram).map_or(&[][..], Vec::as_slice) != before
                 })
                 .collect();
+            let reconsider =
+                screen::reconsider(self, language, occurrence_groups, &changed).await?;
             occurrence::annotate(
                 self,
                 language,
@@ -1245,9 +1259,18 @@ impl CorpusReadings {
     }
 
     pub(crate) fn sense_labels(&self) -> crate::sense_labels::SenseLabels {
+        use crate::sense_labels::Label;
         self.labels
             .iter()
-            .filter_map(|(key, label)| Some((key.clone(), NonZeroU32::new(label.first()?.sense)?)))
+            .filter_map(|(key, label)| {
+                let sense = NonZeroU32::new(label.first()?.sense)?;
+                Some((key.clone(), Label::Ranked(vec![sense])))
+            })
+            .chain(
+                self.untaught
+                    .iter()
+                    .map(|key| (key.clone(), Label::Untaught)),
+            )
             .collect()
     }
 

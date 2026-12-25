@@ -14,7 +14,7 @@ pub(crate) const MIN_ATTESTATIONS: usize = 3;
 #[derive(Default)]
 pub struct SenseLabels(BTreeMap<(String, usize), Label>);
 
-pub(crate) enum Label {
+pub enum Label {
     Ranked(Vec<NonZeroU32>),
     /// None of the gram's meanings, or part of a fixed expression.
     Untaught,
@@ -22,13 +22,9 @@ pub(crate) enum Label {
     Unanswered,
 }
 
-impl FromIterator<((String, usize), NonZeroU32)> for SenseLabels {
-    fn from_iter<T: IntoIterator<Item = ((String, usize), NonZeroU32)>>(iter: T) -> Self {
-        Self(
-            iter.into_iter()
-                .map(|(key, sense)| (key, Label::Ranked(vec![sense])))
-                .collect(),
-        )
+impl FromIterator<((String, usize), Label)> for SenseLabels {
+    fn from_iter<T: IntoIterator<Item = ((String, usize), Label)>>(iter: T) -> Self {
+        Self(iter.into_iter().collect())
     }
 }
 

@@ -1,8 +1,8 @@
 # Whitespace Prediction Diagnostics
 
-Total predictions: 3881687
-Total errors: 10435
-Accuracy: 99.73%
+Total predictions: 3933564
+Total errors: 13517
+Accuracy: 99.66%
 
 ## Error Patterns (sorted by frequency)
 
@@ -22,23 +22,71 @@ Accuracy: 99.73%
   - „Aber das gab es gestern schon!“ – „Und auch morgen wird es das geben.“
   - „Alle wissen, dass ihr zusammen seid!“ – „Das sind wir nicht!“
 
-### "„" + "Ich" (318 occurrences)
+### "„" + "Ich" (551 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
+  - Also sage ich nur: „Ich weiß es auch nicht.“
+  - Dann sagt er: „Ich bin Anton.
   - Es ist das erste Mal, dass ich Taninna „Ich liebe dich!“ sage.
-  - Es ist keine Schande, „Ich weiß es nicht“ zu sagen.
-  - Sie hat mich tausendmal sagen hören „Ich liebe dich“.
 
-### "„" + "Das" (139 occurrences)
+### "„" + "Das" (289 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Sami nannte das Video „Das Spukhaus“.
-  - „Alle wissen, dass ihr zusammen seid!“ – „Das sind wir nicht!“
-  - „Das Bezahlen ist Sache der Familie, nicht deine“, antwortete sie.
+  - Am Morgen ist der Sturm vorbei, und auf dem Tisch liegt ein Zettel: „Das Licht geht wieder.
+  - Hinnerk bekommt von mir einen Zettel, auf dem steht: „Das Licht ist kaputt.“
+  - Ich glaube, er will sagen: „Das ist nicht wahr!“
 
-### "„" + "Wie" (118 occurrences)
+### "„" + "Ja" (193 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ich schreibe: „Ja, ich habe ihn umgebracht“, sagt Edgar.
+  - Sie antworteten alle ohne Ausnahme „Ja“.
+  - Und Oma: „Ja!
+
+### "„" + "Und" (184 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dann hören wir Hedwig: „Und?
+  - Dann sagt sie: „Und was mache ich jetzt mit so viel Geld?“
+  - „Aber das gab es gestern schon!“ – „Und auch morgen wird es das geben.“
+
+### "„" + "Aber" (170 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dann sagt er: „Aber bitte sagen Sie es niemandem!
+  - Dann sagt sie: „Aber ihr habt mir die Wahrheit gesagt.
+  - Und Oma: „Aber wo ist meine Brille?“
+
+### "„" + "Nein" (163 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dann sagt er: „Nein.
+  - Sagt „Nein!“ zum Rassismus!
+  - Toms Antwort wäre sicher „Nein!“ gewesen.
+
+### "„" + "Was" (150 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - So richtig „Was zum Teufel?“-groß.
+  - „Aber damit war die Geschichte noch nicht zu Ende.“ – „Was geschah weiter?“
+  - „Also, hast du es getan?“ – „Was getan?“– „Ihn küssen natürlich!“
+
+### "„" + "Du" (139 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dann sagt sie: „Du kochst sehr gut, Bernd.
+  - Und Jonas: „Du bist noch hier?
+  - „Diese Schlampe hat mir in die Eier getreten." „Du hattest es verdient."
+
+### "„" + "Wie" (129 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
@@ -46,13 +94,13 @@ Accuracy: 99.73%
   - Nicholas hatte sein Buch „Wie man Belletristik schreibt“ fertiggestellt.
   - „Am Sonnabend kann ich nicht.“ – „Wie denn das? Du hast es doch versprochen.“
 
-### "„" + "Nein" (116 occurrences)
+### "„" + "Sie" (125 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Sagt „Nein!“ zum Rassismus!
-  - Toms Antwort wäre sicher „Nein!“ gewesen.
-  - „Befand sich in dem Zimmer eine Leiche?“ — „Nein, da war keine Leiche.“
+  - Dann ruft er zu mir hoch: „Sie sehen uns, Ole!
+  - Und dann sagt er zu ihm: „Sie müssen sofort weg!
+  - „Bei Marias Mutter hast du keinen Stein im Brett.“ – „Sie bei mir auch nicht.“
 
 ### "," + """ (112 occurrences)
 - Predicted: None
@@ -62,21 +110,13 @@ Accuracy: 99.73%
   - "Deins", "deins".
   - "Gefangen im kosmischen Strahl", "Die große Kälte", ich habe alle.
 
-### "„" + "Was" (111 occurrences)
+### "„" + "Dann" (101 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - So richtig „Was zum Teufel?“-groß.
-  - „Aber damit war die Geschichte noch nicht zu Ende.“ – „Was geschah weiter?“
-  - „Also, hast du es getan?“ – „Was getan?“– „Ihn küssen natürlich!“
-
-### "„" + "Ja" (105 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Sie antworteten alle ohne Ausnahme „Ja“.
-  - „Bin ich hier ganz allein?“ – „Ja, Sir.“
-  - „Bist du Moslime?“ – „Ja, und du?“ – „Ich bin Christin.“
+  - Hinnerk hat noch etwas darauf geschrieben: „Dann sag dem Chef die Wahrheit.“
+  - „Dann alles Gute zum Geburtstag!“
+  - „Dann bekommen alle ihren Zwerg zurück, du auch.
 
 ### "—" + "„" (91 occurrences)
 - Predicted: None
@@ -94,15 +134,23 @@ Accuracy: 99.73%
   - „Darf ich dich zum Mittagessen einladen?“ — „Ja, da würde ich mich sehr freuen.“
   - „Darf ich hier fotografieren?“ — „Nur im Außenbereich.“
 
-### "„" + "Du" (68 occurrences)
+### "„" + "Die" (84 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Diese Schlampe hat mir in die Eier getreten." „Du hattest es verdient."
-  - „Du beliebst zu scherzen.“ – „Keineswegs.“
-  - „Du bist Engländer.“ – „Ja, stimmt, das bin ich.“
+  - Ich hoffe, dass die SPD keine Koalition mit der Partei „Die Linke“ bilden wird.
+  - Sie gründeten eine Musikgruppe mit dem Namen „Die Eichhörnchen“.
+  - Tom hat „Die Kriegskunst“ von Sūnzǐ gelesen.
 
-### "„" + "Wo" (68 occurrences)
+### "„" + "Es" (84 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dann sagt er noch: „Es tut mir leid.
+  - „Du hast mich ohne Erlaubnis geküßt.“ – „Es war nur ein Bussi auf die Wange.“
+  - „Es funktioniert!“, sagt Kim.
+
+### "„" + "Wo" (79 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
@@ -110,7 +158,7 @@ Accuracy: 99.73%
   - „Wo bist du denn jetzt, Tom?“ – „Ich bin unterwegs. Ich spreche aus dem Auto.“
   - „Wo bist du?“
 
-### "," + "„" (66 occurrences)
+### "," + "„" (78 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
@@ -118,13 +166,29 @@ Accuracy: 99.73%
   - Ach,“ sprachen sie, „was will der große Kriegsheld hier mitten im Frieden?
   - Amanda“, sagte Jerry, „er ist vom Topp des Großmasts gesprungen.
 
-### "„" + "Sie" (65 occurrences)
+### "„" + "Warum" (78 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Bei Marias Mutter hast du keinen Stein im Brett.“ – „Sie bei mir auch nicht.“
-  - „Haben Sie mein Telefon gesehen?“ – „Sie halten es in der Hand.“
-  - „Sie dürfen damit anfangen, es wieder aufzurichten“, erwiderte ich.
+  - Aber alle haben nur eine Frage: „Warum hat Edgar das getan?
+  - Die große Frage ist „Warum?“
+  - Ein Seemann taufte sein Schiff die „Warum nicht!“
+
+### "„" + "Wir" (71 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dann sagt sie: „Wir sind da.“
+  - Nur, weißt du, „Wir sind nicht allein.“
+  - Später, draußen, sagt Kalle: „Wir haben Geld für unsere Arbeit bekommen!
+
+### "„" + "Er" (69 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Er hat Arbeit für mich.“
+  - „Er hat Kredite in Loricum?“, sagte Amelia.
+  - „Er hat aus Nordwesten allmählich zugenommen“, antwortete Jennifer.
 
 ### "heißt" + """ (64 occurrences)
 - Predicted: None
@@ -134,13 +198,13 @@ Accuracy: 99.73%
   - "Spregel" heißt "Sehr erfreut" auf Schweizerisch.
   - "Tatoeba" heißt "zum Beispiel" auf Japanisch.
 
-### "„" + "Warum" (59 occurrences)
+### "„" + "Danke" (62 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Die große Frage ist „Warum?“
-  - Ein Seemann taufte sein Schiff die „Warum nicht!“
-  - Während die einen „Warum?“ fragen, fragen die anderen „Warum nicht?“
+  - Aber auf dem Boot finde ich in meinem Buch einen Zettel von ihm: „Danke.
+  - Es geht mir auf die Nerven, wenn du vergisst, „Danke!“ zu sagen.
+  - Ich wollte nur „Danke!“ sagen.
 
 ### """ + "ist" (57 occurrences)
 - Predicted: None
@@ -150,6 +214,14 @@ Accuracy: 99.73%
   - "Apparat Mensch" ist ein Meisterwerk!
   - "Clausewitz" ist raus.
 
+### "„" + "Der" (56 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Apuleius schrieb „Der goldene Esel“.
+  - Ich habe auf der Oberschule „Der große Gatsby“ gelesen.
+  - Und dann: „Der Tresor ist auf, und ihr seid weg?
+
 ### "nicht" + """ (54 occurrences)
 - Predicted: None
 - Actual: Space
@@ -158,13 +230,21 @@ Accuracy: 99.73%
   - Aber das macht nicht "quak, quak quak"!
   - Aber sie nennen sich nicht "Cocks".
 
-### "„" + "Die" (54 occurrences)
+### "„" + "Hast" (53 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Ich hoffe, dass die SPD keine Koalition mit der Partei „Die Linke“ bilden wird.
-  - Sie gründeten eine Musikgruppe mit dem Namen „Die Eichhörnchen“.
-  - Tom hat „Die Kriegskunst“ von Sūnzǐ gelesen.
+  - „Hast du Durst?“ – „Ja.“
+  - „Hast du Geschwister?“ – „Nein, ich bin ein Einzelkind.“
+  - „Hast du Holzbearbeitungswerkzeuge zum Tauschen dabei?“, fragte er.
+
+### "„" + "Ist" (52 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Gib mir etwas zum Schreiben.“ „Ist das recht?“ „Ja, das ist gut.“
+  - „Ich verbringe den Abend mit Tom.“ – „Ist Tom nicht deine Katze?“
+  - „Ist Familie Müller schon wieder im Urlaub?“ – „Ja, in Cuxhaven an der Nordsee.“
 
 ### "mit" + """ (49 occurrences)
 - Predicted: None
@@ -174,14 +254,6 @@ Accuracy: 99.73%
   - Außerdem einen Liebesbrief mit "Ja, Nein, Vielleicht".
   - Bist du weiter mit "Monte Christo"?
 
-### "„" + "Es" (48 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Du hast mich ohne Erlaubnis geküßt.“ – „Es war nur ein Bussi auf die Wange.“
-  - „Es geht doch um die Liegegebühren, oder?“, fragte ich.
-  - „Es geht nicht ums Feilschen“, erwiderte ich.
-
 ### "geht" + "'" (46 occurrences)
 - Predicted: Space
 - Actual: None
@@ -190,21 +262,13 @@ Accuracy: 99.73%
   - Ab geht's.
   - Also, auf geht's.
 
-### "„" + "Hast" (46 occurrences)
+### "„" + "Wer" (46 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Hast du Durst?“ – „Ja.“
-  - „Hast du Geschwister?“ – „Nein, ich bin ein Einzelkind.“
-  - „Hast du Holzbearbeitungswerkzeuge zum Tauschen dabei?“, fragte er.
-
-### "„" + "Wir" (46 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Nur, weißt du, „Wir sind nicht allein.“
-  - „Oh, Marilla, was werden wir nur ohne ihn tun?“ – „Wir haben ja einander, Anne.“
-  - „Wann fahrt ihr?“ – „Wir fahren übermorgen.“
+  - „Die macht das mit Absicht.“ – „Wer macht was mit Absicht?“
+  - „Er ist noch zu haben.“ – „Wer ist noch zu haben?“
+  - „Es können nicht alle auf deine Feier kommen.“ — „Wer kommt denn nicht?“
 
 ### "das" + """ (44 occurrences)
 - Predicted: None
@@ -213,6 +277,14 @@ Accuracy: 99.73%
   - Aber das "Beruhigungsmittel" hast du noch bei dir.
   - Aber das "du" ist bedeutungslos.
   - Ach so, jetzt mache ich das "Bing" mit, ich Depp.
+
+### "„" + "Da" (43 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Max kann noch nicht gehen, und er sagt immer nur „Da da“.
+  - Und Opa: „Da ist sie ja!“
+  - „Da bin ich aber froh“, sagt sie.
 
 ### "“" + "ist" (42 occurrences)
 - Predicted: None
@@ -230,6 +302,14 @@ Accuracy: 99.73%
   - „Bist du glücklich?“ „Ja, ich glaube, ich bin es.“
   - „Bist du müde?“ „Nicht wirklich.“
 
+### "„" + "Hier" (40 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dann macht sie den Schuppen auf: „Hier sind eure Zwerge.“
+  - „Hier also,“ fuhr sie fort, „werden die Belege aufbewahrt.“
+  - „Hier geht es um Geld!“
+
 ### """ + """ (39 occurrences)
 - Predicted: None
 - Actual: Space
@@ -246,14 +326,6 @@ Accuracy: 99.73%
   - Alles, was ich hören will, ist "ja" oder "nein".
   - Da ist "Titanic auf der Fontanka" mit Grebenstschikow.
 
-### "„" + "Aber" (39 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Aber damit kannst du Notizen machen?“
-  - „Aber damit war die Geschichte noch nicht zu Ende.“ – „Was geschah weiter?“
-  - „Aber dann steckt dein Geld in Rubricum fest“, erwiderte er.
-
 ### "der" + """ (37 occurrences)
 - Predicted: None
 - Actual: Space
@@ -262,13 +334,37 @@ Accuracy: 99.73%
   - Bei der "Sylvia North Story".
   - Daher wählte ich einen Namen, der "strahlen" bedeutet.
 
-### "„" + "Ist" (37 occurrences)
+### "„" + "Bist" (37 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Gib mir etwas zum Schreiben.“ „Ist das recht?“ „Ja, das ist gut.“
-  - „Ich verbringe den Abend mit Tom.“ – „Ist Tom nicht deine Katze?“
-  - „Ist Familie Müller schon wieder im Urlaub?“ – „Ja, in Cuxhaven an der Nordsee.“
+  - „Bist du Einzelkind?“ – „Nein, ich habe zwei Brüder und drei Schwestern.“
+  - „Bist du Moslime?“ – „Ja, und du?“ – „Ich bin Christin.“
+  - „Bist du Niederländerin?“ – „Ja.“
+
+### "„" + "Gut" (37 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Gut für Sie, und gut für mich“, sagt der Mann.
+  - „Gut gemacht!“
+  - „Gut!
+
+### "„" + "In" (37 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Mein Freund Toni ist Lehrer, und er sagt immer: „In der Schule haben wir kein Geld für Bücher.
+  - „Gib mir, bitte, etwas Wasser.“ „In Ordnung.“
+  - „Ich wohne in Rußland. Und du?“ – „In der Ukraine.“
+
+### "nicht" + "“" (34 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Das geht nicht“, sagt Papa.
+  - Es ist keine Schande, „Ich weiß es nicht“ zu sagen.
+  - Was meinst du mit „Ich mag es nicht“?
 
 ### "„" + "Tom" (34 occurrences)
 - Predicted: Space
@@ -294,21 +390,13 @@ Accuracy: 99.73%
   - Backbord- und Steuerbordwachen!
   - Dann "Hals- und Beinbruch".
 
-### "„" + "Bist" (32 occurrences)
+### "„" + "Nicht" (32 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Bist du Einzelkind?“ – „Nein, ich habe zwei Brüder und drei Schwestern.“
-  - „Bist du Moslime?“ – „Ja, und du?“ – „Ich bin Christin.“
-  - „Bist du Niederländerin?“ – „Ja.“
-
-### "„" + "Und" (32 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Aber das gab es gestern schon!“ – „Und auch morgen wird es das geben.“
-  - „Du bist eine schöne Frau.“ – „Und du bist ein gutaussehender Mann.“
-  - „Ich habe keine Ideologie.“ – „Und ich habe keinen Akzent.“
+  - Karin hat auch eine Bitte: „Nicht aufmachen!
+  - Und ich habe gesagt: „Nicht jetzt, Papa.“
+  - „Bist du müde?“ „Nicht wirklich.“
 
 ### """ + "und" (31 occurrences)
 - Predicted: None
@@ -318,21 +406,21 @@ Accuracy: 99.73%
   - "FBI" und "Bonanza".
   - "Jugend forscht" und so.
 
-### "„" + "Der" (31 occurrences)
+### "„" + "So" (31 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Apuleius schrieb „Der goldene Esel“.
-  - Ich habe auf der Oberschule „Der große Gatsby“ gelesen.
-  - Wer hat „Der Fürst“ geschrieben?
+  - „Hast du das gesehen?“ – „So klar, wie ich dich sehe.“
+  - „So etwas kann jeder schreiben!
+  - „So etwas kann man doch nicht vergessen!
 
-### "„" + "Wer" (31 occurrences)
+### "Ja" + "“" (30 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Die macht das mit Absicht.“ – „Wer macht was mit Absicht?“
-  - „Er ist noch zu haben.“ – „Wer ist noch zu haben?“
-  - „Es können nicht alle auf deine Feier kommen.“ — „Wer kommt denn nicht?“
+  - Ja“, sagte ich, „solange derjenige, der uns dreizehn schuldet, auch zahlt.
+  - Sie antworteten alle ohne Ausnahme „Ja“.
+  - „Bist du ein Engel?“ – „Ja“, antwortete der Engel.
 
 ### "die" + """ (30 occurrences)
 - Predicted: None
@@ -358,6 +446,22 @@ Accuracy: 99.73%
   - „Du hast doch nichts dagegen, dass ich dich Liisa nenne?“ fragte Markku.
   - „Eignerin?“ fragte Vicki.
 
+### "„" + "Ach" (30 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ach Gott, wo bin ich?“ rief es.
+  - „Ach ja, natürlich.
+  - „Ach ja?“, sagt der Mann.
+
+### "„" + "Jetzt" (30 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Jetzt bin ich dran.“
+  - „Jetzt bin ich gekommen.“
+  - „Jetzt bitte aufmachen!“
+
 ### "," + "-" (29 occurrences)
 - Predicted: None
 - Actual: Space
@@ -365,6 +469,46 @@ Accuracy: 99.73%
   - Aber wenn er etwas hat, was wir brauchen, - lasse ich ihn länger leben.
   - Aber wie dem auch sei, - jetzt ist alles klar.
   - Das ist eine politische Erklärung, - keine Stellungnahme zu den Vorwürfen.
+
+### "gut" + "“" (29 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Er hat den Kurs mit einem „gut“ bestanden.
+  - Ich erklärte, was „gut“ bedeutete.
+  - „Also gut“, sagte er zum Schulleiter.
+
+### "„" + "Na" (29 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Da kommt Tom.“ – „Na bravo! Der hat mir gerade noch gefehlt.“
+  - „Das wäre Betrug.“ – „Na und?“
+  - „Ist das ein Witz?“ – „Na klar ist das ein Witz!“
+
+### "„" + "Oh" (29 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Dieses Handtuch gefällt mir wirklich sehr.“ – „Behalt’s!“ – „Oh, danke schön!“
+  - „Es ist nicht mein Baby.“ – „Oh doch, ist es.“
+  - „Ich habe keine Angst vor Maria.“ – „Oh, das solltest du aber!“
+
+### "„" + "Ein" (28 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dann sagt sie: „Ein Brief von Lotte?
+  - „Ein Arzt“, sagt der Mann.
+  - „Ein Ball!
+
+### "„" + "Für" (28 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Es heißt „Für Mama“, und Rike hat es geschrieben, als ihre Mutter gestorben ist.
+  - Ich höre, wie sie ihren Bruder fragt: „Für wen war das Geld?“
+  - Und da ist noch etwas: „Für Uwe, von Birgit.
 
 ### "ein" + """ (27 occurrences)
 - Predicted: None
@@ -382,13 +526,21 @@ Accuracy: 99.73%
   - „Ach, das ist eine gute Idee!“ sagte sie.
   - „Danke, dass du mich gekratzt hast!“ sagte Taninna zu ihrer Katze.
 
-### "„" + "Danke" (27 occurrences)
+### "„" + "Mein" (27 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Es geht mir auf die Nerven, wenn du vergisst, „Danke!“ zu sagen.
-  - Ich wollte nur „Danke!“ sagen.
-  - Kennst du das Wort „Danke“?
+  - Dann erzählt er mir alles: „Mein Vater kann nicht mehr arbeiten.
+  - Ein Mann schreibt: „Mein Vater hatte auch so einen Baum.“
+  - „Mein Boot ist auch weg, und ich muss ein neues kaufen.
+
+### "„" + "Von" (26 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Die Karte war mit „Von einem Mann, der dich attraktiv findet“ unterschrieben.
+  - „Von Falschheit kann nie Gutes kommen, Mutter“, sagte sie.
+  - „Von dem Mann.
 
 ### """ + "von" (25 occurrences)
 - Predicted: None
@@ -397,6 +549,14 @@ Accuracy: 99.73%
   - "Angst" von Joseph Turner White?
   - "Auto" von selbst und "kratein", herrschen, also Macht.
   - "Erste Liebe" von Turgenjew.
+
+### "„" + "Hallo" (25 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Er sagt „Hallo“, aber stehen bleibt er nicht.
+  - Sie sah mich an und sagte „Hallo!“
+  - Und ich kann jetzt „Hallo, Anton!“ sagen.
 
 ### "den" + """ (24 occurrences)
 - Predicted: None
@@ -414,14 +574,6 @@ Accuracy: 99.73%
   - Bist du "pike"?
   - Du gehst du "Lymphom" und "Tuberkulose".
 
-### "„" + "Er" (24 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Er hat Kredite in Loricum?“, sagte Amelia.
-  - „Er hat aus Nordwesten allmählich zugenommen“, antwortete Jennifer.
-  - „Er hat gute Arbeit geleistet.“
-
 ### "in" + """ (23 occurrences)
 - Predicted: None
 - Actual: Space
@@ -430,21 +582,21 @@ Accuracy: 99.73%
   - Das Bates Motel in "Psycho" hatte keine separaten Bungalows.
   - Das läuft immer in "The City".
 
-### "„" + "Ach" (23 occurrences)
+### "„" + "Sind" (23 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Ach Gott, wo bin ich?“ rief es.
-  - „Ach nein,“ antwortete sie, „es ist kein Riese, sondern ein garstiger Frosch.“
-  - „Ach nein“, sagte Lee.
+  - „Sind Sie Jack?“, fragt er.
+  - „Sind Sie Russe?“ – „Ja.“
+  - „Sind Sie Russen?“ – „Ja.“
 
-### "„" + "Von" (23 occurrences)
+### "Nein" + "“" (22 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Die Karte war mit „Von einem Mann, der dich attraktiv findet“ unterschrieben.
-  - „Von Falschheit kann nie Gutes kommen, Mutter“, sagte sie.
-  - „Von einer Papierprüfung habe ich noch nie gehört“, sagte ich.
+  - Nein“, sagt Jack.
+  - „Nein“, antwortete Agatha.
+  - „Nein“, antwortete Tom entschlossen.
 
 ### "sie" + """ (22 occurrences)
 - Predicted: None
@@ -454,13 +606,37 @@ Accuracy: 99.73%
   - Also habe ich sie "Überdosis" getauft.
   - Also war sie "Índia", und mein Vater war "der Hübsche".
 
-### "„" + "In" (22 occurrences)
+### "„" + "Ihr" (22 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Gib mir, bitte, etwas Wasser.“ „In Ordnung.“
-  - „Ich wohne in Rußland. Und du?“ – „In der Ukraine.“
-  - „In Eastport gibt es nicht genug Geschäft für zwei Buchhandlungen“, sagte er.
+  - Aber jetzt liest er ihn selbst vor, ganz langsam: „Ihr … Bruder … ist … sehr … krank.“
+  - „Ihr Bein tut weh.
+  - „Ihr Licht war in der Nacht noch an“, sagt er.
+
+### "„" + "Hat" (21 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Hat Chris noch etwas dazu gesagt, wann sein Boot fertig wird?“
+  - „Hat Ihnen seine Musik gefallen?“ - „Nein, Ihnen?“
+  - „Hat Markofferson sich Geld von Ihnen geliehen?“
+
+### "„" + "Keine" (21 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Tom geht mir auf die Nerven mit seinem ewigen „Keine Lust!“
+  - „Danke für Ihre Hilfe!“ – „Keine Ursache.“
+  - „Danke für deine Hilfe!“ – „Keine Ursache!“
+
+### "„" + "Weil" (21 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich weiß nicht, warum ich lache.“ – „Weil du blöd bist!“
+  - „Warum belegst du dir die Kekse denn mit Käse?“ – „Weil das schmeckt.“
+  - „Warum bezeichnest du sie als Lügnerin?“ – „Weil sie eine ist.“
 
 ### """ + "sagen" (20 occurrences)
 - Predicted: None
@@ -486,6 +662,14 @@ Accuracy: 99.73%
   - "Berüchtigt", "Leoparden küsst man nicht" und "Casablanca".
   - "FBI" und "Bonanza".
 
+### "„" + "Kann" (20 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ist er verheiratet?“ – „Kann sein, dass nicht.“
+  - „Kann Tom Trompete spielen?“ – „Nein, aber er ist ein ganz schön guter Sänger.“
+  - „Kann er dich denn auch gut leiden?“ – „Keine Ahnung.“
+
 ### "»" + "Ich" (19 occurrences)
 - Predicted: Space
 - Actual: None
@@ -494,13 +678,21 @@ Accuracy: 99.73%
   - »Ich bin tatsächlich Chiang.«
   - »Ich brauche noch einen Setzer und mehr Lettern.«
 
-### "„" + "Hat" (19 occurrences)
+### "„" + "Doch" (19 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Hat Chris noch etwas dazu gesagt, wann sein Boot fertig wird?“
-  - „Hat Ihnen seine Musik gefallen?“ - „Nein, Ihnen?“
-  - „Hat Markofferson sich Geld von Ihnen geliehen?“
+  - „Doch!
+  - „Doch!“, sagt Resi.
+  - „Doch!“, sagt eine Frau.
+
+### "„" + "Natürlich" (19 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Es macht Ihnen doch nichts aus, oder?“ — „Natürlich nicht.“
+  - „Es macht euch doch nichts aus, oder?“ — „Natürlich nicht.“
+  - „Könntest du mir mit meinen Englischhausaufgaben helfen?“ – „Natürlich.“
 
 ### """ + "genannt" (18 occurrences)
 - Predicted: None
@@ -518,6 +710,14 @@ Accuracy: 99.73%
   - Du hast "Jeffrey" gesagt.
   - Haben Sie gerade "Arschloch" gesagt?
 
+### "Gut" + "“" (18 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Gut“, sagt Papa.
+  - „Gut“ … und jetzt muss ich gehen.
+  - „Gut“, sagt Greta.
+
 ### "man" + """ (18 occurrences)
 - Predicted: None
 - Actual: Space
@@ -526,13 +726,13 @@ Accuracy: 99.73%
   - Da sagt man "Entschuldigung".
   - Das nennt man "Methode".
 
-### "„" + "Sind" (18 occurrences)
+### "„" + "Bitte" (18 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Sind Sie Russe?“ – „Ja.“
-  - „Sind Sie Russen?“ – „Ja.“
-  - „Sind Sie Russin?“ – „Ja.“
+  - Auf dem Tisch liegt ein Brief von Herrn Hofer: „Bitte geben Sie mir noch drei Monate Zeit.
+  - Dann sagt er: „Bitte sagen Sie es niemandem!
+  - Wie sagt man „Bitte“ auf Wolof?
 
 ### """ + "auf" (17 occurrences)
 - Predicted: None
@@ -550,21 +750,45 @@ Accuracy: 99.73%
   - "Verlass mich nicht" oder so was.
   - Aber glauben Sie wirklich, dass jemand Sie "vernichten" oder hinrichten will?
 
-### "nicht" + "“" (17 occurrences)
+### "„" + "Bei" (17 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Es ist keine Schande, „Ich weiß es nicht“ zu sagen.
-  - Was meinst du mit „Ich mag es nicht“?
-  - „Das glaube ich nicht“, sagte er.
+  - Bald können es alle lesen: „Bei Fatma ist die Suppe von gestern, und keiner sagt die Wahrheit.“
+  - Bald können es alle lesen: „Bei Fatma kocht jemand, der sonst nur den Abwasch macht.
+  - „Bei Ihnen schießen doch immer Sie die Elfmeter, nicht wahr?“
 
-### "„" + "Keine" (17 occurrences)
+### "„" + "Darf" (17 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Tom geht mir auf die Nerven mit seinem ewigen „Keine Lust!“
-  - „Danke für Ihre Hilfe!“ – „Keine Ursache.“
-  - „Danke für deine Hilfe!“ – „Keine Ursache!“
+  - „Darf ich Ihnen noch etwas bringen?“ – „Nein, die Rechnung bitte.“
+  - „Darf ich Sie morgen anrufen?“ – „Wenn Sie wollen.“
+  - „Darf ich auch mal?“
+
+### "„" + "Eine" (17 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Eine Brille!
+  - „Eine Katze?“ fragte der alte Mann.
+  - „Eine Menge“, antwortete Kat.
+
+### "„" + "Haben" (17 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Also muss ich ihn zuerst etwas fragen: „Haben Sie Nadja schon einmal gesehen?“
+  - Da steht: „Haben Sie etwas verloren?“
+  - „Haben Sie Hunger?“ – „Noch nicht.“
+
+### "„" + "Mit" (17 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Eine Portion Pommes frites bitte.“ – „Mit Salz und Essig?“ – „Ja, bitte.“
+  - „Mit Leopold?
+  - „Mit Milch?“, fragt sie.
 
 ### "Wort" + """ (16 occurrences)
 - Predicted: None
@@ -582,21 +806,53 @@ Accuracy: 99.73%
   - Kind,“ sprach die Alte, „wie du aussiehst!
   - „Aber du, Aschenputtel,“ sprach er, „was willst du haben?“
 
-### "„" + "Darf" (16 occurrences)
+### "„" + "Guten" (16 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Darf ich Ihnen noch etwas bringen?“ – „Nein, die Rechnung bitte.“
-  - „Darf ich Sie morgen anrufen?“ – „Wenn Sie wollen.“
-  - „Darf ich dich fragen, wo du herkommst?“ – „Aus Bologna.“
+  - Am Morgen macht Ada das Licht an und sagt immer noch: „Guten Morgen, Kim.“
+  - In Kapitel vier sagt er nur: „Guten Tag.“
+  - Sie grüßte mich mit einem „Guten Morgen“.
 
-### "„" + "Hier" (16 occurrences)
+### "„" + "Heute" (16 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Hier also,“ fuhr sie fort, „werden die Belege aufbewahrt.“
-  - „Hier geht es um Geld!“
-  - „Hier gibt es kaum Beweise“, verkündete er.
+  - „Gibt es heute keinen Nachtisch?“ – „Heute nicht. Iss einen Apfel!“
+  - „Heute Abend sind alle wieder da“, sagt Resi.
+  - „Heute erzähle ich dir eine.“
+
+### "„" + "Nichts" (16 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Danke für deine Hilfe!“ – „Nichts zu danken!“
+  - „Danke für eure Hilfe!“ – „Nichts zu danken!“
+  - „Danke!“ – „Nichts zu danken!“
+
+### "„" + "Wenn" (16 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Darf ich Sie morgen anrufen?“ – „Wenn Sie wollen.“
+  - „Hilft Cola gegen Durchfall?“ – „Wenn die Flasche steckenbleibt, ja.“
+  - „Kann ich Bedenkzeit haben?“ – „Wenn Sie sich denn noch bedenken müssen.“
+
+### "„" + "Willst" (16 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Die kleinen Welpen sind ja herzallerliebst!“ – „Willst du einen haben?“
+  - „Willst du Kaffee?
+  - „Willst du da wirklich rein?“
+
+### "Danke" + "“" (15 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Danke“, sagt er.
+  - Kennst du das Wort „Danke“?
+  - „Danke“, sagt Amir und geht.
 
 ### "mich" + """ (15 occurrences)
 - Predicted: None
@@ -606,29 +862,45 @@ Accuracy: 99.73%
   - Aber wenn sie mich "bescheuert" nennt, sagst du nichts.
   - Darum nannte sie mich "Lady".
 
-### "„" + "Eine" (15 occurrences)
+### "„" + "Also" (15 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Eine Katze?“ fragte der alte Mann.
-  - „Eine Menge“, antwortete Kat.
-  - „Eine Milliarde Bücher?“
+  - „Also bleibt das Tor zu.“
+  - „Also gehört er immer noch dir?“
+  - „Also gut.
 
-### "„" + "Ihr" (15 occurrences)
+### "„" + "Auf" (15 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Ihr Name kommt mir sehr bekannt vor, Herr Holmes“, sagte er mit einem Lächeln.
-  - „Ihr alle habt es perfekt gemacht!“
-  - „Ihr habt Angst vor der Natur!“ „Was?“
+  - Geh ihm „Auf Wiedersehen“ sagen, bevor er weg ist.
+  - Geh und sag ihm „Auf Wiedersehen“, bevor er wegfährt.
+  - Sagt „Auf Wiedersehen!“!
 
-### "„" + "So" (15 occurrences)
+### "„" + "Mir" (15 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Hast du das gesehen?“ – „So klar, wie ich dich sehe.“
-  - „So geht man auf Bringobble mit Geld um“, antwortete er.
-  - „So hatte ich es nicht gesehen, aber du hast recht“, sagte ich.
+  - Sage nicht „Mir geht es gut", wenn es dir nicht gut geht!
+  - „Das gehört mir nicht!“ – „Mir ebensowenig.“
+  - „Er hat mir gesagt, dass er mich liebe.“ – „Mir hat er das gleiche gesagt!“
+
+### "„" + "Nur" (15 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Aber draußen sagt er zu mir: „Nur eine Woche?
+  - Tom lebt nach der Devise „Nur der Dumme ist ehrlich“.
+  - „Darf ich hier fotografieren?“ — „Nur im Außenbereich.“
+
+### "„" + "Sehr" (15 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Jeden Tag spielt Olli für mich, und jeden Tag muss ich sagen: „Sehr schön!“
+  - „Sehr gern!“
+  - „Sehr gern“, sagt Ada.
 
 ### "-" + "„" (14 occurrences)
 - Predicted: None
@@ -670,13 +942,13 @@ Accuracy: 99.73%
   - Der Plural von „Dilemma“ ist „Dilemmas“ oder „Dilemmata“.
   - Haben Sie „Import“ oder „Export“ gesagt?
 
-### "„" + "Kann" (14 occurrences)
+### "„" + "Komm" (14 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Ist er verheiratet?“ – „Kann sein, dass nicht.“
-  - „Kann Tom Trompete spielen?“ – „Nein, aber er ist ein ganz schön guter Sänger.“
-  - „Kann er dich denn auch gut leiden?“ – „Keine Ahnung.“
+  - Heute habe ich ihm auch einen Brief geschrieben: „Komm zum Kaffee.
+  - Ich habe „Komm!“ gesagt, und das im Keller hat mich gehört.
+  - Jetzt hat Papa „Komm!“ gesagt!
 
 ### """ + "bedeutet" (13 occurrences)
 - Predicted: None
@@ -701,6 +973,14 @@ Accuracy: 99.73%
   - Das "A" geht nicht.
   - Das "Chu Jia" am Hafen.
   - Das "Comando Vermelho" hat die Köpfe des ADA-Kartells erledigt.
+
+### "Geld" + "“" (13 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Hast du „Geld“ oder „Gold“ gesagt?
+  - Ich schreibe weiter: „Ich wollte sein Geld“, sagt Edgar.
+  - „Aber ich habe doch kein Geld“, sagt sie.
 
 ### "Und" + """ (13 occurrences)
 - Predicted: None
@@ -734,6 +1014,14 @@ Accuracy: 99.73%
   - „Geht Ihr Mann zu Fuß zur Arbeit?“ - „Ja, er geht gern zu Fuß.“
   - „Geht dein Mann zu Fuß zur Arbeit?“ - „Ja, er geht gern zu Fuß.“
 
+### "“" + "gesagt" (13 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Fast hätte ich „Antonio“ gesagt, aber das ging ihn nichts an.
+  - Haben Sie „Import“ oder „Export“ gesagt?
+  - Haben Sie „drei Wochen“ oder „drei Monate“ gesagt?
+
 ### "“" + "zu" (13 occurrences)
 - Predicted: None
 - Actual: Space
@@ -742,37 +1030,21 @@ Accuracy: 99.73%
   - Er kam und ging, ohne auch nur „Gute Nacht!“ zu sagen.
   - Es geht mir auf die Nerven, wenn du vergisst, „Danke!“ zu sagen.
 
-### "„" + "Auf" (13 occurrences)
+### "„" + "Alle" (13 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Geh ihm „Auf Wiedersehen“ sagen, bevor er weg ist.
-  - Geh und sag ihm „Auf Wiedersehen“, bevor er wegfährt.
-  - Sagt „Auf Wiedersehen!“!
+  - „Alle Festmacher loswerfen!“, rief ich.
+  - „Alle Kanadier sollten, soweit es geht, zu Hause bleiben“, sagte Trudeau.
+  - „Alle Kinder aus der Schule sind da!“, sagt er.
 
-### "„" + "Ein" (13 occurrences)
+### "„" + "und" (13 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Ein Müller, lieber Vater,“ antwortete er.
-  - „Ein Raumschiff ist gelandet.“
-  - „Ein Signal vom Gasthaus am Ende der Welt.“
-
-### "„" + "Nicht" (13 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Bist du müde?“ „Nicht wirklich.“
-  - „Hast du etwas zu tun?“ „Nicht wirklich.“
-  - „Ich will mit niemandem reden.“ – „Nicht mal mit deiner Liebsten?“
-
-### "„" + "Weil" (13 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Ich weiß nicht, warum ich lache.“ – „Weil du blöd bist!“
-  - „Warum belegst du dir die Kekse denn mit Käse?“ – „Weil das schmeckt.“
-  - „Warum bezeichnest du sie als Lügnerin?“ – „Weil sie eine ist.“
+  - Bugleinen liegen“, meldete Paulson, „und sind eingeholt.
+  - Das Wort „aber“ ist viel wichtiger als das Wort „und“.
+  - Ich stelle Leute ein“, sagte ich, „und bezahle sie.
 
 ### """ + "in" (12 occurrences)
 - Predicted: None
@@ -822,21 +1094,69 @@ Accuracy: 99.73%
   - „Ach, wie wird mirs ergehen!“ rief sie, „was wird mein Mann dazu sagen!“
   - „Bist du dir dessen sicher?“ rief Lucia.
 
-### "„" + "Haben" (12 occurrences)
+### "“" + "und" (12 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Bei „ich“, „sie“ und „wir“ handelt es sich um persönliche Fürwörter.
+  - Der Satz enthält zwei Subjekte, nämlich „Tom“ und „Mary“.
+  - Die Anwohner nennen diesen Fluss „Menschenfresser“ und fürchten ihn.
+
+### "„" + "Alles" (12 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Aber niemand sagt „Alles Gute zum Geburtstag“.
+  - Und dann sagen alle: „Alles Gute zum Geburtstag!“
+  - „Alles Betty!“ ist eine der beliebtesten Fernsehsendungen der Welt.
+
+### "„" + "Den" (12 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Es standen im Park viele Schilder mit der Aufschrift „Den Rasen nicht betreten!“
+  - „Den Abwasch.
+  - „Den Bus darf ich jetzt nicht mehr fahren“, sagt er danach.
+
+### "„" + "Kannst" (12 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Kannst du Französisch?“ – „Nein, aber ich kann Englisch und Deutsch.“
+  - „Kannst du Französisch?“ – „Nein.“
+  - „Kannst du das verstehen?“ – „Nein.“
+
+### "„" + "Mama" (12 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Wir singen einen Monat lang in der Galaxis die „Mama“, und er ist unser.
+  - „Mama ist heute das Essen angebrannt“, erzählte Fritzchen seiner Oma.
+  - „Mama sagt nicht: ‚Kann ich kommen?‘
+
+### "„" + "Meine" (12 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Höre!“ rief der Geist. „Meine Zeit ist fast um.“
+  - „Meine Frau besitzt mehrere Hackmesser“, ergänzte Antonio.
+  - „Meine Freundin von früher.
+
+### "„" + "Noch" (12 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Haben Sie Hunger?“ – „Noch nicht.“
-  - „Haben Sie Kinder?“ – „Ja, ich habe einen Sohn.“
-  - „Haben Sie das schon getan?“ – „Nein, noch nicht.“
+  - „Hast du Hunger?“ – „Noch nicht.“
+  - „Hast du schon einmal Austern gegessen?“ – „Noch nie.“
 
-### "„" + "Na" (12 occurrences)
+### "„" + "Papa" (12 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Da kommt Tom.“ – „Na bravo! Der hat mir gerade noch gefehlt.“
-  - „Das wäre Betrug.“ – „Na und?“
-  - „Ist das ein Witz?“ – „Na klar ist das ein Witz!“
+  - „Papa ist auf der Insel!
+  - „Papa ist wieder da!“, sagt Clara.
+  - „Papa war den ganzen Tag mit dir im Wasser!“
 
 ### "„" + "Wann" (12 occurrences)
 - Predicted: Space
@@ -894,6 +1214,14 @@ Accuracy: 99.73%
   - Dann ist es "dein Standpunkt".
   - Er wollte uns weismachen, daß es "ein einfacher Trick" ist.
 
+### "haben" + "“" (11 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Du wirst dieses riesige Haus haben“, sagte sie.
+  - „Für den Hund will ich nichts haben“, sagt Ottilie.
+  - „Hier steht, dass Sie nur einen Mann gesehen haben“, sagt sie zu mir.
+
 ### "nur" + """ (11 occurrences)
 - Predicted: None
 - Actual: Space
@@ -910,29 +1238,13 @@ Accuracy: 99.73%
   - Auf dem Schild draußen steht "Louis Tenne".
   - Auf dem Schild steht "Ausgang".
 
-### "“" + "gesagt" (11 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Fast hätte ich „Antonio“ gesagt, aber das ging ihn nichts an.
-  - Haben Sie „Import“ oder „Export“ gesagt?
-  - Haben Sie „drei Wochen“ oder „drei Monate“ gesagt?
-
-### "“" + "und" (11 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Bei „ich“, „sie“ und „wir“ handelt es sich um persönliche Fürwörter.
-  - Der Satz enthält zwei Subjekte, nämlich „Tom“ und „Mary“.
-  - Die Anwohner nennen diesen Fluss „Menschenfresser“ und fürchten ihn.
-
-### "„" + "Guten" (11 occurrences)
+### "„" + "Morgen" (11 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Sie grüßte mich mit einem „Guten Morgen“.
-  - „Guten Abend, Amanda“, sagte Sparhawk.
-  - „Guten Abend, Granny“, sagte Kat höflich.
+  - „Guten Morgen!“ – „Morgen!“ – „Wie hast du geschlafen?“ – „Kaffee!“
+  - „Morgen auch?
+  - „Morgen früh“, sagte ich.
 
 ### "„" + "Wessen" (11 occurrences)
 - Predicted: Space
@@ -982,6 +1294,14 @@ Accuracy: 99.73%
   - Die meisten Leute würden annehmen, es geht um einen "Koffer".
   - Dieser Junge hat sie für einen "snuff" benutzt.
 
+### "gesagt" + ":" (10 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Aber Sie haben immer gesagt: ‚Karl ist nicht da.
+  - Alois hat gestern gesagt: ‚Willst du der neue Bürgermeister werden?‘
+  - Er hat gesagt: ‚Morgen hast du es zurück.
+
 ### "“" + "auf" (10 occurrences)
 - Predicted: None
 - Actual: Space
@@ -990,29 +1310,13 @@ Accuracy: 99.73%
   - Können Sie „Zum Geburtstag viel Glück“ auf französisch singen?
   - Was heißt „Liebe“ auf Französisch?
 
-### "„" + "Kannst" (10 occurrences)
+### "„" + "Kein" (10 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Kannst du Französisch?“ – „Nein, aber ich kann Englisch und Deutsch.“
-  - „Kannst du Französisch?“ – „Nein.“
-  - „Kannst du das verstehen?“ – „Nein.“
-
-### "„" + "Natürlich" (10 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Es macht Ihnen doch nichts aus, oder?“ — „Natürlich nicht.“
-  - „Es macht euch doch nichts aus, oder?“ — „Natürlich nicht.“
-  - „Könntest du mir mit meinen Englischhausaufgaben helfen?“ – „Natürlich.“
-
-### "„" + "Nichts" (10 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Danke für deine Hilfe!“ – „Nichts zu danken!“
-  - „Danke für eure Hilfe!“ – „Nichts zu danken!“
-  - „Danke!“ – „Nichts zu danken!“
+  - „Danke für deine Hilfe!“ – „Kein Thema!“
+  - „Habt ihr Angst?“ – „Kein bißchen!“
+  - „Hörst du es, wenn wir bei uns den Fernseher laufen haben?“ – „Kein bisschen.“
 
 ### "„" + "Nun" (10 occurrences)
 - Predicted: Space
@@ -1022,13 +1326,29 @@ Accuracy: 99.73%
   - „Nun gut, ich sag’s dir, aber nicht lachen!“ – „Ich versprech’s!“
   - „Nun, einen Eigner gibt es noch nicht“, sagte Markofferson.
 
-### "„" + "Nur" (10 occurrences)
+### "„" + "Tut" (10 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Tom lebt nach der Devise „Nur der Dumme ist ehrlich“.
-  - „Darf ich hier fotografieren?“ — „Nur im Außenbereich.“
-  - „Her mit dem Geld!“ – „Nur über meine Leiche!“
+  - „Du mußt Eintritt zahlen.“ – „Ich dachte, das sei umsonst.“ – „Tut mir leid!“
+  - „Haben Sie ein Streichholz?“ – „Tut mir leid, aber ich rauche nicht.“
+  - „Kann ich bitte Tom sprechen?“ – „Tut mir leid, er ist gerade rausgegangen.“
+
+### "„" + "Vielleicht" (10 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Vielleicht geht es ihr nicht gut“, sagt Felix.
+  - „Vielleicht hat sie noch einen alten Film von ihm“, sagt Ottilie.
+  - „Vielleicht ist das gar nicht so schlecht.“
+
+### "„" + "Wirklich" (10 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ist Tom hier?“ – „Nein, er ist gerade gegangen.“ – „Wirklich?“
+  - „Wirklich nicht?“ Oma ist so glücklich!
+  - „Wirklich?
 
 ### """ + "steht" (9 occurrences)
 - Predicted: None
@@ -1037,6 +1357,14 @@ Accuracy: 99.73%
   - "Alles muss raus" steht auf dem Plakat im Schaufenster.
   - "Setsuko" steht da.
   - "Wassertank" steht da.
+
+### "auch" + "“" (9 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ich erzähle den Leuten auch“, fuhr Clyde fort, „was ich hier gehört habe.
+  - „Bei mir, und da bleibt er auch“, sagt Pohl.
+  - „Dann spielen wir beide jetzt auch“, sagt die Oma zu mir.
 
 ### "auf" + "'" (9 occurrences)
 - Predicted: Space
@@ -1054,14 +1382,6 @@ Accuracy: 99.73%
   - Darum wurde er "Bird" genannt.
   - Deshalb ist er "angerückt".
 
-### "gut" + "“" (9 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Er hat den Kurs mit einem „gut“ bestanden.
-  - Ich erklärte, was „gut“ bedeutete.
-  - „Also gut“, sagte er zum Schulleiter.
-
 ### "ich" + """ (9 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1069,6 +1389,14 @@ Accuracy: 99.73%
   - An diesem Ort sage ich "Lebe wohl".
   - Darf ich "du" sagen?
   - Ja, das Boa-Vista-Kino, in dem ich "Der weiße Hai" gesehen habe.
+
+### "ich" + "“" (9 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Bei „ich“, „sie“ und „wir“ handelt es sich um persönliche Fürwörter.
+  - „Das bin nicht ich“, sagt Papa.
+  - „Das habe ich“, erwiderte ich.
 
 ### "sagen" + """ (9 occurrences)
 - Predicted: None
@@ -1126,29 +1454,21 @@ Accuracy: 99.73%
   - Haben Sie schon einmal „Moby Dick“ gelesen?
   - Habt ihr schon einmal „Moby Dick“ gelesen?
 
-### "„" + "Bei" (9 occurrences)
+### "„" + "Einen" (9 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Bei Marias Mutter hast du keinen Stein im Brett.“ – „Sie bei mir auch nicht.“
-  - „Bei dem Schiff waren sie Geschäftspartner“, sagte ich.
-  - „Bei denen über die Rosinen aus Spencerport.“
+  - „Einen Anteil?“, fragte ich.
+  - „Einen Anteil“, sagte Johanna.
+  - „Einen Augenblick, Schiffsherrin“, sagte Chiang.
 
-### "„" + "Da" (9 occurrences)
+### "„" + "Gern" (9 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Da grillt jemand. Ich kann es riechen.“ – „Wo bist du denn?“
-  - „Da ist Harborview House“, sagte ich.
-  - „Da ist ein Hai im Wasser!“, flüsterte sie.
-
-### "„" + "Dann" (9 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Dann gnade Gott dem, der fällt!“ sagte Ravenswood.
-  - „Dann hat jemand anders ihr alles abgekauft?“
-  - „Dann kannst du dich von dem ablenken, was nicht passiert ist.“ Er nickte.
+  - „Danke für deine Hilfe!“ – „Gern geschehen!“
+  - „Danke für die Hilfe!“ – „Gern geschehen!“
+  - „Gern!“
 
 ### "„" + "Möchtest" (9 occurrences)
 - Predicted: Space
@@ -1157,6 +1477,46 @@ Accuracy: 99.73%
   - „Möchtest du dich setzen?“
   - „Möchtest du ein Ringbrötchen?“ – „Immer her damit!“
   - „Möchtest du ein Stück Kuchen zum Kaffee?“ – „Das könnte nicht schaden.“
+
+### "„" + "Nach" (9 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Nach Hause, bitte, Vera.“
+  - „Nach Hause?
+  - „Nach Paris?
+
+### "„" + "Schon" (9 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Darf ich kurz stören?“ – „Schon passiert. Was gibt’s denn?“
+  - „Ich bedanke mich recht herzlich.“ – „Schon wieder?“
+  - „Schon erledigt“, verkündete sie.
+
+### "„" + "Soll" (9 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Soll der Zwerg von Mama wieder in den Garten?“, will ich wissen.
+  - „Soll der auch mit?“
+  - „Soll ich das Fenster zumachen?“ – „Ja, bitte.“
+
+### "„" + "Weißt" (9 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Weißt du Bescheid?“ – „Nein. Worum geht es eigentlich?“
+  - „Weißt du noch, wie du schwimmen gelernt hast?“, sagt sie.
+  - „Weißt du noch?
+
+### "„" + "Woher" (9 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ist das normal?“ – „Woher soll ich das wissen? Wirke ich auf dich normal?“
+  - „Woher bekommt man ein Stiftungskapital?“, fragte ich.
+  - „Woher haben Sie ihn?“
 
 ### "„" + "was" (9 occurrences)
 - Predicted: Space
@@ -1198,14 +1558,6 @@ Accuracy: 99.73%
   - Der "Antillais" ist der Kopf eines Prostitutionsrings.
   - Der "Antillais" versorgt hauptsächlich den Großraum Paris.
 
-### "Nein" + "“" (8 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Nein“, antwortete Agatha.
-  - „Nein“, antwortete Tom entschlossen.
-  - „Nein“, antwortete ich.
-
 ### "einfach" + """ (8 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1221,6 +1573,14 @@ Accuracy: 99.73%
   - Das ist kein "Heil".
   - Das ist kein "beurre en motte"!
   - Du bist doch kein "Hubert".
+
+### "leid" + "“" (8 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das tut mir leid“, sagte ich.
+  - „Es tut mir leid“, sagt Ada.
+  - „Oh, das tut mir leid“, sagt der Mann.
 
 ### "und" + "-" (8 occurrences)
 - Predicted: None
@@ -1238,6 +1598,14 @@ Accuracy: 99.73%
   - Auf seinem Visumantrag war "ärztliche Behandlung" als Reisegrund angegeben.
   - Das Wort war "Schlammblut".
 
+### "weiß" + "“" (8 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich weiß“, sagt Amir.
+  - „Ich weiß“, sagt Fatma.
+  - „Ich weiß“, sagt Herr Hofer.
+
 ### "»" + "Du" (8 occurrences)
 - Predicted: Space
 - Actual: None
@@ -1254,29 +1622,29 @@ Accuracy: 99.73%
   - Wissen Sie überhaupt, was „ironisch“ bedeutet?
   - Wisst ihr überhaupt, was „ironisch“ bedeutet?
 
-### "„" + "Doch" (8 occurrences)
-- Predicted: Space
-- Actual: None
+### "“" + "genannt" (8 occurrences)
+- Predicted: None
+- Actual: Space
 - Examples:
-  - „Du bist doch wohl kein Kommunist, oder?“ – „Doch.“
-  - „Du bist keine Kommunistin, oder?“ – „Doch.“
-  - „Du kannst mich nicht so rumkommandieren.“ „Doch, das kann ich und werde ich.“
+  - Die Slowakei wird auf Slowakisch „Slovensko“ genannt.
+  - Er mochte Zeichentrickfilme japanischer Art, auch „Anime“ genannt.
+  - Im Gefängnis wurde Tom der „Chirurg“ genannt.
 
-### "„" + "Für" (8 occurrences)
+### "„" + "Gibt" (8 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Für Feuerfische nehme ich alles“, sagte er.
-  - „Für Reparaturen in der Stadt.“
-  - „Für dich.“ Sie wandte den Blick ab.
+  - „Gibt es da einen Witz?“
+  - „Gibt es da noch jemand?“
+  - „Gibt es eigentlich etwas, was Tom besser kann als Maria?“ – „Faulenzen.“
 
-### "„" + "Hallo" (8 occurrences)
+### "„" + "Im" (8 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Sie sah mich an und sagte „Hallo!“
-  - „Hallo! Wie geht’s?“ – „Es geht mir gut.“
-  - „Hallo!“, rief ich.
+  - „Bist du fertig?“ – „Im Gegenteil. Ich habe noch nicht einmal angefangen.“
+  - „Bist du soweit?“ – „Im Gegenteil. Ich habe noch nicht einmal angefangen.“
+  - „Im Ausland isst man keinen rohen Fisch.“ ist eine Lüge.
 
 ### "„" + "Klar" (8 occurrences)
 - Predicted: Space
@@ -1286,29 +1654,13 @@ Accuracy: 99.73%
   - „Hast du einen Onkel in Amerika?“ – „Klar, alle haben doch Verwandte dort.“
   - „Ihr macht ein Spiel? Kann ich mitmachen?“ – „Klar.“ – „Super!“
 
-### "„" + "Mein" (8 occurrences)
+### "„" + "Weiß" (8 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Mein Brennholz kommt von dort“, sagte sie.
-  - „Mein Halsband“ sagte das Mädchen.
-  - „Mein Hund hat keine Nase.“ – „Wie riecht er denn?“ – „Furchtbar.“
-
-### "„" + "Mir" (8 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Sage nicht „Mir geht es gut", wenn es dir nicht gut geht!
-  - „Das gehört mir nicht!“ – „Mir ebensowenig.“
-  - „Er hat mir gesagt, dass er mich liebe.“ – „Mir hat er das gleiche gesagt!“
-
-### "„" + "Noch" (8 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Haben Sie Hunger?“ – „Noch nicht.“
-  - „Hast du Hunger?“ – „Noch nicht.“
-  - „Hast du schon einmal Austern gegessen?“ – „Noch nie.“
+  - „Ich bin zum Islam übergetreten.“ – „Weiß ich.“
+  - „Ist das normal?“ – „Weiß ich nicht.“
+  - „Was hast du, Maria?“ – „Weiß nicht.“
 
 ### "„" + "Wem" (8 occurrences)
 - Predicted: Space
@@ -1318,13 +1670,21 @@ Accuracy: 99.73%
   - „Wem gehören diese Bücher?“ „Alice.“
   - „Wem gehören diese Hunde?“ — „Sie gehören meinen Nachbarn.“
 
-### "„" + "und" (8 occurrences)
+### "„" + "Zu" (8 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Bugleinen liegen“, meldete Paulson, „und sind eingeholt.
-  - Das Wort „aber“ ist viel wichtiger als das Wort „und“.
-  - Ich stelle Leute ein“, sagte ich, „und bezahle sie.
+  - „Ihr heiratet besser nicht.“ – „Zu spät! Wir sind bereits verheiratet.“
+  - „Wie bist du gekommen?“ „Zu Fuß.“
+  - „Wie seid ihr gekommen?“ „Zu Fuß.“
+
+### "„" + "Zum" (8 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Können Sie „Zum Geburtstag viel Glück“ auf französisch singen?
+  - Tom sang für Maria „Zum Geburtstag viel Glück“.
+  - Tom stimmte „Zum Geburtstag viel Glück!“ an.
 
 ### "„" + "wer" (8 occurrences)
 - Predicted: Space
@@ -1389,14 +1749,6 @@ Accuracy: 99.73%
   - Im "Blauen Engel"!
   - Im "Blauen Engel".
   - Im "Blauen Engel"?
-
-### "Ja" + "“" (7 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Ja“, sagte ich, „solange derjenige, der uns dreizehn schuldet, auch zahlt.
-  - Sie antworteten alle ohne Ausnahme „Ja“.
-  - „Bist du ein Engel?“ – „Ja“, antwortete der Engel.
 
 ### "Lied" + """ (7 occurrences)
 - Predicted: None
@@ -1478,6 +1830,14 @@ Accuracy: 99.73%
   - Können Sie mal "Hi" sagen für mein Instagram?
   - Man sagt erst mal "Guten Tag!"
 
+### "recht" + "“" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Die junge Dame hat recht“, erklärte Maurice.
+  - „Du hast recht“, sagt Bernd.
+  - „Du hast recht“, sagte Dietrich.
+
 ### "was" + """ (7 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1502,37 +1862,29 @@ Accuracy: 99.73%
   - »Was haben sie erzählt?«
   - »Was ist das?«, rief er.
 
-### "“" + "genannt" (7 occurrences)
+### "“" + "sagen" (7 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Die Slowakei wird auf Slowakisch „Slovensko“ genannt.
-  - Er mochte Zeichentrickfilme japanischer Art, auch „Anime“ genannt.
-  - Im Gefängnis wurde Tom der „Chirurg“ genannt.
+  - Da kann ich nur „Donnerwetter!“ sagen.
+  - Du könntest wenigstens „danke“ sagen.
+  - Geh ihm „Auf Wiedersehen“ sagen, bevor er weg ist.
 
-### "„" + "Also" (7 occurrences)
+### "„" + "Bill" (7 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Also gehört er immer noch dir?“
-  - „Also gut“, sagte er zum Schulleiter.
-  - „Also verkaufen wir es zum Buchpreis?“, fragte ich.
+  - „Bill hat Arbeit für mich.
+  - „Bill hat Arbeit für mich“, sagt er.
+  - „Bill hat gesagt, es ist hier.“
 
-### "„" + "Bitte" (7 occurrences)
+### "„" + "Bis" (7 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Wie sagt man „Bitte“ auf Wolof?
-  - „Bitte nehmen Sie Platz und erzählen Sie mir, wonach Sie suchen.“
-  - „Bitte schön“, sagt die Bordbedienung.
-
-### "„" + "Einen" (7 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Einen Anteil?“, fragte ich.
-  - „Einen Anteil“, sagte Johanna.
-  - „Einen Augenblick, Schiffsherrin“, sagte Chiang.
+  - „Alles klar, bis morgen!“ – „Bis morgen!“
+  - „Bis dahin sitzen wir hier fest“, sagte Vincent.
+  - „Bis das fertig ist, wird es eine Weile dauern.“
 
 ### "„" + "Geht" (7 occurrences)
 - Predicted: Space
@@ -1542,6 +1894,38 @@ Accuracy: 99.73%
   - „Geht dein Mann zu Fuß zur Arbeit?“ - „Ja, er geht gern zu Fuß.“
   - „Geht es dir besser?“ – „Nein, schlechter.“
 
+### "„" + "Gestern" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Gestern habe ich Tom geküsst.“ – „Warst du da betrunken?“
+  - „Gestern hat er einen Brief bekommen: Sein Bruder ist sehr krank.
+  - „Gestern hatte sie noch ganz kleine Hände.“
+
+### "„" + "Habt" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Habt ihr Angst?“ – „Kein bißchen!“
+  - „Habt ihr Bücher darüber?“
+  - „Habt ihr am Wochenende ferngesehen?“ – „Nein.“
+
+### "„" + "Herr" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Tom wurde von seinen Freunden „Herr Geldsack“ genannt.
+  - „Herr Doktor, wie geht es ihm?“ – „Er kommt durch.“
+  - „Herr Dorn ist aus dem Haus gekommen, und dann ist er ganz schnell mit dem Auto weg.
+
+### "„" + "Können" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ralf hat eine Bitte an mich: „Können Sie das Fenster aufmachen?
+  - „Können Sie Französisch?“ – „Nein.“
+  - „Können Sie Kuchen machen?“, sagt er zu ihr.
+
 ### "„" + "Lass" (7 occurrences)
 - Predicted: Space
 - Actual: None
@@ -1550,21 +1934,29 @@ Accuracy: 99.73%
   - „Der Motor springt nicht an.“ – „Lass mich da mal ran!“
   - „Ich sehe mal nach, was da drüben los ist.“ – „Lass es!“
 
-### "„" + "Mit" (7 occurrences)
+### "„" + "Man" (7 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Eine Portion Pommes frites bitte.“ – „Mit Salz und Essig?“ – „Ja, bitte.“
-  - „Mit etwas Glück werdet ihr bald Fisch bekommen“, antwortete ich.
-  - „Mit wem sollten wir sprechen?“
+  - „Kann man diesen Pilz essen?“ – „Man kann alles essen – mindestens einmal.“
+  - „Man kann Leute nicht nach ihrem Aussehen beurteilen“ ist gut gesagt, oder?
+  - „Man muss einfach anfangen“, sagt sie.
 
-### "„" + "Oh" (7 occurrences)
+### "„" + "Sag" (7 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Dieses Handtuch gefällt mir wirklich sehr.“ – „Behalt’s!“ – „Oh, danke schön!“
-  - „Es ist nicht mein Baby.“ – „Oh doch, ist es.“
-  - „Ich habe keine Angst vor Maria.“ – „Oh, das solltest du aber!“
+  - „Sag Sven Gute Nacht“, sagt sie zu mir.
+  - „Sag Sven …“, sagt Rike zu mir.
+  - „Sag Sven, dass wir das Lied heute nicht singen“, sagt Rike zu mir.
+
+### "„" + "War" (7 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „War beim Abendessen alles in Ordnung, Ma’am?“, fragte sie.
+  - „War da eine Frage dabei?“, sagte ich.
+  - „War das Darlehen nicht für das Schiff bestimmt?“, fragte Brunel.
 
 ### "„" + "Welche" (7 occurrences)
 - Predicted: Space
@@ -1573,14 +1965,6 @@ Accuracy: 99.73%
   - „Ich habe die Bilder gesehen.“ — „Welche Bilder?“
   - „Welche Fremdsprache hast du genommen?“ – „Englisch.“
   - „Welche Fremdsprache lernst du?“ – „Ich lerne Französisch.“
-
-### "„" + "Willst" (7 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Die kleinen Welpen sind ja herzallerliebst!“ – „Willst du einen haben?“
-  - „Willst du etwas zu essen haben?“ – „Ach nein, ich habe gerade gegessen.“
-  - „Willst du mich heiraten?“ – „Ja, ich will!“
 
 ### "„" + "Wohin" (7 occurrences)
 - Predicted: Space
@@ -1638,13 +2022,13 @@ Accuracy: 99.73%
   - Amanda“, sagte Keith, „ich bin im Moment nicht dein Leibwächter.
   - „Aber ich habe das Geld wirklich nicht, Amanda“, sagte Dom höflich.
 
-### "Geld" + "“" (6 occurrences)
+### "Haus" + "“" (6 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Hast du „Geld“ oder „Gold“ gesagt?
-  - „Als er noch lebte, schuldete er Ihnen Geld“, berichtigte Brunel.
-  - „Chris schuldet mir mein Geld“, sagte Williamson noch einmal.
+  - Wie schreibt sich „Haus“ auf Arabisch?
+  - „Bill, da ist ein Mann in Ihrem Haus“, sagt er zu mir, „und der ist völlig verrückt!“
+  - „Die Firma gibt dir doch ein anderes Haus“, sagt Henning leise.
 
 ### "Mit" + """ (6 occurrences)
 - Predicted: None
@@ -1653,6 +2037,14 @@ Accuracy: 99.73%
   - Mit "A" kann ja jeder schreiben.
   - Mit "Absicht" meinte ich sehr koordiniert.
   - Mit "Denken" kommst du nicht ans Ziel.
+
+### "Und" + "…" (6 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Und … Eines Tages werde ich alt genug sein.
+  - Und … Nick?
+  - Und … au!
 
 ### "Wieso" + """ (6 occurrences)
 - Predicted: None
@@ -1670,6 +2062,14 @@ Accuracy: 99.73%
   - Die Antwort lautet also "nein"?
   - Die Tote war ein Mädchen, also "sie".
 
+### "an" + "“" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ich weiß nicht, ob dieser Lichtschalter auf „an“ oder „aus“ steht.
+  - „Da ruft dich jemand an“, sagt Felix.
+  - „Der Fischverkauf zieht an“, verkündete Dietrich.
+
 ### "auch" + """ (6 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1685,6 +2085,22 @@ Accuracy: 99.73%
   - Ich weiß nicht, ob dieser Lichtschalter auf „an“ oder „aus“ steht.
   - „Das sieht ziemlich interessant aus“, sagt Hiroshi.
   - „Dories halten einiges aus“, sagte Christopher.
+
+### "bin" + "“" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Es ist leicht, „ich bin“ in jede Sprache zu übersetzen.
+  - „Dann wollte sie nur noch warten, bis ich tot bin“, sagt er.
+  - „Den soll sie erst bekommen, wenn ich weg bin“, sagt er.
+
+### "da" + "“" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Max kann noch nicht gehen, und er sagt immer nur „Da da“.
+  - „Da da“, sagt Max und geht zu Greta.
+  - „Da da“, sagt Max.
 
 ### "dein" + """ (6 occurrences)
 - Predicted: None
@@ -1718,6 +2134,62 @@ Accuracy: 99.73%
   - Bei seinem Gesicht fällt einem "Das Schweigen der Lämmer" ein.
   - Das wichtigste Wort der Nachricht fängt mit einem "T" an?
 
+### "gemacht" + "“" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das habe ich früher auch oft gemacht“, sagt Gustav.
+  - „Das habe ich gemacht“, beschwerte sie sich, „aber da war kein Wasser drin!“
+  - „Das habe ich gern gemacht“, sagt er.
+
+### "gesagt" + "“" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das hat Frieda am Ende auch gesagt“, sagt Gustav und gibt mir Kuchen.
+  - „Er hat immer nur ‚Nein!‘ gesagt“, sagt Papa.
+  - „Ich habe Nein gesagt“, sage ich zu ihnen.
+
+### "geschrieben" + ":" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Da ist ein Mann, der hat schon viele Bücher geschrieben: wo man gut essen kann und wo nicht.
+  - Den habe ich selbst geschrieben:
+  - Heute habe ich ihm auch einen Brief geschrieben: „Komm zum Kaffee.
+
+### "mir" + "“" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Alles, was Menschen verlieren, kommt irgendwann zu mir“, sagt Ottilie.
+  - „Das gefällt mir“, sagte ich.
+  - „Der bleibt bei mir“, sagt Pohl.
+
+### "schon" + "“" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Da war ich schon“, sagte ich.
+  - „Das kennen wir schon“, sagte Vincent.
+  - „Das weiß ich schon“, sagt mein Onkel.
+
+### "schön" + "“" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Das ist schön“, sagt er.
+  - „Bitte schön“, sagt die Bordbedienung.
+  - „Das war schön“, sagt sie dann.
+
+### "sie" + ":" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dann sagt sie: „Aber ihr habt mir die Wahrheit gesagt.
+  - Dann sagt sie: „Du kochst sehr gut, Bernd.
+  - Dann sagt sie: „Ein Brief von Lotte?
+
 ### "spielt" + """ (6 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1733,6 +2205,14 @@ Accuracy: 99.73%
   - Du lässt mich aussehen wie die Irre vom "Aquarius".
   - Du wirst Geschäftsführer vom "Soul Kitchen"!
   - Geschäftsführerin vom "Soul Kitchen"?
+
+### "weg" + "“" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das Klavier ist weg“, sagt Leopold direkt neben meinem Kopf.
+  - „Er ist weg“, sagt Herr Hofer.
+  - „Gestern nach dem Unfall war das Auto einfach weg“, sagt sie.
 
 ### "wie" + """ (6 occurrences)
 - Predicted: None
@@ -1758,21 +2238,21 @@ Accuracy: 99.73%
   - Herr Samsa,« rief nun der Prokurist mit erhobener Stimme, »was ist denn los?
   - Weg muss es,« rief die Schwester, »das ist das einzige Mittel, Vater.
 
-### "“" + "sagen" (6 occurrences)
+### "“" + "Dann" (6 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Da kann ich nur „Donnerwetter!“ sagen.
-  - Du könntest wenigstens „danke“ sagen.
-  - Geh ihm „Auf Wiedersehen“ sagen, bevor er weg ist.
+  - Ich kann das nicht mehr.“ Dann ist die Stimme weg.
+  - “ Dann höre ich lange nichts.
+  - „Du bist dran.“ Dann sieht sie mich an.
 
-### "„" + "Bis" (6 occurrences)
-- Predicted: Space
-- Actual: None
+### "“" + "Und" (6 occurrences)
+- Predicted: None
+- Actual: Space
 - Examples:
-  - „Alles klar, bis morgen!“ – „Bis morgen!“
-  - „Bis dahin sitzen wir hier fest“, sagte Vincent.
-  - „Bis das fertig ist, wird es eine Weile dauern.“
+  - Das ist mir zu viel Arbeit.“ Und dann ist er weg.
+  - Ich gehe!“ Und dann ist er weg.
+  - Ich sage immer nur: „Karl ist nicht da.“ Und dann reden wir.
 
 ### "„" + "Diese" (6 occurrences)
 - Predicted: Space
@@ -1782,77 +2262,61 @@ Accuracy: 99.73%
   - „Diese Schlampe hat mir in die Eier getreten." „Du hattest es verdient."
   - „Diese Schuldscheine sind so gut wie wertlos“, antwortete ich.
 
-### "„" + "Gibt" (6 occurrences)
+### "„" + "Drei" (6 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Gibt es da einen Witz?“
-  - „Gibt es eigentlich etwas, was Tom besser kann als Maria?“ – „Faulenzen.“
-  - „Gibt es heute keinen Nachtisch?“ – „Heute nicht. Iss einen Apfel!“
+  - „Drei Jahre koche ich schon hier!“, sagt er zu Fatma.
+  - „Drei Stunden früher hätte man ihn noch retten können.
+  - „Drei Tiere.
 
-### "„" + "Habt" (6 occurrences)
+### "„" + "Endlich" (6 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Habt ihr Angst?“ – „Kein bißchen!“
-  - „Habt ihr Bücher darüber?“
-  - „Habt ihr am Wochenende ferngesehen?“ – „Nein.“
+  - „Endlich bist du da!
+  - „Endlich bist du wieder da!
+  - „Endlich ein Befehl!“, sagt er.
 
-### "„" + "Im" (6 occurrences)
+### "„" + "Geld" (6 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Bist du fertig?“ – „Im Gegenteil. Ich habe noch nicht einmal angefangen.“
-  - „Bist du soweit?“ – „Im Gegenteil. Ich habe noch nicht einmal angefangen.“
-  - „Im Ausland isst man keinen rohen Fisch.“ ist eine Lüge.
+  - Hast du „Geld“ oder „Gold“ gesagt?
+  - „Geld her, oder es passiert was!“ drohte der Räuber.
+  - „Geld ist schön.
 
-### "„" + "Komm" (6 occurrences)
+### "„" + "Gib" (6 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Komm herab zu uns,“ sagten sie, „wir wollen dir nichts zu Leid tun.“
-  - „Komm und sag mir, wer du bist“, sprach jene, „und wie du hergekommen bist.“
-  - „Komm und sieh es dir an!“ sagte Philip.
+  - „Gib mal her!“ sagte Maria und nahm Tom das Fernglas ab.
+  - „Gib mir etwas zum Schreiben.“ „Ist das recht?“ „Ja, das ist gut.“
+  - „Gib mir meinen Zwerg“, sagt Mama.
 
-### "„" + "Man" (6 occurrences)
+### "„" + "Kaffee" (6 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Kann man diesen Pilz essen?“ – „Man kann alles essen – mindestens einmal.“
-  - „Man kann Leute nicht nach ihrem Aussehen beurteilen“ ist gut gesagt, oder?
-  - „Man muss sie beobachten“, sagte der Grafschaftsbibliothekar.
+  - „Guten Morgen!“ – „Morgen!“ – „Wie hast du geschlafen?“ – „Kaffee!“
+  - „Kaffee und Kuchen“, sagt Hedwig.
+  - „Kaffee von meiner Schwester.
 
-### "„" + "Meine" (6 occurrences)
+### "„" + "Mach" (6 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Höre!“ rief der Geist. „Meine Zeit ist fast um.“
-  - „Meine Frau besitzt mehrere Hackmesser“, ergänzte Antonio.
-  - „Meine Glückwünsche zu Ihrer erfolgreichen Reise“, sagte ich.
+  - „Mach bloß nicht einfach Tür vier auf!“
+  - „Mach das“, sagt Gustav.
+  - „Mach die Tür nicht auf!
 
-### "„" + "Nach" (6 occurrences)
+### "„" + "Wieso" (6 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Nach allem, was ihr getan habt, habt ihr das alles verdient.“
-  - „Sie hat nach Ihnen gefragt.“ – „Nach mir?“
-  - „Sie hat nach dir gefragt.“ – „Nach mir?“
-
-### "„" + "Tut" (6 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Du mußt Eintritt zahlen.“ – „Ich dachte, das sei umsonst.“ – „Tut mir leid!“
-  - „Haben Sie ein Streichholz?“ – „Tut mir leid, aber ich rauche nicht.“
-  - „Kann ich bitte Tom sprechen?“ – „Tut mir leid, er ist gerade rausgegangen.“
-
-### "„" + "Woher" (6 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Ist das normal?“ – „Woher soll ich das wissen? Wirke ich auf dich normal?“
-  - „Woher bekommt man ein Stiftungskapital?“, fragte ich.
-  - „Woher hast du meine Nummer?“ – „Tom hat mir die gegeben.“
+  - „Bist du mir böse?“ – „Wieso sollte ich dir böse sein?“
+  - „Räume bitte dein Zimmer auf!“ „Wieso denn, es ist doch eh ganz sauber!“
+  - „Wieso bist du nicht gekommen?“ „Ich hatte keine Wahl.“
 
 ### "„" + "drei" (6 occurrences)
 - Predicted: Space
@@ -1926,6 +2390,14 @@ Accuracy: 99.73%
   - Eine "politische Aktion" nennt er das.
   - Eine "sauer-scharfe" Suppe.
 
+### "Freund" + "“" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Das ist ein hebräisches Wort, und es bedeutet „Freund“.
+  - Keith hatte ich als meinen „guten Freund“ dabei.
+  - „Auf den abwesenden Freund“, erwiderten die anderen.
+
 ### "Frieden" + "“" (5 occurrences)
 - Predicted: Space
 - Actual: None
@@ -1933,6 +2405,14 @@ Accuracy: 99.73%
   - Ich bin fast fertig mit „Krieg und Frieden“.
   - Ich habe auch nie „Krieg und Frieden“ gelesen.
   - Ich habe „Krieg und Frieden“ auch noch nicht gelesen.
+
+### "Glück" + "“" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Können Sie „Zum Geburtstag viel Glück“ auf französisch singen?
+  - Tom sang für Maria „Zum Geburtstag viel Glück“.
+  - „Dann haben Sie Glück“, sagt Brandt.
 
 ### "Gradisca" + "!" (5 occurrences)
 - Predicted: None
@@ -1942,6 +2422,14 @@ Accuracy: 99.73%
   - Da ist Gradisca !
   - Ein Hurra für Gradisca !
 
+### "Ich" + "…" (5 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Ich … die Dinge, die wir auf keinen Fall kaufen.
+  - Ich … helf eurer Freundin.
+  - „Ich … ich hatte keine Zeit“, sagt Papa.
+
 ### "Monate" + "“" (5 occurrences)
 - Predicted: Space
 - Actual: None
@@ -1950,13 +2438,29 @@ Accuracy: 99.73%
   - Habt ihr „drei Wochen“ oder „drei Monate“ gesagt?
   - Hast du „drei Wochen“ oder „drei Monate“ gesagt?
 
-### "Und" + "…" (5 occurrences)
-- Predicted: None
-- Actual: Space
+### "Natürlich" + "“" (5 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Und … Eines Tages werde ich alt genug sein.
-  - Und … Nick?
-  - Und … au!
+  - „Natürlich“, sagt Ada.
+  - „Natürlich“, sagt Hedwig.
+  - „Natürlich“, sagt Resi.
+
+### "Nichts" + "“" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Nichts“, sagt Nina.
+  - „Nichts“, sagt Marlene.
+  - „Nichts“, sagt Mary und bringt ihm Wasser.
+
+### "alles" + ":" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Aber dann erzählt er mir doch alles:
+  - Dann erzählt er mir alles: „Mein Vater kann nicht mehr arbeiten.
+  - Herr Hofer erzählt ihr alles: von dem Geld, von der Treppe und von der Spur im Schnee.
 
 ### "aus" + "'" (5 occurrences)
 - Predicted: Space
@@ -1966,6 +2470,14 @@ Accuracy: 99.73%
   - Die Exporteure, die Frank aus'm Geschäft gedrängt hat.
   - Die haben Sie aus'm Geschäft gekickt.
 
+### "bisschen" + "“" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ein bisschen“ und „ein kleines bisschen“ – das ist fast das gleiche.
+  - „Ein bisschen“ und „ein kleines bisschen“ – das ist fast das gleiche.
+  - „Ein bisschen“, sagt Papa.
+
 ### "denn" + """ (5 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1973,6 +2485,14 @@ Accuracy: 99.73%
   - Was bedeutet denn "Woo-Sung" überhaupt?
   - Was heißt denn "für die Reichen"?
   - Was heißt denn "normal"?
+
+### "dir" + "“" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Aber ich glaube dir“, sagt er.
+  - „Das ist sehr großzügig von dir“, sagte er.
+  - „Das war sehr aufmerksam von dir“, erwiderte ich.
 
 ### "du" + "?" (5 occurrences)
 - Predicted: None
@@ -1990,6 +2510,14 @@ Accuracy: 99.73%
   - Ist das so eine "Mühe"?
   - War bestimmt wieder so eine "Oma-Geschichte".
 
+### "gehen" + "“" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ein grünes Licht bedeutet „gehen“.
+  - „Das könnte gehen“, sagt Ada.
+  - „Du kannst also bleiben, und ich muss gehen“, sagt er.
+
 ### "gerade" + """ (5 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2006,22 +2534,6 @@ Accuracy: 99.73%
   - Ich habe "Bounty Law" hier gedreht.
   - Ich habe "Elle" abonniert.
 
-### "haben" + "“" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Du wirst dieses riesige Haus haben“, sagte sie.
-  - „Ich werde jede Menge Platz haben“, sagte ich.
-  - „Ihr müsst ein anderes Wort dafür haben“, sagte Arthur.
-
-### "ich" + "“" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Bei „ich“, „sie“ und „wir“ handelt es sich um persönliche Fürwörter.
-  - „Das habe ich“, erwiderte ich.
-  - „Der bin ich“, antwortete Aristotle.
-
 ### "ja" + """ (5 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2029,6 +2541,14 @@ Accuracy: 99.73%
   - Aber das Gericht heißt ja "Alte Tofu-Frau".
   - Da steht ja "wahrer" Apache.
   - Das ist ja "Das Jüngste Gericht".
+
+### "ja" + "“" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Das Wort „ja“ kommt ihm nie über die Lippen.
+  - Die Antwort war „ja“.
+  - „Ja, ja“, sagt Gustav.
 
 ### "meine" + """ (5 occurrences)
 - Predicted: None
@@ -2038,6 +2558,14 @@ Accuracy: 99.73%
   - Bist du meine "Fair Lady"?
   - Ich meine "auch verrückt".
 
+### "nein" + "“" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ach nein“, sagte Lee.
+  - „Nun, nein“, antwortete Nicholas.
+  - „Oh nein“, antwortete sie.
+
 ### "noch" + """ (5 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2045,6 +2573,14 @@ Accuracy: 99.73%
   - Der Führer soll heute noch "Clausewitz" ausgeben.
   - Immer noch "La Paloma".
   - Schreib noch "Jude" dazu.
+
+### "sagen" + ":" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ich glaube, er will sagen: „Das ist nicht wahr!“
+  - Ich muss dir etwas sagen: Es gibt da ein Restaurant, und ich möchte es haben!
+  - Jeden Tag spielt Olli für mich, und jeden Tag muss ich sagen: „Sehr schön!“
 
 ### "sein" + "“" (5 occurrences)
 - Predicted: Space
@@ -2062,6 +2598,14 @@ Accuracy: 99.73%
   - Hoch soll'n sie leben, hoch soll'n sie leben, drei Mal hoch!
   - Was soll'n der Scheiß jetzt wieder heißen?
 
+### "tun" + "“" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das dürfen Sie natürlich tun“, sagt Ada.
+  - „Das kann ich leider nicht tun“, sagt Ada.
+  - „Du bist eine junge Frau und hast zweifellos anderes zu tun“, fuhr sie fort.
+
 ### "unter" + """ (5 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2069,6 +2613,14 @@ Accuracy: 99.73%
   - Ihr kennt sie unter "Shaffer", aber ihr wahrer Name lautete Brittle.
   - Ja, unter "Ehemann".
   - Schlagen wir unter "weiß" nach.
+
+### "verkaufen" + "“" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich will doch nicht verkaufen“, sagt Henning.
+  - „Mein Vater will alles für mich verkaufen“, sagt sie.
+  - „Und ich wollte das alles nur für sie verkaufen“, sagt er.
 
 ### "wie" + "'n" (5 occurrences)
 - Predicted: Space
@@ -2102,22 +2654,6 @@ Accuracy: 99.73%
   - Im Restaurant hängt ein Schild, auf dem „Rauchen verboten!“ steht.
   - Schilder, auf denen „Hochspannung“ steht, sind häufig gelb.
 
-### "„" + "Alle" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Alle Festmacher loswerfen!“, rief ich.
-  - „Alle Kanadier sollten, soweit es geht, zu Hause bleiben“, sagte Trudeau.
-  - „Alle haben Ruderhandschuhe?“ fragte sie und machte die letzte Kontrolle.
-
-### "„" + "Alles" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Alles Betty!“ ist eine der beliebtesten Fernsehsendungen der Welt.
-  - „Alles klar, bis morgen!“ – „Bis morgen!“
-  - „Alles steht!“, rief Vickisdotr schließlich vom Bug.
-
 ### "„" + "Amanda" (5 occurrences)
 - Predicted: Space
 - Actual: None
@@ -2126,13 +2662,45 @@ Accuracy: 99.73%
   - „Amanda, bitte stell dich in die Kreuzung der beiden Gänge.“
   - „Amanda, ich freue mich auch, dich zu sehen“, erwiderte er.
 
-### "„" + "Den" (5 occurrences)
+### "„" + "An" (5 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Es standen im Park viele Schilder mit der Aufschrift „Den Rasen nicht betreten!“
-  - „Den Rausschmeißer des Verbands.“
-  - „Den Trick mit dem Ruder würde ich nicht jeden Tag versuchen.“
+  - „An den Arzt habe ich überhaupt nicht gedacht!“
+  - „An seinem letzten Tag haben wir uns gestritten.
+  - „Glaubst du noch?“ – „An Gott? Natürlich!“
+
+### "„" + "Dafür" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Dafür gibt es doch Anleger“, antwortete er.
+  - „Dafür gibt es nicht viel Nachfrage“, antwortete er.
+  - „Dafür sind Freunde doch da.“
+
+### "„" + "Darum" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Darum ging es also bei den Scherzen auf der Hochzeit“, sagte ich.
+  - „Darum habe ich ihn umgebracht.“
+  - „Darum ist es ja ein Schnäppchenfest“, antwortete er.
+
+### "„" + "Dieses" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Dieses Boot hat Segel“, sagte Nicholas.
+  - „Dieses Handtuch gefällt mir wirklich sehr.“ – „Behalt’s!“ – „Oh, danke schön!“
+  - „Dieses Lied geht mir nicht mehr aus dem Kopf.“ – „Welches?“
+
+### "„" + "Fast" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Fast fünfzehn Teile auf zehn investierte“, antwortete er.
+  - „Fast hundert?“, sagt sie.
+  - „Fast jedes“, antwortete er.
 
 ### "„" + "Gar" (5 occurrences)
 - Predicted: Space
@@ -2142,29 +2710,29 @@ Accuracy: 99.73%
   - „Was empfindest du für Tom?“ – „Gar nichts. Er ist mir egal.“
   - „Was haben Sie getan?“ – „Gar nichts.“
 
-### "„" + "Gib" (5 occurrences)
+### "„" + "Gefällt" (5 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Gib mal her!“ sagte Maria und nahm Tom das Fernglas ab.
-  - „Gib mir etwas zum Schreiben.“ „Ist das recht?“ „Ja, das ist gut.“
-  - „Gib mir noch eine Chance!“ – „Nein, es ist endgültig aus zwischen uns.“
+  - Für dieses Bild haben viele mit „Gefällt mir!“ gestimmt.
+  - Verpasst meiner Seite auf Facebook doch bitte ein „Gefällt-Mir“.
+  - Wir würden uns über ein „Gefällt mir!“ bei Facebook freuen!
 
-### "„" + "Gut" (5 occurrences)
+### "„" + "Habe" (5 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Gut“, sagte sie.
-  - „Versuch, vorsichtiger zu sein!“ – „Gut, ich versuch’s.“
-  - „Wer da?“ – „Gut Freund!“
+  - „Habe ich das wirklich getan?“ – „Wissen Sie das denn nicht mehr?“
+  - „Habe ich dich geweckt?“ – „Ja, das hast du!“
+  - „Habe ich dich schon mal belogen?“ – „Ja, schon mehrmals.“
 
-### "„" + "Kein" (5 occurrences)
+### "„" + "Kommt" (5 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Danke für deine Hilfe!“ – „Kein Thema!“
-  - „Habt ihr Angst?“ – „Kein bißchen!“
-  - „Hörst du es, wenn wir bei uns den Fernseher laufen haben?“ – „Kein bisschen.“
+  - Und dann hören wir Hansen: „Kommt zurück!
+  - „Kommt er auch?“ – „Ich hoffe es.“
+  - „Kommt er?“ — „Nein, ich glaube nicht.“
 
 ### "„" + "Krieg" (5 occurrences)
 - Predicted: Space
@@ -2174,29 +2742,37 @@ Accuracy: 99.73%
   - Ich habe auch nie „Krieg und Frieden“ gelesen.
   - Ich habe „Krieg und Frieden“ auch noch nicht gelesen.
 
-### "„" + "Mama" (5 occurrences)
+### "„" + "Lotte" (5 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Wir singen einen Monat lang in der Galaxis die „Mama“, und er ist unser.
-  - „Mama ist heute das Essen angebrannt“, erzählte Fritzchen seiner Oma.
-  - „Mama, wo sind die Wäscheklammern?“ – „Auf dem Tisch.“
+  - Oma sagt mir, was ich schreiben soll: „Lotte, ich hatte Angst.
+  - „Lotte ist in Paris.
+  - „Lotte!“, sagt sie.
 
-### "„" + "Schon" (5 occurrences)
+### "„" + "Max" (5 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Darf ich kurz stören?“ – „Schon passiert. Was gibt’s denn?“
-  - „Ich bedanke mich recht herzlich.“ – „Schon wieder?“
-  - „Schon erledigt“, verkündete sie.
+  - Zu Hause sagt Greta zu mir: „Max kann nicht gehen, und ich war es nicht.
+  - „Max kann gehen!“
+  - „Max kann gehen!“, sagt Papa.
 
-### "„" + "Soll" (5 occurrences)
+### "„" + "Möchten" (5 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Soll ich das Fenster zumachen?“ – „Ja, bitte.“
-  - „Soll ich den Tee machen?“ – „Ja, mach! Du kannst das besser als ich.“
-  - „Soll ich dir ein Bier holen?“ – „Nein, ich trinke besser Mineralwasser.“
+  - Dann macht Ada das Licht an und sagt: „Möchten Sie einen Tee?“
+  - „Möchten Sie eine Nachricht hinterlassen?“ – „Nein, danke.“
+  - „Möchten Sie etwas zu trinken haben?“ – „Ich muss dankend ablehnen.“
+
+### "„" + "Niemand" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Niemand sagt mir, was ich jetzt tun soll“, sagt Seidel zu mir.
+  - „Niemand sagt mir, was ich jetzt tun soll“, sagt er zu mir.
+  - „Niemand wollte das Haus kaufen“, sagt Herr Dorn.
 
 ### "„" + "Sprichst" (5 occurrences)
 - Predicted: Space
@@ -2206,30 +2782,6 @@ Accuracy: 99.73%
   - „Sprichst du Deutsch?“ – „Nein.“
   - „Sprichst du Englisch?“ – „Noch nicht, das ist meine erste Lektion!“
 
-### "„" + "War" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „War beim Abendessen alles in Ordnung, Ma’am?“, fragte sie.
-  - „War da eine Frage dabei?“, sagte ich.
-  - „War das Darlehen nicht für das Schiff bestimmt?“, fragte Brunel.
-
-### "„" + "Weiß" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Ich bin zum Islam übergetreten.“ – „Weiß ich.“
-  - „Ist das normal?“ – „Weiß ich nicht.“
-  - „Was hast du, Maria?“ – „Weiß nicht.“
-
-### "„" + "Wenn" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Darf ich Sie morgen anrufen?“ – „Wenn Sie wollen.“
-  - „Hilft Cola gegen Durchfall?“ – „Wenn die Flasche steckenbleibt, ja.“
-  - „Kann ich Bedenkzeit haben?“ – „Wenn Sie sich denn noch bedenken müssen.“
-
 ### "„" + "Wird" (5 occurrences)
 - Predicted: Space
 - Actual: None
@@ -2238,13 +2790,13 @@ Accuracy: 99.73%
   - „Wird das Projekt pünktlich fertiggestellt sein?“ – „Das kann ich garantieren.“
   - „Wird er bald wieder auf den Beinen sein?“ – „Ich hoffe es.“
 
-### "„" + "Zum" (5 occurrences)
+### "„" + "Zuerst" (5 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Können Sie „Zum Geburtstag viel Glück“ auf französisch singen?
-  - Tom sang für Maria „Zum Geburtstag viel Glück“.
-  - Tom stimmte „Zum Geburtstag viel Glück!“ an.
+  - „Zuerst bis hundert zählen, Herr Henrison.“
+  - „Zuerst muss ich den Arzt anrufen“, sagt Viktor.
+  - „Zuerst will ich die Zwerge finden.“
 
 ### "„" + "Zwei" (5 occurrences)
 - Predicted: Space
@@ -2253,6 +2805,14 @@ Accuracy: 99.73%
   - „Was war das?“ – „Zwei Katzen haben sich angefaucht.“
   - „Wie lange wird die Versammlung dauern?“ — „Zwei Stunden.“
   - „Zwei Dutzend?“, fragte Jim.
+
+### "„" + "du" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ich heiße nicht „du“, sondern Ricardo.
+  - James“, sagte ich, „du gehst direkt zur Akademie.
+  - Jill“, sagte ich, „du bist mit Marika befreundet, nicht wahr?
 
 ### """ + "am" (4 occurrences)
 - Predicted: None
@@ -2318,6 +2878,14 @@ Accuracy: 99.73%
   - „Höre!“ rief der Geist. „Meine Zeit ist fast um.“
   - „Tu’s nicht, Anne!“ flehte Diana. „Du fällst herunter und stürzt dich zu Tode!“
 
+### "Arzt" + "“" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ein Arzt“, sagt der Mann.
+  - „Eines Tages bin ich Arzt“, sagt er zu mir.
+  - „Gut, der Arzt“, sagt Edgar und macht uns noch einen Tee.
+
 ### "Ein" + """ (4 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2326,13 +2894,13 @@ Accuracy: 99.73%
   - Ein "Ding".
   - Ein "Volvo" steht dort.
 
-### "Freund" + "“" (4 occurrences)
+### "Frau" + "“" (4 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Das ist ein hebräisches Wort, und es bedeutet „Freund“.
-  - Keith hatte ich als meinen „guten Freund“ dabei.
-  - „Auf den abwesenden Freund“, erwiderten die anderen.
+  - Das ist meine Frau“, sagt er.
+  - „Bill hat mir geschrieben, es ist nur eine Frau“, sagt Jack.
+  - „Da war eine Frau“, sagt Simon.
 
 ### "Hm" + "…" (4 occurrences)
 - Predicted: None
@@ -2342,13 +2910,29 @@ Accuracy: 99.73%
   - Hm … Metalleinband.
   - Hm … das Tagebuch ist im abgesperrten Bereich.
 
-### "Ich" + "…" (4 occurrences)
-- Predicted: None
-- Actual: Space
+### "Jack" + "“" (4 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Ich … die Dinge, die wir auf keinen Fall kaufen.
-  - Ich … helf eurer Freundin.
-  - „Ich …“ Ich biss mir auf die Zunge.
+  - „Dann warten wir jetzt auf Jack“, sagt sie.
+  - „Ich bin Jack“, sagt Jack, „und ich habe nichts bekommen.
+  - „Ich bin Jack“, sagt er zu mir.
+
+### "Kuchen" + "“" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich mag Kuchen“, sagt Kalle.
+  - „Ich will auch Kuchen“, sagt Kalle.
+  - „Kaffee und Kuchen“, sagt Hedwig.
+
+### "Mama" + "“" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Es heißt „Für Mama“, und Rike hat es geschrieben, als ihre Mutter gestorben ist.
+  - Wir singen einen Monat lang in der Galaxis die „Mama“, und er ist unser.
+  - „Ich bin deine Mama“, sagen die zwei.
 
 ### "Namen" + """ (4 occurrences)
 - Predicted: None
@@ -2373,6 +2957,30 @@ Accuracy: 99.73%
   - Oder "Das kommende Deutschland kann nur föderalistisch sein."
   - Oder "Ein Verbrechertum kann keinen deutschen Sieg erringen."
   - Oder "die Feenwesen".
+
+### "Oh" + "“" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Oh“, sagt Bernd.
+  - „Oh“, sagt Hedwig.
+  - „Oh“, sagt Mama.
+
+### "Ordnung" + "“" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das ist in Ordnung“, sagt Olli.
+  - „Das ist schon in Ordnung“, sagte Jill.
+  - „In Ordnung“, sagt Ottilie.
+
+### "Papa" + "“" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das gehört Papa“, sagt er zu Hansen.
+  - „Ich suche meinen Papa“, sagt der Junge.
+  - „Nicht jetzt, Papa“, habe ich gesagt.
 
 ### "Problem" + "“" (4 occurrences)
 - Predicted: Space
@@ -2422,21 +3030,21 @@ Accuracy: 99.73%
   - Diese Prozedur hat Vor- und Nachteile.
   - Es gibt immer Vor- und Nachteile.
 
-### "an" + "“" (4 occurrences)
+### "Zimmer" + "“" (4 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Ich weiß nicht, ob dieser Lichtschalter auf „an“ oder „aus“ steht.
-  - „Der Fischverkauf zieht an“, verkündete Dietrich.
-  - „Sternfahrer tun den Menschen manchmal schreckliche Dinge an“, sagte sie.
+  - „Dann willst du also nur ein Zimmer“, sagt Pia.
+  - „Das geht nicht, dein Bruder hat jetzt dein Zimmer“, sagt sie.
+  - „Die gnädige Frau weilt auf ihrem Zimmer“, sagte der Diener.
 
-### "auch" + "“" (4 occurrences)
+### "bleiben" + "“" (4 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Ich erzähle den Leuten auch“, fuhr Clyde fort, „was ich hier gehört habe.
-  - „Das sollte er auch“, sagte ich.
-  - „Diese beiden auch“, sagte Keith.
+  - Ich habe für „bleiben“ gestimmt.
+  - „Alle Kanadier sollten, soweit es geht, zu Hause bleiben“, sagte Trudeau.
+  - „Ich möchte bleiben“, sagt Simon.
 
 ### "can" + "'t" (4 occurrences)
 - Predicted: Space
@@ -2445,6 +3053,14 @@ Accuracy: 99.73%
   - Even if we can't go to Sylt.
   - I'm sorry, I can't help you!
   - That can't be correct!
+
+### "das" + "“" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Mach das“, sagt Gustav.
+  - „Natürlich hast du das“, sagte Sparhawk.
+  - „Natürlich kannst du das“, antwortete er.
 
 ### "des" + """ (4 occurrences)
 - Predicted: None
@@ -2462,6 +3078,30 @@ Accuracy: 99.73%
   - Leider muss ich dir "Lebe wohl" sagen.
   - Schaust du dir "Tom und Jerry" an?
 
+### "du" + "“" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ich heiße nicht „du“, sondern Ricardo.
+  - „Doch, das weißt du“, sagt Felix.
+  - „Genauso viel wie du“, erwiderte ich.
+
+### "er" + ":" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dann sagt er: „Aber bitte sagen Sie es niemandem!
+  - Dann sagt er: „Bitte sagen Sie es niemandem!
+  - Dann sagt er: „Ich bin Anton.
+
+### "essen" + "“" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Dann kannst du nichts essen“, sagt Pia.
+  - „Die möchte ich gern mal essen“, sagt er.
+  - „Ich gehe morgen mit Mama essen“, sagt Greta.
+
 ### "für" + "'n" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -2469,6 +3109,30 @@ Accuracy: 99.73%
   - Was für'n Tag ist heute?
   - Was hast'n du für'n Traum?
   - Was ist jetzt wieder für'n Scheiß, Reznik?
+
+### "gegessen" + "“" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Da habe ich diese Suppe schon mal gegessen“, sagt der Mann.
+  - „Du hast oft genug im Pavilion At The Shore gegessen“, sagte ich.
+  - „Ich habe den Keks nicht gegessen“, entgegnete Tom mit Krümeln am Mund.
+
+### "geholfen" + "“" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Aber mir hat nur ein Mann geholfen“, sagt sie.
+  - „Ich habe Ihnen geholfen“, sagt Herr Lorenz.
+  - „Sie haben mir geholfen“, sagt er.
+
+### "gesehen" + "“" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das habe ich gesehen“, sagte ich lächelnd.
+  - „Ich habe nichts gesehen“, sagt er.
+  - „Ich habe sie nicht gesehen“, sagte Sparhawk.
 
 ### "heißen" + """ (4 occurrences)
 - Predicted: None
@@ -2478,6 +3142,30 @@ Accuracy: 99.73%
   - Der soll doch bestimmt heißen "Einnahmen".
   - Die heißen "Kachori".
 
+### "immer" + ":" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Mein Freund Toni ist Lehrer, und er sagt immer: „In der Schule haben wir kein Geld für Bücher.
+  - So ist es immer: Karl ist nicht da, und dann reden wir zwei.
+  - „Du sagst doch immer: ‚Ich muss Mama mal wieder sehen.
+
+### "ist" + "…" (4 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Aber jetzt liest er ihn selbst vor, ganz langsam: „Ihr … Bruder … ist … sehr … krank.“
+  - Das ist … Ich versteh das nicht.
+  - Jetzt ist das Paket auf, und da ist … eine Schildkröte!
+
+### "kann" + "“" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Der Typ nimmt, was er kriegen kann“, sagte Maria.
+  - „Ich fange, was ich kann“, antwortete ich.
+  - „Ich weiß nicht, ob ich das kann“, sagt Herr Lorenz.
+
 ### "mehr" + """ (4 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2486,21 +3174,21 @@ Accuracy: 99.73%
   - Dass ich mehr "Fuck" sagen soll?
   - Noch mehr "gute" Nachrichten?
 
-### "nein" + "“" (4 occurrences)
+### "mich" + "“" (4 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Ach nein“, sagte Lee.
-  - „Nun, nein“, antwortete Nicholas.
-  - „Oh nein“, antwortete sie.
+  - Das erinnert mich“, sagte ich, „vielleicht sollten wir Tina Tinasdotr befördern.
+  - „Bill hat Arbeit für mich“, sagt er.
+  - „Dann machen Sie das ohne mich“, sagt Edgar und geht.
 
-### "recht" + "“" (4 occurrences)
+### "nur" + ":" (4 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Die junge Dame hat recht“, erklärte Maurice.
-  - „Du hast recht“, sagte Dietrich.
-  - „Ja, sie hat recht“, warf Jill ein.
+  - Also sage ich nur: „Ich weiß es auch nicht.“
+  - Ich sage immer nur: „Karl ist nicht da.“ Und dann reden wir.
+  - Ich weiß nichts über sie, nur: Er ist Ralf, und sie ist Karin.
 
 ### "sagten" + """ (4 occurrences)
 - Predicted: None
@@ -2509,6 +3197,30 @@ Accuracy: 99.73%
   - Sie sagten "Nebenwirkungen".
   - Sie sagten "Waffenkammer".
   - Sie sagten "Wurm".
+
+### "verstehe" + "“" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich verstehe“, antwortete ich.
+  - „Ich verstehe“, sagt Ada.
+  - „Ich verstehe“, sagt Mary.
+
+### "war" + "“" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Dann wissen wir immer noch nicht, wer es war“, sagt die Richterin.
+  - „Das wollte er, als er zum ersten Mal hier war“, sagt sie.
+  - „Und in Kapitel sechs haben Sie geschrieben, dass der alte Mann wie ein Vater für mich war“, sagt er.
+
+### "weiter" + "“" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Dann sehen wir weiter“, sagt Hedwig.
+  - „Die Preise für die Schuldscheine sinken immer weiter“, sagte sie.
+  - „Fahren Sie weiter“, sagt eine Frau von der Polizei.
 
 ### "wird" + """ (4 occurrences)
 - Predicted: None
@@ -2566,6 +3278,14 @@ Accuracy: 99.73%
   - "Hast du deine Aufgabe erledigt?" — "Fast."
   - "Wer ist das?" — "Das ist Jim."
 
+### "‚" + "Ich" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - So: ‚Ich bin nicht da!‘“
+  - „Du hast doch gesagt: ‚Ich muss Mama mal wieder sehen‘“, sagt Vera.
+  - „Du sagst doch immer: ‚Ich muss Mama mal wieder sehen.
+
 ### "“" + "Ich" (4 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2582,6 +3302,14 @@ Accuracy: 99.73%
   - „Arktos“ heißt auf Griechisch Bär.
   - „Hai“ heißt auf Lettisch „haizivs“.
 
+### "„" + "Ab" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ab einem bestimmten Alter will niemand seine Eltern um Hilfe bitten“, sagt Li.
+  - „Ab jetzt darf jeder in den Westen reisen“, sagt er.
+  - „Ab sofort“, sagt er dann.
+
 ### "„" + "Ahoi" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -2589,6 +3317,22 @@ Accuracy: 99.73%
   - „Ahoi!“, rief Rudolph dem Mann zu, der am Ende des Piers angelte.
   - „Ahoi, an Deck!“
   - „Ahoi, ihr da bei den Zelten!“
+
+### "„" + "Alois" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ich habe nur „Alois“ und „Dorf“ verstanden.
+  - „Alois ist schon sehr lange Bürgermeister.
+  - „Alois will mich ja nicht.“
+
+### "„" + "Am" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Am Montag kommt das Boot.“
+  - „Am Sonnabend kann ich nicht.“ – „Wie denn das? Du hast es doch versprochen.“
+  - „Bis wann brauchen Sie die Informationen?“ – „Am besten bis gestern.“
 
 ### "„" + "Aus" (4 occurrences)
 - Predicted: Space
@@ -2598,21 +3342,37 @@ Accuracy: 99.73%
   - „Aus reinem Kupfer gewebt wäre sie billiger“, stöhnte Yu.
   - „Darf ich dich fragen, wo du herkommst?“ – „Aus Bologna.“
 
-### "„" + "Dafür" (4 occurrences)
+### "„" + "Bin" (4 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Dafür gibt es doch Anleger“, antwortete er.
-  - „Dafür gibt es nicht viel Nachfrage“, antwortete er.
-  - „Dafür sind Freunde doch da.“
+  - „Bin gerade zurückgekommen“, antwortete ich.
+  - „Bin ich hier ganz allein?“ – „Ja, Sir.“
+  - „Bin ich nicht!
 
-### "„" + "Dieses" (4 occurrences)
+### "„" + "Dass" (4 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Dieses Boot hat Segel“, sagte Nicholas.
-  - „Dieses Handtuch gefällt mir wirklich sehr.“ – „Behalt’s!“ – „Oh, danke schön!“
-  - „Dieses Lied geht mir nicht mehr aus dem Kopf.“ – „Welches?“
+  - „Dass Leopold hier ist, weiß ich“, sagt sie.
+  - „Dass ich dich besser hören kann.“
+  - „Dass ich dich besser packen kann.“
+
+### "„" + "Deine" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Deine Mama?
+  - „Deine Mannschaft hat schon wieder verloren!“ – „Egal. Ich trag’s mit Fassung.“
+  - „Deine Welt ist nicht wie meine“, sagte Arthur.
+
+### "„" + "Dürfen" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Dürfen wir am Anleger festmachen?“
+  - „Dürfen wir dir einige Fragen stellen?“ – „Schieß los!“
+  - „Dürfen wir dir einige Fragen stellen?“ – „Schießt los!“
 
 ### "„" + "Einspruch" (4 occurrences)
 - Predicted: Space
@@ -2622,13 +3382,13 @@ Accuracy: 99.73%
   - „Einspruch!“ — „Abgelehnt!“
   - „Ich erhebe Einspruch!“ – „Einspruch abgelehnt!“
 
-### "„" + "Fast" (4 occurrences)
+### "„" + "Früher" (4 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Fast fünfzehn Teile auf zehn investierte“, antwortete er.
-  - „Fast jedes“, antwortete er.
-  - „Fast vier Pfund“, sagt Bob.
+  - „Früher habe ich dir dann immer eine Geschichte erzählt“, sagt er.
+  - „Früher hatten alle nur Angst vor mir“, sagt er.
+  - „Früher mochtest du doch Äpfel.“ – „Früher schon, jetzt aber nicht mehr.“
 
 ### "„" + "Ganz" (4 occurrences)
 - Predicted: Space
@@ -2637,22 +3397,6 @@ Accuracy: 99.73%
   - „Ganz richtig“, sagte ich.
   - „Ganz und gar nicht“, sagte ich.
   - „Tom.“ „John.“ „Ist mir eine Freude.“ „Ganz meinerseits.“
-
-### "„" + "Gefällt" (4 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Für dieses Bild haben viele mit „Gefällt mir!“ gestimmt.
-  - Verpasst meiner Seite auf Facebook doch bitte ein „Gefällt-Mir“.
-  - Wir würden uns über ein „Gefällt mir!“ bei Facebook freuen!
-
-### "„" + "Gern" (4 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Danke für deine Hilfe!“ – „Gern geschehen!“
-  - „Danke für die Hilfe!“ – „Gern geschehen!“
-  - „Herzlichen Dank für alles.“ – „Gern geschehen.“
 
 ### "„" + "Gerne" (4 occurrences)
 - Predicted: Space
@@ -2670,30 +3414,6 @@ Accuracy: 99.73%
   - „Gott segne Sie!“ – „Ich bin Atheist.“
   - „Gott segne dich!“ – „Ich bin Atheist.“
 
-### "„" + "Habe" (4 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Habe ich das wirklich getan?“ – „Wissen Sie das denn nicht mehr?“
-  - „Habe ich dich geweckt?“ – „Ja, das hast du!“
-  - „Habe ich dich schon mal belogen?“ – „Ja, schon mehrmals.“
-
-### "„" + "Kaffee" (4 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Guten Morgen!“ – „Morgen!“ – „Wie hast du geschlafen?“ – „Kaffee!“
-  - „Kaffee, Tee, Cognac, Whisky?“ – „Ein Glas Wasser.“
-  - „Kaffee?“ – „Instant?“ – „Ja.“ – „Dann nicht.“
-
-### "„" + "Können" (4 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Können Sie Französisch?“ – „Nein.“
-  - „Können Sie mir den Zucker reichen?” „Bitte sehr.”
-  - „Können wir ein Gespräch führen?“ – „Du kannst mich mal!“
-
 ### "„" + "Maria" (4 occurrences)
 - Predicted: Space
 - Actual: None
@@ -2702,13 +3422,29 @@ Accuracy: 99.73%
   - „Maria, ich liebe dich!“ – „Ich weiß.“
   - „Maria, ist das wirklich passiert oder nur in deiner Phantasiewelt?“ fragte Tom.
 
-### "„" + "Morgen" (4 occurrences)
+### "„" + "Mehr" (4 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Guten Morgen!“ – „Morgen!“ – „Wie hast du geschlafen?“ – „Kaffee!“
-  - „Morgen früh“, sagte ich.
-  - „Morgen gibt's bei uns eine Party.“ – „Und wer kommt?“
+  - „Hast du verstanden?“ — „Mehr oder weniger.“
+  - „Mehr sagt er nicht?
+  - „Mehr will ich gar nicht.
+
+### "„" + "Olli" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Olli macht jeden Tag Musik für uns.
+  - „Olli spielt nicht gut.
+  - „Olli, das ist die Wahrheit“, sagt Jule.
+
+### "„" + "Oma" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Und Opa: „Oma hat sie nicht, ich habe sie nicht.
+  - „Oma möchte Lotte jetzt schreiben.
+  - „Oma, geht es dir gut?“, ruft sie.
 
 ### "„" + "Tatoeba" (4 occurrences)
 - Predicted: Space
@@ -2726,13 +3462,21 @@ Accuracy: 99.73%
   - Wir spielten oft „Vater, Mutter, Kind“ im Park.
   - „Vater, das beste, was ich mitgebracht habe, ist das Tischchen.“
 
-### "„" + "Vielleicht" (4 occurrences)
+### "„" + "Viel" (4 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Vielleicht kommt ja immer noch irgendwann der Tag“, erwiderte er.
-  - „Vielleicht noch ein Zweimaster?“, fragte er.
-  - „Vielleicht trägt sie den Makel der Sterne“, sagte Lanceson düster.
+  - „Viel Zeit.“
+  - „Viel besser.
+  - „Viel.
+
+### "„" + "Vielen" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Vielen Dank für die Auskunft.“ – „Keine Ursache!“
+  - „Vielen Dank! Du hast mir sehr geholfen!“ — „Immer wieder gern!“
+  - „Vielen Dank!“
 
 ### "„" + "Warst" (4 occurrences)
 - Predicted: Space
@@ -2742,21 +3486,21 @@ Accuracy: 99.73%
   - „Warst du bei Marias Hochzeit?“ – „Ja, ich war ein Zaungast.“
   - „Warst du das?“ – „Nein, Mama, das war ich nicht.“
 
-### "„" + "Weißt" (4 occurrences)
+### "„" + "Warte" (4 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Weißt du Bescheid?“ – „Nein. Worum geht es eigentlich?“
-  - „Weißt du, was heute für ein Tag ist?“ — „Unser Hochzeitstag!“
-  - „Weißt du, wo Lappland ist?“, fragte sie das Rentier.
+  - „Warte mal“, sagte er.
+  - „Warte nur, bis meine Freundinnen davon hören“, erwiderte sie.
+  - „Warte!“, ruft Micha, und alle können es hören.
 
-### "„" + "Wieso" (4 occurrences)
+### "„" + "Welcher" (4 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Bist du mir böse?“ – „Wieso sollte ich dir böse sein?“
-  - „Räume bitte dein Zimmer auf!“ „Wieso denn, es ist doch eh ganz sauber!“
-  - „Wieso bist du nicht gekommen?“ „Ich hatte keine Wahl.“
+  - „Welcher Tag ist heute?“ – „Mittwoch.“
+  - „Welcher Wochentag ist heute?“ – „Mittwoch.“
+  - „Welcher junge Mensch will denn hier leben?“
 
 ### "„" + "Wirst" (4 occurrences)
 - Predicted: Space
@@ -2766,13 +3510,21 @@ Accuracy: 99.73%
   - „Wirst du heute Nachmittag lernen?“ „Ja.“
   - „Wirst du ihn heiraten?“ – „Nein.“
 
-### "„" + "Zu" (4 occurrences)
+### "„" + "Wollen" (4 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Ihr heiratet besser nicht.“ – „Zu spät! Wir sind bereits verheiratet.“
-  - „Wie bist du gekommen?“ „Zu Fuß.“
-  - „Wie seid ihr gekommen?“ „Zu Fuß.“
+  - „Ich habe Hunger.“ – „Ich auch.“ – „Wollen wir was essen?“ – „Ja.“
+  - „Wollen Sie nicht bleiben?
+  - „Wollen wir bis morgen warten?“ – „Gut, aber nur bis mittags.“
+
+### "„" + "aber" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Beginne einen Satz nicht mit „aber“!
+  - Das Wort „aber“ ist viel wichtiger als das Wort „und“.
+  - „Das habe ich gemacht“, beschwerte sie sich, „aber da war kein Wasser drin!“
 
 ### "„" + "die" (4 occurrences)
 - Predicted: Space
@@ -2781,14 +3533,6 @@ Accuracy: 99.73%
   - Ach nein,“ antworteten sie, „die Bedingungen sind zu schwer.
   - O,“ antwortete der Sohn, „die ist so satt, sie mag kein Blatt.
   - Zorin“, sagte ich, „die Rechnung und ein Trinkgeld für Margrethe.
-
-### "„" + "du" (4 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Ich heiße nicht „du“, sondern Ricardo.
-  - James“, sagte ich, „du gehst direkt zur Akademie.
-  - Jill“, sagte ich, „du bist mit Marika befreundet, nicht wahr?
 
 ### "„" + "wie" (4 occurrences)
 - Predicted: Space
@@ -2934,6 +3678,14 @@ Accuracy: 99.73%
   - Ich dachte, der Ring - ist vielleicht fertig.
   - Sich so entspannt zu unterhalten wie mit Ihnen, - ist ein seltenes Vergnügen.
 
+### "Angst" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Er weiß nicht, was das Wort „Angst“ bedeutet.
+  - „Dann hat er also immer noch Angst“, sagt Marlene.
+  - „Sie haben Angst“, sagt Tarek.
+
 ### "Babino" + "t" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -2941,6 +3693,22 @@ Accuracy: 99.73%
   - Babinot, Beeilung!
   - Babinot, die Ferien sind vorbei.
   - Babinot, was soll das?
+
+### "Befehl" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Jetzt haben wir einen Befehl“, sagt er zu mir.
+  - „Wir haben keinen Befehl“, sagt Seidel zu mir.
+  - „Wir haben keinen Befehl“, sagt er zu mir.
+
+### "Bernd" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Bernd“, sagt sie, „du kochst sehr gut.“
+  - „Danke für alles, Bernd“, sagt Fatma.
+  - „Dann danke für alles, Bernd“, sagt Fatma.
 
 ### "City" + "“" (3 occurrences)
 - Predicted: Space
@@ -2973,6 +3741,38 @@ Accuracy: 99.73%
   - Ich halte zu meinen Freunden und Verwandten über „Facebook“ Kontakt.
   - Wie viele Freunde hast du bei „Facebook“?
   - Wie viele „Facebook“-Freunde hast du?
+
+### "Fehler" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das ist ein Fehler“, sagt Brandt, und dann geht er.
+  - „Das ist ein Fehler“, sagt er.
+  - „Das war ein Fehler“, sagt Brandt.
+
+### "Frage" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Es gibt noch eine andere Frage“, verkündete William Williamson.
+  - „Ich habe auch eine Frage“, sagt Herr Wegner.
+  - „Ich habe da mal eine Frage“, sagt er.
+
+### "Greta" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Du musst morgen zu Hause bleiben, Greta“, sagt Papa.
+  - „Entschuldigung, Greta“, sage ich.
+  - „Max kann nicht gehen, also war es wohl Greta“, sagt Papa.
+
+### "Hallo" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Er sagt „Hallo“, aber stehen bleibt er nicht.
+  - „Hallo“, rief ich.
+  - „Hallo“, sagt er.
 
 ### "Hause" + "!" (3 occurrences)
 - Predicted: None
@@ -3030,6 +3830,14 @@ Accuracy: 99.73%
   - „Guten Abend, Kapitänin“, stammelte er.
   - „Hundert, Kapitänin“, beendete Henrison die Zählung.
 
+### "Keller" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das ist nur die Stimme im Keller“, sagt es zu Papa.
+  - „Das kommt aus dem Keller“, sage ich.
+  - „Mama, da ist etwas im Keller“, sage ich.
+
 ### "Korrek" + "t" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -3037,6 +3845,14 @@ Accuracy: 99.73%
   - Korrekt von euch.
   - Korrekt!
   - Korrekt.
+
+### "Krankenhaus" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Der ist vom Krankenhaus“, sagt er.
+  - „Ich war im Krankenhaus“, sagt er.
+  - „Im Krankenhaus“, sagt Birgit.
 
 ### "Long" + "'" (3 occurrences)
 - Predicted: Space
@@ -3046,6 +3862,14 @@ Accuracy: 99.73%
   - Long'er, reicht das Haus der Xu aus, um Fuguis Schulden zu begleichen?
   - Long'er, was ist mit Ihrer Truppe?
 
+### "Lotte" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Danke, Lotte“, sagt Oma.
+  - „Lotte“, sagt sie dann, „sind wir bald da?“
+  - „Lotte“, sagt sie.
+
 ### "Maul-" + "und" (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -3053,6 +3877,22 @@ Accuracy: 99.73%
   - Der hat die Maul- und Klauenseuche.
   - Die Maul- und Klauenseuche ist hochansteckend.
   - Es geht nicht um Maul- und Klauenseuche.
+
+### "Oh" + "…" (3 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Oh … Das Schloss, ja.
+  - Oh … Ich spür wohl Ärger im Paradies.
+  - „Oh … mir geht es nicht gut.“
+
+### "Opa" + ":" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Und Opa: „Aber ich weiß es!
+  - Und Opa: „Da ist sie ja!“
+  - Und Opa: „Oma hat sie nicht, ich habe sie nicht.
 
 ### "Pferd" + "“" (3 occurrences)
 - Predicted: Space
@@ -3078,6 +3918,22 @@ Accuracy: 99.73%
   - Schilde hoch.
   - Schilde zusammen!
 
+### "Sie" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das ist nicht einfach für Sie“, sagt Herr Keller zu ihm.
+  - „Ich bin noch wütend auf Sie“, sagt Marlene.
+  - „Warten Sie“, sage ich.
+
+### "Tag" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Der redet den ganzen Tag“, sagt er.
+  - „Guten Tag“, sagt er.
+  - „Vielleicht kommt ja immer noch irgendwann der Tag“, erwiderte er.
+
 ### "Titel" + """ (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -3102,6 +3958,14 @@ Accuracy: 99.73%
   - „Verstehe“, brachte ich hervor.
   - „Verstehe“, sagte ich.
 
+### "Wahrheit" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Olli, das ist die Wahrheit“, sagt Jule.
+  - „Sie wollen das Hotel haben, und dafür sagen Sie der Polizei nicht die Wahrheit“, sage ich.
+  - „Wenigstens sagt er die Wahrheit“, sagt die Oma.
+
 ### "Wie" + """ (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -3118,6 +3982,14 @@ Accuracy: 99.73%
   - Habt ihr „drei Wochen“ oder „drei Monate“ gesagt?
   - Hast du „drei Wochen“ oder „drei Monate“ gesagt?
 
+### "alle" + ":" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Jetzt ist das letzte Stück für uns alle: für Lena, für Tim und für mich.
+  - Und dann sagen alle: „Alles Gute zum Geburtstag!“
+  - Und dann sagen es alle: „Ich bin Mary!“
+
 ### "auf" + "!" (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -3126,13 +3998,37 @@ Accuracy: 99.73%
   - Mach auf !
   - Steh auf !
 
-### "bin" + "“" (3 occurrences)
+### "besser" + "“" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Es ist leicht, „ich bin“ in jede Sprache zu übersetzen.
-  - „Sie fürchten mich, weil ich hässlich bin“, sagte er.
-  - „Vielleicht, wenn ich das nächste Mal hier bin“, antwortete ich.
+  - „Die Milch von Henning war besser“, sagt sie jedes Mal.
+  - „Ja, das ist besser“, sagt Oma.
+  - „Noch besser“, sagte er.
+
+### "bisschen" + "…" (3 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Da ein bisschen … und noch ein bisschen … So!“
+  - Da ein bisschen … und noch ein bisschen … So!“
+  - Hier noch ein bisschen, da noch ein bisschen …“
+
+### "bitte" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Sagen Sie „bitte“ .
+  - „Ja, bitte“, sagt Kim.
+  - „Ja, bitte“, sagt Robert.
+
+### "böse" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Er ist Ihnen nicht böse“, sage ich zu Adele.
+  - „Ich bin dir nicht böse“, sagt er.
+  - „Sie war mir nie böse“, sagt Oma.
 
 ### "dann" + """ (3 occurrences)
 - Predicted: None
@@ -3150,14 +4046,6 @@ Accuracy: 99.73%
   - Was bedeutet dieses "Junior"?
   - Was soll dieses "mm-mm"?
 
-### "dir" + "“" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Das ist sehr großzügig von dir“, sagte er.
-  - „Das war sehr aufmerksam von dir“, erwiderte ich.
-  - „Ich habe Geld bei dir“, sagte ich.
-
 ### "drei-" + "oder" (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -3165,6 +4053,14 @@ Accuracy: 99.73%
   - Ich gehe drei- oder viermal im Monat ins Kino.
   - Tom spielt drei- oder viermal im Monat Golf.
   - Wir verbrauchen drei- oder viermal so viele Kalorien.
+
+### "ehrlich" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Tom lebt nach der Devise „Nur der Dumme ist ehrlich“.
+  - „Aber es ist ehrlich“, sagt Jule.
+  - „Das war nicht ehrlich“, sagt sie.
 
 ### "ein" + "“" (3 occurrences)
 - Predicted: Space
@@ -3182,6 +4078,22 @@ Accuracy: 99.73%
   - Mit einmal "Aufzeichnen & Melden".
   - Wenn du noch einmal "Junge" sagst, schlitze ich dich auf, von unten bis oben!
 
+### "es" + ":" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Am Morgen höre ich es: Der Arzt ist tot.
+  - Jetzt glaube ich es: Ich spreche mit mir selbst.
+  - Jetzt weiß ich es: Er ist nicht Falk.
+
+### "es" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich weiß es“, sagte Granny.
+  - „Jetzt reicht es“, sagt Seidel.
+  - „So viele Fundamente gibt es“, antwortete ich.
+
 ### "es" + "…" (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -3189,6 +4101,14 @@ Accuracy: 99.73%
   - Ich muss es … einfach beweisen.
   - Okay, es … es ist mir egal, dass wir unterschiedlich sind.
   - Zu der Zeit war es … eine Show zur Geschlechtsidentität.
+
+### "etwas" + ":" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Und da ist noch etwas: ein Brief.
+  - Und da ist noch etwas: „Für Uwe, von Birgit.
+  - „Und hier steht etwas: ‚Damit du das Meer sehen kannst.
 
 ### "fragen" + "“" (3 occurrences)
 - Predicted: Space
@@ -3198,13 +4118,37 @@ Accuracy: 99.73%
   - „Das musst du ihn fragen“, sagte Piotr.
   - „Ich muss meine Klienten fragen“, sagte er.
 
-### "gehen" + "“" (3 occurrences)
+### "gegangen" + "“" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Ein grünes Licht bedeutet „gehen“.
-  - „Es ist ganz sicher Zeit, dass wir gehen“, sagte ich zu ihm.
-  - „Ich werde wieder in die Schule gehen“, verkündete sie.
+  - Sie ist ohne mich gegangen“, sagt Oma.
+  - „Clara, Herr Winter ist nicht ins Dorf gegangen“, sage ich.
+  - „Herr Winter ist nicht ins Dorf gegangen“, sage ich.
+
+### "gehört" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Davon habe ich Gerüchte gehört“, sagte Piotr.
+  - „Von einer Papierprüfung habe ich noch nie gehört“, sagte ich.
+  - „Wir haben es im Fernsehen gehört“, sagt einer von ihnen.
+
+### "gerettet" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Du hast mir das Leben gerettet“, sagt Kim.
+  - „Ich habe die beiden aus den Fängen der Horrorhexe gerettet“, verkündete Piotr.
+  - „Sie haben mir das Leben gerettet“, sagt sie.
+
+### "gern" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Er macht das doch so gern“, sagt Pia zu mir.
+  - „Ja, gern“, sagt Robert.
+  - „Sehr gern“, sagt Ada.
 
 ### "gesagt" + """ (3 occurrences)
 - Predicted: None
@@ -3213,14 +4157,6 @@ Accuracy: 99.73%
   - Besser gesagt "bis morgen".
   - Hat der grade gesagt "ein solider Fund"?
   - Hat gesagt "Beatrice Russo".
-
-### "gesehen" + "“" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Das habe ich gesehen“, sagte ich lächelnd.
-  - „Ich habe sie nicht gesehen“, sagte Sparhawk.
-  - „Ich habe sie vor fünf Tagen gesehen“, sagte er.
 
 ### "hast" + """ (3 occurrences)
 - Predicted: None
@@ -3238,6 +4174,14 @@ Accuracy: 99.73%
   - Was heisst "ich weiss es am besten"?
   - Was heisst "nichts"?
 
+### "hier" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Mit „hier“ meinte ich Australien.
+  - „Gestern war ich auch hier“, sagt er.
+  - „Ich bin hier“, sagte ich leise.
+
 ### "hieß" + """ (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -3245,6 +4189,22 @@ Accuracy: 99.73%
   - Ein Freund von mir hieß "Hinterlader".
   - Er hieß "Der Ray Harris".
   - Es hieß "Reisen".
+
+### "ihm" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Du hättest mir helfen sollen, nicht ihm“, sagt sie.
+  - „Vielleicht hat sie noch einen alten Film von ihm“, sagt Ottilie.
+  - „Wir waren beide bei ihm“, sagt Mama später.
+
+### "immer" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Für immer“, sagt Mama.
+  - „Mache ich immer“, antwortete ich.
+  - „War er schon immer“, antwortete der Fischer.
 
 ### "ist" + "'n" (3 occurrences)
 - Predicted: Space
@@ -3254,13 +4214,21 @@ Accuracy: 99.73%
   - Ich find, er ist'n bisschen jung.
   - Was ist'n mit Ihnen?
 
-### "kann" + "“" (3 occurrences)
+### "ist" + ":" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Der Typ nimmt, was er kriegen kann“, sagte Maria.
-  - „Ich fange, was ich kann“, antwortete ich.
-  - „Weil man sie beim Einkaufen mitnehmen kann“, antwortete er.
+  - In Kapitel zwölf sage ich endlich, wer der Mörder ist: Edgar, der Gärtner.
+  - Später erzählt uns jemand, was bei Hedwig passiert ist: Zwei Männer haben den Tresor aufgemacht.
+  - Und Regel vier ist: Hier sind alle ehrlich.
+
+### "lernen" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ich bin von der Schule, und er kommt jeden Tag zu mir und will lesen lernen“, sagt Birgit.
+  - „Du musst doch lernen“, sagt Papa.
+  - „Jetzt will ich es bei ihr lernen“, sagt er.
 
 ### "m" + "“" (3 occurrences)
 - Predicted: Space
@@ -3286,6 +4254,14 @@ Accuracy: 99.73%
   - Endlich scheint mir "Meine Ehefrau Pamela" auf dem richtigen Weg zu sein.
   - Heute muss ich mir "FBI" ansehen.
 
+### "mir" + ":" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Aber draußen sagt er zu mir: „Nur eine Woche?
+  - Und dann sagt er zu mir: „Aber warum hast du das mit dem Handy gemacht?“
+  - Zu Hause sagt Greta zu mir: „Max kann nicht gehen, und ich war es nicht.
+
 ### "nach" + """ (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -3301,6 +4277,22 @@ Accuracy: 99.73%
   - Er fiel im Krieg und hinterließ ihr ein Schwert namens "Fliegender Schnee".
   - Ich traf eine sehr nette junge Dame namens "Granate".
   - Wenn es ein Verb namens "nachen" gäbe, wäre "Nacht!" der Imperativ davon.
+
+### "nichts" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - In der Küche ist auch nichts“, sagt Nina.
+  - In der Küche ist nichts“, sagt Nina.
+  - „Du sagst jetzt nichts“, sagt sie zu dem Mädchen.
+
+### "reden" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich darf nicht darüber reden“, sagt sie.
+  - „Ich kann gar nicht mit den Toten reden“, sage ich.
+  - „Wir müssen reden“, sagte sie.
 
 ### "sag" + "'" (3 occurrences)
 - Predicted: Space
@@ -3318,13 +4310,21 @@ Accuracy: 99.73%
   - Ich sage "du kannst es", aber ich habe dir nie etwas beigebracht.
   - Ich sage "sexy" einfach nicht mehr.
 
-### "schon" + "“" (3 occurrences)
+### "sagt" + ":" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Da war ich schon“, sagte ich.
-  - „Das kennen wir schon“, sagte Vincent.
-  - „Ich verstehe schon“, sagte ich.
+  - Dann macht Ada das Licht an und sagt: „Möchten Sie einen Tee?“
+  - „Er sagt: Guten Abend, mein Liebling.“
+  - „Er sagt: ‚Endlich!‘“, sagt Resi.
+
+### "sehen" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Amanda, ich freue mich auch, dich zu sehen“, erwiderte er.
+  - „Das würde ich gern sehen“, sagte ich.
+  - „Ich konnte euer Schiff von der Insel aus sehen“, sagt er.
 
 ### "sei" + """ (3 occurrences)
 - Predicted: None
@@ -3350,6 +4350,14 @@ Accuracy: 99.73%
   - „Eigentlich sie“, korrigierte Keith.
   - „Ja, das war sie“, sagte Williamson.
 
+### "soll" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich habe mich gefragt, wie das funktionieren soll“, sagte Maurice.
+  - „Niemand sagt mir, was ich jetzt tun soll“, sagt Seidel zu mir.
+  - „Niemand sagt mir, was ich jetzt tun soll“, sagt er zu mir.
+
 ### "sprechen" + "“" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -3358,13 +4366,37 @@ Accuracy: 99.73%
   - „Ich wollte ohnehin mit dir darüber sprechen“, sagte sie.
   - „Wir müssen direkt mit ein paar Bauern sprechen“, sagte Kat.
 
-### "tun" + "“" (3 occurrences)
+### "steht" + ":" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Du bist eine junge Frau und hast zweifellos anderes zu tun“, fuhr sie fort.
-  - „Ich will’s tun“, sagte die kleine Meerjungfrau totenbleich.
-  - „Ja, ich hielt immer den Mund und ließ dich das Richtige tun“, antwortete ich.
+  - Da steht: „Gustav darf in dem Haus wohnen, bis er tot ist.“
+  - Da steht: „Haben Sie etwas verloren?“
+  - Hinnerk bekommt von mir einen Zettel, auf dem steht: „Das Licht ist kaputt.“
+
+### "studieren" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Merle will gar nicht studieren“, sagt er.
+  - „Merle will nicht studieren“, sage ich leise zu Henning.
+  - „Papa, ich will nicht studieren“, sagt sie.
+
+### "tot" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Er ist tot“, sagt er.
+  - „Mary ist tot“, erzählt er mir.
+  - „Mein Vater ist seit fast zwei Jahren tot“, antwortete ich.
+
+### "um" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Dann bringt mein Chef mich um“, sagt Viktor.
+  - „Ich seh mich um“, sagte sie.
+  - „So geht man auf Bringobble mit Geld um“, antwortete er.
 
 ### "wegen" + """ (3 occurrences)
 - Predicted: None
@@ -3381,6 +4413,14 @@ Accuracy: 99.73%
   - Er wollte "rot werden", bevor wir gehen.
   - Ich schwör's dir, ich wollte "starkes Ego" sagen.
   - Sie wollte "Der Blick auf Qin Huai" spielen, und deshalb musste sie sterben.
+
+### "zurück" + "“" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Bringen Sie alles zu Adele zurück“, sagt Leopold.
+  - „Bringen Sie die Zwerge zurück“, sagt Pohl zu mir.
+  - „Wir holen es zurück“, verkündete ich.
 
 ### "«" + "Ich" (3 occurrences)
 - Predicted: None
@@ -3494,29 +4534,37 @@ Accuracy: 99.73%
   - „Welchen Namen bevorzugst du?” „Sie sind beide schön.”
   - „Würden Sie mir bitte den Zucker geben?” „Hier, bitte.”
 
-### "„" + "Am" (3 occurrences)
+### "„" + "Als" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Am Sonnabend kann ich nicht.“ – „Wie denn das? Du hast es doch versprochen.“
-  - „Bis wann brauchen Sie die Informationen?“ – „Am besten bis gestern.“
-  - „Wann sagen wir es Tom am besten?“ – „Am besten jetzt gleich.“
+  - „Als er noch lebte, schuldete er Ihnen Geld“, berichtigte Brunel.
+  - „Als er zum ersten Mal hier war, wollte er mich fressen“, sagt sie.
+  - „Als ich also die Flagge auf deinem Boot sah, bin ich hergekommen.“
 
-### "„" + "An" (3 occurrences)
+### "„" + "Amir" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Glaubst du noch?“ – „An Gott? Natürlich!“
-  - „Wohin gehen wir?“ – „An einen sicheren Ort.“
-  - „Woran denken Sie?“ – „An die Mittagspause.“
+  - „Amir, du hast in der Prüfung nichts geschrieben, und du bist jeden Tag so müde.
+  - „Amir, du hast in der Prüfung nichts geschrieben.
+  - „Amir, du kannst mir die Wahrheit sagen.
 
-### "„" + "Bin" (3 occurrences)
+### "„" + "Angst" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Bin gerade zurückgekommen“, antwortete ich.
-  - „Bin ich hier ganz allein?“ – „Ja, Sir.“
-  - „Warum bist du mir böse?“ – „Bin ich doch gar nicht!“
+  - Er weiß nicht, was das Wort „Angst“ bedeutet.
+  - „Angst um meine Arbeit.
+  - „Angst vor der Polizei?“
+
+### "„" + "Bleib" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ich sagte doch „Bleib zurück!“!
+  - „Bleib noch ein bisschen.“ – „Nein, ich muss nach Hause gehen.“
+  - „Bleib sitzen“, sagt die Oma zu ihm.
 
 ### "„" + "Boote" (3 occurrences)
 - Predicted: Space
@@ -3542,37 +4590,29 @@ Accuracy: 99.73%
   - „City“ hat gegen „United“ verloren.
   - „City“ ist gegen „United“ früh in Führung gegangen.
 
-### "„" + "Darum" (3 occurrences)
+### "„" + "Danach" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Darum ging es also bei den Scherzen auf der Hochzeit“, sagte ich.
-  - „Darum ist es ja ein Schnäppchenfest“, antwortete er.
-  - „Warum?“ – „Darum!“
+  - „Danach habe ich gesucht“, erklärte er.
+  - „Danach haben Sie den Arzt ganz vergessen!
+  - „Danach wird es viel einfacher, die anderen zwei Dutzend Sägewerke zu bauen.“
 
-### "„" + "Dass" (3 occurrences)
+### "„" + "Daran" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Dass ich dich besser hören kann.“
-  - „Dass ich dich besser packen kann.“
-  - „Dass ich dich besser sehen kann.“
+  - „Daran denken Sie ja nie.“
+  - „Daran gibt es nur ein kleines Problem“, sagte Plaitonos Euripideson.
+  - „Daran habe ich gar nicht gedacht.
 
-### "„" + "Deine" (3 occurrences)
+### "„" + "Darüber" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Deine Mannschaft hat schon wieder verloren!“ – „Egal. Ich trag’s mit Fassung.“
-  - „Deine Welt ist nicht wie meine“, sagte Arthur.
-  - „Wo sind meine Zeitungen?“ – „Deine Zeitungen liegen auf dem Tisch.“
-
-### "„" + "Drei" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Ist es bis zur Grenze noch weit?“ – „Drei Kilometer.“
-  - „Wie viel Uhr ist es jetzt?“ „Drei Uhr zwanzig.“
-  - „Wie viele Kürbisse willst du?“ – „Drei, wenn’s beliebt.“
+  - „Darüber habe ich nachgedacht“, sagte ich.
+  - „Darüber muss ich nachdenken“, sagte er.
+  - „Darüber muss ich schreiben!
 
 ### "„" + "Dreißig" (3 occurrences)
 - Predicted: Space
@@ -3582,13 +4622,13 @@ Accuracy: 99.73%
   - „Wie lange habt ihr dafür gebraucht?“ – „Dreißig Minuten.“
   - „Wie lange hast du dafür gebraucht?“ – „Dreißig Minuten.“
 
-### "„" + "Dürfen" (3 occurrences)
+### "„" + "Durch" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Dürfen wir am Anleger festmachen?“
-  - „Dürfen wir dir einige Fragen stellen?“ – „Schieß los!“
-  - „Dürfen wir dir einige Fragen stellen?“ – „Schießt los!“
+  - „Durch die Tür“, sagt Edgar.
+  - „Wie hast du unsere Sprache gelernt?“ — „Durch Zuhören!“
+  - „Wie ist er hereingekommen?“ „Durch das Fenster.“
 
 ### "„" + "Ei" (3 occurrences)
 - Predicted: Space
@@ -3614,13 +4654,13 @@ Accuracy: 99.73%
   - Wie viele Freunde hast du bei „Facebook“?
   - Wie viele „Facebook“-Freunde hast du?
 
-### "„" + "Geld" (3 occurrences)
+### "„" + "Fahren" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Hast du „Geld“ oder „Gold“ gesagt?
-  - „Geld her, oder es passiert was!“ drohte der Räuber.
-  - „Geld“, antwortete sie.
+  - „Fahren Sie allein in die Ferien?“ – „Nein, meine Probleme kommen mit.“
+  - „Fahren Sie einfach.“
+  - „Fahren Sie weiter“, sagt eine Frau von der Polizei.
 
 ### "„" + "Glaubst" (3 occurrences)
 - Predicted: Space
@@ -3630,6 +4670,22 @@ Accuracy: 99.73%
   - „Glaubst du an Gott, mein Sohn?“ – „Ja, mein Vater.“
   - „Glaubst du noch?“ – „An Gott? Natürlich!“
 
+### "„" + "Gleich" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Entschuldigen Sie. Wo sind bitte die Fahrstühle?“ – „Gleich da drüben.“
+  - „Gleich hier links.“
+  - „Gleich sehen Sie ein Licht.“
+
+### "„" + "Greta" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Greta wollte auch so gern mit“, sagt Mama.
+  - „Greta, du musst morgen zu Hause bleiben.“
+  - „Greta, ist das so?“
+
 ### "„" + "Ha" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -3638,13 +4694,21 @@ Accuracy: 99.73%
   - „Ha, ha!“ lachte der Neffe von Scrooge. „Ha, ha, ha!“
   - „Ha, ha!“ lachte der Neffe von Scrooge. „Ha, ha, ha!“
 
-### "„" + "Heute" (3 occurrences)
+### "„" + "Ilse" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Gibt es heute keinen Nachtisch?“ – „Heute nicht. Iss einen Apfel!“
-  - „Heute ist doch Dienstag, oder?“ – „Ja.“ – „Warum ist es nur so voll?“
-  - „Heute oder morgen?“ – „Ob heute oder morgen, das ist mir ganz egal.“
+  - „Ilse!
+  - „Ilse!“, sagt er.
+  - „Ilse, du warst das?“, sagen die Leute.
+
+### "„" + "Immer" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Immer.“
+  - „Möchtest du ein Ringbrötchen?“ – „Immer her damit!“
+  - „Vielen Dank! Du hast mir sehr geholfen!“ — „Immer wieder gern!“
 
 ### "„" + "Import" (3 occurrences)
 - Predicted: Space
@@ -3670,6 +4734,14 @@ Accuracy: 99.73%
   - „Jeder hat Fehler.“ – „Ich nicht.“
   - „Jeder macht Fehler.“ – „Besonders Vollidioten!“
 
+### "„" + "Karl" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ich sage immer nur: „Karl ist nicht da.“ Und dann reden wir.
+  - „Karl hat noch Geld von mir.
+  - „Karl kann das Geld haben.“
+
 ### "„" + "Kennst" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -3678,13 +4750,21 @@ Accuracy: 99.73%
   - „Kennst du Tom?“ – „Ich weiß von ihm.“
   - „Kennst du ihn wirklich nicht?“ — „Keineswegs!“
 
-### "„" + "Kommt" (3 occurrences)
+### "„" + "Kim" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Kommt er auch?“ – „Ich hoffe es.“
-  - „Kommt er?“ — „Nein, ich glaube nicht.“
-  - „Kommt vor“, sagte ich.
+  - „Kim!“
+  - „Kim, hörst du mich?“
+  - „Kim?
+
+### "„" + "Kommst" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Kommst du mich auch besuchen, wenn ich nach Kairo gezogen bin?“ – „Aber hallo!“
+  - „Kommst du morgen zu mir?“
+  - „Kommst du?“ – „Ne, laß mal! Ich bleibe hier.“ – „Wie du willst.“
 
 ### "„" + "Könnten" (3 occurrences)
 - Predicted: Space
@@ -3702,6 +4782,14 @@ Accuracy: 99.73%
   - „Könntest du mir den Zucker reichen?“ – „Hier, bitte!“
   - „Könntest du mir mit meinen Englischhausaufgaben helfen?“ – „Natürlich.“
 
+### "„" + "Leopold" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Leopold natürlich“, sagt die Stimme.
+  - „Leopold spielt unser Lied!“
+  - „Leopold“, rufe ich, „bist du da?“
+
 ### "„" + "Liebe" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -3709,6 +4797,14 @@ Accuracy: 99.73%
   - Was heißt „Liebe“ auf Französisch?
   - „Liebe“ und „Hass“ sind Gegensätze.
   - „Philosophie“ ist ein griechisches Wort, das „Liebe zur Weisheit“ bedeutet.
+
+### "„" + "Liebling" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Von den Nachbarn weiß ich, dass die beiden oft zusammen Klavier gespielt haben und dass er sie immer „Liebling“ genannt hat.
+  - „Liebling habe ich sie nur vor den Nachbarn genannt.
+  - „Liebling?“, sagt sie.
 
 ### "„" + "Liebst" (3 occurrences)
 - Predicted: Space
@@ -3718,13 +4814,37 @@ Accuracy: 99.73%
   - „Liebst du mich?“ – „Natürlich!“
   - „Liebst du mich?“ – „Über alles!“
 
-### "„" + "Möchten" (3 occurrences)
+### "„" + "Macht" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Möchten Sie eine Nachricht hinterlassen?“ – „Nein, danke.“
-  - „Möchten Sie etwas zu trinken haben?“ – „Ich muss dankend ablehnen.“
-  - „Möchten Sie noch ein Stück Kuchen?“ „Ja, gerne!“
+  - „Macht auf!
+  - „Macht das Tor auf!“, rufen sie.
+  - „Wie dumm von mir!“ – „Macht nichts. Passiert ständig.“
+
+### "„" + "Merle" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Merle steht jeden Tag um fünf mit mir auf“, sagt Henning zu mir.
+  - „Merle will gar nicht studieren“, sagt er.
+  - „Merle will nicht studieren“, sage ich leise zu Henning.
+
+### "„" + "Mich" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Mich fragt ja keiner!“, sagt sie und geht raus.
+  - „Mich?
+  - „Wen kümmert’s?“ – „Mich!“
+
+### "„" + "Müssen" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Müssen Sie auch weiter?“
+  - „Müssen Sie jetzt nicht zurücktreten?“ — „Nein, auf gar keinen Fall.“
+  - „Tom macht Frühstück.“ – „Müssen wir die Feuerwehr holen?“
 
 ### "„" + "O" (3 occurrences)
 - Predicted: Space
@@ -3733,6 +4853,14 @@ Accuracy: 99.73%
   - „Das weißt du doch nicht.“ – „O doch!“
   - „O Tannenbaum“ ist ein traditionelles deutsches Volkslied.
   - „O,“ antwortete der Sohn, „die ist so satt, sie mag kein Blatt.“
+
+### "„" + "Ohne" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ohne Kuchen?
+  - „Ohne Sie hätte ich es vielleicht getan.“
+  - „Ohne Sven hätte ich jetzt keine Wohnung mehr“, sagt er.
 
 ### "„" + "Pferd" (3 occurrences)
 - Predicted: Space
@@ -3750,6 +4878,14 @@ Accuracy: 99.73%
   - Die Mehrzahl von „Pferd“ lautet „Pferde“.
   - „Pferde“ ist der Plural von „Pferd“.
 
+### "„" + "Rike" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Rike spricht nicht mehr mit ihrem Bruder, und das alles wegen meiner Wohnung?
+  - „Rike, es tut mir leid“, sagt Sven.
+  - „Rike“, sagt er.
+
 ### "„" + "Romeo" (3 occurrences)
 - Predicted: Space
 - Actual: None
@@ -3758,13 +4894,29 @@ Accuracy: 99.73%
   - Hast du „Romeo und Julia“ gelesen?
   - Wer hat „Romeo und Julia“ geschrieben?
 
-### "„" + "Sag" (3 occurrences)
+### "„" + "Schieß" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Sag ihm bitte nichts!“ – „Ich werde schweigen!“
-  - „Sag ihr bitte nichts.“ – „Ich werde schweigen.“
-  - „Sag ihr das.“
+  - „Dürfen wir dir einige Fragen stellen?“ – „Schieß los!“
+  - „Kann ich dich etwas fragen?“ – „Schieß los!“
+  - „Schieß du, Toni!
+
+### "„" + "Schön" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Du siehst toll aus. Hast du abgenommen?“ – „Schön wär’s!“
+  - „Schön!“, sagt Pia.
+  - „Schön, dass du danke gesagt hast!“, sagt er.
+
+### "„" + "Sehen" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Sehen Sie das Auto hinter uns?
+  - „Sehen Sie das Haus da drüben?“, sagt er eines Tages.
+  - „Sehen Sie unser Licht?
 
 ### "„" + "Sei" (3 occurrences)
 - Predicted: Space
@@ -3773,6 +4925,14 @@ Accuracy: 99.73%
   - „Sei bitte pünktlich!“ — „Das bin ich doch immer!“
   - „Sei in Zukunft vorsichtiger!“ – „Jawohl.“ – „Nun gut, du kannst gehen.“
   - „Sei still“, flüsterte er.
+
+### "„" + "Seit" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Seit Kapitel sieben habe ich nichts mehr gegessen“, sagt er.
+  - „Seit er da ist, habe ich nichts mehr zu essen.
+  - „Wie lange ist deine Mutter schon krank?“ – „Seit etwa zwei Wochen.“
 
 ### "„" + "Um" (3 occurrences)
 - Predicted: Space
@@ -3790,21 +4950,21 @@ Accuracy: 99.73%
   - „Verstehe“, brachte ich hervor.
   - „Verstehe“, sagte ich.
 
-### "„" + "Vielen" (3 occurrences)
+### "„" + "Wasser" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Vielen Dank für die Auskunft.“ – „Keine Ursache!“
-  - „Vielen Dank! Du hast mir sehr geholfen!“ — „Immer wieder gern!“
-  - „Vielen Dank.“ Piotr verbeugte sich und trat rückwärts zur Tür hinaus.
+  - „Wasser kann bei mir jeder haben“, sagt Mary.
+  - „Wasser kann bei mir jeder haben“, sagt sie.
+  - „Wasser?
 
-### "„" + "Welcher" (3 occurrences)
+### "„" + "Welches" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Welcher Tag ist heute?“ – „Mittwoch.“
-  - „Welcher Wochentag ist heute?“ – „Mittwoch.“
-  - „Welcher klassische Komponist gefällt dir am besten?“ – „Debussy.“
+  - „Dieses Lied geht mir nicht mehr aus dem Kopf.“ – „Welches?“
+  - „Welches Geld?“, fragt Edgar.
+  - „Welches willst du?“ – „Irgendeines. Das ist mir egal.“
 
 ### "„" + "Wieviel" (3 occurrences)
 - Predicted: Space
@@ -3813,22 +4973,6 @@ Accuracy: 99.73%
   - „Wieviel schulde ich dir?“ – „Fünf Taler.“
   - „Wieviel verdienst du hier?“ – „Das tut nichts zur Sache.“
   - „Wieviel würde das kosten?“ – „Viertausend Dinar.“
-
-### "„" + "Wirklich" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Ist Tom hier?“ – „Nein, er ist gerade gegangen.“ – „Wirklich?“
-  - „Wirklich?“ „Ja, wirklich.“
-  - „Wirklich?“, fragte ich.
-
-### "„" + "Wollen" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Ich habe Hunger.“ – „Ich auch.“ – „Wollen wir was essen?“ – „Ja.“
-  - „Wollen wir bis morgen warten?“ – „Gut, aber nur bis mittags.“
-  - „Wollen wir einen trinken?“ – „Ja, trinken wir einen!“
 
 ### "„" + "Worüber" (3 occurrences)
 - Predicted: Space
@@ -3845,14 +4989,6 @@ Accuracy: 99.73%
   - „Ich muss dich davon abhalten.“ – „Wovon?“
   - „Wann hast du davon erfahren?“ – „Wovon erfahren?“
   - „Wovon redest du?“ – „Du weißt ganz genau, wovon ich rede.“
-
-### "„" + "aber" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Beginne einen Satz nicht mit „aber“!
-  - Das Wort „aber“ ist viel wichtiger als das Wort „und“.
-  - „Das habe ich gemacht“, beschwerte sie sich, „aber da war kein Wasser drin!“
 
 ### "„" + "gut" (3 occurrences)
 - Predicted: Space
@@ -3877,6 +5013,22 @@ Accuracy: 99.73%
   - Aus irgendeinem Grund habe ich „m“ gelesen und nicht „n“.
   - Dann tippte ich auf das „m“.
   - Es erklang ein kaum hörbares Klicken, und hinter dem „a“ erschien ein „m“.
+
+### "„" + "sie" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Auf meine Idee, „sie alle zu durchsuchen“, war er unabhängig gekommen.
+  - Bei „ich“, „sie“ und „wir“ handelt es sich um persönliche Fürwörter.
+  - „Ja“, sage ich dann, „sie ist da.“
+
+### "„" + "Über" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Liebst du mich?“ – „Über alles!“
+  - „Worüber habt ihr beiden euch unterhalten?“ – „Über nichts weiter.“
+  - „Über dich und deine Arbeit.“
 
 ### """ + "Apache" (2 occurrences)
 - Predicted: None
@@ -4256,6 +5408,20 @@ Accuracy: 99.73%
   - „Abgemacht“, sagte er.
   - „Abgemacht“, sagte ich.
 
+### "Ahnung" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Keine Ahnung“, sagt Mama.
+  - „Keine Ahnung“, sagt Pohl.
+
+### "Alois" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ich habe nur „Alois“ und „Dorf“ verstanden.
+  - „Nein, Onkel Alois“, sagt Resi.
+
 ### "Also" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -4263,12 +5429,26 @@ Accuracy: 99.73%
   - Also "meine Tochter".
   - Also "nein".
 
+### "Also" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Also: Alles ist für alle.“
+  - „Also: Alles ist für alle.“
+
 ### "Anteil" + "“" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Einen Anteil“, sagte Johanna.
   - „Ich verkaufe dir gern einen Anteil“, sagte Christopher.
+
+### "Arbeit" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Arbeit“ und „Familie“ waren für sie Synonyme.
+  - „Ich hatte Angst um meine Arbeit“, sagt er.
 
 ### "Arschloch" + "“" (2 occurrences)
 - Predicted: Space
@@ -4361,19 +5541,19 @@ Accuracy: 99.73%
   - „Mein Vater hatte solche Bücher“, sagte Kat.
   - „Neue Bücher“?
 
+### "Bürgermeister" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Die Blumen sind für den neuen Bürgermeister“, sagt sie.
+  - „Er will einen anderen Bürgermeister“, sagt Resi.
+
 ### "Captain" + "“" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - Captain“, rief Jennifer, „in den Booten sitzen ausschließlich Männer.
   - „Captain“, sagte Saunders, „seht euch die Tischlampe genau an.“
-
-### "Danke" + "“" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Kennst du das Wort „Danke“?
-  - „Danke“, sagte ich.
 
 ### "Dann" + """ (2 occurrences)
 - Predicted: None
@@ -4395,6 +5575,13 @@ Accuracy: 99.73%
 - Examples:
   - Dieses "Sie" lässt mich im fünften Kreis der Hölle versinken.
   - Dieses "Wunder" war nötig, um mir wieder Mut zu machen.
+
+### "Du" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Du“, sagt er.
+  - „Du“, sagte ich und gab ihm einen kleinen Stoß mit dem Knie, „schlaf nicht ein!“
 
 ### "Eichhörnchen" + "“" (2 occurrences)
 - Predicted: Space
@@ -4423,6 +5610,20 @@ Accuracy: 99.73%
 - Examples:
   - Tom und Maria haben ein „Erdschiff“ gebaut.
   - Tom und Maria wohnen in einem „Erdschiff“.
+
+### "Essen" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Aber sie servieren Essen“, sagte ich.
+  - „Danke für das Essen“, sagt der Wolf zur Oma.
+
+### "Falk" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ich bin Falk“, sagt er.
+  - „Ich bin Falk“, sagt er.
 
 ### "Familie" + """ (2 occurrences)
 - Predicted: None
@@ -4466,6 +5667,13 @@ Accuracy: 99.73%
   - »Das ist Geld«, sagte ich.
   - »Mit Geld«, antwortete ich.
 
+### "Gern" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Gern“, sagt Robert.
+  - „Gern“, sagt Vera.
+
 ### "Geschichte" + "“" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -4487,13 +5695,6 @@ Accuracy: 99.73%
   - „Gefahr gehört zu meinem Geschäft“, bemerkte ich.
   - „Klingt für mich nach einem guten Geschäft“, sagte ich.
 
-### "Glück" + "“" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Können Sie „Zum Geburtstag viel Glück“ auf französisch singen?
-  - Tom sang für Maria „Zum Geburtstag viel Glück“.
-
 ### "Golem" + "“" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -4514,13 +5715,6 @@ Accuracy: 99.73%
 - Examples:
   - Das ist der Hauptgrund, weswegen ich mir kein neuen Auto zulegen will.
   - Das ist nicht der Hauptgrund, warum Tom das lassen sollte.
-
-### "Haus" + "“" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Wie schreibt sich „Haus“ auf Arabisch?
-  - „Wie bei einem Haus“, sagte ich.
 
 ### "Hin-" + "und" (2 occurrences)
 - Predicted: None
@@ -4571,6 +5765,13 @@ Accuracy: 99.73%
   - Jeff "Babey".
   - Stimm-Styling von Jeff "Bebay".
 
+### "Jutta" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Es tut mir leid, Jutta“, sagt Henning.
+  - „Es tut mir leid, Jutta“, sagt er dann.
+
 ### "Kakteen" + "“" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -4613,12 +5814,26 @@ Accuracy: 99.73%
   - Lasst uns „Vater, Mutter, Kind“ spielen!
   - Wir spielten oft „Vater, Mutter, Kind“ im Park.
 
+### "Leute" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - In unserer Band sind vier Leute: Rike und Sven singen, Micha und ich machen die Musik.
+  - Wir sind nur vier Leute: Herr Hofer, dem das Hotel gehört, seine Tochter Clara, Herr Winter und ich.
+
 ### "Liebe" + "“" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - Was heißt „Liebe“ auf Französisch?
   - „Liebe“ und „Hass“ sind Gegensätze.
+
+### "Liste" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Der Mann hat die Liste“, sagt Falk.
+  - „Ich habe eine Liste“, sagte Kat.
 
 ### "Mann" + "“" (2 occurrences)
 - Predicted: Space
@@ -4633,6 +5848,13 @@ Accuracy: 99.73%
 - Examples:
   - Das „Neugier-Marsfahrzeug“ ist auf dem Mars gelandet.
   - Das „Neugier-Marsfahrzeug“ ist im Gale-Krater gelandet.
+
+### "Mary" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Der Satz enthält zwei Subjekte, nämlich „Tom“ und „Mary“.
+  - „Ich bin Mary“, sagt der Mann.
 
 ### "Ma’am" + "“" (2 occurrences)
 - Predicted: Space
@@ -4655,6 +5877,13 @@ Accuracy: 99.73%
   - Hör auf, „Minecraft“ zu spielen!
   - Höre auf, „Minecraft“ zu spielen!
 
+### "Minuten" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Es waren nur zehn Minuten“, sagt sie.
+  - „Wir brauchen ein paar Minuten“, sagte ich.
+
 ### "Moby Dick" + "“" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -4668,6 +5897,13 @@ Accuracy: 99.73%
 - Examples:
   - Sie grüßte mich mit einem „Guten Morgen“.
   - „Guten Morgen“, sagte Tom lächelnd.
+
+### "Mutter" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Dieses Lied ist für unsere Mutter“, sagt Rike.
+  - „Von Falschheit kann nie Gutes kommen, Mutter“, sagte sie.
 
 ### "Nachrichten" + "“" (2 occurrences)
 - Predicted: Space
@@ -4683,13 +5919,6 @@ Accuracy: 99.73%
   - Was bedeutet der Name "Gal"?
   - Was ist mit dem Name "Jesus"?
 
-### "Natürlich" + "“" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Natürlich“, sagte Gunther.
-  - „Natürlich“, sagte ich.
-
 ### "Nächte" + "“" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -4704,12 +5933,19 @@ Accuracy: 99.73%
   - Der letzte Tagesbericht des OV "Lazlo".
   - Noch läuft ja der OV "Lazlo".
 
-### "Oh" + "…" (2 occurrences)
-- Predicted: None
-- Actual: Space
+### "Ole" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Oh … Das Schloss, ja.
-  - Oh … Ich spür wohl Ärger im Paradies.
+  - „Dann nehmen wir die alte Lampe, Ole“, sagt er endlich.
+  - „Ole“, sagt er, „ohne Licht kann ich das nicht lesen.“
+
+### "Oma" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Und Oma: „Aber wo ist meine Brille?“
+  - Und Oma: „Ja!
 
 ### "Papa" + "!" (2 occurrences)
 - Predicted: None
@@ -4767,6 +6003,13 @@ Accuracy: 99.73%
   - Schreib's auf meinen Deckel, bis ich wiederkomme.
   - Schreib's auf.
 
+### "Schule" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Du bist so gut in der Schule“, sagt Papa.
+  - „Du bist so gut in der Schule“, sagt er.
+
 ### "Sie" + "…" (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -4795,6 +6038,20 @@ Accuracy: 99.73%
   - Ich lese alle Rubriken außer die Rubrik „Sport“.
   - „Ernsthafter Sport“, schrieb George Orwell, „ist Krieg ohne das Schießen.“
 
+### "Stadt" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Dann muss ich in die Stadt“, sagt Jutta.
+  - „Es geht um die Stadt“, sagte der Hafenmeister.
+
+### "Stunde" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Es ist schon wieder „fröhliche Stunde“.
+  - „Gebt mir eine halbe Stunde“, sage ich.
+
 ### "United" + "“" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -4822,6 +6079,13 @@ Accuracy: 99.73%
 - Examples:
   - Wie sagt man „Vogel“ auf Tibetisch?
   - Wie schreibt man auf tibetisch „Vogel“?
+
+### "Wahrheit" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Da sagt der Arzt endlich die Wahrheit: Er war so müde, dass er einen Fehler gemacht hat.
+  - „Sagen Sie ihr lieber die Wahrheit: Im Klavier liegt Geld.
 
 ### "Was" + "'" (2 occurrences)
 - Predicted: Space
@@ -4872,12 +6136,26 @@ Accuracy: 99.73%
   - Da kommt eine Definition des Wortes "Vollpfosten".
   - Ich kenne die Bedeutung des englischen Wortes "gerund" nicht.
 
+### "Zeit" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Dann haben wir nicht viel Zeit“, sagt Falk.
+  - „Ich … ich hatte keine Zeit“, sagt Papa.
+
 ### "Zweimaster" + "“" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Du brauchst noch einen Zweimaster“, sagte sie.
   - „Wir brauchen noch ein paar Zweimaster“, sagte Rudolph.
+
+### "Zwerg" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Gib mir meinen Zwerg“, sagt Mama.
+  - „Und er ist mein Zwerg“, sagt Mama.
 
 ### "a" + "“" (2 occurrences)
 - Predicted: Space
@@ -4900,6 +6178,13 @@ Accuracy: 99.73%
   - „Der Kurzwellenscan des Gebäudes ist abgeschlossen“, antwortete er.
   - „Die Notreparaturen in Spencerport sind abgeschlossen“, sagte Jill.
 
+### "alle" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Die Glocke ruft uns alle“, erwiderte er.
+  - „Im Büro weinen alle“, sagt er.
+
 ### "alles" + "?" (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -4907,12 +6192,47 @@ Accuracy: 99.73%
   - Warum passiert mir das alles ?
   - Was fragst du da alles ?
 
+### "alles" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Danke für alles“, sagt Fatma.
+  - „Für Feuerfische nehme ich alles“, sagte er.
+
 ### "an" + "!" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Schaut euch die neuen Töchter an !
   - Zündet eine Kerze an !
+
+### "anfangen" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich muss noch einmal ganz neu anfangen“, sage ich.
+  - „Man muss einfach anfangen“, sagt sie.
+
+### "arbeiten" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich muss um vier auch arbeiten“, sagt Jule zu mir.
+  - „Wer essen will, muss arbeiten“, verkündete ich.
+
+### "auf" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Merle steht jeden Tag um fünf mit mir auf“, sagt Henning zu mir.
+  - „Pass auf dich auf“, sagte er.
+
+### "auf" + "…" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Nein, doch auf …
+  - Zu, auf, zu, auf, zu, auf …
 
 ### "aus-" + "und" (2 occurrences)
 - Predicted: None
@@ -4928,12 +6248,19 @@ Accuracy: 99.73%
   - Ich habe in Englisch ein „befriedigend“ bekommen.
   - Warum habe ich ein „befriedigend“ bekommen?
 
-### "bisschen" + "“" (2 occurrences)
+### "beide" + ":" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Ein bisschen“ und „ein kleines bisschen“ – das ist fast das gleiche.
-  - „Ein bisschen“ und „ein kleines bisschen“ – das ist fast das gleiche.
+  - Da hören wir es beide: Unter uns ruft jemand um Hilfe!
+  - Und da hören wir es beide: Unter uns ruft jemand um Hilfe!
+
+### "bekommen" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Mit etwas Glück werdet ihr bald Fisch bekommen“, antwortete ich.
+  - „Sie sollte den Brief doch erst später bekommen“, sagt er zu mir.
 
 ### "bitten" + "“" (2 occurrences)
 - Predicted: Space
@@ -4942,19 +6269,19 @@ Accuracy: 99.73%
   - „Ab einem bestimmten Alter will niemand seine Eltern um Hilfe bitten“, sagt Li.
   - „Wir müssen dich um einen Gefallen bitten“, sagte Clorinda schließlich.
 
-### "bleiben" + "“" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Ich habe für „bleiben“ gestimmt.
-  - „Alle Kanadier sollten, soweit es geht, zu Hause bleiben“, sagte Trudeau.
-
 ### "can" + "not" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - As two neighbors cannot come.
   - Without glasses I cannot read the digits.
+
+### "dagegen" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Dann bin ich jetzt dagegen“, sagt er endlich.
+  - „Zwanzig sind dafür, und zwanzig sind dagegen“, sagt Henning.
 
 ### "danke" + "“" (2 occurrences)
 - Predicted: Space
@@ -4963,19 +6290,19 @@ Accuracy: 99.73%
   - Du könntest wenigstens „danke“ sagen.
   - Wie sagt man „danke“ auf Japanisch?
 
+### "dann" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Und dann:
+  - Und dann: „Der Tresor ist auf, und ihr seid weg?
+
 ### "das" + "?" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Was ist das ?
   - Wer ist das ?
-
-### "das" + "“" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Natürlich hast du das“, sagte Sparhawk.
-  - „Natürlich kannst du das“, antwortete er.
 
 ### "denn" + "?" (2 occurrences)
 - Predicted: None
@@ -5012,12 +6339,12 @@ Accuracy: 99.73%
   - Aber ich denke, dieser "Thibault" hebt "Capo Ferro" auf, du nicht?
   - Und wir stehen da mit dieser "Wahrheit".
 
-### "du" + "“" (2 occurrences)
+### "doch" + "“" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Ich heiße nicht „du“, sondern Ricardo.
-  - „Genauso viel wie du“, erwiderte ich.
+  - „Aber die armen Kinder dauern mich doch“ sagte der Mann.
+  - „Das weiß ich doch“, sagt Gustav.
 
 ### "eben" + """ (2 occurrences)
 - Predicted: None
@@ -5040,6 +6367,13 @@ Accuracy: 99.73%
   - Ja, sie hatten mich ein- oder zweimal geweckt.
   - Tom kommt ein- oder zweimal im Jahr nach Boston.
 
+### "eingeschlafen" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Er ist bei der Arbeit eingeschlafen“, sage ich.
+  - „Ich bin eingeschlafen“, rufe ich, „und ich wollte meine Arbeit nicht verlieren!
+
 ### "er" + "?" (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -5054,12 +6388,19 @@ Accuracy: 99.73%
   - Verwende nicht „entdecken“, wenn du eigentlich „erfinden“ meinst.
   - Was sollte es heißen, die Null zu „erfinden“?
 
-### "es" + "“" (2 occurrences)
+### "erzählt" + "“" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Ich weiß es“, sagte Granny.
-  - „So viele Fundamente gibt es“, antwortete ich.
+  - „Das hat er mir gerade erzählt“, sage ich.
+  - „Früher habe ich dir dann immer eine Geschichte erzählt“, sagt er.
+
+### "fahren" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Den Bus darf ich jetzt nicht mehr fahren“, sagt er danach.
+  - „Ich kann ja nur fahren“, sagt er.
 
 ### "fangen" + "“" (2 occurrences)
 - Predicted: Space
@@ -5075,12 +6416,12 @@ Accuracy: 99.73%
   - „Aber dann steckt dein Geld in Rubricum fest“, erwiderte er.
   - „Bis dahin sitzen wir hier fest“, sagte Vincent.
 
-### "gegessen" + "“" (2 occurrences)
+### "gefallen" + "“" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Du hast oft genug im Pavilion At The Shore gegessen“, sagte ich.
-  - „Ich habe den Keks nicht gegessen“, entgegnete Tom mit Krümeln am Mund.
+  - Lass dir meine Seite auf Facebook doch bitte „gefallen“!
+  - „Dann ist er also vom Baum gefallen“, sagt Edgar.
 
 ### "gehen" + "?" (2 occurrences)
 - Predicted: None
@@ -5089,12 +6430,12 @@ Accuracy: 99.73%
   - Wohin alle diese Leute gehen ?
   - Wohin sie mit Herzklopfen gehen ?
 
-### "gehört" + "“" (2 occurrences)
+### "geht" + "“" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Davon habe ich Gerüchte gehört“, sagte Piotr.
-  - „Von einer Papierprüfung habe ich noch nie gehört“, sagte ich.
+  - „Dann geht“, sagt die Oma.
+  - „Das geht“, sagt Olli.
 
 ### "gemacht" + "?" (2 occurrences)
 - Predicted: None
@@ -5102,13 +6443,6 @@ Accuracy: 99.73%
 - Examples:
   - Was habe ich gemacht ?
   - Wie hat er das gemacht ?
-
-### "gemacht" + "“" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Das habe ich gemacht“, beschwerte sie sich, „aber da war kein Wasser drin!“
-  - „Das hat mich wahnsinnig gemacht“, antwortete sie.
 
 ### "genannt" + """ (2 occurrences)
 - Predicted: None
@@ -5131,6 +6465,13 @@ Accuracy: 99.73%
   - »Du hast Jim gerettet«, sagte sie.
   - »Ich habe einen von ihnen vor dem Ertrinken gerettet«, sagte ich.
 
+### "gesprochen" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Wir haben lange nicht mehr miteinander gesprochen“, sagt der Vater.
+  - „Wohl gesprochen“, brachte er hervor.
+
 ### "gewesen" + "“" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -5138,12 +6479,40 @@ Accuracy: 99.73%
   - „Nun bist du die schönste gewesen“ sprach sie, und eilte hinaus.
   - „So krank bin ich noch nie gewesen“, sagte Tom.
 
-### "hier" + "“" (2 occurrences)
+### "gewonnen" + "“" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Mit „hier“ meinte ich Australien.
-  - „Ich bin hier“, sagte ich leise.
+  - „Er hat noch nie gewonnen“, sagt die Oma.
+  - „Ich habe noch nie gewonnen“, sagt der Wolf traurig.
+
+### "gleich" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ja, gleich“, sagt Papa.
+  - „Ja, ich gehe gleich“, sagt er.
+
+### "hatte" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Du warst die beste Partnerin, die ich je hatte“, warf William Williamson ein.
+  - „Weil ich Angst hatte“, sagt Herr Lorenz.
+
+### "hin" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das kriege ich hin“, sagte er.
+  - „Das kriegen wir hin“, sagt er.
+
+### "hören" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Sie haben in der Schule gesungen, und niemand wollte es hören“, sagt sie.
+  - „Warte nur, bis meine Freundinnen davon hören“, erwiderte sie.
 
 ### "ich" + "…" (2 occurrences)
 - Predicted: None
@@ -5152,12 +6521,19 @@ Accuracy: 99.73%
   - Das sehe ich … etwas anders.
   - „Wie kann ich …“, begann ich.
 
-### "immer" + "“" (2 occurrences)
+### "ihm" + ":" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Mache ich immer“, antwortete ich.
-  - „War er schon immer“, antwortete der Fischer.
+  - Aber auf dem Boot finde ich in meinem Buch einen Zettel von ihm: „Danke.
+  - Und dann sagt er zu ihm: „Sie müssen sofort weg!
+
+### "ihnen" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Dann reden wir mit ihnen“, sagt Vera.
+  - „Du bist eine von ihnen“, sagte Bombastico.
 
 ### "ins" + """ (2 occurrences)
 - Predicted: None
@@ -5187,20 +6563,6 @@ Accuracy: 99.73%
   - „Ich habe gehört, er hat bezahlt, bevor er abgereist ist“, sagte ich.
   - „Vicki, bring uns flussaufwärts, sofern es nicht zu flach ist“, antwortete ich.
 
-### "ist" + "…" (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Das ist … Ich versteh das nicht.
-  - Was wir suchen, ist … älter.
-
-### "ja" + "“" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Das Wort „ja“ kommt ihm nie über die Lippen.
-  - Die Antwort war „ja“.
-
 ### "jemand" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -5222,6 +6584,13 @@ Accuracy: 99.73%
   - In seinen Augen kann man schon jetzt "Amerika" lesen.
   - Okay, und jetzt "Ich sehe dich."
 
+### "jetzt" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Sie sind nicht Falk, das weiß ich jetzt“, sagt sie.
+  - „Wir sehen Sie jetzt“, sagt sie.
+
 ### "kann" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -5235,6 +6604,13 @@ Accuracy: 99.73%
 - Examples:
   - Du kannst "Die Abhängigkeit" aufführen.
   - Du kannst "Whiplash" auswendig?
+
+### "kaputt" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das Licht ist kaputt“, sage ich also.
+  - „Das Licht ist kaputt“, sage ich.
 
 ### "kennenzulernen" + "«" (2 occurrences)
 - Predicted: Space
@@ -5250,12 +6626,40 @@ Accuracy: 99.73%
   - Jeder hier kennt "Das Licht der Wüste".
   - Niemand kennt "die Richtige", nicht mal ich.
 
+### "kommen" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Aber wir bauen ihn, und dann wird er schon kommen“, warf Johanna ein.
+  - „Wir kommen“, sagt ein Mann von der Polizei.
+
+### "kommt" + "…" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Aber da kommt … Mama!
+  - Und da kommt … Mama!
+
+### "können" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das hat Leopold gespart, damit Sie das Meer sehen können“, sage ich.
+  - „Er hätte mich fragen können“, sagt Rike.
+
 ### "könnte" + "“" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Ich habe nichts mehr, das ich geben könnte“ antwortete das Mädchen.
   - „Mir wurde gesagt, dass eine Nacht genügen könnte“, antwortete Saunders.
+
+### "langsam" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Aber jetzt liest er ihn selbst vor, ganz langsam: „Ihr … Bruder … ist … sehr … krank.“
+  - Papa liest sehr langsam:
 
 ### "lautet" + """ (2 occurrences)
 - Predicted: None
@@ -5271,12 +6675,12 @@ Accuracy: 99.73%
   - Der Mann bekam „lebenslänglich“.
   - Tom steht „lebenslänglich“ bevor.
 
-### "leid" + "“" (2 occurrences)
+### "lesen" + ":" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Das tut mir leid“, sagte ich.
-  - „Tut mir leid“, seufzte der Junge.
+  - Bald können es alle lesen: „Bei Fatma ist die Suppe von gestern, und keiner sagt die Wahrheit.“
+  - Bald können es alle lesen: „Bei Fatma kocht jemand, der sonst nur den Abwasch macht.
 
 ### "mal" + "»" (2 occurrences)
 - Predicted: Space
@@ -5284,6 +6688,27 @@ Accuracy: 99.73%
 - Examples:
   - «Verdammt noch mal»!
   - «Verdammt noch mal».
+
+### "manchmal" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Was meinst du mit „manchmal“?
+  - „So ist das manchmal“, sagt er.
+
+### "mehr" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Nein, jetzt nicht mehr“, sagt Tim.
+  - „Ohne Sven hätte ich jetzt keine Wohnung mehr“, sagt er.
+
+### "mit" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Die kommen natürlich mit“, sagt Henning.
+  - „Greta wollte auch so gern mit“, sagt Mama.
 
 ### "muss" + """ (2 occurrences)
 - Predicted: None
@@ -5298,6 +6723,34 @@ Accuracy: 99.73%
 - Examples:
   - Das ist ein hübsches Ei, nicht ?
   - Er ist gewachsen, nicht ?
+
+### "nicht" + "…" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Vielleicht will ich gar nicht … Moment!
+  - „Aber ich bin nicht …“
+
+### "nie" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das weiß man nie“, sagt Jule.
+  - „Ja, wirklich nie“, sagt Jule.
+
+### "niemand" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das weiß sonst niemand“, sagt sie.
+  - „Natürlich erwartet das niemand“, sagt Edgar.
+
+### "noch" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Am Morgen macht Ada das Licht an und sagt immer noch: „Guten Morgen, Kim.“
+  - Dann sagt er noch: „Es tut mir leid.
 
 ### "oft" + """ (2 occurrences)
 - Predicted: None
@@ -5320,12 +6773,26 @@ Accuracy: 99.73%
   - Ich geh rauf !
   - Schicke mich rauf !
 
+### "rein" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich kann da nicht rein“, sagt er.
+  - „Sie dürfen nicht mehr rein“, sagt er.
+
 ### "räum" + "en" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - Brücke räumen.
   - Hank, kannst du das Atelier räumen?
+
+### "sagen" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das kann ich dir nicht sagen“, sagt Sven.
+  - „Das kann ich noch nicht sagen“, sagt der Mann.
 
 ### "sagst" + """ (2 occurrences)
 - Predicted: None
@@ -5334,6 +6801,13 @@ Accuracy: 99.73%
   - Da gehst einfach raus und sagst "Grüß Gott!" und alles ist wie früher.
   - Hallo, Schwager, wenn du sagst "alles gut", tritt er.
 
+### "sagt" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich komme nur zurück, wenn Fatma danke sagt“, sagt Bernd.
+  - „Pia, ich finde, wir brauchen hier jemanden, der die Wahrheit sagt“, sagt Olli.
+
 ### "schon" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -5341,12 +6815,26 @@ Accuracy: 99.73%
   - Das ist schon "speziell".
   - Hast du schon "Four Swords" gespielt?
 
-### "sehen" + "“" (2 occurrences)
+### "schreiben" + "“" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Amanda, ich freue mich auch, dich zu sehen“, erwiderte er.
-  - „Das würde ich gern sehen“, sagte ich.
+  - „Dann kann ich leider nicht über Sie schreiben“, sagt er und geht.
+  - „Du bringst Leute dazu, für dich zu schreiben“, sagte ich.
+
+### "schwer" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das ist doch nicht schwer“, sagt er.
+  - „Kapitänin, das Ruder ist schwer“, begann er.
+
+### "sehr" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich mag dich auch sehr“, sagt Felix.
+  - „Ich mag ihn auch sehr“, sagt Ada.
 
 ### "seine" + """ (2 occurrences)
 - Predicted: None
@@ -5368,6 +6856,27 @@ Accuracy: 99.73%
 - Examples:
   - Wie ist sie ?
   - Wo ist sie ?
+
+### "sind" + "…" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - „Und Sie sind …?“
+  - „Wir sind … hier!
+
+### "singen" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Heute könnt ihr es für uns singen“, ruft Rike.
+  - „Sag Sven, dass wir das Lied heute nicht singen“, sagt Rike zu mir.
+
+### "so" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ach so“, sagt der Mann.
+  - „Es ist besser so“, sagt er zu mir.
 
 ### "so" + "…" (2 occurrences)
 - Predicted: None
@@ -5397,6 +6906,20 @@ Accuracy: 99.73%
   - Also, Charlie, was soll "rot werden" sein?
   - Gesungen werden soll "Non nobis" und "Te Deum".
 
+### "spät" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ein bisschen zu früh ist besser als zu spät“, flüsterte Dietrich.
+  - „Zu spät“, sagt Jutta und sieht mich an.
+
+### "stimmt" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das stimmt“, sagt der Wolf.
+  - „Es stimmt“, sagt Fatma.
+
 ### "trinken" + "?" (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -5410,13 +6933,6 @@ Accuracy: 99.73%
 - Examples:
   - Die Zeit ist gekommen, um "Leb wohl!" zu sagen.
   - Wenn, dann um "ja" zu sagen.
-
-### "um" + "“" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Ich seh mich um“, sagte sie.
-  - „So geht man auf Bringobble mit Geld um“, antwortete er.
 
 ### "unbedingt" + """ (2 occurrences)
 - Predicted: None
@@ -5439,6 +6955,27 @@ Accuracy: 99.73%
   - Fall nicht über uns !
   - Sie verlässt uns !
 
+### "uns" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das Hotel gehört immer noch uns“, sagt sie.
+  - „Das wäre was für uns“ sprach der Hahn.
+
+### "verrückt" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Du warst schon immer ein bisschen verrückt“, sagt er.
+  - „Ich weiß, das ist verrückt“, sagt die Stimme.
+
+### "verstehen" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das kann ich verstehen“, sagt Ottilie.
+  - „Ich werde die Frauen nie verstehen“, sagte Tom.
+
 ### "versuchen" + "“" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -5453,6 +6990,13 @@ Accuracy: 99.73%
   - „Die Hälfte ist ganz schön viel“, sagte ich.
   - „Du redest zu viel“, sagte er.
 
+### "vielleicht" + "“" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ich habe „vielleicht“ gesagt.
+  - Ja, vielleicht“, sagt Olli.
+
 ### "vor" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -5460,12 +7004,12 @@ Accuracy: 99.73%
   - "Wir" vor "Mir"!
   - Doch aus Angst vor "Hitler" Qureshi hat er ihn nie abgeschickt.
 
-### "weiter" + "“" (2 occurrences)
+### "weiter" + ":" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Die Preise für die Schuldscheine sinken immer weiter“, sagte sie.
-  - „Sie sinken immer weiter“, sagte sie.
+  - Ich schreibe weiter: „Ich wollte sein Geld“, sagt Edgar.
+  - Wir gehen weiter: links, rechts, geradeaus.
 
 ### "wieder" + """ (2 occurrences)
 - Predicted: None
@@ -5480,6 +7024,20 @@ Accuracy: 99.73%
 - Examples:
   - Du wirst mir sagen, was du weißt, ansonsten wirst du dich im Knast wiederfinden.
   - Ich habe mein Mobiltelefon verloren und kann es nicht wiederfinden.
+
+### "will" + "…" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Was ich will … ist, von hier verschwinden.
+  - „Der … Hund … will … nach … Hause.“
+
+### "wir" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Und so schlafen wir: ich und der Fisch.
+  - Und wir: „Nein!“
 
 ### "wir" + "“" (2 occurrences)
 - Predicted: Space
@@ -5502,12 +7060,26 @@ Accuracy: 99.73%
   - Wenn es ein Verb namens "nachen" gäbe, wäre "Nacht!" der Imperativ davon.
   - Wie wäre "Goldlöckchen und die drei Bären" aus der Sicht der Bären?
 
+### "zu" + "…" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Auf, zu, auf, zu …
+  - Auf, zu, auf, zu, auf, zu …
+
 ### "zur" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Guten Abend, meine Damen und Herren, zur "Aktuellen Kamera".
   - Nein, ich wurde zur "Auffälligsten" gewählt.
+
+### "zusammen" + ":" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dann essen wir alle zusammen: er, ich und die Schildkröte.
+  - Und Papa und ich lernen jetzt jeden Tag zusammen: ich Französisch und Papa lesen.
 
 ### "zwei-" + "oder" (2 occurrences)
 - Predicted: None
@@ -5670,6 +7242,34 @@ Accuracy: 99.73%
   - Sie, äh … haben ihn geschnappt.
   - Äh … äh … was?
 
+### "‘" + "sagen" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Aber es kann nur aus dem Keller kommen, wenn wir zu jemand ‚Komm!‘ sagen.
+  - Können wir ‚du‘ sagen?“
+
+### "‘" + "und" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - „Er sagt immer ‚bitte‘ und ‚danke‘.“
+  - „Hier gibt es kein ‚mein‘ und kein ‚dein‘.“
+
+### "‚" + "Endlich" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Er sagt: ‚Endlich!‘“, sagt Resi.
+  - „Sie hat gesagt: ‚Endlich seid ihr da!‘“, sagt Kalle.
+
+### "‚" + "Willst" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Alois hat gestern gesagt: ‚Willst du der neue Bürgermeister werden?‘
+  - „Er hat gesagt: ‚Willst du der neue Bürgermeister werden?‘
+
 ### "“" + "(" (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -5684,12 +7284,40 @@ Accuracy: 99.73%
   - Das Motto für den Antiextremismus-Tag war „bunt statt braun“ .
   - Sagen Sie „bitte“ .
 
+### "“" + "Jetzt" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Ich habe Falk ja noch nie gesehen.“ Jetzt hat sie Angst.
+  - “ Jetzt weiß sie wieder, wer ich bin.
+
 ### "“" + "Keith" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - „Landungstrupp, antreten.“ Keith hatte ausgewählt, wer mit uns kommen sollte.
   - „Was?“ Keith wirkte ein wenig verwirrt.
+
+### "“" + "Olli" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - „Das hat heute noch niemand gesagt!“ Olli ist glücklich.
+  - „Ja, nicht wahr?“ Olli ist sehr glücklich.
+
+### "“" + "Oma" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - „Nicht?“ Oma sieht mich noch einmal an.
+  - „Wirklich nicht?“ Oma ist so glücklich!
+
+### "“" + "Sie" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - ‘“ Sie lacht, und dabei weint sie auch ein bisschen.
+  - „Für dich.“ Sie wandte den Blick ab.
 
 ### "“" + "bekommen" (2 occurrences)
 - Predicted: None
@@ -5845,6 +7473,13 @@ Accuracy: 99.73%
   - „Abgemacht“, sagte er.
   - „Abgemacht“, sagte ich.
 
+### "„" + "Ada" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ada ist aus.“
+  - „Ada, mach Tür vier auf!“
+
 ### "„" + "Adasdotr" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -5859,12 +7494,19 @@ Accuracy: 99.73%
   - Sag „Ah!“
   - „Ah“ ist eine Interjektion.
 
-### "„" + "Als" (2 occurrences)
+### "„" + "Allein" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Als er noch lebte, schuldete er Ihnen Geld“, berichtigte Brunel.
-  - „Als ich also die Flagge auf deinem Boot sah, bin ich hergekommen.“
+  - Dann kommt Regel zwei: „Allein essen ist nicht in Ordnung.
+  - „Allein können wir nichts machen.
+
+### "„" + "Ans" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ans Meer?
+  - „Ans Meer?“, sagt Mama.
 
 ### "„" + "Anson" (2 occurrences)
 - Predicted: Space
@@ -5887,6 +7529,13 @@ Accuracy: 99.73%
   - Ein Fremder schreibt nicht „Arschloch“.
   - Er schreibt „Arschloch“.
 
+### "„" + "Auch" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Auch wenn Karl nicht da ist?“
+  - „Auch wenn es eine Herausforderung wird, den hiesigen Akzent zu lernen.“
+
 ### "„" + "Außer" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -5894,12 +7543,26 @@ Accuracy: 99.73%
   - „Außer auf Bringobble.“
   - „Außer, ihr stoßt auf einen Engpass.“
 
+### "„" + "Bald" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Bald werde ich erheblich mehr Fisch fangen“, sagte ich.
+  - „Bald, Vera.
+
 ### "„" + "Behalt" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Dieses Handtuch gefällt mir wirklich sehr.“ – „Behalt’s!“ – „Oh, danke schön!“
   - „Nimm meine Sachen.“ – „Behalt sie.“ – „Aber ich will, dass du sie bekommst.“
+
+### "„" + "Bernd" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Bernd, komm bitte zurück!
+  - „Bernd“, sagt sie, „du kochst sehr gut.“
 
 ### "„" + "Betreten" (2 occurrences)
 - Predicted: Space
@@ -5915,12 +7578,12 @@ Accuracy: 99.73%
   - Das meinte ich mit „Beziehung“.
   - Was meinst du mit „Beziehung“?
 
-### "„" + "Bleib" (2 occurrences)
+### "„" + "Bringen" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Ich sagte doch „Bleib zurück!“!
-  - „Bleib noch ein bisschen.“ – „Nein, ich muss nach Hause gehen.“
+  - „Bringen Sie alles zu Adele zurück“, sagt Leopold.
+  - „Bringen Sie die Zwerge zurück“, sagt Pohl zu mir.
 
 ### "„" + "Brunel" (2 occurrences)
 - Predicted: Space
@@ -5929,6 +7592,13 @@ Accuracy: 99.73%
   - „Brunel, Sie dürfen eine Zeugin nicht niederwalzen.“
   - „Brunel, nicht einer von den Einheimischen.“
 
+### "„" + "Bruno" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Bruno, ich will zurück!“
+  - „Bruno, willst du raus?“
+
 ### "„" + "Bäumchen" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -5936,19 +7606,19 @@ Accuracy: 99.73%
   - „Bäumchen, rüttel dich und schüttel dich wirf Gold und Silber über mich.“
   - „Bäumchen, rüttel dich und schüttel dich, wirf Gold und Silber über mich.“
 
-### "„" + "Danach" (2 occurrences)
+### "„" + "Damit" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Danach habe ich gesucht“, erklärte er.
-  - „Danach wird es viel einfacher, die anderen zwei Dutzend Sägewerke zu bauen.“
+  - Da liegt sehr viel Geld, und ein Brief ist auch dabei: „Damit du das Meer sehen kannst.
+  - „Damit hatten wir gerechnet“, sagte ich.
 
-### "„" + "Darüber" (2 occurrences)
+### "„" + "Dein" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Darüber habe ich nachgedacht“, sagte ich.
-  - „Darüber muss ich nachdenken“, sagte er.
+  - „Dein Navi kann reden?
+  - „Dein Onkel ist krank.
 
 ### "„" + "Dieser" (2 occurrences)
 - Predicted: Space
@@ -5970,13 +7640,6 @@ Accuracy: 99.73%
 - Examples:
   - „Dir auch einen guten Abend, Jerry“, sagte ich.
   - „Dir wird von den Massenmedien das Gehirn gewaschen!“ – „Was redest du da?“
-
-### "„" + "Durch" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Wie hast du unsere Sprache gelernt?“ — „Durch Zuhören!“
-  - „Wie ist er hereingekommen?“ „Durch das Fenster.“
 
 ### "„" + "Eigentlich" (2 occurrences)
 - Predicted: Space
@@ -6006,12 +7669,40 @@ Accuracy: 99.73%
   - „Erst das Geschäft, dann das Vergnügen“, erwiderte ich.
   - „Wann ist er gestorben?“ – „Erst vor kurzem.“
 
+### "„" + "Etwa" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Etwa mit meinem Buch?“, sagt Kim.
+  - „Wie lange wirst du bleiben?“ – „Etwa zwei Wochen.“
+
+### "„" + "Etwas" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Etwas für mich?
+  - „Etwas zum Einschlafen?
+
+### "„" + "Falk" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Falk!
+  - „Falk, wir haben uns noch nie gesehen, aber Sie müssen uns helfen.
+
 ### "„" + "Fang" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - Hast du den Film „Fang mich, wenn du kannst!“ gesehen?
   - „Fang damit an, alle deine größeren Barsalden zu begleichen“, schlug ich vor.
+
+### "„" + "Finn" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Finn?
+  - „Finn?“, sagt er.
 
 ### "„" + "Frag" (2 occurrences)
 - Predicted: Space
@@ -6041,12 +7732,19 @@ Accuracy: 99.73%
   - Diese „Freunde“ üben einen schlechten Einfluss auf dich aus.
   - „Freunde“, am Arsch.
 
-### "„" + "Früher" (2 occurrences)
+### "„" + "Frieda" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Früher mochtest du doch Äpfel.“ – „Früher schon, jetzt aber nicht mehr.“
-  - „Früher mochtest du doch Äpfel.“ – „Früher schon, jetzt aber nicht mehr.“
+  - „Frieda hat das Haus auch geerbt, von einem Onkel.
+  - „Frieda!“, sagt er.
+
+### "„" + "Gebt" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Gebt mir eine halbe Stunde“, sage ich.
+  - „Gebt mir fünf Minuten?“
 
 ### "„" + "Golem" (2 occurrences)
 - Predicted: Space
@@ -6054,6 +7752,13 @@ Accuracy: 99.73%
 - Examples:
   - Das Wort „Golem“ kommt aus dem Hebräischen.
   - Das Wort „Golem“ stammt aus dem Hebräischen.
+
+### "„" + "Gustav" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Da steht: „Gustav darf in dem Haus wohnen, bis er tot ist.“
+  - „Gustav!
 
 ### "„" + "Gute" (2 occurrences)
 - Predicted: Space
@@ -6090,13 +7795,6 @@ Accuracy: 99.73%
   - „Heißt du etwa Rumpelstilzchen?“
   - „Warum nennt Tom mich Mary?“ – „Heißt du denn nicht Mary?“ – „Nein, Maria.“
 
-### "„" + "Herr" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Tom wurde von seinen Freunden „Herr Geldsack“ genannt.
-  - „Herr Doktor, wie geht es ihm?“ – „Er kommt durch.“
-
 ### "„" + "Hol" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -6111,19 +7809,19 @@ Accuracy: 99.73%
   - „Höre ich mir gern an.“
   - „Höre!“ rief der Geist. „Meine Zeit ist fast um.“
 
+### "„" + "Hören" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Hören Sie auf meine Frau“, sagt Leopold.
+  - „Hören Sie gut zu, Hofer“, sagt er.
+
 ### "„" + "Hörst" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Hörst du es, wenn wir bei uns den Fernseher laufen haben?“ – „Kein bisschen.“
   - „Hörst du im Kopf Stimmen?“ – „Ja, dämonische.“
-
-### "„" + "Immer" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Möchtest du ein Ringbrötchen?“ – „Immer her damit!“
-  - „Vielen Dank! Du hast mir sehr geholfen!“ — „Immer wieder gern!“
 
 ### "„" + "Isst" (2 occurrences)
 - Predicted: Space
@@ -6132,12 +7830,12 @@ Accuracy: 99.73%
   - „Isst du jeden Tag Foufou?“ – „Ich esse es fast jeden Tag.“
   - „Isst du nichts?“ – „Ich habe keinen Hunger.“
 
-### "„" + "Jetzt" (2 occurrences)
+### "„" + "Jack" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Jetzt habe ich ein Maschinengewehr.“
-  - „Jetzt wird’s spannend!“ sagte er, als ich hereinkam.
+  - „Jack arbeitet nur für Geld.“
+  - „Jack schon“, sagt Mary.
 
 ### "„" + "Kakteen" (2 occurrences)
 - Predicted: Space
@@ -6188,12 +7886,19 @@ Accuracy: 99.73%
   - „Keith hat zwei getötet“, sagte David.
   - „Keith kümmert sich um die Einzelheiten.“ Ich sah ihn vielsagend an.
 
-### "„" + "Kommst" (2 occurrences)
+### "„" + "Kommen" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Kommst du mich auch besuchen, wenn ich nach Kairo gezogen bin?“ – „Aber hallo!“
-  - „Kommst du?“ – „Ne, laß mal! Ich bleibe hier.“ – „Wie du willst.“
+  - „Kommen Sie doch mit!
+  - „Kommen viele Raumschiffe hierher?“, fragte der jüngere Mann.
+
+### "„" + "Lassen" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Lassen Sie Mary in Ruhe.
+  - „Lassen Sie meine Frau in Ruhe, Sie Lügner“, sagt Leopold zu mir.
 
 ### "„" + "Leinen" (2 occurrences)
 - Predicted: Space
@@ -6208,6 +7913,20 @@ Accuracy: 99.73%
 - Examples:
   - „Lena leitet die Terrasse.“
   - „Lena“, sagte ich, „ich muss mit dir reden.“
+
+### "„" + "Lesen" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Lesen Sie eigentlich auch, was Sie schreiben?“, fragt Edgar.
+  - „Lesen?
+
+### "„" + "Links" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Links?
+  - „Wo sind die Toiletten?“ – „Links.“
 
 ### "„" + "Machen" (2 occurrences)
 - Predicted: Space
@@ -6230,6 +7949,20 @@ Accuracy: 99.73%
   - „Mal sehen.“ Er knabberte an einem Scone und nickte zufrieden.
   - „Wann kommst du zurück?“ – „Mal seh’n, wie’s Wetter wird.“
 
+### "„" + "Marco" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Marco!
+  - „Marco, das ist nicht nur ein bisschen!“
+
+### "„" + "Mary" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Der Satz enthält zwei Subjekte, nämlich „Tom“ und „Mary“.
+  - „Mary ist tot“, erzählt er mir.
+
 ### "„" + "Meinen" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -6243,6 +7976,13 @@ Accuracy: 99.73%
 - Examples:
   - „Ich mag den Neuen nicht.“ – „Meinst du Tom? Dich mag er, glaube ich.“
   - „Meinst du das ironisch?“ – „Nein, ich meine es ernst.“
+
+### "„" + "Meister" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Mein Freund hat mich als „Meister der durchgemachten Nächte“ bezeichnet.
+  - „Meister!
 
 ### "„" + "Minecraft" (2 occurrences)
 - Predicted: Space
@@ -6271,13 +8011,6 @@ Accuracy: 99.73%
 - Examples:
   - „Mr. Ackerson!“, brüllte ich dem Zimmermann zu.
   - „Mr. Murchison, holen Sie eine Proviantdose heraus.“
-
-### "„" + "Müssen" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Müssen Sie jetzt nicht zurücktreten?“ — „Nein, auf gar keinen Fall.“
-  - „Tom macht Frühstück.“ – „Müssen wir die Feuerwehr holen?“
 
 ### "„" + "Neugier" (2 occurrences)
 - Predicted: Space
@@ -6314,12 +8047,33 @@ Accuracy: 99.73%
   - „Oder gibt es so etwas nur in Schundromanen?“
   - „Oder weil sie wollen, dass die Universität etwas Bestimmtes erforscht.“
 
+### "„" + "Ole" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dann ruft Hinnerk wieder: „Ole!
+  - „Ole“, sagt er, „ohne Licht kann ich das nicht lesen.“
+
 ### "„" + "Rapunzel" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Rapunzel, Rapunzel, lass dein Haar herunter.“
   - „Rapunzel, Rapunzel, lass mir dein Haar herunter.“
+
+### "„" + "Raus" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Raus hier!
+  - „Raus hier!“, sagt sie.
+
+### "„" + "Rechts" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Rechts!
+  - „Rechts!“
 
 ### "„" + "Rotkäppchen" (2 occurrences)
 - Predicted: Space
@@ -6335,12 +8089,12 @@ Accuracy: 99.73%
   - „Rudolph, bring uns rein.“
   - „Rudolph, gehen wir.“
 
-### "„" + "Schieß" (2 occurrences)
+### "„" + "Sagen" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Dürfen wir dir einige Fragen stellen?“ – „Schieß los!“
-  - „Kann ich dich etwas fragen?“ – „Schieß los!“
+  - „Sagen Sie ihm bitte Danke von mir.
+  - „Sagen Sie ihr lieber die Wahrheit: Im Klavier liegt Geld.
 
 ### "„" + "Schiffsherrin" (2 occurrences)
 - Predicted: Space
@@ -6349,12 +8103,33 @@ Accuracy: 99.73%
   - „Schiffsherrin.“
   - „Schiffsherrin“, brachte er hervor.
 
+### "„" + "Schnell" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Schnell!“, ruft sie.
+  - „Schnell?“, sagt Papa.
+
 ### "„" + "Schöne" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Schöne Kleider“ sagte die eine, „Perlen und Edelsteine“ die zweite.
   - „Schöne runde Zahlen“, erwiderte er.
+
+### "„" + "Seid" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Seid ihr denn nicht verwundet?“ fragten die Reiter.
+  - „Seid ihr verrückt?
+
+### "„" + "Seine" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Seine Mutter wartet“, sagt Hansen zu mir.
+  - „Seine Zehen riechen gar deliziös“, dachte der Hund.
 
 ### "„" + "Selbst" (2 occurrences)
 - Predicted: Space
@@ -6377,6 +8152,13 @@ Accuracy: 99.73%
   - Die Slowakei heißt auf Slowakisch „Slovensko“.
   - Die Slowakei wird auf Slowakisch „Slovensko“ genannt.
 
+### "„" + "Sofort" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Sofort!“ Und Bill geht.
+  - „Sofort“, stimmte ich zu.
+
 ### "„" + "Sollen" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -6398,6 +8180,20 @@ Accuracy: 99.73%
   - „Stimmt meine Übersetzung?“ – „Man könnte es nicht besser übersetzen.“
   - „Stimmt mit dieser Lieferung etwas nicht?“
 
+### "„" + "Super" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ihr macht ein Spiel? Kann ich mitmachen?“ – „Klar.“ – „Super!“
+  - „Super!“, sagt mein Chef, als er es gelesen hat.
+
+### "„" + "Sven" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Sven hat das Lied für mich verkauft!
+  - „Sven hat mir so viel geholfen“, sagt er vor seiner Tür.
+
 ### "„" + "Toms" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -6411,6 +8207,27 @@ Accuracy: 99.73%
 - Examples:
   - „City“ hat gegen „United“ verloren.
   - „City“ ist gegen „United“ früh in Führung gegangen.
+
+### "„" + "Unser" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Unser Koch ist weg“, sagt Fatma.
+  - „Weißt du, was heute für ein Tag ist?“ — „Unser Hochzeitstag!“
+
+### "„" + "Vera" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Vera, was soll das?“
+  - „Vera?“, sagt Mama.
+
+### "„" + "Vergessen" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Vergessen wir das mit dem Hotel.
+  - „Vergessen?“, sagt die Richterin.
 
 ### "„" + "Verkaufen" (2 occurrences)
 - Predicted: Space
@@ -6447,12 +8264,19 @@ Accuracy: 99.73%
   - Wie sagt man „Vogel“ auf Tibetisch?
   - Wie schreibt man auf tibetisch „Vogel“?
 
-### "„" + "Warte" (2 occurrences)
+### "„" + "Weg" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Warte mal“, sagte er.
-  - „Warte nur, bis meine Freundinnen davon hören“, erwiderte sie.
+  - „Weg.
+  - „Weg?
+
+### "„" + "Wegen" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Warum ist alles weiß?“ – „Wegen des Schnees.“
+  - „Wegen Pohl!“, sagt Mama.
 
 ### "„" + "Welchen" (2 occurrences)
 - Predicted: Space
@@ -6461,19 +8285,19 @@ Accuracy: 99.73%
   - „Welchen Apfel hättest du denn gerne?“ – „Ich hätte gerne den da.“
   - „Welchen Namen bevorzugst du?” „Sie sind beide schön.”
 
-### "„" + "Welches" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Dieses Lied geht mir nicht mehr aus dem Kopf.“ – „Welches?“
-  - „Welches willst du?“ – „Irgendeines. Das ist mir egal.“
-
 ### "„" + "Willkommen" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Willkommen auf Goddard“, sagte ich.
   - „Willkommen im Gasthaus am Ende der Welt“, sagte Chiang feierlich.
+
+### "„" + "Wissen" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Habe ich das wirklich getan?“ – „Wissen Sie das denn nicht mehr?“
+  - „Wissen Sie noch, wie Sie schwimmen gelernt haben?
 
 ### "„" + "Wofür" (2 occurrences)
 - Predicted: Space
@@ -6509,6 +8333,13 @@ Accuracy: 99.73%
 - Examples:
   - „Würde bitte jemand den Stadtpolizisten rufen?“, sagte ich.
   - „Würde ich dich denn belügen?“ – „Ja, ich denke schon.“
+
+### "„" + "Zurück" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Zurück dauert es viel länger.“
+  - „Zurück?
 
 ### "„" + "a" (2 occurrences)
 - Predicted: Space
@@ -6573,13 +8404,6 @@ Accuracy: 99.73%
   - Der Mann bekam „lebenslänglich“.
   - Tom steht „lebenslänglich“ bevor.
 
-### "„" + "sie" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Auf meine Idee, „sie alle zu durchsuchen“, war er unabhängig gekommen.
-  - Bei „ich“, „sie“ und „wir“ handelt es sich um persönliche Fürwörter.
-
 ### "„" + "unidentifiziertes" (2 occurrences)
 - Predicted: Space
 - Actual: None
@@ -6614,13 +8438,6 @@ Accuracy: 99.73%
 - Examples:
   - „Tatoeba“ bedeutet auf Japanisch „zum Beispiel“.
   - „Tatoeba“ bedeutet „zum Beispiel“ auf Japanisch.
-
-### "„" + "Über" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Liebst du mich?“ – „Über alles!“
-  - „Worüber habt ihr beiden euch unterhalten?“ – „Über nichts weiter.“
 
 ### "－" + "„" (2 occurrences)
 - Predicted: None
@@ -8159,6 +9976,12 @@ Accuracy: 99.73%
 - Examples:
   - „A“ ist der erste Buchstabe des Alphabets.
 
+### "Abend" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Guten Abend“, sagt er.
+
 ### "Aber" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -8225,6 +10048,12 @@ Accuracy: 99.73%
 - Examples:
   - Als "Kranke Ostasiens" bezeichnet man uns.
 
+### "Also" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Also“, sagt Vera.
+
 ### "Also" + "…" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -8278,12 +10107,6 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Wir haben noch andere Angelegenheiten“, fuhr der Grafschaftsbibliothekar fort.
-
-### "Angst" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Er weiß nicht, was das Wort „Angst“ bedeutet.
 
 ### "Animatron" + "ics" (1 occurrences)
 - Predicted: Space
@@ -8381,11 +10204,11 @@ Accuracy: 99.73%
 - Examples:
   - Tom trägt immer einen Schlips bei der Arbeit .
 
-### "Arbeit" + "“" (1 occurrences)
+### "Arbeit" + ":" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Arbeit“ und „Familie“ waren für sie Synonyme.
+  - Und schon hören wir einen Mann von der Arbeit:
 
 ### "Arbeits-" + "und" (1 occurrences)
 - Predicted: None
@@ -8675,6 +10498,12 @@ Accuracy: 99.73%
 - Examples:
   - Das Bild "Akt auf einer Treppe" ist doch aber eine Hommage an Duchamp?
 
+### "Bitte" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Karin hat auch eine Bitte: „Nicht aufmachen!
+
 ### "Bitte" + "«" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -8729,6 +10558,12 @@ Accuracy: 99.73%
 - Examples:
   - So werden keine Brand- oder Schnittwunden oder schmutzigen Ärmel mehr vorkommen.
 
+### "Brandt" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich bin Herr Brandt“, sagt er.
+
 ### "Brasiliens" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -8747,6 +10582,30 @@ Accuracy: 99.73%
 - Examples:
   - Bravo !
 
+### "Brief" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Im Sommer schreibt mir Clara einen Brief: „Das Hotel gehört jetzt Herrn Winter, und er hat schon viel verändert.
+
+### "Brief" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Hier ist auch ein Brief“, sagt er.
+
+### "Bruder" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich glaube, ich kenne den Bruder“, sagt Robert.
+
+### "Bruder" + "…" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Aber jetzt liest er ihn selbst vor, ganz langsam: „Ihr … Bruder … ist … sehr … krank.“
+
 ### "Brut" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -8758,6 +10617,12 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Und jetzt singe ich auf Wunsch des Bräutigams "Ich brauche Liebe".
+
+### "Buch" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich kenne das Buch“, sagt Ada.
 
 ### "Buchhandlungen" + "“" (1 occurrences)
 - Predicted: Space
@@ -8830,6 +10695,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - Guckt in die Kamera und sagt „Cheese“!
+
+### "Chef" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Chef“, sagt er, „heute Nacht war hier Sturm, und das Licht war kaputt.
 
 ### "Chickanook" + "»" (1 occurrences)
 - Predicted: Space
@@ -8945,6 +10816,12 @@ Accuracy: 99.73%
 - Examples:
   - Zuerst ein paar Dehn- und Streckübungen.
 
+### "Der" + "…" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - „Der … Hund … will … nach … Hause.“
+
 ### "Deressa" + "-" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -8968,6 +10845,12 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Fettleibigkeit erhöht das Diabetes- und Herzkrankheitsrisiko.
+
+### "Dialekt" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Jetzt spricht Alois ganz langsam und ohne Dialekt:
 
 ### "Diana" + "“" (1 occurrences)
 - Predicted: Space
@@ -9011,6 +10894,12 @@ Accuracy: 99.73%
 - Examples:
   - „Sound, Europas modernste Diskothek“.
 
+### "Doch" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Doch“, sagt Simon.
+
 ### "Docks" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -9034,6 +10923,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Domingo“ ist das spanische Wort für „Sonntag“.
+
+### "Dorf" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ich habe nur „Alois“ und „Dorf“ verstanden.
 
 ### "Dostojewskis" + """ (1 occurrences)
 - Predicted: None
@@ -9077,12 +10972,6 @@ Accuracy: 99.73%
 - Examples:
   - Du "logierst" bei den Micawbers?
 
-### "Du" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Du“, sagte ich und gab ihm einen kleinen Stoß mit dem Knie, „schlaf nicht ein!“
-
 ### "Du" + "…" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -9118,6 +11007,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - Marias Lieblingssuperheldin ist die „Eichkatze“.
+
+### "Einbrecher" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich brauche Einbrecher“, sagt Hedwig.
 
 ### "Einen" + """ (1 occurrences)
 - Predicted: None
@@ -9257,12 +11152,6 @@ Accuracy: 99.73%
 - Examples:
   - Ich schicke dir bei gleicher Gelegenheit Ess- und Rauchwaren.
 
-### "Essen" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Aber sie servieren Essen“, sagte ich.
-
 ### "Ethik" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -9311,11 +11200,23 @@ Accuracy: 99.73%
 - Examples:
   - „Ich arbeite auf einer Farm“, sagte Tom.
 
+### "Fatma" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ist ja gut, Fatma“, sagt Bernd dann.
+
 ### "Feilschen" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Es geht nicht ums Feilschen“, erwiderte ich.
+
+### "Fenster" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ich sehe durch das Fenster: Da sitzt der Wolf und spielt Karten.
 
 ### "Feuergottheit" + "“" (1 occurrences)
 - Predicted: Space
@@ -9328,6 +11229,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Meinen Ring von dem Finger“ antwortete das Mädchen.
+
+### "Finn" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Du hast die Wahrheit gesagt, Finn“, sagt er.
 
 ### "Firma" + """ (1 occurrences)
 - Predicted: None
@@ -9389,11 +11296,11 @@ Accuracy: 99.73%
 - Examples:
   - Wichtiger als die Frage "Was?"
 
-### "Frage" + "“" (1 occurrences)
+### "Frage" + ":" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Es gibt noch eine andere Frage“, verkündete William Williamson.
+  - Aber alle haben nur eine Frage: „Warum hat Edgar das getan?
 
 ### "Fragen" + "?" (1 occurrences)
 - Predicted: None
@@ -9424,6 +11331,12 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Ich will eine Frau !
+
+### "Frau" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Am Ende ruft eine Frau: „Singt doch ‚Für Mama‘!“
 
 ### "Frauen" + """ (1 occurrences)
 - Predicted: None
@@ -9526,6 +11439,12 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Die Geburten- und Sterberate waren fast gleich.
+
+### "Geburtstag" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Aber niemand sagt „Alles Gute zum Geburtstag“.
 
 ### "Gejaul" + "…" (1 occurrences)
 - Predicted: None
@@ -9659,6 +11578,12 @@ Accuracy: 99.73%
 - Examples:
   - Es kommt darauf an, was du mit an Gott "glauben" meinst.
 
+### "Gott" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Oh Gott“, sagt Kalle.
+
 ### "Gramophon" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -9676,12 +11601,6 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Klar zum Setzen der Fock- und Großmarssegel“, rief ich.
-
-### "Gut" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Gut“, sagte sie.
 
 ### "HUNDE" + """ (1 occurrences)
 - Predicted: None
@@ -9731,12 +11650,6 @@ Accuracy: 99.73%
 - Examples:
   - »Hallo«, brachte ich hervor.
 
-### "Hallo" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Hallo“, rief ich.
-
 ### "Hallo" + "…" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -9761,11 +11674,23 @@ Accuracy: 99.73%
 - Examples:
   - Ein Verkehrspolizist regelt mit Hand- und Armzeichen den Verkehr.
 
+### "Handy" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ach, das Handy“, sagt Papa.
+
 ### "Handy" + "…" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Hey, das Handy … ist das Erste, was die tracken.
+
+### "Hansen" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Und dann hören wir Hansen: „Kommt zurück!
 
 ### "Hansen" + "“" (1 occurrences)
 - Predicted: Space
@@ -9815,6 +11740,12 @@ Accuracy: 99.73%
 - Examples:
   - Heck- und Bugmannschaften!
 
+### "Hedwig" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dann hören wir Hedwig: „Und?
+
 ### "Heil Hitler" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -9839,6 +11770,12 @@ Accuracy: 99.73%
 - Examples:
   - „Ich danke Euch für mein Leben, Herr“, fuhr er fort.
 
+### "Herz" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Aber morgen früh muss ich in eine andere Stadt, zu einem Arzt für mein Herz“, sagt Herr Lorenz.
+
 ### "Herz-" + "oder" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -9850,6 +11787,12 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Brenne nieder, du alte Hexe !
+
+### "Hier" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Hier“, sagt sie und gibt mir eine Tasse.
 
 ### "Hilfe" + "“" (1 occurrences)
 - Predicted: Space
@@ -9887,6 +11830,18 @@ Accuracy: 99.73%
 - Examples:
   - „Darum ging es also bei den Scherzen auf der Hochzeit“, sagte ich.
 
+### "Hofer" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Auf dem Tisch liegt ein Brief von Herrn Hofer: „Bitte geben Sie mir noch drei Monate Zeit.
+
+### "Hofer" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Hören Sie gut zu, Hofer“, sagt er.
+
 ### "Hohlgramm" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -9916,6 +11871,12 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Wir nannten den Hund "Indiana"!
+
+### "Hund" + "…" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - „Der … Hund … will … nach … Hause.“
 
 ### "Hundeleben" + "“" (1 occurrences)
 - Predicted: Space
@@ -9959,6 +11920,12 @@ Accuracy: 99.73%
 - Examples:
   - Wir sollten Ibsens "Nora" aufführen.
 
+### "Idee" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das ist eine gute Idee“, sagt Ada.
+
 ### "Idiot" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -9971,11 +11938,23 @@ Accuracy: 99.73%
 - Examples:
   - Ja, wenn wir in Osaka jemanden beschimpfen, sagen wir auch „Idiot“.
 
+### "Ihnen" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich glaube Ihnen“, sagt Adele.
+
 ### "Ihr" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Ihr "Herrenvolk" will Frieden - und dass Menschenwürde wieder Achtung findet.
+
+### "Ihr" + "…" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Aber jetzt liest er ihn selbst vor, ganz langsam: „Ihr … Bruder … ist … sehr … krank.“
 
 ### "Immer" + """ (1 occurrences)
 - Predicted: None
@@ -10073,6 +12052,12 @@ Accuracy: 99.73%
 - Examples:
   - „Jim“, sagte ich, „wie läuft es mit der Räumung des Überlaufs?“
 
+### "Jonas" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Und Jonas: „Du bist noch hier?
+
 ### "Jones" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -10115,6 +12100,12 @@ Accuracy: 99.73%
 - Examples:
   - Bist du eher ein Kaffee- oder ein Teetrinker?
 
+### "Kalle" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Später, draußen, sagt Kalle: „Wir haben Geld für unsere Arbeit bekommen!
+
 ### "Kalles Speisewagen" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -10138,6 +12129,18 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Das ganze Kapitel "Induktionsmotor".
+
+### "Karten" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Aber jeden Tag spielen wir jetzt zusammen Karten: die Oma, ihre Schwester und ich.
+
+### "Karten" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Wir spielen Karten“, sagt die Oma.
 
 ### "Kat" + "“" (1 occurrences)
 - Predicted: Space
@@ -10186,6 +12189,12 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Ich sah, wie Frauen und Kinder - von deutschen Soldaten erschossen wurden.
+
+### "Kinder" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Wir sind drei Kinder: Greta, Max und ich.
 
 ### "Kirasdotr" + "“" (1 occurrences)
 - Predicted: Space
@@ -10289,6 +12298,12 @@ Accuracy: 99.73%
 - Examples:
   - Da ist eine Kröte !
 
+### "Kuh" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Es geht um eine Kuh“, sagt Resi.
+
 ### "Kunststoff-" + "und" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -10330,6 +12345,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - Spöttisch „König“ genannt zu werden macht einen noch lange nicht zum König.
+
+### "Küche" + "…" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - „Und in der Küche …“
 
 ### "Kümmer" + "e" (1 occurrences)
 - Predicted: Space
@@ -10378,6 +12399,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Lamberto“ ist der Name einer großen Hotelkette.
+
+### "Lampe" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Dann nehmen wir die alte Lampe“, sagt Hinnerk.
 
 ### "Land" + "." (1 occurrences)
 - Predicted: None
@@ -10433,6 +12460,12 @@ Accuracy: 99.73%
 - Examples:
   - Es gibt keine englischen Sätze auf Tatoeba, die das Wort „Lego“ enthalten.
 
+### "Lehrer" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich habe jetzt einen Lehrer“, sagt er.
+
 ### "Leibwächter" + "-" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -10469,6 +12502,12 @@ Accuracy: 99.73%
 - Examples:
   - „Lena“, sagte ich, „ich muss mit dir reden.“
 
+### "Leopold" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Leopold“, rufe ich, „bist du da?“
+
 ### "Lester" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -10480,6 +12519,12 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Es gibt hier Leute , die sagen, das sei die neue Normalität.
+
+### "Leute" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Wir sind zwölf Leute“, sagt sie, „und wir sehen nichts!“
 
 ### "Leuten" + "“" (1 occurrences)
 - Predicted: Space
@@ -10504,6 +12549,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Amanda, Liebes“, begann sie, „du hast Bindfaden Nummer vier gekauft.“
+
+### "Liebling" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Von den Nachbarn weiß ich, dass die beiden oft zusammen Klavier gespielt haben und dass er sie immer „Liebling“ genannt hat.
 
 ### "Lieblings" + "attraktion" (1 occurrences)
 - Predicted: Space
@@ -10547,6 +12598,12 @@ Accuracy: 99.73%
 - Examples:
   - Ah, mein Lieblingsregisseur!
 
+### "Lied" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das ist nicht mehr nur mein Lied“, sagt sie danach zu ihm.
+
 ### "Liege-" + "und" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -10570,12 +12627,6 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - Ich hoffe, dass die SPD keine Koalition mit der Partei „Die Linke“ bilden wird.
-
-### "Liste" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Ich habe eine Liste“, sagte Kat.
 
 ### "Lord" + "prokurator" (1 occurrences)
 - Predicted: Space
@@ -10637,6 +12688,12 @@ Accuracy: 99.73%
 - Examples:
   - Die „Löwen“ haben gegen die „Falken“ einen leichten Sieg errungen.
 
+### "Lügner" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Lassen Sie meine Frau in Ruhe, Sie Lügner“, sagt Leopold zu mir.
+
 ### "Madame" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -10667,11 +12724,11 @@ Accuracy: 99.73%
 - Examples:
   - »Ich habe die Reparaturliste vom letzten Mal«, sagte ich.
 
-### "Mama" + "“" (1 occurrences)
+### "Mama" + "‘" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Wir singen einen Monat lang in der Galaxis die „Mama“, und er ist unser.
+  - Am Ende ruft eine Frau: „Singt doch ‚Für Mama‘!“
 
 ### "Margrethe" + "“" (1 occurrences)
 - Predicted: Space
@@ -10696,12 +12753,6 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - »Ich bin Martina Parker«, sagte sie.
-
-### "Mary" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Der Satz enthält zwei Subjekte, nämlich „Tom“ und „Mary“.
 
 ### "Maschinen" + "…" (1 occurrences)
 - Predicted: None
@@ -10745,6 +12796,18 @@ Accuracy: 99.73%
 - Examples:
   - Die letzte Medizin - war schnell verkauft.
 
+### "Medizin" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „In Kapitel vier bekommt er von seinem Arzt eine neue Medizin“, sagt er.
+
+### "Meer" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Jetzt fahren wir alle ans Meer: Mama, Vera und ich.
+
 ### "Meer" + "«" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -10787,6 +12850,18 @@ Accuracy: 99.73%
 - Examples:
   - „Eine Menge“, antwortete Kat.
 
+### "Mensch" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Sie sind ein guter Mensch“, sagt Adele.
+
+### "Menschen" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Es gibt also doch noch gute Menschen“, sagt sie.
+
 ### "Menschenfresser" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -10828,12 +12903,6 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Zwei Millionen“, erwiderte ich.
-
-### "Minuten" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Wir brauchen ein paar Minuten“, sagte ich.
 
 ### "Mir" + "“" (1 occurrences)
 - Predicted: Space
@@ -10943,12 +13012,6 @@ Accuracy: 99.73%
 - Examples:
   - Liebst Du Musik ?
 
-### "Mutter" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Von Falschheit kann nie Gutes kommen, Mutter“, sagte sie.
-
 ### "Mädchen" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -11002,6 +13065,12 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Er hat den Virus praktisch über Nacht "negativiert".
+
+### "Nacht" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Sag Sven Gute Nacht“, sagt sie zu mir.
 
 ### "Nachwuchskünstler" + "“" (1 occurrences)
 - Predicted: Space
@@ -11111,17 +13180,17 @@ Accuracy: 99.73%
 - Examples:
   - Entweder die Operation - oder du kommst mit zu dem Mann.
 
-### "Ordnung" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Das ist schon in Ordnung“, sagte Jill.
-
 ### "Orient" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - Gérard de Nerval schrieb „Voyage en Orient“ (Reise im Orient).
+
+### "Ottilie" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Guten Tag, ich bin Ottilie“, sagt sie.
 
 ### "Paar" + """ (1 occurrences)
 - Predicted: None
@@ -11249,6 +13318,12 @@ Accuracy: 99.73%
 - Examples:
   - Siehst du, niemand würde sich dem Furchtbaren Piraten "Westley" ergeben.
 
+### "Plan" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Aber ich habe einen Plan: Leopold soll ihr sagen, dass sie mir mehr geben muss.
+
 ### "Pochi" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -11260,6 +13335,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - Er liest nur die Rubriken „Wirtschaft“ und „Politik“.
+
+### "Polizei" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das wissen wir schon von der Polizei“, sagt die Richterin.
 
 ### "Potjomkin" + "“" (1 occurrences)
 - Predicted: Space
@@ -11363,6 +13444,12 @@ Accuracy: 99.73%
 - Examples:
   - „Recnet“, sagte Vincent.
 
+### "Regeln" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Hier gibt es drei Regeln“, sagt Pia.
+
 ### "Reich" + "-" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -11423,11 +13510,23 @@ Accuracy: 99.73%
 - Examples:
   - Lies bitte unsere „Regeln und Richtlinien“.
 
+### "Rike" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Rike“, sagt er.
+
 ### "Ring" + "-" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Ich dachte, der Ring - ist vielleicht fertig.
+
+### "Robert" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Es geht um Robert“, sagt sie.
 
 ### "Roboter" + "“" (1 occurrences)
 - Predicted: Space
@@ -11663,6 +13762,12 @@ Accuracy: 99.73%
 - Examples:
   - Ich habe Tom als „fettes Schwein“ tituliert.
 
+### "Schwester" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das ist meine Schwester“, sagt die Oma.
+
 ### "Schwuchtel" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -11741,6 +13846,12 @@ Accuracy: 99.73%
 - Examples:
   - Nur, wenn Sie'n Heldentod sterben wollen.
 
+### "Simon" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich bin Simon“, sagt er.
+
 ### "Sing" + "e" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -11782,6 +13893,18 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Das sind doch alles Snobs "aus gutem Hause".
+
+### "So" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - So: ‚Ich bin nicht da!‘“
+
+### "So" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „So“, sagt Ada.
 
 ### "Soccer" + "“" (1 occurrences)
 - Predicted: Space
@@ -11843,6 +13966,12 @@ Accuracy: 99.73%
 - Examples:
   - „Domingo“ ist das spanische Wort für „Sonntag“.
 
+### "Sorge" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Keine Sorge“, sagt Mama.
+
 ### "Sowjetrepubliken" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -11878,12 +14007,6 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Die ewige Stadt - das ist Rom; und die immerwährende Baustelle - das ist Berlin.
-
-### "Stadt" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Es geht um die Stadt“, sagte der Hafenmeister.
 
 ### "Stadtzentrum" + "." (1 occurrences)
 - Predicted: None
@@ -11975,12 +14098,6 @@ Accuracy: 99.73%
 - Examples:
   - Warum gibt es keinen Studiengang "Dokumentenfälschung"?
 
-### "Stunde" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Es ist schon wieder „fröhliche Stunde“.
-
 ### "Städte" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -12005,6 +14122,12 @@ Accuracy: 99.73%
 - Examples:
   - „So klar wie diese herrliche Kartoffel-Lauch-Suppe“, sagte er.
 
+### "Sven" + "…" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - „Sag Sven …“, sagt Rike zu mir.
+
 ### "Svetlov" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -12016,12 +14139,6 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Auf Afrikaans heißt Südafrika "Suid-Afrika".
-
-### "Tag" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Vielleicht kommt ja immer noch irgendwann der Tag“, erwiderte er.
 
 ### "Takte" + """ (1 occurrences)
 - Predicted: None
@@ -12149,6 +14266,12 @@ Accuracy: 99.73%
 - Examples:
   - Er bekommt Trauma- und Kunsttherapie.
 
+### "Tresor" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Es war im Tresor“, sagt Kalle.
+
 ### "Treue" + "-" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -12209,6 +14332,12 @@ Accuracy: 99.73%
 - Examples:
   - Typische "Vier alte Übel".
 
+### "Tür" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Durch die Tür“, sagt Edgar.
+
 ### "Tütchen" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -12251,6 +14380,12 @@ Accuracy: 99.73%
 - Examples:
   - Umarme mich fest.
 
+### "Unfall" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Es war ein Unfall“, sage ich.
+
 ### "UniComp" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -12286,6 +14421,12 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Auf die Familie, auf die Kirche, und aufs Vaterland !
+
+### "Vera" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Hallo, Vera“, sagt Mama.
 
 ### "Veranstaltungs" + "zentrum" (1 occurrences)
 - Predicted: Space
@@ -12371,6 +14512,12 @@ Accuracy: 99.73%
 - Examples:
   - Wer ist der Verwandte ?
 
+### "Viel" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Viel“, sagt Vera.
+
 ### "Vielfältigkeiten" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -12382,6 +14529,12 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Vielleicht "Daijin"?
+
+### "Vielleicht" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Vielleicht“, sagt Seidel.
 
 ### "Volk" + "-" (1 occurrences)
 - Predicted: None
@@ -12653,6 +14806,12 @@ Accuracy: 99.73%
 - Examples:
   - Gib her, setz dich ins Wohn- zimmer und mach bitte nichts!
 
+### "Wohnung" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Dann suchen Sie sich schon mal eine neue Wohnung“, sagt Herr Dorn.
+
 ### "Wort" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -12689,6 +14848,12 @@ Accuracy: 99.73%
 - Examples:
   - Um diese Zeit !
 
+### "Zeit" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Heute hat Papa Zeit: für Max, für Greta und auch für mich.
+
 ### "Zeit-" + "und" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -12700,6 +14865,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Mindestens einen halben Zentner“, antwortete er.
+
+### "Zettel" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Am Morgen ist der Sturm vorbei, und auf dem Tisch liegt ein Zettel: „Das Licht geht wieder.
 
 ### "Zieh" + "'" (1 occurrences)
 - Predicted: Space
@@ -12718,12 +14889,6 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - »Da ist noch ein Zimmer«, sagte der Kerl.
-
-### "Zimmer" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Die gnädige Frau weilt auf ihrem Zimmer“, sagte der Diener.
 
 ### "Zitronen-" + "und" (1 occurrences)
 - Predicted: None
@@ -12875,11 +15040,17 @@ Accuracy: 99.73%
 - Examples:
   - Ich liebe euch alle !
 
-### "alle" + "“" (1 occurrences)
+### "allein" + ":" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Die Glocke ruft uns alle“, erwiderte er.
+  - Aber ich bin nicht allein: Neben mir liegt ein Mann.
+
+### "allein" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich bin hier so allein“, sagt sie.
 
 ### "allen" + """ (1 occurrences)
 - Predicted: None
@@ -12887,11 +15058,11 @@ Accuracy: 99.73%
 - Examples:
   - Da drinnen wird sie doch von allen "herzensgute Frau Geum-Ja" genannt.
 
-### "alles" + "“" (1 occurrences)
+### "also" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Für Feuerfische nehme ich alles“, sagte er.
+  - „Du weißt es also“, sagt Papa.
 
 ### "alte" + """ (1 occurrences)
 - Predicted: None
@@ -12941,11 +15112,23 @@ Accuracy: 99.73%
 - Examples:
   - »Ich glaube, wir sollten die Sache ein wenig behutsamer angehen«, sagte er.
 
+### "angerufen" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Er hat selbst die Polizei angerufen“, sagt sie.
+
 ### "annehmen" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Wir würden Reis im Tausch annehmen“, sagte Kat.
+
+### "anrufen" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Zuerst muss ich den Arzt anrufen“, sagt Viktor.
 
 ### "anschaut" + "?" (1 occurrences)
 - Predicted: None
@@ -12959,29 +15142,23 @@ Accuracy: 99.73%
 - Examples:
   - „Und wir sollten uns ein paar Karten ansehen“, sagte Kat.
 
-### "arbeiten" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Wer essen will, muss arbeiten“, verkündete ich.
-
 ### "auf" + "-" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Im Esperanto endet ein abgeleitetes Adverb auf -e.
 
+### "auf" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dann macht sie den Schuppen auf: „Hier sind eure Zwerge.“
+
 ### "auf" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Und so passt du also auf ihn auf ?
-
-### "auf" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Pass auf dich auf“, sagte er.
 
 ### "auf-" + "und" (1 occurrences)
 - Predicted: None
@@ -13000,6 +15177,12 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Es hat aufgehört !
+
+### "aufpassen" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Er kann nachts auf deine Tiere aufpassen“, sage ich.
 
 ### "aufwachen" + "“" (1 occurrences)
 - Predicted: Space
@@ -13121,11 +15304,11 @@ Accuracy: 99.73%
 - Examples:
   - Du wirst meine Tasche an deine Löffel bekommen !
 
-### "bekommen" + "“" (1 occurrences)
+### "bekommen" + ":" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Mit etwas Glück werdet ihr bald Fisch bekommen“, antwortete ich.
+  - „Gestern hat er einen Brief bekommen: Sein Bruder ist sehr krank.
 
 ### "belustigend" + "“" (1 occurrences)
 - Predicted: Space
@@ -13175,17 +15358,17 @@ Accuracy: 99.73%
 - Examples:
   - Du sagst also besser "hier", Carson.
 
-### "besser" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Noch besser“, sagte er.
-
 ### "besseres" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Hast du kein besseres "Heil mir" als das?
+
+### "beste" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Der letzte ist der beste:
 
 ### "beugen" + """ (1 occurrences)
 - Predicted: None
@@ -13259,11 +15442,11 @@ Accuracy: 99.73%
 - Examples:
   - Zum Abschluss sagen Sie bitte "Weiter".
 
-### "bitte" + "“" (1 occurrences)
+### "bitte" + "‘" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Sagen Sie „bitte“ .
+  - „Er sagt immer ‚bitte‘ und ‚danke‘.“
 
 ### "bittest" + "“" (1 occurrences)
 - Predicted: Space
@@ -13301,6 +15484,12 @@ Accuracy: 99.73%
 - Examples:
   - Doktor Willis nennt ihn bloß "er".
 
+### "brauche" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ich bin draußen in der Stadt und habe alles, was ich brauche: einen Kaffee und ein Buch.
+
 ### "brauchst" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -13331,6 +15520,18 @@ Accuracy: 99.73%
 - Examples:
   - Tom war immer da .
 
+### "da" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Eines Tages liegt ein Brief für mich da:
+
+### "dabei" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Da liegt sehr viel Geld, und ein Brief ist auch dabei: „Damit du das Meer sehen kannst.
+
 ### "dagegen" + "tritt" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -13360,6 +15561,18 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Dafür sind wir zutiefst dankbar“, sagte Maurice.
+
+### "danke" + "‘" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Er sagt immer ‚bitte‘ und ‚danke‘.“
+
+### "dann" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Na dann“, sagt Toni, und wir spielen weiter, bis wir nicht mehr können.
 
 ### "darum" + "“" (1 occurrences)
 - Predicted: Space
@@ -13402,6 +15615,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - Ich bemerkte, daßTom Marias Schlappen trug.
+
+### "dein" + "‘" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Hier gibt es kein ‚mein‘ und kein ‚dein‘.“
 
 ### "deine" + "“" (1 occurrences)
 - Predicted: Space
@@ -13517,11 +15736,11 @@ Accuracy: 99.73%
 - Examples:
   - Er dirigiert "Künstlerleben", einen Walzer von Johann Strauß.
 
-### "doch" + "“" (1 occurrences)
+### "doch" + ":" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Aber die armen Kinder dauern mich doch“ sagte der Mann.
+  - Und eine Regel haben wir jetzt doch: Hier macht niemand Musik.
 
 ### "doch" + "…" (1 occurrences)
 - Predicted: None
@@ -13552,6 +15771,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - Nun sage ich «drei» und deine Hände erstarren.
+
+### "drei" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Und Regel drei“, sagt Pia.
 
 ### "drei" + "…" (1 occurrences)
 - Predicted: None
@@ -13607,11 +15832,23 @@ Accuracy: 99.73%
 - Examples:
   - Das Pronomen «du» bekam nun andere Bedeutung.
 
+### "du" + "‘" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Können wir ‚du‘ sagen?“
+
 ### "du" + "‘s" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Tom, bist du‘s?“ – „Nein, ich bin‘s nicht.“
+
+### "du" + "…" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Weißt du … ich kann nicht lesen.
 
 ### "duh" + "“" (1 occurrences)
 - Predicted: Space
@@ -13648,12 +15885,6 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Das ist sehr ehrgeizig“, sagte Jim.
-
-### "ehrlich" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Tom lebt nach der Devise „Nur der Dumme ist ehrlich“.
 
 ### "ein" + "atmen" (1 occurrences)
 - Predicted: Space
@@ -13696,6 +15927,12 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Das Leben unter der Erde ist nicht einfach .
+
+### "einfach" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das war einfach“, sagt Vera.
 
 ### "einfach" + "…" (1 occurrences)
 - Predicted: None
@@ -13745,6 +15982,12 @@ Accuracy: 99.73%
 - Examples:
   - »David Robertson ist gerade knapp einem Mordanschlag entgangen«, sagte er.
 
+### "entschieden" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Damit ist es entschieden: Das Dorf bleibt.
+
 ### "entschuldigen" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -13768,6 +16011,12 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Dort ist er !
+
+### "er" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Jetzt redest du auch schon so wie er“, sagt Merle.
 
 ### "erklingt" + """ (1 occurrences)
 - Predicted: None
@@ -13810,6 +16059,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Ich werde für ihren Fang den bestmöglichen Preis erzielen“, sagte ich.
+
+### "erzählen" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Aber ich möchte die Geschichte noch fertig erzählen: Der Hund geht ins Wasser, und es ist gar nicht so kalt.
 
 ### "es" + "!" (1 occurrences)
 - Predicted: None
@@ -13871,6 +16126,12 @@ Accuracy: 99.73%
 - Examples:
   - »Deine Zimtschnecken werden mir fehlen«, sagte ich.
 
+### "fertig" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Am Morgen ist Kapitel zwölf fertig: Der alte Mann hatte eine Tochter, und sie wollte sein Geld.
+
 ### "festgesetzt" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -13913,17 +16174,41 @@ Accuracy: 99.73%
 - Examples:
   - Erst musst du fragen "Wer?"
 
+### "fragen" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Also muss ich ihn zuerst etwas fragen: „Haben Sie Nadja schon einmal gesehen?“
+
 ### "fragen" + "«" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - »Muss ich Opa fragen«, sagte sie.
 
+### "fragt" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ich höre, wie sie ihren Bruder fragt: „Für wen war das Geld?“
+
 ### "fragte" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Also ich fragte "Wie heisst du"?
+
+### "frei" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Dann ist das Zimmer jetzt wieder frei“, sagt Pia.
+
+### "fressen" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Als er zum ersten Mal hier war, wollte er mich fressen“, sagt sie.
 
 ### "freundlich" + """ (1 occurrences)
 - Predicted: None
@@ -13942,6 +16227,12 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Noch ein freundliches "Fickt euch"?
+
+### "froh" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Da bin ich aber froh“, sagt sie.
 
 ### "früh" + "?" (1 occurrences)
 - Predicted: None
@@ -14021,23 +16312,29 @@ Accuracy: 99.73%
 - Examples:
   - Er ist in Ohnmacht gefallen !
 
-### "gefallen" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Lass dir meine Seite auf Facebook doch bitte „gefallen“!
-
 ### "gefangen" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Ich habe nicht viele Feuerfische gefangen“, fügte ich ein.
 
+### "gefunden" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Aber bald habe ich etwas gefunden: ein Zimmer ganz ohne Regeln.
+
 ### "gefunden" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Wir haben den Fehler gefunden“, sagte er.
+
+### "gefährlich" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich bin nicht gefährlich“, sagt er zu mir.
 
 ### "gefällt" + """ (1 occurrences)
 - Predicted: None
@@ -14062,6 +16359,12 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Jetzt beginnt gleich die Partie "White Bears" gegen "Kenzan Fighters".
+
+### "gegenüber" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Sie wohnen doch gegenüber“, sagt er.
 
 ### "gehe" + """ (1 occurrences)
 - Predicted: None
@@ -14123,6 +16426,12 @@ Accuracy: 99.73%
 - Examples:
   - Begehrst du, was andern gehört ?
 
+### "gekommen" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Dann ist er zu mir gekommen“, sagt Birgit.
+
 ### "geladen" + "«" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -14134,6 +16443,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Er hat mich mal geliebt“, antwortete sie traurig.
+
+### "gelogen" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Sie haben also geschlafen, und dann haben Sie gelogen“, sagt der Chef.
 
 ### "gelöst" + "“" (1 occurrences)
 - Predicted: Space
@@ -14159,23 +16474,11 @@ Accuracy: 99.73%
 - Examples:
   - „Damit hatten wir gerechnet“, sagte ich.
 
-### "gerettet" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Ich habe die beiden aus den Fängen der Horrorhexe gerettet“, verkündete Piotr.
-
 ### "gern" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Er wird nicht gern "Herr" genannt, das regt ihn auf.
-
-### "gesagt" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Sie haben alle nette Dinge über die Rosinen gesagt“, erwiderte sie.
 
 ### "gesagt" + "…" (1 occurrences)
 - Predicted: None
@@ -14189,11 +16492,23 @@ Accuracy: 99.73%
 - Examples:
   - „Wird bereits gesattelt“, sagte Victorson.
 
+### "geschlafen" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Und ich war unten am Wasser und habe geschlafen“, sagt sein Vater.
+
 ### "geschossen" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Auf sie wurde nicht geschossen“, antwortete Oberkommandant Parsons.
+
+### "geschrieben" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich habe einen Brief geschrieben“, sagt sie.
 
 ### "gesegelt" + "“" (1 occurrences)
 - Predicted: Space
@@ -14207,12 +16522,6 @@ Accuracy: 99.73%
 - Examples:
   - »Die Armbrüste sind nicht gespannt«, antwortete ich.
 
-### "gesprochen" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Wohl gesprochen“, brachte er hervor.
-
 ### "gesprungen" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -14225,11 +16534,35 @@ Accuracy: 99.73%
 - Examples:
   - „Das ist nicht gestattet …“, begann er.
 
+### "gestohlen" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Der Wolf hat mir drei Tiere gestohlen“, sagt der erste.
+
+### "gestorben" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Die Frau ist leider gestorben“, schreibt er.
+
 ### "gesucht" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Danach habe ich gesucht“, erklärte er.
+
+### "gesund" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Sie sind wirklich sehr gesund“, sagt er zu Gustav.
+
+### "gesungen" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Du hast gut gesungen“, sagt sie zu ihm.
 
 ### "getroffen" + "-" (1 occurrences)
 - Predicted: None
@@ -14248,6 +16581,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Du hast geweint“, bemerkte Josie.
+
+### "geworden" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich wäre gerne Bürgermeisterin geworden“, sagt sie einmal zu mir.
 
 ### "gezogen" + "«" (1 occurrences)
 - Predicted: Space
@@ -14297,6 +16636,12 @@ Accuracy: 99.73%
 - Examples:
   - »Jedenfalls alle gleich«, antwortete ich.
 
+### "glücklich" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Du warst immer so glücklich“, sagt sie.
+
 ### "grad" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -14344,6 +16689,12 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Wir haben - wortwörtlich - einen Haufen zu Essen.
+
+### "haben" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Mein Anwalt hat gelesen, was Sie der Polizei gesagt haben: Da war nur Tarek, sonst niemand.“
 
 ### "haben" + "«" (1 occurrences)
 - Predicted: Space
@@ -14399,17 +16750,17 @@ Accuracy: 99.73%
 - Examples:
   - Krieg bestimmt nicht, wer Recht hat - sondern nur, wer am Leben bleibt.
 
+### "hat" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Weil Alois schon viele Leute gefragt hat“, sagt Resi.
+
 ### "hat" + "…" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Er hat … Geburtstag?
-
-### "hatte" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Du warst die beste Partnerin, die ich je hatte“, warf William Williamson ein.
 
 ### "hebt" + """ (1 occurrences)
 - Predicted: None
@@ -14513,17 +16864,23 @@ Accuracy: 99.73%
 - Examples:
   - »Das kommt hin«, antwortete er.
 
-### "hin" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Das kriege ich hin“, sagte er.
-
 ### "hinuntersteigen" + "«" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - Martina hatte »hinuntersteigen« gesagt, und hier war ich.
+
+### "hoch" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dann ruft er zu mir hoch: „Sie sehen uns, Ole!
+
+### "holen" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Also gehe ich noch einmal weg, Kaffee holen: einen für mich und einen für Olli.
 
 ### "holen" + "“" (1 occurrences)
 - Predicted: Space
@@ -14531,17 +16888,23 @@ Accuracy: 99.73%
 - Examples:
   - „Lass mich Antonio holen“, flüsterte sie.
 
+### "holt" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Jetzt habe ich niemanden mehr, der mir Wasser holt“, sagt sie.
+
+### "hundert" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich bin fast hundert“, sagt Gustav, „aber ich bin gesund.
+
 ### "hurt" + "'" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - Und ich kann mit dieser hurt'gen Hand zum Beutelschneiden gut mich entwickeln.
-
-### "hören" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Warte nur, bis meine Freundinnen davon hören“, erwiderte sie.
 
 ### "ich" + "!" (1 occurrences)
 - Predicted: None
@@ -14567,11 +16930,11 @@ Accuracy: 99.73%
 - Examples:
   - So wie ihr angezogen seid, sag nicht nur ich zu ihm "sie".
 
-### "ihnen" + "“" (1 occurrences)
+### "ihnen" + ":" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Du bist eine von ihnen“, sagte Bombastico.
+  - Heute Abend sind alle wieder da, und Alois erzählt es ihnen: Resi ist die neue Bürgermeisterin!
 
 ### "ihr" + """ (1 occurrences)
 - Predicted: None
@@ -14657,6 +17020,12 @@ Accuracy: 99.73%
 - Examples:
   - Wenn der Druck zu groß ist - wird das Boot zerquetscht.
 
+### "ja" + "…" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - „Ja, ja …“
+
 ### "jeder" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -14687,17 +17056,41 @@ Accuracy: 99.73%
 - Examples:
   - Wie fühlst du dich jetzt ?
 
+### "jetzt" + "…" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Und jetzt … Ich weiß auch nicht, wo wir sind.“
+
+### "jung" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Du bist noch so jung“, sage ich.
+
 ### "kaisha" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - Wie sagt man „kaisha“ auf Englisch?
 
+### "kalt" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Mach die Tür zu, es ist kalt“, sagt er.
+
 ### "kamen" + "-" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Wir kamen - vom Festland, als der Krieg anfing.
+
+### "kaufen" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Niemand wollte das Haus kaufen“, sagt Herr Dorn.
 
 ### "kauft" + "“" (1 occurrences)
 - Predicted: Space
@@ -14759,12 +17152,6 @@ Accuracy: 99.73%
 - Examples:
   - Wann darf Ihr kleiner Prinz zu Ihnen ins Bett kommen ?
 
-### "kommen" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Aber wir bauen ihn, und dann wird er schon kommen“, warf Johanna ein.
-
 ### "kommt" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -14776,6 +17163,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Du hast das so gut erledigt, wie du konntest“, sagte er, als er herankam.
+
+### "krank" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Sehr krank“, sagt die Oma.
 
 ### "kriegst" + "'n" (1 occurrences)
 - Predicted: Space
@@ -14825,6 +17218,12 @@ Accuracy: 99.73%
 - Examples:
   - „Versuchen wir es drei Tage lang“, sagte ich.
 
+### "lange" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ja, schon lange“, sagt Resi.
+
 ### "lassen" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -14836,6 +17235,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Langsam, ich will nicht auf Grund laufen“, antwortete er.
+
+### "leben" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich wollte doch mit dir weg von hier und in Paris leben“, sagt Oma.
 
 ### "lehrt" + """ (1 occurrences)
 - Predicted: None
@@ -14933,6 +17338,12 @@ Accuracy: 99.73%
 - Examples:
   - Jetzt werden wir eine Photographie machen !
 
+### "machen" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Aber wir können es so machen: Wenn wir essen, bin ich nicht am Handy.“
+
 ### "machen" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -14981,23 +17392,29 @@ Accuracy: 99.73%
 - Examples:
   - „Warte mal“, sagte er.
 
+### "mal" + "…" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Und dann noch mal, und noch mal …
+
 ### "manchmal" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Berührst du dich manchmal ?
 
-### "manchmal" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Was meinst du mit „manchmal“?
-
 ### "manövriert" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Du hast das Schiff hervorragend manövriert“, sagte Sparhawk.
+
+### "mein" + "‘" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Hier gibt es kein ‚mein‘ und kein ‚dein‘.“
 
 ### "mein" + "…" (1 occurrences)
 - Predicted: None
@@ -15029,23 +17446,17 @@ Accuracy: 99.73%
 - Examples:
   - Lass mich !
 
+### "mich" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ralf hat eine Bitte an mich: „Können Sie das Fenster aufmachen?
+
 ### "mich" + "«" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - »Aber meine Fische warten auf mich«, sagte ich.
-
-### "mich" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Das erinnert mich“, sagte ich, „vielleicht sollten wir Tina Tinasdotr befördern.
-
-### "mir" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Das gefällt mir“, sagte ich.
 
 ### "mit" + "'" (1 occurrences)
 - Predicted: Space
@@ -15070,6 +17481,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - Das »morgen« sagte er mit einem gespielten Knurren.
+
+### "morgen" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Bis morgen“, sage ich zu Seidel.
 
 ### "muss" + "-" (1 occurrences)
 - Predicted: None
@@ -15101,6 +17518,12 @@ Accuracy: 99.73%
 - Examples:
   - Und wir mögen … eine von euch.
 
+### "müde" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich bin so müde“, sagt er später.
+
 ### "müssen" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -15113,11 +17536,29 @@ Accuracy: 99.73%
 - Examples:
   - »Es tut mir leid, Ihnen Ihre Zeit stehlen zu müssen«, sagte er.
 
+### "müssen" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Sie hätten nur einen Satz sagen müssen“, sagt er jeden Morgen beim Frühstück.
+
 ### "n" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - Aus irgendeinem Grund habe ich „m“ gelesen und nicht „n“.
+
+### "nach" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Denken Sie noch mal darüber nach“, sagt Brandt.
+
+### "nach" + "…" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - „Der … Hund … will … nach … Hause.“
 
 ### "nachdenken" + "“" (1 occurrences)
 - Predicted: Space
@@ -15131,6 +17572,12 @@ Accuracy: 99.73%
 - Examples:
   - „Darüber habe ich nachgedacht“, sagte ich.
 
+### "nackt" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Der ist auch nackt“, sagt sie.
+
 ### "nahr-" + "und" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -15143,6 +17590,18 @@ Accuracy: 99.73%
 - Examples:
   - Ich dachte auch an "Das Auge" und natürlich "Taucherglocke".
 
+### "natürlich" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Leopold natürlich“, sagt die Stimme.
+
+### "nein" + "…" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Nein, nein … immer geradeaus!“
+
 ### "nen" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -15154,6 +17613,12 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Das war ein nettes "Huhu".
+
+### "neues" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Dann kaufen Sie doch ein neues“, sagt Kalle.
 
 ### "neugierig" + "“" (1 occurrences)
 - Predicted: Space
@@ -15179,17 +17644,17 @@ Accuracy: 99.73%
 - Examples:
   - Tsao gehört also nicht - zu den Vertrauten.
 
+### "nicht" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Mama sagt nicht: ‚Kann ich kommen?‘
+
 ### "nicht" + ">>" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - Wieso <<entsprechen meine Angaben der Wirklichkeit fast gar nicht>>?
-
-### "nicht" + "…" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Vielleicht will ich gar nicht … Moment!
 
 ### "nie" + """ (1 occurrences)
 - Predicted: None
@@ -15269,6 +17734,12 @@ Accuracy: 99.73%
 - Examples:
   - Es ist das, was wir ein „otoshidama“ nennen.
 
+### "paar" + "…" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - „Da sind schon ein paar …“, sagt Paul.
+
 ### "packen" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -15347,6 +17818,12 @@ Accuracy: 99.73%
 - Examples:
   - Nenn mich nicht "Schatz", um dich da rauszureden, verdammt!
 
+### "raus" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Wenn Tür vier offen ist, geht überall die Luft raus“, sagt Ada.
+
 ### "rausschmeißt" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -15359,17 +17836,23 @@ Accuracy: 99.73%
 - Examples:
   - „Genug, um den Preis zu rechtfertigen“, sagte Kat.
 
-### "reden" + "“" (1 occurrences)
+### "reden" + ":" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Wir müssen reden“, sagte sie.
+  - Aber mein Chef will, dass wir hier mit niemandem über so etwas reden: nicht mit der Polizei und auch nicht mit der Frau.
 
 ### "rein-" + "oder" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Es soll niemand rein- oder rausgehen.
+
+### "reingehen" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Wenn es heute einen Elfmeter gibt, dann soll er nicht reingehen“, sagt Brandt.
 
 ### "reinkopiert" + """ (1 occurrences)
 - Predicted: None
@@ -15382,6 +17865,12 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Lucky ist ein reinrassiger "Panthera tigris amoyensis".
+
+### "reisen" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ab jetzt darf jeder in den Westen reisen“, sagt er.
 
 ### "richtig" + "“" (1 occurrences)
 - Predicted: Space
@@ -15412,6 +17901,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Diejenige, der gehorcht werden muss, ruft“, verkündete er.
+
+### "runtergefallen" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich bin die Treppe runtergefallen“, sagt Herr Winter.
 
 ### "s" + "paar" (1 occurrences)
 - Predicted: Space
@@ -15455,6 +17950,12 @@ Accuracy: 99.73%
 - Examples:
   - Kommt schauen !
 
+### "schauen" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Dann kann ich ja schnell mal in den Schuppen schauen“, sagt Pohl.
+
 ### "schert" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -15466,6 +17967,12 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Diese immer rein und raus schieben ?
+
+### "schlafen" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich gehe jetzt schlafen“, sagt er.
 
 ### "schliessen" + "!" (1 occurrences)
 - Predicted: None
@@ -15485,17 +17992,23 @@ Accuracy: 99.73%
 - Examples:
   - Äh, ich schreib's euch auf.
 
+### "schreibe" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ich schreibe: „Ja, ich habe ihn umgebracht“, sagt Edgar.
+
 ### "schreiben" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Sie schreiben "jung"!
 
-### "schreiben" + "“" (1 occurrences)
+### "schreibt" + ":" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Du bringst Leute dazu, für dich zu schreiben“, sagte ich.
+  - Ein Mann schreibt: „Mein Vater hatte auch so einen Baum.“
 
 ### "schreibt" + "“" (1 occurrences)
 - Predicted: Space
@@ -15521,12 +18034,6 @@ Accuracy: 99.73%
 - Examples:
   - Sind die nicht schwer ?
 
-### "schwer" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Kapitänin, das Ruder ist schwer“, begann er.
-
 ### "schwierig" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -15551,17 +18058,35 @@ Accuracy: 99.73%
 - Examples:
   - Hör mal, Akira, was soll denn hier bitte schön "schon wieder" heißen?
 
-### "schön" + "“" (1 occurrences)
+### "schön" + ":" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Bitte schön“, sagt die Bordbedienung.
+  - Jemand hat etwas in das Buch geschrieben, nicht sehr schön: „Ich bin Uwe.
 
 ### "sehe" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Ich sehe“, sagte der Blinde.
+
+### "sehen" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Auf dem Handy kann man es sehen: Papa und Birgit reden fast jeden Tag, auch gestern.
+
+### "sehen" + "‘" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Du hast doch gesagt: ‚Ich muss Mama mal wieder sehen‘“, sagt Vera.
+
+### "sehr" + "…" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Aber jetzt liest er ihn selbst vor, ganz langsam: „Ihr … Bruder … ist … sehr … krank.“
 
 ### "seien" + """ (1 occurrences)
 - Predicted: None
@@ -15617,6 +18142,12 @@ Accuracy: 99.73%
 - Examples:
   - Ihre Stärke ist, dass sie sich - für Frau Mak hält.
 
+### "sie" + "‘" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Wer ist ‚sie‘?“
+
 ### "sieben" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -15653,6 +18184,12 @@ Accuracy: 99.73%
 - Examples:
   - Wer singt "La Fandunga"?
 
+### "sitzen" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Bleib sitzen“, sagt die Oma zu ihm.
+
 ### "sitzt" + "'n" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -15671,6 +18208,12 @@ Accuracy: 99.73%
 - Examples:
   - Das, was man so "Liebe" nennt.
 
+### "so" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Dann machen wir es so: Das ist keine Suppe.
+
 ### "so" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -15683,17 +18226,29 @@ Accuracy: 99.73%
 - Examples:
   - Hast du „soup“ oder „soap“ gesagt?
 
+### "sofort" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ich weiß sofort: Das ist Jack.
+
+### "sofort" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ab sofort“, sagt er dann.
+
 ### "sogenannten" + ""Zyklus" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Sie hat es jedoch nie geschafft, den sogenannten "Zyklus" zu vollenden.
 
-### "soll" + "“" (1 occurrences)
+### "soll" + ":" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Ich habe mich gefragt, wie das funktionieren soll“, sagte Maurice.
+  - Oma sagt mir, was ich schreiben soll: „Lotte, ich hatte Angst.
 
 ### "sollen" + "“" (1 occurrences)
 - Predicted: Space
@@ -15743,12 +18298,6 @@ Accuracy: 99.73%
 - Examples:
   - Du liebe Zeit, die Kleine ist spindeldürr.
 
-### "spät" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Ein bisschen zu früh ist besser als zu spät“, flüsterte Dietrich.
-
 ### "stecken" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -15761,11 +18310,23 @@ Accuracy: 99.73%
 - Examples:
   - Hermann Göring vor Gericht stellen ..
 
+### "sterben" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Robert wird heute Abend sterben“, sagt die Stimme.
+
 ### "still" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Sei still“, flüsterte er.
+
+### "stirbt" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Weil das Dorf stirbt“, sagt Henning.
 
 ### "strawberries" + "“" (1 occurrences)
 - Predicted: Space
@@ -15785,6 +18346,12 @@ Accuracy: 99.73%
 - Examples:
   - »Ich will ein glückliches Paar nicht stören«, erwiderte Clark.
 
+### "suchen" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Du musst ihn weiter suchen“, sagen sie zu mir.
+
 ### "süßen" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -15803,12 +18370,6 @@ Accuracy: 99.73%
 - Examples:
   - „Es ist überall drei Meter tief“, sagte Louise.
 
-### "tot" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Mein Vater ist seit fast zwei Jahren tot“, antwortete ich.
-
 ### "trotzdem" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -15820,6 +18381,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - »Dagegen kann ich etwas tun«, sagte ich.
+
+### "töten" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich soll Sie töten“, sagt Viktor.
 
 ### "um" + "…" (1 occurrences)
 - Predicted: None
@@ -15838,6 +18405,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - »Die Bellers haben eine ganze Reihe meiner Freunde umgebracht«, sagte Rudolph.
+
+### "umgebracht" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ich schreibe: „Ja, ich habe ihn umgebracht“, sagt Edgar.
 
 ### "umstrittener" + "“" (1 occurrences)
 - Predicted: Space
@@ -15869,12 +18442,6 @@ Accuracy: 99.73%
 - Examples:
   - Wie wohl von uns'res werten Bruders Tod noch das Gedächtnis frisch.
 
-### "uns" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Das wäre was für uns“ sprach der Hahn.
-
 ### "unsere" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -15886,6 +18453,12 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Anlässlich der Feier des ganz besonderen Tages unseres … Geburtstagsjungen.
+
+### "unten" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Es war zu kalt da unten“, sagt der Arzt im Krankenhaus zu mir.
 
 ### "unter" + "«" (1 occurrences)
 - Predicted: Space
@@ -15965,12 +18538,6 @@ Accuracy: 99.73%
 - Examples:
   - „Ich bin bereits verheiratet“, antwortete Maria.
 
-### "verkaufen" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Wir haben allerlei Dinge zu verkaufen“, sagte Kat.
-
 ### "verkauft" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -15995,6 +18562,12 @@ Accuracy: 99.73%
 - Examples:
   - Hast du dich verletzt ?
 
+### "verliebt" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich war immer in sie verliebt“, sagt er.
+
 ### "vermissen" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -16013,23 +18586,17 @@ Accuracy: 99.73%
 - Examples:
   - Wer hat das Tor verschlossen ?
 
+### "versprochen" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Aber versprochen ist versprochen: Der Wolf bleibt am Leben.
+
 ### "verstehe" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Sie sagt "Danke", und ich verstehe "Hau ab".
-
-### "verstehe" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Ich verstehe“, antwortete ich.
-
-### "verstehen" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Ich werde die Frauen nie verstehen“, sagte Tom.
 
 ### "versucht" + "“" (1 occurrences)
 - Predicted: Space
@@ -16073,12 +18640,6 @@ Accuracy: 99.73%
 - Examples:
   - Subversive Propaganda vielleicht ?
 
-### "vielleicht" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Ich habe „vielleicht“ gesagt.
-
 ### "vier-" + "oder" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -16121,6 +18682,12 @@ Accuracy: 99.73%
 - Examples:
   - „Der Teich liegt voraus“, sagte Vicki.
 
+### "vorbei" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Die halbe Stunde ist vorbei“, sagt ein alter Mann zu mir.
+
 ### "vorhast" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -16133,6 +18700,12 @@ Accuracy: 99.73%
 - Examples:
   - Dieses Satzes vorvorvorletztes Wort ist „vorvorvorletztes“.
 
+### "wach" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Sie waren in der Nacht wach“, sagt die Richterin zu mir.
+
 ### "war" + "…" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -16144,6 +18717,18 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Du warst "Bounty Law".
+
+### "warten" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Du musst warten“, sagt die Oma zu mir.
+
+### "wartet" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Seine Mutter wartet“, sagt Hansen zu mir.
 
 ### "warum" + "“" (1 occurrences)
 - Predicted: Space
@@ -16180,6 +18765,18 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Denn ich weiß - mehr als ihr.
+
+### "weiß" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Aber ich weiß: Morgen ist es zu spät.
+
+### "wenden" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Bitte wenden“, sagt Vera.
 
 ### "wenig" + "“" (1 occurrences)
 - Predicted: Space
@@ -16223,17 +18820,29 @@ Accuracy: 99.73%
 - Examples:
   - Dein Bruder meldet sich wieder - erzähl ihm von deinen Geschichten.
 
+### "wieder" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dann ruft Hinnerk wieder: „Ole!
+
+### "wieder" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Gut, dann komme ich morgen wieder“, sagt der Mann und geht.
+
 ### "will" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Ich will "Der schöne Gleichgültige" von Cocteau inszenieren.
 
-### "will" + "…" (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "will" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Was ich will … ist, von hier verschwinden.
+  - Er hat mir nur gesagt, wohin er will: zu einem kleinen Haus in der Stadt.
 
 ### "wir" + "?" (1 occurrences)
 - Predicted: None
@@ -16253,6 +18862,18 @@ Accuracy: 99.73%
 - Examples:
   - Sagte er wirklich "Industriekur"?
 
+### "wirklich" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Und wirklich: Tims Stück ist nicht mehr da!
+
+### "wirklich" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ich weiß, das willst du nicht wirklich“, sagt er.
+
 ### "woanders" + "hin" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -16271,6 +18892,12 @@ Accuracy: 99.73%
 - Examples:
   - Warum würdest du Lehrer werden wollen ?
 
+### "wollen" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Bill hat mir geschrieben, dass Sie das Wasser nur für sich haben wollen“, sagt er.
+
 ### "wollte" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -16282,6 +18909,12 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Wir haben - wortwörtlich - einen Haufen zu Essen.
+
+### "wunderbar" + "“" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Das Wasser ist wunderbar“, schreibt sie.
 
 ### "wurde" + """ (1 occurrences)
 - Predicted: None
@@ -16397,12 +19030,6 @@ Accuracy: 99.73%
 - Examples:
   - „Er hat aus Nordwesten allmählich zugenommen“, antwortete Jennifer.
 
-### "zurück" + "“" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Wir holen es zurück“, verkündete ich.
-
 ### "zurückgekommen" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -16444,6 +19071,12 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - Na, ihr zwei "Mütter"?
+
+### "zwei" + ":" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dann kommt Regel zwei: „Allein essen ist nicht in Ordnung.
 
 ### "zwei" + "«" (1 occurrences)
 - Predicted: Space
@@ -17135,11 +19768,125 @@ Accuracy: 99.73%
 - Examples:
   - Christa—Maria Sieland.
 
+### "‘" + "Also" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - ‘ Also, könnt ihr mir helfen?“
+
+### "‘" + "Warum" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - ‘ Warum denn?“
+
+### "‘" + "gesagt" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - „Er hat immer nur ‚Nein!‘ gesagt“, sagt Papa.
+
 ### "’s" + "“" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Die Orangerie ist neben Polly’s“, antwortete er.
+
+### "‚" + "Damit" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Und hier steht etwas: ‚Damit du das Meer sehen kannst.
+
+### "‚" + "Das" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Pohl hat gesagt: ‚Das geht nicht, Ilse.
+
+### "‚" + "Für" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Am Ende ruft eine Frau: „Singt doch ‚Für Mama‘!“
+
+### "‚" + "Hedwig" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Mein Mann hat immer gesagt: ‚Hedwig, wir haben kein Geld.
+
+### "‚" + "Kann" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Mama sagt nicht: ‚Kann ich kommen?‘
+
+### "‚" + "Karl" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Aber Sie haben immer gesagt: ‚Karl ist nicht da.
+
+### "‚" + "Komm" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Aber es kann nur aus dem Keller kommen, wenn wir zu jemand ‚Komm!‘ sagen.
+
+### "‚" + "Morgen" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Er hat gesagt: ‚Morgen hast du es zurück.
+
+### "‚" + "Nein" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Er hat immer nur ‚Nein!‘ gesagt“, sagt Papa.
+
+### "‚" + "bitte" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Er sagt immer ‚bitte‘ und ‚danke‘.“
+
+### "‚" + "danke" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Er sagt immer ‚bitte‘ und ‚danke‘.“
+
+### "‚" + "dein" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Hier gibt es kein ‚mein‘ und kein ‚dein‘.“
+
+### "‚" + "du" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Können wir ‚du‘ sagen?“
+
+### "‚" + "mein" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Hier gibt es kein ‚mein‘ und kein ‚dein‘.“
+
+### "‚" + "sie" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Wer ist ‚sie‘?“
+
+### "“" + "Aber" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - “ Aber heute arbeiten wir nicht.
 
 ### "“" + "Agatha" (1 occurrences)
 - Predicted: None
@@ -17165,6 +19912,12 @@ Accuracy: 99.73%
 - Examples:
   - „Haben sie Vincent gefangen genommen?“ Aurora klang wirklich beunruhigt.
 
+### "“" + "Eine" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - „Wir sollen auf die Polizei warten.“ Eine Stunde lang höre ich Herrn Winter noch rufen.
+
 ### "“" + "Einige" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -17182,6 +19935,12 @@ Accuracy: 99.73%
 - Actual: Space
 - Examples:
   - „Bist du das, Amanda?“ Heilerin Agathas Stimme drang den Korridor entlang.
+
+### "“" + "Hinter" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Dann geht nur hier bei Ihnen die Luft raus.“ Hinter mir geht Tür drei zu.
 
 ### "“" + "Kontakt" (1 occurrences)
 - Predicted: None
@@ -17213,6 +19972,18 @@ Accuracy: 99.73%
 - Examples:
   - „In den üblichen Fässern zu fünfzig Pfund?“ Naismith nickte.
 
+### "“" + "Ohne" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - “ Ohne Pferd kann ich ja nicht weg.
+
+### "“" + "Papa" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - “ Papa sieht mich nicht an.
+
 ### "“" + "Piotr" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -17225,23 +19996,29 @@ Accuracy: 99.73%
 - Examples:
   - „Besetzen Sie die …“ Sein Trupp rannte bereits zur Heck-Saugpumpe.
 
-### "“" + "Sie" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - „Für dich.“ Sie wandte den Blick ab.
-
 ### "“" + "Sparhawk" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - „Herein.“ Sparhawk saß am Kapitänstisch, vor sich eine reichliche Mahlzeit.
 
+### "“" + "Sven" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - „Irgendwann gebe ich dir das Geld wieder.“ Sven sieht mich wütend an.
+
 ### "“" + "Sätze" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Alles kann und sollte übersetzt werden, einschließlich „umstrittener“ Sätze.
+
+### "“" + "Zusammen" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - „Sie haben recht.“ Zusammen machen wir das Tor auf.
 
 ### "“" + "an" (1 occurrences)
 - Predicted: None
@@ -17711,6 +20488,12 @@ Accuracy: 99.73%
 - Examples:
   - „City“ hat gegen „United“ verloren.
 
+### "“" + "verstanden" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Ich habe nur „Alois“ und „Dorf“ verstanden.
+
 ### "“" + "veröffentlicht" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -17747,6 +20530,12 @@ Accuracy: 99.73%
 - Examples:
   - Diese „Freunde“ üben einen schlechten Einfluss auf dich aus.
 
+### "“" + "…" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - „Gut“ … und jetzt muss ich gehen.
+
 ### "”" + "-" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -17770,12 +20559,6 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - ”Robert ist ein Perverser, ein Scheißer, ein Unterhosengesicht."
-
-### "„" + "Ab" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Ab einem bestimmten Alter will niemand seine Eltern um Hilfe bitten“, sagt Li.
 
 ### "„" + "Abschicken" (1 occurrences)
 - Predicted: Space
@@ -17801,6 +20584,12 @@ Accuracy: 99.73%
 - Examples:
   - „Allerdings“, erwiderte Heilerin Agatha.
 
+### "„" + "Amirs" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Amirs Vater ist krank.
+
 ### "„" + "Anarchokapitalisten" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -17812,12 +20601,6 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Anderthalb Standards, und keinen Pfennig mehr!“, erwiderte er.
-
-### "„" + "Angst" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Er weiß nicht, was das Wort „Angst“ bedeutet.
 
 ### "„" + "Anime" (1 occurrences)
 - Predicted: Space
@@ -17860,12 +20643,6 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - Das Wort „Astronaut“ kommt aus dem Lateinischen und bedeutet „Sternenschiffer“.
-
-### "„" + "Auch" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Auch wenn es eine Herausforderung wird, den hiesigen Akzent zu lernen.“
 
 ### "„" + "Aufschlüsseln" (1 occurrences)
 - Predicted: Space
@@ -17915,12 +20692,6 @@ Accuracy: 99.73%
 - Examples:
   - Nehmen Sie den Bus Richtung „Badstraße“ bis zur Seestraße.
 
-### "„" + "Bald" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Bald werde ich erheblich mehr Fisch fangen“, sagte ich.
-
 ### "„" + "Barlow’s" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -17945,6 +20716,12 @@ Accuracy: 99.73%
 - Examples:
   - „Befand sich in dem Zimmer eine Leiche?“ — „Nein, da war keine Leiche.“
 
+### "„" + "Bekommen" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Bekommen wir jetzt Ärger?“, fragt Conrad.
+
 ### "„" + "Benutzt" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -17956,6 +20733,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Bereitmachen, Fahrt voraus aufzunehmen“, rief ich.
+
+### "„" + "Bernds" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Bernds Suppe ist sehr gut, und es geht schnell.“
 
 ### "„" + "Berühr" (1 occurrences)
 - Predicted: Space
@@ -18005,6 +20788,12 @@ Accuracy: 99.73%
 - Examples:
   - „Billiges Zeug?“
 
+### "„" + "Birgit" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Birgit hat mir alles gesagt.
+
 ### "„" + "Blaue" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -18034,6 +20823,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Bombastico!“, rief ich und erhob mich, um ihn zu umarmen.
+
+### "„" + "Braucht" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Braucht Ihr Chef noch jemanden?“
 
 ### "„" + "Bring" (1 occurrences)
 - Predicted: Space
@@ -18083,6 +20878,12 @@ Accuracy: 99.73%
 - Examples:
   - Samurai lebten nach einem Ehrenkodex, der „Bushidō“ hieß.
 
+### "„" + "Böse" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Böse?
+
 ### "„" + "Bücher" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -18107,6 +20908,12 @@ Accuracy: 99.73%
 - Examples:
   - Guckt in die Kamera und sagt „Cheese“!
 
+### "„" + "Chef" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Chef“, sagt er, „heute Nacht war hier Sturm, und das Licht war kaputt.
+
 ### "„" + "Chiang" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -18124,6 +20931,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Clair de lune“ (Mondschein) wurde von Claude Debussy komponiert.
+
+### "„" + "Clara" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Clara, Herr Winter ist nicht ins Dorf gegangen“, sage ich.
 
 ### "„" + "Clorindas" (1 occurrences)
 - Predicted: Space
@@ -18149,17 +20962,17 @@ Accuracy: 99.73%
 - Examples:
   - Dorgan wusste nicht, wie man „Dackel“ schreibt.
 
-### "„" + "Damit" (1 occurrences)
+### "„" + "Damals" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Damit hatten wir gerechnet“, sagte ich.
+  - „Damals war sie noch ganz jung.
 
-### "„" + "Daran" (1 occurrences)
+### "„" + "Darauf" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Daran gibt es nur ein kleines Problem“, sagte Plaitonos Euripideson.
+  - „Darauf warte ich schon so lange!“
 
 ### "„" + "Davon" (1 occurrences)
 - Predicted: Space
@@ -18184,6 +20997,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Denke bitte gut darüber nach!“ — „Worüber denn?“
+
+### "„" + "Denken" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Denken Sie noch mal darüber nach“, sagt Brandt.
 
 ### "„" + "Denkst" (1 occurrences)
 - Predicted: Space
@@ -18245,6 +21064,12 @@ Accuracy: 99.73%
 - Examples:
   - Da kann ich nur „Donnerwetter!“ sagen.
 
+### "„" + "Dorf" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ich habe nur „Alois“ und „Dorf“ verstanden.
+
 ### "„" + "Dories" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -18305,6 +21130,12 @@ Accuracy: 99.73%
 - Examples:
   - „Ich lerne Japanisch.“ – „Echt? Na Donnerwetter!“
 
+### "„" + "Edgar" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Edgar, wer hat ihn denn nun umgebracht?“
+
 ### "„" + "Egal" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -18334,6 +21165,18 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Eignerin?“ fragte Vicki.
+
+### "„" + "Einer" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Einer muss damit nach oben und aufpassen, dass sie immer brennt.
+
+### "„" + "Eines" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Eines Tages bin ich Arzt“, sagt er zu mir.
 
 ### "„" + "Einfach" (1 occurrences)
 - Predicted: Space
@@ -18382,6 +21225,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Entschuldigen Sie. Wo sind bitte die Fahrstühle?“ – „Gleich da drüben.“
+
+### "„" + "Entschuldigung" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Entschuldigung, Greta“, sage ich.
 
 ### "„" + "Erderwärmung" (1 occurrences)
 - Predicted: Space
@@ -18449,12 +21298,6 @@ Accuracy: 99.73%
 - Examples:
   - „Ethik“ bedeutet die Richtlinien des Handelns.
 
-### "„" + "Etwa" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Wie lange wirst du bleiben?“ – „Etwa zwei Wochen.“
-
 ### "„" + "Eule" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -18466,12 +21309,6 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Eure Worte sind eine Beleidigung für alle Lieuwhon!“
-
-### "„" + "Fahren" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Fahren Sie allein in die Ferien?“ – „Nein, meine Probleme kommen mit.“
 
 ### "„" + "Falken" (1 occurrences)
 - Predicted: Space
@@ -18497,11 +21334,23 @@ Accuracy: 99.73%
 - Examples:
   - „Fangen wir mit den Farbstoffen an?“, fragte Kat.
 
+### "„" + "Fatma" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Fatma hat das gesagt?
+
 ### "„" + "Faulenzen" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Gibt es eigentlich etwas, was Tom besser kann als Maria?“ – „Faulenzen.“
+
+### "„" + "Felix" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Felix, willst du noch etwas?“, sagt Mama.
 
 ### "„" + "Feuer" (1 occurrences)
 - Predicted: Space
@@ -18514,6 +21363,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Ich finde, Tom sollte das machen.“ – „Finde ich auch.“
+
+### "„" + "Fisch" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Fisch?
 
 ### "„" + "Flammenatmung" (1 occurrences)
 - Predicted: Space
@@ -18623,17 +21478,17 @@ Accuracy: 99.73%
 - Examples:
   - „Gab es irgendwelche neuen Entwicklungen?“ fragte Holmes.
 
-### "„" + "Gebt" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Gebt mir fünf Minuten?“
-
 ### "„" + "Gefahr" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Gefahr gehört zu meinem Geschäft“, bemerkte ich.
+
+### "„" + "Gehen" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Gehen Sie bitte zuerst zu ihr.
 
 ### "„" + "Gehst" (1 occurrences)
 - Predicted: Space
@@ -18677,17 +21532,17 @@ Accuracy: 99.73%
 - Examples:
   - „Hat Tom die Prüfung bestanden?“ – „Gerade so.“
 
+### "„" + "Geradeaus" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Geradeaus!
+
 ### "„" + "Geschwindigkeit" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Gordon, ein schnelles Wort.“ – „Geschwindigkeit.“
-
-### "„" + "Gestern" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Gestern habe ich Tom geküsst.“ – „Warst du da betrunken?“
 
 ### "„" + "Gesundheit" (1 occurrences)
 - Predicted: Space
@@ -18701,17 +21556,17 @@ Accuracy: 99.73%
 - Examples:
   - „Gesunken?“
 
-### "„" + "Gleich" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Entschuldigen Sie. Wo sind bitte die Fahrstühle?“ – „Gleich da drüben.“
-
 ### "„" + "Glänzende" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Lass uns tanzen gehen!“ – „Glänzende Idee!“
+
+### "„" + "Glück" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Glück?“
 
 ### "„" + "Gold" (1 occurrences)
 - Predicted: Space
@@ -18863,6 +21718,12 @@ Accuracy: 99.73%
 - Examples:
   - „Heinrich, der Wagen bricht.“
 
+### "„" + "Heinz" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Heinz, wo sind wir?“
+
 ### "„" + "Heißest" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -18911,11 +21772,23 @@ Accuracy: 99.73%
 - Examples:
   - „Herzlichen Dank für alles.“ – „Gern geschehen.“
 
+### "„" + "Hey" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Hey!
+
 ### "„" + "Hiergeblieben" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Ich komme wohl besser ein andermal wieder.“ – „Hiergeblieben! Setz dich!“
+
+### "„" + "Hilfe" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Hilfe!“, ruft jemand.
 
 ### "„" + "Hilft" (1 occurrences)
 - Predicted: Space
@@ -19007,6 +21880,12 @@ Accuracy: 99.73%
 - Examples:
   - Tom und Maria aßen „Hühnchen Kiew“.
 
+### "„" + "Ida" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ida, warum bist du da so groß?“
+
 ### "„" + "Idiot" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -19049,6 +21928,12 @@ Accuracy: 99.73%
 - Examples:
   - „Welches willst du?“ – „Irgendeines. Das ist mir egal.“
 
+### "„" + "Irgendwann" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Irgendwann gebe ich dir das Geld wieder.“ Sven sieht mich wütend an.
+
 ### "„" + "Italienisch" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -19079,6 +21964,18 @@ Accuracy: 99.73%
 - Examples:
   - Ich brauche ein Wörterbuch „Japanisch-Englisch“.
 
+### "„" + "Jeden" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Jeden Abend haben wir zusammen im Garten Bier getrunken.
+
+### "„" + "Jemand" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Jemand hat mich heute angerufen, und es war meine Stimme!
+
 ### "„" + "Jennifer" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -19103,6 +22000,12 @@ Accuracy: 99.73%
 - Examples:
   - „Tom.“ „John.“ „Ist mir eine Freude.“ „Ganz meinerseits.“
 
+### "„" + "Jonas" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Jonas, Bruno will raus!“
+
 ### "„" + "Juhu" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -19126,6 +22029,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - Vom „Kagura-Tanz der Feuergottheit“ höre ich auch zum ersten Mal.
+
+### "„" + "Kalle" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Kalle, hast du Geld gefunden?“
 
 ### "„" + "Kalles Speisewagen" (1 occurrences)
 - Predicted: Space
@@ -19205,17 +22114,23 @@ Accuracy: 99.73%
 - Examples:
   - „Willst du schwimmen oder segeln gehen?“ – „Kombinieren wir beides miteinander!“
 
-### "„" + "Kommen" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Kommen viele Raumschiffe hierher?“, fragte der jüngere Mann.
-
 ### "„" + "Kopf" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - Rosch Haschana bedeutet wörtlich „Kopf des Jahres“.
+
+### "„" + "Krank" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Krank?“, fragt der Mann.
+
+### "„" + "Krause" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Krause.“
 
 ### "„" + "Kuckuck" (1 occurrences)
 - Predicted: Space
@@ -19313,6 +22228,18 @@ Accuracy: 99.73%
 - Examples:
   - „Leicester“ wird „Lester“ ausgesprochen.
 
+### "„" + "Leicht" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Leicht ist es hier nicht, da hat er recht“, sagt Jutta.
+
+### "„" + "Leonie" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Leonie, wo ist denn deine Schultüte?“
+
 ### "„" + "Lester" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -19342,12 +22269,6 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - Litauen heißt auf Litauisch „Lietuva“.
-
-### "„" + "Links" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Wo sind die Toiletten?“ – „Links.“
 
 ### "„" + "Los" (1 occurrences)
 - Predicted: Space
@@ -19379,11 +22300,11 @@ Accuracy: 99.73%
 - Examples:
   - Die „Löwen“ haben gegen die „Falken“ einen leichten Sieg errungen.
 
-### "„" + "Mach" (1 occurrences)
+### "„" + "Lügner" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Mach ich“, sagte sie.
+  - „Lügner!“, ruft Leopold, und das Klavier spielt sehr laut, ganz allein.
 
 ### "„" + "Mache" (1 occurrences)
 - Predicted: Space
@@ -19396,12 +22317,6 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Machst du gute Fortschritte?“ – „Es geht nur schleppend voran.“ – „Immerhin!“
-
-### "„" + "Macht" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Wie dumm von mir!“ – „Macht nichts. Passiert ständig.“
 
 ### "„" + "Madeira" (1 occurrences)
 - Predicted: Space
@@ -19445,12 +22360,6 @@ Accuracy: 99.73%
 - Examples:
   - Der „Marsch in die Städte“ dauerte viel länger, als ich gedacht hätte.
 
-### "„" + "Mary" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Der Satz enthält zwei Subjekte, nämlich „Tom“ und „Mary“.
-
 ### "„" + "Matrix" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -19493,23 +22402,11 @@ Accuracy: 99.73%
 - Examples:
   - Dieses Wort bedeutet „Meer“.
 
-### "„" + "Mehr" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Hast du verstanden?“ — „Mehr oder weniger.“
-
 ### "„" + "Meiner" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Mein Vater trinkt keinen Alkohol.“ – „Meiner auch nicht.“
-
-### "„" + "Meister" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Mein Freund hat mich als „Meister der durchgemachten Nächte“ bezeichnet.
 
 ### "„" + "Meisterin" (1 occurrences)
 - Predicted: Space
@@ -19535,11 +22432,11 @@ Accuracy: 99.73%
 - Examples:
   - Die ersten Raumanzüge der NASA wurden für das Programm „Merkur“ entwickelt.
 
-### "„" + "Mich" (1 occurrences)
+### "„" + "Micha" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Wen kümmert’s?“ – „Mich!“
+  - „Micha hätte fast seine Wohnung verloren.
 
 ### "„" + "Michael" (1 occurrences)
 - Predicted: Space
@@ -19589,6 +22486,12 @@ Accuracy: 99.73%
 - Examples:
   - Das Passwort lautet „Muiriel“.
 
+### "„" + "Musst" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Musst du heute nicht arbeiten?
+
 ### "„" + "Méjico" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -19625,6 +22528,12 @@ Accuracy: 99.73%
 - Examples:
   - „So, ich hau mich hin. Bis morgen!“ – „Nachti, Tom!“
 
+### "„" + "Nachts" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Nachts läuft eine alte Frau durch das Haus“, sagen sie.
+
 ### "„" + "Nanu" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -19649,11 +22558,11 @@ Accuracy: 99.73%
 - Examples:
   - „Neue Bücher“?
 
-### "„" + "Niemand" (1 occurrences)
+### "„" + "Nie" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Wer hat Ihnen geholfen?“ – „Niemand. Ich habe alles selbst gemacht.“
+  - „Nie mehr ein Handy?
 
 ### "„" + "Nihon" (1 occurrences)
 - Predicted: Space
@@ -19679,11 +22588,23 @@ Accuracy: 99.73%
 - Examples:
   - „Heute oder morgen?“ – „Ob heute oder morgen, das ist mir ganz egal.“
 
+### "„" + "Oben" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Oben sind drei Zimmer, und da wohnt niemand.
+
 ### "„" + "Ode" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - Beethoovens „Ode an die Freude“ ist die offizielle Hymne der Europäischen Union.
+
+### "„" + "Oft" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Oft eine Suppe, die von meiner Mutter.
 
 ### "„" + "Okay" (1 occurrences)
 - Predicted: Space
@@ -19721,6 +22642,12 @@ Accuracy: 99.73%
 - Examples:
   - „Pass auf dich auf“, sagte er.
 
+### "„" + "Paul" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Paul!“, sagt Nina.
+
 ### "„" + "Perlen" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -19745,6 +22672,12 @@ Accuracy: 99.73%
 - Examples:
   - Tom kann recht gut mit „Photoshop“ umgehen.
 
+### "„" + "Pia" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Pia, ich finde, wir brauchen hier jemanden, der die Wahrheit sagt“, sagt Olli.
+
 ### "„" + "Pieps" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -19757,11 +22690,23 @@ Accuracy: 99.73%
 - Examples:
   - Maria hat bei „Pinterest“ ein Bild von ihren Keksen hochgeladen.
 
+### "„" + "Pizza" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Pizza!“, sagt sie zu ihm.
+
 ### "„" + "Pochi" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - Mike nennt seinen Hund „Pochi“?
+
+### "„" + "Pohl" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Pohl hat gesagt: ‚Das geht nicht, Ilse.
 
 ### "„" + "Politik" (1 occurrences)
 - Predicted: Space
@@ -19805,6 +22750,12 @@ Accuracy: 99.73%
 - Examples:
   - „Recnet“, sagte Vincent.
 
+### "„" + "Regel" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Regel ist Regel.“
+
 ### "„" + "Regeln" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -19822,6 +22773,18 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Reparierst du es nicht einfach an deinen freien Tagen?“, fragte Piotr.
+
+### "„" + "Resi" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Resi?“, sagt Alois.
+
+### "„" + "Robert" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Robert wird heute Abend sterben“, sagt die Stimme.
 
 ### "„" + "Rory" (1 occurrences)
 - Predicted: Space
@@ -19937,6 +22900,12 @@ Accuracy: 99.73%
 - Examples:
   - „Schiff“, verbesserte Sparhawk sie.
 
+### "„" + "Schlafen" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Schlafen?
+
 ### "„" + "Schlag" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -19948,6 +22917,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Schlampe!“
+
+### "„" + "Schläfst" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Schläfst du?“
 
 ### "„" + "Schneit" (1 occurrences)
 - Predicted: Space
@@ -19973,12 +22948,6 @@ Accuracy: 99.73%
 - Examples:
   - „Schwul“?
 
-### "„" + "Schön" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Du siehst toll aus. Hast du abgenommen?“ – „Schön wär’s!“
-
 ### "„" + "Schönen" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -20003,23 +22972,11 @@ Accuracy: 99.73%
 - Examples:
   - „Wie alt bist du?“ „Sechzehn.“
 
-### "„" + "Sehr" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Wie geht es dir?“ – „Sehr gut.“
-
 ### "„" + "Seht" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Seht her!“, sagte David.
-
-### "„" + "Seid" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Seid ihr denn nicht verwundet?“ fragten die Reiter.
 
 ### "„" + "Seidenbettwäsche" (1 occurrences)
 - Predicted: Space
@@ -20033,17 +22990,11 @@ Accuracy: 99.73%
 - Examples:
   - „Seien Sie nicht so ein Dummkopf, Professor!“ rief ich aus.
 
-### "„" + "Seine" (1 occurrences)
+### "„" + "Sein" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Seine Zehen riechen gar deliziös“, dachte der Hund.
-
-### "„" + "Seit" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Wie lange ist deine Mutter schon krank?“ – „Seit etwa zwei Wochen.“
+  - „Sein Bruder ist sehr krank.
 
 ### "„" + "Selbsterhaltung" (1 occurrences)
 - Predicted: Space
@@ -20093,6 +23044,18 @@ Accuracy: 99.73%
 - Examples:
   - „Silver Moon?“, fragte Clark.
 
+### "„" + "Singen" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Singen Sie doch hier etwas.
+
+### "„" + "Singt" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Am Ende ruft eine Frau: „Singt doch ‚Für Mama‘!“
+
 ### "„" + "Skype" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -20110,12 +23073,6 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Soccer“ nennen die Europäer „football“.
-
-### "„" + "Sofort" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Sofort“, stimmte ich zu.
 
 ### "„" + "Sonntag" (1 occurrences)
 - Predicted: Space
@@ -20176,6 +23133,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Springe über den Graben!“ – „Ich springe, wenn du springst!“
+
+### "„" + "Später" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Später!
 
 ### "„" + "Spüren" (1 occurrences)
 - Predicted: Space
@@ -20273,6 +23236,12 @@ Accuracy: 99.73%
 - Examples:
   - „Störe ich?“ – „Du nie.“
 
+### "„" + "Suchen" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Suchen Sie jemanden?“
+
 ### "„" + "Suchst" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -20284,12 +23253,6 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - Finnland heißt auf Finnisch „Suomi“.
-
-### "„" + "Super" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Ihr macht ein Spiel? Kann ich mitmachen?“ – „Klar.“ – „Super!“
 
 ### "„" + "Süßes" (1 occurrences)
 - Predicted: Space
@@ -20308,6 +23271,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Wessen Ohrringe sind das?“ — „Tanias.“
+
+### "„" + "Tarek" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Tarek ist jung.
 
 ### "„" + "Tee" (1 occurrences)
 - Predicted: Space
@@ -20362,6 +23331,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - An der Tür war ein großes T für „Toilette“.
+
+### "„" + "Toni" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Toni kann es nicht, und trotzdem schießt er für Sie.
 
 ### "„" + "Traust" (1 occurrences)
 - Predicted: Space
@@ -20441,11 +23416,17 @@ Accuracy: 99.73%
 - Examples:
   - Mein Freund schüttelte den Kopf, als wollte er „Unmöglich!“ sagen.
 
-### "„" + "Unser" (1 occurrences)
+### "„" + "Uns" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Weißt du, was heute für ein Tag ist?“ — „Unser Hochzeitstag!“
+  - „Uns willst du nicht.“
+
+### "„" + "Unsinn" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Unsinn!“, sagt Seidel.
 
 ### "„" + "Unter" (1 occurrences)
 - Predicted: Space
@@ -20458,6 +23439,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - Maria betätigt sich als „Unternehmensengel“.
+
+### "„" + "Uwe" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Uwe ist mein Vater, und er ist weg!
 
 ### "„" + "Venedig" (1 occurrences)
 - Predicted: Space
@@ -20633,11 +23620,17 @@ Accuracy: 99.73%
 - Examples:
   - An jedem Zaun in meiner Nachbarschaft hängt ein Schild „Warnung vor dem Hunde!“
 
-### "„" + "Wegen" (1 occurrences)
+### "„" + "Warten" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - „Warum ist alles weiß?“ – „Wegen des Schnees.“
+  - „Warten Sie“, sage ich.
+
+### "„" + "Wartet" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Wartet!“, rufe ich.
 
 ### "„" + "Weh" (1 occurrences)
 - Predicted: Space
@@ -20675,6 +23668,12 @@ Accuracy: 99.73%
 - Examples:
   - „Wen kümmert’s?“ – „Mich!“
 
+### "„" + "Wenigstens" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Wenigstens sagt er die Wahrheit“, sagt die Oma.
+
 ### "„" + "Werden" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -20710,12 +23709,6 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - Er liest nur die Rubriken „Wirtschaft“ und „Politik“.
-
-### "„" + "Wissen" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Habe ich das wirklich getan?“ – „Wissen Sie das denn nicht mehr?“
 
 ### "„" + "Wohl" (1 occurrences)
 - Predicted: Space
@@ -20789,23 +23782,11 @@ Accuracy: 99.73%
 - Examples:
   - Die Begriffe „Senat“ und „Zoll“ waren mir beide neu.
 
-### "„" + "Zuerst" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Zuerst bis hundert zählen, Herr Henrison.“
-
 ### "„" + "Zur" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - „Zur Großmutter.“
-
-### "„" + "Zurück" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - „Zurück dauert es viel länger.“
 
 ### "„" + "Zusammen" (1 occurrences)
 - Predicted: Space
@@ -20818,6 +23799,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - „Zusätzliche Männer an der Gangway?“, fragte ich.
+
+### "„" + "Zwanzig" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Zwanzig sind dafür, und zwanzig sind dagegen“, sagt Henning.
 
 ### "„" + "Zweihundert" (1 occurrences)
 - Predicted: Space
@@ -20866,6 +23853,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - Er bekam ein „ausreichend“.
+
+### "„" + "bist" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Leopold“, rufe ich, „bist du da?“
 
 ### "„" + "bitte" (1 occurrences)
 - Predicted: Space
@@ -21029,6 +24022,12 @@ Accuracy: 99.73%
 - Examples:
   - Nach „lieben“ ist „helfen“ das schönste Zeitwort der Welt.
 
+### "„" + "heute" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Chef“, sagt er, „heute Nacht war hier Sturm, und das Licht war kaputt.
+
 ### "„" + "hier" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -21155,6 +24154,12 @@ Accuracy: 99.73%
 - Examples:
   - Der Gebrauch von „oh“ im Englischen ist ziemlich kompliziert.
 
+### "„" + "ohne" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Ole“, sagt er, „ohne Licht kann ich das nicht lesen.“
+
 ### "„" + "otoshidama" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -21232,6 +24237,12 @@ Accuracy: 99.73%
 - Actual: None
 - Examples:
   - Die „sieben“ ließen natürlich James und Janet außen vor.
+
+### "„" + "sind" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - „Lotte“, sagt sie dann, „sind wir bald da?“
 
 ### "„" + "soap" (1 occurrences)
 - Predicted: Space

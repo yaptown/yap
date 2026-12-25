@@ -299,6 +299,7 @@ pub async fn run(
             lang,
             &segmented.nlp_sentences,
             &segmented.restricted_nlp_sentences,
+            &sources.manual_texts(),
             &segmented.interners,
             &crate::cache_remote::store(),
             None,

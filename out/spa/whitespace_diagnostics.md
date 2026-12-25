@@ -1,7 +1,7 @@
 # Whitespace Prediction Diagnostics
 
-Total predictions: 4475774
-Total errors: 8694
+Total predictions: 4475730
+Total errors: 8709
 Accuracy: 99.81%
 
 ## Error Patterns (sorted by frequency)
@@ -14,7 +14,7 @@ Accuracy: 99.81%
   - "A decir verdad, tengo vértigo." "¡Eres un cobarde!"
   - "A ella le gusta la música." "A mí también."
 
-### "ver" + "te" (373 occurrences)
+### "ver" + "te" (375 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
@@ -86,7 +86,7 @@ Accuracy: 99.81%
   - —Ahora no, papá —le dije—.
   - —Aquí el faro —le digo—.
 
-### "!" + "—" (110 occurrences)
+### "!" + "—" (111 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
@@ -102,7 +102,7 @@ Accuracy: 99.81%
   - «Amanda está embarazada.» «¿Va a ser niño o niña?»
   - «Es un problema.» «No es ningún problema.»
 
-### "—" + "dijo" (97 occurrences)
+### "—" + "dijo" (98 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
@@ -926,6 +926,14 @@ Accuracy: 99.81%
   - Está bien, si no tiene miedo, vamos a "chazar" con mi "chupín".
   - La persona saludó a Bill, mientras éste mezcló "Qué tal" con "Cómo va".
 
+### "conocer" + "te" (9 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Bueno, es un placer conocerte, Judy.
+  - Encantado de conocerte a ti también.
+  - Encantado de conocerte, Hodaka.
+
 ### "di" + """ (9 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1462,14 +1470,6 @@ Accuracy: 99.81%
   - —Gracias —me dijo Tomás—.
   - —Sí, eso es lo que quiero —dijo Tomás—.
 
-### "conocer" + "te" (6 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Encantado de conocerte a ti también.
-  - Encantado de conocerte, Hodaka.
-  - Encantado de conocerte, Toni.
-
 ### "dicen" + """ (6 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1781,6 +1781,14 @@ Accuracy: 99.81%
   - Pero creo que lo llamó "Emperador" o algo así.
   - Se llamó "Tienen Cuatro Pulgares".
   - Te llamó "Excelencia", desobedeciendo las órdenes de Garibaldi.
+
+### "rey" + "—" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - —No lo sé —dijo el rey—.
+  - —Pero necesitamos su dinero —dijo el rey—.
+  - —Porque es un dragón —dijo el rey—, y yo tengo miedo.
 
 ### "se" + "pa" (5 occurrences)
 - Predicted: Space
@@ -2181,14 +2189,6 @@ Accuracy: 99.81%
   - Como en la película "Anaconda".
   - Cuando era pequeño, tenía muchas ganas de ver la película "Tiburón".
   - Gracias por enviarme el enlace de compra para la película "El padrino".
-
-### "rey" + "—" (4 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - —No lo sé —dijo el rey—.
-  - —Pero necesitamos su dinero —dijo el rey—.
-  - —Porque es un dragón —dijo el rey—, y yo tengo miedo.
 
 ### "soy" + """ (4 occurrences)
 - Predicted: None
@@ -3477,6 +3477,13 @@ Accuracy: 99.81%
   - —Gracias —me dice Felipe—.
   - —¡No es verdad! —dice Felipe—.
 
+### "Haber" + "te" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Haberte levantado antes.
+  - Haberte traído para que mires fue un error.
+
 ### "Hari" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -3798,6 +3805,13 @@ Accuracy: 99.81%
 - Examples:
   - —Fue muy difícil —me dice un día—.
   - —Tu tía no me quería aquí —me dice un día—.
+
+### "encontrar" + "te" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - No esperaba encontrarte en un lugar como éste.
+  - ¡Vaya, no esperaba encontrarte aquí a estas horas de la noche!
 
 ### "entiendo" + """ (2 occurrences)
 - Predicted: None
@@ -6165,6 +6179,12 @@ Accuracy: 99.81%
 - Examples:
   - REVISANDO DISPONIBILIDAD "Adolf punto Hitler" está tomado.
 
+### "Da" + "me" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dame cinco.
+
 ### "Decirle" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -6218,6 +6238,12 @@ Accuracy: 99.81%
 - Actual: None
 - Examples:
   - Di: 'Ah' .
+
+### "Di" + "me" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dime, mamá.
 
 ### "Dice" + ":" (1 occurrences)
 - Predicted: Space
@@ -6518,12 +6544,6 @@ Accuracy: 99.81%
 - Actual: Space
 - Examples:
   - ¡¡Gritemos "vivan los novios", y tiremos arroz, ya está!!
-
-### "Haber" + "te" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Haberte levantado antes.
 
 ### "Harborview House" + "»" (1 occurrences)
 - Predicted: Space
@@ -8379,6 +8399,12 @@ Accuracy: 99.81%
 - Examples:
   - Tal vez me va a decir: «Entonces no hay boda».
 
+### "decir" + "te" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Tengo que decirte algo, Mitch.
+
 ### "declararan" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -8745,12 +8771,6 @@ Accuracy: 99.81%
 - Examples:
   - Pero para una clienta especial como tú tengo 'enamorados'.
 
-### "encontrar" + "te" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - No esperaba encontrarte en un lugar como éste.
-
 ### "encontré" + "'" (1 occurrences)
 - Predicted: Space
 - Actual: None
@@ -8858,6 +8878,12 @@ Accuracy: 99.81%
 - Actual: Space
 - Examples:
   - Y estás escuchando "La noche todavía es joven".
+
+### "escuchar" + "lo" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Es un argumento fuerte que convence a cualquiera al escucharlo.
 
 ### "escucho" + """ (1 occurrences)
 - Predicted: None
@@ -10610,6 +10636,12 @@ Accuracy: 99.81%
 - Actual: Space
 - Examples:
   - Le pondremos "El Bar de Hasan".
+
+### "poner" + "te" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Tengo que ponerte una inyección.
 
 ### "pongas" + """ (1 occurrences)
 - Predicted: None

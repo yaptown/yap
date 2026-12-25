@@ -288,11 +288,8 @@ async fn ask(language: Language, requests: &[Request]) -> Result<Vec<Option<Stri
     if requests.is_empty() {
         return Ok(Vec::new());
     }
-    let client = crate::apply_cache_only(
-        crate::base_chat_client("gpt-6-luna")
-            .with_reasoning_effort("low")
-            .with_small_batch_threshold(0),
-    );
+    let client =
+        crate::apply_cache_only(crate::base_chat_client("gpt-6-luna").with_reasoning_effort("low"));
     let prompt = SYSTEM.replace("{language}", language.prompt_name());
     let answers = batch::<_, Answer>(&client, &prompt, requests, |r| {
         serde_json::to_string(r).unwrap()

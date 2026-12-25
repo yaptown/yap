@@ -65,16 +65,20 @@
 {"sentence":"「うわあ。」がたがたがたがた。","failure_count":3}
 {"sentence":"「え、餃子にご飯？」「日本じゃ、普通よ」","failure_count":3}
 {"sentence":"「おう、こんだ団子お食ばがりだじょ。」","failure_count":3}
+{"sentence":"「お花、町の先生だよ！」とポン太が言う。","failure_count":2}
+{"sentence":"「お花の病気には、この薬がいいと、町の人が教えてくれたんです」とポン太は静かに言った。","failure_count":2}
 {"sentence":"「かぎは錠前に差し込んである」と、彼は付け加えた。","failure_count":3}
 {"sentence":"「があ、があ、があ、があ、があ」","failure_count":3}
 {"sentence":"「きっともて、こいづあ大きな蝸牛の旱からびだのだな。」","failure_count":3}
 {"sentence":"「この傘を持っていってもよいですか」「いいえ、いけません」","failure_count":3}
+{"sentence":"「この足跡は、男の人のではないですよね。","failure_count":2}
 {"sentence":"「こんな朝早くから開館してるんですか？」「私は顔パスよ」","failure_count":3}
 {"sentence":"「ごめん！」「大丈夫、心配するな」","failure_count":3}
 {"sentence":"「さあ、ぼくもちょうど寒くはなったし腹は空いてきたし戻ろうとおもう。」","failure_count":3}
 {"sentence":"「すべての・・・」「・・・通りは静か」","failure_count":3}
 {"sentence":"「そうなのね」と、どうにか言った。","failure_count":3}
 {"sentence":"「それではスタートです！」","failure_count":3}
+{"sentence":"「たぬきだって？」と医者は言って、ポン太のしっぽを見た。","failure_count":2}
 {"sentence":"「ちょっと・・・サンプル」シャーレに一部を保存した。","failure_count":3}
 {"sentence":"「ちょっと話があるんだけど」「変な話じゃなければね」","failure_count":3}
 {"sentence":"「ついに戻ってきました！」「お帰り！」","failure_count":3}
@@ -86,10 +90,12 @@
 {"sentence":"「めっちゃきれいだね。名前なんて言うの？」「あなたには関係ないでしょ」","failure_count":3}
 {"sentence":"「もう少し慎重に進める必要があると思う」と彼は言った。","failure_count":3}
 {"sentence":"「もう我慢できないっ！」「落ち着けよ。すぐそこに行くから」","failure_count":3}
+{"sentence":"「ゆいのなの？ いいプレゼントだね！」","failure_count":2}
 {"sentence":"「わたしは、年とっていて遊べないね」男の子は言いました。","failure_count":3}
 {"sentence":"「わたちは わたちが きらいでつ」","failure_count":3}
 {"sentence":"「ア……」","failure_count":3}
 {"sentence":"「ウィーンまでは歩いてどのくらいかかりますか」、と彼はたずねた。","failure_count":3}
+{"sentence":"「カイはずっとここにいるんだけど、いい？」とお母さん。","failure_count":2}
 {"sentence":"「クリス だましてごめんなさい私たち二人のためにはしかたなかったの","failure_count":3}
 {"sentence":"「グイドー・オレフィスの」「申請を許可する…」","failure_count":3}
 {"sentence":"「ジョージ？」主婦は言った。「ジョージって・・・。誰？」","failure_count":3}
@@ -99,11 +105,13 @@
 {"sentence":"「トム！」「なに？」","failure_count":3}
 {"sentence":"「トム！」「メアリー！」","failure_count":3}
 {"sentence":"「ハックション！」「ブレスユー！」「どうも」","failure_count":3}
+{"sentence":"「ポン太、しっぽが見えるよ」と私は言った。","failure_count":2}
 {"sentence":"「マスコミに洗脳されやがって！」「何の話？」","failure_count":3}
 {"sentence":"「一緒に舞踏会に行かない？」「ごめんなさい、無理です」","failure_count":3}
 {"sentence":"「二人で何を話してたの？」「なにも」","failure_count":3}
 {"sentence":"「二本マスト船をもっと要るな」とルドルフが言った。","failure_count":3}
 {"sentence":"「今ここで払えば、これで確実に済みますか？」","failure_count":3}
+{"sentence":"「僕はポン太です。","failure_count":2}
 {"sentence":"「兎のみみはなが……。」","failure_count":3}
 {"sentence":"「前に来た人たちが、悪い印象を残していなければいいのですが」とアーサーが言った。","failure_count":3}
 {"sentence":"「助けて、助けて」、と彼女はさけんだ。","failure_count":3}
@@ -116,6 +124,7 @@
 {"sentence":"「手はいくつかある」と司書長は答えた。","failure_count":3}
 {"sentence":"「旭日旗を掲げた我らが旗」","failure_count":3}
 {"sentence":"「本当にありがとう！」「どういたしまして！」","failure_count":3}
+{"sentence":"「本物だったのか……」 医者は、ポン太にお花の病気のことを聞いて、薬を渡してくれた。","failure_count":2}
 {"sentence":"「水の流れ 青い空 すべてに『愛してる』と言います」","failure_count":3}
 {"sentence":"「目覚めていると同時に眠っている」状態は、どうやら短い時間なら安全らしい。","failure_count":3}
 {"sentence":"「私は 自分も 会えたらいいなと思っています」。","failure_count":3}
@@ -573,6 +582,7 @@
 {"sentence":"お茶でもいかが？","failure_count":3}
 {"sentence":"お金に関する法律のこと。","failure_count":3}
 {"sentence":"お金を稼ぐのは時間がかかるが、使うのはあっという間だ。","failure_count":3}
+{"sentence":"お願いします！」とポン太が言う。","failure_count":2}
 {"sentence":"お願いだからあ･･･永東くん…","failure_count":3}
 {"sentence":"お願いだから・・・","failure_count":3}
 {"sentence":"お願いパズーもそうしろってワッハハハハハ…","failure_count":3}
@@ -920,6 +930,7 @@
 {"sentence":"その問題は私の手には負えません。","failure_count":3}
 {"sentence":"その国の所々はあまりにも乾燥しており、ほとんど砂漠みたいだ。","failure_count":3}
 {"sentence":"その地域では何百まんにんも餓死した。","failure_count":3}
+{"sentence":"その夜、ポン太は旅館に戻って来た。","failure_count":2}
 {"sentence":"その女の先生が校庭を通るときは、いつでも誰かにひやかされた。","failure_count":3}
 {"sentence":"その女の子は彼の残酷な仕打ちになすがままになった。","failure_count":3}
 {"sentence":"その女性の司会者は彼の傲慢さがどうしても我慢できなかった。","failure_count":3}
@@ -938,6 +949,7 @@
 {"sentence":"その新しい機械を置いたら、スペースが随分なくなるだろう。","failure_count":3}
 {"sentence":"その新婚夫婦は手をつないで歩いた。","failure_count":1}
 {"sentence":"その日は嵐で、さらに悪いことには雷が鳴っていた。","failure_count":1}
+{"sentence":"その時、ポン太が小さなたぬきと一緒に入って来た。","failure_count":2}
 {"sentence":"その時にしていただろう。","failure_count":3}
 {"sentence":"その書物の出版は著者の誕生日に合わせられた。","failure_count":3}
 {"sentence":"その木はひとりでに倒れた。","failure_count":3}
@@ -1141,7 +1153,11 @@
 {"sentence":"でも、そういうキミはそれを気に入っているのだろう。","failure_count":3}
 {"sentence":"でも、それではいつまでたっても終わりがない。","failure_count":3}
 {"sentence":"でも、もっと前からだ","failure_count":3}
+{"sentence":"でも、ポン太はなかなか戻って来ない。","failure_count":2}
+{"sentence":"でも、ポン太は今も、毎日ここで働いている。","failure_count":2}
+{"sentence":"でも、ポン太は戻って来ない。","failure_count":2}
 {"sentence":"でも、友達に なれるかもしれないし、それからかな？","failure_count":3}
+{"sentence":"でも、昨日は、電話の後で、一人で『仕事なんてない！』と言ったんですよね」","failure_count":2}
 {"sentence":"でも、私たちの言葉とあなた方の言葉は一致しません。","failure_count":3}
 {"sentence":"でも、私に嘘をつかせただろ？","failure_count":3}
 {"sentence":"でも、私に嘘をつかせただろ？ - だからなんだ？","failure_count":3}
@@ -1605,6 +1621,7 @@
 {"sentence":"オレやここでやってる事を少しでも誰かに言ったら","failure_count":3}
 {"sentence":"オロクのパーツが足りねぇから出張ってきたんだ","failure_count":3}
 {"sentence":"オーナーたちは新しいレストランのおかげで見る見るうちに大金をかせいでいた。","failure_count":3}
+{"sentence":"カイはずっとここにいるの？","failure_count":2}
 {"sentence":"カギ？","failure_count":1}
 {"sentence":"カッとして 殺すとこだった","failure_count":3}
 {"sentence":"カットやキースや、ほかの誰かじゃない","failure_count":3}
@@ -1905,6 +1922,23 @@
 {"sentence":"ポニーテールの男まともな奴じゃない","failure_count":3}
 {"sentence":"ポンポさんジーンくんは!?","failure_count":3}
 {"sentence":"ポンポンさん オーストラリアなんですか?","failure_count":3}
+{"sentence":"ポン太、車に行って。","failure_count":1}
+{"sentence":"ポン太からだ。","failure_count":2}
+{"sentence":"ポン太は、その木の下に一人で座っている。","failure_count":2}
+{"sentence":"ポン太は、それを知らない。","failure_count":2}
+{"sentence":"ポン太は、仕事をして、薬を買うつもりだった。","failure_count":2}
+{"sentence":"ポン太は、急いでしっぽを服の中に入れる。","failure_count":2}
+{"sentence":"ポン太は、急いで医者の部屋に戻る。","failure_count":2}
+{"sentence":"ポン太は、葉っぱに『ごめんなさい』と書いて、それを車の中に置いて、薬を持って行く。","failure_count":2}
+{"sentence":"ポン太は、雨の中に出て行く。","failure_count":2}
+{"sentence":"ポン太はたぬきです。","failure_count":1}
+{"sentence":"ポン太はびっくりした。","failure_count":2}
+{"sentence":"ポン太はよく働く。","failure_count":2}
+{"sentence":"ポン太は何も言わない。","failure_count":2}
+{"sentence":"ポン太は喜んで、しっぽのことをすっかり忘れた。","failure_count":2}
+{"sentence":"ポン太は急いで部屋を出て行った。","failure_count":2}
+{"sentence":"ポン太は驚いた。","failure_count":2}
+{"sentence":"ポン太も私も、一緒に待っていた。","failure_count":2}
 {"sentence":"ポーツマス通りには、静かな食堂が六軒ほどあった。","failure_count":3}
 {"sentence":"マイクはいつでも冷静だ。","failure_count":3}
 {"sentence":"マネージャーの中には彼が社長になったことについてぶつぶついうのがいた。","failure_count":3}
@@ -2557,6 +2591,7 @@
 {"sentence":"大投資かは株を買い占めた。","failure_count":3}
 {"sentence":"大発明に関しては、偶然はほんの小さな役割しかしなかった。","failure_count":3}
 {"sentence":"大規模な科学図書館の蔵書は別で、大学に通う優秀な学生が使う本のことだ。","failure_count":3}
+{"sentence":"天心さんは、どうして知っていたんですか？」","failure_count":2}
 {"sentence":"天気さえよければ、船はいつでも出帆します。","failure_count":3}
 {"sentence":"天気は依然として雨だった。","failure_count":3}
 {"sentence":"太るかもしれないし","failure_count":3}
@@ -2603,6 +2638,8 @@
 {"sentence":"子供でも世の中の事を理解する必要がある。","failure_count":3}
 {"sentence":"子供の頃、親父と冬になると―凍った湖に釣りに行った","failure_count":3}
 {"sentence":"子供は寝かしておけ","failure_count":3}
+{"sentence":"子供は泣いて、『いい子になります』と約束するのよ」","failure_count":1}
+{"sentence":"子供は泣いて、『いい子になる』と約束するのよ」","failure_count":2}
 {"sentence":"子供達はスケート靴を持って、凍った池に向った。","failure_count":1}
 {"sentence":"季節が変われば、ひどく腹を空かせることになるかもしれないしな","failure_count":3}
 {"sentence":"学ぶのに年は関係ない。","failure_count":3}
@@ -3471,9 +3508,11 @@
 {"sentence":"私が止められなかったそれでは･･･","failure_count":3}
 {"sentence":"私が渡したでもラムは本当に上手く撃てるの見せてあげる","failure_count":3}
 {"sentence":"私が目覚めるともう日は高く昇っていた。","failure_count":3}
+{"sentence":"私が見に行くと、ポン太は車の横に立っていた。","failure_count":2}
 {"sentence":"私が読んだところによると 大干ばつだそうです","failure_count":3}
 {"sentence":"私が駅に着くと、列車は今にも発車しかけていた。","failure_count":3}
 {"sentence":"私しだいなら すでにその途中よ","failure_count":3}
+{"sentence":"私たちは、ポン太と一緒に雨の中を歩いた。","failure_count":2}
 {"sentence":"私たちは、公園でボートを時間単位で借りた。","failure_count":1}
 {"sentence":"私たちは、好むと好まざるとに関らず、そこ行かねばなりません。","failure_count":3}
 {"sentence":"私たちはいつまでも一緒です。","failure_count":3}
@@ -3570,6 +3609,7 @@
 {"sentence":"私はビルが明日アンに会えるように取りはからった。","failure_count":3}
 {"sentence":"私はプールでひと泳ぎした後、気分そう快だった。","failure_count":3}
 {"sentence":"私はプールでひと泳ぎした後とてもさっぱりした。","failure_count":3}
+{"sentence":"私はポン太にお金を渡して、「これで、その薬を買って」と言った。","failure_count":2}
 {"sentence":"私はマレーシアに住んでいます。","failure_count":1}
 {"sentence":"私はロベルト·ナシメントリオデジャネイロ州 軍警察の中佐だ","failure_count":3}
 {"sentence":"私は・・・“作家”でいいですよ","failure_count":3}
@@ -3681,6 +3721,7 @@
 {"sentence":"美しい…まさに秘密の花園に咲く一輪のバラ","failure_count":3}
 {"sentence":"美人でもある。","failure_count":3}
 {"sentence":"美味しそうな石灰石！","failure_count":3}
+{"sentence":"美月に手紙を見せる。","failure_count":2}
 {"sentence":"美男美女が多いの","failure_count":3}
 {"sentence":"群衆の中にいる誰かだって 君が知らないといけない人になれる","failure_count":3}
 {"sentence":"老年は死に取り巻かれている島である。","failure_count":3}

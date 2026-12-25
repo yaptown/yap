@@ -283,14 +283,14 @@
         "Sandrine ne dit plus rien, et je vais chez Victor.",
         "Victor est à la porte. Il ne me regarde pas. Il regarde la voiture.",
         "— Ah, voilà la voiture ! me dit-il. C'est bien, je dois partir à la mer.",
-        "— Mais… tu m'as dit : « J'ai besoin de toi. »",
+        "— Mais tu m'as dit : « J'ai besoin de toi. »",
         "— Oui, pour la voiture !"
       ],
       "english": [
         "Sandrine doesn't say anything anymore, and I go to Victor's.",
         "Victor is at the door. He isn't looking at me. He's looking at the car.",
         "“Ah, there's the car!” he says to me. “Good, I have to go to the seaside.”",
-        "“But... you told me: 'I need you.'”",
+        "“But you told me: 'I need you.'”",
         "“Yes, for the car!”"
       ],
       "choices": [
@@ -422,14 +422,14 @@
         "— Merci ! me dit Victor.",
         "Il s'en va avec la voiture. Et avec Sandrine.",
         "Un peu plus tard, il veut me parler.",
-        "— Je suis au commissariat ! Moi, je voulais aller à la mer, mais Sandrine m'a dit : « C'est par là. » Et c'était le commissariat ! Et la police me dit que la voiture n'est pas à moi ! Viens vite !",
+        "— Je suis au commissariat ! Moi, je voulais aller à la mer. Mais Sandrine m'a dit : « C'est par là. » Et c'était le commissariat ! Et la police me dit que la voiture n'est pas à moi ! Viens vite !",
         "— Je ne peux pas, Victor. Je n'ai plus la voiture."
       ],
       "english": [
         "“Thanks!” Victor says to me.",
         "He goes away with the car. And with Sandrine.",
         "A little later, he wants to talk to me.",
-        "“I'm at the police station! I wanted to go to the sea, but Sandrine told me: 'It's that way.' And it was the police station! And the police are telling me that the car isn't mine! Come quickly!”",
+        "“I'm at the police station! I wanted to go to the sea. But Sandrine told me: 'It's that way.' And it was the police station! And the police are telling me that the car isn't mine! Come quickly!”",
         "“I can't, Victor. I don't have the car anymore.”"
       ]
     },

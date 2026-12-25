@@ -80,6 +80,7 @@ pub async fn run(sample: Sample, languages: &BTreeSet<String>) -> Result<()> {
             course.target_language,
             &segmented.nlp_sentences,
             &segmented.restricted_nlp_sentences,
+            &sentences.manual_texts(),
             &segmented.interners,
             &store,
             Some(sample.clone()),

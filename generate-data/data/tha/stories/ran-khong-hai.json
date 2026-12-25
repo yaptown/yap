@@ -121,12 +121,18 @@
       "id": "price",
       "text": [
         "“ที่นี่ไม่ใช้เงินค่ะ ถ้าอยากได้ของคืน คุณต้องทำเรื่องหนึ่งที่คุณไม่เคยกล้าทำ”",
-        "“แล้วคุณก็ไม่ได้ทำหายแค่แหวนนะคะ” กาหลงวางแหวนไว้บนโต๊ะ แล้วก็เอากล่องเล็กๆ กับรูปของเพื่อนเก่าของฉันมาวางด้วย “ในกล่องนี้คือเสียงของคุณ ตอนที่คุณยังกล้าร้องเพลง แล้วคนในรูป คุณก็ทำหายไปเหมือนกัน”",
+        "“แล้วคุณก็ไม่ได้ทำหายแค่แหวนนะคะ” กาหลงวางแหวนไว้บนโต๊ะ",
+        "แล้วเธอก็เอากล่องเล็กๆ กับรูปของเพื่อนเก่าของฉันมาวางด้วย",
+        "“ในกล่องนี้คือเสียงของคุณ ตอนที่คุณยังกล้าร้องเพลง”",
+        "“แล้วคนในรูป คุณก็ทำหายไปเหมือนกัน”",
         "“แต่คุณซื้อได้แค่อย่างเดียวค่ะ จะเอาอะไรดีคะ”"
       ],
       "english": [
         "“We don't use money here. If you want something back, you have to do one thing that you've never dared to do.”",
-        "“And the ring isn't the only thing you've lost.” Kaalong puts the ring on the table, and next to it a small box and a photo of an old friend of mine. “In this box is your voice, from when you still dared to sing. And the person in the photo, you've lost them too.”",
+        "“And the ring isn't the only thing you've lost.” Kaalong puts the ring on the table.",
+        "Then she puts down a small box and a photo of an old friend of mine, too.",
+        "“In this box is your voice, from when you still dared to sing.”",
+        "“And the person in the photo, you've lost them too.”",
         "“But you can only buy one. Which will it be?”"
       ],
       "choices": [

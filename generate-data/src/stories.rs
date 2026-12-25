@@ -2,13 +2,14 @@
 //!
 //! Story text joins the course as ordinary sentences, so it is tokenized, gets
 //! cards and trains the unigram model like everything else. A sentence can
-//! still fall out along the way, so [`Story::prune`] fits each story to what shipped.
+//! still fall out along the way, so [`prune`] fits each story to what shipped.
 use std::collections::{BTreeMap, HashSet};
 use std::path::Path;
 
 use anyhow::{Context, ensure};
+use language_utils::story::{Choice, Line, Scene, TaughtWord};
 use language_utils::{Language, text_cleanup::cleanup_sentence};
-use serde::{Deserialize, Serialize};
+use serde::Deserialize;
 
 /// A story as written: each scene's `text` and `english` are parallel lines.
 #[derive(Deserialize)]
@@ -31,47 +32,8 @@ struct ManuscriptScene {
     choices: Vec<Choice>,
 }
 
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
-pub struct Story {
-    pub id: String,
-    pub title: String,
-    pub title_english: String,
-    pub genre: String,
-    pub names: Vec<String>,
-    /// Words the story introduces itself, with every spelling it uses.
-    pub extra_words: Vec<TaughtWord>,
-    pub scenes: Vec<Scene>,
-}
-
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
-pub struct TaughtWord {
-    pub forms: Vec<String>,
-    pub english: String,
-}
-
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
-pub struct Scene {
-    pub id: String,
-    pub lines: Vec<Line>,
-    /// Empty for an ending.
-    pub choices: Vec<Choice>,
-}
-
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
-pub struct Line {
-    /// Spelled exactly as the pack keys them.
-    pub sentences: Vec<String>,
-    pub english: String,
-}
-
-/// The player sees `english` and types it in the language they're learning.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
-pub struct Choice {
-    pub english: String,
-    /// Sample translations, not an exhaustive list.
-    pub answers: Vec<String>,
-    pub to: String,
-}
+/// A story whose sentences are spelled exactly as the pack keys them.
+pub type Story = language_utils::story::Story<String>;
 
 /// Every story written for this edition of the language, in slug order.
 pub fn load(data_root: &Path, language: Language) -> anyhow::Result<Vec<Story>> {
@@ -197,66 +159,49 @@ impl Manuscript {
     }
 }
 
-impl Story {
-    pub fn sentences(&self) -> impl Iterator<Item = &String> {
-        self.scenes
+/// The part of the story that can be played when only `shipped` sentences
+/// exist: scenes whose every sentence shipped, that the first scene leads to
+/// and that lead to an ending. `None` when the first scene isn't among them.
+fn prune(mut story: Story, shipped: &HashSet<String>) -> Option<Story> {
+    let start = story.scenes.first()?.id.clone();
+    story.scenes.retain(|scene| {
+        scene
+            .lines
             .iter()
-            .flat_map(|scene| &scene.lines)
             .flat_map(|line| &line.sentences)
-    }
+            .all(|sentence| shipped.contains(sentence))
+    });
 
-    pub fn answers(&self) -> impl Iterator<Item = &String> {
-        self.scenes
-            .iter()
-            .flat_map(|scene| &scene.choices)
-            .flat_map(|choice| &choice.answers)
-    }
-
-    /// The part of the story that can be played when only `shipped` sentences
-    /// exist: scenes whose every sentence shipped, that the first scene leads to
-    /// and that lead to an ending. `None` when the first scene isn't among them.
-    pub fn prune(mut self, shipped: &HashSet<String>) -> Option<Self> {
-        let start = self.scenes.first()?.id.clone();
-        self.scenes.retain(|scene| {
-            scene
-                .lines
-                .iter()
-                .flat_map(|line| &line.sentences)
-                .all(|sentence| shipped.contains(sentence))
-        });
-
-        let mut finishable: HashSet<String> = HashSet::new();
-        loop {
-            let before = finishable.len();
-            for scene in &self.scenes {
-                if scene.choices.is_empty()
-                    || scene.choices.iter().any(|c| finishable.contains(&c.to))
-                {
-                    finishable.insert(scene.id.clone());
-                }
-            }
-            if finishable.len() == before {
-                break;
+    let mut finishable: HashSet<String> = HashSet::new();
+    loop {
+        let before = finishable.len();
+        for scene in &story.scenes {
+            if scene.choices.is_empty() || scene.choices.iter().any(|c| finishable.contains(&c.to))
+            {
+                finishable.insert(scene.id.clone());
             }
         }
-        if !finishable.contains(&start) {
-            return None;
+        if finishable.len() == before {
+            break;
         }
-        for scene in &mut self.scenes {
-            scene.choices.retain(|c| finishable.contains(&c.to));
-        }
-
-        let mut reachable = HashSet::new();
-        let mut queue = vec![start];
-        while let Some(id) = queue.pop() {
-            if reachable.insert(id.clone()) {
-                let scene = self.scenes.iter().find(|scene| scene.id == id).unwrap();
-                queue.extend(scene.choices.iter().map(|choice| choice.to.clone()));
-            }
-        }
-        self.scenes.retain(|scene| reachable.contains(&scene.id));
-        Some(self)
     }
+    if !finishable.contains(&start) {
+        return None;
+    }
+    for scene in &mut story.scenes {
+        scene.choices.retain(|c| finishable.contains(&c.to));
+    }
+
+    let mut reachable = HashSet::new();
+    let mut queue = vec![start];
+    while let Some(id) = queue.pop() {
+        if reachable.insert(id.clone()) {
+            let scene = story.scenes.iter().find(|scene| scene.id == id).unwrap();
+            queue.extend(scene.choices.iter().map(|choice| choice.to.clone()));
+        }
+    }
+    story.scenes.retain(|scene| reachable.contains(&scene.id));
+    Some(story)
 }
 
 /// Fit every story to the shipped sentences, and say what that cost.
@@ -272,7 +217,7 @@ pub fn prune_all(stories: Vec<Story>, shipped: &HashSet<String>) -> Vec<Story> {
             }
             let (id, before) = (story.id.clone(), story.scenes.len());
             scenes += before;
-            let pruned = story.prune(shipped);
+            let pruned = prune(story, shipped);
             let after = pruned.as_ref().map_or(0, |story| story.scenes.len());
             kept_scenes += after;
             whole += usize::from(after == before);
@@ -333,7 +278,7 @@ mod tests {
             .filter(|s| !missing.contains(&s.as_str()))
             .cloned()
             .collect();
-        let story = story.prune(&shipped)?;
+        let story = prune(story, &shipped)?;
         let ids: HashSet<_> = story.scenes.iter().map(|s| s.id.clone()).collect();
         assert!(
             story

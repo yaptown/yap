@@ -9,7 +9,7 @@
     "Nives",
     "Galli",
     "Moretti",
-    "Livio"
+    "Paolo"
   ],
   "extra_words": [
     {
@@ -43,14 +43,14 @@
       "id": "start",
       "text": [
         "Lavoro per Nives, in un piccolo albergo lontano da tutto. Stanotte ha nevicato, e adesso sulla strada non passa più nessuno. Fino a stasera nessuno può arrivare e nessuno può partire.",
-        "Abbiamo solo tre ospiti. La signora Moretti legge tutto il giorno. Il signor Galli viene qui da otto anni, e canta sempre, spesso senza saperlo. Livio è un ragazzo che parla poco.",
-        "Questa mattina Nives è molto nervosa. «La scatola con i soldi non è più in ufficio! E Livio non è nella sua stanza!»",
+        "Abbiamo solo tre ospiti. La signora Moretti legge tutto il giorno. Il signor Galli viene qui da otto anni, e canta sempre, spesso senza saperlo. Paolo è un ragazzo che parla poco.",
+        "Questa mattina Nives è molto nervosa. «La scatola con i soldi non è più in ufficio! E Paolo non è nella sua stanza!»",
         "Vado a guardare fuori. Nella neve ci sono le impronte di una sola persona. Qualcuno è uscito, e nessuno è tornato."
       ],
       "english": [
         "I work for Nives, in a small hotel far from everything. It snowed last night, and now nobody can get along the road. Until this evening nobody can arrive and nobody can leave.",
-        "We only have three guests. Mrs Moretti reads all day. Mr Galli has been coming here for eight years, and he's always singing, often without knowing it. Livio is a young man who doesn't talk much.",
-        "This morning Nives is very upset. “The box with the money isn't in the office any more! And Livio isn't in his room!”",
+        "We only have three guests. Mrs Moretti reads all day. Mr Galli has been coming here for eight years, and he's always singing, often without knowing it. Paolo is a young man who doesn't talk much.",
+        "This morning Nives is very upset. “The box with the money isn't in the office any more! And Paolo isn't in his room!”",
         "I go and look outside. In the snow there are the footprints of just one person. Someone went out, and nobody came back."
       ],
       "choices": [
@@ -77,11 +77,11 @@
     {
       "id": "macchina",
       "text": [
-        "Le impronte vanno fino alla macchina di Livio. È ancora lì, sotto la neve. E dentro c'è Livio! Ha molto freddo, e quasi non riesce a parlare.",
+        "Le impronte vanno fino alla macchina di Paolo. È ancora lì, sotto la neve. E dentro c'è Paolo! Ha molto freddo, e quasi non riesce a parlare.",
         "«Non sono riuscito a dormire» dice, «e alle due sono andato a prendere un libro in macchina. Ma nella neve mi sono fatto male, e non posso più camminare. Ho chiamato aiuto, ma nessuno mi ha sentito»."
       ],
       "english": [
-        "The footprints go as far as Livio's car. It's still there, under the snow. And Livio is inside! He's very cold, and he can hardly speak.",
+        "The footprints go as far as Paolo's car. It's still there, under the snow. And Paolo is inside! He's very cold, and he can hardly speak.",
         "“I couldn't sleep,” he says, “and at two I went to get a book from the car. But I hurt myself in the snow, and I can't walk any more. I called for help, but nobody heard me.”"
       ],
       "choices": [
@@ -89,7 +89,7 @@
           "english": "Ask him where the money is.",
           "answers": [
             "Dove sono i soldi?",
-            "Livio, dove sono i soldi?"
+            "Paolo, dove sono i soldi?"
           ],
           "to": "soldi"
         },
@@ -111,20 +111,20 @@
         "«I soldi di Nives. Erano in ufficio, e adesso non ci sono più».",
         "«Non sono stato io! Può guardare dove vuole».",
         "Cerco dappertutto, ma in macchina la scatola non c'è.",
-        "«Però c'era qualcuno in ufficio» dice Livio, «quando sono andato fuori. Non l'ho visto, ma l'ho sentito cantare».",
+        "«Però c'era qualcuno in ufficio» dice Paolo, «quando sono andato fuori. Non l'ho visto, ma l'ho sentito cantare».",
         "Qui canta solo una persona: il signor Galli.",
-        "Porto Livio dentro, vicino al fuoco. Nives, la signora Moretti e il signor Galli sono tutti lì.",
-        "«Ecco Livio!» dice Galli. «E adesso ci dica dove sono i soldi!»"
+        "Porto Paolo dentro, vicino al fuoco. Nives, la signora Moretti e il signor Galli sono tutti lì.",
+        "«Ecco Paolo!» dice Galli. «E adesso ci dica dove sono i soldi!»"
       ],
       "english": [
         "“What money?”",
         "“Nives's money. It was in the office, and now it's gone.”",
         "“It wasn't me! Look wherever you want.”",
         "I look everywhere, but the box isn't in the car.",
-        "“But there was someone in the office,” says Livio, “when I went out. I didn't see him, but I heard him singing.”",
+        "“But there was someone in the office,” says Paolo, “when I went out. I didn't see him, but I heard him singing.”",
         "Only one person sings here: Mr Galli.",
-        "I bring Livio inside, near the fire. Nives, Mrs Moretti and Mr Galli are all there.",
-        "“Here's Livio!” says Galli. “And now tell us where the money is!”"
+        "I bring Paolo inside, near the fire. Nives, Mrs Moretti and Mr Galli are all there.",
+        "“Here's Paolo!” says Galli. “And now tell us where the money is!”"
       ],
       "choices": [
         {
@@ -157,22 +157,22 @@
     {
       "id": "visto",
       "text": [
-        "«Visto no» dice Livio. «Ma quando sono andato fuori c'era qualcuno in ufficio. L'ho sentito cantare. Perché?»",
+        "«Visto no» dice Paolo. «Ma quando sono andato fuori c'era qualcuno in ufficio. L'ho sentito cantare. Perché?»",
         "«Perché i soldi di Nives erano in ufficio, e adesso non ci sono più».",
         "«E pensate che sia stato io?»",
         "Cerco dappertutto, ma in macchina la scatola non c'è.",
         "Qui canta solo una persona: il signor Galli.",
-        "Porto Livio dentro, vicino al fuoco. Nives, la signora Moretti e il signor Galli sono tutti lì.",
-        "«Ecco Livio!» dice Galli. «E adesso ci dica dove sono i soldi!»"
+        "Porto Paolo dentro, vicino al fuoco. Nives, la signora Moretti e il signor Galli sono tutti lì.",
+        "«Ecco Paolo!» dice Galli. «E adesso ci dica dove sono i soldi!»"
       ],
       "english": [
-        "“Saw, no,” says Livio. “But when I went out there was someone in the office. I heard him singing. Why?”",
+        "“Saw, no,” says Paolo. “But when I went out there was someone in the office. I heard him singing. Why?”",
         "“Because Nives's money was in the office, and now it's gone.”",
         "“And you all think it was me?”",
         "I look everywhere, but the box isn't in the car.",
         "Only one person sings here: Mr Galli.",
-        "I bring Livio inside, near the fire. Nives, Mrs Moretti and Mr Galli are all there.",
-        "“Here's Livio!” says Galli. “And now tell us where the money is!”"
+        "I bring Paolo inside, near the fire. Nives, Mrs Moretti and Mr Galli are all there.",
+        "“Here's Paolo!” says Galli. “And now tell us where the money is!”"
       ],
       "choices": [
         {
@@ -207,12 +207,12 @@
       "text": [
         "Il signor Galli sta facendo colazione, e canta.",
         "«Ha sentito qualcosa stanotte?» gli dico.",
-        "«Io? Niente. Sono andato a dormire alle dieci, e sono stato a letto fino a questa mattina. Ma è chiaro che è stato Livio. È uscito alle due, con la scatola in mano»."
+        "«Io? Niente. Sono andato a dormire alle dieci, e sono stato a letto fino a questa mattina. Ma è chiaro che è stato Paolo. È uscito alle due, con la scatola in mano»."
       ],
       "english": [
         "Mr Galli is having breakfast, and singing.",
         "“Did you hear anything last night?” I say to him.",
-        "“Me? Nothing. I went to sleep at ten, and I was in bed until this morning. But it's clear that it was Livio. He went out at two, with the box in his hand.”"
+        "“Me? Nothing. I went to sleep at ten, and I was in bed until this morning. But it's clear that it was Paolo. He went out at two, with the box in his hand.”"
       ],
       "choices": [
         {
@@ -233,10 +233,10 @@
           "to": "moretti"
         },
         {
-          "english": "Tell Nives that it was Livio.",
+          "english": "Tell Nives that it was Paolo.",
           "answers": [
-            "Nives, è stato Livio.",
-            "È stato Livio."
+            "Nives, è stato Paolo.",
+            "È stato Paolo."
           ],
           "to": "attesa"
         }
@@ -281,26 +281,26 @@
         "«Io di notte non riesco a dormire» dice. «Alle due ho sentito la porta: qualcuno è uscito. E dopo c'era ancora qualcuno in ufficio. La mia stanza è proprio lì sopra».",
         "«Dopo? È sicura?»",
         "«Sì. Una persona è andata fuori, e un'altra era ancora in ufficio».",
-        "Livio è andato fuori. Allora non è stato lui: in ufficio c'era un altro, e quella persona è ancora qui!"
+        "Paolo è andato fuori. Allora non è stato lui: in ufficio c'era un altro, e quella persona è ancora qui!"
       ],
       "english": [
         "Mrs Moretti is near the fire, with a book.",
         "“I can't sleep at night,” she says. “At two I heard the door: someone went out. And after that there was still someone in the office. My room is right above it.”",
         "“After that? Are you sure?”",
         "“Yes. One person went out, and another was still in the office.”",
-        "Livio went out. So it wasn't him: there was someone else in the office, and that person is still here!"
+        "Paolo went out. So it wasn't him: there was someone else in the office, and that person is still here!"
       ],
       "choices": [
         {
-          "english": "Go and look for Livio.",
+          "english": "Go and look for Paolo.",
           "answers": [
-            "Devo trovare Livio.",
-            "Voglio trovare Livio."
+            "Devo trovare Paolo.",
+            "Voglio trovare Paolo."
           ],
           "to": "trovo"
         },
         {
-          "english": "Go back to Galli and ask him how he knows that Livio went out.",
+          "english": "Go back to Galli and ask him how he knows that Paolo went out.",
           "answers": [
             "Signor Galli, come lo sa?",
             "Come lo sa?"
@@ -312,24 +312,24 @@
     {
       "id": "trovo",
       "text": [
-        "Le impronte vanno fino alla macchina di Livio. È ancora lì, sotto la neve. E dentro c'è Livio! Ha molto freddo, e quasi non riesce a parlare.",
+        "Le impronte vanno fino alla macchina di Paolo. È ancora lì, sotto la neve. E dentro c'è Paolo! Ha molto freddo, e quasi non riesce a parlare.",
         "«Non sono riuscito a dormire» dice, «e alle due sono andato a prendere un libro in macchina. Ma nella neve mi sono fatto male, e non posso più camminare. Ho chiamato aiuto, ma nessuno mi ha sentito».",
         "«E in ufficio c'era qualcuno?»",
         "«Sì. Non l'ho visto, ma l'ho sentito cantare. Perché?»",
         "«Perché i soldi di Nives non ci sono più».",
         "Qui canta solo una persona: il signor Galli.",
-        "Porto Livio dentro, vicino al fuoco. Nives, la signora Moretti e il signor Galli sono tutti lì.",
-        "«Ecco Livio!» dice Galli. «E adesso ci dica dove sono i soldi!»"
+        "Porto Paolo dentro, vicino al fuoco. Nives, la signora Moretti e il signor Galli sono tutti lì.",
+        "«Ecco Paolo!» dice Galli. «E adesso ci dica dove sono i soldi!»"
       ],
       "english": [
-        "The footprints go as far as Livio's car. It's still there, under the snow. And Livio is inside! He's very cold, and he can hardly speak.",
+        "The footprints go as far as Paolo's car. It's still there, under the snow. And Paolo is inside! He's very cold, and he can hardly speak.",
         "“I couldn't sleep,” he says, “and at two I went to get a book from the car. But I hurt myself in the snow, and I can't walk any more. I called for help, but nobody heard me.”",
         "“And was there anyone in the office?”",
         "“Yes. I didn't see him, but I heard him singing. Why?”",
         "“Because Nives's money is gone.”",
         "Only one person sings here: Mr Galli.",
-        "I bring Livio inside, near the fire. Nives, Mrs Moretti and Mr Galli are all there.",
-        "“Here's Livio!” says Galli. “And now tell us where the money is!”"
+        "I bring Paolo inside, near the fire. Nives, Mrs Moretti and Mr Galli are all there.",
+        "“Here's Paolo!” says Galli. “And now tell us where the money is!”"
       ],
       "choices": [
         {
@@ -366,10 +366,10 @@
         "«Alle due? Ma alle due lei era a letto, ha detto».",
         "Galli non canta più.",
         "«La scatola è nella mia stanza» dice. «Ho perso il lavoro, e devo dei soldi a molte persone. Per favore, non dica niente a Nives! Vengo qui da otto anni».",
-        "«E Livio?»",
+        "«E Paolo?»",
         "«È andato verso la sua macchina, senza la scatola. Non l'ho visto tornare».",
         "«E non ha detto niente? Con questo freddo?»",
-        "Vado subito fuori. Livio è in macchina: nella neve si è fatto male, e non può camminare. Ha molto freddo, ma è vivo. Lo porto dentro, vicino al fuoco.",
+        "Vado subito fuori. Paolo è in macchina: nella neve si è fatto male, e non può camminare. Ha molto freddo, ma è vivo. Lo porto dentro, vicino al fuoco.",
         "«Quando sono andato fuori» mi dice, «c'era qualcuno in ufficio».",
         "Galli mi aspetta. Che cosa gli dico?"
       ],
@@ -378,10 +378,10 @@
         "“At two? But at two you were in bed, you said.”",
         "Galli isn't singing any more.",
         "“The box is in my room,” he says. “I've lost my job, and I owe a lot of people money. Please, don't say anything to Nives! I've been coming here for eight years.”",
-        "“And Livio?”",
+        "“And Paolo?”",
         "“He went towards his car, without the box. I didn't see him come back.”",
         "“And you didn't say anything? In this cold?”",
-        "I go straight outside. Livio is in his car: he hurt himself in the snow, and he can't walk. He's very cold, but he's alive. I bring him inside, near the fire.",
+        "I go straight outside. Paolo is in his car: he hurt himself in the snow, and he can't walk. He's very cold, but he's alive. I bring him inside, near the fire.",
         "“When I went out,” he tells me, “there was someone in the office.”",
         "Galli is waiting for me. What do I tell him?"
       ],
@@ -409,13 +409,13 @@
       "id": "solo",
       "text": [
         "Vado in cucina con il signor Galli.",
-        "«Stanotte c'era qualcuno in ufficio» gli dico, «e Livio l'ha sentito cantare. Qui canta solo lei».",
+        "«Stanotte c'era qualcuno in ufficio» gli dico, «e Paolo l'ha sentito cantare. Qui canta solo lei».",
         "Galli non mi guarda più negli occhi.",
         "«La scatola è nella mia stanza» dice. «Ho perso il lavoro, e devo dei soldi a molte persone. Per favore, non dica niente a Nives! Vengo qui da otto anni»."
       ],
       "english": [
         "I go into the kitchen with Mr Galli.",
-        "“Last night there was someone in the office,” I tell him, “and Livio heard him singing. You're the only one who sings here.”",
+        "“Last night there was someone in the office,” I tell him, “and Paolo heard him singing. You're the only one who sings here.”",
         "Galli doesn't look me in the eye any more.",
         "“The box is in my room,” he says. “I've lost my job, and I owe a lot of people money. Please, don't say anything to Nives! I've been coming here for eight years.”"
       ],
@@ -442,15 +442,15 @@
     {
       "id": "tutti",
       "text": [
-        "«Stanotte Livio ha sentito cantare in ufficio» dico. «E qui canta solo lui».",
-        "«Non è vero!» dice lui. «È stato Livio, è chiaro! È lui che è andato fuori!»",
+        "«Stanotte Paolo ha sentito cantare in ufficio» dico. «E qui canta solo lui».",
+        "«Non è vero!» dice lui. «È stato Paolo, è chiaro! È lui che è andato fuori!»",
         "«Sì, alle due» dice la signora Moretti. «E dopo, c'era ancora qualcuno in ufficio. La mia stanza è lì sopra, e di notte non riesco a dormire».",
         "Galli va nella sua stanza e torna con la scatola. «Ho perso il lavoro» dice, «e devo dei soldi a molte persone».",
         "«Viene qui da otto anni!» dice Nives. «Perché non mi ha chiesto aiuto?» Poi mi guarda. «E adesso che cosa faccio?»"
       ],
       "english": [
-        "“Last night Livio heard singing in the office,” I say. “And he's the only one who sings here.”",
-        "“It isn't true!” he says. “It was Livio, that's clear! He's the one who went out!”",
+        "“Last night Paolo heard singing in the office,” I say. “And he's the only one who sings here.”",
+        "“It isn't true!” he says. “It was Paolo, that's clear! He's the one who went out!”",
         "“Yes, at two,” says Mrs Moretti. “And after that, there was still someone in the office. My room is above it, and I can't sleep at night.”",
         "Galli goes to his room and comes back with the box. “I've lost my job,” he says, “and I owe a lot of people money.”",
         "“You've been coming here for eight years!” says Nives. “Why didn't you ask me for help?” Then she looks at me. “And what do I do now?”"
@@ -550,27 +550,27 @@
       "id": "polizia",
       "text": [
         "La sera la strada è di nuovo aperta, e arriva la polizia. Il signor Galli va via con loro. Non canta.",
-        "Nives va a chiedere scusa a Livio. «Pensavo che fosse stato lei» gli dice. «La stanza non la deve pagare».",
-        "L'anno dopo Livio torna, e torna anche la signora Moretti. Il signor Galli no.",
+        "Nives va a chiedere scusa a Paolo. «Pensavo che fosse stato lei» gli dice. «La stanza non la deve pagare».",
+        "L'anno dopo Paolo torna, e torna anche la signora Moretti. Il signor Galli no.",
         "Nives ha i suoi soldi, e io so che è giusto così. Ma a colazione c'è troppo silenzio."
       ],
       "english": [
         "In the evening the road is open again, and the police come. Mr Galli leaves with them. He isn't singing.",
-        "Nives goes and apologises to Livio. “I thought it was you,” she tells him. “You don't have to pay for the room.”",
-        "The next year Livio comes back, and so does Mrs Moretti. Mr Galli doesn't.",
+        "Nives goes and apologises to Paolo. “I thought it was you,” she tells him. “You don't have to pay for the room.”",
+        "The next year Paolo comes back, and so does Mrs Moretti. Mr Galli doesn't.",
         "Nives has her money, and I know it was the right thing. But at breakfast it's too quiet."
       ]
     },
     {
       "id": "lavoro",
       "text": [
-        "Nives ci pensa a lungo. «Va bene» dice poi al signor Galli. «Ma prima deve chiedere scusa a Livio».",
+        "Nives ci pensa a lungo. «Va bene» dice poi al signor Galli. «Ma prima deve chiedere scusa a Paolo».",
         "E lui lo fa.",
         "Adesso Galli lavora con me in cucina. La sera canta per gli ospiti. Non è molto bravo, ma piace a tutti.",
         "La scatola con i soldi è di nuovo in ufficio, e lì resta."
       ],
       "english": [
-        "Nives thinks about it for a long time. “All right,” she says to Mr Galli then. “But first you have to apologise to Livio.”",
+        "Nives thinks about it for a long time. “All right,” she says to Mr Galli then. “But first you have to apologise to Paolo.”",
         "And he does.",
         "Now Galli works with me in the kitchen. In the evening he sings for the guests. He isn't very good, but everyone likes him.",
         "The box with the money is back in the office, and there it stays."
@@ -583,7 +583,7 @@
         "Galli va in ufficio, e adesso la scatola è lì, a terra, dietro la porta.",
         "«Nives» dico dopo un'ora, «hai provato a guardare dietro la porta?»",
         "E lei trova la scatola. «Come sono stupida!» dice. «E io che pensavo male di quel povero ragazzo!»",
-        "Livio mi guarda. Stanotte ha sentito qualcuno in ufficio, ma non dice niente.",
+        "Paolo mi guarda. Stanotte ha sentito qualcuno in ufficio, ma non dice niente.",
         "La sera la strada è aperta, e il signor Galli parte. Non torna più.",
         "«È venuto qui per otto anni!» dice spesso Nives. «Perché non viene più?» Io lo so, ma non glielo dico."
       ],
@@ -592,7 +592,7 @@
         "Galli goes into the office, and now the box is there, on the floor, behind the door.",
         "“Nives,” I say an hour later, “have you tried looking behind the door?”",
         "And she finds the box. “How stupid of me!” she says. “And there I was thinking badly of that poor boy!”",
-        "Livio looks at me. He heard someone in the office last night, but he says nothing.",
+        "Paolo looks at me. He heard someone in the office last night, but he says nothing.",
         "In the evening the road is open, and Mr Galli leaves. He never comes back.",
         "“He came here for eight years!” Nives often says. “Why doesn't he come any more?” I know, but I don't tell her."
       ]
@@ -601,13 +601,13 @@
       "id": "ospedale",
       "text": [
         "La sera la strada è aperta. Il signor Galli paga la stanza e va via. Poi arriva la polizia, e un poliziotto va a vedere dove vanno le impronte.",
-        "Livio è nella sua macchina. Nella neve si è fatto male, e non può camminare. Ha tanto freddo che non riesce a parlare. E la scatola non c'è.",
+        "Paolo è nella sua macchina. Nella neve si è fatto male, e non può camminare. Ha tanto freddo che non riesce a parlare. E la scatola non c'è.",
         "Resta in ospedale per un mese, ma alla fine sta bene. I soldi di Nives, invece, non ci sono più. E nemmeno il signor Galli.",
         "Le impronte erano lì, davanti alla porta. Potevo andare a guardare, e non l'ho fatto."
       ],
       "english": [
         "In the evening the road is open. Mr Galli pays for his room and leaves. Then the police arrive, and a policeman goes to see where the footprints lead.",
-        "Livio is in his car. He hurt himself in the snow, and he can't walk. He's so cold that he can't speak. And the box isn't there.",
+        "Paolo is in his car. He hurt himself in the snow, and he can't walk. He's so cold that he can't speak. And the box isn't there.",
         "He's in hospital for a month, but in the end he's fine. Nives's money, on the other hand, is gone. And so is Mr Galli.",
         "The footprints were there, right outside the door. I could have gone to look, and I didn't."
       ]
