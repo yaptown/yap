@@ -14,10 +14,9 @@ use unicode_segmentation::UnicodeSegmentation;
 
 static CLIENT: LazyLock<ChatClient> = LazyLock::new(|| {
     let key = std::env::var("GEMINI_API_KEY").expect("GEMINI_API_KEY must be set");
-    ChatClient::new(&key, "gemini-4-argon")
+    ChatClient::new(&key, "gemini-helium")
         .with_url("https://generativelanguage.googleapis.com/v1beta/openai/")
-        // Argon's lowest: no thinking budget at all.
-        .with_reasoning_effort("none")
+        .with_reasoning_effort("minimal")
         .with_max_concurrent_requests(10)
         .with_failover(
             ChatClient::from_env("gpt-6-sol")

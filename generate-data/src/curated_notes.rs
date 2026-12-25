@@ -23,7 +23,8 @@ const EARLY_GRAMS: usize = 400;
 
 static FLASH: LazyLock<ChatClient> =
     LazyLock::new(|| gemini("gemini-3.8-flash").with_reasoning_effort("low"));
-static ARGON: LazyLock<ChatClient> = LazyLock::new(|| gemini("gemini-4-argon"));
+static NOTE_WRITER: LazyLock<ChatClient> =
+    LazyLock::new(|| gemini("gemini-4-carbon").with_cache_fallback(gemini("gemini-4-argon")));
 
 fn gemini(model: &str) -> ChatClient {
     let key = std::env::var("GEMINI_API_KEY").unwrap_or_default();
@@ -114,7 +115,7 @@ pub async fn curate(
             }
         })
         .collect();
-    let explanations = ARGON
+    let explanations = NOTE_WRITER
         .batch_chat_with_system_prompt_fn::<_, _, Explanation>(
             &explain_prompt(target, native),
             &flagged,
@@ -128,7 +129,7 @@ pub async fn curate(
     let mut curated = 0;
     for ((slot, _), explanation) in explanations {
         let explanation = match explanation {
-            // Cards show plain text, and argon sometimes *emphasizes*.
+            // Cards show plain text, and the model sometimes *emphasizes*.
             Ok(explanation) => explanation.explanation.trim().replace('*', ""),
             Err(e) => {
                 eprintln!("curated note explanation failed: {e}");

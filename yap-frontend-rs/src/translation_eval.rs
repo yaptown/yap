@@ -39,6 +39,7 @@ use weapon::data_model::Event as _;
 const CANDIDATES: &[(&str, &str)] = &[
     ("gemini-3.5-flash", "low"),
     ("gemini-4-hydrogen", "low"),
+    ("gemini-helium", "low"),
     ("gemini-4-neon", "low"),
     ("claude-sonnet-5-5", "low"),
     ("claude-opus-5-5", "low"),
