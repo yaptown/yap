@@ -81,24 +81,31 @@ async function kvGet(key) {
   return await res.text();
 }
 
-async function kvBulkPut(pairs, attempt = 1) {
-  const res = await fetch(`${KV_URL}/bulk`, {
-    method: 'PUT',
-    headers: {
-      'Authorization': `Bearer ${API_TOKEN}`,
-      'Content-Type': 'application/json',
-    },
-    body: JSON.stringify(pairs),
-  });
+// `body` is bytes from `encode`, which sit outside the JS heap. As strings, the
+// requests in flight filled it.
+const encode = (pairs) => Buffer.from(JSON.stringify(pairs));
 
-  if (!res.ok) {
-    const body = await res.text();
-    if (attempt < MAX_RETRIES) {
-      console.log(`  Retry ${attempt}/${MAX_RETRIES} (status ${res.status})...`);
+async function kvBulkPut(body) {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      const res = await fetch(`${KV_URL}/bulk`, {
+        method: 'PUT',
+        headers: {
+          'Authorization': `Bearer ${API_TOKEN}`,
+          'Content-Type': 'application/json',
+        },
+        body,
+      });
+      // Read even when it isn't needed: an unread response keeps the request,
+      // body and all, in memory.
+      const reply = await res.text();
+      if (res.ok) return;
+      throw new Error(`${res.status} ${reply}`);
+    } catch (err) {
+      if (attempt === MAX_RETRIES) throw new Error(`KV bulk put failed after ${MAX_RETRIES} attempts`, { cause: err });
+      console.log(`  Retry ${attempt}/${MAX_RETRIES} (${err.message})...`);
       await new Promise(r => setTimeout(r, 1000 * attempt));
-      return kvBulkPut(pairs, attempt + 1);
     }
-    throw new Error(`KV bulk put failed after ${MAX_RETRIES} attempts: ${res.status} ${body}`);
   }
 }
 
@@ -135,7 +142,7 @@ async function expect(digest) {
 const putState = (manifests, digest) => Promise.all([
   ...Object.entries(manifests).map(([course, manifest]) => [manifestKey(course), JSON.stringify(manifest)]),
   [DIGEST_KEY, digest],
-].map(([key, value]) => kvBulkPut([{ key, value }])));
+].map(([key, value]) => kvBulkPut(encode([{ key, value }]))));
 
 async function main() {
   const { files, manifests, digest } = localState();
@@ -159,7 +166,7 @@ async function main() {
   const worker = async () => {
     while (changed.length > 0) {
       const batch = changed.splice(0, BATCH_SIZE);
-      await kvBulkPut(batch.map(key => ({ key, value: fs.readFileSync(files.get(key), 'utf-8') })));
+      await kvBulkPut(encode(batch.map(key => ({ key, value: fs.readFileSync(files.get(key), 'utf-8') }))));
       uploaded += batch.length;
       console.log(`  ${uploaded} keys uploaded so far`);
     }
