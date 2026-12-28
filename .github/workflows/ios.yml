@@ -6,34 +6,33 @@ env:
   CARGO_TERM_COLOR: always
 jobs:
   ios:
-    runs-on: macos-latest
+    runs-on:
+      - nscloud-macos-tahoe-arm64-6x14-with-cache
+      - nscloud-cache-tag-yap-ios
+      - nscloud-cache-size-40gb
     steps:
       - uses: actions/checkout@v7
         with:
-          lfs: false
-      - name: Pull LFS language packs
-        run: git lfs pull --include="out/*_for_*/language_data_*.rkyv"
-      # Must match rust-toolchain.toml: cargo uses that pinned toolchain, so
-      # targets installed on any other channel are invisible to it.
-      - uses: dtolnay/rust-toolchain@master
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/generate-data/data/tatoeba/
+            !/generate-data/data/*/audio/
+            !/generate-data/data/*/sentence-sources/*
+            /generate-data/data/*/sentence-sources/anki-decks/
+            !/generate-data/data/*/canonical_morphemes.tsv
+            !/generate-data/data/*/usage_inventories.jsonl
+            !/out/**/*.jsonl
+            !/out/**/*.md
+      - uses: ./.github/actions/rust
         with:
-          toolchain: "1.96.0"
           targets: aarch64-apple-ios,aarch64-apple-ios-sim
-      - uses: actions/cache@v6
-        with:
-          path: |
-            ~/.cargo/registry/index/
-            ~/.cargo/registry/cache/
-            ~/.cargo/git/db/
-            target/
-          key: ${{ runner.os }}-cargo-ios-${{ hashFiles('**/Cargo.lock') }}
-          restore-keys: |
-            ${{ runner.os }}-cargo-ios-
       - name: Install Bridgerton CLI
-        run: cargo install-bridgerton
+        run: cargo install-bridgerton --root ~/.cargo-tools
       - name: Install XcodeGen
         run: brew install xcodegen
       - name: Build simulator app
         run: cargo xtask ios --simulator-build-only
       - name: Native Swift integration
         run: cargo xtask smoke
+      - run: scripts/ci-target.sh save

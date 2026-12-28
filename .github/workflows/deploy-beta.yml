@@ -28,50 +28,31 @@ env:
 
 jobs:
   build-and-deploy:
-    runs-on: big-runner
+    runs-on:
+      - nscloud-ubuntu-24.04-amd64-8x16-with-cache
+      # The main deploy's web build keeps this cache; here it is only read.
+      - nscloud-cache-tag-yap-web
+      - nscloud-cache-size-20gb
+      - nscloud-cache-allow-commit-from-main
     steps:
       - name: Checkout
         uses: actions/checkout@v7
         with:
-          lfs: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/generate-data/data/tatoeba/
+            !/generate-data/data/*/audio/
+            !/generate-data/data/*/sentence-sources/*
+            /generate-data/data/*/sentence-sources/anki-decks/
+            !/generate-data/data/*/canonical_morphemes.tsv
+            !/generate-data/data/*/usage_inventories.jsonl
+            !/out/**/*.jsonl
+            !/out/**/*.md
 
-      - name: Pull LFS rkyv files
-        run: git lfs pull --include="out/*_for_*/language_data_*.rkyv"
+      - uses: ./.github/actions/rust
 
-      - name: Setup Rust toolchain
-        uses: dtolnay/rust-toolchain@master
-        with:
-          toolchain: "1.96.0"
-          targets: wasm32-unknown-unknown
-
-      - name: Cache cargo
-        uses: actions/cache@v6
-        with:
-          path: |
-            ~/.cargo/registry/index/
-            ~/.cargo/registry/cache/
-            ~/.cargo/git/db/
-            target/
-          key: ${{ runner.os }}-cargo-web-${{ hashFiles('**/Cargo.lock') }}
-          restore-keys: |
-            ${{ runner.os }}-cargo-web-
-            ${{ runner.os }}-cargo-
-
-      - name: Install Bridgerton CLI
-        run: cargo install-bridgerton
-
-      - name: Install wasm-pack
-        run: curl https://rustwasm.github.io/wasm-pack/installer/init.sh -sSf | sh
-
-      - name: Setup Node
-        uses: actions/setup-node@v7
-        with:
-          node-version: 24
-
-      - name: Install pnpm
-        uses: pnpm/action-setup@v6
-        with:
-          version: 10
+      - uses: ./.github/actions/web
 
       - name: Build WASM module
         # To point beta at a non-production backend, add

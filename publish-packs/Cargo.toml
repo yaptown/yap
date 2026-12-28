@@ -6,6 +6,7 @@ edition = "2024"
 [dependencies]
 language-utils = { path = "../language-utils" }
 tokio.workspace = true
+futures.workspace = true
 reqwest = { workspace = true, features = ["stream"] }
 xxhash-rust.workspace = true
 memmap2 = "0.9.11"

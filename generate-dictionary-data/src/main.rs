@@ -5,6 +5,7 @@ use language_utils::{
     Atom, COURSES, Course, GramDefinition, Language, PartOfSpeech, SentenceGram, WordType,
 };
 use lasso::Spur;
+use rayon::prelude::*;
 use rustc_hash::FxHashMap;
 use serde::Serialize;
 use std::path::Path;
@@ -827,225 +828,242 @@ fn pick_gramlist_sentence(page: &PageEntry) -> Option<String> {
     Some(sentences.swap_remove(index))
 }
 
+/// What a course adds to the files that span courses.
+struct CourseSummary {
+    manifest: serde_json::Value,
+    /// Each gram with its example sentence, in page order.
+    gramlist: Vec<(String, String)>,
+}
+
+/// Write one course's files. `None` if it has no language pack.
+fn write_course(
+    course: &Course,
+    out_dir: &Path,
+    data_out_dir: &Path,
+) -> Result<Option<CourseSummary>> {
+    let dir_name = course_dir_name(course);
+    let course_dir = out_dir.join(&dir_name);
+
+    if !course_dir
+        .join(language_utils::language_pack::CORE_FILENAME)
+        .exists()
+    {
+        eprintln!(
+            "Skipping {} (no language pack in {})",
+            dir_name,
+            course_dir.display()
+        );
+        return Ok(None);
+    }
+
+    eprintln!("Loading {dir_name} ...");
+    let language_pack = load_language_pack(&course_dir)?;
+
+    eprintln!("Extracting dictionary data for {dir_name} ...");
+    let course_data = extract_pages(&language_pack, course);
+
+    let gramlist = course_data
+        .pages
+        .iter()
+        .filter_map(|page| {
+            let text = single_line(&page.display_text);
+            (!text.is_empty()).then_some(())?;
+            Some((text, pick_gramlist_sentence(page)?))
+        })
+        .collect();
+
+    let slug = course_slug(course);
+
+    // Write per-page JSON files for entry pages (avoids loading everything into memory)
+    let pages_dir = data_out_dir.join(&slug);
+    std::fs::create_dir_all(&pages_dir)?;
+    for page in &course_data.pages {
+        let page_path = pages_dir.join(format!("{}.json", page.slug));
+        let page_json = serde_json::to_string(page)?;
+        std::fs::write(&page_path, page_json)?;
+    }
+
+    // Build PageIndexEntry list for all pages
+    let all_index_entries: Vec<PageIndexEntry> = course_data
+        .pages
+        .iter()
+        .map(|p| PageIndexEntry {
+            slug: p.slug.clone(),
+            display_text: p.display_text.clone(),
+            best_frequency_rank: p.best_frequency_rank,
+            first_sense_preview: p.senses.first().map(|s| SensePreview {
+                is_phrase: s.is_phrase,
+                pronunciation: s.pronunciation.clone(),
+                prefix: s.prefix.clone(),
+                definition_preview: get_definition_preview(s),
+            }),
+        })
+        .collect();
+
+    // Write top-1000 JSON files: combined, words-only, phrases-only
+    let listing_dir = data_out_dir.join(&slug);
+    let top_combined: Vec<_> = all_index_entries.iter().take(1000).cloned().collect();
+    let top_words: Vec<_> = all_index_entries
+        .iter()
+        .filter(|e| !e.first_sense_preview.as_ref().is_some_and(|s| s.is_phrase))
+        .take(1000)
+        .cloned()
+        .collect();
+    let top_phrases: Vec<_> = all_index_entries
+        .iter()
+        .filter(|e| e.first_sense_preview.as_ref().is_some_and(|s| s.is_phrase))
+        .take(1000)
+        .cloned()
+        .collect();
+    for (name, entries) in [
+        ("top-1000", &top_combined),
+        ("top-1000-words", &top_words),
+        ("top-1000-phrases", &top_phrases),
+    ] {
+        let path = listing_dir.join(format!("{name}.json"));
+        std::fs::write(&path, serde_json::to_string(entries)?)?;
+        eprintln!(
+            "Wrote {name} ({} entries) to {}",
+            entries.len(),
+            path.display()
+        );
+    }
+
+    // Group pages by first letter and write per-letter JSON files
+    let letter_dir = listing_dir.join("letter");
+    std::fs::create_dir_all(&letter_dir)?;
+
+    let mut letter_groups: indexmap::IndexMap<String, Vec<PageIndexEntry>> =
+        indexmap::IndexMap::new();
+    for entry in &all_index_entries {
+        let first_char = entry.display_text.chars().next().unwrap_or('?');
+        let letter = if first_char.is_alphabetic() {
+            use unicode_normalization::UnicodeNormalization;
+            first_char
+                .to_uppercase()
+                .to_string()
+                .nfd()
+                .next()
+                .unwrap_or(first_char)
+                .to_uppercase()
+                .to_string()
+        } else {
+            first_char.to_string()
+        };
+        letter_groups.entry(letter).or_default().push(entry.clone());
+    }
+
+    let mut letters_manifest: Vec<LetterEntry> = Vec::new();
+    for (letter, entries) in &letter_groups {
+        // Write per-letter file
+        let letter_path = letter_dir.join(format!("{letter}.json"));
+        std::fs::write(&letter_path, serde_json::to_string(&entries)?)?;
+
+        // Top 3 most common words for this letter (already frequency-sorted)
+        let preview_words: Vec<String> = entries
+            .iter()
+            .filter(|e| e.first_sense_preview.as_ref().is_none_or(|p| !p.is_phrase))
+            .take(3)
+            .map(|e| e.display_text.clone())
+            .collect();
+
+        letters_manifest.push(LetterEntry {
+            letter: letter.clone(),
+            count: entries.len(),
+            preview_words,
+        });
+    }
+    letters_manifest.sort_by(|a, b| a.letter.cmp(&b.letter));
+
+    let letters_path = listing_dir.join("letters.json");
+    std::fs::write(&letters_path, serde_json::to_string(&letters_manifest)?)?;
+
+    eprintln!(
+        "Wrote {} letter indexes + letters manifest ({} pages, {} senses)",
+        letter_groups.len(),
+        course_data.total_pages,
+        course_data.total_senses,
+    );
+
+    // Generate search index
+    let search_dir = Path::new("static-site/public/search");
+    std::fs::create_dir_all(search_dir)?;
+
+    let mut results: Vec<(String, String, String)> = Vec::new(); // (slug, display_text, preview)
+    let mut keys: Vec<(String, usize)> = Vec::new(); // (search_key, page_index)
+
+    for (page_idx, page) in course_data.pages.iter().enumerate() {
+        let preview = page
+            .senses
+            .first()
+            .map(get_definition_preview)
+            .unwrap_or_default();
+        results.push((
+            page.slug.clone(),
+            page.display_text.clone(),
+            preview.clone(),
+        ));
+
+        // Target language key
+        keys.push((page.display_text.to_lowercase(), page_idx));
+
+        // Native language keys from definition preview
+        for part in preview.split(';') {
+            let trimmed = part.trim().to_lowercase();
+            if !trimmed.is_empty() {
+                keys.push((trimmed, page_idx));
+            }
+        }
+    }
+
+    keys.sort_by(|a, b| a.0.cmp(&b.0));
+
+    let search_index = serde_json::json!({
+        "k": keys.iter().map(|(k, i)| serde_json::json!([k, i])).collect::<Vec<_>>(),
+        "r": results.iter().map(|(s, d, p)| serde_json::json!([s, d, p])).collect::<Vec<_>>(),
+    });
+    let search_path = search_dir.join(format!("{slug}.json"));
+    std::fs::write(&search_path, serde_json::to_string(&search_index)?)?;
+    eprintln!("Wrote search index to {}", search_path.display());
+
+    let manifest = serde_json::json!({
+        "slug": slug,
+        "target_language": course.target_language.to_string(),
+        "native_language": course.native_language.to_string(),
+        "total_pages": course_data.total_pages,
+        "total_senses": course_data.total_senses,
+    });
+    Ok(Some(CourseSummary { manifest, gramlist }))
+}
+
 fn main() -> Result<()> {
     let out_dir = Path::new("out");
     let data_out_dir = Path::new("static-site/src/data");
     std::fs::create_dir_all(data_out_dir)?;
 
-    let mut courses_manifest: Vec<serde_json::Value> = Vec::new();
+    // A course's pages take up to 2.5 GB before they are written.
+    let summaries = rayon::ThreadPoolBuilder::new()
+        .num_threads(4)
+        .build()?
+        .install(|| {
+            COURSES
+                .par_iter()
+                .map(|course| write_course(course, out_dir, data_out_dir))
+                .collect::<Result<Vec<_>>>()
+        })?;
 
+    let mut courses_manifest: Vec<serde_json::Value> = Vec::new();
     // Gramlist rows per target language, keyed by gram text so a language that
     // is the target of more than one course contributes each gram once.
     let mut gramlists: std::collections::BTreeMap<Language, indexmap::IndexMap<String, String>> =
         std::collections::BTreeMap::new();
-
-    for course in COURSES {
-        let dir_name = course_dir_name(course);
-        let course_dir = out_dir.join(&dir_name);
-
-        if !course_dir
-            .join(language_utils::language_pack::CORE_FILENAME)
-            .exists()
-        {
-            eprintln!(
-                "Skipping {} (no language pack in {})",
-                dir_name,
-                course_dir.display()
-            );
-            continue;
+    for (course, summary) in COURSES.iter().zip(summaries) {
+        let Some(summary) = summary else { continue };
+        courses_manifest.push(summary.manifest);
+        let rows = gramlists.entry(course.target_language).or_default();
+        for (text, sentence) in summary.gramlist {
+            rows.entry(text).or_insert(sentence);
         }
-
-        eprintln!("Loading {dir_name} ...");
-        let language_pack = load_language_pack(&course_dir)?;
-
-        eprintln!("Extracting dictionary data for {dir_name} ...");
-        let course_data = extract_pages(&language_pack, course);
-
-        // Collect this course's contribution to its target language's gramlist.
-        {
-            let rows = gramlists.entry(course.target_language).or_default();
-            let mut kept = 0usize;
-            let mut no_sentence = 0usize;
-            for page in &course_data.pages {
-                let text = single_line(&page.display_text);
-                if text.is_empty() || rows.contains_key(&text) {
-                    continue;
-                }
-                match pick_gramlist_sentence(page) {
-                    Some(sentence) => {
-                        rows.insert(text, sentence);
-                        kept += 1;
-                    }
-                    None => no_sentence += 1,
-                }
-            }
-            eprintln!(
-                "Gramlist {}: +{kept} grams ({no_sentence} pages had no usable sentence)",
-                course.target_language,
-            );
-        }
-
-        let slug = course_slug(course);
-
-        // Write per-page JSON files for entry pages (avoids loading everything into memory)
-        let pages_dir = data_out_dir.join(&slug);
-        std::fs::create_dir_all(&pages_dir)?;
-        for page in &course_data.pages {
-            let page_path = pages_dir.join(format!("{}.json", page.slug));
-            let page_json = serde_json::to_string(page)?;
-            std::fs::write(&page_path, page_json)?;
-        }
-
-        // Build PageIndexEntry list for all pages
-        let all_index_entries: Vec<PageIndexEntry> = course_data
-            .pages
-            .iter()
-            .map(|p| PageIndexEntry {
-                slug: p.slug.clone(),
-                display_text: p.display_text.clone(),
-                best_frequency_rank: p.best_frequency_rank,
-                first_sense_preview: p.senses.first().map(|s| SensePreview {
-                    is_phrase: s.is_phrase,
-                    pronunciation: s.pronunciation.clone(),
-                    prefix: s.prefix.clone(),
-                    definition_preview: get_definition_preview(s),
-                }),
-            })
-            .collect();
-
-        // Write top-1000 JSON files: combined, words-only, phrases-only
-        let listing_dir = data_out_dir.join(&slug);
-        let top_combined: Vec<_> = all_index_entries.iter().take(1000).cloned().collect();
-        let top_words: Vec<_> = all_index_entries
-            .iter()
-            .filter(|e| !e.first_sense_preview.as_ref().is_some_and(|s| s.is_phrase))
-            .take(1000)
-            .cloned()
-            .collect();
-        let top_phrases: Vec<_> = all_index_entries
-            .iter()
-            .filter(|e| e.first_sense_preview.as_ref().is_some_and(|s| s.is_phrase))
-            .take(1000)
-            .cloned()
-            .collect();
-        for (name, entries) in [
-            ("top-1000", &top_combined),
-            ("top-1000-words", &top_words),
-            ("top-1000-phrases", &top_phrases),
-        ] {
-            let path = listing_dir.join(format!("{name}.json"));
-            std::fs::write(&path, serde_json::to_string(entries)?)?;
-            eprintln!(
-                "Wrote {name} ({} entries) to {}",
-                entries.len(),
-                path.display()
-            );
-        }
-
-        // Group pages by first letter and write per-letter JSON files
-        let letter_dir = listing_dir.join("letter");
-        std::fs::create_dir_all(&letter_dir)?;
-
-        let mut letter_groups: indexmap::IndexMap<String, Vec<PageIndexEntry>> =
-            indexmap::IndexMap::new();
-        for entry in &all_index_entries {
-            let first_char = entry.display_text.chars().next().unwrap_or('?');
-            let letter = if first_char.is_alphabetic() {
-                use unicode_normalization::UnicodeNormalization;
-                first_char
-                    .to_uppercase()
-                    .to_string()
-                    .nfd()
-                    .next()
-                    .unwrap_or(first_char)
-                    .to_uppercase()
-                    .to_string()
-            } else {
-                first_char.to_string()
-            };
-            letter_groups.entry(letter).or_default().push(entry.clone());
-        }
-
-        let mut letters_manifest: Vec<LetterEntry> = Vec::new();
-        for (letter, entries) in &letter_groups {
-            // Write per-letter file
-            let letter_path = letter_dir.join(format!("{letter}.json"));
-            std::fs::write(&letter_path, serde_json::to_string(&entries)?)?;
-
-            // Top 3 most common words for this letter (already frequency-sorted)
-            let preview_words: Vec<String> = entries
-                .iter()
-                .filter(|e| e.first_sense_preview.as_ref().is_none_or(|p| !p.is_phrase))
-                .take(3)
-                .map(|e| e.display_text.clone())
-                .collect();
-
-            letters_manifest.push(LetterEntry {
-                letter: letter.clone(),
-                count: entries.len(),
-                preview_words,
-            });
-        }
-        letters_manifest.sort_by(|a, b| a.letter.cmp(&b.letter));
-
-        let letters_path = listing_dir.join("letters.json");
-        std::fs::write(&letters_path, serde_json::to_string(&letters_manifest)?)?;
-
-        eprintln!(
-            "Wrote {} letter indexes + letters manifest ({} pages, {} senses)",
-            letter_groups.len(),
-            course_data.total_pages,
-            course_data.total_senses,
-        );
-
-        // Generate search index
-        let search_dir = Path::new("static-site/public/search");
-        std::fs::create_dir_all(search_dir)?;
-
-        let mut results: Vec<(String, String, String)> = Vec::new(); // (slug, display_text, preview)
-        let mut keys: Vec<(String, usize)> = Vec::new(); // (search_key, page_index)
-
-        for (page_idx, page) in course_data.pages.iter().enumerate() {
-            let preview = page
-                .senses
-                .first()
-                .map(get_definition_preview)
-                .unwrap_or_default();
-            results.push((
-                page.slug.clone(),
-                page.display_text.clone(),
-                preview.clone(),
-            ));
-
-            // Target language key
-            keys.push((page.display_text.to_lowercase(), page_idx));
-
-            // Native language keys from definition preview
-            for part in preview.split(';') {
-                let trimmed = part.trim().to_lowercase();
-                if !trimmed.is_empty() {
-                    keys.push((trimmed, page_idx));
-                }
-            }
-        }
-
-        keys.sort_by(|a, b| a.0.cmp(&b.0));
-
-        let search_index = serde_json::json!({
-            "k": keys.iter().map(|(k, i)| serde_json::json!([k, i])).collect::<Vec<_>>(),
-            "r": results.iter().map(|(s, d, p)| serde_json::json!([s, d, p])).collect::<Vec<_>>(),
-        });
-        let search_path = search_dir.join(format!("{slug}.json"));
-        std::fs::write(&search_path, serde_json::to_string(&search_index)?)?;
-        eprintln!("Wrote search index to {}", search_path.display());
-
-        courses_manifest.push(serde_json::json!({
-            "slug": slug,
-            "target_language": course.target_language.to_string(),
-            "native_language": course.native_language.to_string(),
-            "total_pages": course_data.total_pages,
-            "total_senses": course_data.total_senses,
-        }));
     }
 
     // One gramlist per target language: `<gram>\t<example sentence>` per line.

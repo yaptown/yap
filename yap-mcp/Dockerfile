@@ -1,3 +1,4 @@
+# syntax=docker/dockerfile:1
 # Build with the repo root as context: `flyctl deploy --config yap-mcp/fly.toml`
 # Pin the Rust version (keep in sync with rust-toolchain.toml) AND the distro —
 # builder and runtime must be the same distro or the binary hits glibc
@@ -83,10 +84,9 @@ COPY Cargo.lock .
 # the trimmed workspace's other members don't enable features the final
 # build never uses (audio-codec's default `full` needs libopus/cmake).
 RUN cargo chef cook --release --recipe-path recipe.json --package yap-mcp
-# out/ before the sources: yap-frontend-rs include_str!s the showcase.json and
-# language_data.hash files, and this layer (rkyv packs included) is huge and
-# rarely changes — keep it above the every-commit source layers.
-COPY out out
+# yap-frontend-rs include_str!s these; the packs beside them are only needed
+# at runtime.
+COPY --parents out/*/language_data.hash out/*/showcase.json ./
 # >>> cargo xtask dockerfiles: sources
 COPY yap-mcp yap-mcp
 COPY language-utils language-utils

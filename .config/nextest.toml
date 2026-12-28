@@ -1,0 +1,4 @@
+# The longest tests start first, so that none is left running alone at the end.
+[[profile.default.overrides]]
+filter = 'package(yap-frontend-rs) & test(/^simulation::|^anki_export::tests::anki_french_pack_sample$/)'
+priority = 100

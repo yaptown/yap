@@ -5,6 +5,9 @@ on:
     branches: [main]
   workflow_dispatch:
 
+# Run by hand on another branch, it checks and builds everything and deploys
+# nothing.
+
 # A newer push cancels an older run's checks and builds (so its deploy is
 # skipped), but a deploy job that has started always finishes. Only one deploy
 # runs at a time, and GitHub keeps only the newest pending one.
@@ -20,127 +23,51 @@ env:
 # every artifact builds, and immutable packs are publicly available. Pushing a
 # :sha image for a commit that later fails tests is harmless — only the gated
 # jobs deploy it. Mutable pointers advance only inside the gated deploy job.
+#
+# The machines are Namespace's, whose plan has 32 vCPUs at once: together the
+# parallel jobs are exactly that, so that none waits for another to end. Images are
+# built on Namespace's remote builders, which keep their layers.
 jobs:
   # ===== TEST PHASE =====
   checks:
     concurrency:
-      group: deploy-production-checks
+      group: deploy-production-checks-${{ github.ref }}
       cancel-in-progress: true
-    runs-on: big-runner
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v7
-        with:
-          lfs: false
-
-      - name: Pull LFS rkyv files
-        run: git lfs pull --include="out/*_for_*/language_data_*.rkyv"
-
-      - name: Setup Rust toolchain
-        uses: dtolnay/rust-toolchain@master
-        with:
-          toolchain: "1.96.0"
-          targets: wasm32-unknown-unknown
-          components: rustfmt, clippy
-
-      # Keyed on Cargo.lock so the cache is re-saved whenever dependencies
-      # change. (A constant key is a trap: actions/cache never re-saves on a
-      # primary-key hit, so the cache silently freezes at its first save and
-      # every later run recompiles everything newer than it.)
-      - name: Cache cargo
-        uses: actions/cache@v6
-        with:
-          path: |
-            ~/.cargo/registry/index/
-            ~/.cargo/registry/cache/
-            ~/.cargo/git/db/
-            target/
-          key: ${{ runner.os }}-cargo-checks-${{ hashFiles('**/Cargo.lock') }}
-          restore-keys: |
-            ${{ runner.os }}-cargo-checks-
-            ${{ runner.os }}-cargo-
-
-      - uses: taiki-e/install-action@nextest
-
-      # The g2p dependency builds the anchpop/espeak-ng fork from source with
-      # CMake (statically linked, data embedded), so the fork is compiled and
-      # exercised by the regular test run — no separate espeak job. ffmpeg is
-      # how phoneme-verify and subtitle-corpus decode audio, so their tests
-      # shell out to it. Keep this step identical in ci.yml and deploy.yml:
-      # both run the same `cargo nextest run --all` on the same runner.
-      - name: Ensure cmake and ffmpeg
-        run: |
-          command -v cmake >/dev/null && command -v ffmpeg >/dev/null ||
-            (sudo apt-get update && sudo apt-get install -y cmake ffmpeg)
-
-      - name: Rustfmt
-        run: cargo fmt --all -- --check
-
-      - name: Dockerfile workspace lists
-        run: cargo xtask dockerfiles --check
-
-      - name: Clippy
-        run: cargo clippy --workspace -- -D warnings
-
-      - name: Clippy (WASM)
-        run: cargo clippy --target wasm32-unknown-unknown -- -D warnings
-        working-directory: yap-frontend-rs
-
-      - name: Tests
-        run: cargo nextest run --all
+    uses: ./.github/workflows/ci.yml
 
   # ===== BUILD PHASE =====
   web-build:
     concurrency:
-      group: deploy-production-web-build
+      group: deploy-production-web-build-${{ github.ref }}
       cancel-in-progress: true
-    runs-on: big-runner
+    runs-on:
+      - nscloud-ubuntu-24.04-amd64-8x16-with-cache
+      - nscloud-cache-tag-yap-web
+      - nscloud-cache-size-20gb
+      - nscloud-cache-allow-commit-from-main
     outputs:
       dictionary_changed: ${{ steps.dictionary-digest.outputs.changed }}
       dictionary_digest: ${{ steps.dictionary-digest.outputs.digest }}
     steps:
-      - name: Checkout
+      - &checkout
+        name: Checkout
         uses: actions/checkout@v7
         with:
-          lfs: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/generate-data/data/tatoeba/
+            !/generate-data/data/*/audio/
+            !/generate-data/data/*/sentence-sources/*
+            /generate-data/data/*/sentence-sources/anki-decks/
+            !/generate-data/data/*/canonical_morphemes.tsv
+            !/generate-data/data/*/usage_inventories.jsonl
+            !/out/**/*.jsonl
+            !/out/**/*.md
 
-      - name: Pull LFS rkyv files
-        run: git lfs pull --include="out/*_for_*/language_data_*.rkyv"
+      - uses: ./.github/actions/rust
 
-      - name: Setup Rust toolchain
-        uses: dtolnay/rust-toolchain@master
-        with:
-          toolchain: "1.96.0"
-          targets: wasm32-unknown-unknown
-
-      - name: Cache cargo
-        uses: actions/cache@v6
-        with:
-          path: |
-            ~/.cargo/registry/index/
-            ~/.cargo/registry/cache/
-            ~/.cargo/git/db/
-            target/
-          key: ${{ runner.os }}-cargo-web-${{ hashFiles('**/Cargo.lock') }}
-          restore-keys: |
-            ${{ runner.os }}-cargo-web-
-            ${{ runner.os }}-cargo-
-
-      - name: Install Bridgerton CLI
-        run: cargo install-bridgerton
-
-      - name: Install wasm-pack
-        run: curl https://rustwasm.github.io/wasm-pack/installer/init.sh -sSf | sh
-
-      - name: Setup Node
-        uses: actions/setup-node@v7
-        with:
-          node-version: 24
-
-      - name: Install pnpm
-        uses: pnpm/action-setup@v6
-        with:
-          version: 10
+      - uses: ./.github/actions/web
 
       - name: Build WASM module
         run: CARGO_PROFILE_RELEASE_LTO=true cargo bridgerton web --package yap-frontend-rs --release
@@ -179,18 +106,19 @@ jobs:
             routes.include = ['/d/*', '/blog/*', '/sitemap*', '/robots.txt'];
             fs.writeFileSync('$DEPLOY_DIR/_routes.json', JSON.stringify(routes, null, 2));
           "
-          tar -cf deploy-output.tar deploy-output
+          tar --zstd -cf deploy-output.tar.zst deploy-output
 
       - name: Upload deploy directory
         uses: actions/upload-artifact@v7
         with:
           name: deploy-output
-          path: deploy-output.tar
+          path: deploy-output.tar.zst
+          compression-level: 0
           retention-days: 3
 
       # Compare a content digest of the generated dictionary data against the
-      # digest stored in KV. If they match, the ~200k-key KV re-upload (and the
-      # artifact shuffling for it) is skipped entirely. This is an exact
+      # digest stored in KV. If they match, the KV upload (and the artifact
+      # shuffling for it) is skipped entirely. This is an exact
       # comparison of the generated output, not a path-based heuristic.
       - name: Check whether dictionary data changed since last KV upload
         id: dictionary-digest
@@ -201,41 +129,33 @@ jobs:
 
       - name: Pack dictionary data
         if: steps.dictionary-digest.outputs.changed == 'true'
-        run: tar -cf dictionary-data.tar static-site/src/data static-site/public/search
+        run: tar --zstd -cf dictionary-data.tar.zst static-site/src/data static-site/public/search
 
       - name: Upload dictionary data
         if: steps.dictionary-digest.outputs.changed == 'true'
         uses: actions/upload-artifact@v7
         with:
           name: dictionary-data
-          path: dictionary-data.tar
+          path: dictionary-data.tar.zst
+          compression-level: 0
           retention-days: 3
+
+      - run: scripts/ci-target.sh save
 
   publish-packs:
     concurrency:
-      group: deploy-production-publish-packs
+      group: deploy-production-publish-packs-${{ github.ref }}
       cancel-in-progress: true
-    runs-on: big-runner
+    runs-on:
+      - nscloud-ubuntu-24.04-amd64-8x16-with-cache
+      - nscloud-cache-tag-yap-packs
+      - nscloud-cache-size-20gb
+      - nscloud-cache-allow-commit-from-main
     steps:
-      - uses: actions/checkout@v7
-        with:
-          lfs: false
-      - name: Pull LFS rkyv files
-        run: git lfs pull --include="out/*_for_*/language_data_*.rkyv"
-      - uses: dtolnay/rust-toolchain@master
-        with:
-          toolchain: "1.96.0"
-      - uses: actions/cache@v6
-        with:
-          path: |
-            ~/.cargo/registry/index/
-            ~/.cargo/registry/cache/
-            ~/.cargo/git/db/
-            target/
-          key: ${{ runner.os }}-cargo-publish-packs-${{ hashFiles('**/Cargo.lock') }}
-          restore-keys: |
-            ${{ runner.os }}-cargo-publish-packs-
-            ${{ runner.os }}-cargo-
+      - *checkout
+
+      - uses: ./.github/actions/rust
+
       # Content-addressed and idempotent: objects already in the bucket are
       # skipped, so this is cheap on every deploy and only ever uploads packs
       # that were regenerated. The deploy jobs gate on it so a build can never
@@ -247,19 +167,22 @@ jobs:
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 
+      # The deploy job moves the pointers with the same binary.
+      - uses: actions/upload-artifact@v7
+        with:
+          name: publish-packs
+          path: target/release/publish-packs
+          retention-days: 3
+
+      - run: scripts/ci-target.sh save
+
   backend-image:
     concurrency:
-      group: deploy-production-backend-image
+      group: deploy-production-backend-image-${{ github.ref }}
       cancel-in-progress: true
-    runs-on: big-runner
+    runs-on: nscloud-ubuntu-24.04-amd64-2x4-with-builders
     steps:
-      - name: Checkout
-        uses: actions/checkout@v7
-        with:
-          lfs: false
-
-      - name: Setup Docker Buildx
-        uses: docker/setup-buildx-action@v4
+      - *checkout
 
       - name: Setup Fly CLI
         uses: superfly/flyctl-actions/setup-flyctl@master
@@ -276,60 +199,22 @@ jobs:
           file: yap-ai-backend/Dockerfile
           push: true
           tags: registry.fly.io/yap-ai-backend:${{ github.sha }}
-          cache-from: type=registry,ref=registry.fly.io/yap-ai-backend:cache
-          cache-to: type=registry,ref=registry.fly.io/yap-ai-backend:cache,mode=max,ignore-error=true
 
   mcp-image:
     concurrency:
-      group: deploy-production-mcp-image
+      group: deploy-production-mcp-image-${{ github.ref }}
       cancel-in-progress: true
-    runs-on: big-runner
+    runs-on:
+      - nscloud-ubuntu-24.04-amd64-2x4-with-cache-with-builders
+      - nscloud-cache-tag-yap-mcp
+      - nscloud-cache-size-20gb
+      - nscloud-cache-allow-commit-from-main
     steps:
-      - name: Checkout
-        uses: actions/checkout@v7
-        with:
-          lfs: false
+      - *checkout
 
-      - name: Pull LFS rkyv files
-        run: git lfs pull --include="out/*_for_*/language_data_*.rkyv"
+      - uses: ./.github/actions/rust
 
-      - name: Setup Rust toolchain
-        uses: dtolnay/rust-toolchain@master
-        with:
-          toolchain: "1.96.0"
-          targets: wasm32-unknown-unknown
-
-      - name: Cache cargo
-        uses: actions/cache@v6
-        with:
-          path: |
-            ~/.cargo/registry/index/
-            ~/.cargo/registry/cache/
-            ~/.cargo/git/db/
-            target/
-          key: ${{ runner.os }}-cargo-web-${{ hashFiles('**/Cargo.lock') }}
-          restore-keys: |
-            ${{ runner.os }}-cargo-web-
-            ${{ runner.os }}-cargo-
-
-      - name: Install Bridgerton CLI
-        run: cargo install-bridgerton
-
-      - name: Install wasm-pack
-        run: curl https://rustwasm.github.io/wasm-pack/installer/init.sh -sSf | sh
-
-      - name: Setup Node
-        uses: actions/setup-node@v7
-        with:
-          node-version: 24
-
-      - name: Install pnpm
-        uses: pnpm/action-setup@v6
-        with:
-          version: 10
-
-      - name: Setup Docker Buildx
-        uses: docker/setup-buildx-action@v4
+      - uses: ./.github/actions/web
 
       - name: Setup Fly CLI
         uses: superfly/flyctl-actions/setup-flyctl@master
@@ -344,7 +229,7 @@ jobs:
       # imports — the WASM itself never enters the bundle, but tsc needs the
       # declarations).
       - name: Build WASM module (for widget type declarations)
-        run: CARGO_PROFILE_RELEASE_LTO=true cargo bridgerton web --package yap-frontend-rs --release
+        run: cargo bridgerton web --package yap-frontend-rs
 
       - name: Install frontend dependencies
         run: pnpm install
@@ -364,8 +249,8 @@ jobs:
           file: yap-mcp/Dockerfile
           push: true
           tags: registry.fly.io/yap-mcp:${{ github.sha }}
-          cache-from: type=registry,ref=registry.fly.io/yap-mcp:cache
-          cache-to: type=registry,ref=registry.fly.io/yap-mcp:cache,mode=max,ignore-error=true
+
+      - run: scripts/ci-target.sh save
 
   # ===== DEPLOY PHASE =====
   # Sequential within the job: advance legacy pack pointers first, then Fly,
@@ -375,13 +260,18 @@ jobs:
     concurrency:
       group: deploy-production-deploy
       cancel-in-progress: false
-    runs-on: big-runner
+    if: github.ref == 'refs/heads/main'
+    runs-on: nscloud-ubuntu-24.04-amd64-4x8
     needs: [checks, web-build, backend-image, mcp-image, publish-packs]
     steps:
       - name: Checkout
         uses: actions/checkout@v7
         with:
-          lfs: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /fly.toml
+            /scripts/
+            /out/*/language_data.hash
 
       # web-build skipped the dictionary artifact because KV already matched.
       # An older run's deploy may have changed KV since, so check again before
@@ -393,23 +283,14 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
 
-      # Metadata files are ordinary Git files: no archive/LFS download needed.
-      - uses: dtolnay/rust-toolchain@master
+      - uses: actions/download-artifact@v8
         with:
-          toolchain: "1.96.0"
-      - uses: actions/cache@v6
-        with:
-          path: |
-            ~/.cargo/registry/index/
-            ~/.cargo/registry/cache/
-            ~/.cargo/git/db/
-            target/
-          key: ${{ runner.os }}-cargo-publish-packs-${{ hashFiles('**/Cargo.lock') }}
-          restore-keys: |
-            ${{ runner.os }}-cargo-publish-packs-
-            ${{ runner.os }}-cargo-
+          name: publish-packs
+
       - name: Publish pack pointers
-        run: cargo run --release --bin publish-packs -- --pointers
+        run: |
+          chmod +x publish-packs
+          ./publish-packs --pointers
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
@@ -422,11 +303,6 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: 24
-
-      - name: Setup Python
-        uses: actions/setup-python@v6
-        with:
-          python-version: "3.11"
 
       - name: Deploy to Fly.io
         run: flyctl deploy --image registry.fly.io/yap-ai-backend:${{ github.sha }}
@@ -446,7 +322,7 @@ jobs:
           name: deploy-output
 
       - name: Unpack deploy directory
-        run: tar -xf deploy-output.tar
+        run: tar -xf deploy-output.tar.zst
 
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v4
@@ -468,7 +344,7 @@ jobs:
       - name: Upload dictionary data to KV
         if: needs.web-build.outputs.dictionary_changed == 'true'
         run: |
-          tar -xf dictionary-data.tar
+          tar -xf dictionary-data.tar.zst
           node scripts/upload-dictionary-to-kv.js
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -483,13 +359,14 @@ jobs:
     concurrency:
       group: deploy-production-deploy-mcp
       cancel-in-progress: false
-    runs-on: big-runner
+    if: github.ref == 'refs/heads/main'
+    runs-on: nscloud-ubuntu-24.04-amd64-2x4
     needs: [checks, web-build, backend-image, mcp-image, publish-packs]
     steps:
       - name: Checkout
         uses: actions/checkout@v7
         with:
-          lfs: false
+          sparse-checkout: yap-mcp
 
       - name: Setup Fly CLI
         uses: superfly/flyctl-actions/setup-flyctl@master

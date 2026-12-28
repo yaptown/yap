@@ -2459,6 +2459,7 @@ dependencies = [
  "language-utils",
  "lasso",
  "pack-builder",
+ "rayon",
  "rkyv 0.8.14",
  "rustc-hash 2.1.1",
  "serde",
@@ -5213,6 +5214,7 @@ version = "0.1.0"
 dependencies = [
  "brotli 9.1.1",
  "clap",
+ "futures",
  "language-utils",
  "memmap2",
  "reqwest 0.13.4",

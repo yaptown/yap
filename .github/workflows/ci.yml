@@ -3,63 +3,50 @@ name: Rust CI
 on:
   pull_request:
     branches: [main, master]
+  # deploy.yml runs the same checks before it deploys.
+  workflow_call:
+
+permissions:
+  contents: read
 
 env:
   CARGO_TERM_COLOR: always
-  # The runners' CMake 4 refuses audiopus_sys's bundled libopus, which declares
-  # an older minimum; 3.5 is the oldest policy CMake 4 still supports.
+  # CMake 4 refuses audiopus_sys's bundled libopus, which declares an older
+  # minimum; 3.5 is the oldest policy CMake 4 still supports.
   CMAKE_POLICY_VERSION_MINIMUM: "3.5"
+  # Enough for backtraces, and much less to link and keep than full debuginfo.
+  CARGO_PROFILE_DEV_DEBUG: line-tables-only
 
 jobs:
-  ci:
-    runs-on: big-runner
+  lint:
+    runs-on:
+      - nscloud-ubuntu-24.04-amd64-4x8-with-cache
+      - nscloud-cache-tag-yap-lint
+      - nscloud-cache-size-20gb
+      # Pull requests (forks included) read the cache but never change it.
+      - nscloud-cache-allow-commit-from-main
     steps:
-      - name: Checkout
+      # The repository is 3 GB, nearly all of it inputs and outputs of
+      # generate-data. Keep the exclusions the same in every workflow.
+      - &checkout
+        name: Checkout
         uses: actions/checkout@v7
         with:
-          lfs: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/generate-data/data/tatoeba/
+            !/generate-data/data/*/audio/
+            !/generate-data/data/*/sentence-sources/*
+            /generate-data/data/*/sentence-sources/anki-decks/
+            !/generate-data/data/*/canonical_morphemes.tsv
+            !/generate-data/data/*/usage_inventories.jsonl
+            !/out/**/*.jsonl
+            !/out/**/*.md
 
-      # Only the rkyv packs are needed (tests and generate-dictionary-data
-      # read them from disk); pulling all of LFS is several GB slower.
-      - name: Pull LFS rkyv files
-        run: git lfs pull --include="out/*_for_*/language_data_*.rkyv"
-
-      - name: Setup Rust toolchain
-        uses: dtolnay/rust-toolchain@master
+      - uses: ./.github/actions/rust
         with:
-          toolchain: "1.96.0"
-          targets: wasm32-unknown-unknown
-          components: rustfmt, clippy
-
-      # Keyed on Cargo.lock so the cache is re-saved whenever dependencies
-      # change. (A constant key is a trap: actions/cache never re-saves on a
-      # primary-key hit, so the cache silently freezes at its first save and
-      # every later run recompiles everything newer than it.)
-      - name: Cache cargo
-        uses: actions/cache@v6
-        with:
-          path: |
-            ~/.cargo/registry/index/
-            ~/.cargo/registry/cache/
-            ~/.cargo/git/db/
-            target/
-          key: ${{ runner.os }}-cargo-ci-${{ hashFiles('**/Cargo.lock') }}
-          restore-keys: |
-            ${{ runner.os }}-cargo-ci-
-            ${{ runner.os }}-cargo-
-
-      - uses: taiki-e/install-action@nextest
-
-      # The g2p dependency builds the anchpop/espeak-ng fork from source with
-      # CMake (statically linked, data embedded), so the fork is compiled and
-      # exercised by the regular test run — no separate espeak job. ffmpeg is
-      # how phoneme-verify and subtitle-corpus decode audio, so their tests
-      # shell out to it. Keep this step identical in ci.yml and deploy.yml:
-      # both run the same `cargo nextest run --all` on the same runner.
-      - name: Ensure cmake and ffmpeg
-        run: |
-          command -v cmake >/dev/null && command -v ffmpeg >/dev/null ||
-            (sudo apt-get update && sudo apt-get install -y cmake ffmpeg)
+          packs: false
 
       - name: Rustfmt
         run: cargo fmt --all -- --check
@@ -74,5 +61,28 @@ jobs:
         run: cargo clippy --target wasm32-unknown-unknown -- -D warnings
         working-directory: yap-frontend-rs
 
+      - run: scripts/ci-target.sh save
+
+  tests:
+    runs-on:
+      - nscloud-ubuntu-24.04-amd64-8x16-with-cache
+      - nscloud-cache-tag-yap-tests
+      - nscloud-cache-size-20gb
+      # Pull requests (forks included) read the cache but never change it.
+      - nscloud-cache-allow-commit-from-main
+    steps:
+      - *checkout
+
+      - uses: ./.github/actions/rust
+
+      - uses: taiki-e/install-action@nextest
+
+      # The tests of phoneme-verify and subtitle-corpus decode audio with ffmpeg;
+      # generate-data links to SQLite.
+      - name: Install ffmpeg and SQLite
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg libsqlite3-dev
+
       - name: Tests
-        run: cargo nextest run --all
+        run: cargo nextest run --all --no-fail-fast
+
+      - run: scripts/ci-target.sh save

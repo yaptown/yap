@@ -1,6 +1,7 @@
 //! Publish immutable packs by default; advance legacy pointers only with --pointers.
 //! CI publishes immutable objects in parallel, then moves pointers inside the gated deploy job.
 use clap::Parser;
+use futures::StreamExt;
 use language_utils::language_pack::{
     LANGUAGE_DATA_CHUNK_SIZE, PACKS_ORIGIN, PackPart, course_from_directory_slug,
     language_data_chunk_count, language_data_chunk_len, pack_chunk_key, pack_chunk_url, pack_key,
@@ -35,6 +36,7 @@ struct Args {
     courses: Vec<String>,
 }
 
+#[derive(Clone)]
 struct Object {
     path: PathBuf,
     key: String,
@@ -301,6 +303,64 @@ async fn put(
     Ok(())
 }
 
+/// Compress, upload and read back one object. Without a writer, only compress.
+/// Returns the compressed size of a chunk, 0 for a whole file.
+async fn publish(
+    http: &reqwest::Client,
+    writer: Option<&(Bucket, Credentials)>,
+    object: &Object,
+) -> Result<u64> {
+    let encoded = tokio::task::spawn_blocking({
+        let object = object.clone();
+        move || object.compress()
+    })
+    .await??;
+    let chunk = encoded
+        .as_ref()
+        .map(|encoded| (encoded.len(), xxh3_64(encoded)));
+    if let Some((size, _)) = chunk {
+        println!("compressed {}: {} -> {size} bytes", object.key, object.size);
+    }
+    let compressed = chunk.map_or(0, |(size, _)| size as u64);
+    let Some((bucket, credentials)) = writer else {
+        return Ok(compressed);
+    };
+    let (body, size, kind) = match encoded {
+        Some(encoded) => {
+            let size = encoded.len();
+            (reqwest::Body::from(encoded), size, ObjectKind::Brotli)
+        }
+        None => (
+            reqwest::Body::from(tokio::fs::File::open(&object.path).await?),
+            object.size,
+            ObjectKind::Raw,
+        ),
+    };
+    put(http, bucket, credentials, &object.key, body, size, kind).await?;
+    let mut request = object.wire(http.get(fresh_url(&object.url)?));
+    if object.offset.is_none() {
+        request = request.header(
+            reqwest::header::RANGE,
+            format!("bytes=0-{}", object.size.min(1024) - 1),
+        );
+    }
+    let response = request.send().await?;
+    if let Some((_, hash)) = chunk {
+        if !object.matches(&response) {
+            return Err(format!("{}: invalid public chunk headers", object.key).into());
+        }
+        if xxh3_64(&response.bytes().await?) != hash {
+            return Err(format!("{}: public chunk differs from upload", object.key).into());
+        }
+    } else if response.status() != reqwest::StatusCode::PARTIAL_CONTENT
+        || response.bytes().await?.len() != object.size.min(1024)
+    {
+        return Err(format!("{}: invalid public range response", object.key).into());
+    }
+    println!("uploaded and verified {}", object.key);
+    Ok(compressed)
+}
+
 async fn run() -> Result<()> {
     let args = Args::parse();
     let courses = local_courses(&args)?;
@@ -412,76 +472,18 @@ async fn run() -> Result<()> {
     } else {
         Some(writer()?)
     };
-    let mut compression_time = Duration::ZERO;
+    let started = std::time::Instant::now();
     // Quality 11 needs substantial scratch space: bound concurrent encoders.
-    let parallelism = std::thread::available_parallelism()?.get().min(8);
-    for batch in missing.chunks(parallelism) {
-        let started = std::time::Instant::now();
-        let encoded = std::thread::scope(|scope| {
-            let tasks: Vec<_> = batch
-                .iter()
-                .map(|object| scope.spawn(|| object.compress()))
-                .collect();
-            tasks
-                .into_iter()
-                .map(|task| task.join().unwrap())
-                .collect::<std::io::Result<Vec<_>>>()
-        })?;
-        compression_time += started.elapsed();
-        for (object, encoded) in batch.iter().zip(encoded) {
-            let (body, size, kind, chunk_hash) = if let Some(encoded) = encoded {
-                let size = encoded.len();
-                let hash = xxh3_64(&encoded);
-                compressed_total += size as u64;
-                println!(
-                    "compressed {}: {} -> {} bytes",
-                    object.key, object.size, size
-                );
-                (
-                    reqwest::Body::from(encoded),
-                    size,
-                    ObjectKind::Brotli,
-                    Some(hash),
-                )
-            } else {
-                (
-                    reqwest::Body::from(tokio::fs::File::open(&object.path).await?),
-                    object.size,
-                    ObjectKind::Raw,
-                    None,
-                )
-            };
-            let Some((bucket, credentials)) = &writer else {
-                continue;
-            };
-            put(&http, bucket, credentials, &object.key, body, size, kind).await?;
-            let mut request = object.wire(http.get(fresh_url(&object.url)?));
-            if object.offset.is_none() {
-                request = request.header(
-                    reqwest::header::RANGE,
-                    format!("bytes=0-{}", object.size.min(1024) - 1),
-                );
-            }
-            let response = request.send().await?;
-            if let Some(hash) = chunk_hash {
-                if !object.matches(&response) {
-                    return Err(format!("{}: invalid public chunk headers", object.key).into());
-                }
-                let bytes = response.bytes().await?;
-                if xxh3_64(&bytes) != hash {
-                    return Err(format!("{}: public chunk differs from upload", object.key).into());
-                }
-            } else if response.status() != reqwest::StatusCode::PARTIAL_CONTENT
-                || response.bytes().await?.len() != object.size.min(1024)
-            {
-                return Err(format!("{}: invalid public range response", object.key).into());
-            }
-            println!("uploaded and verified {}", object.key);
-        }
+    let parallelism = std::thread::available_parallelism()?.get().min(16);
+    let mut published = futures::stream::iter(missing)
+        .map(|object| publish(&http, writer.as_ref(), object))
+        .buffer_unordered(parallelism);
+    while let Some(compressed) = published.next().await {
+        compressed_total += compressed?;
     }
     println!(
-        "chunk totals: raw={raw_total} compressed={compressed_total} compression_wall_seconds={:.3}",
-        compression_time.as_secs_f64()
+        "chunk totals: raw={raw_total} compressed={compressed_total} wall_seconds={:.3}",
+        started.elapsed().as_secs_f64()
     );
     Ok(())
 }

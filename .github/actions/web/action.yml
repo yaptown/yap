@@ -1,0 +1,16 @@
+name: Web tools
+description: Node, pnpm, and what builds the WASM package. Runs after the rust action.
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v7
+      with:
+        node-version: 24
+    - uses: pnpm/action-setup@v6
+      with:
+        version: 10
+    - shell: bash
+      run: |
+        pnpm config set store-dir ~/.local/share/pnpm/store --global
+        cargo install-bridgerton --root ~/.cargo-tools
+        command -v wasm-pack || curl https://rustwasm.github.io/wasm-pack/installer/init.sh -sSf | sh

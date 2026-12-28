@@ -556,11 +556,17 @@ mod tests {
     /// Every course's pack loads, validates, and sustains a year of study.
     #[test]
     fn test_simulate_365_days_default_deck_all_courses() {
-        // ~35 s and ~1 GB per course in a debug build, so run four at a time.
-        let courses = language_utils::COURSES;
+        let courses = std::sync::Mutex::new(language_utils::COURSES.iter());
         std::thread::scope(|scope| {
-            for chunk in courses.chunks(courses.len().div_ceil(4)) {
-                scope.spawn(|| chunk.iter().for_each(simulate_365_days_default_deck));
+            for _ in 0..std::thread::available_parallelism().unwrap().get() {
+                scope.spawn(|| {
+                    loop {
+                        let Some(course) = courses.lock().unwrap().next() else {
+                            break;
+                        };
+                        simulate_365_days_default_deck(course);
+                    }
+                });
             }
         });
     }

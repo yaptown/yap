@@ -1,0 +1,49 @@
+name: Rust
+description: >
+  The pinned Rust toolchain, the language packs, and a target/ directory kept
+  from earlier runs. The job needs a `-with-cache` runner with its own
+  `nscloud-cache-tag-*`, and must end with `scripts/ci-target.sh save`.
+inputs:
+  targets:
+    description: What to compile for, besides the machine itself
+    default: wasm32-unknown-unknown
+  packs:
+    description: Whether the job reads the language packs
+    default: "true"
+runs:
+  using: composite
+  steps:
+    # Only the rkyv packs are needed (tests, generate-dictionary-data and the
+    # MCP image read them from disk); all of LFS is several GB more.
+    - name: Pull LFS rkyv files
+      if: inputs.packs == 'true'
+      shell: bash
+      run: git lfs pull --include="out/*_for_*/language_data_*.rkyv"
+
+    # Naming the toolchain in the environment stops cargo from also installing
+    # the editor components that rust-toolchain.toml lists.
+    - name: Set up Rust
+      shell: bash
+      run: |
+        toolchain=$(sed -n 's/^channel = "\(.*\)"/\1/p' rust-toolchain.toml)
+        rustup toolchain install "$toolchain" --profile minimal \
+          --component rustfmt,clippy --target ${{ inputs.targets }}
+        echo "RUSTUP_TOOLCHAIN=$toolchain" >> "$GITHUB_ENV"
+        echo "$HOME/.cargo-tools/bin" >> "$GITHUB_PATH"
+
+    # A volume, not actions/cache: it is mounted rather than downloaded, and
+    # our target/ directories alone overflow GitHub's 10 GB per repository. A
+    # run can land on a machine without one, and then builds from nothing.
+    - name: Mount build cache
+      uses: namespacelabs/nscloud-cache-action@v1
+      with:
+        path: |
+          ~/.cargo/registry
+          ~/.cargo/git
+          ~/.cargo-tools
+          ~/.local/share/pnpm/store
+          target
+
+    - name: Keep what is unchanged since the cached build
+      shell: bash
+      run: scripts/ci-target.sh restore

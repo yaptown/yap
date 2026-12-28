@@ -130,10 +130,14 @@ opt-level = 3
 [profile.release.package.lexide-tts]
 opt-level = 3
 
-# yap-frontend-rs's simulation tests replay a year of study for every course
-# and dominate CI time in an unoptimized build.
+# yap-frontend-rs's simulation tests replay a year of study for every course.
+# Optimizing what they spend their time in takes that from minutes to seconds.
 [profile.test.package.yap-frontend-rs]
-opt-level = 1
+opt-level = 2
+[profile.test.package.language-utils]
+opt-level = 2
+[profile.test.package.weapon]
+opt-level = 2
 
 [profile.profiling]
 inherits = "release"
