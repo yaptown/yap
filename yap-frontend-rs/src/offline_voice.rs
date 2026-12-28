@@ -4,7 +4,7 @@
 //! the language pack stores for every sentence. Its audio is not cached as a
 //! clip, so the better recording is still fetched once there is a network.
 
-use crate::{audio, persistent};
+use crate::persistent;
 use bridgerton::Error;
 use futures::StreamExt as _;
 use language_utils::{
@@ -54,8 +54,6 @@ fn voice(language: Language) -> Option<&'static str> {
 }
 
 thread_local! {
-    /// Languages whose voice is on this device.
-    static DOWNLOADED: RefCell<BTreeSet<Language>> = const { RefCell::new(BTreeSet::new()) };
     /// The voice that spoke last. Loading one takes about as long as speaking.
     static LOADED: RefCell<Option<(Language, Arc<PizzaVoice>)>> = const { RefCell::new(None) };
     static WORDS: RefCell<Option<Words>> = const { RefCell::new(None) };
@@ -90,10 +88,6 @@ fn word(pack: &Arc<LanguagePack>, language: Language, text: &str) -> Option<Gram
         }
         words.as_ref()?.grams.get(text).copied()
     })
-}
-
-pub(crate) fn downloaded(language: Language) -> bool {
-    DOWNLOADED.with(|languages| languages.borrow().contains(&language))
 }
 
 async fn directory() -> Result<persistent::DirectoryHandle, Error> {
@@ -157,9 +151,6 @@ pub(crate) async fn download(language: Language) -> Result<(), Error> {
             .map_err(storage_error)?;
         writable.close().await.map_err(storage_error)?;
     }
-    if DOWNLOADED.with(|languages| languages.borrow_mut().insert(language)) {
-        audio::availability_changed();
-    }
     Ok(())
 }
 
@@ -200,6 +191,57 @@ pub(crate) fn script(
     )])
 }
 
+/// `speak`, off the main thread.
+#[cfg(not(target_arch = "wasm32"))]
+pub(crate) use speak as speak_in_background;
+#[cfg(target_arch = "wasm32")]
+pub(crate) use web::speak_in_background;
+
+/// On the web the voice speaks in a worker, which only the page can start.
+#[cfg(target_arch = "wasm32")]
+mod web {
+    use super::*;
+    use js_sys::{Function, Promise, Uint8Array};
+    use wasm_bindgen::prelude::*;
+
+    thread_local! {
+        static SPEAKER: RefCell<Option<Function>> = const { RefCell::new(None) };
+    }
+
+    /// How to have a worker call `speak_offline`.
+    #[wasm_bindgen]
+    pub fn set_offline_speaker(
+        #[wasm_bindgen(unchecked_param_type = "(speech: string) => Promise<Uint8Array>")]
+        speaker: Function,
+    ) {
+        SPEAKER.set(Some(speaker));
+    }
+
+    /// The worker's side.
+    #[wasm_bindgen]
+    pub async fn speak_offline(speech: String) -> Result<Vec<u8>, JsError> {
+        let (language, grams) = serde_json::from_str(&speech)?;
+        let spoken = speak(language, grams).await;
+        spoken.map_err(|error| JsError::new(&error.to_string()))
+    }
+
+    pub(crate) async fn speak_in_background(
+        language: Language,
+        grams: Vec<Gram>,
+    ) -> Result<Vec<u8>, Error> {
+        let speech = serde_json::to_string(&(language, grams)).unwrap();
+        let speaker = SPEAKER.with_borrow(Clone::clone);
+        let speaker = speaker.ok_or_else(|| Error::new("No worker to speak in"))?;
+        let failed = |error: JsValue| Error::new(format!("{error:?}"));
+        let promise = speaker
+            .call1(&JsValue::NULL, &speech.into())
+            .map_err(failed)?;
+        let promise = Promise::resolve(&promise);
+        let bytes = wasm_bindgen_futures::JsFuture::from(promise).await;
+        Ok(Uint8Array::new(&bytes.map_err(failed)?).to_vec())
+    }
+}
+
 /// Speak `grams` with the downloaded voice, as a WAV file.
 pub(crate) async fn speak(language: Language, grams: Vec<Gram>) -> Result<Vec<u8>, Error> {
     let loaded = LOADED.with(|loaded| match &*loaded.borrow() {
@@ -216,6 +258,9 @@ pub(crate) async fn speak(language: Language, grams: Vec<Gram>) -> Result<Vec<u8
                 .await
                 .map_err(storage_error)?;
             let bytes = file.read().await.map_err(storage_error)?;
+            if bytes.is_empty() {
+                return Err(Error::new("The voice is still downloading"));
+            }
             let voice =
                 bridgerton::platform::run_blocking(move || PizzaVoice::load(&bytes)).await?;
             let voice = match voice {

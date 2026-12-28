@@ -1,11 +1,10 @@
-import {
-  speak_offline,
-  type OfflineSpeech,
-} from "../../../yap-frontend-rs/pkg";
+// Not a static import: the module would wait for the WASM before it listens, and
+// the message that started this worker would be lost.
+const pkg = import("../../../yap-frontend-rs/pkg");
 
-export type SpeakRequest = { id: number; speech: OfflineSpeech };
+export type SpeakRequest = { id: number; speech: string };
 export type SpeakResponse = { id: number } & (
-  | { bytes: Uint8Array<ArrayBuffer>; mime_type: string }
+  | { bytes: Uint8Array<ArrayBuffer> }
   | { error: string }
 );
 const send = (message: SpeakResponse, transfer: Transferable[] = []) =>
@@ -13,9 +12,9 @@ const send = (message: SpeakResponse, transfer: Transferable[] = []) =>
 
 self.onmessage = async ({ data }: MessageEvent<SpeakRequest>) => {
   try {
-    const result = await speak_offline(data.speech);
-    const bytes = result.bytes as Uint8Array<ArrayBuffer>;
-    send({ id: data.id, bytes, mime_type: result.mime_type }, [bytes.buffer]);
+    const { speak_offline } = await pkg;
+    const bytes = (await speak_offline(data.speech)) as Uint8Array<ArrayBuffer>;
+    send({ id: data.id, bytes }, [bytes.buffer]);
   } catch (error) {
     send({ id: data.id, error: String(error) });
   }

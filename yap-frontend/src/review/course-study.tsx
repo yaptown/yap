@@ -11,6 +11,7 @@ import {
 import { Outlet, useOutletContext } from "react-router-dom";
 import { useInterval, useNetworkState } from "react-use";
 import type { AppContextType } from "@/app/context";
+import { speakOffline } from "@/audio/offline-voice";
 import { useDeck, useDeckSelection } from "@/core/useDeck";
 import { useReportDeckSwitching, useWeapon, useWeaponState } from "@/core/weapon";
 import { readChallengeRestrictions } from "@/lib/challenge-restrictions";
@@ -20,6 +21,7 @@ import {
   get_audio_cache_version,
   get_clip_manifest_version,
   download_offline_voice,
+  set_offline_speaker,
   refresh_clip_manifest,
   update_profile,
   type Challenge,
@@ -229,6 +231,7 @@ function useStudyController(
 
   useEffect(() => {
     if (!targetLanguage) return;
+    set_offline_speaker(speakOffline);
     download_offline_voice(targetLanguage).catch((error) => {
       console.warn("Failed to download the offline voice:", error);
     });

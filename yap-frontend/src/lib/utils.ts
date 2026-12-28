@@ -5,12 +5,10 @@ import {
   get_audio,
   get_temp_audio,
   invalidate_audio_cache,
-  offline_speech,
   type AudioRequest,
   type VoiceActorInfo,
 } from "../../../yap-frontend-rs/pkg";
 
-import { speakOffline } from "@/audio/offline-voice";
 import {
   interruptPlayback,
   registerPlayback,
@@ -76,19 +74,11 @@ export async function playAudio(
       }
     };
 
-    const fetchOrSpeak = async () => {
-      try {
-        const get = temporary ? get_temp_audio : get_audio;
-        return await get(audioRequest, accessToken);
-      } catch (error) {
-        const speech = offline_speech(audioRequest);
-        if (!speech || settled) throw error;
-        return { ...(await speakOffline(speech)), voice_actor: undefined };
-      }
-    };
-
     const start = async () => {
-      const result = await fetchOrSpeak();
+      const result = await (temporary ? get_temp_audio : get_audio)(
+        audioRequest,
+        accessToken,
+      );
       if (settled) return;
       if (result.voice_actor) onVoiceActor?.(result.voice_actor);
       if (settled) return;

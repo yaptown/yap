@@ -1,4 +1,3 @@
-import type { OfflineSpeech } from "../../../yap-frontend-rs/pkg";
 import type { SpeakRequest, SpeakResponse } from "./offline-voice-worker";
 
 // Kept once started: the next line then needn't load the voice again.
@@ -6,9 +5,7 @@ let worker: Worker | undefined;
 let nextId = 0;
 
 /** Speak with the on-device voice, off the main thread. */
-export function speakOffline(
-  speech: OfflineSpeech,
-): Promise<{ bytes: Uint8Array<ArrayBuffer>; mime_type: string }> {
+export function speakOffline(speech: string): Promise<Uint8Array> {
   worker ??= new Worker(new URL("./offline-voice-worker.ts", import.meta.url), {
     type: "module",
   });
@@ -23,7 +20,7 @@ export function speakOffline(
         if (data.id !== id) return;
         settle.abort();
         if ("error" in data) reject(new Error(data.error));
-        else resolve(data);
+        else resolve(data.bytes);
       },
       options,
     );

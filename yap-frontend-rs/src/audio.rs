@@ -9,7 +9,7 @@ use language_utils::{Compensation, TtsProvider};
 pub use language_utils::{audio_mime_type, tts_cache_filename};
 use opfs::{DirectoryHandle as _, FileHandle as _, WritableFileStream as _};
 use std::cell::{Cell, RefCell};
-use std::collections::{BTreeSet, HashMap};
+use std::collections::{BTreeMap, BTreeSet, HashMap};
 
 type SharedFetch = Shared<LocalBoxFuture<'static, Result<Vec<u8>, String>>>;
 
@@ -33,33 +33,52 @@ thread_local! {
     /// available so nothing gets hidden before the mirror loads.
     static CACHED_CLIPS: RefCell<Option<BTreeSet<String>>> = const { RefCell::new(None) };
 
-    /// Bumped whenever what is playable here changes: `CACHED_CLIPS`, or what
-    /// the offline voice can speak. The frontend polls this cheap counter to
-    /// know when to re-run challenge selection as prefetched clips land.
+    /// Bumped whenever what is playable here changes: `CACHED_CLIPS` or
+    /// `SPOKEN_OFFLINE`. The frontend polls this cheap counter to know when to
+    /// re-run challenge selection as prefetched clips land.
     static CACHED_CLIPS_VERSION: Cell<u32> = const { Cell::new(0) };
 
     /// Whether the last audio request failed to reach any server.
     static OFFLINE: Cell<bool> = const { Cell::new(false) };
+
+    /// What the on-device voice has said since the network went away, by clip
+    /// filename. Kept apart from the cached clips and dropped once the network
+    /// is back, so the better recordings are still fetched.
+    static SPOKEN_OFFLINE: RefCell<BTreeMap<String, Vec<u8>>> =
+        const { RefCell::new(BTreeMap::new()) };
 }
 
-pub(crate) fn availability_changed() {
+fn availability_changed() {
     CACHED_CLIPS_VERSION.with(|v| v.set(v.get().wrapping_add(1)));
 }
 
 fn set_offline(offline: bool) {
-    if OFFLINE.replace(offline) != offline {
+    OFFLINE.set(offline);
+    if !offline && !SPOKEN_OFFLINE.take().is_empty() {
         availability_changed();
     }
 }
 
-/// What the on-device voice should read for `request`, when there is no
-/// network and it can.
-pub(crate) fn offline_script(request: &TtsRequest) -> Option<Vec<lexide_tts::Gram>> {
-    if !OFFLINE.get() || request.is_ssml || !offline_voice::downloaded(request.language) {
+/// `request` in the on-device voice, if there is no network and it can say it.
+async fn speak_offline(request: &TtsRequest, filename: String) -> Option<Vec<u8>> {
+    if !OFFLINE.get() || request.is_ssml {
         return None;
     }
+    if let Some(bytes) = SPOKEN_OFFLINE.with_borrow(|spoken| spoken.get(&filename).cloned()) {
+        return Some(bytes);
+    }
     let pack = human_audio::pack(request.language)?;
-    offline_voice::script(&pack, request.language, &request.text)
+    let script = offline_voice::script(&pack, request.language, &request.text)?;
+    let bytes = offline_voice::speak_in_background(request.language, script)
+        .await
+        .inspect_err(|e| log::warn!("The offline voice failed: {e:?}"))
+        .ok()?;
+    // Unless the network came back meanwhile.
+    if OFFLINE.get() {
+        SPOKEN_OFFLINE.with_borrow_mut(|spoken| spoken.insert(filename, bytes.clone()));
+        availability_changed();
+    }
+    Some(bytes)
 }
 
 fn cached_clips_publish(files: BTreeSet<String>) {
@@ -112,8 +131,8 @@ pub(crate) fn cached_clips_version() -> u32 {
 
 /// Synchronously judge whether `request` can be played without a network
 /// fetch: a human recording bundled in the language pack, a clip already
-/// in the OPFS cache, or, with no network, speech from the on-device voice. `None` means the cache mirror hasn't loaded yet, so
-/// availability is unknown.
+/// in the OPFS cache, or one the on-device voice has made. `None` means the
+/// cache mirror hasn't loaded yet, so availability is unknown.
 pub(crate) fn locally_available(request: &AudioRequest) -> Option<bool> {
     let AudioRequest { request, provider } = request;
     if pronunciation_audio_applies(request, provider)
@@ -125,9 +144,10 @@ pub(crate) fn locally_available(request: &AudioRequest) -> Option<bool> {
         return Some(true);
     }
     let filename = tts_cache_filename(request, provider);
-    let cached =
-        CACHED_CLIPS.with(|clips| clips.borrow().as_ref().map(|set| set.contains(&filename)));
-    cached.map(|cached| cached || offline_script(request).is_some())
+    CACHED_CLIPS.with_borrow(|clips| {
+        let cached = clips.as_ref()?.contains(&filename);
+        Some(cached || SPOKEN_OFFLINE.with_borrow(|spoken| spoken.contains_key(&filename)))
+    })
 }
 
 /// Result of fetching an audio clip — the bytes plus a sidecar saying who
@@ -415,9 +435,11 @@ impl AudioCache {
             let access_token = access_token.cloned();
             let key_in_future = key.clone();
             let fetch: SharedFetch = async move {
-                let result = fetch_tts(&request, &provider, access_token.as_ref()).await;
+                let mut result = fetch_tts(&request, &provider, access_token.as_ref()).await;
                 if let Ok(bytes) = &result {
                     cache.cache_audio(&request, &provider, bytes.clone()).await;
+                } else if let Some(bytes) = speak_offline(&request, key_in_future.clone()).await {
+                    result = Ok(bytes);
                 }
                 // Remove only after the cache write, so a caller arriving
                 // between removal and return finds the file in OPFS.
@@ -509,6 +531,10 @@ impl AudioCache {
         if index_changed {
             self.write_index(&index).await;
         }
+
+        SPOKEN_OFFLINE.with_borrow_mut(|spoken| {
+            spoken.retain(|filename, _| keep_filenames.contains(filename));
+        });
 
         // The enumeration above is ground truth; republish it so the mirror
         // recovers from any drift (e.g. an insert hook missed by an
@@ -623,9 +649,16 @@ impl TempAudioCache {
             });
         }
 
-        let bytes = fetch_tts(request, provider, access_token)
-            .await
-            .map_err(Error::new)?;
+        let bytes = match fetch_tts(request, provider, access_token).await {
+            Ok(bytes) => bytes,
+            Err(error) => {
+                let bytes = speak_offline(request, base_filename).await;
+                return Ok(FetchedAudio {
+                    bytes: bytes.ok_or_else(|| Error::new(error))?,
+                    voice_actor: None,
+                });
+            }
+        };
 
         // Cache with timestamp in filename
         let temp_filename = Self::temp_filename(&base_filename);

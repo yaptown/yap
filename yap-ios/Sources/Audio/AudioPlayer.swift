@@ -64,12 +64,7 @@ import Observation
         let expected = generation
         currentRequest = request
         do {
-            let result: AudioResult
-            do { result = try await get_audio(request: request, access_token: accessToken) }
-            catch {
-                guard let speech = offline_speech(request: request) else { throw error }
-                result = try await speak_offline(speech: speech)
-            }
+            let result = try await get_audio(request: request, access_token: accessToken)
             try Task.checkCancellation()
             guard expected == generation else { return }
             try activate(speech: true)

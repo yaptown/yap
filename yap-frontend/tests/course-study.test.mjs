@@ -188,6 +188,7 @@ function harness() {
       if (path === "./challenges/flashcardReviews") return {
         flashcardReviews: (_content, card, rating) => [{ card, rating }],
       };
+      if (path === "@/audio/offline-voice") return {};
       if (path === "@/lib/sound-effects") return { playSoundEffect() {} };
       if (path === "@/lib/challenge-restrictions")
         return {
@@ -212,6 +213,7 @@ function harness() {
         get_audio_cache_version: () => audio,
         get_clip_manifest_version: () => clips,
         download_offline_voice: async () => {},
+        set_offline_speaker() {},
         refresh_clip_manifest: async () => {
           manifestRefreshes++;
         },
