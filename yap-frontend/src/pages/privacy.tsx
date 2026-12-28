@@ -53,10 +53,9 @@ export function PrivacyPage() {
             </p>
             <p>
               <span className="text-foreground">Books.</span> Downloaded books and
-              your chapter and paragraph reading position stay on this device for
-              offline reading. Your reader theme and text-size preferences are also saved
-              on this device. Reading positions and reader preferences are not
-              synced to your account.
+              your reader theme and text-size preferences stay on this device.
+              Your chapter and paragraph reading position is learning activity,
+              so it syncs to your account when you're signed in.
             </p>
             <p>
               <span className="text-foreground">Social.</span> Who you follow
