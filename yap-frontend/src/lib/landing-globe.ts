@@ -80,11 +80,17 @@ function project(lat: number, lon: number, spin: number, r = 1): Vec3 {
   ];
 }
 
-/** The icon's art cropped to its opaque pixels, rasterised once. */
+/** The icon's art cropped to its opaque pixels, rasterised once. Null when the
+ *  image can't be decoded, e.g. because the browser cancelled its load. */
 async function loadCutout(url: string) {
   const img = new Image();
   img.src = url;
-  await img.decode();
+  try {
+    await img.decode();
+  } catch (error) {
+    console.warn("Globe landmark failed to load:", url, error);
+    return null;
+  }
   const size = 384;
   const full = document.createElement("canvas");
   full.width = full.height = size;
@@ -175,8 +181,7 @@ async function loadEarth() {
 }
 
 function buildWorld(
-  landmarks: Landmark[],
-  art: HTMLCanvasElement[],
+  landmarks: (Landmark & { art: HTMLCanvasElement })[],
   { land, relief }: Awaited<ReturnType<typeof loadEarth>>,
 ) {
   const rnd = mulberry(3);
@@ -184,7 +189,11 @@ function buildWorld(
     landmarks.map((l) => [l.lat * DEG, l.lon * DEG]),
     GAP,
   );
-  const sites = placed.map(([lat, lon], i) => ({ img: art[i], lat, lon }));
+  const sites = placed.map(([lat, lon], i) => ({
+    img: landmarks[i].art,
+    lat,
+    lon,
+  }));
   // A landmark pushed out to sea stands on an island of its own.
   const islands = placed
     .map(([lat, lon]) => [lon / DEG, lat / DEG] as [number, number])
@@ -413,9 +422,13 @@ export function mountGlobe(
   void Promise.all([
     Promise.all(landmarks.map((l) => loadCutout(l.url))),
     loadEarth(),
-  ]).then(([art, earth]) => {
+  ]).then(([cutouts, earth]) => {
     if (disposed) return;
-    const world = buildWorld(landmarks, art, earth);
+    const sites = landmarks.flatMap((landmark, i) => {
+      const art = cutouts[i];
+      return art ? [{ ...landmark, art }] : [];
+    });
+    const world = buildWorld(sites, earth);
     // The spin is integrated rather than derived from the clock, so a drag
     // can fling it and it settles back to its own pace.
     let spin = 0;
