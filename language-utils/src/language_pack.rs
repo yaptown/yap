@@ -297,6 +297,7 @@ impl ArchivedFrequencyList {
 
 type CoreArchive<'a> = &'a ArchivedLanguagePackCore;
 type SentencesArchive<'a> = &'a ArchivedLanguagePackSentences;
+type IllustrationsArchive<'a> = &'a crate::illustrations::ArchivedIllustrations;
 
 self_cell::self_cell! {
     pub struct CoreBytes {
@@ -310,6 +311,14 @@ self_cell::self_cell! {
         owner: rkyv::util::AlignedVec,
         #[covariant]
         dependent: SentencesArchive,
+    }
+}
+
+self_cell::self_cell! {
+    pub struct PackIllustrations {
+        owner: rkyv::util::AlignedVec,
+        #[covariant]
+        dependent: IllustrationsArchive,
     }
 }
 
@@ -342,6 +351,10 @@ macro_rules! pack_part {
 }
 pack_part!(CoreBytes, ArchivedLanguagePackCore);
 pack_part!(PackSentences, ArchivedLanguagePackSentences);
+pack_part!(
+    PackIllustrations,
+    crate::illustrations::ArchivedIllustrations
+);
 
 /// Validated core bytes and the frequency view derived once from that core.
 #[derive(Debug)]
@@ -1182,11 +1195,12 @@ impl LanguagePack {
     }
 }
 
-/// Filenames of the two halves of a split language pack, relative to a
-/// course's data directory. Shared by the generator, the
+/// Filenames of a split language pack's two halves and its illustrations,
+/// relative to a course's data directory. Shared by the generator, the
 /// backend and every native loader so they can't drift apart.
 pub const CORE_FILENAME: &str = "language_data_core.rkyv";
 pub const SENTENCES_FILENAME: &str = "language_data_sentences.rkyv";
+pub const ILLUSTRATIONS_FILENAME: &str = "language_data_illustrations.rkyv";
 
 /// Load and assemble a full language pack from a course directory holding
 /// the split `language_data_core.rkyv` + `language_data_sentences.rkyv` pair.
@@ -1214,29 +1228,29 @@ pub fn load_split_dir(dir: &std::path::Path) -> Result<LanguagePack, std::io::Er
     Ok(LanguagePack::from_parts(core, Some(sentences)))
 }
 
-/// Write `pack` as the pair plus the `language_data.hash` metadata
-/// file (line 1: core `hash;size`, line 2: sentences `hash;size`) into a
-/// course directory, keeping the on-disk layout in one place.
+/// Write every part of a course, plus the `language_data.hash` metadata file
+/// (a `hash;size` line per part, in `PackPart::ALL` order), into its
+/// directory, keeping the on-disk layout in one place.
 #[cfg(not(target_arch = "wasm32"))]
-pub fn write_split_dir(dir: &std::path::Path, pack: LanguagePack) -> Result<(), std::io::Error> {
+pub fn write_split_dir(
+    dir: &std::path::Path,
+    pack: LanguagePack,
+    illustrations: &crate::illustrations::Illustrations,
+) -> Result<(), std::io::Error> {
     use xxhash_rust::const_xxh3::xxh3_64;
 
-    let core_bytes = pack.core.bytes();
-    let sentences_bytes = pack.sentences.bytes();
-
-    std::fs::write(dir.join(CORE_FILENAME), core_bytes)?;
-    std::fs::write(dir.join(SENTENCES_FILENAME), sentences_bytes)?;
-    std::fs::write(
-        dir.join("language_data.hash"),
-        format!(
-            "{};{}\n{};{}",
-            xxh3_64(core_bytes),
-            core_bytes.len(),
-            xxh3_64(sentences_bytes),
-            sentences_bytes.len()
-        ),
-    )?;
-    Ok(())
+    let illustrations = rkyv::to_bytes::<rkyv::rancor::Error>(illustrations).unwrap();
+    let mut metadata = Vec::new();
+    for part in PackPart::ALL {
+        let bytes: &[u8] = match part {
+            PackPart::Core => pack.core.bytes(),
+            PackPart::Sentences => pack.sentences.bytes(),
+            PackPart::Illustrations => &illustrations,
+        };
+        std::fs::write(dir.join(part.filename()), bytes)?;
+        metadata.push(format!("{};{}", xxh3_64(bytes), bytes.len()));
+    }
+    std::fs::write(dir.join("language_data.hash"), metadata.join("\n"))
 }
 
 /// Public, immutable language-pack objects (no learner data).
@@ -1247,15 +1261,18 @@ pub const PACKS_ORIGIN: &str = "https://packs.yap.town";
 pub enum PackPart {
     Core,
     Sentences,
+    /// Drawings only; everything works without them.
+    Illustrations,
 }
 
 impl PackPart {
-    pub const ALL: [Self; 2] = [Self::Core, Self::Sentences];
+    pub const ALL: [Self; 3] = [Self::Core, Self::Sentences, Self::Illustrations];
 
     pub fn slug(self) -> &'static str {
         match self {
             Self::Core => "core",
             Self::Sentences => "sentences",
+            Self::Illustrations => "illustrations",
         }
     }
 
@@ -1263,6 +1280,7 @@ impl PackPart {
         match self {
             Self::Core => CORE_FILENAME,
             Self::Sentences => SENTENCES_FILENAME,
+            Self::Illustrations => ILLUSTRATIONS_FILENAME,
         }
     }
 }
@@ -1277,6 +1295,7 @@ pub struct PartMeta {
 pub struct PackMetadata {
     pub core: PartMeta,
     pub sentences: PartMeta,
+    pub illustrations: PartMeta,
 }
 
 impl PackMetadata {
@@ -1284,11 +1303,12 @@ impl PackMetadata {
         match part {
             PackPart::Core => self.core,
             PackPart::Sentences => self.sentences,
+            PackPart::Illustrations => self.illustrations,
         }
     }
 }
 
-/// Exactly two `hash;size` lines, core then sentences. Reject malformed or
+/// Exactly one `hash;size` line per part, in `PackPart::ALL` order. Reject malformed or
 /// empty archives rather than manufacturing a URL from incomplete metadata.
 pub fn parse_hash_metadata(metadata: &str) -> Result<PackMetadata, String> {
     let parse = |line: &str| -> Result<PartMeta, String> {
@@ -1303,10 +1323,15 @@ pub fn parse_hash_metadata(metadata: &str) -> Result<PackMetadata, String> {
     let mut lines = metadata.trim().lines();
     let core = parse(lines.next().ok_or("missing core metadata")?)?;
     let sentences = parse(lines.next().ok_or("missing sentences metadata")?)?;
+    let illustrations = parse(lines.next().ok_or("missing illustrations metadata")?)?;
     if lines.next().is_some() {
         return Err("extra pack metadata".into());
     }
-    Ok(PackMetadata { core, sentences })
+    Ok(PackMetadata {
+        core,
+        sentences,
+        illustrations,
+    })
 }
 
 pub fn course_directory_slug(course: Course) -> String {
@@ -1386,19 +1411,20 @@ mod pack_metadata_tests {
     #[test]
     fn metadata_is_strict() {
         assert_eq!(
-            parse_hash_metadata("12;34\n56;78\n").unwrap(),
+            parse_hash_metadata("12;34\n56;78\n9;10\n").unwrap(),
             PackMetadata {
                 core: PartMeta { hash: 12, size: 34 },
-                sentences: PartMeta { hash: 56, size: 78 }
+                sentences: PartMeta { hash: 56, size: 78 },
+                illustrations: PartMeta { hash: 9, size: 10 }
             }
         );
         for bad in [
             "",
-            "1;2",
-            "1;0\n2;3",
-            "x;2\n3;4",
-            "1;2\n3;4\n5;6",
-            "1;2;3\n4;5",
+            "1;2\n3;4",
+            "1;0\n2;3\n4;5",
+            "x;2\n3;4\n5;6",
+            "1;2\n3;4\n5;6\n7;8",
+            "1;2;3\n4;5\n6;7",
         ] {
             assert!(parse_hash_metadata(bad).is_err(), "{bad}");
         }

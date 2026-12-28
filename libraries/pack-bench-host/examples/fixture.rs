@@ -92,6 +92,11 @@ fn main() {
         },
         None,
     );
-    language_utils::language_pack::write_split_dir(std::path::Path::new(&directory), pack).unwrap();
+    language_utils::language_pack::write_split_dir(
+        std::path::Path::new(&directory),
+        pack,
+        &Default::default(),
+    )
+    .unwrap();
     println!("synthetic pack: {directory}");
 }

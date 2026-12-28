@@ -2023,10 +2023,13 @@ async fn main() -> anyhow::Result<()> {
         );
         generate_data::sentence_phonemes::print_stats(&language_pack);
 
-        // Split into core/sentences halves and write both archives + the
-        // hash metadata file.
-        language_utils::language_pack::write_split_dir(&native_specific_dir, language_pack)
-            .context("Failed to write split language pack")?;
+        let illustrations = generate_data::illustrations::build(*course, &language_pack)?;
+        language_utils::language_pack::write_split_dir(
+            &native_specific_dir,
+            language_pack,
+            &illustrations,
+        )
+        .context("Failed to write split language pack")?;
     }
 
     // Push any new cache entries (LLM responses, translations, TTS, …) to the bucket.

@@ -1275,6 +1275,24 @@ books-theme-paper = Paper
 books-theme-sepia = Sepia
 books-theme-night = Night
 
+stories-title = Stories
+stories-home-caption = Decide what happens, in { $language }
+stories-known = You know { $percent }% of the words
+stories-endings = { $found } of { $total } endings found
+stories-new-words = New words in this story
+stories-tap-hint = Tap a line to see it in { $language }.
+stories-prompt = What do you do?
+stories-placeholder = Type it in { $language }…
+stories-send = Send
+stories-show-answers = How do I say it?
+stories-matching = Reading your answer…
+stories-unclear = I couldn't tell which one you meant. Try saying it another way.
+stories-unmatchable = Couldn't check your answer. Tap the one you meant.
+stories-the-end = The end
+stories-back-to-choice = Go back one choice
+stories-restart = Start again
+stories-done = More stories
+
 anki-your-language-deck = Your { $language } deck
 anki-existing-deck-with-words = { $cards } cards · { $sentences } sentences · { $words } words
 anki-existing-deck-sentences = { $cards } cards · { $sentences } sentences

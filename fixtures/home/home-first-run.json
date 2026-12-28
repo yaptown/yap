@@ -415,6 +415,10 @@
       "title": "Books",
       "caption": "Read whole novels in Italian"
     },
+    "stories": {
+      "title": "Stories",
+      "caption": "Decide what happens, in Italian"
+    },
     "due_count": 0
   }
 }

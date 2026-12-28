@@ -147,11 +147,15 @@ mod tests {
         let dir = tmp.path().join("fra_for_eng");
         fs::create_dir(&dir)?;
         let size = LANGUAGE_DATA_CHUNK_SIZE + 3;
-        fs::write(dir.join("language_data.hash"), format!("123;{size}\n456;1"))?;
+        fs::write(
+            dir.join("language_data.hash"),
+            format!("123;{size}\n456;1\n789;1"),
+        )?;
         let mut core = File::create(dir.join(PackPart::Core.filename()))?;
         core.seek(SeekFrom::Start(LANGUAGE_DATA_CHUNK_SIZE as u64))?;
         core.write_all(b"end")?;
         fs::write(dir.join(PackPart::Sentences.filename()), b"s")?;
+        fs::write(dir.join(PackPart::Illustrations.filename()), b"i")?;
         let server = PackServer::start(tmp.path())?;
         let mut stream = TcpStream::connect(server.url.strip_prefix("http://").unwrap())?;
         stream.write_all(

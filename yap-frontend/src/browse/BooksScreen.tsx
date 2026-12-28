@@ -32,6 +32,7 @@ import {
 import { useCourseDeck } from "@/review/course-study";
 import { useWeapon } from "@/core/weapon";
 import type { AppContextType } from "@/app/context";
+import { Drawing } from "@/components/Drawing";
 import { TopPageLayout } from "@/components/TopPageLayout";
 import { TargetLanguageText } from "@/components/TargetLanguageText";
 import { Button } from "@/components/ui/button";
@@ -225,7 +226,7 @@ function characterRect(block: HTMLElement, offset = 0): DOMRect {
   return rects[rects.length - 1] ?? block.getBoundingClientRect();
 }
 
-/** An animated drawing, in an `img` so its styles stay its own. Its space is held until it loads. */
+/** A drawing in the book. Its space is held until it loads. */
 function BookPicture({ picture, scale }: { picture: BookPictureView; scale: number }) {
   const [svg, setSvg] = useState<string>();
   useEffect(() => {
@@ -237,14 +238,10 @@ function BookPicture({ picture, scale }: { picture: BookPictureView; scale: numb
     return () => { cancelled = true; };
   }, [picture.key]);
   const size = { width: picture.width * scale, height: picture.height * scale };
-  // The keyframes are all a drawing's `<style>` holds, and Chrome plays them in an `img`
-  // whatever the reader's motion setting.
-  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
   return svg === undefined ? (
     <div role="img" aria-label={picture.alt} lang={picture.alt_lang} style={size} className="rounded-2xl bg-current/5" />
   ) : (
-    // A data URL also works in the copies a page turn makes, even after this unmounts.
-    <img src={`data:image/svg+xml,${encodeURIComponent(still ? svg.replace(/<style>.*?<\/style>/s, "") : svg)}`} alt={picture.alt} lang={picture.alt_lang} style={size} draggable={false} decoding="sync" />
+    <Drawing svg={svg} alt={picture.alt} lang={picture.alt_lang} style={size} decoding="sync" />
   );
 }
 

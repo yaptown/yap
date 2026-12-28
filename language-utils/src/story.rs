@@ -72,6 +72,7 @@ pub struct Line<S> {
 }
 
 /// The player sees `english` and types it in the language they're learning.
+#[bridgerton::bridge(transparent)]
 #[derive(
     Debug,
     Clone,
@@ -137,4 +138,23 @@ impl<S> Story<S> {
                 .collect(),
         }
     }
+}
+
+/// Asks which of a scene's choices the player's own words were meant as.
+#[bridgerton::bridge(transparent)]
+#[derive(Clone, Debug, PartialEq, serde::Serialize, serde::Deserialize)]
+pub struct StoryChoiceRequest {
+    pub language: crate::Language,
+    pub native_language: crate::Language,
+    /// The scene the player is answering, a line each.
+    pub scene: Vec<String>,
+    pub choices: Vec<Choice>,
+    pub typed: String,
+}
+
+#[bridgerton::bridge(transparent)]
+#[derive(Clone, Debug, PartialEq, serde::Serialize, serde::Deserialize)]
+pub struct StoryChoiceReply {
+    /// An index into the request's choices, or none if it could be several or isn't any.
+    pub choice: Option<usize>,
 }

@@ -12,7 +12,7 @@ use std::{ops::Range, sync::LazyLock};
 use tysm::chat_completions::{ChatClient, ChatMessage, ChatMessageContent, Role};
 use unicode_segmentation::UnicodeSegmentation;
 
-static CLIENT: LazyLock<ChatClient> = LazyLock::new(|| {
+pub(crate) static CLIENT: LazyLock<ChatClient> = LazyLock::new(|| {
     let key = std::env::var("GEMINI_API_KEY").expect("GEMINI_API_KEY must be set");
     ChatClient::new(&key, "gemini-helium")
         .with_url("https://generativelanguage.googleapis.com/v1beta/openai/")

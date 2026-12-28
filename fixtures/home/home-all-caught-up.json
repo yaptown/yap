@@ -514,6 +514,10 @@
       "title": "Books",
       "caption": "Read whole novels in French"
     },
+    "stories": {
+      "title": "Stories",
+      "caption": "Decide what happens, in French"
+    },
     "due_count": 0
   }
 }

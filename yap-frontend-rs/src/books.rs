@@ -1,5 +1,5 @@
 //! Official books and device-local reading state, independent of deck events.
-use crate::{persistent, reading::ReadingPositions};
+use crate::{persistent, reading::ReadingPosition};
 use bridgerton::Error;
 use chrono::{DateTime, Utc};
 use language_utils::{
@@ -12,6 +12,7 @@ use language_utils::{
 };
 use opfs::{DirectoryHandle as _, FileHandle as _, WritableFileStream as _};
 use serde::{Deserialize, Serialize, de::DeserializeOwned};
+use std::collections::BTreeMap;
 
 #[bridgerton::bridge(transparent)]
 #[derive(Clone, Debug, Serialize, Deserialize)]
@@ -538,7 +539,7 @@ async fn cached<T: DeserializeOwned + Serialize>(
 }
 pub(crate) async fn load_books(
     course: Course,
-    mut positions: ReadingPositions,
+    mut positions: BTreeMap<(Language, String), ReadingPosition>,
 ) -> Result<BooksScreenView, Error> {
     let Course {
         target_language: language,
@@ -552,7 +553,7 @@ pub(crate) async fn load_books(
     )
     .await?;
     let books = futures::future::join_all(rows.into_iter().map(|r| {
-        let reading = positions.0.remove(&(language, r.slug.clone()));
+        let reading = positions.remove(&(language, r.slug.clone()));
         async move {
             // A book started on another device isn't cached here yet, so this may
             // fetch it. Offline, it just shows without its progress.

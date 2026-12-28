@@ -24,7 +24,7 @@ export function PrivacyPage() {
               sell your data, we don't run ads, and there are no advertising or
               analytics trackers on the site.
             </p>
-            <p className="text-sm">Effective November 18, 2026.</p>
+            <p className="text-sm">Effective December 27, 2026.</p>
           </div>
         </Card>
 
@@ -44,7 +44,7 @@ export function PrivacyPage() {
             <p>
               <span className="text-foreground">Learning activity.</span> The
               words you add, your reviews and ratings, streaks, XP, where you
-              are in each book, and course selection. This is the heart of the
+              are in each book, the story endings you've found, and course selection. This is the heart of the
               app: it's stored on our servers so your progress syncs between devices, and a copy lives
               on your device so yap works offline. Each device gets a random
               identifier, created by yap and synced with your activity, so
@@ -72,6 +72,8 @@ export function PrivacyPage() {
               and tapped word are sent through our server to Google Gemini for
               translation and explanation. Questions you type in the book tutor
               and the conversation so far are also sent to Gemini to answer you.
+              What you type to choose in a story may be sent to Gemini with the
+              scene, to work out which choice you meant.
               If Gemini fails, we may send the same answers, or book text and
               conversation, to OpenAI instead.
               The iOS app also saves unfinished typed

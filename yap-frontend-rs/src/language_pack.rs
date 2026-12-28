@@ -2,7 +2,7 @@ use futures::StreamExt as _;
 use language_utils::{
     Course, Language,
     language_pack::{
-        LanguagePack, PackCore, PackMetadata, PackPart, PackSentences, PartMeta,
+        LanguagePack, PackCore, PackIllustrations, PackMetadata, PackPart, PackSentences, PartMeta,
         course_directory_slug, language_data_chunk_count, language_data_chunk_len, pack_chunk_url,
         parse_hash_metadata,
     },
@@ -132,6 +132,7 @@ fn describe_part(part: PackPart, course: Course) -> String {
     match part {
         PackPart::Core => yap_i18n::tr!("loading-dictionary", language = language),
         PackPart::Sentences => yap_i18n::tr!("loading-sentences", language = language),
+        PackPart::Illustrations => yap_i18n::tr!("common-loading"),
     }
 }
 
@@ -223,15 +224,12 @@ fn language_data_chunk_filenames(part: PackPart, meta: PartMeta) -> Vec<String> 
         .collect()
 }
 
-/// Every filename both halves of the current pack version are allowed to
-/// occupy; anything else with the `language_data_` prefix is stale.
-fn current_language_data_filenames(core: PartMeta, sentences: PartMeta) -> BTreeSet<String> {
-    language_data_chunk_filenames(PackPart::Core, core)
+/// Every filename the current pack version is allowed to occupy; anything else
+/// with the `language_data_` prefix is stale.
+fn current_language_data_filenames(meta: PackMetadata) -> BTreeSet<String> {
+    PackPart::ALL
         .into_iter()
-        .chain(language_data_chunk_filenames(
-            PackPart::Sentences,
-            sentences,
-        ))
+        .flat_map(|part| language_data_chunk_filenames(part, meta.part(part)))
         .collect()
 }
 
@@ -307,10 +305,7 @@ pub(crate) async fn load_language_pack(
     set_loading_state: &impl Fn(&str, f32),
 ) -> Result<LanguagePack, LanguageDataError> {
     let _perf_timer = bridgerton::platform::PerfTimer::new("load_language_pack");
-    let PackMetadata {
-        core: core_meta,
-        sentences: sentences_meta,
-    } = language_data_hashes_for_course(course)?;
+    let meta = language_data_hashes_for_course(course)?;
     let mut language_directory = course_data_directory(data_directory_handle, course).await?;
 
     let core = match core {
@@ -323,7 +318,7 @@ pub(crate) async fn load_language_pack(
         &mut language_directory,
         course,
         PackPart::Sentences,
-        sentences_meta,
+        meta.sentences,
         set_loading_state,
         PackSentences::from_bytes,
     )
@@ -332,11 +327,29 @@ pub(crate) async fn load_language_pack(
     // Both halves are cached and valid: anything else is a previous version.
     remove_stale_language_data_files(
         &mut language_directory,
-        &current_language_data_filenames(core_meta, sentences_meta),
+        &current_language_data_filenames(meta),
     )
     .await?;
 
     Ok(core.with_sentences(sentences))
+}
+
+/// The course's drawings, which nothing else waits for.
+pub(crate) async fn load_illustrations(
+    data_directory_handle: &DirectoryHandle,
+    course: Course,
+) -> Result<PackIllustrations, LanguageDataError> {
+    let meta = language_data_hashes_for_course(course)?.illustrations;
+    let mut language_directory = course_data_directory(data_directory_handle, course).await?;
+    load_part(
+        &mut language_directory,
+        course,
+        PackPart::Illustrations,
+        meta,
+        &|_, _| {},
+        PackIllustrations::from_bytes,
+    )
+    .await
 }
 
 async fn course_data_directory(

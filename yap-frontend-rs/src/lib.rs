@@ -10,8 +10,10 @@ pub mod books;
 mod cards;
 mod clips;
 pub mod reading;
+pub mod stories;
 pub use books::*;
 use cards::Cards;
+pub use stories::*;
 mod comprehensible;
 pub use comprehensible::WrittenGrams;
 use comprehensible::{CachedComprehensibleGrams, GramMembership, ListeningGrams};
@@ -93,7 +95,7 @@ pub use simulation::{DailySimulationIterator, DayChallengeIterator};
 
 use bridgerton::{AbortSignal, Callback, bridge};
 use chrono::{DateTime, Datelike, Utc};
-use reading::{ReadingEvent, ReadingPositions};
+use reading::{ReadingEvent, ReadingProgress};
 
 use deck_selection::DailyReviewTarget;
 use deck_selection::DeckSelectionEvent;
@@ -104,7 +106,7 @@ use language_utils::Literal;
 use language_utils::TtsRequest;
 use language_utils::autograde;
 use language_utils::features::WordPrefix;
-use language_utils::language_pack::LanguagePack;
+use language_utils::language_pack::{LanguagePack, PackIllustrations};
 use language_utils::text_cleanup::normalize_for_grading;
 use language_utils::transcription_challenge;
 use language_utils::{Course, Language};
@@ -210,6 +212,7 @@ pub struct Weapon {
 
     // not this ofc
     language_pack: RefCell<Option<LoadedLanguagePack>>,
+    illustrations: RefCell<Option<(Course, Arc<PackIllustrations>)>>,
     directories: Directories,
     deck_fold: RefCell<Option<(Context, bool, weapon::data_model::FoldCache<Deck>)>>,
 }
@@ -285,6 +288,7 @@ impl Weapon {
             user_id,
             device_id,
             language_pack: RefCell::new(None),
+            illustrations: RefCell::new(None),
             directories,
             deck_fold: RefCell::new(None),
         })
@@ -321,7 +325,7 @@ impl Weapon {
     /// The catalog, with the books the learner has started first.
     pub async fn load_books(&self, course: Course) -> Result<BooksScreenView, bridgerton::Error> {
         self.ensure_reading_loaded().await?;
-        books::load_books(course, self.reading_positions()).await
+        books::load_books(course, self.reading_progress().books).await
     }
 
     pub async fn load_book(
@@ -355,6 +359,62 @@ impl Weapon {
             bridgerton::platform::current_local_offset(),
         );
         self.flush_notifications();
+    }
+
+    pub async fn finished_stories(
+        &self,
+        language: Language,
+    ) -> Result<Vec<FinishedStory>, bridgerton::Error> {
+        self.ensure_reading_loaded().await?;
+        Ok(self
+            .reading_progress()
+            .stories
+            .into_iter()
+            .filter(|((finished_in, _), _)| *finished_in == language)
+            .map(|((_, id), endings)| FinishedStory {
+                id,
+                endings: endings.into_iter().collect(),
+            })
+            .collect())
+    }
+
+    pub async fn finish_story(
+        &self,
+        language: Language,
+        story: String,
+        ending: String,
+    ) -> Result<(), bridgerton::Error> {
+        self.ensure_reading_loaded().await?;
+        let found = self
+            .reading_progress()
+            .stories
+            .get(&(language, story.clone()))
+            .is_some_and(|endings| endings.contains(&ending));
+        if !found {
+            self.store.borrow_mut().add_raw_event(
+                READING_STREAM.into(),
+                self.device_id.clone(),
+                ReadingEvent::FinishStory {
+                    language,
+                    story,
+                    ending,
+                },
+                None,
+                bridgerton::platform::current_local_offset(),
+            );
+            self.flush_notifications();
+        }
+        Ok(())
+    }
+
+    /// The story's cover as SVG. The first one asked for downloads the
+    /// course's drawings.
+    pub async fn story_cover(
+        &self,
+        course: Course,
+        story: String,
+    ) -> Result<Option<String>, language_pack::LanguageDataError> {
+        Ok(self.illustrations(course).await?.story_cover(&story))
     }
 
     /// Whether the user's review history can be treated as complete: either
@@ -861,6 +921,25 @@ impl Weapon {
 }
 
 impl Weapon {
+    async fn illustrations(
+        &self,
+        course: Course,
+    ) -> Result<Arc<PackIllustrations>, language_pack::LanguageDataError> {
+        // Held through the download, so a screen of covers starts only one.
+        let _guard = language_pack::acquire_cache_lock(course).await?;
+        if let Some((loaded, illustrations)) = &*self.illustrations.borrow()
+            && *loaded == course
+        {
+            return Ok(illustrations.clone());
+        }
+        let illustrations = Arc::new(
+            language_pack::load_illustrations(&self.directories.data_directory_handle, course)
+                .await?,
+        );
+        *self.illustrations.borrow_mut() = Some((course, illustrations.clone()));
+        Ok(illustrations)
+    }
+
     async fn ensure_reading_loaded(&self) -> Result<(), bridgerton::Error> {
         if !self
             .store
@@ -872,19 +951,19 @@ impl Weapon {
         Ok(())
     }
 
-    fn reading_positions(&self) -> ReadingPositions {
+    fn reading_progress(&self) -> ReadingProgress {
         self.store
             .borrow()
             .get::<EventType<ReadingEvent>>(READING_STREAM.into())
             .map(|stream| {
-                stream.state::<ReadingEvent, ReadingPositions>(ReadingPositions::default(), &())
+                stream.state::<ReadingEvent, ReadingProgress>(ReadingProgress::default(), &())
             })
             .unwrap_or_default()
     }
 
     fn book_position(&self, language: Language, slug: &str) -> Option<BookPosition> {
-        self.reading_positions()
-            .0
+        self.reading_progress()
+            .books
             .remove(&(language, slug.to_owned()))
             .map(|reading| reading.position)
     }
@@ -5622,6 +5701,34 @@ mod tests {
 
     #[cfg(not(target_arch = "wasm32"))]
     #[tokio::test]
+    async fn story_endings_are_remembered_once_per_language() {
+        let (weapon, path) = test_weapon().await;
+        weapon.request_streams();
+        for (language, ending) in [
+            (Language::Italian, "home"),
+            (Language::Italian, "home"),
+            (Language::Italian, "away"),
+            (Language::French, "home"),
+        ] {
+            weapon
+                .finish_story(language, "door".into(), ending.into())
+                .await
+                .unwrap();
+        }
+        let finished = weapon.finished_stories(Language::Italian).await.unwrap();
+        assert_eq!(finished.len(), 1);
+        assert_eq!(finished[0].endings, ["away", "home"]);
+        let store = weapon.store.borrow();
+        assert_eq!(
+            store.get_raw(READING_STREAM.into()).unwrap().num_events(),
+            3
+        );
+        drop(store);
+        std::fs::remove_dir_all(path).unwrap();
+    }
+
+    #[cfg(not(target_arch = "wasm32"))]
+    #[tokio::test]
     async fn reading_unchanged_position_appends_nothing() {
         let (weapon, path) = test_weapon().await;
         weapon.request_streams();
@@ -5668,6 +5775,7 @@ mod tests {
             user_id: Some("deleted-user".into()),
             device_id: "device".into(),
             language_pack: RefCell::new(None),
+            illustrations: RefCell::new(None),
             directories: Directories {
                 data_directory_handle: parent.clone(),
                 current_user_directory_handle: user,

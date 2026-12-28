@@ -42,10 +42,8 @@ fn main() {
                 continue;
             }
         };
-        for (part, meta) in [
-            (PackPart::Core, metadata.core),
-            (PackPart::Sentences, metadata.sentences),
-        ] {
+        for part in PackPart::ALL {
+            let meta = metadata.part(part);
             let filename = part.filename();
             let recorded_size = meta.size;
             let bytes = match std::fs::read(dir.join(filename)) {

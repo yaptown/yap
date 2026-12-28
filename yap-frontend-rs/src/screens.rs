@@ -1016,13 +1016,15 @@ pub struct HomeScreenView {
     pub xp: HomeStatView,
     pub cards: HomeStatView,
     pub dictionary: DictionaryCardView,
-    pub books: HomeBooksView,
+    pub books: HomeReadingView,
+    /// Absent when the course has none.
+    pub stories: Option<HomeReadingView>,
     pub due_count: u64,
 }
 
 #[bridgerton::bridge(transparent)]
 #[derive(Clone, Debug, Serialize, Deserialize)]
-pub struct HomeBooksView {
+pub struct HomeReadingView {
     pub title: String,
     pub caption: String,
 }
@@ -1369,13 +1371,22 @@ impl Deck {
                         .to_string()
                 ),
             },
-            books: HomeBooksView {
+            books: HomeReadingView {
                 title: crate::books::books_copy().title,
                 caption: yap_i18n::tr!(
                     "books-home-caption",
                     language = get_language_metadata(self.get_target_language()).common_name
                 ),
             },
+            stories: (!self.context.language_pack.sentences.stories.is_empty()).then(|| {
+                HomeReadingView {
+                    title: yap_i18n::tr!("stories-title"),
+                    caption: yap_i18n::tr!(
+                        "stories-home-caption",
+                        language = language.common_name.clone()
+                    ),
+                }
+            }),
             due_count,
         }
     }

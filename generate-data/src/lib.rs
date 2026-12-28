@@ -186,6 +186,7 @@ pub mod etymology;
 pub mod frequencies;
 pub mod gold;
 pub mod human_audio;
+pub mod illustrations;
 pub mod lexide_token;
 pub mod llm_etymology;
 pub mod measurement;

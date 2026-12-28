@@ -1232,6 +1232,24 @@ books-theme-paper = 纸张
 books-theme-sepia = 棕褐
 books-theme-night = 夜间
 
+stories-title = 故事
+stories-home-caption = 用{ $language }决定故事的走向
+stories-known = 你认识其中 { $percent }% 的词
+stories-endings = 已找到 { $found } / { $total } 个结局
+stories-new-words = 这个故事里的新词
+stories-tap-hint = 点一下句子，查看{ $language }翻译。
+stories-prompt = 你要怎么做？
+stories-placeholder = 用{ $language }输入…
+stories-send = 发送
+stories-show-answers = 这句怎么说？
+stories-matching = 正在读你的回答…
+stories-unclear = 没看懂你选的是哪一个。换个说法试试。
+stories-unmatchable = 无法检查你的回答。请点你想选的那一个。
+stories-the-end = 故事结束
+stories-back-to-choice = 回到上一个选择
+stories-restart = 重新开始
+stories-done = 更多故事
+
 anki-your-language-deck = 你的{ $language }牌组
 anki-existing-deck-with-words = { $cards } 张卡片 · { $sentences } 个句子 · { $words } 个词
 anki-existing-deck-sentences = { $cards } 张卡片 · { $sentences } 个句子

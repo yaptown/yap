@@ -1,6 +1,6 @@
 //! Reading state that syncs across devices.
 
-use std::collections::BTreeMap;
+use std::collections::{BTreeMap, BTreeSet};
 
 use chrono::{DateTime, Utc};
 use language_utils::Language;
@@ -14,6 +14,12 @@ pub enum ReadingEvent {
         language: Language,
         slug: String,
         position: BookPosition,
+    },
+    /// The learner reached one of a story's endings.
+    FinishStory {
+        language: Language,
+        story: String,
+        ending: String,
     },
 }
 
@@ -43,25 +49,43 @@ pub struct ReadingPosition {
 }
 
 #[derive(Default)]
-pub struct ReadingPositions(pub BTreeMap<(Language, String), ReadingPosition>);
+pub struct ReadingProgress {
+    pub books: BTreeMap<(Language, String), ReadingPosition>,
+    /// The endings found in each story.
+    pub stories: BTreeMap<(Language, String), BTreeSet<String>>,
+}
 
-impl weapon::AppState for ReadingPositions {
+impl weapon::AppState for ReadingProgress {
     type Event = ReadingEvent;
     type Partial = Self;
 
     fn process_event(mut partial: Self, _: &(), event: &Timestamped<ReadingEvent>) -> Self {
-        let ReadingEvent::SetBookPosition {
-            language,
-            slug,
-            position,
-        } = &event.event;
-        partial.0.insert(
-            (*language, slug.clone()),
-            ReadingPosition {
-                position: position.clone(),
-                read_at: event.timestamp,
-            },
-        );
+        match event.event.clone() {
+            ReadingEvent::SetBookPosition {
+                language,
+                slug,
+                position,
+            } => {
+                partial.books.insert(
+                    (language, slug),
+                    ReadingPosition {
+                        position,
+                        read_at: event.timestamp,
+                    },
+                );
+            }
+            ReadingEvent::FinishStory {
+                language,
+                story,
+                ending,
+            } => {
+                partial
+                    .stories
+                    .entry((language, story))
+                    .or_default()
+                    .insert(ending);
+            }
+        }
         partial
     }
 

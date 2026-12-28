@@ -1,4 +1,5 @@
 import { BooksPage } from "@/browse/BooksScreen";
+import { StoriesPage } from "@/browse/StoriesScreen";
 import { HomePage } from "@/browse/HomeScreen";
 import { StatsPage } from "@/browse/StatsScreen";
 import { DueWordsPage } from "@/browse/DueWordsScreen";
@@ -77,6 +78,8 @@ const router = createBrowserRouter([
               { path: "dictionary", element: <DictionaryPage /> },
               { path: "books", element: <BooksPage /> },
               { path: "books/:slug", element: <BooksPage /> },
+              { path: "stories", element: <StoriesPage /> },
+              { path: "stories/:id", element: <StoriesPage /> },
               {
                 path: "anki",
                 lazy: async () => {

@@ -435,6 +435,10 @@
       "title": "Books",
       "caption": "Read whole novels in German"
     },
+    "stories": {
+      "title": "Stories",
+      "caption": "Decide what happens, in German"
+    },
     "due_count": 0
   }
 }

@@ -273,7 +273,7 @@ mod tests {
         let root = tempfile::tempdir().unwrap();
         let dir = root.path().join("fra_for_eng");
         std::fs::create_dir(&dir).unwrap();
-        std::fs::write(dir.join("language_data.hash"), "123;8\n456;8\n").unwrap();
+        std::fs::write(dir.join("language_data.hash"), "123;8\n456;8\n789;8\n").unwrap();
         for part in PackPart::ALL {
             std::fs::write(dir.join(part.filename()), b"abcdefgh").unwrap();
         }

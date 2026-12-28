@@ -1342,6 +1342,24 @@ books-theme-paper = Papier
 books-theme-sepia = Sépia
 books-theme-night = Nuit
 
+stories-title = Histoires
+stories-home-caption = Décide de la suite, en { $language }
+stories-known = Tu connais { $percent } % des mots
+stories-endings = { $found } fins trouvées sur { $total }
+stories-new-words = Mots nouveaux dans cette histoire
+stories-tap-hint = Touche une ligne pour la voir en { $language }.
+stories-prompt = Que fais-tu ?
+stories-placeholder = Écris-le en { $language }…
+stories-send = Envoyer
+stories-show-answers = Comment on dit ?
+stories-matching = Lecture de ta réponse…
+stories-unclear = Je n'ai pas compris quel choix tu voulais. Essaie de le dire autrement.
+stories-unmatchable = Impossible de vérifier ta réponse. Touche celle que tu voulais dire.
+stories-the-end = Fin
+stories-back-to-choice = Revenir au dernier choix
+stories-restart = Recommencer
+stories-done = Plus d'histoires
+
 anki-your-language-deck = Ton paquet de { $language }
 anki-existing-deck-with-words = { $cards } cartes · { $sentences } phrases · { $words } mots
 anki-existing-deck-sentences = { $cards } cartes · { $sentences } phrases

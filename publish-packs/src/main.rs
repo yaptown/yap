@@ -508,7 +508,7 @@ mod tests {
         let hash = xxh3_64(b"test pack");
         std::fs::write(
             dir.join("language_data.hash"),
-            format!("{hash};9\n{hash};9\n"),
+            format!("{hash};9\n").repeat(PackPart::ALL.len()),
         )
         .unwrap();
     }
@@ -590,7 +590,7 @@ mod tests {
         std::fs::write(path, b"changed after validation").unwrap();
         assert_eq!(courses[0].pointer.bytes, original);
         assert_eq!(courses[0].pointer.key, "fra_for_eng/language_data.hash");
-        assert_eq!(courses[0].parts.len(), 4);
+        assert_eq!(courses[0].parts.len(), 2 * PackPart::ALL.len());
         let metadata =
             parse_hash_metadata(std::str::from_utf8(&courses[0].pointer.bytes).unwrap()).unwrap();
         assert!(
@@ -622,7 +622,7 @@ mod tests {
         let root = tempfile::tempdir().unwrap();
         let directory = root.path().join("fra_for_eng");
         std::fs::create_dir(&directory).unwrap();
-        let metadata = b"123;1024\n456;2048\n";
+        let metadata = b"123;1024\n456;2048\n789;4096\n";
         std::fs::write(directory.join("language_data.hash"), metadata).unwrap();
         let mut args = Args {
             check: false,

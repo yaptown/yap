@@ -76,6 +76,7 @@ pub use language_pack::{
     DefinitionText, DefinitionTextSpur, PACKS_ORIGIN, SentenceSpur, SentenceText, TranslationSpur,
     TranslationText,
 };
+pub mod illustrations;
 pub mod minimal_pairs;
 pub mod morphology_label;
 pub mod profile;

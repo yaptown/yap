@@ -35,6 +35,7 @@ mod anki_package;
 mod anki_tts;
 mod book_sentence;
 mod packs;
+mod story_choice;
 mod tts_cache;
 mod tts_verify;
 use tower_http::compression::CompressionLayer;
@@ -2243,6 +2244,7 @@ fn app() -> Router {
         .route("/tts/gemini", post(gemini_text_to_speech))
         .route("/book-sentence/explain", post(book_sentence::explain))
         .route("/book-sentence/chat", post(book_sentence::chat))
+        .route("/story-choice", post(story_choice::choose))
         .route("/autograde-translation", post(autograde_translation))
         .route("/autograde-transcription", post(autograde_transcription))
         .route(
