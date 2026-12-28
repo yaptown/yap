@@ -50,7 +50,7 @@ function DayCell({ day, index }: { day: DayProgress; index: number }) {
       <span className="text-lg font-semibold leading-none tabular-nums">
         {day.is_future
           ? "·"
-          : `+${day.new_cards + day.learned_cards + day.locked_in_cards}`}
+          : `+${day.missed_new_cards + day.learned_cards + day.locked_in_cards}`}
       </span>
       <span className="text-[10px] uppercase tracking-wide opacity-70">
         {DAY_LABELS[index]}
@@ -96,7 +96,7 @@ function DayCell({ day, index }: { day: DayProgress; index: number }) {
           : day.reviews === 0
             ? t("week-progress-strip-no-activity")
             : t("review-week-activity", {
-                added: day.new_cards,
+                added: day.missed_new_cards,
                 learned: day.learned_cards + day.locked_in_cards,
               })}
       </TooltipContent>

@@ -261,7 +261,7 @@ mod tests {
                     DaySummary {
                         reviews: offset as u32 + 1,
                         time_spent_seconds: 0,
-                        new_cards: 0,
+                        missed_new_cards: 0,
                         learned_cards: 0,
                         locked_in_cards: 0,
                     },
@@ -305,7 +305,7 @@ mod tests {
                 DaySummary {
                     reviews: 5,
                     time_spent_seconds: 0,
-                    new_cards: 0,
+                    missed_new_cards: 0,
                     learned_cards: 0,
                     locked_in_cards: 0,
                 },

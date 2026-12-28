@@ -2005,7 +2005,7 @@ impl YapMcp {
                     .map(|d| d.to_string()),
                 reviews: summary.reviews,
                 time_spent_seconds: summary.time_spent_seconds,
-                new_cards: summary.new_cards,
+                missed_new_cards: summary.missed_new_cards,
                 learned_cards: summary.learned_cards,
             })
             .collect();

@@ -29,7 +29,7 @@ private struct DayCell: View {
     }
     private var content: some View {
         VStack(spacing: 2) {
-            Text(day.is_future ? "·" : "+\(day.new_cards + day.learned_cards + day.locked_in_cards)")
+            Text(day.is_future ? "·" : "+\(day.missed_new_cards + day.learned_cards + day.locked_in_cards)")
                 .font(.headline.monospacedDigit())
             Text(label).font(.system(size: 10)).textCase(.uppercase).tracking(0.5).opacity(0.7)
         }
