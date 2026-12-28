@@ -13,12 +13,13 @@ inputs:
 runs:
   using: composite
   steps:
-    # Only the rkyv packs are needed (tests, generate-dictionary-data and the
-    # MCP image read them from disk); all of LFS is several GB more.
-    - name: Pull LFS rkyv files
+    # The rkyv packs are read from disk by tests, generate-dictionary-data and
+    # the MCP image, and a test compares them with the card drawings. All of LFS
+    # is several GB more.
+    - name: Pull LFS packs
       if: inputs.packs == 'true'
       shell: bash
-      run: git lfs pull --include="out/*_for_*/language_data_*.rkyv"
+      run: git lfs pull --include="out/*_for_*/language_data_*.rkyv,generate-data/data/*/card_drawings.jsonl"
 
     # Naming the toolchain in the environment stops cargo from also installing
     # the editor components that rust-toolchain.toml lists.

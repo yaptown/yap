@@ -19,7 +19,7 @@ case $1 in
     contents | LC_ALL=C comm -12 - "$record" | cut -f2 | tr '\n' '\0' |
       xargs -0 -r touch -c -h -t 200001010000
     echo "Changed since the cached build:"
-    contents | LC_ALL=C comm -23 - "$record" | cut -f2 | head -50
+    contents | LC_ALL=C comm -23 - "$record" | cut -f2 | sed -n 1,50p
     rm "$record"
     ;;
   save) contents > "$record" ;;
