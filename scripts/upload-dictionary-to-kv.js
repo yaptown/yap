@@ -11,12 +11,13 @@ const crypto = require('crypto');
 const DATA_DIR = 'static-site/src/data';
 const SEARCH_DIR = 'static-site/public/search';
 const KV_NAMESPACE_ID = '4f0627a5baf348e19fd656fc0a3896cd';
-// What KV holds: every key with a hash of its value. A key that isn't listed
-// may hold anything.
-const MANIFEST_KEY = 'meta:dictionary-manifest';
-// Digest of the manifest, cheap to compare (see --check and --expect below).
+// What KV holds: for each course, its keys with a hash of each value (all of
+// them together pass KV's 25 MB per value). A key that isn't listed may hold
+// anything.
+const manifestKey = (course) => `meta:dictionary-manifest:${course}`;
+// Digest of the manifests, cheap to compare (see --check and --expect below).
 const DIGEST_KEY = 'meta:dictionary-digest';
-const BATCH_SIZE = 5000; // Max 10000 per CF API call, but stay conservative on payload size
+const BATCH_SIZE = 2000; // Max 10000 per CF API call, but every request in flight is held in memory
 const MAX_RETRIES = 3;
 const CONCURRENCY = 10; // Number of parallel API requests
 
@@ -59,13 +60,16 @@ function* entries() {
   }
 }
 
+// `page:french-to-english:chat` belongs to french-to-english; `courses`, to none.
+const courseOf = (key) => key.split(':')[1] ?? 'all';
+
 function localState() {
   const files = new Map([...entries()].sort(([a], [b]) => (a < b ? -1 : 1)));
-  const manifest = {};
+  const manifests = {};
   for (const [key, file] of files) {
-    manifest[key] = sha256(fs.readFileSync(file)).slice(0, 16);
+    (manifests[courseOf(key)] ??= {})[key] = sha256(fs.readFileSync(file)).slice(0, 16);
   }
-  return { files, manifest, digest: sha256(JSON.stringify(manifest)) };
+  return { files, manifests, digest: sha256(JSON.stringify(manifests)) };
 }
 
 async function kvGet(key) {
@@ -128,19 +132,28 @@ async function expect(digest) {
   console.log(`KV still holds dictionary digest ${digest}`);
 }
 
+const putState = (manifests, digest) => Promise.all([
+  ...Object.entries(manifests).map(([course, manifest]) => [manifestKey(course), JSON.stringify(manifest)]),
+  [DIGEST_KEY, digest],
+].map(([key, value]) => kvBulkPut([{ key, value }])));
+
 async function main() {
-  const { files, manifest, digest } = localState();
-  const remote = JSON.parse(await kvGet(MANIFEST_KEY) ?? '{}');
-  const changed = [...files.keys()].filter(key => remote[key] !== manifest[key]);
-  console.log(`${changed.length} of ${files.size} keys changed`);
+  const { files, manifests, digest } = localState();
 
   // Unlist what is about to change, so that if this run dies partway the next
   // one writes those keys again.
-  for (const key of changed) delete remote[key];
-  await kvBulkPut([
-    { key: MANIFEST_KEY, value: JSON.stringify(remote) },
-    { key: DIGEST_KEY, value: 'uploading' },
-  ]);
+  const changed = [];
+  const unchanged = {};
+  for (const [course, manifest] of Object.entries(manifests)) {
+    const remote = JSON.parse(await kvGet(manifestKey(course)) ?? '{}');
+    unchanged[course] = {};
+    for (const [key, hash] of Object.entries(manifest)) {
+      if (remote[key] === hash) unchanged[course][key] = hash;
+      else changed.push(key);
+    }
+  }
+  console.log(`${changed.length} of ${files.size} keys changed`);
+  await putState(unchanged, 'uploading');
 
   let uploaded = 0;
   const worker = async () => {
@@ -153,10 +166,7 @@ async function main() {
   };
   await Promise.all(Array.from({ length: CONCURRENCY }, worker));
 
-  await kvBulkPut([
-    { key: MANIFEST_KEY, value: JSON.stringify(manifest) },
-    { key: DIGEST_KEY, value: digest },
-  ]);
+  await putState(manifests, digest);
   console.log(`Done! ${uploaded} keys uploaded to KV (digest ${digest}).`);
 }
 
