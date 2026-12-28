@@ -46,6 +46,9 @@ thread_local! {
     /// is back, so the better recordings are still fetched.
     static SPOKEN_OFFLINE: RefCell<BTreeMap<String, Vec<u8>>> =
         const { RefCell::new(BTreeMap::new()) };
+
+    /// The clip played last, and whether it was the on-device voice's turn.
+    static LAST_PLAYED: RefCell<Option<(String, bool)>> = const { RefCell::new(None) };
 }
 
 fn availability_changed() {
@@ -59,6 +62,37 @@ fn set_offline(offline: bool) {
     }
 }
 
+async fn speak_on_device(request: &TtsRequest) -> Result<Vec<u8>, Error> {
+    let script = human_audio::pack(request.language)
+        .and_then(|pack| offline_voice::script(&pack, request.language, &request.text))
+        .ok_or_else(|| Error::new("No phonemes for this text"))?;
+    offline_voice::speak_in_background(request.language, script).await
+}
+
+/// Whether playing `filename` now is the on-device voice's turn: every other
+/// time the same clip plays in a row.
+fn on_device_turn(filename: String) -> bool {
+    LAST_PLAYED.with_borrow_mut(|last| {
+        let turn = *last == Some((filename.clone(), false));
+        *last = Some((filename, turn));
+        turn
+    })
+}
+
+/// Replays alternate between the clip and the on-device voice, so the learner
+/// hears a second speaker. `None` when it's the clip's turn, or the voice
+/// can't say this (or isn't downloaded yet).
+pub async fn alternate_voice(request: &AudioRequest) -> Option<FetchedAudio> {
+    let AudioRequest { request, provider } = request;
+    if !on_device_turn(tts_cache_filename(request, provider)) || !human_audio_applies(request) {
+        return None;
+    }
+    Some(FetchedAudio {
+        bytes: speak_on_device(request).await.ok()?,
+        voice_actor: None,
+    })
+}
+
 /// `request` in the on-device voice, if there is no network and it can say it.
 async fn speak_offline(request: &TtsRequest, filename: String) -> Option<Vec<u8>> {
     if !OFFLINE.get() || request.is_ssml {
@@ -67,9 +101,7 @@ async fn speak_offline(request: &TtsRequest, filename: String) -> Option<Vec<u8>
     if let Some(bytes) = SPOKEN_OFFLINE.with_borrow(|spoken| spoken.get(&filename).cloned()) {
         return Some(bytes);
     }
-    let pack = human_audio::pack(request.language)?;
-    let script = offline_voice::script(&pack, request.language, &request.text)?;
-    let bytes = offline_voice::speak_in_background(request.language, script)
+    let bytes = speak_on_device(request)
         .await
         .inspect_err(|e| log::warn!("The offline voice failed: {e:?}"))
         .ok()?;
@@ -828,6 +860,12 @@ fn is_valid_audio_data(bytes: &[u8]) -> bool {
 #[cfg(test)]
 mod publication_tests {
     use super::*;
+
+    #[test]
+    fn replays_alternate_and_another_clip_starts_over() {
+        let turns = ["a", "a", "a", "a", "b", "b", "a"].map(|clip| on_device_turn(clip.into()));
+        assert_eq!(turns, [false, true, false, true, false, true, false]);
+    }
 
     #[test]
     fn publish_changes_version_only_when_availability_changes() {

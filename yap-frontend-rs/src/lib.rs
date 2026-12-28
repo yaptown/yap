@@ -5026,6 +5026,9 @@ pub async fn get_audio(
     request: AudioRequest,
     access_token: Option<String>,
 ) -> Result<AudioResult, bridgerton::Error> {
+    if let Some(spoken) = audio::alternate_voice(&request).await {
+        return Ok(spoken.into());
+    }
     let audio_cache = audio::AudioCache::new().await?;
     let fetched = audio_cache
         .fetch_and_cache(&request, access_token.as_ref())
@@ -5038,6 +5041,9 @@ pub async fn get_temp_audio(
     request: AudioRequest,
     access_token: Option<String>,
 ) -> Result<AudioResult, bridgerton::Error> {
+    if let Some(spoken) = audio::alternate_voice(&request).await {
+        return Ok(spoken.into());
+    }
     let temp_cache = audio::TempAudioCache::new().await?;
     let fetched = temp_cache
         .fetch_and_cache(&request, access_token.as_ref())
