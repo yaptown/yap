@@ -1,10 +1,14 @@
 import SwiftUI
 
-/// A wrapping translation editor whose Return key submits, rather than adding
+/// A wrapping answer editor whose Return key submits, rather than adding
 /// a newline (SwiftUI's vertical TextField does not reliably call onSubmit).
 struct SubmissionTextView: UIViewRepresentable {
     @Binding var text: String
     @Binding var focused: Bool
+    var label = L("common-translation")
+    /// Ignores typing when off but stays focused, so the keyboard doesn't close.
+    var editable = true
+    var autocorrects = true
     var onSubmit: () -> Void
     func makeCoordinator() -> Coordinator { Coordinator(self) }
     func makeUIView(context: Context) -> UITextView {
@@ -18,7 +22,12 @@ struct SubmissionTextView: UIViewRepresentable {
         view.textContainer.lineFragmentPadding = 0
         view.returnKeyType = .done
         view.isScrollEnabled = false
-        view.accessibilityLabel = L("common-translation")
+        view.accessibilityLabel = label
+        if !autocorrects {
+            view.autocorrectionType = .no
+            view.spellCheckingType = .no
+            view.inlinePredictionType = .no
+        }
         return view
     }
     func updateUIView(_ view: UITextView, context: Context) {
@@ -46,7 +55,7 @@ struct SubmissionTextView: UIViewRepresentable {
         func textViewDidEndEditing(_ textView: UITextView) { parent.focused = false }
         func textView(_ textView: UITextView, shouldChangeTextIn range: NSRange, replacementText text: String) -> Bool {
             if text == "\n" { parent.onSubmit(); return false }
-            return true
+            return parent.editable
         }
     }
 }

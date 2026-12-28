@@ -28,19 +28,32 @@ struct RubyText: View {
 }
 
 /// A sentence with readings that wraps like text: between segments, and
-/// anywhere inside plain runs (these are Japanese and Mandarin, which break
-/// between characters).
+/// inside plain runs (these are Japanese and Mandarin, which break between
+/// characters).
 struct RubyFlow: View {
     let segments: [RubySegment]
     let rubyFont: Font
     var body: some View {
+        SentenceFlow(spacing: 0) {
+            ForEach(Array(unbreakable.enumerated()), id: \.offset) { _, cells in
+                HStack(alignment: .lastTextBaseline, spacing: 0) {
+                    ForEach(Array(cells.enumerated()), id: \.offset) { _, segment in
+                        RubyCell(segment: segment, rubyFont: rubyFont)
+                    }
+                }
+            }
+        }
+    }
+    /// Punctuation stays with the character it closes or opens, so no line starts with "。" or ends with "「".
+    private var unbreakable: [[RubySegment]] {
         let cells = segments.flatMap { segment in
             segment.ruby == nil ? segment.base.map { RubySegment(base: String($0), ruby: nil) } : [segment]
         }
-        SentenceFlow(spacing: 0) {
-            ForEach(Array(cells.enumerated()), id: \.offset) { _, segment in
-                RubyCell(segment: segment, rubyFont: rubyFont)
-            }
+        return cells.reduce(into: []) { groups, cell in
+            if let before = groups.last?.last?.base.last, let first = cell.base.first,
+               "「『（“‘(".contains(before) || "、。，．！？：；」』）”’…,.!?:;)".contains(first) {
+                groups[groups.count - 1].append(cell)
+            } else { groups.append([cell]) }
         }
     }
 }

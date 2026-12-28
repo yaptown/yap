@@ -1,6 +1,5 @@
 import CoreText
 import SwiftUI
-import WebKit
 
 struct BooksScreen: View {
     let session: YapSession
@@ -771,41 +770,6 @@ private struct CurlPages: UIViewControllerRepresentable {
 private extension Notification.Name { static let debugReaderTap = Notification.Name("yap-debug-reader-tap") }
 #endif
 
-/// An animated drawing, played by WebKit since it's an SVG that moves with CSS. That also
-/// stills it under Reduce Motion. Its space is tinted until it loads.
-private final class PictureView: UIView, WKNavigationDelegate {
-    private let web: WKWebView
-    init(picture: BookPictureView, frame: CGRect, tint: UIColor) {
-        let configuration = WKWebViewConfiguration()
-        configuration.defaultWebpagePreferences.allowsContentJavaScript = false
-        web = WKWebView(frame: CGRect(origin: .zero, size: frame.size), configuration: configuration)
-        super.init(frame: frame)
-        // Taps belong to the page.
-        isUserInteractionEnabled = false
-        backgroundColor = tint
-        layer.cornerRadius = 16
-        web.isOpaque = false
-        web.backgroundColor = .clear
-        web.scrollView.backgroundColor = .clear
-        web.scrollView.contentInsetAdjustmentBehavior = .never
-        web.alpha = 0
-        web.navigationDelegate = self
-        addSubview(web)
-        let key = picture.key
-        Task { [weak self] in
-            guard let svg = try? await book_picture(key: key) else { return }
-            self?.web.loadHTMLString("""
-                <meta name="viewport" content="width=device-width"><style>body{margin:0;background:transparent}svg{display:block;width:100vw}</style>\(svg)
-                """, baseURL: nil)
-        }
-    }
-    required init?(coder: NSCoder) { fatalError() }
-    func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
-        web.alpha = 1
-        backgroundColor = .clear
-    }
-}
-
 /// Draws one page's glyphs from the shared layout manager, with its pictures on top.
 private struct PageCanvas: UIViewRepresentable {
     let pagination: Pagination
@@ -815,7 +779,13 @@ private struct PageCanvas: UIViewRepresentable {
         if canvas.pagination !== pagination || canvas.page != page {
             canvas.subviews.forEach { $0.removeFromSuperview() }
             for (picture, frame) in pagination.pictures(onPage: page) {
-                canvas.addSubview(PictureView(picture: picture, frame: frame, tint: pagination.tint))
+                let drawing = DrawingView(tint: pagination.tint)
+                drawing.frame = frame
+                drawing.layer.cornerRadius = 16
+                canvas.addSubview(drawing)
+                Task { [weak drawing] in
+                    if let svg = try? await book_picture(key: picture.key) { drawing?.show(svg) }
+                }
             }
         }
         canvas.pagination = pagination

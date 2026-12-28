@@ -1,8 +1,8 @@
 import SwiftUI
 
 enum CourseRoute: Hashable {
-    case review, stats, dictionary(searching: Bool = false), due, yourCards, assumedKnown, settings, books
-    case book(String)
+    case review, stats, dictionary(searching: Bool = false), due, yourCards, assumedKnown, settings, books, stories
+    case book(String), story(String)
 }
 
 struct CourseHome: View {
@@ -41,6 +41,8 @@ struct CourseHome: View {
                                 .navigationTransition(.zoom(sourceID: DictionarySearchBar.id, in: dictionarySearch))
                         case .books: BooksScreen(session: session, language: deck.get_target_language(), nativeLanguage: deck.get_native_language())
                         case let .book(slug): BookReaderScreen(session: session, language: deck.get_target_language(), nativeLanguage: deck.get_native_language(), slug: slug)
+                        case .stories: StoriesScreen(session: session, deck: deck)
+                        case let .story(id): StoryScreen(session: session, deck: deck, id: id)
                         case .due: DueWordsScreen(review: review)
                         case .yourCards: YourCardsScreen(review: review)
                         case .assumedKnown: AssumedKnownScreen(review: review, session: session)
@@ -85,6 +87,7 @@ struct CourseHome: View {
             guard DebugHarness.shared.fixture == nil else { return }
             let command = DebugHarness.shared.command
             if command.hasPrefix("book ") { navigate(.book(String(command.dropFirst(5)))) }
+            if command.hasPrefix("story ") { navigate(.story(String(command.dropFirst(6)))) }
             if command.hasPrefix("clip-text ") { audio.stop(); debugClipAvailable = nil; debugClip = String(command.dropFirst(10)) }
             if command == "clip-close" { debugClip = nil }
             if command.hasPrefix("tab ") {
@@ -94,6 +97,7 @@ struct CourseHome: View {
                 case "stats": navigate(.stats)
                 case "dictionary": navigate(.dictionary())
                 case "books": navigate(.books)
+                case "stories": navigate(.stories)
                 case "due": navigate(.due)
                 case "your-cards": navigate(.yourCards)
                 case "assumed-known": navigate(.assumedKnown)

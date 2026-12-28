@@ -87,17 +87,11 @@ struct HomeScreen: View {
                                 }.padding(16).contentShape(Rectangle())
                             }.buttonStyle(.plain)
                             Divider()
-                            Button { navigate(.books) } label: {
-                                HStack(spacing: 12) {
-                                    Image(systemName: "books.vertical").foregroundStyle(Color.yapMuted)
-                                    VStack(alignment: .leading, spacing: 2) {
-                                        Text(view.books.title).font(.headline).foregroundStyle(Color.yapText)
-                                        Text(view.books.caption).font(.subheadline).foregroundStyle(Color.yapMuted)
-                                    }
-                                    Spacer()
-                                    Image(systemName: "chevron.right").font(.footnote).foregroundStyle(Color.yapMuted)
-                                }.padding(16).contentShape(Rectangle())
-                            }.buttonStyle(.plain)
+                            if let stories = view.stories {
+                                ReadingLink(view: stories, systemImage: "signpost.right.and.left") { navigate(.stories) }
+                                Divider()
+                            }
+                            ReadingLink(view: view.books, systemImage: "books.vertical") { navigate(.books) }
                         }
                         .quietSurface()
                         // Not a real field: it zooms into the dictionary, whose
@@ -338,6 +332,25 @@ private struct HomeGreeting: View {
             + Text(view.greeting_tail))
             .font(.title2.weight(.medium)).foregroundStyle(Color.yapText)
             .fixedSize(horizontal: false, vertical: true)
+    }
+}
+
+private struct ReadingLink: View {
+    let view: HomeReadingView
+    let systemImage: String
+    let open: () -> Void
+    var body: some View {
+        Button(action: open) {
+            HStack(spacing: 12) {
+                Image(systemName: systemImage).foregroundStyle(Color.yapMuted).frame(width: 24)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(view.title).font(.headline).foregroundStyle(Color.yapText)
+                    Text(view.caption).font(.subheadline).foregroundStyle(Color.yapMuted)
+                }.multilineTextAlignment(.leading)
+                Spacer()
+                Image(systemName: "chevron.right").font(.footnote).foregroundStyle(Color.yapMuted)
+            }.padding(16).contentShape(Rectangle())
+        }.buttonStyle(.plain)
     }
 }
 
