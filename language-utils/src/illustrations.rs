@@ -3,7 +3,7 @@
 //! Each drawing is its own zstd frame over one shared dictionary, so the part
 //! stays small in memory as well as on the wire and any drawing unpacks alone.
 use crate::{Gram, TaggedGram};
-use std::collections::BTreeMap;
+use std::{collections::BTreeMap, io::Read};
 
 #[derive(Default, rkyv::Archive, rkyv::Serialize, rkyv::Deserialize)]
 pub struct Illustrations {
@@ -34,17 +34,17 @@ impl ArchivedIllustrations {
             .map(|i| self.drawing(i.to_native()))
     }
 
-    fn drawing(&self, index: u32) -> String {
+    pub fn drawing(&self, index: u32) -> String {
         let mut decoder = ruzstd::decoding::FrameDecoder::new();
         decoder
             .add_dict(ruzstd::decoding::Dictionary::decode_dict(&self.dictionary).unwrap())
             .unwrap();
-        let mut svg = Vec::new();
-        let frame = &self.drawings[index as usize];
-        svg.reserve(frame.len() * 8);
-        decoder
-            .decode_all_to_vec(frame, &mut svg)
-            .expect("drawings are checked when the pack is built");
-        String::from_utf8(svg).expect("SVG is UTF-8")
+        let frame = self.drawings[index as usize].as_slice();
+        let mut svg = String::new();
+        ruzstd::decoding::StreamingDecoder::new_with_decoder(frame, decoder)
+            .unwrap()
+            .read_to_string(&mut svg)
+            .unwrap();
+        svg
     }
 }

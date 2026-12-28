@@ -134,23 +134,27 @@ mod tests {
 
     /// The app unpacks drawings with another zstd implementation than wrote them.
     #[test]
-    fn every_drawing_in_a_shipped_pack_unpacks() {
+    fn every_drawing_in_the_shipped_packs_unpacks() {
         let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("..");
-        let mut bytes = rkyv::util::AlignedVec::<16>::new();
-        bytes.extend_from_slice(
-            &std::fs::read(root.join("out/hin_for_eng").join(ILLUSTRATIONS_FILENAME)).unwrap(),
-        );
-        let pack = PackIllustrations::from_bytes(bytes).unwrap();
-        for story in pack.stories.keys() {
-            let packed = pack.story_cover(story).unwrap();
-            let path = root.join(format!("generate-data/data/hin/stories/{story}.svg"));
-            assert_eq!(packed, std::fs::read_to_string(path).unwrap());
+        let mut drawings = 0;
+        for course in language_utils::COURSES {
+            let code = course.target_language.code();
+            let dir = format!("out/{code}_for_{}", course.native_language.code());
+            let mut bytes = rkyv::util::AlignedVec::<16>::new();
+            bytes.extend_from_slice(
+                &std::fs::read(root.join(dir).join(ILLUSTRATIONS_FILENAME)).unwrap(),
+            );
+            let pack = PackIllustrations::from_bytes(bytes).unwrap();
+            for index in 0..pack.drawings.len() {
+                assert!(pack.drawing(index as u32).starts_with("<svg"));
+            }
+            for story in pack.stories.keys() {
+                let path = root.join(format!("generate-data/data/{code}/stories/{story}.svg"));
+                let cover = pack.story_cover(story).unwrap();
+                assert_eq!(cover, std::fs::read_to_string(path).unwrap());
+            }
+            drawings += pack.drawings.len();
         }
-        assert!(pack.stories.len() > 40);
-        let link: CardDrawing = jsonl(&root.join("generate-data/data/hin/card_drawings.jsonl"))
-            .unwrap()
-            .remove(0);
-        assert!(pack.card_picture(&link.card).unwrap().starts_with("<svg"));
-        assert_eq!(pack.story_cover("no-such-story"), None);
+        assert!(drawings > 1000);
     }
 }
