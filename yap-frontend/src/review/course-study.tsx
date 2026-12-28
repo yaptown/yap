@@ -19,6 +19,7 @@ import { flashcardReviews } from "./challenges/flashcardReviews";
 import {
   get_audio_cache_version,
   get_clip_manifest_version,
+  download_offline_voice,
   refresh_clip_manifest,
   update_profile,
   type Challenge,
@@ -225,6 +226,13 @@ function useStudyController(
       console.warn("Failed to refresh clip manifest:", error);
     });
   }, [targetLanguage, accessToken]);
+
+  useEffect(() => {
+    if (!targetLanguage) return;
+    download_offline_voice(targetLanguage).catch((error) => {
+      console.warn("Failed to download the offline voice:", error);
+    });
+  }, [targetLanguage, network.online]);
 
   useEffect(() => {
     if (!switching && deck && accessToken && userInfo?.id) {

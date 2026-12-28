@@ -63,6 +63,11 @@ import Observation
             do { try await refresh_clip_manifest(language: self.deck.get_target_language(), access_token: self.session.accessToken()) }
             catch { if !Task.isCancelled { print("Yap manifest: \(error)") } }
         })
+        tasks.append(Task { [weak self] in
+            guard let self else { return }
+            do { try await download_offline_voice(language: self.deck.get_target_language()) }
+            catch { if !Task.isCancelled { print("Yap offline voice: \(error)") } }
+        })
         if session.online, let userId = session.userId, let token = session.accessToken() {
             tasks.append(Task { [deck] in
                 do { try await deck.submit_push_notifications(access_token: token, user_id: userId) }
@@ -109,11 +114,12 @@ import Observation
         }
     }
     /// As on web, the audio the prefetch caches itself must not restart it.
+    /// It runs without a network too: its failing is how the core learns to offer
+    /// cards the offline voice can speak.
     func restartPrefetch() {
         guard active else { return }
         prefetch?.cancel()
         prefetch = Task { [deck, banned, session] in
-            guard session.online else { return }
             await deck.cache_challenge_audio(banned_challenge_types: banned, access_token: session.accessToken())
         }
     }

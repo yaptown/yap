@@ -211,6 +211,7 @@ function harness() {
       return {
         get_audio_cache_version: () => audio,
         get_clip_manifest_version: () => clips,
+        download_offline_voice: async () => {},
         refresh_clip_manifest: async () => {
           manifestRefreshes++;
         },

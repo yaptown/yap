@@ -1,4 +1,6 @@
-use crate::{AudioRequest, TtsRequest, human_audio, persistent, utils::hit_ai_server};
+use crate::{
+    AudioRequest, TtsRequest, human_audio, offline_voice, persistent, utils::hit_ai_server,
+};
 use base64::Engine;
 use bridgerton::Error;
 use futures::FutureExt;
@@ -31,10 +33,33 @@ thread_local! {
     /// available so nothing gets hidden before the mirror loads.
     static CACHED_CLIPS: RefCell<Option<BTreeSet<String>>> = const { RefCell::new(None) };
 
-    /// Bumped on every `CACHED_CLIPS` change. The frontend polls this cheap
-    /// counter to know when to re-run challenge selection as prefetched
-    /// clips land.
+    /// Bumped whenever what is playable here changes: `CACHED_CLIPS`, or what
+    /// the offline voice can speak. The frontend polls this cheap counter to
+    /// know when to re-run challenge selection as prefetched clips land.
     static CACHED_CLIPS_VERSION: Cell<u32> = const { Cell::new(0) };
+
+    /// Whether the last audio request failed to reach any server.
+    static OFFLINE: Cell<bool> = const { Cell::new(false) };
+}
+
+pub(crate) fn availability_changed() {
+    CACHED_CLIPS_VERSION.with(|v| v.set(v.get().wrapping_add(1)));
+}
+
+fn set_offline(offline: bool) {
+    if OFFLINE.replace(offline) != offline {
+        availability_changed();
+    }
+}
+
+/// What the on-device voice should read for `request`, when there is no
+/// network and it can.
+pub(crate) fn offline_script(request: &TtsRequest) -> Option<Vec<lexide_tts::Gram>> {
+    if !OFFLINE.get() || request.is_ssml || !offline_voice::downloaded(request.language) {
+        return None;
+    }
+    let pack = human_audio::pack(request.language)?;
+    offline_voice::script(&pack, request.language, &request.text)
 }
 
 fn cached_clips_publish(files: BTreeSet<String>) {
@@ -47,7 +72,7 @@ fn cached_clips_publish(files: BTreeSet<String>) {
         true
     });
     if changed {
-        CACHED_CLIPS_VERSION.with(|v| v.set(v.get().wrapping_add(1)));
+        availability_changed();
     }
 }
 
@@ -59,7 +84,7 @@ fn cached_clips_insert(filename: &str) {
             .is_some_and(|set| set.insert(filename.to_string()))
     });
     if changed {
-        CACHED_CLIPS_VERSION.with(|v| v.set(v.get().wrapping_add(1)));
+        availability_changed();
     }
 }
 
@@ -71,7 +96,7 @@ fn cached_clips_remove(filename: &str) {
             .is_some_and(|set| set.remove(filename))
     });
     if changed {
-        CACHED_CLIPS_VERSION.with(|v| v.set(v.get().wrapping_add(1)));
+        availability_changed();
     }
 }
 
@@ -86,8 +111,8 @@ pub(crate) fn cached_clips_version() -> u32 {
 }
 
 /// Synchronously judge whether `request` can be played without a network
-/// fetch: a human recording bundled in the language pack, or a clip already
-/// in the OPFS cache. `None` means the cache mirror hasn't loaded yet, so
+/// fetch: a human recording bundled in the language pack, a clip already
+/// in the OPFS cache, or, with no network, speech from the on-device voice. `None` means the cache mirror hasn't loaded yet, so
 /// availability is unknown.
 pub(crate) fn locally_available(request: &AudioRequest) -> Option<bool> {
     let AudioRequest { request, provider } = request;
@@ -100,7 +125,9 @@ pub(crate) fn locally_available(request: &AudioRequest) -> Option<bool> {
         return Some(true);
     }
     let filename = tts_cache_filename(request, provider);
-    CACHED_CLIPS.with(|clips| clips.borrow().as_ref().map(|set| set.contains(&filename)))
+    let cached =
+        CACHED_CLIPS.with(|clips| clips.borrow().as_ref().map(|set| set.contains(&filename)));
+    cached.map(|cached| cached || offline_script(request).is_some())
 }
 
 /// Result of fetching an audio clip — the bytes plus a sidecar saying who
@@ -707,6 +734,7 @@ pub async fn fetch_tts(
     access_token: Option<&String>,
 ) -> Result<Vec<u8>, String> {
     if let Some(bytes) = fetch_shared_cache(request, provider).await {
+        set_offline(false);
         return Ok(bytes);
     }
 
@@ -718,8 +746,9 @@ pub async fn fetch_tts(
         Some(request),
         access_token,
     )
-    .await
-    .map_err(|e| format!("Request error: {e:?}"))?;
+    .await;
+    set_offline(response.is_err());
+    let response = response.map_err(|e| format!("Request error: {e:?}"))?;
 
     if !response.ok() {
         return Err(format!("HTTP error: {}", response.status()));

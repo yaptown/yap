@@ -1,6 +1,10 @@
 [build]
 rustflags = ["--cfg=web_sys_unstable_apis"]
 
+# Replaces the flags above for the web build. The on-device voice needs SIMD to keep up with speech.
+[target.wasm32-unknown-unknown]
+rustflags = ["--cfg=web_sys_unstable_apis", "-Ctarget-feature=+simd128"]
+
 [alias]
 install-bridgerton = "install cargo-bridgerton --version =0.2.0 --locked"
 xtask = "run -p xtask --quiet --"

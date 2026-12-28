@@ -308,7 +308,7 @@ function bootPreloadPlugin(): Plugin {
 
 // https://vite.dev/config/
 export default defineConfig({
-  worker: { format: "es" },
+  worker: { format: "es", plugins: () => [wasm()] },
   build: {
     sourcemap: true,
   },

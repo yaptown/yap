@@ -4,14 +4,15 @@ import test from "node:test";
 import vm from "node:vm";
 import ts from "typescript";
 
-const source = ts.transpileModule(
-  readFileSync(new URL("../src/lib/utils.ts", import.meta.url), "utf8"),
+const compile = (name) => ts.transpileModule(
+  readFileSync(new URL(`../src/lib/${name}.ts`, import.meta.url), "utf8"),
   { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 } },
 ).outputText;
+const [source, pureSource] = ["utils", "pure"].map(compile);
 const flush = () => new Promise((resolve) => setImmediate(resolve));
 const bytes = { bytes: new Uint8Array([1, 2, 3]) };
 
-function playback({ load = async () => bytes, playError } = {}) {
+function playback({ load = async () => bytes, playError, offline } = {}) {
   const elements = [];
   const invalidated = [];
   const revoked = [];
@@ -29,7 +30,8 @@ function playback({ load = async () => bytes, playError } = {}) {
       return playError ? Promise.reject(playError) : Promise.resolve();
     }
   }
-  const exports = {};
+  const exports = {}, pure = {};
+  vm.runInNewContext(pureSource, { exports: pure, DOMException, AbortController, require: () => ({ mapLanguages: () => ({}) }) });
   vm.runInNewContext(source, {
     exports, Audio, Blob, DOMException, Error,
     console: { error() {} },
@@ -38,11 +40,17 @@ function playback({ load = async () => bytes, playError } = {}) {
       revokeObjectURL: (url) => revoked.push(url),
     },
     require: (path) => {
-      if (path === "./pure") return {};
+      if (path === "./pure") return pure;
+      if (path === "@/lib/i18n") return {};
+      if (path === "@/audio/offline-voice") {
+        return { speakOffline: async (speech) => { fetched.push(speech); return bytes; } };
+      }
       assert.ok(path.endsWith("/pkg"));
       return {
         get_audio: (...args) => { fetched.push("cached"); return load(...args); },
         get_temp_audio: (...args) => { fetched.push("temporary"); return load(...args); },
+        account_copy: () => ({}),
+        offline_speech: () => offline,
         invalidate_audio_cache: async (request) => { invalidated.push(request); },
       };
     },
@@ -69,6 +77,17 @@ test("cached and temporary playback release their audio resources on completion"
   assert.deepEqual(p.fetched, ["cached", "temporary"]);
   assert.equal(p.revoked.length, 2);
   assert.equal(p.invalidated.length, 0);
+});
+
+test("a clip that can't be fetched is spoken on the device, if it can be", async () => {
+  const load = () => Promise.reject(new Error("no network"));
+  await assert.rejects(playback({ load }).play(), { message: "no network" });
+  const p = playback({ load, offline: "script" });
+  const done = p.play();
+  await flush();
+  p.elements[0].onended();
+  await done;
+  assert.deepEqual(p.fetched, ["cached", "script"]);
 });
 
 test("only cached playback failures invalidate the cache; autoplay denial does not", async () => {

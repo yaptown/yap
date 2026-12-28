@@ -62,7 +62,7 @@ tysm = { git = "https://github.com/anchpop/tysm.git", rev = "0eae359c8f80f75c572
 osmo = "0.2.0"
 reqwest = { version = "0.13", features = ["json", "query", "multipart"] }
 tokio = { version = "1.52.3", features = ["full"] }
-opfs = "0.3"
+opfs = "0.3.1"
 idb = { version = "0.6.5" }
 # Native + wasm fetch wrapper and its cross-platform abort mechanism.
 fetch-happen = "0.5.0"
@@ -86,8 +86,10 @@ wasm-logger = "0.2.0"
 unicode-normalization = "0.1.25"
 # Shared browser/native named locks.
 weblocks = { git = "https://github.com/anchpop/weblocks", rev = "b4e7db5af829e357ab67407609e1fb896ee30cde" }
-lexide = { git = "https://github.com/anchpop/lexide.git", rev = "680bf3edc5204d9fba8f8289d205b3403d4ef761", default-features = false }
-lexide-types = { git = "https://github.com/anchpop/lexide.git", rev = "680bf3edc5204d9fba8f8289d205b3403d4ef761" }
+lexide = { git = "https://github.com/anchpop/lexide.git", rev = "b7eb84ec39a77df2444cfb9b4f53a0117e555bf3", default-features = false }
+lexide-types = { git = "https://github.com/anchpop/lexide.git", rev = "b7eb84ec39a77df2444cfb9b4f53a0117e555bf3" }
+# Pizza, the on-device voice for when there is no network.
+lexide-tts = { git = "https://github.com/anchpop/lexide.git", rev = "b7eb84ec39a77df2444cfb9b4f53a0117e555bf3" }
 indicatif = "0.18"
 
 [workspace.dependencies.rkyv]
@@ -122,6 +124,10 @@ opt-level = 3
 [profile.release.package.omnigram]
 opt-level = 3
 [profile.release.package.hdbscan]
+opt-level = 3
+
+# Speech is made while the learner waits.
+[profile.release.package.lexide-tts]
 opt-level = 3
 
 # yap-frontend-rs's simulation tests replay a year of study for every course

@@ -34,6 +34,7 @@ pub use learning_metadata::{
 };
 mod next_cards;
 mod notifications;
+mod offline_voice;
 pub mod onboarding;
 pub use onboarding::*;
 mod restrictions;
@@ -162,8 +163,8 @@ pub fn get_ai_server_url() -> String {
     utils::ai_server_url().to_string()
 }
 
-/// Version counter of the local audio-clip mirror; changes whenever a clip
-/// is cached or evicted. The frontend polls this to re-run challenge
+/// Version counter of the audio playable on this device; changes whenever a clip
+/// is cached or evicted, and when the offline voice becomes able to speak. The frontend polls this to re-run challenge
 /// selection as the background prefetcher lands clips (which can un-hide
 /// audio challenges that were held back as not-yet-playable).
 #[bridgerton::bridge]
@@ -5042,6 +5043,46 @@ pub async fn get_temp_audio(
         .fetch_and_cache(&request, access_token.as_ref())
         .await?;
     Ok(fetched.into())
+}
+
+/// Put the language's on-device voice on this device, for `offline_speech`. The
+/// frontend calls this in the background on load, online or not: it also finds
+/// a voice downloaded before.
+#[bridgerton::bridge]
+pub async fn download_offline_voice(language: Language) -> Result<(), bridgerton::Error> {
+    offline_voice::download(language).await
+}
+
+/// A request for the on-device voice. Plain data, so that the web can hand it
+/// to a worker, which has no deck to look phonemes up in.
+#[bridge(transparent)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone)]
+pub struct OfflineSpeech {
+    pub language: Language,
+    /// The grams and their phonemes, as JSON.
+    pub script: String,
+}
+
+/// How the on-device voice can say what `get_audio` just failed to fetch:
+/// `None` unless there is no network, the voice is downloaded and the pack
+/// knows how the text is pronounced.
+#[bridgerton::bridge]
+pub fn offline_speech(request: AudioRequest) -> Option<OfflineSpeech> {
+    Some(OfflineSpeech {
+        language: request.request.language,
+        script: serde_json::to_string(&audio::offline_script(&request.request)?).unwrap(),
+    })
+}
+
+/// Speak with the on-device voice. On the web this blocks its thread for a
+/// moment, so it belongs in a worker.
+#[bridgerton::bridge]
+pub async fn speak_offline(speech: OfflineSpeech) -> Result<AudioResult, bridgerton::Error> {
+    let grams = serde_json::from_str(&speech.script).unwrap();
+    Ok(AudioResult {
+        bytes: offline_voice::speak(speech.language, grams).await?,
+        voice_actor: None,
+    })
 }
 
 /// A sentence's movie clip: lo.mp4 bytes plus the timing metadata the video

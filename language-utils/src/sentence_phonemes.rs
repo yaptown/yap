@@ -33,6 +33,7 @@
 //! Joining a sentence's gram sequences with spaces (skipping empty ones)
 //! gives the whole sentence's tokens in order.
 use crate::sentence_codec::GramKey;
+use crate::{Atom, Gram, WordType};
 use lasso::{Key, Spur};
 
 #[derive(Debug)]
@@ -171,4 +172,22 @@ pub fn tokens(sequence: &str) -> impl Iterator<Item = PhonemeToken<'_>> {
         .split(' ')
         .filter(|t| !t.is_empty())
         .map(PhonemeToken::parse)
+}
+
+/// A gram's words and their part-of-speech tags, as the on-device voice reads them
+/// (it was trained on the same rows, which `generate-data` writes).
+pub fn words_and_pos(gram: &Gram<String>) -> (Vec<String>, Vec<String>) {
+    let tag = |word_type: &WordType<String>| {
+        let tag = match word_type {
+            WordType::Heteronym(heteronym) => serde_json::to_value(heteronym.pos),
+            WordType::Other(other) => serde_json::to_value(other.other_tag),
+        };
+        tag.unwrap().as_str().unwrap().to_owned()
+    };
+    gram.iter()
+        .filter_map(|atom| match atom {
+            Atom::Tok(word) => Some((word.text.clone(), tag(&word.word_type))),
+            Atom::Control(_) => None,
+        })
+        .unzip()
 }

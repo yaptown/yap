@@ -29,6 +29,12 @@ pub fn register(language: Language, pack: &Arc<LanguagePack>) {
         .insert(language, Arc::downgrade(pack));
 }
 
+/// The loaded pack that teaches `language`.
+pub fn pack(language: Language) -> Option<Arc<LanguagePack>> {
+    let registry = REGISTRY.lock().expect("human audio registry poisoned");
+    registry.packs.get(&language)?.upgrade()
+}
+
 pub struct HumanAudio {
     pub bytes: Vec<u8>,
     pub actor_name: String,

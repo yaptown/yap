@@ -67,7 +67,6 @@ pub fn write_tts_rows(
     phonemes: &FxHashMap<String, Vec<String>>,
     frequencies: &[language_utils::ReadingGramFrequencyEntry<String>],
 ) -> std::io::Result<(usize, usize)> {
-    use language_utils::{Atom, WordType};
     use std::io::Write;
     let mut counts = FxHashMap::<&Gram<String>, u32>::default();
     for entry in frequencies {
@@ -86,22 +85,8 @@ pub fn write_tts_rows(
             .zip(sequences)
             .map(|(SentenceGram::Learnable(gram) | SentenceGram::Obvious(gram), sequence)| {
                 has_reading |= gram.reading.is_some();
-                let (words, pos): (Vec<&str>, Vec<serde_json::Value>) = gram
-                    .sense
-                    .gram
-                    .iter()
-                    .filter_map(|atom| match atom {
-                        Atom::Tok(word) => Some((
-                            word.text.as_str(),
-                            match &word.word_type {
-                                WordType::Heteronym(h) => serde_json::to_value(h.pos),
-                                WordType::Other(o) => serde_json::to_value(o.other_tag),
-                            }
-                            .unwrap(),
-                        )),
-                        Atom::Control(_) => None,
-                    })
-                    .unzip();
+                let (words, pos) =
+                    language_utils::sentence_phonemes::words_and_pos(&gram.sense.gram);
                 let count = counts.get(&gram.sense.gram).copied().unwrap_or(0);
                 serde_json::json!({"words": words, "pos": pos, "count": count, "phonemes": sequence})
             })
