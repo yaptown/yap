@@ -9,10 +9,10 @@ use language_utils::{
     text_cleanup::levenshtein_distance,
 };
 use serde::{Deserialize, Serialize};
+use std::cell::RefCell;
 use unicode_normalization::UnicodeNormalization as _;
 
-#[bridgerton::bridge(transparent)]
-#[derive(Serialize, Deserialize, Clone, Debug, PartialEq)]
+#[derive(Clone, Debug, PartialEq)]
 pub struct StoryContent {
     pub id: String,
     pub language: Language,
@@ -38,8 +38,7 @@ pub struct StoryWord {
     pub meaning: String,
 }
 
-#[bridgerton::bridge(transparent)]
-#[derive(Serialize, Deserialize, Clone, Debug, PartialEq)]
+#[derive(Clone, Debug, PartialEq)]
 pub struct StoryScene {
     pub id: String,
     pub lines: Vec<StoryLine>,
@@ -82,9 +81,7 @@ pub struct StoryPortrait {
     pub size: u32,
 }
 
-#[bridgerton::bridge(transparent, namespace)]
-#[derive(Serialize, Deserialize, Clone, Copy, Debug, PartialEq)]
-#[serde(tag = "type")]
+#[derive(Clone, Copy, Debug, PartialEq)]
 pub enum StorySpeaker {
     Narrator,
     Player,
@@ -92,8 +89,7 @@ pub enum StorySpeaker {
 }
 
 /// One message of the thread.
-#[bridgerton::bridge(transparent)]
-#[derive(Serialize, Deserialize, Clone, Debug, PartialEq)]
+#[derive(Clone, Debug, PartialEq)]
 pub struct StoryLine {
     pub speaker: StorySpeaker,
     pub grams: Vec<StoryGram>,
@@ -111,8 +107,7 @@ impl StoryLine {
     }
 }
 
-#[bridgerton::bridge(transparent)]
-#[derive(Serialize, Deserialize, Clone, Debug, PartialEq)]
+#[derive(Clone, Debug, PartialEq)]
 pub struct StoryState {
     pub story: StoryContent,
     /// The scenes so far; the last is the one being played.
@@ -122,8 +117,7 @@ pub struct StoryState {
     pub answers_shown: bool,
 }
 
-#[bridgerton::bridge(transparent)]
-#[derive(Serialize, Deserialize, Clone, Debug, PartialEq)]
+#[derive(Clone, Debug, PartialEq)]
 pub struct StoryTurn {
     pub scene: usize,
     /// How many of its lines have arrived.
@@ -134,8 +128,7 @@ pub struct StoryTurn {
     pub said: Option<String>,
 }
 
-#[bridgerton::bridge(transparent)]
-#[derive(Serialize, Deserialize, Clone, Copy, Debug, PartialEq)]
+#[derive(Clone, Copy, Debug, PartialEq)]
 pub enum StoryStatus {
     Idle,
     Matching,
@@ -184,8 +177,7 @@ pub enum StoryEffect {
     },
 }
 
-#[bridgerton::bridge(transparent)]
-#[derive(Serialize, Deserialize, Clone, Debug, PartialEq)]
+#[derive(Clone, Debug, PartialEq)]
 pub struct StoryStep {
     pub state: StoryState,
     pub effects: Vec<StoryEffect>,
@@ -200,7 +192,8 @@ pub struct StoryView {
     pub new_words: Vec<StoryWord>,
     /// Shown until the player has used what it explains, or moved on.
     pub tap_hint: Option<String>,
-    pub turns: Vec<StoryTurnView>,
+    /// How many there are, each read with `StoryPlayer::turn`.
+    pub turns: usize,
     /// The line about to arrive. Hosts send `NextLine` once its wait is over.
     pub upcoming: Option<StoryUpcomingView>,
     /// Absent until the scene has been told, and at an ending.
@@ -429,8 +422,52 @@ impl StoryState {
     }
 }
 
-/// Hosts start through `Deck::story`, which reads the story out of the pack.
-pub fn story_start(story: StoryContent) -> StoryStep {
+/// A story being played. Hosts get one from `Deck::story`, send it events, and
+/// read it again after each. The story itself stays here, rather than crossing to
+/// the host and back at every step.
+#[bridgerton::bridge(opaque)]
+pub struct StoryPlayer {
+    state: RefCell<StoryState>,
+}
+
+impl StoryPlayer {
+    pub fn new(story: StoryContent) -> Self {
+        Self {
+            state: RefCell::new(story_start(story)),
+        }
+    }
+}
+
+#[bridgerton::bridge]
+impl StoryPlayer {
+    pub fn send(&self, event: StoryEvent) -> Vec<StoryEffect> {
+        let state = self.state.borrow().clone();
+        let step = story_transition(state, event);
+        self.state.replace(step.state);
+        step.effects
+    }
+
+    pub fn view(&self) -> StoryView {
+        story_view(&self.state.borrow())
+    }
+
+    /// Stable, so that only the turn an event changed is sent to the host again.
+    #[bridgerton::stable]
+    pub fn turn(&self, index: usize) -> StoryTurnView {
+        story_turn_view(&self.state.borrow(), index)
+    }
+
+    /// The faces the story will show, to have them ready.
+    pub fn portraits(&self) -> Vec<StoryPortrait> {
+        let characters = &self.state.borrow().story.characters;
+        characters
+            .iter()
+            .filter_map(|c| c.portrait.clone())
+            .collect()
+    }
+}
+
+fn story_start(story: StoryContent) -> StoryState {
     let mut step = StoryState {
         story,
         turns: vec![],
@@ -440,11 +477,10 @@ pub fn story_start(story: StoryContent) -> StoryStep {
     }
     .go(0);
     step.state.turns[0].shown = 1;
-    step
+    step.state
 }
 
-#[bridgerton::bridge]
-pub fn story_transition(mut state: StoryState, event: StoryEvent) -> StoryStep {
+fn story_transition(mut state: StoryState, event: StoryEvent) -> StoryStep {
     let mut effects = vec![];
     match event {
         StoryEvent::NextLine if state.upcoming().is_some() => {
@@ -516,14 +552,21 @@ pub fn story_transition(mut state: StoryState, event: StoryEvent) -> StoryStep {
             state.turns.last_mut().unwrap().said = None;
             return state.at_choice();
         }
-        StoryEvent::Restart => return story_start(state.story),
+        StoryEvent::Restart => state = story_start(state.story),
         _ => {}
     }
     StoryStep { state, effects }
 }
 
-#[bridgerton::bridge]
-pub fn story_view(state: StoryState) -> StoryView {
+fn story_turn_view(state: &StoryState, index: usize) -> StoryTurnView {
+    let turn = &state.turns[index];
+    StoryTurnView {
+        lines: (0..turn.shown).map(|i| state.line_view(turn, i)).collect(),
+        said: turn.said.clone(),
+    }
+}
+
+fn story_view(state: &StoryState) -> StoryView {
     let language_name =
         |language: Language| yap_i18n::tr!("language-name.common", language = language.code());
     let scene = state.scene();
@@ -537,14 +580,7 @@ pub fn story_view(state: StoryState) -> StoryView {
             .iter()
             .all(|turn| turn.translated.is_empty() && turn.said.is_none())
             .then(|| yap_i18n::tr!("stories-tap-hint")),
-        turns: state
-            .turns
-            .iter()
-            .map(|turn| StoryTurnView {
-                lines: (0..turn.shown).map(|i| state.line_view(turn, i)).collect(),
-                said: turn.said.clone(),
-            })
-            .collect(),
+        turns: state.turns.len(),
         upcoming: upcoming.map(|line| StoryUpcomingView {
             wait_ms: state.wait_ms(),
             typing: matches!(line.speaker, StorySpeaker::Character { .. }).then(|| {
@@ -587,9 +623,9 @@ pub fn story_view(state: StoryState) -> StoryView {
             restart_label: yap_i18n::tr!("stories-restart"),
             done_label: yap_i18n::tr!("stories-done"),
         }),
-        title: state.story.title,
-        title_translation: state.story.title_translation,
-        new_words: state.story.new_words,
+        title: state.story.title.clone(),
+        title_translation: state.story.title_translation.clone(),
+        new_words: state.story.new_words.clone(),
     }
 }
 
@@ -619,7 +655,7 @@ mod tests {
     }
 
     fn start() -> StoryState {
-        let step = story_start(StoryContent {
+        story_start(StoryContent {
             id: "buono".into(),
             language: Language::Italian,
             native_language: Language::English,
@@ -650,9 +686,7 @@ mod tests {
                 scene("lie", vec![]),
                 scene("truth", vec![choice(&["C'è troppo sale."], "lie")]),
             ],
-        });
-        assert_eq!(step.effects, []);
-        step.state
+        })
     }
 
     fn send(state: StoryState, text: &str) -> StoryStep {
@@ -680,7 +714,7 @@ mod tests {
                 ending: "lie".into()
             }]
         );
-        let view = story_view(step.state.clone());
+        let view = story_view(&step.state);
         assert!(view.prompt.is_none() && view.ending.is_some());
         let step = story_transition(step.state, StoryEvent::BackToChoice);
         assert_eq!(step.state.scene().id, "truth");
@@ -699,7 +733,7 @@ mod tests {
         };
         assert_eq!(request.typed, "mi piace tanto");
         assert_eq!(request.choices.len(), 2);
-        assert!(!story_view(step.state.clone()).prompt.unwrap().editable);
+        assert!(!story_view(&step.state).prompt.unwrap().editable);
         // Nothing sends twice or changes the text under a pending answer.
         assert_eq!(
             send(step.state.clone(), "altro"),
@@ -725,7 +759,7 @@ mod tests {
         assert_eq!(story_transition(start(), tap.clone()).state, start());
         let waiting = send(start(), "boh").state;
         let failed = story_transition(waiting, StoryEvent::MatchFailed).state;
-        assert!(story_view(failed.clone()).prompt.unwrap().choices_tappable);
+        assert!(story_view(&failed).prompt.unwrap().choices_tappable);
         let moved = story_transition(failed, tap).state;
         assert_eq!(moved.scene().id, "truth");
         assert_eq!(
@@ -764,10 +798,14 @@ mod tests {
         let mut state = start();
         let again = state.story.scenes[0].lines[0].clone();
         state.story.scenes[0].lines.push(again);
-        let view = story_view(state.clone());
-        assert_eq!(view.turns[0].lines.len(), 1);
+        let view = story_view(&state);
+        assert_eq!(story_turn_view(&state, 0).lines.len(), 1);
         assert_eq!(
-            view.turns[0].lines[0].speaker.as_ref().unwrap().name,
+            story_turn_view(&state, 0).lines[0]
+                .speaker
+                .as_ref()
+                .unwrap()
+                .name,
             "Nonna"
         );
         assert!(view.prompt.is_none());
@@ -777,8 +815,8 @@ mod tests {
             Some(StoryTypingView { speaker: None })
         );
         let state = story_transition(state, StoryEvent::NextLine).state;
-        let view = story_view(state.clone());
-        assert_eq!(view.turns[0].lines[1].speaker, None);
+        let view = story_view(&state);
+        assert_eq!(story_turn_view(&state, 0).lines[1].speaker, None);
         assert!(view.upcoming.is_none() && view.prompt.is_some());
         assert_eq!(
             story_transition(state.clone(), StoryEvent::NextLine).state,
@@ -789,11 +827,11 @@ mod tests {
     #[test]
     fn a_tapped_line_shows_and_hides_its_translation() {
         let tap = StoryEvent::LineTapped { turn: 0, line: 0 };
-        assert!(story_view(start()).tap_hint.is_some());
+        assert!(story_view(&start()).tap_hint.is_some());
         let state = story_transition(start(), tap.clone()).state;
-        let view = story_view(state.clone());
+        let view = story_view(&state);
         assert_eq!(
-            view.turns[0].lines[0].translation.as_deref(),
+            story_turn_view(&state, 0).lines[0].translation.as_deref(),
             Some("Well? Is it good?")
         );
         assert!(view.tap_hint.is_none());

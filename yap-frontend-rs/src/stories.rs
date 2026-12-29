@@ -7,8 +7,8 @@ use language_utils::{
 use serde::{Deserialize, Serialize};
 use std::ops::Range;
 use yap_frontend_reducers::{
-    StoryContent, StoryGram, StoryLine, StoryPortrait, StoryScene, StorySpeaker, StoryStep,
-    StoryWord, story_start,
+    StoryContent, StoryGram, StoryLine, StoryPlayer, StoryPortrait, StoryScene, StorySpeaker,
+    StoryWord,
 };
 
 /// The endings the learner has reached in a story.
@@ -371,7 +371,13 @@ impl Deck {
     }
 
     /// Opens a story at its first scene.
-    pub fn story(&self, id: String) -> Option<StoryStep> {
+    pub fn story(&self, id: String) -> Option<StoryPlayer> {
+        self.story_content(id).map(StoryPlayer::new)
+    }
+}
+
+impl Deck {
+    fn story_content(&self, id: String) -> Option<StoryContent> {
         let pack = &self.context.language_pack;
         let language = self.context.course.target_language;
         let story = &pack
@@ -394,7 +400,7 @@ impl Deck {
             .collect();
         let cast = StoryCast::find(language, &id);
         let (player_voice, characters) = cast.parts();
-        Some(story_start(StoryContent {
+        Some(StoryContent {
             id,
             language,
             native_language: self.context.course.native_language,
@@ -432,7 +438,7 @@ impl Deck {
                     choices: rkyv::deserialize::<_, rkyv::rancor::Error>(&scene.choices).unwrap(),
                 })
                 .collect(),
-        }))
+        })
     }
 }
 
@@ -467,8 +473,8 @@ mod tests {
             let pack = &deck.context.language_pack;
             let mut readings = 0;
             for story in pack.sentences.stories.iter() {
-                let step = deck.story(story.story.id.as_str().to_owned()).unwrap();
-                let scenes = step.state.story.scenes;
+                let id = story.story.id.as_str().to_owned();
+                let scenes = deck.story_content(id).unwrap().scenes;
                 for (scene, packed) in scenes.iter().zip(story.story.scenes.iter()) {
                     // Every word is still there, whatever marks and splits its line went through.
                     let letters = |text: &str| text.replace(|c: char| !c.is_alphanumeric(), "");

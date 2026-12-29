@@ -82,7 +82,7 @@ private struct StoryCover: View {
     }
 }
 
-/// Plays a story through Rust's `story` reducer, shared with the web, as a thread of messages.
+/// Plays a story through Rust's `StoryPlayer`, shared with the web, as a thread of messages.
 struct StoryScreen: View {
     @Environment(\.dismiss) private var dismiss
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
@@ -91,28 +91,29 @@ struct StoryScreen: View {
     let deck: Deck
     let id: String
     /// Opened once: a deck that updates mid-story mustn't restart it.
-    @State private var state: StoryState?
+    @State private var player: StoryPlayer?
+    @State private var view: StoryView?
+    @State private var turns: [StoryTurnView] = []
     @State private var faces: [StoryPortrait: UIImage] = [:]
     @State private var stills = DrawingStills()
     @State private var height: CGFloat = 0
     @State private var focused = false
     var body: some View {
-        let view = state.map { story_view(state: $0) }
         ScrollViewReader { scroll in
             ScrollView {
-                if let view, let story = state?.story { content(view, story: story) }
+                if let view { content(view) }
             }
             .onGeometryChange(for: CGFloat.self, of: \.size.height) { height = $0 }
             .scrollDismissesKeyboard(.interactively)
             // The player's own words go to the top, and the next scene arrives under them.
-            .onChange(of: state?.turns.count) { before, turns in
-                guard before != nil else { return }
+            .onChange(of: turns.count) { before, turns in
+                guard before > 0 else { return }
                 audio.stop()
                 focused = false
                 if turns == 1 { withAnimation(reduceMotion ? nil : .easeInOut) { scroll.scrollTo(0, anchor: .top) } }
             }
             // The keyboard closing makes room under them, so they go up again.
-            .onChange(of: [state?.turns.count ?? 0, Int(height)]) { _, now in
+            .onChange(of: [turns.count, Int(height)]) { _, now in
                 guard now[0] > 1, view?.upcoming != nil else { return }
                 withAnimation(reduceMotion ? nil : .easeInOut) { scroll.scrollTo(now[0] - 1, anchor: .top) }
             }
@@ -131,11 +132,11 @@ struct StoryScreen: View {
         .background(Tokens.palette.card.color.ignoresSafeArea())
         .navigationTitle(view?.title ?? "").navigationBarTitleDisplayMode(.inline)
         .onAppear {
-            guard state == nil else { return }
-            if let start = deck.story(id: id) { apply(start) } else { dismiss() }
+            guard player == nil else { return }
+            if let story = deck.story(id: id) { player = story; read(story) } else { dismiss() }
         }
         .task(id: session.online) { await loadFaces() }
-        .task(id: state.map { [$0.turns.count, Int($0.turns.last!.shown)] }) {
+        .task(id: [turns.count, turns.last?.lines.count ?? 0]) {
             guard let wait = view?.upcoming?.wait_ms, (try? await Task.sleep(for: .milliseconds(Int(wait)))) != nil else { return }
             withAnimation(reduceMotion ? .easeOut(duration: 0.2) : .spring(duration: 0.35, bounce: 0.3)) { send(.NextLine) }
         }
@@ -144,10 +145,11 @@ struct StoryScreen: View {
         .onChange(of: DebugHarness.shared.commandID) { _, _ in debugCommand() }
         #endif
     }
-    private func content(_ view: StoryView, story: StoryContent) -> some View {
+    private var course: Course { Course(native_language: deck.get_native_language(), target_language: deck.get_target_language()) }
+    private func content(_ view: StoryView) -> some View {
         VStack(alignment: .leading, spacing: 0) {
             VStack(spacing: 16) {
-                StoryCover(session: session, course: Course(native_language: story.native_language, target_language: story.language), id: story.id)
+                StoryCover(session: session, course: course, id: id)
                     .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
                 VStack(spacing: 4) {
                     Text(view.title).font(.largeTitle.bold()).foregroundStyle(Color.yapText).accessibilityAddTraits(.isHeader)
@@ -166,10 +168,10 @@ struct StoryScreen: View {
                 }
                 if let hint = view.tap_hint { Text(hint).font(.subheadline).foregroundStyle(Color.yapMuted) }
             }.multilineTextAlignment(.center).padding(.bottom, 8)
-            ForEach(Array(view.turns.enumerated()), id: \.offset) { index, turn in
-                let last = index == view.turns.count - 1
+            ForEach(Array(turns.enumerated()), id: \.offset) { index, turn in
+                let last = index == turns.count - 1
                 VStack(alignment: .leading, spacing: 6) {
-                    if index > 0, let said = view.turns[index - 1].said {
+                    if index > 0, let said = turns[index - 1].said {
                         Text(said).font(.title3).foregroundStyle(Color.yapOnAccent)
                             .storyBubble(.trailing, fill: Color.yapAccent).padding(.top, 12)
                     }
@@ -191,23 +193,20 @@ struct StoryScreen: View {
     }
     /// Fails when offline and never downloaded, so it's tried again once online.
     private func loadFaces() async {
-        guard let story = state?.story, let weapon = session.weapon else { return }
-        let course = Course(native_language: story.native_language, target_language: story.language)
-        for portrait in story.characters.compactMap(\.portrait) where faces[portrait] == nil {
+        guard let player, let weapon = session.weapon else { return }
+        for portrait in player.portraits() where faces[portrait] == nil {
             guard let svg = try? await weapon.story_portrait(course: course, portrait: portrait) else { continue }
             faces[portrait] = await stills.image(svg, size: CGSize(width: 80, height: 80))
         }
     }
     private func send(_ event: StoryEvent) {
-        guard let state else { return }
-        apply(story_transition(state: state, event: event))
-    }
-    private func apply(_ step: StoryStep) {
-        state = step.state
-        for effect in step.effects {
+        guard let player else { return }
+        let effects = player.send(event: event)
+        read(player)
+        for effect in effects {
             switch effect {
             case let .Finished(story, ending):
-                Task { try? await session.weapon?.finish_story(language: step.state.story.language, story: story, ending: ending) }
+                Task { try? await session.weapon?.finish_story(language: course.target_language, story: story, ending: ending) }
             case let .Match(request):
                 Task {
                     do { send(.Matched(reply: try await match_story_choice(request: request, access_token: session.accessToken()))) }
@@ -216,9 +215,14 @@ struct StoryScreen: View {
             }
         }
     }
+    private func read(_ player: StoryPlayer) {
+        let view = player.view()
+        self.view = view
+        turns = (0..<view.turns).map { player.turn(index: $0) }
+    }
     #if DEBUG
     private func debugCommand() {
-        guard DebugHarness.shared.activeScreen == .story, let state else { return }
+        guard DebugHarness.shared.activeScreen == .story, let view else { return }
         let command = DebugHarness.shared.command
         let numbers = command.split(separator: " ").compactMap { UInt64($0) }
         if command.hasPrefix("say ") { send(.DraftChanged(text: String(command.dropFirst(4)))); send(.Submit) }
@@ -228,7 +232,7 @@ struct StoryScreen: View {
         case "answers": send(.ShowAnswers)
         case "back": send(.BackToChoice)
         case "restart": send(.Restart)
-        case "status": DebugHarness.log("story turns=\(state.turns.map(\.scene)) status=\(state.status) draft=\(state.draft)")
+        case "status": DebugHarness.log("story turns=\(turns.map(\.lines.count)) status=\(view.prompt?.status ?? "none") draft=\(view.prompt?.draft ?? "")")
         default: break
         }
     }

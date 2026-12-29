@@ -3,8 +3,6 @@ import { Link, Navigate, useNavigate, useParams } from "react-router-dom";
 import { ArrowUp, LoaderCircle } from "lucide-react";
 import {
   match_story_choice,
-  story_transition,
-  story_view,
   type Deck,
   type FinishedStory,
   type Language,
@@ -12,7 +10,7 @@ import {
   type StoryEndingView,
   type StoryEvent,
   type StoryPromptView,
-  type StoryStep,
+  type StoryPlayer,
 } from "../../../yap-frontend-rs/pkg";
 import type { UserInfo } from "@/app/context";
 import { DeckPage } from "@/app/DeckPage";
@@ -181,27 +179,33 @@ function useVisibleHeight() {
   return useSyncExternalStore(onViewportResize, () => Math.round(visualViewport!.height * visualViewport!.scale));
 }
 
-/** Plays a story through Rust's `story` reducer, shared with iOS. */
-function StoryPlayer({
-  start,
+const read = (player: StoryPlayer) => {
+  const view = player.view();
+  return { view, turns: Array.from({ length: view.turns }, (_, index) => player.turn(index)) };
+};
+
+/** Plays a story through Rust's `StoryPlayer`, shared with iOS. */
+function StoryThread({
+  id,
+  player,
   deck,
   userInfo,
   accessToken,
 }: {
-  start: StoryStep;
+  id: string;
+  player: StoryPlayer;
   deck: Deck;
   userInfo: UserInfo | undefined;
   accessToken: string | undefined;
 }) {
   const weapon = useWeapon();
   const navigate = useNavigate();
-  const [state, setState] = useState(start.state);
-  const current = useRef(start.state);
-  const { id, language } = state.story;
-  const apply = (step: StoryStep) => {
-    current.current = step.state;
-    setState(step.state);
-    for (const effect of step.effects) {
+  const [{ view, turns }, setShown] = useState(() => read(player));
+  const language = deck.get_target_language();
+  const send = (event: StoryEvent) => {
+    const effects = player.send(event);
+    setShown(read(player));
+    for (const effect of effects) {
       if (effect.type === "Finished") void weapon.finish_story(language, effect.story, effect.ending);
       else
         match_story_choice(effect.request, accessToken).then(
@@ -210,31 +214,28 @@ function StoryPlayer({
         );
     }
   };
-  const send = (event: StoryEvent) => apply(story_transition(current.current, event));
   const latestSend = useRef(send);
   useEffect(() => {
     latestSend.current = send;
   });
-  const view = story_view(state);
 
-  const turns = view.turns.length;
   const wait = view.upcoming?.wait_ms;
-  const arrived = view.turns[turns - 1].lines.length;
+  const arrived = turns[view.turns - 1].lines.length;
   useEffect(() => {
     if (wait === undefined) return;
     const timer = setTimeout(() => latestSend.current({ type: "NextLine" }), wait);
     return () => clearTimeout(timer);
-  }, [wait, turns, arrived]);
+  }, [wait, view.turns, arrived]);
 
   // The player's own words go to the top, and the next scene arrives under them.
   const latest = useRef<HTMLElement>(null);
   // Room for that scroll while lines arrive; after, no blank over the keyboard.
   const visibleHeight = useVisibleHeight();
   const room = view.upcoming ? "100dvh" : `${visibleHeight}px`;
-  const shown = useRef(turns);
+  const shown = useRef(view.turns);
   useEffect(() => {
-    const moved = shown.current !== turns;
-    shown.current = turns;
+    const moved = shown.current !== view.turns;
+    shown.current = view.turns;
     if (moved) {
       interruptPlayback();
       latest.current?.scrollIntoView({
@@ -242,7 +243,7 @@ function StoryPlayer({
         behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
       });
     }
-  }, [turns]);
+  }, [view.turns]);
 
   const back = () => navigate("/stories");
   return (
@@ -276,17 +277,17 @@ function StoryPlayer({
             {view.tap_hint && <p className="text-center text-sm text-balance text-muted-foreground">{view.tap_hint}</p>}
           </div>
           <div role="log" className="flex flex-1 flex-col px-3 pb-6 sm:px-4">
-            {view.turns.map((turn, index) => {
-              const last = index === turns - 1;
+            {turns.map((turn, index) => {
+              const last = index === view.turns - 1;
               return (
                 <section
                   key={index}
                   ref={last ? latest : undefined}
                   className="flex scroll-mt-2 flex-col gap-1.5"
-                  style={{ minHeight: last && turns > 1 ? `calc(${room} - 8rem)` : undefined }}
+                  style={{ minHeight: last && view.turns > 1 ? `calc(${room} - 8rem)` : undefined }}
                 >
                   <StoryTurn
-                    said={view.turns[index - 1]?.said}
+                    said={turns[index - 1]?.said}
                     turn={turn}
                     upcoming={last ? view.upcoming : undefined}
                     language={language}
@@ -309,9 +310,9 @@ function StoryPlayer({
 
 function Story({ deck, id, userInfo, accessToken }: { deck: Deck; id: string; userInfo: UserInfo | undefined; accessToken: string | undefined }) {
   // Opened once: a deck that updates mid-story mustn't restart it.
-  const [start] = useState(() => deck.story(id));
-  if (!start) return <Navigate to="/stories" replace />;
-  return <StoryPlayer start={start} deck={deck} userInfo={userInfo} accessToken={accessToken} />;
+  const [player] = useState(() => deck.story(id));
+  if (!player) return <Navigate to="/stories" replace />;
+  return <StoryThread id={id} player={player} deck={deck} userInfo={userInfo} accessToken={accessToken} />;
 }
 
 export function StoriesPage() {
