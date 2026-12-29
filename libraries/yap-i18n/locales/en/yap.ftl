@@ -221,6 +221,7 @@ challenge-auxiliary = Auxiliary
 challenge-can-t-speak-now = Can't speak now
 challenge-conjunction = Conjunction
 challenge-determiner = Determiner
+challenge-ending = Ending
 challenge-didn-t-know = Didn't know
 challenge-forgot-all = Forgot all
 challenge-forgot-the-rest = Forgot the rest

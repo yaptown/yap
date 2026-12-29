@@ -99,10 +99,14 @@ pub async fn ensure_multiword_terms_file(
         | Language::ChineseTraditional
         | Language::Japanese
         | Language::Russian => vec![],
-        // Terms match by lemma, so nearly every match is "foi que", "vou que"….
-        Language::PortugueseBrazilian | Language::PortugueseEuropean => vec!["vai que"],
-        // Surname misparsed as lo + fare, matching ordinary "lo ... fare" sentences.
-        Language::Italian => vec!["Lo Faso"],
+        // Terms match by lemma, so nearly every match is "foi que", "vou que"…
+        // and "como está".
+        Language::PortugueseBrazilian | Language::PortugueseEuropean => {
+            vec!["vai que", "como tas"]
+        }
+        // A surname misparsed as lo + fare, matching ordinary "lo ... fare"
+        // sentences; and "a volta" matches every "a volte", its own term.
+        Language::Italian => vec!["Lo Faso", "a volta"],
         Language::Hindi => vec![],
         Language::Thai => vec![],
     };

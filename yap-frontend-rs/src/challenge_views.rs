@@ -1,6 +1,6 @@
 //! Shared self-graded challenge presentation, matching the web.
 
-use language_utils::{Language, PartOfSpeech, PatternPosition, PronunciationGuide};
+use language_utils::{Heteronym, Language, PartOfSpeech, PatternPosition, PronunciationGuide};
 use serde::{Deserialize, Serialize};
 
 use crate::{
@@ -78,6 +78,21 @@ fn grammar_tips(content: &CardContent) -> Vec<GrammarTip> {
         .collect()
 }
 
+/// Korean fuses the bound nouns 것 and 터 with "to be" into sentence and clause
+/// endings: 테니 (터+이니) "since … will", 건가 (것+인가) "is it …?". They are tagged
+/// as nouns, but nobody uses them as one. Fused with a particle, as in 건 (것+은),
+/// they are still nouns.
+fn is_fused_ending(word: &Heteronym<String>) -> bool {
+    let mut parts = word.lemma.split('+');
+    word.pos == PartOfSpeech::Noun
+        && matches!(parts.next(), Some("것" | "터"))
+        && match parts.next() {
+            Some("은" | "을" | "의" | "도" | "만" | "으로") | None => false,
+            Some("이") => parts.next().is_some_and(|part| part != "요"),
+            Some(_) => true,
+        }
+}
+
 fn grade_labels(is_new: bool) -> (String, String) {
     if is_new {
         (
@@ -92,8 +107,11 @@ fn grade_labels(is_new: bool) -> (String, String) {
     }
 }
 
-pub(crate) fn part_of_speech_label(pos: PartOfSpeech) -> String {
-    match pos {
+pub(crate) fn part_of_speech_label(word: &Heteronym<String>) -> String {
+    if is_fused_ending(word) {
+        return yap_i18n::tr!("challenge-ending");
+    }
+    match word.pos {
         PartOfSpeech::Adj => yap_i18n::tr!("challenge-adjective"),
         PartOfSpeech::Adp => yap_i18n::tr!("challenge-adposition"),
         PartOfSpeech::Adv => yap_i18n::tr!("challenge-adverb"),
@@ -392,8 +410,28 @@ fn pronunciation_highlights(
 #[cfg(test)]
 mod tests {
     use super::*;
-    use language_utils::{Heteronym, Literal, OtherWord, OtherWordType, Word, WordType};
+    use language_utils::{Literal, OtherWord, OtherWordType, Word, WordType};
     use serde_json::json;
+
+    #[test]
+    fn korean_nouns_fused_with_to_be_are_endings() {
+        for (lemma, ending) in [
+            ("터+이+니까", true),
+            ("것+인가", true),
+            ("것+입니다", true),
+            ("것+이", false),
+            ("것+은", false),
+            ("것+을+요", false),
+            ("것", false),
+        ] {
+            let word = Heteronym {
+                word: lemma.into(),
+                lemma: lemma.into(),
+                pos: PartOfSpeech::Noun,
+            };
+            assert_eq!(is_fused_ending(&word), ending, "{lemma}");
+        }
+    }
 
     fn gram(phrase: bool) -> CardContent {
         CardContent::Gram {

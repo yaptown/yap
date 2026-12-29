@@ -99,7 +99,17 @@ pub async fn load_routing_candidates(course: Course) -> anyhow::Result<RoutingCa
         course.target_language.corpus_code()
     ));
 
-    let banned_sentences = load_banned_sentences(&source_data_path, course.target_language)?;
+    let mut banned_sentences = load_banned_sentences(&source_data_path, course.target_language)?;
+    // An edition that shares its corpus can also ban sentences just for itself.
+    if course.target_language.code() != course.target_language.corpus_code() {
+        banned_sentences.extend(load_banned_sentences(
+            &PathBuf::from(format!(
+                "./generate-data/data/{}",
+                course.target_language.code()
+            )),
+            course.target_language,
+        )?);
+    }
 
     // Manual sentences bypass quality filters, but not dialect routing.
     let manual_sentences = load_manual_sentences(&source_data_path)?;

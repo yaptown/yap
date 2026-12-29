@@ -302,7 +302,7 @@ impl ReviewInfo {
             } else {
                 resolved
                     .heteronym()
-                    .map(|h| crate::challenge_views::part_of_speech_label(h.pos).to_owned())
+                    .map(crate::challenge_views::part_of_speech_label)
             };
             let is_new = members.iter().all(|member| {
                 deck.cards

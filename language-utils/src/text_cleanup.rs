@@ -183,7 +183,7 @@ pub fn cleanup_sentence(sentence: String, language: Language) -> String {
     match language {
         Language::French => cleanup_french_sentence(sentence),
         Language::SpanishLatinAmerican | Language::SpanishPeninsular => {
-            restore_opening_mark(&collapse_whitespace(&sentence))
+            restore_opening_mark(&unaccent_di(&collapse_whitespace(&sentence)))
         }
         // Lookalike typing: two เ for one แ, and a split ำ.
         Language::Thai => collapse_whitespace(&sentence)
@@ -193,6 +193,19 @@ pub fn cleanup_sentence(sentence: String, language: Language) -> String {
         Language::ChineseSimplified => collapse_whitespace(&sentence).replace('麽', "么"),
         _ => collapse_whitespace(&sentence),
     }
+}
+
+/// "Di" (I gave, or "say!") never takes an accent, but people often write one.
+fn unaccent_di(sentence: &str) -> String {
+    sentence
+        .split_inclusive(|c: char| !c.is_alphabetic())
+        .map(
+            |word| match word.trim_end_matches(|c: char| !c.is_alphabetic()) {
+                "dí" | "Dí" => word.replace('í', "i"),
+                _ => word.to_owned(),
+            },
+        )
+        .collect()
 }
 
 fn collapse_whitespace(sentence: &str) -> String {
@@ -274,6 +287,8 @@ mod tests {
             ("¿Estás despierto?", "¿Estás despierto?"),
             ("Oye, qué haces?", "Oye, qué haces?"),
             ("No lo sé.", "No lo sé."),
+            ("¡Dí, Red!", "¡Di, Red!"),
+            ("Perdí lo que le dí", "Perdí lo que le di"),
         ] {
             assert_eq!(
                 cleanup_sentence(input.into(), Language::SpanishPeninsular),

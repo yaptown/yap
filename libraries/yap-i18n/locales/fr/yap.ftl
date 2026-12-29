@@ -234,6 +234,7 @@ challenge-auxiliary = Auxiliaire
 challenge-can-t-speak-now = Je ne peux pas parler
 challenge-conjunction = Conjonction
 challenge-determiner = Déterminant
+challenge-ending = Terminaison
 challenge-didn-t-know = Je ne savais pas
 challenge-forgot-all = Tout oublié
 challenge-forgot-the-rest = Oublié le reste

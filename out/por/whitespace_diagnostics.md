@@ -1,92 +1,76 @@
 # Whitespace Prediction Diagnostics
 
-Total predictions: 2568277
-Total errors: 3544
-Accuracy: 99.86%
+Total predictions: 2443326
+Total errors: 3034
+Accuracy: 99.88%
 
 ## Error Patterns (sorted by frequency)
 
-### "," + """ (236 occurrences)
+### """ + """ (273 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - "A América é maior que a Europa?" "Sim, a América é maior que a Europa."
+  - "A culpa é minha." "Não, não é."
+  - "A matemática é divertida." "Não é, não."
+
+### "," + """ (188 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - "Bem", ele pensou, "Então isso explica o fedor."
-  - "Bora", "bora", pô!
+  - "Em desespero de causa, mandou-me o irmão gémeo, "Artur de Montfort.
   - "Excelentíssima Senhora, "perdoe-me a audácia de lhe mandar esta carta.
 
-### "?" + "—" (179 occurrences)
+### "de" + """ (101 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Como foi o aniversário? — diz ele.
-  - E a minha casa? — diz ela.
-  - E por que você não me disse nada? — diz ela para mim.
-
-### "de" + """ (156 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
+  - "Dr." é a abreviação de "doutor".
   - "Pédia" de "enciclopédia", "wiki" relembrando o espírito explorador dos Vikings.
-  - A chamavam de "Cisne voador".
-  - A equipe inteira os chama de "Sofrimento" e "Piedade".
+  - "Quioto" é um anagrama de "Tóquio".
 
-### "!" + "—" (133 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Claro! — diz Cíntia.
-  - Então depois! — diz minha mãe.
-  - Então está tudo bem! — diz minha mãe.
-
-### "o" + """ (108 occurrences)
+### "o" + """ (81 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - "Charo" é uma espécie de cowboy mexicano, como o "cowboy astral".
   - "Encontre-o "e entregue o envelope a ele.
-  - A carta dele diz que o outro cara, o "espelho", nem se mexeu.
+  - Acho que esse seria o "exemplo feliz".
 
-### "é" + """ (83 occurrences)
+### """ + "é" (72 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - "A pequena sereia" é o título de um conto de fadas dinamarquês.
+  - "A" é a letra de amor e de amargura.
+  - "Adivinha" é o caralho!
+
+### "é" + """ (65 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - A canção é "Love Thing."
   - A palavra é "desculpa".
-  - A profissão de taxista é "do cão", ultimamente.
+  - Aquilo é "dar um coice no cavalo".
 
-### """ + "é" (82 occurrences)
+### "um" + """ (56 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - "A" é a letra de amor e de amargura.
-  - "A" é a primeira letra do alfabeto.
-  - "Adivinha" é o caralho!
-
-### "um" + """ (78 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Antes disso, um "oi".
   - Aqui é um "o"?
-  - Até um "melhor que buceta" eu já ouvi.
+  - Cabo Barnes, cite algumas razões para um "código vermelho".
+  - Cheque se há um "preto e branco" nas redondezas.
 
-### "disse" + """ (64 occurrences)
+### """ + "em" (48 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Acho que ela disse "feder".
-  - Alguém disse "oi"?
-  - Aí, o carro morreu e alguém disse "oi".
+  - "A mais bela" em zulu.
+  - "Bomba" em chinês.
+  - "Esposas" significa "esposas" e "algemas" em espanhol.
 
-### "," + "“" (54 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - " Bora" , “bora" , “bora" , porra.
-  - " Bora" , “bora" , “bora" , porra.
-  - A cozinha entrou em pânico”, anunciou ela, “mas mantive tudo sob controle.
-
-### "com" + """ (51 occurrences)
+### "com" + """ (42 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
@@ -94,31 +78,31 @@ Accuracy: 99.86%
   - "Mentes Perigosas" com "The OC"?
   - Até lá, fiquem com "Roobaroo".
 
-### """ + "e" (48 occurrences)
+### "disse" + """ (42 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - "Center" e "Friedrich Grove".
-  - "Pátria" e "leis" não significam nada para um porco.
-  - "Rejubilizemos" e Oz brilhará para todo sempre.
+  - Acho que ela disse "feder".
+  - Dan, descobriu o cinzel, e disse "Se as pedras falassem".
+  - E agora eu disse "merda".
 
-### "dizer" + """ (48 occurrences)
+### "dizer" + """ (40 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Acho que a senhora deveria apenas dizer "obrigado".
-  - Agora ela achou outro malandro para dizer "eu te amo".
   - Basta dizer "por favor".
+  - Devia dizer "Pai".
 
-### "do" + """ (43 occurrences)
+### """ + "e" (38 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - A canção é um pedido especial de nosso vizinho, Sr. Chadda do "Queens".
-  - A lei do "olho por olho" cega a todos.
-  - Agora, como é aquele comercial do "Kunwari Kudi"?
+  - "Center" e "Friedrich Grove".
+  - "Esposas" significa "esposas" e "algemas" em espanhol.
+  - "Pátria" e "leis" não significam nada para um porco.
 
-### "a" + """ (37 occurrences)
+### "a" + """ (31 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
@@ -126,15 +110,31 @@ Accuracy: 99.86%
   - Agora, somos a "Joy Division."
   - Ao chegar a "Kuzmich", chorava e a "ouço rumores" já não se ouvia com o pranto.
 
-### "diz" + """ (30 occurrences)
+### "do" + """ (29 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Agora sou eu quem diz "não".
-  - Agora, nem sequer diz "papai".
-  - Até meu celular diz "sim".
+  - A canção é um pedido especial de nosso vizinho, Sr. Chadda do "Queens".
+  - A lei do "olho por olho" cega a todos.
+  - Antes do "quanto"?
 
-### "que" + """ (29 occurrences)
+### "como" + """ (28 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - A Nicarágua é conhecida como "o país dos lagos e vulcões".
+  - A cidade de Recife é conhecida como "Veneza Brasileira".
+  - A água no estado gasoso é conhecida como "vapor".
+
+### "e" + """ (28 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - "Center" e "Friedrich Grove".
+  - "Esposas" significa "esposas" e "algemas" em espanhol.
+  - "Pátria" e "leis" não significam nada para um porco.
+
+### "que" + """ (27 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
@@ -142,23 +142,71 @@ Accuracy: 99.86%
   - Acho que "ladrão" é mais preciso.
   - Acho que "muito" é um exagero.
 
-### "O" + """ (26 occurrences)
+### "diz" + """ (25 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - O "Acadêmico" está bloqueado pelo gelo no Estreito.
-  - O "Acadêmico" livrou-se do gelo.
-  - O "Arma Grande" e eu atiraremos nos alvos e guardas.
+  - Agora sou eu quem diz "não".
+  - Como se diz "adeus" em alemão?
+  - Como se diz "amigo" em élfico?
 
-### "Vam" + "'" (26 occurrences)
+### "Ter" + "ei" (24 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Vam'bora aí.
-  - Vam'bora daqui.
-  - Vam'bora pra praia.
+  - Terei aprendido mais uma língua estrangeira e mudado para um novo país.
+  - Terei aprendido mais uma língua estrangeira.
+  - Terei aprendido mais uma.
 
-### """ + "de" (25 occurrences)
+### "," + "«" (23 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - A trote, «Sultão»!
+  - Amanda, querida», respondeu Keith, «um ladrão teria atacado na rua.
+  - Amanda», disse Jerry, «atirou-se do topo do mastro grande.
+
+### "se" + """ (23 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - A Coreia do Sul chama-se "Hanguk" em coreano.
+  - A Espanha chama-se "Espainia" em basco.
+  - A Noruega chama-se "Norge" em norueguês.
+
+### "significa" + """ (22 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - "Esposas" significa "esposas" e "algemas" em espanhol.
+  - "Tatoeba" significa "por exemplo" em japonês.
+  - A palavra Tóquio significa "capital do oriente".
+
+### "O" + """ (20 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - O "Arma Grande" e eu atiraremos nos alvos e guardas.
+  - O "Cego Jeremias" aqui na rua!
+  - O "Chef-du-partie" e o "Demi Chef-du-partie", ambos importantes.
+
+### "em" + """ (20 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - A esta altura ele deve estar em "ótimas condições".
+  - Boo é a personagem mais interessante em "O Sol é para Todos".
+  - Clique em "modo de edição".
+
+### "palavra" + """ (20 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - A palavra "clichê" vem do francês.
+  - A palavra "híbrido" deriva do termo latino "hybrida".
+  - A palavra "peru" continua aí no meio, não é?
+
+### """ + "de" (19 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
@@ -166,39 +214,7 @@ Accuracy: 99.86%
   - "Pédia" de "enciclopédia", "wiki" relembrando o espírito explorador dos Vikings.
   - "S" de Simón!
 
-### "e" + """ (25 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "Center" e "Friedrich Grove".
-  - "Pátria" e "leis" não significam nada para um porco.
-  - "The foot" e "the coun"?
-
-### "em" + """ (25 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - A esta altura ele deve estar em "ótimas condições".
-  - Atlas, eu gostaria de ver você hipnotizar três caras em "belga".
-  - Boo é a personagem mais interessante em "O Sol é para Todos".
-
-### "como" + """ (23 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - A cidade de Recife é conhecida como "Veneza Brasileira".
-  - Algo como "Missa em Si Menor" de Bach.
-  - Algo como "Obrigado por nascer".
-
-### """ + "em" (22 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "A mais bela" em zulu.
-  - "Bomba" em chinês.
-  - "Molle" em Berlim é como cerveja, sabe?
-
-### """ + "não" (21 occurrences)
+### """ + "não" (18 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
@@ -206,23 +222,31 @@ Accuracy: 99.86%
   - "Aquela" não.
   - "De olho" não é bonito.
 
-### "palavra" + """ (21 occurrences)
+### """ + "significa" (18 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - A palavra "mas" é muito mais importante que a palavra "e".
-  - A palavra "mas" é muito mais importante que a palavra "e".
-  - A palavra "peru" continua aí no meio, não é?
+  - "Biológico" significa que a semente não é minha.
+  - "Esposas" significa "esposas" e "algemas" em espanhol.
+  - "Fazer direito" significa como fizeram na Operação Ciénaga?
 
-### "uma" + """ (21 occurrences)
+### "É" + """ (16 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - A Academia emitiu uma "ordem de expulção" contra você?
-  - E hoje em dia nos pedem para desenvolver uma "nova consciência".
-  - E preciso abrir-lhe uma "casa" na barriga.
+  - É "Caravan".
+  - É "Deus" ou "deus"?
+  - É "Ngaati".
 
-### "os" + """ (19 occurrences)
+### "chamado" + """ (13 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - A tia Olivia tem um problema chamado "síndrome da ave que não voa".
+  - A um lugar chamado "Frango no Espeto".
+  - Comi um prato muito saboroso chamado "Shoujin Ryouri" ano passado em Nagoya.
+
+### "os" + """ (13 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
@@ -230,119 +254,15 @@ Accuracy: 99.86%
   - Deixarei isso para os "humanos."
   - Desculpe, os "bagaginhas"?
 
-### "É" + """ (18 occurrences)
+### "uma" + """ (13 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - É "Caravan".
-  - É "Meu Pequeno Pônei".
-  - É "Ngaati".
+  - E hoje em dia nos pedem para desenvolver uma "nova consciência".
+  - Ela era uma "Band-Aid".
+  - Ela era uma "Rainha Negra" muito famosa.
 
-### """ + "." (17 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - " Bora, bora, bora mané" .
-  - Acorda aí, “mané" .
-  - Alê é o caralho, hein, “mermão" .
-
-### """ + """ (16 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "Amar não pode ser pecado" "mesmo que não me importe."
-  - "E não tiver amor," "Terei o som do cobre."
-  - "Estamos orgulhosos de vocês" "Gujju!"
-
-### "significa" + """ (16 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Acho que sei o que significa "Se você construir, ele virá".
-  - E Azad significa "liberdade".
-  - Em romeno, "gol" significa "vazio".
-
-### """ + "," (14 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - " Bora" , porra!
-  - " Bora" , ô coroa.
-  - " Bora" , “bora" , “bora" , porra.
-
-### "assim" + """ (14 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Como assim "Vá se foder"?
-  - Como assim "acordo"?
-  - Como assim "as falas"?
-
-### "chamado" + """ (14 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - A tia Olivia tem um problema chamado "síndrome da ave que não voa".
-  - A um lugar chamado "Frango no Espeto".
-  - Como farei um filme chamado "O Velho Moinho" sem um moinho?
-
-### "da" + """ (14 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - A história da "Mão Direita, Mão Esquerda".
-  - Alô, aqui é a consultora sênior Yeo, da "The Care".
-  - Despertando assim o ciúme da "mãe" e a "Mamãe" matou a garota.
-
-### "diga" + """ (14 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "Marido e mulher", diga "Marido e mulher"!
-  - Ao ouvir seu nome, diga "presente" e embarque.
-  - Apenas diga "sim", como alguém normal!
-
-### "diz" + ":" (14 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Depois de um tempo, ele diz:
-  - Depois diz:
-  - Depois ela diz:
-
-### "por" + """ (14 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - A defesa deve tratá-lo por "Coronel" ou "Senhor".
-  - A música será tocada por "Ernie Higgins e seus Happiness Boys".
-  - As mulheres de pescoço comprido são também conhecidas por "mulheres-girafas".
-
-### """ + "ou" (13 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - A defesa deve tratá-lo por "Coronel" ou "Senhor".
-  - Bandeiras do "Sim" ou do "Não"?
-  - Diga "meu amigo" ou "meu amor".
-
-### """ + "que" (13 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Aqueles "vermelhos" que nós vimos, vieram pelo ouro.
-  - Diga ao "El País" que a resposta é "Não" e me deixe em paz!
-  - Eu "ordenifico" que algo mágico… aconteça!
-
-### """ + "significa" (13 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "Biológico" significa que a semente não é minha.
-  - "Fazer direito" significa como fizeram na Operação Ciénaga?
-  - "Insônia" significa não conseguir dormir.
-
-### "ao" + """ (13 occurrences)
+### "ao" + """ (12 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
@@ -350,69 +270,45 @@ Accuracy: 99.86%
   - Bem-vindos ao "Paceiros em crise", um um curso para duplas rumo ao desastre.
   - Bem-vindos ao "Seb's".
 
-### "chama" + """ (13 occurrences)
+### "diga" + """ (12 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - "Teste do idiota" e a quem chama "idiota?", a mim ou a você?
-  - A primeira delas é que o projeto agora se chama "Aquarius".
-  - Essa música se chama "Transmission".
+  - "Marido e mulher", diga "Marido e mulher"!
+  - Apenas diga "sim", como alguém normal!
+  - Dê um a cada um deles e diga "obrigado", entendeu?
 
-### """ + "no" (12 occurrences)
+### "assim" + """ (11 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Acontece que você berrou "acorde" no meu ouvido!
-  - Ela pôde nem mesmo diga "EU-UM" no próprio dela!
-  - Está escrito "alvo humano" no meu peito.
+  - Como assim "acordo"?
+  - Como assim "as falas"?
+  - Como assim "de quais prédios"?
 
-### "Diga" + """ (12 occurrences)
+### "da" + """ (11 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Diga "Ah".
-  - Diga "Cresça de novo", e jogue.
-  - Diga "Igube"!
+  - A capacidade de antever e prover da "natureza" parece insuperável.
+  - A história da "Mão Direita, Mão Esquerda".
+  - Ela é a Estrela da "Trilogia da Vingança", e de "O Vizinho".
 
-### "disse" + ":" (12 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Ele me disse: “Você tem o nome da minha irmã.”
-  - Ele só disse: “Vem para cá.
-  - Então eu disse: “A carta pode ir com a minha prova.”
-
-### "não" + """ (12 occurrences)
+### "por" + """ (11 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - "D", não "C".
-  - Ele viaja com eles, mas não "com" eles.
-  - Equipe Tática de Narcóticos, e não "equipe equipe".
+  - A defesa deve tratá-lo por "Coronel" ou "Senhor".
+  - Cara Eurídice, ou talvez deva começar por "Cara Dona Ana e Sr. Manuel".
+  - Cara Eurídice, ou talvez deva começar por "querido diário".
 
-### """ + "na" (11 occurrences)
+### """ + "ou" (10 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - E preciso abrir-lhe uma "casa" na barriga.
-  - Ele notou que alguém escreveu "eu te amo" na areia do parquinho.
-  - Está escrito "Tonta" na testa?
-
-### "sua" + """ (11 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Cale-se e coma sua "paratha".
-  - De sua "mãe".
-  - E como é que tá sendo essa sua "ajuda profissional"?
-
-### """ + "do" (10 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "Vigiar e Punir" do Foucault, tá?
-  - "Wings" do Nautilius.
-  - Como que tá a "plocula" do "cacholinho"?
+  - A defesa deve tratá-lo por "Coronel" ou "Senhor".
+  - Bandeiras do "Sim" ou do "Não"?
+  - Diga "meu amigo" ou "meu amor".
 
 ### "Como" + """ (10 occurrences)
 - Predicted: None
@@ -422,69 +318,37 @@ Accuracy: 99.86%
   - Como "Jacky" ficou tão rico?
   - Como "Love Thing."
 
-### "no" + """ (10 occurrences)
+### "são" + """ (10 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Billy Flynn no "Rag da Coletiva".
-  - Continua no "todos juntos"?
-  - Ela vai usar peruca no "Pamela".
+  - E quem são "nós"?
+  - Eles são "Fuligens Pretas".
+  - Eles são "Nice", e não Nike.
 
-### "ou" + """ (10 occurrences)
+### """ + "que" (9 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - "Reader's Digest" "Western Living", ou "Country Home"?
-  - A defesa deve tratá-lo por "Coronel" ou "Senhor".
-  - Asier Zabaltegui, ou "Tirapu".
+  - Aqueles "vermelhos" que nós vimos, vieram pelo ouro.
+  - Eu "ordenifico" que algo mágico… aconteça!
+  - Foi o "por favor" que me ficou na cabeça.
 
-### "seu" + """ (10 occurrences)
+### "Diga" + """ (9 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Aqui, eu continuo sendo seu "árabe"?
-  - Aí vem seu "acompanhante".
-  - Como é o nome do seu "Bogart"?
+  - Diga "Ah".
+  - Diga "Cresça de novo", e jogue.
+  - Diga "Igube"!
 
-### """ + "ao" (9 occurrences)
-- Predicted: None
-- Actual: Space
+### "Tínha" + "mos" (9 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - "Não" ao corte de empregos!
-  - "Sim" ao amor, meu amor.
-  - Depois, hackeei o Tumblr e descobri que decidiram dar o nome de "Da-vé" ao bebê.
-
-### """ + "da" (9 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - A "diária" da escola é suficiente?
-  - Cara, cada "disco de jazz" da Starbucks prova isso.
-  - Ele fica "cafetando" da sua bicicleta agora.
-
-### """ + "o" (9 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "Hipo" o quê?
-  - "O quê" o quê?
-  - "Ozifique" o visual.
-
-### "E" + """ (9 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - E "biscoito" é um termo britânico.
-  - E "bolas altas" é um drinque.
-  - E "brilhante".
-
-### "dos" + """ (9 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "Vermelhos" cuidando das crianças dos "Vermelhos".
-  - Conhece a história dos "Seis Viajantes?"
-  - Era alguém dos "Flying Daggers"?
+  - Tínhamos dois escaleres e um guindaste pequeno; teria de chegar.
+  - Tínhamos duas cartas pedindo resgate.
+  - Tínhamos estado a pescar perto da margem mais próxima da Baía Exterior.
 
 ### "letra" + """ (9 occurrences)
 - Predicted: None
@@ -494,13 +358,21 @@ Accuracy: 99.86%
   - A letra "O".
   - A letra "a" é de alegria e não de abatimento.
 
-### "n" + "'" (9 occurrences)
-- Predicted: Space
-- Actual: None
+### "não" + """ (9 occurrences)
+- Predicted: None
+- Actual: Space
 - Examples:
-  - As pessoas têm dificuldade em explicar o rock'n'roll de verdade.
-  - Bacon, ovos, mortadela, rock'n'roll, motocicletas.
-  - Isso é o rock'n'roll, o que você deixa de fora.
+  - "D", não "C".
+  - Ele viaja com eles, mas não "com" eles.
+  - Eu disse "coração", não "cabeça".
+
+### "ou" + """ (9 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - "Reader's Digest" "Western Living", ou "Country Home"?
+  - A defesa deve tratá-lo por "Coronel" ou "Senhor".
+  - Asier Zabaltegui, ou "Tirapu".
 
 ### "para" + """ (9 occurrences)
 - Predicted: None
@@ -510,22 +382,6 @@ Accuracy: 99.86%
   - Está mais para "Rebelde sem Causa".
   - Está mais para "Roboto".
 
-### "rock" + "'" (9 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - As pessoas têm dificuldade em explicar o rock'n'roll de verdade.
-  - Bacon, ovos, mortadela, rock'n'roll, motocicletas.
-  - Isso é o rock'n'roll, o que você deixa de fora.
-
-### "são" + """ (9 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - E quem são "nós"?
-  - Eles são "Fuligens Pretas".
-  - Eles são "Nice", e não Nike.
-
 ### """ + "com" (8 occurrences)
 - Predicted: None
 - Actual: Space
@@ -534,7 +390,87 @@ Accuracy: 99.86%
   - "Mentes Perigosas" com "The OC"?
   - "Titanic na Fontanka" com Grebenschikov.
 
-### """ + "foi" (8 occurrences)
+### """ + "da" (8 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - A "diária" da escola é suficiente?
+  - Essa é a "situação violenta" da qual falei.
+  - Membro do movimento "Volksfrei" da Alemanha Ocidental.
+
+### """ + "o" (8 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - "Hipo" o quê?
+  - "O quê" o quê?
+  - "Ozifique" o visual.
+
+### "chamada" + """ (8 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Antes de dar fruto, as laranjeiras dão uma flor chamada "azahar".
+  - Conhece uma banda chamada "The The"?
+  - Eles formaram uma banda chamada "Os Esquilos".
+
+### "dos" + """ (8 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - "Vermelhos" cuidando das crianças dos "Vermelhos".
+  - Conhece a história dos "Seis Viajantes?"
+  - Era alguém dos "Flying Daggers"?
+
+### """ + "," (7 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - " Bora" , porra!
+  - " Bora" , “bora" , “bora" , porra.
+  - " Bora" , “bora" , “bora" , porra.
+
+### """ + "ao" (7 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - "Não" ao corte de empregos!
+  - "Sim" ao amor, meu amor.
+  - De qualquer forma, por favor pare de usar "lindo" ao descrever um homem.
+
+### """ + "ele" (7 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - "A" ele é.
+  - "B" ele não gosta.
+  - "Deus te abençoe!" ele chorou. "Salvaste a minha honra."
+
+### """ + "no" (7 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Ela pôde nem mesmo diga "EU-UM" no próprio dela!
+  - Está escrito "alvo humano" no meu peito.
+  - Lemos "O Morro dos Ventos Uivantes" no curso de Inglês na escola secundária.
+
+### "no" + """ (7 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Continua no "todos juntos"?
+  - Ela vai usar peruca no "Pamela".
+  - Então está metido no "Sim"?
+
+### "nome" + """ (7 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - E o nome "Jesus"?
+  - Ele gosta do nome "Jack".
+  - Eles colocaram no filho deles o nome "John".
+
+### """ + "foi" (6 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
@@ -542,7 +478,63 @@ Accuracy: 99.86%
   - "Hoess" foi o outro.
   - "O Aparato Humano" foi uma obra-prima absoluta!
 
-### """ + "por" (8 occurrences)
+### "," + "“" (6 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - " Bora" , “bora" , “bora" , porra.
+  - " Bora" , “bora" , “bora" , porra.
+  - Ah, não, “fofo” nada.
+
+### "Joe Jackson" + """ (6 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Aquele é Joe Jackson "Descalço"!
+  - De Joe Jackson "Descalço"?
+  - Joe Jackson "Descalço" tinha um problema.
+
+### "Significa" + """ (6 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Significa "aproveita o dia".
+  - Significa "jerreiro".
+  - Significa "messias".
+
+### "Sultão" + "»" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - A trote, «Sultão»!
+  - O «Sultão» dava três passos, e ficava fora do cortelho.
+  - Sai cá p'ra fora, «Sultão»!
+
+### "—" + "disse" (6 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Depois, serás trazido de volta para aqui —disse Keith.
+  - Já quase me aconteceu, mais do que uma vez —disse eu.
+  - Mas avançamos até lá devagar, um passo de cada vez —disse eu.
+
+### """ + "como" (5 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - "Morde" como verbo.
+  - Em Latim, "gallus" significa tanto "galo" como "francês".
+  - Encontrei algo completamente "Atordoante" como dizia a sua mãe.
+
+### """ + "na" (5 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Está escrito "Tonta" na testa?
+  - Eu jamais imaginaria que algum dia buscaria por "Viagra" na Wikipédia.
+  - Sim, o "zaousse" na beira do mar, sabe?
+
+### """ + "por" (5 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
@@ -550,437 +542,149 @@ Accuracy: 99.86%
   - Exceto que mudamos a palavra "Amor" por "Natal".
   - Ganhei o nome "Alpha" por ser a melhor da turma.
 
-### "Os" + """ (8 occurrences)
+### """ + "quer" (5 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Os "Flying Daggers" estão sempre se movendo.
-  - Os "Flying Daggers" possuem muitos mestres.
-  - Os "Mama Aiuto" nem têm dinheiro para a pintura.
+  - "Encontro às escuras" quer dizer um encontro com um rapaz que nunca me viu.
+  - "Toelle" quer dizer verdadeiro.
+  - E, como todos sabemos, "verdadeiro engano" quer dizer "verdadeiro bluff".
 
-### "Um" + """ (8 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Um "Fechador"?
-  - Um "Obscuro".
-  - Um "Volvo" estará lá, com dois caras.
-
-### "nome" + """ (8 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - E o nome "Jesus"?
-  - Ele gosta do nome "Jack".
-  - Ganhei o nome "Alpha" por ser a melhor da turma.
-
-### """ + "!" (7 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "Cuzão" !
-  - Abre essa porra, ô “cuzão" !
-  - Atira nesta piranha, “mermão" !
-
-### """ + "aqui" (7 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "Assassinar" aqui.
-  - Está cheio de "negão" aqui já.
-  - O "Cego Jeremias" aqui na rua!
-
-### """ + "está" (7 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "A Chegada de Pamela" está no caminho certo agora.
-  - "Mamma Aiuto" está atacando!
-  - "Se foi" está correto?
-
-### """ + "para" (7 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Cantando "venha para cá", "venha para cá" para o Sr. Chadda?
-  - Fala "tchau" para a mamãe, antes de entrar?
-  - Foi tipo um "uhuu!" para você.
-
-### "Escrevo" + ":" (7 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Escrevo: “A Dalva pega o carro do pai dela e vai viajar.”
-  - Escrevo: “Heitor, por favor!
-  - Escrevo: “O Heitor e a Dalva vão se casar hoje.”
-
-### "Joe Jackson" + """ (7 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Aquele é Joe Jackson "Descalço"!
-  - De Joe Jackson "Descalço"?
-  - Estou arremessando para Joe Jackson "Descalço".
-
-### "Significa" + """ (7 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Significa "Eu te amo".
-  - Significa "aproveita o dia".
-  - Significa "jerreiro".
-
-### "Tínha" + "mos" (7 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Tínhamos duas cartas pedindo resgate.
-  - Tínhamos duas lanchas e um guindaste pequeno; teria de dar conta.
-  - Tínhamos que abortar.
-
-### "chamada" + """ (7 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Conhece uma banda chamada "The The"?
-  - Era chamada "A Mulher que Canta" porque cantava o tempo todo.
-  - Há uma música do Baz Luhrmann chamada "Sunscreen".
-
-### "coisa" + ":" (7 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - A dona Zoraide volta todos os dias, mas a minha mão só escreve uma coisa: “Esse homem não é médium.”
-  - Depois de comer, ela quer me dar uma coisa: as três bolas!
-  - Só sei fazer uma coisa: o feijão da minha mãe.
-
-### "dizendo" + """ (7 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - E ele continuou me olhando, dizendo "eu sei, eu sei".
-  - Ela está dizendo "estupro"?
-  - Eu não fico dizendo "Que coincidência!".
-
-### "está" + """ (7 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Acho que sim, pois diz que está "gravemente doente."
-  - Aqui está "Der Zauberberg".
-  - Ele está "epistolando" como um mestre.
-
-### "muito" + """ (7 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Amo muito "o" França.
-  - Nado muito "bonita".
-  - Num tá achando isso muito "cheguei", não?
-
-### "na" + """ (7 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - A operação será realizada na "Rocha branca".
-  - De agora em diante, só confiaremos na "Poderosa".
-  - Economista Sênior na "Guiproryba".
-
-### "vam" + "'" (7 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Aí, vam'bora, voltar.
-  - Cala a boca, vam'bora.
-  - Chega lá, chega lá, vam'bora.
-
-### """ + "agora" (6 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "Eles" agora vão tentar matar você?
-  - "Shoeses" agora devem ter salto alto com bico fino.
-  - Por que do "meu Senhor" agora?
-
-### """ + "como" (6 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "Morde" como verbo.
-  - Ele está "epistolando" como um mestre.
-  - Encontrei algo completamente "Atordoante" como dizia a sua mãe.
-
-### """ + "ele" (6 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "A" ele é.
-  - "B" ele não gosta.
-  - "Devemos ser modernos," ele disse.
-
-### "A" + """ (6 occurrences)
+### "A" + """ (5 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - A "Finlandia".
-  - A "Garota Grana"!
   - A "Instamatic" funciona?
+  - A "Palavra de Deus"?
 
-### "chamamos" + """ (6 occurrences)
+### "E" + """ (5 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - A partir de agora nos chamamos "A Onda."
-  - Nós a chamamos "nossa bruxa".
-  - Quase o chamamos "Não Jogo".
+  - E "brilhante".
+  - E "caralho"!
+  - E "graças a Deus", como dizem.
 
-### "era" + """ (6 occurrences)
+### "Os" + """ (5 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Meu codinome era "Ghetto Pat", "Rocket Man", algo assim.
-  - Não era "nada".
-  - O jornal era "Pif o cão" e não o "Gato Hércules".
+  - Os "Flying Daggers" possuem muitos mestres.
+  - Os "Mama Aiuto" nem têm dinheiro para a pintura.
+  - Os "Outros" são soldados na eterna guerra.
 
-### "escreveu" + """ (6 occurrences)
+### "Spencerport" + "»" (5 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Algo como «O Sol de Spencerport» ou «Sol e Estrelas de Spencerport».
+  - Algo como «O Sol de Spencerport» ou «Sol e Estrelas de Spencerport».
+  - «Em Spencerport», interveio Kat.
+
+### "dito" + """ (5 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Ele escreveu "idiota!"
-  - Ele notou que alguém escreveu "eu te amo" na areia do parquinho.
-  - Foi ele que escreveu "Amor" e "Primavera nos Dentes".
+  - Bem, fico feliz que não tenha dito "experiência".
+  - Desculpe, eu devia ter dito "pela cauda".
+  - Poderia ter dito "foder", e ficaríamos com sérios problemas.
 
-### "esse" + """ (6 occurrences)
+### "esse" + """ (5 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - E esse "algum" sou eu, claro.
   - Fala mais sobre esse "Mike".
-  - O mesmo que contou pra esse "Mike"?
-
-### "falei" + """ (6 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - De jeito nenhum, falei "tubo", é o metrô.
-  - Eu falei "Espere, eu quero ver isso!"
-  - Eu falei "contorne"!
-
-### "foi" + """ (6 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - A ordem que foi dada a estes soldados foi "lutem para matar".
-  - Bach foi "o cara".
-  - Então a resposta dele foi "Não"!
-
-### "se" + """ (6 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Charlie Parker tornou-se "Bird" porque Jones jogou um chimbal em sua cabeça.
-  - Como diz-se "corra atrás dela"?
-  - Eu nunca sei se "esfinge" é com "i" ou "y".
-
-### "sobre" + """ (6 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - A próxima reportagem é sobre "Lendas Urbanas".
-  - Antes, você perguntou sobre "nossa filha".
-  - E aquela merda sobre "Eu não acho que ela seja tão boa".
-
-### "termo" + """ (6 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Não vou usar o termo "inteligência".
-  - O termo "clichê" é oriundo da língua francesa.
-  - Odeio quando os adultos usam o termo "sexualmente ativo."
-
-### "tipo" + """ (6 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Eu acho que tipo "Uau".
-  - Mas o cara do barco era mais do tipo "Não".
-  - Não gosto de apelidos, tipo "pimpolha".
-
-### "”" + "—" (6 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - — A última música tem que ser “Volta pra Casa” — diz ele.
-  - — E agora, “Volta pra Casa” — diz Marcelo.
-  - — Ela disse “adeus” — diz ele.
-
-### """ + "?" (5 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - A senhora quer que eu “fico" ?
-  - Como “como assim" ?
-  - Qual teu nome, “mermão" ?
-
-### """ + "eu" (5 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "Um" eu disse.
-  - Até um "melhor que buceta" eu já ouvi.
-  - E que "cara" eu tenho?
-
-### """ + "também" (5 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "Bom" também não digo, né?
-  - Então, o "tehsildar" também quer estabelecer a sua sede na escola.
-  - Por favor, não seja "Diabólico" também!
-
-### "Não" + """ (5 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Não "Vou falar sobre uma garota".
-  - Não "amor".
-  - Não "o que", quero dizer "quem"!
-
-### "Uma" + """ (5 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Uma "Atuação Especializada".
-  - Uma "Diva".
-  - Uma "amiga".
-
-### "assim" + ":" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - A gente é assim: eu sou uma batata, e ela também.
-  - Agora é assim: a Cíntia tem que comprar o bilhete, e eu só tenho que pagar, como todo mundo.
-  - Comigo é sempre assim: um café e um pão de queijo.
-
-### "chamar" + """ (5 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - E pare de me chamar "garota".
-  - Eles iriam me chamar "Brush" Carter.
-  - Eu costumava lhe chamar "Gitlee", quando éramos crianças.
-
-### "dizia" + """ (5 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Ele dizia "olá".
-  - Ele sempre dizia "a caridade começa em casa".
-  - Mas cada vez que dizia "Serguei", soluçava.
+  - O que quis dizer com esse "sem sentido"?
 
 ### "filme" + """ (5 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Este não é um filme "B" de terror.
-  - Quem é o responsável pelo casting do filme "Aquele Querido Mês de Agosto"?
-  - Você já viu o filme "A Caixa"?
+  - O filme "Clube da Luta" tem um final surpresa.
+  - Quando eu era criança, adorava o filme "Jurassic Park".
 
-### "pra" + """ (5 occurrences)
+### "foi" + """ (5 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Acha que tenho tempo pra "paixonites" infantis?
-  - Aí você vai direto pra "totulina".
-  - E o remédio é pra "frigião" aguda infantil!
+  - A ordem que foi dada a estes soldados foi "lutem para matar".
+  - Então a resposta dele foi "Não"!
+  - Essa foi "Doesn't Somebody Want To Be Wanted".
 
-### "verdade" + ":" (5 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - É verdade: ali tem um pombo.
-  - É verdade: o nome dele é Valter.
-  - É verdade: tem um pombo ali.
-
-### """ + "Bora" (4 occurrences)
+### "na" + """ (5 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - " Bora" , porra!
-  - " Bora" , ô coroa.
-  - " Bora" , “bora" , “bora" , porra.
+  - A operação será realizada na "Rocha branca".
+  - De agora em diante, só confiaremos na "Poderosa".
+  - Li o artigo na "Forbes".
 
-### """ + "França" (4 occurrences)
+### "termo" + """ (5 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Amo muito "o" França.
-  - Por exemplo, eu amo muito o Sul "do" França.
-  - Você ama muito "o" França ou há uma parte "do" França que você ama muito?
+  - Não vou usar o termo "inteligência".
+  - Odeio quando os adultos usam o termo "sexualmente ativo."
+  - Prefiro o termo "capitalista aventureiro".
 
-### """ + "a" (4 occurrences)
+### """ + "aqui" (4 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Acabamos de "testar" a cama e você já está trabalhando?
-  - As pessoas "vestem" a própria história de vida no rosto.
-  - Quero "congelar" a imagem do prédio todo.
+  - "Assassinar" aqui.
+  - O "Cego Jeremias" aqui na rua!
+  - Olha o que a gente "encontlou" aqui, hein?
 
-### """ + "ela" (4 occurrences)
+### """ + "do" (4 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - "Como você pôde pensar que eu machucaria você??" ela disse, e caiu no chão.
-  - "Queime," ela diz!
-  - Tem uma droga chamada "Tempo" ela acaba com o sono.
+  - "Wings" do Nautilius.
+  - Não sou o "advogado" do Conde, nem o meu sorriso tem a intenção que lhe atribui.
+  - Nós somos "o escudo e a espada" do Partido.
 
-### """ + "me" (4 occurrences)
+### """ + "está" (4 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - "All India Radio" me deu um espaço noturno.
-  - "Demônio" me cai muito bem!
-  - Esse "senhor" me levou até o inferno.
+  - "A Chegada de Pamela" está no caminho certo agora.
+  - "Se foi" está correto?
+  - Está atrasado, mas o "jump seat" está vago.
 
-### """ + "nele" (4 occurrences)
+### """ + "para" (4 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Não repare, mas pus umas frases "errôneas" nele.
-  - Para dar um "código vermelho" nele.
-  - Tem um "h" nele?
+  - Cantando "venha para cá", "venha para cá" para o Sr. Chadda?
+  - Ela disse "obrigada pela refeição" para o cozinheiro.
+  - Mas pedir "I Ran" para um músico sério é ir longe demais.
 
-### """ + "porque" (4 occurrences)
+### """ + "perguntou" (4 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Charlie Parker tornou-se "Bird" porque Jones jogou um chimbal em sua cabeça.
-  - Era chamada "A Mulher que Canta" porque cantava o tempo todo.
-  - Kendrick mandou dar um "código vermelho" porque você ordenou!
-
-### """ + "se" (4 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "Essa aí" se chama Lucilla.
-  - Com um "hurra" se juntaram a mim Logo tivemos que cair fora.
-  - Do "Não" se vende nada.
+  - "Estou na presença do Espírito do Natal Ainda Por Vir?" perguntou Scrooge.
+  - "O professor falou sobre o quê?" perguntou o aluno.
+  - "O que é?" perguntou Sherlock Holmes.
 
 ### """ + "são" (4 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - "Como se chama?" são três palavras.
-  - As "Meditações metafísicas" são uma obra de Descartes.
+  - As palavras "livro" e "mesa" são substantivos comuns.
   - Os "Outros" são soldados na eterna guerra.
 
-### "Disse" + """ (4 occurrences)
+### """ + "também" (4 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Disse "Estou satisfeito, Spider."
-  - Disse "Mansão das Vadias"?
-  - Disse "adesivo de trenzinho na alça"?
+  - Então, o "tehsildar" também quer estabelecer a sua sede na escola.
+  - Por favor, não seja "Diabólico" também!
+  - Quem havia de dizer que o "amigo dos animais" também ia matar o bicho?
 
 ### "No" + """ (4 occurrences)
 - Predicted: None
@@ -990,29 +694,53 @@ Accuracy: 99.86%
   - No "Richmond".
   - No "Welton Honor" desta semana saiu um artigo profano e clandestino.
 
-### "diria" + """ (4 occurrences)
+### "Um" + """ (4 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Alguém se espremeria e diria "Por favor, nos ajustemos".
-  - E eu não diria "trocada".
-  - Eu não diria "metade", mas você está bem.
+  - Um "Fechador"?
+  - Um "Obscuro".
+  - Um "doce veneno", como dizem por aí.
 
-### "dito" + """ (4 occurrences)
+### "Uma" + """ (4 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Bem, fico feliz que não tenha dito "experiência".
-  - Desculpe, eu devia ter dito "pela cauda".
-  - Poderia ter dito "foder", e ficaríamos com sérios problemas.
+  - Uma "Diva".
+  - Uma "amiga".
+  - Uma "leitura de poesia".
 
-### "dizer" + ":" (4 occurrences)
+### "bem" + "»" (4 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - E ela sempre vem me dizer:
-  - Ele sempre quer falar com ela, e eu sempre tenho que dizer: “A Marina não está.”
-  - Os dois falam tanto que ela tem que dizer: “Agora chega!”
+  - «Ainda bem», disse Clorinda.
+  - «E paga bem», interrompeu a Kat.
+  - «Estou bem», respondi.
+
+### "can" + "'t" (4 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Antonietta can't eat dishes with gluten.
+  - I can't have pets.
+  - My knees can't endure it.
+
+### "chamamos" + """ (4 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Quase o chamamos "Não Jogo".
+  - Sabe como chamamos "casamento arranjado" no Paquistão, Emily?
+  - Só chamamos "Trabalho" é aquilo que cria um valor de mercado.
+
+### "escreveu" + """ (4 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Darwin escreveu "A origem das espécies".
+  - Ele escreveu "idiota!"
+  - Foi ele que escreveu "Amor" e "Primavera nos Dentes".
 
 ### "escrito" + """ (4 occurrences)
 - Predicted: None
@@ -1022,45 +750,37 @@ Accuracy: 99.86%
   - Está escrito "alvo humano" no meu peito.
   - Mas está escrito "correios".
 
-### "essa" + """ (4 occurrences)
+### "falei" + """ (4 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Francamente, eu acho que essa "teoria do complô" é ridícula.
-  - Onde arrumou essa "beca"?
-  - Por favor, pegue essa "natureza confiante" e bata na porta de outra pessoa.
+  - Eu falei "Espere, eu quero ver isso!"
+  - Eu falei "contorne"!
+  - Eu falei "nada de camelo".
 
-### "meu" + """ (4 occurrences)
-- Predicted: None
-- Actual: Space
+### "isso" + "»" (4 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Ele vai decorar meu "hole"!
-  - Salve, meu "Padinho Ciço"!
-  - Vigo não vive no bando do meu "cumpade" Lampião!!
+  - Se voltarmos a fazer isso», disse Kat, «devíamos fazê-lo melhor.
+  - «Há só um pequeno problema com isso», disse Plaitonos Euripideson.
+  - «Ouvi uns rumores sobre isso», disse Piotr.
 
-### "nosso" + """ (4 occurrences)
+### "muito" + """ (4 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Este é Pavlos, nosso "faz-tudo".
-  - Fiona meu amor, vamos nos beijar para o nosso "viver felizes para sempre".
-  - Mas você esperou por nosso "compromisso" por um bom tempo.
+  - Amo muito "o" França.
+  - Nado muito "bonita".
+  - Tem muito "diverso", Chris.
 
 ### "palavras" + """ (4 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - As palavras "a fase final" continuam me vindo à mente.
-  - As palavras "malin plaisir" só existem em francês.
+  - As palavras "livro" e "mesa" são substantivos comuns.
   - Consegue ler as palavras "Entrar" e "Sair"?
-
-### "sempre" + """ (4 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Para mim será sempre "O Boi".
-  - Por que é sempre "escola isto, escola aquilo"?
-  - É sempre "Sim, senhor" e "Não, senhor".
+  - Eu também não sei o que as palavras "segredo" e "íris" significam.
 
 ### "só" + """ (4 occurrences)
 - Predicted: None
@@ -1070,29 +790,37 @@ Accuracy: 99.86%
   - Bom, parece que aqui o teu amigo está só "quase morto".
   - Não, é só "A Lebre".
 
-### "tem" + """ (4 occurrences)
-- Predicted: None
-- Actual: Space
+### "―" + "e" (4 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Mas ele não tem "um" problema, ele tem muitos.
-  - Não tem "Apollo Choco".
-  - O que é que tem "sim"?
+  - Eu chamo-me Theodoro―e fui amanuense do Ministério do Reino.
+  - Instalei-me num palacete da avenida dos Campos-Elysios―e fui medonho.
+  - Senti tremer o Globo sob os meus pés―e cerrei um momento os olhos.
 
-### "vem" + "!" (4 occurrences)
+### """ + "dele" (3 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Floquinho, vem aqui, vem !
-  - Nem vem !
-  - Vem Floquinho, vem !
+  - Ele já plantou o "pepino" dele?
+  - Eu conheço o seu Sergei e a "situação" dele.
+  - O cabo afirma que o "espelho" dele ia atirar.
 
-### """ + "aí" (3 occurrences)
+### """ + "disse" (3 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Entra pra “caxanga" aí.
-  - Esse "Kevo" aí era filho seu?
-  - Não disse que havia "coisa" aí dentro?
+  - "Pizza Generation" disse que ia mandar mensagem.
+  - "Vim pedir-lhe a Cloé como esposa," disse ele.
+  - O grupo "Mamma Aiuto" disse que não poderia vir hoje.
+
+### """ + "eles" (3 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - "A-rá!" eles diriam.
+  - "Para te fazer rico," eles dizem.
+  - Ele viaja com eles, mas não "com" eles.
 
 ### """ + "era" (3 occurrences)
 - Predicted: None
@@ -1102,29 +830,13 @@ Accuracy: 99.86%
   - Essa "Donzela do Tempo" era um tipo de xamã, certo?
   - Quando crinaça, era tão pobre que pensava que "Não está à venda" era uma marca.
 
-### """ + "hoje" (3 occurrences)
+### """ + "nas" (3 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Madrinha, vamos no "flip" hoje?
-  - O Fuhrer começou o "Clausewitz" hoje.
-  - Você tá “maneirinho" hoje, hein?
-
-### """ + "já" (3 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Ao chegar a "Kuzmich", chorava e a "ouço rumores" já não se ouvia com o pranto.
-  - E o seu "Alô" já me enche de alegria.
-  - VERIFICANDO DISPONIBILIDADE "Adolf ponto Hitler" já existe.
-
-### """ + "pra" (3 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "Bora" pra lá, Neto.
-  - Diga "oi" pra Elisa.
-  - Dá uma “licencinha" pra tia passar.
+  - Cheque se há um "preto e branco" nas redondezas.
+  - Não é bom ter o nome do "Gusteau's" nas manchetes?
+  - Nós lemos "O Monte dos Vendavais" nas aulas de Inglês na escola secundária.
 
 ### """ + "quando" (3 occurrences)
 - Predicted: None
@@ -1142,14 +854,6 @@ Accuracy: 99.86%
   - "Ele" quem?
   - Pedro "Alves" quem descobriu o Brasil e fez a escada de pedra e de sangue.
 
-### """ + "vai" (3 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Com sua letra, o "Grande Romance" vai virar o "Grande Garrancho".
-  - Essa propaganda do "Não" vai esfriar em alguns dias.
-  - Seu "muito" vai ter que esperar.
-
 ### """ + "à" (3 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1163,56 +867,40 @@ Accuracy: 99.86%
 - Actual: Space
 - Examples:
   - "Branca de Neve na roda dos anões. "
-  - "Claro, não preciso nem de câmera pra isso. "
-  - "Provavelmente irei te matar pela manhã. "
+  - "Deus te abençoe!" ele chorou. "Salvaste a minha honra."
+  - "Eu sou o Espírito do Presente Natal", disse a aparição. "Olhe bem para mim!"
 
-### "As" + """ (3 occurrences)
+### "Amanda" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Amanda», disse Jerry, «atirou-se do topo do mastro grande.
+  - «A Anson está lá atrás, Amanda», disseram-me num cumprimento amistoso.
+  - «Boa noite, Amanda», disse Sparhawk.
+
+### "Defina" + """ (3 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - As "Meditações metafísicas" são uma obra de Descartes.
-  - As "Pedras pretas" estão mais próximas e tem mais peixe.
-  - As "flores" daqui raramente podem ser chamadas de flores.
+  - Defina "justiça".
+  - Defina "melhores".
+  - Defina "responsabilidade".
 
-### "Digam" + """ (3 occurrences)
+### "Disse" + """ (3 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Digam "Vida longa à Coreia!"
-  - Digam "oi".
-  - Digam "roubo"!
+  - Disse "Estou satisfeito, Spider."
+  - Disse "Mansão das Vadias"?
+  - Disse "senhor"?
 
-### "Esse" + """ (3 occurrences)
+### "Não" + """ (3 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Esse "Kevo" aí era filho seu?
-  - Esse "cara legal" fez um ótimo trabalho hoje.
-  - Esse "senhor" me levou até o inferno.
-
-### "Estou" + """ (3 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Essa é… Estou "arrepiassado".
-  - Estou "deslumbrilhada"!
-  - Estou "mais melhor", papai.
-
-### "Joe" + """ (3 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Menos Joe "Descalço".
-  - Papai dizia que ninguém rebatia como Joe "Descalço".
-  - Por que era chamado de Joe "Descalço"?
-
-### "Ou" + """ (3 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Ou "Tia".
-  - Ou "especial cebolinha"?
-  - Ou "malandro", o que combina mais.
+  - Não "amor".
+  - Não "o que", quero dizer "quem"!
+  - Não "se importa" com o que os outros pensam.
 
 ### "Para" + """ (3 occurrences)
 - Predicted: None
@@ -1230,61 +918,69 @@ Accuracy: 99.86%
   - Que "puta vesga", o quê?
   - Que "tempo"?
 
-### "Sem" + """ (3 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Sem "mas" ou te transformo em carvão!
-  - Sem "migué", tá entendendo?
-  - Sem "para, mãe", já falei!
-
-### "apenas" + """ (3 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Agoras somos mais do que apenas "nós".
-  - Ele nunca era Norman completamente, mas frequentemente era apenas "mãe".
-  - É difícil conversar com alguém que diz apenas "sim" e "não".
-
-### "carta" + ":" (3 occurrences)
+### "cais" + "»" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - A mulher escreve na carta: “Primeiro a casa, depois a represa.”
-  - Um ano depois, chega uma carta: “Eu ainda estou vivo.
-  - Um dia chega uma carta: “O mar é lindo.
+  - «Depois há as reparações dos cais», disse eu.
+  - «Suponho que a dragagem faça parte da reparação de um cais», disse eu.
+  - «É para isso que servem os cais», respondeu ele.
 
-### "dele" + ":" (3 occurrences)
+### "capitã" + "»" (3 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Eu posso ouvir a voz dele:
-  - No dia seguinte, tem mais uma mensagem dele:
-  - O Vítor já sabe que eu quero voltar com ele, e agora tem uma mensagem dele:
+  - «Boa noite, capitã», gaguejou.
+  - «Cem, capitã», concluiu Henrison.
+  - «És capitã», disse Clorinda.
+
+### "chama" + """ (3 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - A primeira delas é que o projeto agora se chama "Aquarius".
+  - Esse sistema chama "soundtrack".
+  - Padre, chama "Padinho Ciço"!
 
 ### "disser" + """ (3 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Quando disser "três", comecem a se aproximar.
+  - E se eu disser "não"?
   - Se amanhã matar alguém e disser "Não sabia que não podia matar", vai preso.
   - Se disser "bem-vindo", olhe para ele.
 
-### "dissesse" + """ (3 occurrences)
-- Predicted: None
-- Actual: Space
+### "disso" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Então se eu dissesse "Caramba, você é ótimo na cama."
-  - Se dissesse "advogado" pensariam "tudo bem, já serve".
-  - Se dissesse "serei médico", diriam "é mentira".
+  - «Na verdade, sou especialista na história disso», disse Nicholas.
+  - «Não há grande procura disso», respondeu ele.
+  - «Trato disso», disse ele.
 
-### "falou" + """ (3 occurrences)
+### "entre" + """ (3 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Nossa, falou "dar cabo"?
-  - Não acredito, você falou "dar cabo"?
-  - Você falou "onze".
+  - Há uma grande diferença entre "quase morto" e "completamente morto".
+  - Qual é a diferença entre "Eu poderia" e "Eu posso"?
+  - Qual é a diferença entre "skill" and "ability" em inglês?
+
+### "está" + """ (3 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Acho que sim, pois diz que está "gravemente doente."
+  - Aqui está "Der Zauberberg".
+  - Um homem não está muito cansado, está "exausto".
+
+### "faz" + """ (3 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - A vaca faz "muu" e o gato faz "miau".
+  - A vaca faz "muu" e o gato faz "miau".
+  - Só faz "Shhh!"
 
 ### "ler" + """ (3 occurrences)
 - Predicted: None
@@ -1302,21 +998,45 @@ Accuracy: 99.86%
   - Aqui teremos maçãs "Antonovka".
   - Estas são maçãs "Shtrifel".
 
-### "nas" + """ (3 occurrences)
-- Predicted: None
-- Actual: Space
+### "me" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - E na certa os antepassados da bichinha também vieram nas "galeras", não é isso?
-  - Então tem certeza que estará nas "Pedras pretas"?
-  - Sim, nas "Pedras pretas".
+  - «Apanhaste-me», respondeu a Kat.
+  - «Aquela a quem devo obedecer está a chamar-me», anunciou.
+  - «Ele ia matar-me», disse baixinho.
 
-### "ser" + """ (3 occurrences)
+### "preço" + "»" (3 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ao mesmo preço», respondi.
+  - «O suficiente para justificar o preço», disse Kat.
+  - «Por peixes-leão, qualquer preço», disse.
+
+### "sempre" + """ (3 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - O rapaz deve ser "Sardar", por favor.
-  - Tem que ser "Frango no Espeto".
-  - Você sabe que seu nome devia ser "Rainha do drama."
+  - Para mim será sempre "O Boi".
+  - É sempre "Sim, senhor" e "Não, senhor".
+  - É sempre "só desta vez".
+
+### "sobre" + """ (3 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - A próxima reportagem é sobre "Lendas Urbanas".
+  - E aquela merda sobre "Eu não acho que ela seja tão boa".
+  - Já ouviu sobre "direitos de propriedade intelectual"?
+
+### "soletrar" + """ (3 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Não sabe soletrar "guarda-costas"?
+  - O Tommy não sabe nem soletrar "Ranger".
+  - É muito difícil de soletrar "oftalmologista".
 
 ### "somos" + """ (3 occurrences)
 - Predicted: None
@@ -1326,43 +1046,56 @@ Accuracy: 99.86%
   - Não somos "zugezogenen"?
   - Nós somos "o escudo e a espada" do Partido.
 
-### "sou" + """ (3 occurrences)
+### "tipo" + """ (3 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Eu sou "sua" filha.
-  - Faça isso por mim, já que sou "exilada".
-  - Não sou "ongueiro"!
+  - Eu acho que tipo "Uau".
+  - Não existe palavra tipo "não posso".
+  - Tem um sabor assustador tipo "Kennedy".
 
-### "só" + ":" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Olha só: a pessoa que escreve este livro está com muita fome.”
-  - Olha só: a pessoa que escreve este livro vai se casar amanhã, e também não pode escolher.”
-  - Olha só: a pessoa que escreve este livro vai se casar amanhã.”
-
-### "trabalho" + ":" (3 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Então esse é o trabalho: o pombo!
-  - Este é o meu trabalho: primeiro eu tenho que salvar o comandante, e só depois outra pessoa.
-  - Mas este é o meu trabalho: primeiro eu tenho que salvar o comandante, e só depois outra pessoa.
-
-### """ + "Geum" (2 occurrences)
+### "vem" + "!" (3 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Mas continuou conhecida como "Bondosa" Geum-ja.
-  - Todos lá a chamam de "Bondosa" Geum-ja.
+  - Floquinho, vem aqui, vem !
+  - Vem Floquinho, vem !
+  - Vem, vem !
 
-### """ + "dele" (2 occurrences)
+### """ + "?" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Ele já plantou o "pepino" dele?
-  - O cabo afirma que o "espelho" dele ia atirar.
+  - A senhora quer que eu “fico" ?
+  - Como “como assim" ?
+
+### """ + "Bora" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - " Bora" , porra!
+  - " Bora" , “bora" , “bora" , porra.
+
+### """ + "França" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Amo muito "o" França.
+  - Por exemplo, eu amo muito o Sul "do" França.
+
+### """ + "a" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - As pessoas "vestem" a própria história de vida no rosto.
+  - Quero "congelar" a imagem do prédio todo.
+
+### """ + "ano" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Comi um prato muito saboroso chamado "Shoujin Ryouri" ano passado em Nagoya.
+  - Eu comi um prato muito saboroso chamado "Shoujin Ryouri" ano passado em Nagoya.
 
 ### """ + "depois" (2 occurrences)
 - Predicted: None
@@ -1378,54 +1111,33 @@ Accuracy: 99.86%
   - No "Welton Honor" desta semana saiu um artigo profano e clandestino.
   - O que tem a letra "a" desta máquina?
 
-### """ + "disse" (2 occurrences)
+### """ + "duas" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - "Pizza Generation" disse que ia mandar mensagem.
-  - O grupo "Mamma Aiuto" disse que não poderia vir hoje.
+  - Eu já vi "Star Wars" duas vezes.
+  - Mas eles "previram" duas semanas na cadeia.
 
-### """ + "eles" (2 occurrences)
+### """ + "ela" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - "Para te fazer rico," eles dizem.
-  - Ele viaja com eles, mas não "com" eles.
+  - "Queime," ela diz!
+  - Tinha uma droga chamada "Tempo" ela acaba com o sono.
 
-### """ + "estão" (2 occurrences)
+### """ + "eu" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - As "Pedras pretas" estão mais próximas e tem mais peixe.
-  - Os "Flying Daggers" estão sempre se movendo.
+  - "Um" eu disse.
+  - E que "cara" eu tenho?
 
-### """ + "fechou" (2 occurrences)
+### """ + "gritou" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - A loja de conserto de TVs "Adolf Hennecke" fechou.
-  - Meu "Padinho Pade Ciço" fechou tudo isso aqui.
-
-### """ + "ficou" (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Como "Jacky" ficou tão rico?
-  - O "dia de bônus" ficou dividido.
-
-### """ + "filha" (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Eu sou "sua" filha.
-  - Por uma "branquela" filha da puta que nem me dava atenção.
-
-### """ + "há" (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Eles o "expandiram" há algum tempo.
-  - Não faço uma crítica ao "Gusteau's" há anos.
+  - "Katasonych!" gritou o capitão.
+  - "Nãoo!" gritou o Tom.
 
 ### """ + "isso" (2 occurrences)
 - Predicted: None
@@ -1434,54 +1146,26 @@ Accuracy: 99.86%
   - Ha-ha-ha que não é um "Rufle" isso é um "Rifle!"
   - O senhor diz "toujours" isso, mas nunca fala do papel!
 
+### """ + "já" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Ao chegar a "Kuzmich", chorava e a "ouço rumores" já não se ouvia com o pranto.
+  - VERIFICANDO DISPONIBILIDADE "Adolf ponto Hitler" já existe.
+
 ### """ + "mais" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Não se preocupe, vai gostar dela, porque é "a" mais sexy.
-  - Você é de longe o amigo "porção única" mais interessante que já conheci.
+  - Pensando naquele tipo de coisas, assisti a "Duck Soup" mais uma vez.
 
-### """ + "nas" (2 occurrences)
+### """ + "sem" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Cheque se há um "preto e branco" nas redondezas.
-  - Não é bom ter o nome do "Gusteau's" nas manchetes?
-
-### """ + "pai" (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - O "Jorginho" pai foi descartado, portanto é a vez dele.
-  - Ou continuamos com o “Jorginho" pai?
-
-### """ + "primeiro" (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Por que não disseram "oi" primeiro?
-  - Precisamos "fazer um flagrante" primeiro.
-
-### """ + "quer" (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "El País" quer eu escreva sobre você para o jornal de domingo.
-  - "Toelle" quer dizer verdadeiro.
-
-### """ + "só" (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - As palavras "malin plaisir" só existem em francês.
-  - Não me chame de "meu amor" só para se desculpar, droga!
-
-### """ + "tem" (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - O "cara" tem um nome, sabia?
-  - Só seus “Bem-vindos" tem força.
+  - Como farei um filme chamado "O Velho Moinho" sem um moinho?
+  - Tom clicou em "enviar" sem querer.
 
 ### """ + "virá" (2 occurrences)
 - Predicted: None
@@ -1490,12 +1174,12 @@ Accuracy: 99.86%
   - "Hiran" virá.
   - Durma ou do contrário "Habbad" virá.
 
-### """ + "você" (2 occurrences)
+### """ + "–" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Eu não "convoquei" você.
-  - Tentei "salvar" você.
+  - "Na verdade eu não sou o Tom." – "Tanto faz."
+  - "Na verdade, eu não sou o Tom." – "Não importa."
 
 ### "," + "####" (2 occurrences)
 - Predicted: None
@@ -1504,33 +1188,68 @@ Accuracy: 99.86%
   - E sempre vou amar, ####.
   - Ou só late, ####?
 
-### "," + "-" (2 occurrences)
+### "-" + "deveríamos" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Deixe estar, - pensou ele um dia - fujo daqui e não volto mais.
-  - E ela continuou a vê-lo dormir, - dormir e talvez sonhar.
+  - Esse feriado está muito sem graça - deveríamos ter voltado para casa.
+  - Esse feriado não está muito divertido - deveríamos ter ido para casa.
 
-### "-" + "laró" (2 occurrences)
+### "-" + "o" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Quando é que eu lhe poderei cantar o tro-laró- laró- laró?
-  - Quando é que eu lhe poderei cantar o tro-laró- laró- laró?
+  - Deus me perdoe - o dinheiro estaria na mesa amanhã.
+  - Os homens procuram apenas uma coisa na vida - o seu prazer.
 
-### "." + "—" (2 occurrences)
+### "-" + "um" (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Ele ganhou na loteria. — É?!
-  - Ele voltou com a ex. — É?!
+  - Dois guerreiam - um terceiro lucra.
+  - O céu está nublado e cinzento - um céu típico da estação das chuvas.
 
-### "Defina" + """ (2 occurrences)
+### "Biblioteca" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Também tinham uma data de livros históricos, os «Cadernos da Biblioteca».
+  - «A remessa da Biblioteca», respondi.
+
+### "Camilloff" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Camilloff».
+  - «General Camilloff».
+
+### "Capitã" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Capitã», disse Saunders, «olhe com atenção para o candeeiro em cima da mesa.»
+  - «Um momento, Capitã», disse Chiang.
+
+### "Claro" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Claro», disse Gunther.
+  - «Claro», disse.
+
+### "Compreendo" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Compreendo», respondeu ele.
+  - «Compreendo», respondi.
+
+### "Digam" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Defina "melhores".
-  - Defina "responsabilidade".
+  - Digam "Vida longa à Coreia!"
+  - Digam "roubo"!
 
 ### "Diz" + """ (2 occurrences)
 - Predicted: None
@@ -1546,12 +1265,12 @@ Accuracy: 99.86%
   - Dulcibear!
   - Dulcibear.
 
-### "Fala" + """ (2 occurrences)
+### "Estou" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Fala "cão"!
-  - Fala "tchau" para a mamãe, antes de entrar?
+  - Essa é… Estou "arrepiassado".
+  - Estou "deslumbrilhada"!
 
 ### "Falei" + """ (2 occurrences)
 - Predicted: None
@@ -1567,6 +1286,13 @@ Accuracy: 99.86%
   - Jeff "Babey".
   - Vocais de Jeff "Bebay".
 
+### "Kat" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Kat», perguntei por fim, «porque é que não quiseste comprar nenhum dos amarelos?
+  - «Ir ver o Justiciar é assunto de trabalho, Kat», respondi por fim.
+
 ### "Leu" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1580,13 +1306,6 @@ Accuracy: 99.86%
 - Examples:
   - Algum problema, Maxim ?
   - Sim, Maxim ?
-
-### "Meu" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Meu "Padinho Pade Ciço" fechou tudo isso aqui.
-  - Meu "espelho" apontou.
 
 ### "Muito" + """ (2 occurrences)
 - Predicted: None
@@ -1609,12 +1328,19 @@ Accuracy: 99.86%
   - Não , Parveen LT.
   - Não , pensei.
 
-### "Procure" + """ (2 occurrences)
+### "Não" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Não», disse a Kat.
+  - «Não», respondeu Agatha.
+
+### "Ou" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Procure "Sobrevivência".
-  - Procure "estoque em falta".
+  - Ou "Tia".
+  - Ou "malandro", o que combina mais.
 
 ### "Quentin" + "!" (2 occurrences)
 - Predicted: None
@@ -1623,19 +1349,12 @@ Accuracy: 99.86%
   - Julien Quentin !
   - Quentin !
 
-### "Seu" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
+### "Senhora" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Seu "ausweiss", irmã.
-  - Seu "muito" vai ter que esperar.
-
-### "Somos" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Somos "Band Aids."
-  - Somos "O Clique".
+  - «Fui lá fora, como tínhamos combinado, Senhora», disse Chiang.
+  - «Senhora», disse James Victorson, ofegante.
 
 ### "Só" + """ (2 occurrences)
 - Predicted: None
@@ -1651,26 +1370,12 @@ Accuracy: 99.86%
   - Talvez "Daijin"?
   - Talvez "consciência" seja uma palavra melhor.
 
-### "Tem" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Tem "Sacred Princess Casino" escrito.
-  - Tem "mar" demais até.
-
 ### "Vamos" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Vamos "costurá-lo".
   - Vamos "petiscar".
-
-### "Você" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Você "não ser" padre.
-  - Você "vê" melhor com as orelhas.
 
 ### "a" + "Alemanha" (2 occurrences)
 - Predicted: Space
@@ -1679,6 +1384,13 @@ Accuracy: 99.86%
   - Ainda bem que aAlemanha é mais perto que a Rússia.
   - Meninos, despeçam-se de Peppino, que vai para aAlemanha.
 
+### "a" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Com cautela, toquei na letra «a».
+  - Ouviu-se um clique quase impercetível, e apareceu um «m» a seguir ao «a».
+
 ### "algo" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
@@ -1686,26 +1398,26 @@ Accuracy: 99.86%
   - Claro, mas não farão nada até que algo "dramático" aconteça.
   - Preciso de algo "azuleado".
 
-### "aquele" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Conheço aquele "ú"!
-  - Sabe aquele "ú"?
-
-### "aqui" + ".." (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Doravante, se um único peixe é roubado aqui ..
-  - Os peixes que você está pegando aqui ..
-
-### "aqui" + ":" (2 occurrences)
+### "anos" + "»" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Na mochila tem um caderno do prefeito, e isso aqui:
-  - Tem mais alguém aqui: um cara com um café.
+  - «A última nave estelar veio há vinte anos», respondeu Chiang.
+  - «O meu pai morreu há quase dois anos», respondi.
+
+### "apenas" + """ (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Agoras somos mais do que apenas "nós".
+  - Ele nunca era Norman completamente, mas frequentemente era apenas "mãe".
+
+### "aqui" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Estou aqui», disse eu baixinho.
+  - «Não se vê muita gente de Spencerport por aqui», disse Piotr.
 
 ### "as" + """ (2 occurrences)
 - Predicted: None
@@ -1714,40 +1426,12 @@ Accuracy: 99.86%
   - A esta hora só podem ser as "madamas"!
   - E as "Rochas pretas"?
 
-### "bem" + ":" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - — Está bem: eu não sei onde é a praia.
-  - “Está bem: a pessoa que escreve este livro não vai se casar hoje.”
-
-### "cada" + """ (2 occurrences)
+### "botão" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Cara, cada "disco de jazz" da Starbucks prova isso.
-  - Temos informações exatas de que cada "inocente" é inimigo da nação.
-
-### "caderno" + ":" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Está tudo no caderno: o dinheiro da água, e o nome das pessoas que têm esse dinheiro agora.
-  - Está tudo no caderno: o prefeito, os amigos dele e o nosso dinheiro.
-
-### "cantando" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Marcelo e eu, bêbados, escutando Chavela Vargas cantando "A Noite do Meu Bem".
-  - É o Sonic Youth cantando "Superstar" dos The Carpenters.
-
-### "canção" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - A canção "Fever Dog" é um grande passo para vocês.
-  - Mas não a canção "Vou falar sobre uma garota".
+  - O botão "X" no alto, à direita, fecha a janela.
+  - Querida, esse botão "Enviar" é como um lançador de mísseis!
 
 ### "chamados" + """ (2 occurrences)
 - Predicted: None
@@ -1756,12 +1440,12 @@ Accuracy: 99.86%
   - Assim, são chamados "Os seis viajantes" pelos pescadores.
   - É um dos chamados "supertoscanos".
 
-### "chamam" + """ (2 occurrences)
+### "chamar" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Eu sei por que te chamam "a Bovarinha".
-  - Falava eu do descaminho do mundo, daquilo a que chamam "progresso".
+  - Não, ouvi chamar "Spider, Spider".
+  - É só chamar "Chicó!" que ele vem.
 
 ### "chamas" + """ (2 occurrences)
 - Predicted: None
@@ -1770,33 +1454,68 @@ Accuracy: 99.86%
   - E porque me chamas "Bovarinha"?
   - Se não porque é que te chamas "João"?
 
-### "chamava" + """ (2 occurrences)
+### "chamo" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Desde os tempos de moleque, quando ele ainda se chamava "Dadinho".
-  - Naquela época não se chamava "aprontar".
+  - Eu não me chamo "gente".
+  - Eu não me chamo "pessoal".
 
-### "dentro" + ":" (2 occurrences)
+### "chuva" + "-" (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Leva o guarda-chuva - eles preveem chuva.
+  - Leva o guarda-chuva - preveem chuva.
+
+### "clientes" + "»" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - E tem uma carta lá dentro:
-  - Ela está muito boa, mas tem uma carta lá dentro:
+  - «Vendemos sobretudo aos comerciantes, e eles vendem aos clientes», respondi.
+  - «Vou ter de consultar os meus clientes», disse ele.
 
-### "desse" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
+### "comprador" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Chega desse "senhor", me trate por você.
-  - Estou saindo desse "Livro da Selva".
+  - «Ainda não temos comprador», disse Christopher.
+  - «Não há comprador», disse Brunel.
+
+### "conta" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Na verdade, pôs várias outras palavras antes de «conta».
+  - «Tenho de pagar a conta», disse eu, levantando-me.
+
+### "cuidado" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Tenha cuidado», respondeu ele.
+  - «Teria de ter cuidado», disse eu.
+
+### "desculpa" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Peço desculpa», disse eu, «mas as nossas palavras e as vossas não coincidem.
+  - «Tenho de voltar a pedir desculpa», disse eu.
 
 ### "digo" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Então, quando digo "passe a bola", é pra passar, tá?
   - Não, por isso digo "outro qualquer".
+  - Às vezes digo "sim" mesmo querendo dizer "não".
+
+### "dinheiro" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «O Chris deve-me dinheiro», repetiu Williamson.
+  - «Quando era vivo, devia-te dinheiro», corrigiu Brunel.
 
 ### "dirá" + """ (2 occurrences)
 - Predicted: None
@@ -1805,19 +1524,26 @@ Accuracy: 99.86%
   - Ela voltará depois de dois dias a dirá "sinto muito".
   - Porque é o dia em que ela dirá "não".
 
-### "disseram" + """ (2 occurrences)
+### "dissesse" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Por que não disseram "oi" primeiro?
-  - Vocês disseram "beliscar".
+  - Se dissesse "advogado" pensariam "tudo bem, já serve".
+  - Se dissesse "serei médico", diriam "é mentira".
 
-### "dizem" + """ (2 occurrences)
+### "dizemos" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Eles dizem "muito melhor", nunca "mais melhor", querido.
-  - Mas dizem "tempo integral"!
+  - Como nós dizemos "obrigado" em francês?
+  - Em alemão, dizemos "Zum Wohle".
+
+### "dizia" + """ (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Ele sempre dizia "a caridade começa em casa".
+  - Mas cada vez que dizia "Serguei", soluçava.
 
 ### "dois" + """ (2 occurrences)
 - Predicted: None
@@ -1826,61 +1552,26 @@ Accuracy: 99.86%
   - Kapoor com dois "O's".
   - Sim, com dois "fs".
 
-### "empresa" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - As comissárias são todas nossas performers da empresa "Cinco Continentes".
-  - Vamos começar a empresa "Bagrov Brothers".
-
-### "escrever" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Eu disse para escrever "Estação".
-  - Por que era tão difícil escrever "espada"?
-
-### "este" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Creio que posso lidar com este "pepino".
-  - E este "emprego"?!
-
-### "eu" + ":" (2 occurrences)
+### "eles" + "»" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - E eu:
-  - Quem vai escrever a resposta sou eu: “Sim, sim e sim.
+  - «Na verdade, eles», corrigiu Keith.
+  - «Ninguém disparou contra eles», respondeu o Comandante Sénior Parsons.
 
-### "fala" + """ (2 occurrences)
+### "era" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Ele chuta quando a gente fala "Tá tudo bem"!
-  - Sabe, ela fala "Mamãe, somos muçulmanas?"
+  - Não era "nada".
+  - O jornal era "Pif o cão" e não o "Gato Hércules".
 
-### "fala" + ":" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Depois ela fala:
-  - Ela não fala com o pai da Priscila há um ano, mas agora fala:
-
-### "falam" + """ (2 occurrences)
+### "essa" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Até papagaios falam "sim"!
-  - Como vocês falam "mamãe" em coreano?
-
-### "faz" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Ela faz "Open Mics" e bota pra quebrar.
-  - Só faz "Shhh!"
+  - Por favor, pegue essa "natureza confiante" e bata na porta de outra pessoa.
+  - Sou melhor que essa "vadia"!
 
 ### "fazer" + """ (2 occurrences)
 - Predicted: None
@@ -1888,13 +1579,6 @@ Accuracy: 99.86%
 - Examples:
   - Tem que fazer "Trincheiras".
   - É, não ficar tão obcecados em fazer "nossa Claire".
-
-### "fica" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Ele fica "cafetando" da sua bicicleta agora.
-  - Onde fica "Oz"?
 
 ### "há" + """ (2 occurrences)
 - Predicted: None
@@ -1917,54 +1601,26 @@ Accuracy: 99.86%
   - Sr. Perry, leia o parágrafo intitulado "Compreender a Poesia".
   - Tom escreveu um livro muito interessante intitulado "Flagrantes de minha Vida".
 
-### "isso" + ":" (2 occurrences)
+### "leu" + """ (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - A Jane leu "O País das Neves" antes.
+  - Ela finalmente leu "Guerra e Paz".
+
+### "li" + """ (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Eu também não li "Guerra e Paz".
+  - Foi quando li "O Balanço do Barco", de Terence Mann.
+
+### "m" + "»" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Agora o de sempre é isso: um café, um pão de queijo e bolo?
-  - Um dia, a carta do rei só diz isso: “Filha, eu também quero ver o mundo.
-
-### "jogar" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Acho que quero jogar "Eu Vejo".
-  - Por isso vamos jogar "Gatinho no Saco".
-
-### "jogou" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Dormindo, jogou "MahJong" o dia todo.
-  - Você já jogou "você não consegue rimar"?
-
-### "jornal" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - No jornal "Semana".
-  - Você leu no jornal "Semana", o setor Casa para uma família?
-
-### "mas" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "Ele depende", mas "espica".
-  - Tá, mas "peraí".
-
-### "medo" + ":" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - A Zuleica ainda está com medo: um dia ele pode voltar a escrever.
-  - Eu tenho medo: eles podem levar o meu irmão para outra casa.”
-
-### "meio" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Todo esse amor deles é meio "plutônico".
-  - Venham caras, aqui está meio "excêntrico."
+  - Depois toquei no «m».
+  - Ouviu-se um clique quase impercetível, e apareceu um «m» a seguir ao «a».
 
 ### "mencione" + """ (2 occurrences)
 - Predicted: None
@@ -1973,12 +1629,12 @@ Accuracy: 99.86%
   - A propósito, não importa o que diga, não mencione "Ronin de Hiroshima".
   - Só não mencione "cachorro-quente".
 
-### "mensagem" + ":" (2 occurrences)
-- Predicted: Space
-- Actual: None
+### "mesmo" + """ (2 occurrences)
+- Predicted: None
+- Actual: Space
 - Examples:
-  - Depois, tem mais uma mensagem:
-  - No dia seguinte, tem mais uma mensagem:
+  - O nome dele é mesmo "Não Jogo"?
+  - És mesmo "mauzini".
 
 ### "meu" + "!" (2 occurrences)
 - Predicted: None
@@ -1987,26 +1643,33 @@ Accuracy: 99.86%
   - Agora é meu !
   - O Sansão é meu !
 
-### "meus" + """ (2 occurrences)
+### "n" + "'" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Bacon, ovos, mortadela, rock'n'roll, motocicletas.
+  - O presente de Deus ao rock'n'roll.
+
+### "nas" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Por que não responde os meus "torpedos"?
-  - Vocês são meus "brothers."
+  - E na certa os antepassados da bichinha também vieram nas "galeras", não é isso?
+  - Sim, nas "Pedras pretas".
 
-### "na" + "Alemanha" (2 occurrences)
+### "nenhum" + "»" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Vá tomar no cu naAlemanha, você e o bigodudo.
-  - Vão achar trabalho naAlemanha?
+  - Guardei a expressão «não está em livro nenhum» na memória; nunca a tinha ouvido.
+  - «Não há regateio nenhum», respondi.
 
-### "novo" + ":" (2 occurrences)
-- Predicted: Space
-- Actual: None
+### "nosso" + """ (2 occurrences)
+- Predicted: None
+- Actual: Space
 - Examples:
-  - — Eu já disse ontem, e disse hoje de novo: “Eu preciso de alguém!”
-  - — O chefe disse de novo: “Eu preciso de alguém!”
+  - Este é Pavlos, nosso "faz-tudo".
+  - O nosso "pássaro".
 
 ### "ouvi" + """ (2 occurrences)
 - Predicted: None
@@ -2015,47 +1678,19 @@ Accuracy: 99.86%
   - Eu ouvi "The Night The Lights Went Out In Georgia".
   - Não acompanho os sucessos, e já ouvi "True Blue".
 
-### "ouvindo" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - E você está ouvindo "A noite ainda é jovem".
-  - Você está ouvindo "Levando Tudo em Conta", da NPR Notícias.
-
-### "parte" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - A parte "Gusteau"?
-  - Você ama muito "o" França ou há uma parte "do" França que você ama muito?
-
-### "pelo" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Desesperadamente eu procurei pelo "vaso de pedidos do Buda".
-  - Você tem que trocar o "ele" pelo "nós".
-
-### "pergunta" + ":" (2 occurrences)
+### "pedir" + "»" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Ela vê a porta e pergunta:
-  - O livro sai, e muita gente me pergunta:
+  - «E agora tenho um favor a pedir», anunciou Michael.
+  - «Percebo o que estás a pedir», disse Arthur.
 
-### "perguntou" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
+### "peixe" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Não, ele perguntou "Como você está?"
-  - Por que você perguntou "Onde"?
-
-### "pessoas" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - As pessoas "vestem" a própria história de vida no rosto.
-  - Você sentará em um sofá e perguntará às pessoas "como isso faz você se sentir?"
+  - «Em breve vou apanhar consideravelmente mais peixe», disse eu.
+  - «Há falta de peixe», anunciou.
 
 ### "pilhas" + """ (2 occurrences)
 - Predicted: None
@@ -2064,68 +1699,89 @@ Accuracy: 99.86%
   - Vinte pilhas "C"?
   - Vinte pilhas "D".
 
-### "restaurante" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
+### "proprietário" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Casou-se com um policial, é garçonete no restaurante "Crimea".
-  - Mande um táxi para o restaurante "Salgueiro Chorão".
+  - «Bem, ainda não há propriamente um proprietário», disse Markofferson.
+  - «Vou chamar o proprietário», disse ela.
+
+### "quota" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Terei todo o gosto em vender-lhe uma quota», disse Christopher.
+  - «Uma quota», disse Johanna.
+
+### "razão" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Sim, ela tem razão», interveio Jill.
+  - «Tens razão», disse Dietrich.
 
 ### "revista" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
+  - Gosto de ler a revista "La Ondo de Esperanto".
   - Li sobre eles na revista "Times".
-  - Para mim, a revista "Veja" me vem sem o plástico.
 
-### "rádio" + ":" (2 occurrences)
+### "rock" + "'" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Então o homem fala outra vez no rádio:
-  - Mas toda noite, às dez, alguém fala comigo no rádio:
+  - Bacon, ovos, mortadela, rock'n'roll, motocicletas.
+  - O presente de Deus ao rock'n'roll.
 
-### "seis" + "centos" (2 occurrences)
+### "senhora" + "»" (2 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - E mais seiscentos.
-  - Vinte bilhões e seiscentos.
+  - «Sim, minha senhora», respondeu Henrison.
+  - «É muito mais do que isso, minha senhora», respondeu ele.
 
-### "sendo" + """ (2 occurrences)
+### "ser" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Em inglês, continua sendo "Batman".
-  - Que garantia tenho de que continuarei sendo "eu"?
+  - O rapaz deve ser "Sardar", por favor.
+  - Tem que ser "Frango no Espeto".
 
-### "seus" + """ (2 occurrences)
+### "serviço" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Tenho gente ao meu serviço», disse eu, «e pago-lhe.
+  - «A sério, estás sempre atenta quando estás ao meu serviço», disse eu.
+
+### "seu" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Cuidado, ou eu quebro seus "ovos” também!
-  - É por isso que sempre testava os seus "amigos próximos".
+  - Como é o nome do seu "Bogart"?
+  - No seu "Eterno Retorno"!
 
-### "soletrar" + """ (2 occurrences)
+### "sim" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - A resposta foi «sim».
+  - «Estava, sim», disse Williamson.
+
+### "somente" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Não sabe soletrar "guarda-costas"?
-  - O Tommy não sabe nem soletrar "Ranger".
+  - Antes aqui estava escrito somente "rã".
+  - É somente "Desculpe-me" ou nem isso.
 
-### "suas" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
+### "sozinho" + "(" (2 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Eram conhecidas como suas "Garotas Esplendorosas".
-  - Eu já vi vários amigos meus com suas "amadas".
-
-### "supostos" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Esses supostos "caras malvados" não passam de medíocres ultrapassados.
-  - Seja como for, estou me lixando para os seus supostos "direitos"!
+  - Eu não acho que posso fazer tudo sozinho(a).
+  - Eu não posso fazer tudo sozinho(a).
 
 ### "tal" + """ (2 occurrences)
 - Predicted: None
@@ -2134,12 +1790,26 @@ Accuracy: 99.86%
   - E mande aos ucranianos a foto do careca, do tal "Tártaro".
   - Que tal "sentinelas"?
 
+### "tem" + """ (2 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Mas ele não tem "um" problema, ele tem muitos.
+  - O que é que tem "sim"?
+
 ### "tocar" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Ela queira tocar "A Vista de Qin Huai," por isso, foi morta.
   - Vamos tocar "Whiplash", pessoal.
+
+### "todos" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «O Sino chama-nos a todos», respondeu ele.
+  - «Quase todos», respondeu ele.
 
 ### "tudo" + """ (2 occurrences)
 - Predicted: None
@@ -2148,33 +1818,19 @@ Accuracy: 99.86%
   - Está tudo "normal", não está?
   - Está tudo "normal"?
 
-### "tudo" + ":" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Eu tenho que falar de tudo: da minha casa, da minha família, de comida.
-  - Meu pai tem medo de tudo: do frio, do calor, dos cavalos.
-
-### "vez" + ":" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - A minha mão escreve outra vez: “Mentira!
-  - A minha mão escreve outra vez: “Sou eu.
-
 ### "vi" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Eu vi "Arquivo X".
+  - Eu já vi "Star Wars" duas vezes.
   - Que posso fazer, Sweetu, se eu nunca vi "Dil Chahta Hai"?
 
-### "você" + """ (2 occurrences)
-- Predicted: None
-- Actual: Space
+### "vi" + "»" (2 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - De novo você "acha"?
-  - Quem é você "tio"?
+  - «Eu vi», sorri.
+  - «Não os vi», disse Sparhawk.
 
 ### "ópera" + """ (2 occurrences)
 - Predicted: None
@@ -2183,38 +1839,30 @@ Accuracy: 99.86%
   - Essa é a ária de Baiser, da ópera "José".
   - Evoluiu a partir da antiga ópera "História da Querida."
 
-### "—" + "disse" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Sejam bem-vindos à Academia Stone —disse Lanceson.
-  - É mais fácil guardar um segredo quando você sabe exatamente qual é —disse ela.
-
-### "—" + "eu" (2 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Já quase aconteceu comigo, mais de uma vez —eu disse.
-  - Mas vamos chegar lá devagar, um passo de cada vez —eu disse.
-
-### "—" + "“" (2 occurrences)
+### "–" + """ (2 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - — “Logo” não é um dia.
-  - — “Volta pra Casa”!
+  - "Na verdade eu não sou o Tom." – "Tanto faz."
+  - "Na verdade, eu não sou o Tom." – "Não importa."
 
-### "!" + """ (1 occurrences)
+### """ + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - "Estou descansando! "
+  - “Bora" !
 
 ### """ + "-" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - "Posso ir com você?" - "Claro!"
+  - "Que horas são?" - "Eu não tenho um relógio."
+
+### """ + "." (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - “Bora" , “bora" .
 
 ### """ + "Anna Karina" (1 occurrences)
 - Predicted: None
@@ -2228,23 +1876,23 @@ Accuracy: 99.86%
 - Examples:
   - " C'est pire qu'em Algérie !"
 
-### """ + "Carter" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Eles iriam me chamar "Brush" Carter.
-
 ### """ + "Constant" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - "Berlim não estará mais aqui," Constant disse.
 
-### """ + "Cuzão" (1 occurrences)
+### """ + "Dois" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - " Cuzão" , safado, rapaz.
+  - "Quantos filhos tu tens?" " Dois filhos e uma filha."
+
+### """ + "E" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - "Abracadabra!" E três pombas voaram para fora do chapéu.
 
 ### """ + "Edie" (1 occurrences)
 - Predicted: None
@@ -2252,11 +1900,11 @@ Accuracy: 99.86%
 - Examples:
   - Na bateria, o inigualável Clifton "Fou Fou" Edie!
 
-### """ + "Espósito" (1 occurrences)
+### """ + "Ela" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Diga-lhe que o "Marechal" Espósito está indo enchê-lo de porrada!
+  - "O que eu devo fazer agora?" Ela disse para si própria.
 
 ### """ + "Fiquem" (1 occurrences)
 - Predicted: None
@@ -2264,17 +1912,17 @@ Accuracy: 99.86%
 - Examples:
   - "A NOITE AMERICANA" Fiquem quietos e toquem direito.
 
+### """ + "Geum" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Mas continuou conhecida como "Bondosa" Geum-ja.
+
 ### """ + "Grupo" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - "Agente Amarelo NÃO é Seguro" Grupo de cidadãos em forte protesto.
-
-### """ + "Howard W." (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "O trabalho te liberta" Howard W.
 
 ### """ + "Imperial" (1 occurrences)
 - Predicted: None
@@ -2288,11 +1936,11 @@ Accuracy: 99.86%
 - Examples:
   - "Minha mãe," João de Deus.
 
-### """ + "Lampião" (1 occurrences)
+### """ + "Não" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Vigo não vive no bando do meu "cumpade" Lampião!!
+  - "Eu quero que algo aconteça" "Como o quê?" " Não sei".
 
 ### """ + "Ok" (1 occurrences)
 - Predicted: None
@@ -2311,12 +1959,6 @@ Accuracy: 99.86%
 - Actual: Space
 - Examples:
   - "Wolfsschanze" Quartel-General do Fuhrer.
-
-### """ + "Tour" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "TOUR OS INTOCÁVEIS" Tour Original dos Gângsters de Chicago.
 
 ### """ + "Wieland" (1 occurrences)
 - Predicted: None
@@ -2342,6 +1984,12 @@ Accuracy: 99.86%
 - Examples:
   - Claro, mas não farão nada até que algo "dramático" aconteça.
 
+### """ + "agora" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - "Shoeses" agora devem ter salto alto com bico fino.
+
 ### """ + "aguda" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2366,17 +2014,17 @@ Accuracy: 99.86%
 - Examples:
   - Era "Mont" alguma coisa.
 
-### """ + "anteriormente" (1 occurrences)
+### """ + "and" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Quando eu disse "Marnie" anteriormente, você ficou surpresa.
+  - Qual é a diferença entre "skill" and "ability" em inglês?
 
-### """ + "apontou" (1 occurrences)
+### """ + "antes" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Meu "espelho" apontou.
+  - A Jane leu "O País das Neves" antes.
 
 ### """ + "as" (1 occurrences)
 - Predicted: None
@@ -2384,23 +2032,11 @@ Accuracy: 99.86%
 - Examples:
   - E, ali, eu tento "desreprimir" as pessoas e a mim, também.
 
-### """ + "assim" (1 occurrences)
+### """ + "aí" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Todo mundo escreveu "sebola" assim?
-
-### """ + "assustam" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Os "amigos de infância" assustam.
-
-### """ + "basta" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Não tenho certeza se "implícito" basta para o dia do casamento.
+  - Esse "Kevo" aí era filho seu?
 
 ### """ + "cedida" (1 occurrences)
 - Predicted: None
@@ -2414,23 +2050,17 @@ Accuracy: 99.86%
 - Examples:
   - A lei do "olho por olho" cega a todos.
 
-### """ + "chegaram" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Meus "matzohs" chegaram?
-
 ### """ + "chegou" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - O programa "Grandes Pensadores do Mundo, Albert Einstein" chegou ao fim.
 
-### """ + "começa" (1 occurrences)
+### """ + "comentei" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - "A Taberna" começa com uma ação.
+  - "Aquela é uma rapariga bonita," comentei eu.
 
 ### """ + "começou" (1 occurrences)
 - Predicted: None
@@ -2443,18 +2073,6 @@ Accuracy: 99.86%
 - Actual: Space
 - Examples:
   - A palavra "peru" continua aí no meio, não é?
-
-### """ + "continuam" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - As palavras "a fase final" continuam me vindo à mente.
-
-### """ + "contra" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - A Academia emitiu uma "ordem de expulção" contra você?
 
 ### """ + "cuidando" (1 occurrences)
 - Predicted: None
@@ -2474,17 +2092,17 @@ Accuracy: 99.86%
 - Examples:
   - Mas com "Papa Don't Preach" deixei de gostar.
 
-### """ + "demais" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Tem "mar" demais até.
-
 ### """ + "dentro" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - E simultaneamente confinando "eu" dentro de limites estabelecidos.
+
+### """ + "deriva" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - A palavra "híbrido" deriva do termo latino "hybrida".
 
 ### """ + "dessa" (1 occurrences)
 - Predicted: None
@@ -2516,12 +2134,6 @@ Accuracy: 99.86%
 - Examples:
   - Agora, o que "ela pensa" deveria significar?
 
-### """ + "difícil" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Madri havia se convertido em uma "praça" difícil, como dizem os taurinos.
-
 ### """ + "direito" (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -2540,23 +2152,17 @@ Accuracy: 99.86%
 - Examples:
   - "Perdi a paciência!" dizia ele.
 
-### """ + "dos" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - É o Sonic Youth cantando "Superstar" dos The Carpenters.
-
-### """ + "duas" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Mas eles "previram" duas semanas na cadeia.
-
 ### """ + "dura" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Havia uma "mangueira" dura.
+
+### """ + "dá" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Oscar de "Ainda Estou Aqui" dá ao Brasil uma alegria que a política sonega.
 
 ### """ + "eBay" (1 occurrences)
 - Predicted: None
@@ -2570,35 +2176,17 @@ Accuracy: 99.86%
 - Examples:
   - Um ensurdecedor "Viva" ecoou.
 
-### """ + "escapou" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Estou ficando louco ou a palavra "penso" escapou dos seus lábios?
-
-### """ + "escrito" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Tem "Sacred Princess Casino" escrito.
-
 ### """ + "esta" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Quer ir ao "Taksim" esta noite?
 
-### """ + "estará" (1 occurrences)
+### """ + "estalo" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Um "Volvo" estará lá, com dois caras.
-
-### """ + "este" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Ê, “mandadão" este comédia aí, compadre.
+  - E levar um "grande" estalo.
 
 ### """ + "esteve" (1 occurrences)
 - Predicted: None
@@ -2606,17 +2194,11 @@ Accuracy: 99.86%
 - Examples:
   - O "quatro olhos" esteve lá ontem.
 
-### """ + "estou" (1 occurrences)
+### """ + "falou" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - "Eu" estou assustando?
-
-### """ + "extra" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Bota "moosarella" extra nessa merda de pizza.
+  - "É claro que estou pronto para morrer pelos meus ideais," falou o presidente.
 
 ### """ + "familiar" (1 occurrences)
 - Predicted: None
@@ -2624,11 +2206,23 @@ Accuracy: 99.86%
 - Examples:
   - Senti um "ar" familiar nele.
 
-### """ + "fez" (1 occurrences)
+### """ + "faz" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Esse "cara legal" fez um ótimo trabalho hoje.
+  - Só a palavra "decoração" faz-me sentir mal.
+
+### """ + "ficou" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Como "Jacky" ficou tão rico?
+
+### """ + "filha" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Por uma "branquela" filha da puta que nem me dava atenção.
 
 ### """ + "funciona" (1 occurrences)
 - Predicted: None
@@ -2636,23 +2230,11 @@ Accuracy: 99.86%
 - Examples:
   - A "Instamatic" funciona?
 
-### """ + "garotas" (1 occurrences)
+### """ + "hoje" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Quando estava em Aubagne, ficava com "aquelas" garotas.
-
-### """ + "grandes" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "Bumbos" grandes!
-
-### """ + "gritou" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "Katasonych!" gritou o capitão.
+  - O Fuhrer começou o "Clausewitz" hoje.
 
 ### """ + "humanos" (1 occurrences)
 - Predicted: None
@@ -2660,17 +2242,17 @@ Accuracy: 99.86%
 - Examples:
   - "Extra" humanos.
 
+### """ + "há" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Não faço uma crítica ao "Gusteau's" há anos.
+
 ### """ + "impublicável" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Tudo o que eu ouvi é "porcaria" impublicável.
-
-### """ + "infantis" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Acha que tenho tempo pra "paixonites" infantis?
 
 ### """ + "leviosa" (1 occurrences)
 - Predicted: None
@@ -2678,53 +2260,23 @@ Accuracy: 99.86%
 - Examples:
   - "Vingardi" leviosa.
 
-### """ + "lhe" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "The New Yorker" lhe dá as boas-vindas.
-
-### """ + "livrou" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - O "Acadêmico" livrou-se do gelo.
-
-### """ + "maiúsculo" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Você está falando da verdade com "V" maiúsculo?
-
-### """ + "matou" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Despertando assim o ciúme da "mãe" e a "Mamãe" matou a garota.
-
-### """ + "melhor" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Você "vê" melhor com as orelhas.
-
 ### """ + "mesmo" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Meu Deus, você disse "músico sério" mesmo?
-
-### """ + "missão" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "Nossa" missão?
+  - Às vezes digo "sim" mesmo querendo dizer "não".
 
 ### """ + "modernista" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Tem um "quê" modernista, assim.
+
+### """ + "morrerão" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Se o seu plano tiver sucesso muitos "Flying Daggers" morrerão.
 
 ### """ + "mostrará" (1 occurrences)
 - Predicted: None
@@ -2744,11 +2296,11 @@ Accuracy: 99.86%
 - Examples:
   - Então "Não, Mario" nada.
 
-### """ + "naquele" (1 occurrences)
+### """ + "nele" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Guarde seu "oi" naquele lugar!
+  - Para dar um "código vermelho" nele.
 
 ### """ + "nem" (1 occurrences)
 - Predicted: None
@@ -2756,29 +2308,23 @@ Accuracy: 99.86%
 - Examples:
   - Os "Mama Aiuto" nem têm dinheiro para a pintura.
 
+### """ + "nesta" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Tolera-se o "código vermelho" nesta base, certo?
+
 ### """ + "nisso" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - O que há de "tudo bem" nisso?
 
-### """ + "num" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Ele tira você da rede, e você transforma o "Pinóquio" num menino de verdade?
-
 ### """ + "nunca" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Não usamos mapas de tesouro, e um "X" nunca marca o lugar certo.
-
-### """ + "obrigatória" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Logo sua "terapia" obrigatória terminará.
 
 ### """ + "originais" (1 occurrences)
 - Predicted: None
@@ -2792,23 +2338,23 @@ Accuracy: 99.86%
 - Examples:
   - Você "não ser" padre.
 
+### """ + "pai" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - O "Jorginho" pai foi descartado, portanto é a vez dele.
+
+### """ + "parece" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - A capacidade de antever e prover da "natureza" parece insuperável.
+
 ### """ + "partiu" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - E o "Sr. Castorp" partiu de repente.
-
-### """ + "passa" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Deixa de "mais mais" passa pra cá o dinheiro.
-
-### """ + "pelo" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Você tem que trocar o "ele" pelo "nós".
 
 ### """ + "pelos" (1 occurrences)
 - Predicted: None
@@ -2828,23 +2374,23 @@ Accuracy: 99.86%
 - Examples:
   - "Pode ou não a ré avançar com uma ideia delirante?" pergunta o meu colega.
 
+### """ + "perguntei" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - "Como diabos é que deduziste isso?" perguntei eu.
+
 ### """ + "pergunto" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Ah, "como é que é" pergunto eu.
 
-### """ + "perguntou" (1 occurrences)
+### """ + "porque" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - "O professor falou sobre o quê?" perguntou o aluno.
-
-### """ + "podem" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Você entrou nas Sombras, onde só os "Outros" podem ir.
+  - Era chamada "A Mulher que Canta" porque cantava o tempo todo.
 
 ### """ + "porra" (1 occurrences)
 - Predicted: None
@@ -2864,17 +2410,11 @@ Accuracy: 99.86%
 - Examples:
   - Mas ele não tem "um" problema, ele tem muitos.
 
-### """ + "pronta" (1 occurrences)
+### """ + "qual" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Está "quase" pronta, disse a Aranha.
-
-### """ + "pronto" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "Malware" pronto pra transferência.
+  - Percebo a "realidade" qual espelho da vida e morte de enganosas ilusões.
 
 ### """ + "quanto" (1 occurrences)
 - Predicted: None
@@ -2887,12 +2427,6 @@ Accuracy: 99.86%
 - Actual: Space
 - Examples:
   - Ou, pelo menos, não "deve" queimar.
-
-### """ + "recapturou" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Contra todas as expectativas, o "Gusteau's" recapturou nossa atenção.
 
 ### """ + "relembrando" (1 occurrences)
 - Predicted: None
@@ -2912,17 +2446,17 @@ Accuracy: 99.86%
 - Examples:
   - "Felizarda" rima com "espingarda".
 
+### """ + "se" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Ou seja, com "beber" se refere a álcool?
+
 ### """ + "seja" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Talvez "consciência" seja uma palavra melhor.
-
-### """ + "sem" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Como farei um filme chamado "O Velho Moinho" sem um moinho?
 
 ### """ + "sempre" (1 occurrences)
 - Predicted: None
@@ -2954,23 +2488,17 @@ Accuracy: 99.86%
 - Examples:
   - "Tudo sobre Eva" soa esquisito.
 
-### """ + "sob" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Penso em reescrever "Cachinhos Dourados" sob o ponto de vista dos ursos.
-
 ### """ + "sou" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - E esse "algum" sou eu, claro.
 
-### """ + "subindo" (1 occurrences)
+### """ + "só" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - É o "loco" subindo aí.
+  - Não me chame de "meu amor" só para se desculpar, droga!
 
 ### """ + "talvez" (1 occurrences)
 - Predicted: None
@@ -2984,11 +2512,11 @@ Accuracy: 99.86%
 - Examples:
   - "Soundtrack" tecnologia.
 
-### """ + "teve" (1 occurrences)
+### """ + "tem" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Uma garota do "Mundo Real" teve.
+  - O filme "Clube da Luta" tem um final surpresa.
 
 ### """ + "tinha" (1 occurrences)
 - Predicted: None
@@ -3008,17 +2536,17 @@ Accuracy: 99.86%
 - Examples:
   - "O" trunfo.
 
-### """ + "um" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Um "oi" um pro outro, de longe, às vezes.
-
 ### """ + "uma" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - "Cafetar" uma bicicleta?
+
+### """ + "usados" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Chamava-os de "sinos distantes" usados para expandir.
 
 ### """ + "veio" (1 occurrences)
 - Predicted: None
@@ -3026,11 +2554,23 @@ Accuracy: 99.86%
 - Examples:
   - O "Irmãzinha" veio também?
 
+### """ + "vem" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - A palavra "clichê" vem do francês.
+
 ### """ + "às" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - "Não" às medidas de austeridade!
+
+### """ + "—" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - "Quem é ele?" — "Um soldado que lutará."
 
 ### """ + "“" (1 occurrences)
 - Predicted: None
@@ -3038,35 +2578,11 @@ Accuracy: 99.86%
 - Examples:
   - "Jackson, O Loquaz," “Ele não vai levar ninguém vivo para casa.”
 
-### "#" + "Evento" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Como você sabe, o meu Baile do Bem, o #EventoDeCaridadeDoAno está chegando.
-
-### "," + "," (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Essa eu não esperava, , você é um cafajeste!
-
-### "," + "«" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - «Quando vendermos cinquenta cotas», disse Johanna, «começamos a construção.»
-
-### "," + "–" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Seu apelido é "Narizinho Rebitado", – não é preciso dizer porque.
-
 ### "-" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - "Posso ir com você?" - "Claro!"
+  - "Que horas são?" - "Eu não tenho um relógio."
 
 ### "-" + "Adeus" (1 occurrences)
 - Predicted: None
@@ -3074,41 +2590,77 @@ Accuracy: 99.86%
 - Examples:
   - Adeus, cavaleiro- Adeus.
 
-### "-" + "dormir" (1 occurrences)
+### "-" + "a" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - E ela continuou a vê-lo dormir, - dormir e talvez sonhar.
+  - Brinque ou estude - a escolha é sua.
+
+### "-" + "diga" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Desisto - diga-me a resposta.
 
 ### "-" + "e" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - É uma questão de forma - e de estilo.
+  - Precisamos de um plano - e rápido!
 
-### "-" + "fujo" (1 occurrences)
+### "-" + "elas" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Deixe estar, - pensou ele um dia - fujo daqui e não volto mais.
+  - As pessoas brilhantes têm um grande problema - elas não sabem perder.
 
-### "-" + "o" (1 occurrences)
+### "-" + "eles" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Deus me perdoe - o dinheiro estaria na mesa amanhã.
+  - Leva o guarda-chuva - eles preveem chuva.
 
-### "-" + "pensou" (1 occurrences)
+### "-" + "isso" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Deixe estar, - pensou ele um dia - fujo daqui e não volto mais.
+  - Bonito, inteligente e charmoso - isso descreve o que ele não é.
+
+### "-" + "me" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Deixe - me tomar um banho rápido.
+
+### "-" + "não" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Deixa-me avisar-te duma coisa - não mijes para o ar!
+
+### "-" + "preveem" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Leva o guarda-chuva - preveem chuva.
+
+### "-" + "qual" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Veja estas duas fotografias - qual é melhor?
+
+### "-" + "respira" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Todos os dias é um novo começo - respira fundo e começa de novo.
 
 ### "-" + "é" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Um demônio cujo cérebro - é preciso dar tempo para que desenvolva.
+  - Estêvão tem uma altura sobre-humana - é quase um gigante!
 
 ### "--" + "Calma" (1 occurrences)
 - Predicted: None
@@ -3116,23 +2668,11 @@ Accuracy: 99.86%
 - Examples:
   - E se a gente-- Calma!
 
-### "--" + "Magali" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Eu e a Mônica-- Magali!
-
 ### "--" + "Pela" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - E se a gente-- Pela, Cascão!
-
-### "--" + "isso" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Ele é o meu único filho, e fui mole com ele -- isso o arruinou.
 
 ### "--" + "onde" (1 occurrences)
 - Predicted: None
@@ -3140,23 +2680,11 @@ Accuracy: 99.86%
 - Examples:
   - Aquele seu jovem colega-- onde posso encontrá-lo?
 
-### "--" + "você" (1 occurrences)
+### "." + "—" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Então -- você também?
-
-### "..." + "—" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - — Esta música não é... — diz Marcelo, e para de falar.
-
-### "Achei" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Achei "da hora".
+  - Ele voltou com a ex. — É?!
 
 ### "Ahhh" + "!" (1 occurrences)
 - Predicted: None
@@ -3170,6 +2698,18 @@ Accuracy: 99.86%
 - Examples:
   - " C'est pire qu'em Algérie !"
 
+### "América" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - O que torna a América "América"?
+
+### "Antonio" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Quase disse «Antonio», mas isso não era da conta dele.
+
 ### "Aquela" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -3181,6 +2721,18 @@ Accuracy: 99.86%
 - Actual: Space
 - Examples:
   - Aqueles "vermelhos" que nós vimos, vieram pelo ouro.
+
+### "Arroz" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Arroz», respondeu o tanoeiro Naismith.
+
+### "As" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - As "flores" daqui raramente podem ser chamadas de flores.
 
 ### "Asgar" + "!" (1 occurrences)
 - Predicted: None
@@ -3194,17 +2746,17 @@ Accuracy: 99.86%
 - Examples:
   - Asghar .!
 
-### "Assisti" + """ (1 occurrences)
+### "Asiático" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Assisti "Desert Sun".
+  - Quais são as diferenças entre os elefantes Africano e Asiático ?
 
-### "Assistimos" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "Avó" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Assistimos "Caffe Muler".
+  - «Avó», chamei.
 
 ### "BLClaudio" + "." (1 occurrences)
 - Predicted: None
@@ -3224,17 +2776,35 @@ Accuracy: 99.86%
 - Examples:
   - O Banco "Bernay e Bernay" está aqui para um seminário.
 
+### "Barlow" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «A do Barlow», respondeu Piotr.
+
+### "Barlow’s" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Só na Barlow’s», disse ele.
+
 ### "Bem" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Bem "realioso".
 
-### "Bota" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "Bringobble" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Bota "moosarella" extra nessa merda de pizza.
+  - «Vão estar do outro lado do mundo em relação a Bringobble», disse eu.
+
+### "Brunel" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Estou prestes a contar aqui ao Brunel», disse Sparhawk.
 
 ### "Camarada" + """ (1 occurrences)
 - Predicted: None
@@ -3248,11 +2818,17 @@ Accuracy: 99.86%
 - Examples:
   - Cantando "venha para cá", "venha para cá" para o Sr. Chadda?
 
-### "Caridade" + "Do" (1 occurrences)
+### "Chefe" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Como você sabe, o meu Baile do Bem, o #EventoDeCaridadeDoAno está chegando.
+  - «Estou ansiosa por ver o contrato, Bibliotecário-Chefe», respondi.
+
+### "Chris" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Estamos a fazer isto por ti, Chris», repliquei.
 
 ### "Clifton" + """ (1 occurrences)
 - Predicted: None
@@ -3260,17 +2836,17 @@ Accuracy: 99.86%
 - Examples:
   - Na bateria, o inigualável Clifton "Fou Fou" Edie!
 
+### "Clorinda" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «A cunhada do pai da Clorinda», acrescentou Michael.
+
 ### "Clube" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - O Clube "Metro" é onde fica a sede central.
-
-### "Colônia" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Colônia "Shipr".
 
 ### "Com" + """ (1 occurrences)
 - Predicted: None
@@ -3278,11 +2854,29 @@ Accuracy: 99.86%
 - Examples:
   - Com "W".
 
+### "Compras" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Compras», disse a Kat.
+
+### "Confirmo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Confirmo», respondeu a Curandeira Agatha.
+
 ### "Conhece" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Conhece "La Fontaine?"
+
+### "Consultei" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Consultei», respondi.
 
 ### "Cozinheiros" + """ (1 occurrences)
 - Predicted: None
@@ -3302,29 +2896,29 @@ Accuracy: 99.86%
 - Examples:
   - VERIFICANDO DISPONIBILIDADE "Adolf ponto Hitler" já existe.
 
-### "Damião" + ":" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - O Cauã conta tudo para o Damião: a mãe em Tefé, o trabalho em Manaus, o Raimundo.
-
-### "Daniel" + ":" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - É o Daniel: eu vi no vídeo.
-
 ### "Danvers" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - E como está com a Sra. Danvers ?
 
-### "De" + "Caridade" (1 occurrences)
+### "Deixa" + "¡" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Como você sabe, o meu Baile do Bem, o #EventoDeCaridadeDoAno está chegando.
+  - Deixa¡ toda a esperança, vós que centrais na Quinta do Paraíso.
+
+### "Deixe" + "-" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Deixe - me tomar um banho rápido.
+
+### "Desisto" + "-" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Desisto - diga-me a resposta.
 
 ### "Dhanbad" + "!" (1 occurrences)
 - Predicted: None
@@ -3332,23 +2926,23 @@ Accuracy: 99.86%
 - Examples:
   - Dhanbad !
 
+### "Diabo" + "―" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Eu nunca acreditei no Diabo―como nunca acreditei em Deus.
+
+### "Diretor" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ofereço-me para lhes ensinar, Diretor», disse eu.
+
 ### "Dizer" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Dizer "sim" ao futuro era dizer "adeus" ao meu pai.
-
-### "Do" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Do "Não" se vende nada.
-
-### "Do" + "Ano" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Como você sabe, o meu Baile do Bem, o #EventoDeCaridadeDoAno está chegando.
 
 ### "Doutor" + "!" (1 occurrences)
 - Predicted: None
@@ -3368,11 +2962,35 @@ Accuracy: 99.86%
 - Examples:
   - Este é o EP "An Ideal for Living."
 
+### "Eles" + "(" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Eles(Tom e Mary) disseram quando estariam de volta?
+
+### "Elysios" + "―" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Instalei-me num palacete da avenida dos Campos-Elysios―e fui medonho.
+
 ### "Em" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Em "Silvia North Story".
+
+### "Entendo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Entendo», disse eu.
+
+### "Entre" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Entre», chamei.
 
 ### "Então" + """ (1 occurrences)
 - Predicted: None
@@ -3380,17 +2998,17 @@ Accuracy: 99.86%
 - Examples:
   - Então "Não, Mario" nada.
 
-### "Então" + "--" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Então -- você também?
-
 ### "Era" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Era "Mont" alguma coisa.
+
+### "Ernie" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ernie», chamou Piotr, «clientes de Spencerport.»
 
 ### "Escutemos" + """ (1 occurrences)
 - Predicted: None
@@ -3404,17 +3022,17 @@ Accuracy: 99.86%
 - Examples:
   - Essa "Donzela do Tempo" era um tipo de xamã, certo?
 
+### "Esse" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Esse "Kevo" aí era filho seu?
+
 ### "Este" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Este "paraíso" não existe.
-
-### "Está" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Está "quase" pronta, disse a Aranha.
 
 ### "Eu" + """ (1 occurrences)
 - Predicted: None
@@ -3422,23 +3040,23 @@ Accuracy: 99.86%
 - Examples:
   - Eu "ordenifico" que algo mágico… aconteça!
 
-### "Evandro" + ":" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - E o Evandro:
-
-### "Evento" + "De" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Como você sabe, o meu Baile do Bem, o #EventoDeCaridadeDoAno está chegando.
-
 ### "Evite" + "¡" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - Evite¡ um banho de esperma.
+
+### "Exactamente" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Exactamente», trovejou Chris.
+
+### "Fala" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Fala "cão"!
 
 ### "Feira" + ".." (1 occurrences)
 - Predicted: None
@@ -3446,11 +3064,23 @@ Accuracy: 99.86%
 - Examples:
   - Feira ..
 
-### "Geraldo" + ":" (1 occurrences)
+### "Ficção" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - E o Geraldo:
+  - Nicholas terminara o seu livro, «Como Escrever Ficção».
+
+### "Fogo" + "!" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Fogo !
+
+### "Fogo" + "s" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Fogos particulares são proibidos em muitos países.
 
 ### "Globo" + """ (1 occurrences)
 - Predicted: None
@@ -3458,11 +3088,29 @@ Accuracy: 99.86%
 - Examples:
   - Voz de Reginaldo Leme Comentarista da Globo "Acabou tudo."
 
+### "Goddard" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Bem-vindos a Goddard», disse.
+
 ### "Grande" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Grande "badabum".
+
+### "Greaks" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ou seria «Greaks»?
+
+### "Gémeos" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Gémeos», disse Clorinda.
 
 ### "HONOLULU" + "…" (1 occurrences)
 - Predicted: None
@@ -3470,17 +3118,23 @@ Accuracy: 99.86%
 - Examples:
   - CIDADE DE HONOLULU …que é num terreno no nordeste da ilha.
 
+### "Harborview House" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Há a Harborview House», disse eu.
+
+### "IA" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Se a IA "pensa", ou se aproxima do pensamento, quem somos nós?
+
 ### "ISocorro" + "ILadrão" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - ParadoISocorroILadrão!
-
-### "Idiota" + "," (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Idiota , como você pode dizer isso?
 
 ### "Implante" + "¡" (1 occurrences)
 - Predicted: Space
@@ -3488,23 +3142,17 @@ Accuracy: 99.86%
 - Examples:
   - Implante¡ a República!
 
-### "Incluindo" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Incluindo "Otelo", que você sabe que eu adorei, Edgar.
-
 ### "Inevita" + "velmente" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - Inevitavelmente perdido.
 
-### "JUSTIÇA" + "…" (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "James" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - IA NÃO É JUSTIÇA … Ligados ao celular dela na nuvem.
+  - James», disse eu, «vais directamente para a Academia.
 
 ### "Jariya" + "!" (1 occurrences)
 - Predicted: None
@@ -3512,11 +3160,29 @@ Accuracy: 99.86%
 - Examples:
   - Jariya !
 
-### "Joguei" + """ (1 occurrences)
+### "Jerry" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «E boa noite para ti também, Jerry», disse eu.
+
+### "Jill" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Jill», disse eu, «és amiga da Marika, não és?
+
+### "Jim" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Jim», disse eu, «como está a correr a limpeza do canal de descarga?»
+
+### "Joe" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Joguei "terapia da arte" no Google e improvisei o resto.
+  - Menos Joe "Descalço".
 
 ### "Jules Verne" + "?" (1 occurrences)
 - Predicted: None
@@ -3524,23 +3190,53 @@ Accuracy: 99.86%
 - Examples:
   - Já leu Jules Verne ?
 
+### "K&K" + "—" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - O sujeito de Spencerport —reparou no galhardete do K&K— deve ser vosso amigo?
+
+### "Keith" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Keith», disse eu na viagem de regresso à vela, «há uma coisa que me intriga.
+
+### "Lamento" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Lamento», disse eu.
+
 ### "Laviron" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Em guarda Laviron !
 
-### "Laviron" + "?" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Poderia retirar suas coisas Sr Laviron ?
-
 ### "Lei" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «Mas posso conversar com meu Leitor da Lei», continuei.
+  - «Mas posso falar com o meu Leitor da Lei», continuei.
+
+### "Lemos" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Lemos "O Morro dos Ventos Uivantes" no curso de Inglês na escola secundária.
+
+### "Lena" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Lena», disse eu, «preciso de falar contigo.»
+
+### "Lieuwhon" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Venham ouvir palestras de visitantes de Lieuwhon» é uma denúncia e tanto.
 
 ### "Loquaz" + """ (1 occurrences)
 - Predicted: None
@@ -3554,6 +3250,12 @@ Accuracy: 99.86%
 - Examples:
   - DOMINAR O MUNDO "Dominar o mundo" e pesquisar.
 
+### "Maisdotr" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «As bibliotecárias-associadas Jennifersdotr e Maisdotr», disse o Director.
+
 ### "Mas" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -3565,12 +3267,6 @@ Accuracy: 99.86%
 - Actual: Space
 - Examples:
   - Menos "vagabunda".
-
-### "Meus" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Meus "matzohs" chegaram?
 
 ### "Meyer" + "?" (1 occurrences)
 - Predicted: None
@@ -3596,11 +3292,35 @@ Accuracy: 99.86%
 - Examples:
   - Move !
 
+### "Muito" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Muito», respondeu Kat.
+
+### "Mundo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Bem-vindos ao Albergue do Fim do Mundo», entoou Chiang.
+
 ### "Nagma" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Nagma !
+
+### "Navio" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Navio», corrigiu Sparhawk.
+
+### "Navios" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Pode tratá-la por «Senhora dos Navios».
 
 ### "Negus" + "!" (1 occurrences)
 - Predicted: None
@@ -3631,6 +3351,12 @@ Accuracy: 99.86%
 - Actual: Space
 - Examples:
   - Olá !
+
+### "Olá" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Olá», chamei.
 
 ### "Operação" + """ (1 occurrences)
 - Predicted: None
@@ -3668,11 +3394,23 @@ Accuracy: 99.86%
 - Examples:
   - Então, nós precisamos do Paul "Pica-Gelo".
 
+### "Pavilion At The Shore" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Já comeu vezes suficientes no Pavilion At The Shore», acrescentei.
+
 ### "Pedro" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Pedro "Alves" quem descobriu o Brasil e fez a escada de pedra e de sangue.
+
+### "Percebo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Percebo», respondi.
 
 ### "Pesquisa" + """ (1 occurrences)
 - Predicted: None
@@ -3686,29 +3424,41 @@ Accuracy: 99.86%
 - Examples:
   - Pilhas "C"?
 
-### "Pode" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "Ponte" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Pode "bunda"?
+  - «Ponte» é um exagero.
 
-### "Por" + """ (1 occurrences)
+### "Porquê" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Por "nós" eu não quero dizer você.
+  - Porquê "rosa"?
 
-### "Precisamos" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "Porto" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Precisamos "fazer um flagrante" primeiro.
+  - Pode tratar-me por «Supervisor do Porto».
 
-### "Pro" + """ (1 occurrences)
+### "Prigogine Works" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «É da Prigogine Works», disse eu.
+
+### "Procure" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Pro "Reporter".
+  - Procure "Sobrevivência".
+
+### "Proprietária" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Sou o guarda-costas da Senhora-Proprietária», disse ele.
 
 ### "Quer" + """ (1 occurrences)
 - Predicted: None
@@ -3728,23 +3478,17 @@ Accuracy: 99.86%
 - Examples:
   - Quietos !
 
-### "R$" + "20" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - O estacionamento cobra R$20 por hora.
-
 ### "Rafael" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Rafael "Echevarren".
 
-### "Ramiro" + ":" (1 occurrences)
+### "Recnet" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Todo mundo sabe quem é o Ramiro: ele tem muito dinheiro.
+  - «Recnet», disse Vincent.
 
 ### "Responda" + """ (1 occurrences)
 - Predicted: None
@@ -3764,6 +3508,12 @@ Accuracy: 99.86%
 - Examples:
   - Rogue !
 
+### "Rory" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Rory», disse eu, «isto deve chegar para pagar o teu jantar.»
+
 ### "Rosto" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -3782,11 +3532,17 @@ Accuracy: 99.86%
 - Examples:
   - Saudações .
 
-### "Ser" + "ei" (1 occurrences)
+### "Sem" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Sem "para, mãe", já falei!
+
+### "Senhor" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Serei o dublê de quem?
+  - Ou «Senhor», se preferir.
 
 ### "Seremos" + """ (1 occurrences)
 - Predicted: None
@@ -3836,17 +3592,29 @@ Accuracy: 99.86%
 - Examples:
   - Sim .
 
+### "Sim" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Sim», disse Kat.
+
+### "Sino" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Reunimo-nos ao toque do Sino», entoou a assistência.
+
 ### "Soletraram" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Soletraram "porcos".
 
-### "Sou" + """ (1 occurrences)
+### "Somos" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Sou "papai" agora?
+  - Somos "O Clique".
 
 ### "Sr." + """ (1 occurrences)
 - Predicted: None
@@ -3854,11 +3622,11 @@ Accuracy: 99.86%
 - Examples:
   - Sr. "Rufle!"
 
-### "Sua" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "Starlanding" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Sua "mulher com bolas" é demais para qualquer cavalheiro.
+  - O «Mundo de Starlanding».
 
 ### "Sul" + """ (1 occurrences)
 - Predicted: None
@@ -3878,41 +3646,23 @@ Accuracy: 99.86%
 - Examples:
   - Sultan ..!
 
-### "TVs" + """ (1 occurrences)
+### "Tatoeba" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - A loja de conserto de TVs "Adolf Hennecke" fechou.
+  - Até que enfim completei cem frases no Tatoeba !
 
-### "Tatuamos" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Tatuamos "não desiste, porra", e fomos lá e desistimos!
-
-### "Tchau" + "!" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Tchau !
-
-### "Te" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Te "arrespeita", Santo safado!
-
-### "Tentei" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Tentei "salvar" você.
-
-### "Ter" + "ei" (1 occurrences)
+### "Theodoro" + "―" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Terei vivido em seu interior.
+  - Eu chamo-me Theodoro―e fui amanuense do Ministério do Reino.
+
+### "Tim" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «É o Tim», ouvi a voz através da porta.
 
 ### "Tinha" + """ (1 occurrences)
 - Predicted: None
@@ -3926,17 +3676,17 @@ Accuracy: 99.86%
 - Examples:
   - Tio !
 
-### "Tipo" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Tipo "ah, que bom que gostou do presente, mas a gente não tem mais nada."
-
 ### "Toque" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Toque "Mystification".
+
+### "Torfleet" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Sou o Capitão do Porto de Torfleet», respondeu ele.
 
 ### "Tricolor" + "!" (1 occurrences)
 - Predicted: None
@@ -3944,35 +3694,29 @@ Accuracy: 99.86%
 - Examples:
   - Regressarei com a Tricolor !
 
-### "Tá" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Tá "falfitando".
-
-### "Uma" + "vez" (1 occurrences)
+### "Tropeçar" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Umavez, sua mãe disse a ele que, se ele pedisse, você viria.
+  - «Tropeçar» é mesmo a palavra certa; não fui eu que encontrei a pergunta.
+
+### "UniComp" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Não tenho o UniComp», respondeu o meu convidado mais velho.
+
+### "Usados" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Dizia «Livros Usados» na tabuleta.
 
 ### "Vai" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Vai "bem" com verde.
-
-### "Valeu" + "!" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Valeu !
-
-### "Valter" + ":" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - “Valter: o dinheiro da água está com o prefeito.
 
 ### "Vamos" + "IOúltlmo" (1 occurrences)
 - Predicted: Space
@@ -3992,17 +3736,17 @@ Accuracy: 99.86%
 - Examples:
   - Vi "Apocalypse Now" no cinema.
 
-### "Visitar" + "emos" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Visitaremos nosso professor semana que vem.
-
 ### "Viu" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Viu "Peter Pan"?
+
+### "Você" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Você "não ser" padre.
 
 ### "Vossa" + """ (1 occurrences)
 - Predicted: None
@@ -4010,23 +3754,23 @@ Accuracy: 99.86%
 - Examples:
   - Vossa "Princesa".
 
-### "Vítor" + ":" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - — Pipoca, eu vou mandar uma mensagem para o Vítor: “Eu quero voltar com você.”
-
-### "Xabéu" + "!" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Oi, Xabéu !
-
 ### "YOUTUBE" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - HITLER DA TV DOMINA O YOUTUBE "Será que Adolf Hitler realmente está de volta?"
+
+### "Yu Arneson" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Vou perguntar ao pessoal do Yu Arneson», acrescentou Keith.
+
+### "Zorin" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Zorin», disse eu, «a conta e a gorjeta para Margrethe.»
 
 ### "a" + ""tivia" (1 occurrences)
 - Predicted: None
@@ -4034,17 +3778,17 @@ Accuracy: 99.86%
 - Examples:
   - Esta é a "tivia-row" Imperial.
 
+### "absurdo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Isso é absurdo», respondeu ela.
+
 ### "achou" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - A gente achou !
-
-### "adaptando" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Está adaptando "Primeiro Amor", de Turgenev.
 
 ### "agora" + """ (1 occurrences)
 - Predicted: None
@@ -4070,35 +3814,35 @@ Accuracy: 99.86%
 - Examples:
   - Há algum "ista" que não tenhamos venerado?
 
-### "alguém" + "." (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Se a gente pudesse perguntar pra alguém .
-
-### "ali" + ":" (1 occurrences)
+### "amanhã" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - O nome de todos está ali: “Paulo, Teresa, João e Iracema”.
+  - Disse «amanhã» num rosnar de brincadeira.
 
-### "aluguel" + ":" (1 occurrences)
+### "amarras" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Hoje é o dia do aluguel: ele quer o meu e o dela.
+  - «Larguem todas as amarras», ordenei.
 
-### "amigo" + """ (1 occurrences)
+### "ambicioso" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «É um projeto muito ambicioso», disse Jim.
+
+### "amigas" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Para as amigas», disse eu.
+
+### "and" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Você é de longe o amigo "porção única" mais interessante que já conheci.
-
-### "amor" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Seryozha, o que é amor "plutônico"?
+  - Qual é a diferença entre "skill" and "ability" em inglês?
 
 ### "angústia" + """ (1 occurrences)
 - Predicted: None
@@ -4106,23 +3850,17 @@ Accuracy: 99.86%
 - Examples:
   - "Ela caiu num pranto de lágrimas de angústia "Atrás da chuva de cristal.
 
-### "antiga" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "aparecer" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Senha antiga "Que droga!"
+  - «Mas vamos construí-lo, e ele há de aparecer», acrescentou Johanna.
 
-### "anzol" + """ (1 occurrences)
+### "apresentou" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - "Você pode pegar Leviatã com um anzol "ou amarrar sua língua com uma corda?
-
-### "apaixonado" + "?" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - E ai está apaixonado ?
+  - Lembra-se da primeira vez que apresentou "Adeus a minha concubina"?
 
 ### "aquelas" + """ (1 occurrences)
 - Predicted: None
@@ -4130,11 +3868,29 @@ Accuracy: 99.86%
 - Examples:
   - Mas em todas aquelas "técnicas infalíveis".
 
+### "aquele" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Conheço aquele "ú"!
+
+### "aqui" + ".." (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Doravante, se um único peixe é roubado aqui ..
+
 ### "aqui" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - O Sr. Li está aqui ?!
+
+### "armas" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Passei um mês a ensinar o povo deles a usar armas», disse Keith.
 
 ### "assinaram" + """ (1 occurrences)
 - Predicted: None
@@ -4154,17 +3910,65 @@ Accuracy: 99.86%
 - Examples:
   - Aquele que chorou assistindo "Caffe Muller".
 
-### "assobiando" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "assunto" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Ele estará assobiando "Mattinata Fiorentina".
+  - «Tenho mais um assunto», disse eu.
 
-### "belo" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "assuntos" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Quando eu chamar seu nome, eu quero ouvir um belo "Aqui!"
+  - «Temos outros assuntos», prosseguiu o Bibliotecário do Condado.
+
+### "aumentar" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «As vendas de peixe estão a aumentar», anunciou Dietrich.
+
+### "ausente" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ao amigo ausente», respondeu alguém.
+
+### "avançar" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Preparem-se para avançar», ordenei.
+
+### "avô" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Tenho de perguntar ao avô», disse ela.
+
+### "azuis" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Os azuis», disse eu, «e os violetas, embora sejam um bocado caros.»
+
+### "baixar" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Não param de baixar», disse ela.
+
+### "baixo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «É muito baixo», disse Kat.
+
+### "bar" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Começa por fechar todas as contas grandes do bar», sugeri.
 
 ### "bem" + "!" (1 occurrences)
 - Predicted: None
@@ -4178,11 +3982,11 @@ Accuracy: 99.86%
 - Examples:
   - Muito bem .
 
-### "berrou" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "bilhetes" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Acontece que você berrou "acorde" no meu ouvido!
+  - «Os bilhetes», disse eu.
 
 ### "boca" + """ (1 occurrences)
 - Predicted: None
@@ -4190,23 +3994,17 @@ Accuracy: 99.86%
 - Examples:
   - Cala a boca "óclinhos".
 
-### "bom" + "!" (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "bom" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Tá bom !
+  - «Parece mesmo bom», disse eu.
 
-### "botão" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "branco" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Querida, esse botão "Enviar" é como um lançador de mísseis!
-
-### "breve" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Eu vou te dizer em breve "Ts-ss" e você vai calar a boca.
+  - «Tenta encontrar alguém que apanhe peixe-branco», respondeu ela.
 
 ### "britânico" + ".." (1 occurrences)
 - Predicted: None
@@ -4214,11 +4012,35 @@ Accuracy: 99.86%
 - Examples:
   - Mas sem os trabalhos, nem britânico ..
 
-### "campanha" + """ (1 occurrences)
+### "cabos" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Botes para as amarras de estibordo e prendam os cabos», ordenei.
+
+### "cachivaches" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - René é um dos principais publicitários da exitosa campanha "Não".
+  - São bastante feias, pobres cachivaches !
+
+### "cada" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Temos informações exatas de que cada "inocente" é inimigo da nação.
+
+### "caminho" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Não queremos desviá-lo do seu caminho», disse eu.
+
+### "canela" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Vou sentir a falta dos teus scones de canela», disse.
 
 ### "cantar" + """ (1 occurrences)
 - Predicted: None
@@ -4232,23 +4054,29 @@ Accuracy: 99.86%
 - Examples:
   - Ela é boa, desde que não cante "Pandi-Panda".
 
+### "canção" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - A canção "Fever Dog" é um grande passo para vocês.
+
 ### "carniceiros" + ".." (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Todos os carniceiros ..
 
-### "cartas" + ":" (1 occurrences)
+### "carregado" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Hoje o rei escreveu duas cartas: uma para a Aurora e, pela primeira vez, uma para o Brasa.
+  - Na maior parte das vezes, as palavras lá dentro diziam «não carregado».
 
-### "casa" + ":" (1 occurrences)
-- Predicted: Space
-- Actual: None
+### "casa" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
 - Examples:
-  - Agora somos só duas em casa: a vovó Benedita e eu.
+  - "Queria poder voltar no tempo, voltar para casa "e encontrar-te à minha espera.
 
 ### "certeza" + "." (1 occurrences)
 - Predicted: None
@@ -4256,11 +4084,23 @@ Accuracy: 99.86%
 - Examples:
   - Com certeza .
 
-### "chama" + ":" (1 occurrences)
+### "certeza" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Mas uma hora depois, ele me chama:
+  - «Com certeza», concordei.
+
+### "certo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Conheço o homem certo», respondeu.
+
+### "chamam" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Falava eu do descaminho do mundo, daquilo a que chamam "progresso".
 
 ### "chame" + """ (1 occurrences)
 - Predicted: None
@@ -4274,23 +4114,47 @@ Accuracy: 99.86%
 - Examples:
   - Embora me chamem "a Bovarinha", eu não sou a Bovarý, e muito menos Flaubert.
 
-### "chorar" + """ (1 occurrences)
+### "charmoso" + "-" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Eu sou o único que enxerga isso e me dá vontade de chorar "Você está bem hoje?"
+  - Bonito, inteligente e charmoso - isso descreve o que ele não é.
+
+### "chocado" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Estou chocado, verdadeiramente chocado», disse Ehlers.
+
+### "cidade" + "." (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Eu amo esta cidade .
 
 ### "cidade" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «É uma questão da cidade», disse o Mestre do Porto.
+  - «A questão é a cidade», disse o capitão do porto.
 
-### "cima" + ":" (1 occurrences)
+### "cidades" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Já estou lá fora quando alguém diz, lá em cima:
+  - A «ida a pé até às cidades» demorou muito mais do que eu imaginava.
+
+### "cinzento" + "-" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - O céu está nublado e cinzento - um céu típico da estação das chuvas.
+
+### "cirurgião" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Temos um cirurgião», disse eu.
 
 ### "citar" + """ (1 occurrences)
 - Predicted: None
@@ -4304,11 +4168,17 @@ Accuracy: 99.86%
 - Examples:
   - Ele disse claramente "verdadeiro engano".
 
-### "codinome" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "claro" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - O lugar da operação de codinome "Ave abatida".
+  - «Um dóri de tábuas, claro», respondi.
+
+### "cobro" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Sou eu que as cobro», disse ele.
 
 ### "coisa" + """ (1 occurrences)
 - Predicted: None
@@ -4316,29 +4186,23 @@ Accuracy: 99.86%
 - Examples:
   - Alguma coisa "química".
 
-### "coisas" + ":" (1 occurrences)
+### "coisa" + "-" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Deixa-me avisar-te duma coisa - não mijes para o ar!
+
+### "coisa" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Só três coisas: “um carro”, “a cidade” e “ele”.
+  - «Há outra coisa», disse ela.
 
-### "colocar" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "colunista" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Tá, sabe que mais, vou só colocar "esportes" aqui.
-
-### "colou" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Você copiou e colou "selva" e jogou no GPS?
-
-### "come" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Só quem tem doutorado come "floresta negra"?
+  - «Sou jornalista e colunista», disse Maurice.
 
 ### "comem" + """ (1 occurrences)
 - Predicted: None
@@ -4346,11 +4210,23 @@ Accuracy: 99.86%
 - Examples:
   - Eles só comem "milheto".
 
-### "comigo" + ":" (1 occurrences)
+### "comer" + "?" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Quando é que nós vamos começar a comer ?
+
+### "começo" + "-" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Todos os dias é um novo começo - respira fundo e começa de novo.
+
+### "comida" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Um tempo depois, a Zuleica vem falar comigo:
+  - «Mas servem comida», disse eu.
 
 ### "completamente" + """ (1 occurrences)
 - Predicted: None
@@ -4358,17 +4234,35 @@ Accuracy: 99.86%
 - Examples:
   - Encontrei algo completamente "Atordoante" como dizia a sua mãe.
 
-### "comprador" + "»" (1 occurrences)
+### "comprar" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «Ainda não temos comprador», disse Christopher.
+  - «A pessoa que o vai comprar», disse.
 
 ### "comungar" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Quer comungar ?
+
+### "concluídas" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «As reparações de emergência em Spencerport estão concluídas», disse Jill.
+
+### "concluído" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «O varrimento de ondas curtas do edifício está concluído», respondeu ele.
+
+### "concorrência" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - No fim, outra placa dizia «e a concorrência», com mais tiras por baixo.
 
 ### "confinando" + """ (1 occurrences)
 - Predicted: None
@@ -4382,11 +4276,23 @@ Accuracy: 99.86%
 - Examples:
   - De qualquer maneira, é muito bom conhecer "o resto de vocês".
 
+### "contigo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Tenho dinheiro contigo», disse eu.
+
 ### "contrário" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Durma ou do contrário "Habbad" virá.
+
+### "conversar" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Precisamos de conversar», disse ela.
 
 ### "cooperativa" + """ (1 occurrences)
 - Predicted: None
@@ -4394,23 +4300,29 @@ Accuracy: 99.86%
 - Examples:
   - Criou a cooperativa "Taxi Russo".
 
-### "cota" + "»" (1 occurrences)
+### "cooperativa" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «Uma cota», disse Johanna.
+  - «É uma cooperativa», disse Missy Marky.
 
-### "cotas" + "»" (1 occurrences)
+### "curta" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «Quando vendermos cinquenta cotas», disse Johanna, «começamos a construção.»
+  - A regra é seguir a «rota mais curta».
 
-### "cérebro" + "-" (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "cutelos" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Um demônio cujo cérebro - é preciso dar tempo para que desenvolva.
+  - «A minha mulher tem vários cutelos», acrescentou Antonio.
+
+### "cá" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Talvez da próxima vez que vier cá», respondi.
 
 ### "dar" + """ (1 occurrences)
 - Predicted: None
@@ -4430,17 +4342,17 @@ Accuracy: 99.86%
 - Examples:
   - Jamais conseguirei dormir perto das ""cataratas do Niágara.""
 
-### "de" + ""Janet" (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "de" + "itar" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Não vem com essa de "Janet", seu merda.
+  - Agora é melhor ires-te deitar para estares fresca como uma rosa.
 
-### "decorou" + """ (1 occurrences)
+### "declarou" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Você decorou "Whiplash"?
+  - O Estado do Rio de Janeiro declarou "estado de calamidade pública."
 
 ### "definitivamente" + """ (1 occurrences)
 - Predicted: None
@@ -4448,17 +4360,89 @@ Accuracy: 99.86%
 - Examples:
   - Será definitivamente "Frango no Espeto".
 
+### "dela" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ouvi com atenção o relato dela», respondeu o construtor naval Markofferson.
+
+### "deles" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Consigo o melhor preço pela pesca deles», disse eu.
+
+### "delicadeza" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Acho que temos de abordar isto com alguma delicadeza», disse.
+
+### "depressa" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Mais depressa», respondi entre dentadas de fruta.
+
+### "depósitos" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Desta vez, só temos um conjunto de depósitos», disse Kat.
+
+### "desatar" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Estou a ver que há muitos nós para desatar», consegui dizer.
+
+### "descer" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Martina disse «descer» e eu estava aqui.
+
+### "desculpas" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «As minhas desculpas», dizia o bilhete na caixa do correio.
+
 ### "desfrutar" + "." (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Se ele quer desfrutar, deixá-lo desfrutar .
 
-### "dia" + "-" (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "desses" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Deixe estar, - pensou ele um dia - fujo daqui e não volto mais.
+  - «O meu pai tinha livros desses», disse Kat.
+
+### "dia" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Casámos no mesmo dia», disse ela.
+
+### "dias" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Vamos experimentar durante três dias», disse eu.
+
+### "diferente" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Tem de haver uma palavra diferente», disse Arthur.
+
+### "diferentes" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Receio que usemos títulos diferentes», disse Saunders.
 
 ### "digas" + """ (1 occurrences)
 - Predicted: None
@@ -4466,17 +4450,23 @@ Accuracy: 99.86%
 - Examples:
   - Não me digas "sim amor"!
 
-### "digitou" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Você digitou "nome fictício pra mágico" no ChatGPT?
-
 ### "ding" + "eringeding" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
   - Ding-ding-ding-ding-dingeringeding!
+
+### "direita" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Uma grande tatuagem azul de um sino na nádega direita», disse David.
+
+### "diria" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - E eu não diria "trocada".
 
 ### "diriam" + """ (1 occurrences)
 - Predicted: None
@@ -4484,17 +4474,35 @@ Accuracy: 99.86%
 - Examples:
   - Se dissesse "serei médico", diriam "é mentira".
 
-### "disso" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Mas ele é vendido pelo dobro disso», disse Christopher.
-
-### "dizemos" + """ (1 occurrences)
+### "disseram" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Em alemão, dizemos "Zum Wohle".
+  - Vocês disseram "beliscar".
+
+### "dito" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Bem dito», conseguiu dizer.
+
+### "divertido" + "-" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Esse feriado não está muito divertido - deveríamos ter ido para casa.
+
+### "dizem" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Eles dizem "muito melhor", nunca "mais melhor", querido.
+
+### "dizer" + "―" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ia já a abrir a boca para dizer―«uma!»
 
 ### "dizia" + ":" (1 occurrences)
 - Predicted: Space
@@ -4502,29 +4510,29 @@ Accuracy: 99.86%
 - Examples:
   - O ditado velho já dizia: quem com ferro fere, com ferro será ferido.
 
+### "dobro" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Mas vende-se pelo dobro», disse Christopher.
+
 ### "doce" + "." (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - O fruto proibido é o mais doce .
 
-### "dois" + ":" (1 occurrences)
+### "dois" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Na casa tem comida para dois: peixe, vinho e café.
-
-### "dragão" + ":" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - “Senhor dragão: a minha filha está comendo bem?
+  - «Keith matou dois», disse David.
 
 ### "duram" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «Dóris duram», disse Christopher.
+  - «Os dóris duram», disse Christopher.
 
 ### "dá" + """ (1 occurrences)
 - Predicted: None
@@ -4532,23 +4540,41 @@ Accuracy: 99.86%
 - Examples:
   - Há meses sem pagar, e nem me dá "bom dia".
 
+### "dúvida" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Sem dúvida», respondeu Chiang.
+
+### "e" + ""o" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Tom disse que só bebe nos dias terminados em "a" e "o".
+
+### "e" + "―" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Um estremecimento de membros por fim, uma agitação geral repentina, e―morta!
+
+### "ecrã" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Consegui dizer «teclado» e «ecrã», apontando para as partes certas do UniBook.
+
 ### "ela" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - E diga ela "sim" ou "não", deixe isso com ela.
 
-### "ele" + "--" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Ele é o meu único filho, e fui mole com ele -- isso o arruinou.
-
-### "ele" + ":" (1 occurrences)
+### "ele" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Ela dá a carta para ele: “Pai, eu te amo, mas quero viver a minha vida”.
+  - «Quase tudo está de alguma forma ligado a ele», respondeu David.
 
 ### "eles" + """ (1 occurrences)
 - Predicted: None
@@ -4556,11 +4582,41 @@ Accuracy: 99.86%
 - Examples:
   - Mas eles "previram" duas semanas na cadeia.
 
-### "eles" + ":" (1 occurrences)
+### "eletricidade" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Mas a Cíntia vai dizer a verdade a eles: não tem bilhete.
+  - Não têm eletricidade», disse Arthur, «e nós não temos livros.
+
+### "elevada" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Metade é bastante elevada», disse eu.
+
+### "em" + ""a" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Tom disse que só bebe nos dias terminados em "a" e "o".
+
+### "embora" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Está mesmo na hora de irmos embora», disse-lhe.
+
+### "empatamos" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Acho que empatamos», disse eu.
+
+### "empresa" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Vamos começar a empresa "Bagrov Brothers".
 
 ### "emprestado" + "»" (1 occurrences)
 - Predicted: Space
@@ -4568,17 +4624,29 @@ Accuracy: 99.86%
 - Examples:
   - «Está tudo emprestado», respondi.
 
-### "endereço" + "?" (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "encalhar" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Vou lhe dar um endereço ?..
+  - «Devagar, não quero encalhar», respondeu ele.
 
-### "enorme" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "encantados" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Sua vida inteira é uma enorme "situação".
+  - «Os acionistas devem estar encantados», disse Clark Laneson.
+
+### "endurecida" + "—" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - A terra está seca e endurecida—as enxadas e ancinhos levantam nuvens de poeira.
+
+### "enorme" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Vais ter uma casa enorme», disse ela.
 
 ### "ensurdecedor" + """ (1 occurrences)
 - Predicted: None
@@ -4586,17 +4654,17 @@ Accuracy: 99.86%
 - Examples:
   - Um ensurdecedor "Viva" ecoou.
 
-### "entendi" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "entra" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Ela agradeceu, mas entendi "se manda".
+  - «Amanda, entra», disse ele.
 
-### "entre" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "erro" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Há uma grande diferença entre "quase morto" e "completamente morto".
+  - «Encontrámos o erro», disse.
 
 ### "esclito" + """ (1 occurrences)
 - Predicted: None
@@ -4604,41 +4672,23 @@ Accuracy: 99.86%
 - Examples:
   - Eu vou colocar uma placa esclito "Vetelinálio".
 
-### "escreve" + """ (1 occurrences)
+### "escrever" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Como você escreve "longo"?
+  - Eu disse para escrever "Estação".
 
-### "escreve" + ":" (1 occurrences)
+### "escrita" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - E a minha mão escreve: “Não foi o gato.
+  - Expliquei-lhe o que queria dizer com «bem escrita».
 
-### "escrevendo" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Por que fica escrevendo "Paz"?
-
-### "escreveu" + ":" (1 occurrences)
+### "escutas" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Só tem o nome dela, e ela escreveu: “Desculpe, professor.
-
-### "escrevi" + ":" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Então vejo no livro palavras que eu não escrevi:
-
-### "escrevo" + ":" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Então escrevo: “O Heitor não é mais médico.
+  - «Não têm nenhuma lei contra escutas», disse Higginbotham.
 
 ### "espacial" + """ (1 occurrences)
 - Predicted: None
@@ -4646,11 +4696,17 @@ Accuracy: 99.86%
 - Examples:
   - O satélite principal foi projetado como uma nave espacial "TRMM".
 
-### "espera" + ":" (1 occurrences)
+### "espaço" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - O Tadeu não espera: ele já está no chão.
+  - «Vou ter imenso espaço», disse eu.
+
+### "esperanto" + "?" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Como nós podemos divulgar a língua esperanto ?
 
 ### "esperança" + """ (1 occurrences)
 - Predicted: None
@@ -4670,29 +4726,47 @@ Accuracy: 99.86%
 - Examples:
   - Quais seriam esses "gastos operacionais"?
 
-### "est" + """ (1 occurrences)
+### "este" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Qu'est que c'est "caramujinho"?
+  - E este "emprego"?!
 
-### "estava" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "estelar" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Ele estava "tentando fugir"?
+  - Factos novos como «como construir uma nave estelar»?
 
-### "estilo" + """ (1 occurrences)
+### "estes" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Ele é do estilo "faça o que eu digo, não o que eu faço".
+  - São bons rapazes, estes "franciús".
 
-### "estádio" + "?" (1 occurrences)
+### "estibordo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Retesem os cabos de estibordo», ordenei.
+
+### "estrelas" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Pode trazer a mácula das estrelas», disse Lanceson, com gravidade.
+
+### "estude" + "-" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Quanto tempo é preciso para ir ao estádio ?
+  - Brinque ou estude - a escolha é sua.
+
+### "estão" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Não estão», respondeu Piotr.
 
 ### "eu" + "!" (1 occurrences)
 - Predicted: None
@@ -4706,35 +4780,35 @@ Accuracy: 99.86%
 - Examples:
   - Espere, eu "espique", "espique".
 
+### "eu" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Sim, fui eu», disse.
+
 ### "evidências" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Serão as evidências "A" e "B" da defesa.
 
-### "exibindo" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Hoje estão exibindo "Autumn Marathon".
-
 ### "expressão" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - A expressão "político honesto" é um oximoro.
+  - Qual é o significado da expressão "uma vida de cão"?
 
-### "falando" + """ (1 occurrences)
+### "facilmente" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Isso resolve-se facilmente», disse Vincent.
+
+### "falam" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Fica falando "num pode isso, num pode aquilo".
-
-### "falar" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Se você falar "cacholo", eu acho que elas vão perceber.
+  - Até papagaios falam "sim"!
 
 ### "falassem" + """ (1 occurrences)
 - Predicted: None
@@ -4754,17 +4828,17 @@ Accuracy: 99.86%
 - Examples:
   - Aqui estamos nas famosas ""Cataratas do Niágara.""
 
-### "faríamos" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Você não me disse que faríamos "gato" na rede elétrica.
-
-### "fazer" + ":" (1 occurrences)
+### "fazer" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Agora a gente tem muito o que fazer: um chuveiro aqui, um chuveiro ali.
+  - «Tenho várias maneiras de o fazer», respondeu o Bibliotecário.
+
+### "fazia" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Ele disse aos legisladores que a ideia de guerra o fazia "recuar de horror".
 
 ### "feiticeiro" + "." (1 occurrences)
 - Predicted: None
@@ -4772,17 +4846,11 @@ Accuracy: 99.86%
 - Examples:
   - Esse homem é um feiticeiro .
 
-### "fez" + """ (1 occurrences)
+### "fica" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - O que me interessa é o que você fez "sim".
-
-### "ficou" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Não ficou "arretado", não?
+  - Onde fica "Oz"?
 
 ### "filho" + """ (1 occurrences)
 - Predicted: None
@@ -4802,41 +4870,35 @@ Accuracy: 99.86%
 - Examples:
   - Padre fixo ..
 
-### "foder" + """ (1 occurrences)
+### "fotografias" + "-" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Vai se foder "um dos nossos".
+  - Veja estas duas fotografias - qual é melhor?
 
-### "forma" + "-" (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "funcionar" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - É uma questão de forma - e de estilo.
+  - «Estava a perguntar-me como é que isso ia funcionar», disse Maurice.
 
-### "frases" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "fôlego" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Não repare, mas pus umas frases "errôneas" nele.
-
-### "ganharam" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Bem, senhor, nossos esforços ganharam "jorros" de elogios.
-
-### "garota" + ".." (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Será que vão raptar qualquer garota ..
+  - «Recupere o fôlego», disse eu.
 
 ### "gente" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Olha o que a gente "encontlou" aqui, hein?
+
+### "gente" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Tivera, por sua conta, a mesma ideia que eu de «revistar toda a gente».
 
 ### "graaande" + ""hole" (1 occurrences)
 - Predicted: None
@@ -4850,23 +4912,17 @@ Accuracy: 99.86%
 - Examples:
   - Por favor, comam esse grande "laddoo", por favor.
 
-### "grande" + ""Ego" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - O apetite está vindo e ele vai ter um grande "Ego".
-
-### "grande" + ":" (1 occurrences)
+### "gratos" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - E tem um problema grande: fora do show, os dois não se falam há seis anos.
+  - «Pelo que estamos profundamente gratos», disse Maurice.
 
-### "gritam" + """ (1 occurrences)
+### "graça" + "-" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Por que vocês não gritam "beija"?
+  - Esse feriado está muito sem graça - deveríamos ter voltado para casa.
 
 ### "gritam" + "." (1 occurrences)
 - Predicted: None
@@ -4874,41 +4930,17 @@ Accuracy: 99.86%
 - Examples:
   - Eles gritam .
 
-### "gritando" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Eu não quero ninguém gritando "Beije a noiva".
-
-### "gritar" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Quando vai gritar "estupro"?
-
-### "gritava" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Ele gritava "Tá tudo bem" e dormíamos como tolos.
-
-### "gritei" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Eu só gritei "uhuu!"
-
 ### "grupo" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - O grupo "Mamma Aiuto" disse que não poderia vir hoje.
 
-### "havia" + """ (1 occurrences)
+### "guerreiam" + "-" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Não disse que havia "coisa" aí dentro?
+  - Dois guerreiam - um terceiro lucra.
 
 ### "história" + """ (1 occurrences)
 - Predicted: None
@@ -4922,11 +4954,35 @@ Accuracy: 99.86%
 - Examples:
   - Quem temos hoje ?
 
+### "holograma" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «É um holograma», explicou Vincent.
+
+### "homem" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «É um bom homem», disse Agatha.
+
 ### "homens" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - "Namorava para esmagar o amor-próprio de alguns homens "e de algumas mulheres.
+
+### "homicídio" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «A outra tentativa de homicídio», disse Keith.
+
+### "horror" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Resgatei-as às duas das garras da megera do horror», anunciou Piotr.
 
 ### "hotel" + """ (1 occurrences)
 - Predicted: None
@@ -4934,11 +4990,23 @@ Accuracy: 99.86%
 - Examples:
   - Eu moro no hotel "Atlântico", aqui pertinho.
 
+### "humana" + "-" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Estêvão tem uma altura sobre-humana - é quase um gigante!
+
 ### "idiota" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Ele está em pé aqui médico idiota !
+
+### "imenso" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Repetem-se imenso», disse Maurice.
 
 ### "infame" + """ (1 occurrences)
 - Predicted: None
@@ -4952,11 +5020,29 @@ Accuracy: 99.86%
 - Examples:
   - Para trás infiel !
 
+### "inventar" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - O que queria dizer «inventar» o zero?
+
 ### "ir" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Mas ela queria ir "onde a irmãzona está".
+
+### "ir" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Mas temos de ir», disse ele.
+
+### "ires" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «A primeira fornada sai do forno antes de ires», anunciou.
 
 ### "isso" + """ (1 occurrences)
 - Predicted: None
@@ -4964,35 +5050,23 @@ Accuracy: 99.86%
 - Examples:
   - Sim, mas enquanto isso "vamos escoltá-los, é mais seguro."
 
-### "jipe" + "??" (1 occurrences)
+### "jogar" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Se você não precisa do jipe ??..
+  - Por isso vamos jogar "Gatinho no Saco".
 
-### "jogar" + ":" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - As crianças estão lá com a bola, mas não dá para jogar: tem mato demais.
-
-### "jogo" + ":" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Perdi tudo no jogo: o seu dinheiro e o meu.
-
-### "julgar" + """ (1 occurrences)
+### "jogou" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Você vai julgar "A Próxima Top Model do Paquistão" ou algo assim?
+  - Dormindo, jogou "MahJong" o dia todo.
 
-### "juíza" + ":" (1 occurrences)
-- Predicted: Space
-- Actual: None
+### "jornal" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
 - Examples:
-  - Eu digo a verdade para a juíza: o menino saiu de casa sozinho, um carro quase matou o menino, e o Adilson salvou a vida dele.
+  - No jornal "Semana".
 
 ### "já" + """ (1 occurrences)
 - Predicted: None
@@ -5000,17 +5074,41 @@ Accuracy: 99.86%
 - Examples:
   - Aquele já "Elvis".
 
-### "kashubianos" + "—" (1 occurrences)
+### "já" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Alemães, poloneses, kashubianos— todos vivemos juntos em paz.
+  - «O jantar será servido já», anunciei.
 
-### "lembra" + """ (1 occurrences)
+### "lado" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «A profundidade é de três metros em todo o lado», disse Louise.
+
+### "largura" + "―" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Mas a toda a largura―nem uma asa de pomba palpitava.
+
+### "latim" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Olhe pra ele, me lembra "Silêncio dos Inocentes".
+  - O pronome "eu" da língua portuguesa proveio do latim "ego".
+
+### "latino" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - A palavra "híbrido" deriva do termo latino "hybrida".
+
+### "lemos" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Nós lemos "O Monte dos Vendavais" nas aulas de Inglês na escola secundária.
 
 ### "lendárias" + """ (1 occurrences)
 - Predicted: None
@@ -5024,23 +5122,35 @@ Accuracy: 99.86%
 - Examples:
   - Como indicado no mapa as letras "H" e "M".
 
-### "li" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Foi quando li "O Balanço do Barco", de Terence Mann.
-
-### "ligou" + ":" (1 occurrences)
+### "leão" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Hoje o Osvaldo me ligou:
+  - «Não tenho apanhado muitos peixes-leão», acrescentei.
 
-### "lindo" + """ (1 occurrences)
+### "lhe" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Um lindo "muffin" para uma linda moça.
+  - Eles jogam de calças e chamam-lhe "críquete".
+
+### "lhes" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Chamam-lhes "as irmãs."
+
+### "limpas" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «As fraturas das pernas são limpas», anunciou Agatha.
+
+### "limpeza" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Eu trato da limpeza», anunciou.
 
 ### "lindos" + """ (1 occurrences)
 - Predicted: None
@@ -5048,29 +5158,35 @@ Accuracy: 99.86%
 - Examples:
   - É forte como um jumento e tem lindos "músculos".
 
+### "lista" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Tenho uma lista», disse Kat.
+
+### "livrarias" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Eastport não tem negócio que chegue para duas livrarias», disse ele.
+
 ### "livro" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Dez dias após a publicação de seu livro "O ESCAFANDRO E A BORBOLETA".
+  - Estou com vontade de ler o livro "A culpa é das Estrelas".
 
 ### "lo" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «A pessoa que vai comprá-lo», eu disse.
+  - «Já estão a selá-lo», disse Victorson.
 
-### "lá" + ":" (1 occurrences)
+### "lá" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Mas o que eu quero ainda está lá: o bolo!
-
-### "língua" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Mas seus colegas liberais insistiram em se livrar da língua "morta".
+  - «Vou buscar a lenha lá», disse ela.
 
 ### "mais" + """ (1 occurrences)
 - Predicted: None
@@ -5078,11 +5194,41 @@ Accuracy: 99.86%
 - Examples:
   - Sinto muito, não oferecemos mais "Serviços de Desculpas".
 
-### "marcial" + """ (1 occurrences)
+### "mal" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Não faz mal», disse Jill.
+
+### "maluca" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Mordi a língua em vez de acrescentar «esta gente é maluca».
+
+### "mamar" + "―" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Aprender é tão preciso como mamar―concluiu numa prosa que é mesmo poesia.
+
+### "manhã" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «É mais do que consigo apanhar durante a manhã», respondi.
+
+### "mar" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Como peixes no mar», respondeu Vincent.
+
+### "mas" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Foi a arte marcial "tênis"?
+  - "Ele depende", mas "espica".
 
 ### "matador" + """ (1 occurrences)
 - Predicted: None
@@ -5096,23 +5242,29 @@ Accuracy: 99.86%
 - Examples:
   - Não matei de uma vez, não mato "dotra".
 
-### "melhor" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "meia" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Ou é melhor "mamãe"?
+  - E o que queres dizer com «por tuta e meia»?
 
-### "mentira" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "melhor" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Isso é uma mentira "Seu riso e seu prejuízo".
+  - «A tua talvez tenha sido melhor», respondi.
 
-### "mesmo" + """ (1 occurrences)
+### "mergulhei" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Eu mergulhei», anunciei, depois de sair da água da baía.
+
+### "meu" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - O nome dele é mesmo "Não Jogo"?
+  - É o meu "look" Anna Karina.
 
 ### "meu" + "." (1 occurrences)
 - Predicted: None
@@ -5120,23 +5272,35 @@ Accuracy: 99.86%
 - Examples:
   - Acabei de comprar meu .
 
+### "meu" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «O teu mundo não é igual ao meu», disse Arthur.
+
 ### "mim" + "!" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Pode confiar em mim !
 
-### "mim" + """ (1 occurrences)
+### "mim" + "." (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - E apesar de não ser importante pra mim "Tudo bem, por que não?"
+  - O meu pai enviou uma mensagem ele tem vergonha de mim .
 
-### "mim" + ":" (1 occurrences)
+### "minha" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Lamento que não tenha podido ir à minha "Árvore do Mahler", em Londres.
+
+### "minutos" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - E olha para mim: eu estou bem.
+  - «Vamos precisar de alguns minutos», disse.
 
 ### "misturo" + """ (1 occurrences)
 - Predicted: None
@@ -5150,23 +5314,29 @@ Accuracy: 99.86%
 - Examples:
   - Farelo servlço mllitaremRoma.
 
-### "mochila" + ":" (1 occurrences)
+### "moedas" + "—" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - E eu sei o que tem na mochila: um caderno do prefeito.
+  - Todos os mendigos pedem moedas—mas este tinha um propósito muito especial!
 
-### "morangos" + "!" (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "montras" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Eu adoro os morangos !
+  - «Estamos só a ver montras», respondi.
 
 ### "movimento" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Membro do movimento "Volksfrei" da Alemanha Ocidental.
+
+### "muitos" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Se o seu plano tiver sucesso muitos "Flying Daggers" morrerão.
 
 ### "mulher" + """ (1 occurrences)
 - Predicted: None
@@ -5180,41 +5350,35 @@ Accuracy: 99.86%
 - Examples:
   - Eu vejo o mundo "sem sair de Beijing."
 
-### "mundo" + ":" (1 occurrences)
+### "mundo" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Agora ele diz para todo mundo: “Cozinhar é muito mais difícil do que comer”.
+  - «Este é o vosso mundo», explicou o Capitão da Nave Gunther.
 
-### "mão" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Usando minha mão "ruim".
-
-### "nada" + ":" (1 occurrences)
+### "máquina" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - E a Odete não tem nada: nem dinheiro para comer, nem água quente.
+  - Sabia que se chamava «escrever à máquina», mas nunca o tinha visto fazê-lo.
 
-### "navio" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "na" + "Alemanha" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Você tem certeza que ele é do navio "Mikhail Svietlov"?
+  - Vão achar trabalho naAlemanha?
 
-### "necessariamente" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "navios" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - E "legal" não é necessariamente "sem graça".
+  - «Estou à procura de livros sobre navios», disse eu.
 
-### "negócios" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "negar" + "―" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - "Meu primo Paulo tinha sido encarregado dos negócios "de Portugal em Roma.
+  - Não pude negar―que era pouco.
 
 ### "nenhum" + """ (1 occurrences)
 - Predicted: None
@@ -5232,7 +5396,7 @@ Accuracy: 99.86%
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «Não tem pechincha nenhuma», respondi.
+  - «De maneira nenhuma», respondi.
 
 ### "nesse" + """ (1 occurrences)
 - Predicted: None
@@ -5245,6 +5409,24 @@ Accuracy: 99.86%
 - Actual: Space
 - Examples:
   - Não vai fazer ninguém "pagar"!
+
+### "nisso" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Tenho de pensar nisso», disse ele.
+
+### "nomeada" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - A nova ponte foi nomeada "Ponte do Arco-íris".
+
+### "noroeste" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Tem aumentado gradualmente, vindo de noroeste», respondeu Jennifer.
 
 ### "nossa" + """ (1 occurrences)
 - Predicted: None
@@ -5264,11 +5446,17 @@ Accuracy: 99.86%
 - Examples:
   - Acho que gostei do seu novo "eu".
 
-### "numa" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "novo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Eu estou morando numa "pensãozinha", pertinho do restaurante.
+  - Há pouco falaste em «novo».
+
+### "novos" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Livros novos»?
 
 ### "nunca" + """ (1 occurrences)
 - Predicted: None
@@ -5282,35 +5470,59 @@ Accuracy: 99.86%
 - Examples:
   - Oh, não ?
 
+### "não" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Oh, não», respondeu ela.
+
 ### "nós" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Quem eles querem que nós "apaguemos"?
 
-### "o" + ""Padre" (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "nós" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Não se queira ensinar o "Padre-Nosso" ao vigário.
+  - «Somos sobretudo nós», disse Missy Marky.
 
-### "o" + ""às" (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "o" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Nosso chefe foi o mais jovem comissário de polícia do país, era o "às" de Busan.
+  - Os lábios de Sparhawk formaram um pequeno «o».
 
-### "o" + "." (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "ocupada" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - É melhor dizer onde tá o .
+  - «Estou mesmo muito ocupada», respondeu ela.
+
+### "ocupado" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Deu-me trabalho que chegue para me manter ocupado», disse ele.
 
 ### "ontem" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - "Mas nada me podia afastar do seu olhar descoberto ontem "e sonhado hoje.
+
+### "onze" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Tinham ouvido a Kay dizer «o preço é onze» e, de certeza, não acreditavam nela.
+
+### "oportunidade" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Já ouvi queixumes suficientes para adivinhar qual é a «oportunidade» dela.
 
 ### "opções" + """ (1 occurrences)
 - Predicted: None
@@ -5336,18 +5548,6 @@ Accuracy: 99.86%
 - Examples:
   - Tomando umas e outras .
 
-### "outro" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Tony, você vai ter que botar um outro "s" aqui, garoto.
-
-### "outro" + ""X" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Vai ser outro "X" na minha ficha, né?
-
 ### "ouve" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -5360,23 +5560,17 @@ Accuracy: 99.86%
 - Examples:
   - Pensei ter ouvido "os quatro".
 
-### "ovo" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Então me devolva o ovo "Faberge".
-
 ### "pais" + ".." (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Tenho em minha posse pais ..
 
-### "palavras" + ":" (1 occurrences)
+### "papel" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - A minha mão escreve três palavras: “Você já comeu?”
+  - «Nunca ouvi falar de testes em papel», respondi.
 
 ### "para" + "?" (1 occurrences)
 - Predicted: None
@@ -5384,23 +5578,29 @@ Accuracy: 99.86%
 - Examples:
   - Ainda não está pronto para ?
 
-### "parada" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Fique parada "querrida", porque eu sou seu salvador.
-
 ### "parece" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Na gravação, ele não parece "frágil".
 
-### "parecia" + """ (1 occurrences)
+### "parece" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Não me parece», disse ele.
+
+### "parte" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Você diz que ele parecia "exaurido".
+  - A parte "Gusteau"?
+
+### "partido" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Primeiro, a sociedade juridicamente autónoma, em seguida, o partido "Gadar".
 
 ### "partir" + """ (1 occurrences)
 - Predicted: None
@@ -5408,11 +5608,11 @@ Accuracy: 99.86%
 - Examples:
   - Então, Adèle, recomece a partir "desse vício", por favor.
 
-### "passando" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "passados" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Está passando "O Poderoso Chefão" na cidade inteira.
+  - «Cabos de proa passados», chamou Paulson, «e recolhidos.»
 
 ### "passou" + """ (1 occurrences)
 - Predicted: None
@@ -5426,17 +5626,17 @@ Accuracy: 99.86%
 - Examples:
   - Mas pedir "I Ran" para um músico sério é ir longe demais.
 
-### "pedir" + "feijão" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Nós vamos ter que pedirfeijão fiado pro meu pai de novo?
-
-### "pensando" + """ (1 occurrences)
+### "pelo" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Você já acordou pensando "que merda eu fiz com a minha vida"?
+  - Desesperadamente eu procurei pelo "vaso de pedidos do Buda".
+
+### "pensar" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Parece tudo muito à toa e faz-nos pensar "porquê eles e não nós?"
 
 ### "pensariam" + """ (1 occurrences)
 - Predicted: None
@@ -5444,17 +5644,23 @@ Accuracy: 99.86%
 - Examples:
   - Se dissesse "advogado" pensariam "tudo bem, já serve".
 
-### "pensei" + ":" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Aí pensei: se eu pegar a caixa hoje, vão achar que foi ele.
-
 ### "pequena" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Eu adoraria uma pequena "poesia" depois do jantar.
+
+### "pequenino" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - A não ser por um óbvio e pequenino "porém".
+
+### "percebi" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Já percebi», disse eu.
 
 ### "perdoe" + "-" (1 occurrences)
 - Predicted: None
@@ -5468,53 +5674,59 @@ Accuracy: 99.86%
 - Examples:
   - É como responder "eu respiro" à pergunta "qual o seu trabalho?"
 
-### "perguntar" + """ (1 occurrences)
+### "perguntar" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Terás de lhe perguntar», disse Piotr.
+
+### "perigosos" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «São criminosos muito perigosos», sublinhou Saunders.
+
+### "pescadora" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Sou pescadora», anunciei.
+
+### "pescar" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Com sorte, em breve conseguirão pescar», respondi.
+
+### "pessoas" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Valerka, por que não se deve perguntar "aonde vai"?
+  - As pessoas "vestem" a própria história de vida no rosto.
 
-### "perguntar" + ":" (1 occurrences)
+### "pessoas" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Depois de um tempo, eu tenho que perguntar:
+  - Também digo às pessoas», continuou Clyde, «o que ouvi aqui.
 
-### "perguntou" + ":" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Depois a polícia chegou e me perguntou: “Você viu o Adilson com o menino?”
-
-### "perigosos" + "!" (1 occurrences)
+### "piano" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Prendendo velhos gangsters, maconheiros e outros elementos perigosos !
-
-### "personagens" + ":" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Mas, antes do primeiro capítulo, tenho uma pergunta para os personagens: “O que vocês querem?”
-
-### "pessoas" + ":" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - Aqui só tem duas pessoas: o Teles e eu.
-
-### "pintura" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Chefe, onde está a pintura "A garota lavando o cabelo"?
+  - "Queria sentar-me ao lado do teu piano "e ouvir-te tocar.
 
 ### "plano" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Será o plano "A", de "asno".
+
+### "plano" + "-" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Precisamos de um plano - e rápido!
 
 ### "plantar" + """ (1 occurrences)
 - Predicted: None
@@ -5534,17 +5746,17 @@ Accuracy: 99.86%
 - Examples:
   - E eu sei a posição "ha".
 
-### "pousada" + ":" (1 occurrences)
-- Predicted: Space
-- Actual: None
+### "pra" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
 - Examples:
-  - Hoje só temos duas pessoas na pousada: o Meireles e a Tânia.
+  - E o remédio é pra "frigião" aguda infantil!
 
-### "pratos" + ":" (1 occurrences)
+### "prancha" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Uma hora depois, ele sai da cozinha com três pratos: um para ele, um para a Zuleica e um para mim.
+  - «Mandei os homens de reforço da prancha», interrompeu Henrison.
 
 ### "praça" + """ (1 occurrences)
 - Predicted: None
@@ -5552,17 +5764,11 @@ Accuracy: 99.86%
 - Examples:
   - Na praça "Vostania".
 
-### "prefeito" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "presos" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Faço bom preço, prefeito "Kochie".
-
-### "prefiro" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Bom, pra ser sincero, eu prefiro "Depeche Mode".
+  - «Cabos passados e presos», chamou ele por fim.
 
 ### "pressionando" + """ (1 occurrences)
 - Predicted: None
@@ -5570,11 +5776,17 @@ Accuracy: 99.86%
 - Examples:
   - Por favor, confirme se recebeu pressionando "um".
 
-### "procurar" + """ (1 occurrences)
+### "primeiro" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Tu primeiro», disse Nicholas, apontando para Vincent.
+
+### "problema" + "-" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Se procurar "otário" na Wikipédia, sabe o que aparece?
+  - As pessoas brilhantes têm um grande problema - elas não sabem perder.
 
 ### "procure" + """ (1 occurrences)
 - Predicted: None
@@ -5588,6 +5800,24 @@ Accuracy: 99.86%
 - Examples:
   - O programa "Grandes Pensadores do Mundo, Albert Einstein" chegou ao fim.
 
+### "pronome" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - O pronome "eu" da língua portuguesa proveio do latim "ego".
+
+### "pronto" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «A pronto», disse ele.
+
+### "prontos" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Cabrestantes da popa armados, guarnecidos e prontos», veio a resposta de baixo.
+
 ### "pronunciado" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -5600,29 +5830,77 @@ Accuracy: 99.86%
 - Examples:
   - Iniciando o protocolo "Anular o SAL-P-C-T".
 
+### "puder" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Apanharei o que puder», respondi.
+
+### "puro" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Saíam mais baratos se fossem tecidos com cobre puro», gemeu Yu.
+
+### "pária" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Ainda assim, eu não me considerava sombriamente um «pária».
+
+### "pé" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Pode começar por a pôr de pé», respondi.
+
+### "pés" + "―" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Senti tremer o Globo sob os meus pés―e cerrei um momento os olhos.
+
+### "pólvora" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - O mais comum é a «pólvora».
+
 ### "quadro" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - O quadro "Maino".
 
-### "quarto" + ":" (1 occurrences)
+### "qualidade" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - E, quando eu vou dormir, a minha mão escreve na porta do quarto: “Não é seu!”
+  - «Peixe de qualidade para gente de qualidade» era o lema deles.
 
 ### "quatro" + "centos" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Eu tinha quase quatrocentos mil à mão, obrigada.
+  - Na verdade, tinha quase quatrocentos mil disponíveis, obrigada.
 
-### "quer" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "que" + "brar" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Ele relacionou isso com Kostrov, e você quer "dar um aperto"?
+  - Permitam-me apresentar-lhes o Oskar, um velho amigo que canta até quebrar vidro.
+
+### "queixas" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Tenho ouvido queixas», disse Clyde Rogerson.
+
+### "quem" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - As máquinas não são «quem», e só as pessoas pensam.
 
 ### "queriam" + """ (1 occurrences)
 - Predicted: None
@@ -5630,17 +5908,59 @@ Accuracy: 99.86%
 - Examples:
   - Parece que queriam "limpar" o prédio todo.
 
+### "queriam" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Estavam a começar a dizer-me o que queriam», disse eu.
+
+### "querida" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Amanda, querida», respondeu Keith, «um ladrão teria atacado na rua.
+
 ### "quero" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Percebi que não quero "recomeçar".
 
+### "questão" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Há outra questão», anunciou William Williamson.
+
+### "questões" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «E depois podemos discutir as suas questões», acrescentei.
+
+### "quilos" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Pelo menos uns vinte e cinco quilos», respondeu.
+
+### "quotas" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Quando vendermos cinquenta quotas», disse Johanna, «começamos a construir.»
+
 ### "quê" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - O quê "agora"?
+
+### "rabeiras" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - É p'r'as «rabeiras».
 
 ### "rapaz" + """ (1 occurrences)
 - Predicted: None
@@ -5654,23 +5974,23 @@ Accuracy: 99.86%
 - Examples:
   - Só recite "Vande Mantram".
 
-### "reescrever" + """ (1 occurrences)
+### "relação" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Penso em reescrever "Cachinhos Dourados" sob o ponto de vista dos ursos.
+  - A relação "A ama B" não é reflexiva, transitiva ou simétrica.
 
-### "regeu" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Você regeu "The Rite of Spring" no Met Gala ano passado.
-
-### "rei" + ":" (1 occurrences)
+### "reparações" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Dois dias depois, a carta está nas mãos do rei: “Pai, ninguém me levou.
+  - «De facto, parecia precisar de algumas reparações», disse ele.
+
+### "resolver" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Acabou de os resolver», respondeu ele.
 
 ### "responder" + """ (1 occurrences)
 - Predicted: None
@@ -5684,6 +6004,30 @@ Accuracy: 99.86%
 - Examples:
   - As palavras ficaram presas na garganta de Bill e ele respondeu "Weh".
 
+### "resposta" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Ela tem direito a essa resposta», interveio Pavelson.
+
+### "restaurante" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Mande um táxi para o restaurante "Salgueiro Chorão".
+
+### "resto" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Como tudo o resto», respondi.
+
+### "ritmo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Abrande o ritmo», ordenei por fim.
+
 ### "romance" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -5696,11 +6040,17 @@ Accuracy: 99.86%
 - Examples:
   - Pa-rou !
 
-### "rápida" + ":" (1 occurrences)
+### "sabe" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Uma pergunta rápida: você vem ou não?
+  - «Talvez um dia, quem sabe», respondeu ele.
+
+### "safar" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Desta vez não te vais safar», anunciou.
 
 ### "saiu" + """ (1 occurrences)
 - Predicted: None
@@ -5708,23 +6058,53 @@ Accuracy: 99.86%
 - Examples:
   - Foi daí que saiu "Canto Geral".
 
+### "saldos" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «É por isso que é uma feira de saldos», respondeu ele.
+
 ### "salsicha" + "?" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Quem quer salsicha ?
 
-### "se" + "!" (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "sandice" + "―" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Diga isso baixinho e suma-se !
+  - A esta sandice―fez-se um silêncio.
 
-### "se" + ""funfi" (1 occurrences)
+### "se" + "param" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E, se houver uma mistura, as faixas de cor separam-se, como aconteceu com esta.
+
+### "secreto" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Está bem, chegou a altura de revelar o meu plano secreto», disse eu.
+
+### "segurança" + ".." (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Ele fazem a burrada, e a gente que se "funfi", né?!
+  - Se a menina não chegar a casa em segurança ..
+
+### "sei" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Isso também não sei», respondeu Nicholas.
+
+### "seis" + "centos" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - E mais seiscentos.
 
 ### "seja" + """ (1 occurrences)
 - Predicted: None
@@ -5732,29 +6112,29 @@ Accuracy: 99.86%
 - Examples:
   - Por favor, não seja "Diabólico" também!
 
-### "senha" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Mas o outro também disse a senha "Que droga!"
-
-### "sepultura" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - "Não haverá lápide na minha sepultura "nem meu nome será gravado.
-
-### "ser" + ":" (1 occurrences)
+### "seja" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Eu sei o que vai ser: mais um boné.
+  - «Mais vale que seja», disse eu.
 
-### "ser" + "feliz" (1 occurrences)
+### "sempre" + "." (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Eles são cuidadosos sempre .
+
+### "senado" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Ninguém pode serfeliz enquanto seu povo caminha pro abismo.
+  - As ideias de «senado» e «tarifa» eram ambas novas para mim.
+
+### "senhor" + "―" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - É, sim senhor―emendou a Helena.
 
 ### "seria" + """ (1 occurrences)
 - Predicted: None
@@ -5768,6 +6148,12 @@ Accuracy: 99.86%
 - Examples:
   - Não será "apenas nós dois".
 
+### "sete" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Os «sete», claro, excluíam James e Janet.
+
 ### "setor" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
@@ -5780,17 +6166,47 @@ Accuracy: 99.86%
 - Examples:
   - Vou pedir para que Inbe no Akita seja o seu "Nome-Pai".
 
-### "simplesmente" + """ (1 occurrences)
+### "seus" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Diga simplesmente "alô"!
+  - É por isso que sempre testava os seus "amigos próximos".
 
-### "soltar" + """ (1 occurrences)
+### "si" + "." (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Você devia avisar antes de soltar "pum".
+  - Eu confio em si .
+
+### "siglas" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - O que significam as siglas "NTT"?
+
+### "sincero" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Devo ser modestamente sincero», disse Saunders.
+
+### "sino" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Estamos reunidos ao som do sino», entoou o Bibliotecário do Condado.
+
+### "situação" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Fez o melhor que podia naquela situação», disse ele ao aproximar-se.
+
+### "soberbo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Estava soberbo», respondi.
 
 ### "som" + """ (1 occurrences)
 - Predicted: None
@@ -5798,23 +6214,35 @@ Accuracy: 99.86%
 - Examples:
   - Que som "horrorendo" é esse?
 
-### "somente" + """ (1 occurrences)
+### "sou" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - É somente "Desculpe-me" ou nem isso.
+  - Faça isso por mim, já que sou "exilada".
 
-### "sozinha" + ":" (1 occurrences)
+### "stock" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - E a minha mão começa a escrever na areia, sozinha:
+  - Como lidámos com o «não temos nada em stock»?
 
-### "sucesso" + """ (1 occurrences)
+### "sua" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Você conseguiu repetir seu sucesso "acidental"!
+  - Eu vi a sua "missão especial".
+
+### "sucedida" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Os meus parabéns pela vossa viagem bem-sucedida», disse eu.
+
+### "suficiente" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Disseram-me que uma noite poderá ser suficiente», respondeu Saunders.
 
 ### "sugiro" + """ (1 occurrences)
 - Predicted: None
@@ -5834,11 +6262,23 @@ Accuracy: 99.86%
 - Examples:
   - Eu também !
 
-### "também" + """ (1 occurrences)
+### "também" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Estes dois também», disse Keith.
+
+### "tanto" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Então os ataques de Hitler à Polônia e Rússia, foram também "preventivos".
+  - Em Latim, "gallus" significa tanto "galo" como "francês".
+
+### "tarifa" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - As ideias de «senado» e «tarifa» eram ambas novas para mim.
 
 ### "tchau" + "!" (1 occurrences)
 - Predicted: None
@@ -5846,23 +6286,23 @@ Accuracy: 99.86%
 - Examples:
   - Tchau, tchau !
 
+### "te" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Temos um favor a pedir-te», disse Clorinda por fim.
+
+### "teclado" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Consegui dizer «teclado» e «ecrã», apontando para as partes certas do UniBook.
+
 ### "tema" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Vamos combinar que o tema "judeus" não é engraçado.
-
-### "tenha" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Talvez ela tenha "vazado" e deixado o país.
-
-### "tenho" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Não tenho "olho gordo".
 
 ### "tento" + """ (1 occurrences)
 - Predicted: None
@@ -5870,11 +6310,11 @@ Accuracy: 99.86%
 - Examples:
   - E, ali, eu tento "desreprimir" as pessoas e a mim, também.
 
-### "teremos" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "tentámos" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Na semana que vem teremos "The Clash" ao vivo no estúdio.
+  - «Já tentámos», respondeu Jacob Williamson.
 
 ### "terminar" + """ (1 occurrences)
 - Predicted: None
@@ -5894,17 +6334,17 @@ Accuracy: 99.86%
 - Examples:
   - Fica lá com o teu "olá".
 
+### "teu" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «As despesas são assunto de família, não teu», respondeu ela.
+
 ### "texto" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Eles deixaram notas com o texto "Expropriadas dos inimigos do povo".
-
-### "ti" + "!" (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Perdoa, boa Emilia, ter-me esquecido de ti !
 
 ### "tinha" + """ (1 occurrences)
 - Predicted: None
@@ -5918,23 +6358,11 @@ Accuracy: 99.86%
 - Examples:
   - De onde tirou "meigo"?
 
-### "tiver" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - É mulher de qualquer um se tiver "cinqüentinha" , rapaz.
-
-### "toda" + ":" (1 occurrences)
+### "todos" + "―" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - A Lourdes escuta o recado dele a noite toda: “Meu amor, sou eu.
-
-### "todos" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Vocês são todos "Steves" e eu sou a merda do Gomer Pyle, cara!
+  - Voltaram-se todos―«que era?»
 
 ### "toque" + """ (1 occurrences)
 - Predicted: None
@@ -5942,29 +6370,17 @@ Accuracy: 99.86%
 - Examples:
   - Semion, toque "Danila Kupor"!
 
-### "trabalhar" + ":" (1 occurrences)
+### "trabalhar" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Então eu tenho que trabalhar:
+  - «Quem quer comer, tem de trabalhar», anunciei.
 
-### "trabalho" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Só trabalho "ao vivo".
-
-### "triângulo" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Olha a sanfona esquentando, a zabumba batendo, é o triângulo "trianglando".
-
-### "três" + ":" (1 occurrences)
+### "troca" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Eles entram, os três: ele, ela e o dinossauro.
+  - «Aceitaríamos arroz em troca», disse Kat.
 
 ### "tu" + """ (1 occurrences)
 - Predicted: None
@@ -5972,11 +6388,17 @@ Accuracy: 99.86%
 - Examples:
   - Pois era bem feito tu "robarze-a".
 
-### "tá" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "tu" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - E você tá "desficultando".
+  - «Tanto como tu», respondi.
+
+### "tudo" + "―" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Como o tempo rendia, jogaram tudo―a pocinha, o fito, as necas, a bilharda.
 
 ### "uma" + ""Pola" (1 occurrences)
 - Predicted: None
@@ -5984,23 +6406,17 @@ Accuracy: 99.86%
 - Examples:
   - Portanto, mesmo se eu tivesse uma "Pola".
 
-### "usa" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Sabe, do cara que usa "rabo-de-cavalo"?
-
 ### "usam" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Não, Majestade, os escoceses não usam saias, usam "kilts".
 
-### "valeu" + "!" (1 occurrences)
+### "usar" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Tchau, valeu !
+  - De qualquer forma, por favor pare de usar "lindo" ao descrever um homem.
 
 ### "vamos" + """ (1 occurrences)
 - Predicted: None
@@ -6008,17 +6424,23 @@ Accuracy: 99.86%
 - Examples:
   - Mas antes vamos "relaxar".
 
-### "velho" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "vela" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Então esta deixando o bom e velho "nós ensinamos".
+  - «Viemos à vela», disse Kat.
 
-### "vendo" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "velhos" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Que merda, estou vendo "Os Garotos Perdidos".
+  - «Respeita os mais velhos», respondeu ela.
+
+### "vender" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Temos todo o género de coisas para vender», disse Kat.
 
 ### "vento" + """ (1 occurrences)
 - Predicted: None
@@ -6032,17 +6454,41 @@ Accuracy: 99.86%
 - Examples:
   - Agora, vamos ver "branco".
 
-### "verdadeiro" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "ver" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Ou talvez nunca tenha havido um verdadeiro "eu", pra começar.
+  - «Amanda, também fico contente por te ver», respondeu ele.
 
-### "verá" + """ (1 occurrences)
+### "vez" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Tenho a lista de reparações da última vez», disse eu.
+
+### "vida" + "-" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
-  - Agora você verá "Il Matto" com o desempenho sem igual dele!
+  - Os homens procuram apenas uma coisa na vida - o seu prazer.
+
+### "vigiada" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Tem de ser vigiada», disse o Bibliotecário do Condado.
+
+### "vigias" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Perguntei aos vigias», disse Henrison.
+
+### "vila" + "―" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Venho enriquecer uma vila―e a turba tumultuosa apedreja-me!
 
 ### "virou" + "!" (1 occurrences)
 - Predicted: None
@@ -6050,17 +6496,17 @@ Accuracy: 99.86%
 - Examples:
   - O jogo virou !
 
-### "virá" + "»" (1 occurrences)
+### "visita" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - «Mas vamos construir, e ele virá», acrescentou Johanna.
+  - «Esta é a nossa segunda visita», disse eu.
 
-### "viu" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
+### "visto" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
 - Examples:
-  - Você viu "Quarto de Mima"?
+  - «Lieuwhon não tem… ah, bem visto», concordou Saunders.
 
 ### "vocabulário" + """ (1 occurrences)
 - Predicted: None
@@ -6068,23 +6514,23 @@ Accuracy: 99.86%
 - Examples:
   - O vocabulário "caminho" não quer dizer "caminho".
 
-### "você" + "»" (1 occurrences)
-- Predicted: Space
-- Actual: None
-- Examples:
-  - «Terei prazer em vender uma cota para você», disse Christopher.
-
 ### "vocês" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Eu vou dar o lanche favorito de vocês "gol gappas".
 
-### "vocês" + ":" (1 occurrences)
+### "volta" + "»" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - É para vocês: metade para o Murilo e metade para você.
+  - «Vamos buscá-los de volta», anunciei.
+
+### "vos" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Não estou a tentar despachar-vos», disse ele.
 
 ### "¡" + "a" (1 occurrences)
 - Predicted: None
@@ -6092,17 +6538,17 @@ Accuracy: 99.86%
 - Examples:
   - Implante¡ a República!
 
+### "¡" + "toda" (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Deixa¡ toda a esperança, vós que centrais na Quinta do Paraíso.
+
 ### "¡" + "um" (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - Evite¡ um banho de esperma.
-
-### "à" + """ (1 occurrences)
-- Predicted: None
-- Actual: Space
-- Examples:
-  - Só estou indo à "bomboniere".
 
 ### "àquela" + """ (1 occurrences)
 - Predicted: None
@@ -6110,17 +6556,65 @@ Accuracy: 99.86%
 - Examples:
   - Mas tudo se resume àquela "coisa".
 
+### "água" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Nunca passaram tempo na água», disse Michael.
+
 ### "álbum" + """ (1 occurrences)
 - Predicted: None
 - Actual: Space
 - Examples:
   - É verdade que saiu um novo álbum "Yablokitai"?
 
+### "ó" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - Achas que vais encontrar o teu pai nos livros, ó "João"?
+
+### "ó" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Kat fez um pequeno «ó» com a boca.
+
+### "óleo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Um candeeiro a óleo», disse Arthur.
+
+### "órbita" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Tentámos contactar a vossa comnét a partir da órbita», disse Arthur.
+
+### "ótimo" + "»" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - «Borrego e couve parece-me ótimo», concordei.
+
+### "—" + """ (1 occurrences)
+- Predicted: None
+- Actual: Space
+- Examples:
+  - "Quem é ele?" — "Um soldado que lutará."
+
+### "—" + "as" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - A terra está seca e endurecida—as enxadas e ancinhos levantam nuvens de poeira.
+
 ### "—" + "explicou" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - É justamente esse o problema —explicou Granny, com toda a educação.
+  - É esse o problema —explicou a avó, com toda a delicadeza.
 
 ### "—" + "expliquei" (1 occurrences)
 - Predicted: Space
@@ -6128,11 +6622,89 @@ Accuracy: 99.86%
 - Examples:
   - Se a notícia se espalhar, podem matar pessoas —expliquei.
 
+### "—" + "interrompeu" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - É ilegal haver moedas-padrão de Rubricum em Starlanding —interrompeu David.
+
+### "—" + "mas" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Todos os mendigos pedem moedas—mas este tinha um propósito muito especial!
+
+### "—" + "reparou" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - O sujeito de Spencerport —reparou no galhardete do K&K— deve ser vosso amigo?
+
+### "—" + "respondeu" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - A história não é assim tão absurda —respondeu Sparhawk.
+
 ### "—" + "respondi" (1 occurrences)
 - Predicted: Space
 - Actual: None
 - Examples:
-  - Eu nunca teria pensado na maioria dessas ideias —respondi.
+  - Nunca me teria ocorrido a maioria destas ideias —respondi.
+
+### "―" + "a" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Como o tempo rendia, jogaram tudo―a pocinha, o fito, as necas, a bilharda.
+
+### "―" + "como" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Eu nunca acreditei no Diabo―como nunca acreditei em Deus.
+
+### "―" + "concluiu" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Aprender é tão preciso como mamar―concluiu numa prosa que é mesmo poesia.
+
+### "―" + "concluíram" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Thomé,―concluíram alguns do grupo, conciliadores.
+
+### "―" + "emendou" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - É, sim senhor―emendou a Helena.
+
+### "―" + "fez" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - A esta sandice―fez-se um silêncio.
+
+### "―" + "morta" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Um estremecimento de membros por fim, uma agitação geral repentina, e―morta!
+
+### "―" + "nem" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Mas a toda a largura―nem uma asa de pomba palpitava.
+
+### "―" + "que" (1 occurrences)
+- Predicted: Space
+- Actual: None
+- Examples:
+  - Não pude negar―que era pouco.
 
 ### "”" + "Já" (1 occurrences)
 - Predicted: Space

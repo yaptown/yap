@@ -197,7 +197,9 @@ pub async fn judge<'a>(
 
 /// Everyday Brazilian constructions the model lets through as neutral: "por
 /// que" asking why (European "porque"), "tenho certeza" without its article,
-/// a subject followed by its clitic ("Ele me disse"), and "qual é, …".
+/// a subject followed by its clitic ("Ele me disse"), "qual é, …", "tudo que"
+/// (European "tudo o que"), "em um" (European "num"), "toda hora", "falar" for
+/// saying something, and "precisar" before a verb without its "de".
 fn has_brazilian_grammar(sentence: &str) -> bool {
     static WHY: LazyLock<Regex> = LazyLock::new(|| {
         Regex::new(concat!(
@@ -210,7 +212,17 @@ fn has_brazilian_grammar(sentence: &str) -> bool {
         Regex::new(concat!(
             r"(?i)\b(?:ter|tenh\w+|tens|t[eê]m|temos|tinha\w*|tive|teve|tendo) certeza\b",
             r"|^\W*(?:eu|tu|el[ea]s?|nós|vocês?) (?:(?:me|te|se|lhes?|nos) |o [^q])",
-            r"|^\W*qual é[,!]"
+            r"|^\W*qual é[,!]",
+            r"|\btudo que\b|\bem uma?s?\b|\btoda hora\b",
+            r"|\bo que (?:\w+ ){0,2}fal(?:ei|ou|aste|aram)\b|\b(?:pode|vai|vou|se eu) falar (?:que|onde|quem)\b",
+            r"|^\W*dig(?:a|am) para (?:mim|nós|el[ea]s?)\W*$"
+        ))
+        .unwrap()
+    });
+    static NEED: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(concat!(
+            r"(?i)(\w*) ?(\w*)\W*\bprecis(?:o|as?|amos|am|ei|ou|ava|avas|ávamos|avam|aria|ar) ",
+            r"(?:(?:me|te|se|lhes?|nos|[oa]s?) )?(\w+(?:ar|er|ir|or|ôr))\b"
         ))
         .unwrap()
     });
@@ -221,7 +233,19 @@ fn has_brazilian_grammar(sentence: &str) -> bool {
             "razão" | "razões" | "motivo" | "motivos" | "meio" | "meios" | "caminho" | "lado"
         )
     });
-    asks_why || OTHER.is_match(sentence)
+    // "É preciso fazer" is the adjective, which takes no "de" in either.
+    let needs_without_de = NEED.captures(sentence).is_some_and(|found| {
+        let copula = |word: &str| {
+            matches!(
+                word.to_lowercase().as_str(),
+                "é" | "era" | "foi" | "ser" | "será" | "seria" | "seja" | "fosse" | "for" | "sido"
+            )
+        };
+        !copula(&found[1])
+            && !copula(&found[2])
+            && !matches!(&found[3], "melhor" | "maior" | "qualquer" | "sequer")
+    });
+    asks_why || needs_without_de || OTHER.is_match(sentence)
 }
 
 async fn judge_with<T: DeserializeOwned + JsonSchema + Into<Dialect>>(
@@ -280,6 +304,12 @@ mod tests {
             "Eles o têm?",
             "Ele me disse isso.",
             "Qual é, Saoirse!",
+            "Isso é tudo que tenho.",
+            "Foi em um livro.",
+            "O que o médico falou?",
+            "Pode falar onde vai?",
+            "Não precisa me dizer.",
+            "Eu preciso terminar.",
         ] {
             assert!(has_brazilian_grammar(brazilian), "{brazilian}");
         }
@@ -292,6 +322,11 @@ mod tests {
             "Vocês os dois, venham cá.",
             "Ele o quê?",
             "Qual é o teu nome?",
+            "Isso é tudo o que tenho.",
+            "É preciso começar.",
+            "Não é mesmo preciso falar.",
+            "Preciso de terminar.",
+            "Ouvi falar dele.",
         ] {
             assert!(!has_brazilian_grammar(either), "{either}");
         }

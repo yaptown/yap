@@ -217,6 +217,7 @@ challenge-auxiliary = 助动词
 challenge-can-t-speak-now = 现在不方便说话
 challenge-conjunction = 连词
 challenge-determiner = 限定词
+challenge-ending = 词尾
 challenge-didn-t-know = 不认识
 challenge-forgot-all = 全忘了
 challenge-forgot-the-rest = 其余都忘了

@@ -176,16 +176,29 @@ pub fn ruby_segments(text: &str, reading: &str, language: Language) -> Vec<RubyS
     if language == Language::ChineseSimplified {
         let syllables: Vec<_> = reading.split_whitespace().collect();
         let chars: Vec<_> = text.chars().collect();
-        // Fused erhua (花儿 huār) deliberately stays grouped; 儿 ér is ordinary.
         if chars.iter().filter(|&&c| is_han(c)).count() == syllables.len() {
             let mut syllables = syllables.into_iter();
-            return chars
-                .iter()
-                .map(|&c| RubySegment {
-                    base: c.to_string(),
-                    ruby: is_han(c).then(|| syllables.next().unwrap().to_owned()),
-                })
-                .collect();
+            let mut segments: Vec<RubySegment> = Vec::new();
+            for &c in &chars {
+                let ruby = is_han(c).then(|| syllables.next().unwrap());
+                // Erhua belongs to the syllable before it: readings store 哪儿
+                // as "nǎ r", which is written "nǎr". 儿 ér is ordinary.
+                if ruby == Some("r")
+                    && let Some(RubySegment {
+                        base,
+                        ruby: Some(previous),
+                    }) = segments.last_mut()
+                {
+                    base.push(c);
+                    previous.push('r');
+                } else {
+                    segments.push(RubySegment {
+                        base: c.to_string(),
+                        ruby: ruby.map(str::to_owned),
+                    });
+                }
+            }
+            return segments;
         }
         return whole(Some(reading));
     }
@@ -326,6 +339,11 @@ mod tests {
                 vec![("孩", Some("hái")), ("子", Some("zi"))],
             ),
             ("花儿", "huār", vec![("花儿", Some("huār"))]),
+            (
+                "在哪儿",
+                "zài nǎ r",
+                vec![("在", Some("zài")), ("哪儿", Some("nǎr"))],
+            ),
             (
                 "儿子",
                 "ér zi",

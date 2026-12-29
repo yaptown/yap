@@ -1,0 +1,4 @@
+# Natural in Latin America but not in Spain, and missed by the dialect check.
+Nada de bien.
+Kendrick, ¿le puedo decir Jon?
+Ve por el libro.

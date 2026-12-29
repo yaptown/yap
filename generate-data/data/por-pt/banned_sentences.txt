@@ -1,0 +1,3 @@
+# Natural in Brazil but not in Portugal, and missed by the dialect check.
+Não posso pagar Tom hoje.
+Eu não acho que Tom gostou de verdade de fazer isso.

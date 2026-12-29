@@ -454,6 +454,28 @@ pub fn convert_tokens_to_literals(
         .collect()
 }
 
+fn is_capitalized(text: &str) -> bool {
+    text.starts_with(char::is_uppercase)
+}
+
+/// The lemma of a term's word that is an ordinary noun written as a name, like
+/// "Porta" in the surname "La Porta". Terms match by lemma, so without asking
+/// the sentence for the capital too, the surname would claim every "la porta".
+fn name_lemma(atom: &language_utils::Atom<String>) -> Option<&str> {
+    match atom {
+        language_utils::Atom::Tok(language_utils::Word {
+            text,
+            word_type: language_utils::WordType::Heteronym(h),
+        }) if h.pos == language_utils::PartOfSpeech::Noun
+            && is_capitalized(text)
+            && !is_capitalized(&h.lemma) =>
+        {
+            Some(&h.lemma)
+        }
+        _ => None,
+    }
+}
+
 /// Generate NLP analyzed sentences by matching multiword terms against sentences
 /// using lemma matcher (high confidence), discontinuous lemma matcher (low confidence),
 /// and dependency matcher (low confidence).
@@ -567,6 +589,17 @@ pub async fn generate_nlp_sentences(
             }
         }
 
+        let names_written_as_names = |term: &MultiwordTermMatch<Gram<String>>| {
+            term.gram.iter().all(|atom| {
+                name_lemma(atom).is_none_or(|lemma| {
+                    term.matched_word_indices.iter().any(|&i| {
+                        let token = &tokenization.tokens()[i as usize];
+                        token.lemma.lemma == lemma && is_capitalized(&token.text.text)
+                    })
+                })
+            })
+        };
+
         // Find low confidence matches using dependency matcher
         if let Ok(tree) = TreeNode::try_from(tokenization.clone()) {
             let dep_matches = dependency_matcher.find_all(&tree);
@@ -587,6 +620,8 @@ pub async fn generate_nlp_sentences(
             }
         }
 
+        high_confidence.retain(names_written_as_names);
+        low_confidence.retain(names_written_as_names);
         result.insert(
             sentence_str.clone(),
             MultiwordTerms {

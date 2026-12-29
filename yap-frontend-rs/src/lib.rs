@@ -2697,7 +2697,7 @@ impl Deck {
                         if let language_utils::Atom::Tok(word) = atom
                             && let language_utils::WordType::Heteronym(h) = &word.word_type
                         {
-                            return Some(crate::challenge_views::part_of_speech_label(h.pos));
+                            return Some(crate::challenge_views::part_of_speech_label(h));
                         }
                         None
                     });
@@ -6704,7 +6704,9 @@ mod tests {
 
     #[test]
     fn review_screen_held_challenge_beats_idle_and_newly_due_challenges_surface() {
-        let now = Utc::now();
+        use chrono::TimeZone;
+        // Noon, so that ten minutes ago is still today.
+        let now = Utc.with_ymd_and_hms(2024, 1, 2, 12, 0, 0).unwrap();
         let deck = Deck::default();
         let mut inputs = review_screen_inputs(now);
         assert!(matches!(
