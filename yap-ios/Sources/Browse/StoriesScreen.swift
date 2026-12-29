@@ -1,3 +1,4 @@
+import AVFAudio
 import SwiftUI
 
 struct StoriesScreen: View {
@@ -91,6 +92,7 @@ struct StoryScreen: View {
     let id: String
     /// Opened once: a deck that updates mid-story mustn't restart it.
     @State private var state: StoryState?
+    @State private var speech = StorySpeech()
     var body: some View {
         ScrollViewReader { scroll in
             ScrollView {
@@ -99,10 +101,12 @@ struct StoryScreen: View {
             .scrollDismissesKeyboard(.interactively)
             .onChange(of: state?.turns.count) { before, turns in
                 guard before != nil, let turns else { return }
+                speech.stop()
                 withAnimation(reduceMotion ? nil : .easeInOut) { scroll.scrollTo(turns - 1, anchor: .top) }
             }
         }
         .navigationTitle(state?.story.title ?? "")
+        .onDisappear { speech.stop() }
         .onAppear {
             guard state == nil else { return }
             if let start = deck.story(id: id) { apply(start) } else { dismiss() }
@@ -137,10 +141,16 @@ struct StoryScreen: View {
             ForEach(Array(view.turns.enumerated()), id: \.offset) { index, turn in
                 VStack(alignment: .leading, spacing: 12) {
                     ForEach(Array(turn.lines.enumerated()), id: \.offset) { i, line in
-                        StoryLineButton(line: line) { send(.LineTapped(turn: UInt64(index), line: UInt64(i))) }
+                        StoryBubble(line: line, controls: view.controls, speech: speech, key: "\(index):\(i)") {
+                            send(.LineTapped(turn: UInt64(index), line: UInt64(i)))
+                        }
+                        .fadeIn(duration: reduceMotion ? 0 : 0.24, delay: Double(min(i, 8)) * 0.14)
                     }
                     if let said = turn.said {
-                        Text(said).font(.title3).foregroundStyle(Color.yapOnAccent)
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text(view.controls.reply).font(.caption.weight(.semibold)).opacity(0.8)
+                            Text(said).font(.title3)
+                        }.foregroundStyle(Color.yapOnAccent)
                             .padding(.horizontal, 16).padding(.vertical, 8)
                             .background(Color.yapAccent, in: UnevenRoundedRectangle(
                                 topLeadingRadius: 16, bottomLeadingRadius: 16, bottomTrailingRadius: 4, topTrailingRadius: 16, style: .continuous))
@@ -189,21 +199,99 @@ struct StoryScreen: View {
     #endif
 }
 
-/// Shows or hides its translation when tapped.
-private struct StoryLineButton: View {
-    let line: StoryLineView
-    let tap: () -> Void
-    var body: some View {
-        Button(action: tap) {
-            VStack(alignment: .leading, spacing: 4) {
-                RubyText(text: line.text, segments: line.ruby, rubyFont: .caption2.weight(.medium))
-                    .font(.title3).lineSpacing(4).foregroundStyle(Color.yapText)
-                if let translation = line.translation { Text(translation).foregroundStyle(Color.yapMuted) }
-            }.multilineTextAlignment(.leading).frame(maxWidth: .infinity, alignment: .leading).contentShape(Rectangle())
+@MainActor @Observable
+private final class StorySpeech: NSObject, AVSpeechSynthesizerDelegate {
+    private let synth = AVSpeechSynthesizer()
+    private var request: AVSpeechUtterance?
+    private(set) var playing: String?
+    private(set) var failed: String?
+
+    func stop() {
+        request = nil
+        playing = nil
+        failed = nil
+        synth.stopSpeaking(at: .immediate)
+    }
+
+    func toggle(_ key: String, line: StoryLineView) {
+        let wasPlaying = playing == key
+        stop()
+        guard !wasPlaying else { return }
+        let voices = AVSpeechSynthesisVoice.speechVoices()
+            .filter { !$0.voiceTraits.contains(.isNoveltyVoice) && !$0.voiceTraits.contains(.isPersonalVoice) }
+            .sorted { $0.quality.rawValue > $1.quality.rawValue }
+        let plan = story_voice(language: line.language, role: line.speaker?.voice ?? 0, locales: voices.map(\.language))
+        guard let voice = plan.index.map({ voices[Int($0)] }) ?? AVSpeechSynthesisVoice(language: plan.locale) else {
+            failed = key
+            return
         }
-        .buttonStyle(.plain)
-        // The readings are drawn a character at a time, which VoiceOver would spell out.
-        .accessibilityLabel(line.text).accessibilityValue(line.translation ?? "")
+        let utterance = AVSpeechUtterance(string: line.text)
+        utterance.voice = voice
+        utterance.pitchMultiplier = plan.pitch
+        request = utterance
+        playing = key
+        synth.delegate = self
+        synth.speak(utterance)
+    }
+
+    nonisolated func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didFinish utterance: AVSpeechUtterance) {
+        complete(ObjectIdentifier(utterance))
+    }
+    nonisolated func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didCancel utterance: AVSpeechUtterance) {
+        complete(ObjectIdentifier(utterance))
+    }
+    private nonisolated func complete(_ id: ObjectIdentifier) {
+        Task { @MainActor in
+            guard request.map(ObjectIdentifier.init) == id else { return }
+            request = nil
+            playing = nil
+        }
+    }
+}
+
+private struct StoryBubble: View {
+    let line: StoryLineView
+    let controls: StoryControls
+    let speech: StorySpeech
+    let key: String
+    let translate: () -> Void
+
+    var body: some View {
+        let playing = speech.playing == key
+        HStack(alignment: .top, spacing: 8) {
+            if let speaker = line.speaker {
+                Text(speaker.portrait).font(.title2).frame(width: 40, height: 40)
+                    .background(Tokens.palette.card.color, in: Circle())
+                    .overlay(Circle().strokeBorder(Color.yapBorder)).accessibilityHidden(true)
+            }
+            VStack(alignment: .leading, spacing: 4) {
+                HStack(spacing: 4) {
+                    Text(line.speaker?.label ?? controls.narrator).font(.subheadline.weight(.semibold))
+                    Spacer(minLength: 0)
+                    Button(action: translate) {
+                        Image(systemName: "translate").frame(width: 44, height: 44).contentShape(Rectangle())
+                    }.accessibilityLabel(controls.translate)
+                    Button { speech.toggle(key, line: line) } label: {
+                        Image(systemName: playing ? "stop.fill" : "speaker.wave.2.fill")
+                            .frame(width: 44, height: 44).contentShape(Rectangle())
+                    }.accessibilityLabel(playing ? controls.stop : controls.play)
+                }.buttonStyle(.plain).foregroundStyle(Color.yapMuted)
+                StoryText(line: line)
+                if let translation = line.translation {
+                    Divider().padding(.vertical, 4)
+                    Text(translation).foregroundStyle(Color.yapMuted)
+                }
+                if speech.failed == key { Text(controls.unavailable).font(.footnote).foregroundStyle(Color.yapMuted) }
+            }
+            .padding(.horizontal, 16).padding(.bottom, 12).padding(.top, 4)
+            .background {
+                let shape = UnevenRoundedRectangle(topLeadingRadius: line.speaker == nil ? 16 : 4,
+                    bottomLeadingRadius: 16, bottomTrailingRadius: 16, topTrailingRadius: 16, style: .continuous)
+                shape.fill(Tokens.palette.card.color.opacity(line.speaker == nil ? 0.85 : 1))
+                    .overlay(shape.strokeBorder(Color.yapBorder.opacity(0.65)))
+                    .shadow(color: .black.opacity(0.06), radius: 2, y: 1)
+            }
+        }
     }
 }
 

@@ -24,7 +24,7 @@ export function PrivacyPage() {
               sell your data, we don't run ads, and there are no advertising or
               analytics trackers on the site.
             </p>
-            <p className="text-sm">Effective December 27, 2026.</p>
+            <p className="text-sm">Effective December 28, 2026.</p>
           </div>
         </Card>
 
@@ -75,6 +75,9 @@ export function PrivacyPage() {
               scene, to work out which choice you meant.
               If Gemini fails, we may send the same answers, or book text and
               conversation, to OpenAI instead.
+              Story playback uses your browser or device’s speech service,
+              which may process the published story line online. We don’t send
+              your typed replies to that service.
               The iOS app also saves unfinished typed
               answers, tapped-word hints, and grading results locally on your
               device so you can resume an interrupted review. That pending

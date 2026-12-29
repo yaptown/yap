@@ -2,7 +2,7 @@
 //! player's own language, and they pick one by typing it in the language
 //! they're learning; what they type is matched to a choice, never graded.
 use language_utils::{
-    Language,
+    Language, SentenceChunk, Whitespace,
     readings::RubySegment,
     story::{Choice, StoryChoiceReply, StoryChoiceRequest},
     text_cleanup::levenshtein_distance,
@@ -42,10 +42,30 @@ pub struct StoryScene {
 
 #[bridgerton::bridge(transparent)]
 #[derive(Serialize, Deserialize, Clone, Debug, PartialEq)]
-pub struct StoryLine {
+pub struct StoryGram {
     pub text: String,
-    /// Spells `text` with its readings, or is empty when there are none.
     pub ruby: Vec<RubySegment>,
+    #[serde(with = "language_utils::literal_whitespace")]
+    #[bridge(type = "string")]
+    pub whitespace: Whitespace,
+    pub definition: Option<StoryWord>,
+}
+
+#[bridgerton::bridge(transparent)]
+#[derive(Serialize, Deserialize, Clone, Debug, PartialEq)]
+pub struct StorySpeaker {
+    pub label: String,
+    pub portrait: String,
+    /// A stable role within a story, independent of the speech provider. Zero is narration.
+    pub voice: u32,
+}
+
+#[bridgerton::bridge(transparent)]
+#[derive(Serialize, Deserialize, Clone, Debug, PartialEq)]
+pub struct StoryLine {
+    pub speaker: Option<StorySpeaker>,
+    pub text: String,
+    pub grams: Vec<StoryGram>,
     pub translation: String,
 }
 
@@ -118,7 +138,19 @@ pub struct StoryStep {
 
 #[bridgerton::bridge(transparent)]
 #[derive(Serialize, Deserialize, Clone, Debug, PartialEq)]
+pub struct StoryControls {
+    pub narrator: String,
+    pub reply: String,
+    pub translate: String,
+    pub play: String,
+    pub stop: String,
+    pub unavailable: String,
+}
+
+#[bridgerton::bridge(transparent)]
+#[derive(Serialize, Deserialize, Clone, Debug, PartialEq)]
 pub struct StoryView {
+    pub controls: StoryControls,
     pub title: String,
     pub title_translation: String,
     pub new_words_title: String,
@@ -141,8 +173,11 @@ pub struct StoryTurnView {
 #[bridgerton::bridge(transparent)]
 #[derive(Serialize, Deserialize, Clone, Debug, PartialEq)]
 pub struct StoryLineView {
+    pub speaker: Option<StorySpeaker>,
     pub text: String,
-    pub ruby: Vec<RubySegment>,
+    pub language: Language,
+    pub grams: Vec<StoryGram>,
+    pub chunks: Vec<SentenceChunk>,
     pub translation: Option<String>,
 }
 
@@ -340,6 +375,14 @@ pub fn story_view(state: StoryState) -> StoryView {
     let scene = state.scene();
     let playing = !scene.choices.is_empty();
     StoryView {
+        controls: StoryControls {
+            narrator: yap_i18n::tr!("stories-narrator"),
+            reply: yap_i18n::tr!("stories-reply"),
+            translate: yap_i18n::tr!("stories-translate"),
+            play: yap_i18n::tr!("audio-button-play-audio"),
+            stop: yap_i18n::tr!("stories-stop"),
+            unavailable: yap_i18n::tr!("stories-no-voice"),
+        },
         new_words_title: yap_i18n::tr!("stories-new-words"),
         tap_hint: state
             .turns
@@ -360,8 +403,18 @@ pub fn story_view(state: StoryState) -> StoryView {
                     .iter()
                     .enumerate()
                     .map(|(index, line)| StoryLineView {
+                        speaker: line.speaker.clone(),
                         text: line.text.clone(),
-                        ruby: line.ruby.clone(),
+                        language: state.story.language,
+                        grams: line.grams.clone(),
+                        chunks: language_utils::sentence_chunks(
+                            &line
+                                .grams
+                                .iter()
+                                .map(|gram| (gram.text.as_str(), gram.whitespace))
+                                .collect::<Vec<_>>(),
+                            state.story.language,
+                        ),
                         translation: turn
                             .translated
                             .contains(&index)
@@ -411,9 +464,71 @@ pub fn story_view(state: StoryState) -> StoryView {
     }
 }
 
+#[bridgerton::bridge(transparent)]
+#[derive(Serialize, Deserialize, Clone, Debug, PartialEq)]
+pub struct StoryVoice {
+    pub locale: String,
+    pub index: Option<usize>,
+    pub pitch: f32,
+}
+
+/// Hosts supply voices in preference order. Stay in the course dialect when
+/// possible and distinguish roles by pitch if several share the same voice.
+#[bridgerton::bridge]
+pub fn story_voice(language: Language, role: u32, locales: Vec<String>) -> StoryVoice {
+    let locale = language.tmdb_language_code();
+    let mut voices = vec![];
+    for (i, tag) in locales.iter().enumerate() {
+        let tag = tag.replace('_', "-");
+        if tag
+            .split('-')
+            .next()
+            .unwrap()
+            .eq_ignore_ascii_case(language.iso_639_1())
+        {
+            voices.push((!tag.eq_ignore_ascii_case(locale), i));
+        }
+    }
+    voices.sort_unstable();
+    if voices.first().is_some_and(|v| !v.0) {
+        voices.retain(|v| !v.0);
+    }
+    let slot = role as usize;
+    let count = voices.len().max(1);
+    StoryVoice {
+        locale: locale.into(),
+        index: voices.get(slot % count).map(|v| v.1),
+        pitch: [1.0, 1.09, 0.91, 1.16, 0.84][(slot / count) % 5],
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn voices_prefer_course_dialect_and_distinguish_shared_roles() {
+        let voice = |role| {
+            story_voice(
+                Language::Italian,
+                role,
+                vec![
+                    "en-US".into(),
+                    "it-CH".into(),
+                    "it_IT".into(),
+                    "it-IT".into(),
+                ],
+            )
+        };
+        assert_eq!(voice(0).index, Some(2));
+        assert_eq!(voice(1).index, Some(3));
+        assert_eq!(voice(2).index, Some(2));
+        assert_ne!(voice(0).pitch, voice(2).pitch);
+        assert_eq!(
+            story_voice(Language::Thai, 0, vec!["en-US".into()]).index,
+            None
+        );
+    }
 
     fn choice(answers: &[&str], to: &str) -> Choice {
         Choice {
@@ -427,8 +542,9 @@ mod tests {
         StoryScene {
             id: id.into(),
             lines: vec![StoryLine {
+                speaker: None,
                 text: "«Allora? È buono?»".into(),
-                ruby: vec![],
+                grams: vec![],
                 translation: "“Well? Is it good?”".into(),
             }],
             choices,

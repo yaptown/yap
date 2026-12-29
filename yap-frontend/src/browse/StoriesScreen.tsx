@@ -1,10 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, Navigate, useNavigate, useParams } from "react-router-dom";
-import { ArrowUp, LoaderCircle } from "lucide-react";
+import { ArrowUp, Languages, LoaderCircle, Square, Volume2 } from "lucide-react";
 import {
   match_story_choice,
   story_transition,
   story_view,
+  story_voice,
+  type StoryControls,
   type Deck,
   type FinishedStory,
   type Language,
@@ -19,7 +21,8 @@ import type { UserInfo } from "@/app/context";
 import { DeckPage } from "@/app/DeckPage";
 import { AccentedCharacterKeyboard } from "@/components/AccentedCharacterKeyboard";
 import { Drawing } from "@/components/Drawing";
-import { Ruby, TargetLanguageText } from "@/components/TargetLanguageText";
+import { StoryText } from "./StoryText";
+import { TargetLanguageText } from "@/components/TargetLanguageText";
 import { TopPageLayout } from "@/components/TopPageLayout";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -102,21 +105,80 @@ function StoryList({ deck, userInfo }: { deck: Deck; userInfo: UserInfo | undefi
   );
 }
 
-function StoryLine({ line, language, tap }: { line: StoryLineView; language: Language; tap: () => void }) {
+/** Only the static manuscript is ever passed to the browser's speech service. */
+function useStorySpeech(turns: number) {
+  const utterance = useRef<SpeechSynthesisUtterance | null>(null);
+  const [playing, setPlaying] = useState<string>();
+  const [failed, setFailed] = useState<string>();
+  useEffect(() => {
+    window.speechSynthesis?.getVoices(); // Some browsers populate the list asynchronously.
+    return () => {
+      if (!utterance.current) return;
+      utterance.current = null;
+      window.speechSynthesis.cancel();
+      setPlaying(undefined);
+    };
+  }, [turns]);
+  const toggle = (key: string, line: StoryLineView) => {
+    const synth = window.speechSynthesis;
+    if (!synth) return setFailed(key);
+    setFailed(undefined);
+    if (utterance.current) {
+      utterance.current = null;
+      synth.cancel();
+      setPlaying(undefined);
+      if (playing === key) return;
+    }
+    const voices = synth.getVoices().sort((a, b) => Number(b.localService) - Number(a.localService));
+    const plan = story_voice(line.language, line.speaker?.voice ?? 0, voices.map(v => v.lang));
+    if (voices.length && plan.index === undefined) return setFailed(key);
+    const request = new SpeechSynthesisUtterance(line.text);
+    request.lang = plan.locale;
+    if (plan.index !== undefined) request.voice = voices[plan.index];
+    request.pitch = plan.pitch;
+    const finish = (event: SpeechSynthesisEvent) => {
+      if (utterance.current !== request) return;
+      utterance.current = null;
+      setPlaying(undefined);
+      if (event.type === "error") setFailed(key);
+    };
+    request.onend = finish;
+    request.onerror = finish;
+    utterance.current = request;
+    setPlaying(key);
+    synth.speak(request);
+  };
+  return { playing, failed, toggle };
+}
+
+function StoryLine({ line, controls, speech, turn, index, tap }: {
+  line: StoryLineView;
+  controls: StoryControls;
+  speech: ReturnType<typeof useStorySpeech>;
+  turn: number;
+  index: number;
+  tap: () => void;
+}) {
+  const key = `${turn}:${index}`;
+  const playing = speech.playing === key;
+  const speaker = line.speaker;
   return (
-    <button
-      type="button"
-      aria-expanded={line.translation !== undefined}
-      onClick={tap}
-      className="-mx-2 flex flex-col gap-1 rounded-lg px-2 py-1 text-left hover:bg-foreground/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-    >
-      <span className="text-xl leading-relaxed">
-        <TargetLanguageText language={language}>
-          <Ruby segments={line.ruby}>{line.text}</Ruby>
-        </TargetLanguageText>
-      </span>
-      {line.translation !== undefined && <span className="text-muted-foreground">{line.translation}</span>}
-    </button>
+    <div className="flex items-start gap-2 motion-safe:animate-[fade-in_240ms_ease-out_both]"
+      style={{ animationDelay: `${Math.min(index, 8) * 140}ms` }}>
+      {speaker && <span aria-hidden className="grid size-10 shrink-0 place-items-center rounded-full border bg-card text-2xl shadow-sm">{speaker.portrait}</span>}
+      <Card variant="opaque" className={`min-w-0 grow gap-1 rounded-2xl px-4 pt-1 pb-3 ${speaker ? "rounded-tl-sm" : "bg-card/85"}`}>
+        <div className="flex items-center gap-1 text-muted-foreground">
+          <span className="mr-auto text-sm font-semibold">{speaker?.label ?? controls.narrator}</span>
+          <Button variant="ghost" size="icon" className="size-10 rounded-full" aria-label={controls.translate}
+            aria-expanded={line.translation !== undefined} onClick={tap}><Languages /></Button>
+          <Button variant="ghost" size="icon" className="size-10 rounded-full" aria-label={playing ? controls.stop : controls.play}
+            onClick={() => speech.toggle(key, line)}>{playing ? <Square fill="currentColor" /> : <Volume2 />}</Button>
+        </div>
+        <StoryText line={line} />
+        {line.translation !== undefined && <p className="border-t pt-2 text-muted-foreground">{line.translation}</p>}
+        {speech.failed === key && <p role="status" className="text-sm text-muted-foreground">{controls.unavailable}</p>}
+      </Card>
+    </div>
   );
 }
 
@@ -256,6 +318,7 @@ function StoryPlayer({
   const view = story_view(state);
 
   const turns = view.turns.length;
+  const speech = useStorySpeech(turns);
   const scene = useRef<HTMLElement>(null);
   const shown = useRef(turns);
   useEffect(() => {
@@ -299,10 +362,11 @@ function StoryPlayer({
         {view.turns.map((turn, index) => (
           <section key={index} ref={index === turns - 1 ? scene : undefined} className="flex scroll-mt-4 flex-col gap-3">
             {turn.lines.map((line, i) => (
-              <StoryLine key={i} line={line} language={language} tap={() => send({ type: "LineTapped", turn: index, line: i })} />
+              <StoryLine key={i} line={line} controls={view.controls} speech={speech} turn={index} index={i} tap={() => send({ type: "LineTapped", turn: index, line: i })} />
             ))}
             {turn.said !== undefined && (
-              <p className="max-w-[85%] self-end rounded-2xl rounded-br-sm bg-primary px-4 py-2 text-lg text-primary-foreground">
+              <p className="flex max-w-[85%] flex-col gap-1 self-end rounded-2xl rounded-br-sm bg-primary px-4 py-2 text-lg text-primary-foreground">
+                <span className="text-xs font-semibold opacity-80">{view.controls.reply}</span>
                 <TargetLanguageText language={language}>{turn.said}</TargetLanguageText>
               </p>
             )}
