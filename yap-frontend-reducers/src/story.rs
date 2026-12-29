@@ -141,7 +141,7 @@ pub enum StoryStatus {
 #[derive(Serialize, Deserialize, Clone, Debug, PartialEq)]
 #[serde(tag = "type")]
 pub enum StoryEvent {
-    /// The next line's wait is over.
+    /// The player is ready for the next line.
     NextLine,
     LineTapped {
         turn: usize,
@@ -160,6 +160,7 @@ pub enum StoryEvent {
         choice: usize,
     },
     BackToChoice,
+    /// Hosts also send this on opening the story, to have its first line read.
     Restart,
 }
 
@@ -169,6 +170,11 @@ pub enum StoryEvent {
 pub enum StoryEffect {
     Match {
         request: StoryChoiceRequest,
+    },
+    /// A line arrived: read it aloud, instead of whatever is playing.
+    Speak {
+        turn: usize,
+        line: usize,
     },
     /// An ending was told to its last line: remember it.
     Finished {
@@ -194,8 +200,10 @@ pub struct StoryView {
     pub tap_hint: Option<String>,
     /// How many there are, each read with `StoryPlayer::turn`.
     pub turns: usize,
-    /// The line about to arrive. Hosts send `NextLine` once its wait is over.
-    pub upcoming: Option<StoryUpcomingView>,
+    /// The button that sends `NextLine`, until the scene has been told.
+    pub continue_label: Option<String>,
+    /// How the next line will sound, to have it ready.
+    pub next_audio: Option<AudioRequest>,
     /// Absent until the scene has been told, and at an ending.
     pub prompt: Option<StoryPromptView>,
     pub ending: Option<StoryEndingView>,
@@ -206,21 +214,6 @@ pub struct StoryView {
 pub struct StoryTurnView {
     pub lines: Vec<StoryLineView>,
     pub said: Option<String>,
-}
-
-#[bridgerton::bridge(transparent)]
-#[derive(Serialize, Deserialize, Clone, Debug, PartialEq)]
-pub struct StoryUpcomingView {
-    pub wait_ms: u32,
-    /// Someone is typing. Absent when the narrator or the player is next.
-    pub typing: Option<StoryTypingView>,
-}
-
-#[bridgerton::bridge(transparent)]
-#[derive(Serialize, Deserialize, Clone, Debug, PartialEq)]
-pub struct StoryTypingView {
-    /// Unless the line above is theirs too.
-    pub speaker: Option<StoryCharacter>,
 }
 
 #[bridgerton::bridge(transparent)]
@@ -322,15 +315,6 @@ impl StoryState {
         self.scene().lines.get(self.turn().shown)
     }
 
-    /// Long enough to have begun reading the line before.
-    fn wait_ms(&self) -> u32 {
-        let Some(previous) = self.turn().shown.checked_sub(1) else {
-            return 700;
-        };
-        let letters = self.scene().lines[previous].text().chars().count();
-        (600 + 25 * letters as u32).min(2200)
-    }
-
     /// Whoever says the turn's line `index`, unless they said the one before too.
     fn new_speaker(&self, turn: &StoryTurn, index: usize) -> Option<StoryCharacter> {
         let lines = &self.story.scenes[turn.scene].lines;
@@ -346,9 +330,6 @@ impl StoryState {
         let language = self.story.language;
         let line = &self.story.scenes[turn.scene].lines[index];
         let translated = turn.translated.contains(&index);
-        let text = line.text();
-        let names = self.story.names.iter();
-        let hints = names.filter(|name| text.contains(*name)).cloned().collect();
         StoryLineView {
             side: match line.speaker {
                 StorySpeaker::Narrator => StorySide::Narration,
@@ -371,16 +352,23 @@ impl StoryState {
             } else {
                 yap_i18n::tr!("stories-translate")
             },
-            audio: AudioRequest {
-                request: TtsRequest {
-                    voice: Some(match line.speaker {
-                        StorySpeaker::Character { index } => self.story.characters[index].voice,
-                        StorySpeaker::Narrator | StorySpeaker::Player => self.story.player_voice,
-                    }),
-                    ..TtsRequest::plain(language, &text, hints)
-                },
-                provider: TtsProvider::Gemini,
+            audio: self.audio(line),
+        }
+    }
+
+    fn audio(&self, line: &StoryLine) -> AudioRequest {
+        let text = line.text();
+        let names = self.story.names.iter();
+        let hints = names.filter(|name| text.contains(*name)).cloned().collect();
+        AudioRequest {
+            request: TtsRequest {
+                voice: Some(match line.speaker {
+                    StorySpeaker::Character { index } => self.story.characters[index].voice,
+                    StorySpeaker::Narrator | StorySpeaker::Player => self.story.player_voice,
+                }),
+                ..TtsRequest::plain(self.story.language, &text, hints)
             },
+            provider: TtsProvider::Gemini,
         }
     }
 
@@ -395,7 +383,24 @@ impl StoryState {
             translated: vec![],
             said: None,
         });
-        self.at_choice()
+        self.at_choice().state.next_line()
+    }
+
+    fn next_line(mut self) -> StoryStep {
+        let turn = self.turns.len() - 1;
+        let line = self.turns[turn].shown;
+        self.turns[turn].shown += 1;
+        let mut effects = vec![StoryEffect::Speak { turn, line }];
+        if self.upcoming().is_none() && self.scene().choices.is_empty() {
+            effects.push(StoryEffect::Finished {
+                story: self.story.id.clone(),
+                ending: self.scene().id.clone(),
+            });
+        }
+        StoryStep {
+            state: self,
+            effects,
+        }
     }
 
     /// Ready for the current scene to be answered.
@@ -433,7 +438,7 @@ pub struct StoryPlayer {
 impl StoryPlayer {
     pub fn new(story: StoryContent) -> Self {
         Self {
-            state: RefCell::new(story_start(story)),
+            state: RefCell::new(story_start(story).state),
         }
     }
 }
@@ -467,30 +472,22 @@ impl StoryPlayer {
     }
 }
 
-fn story_start(story: StoryContent) -> StoryState {
-    let mut step = StoryState {
+fn story_start(story: StoryContent) -> StoryStep {
+    StoryState {
         story,
         turns: vec![],
         draft: String::new(),
         status: StoryStatus::Idle,
         answers_shown: false,
     }
-    .go(0);
-    step.state.turns[0].shown = 1;
-    step.state
+    .go(0)
 }
 
 fn story_transition(mut state: StoryState, event: StoryEvent) -> StoryStep {
     let mut effects = vec![];
     match event {
         StoryEvent::NextLine if state.upcoming().is_some() => {
-            state.turns.last_mut().unwrap().shown += 1;
-            if state.upcoming().is_none() && state.scene().choices.is_empty() {
-                effects.push(StoryEffect::Finished {
-                    story: state.story.id.clone(),
-                    ending: state.scene().id.clone(),
-                });
-            }
+            return state.next_line();
         }
         StoryEvent::LineTapped { turn, line } => {
             let translated = &mut state.turns[turn].translated;
@@ -552,7 +549,7 @@ fn story_transition(mut state: StoryState, event: StoryEvent) -> StoryStep {
             state.turns.last_mut().unwrap().said = None;
             return state.at_choice();
         }
-        StoryEvent::Restart => state = story_start(state.story),
+        StoryEvent::Restart => return story_start(state.story),
         _ => {}
     }
     StoryStep { state, effects }
@@ -581,14 +578,8 @@ fn story_view(state: &StoryState) -> StoryView {
             .all(|turn| turn.translated.is_empty() && turn.said.is_none())
             .then(|| yap_i18n::tr!("stories-tap-hint")),
         turns: state.turns.len(),
-        upcoming: upcoming.map(|line| StoryUpcomingView {
-            wait_ms: state.wait_ms(),
-            typing: matches!(line.speaker, StorySpeaker::Character { .. }).then(|| {
-                StoryTypingView {
-                    speaker: state.new_speaker(state.turn(), state.turn().shown),
-                }
-            }),
-        }),
+        continue_label: upcoming.map(|_| yap_i18n::tr!("common-continue")),
+        next_audio: upcoming.map(|line| state.audio(line)),
         prompt: (told && playing).then(|| StoryPromptView {
             title: yap_i18n::tr!("stories-prompt"),
             choices: scene
@@ -655,6 +646,8 @@ mod tests {
     }
 
     fn start() -> StoryState {
+        let mut ending = scene("lie", vec![]);
+        ending.lines.push(ending.lines[0].clone());
         story_start(StoryContent {
             id: "buono".into(),
             language: Language::Italian,
@@ -683,10 +676,11 @@ mod tests {
                         choice(&["Mi dispiace, non è buono."], "truth"),
                     ],
                 ),
-                scene("lie", vec![]),
+                ending,
                 scene("truth", vec![choice(&["C'è troppo sale."], "lie")]),
             ],
         })
+        .state
     }
 
     fn send(state: StoryState, text: &str) -> StoryStep {
@@ -697,7 +691,7 @@ mod tests {
     #[test]
     fn a_known_answer_moves_on_and_an_ending_is_remembered() {
         let step = send(start(), " mi dispiace non e buno ");
-        assert_eq!(step.effects, []);
+        assert_eq!(step.effects, [StoryEffect::Speak { turn: 1, line: 0 }]);
         assert_eq!(
             step.state.turns[0].said.as_deref(),
             Some("mi dispiace non e buno")
@@ -705,24 +699,29 @@ mod tests {
         assert_eq!(step.state.scene().id, "truth");
         assert_eq!(step.state.draft, "");
         let step = send(step.state, "C’è troppo sale");
-        assert_eq!(step.effects, []);
+        assert_eq!(step.effects, [StoryEffect::Speak { turn: 2, line: 0 }]);
+        assert!(story_view(&step.state).ending.is_none());
         let step = story_transition(step.state, StoryEvent::NextLine);
         assert_eq!(
             step.effects,
-            [StoryEffect::Finished {
-                story: "buono".into(),
-                ending: "lie".into()
-            }]
+            [
+                StoryEffect::Speak { turn: 2, line: 1 },
+                StoryEffect::Finished {
+                    story: "buono".into(),
+                    ending: "lie".into()
+                }
+            ]
         );
         let view = story_view(&step.state);
         assert!(view.prompt.is_none() && view.ending.is_some());
+        let step = story_transition(step.state, StoryEvent::NextLine);
+        assert!(step.effects.is_empty());
         let step = story_transition(step.state, StoryEvent::BackToChoice);
         assert_eq!(step.state.scene().id, "truth");
         assert!(step.effects.is_empty() && step.state.turn().said.is_none());
-        assert_eq!(
-            story_transition(step.state, StoryEvent::Restart).state,
-            start()
-        );
+        let step = story_transition(step.state, StoryEvent::Restart);
+        assert_eq!(step.state, start());
+        assert_eq!(step.effects, [StoryEffect::Speak { turn: 0, line: 0 }]);
     }
 
     #[test]
@@ -808,16 +807,17 @@ mod tests {
                 .name,
             "Nonna"
         );
-        assert!(view.prompt.is_none());
-        // Still her, so she isn't introduced again.
-        assert_eq!(
-            view.upcoming.unwrap().typing,
-            Some(StoryTypingView { speaker: None })
-        );
-        let state = story_transition(state, StoryEvent::NextLine).state;
+        assert!(view.prompt.is_none() && view.continue_label.is_some());
+        let next = view.next_audio;
+        let step = story_transition(state, StoryEvent::NextLine);
+        assert_eq!(step.effects, [StoryEffect::Speak { turn: 0, line: 1 }]);
+        let state = step.state;
         let view = story_view(&state);
-        assert_eq!(story_turn_view(&state, 0).lines[1].speaker, None);
-        assert!(view.upcoming.is_none() && view.prompt.is_some());
+        let line = &story_turn_view(&state, 0).lines[1];
+        // Still her, so she isn't introduced again.
+        assert_eq!(line.speaker, None);
+        assert_eq!(next.as_ref(), Some(&line.audio));
+        assert!(view.continue_label.is_none() && view.prompt.is_some());
         assert_eq!(
             story_transition(state.clone(), StoryEvent::NextLine).state,
             state

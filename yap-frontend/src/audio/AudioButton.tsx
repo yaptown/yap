@@ -139,6 +139,13 @@ export function AudioButton({
   const kickRafRef = useRef<() => void>(() => {});
   const abortControllersRef = useRef<Set<AbortController>>(new Set());
 
+  // Read when it plays, so that a rebuilt request, or a renewed token, doesn't
+  // start the autoplay again.
+  const sourceRef = useRef({ audioRequest, accessToken });
+  useEffect(() => {
+    sourceRef.current = { audioRequest, accessToken };
+  });
+
   const onTimeUpdateRef = useRef(onTimeUpdate);
   const stopTimeUpdatesRef = useRef<(() => void) | null>(null);
   useEffect(() => {
@@ -410,7 +417,8 @@ export function AudioButton({
               : t("audio-volunteer-credit", { name }),
           );
         };
-        await playAudio(audioRequest, accessToken, authCallback, {
+        const source = sourceRef.current;
+        await playAudio(source.audioRequest, source.accessToken, authCallback, {
           temporary: temp,
           onAudioElement: observeAudio,
           signal,
@@ -431,8 +439,6 @@ export function AudioButton({
       }
     },
     [
-      audioRequest,
-      accessToken,
       playPreAudio,
       observeAudio,
       stopTimeUpdates,

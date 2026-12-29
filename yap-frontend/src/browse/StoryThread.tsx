@@ -7,7 +7,6 @@ import type {
   StoryLineView,
   StoryPromptView,
   StoryTurnView,
-  StoryUpcomingView,
 } from "../../../yap-frontend-rs/pkg";
 import { AudioButton } from "@/audio/AudioButton";
 import { Drawing } from "@/components/Drawing";
@@ -63,8 +62,9 @@ function Theirs({ deck, speaker, children }: { deck: Deck; speaker?: StoryCharac
   );
 }
 
-function Message({ line, language, deck, accessToken, onTranslate }: {
+function Message({ line, spoken, language, deck, accessToken, onTranslate }: {
   line: StoryLineView;
+  spoken: number | undefined;
   language: Language;
   deck: Deck;
   accessToken: string | undefined;
@@ -89,6 +89,9 @@ function Message({ line, language, deck, accessToken, onTranslate }: {
       {line.side === "Yours" && <div className={cn(bubble, "min-w-0 rounded-br-[6px] bg-primary/20")}>{text}</div>}
       {line.side === "Narration" && <div className="min-w-0 flex-1 px-1">{text}</div>}
       <AudioButton
+        // Told to speak, it starts over, and stops once another line is.
+        key={spoken}
+        autoPlay={spoken !== undefined}
         audioRequest={line.audio}
         accessToken={accessToken}
         className="relative size-8 shrink-0 text-muted-foreground after:absolute after:-inset-1.5 [&_svg]:size-4.5"
@@ -97,32 +100,18 @@ function Message({ line, language, deck, accessToken, onTranslate }: {
   );
 }
 
-/** Someone is typing. */
-function Typing({ upcoming, deck }: { upcoming: StoryUpcomingView; deck: Deck }) {
-  if (!upcoming.typing) return null;
-  const { speaker } = upcoming.typing;
-  return (
-    <div aria-hidden className={cn("flex items-end gap-1.5 motion-safe:animate-[message-in_200ms_ease-out_both]", speaker && "pt-3")}>
-      <Theirs deck={deck} speaker={speaker}>
-        <span className="flex h-7 items-center gap-1">
-          {[0, 1, 2].map((dot) => (
-            <span
-              key={dot}
-              className="size-2 rounded-full bg-muted-foreground/60 motion-safe:animate-[typing-dot_1s_ease-in-out_infinite]"
-              style={{ animationDelay: `${dot * 140}ms` }}
-            />
-          ))}
-        </span>
-      </Theirs>
-    </div>
-  );
+/** The line being read aloud, and how many have been. */
+export interface Speaking {
+  turn: number;
+  line: number;
+  count: number;
 }
 
 /** A scene, under the words that led to it. */
-export function StoryTurn({ said, turn, upcoming, language, deck, accessToken, onTranslate }: {
+export function StoryTurn({ said, turn, speaking, language, deck, accessToken, onTranslate }: {
   said: string | undefined;
   turn: StoryTurnView;
-  upcoming?: StoryUpcomingView;
+  speaking: Speaking | undefined;
   language: Language;
   deck: Deck;
   accessToken: string | undefined;
@@ -136,16 +125,18 @@ export function StoryTurn({ said, turn, upcoming, language, deck, accessToken, o
         </p>
       )}
       {turn.lines.map((line, index) => (
-        <Message
-          key={index}
-          line={line}
-          language={language}
-          deck={deck}
-          accessToken={accessToken}
-          onTranslate={() => onTranslate(index)}
-        />
+        // Around the message, which is still growing when this is measured.
+        <div key={index} data-line>
+          <Message
+            line={line}
+            spoken={speaking?.line === index ? speaking.count : undefined}
+            language={language}
+            deck={deck}
+            accessToken={accessToken}
+            onTranslate={() => onTranslate(index)}
+          />
+        </div>
       ))}
-      {upcoming && <Typing upcoming={upcoming} deck={deck} />}
     </>
   );
 }

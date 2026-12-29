@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "reac
 import { Link, Navigate, useNavigate, useParams } from "react-router-dom";
 import { ArrowUp, LoaderCircle } from "lucide-react";
 import {
+  get_audio,
   match_story_choice,
   type Deck,
   type FinishedStory,
@@ -16,13 +17,12 @@ import type { UserInfo } from "@/app/context";
 import { DeckPage } from "@/app/DeckPage";
 import { AccentedCharacterKeyboard } from "@/components/AccentedCharacterKeyboard";
 import { Drawing } from "@/components/Drawing";
-import { StoryChoices, StoryTurn } from "./StoryThread";
+import { StoryChoices, StoryTurn, type Speaking } from "./StoryThread";
 import { TargetLanguageText } from "@/components/TargetLanguageText";
 import { TopPageLayout } from "@/components/TopPageLayout";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { useWeapon } from "@/core/weapon";
-import { interruptPlayback } from "@/lib/utils";
 
 /** The story's cover. Its space is held until the course's drawings are here. */
 function StoryCover({ deck, id }: { deck: Deck; id: string }) {
@@ -118,7 +118,7 @@ function StoryComposer({
     send({ type: "DraftChanged", text: field.value });
   };
   return (
-    <div className="sticky bottom-0 flex flex-col gap-2 border-t bg-card p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
+    <>
       {prompt.status && (
         <p role="status" className="px-1 text-sm text-muted-foreground">
           {prompt.status}
@@ -150,7 +150,7 @@ function StoryComposer({
         </Button>
       </form>
       <AccentedCharacterKeyboard onCharacterInsert={insert} language={language} className="hidden border-0 shadow-none md:flex" />
-    </div>
+    </>
   );
 }
 
@@ -201,12 +201,18 @@ function StoryThread({
   const weapon = useWeapon();
   const navigate = useNavigate();
   const [{ view, turns }, setShown] = useState(() => read(player));
+  const [speaking, setSpeaking] = useState<Speaking>();
   const language = deck.get_target_language();
   const send = (event: StoryEvent) => {
     const effects = player.send(event);
-    setShown(read(player));
+    const next = read(player);
+    setShown(next);
     for (const effect of effects) {
-      if (effect.type === "Finished") void weapon.finish_story(language, effect.story, effect.ending);
+      if (effect.type === "Speak") {
+        setSpeaking((last) => ({ turn: effect.turn, line: effect.line, count: (last?.count ?? 0) + 1 }));
+        // Ready before it's asked for. A failure is met again, and shown, when it plays.
+        if (next.view.next_audio) get_audio(next.view.next_audio, accessToken).catch(() => {});
+      } else if (effect.type === "Finished") void weapon.finish_story(language, effect.story, effect.ending);
       else
         match_story_choice(effect.request, accessToken).then(
           (reply) => send({ type: "Matched", reply }),
@@ -219,31 +225,33 @@ function StoryThread({
     latestSend.current = send;
   });
 
-  const wait = view.upcoming?.wait_ms;
-  const arrived = turns[view.turns - 1].lines.length;
   useEffect(() => {
-    if (wait === undefined) return;
-    const timer = setTimeout(() => latestSend.current({ type: "NextLine" }), wait);
-    return () => clearTimeout(timer);
-  }, [wait, view.turns, arrived]);
+    latestSend.current({ type: "Restart" });
+  }, []);
 
-  // The player's own words go to the top, and the next scene arrives under them.
   const latest = useRef<HTMLElement>(null);
-  // Room for that scroll while lines arrive; after, no blank over the keyboard.
+  const end = useRef<HTMLDivElement>(null);
+  const bar = useRef<HTMLDivElement>(null);
+  // Room for a new turn to go to the top; without it blank over the keyboard.
   const visibleHeight = useVisibleHeight();
-  const room = view.upcoming ? "100dvh" : `${visibleHeight}px`;
-  const shown = useRef(view.turns);
+  const room = view.continue_label ? "100dvh" : `${visibleHeight}px`;
+  const spoken = speaking?.count;
+  const shown = useRef({ turns: view.turns, spoken });
   useEffect(() => {
-    const moved = shown.current !== view.turns;
-    shown.current = view.turns;
-    if (moved) {
-      interruptPlayback();
-      latest.current?.scrollIntoView({
-        block: "start",
-        behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
-      });
+    const before = shown.current;
+    shown.current = { turns: view.turns, spoken };
+    const behavior = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+    if (before.turns !== view.turns) {
+      // The player's own words go to the top, and the scene arrives under them.
+      latest.current!.scrollIntoView({ block: "start", behavior });
+    } else if (before.spoken !== spoken) {
+      // Up just enough to show the new line and what follows, but not past its start.
+      const line = Array.from(latest.current!.querySelectorAll("[data-line]")).pop()!.getBoundingClientRect();
+      const below = end.current!.getBoundingClientRect().bottom - (bar.current?.getBoundingClientRect().top ?? innerHeight);
+      const by = Math.min(below + 16, line.top - 16);
+      if (by > 0) scrollBy({ top: by, behavior });
     }
-  }, [view.turns]);
+  }, [view.turns, spoken]);
 
   const back = () => navigate("/stories");
   return (
@@ -289,7 +297,7 @@ function StoryThread({
                   <StoryTurn
                     said={turns[index - 1]?.said}
                     turn={turn}
-                    upcoming={last ? view.upcoming : undefined}
+                    speaking={speaking?.turn === index ? speaking : undefined}
                     language={language}
                     deck={deck}
                     accessToken={accessToken}
@@ -297,11 +305,22 @@ function StoryThread({
                   />
                   {last && view.prompt && <StoryChoices prompt={view.prompt} language={language} send={send} />}
                   {last && view.ending && <StoryEnding ending={view.ending} send={send} done={back} />}
+                  {last && <div ref={end} />}
                 </section>
               );
             })}
           </div>
-          {view.prompt && <StoryComposer prompt={view.prompt} language={language} send={send} />}
+          {!view.ending && (
+            <div ref={bar} className="sticky bottom-0 flex flex-col gap-2 border-t bg-card p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
+              {view.prompt && <StoryComposer prompt={view.prompt} language={language} send={send} />}
+              {view.continue_label && (
+                // Focused, so that Enter reads on.
+                <Button autoFocus className="h-11 rounded-full text-lg" onClick={() => send({ type: "NextLine" })}>
+                  {view.continue_label}
+                </Button>
+              )}
+            </div>
+          )}
         </Card>
       </main>
     </TopPageLayout>

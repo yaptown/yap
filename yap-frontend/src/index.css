@@ -133,17 +133,6 @@ ol {
   }
 }
 
-@keyframes typing-dot {
-  0%, 60%, 100% {
-    transform: none;
-    opacity: 0.5;
-  }
-  30% {
-    transform: translateY(-4px);
-    opacity: 1;
-  }
-}
-
 .quick-fade-in {
   animation: fade-in 0.2s ease-out;
 }

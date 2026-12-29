@@ -86,7 +86,6 @@ private struct StoryCover: View {
 struct StoryScreen: View {
     @Environment(\.dismiss) private var dismiss
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
-    @Environment(AudioPlayer.self) private var audio
     let session: YapSession
     let deck: Deck
     let id: String
@@ -94,9 +93,16 @@ struct StoryScreen: View {
     @State private var player: StoryPlayer?
     @State private var view: StoryView?
     @State private var turns: [StoryTurnView] = []
+    /// The line being read aloud, and how many have been.
+    @State private var speaking: (turn: UInt64, line: UInt64, count: Int)?
     @State private var faces: [StoryPortrait: UIImage] = [:]
     @State private var stills = DrawingStills()
     @State private var height: CGFloat = 0
+    /// How far down the thread its newest line starts, and it ends.
+    @State private var start: CGFloat = 0
+    @State private var end: CGFloat = 0
+    /// Whether it ends there because of a new line.
+    @State private var following = false
     @State private var focused = false
     var body: some View {
         ScrollViewReader { scroll in
@@ -105,17 +111,23 @@ struct StoryScreen: View {
             }
             .onGeometryChange(for: CGFloat.self, of: \.size.height) { height = $0 }
             .scrollDismissesKeyboard(.interactively)
-            // The player's own words go to the top, and the next scene arrives under them.
+            // The player's own words go to the top, and the scene arrives under them.
             .onChange(of: turns.count) { before, turns in
                 guard before > 0 else { return }
-                audio.stop()
                 focused = false
                 if turns == 1 { withAnimation(reduceMotion ? nil : .easeInOut) { scroll.scrollTo(0, anchor: .top) } }
             }
             // The keyboard closing makes room under them, so they go up again.
             .onChange(of: [turns.count, Int(height)]) { _, now in
-                guard now[0] > 1, view?.upcoming != nil else { return }
+                guard !focused, now[0] > 1, turns.last?.lines.count == 1 else { return }
                 withAnimation(reduceMotion ? nil : .easeInOut) { scroll.scrollTo(now[0] - 1, anchor: .top) }
+            }
+            // Up just enough to show the new line and what follows, but not past its start.
+            .onChange(of: [end, height]) {
+                guard !focused, following, turns.count == 1 || turns.last!.lines.count > 1 else { return }
+                withAnimation(reduceMotion ? nil : .easeInOut) {
+                    if end - start > height { scroll.scrollTo("line", anchor: .top) } else { scroll.scrollTo("end") }
+                }
             }
             // Keeps the choices above the keyboard.
             .onChange(of: focused) { _, focused in
@@ -123,8 +135,14 @@ struct StoryScreen: View {
             }
         }
         .safeAreaInset(edge: .bottom, spacing: 0) {
-            if let prompt = view?.prompt {
-                StoryComposer(prompt: prompt, focused: $focused, send: send)
+            if let view, view.ending == nil {
+                Group {
+                    if let prompt = view.prompt { StoryComposer(prompt: prompt, focused: $focused, send: send) }
+                    if let label = view.continue_label {
+                        Button(action: next) { Text(label).frame(maxWidth: .infinity) }
+                            .buttonStyle(.borderedProminent).buttonBorderShape(.capsule).controlSize(.large).foregroundStyle(Color.yapOnAccent)
+                    }
+                }
                     .padding(.horizontal, 12).padding(.vertical, 8).frame(maxWidth: .readableColumn).frame(maxWidth: .infinity)
                     .background(Tokens.palette.card.color).overlay(alignment: .top) { Divider() }
             }
@@ -133,13 +151,9 @@ struct StoryScreen: View {
         .navigationTitle(view?.title ?? "").navigationBarTitleDisplayMode(.inline)
         .onAppear {
             guard player == nil else { return }
-            if let story = deck.story(id: id) { player = story; read(story) } else { dismiss() }
+            if let story = deck.story(id: id) { player = story; send(.Restart) } else { dismiss() }
         }
         .task(id: session.online) { await loadFaces() }
-        .task(id: [turns.count, turns.last?.lines.count ?? 0]) {
-            guard let wait = view?.upcoming?.wait_ms, (try? await Task.sleep(for: .milliseconds(Int(wait)))) != nil else { return }
-            withAnimation(reduceMotion ? .easeOut(duration: 0.2) : .spring(duration: 0.35, bounce: 0.3)) { send(.NextLine) }
-        }
         #if DEBUG
         .onAppear { DebugHarness.shared.activeScreen = .story }
         .onChange(of: DebugHarness.shared.commandID) { _, _ in debugCommand() }
@@ -176,20 +190,28 @@ struct StoryScreen: View {
                             .storyBubble(.trailing, fill: Color.yapAccent).padding(.top, 12)
                     }
                     ForEach(Array(turn.lines.enumerated()), id: \.offset) { i, line in
-                        StoryMessage(line: line, face: line.speaker?.portrait.flatMap { faces[$0] }) {
+                        StoryMessage(line: line, face: line.speaker?.portrait.flatMap { faces[$0] },
+                                     spoken: speaking.flatMap { $0.turn == index && $0.line == i ? $0.count : nil }) {
                             withAnimation(reduceMotion ? nil : .easeOut(duration: 0.2)) { send(.LineTapped(turn: UInt64(index), line: UInt64(i))) }
                         }
-                    }
-                    if last, let typing = view.upcoming?.typing {
-                        StoryTyping(speaker: typing.speaker, face: typing.speaker?.portrait.flatMap { faces[$0] })
+                        .background(alignment: .top) {
+                            if last, i == turn.lines.count - 1 {
+                                Color.clear.frame(height: 1).id("line")
+                                    .onGeometryChange(for: CGFloat.self, of: { $0.frame(in: .named("thread")).minY }) { start = $0 }
+                            }
+                        }
                     }
                     if last, let prompt = view.prompt { StoryChoices(prompt: prompt, send: send).id("choices") }
                     if last, let ending = view.ending { StoryEnding(ending: ending, send: send) { dismiss() } }
+                    if last {
+                        Color.clear.frame(height: 1).id("end")
+                            .onGeometryChange(for: CGFloat.self, of: { $0.frame(in: .named("thread")).maxY }) { end = $0 }
+                    }
                 }
                 .frame(maxWidth: .infinity, minHeight: last && index > 0 ? height : nil, alignment: .topLeading)
                 .id(index)
             }
-        }.padding(16).frame(maxWidth: .readableColumn).frame(maxWidth: .infinity)
+        }.padding(16).frame(maxWidth: .readableColumn).frame(maxWidth: .infinity).coordinateSpace(.named("thread"))
     }
     /// Fails when offline and never downloaded, so it's tried again once online.
     private func loadFaces() async {
@@ -199,12 +221,21 @@ struct StoryScreen: View {
             faces[portrait] = await stills.image(svg, size: CGSize(width: 80, height: 80))
         }
     }
+    private func next() {
+        withAnimation(reduceMotion ? .easeOut(duration: 0.2) : .spring(duration: 0.35, bounce: 0.3)) { send(.NextLine) }
+    }
     private func send(_ event: StoryEvent) {
         guard let player else { return }
         let effects = player.send(event: event)
         read(player)
+        following = false
         for effect in effects {
             switch effect {
+            case let .Speak(turn, line):
+                speaking = (turn, line, (speaking?.count ?? 0) + 1)
+                following = true
+                // Ready before it's asked for. A failure is met again, and shown, when it plays.
+                if let request = view?.next_audio { Task { _ = try? await get_audio(request: request, access_token: session.accessToken()) } }
             case let .Finished(story, ending):
                 Task { try? await session.weapon?.finish_story(language: course.target_language, story: story, ending: ending) }
             case let .Match(request):
@@ -229,6 +260,7 @@ struct StoryScreen: View {
         if command.hasPrefix("line "), numbers.count == 2 { send(.LineTapped(turn: numbers[0], line: numbers[1])) }
         if command.hasPrefix("choice "), numbers.count == 1 { send(.ChoiceTapped(choice: numbers[0])) }
         switch command {
+        case "next": next()
         case "answers": send(.ShowAnswers)
         case "back": send(.BackToChoice)
         case "restart": send(.Restart)
@@ -286,6 +318,7 @@ private struct StoryMessage: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     let line: StoryLineView
     let face: UIImage?
+    let spoken: Int?
     let translate: () -> Void
     var body: some View {
         Group {
@@ -306,26 +339,9 @@ private struct StoryMessage: View {
                 if let translation = line.translation { Text(translation).foregroundStyle(Color.yapMuted) }
             }
             // In the bubble's own margin, so its large target doesn't widen the bubble.
-            AudioButton(request: line.audio, reviewCount: 0).font(.subheadline)
+            AudioButton(request: line.audio, reviewCount: 0, spoken: spoken).font(.subheadline)
                 .padding(.vertical, -12).padding(.trailing, -12)
         }
-    }
-}
-
-/// Someone is typing.
-private struct StoryTyping: View {
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
-    let speaker: StoryCharacter?
-    let face: UIImage?
-    var body: some View {
-        StoryTheirs(speaker: speaker, face: face) {
-            Image(systemName: "ellipsis").font(.title2.bold()).symbolEffect(.variableColor.iterative, isActive: !reduceMotion)
-                .foregroundStyle(Color.yapMuted).frame(height: 28)
-        }
-        .padding(.top, speaker == nil ? 0 : 12)
-        .accessibilityHidden(true)
-        // What they were typing takes its place.
-        .transition(.asymmetric(insertion: .storyMessage(.bottomLeading, reduceMotion: reduceMotion), removal: .identity))
     }
 }
 

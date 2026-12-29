@@ -6,6 +6,8 @@ struct AudioButton: View {
     @Environment(\.reviewHost!) private var host
     let reviewCount: UInt64
     var autoplay = false
+    /// Plays each time this changes to a number.
+    var spoken: Int?
     var kind = Kind.inline
     enum Kind {
         /// A 44pt icon inline with the text it plays.
@@ -66,6 +68,7 @@ struct AudioButton: View {
             host.autoplay.reviewCount = reviewCount
             await play()
         }
+        .task(id: spoken) { if spoken != nil { await play() } }
         .onDisappear { playback?.cancel(); if audio.currentRequest == request { audio.stop() } }
     }
     private func play() async {

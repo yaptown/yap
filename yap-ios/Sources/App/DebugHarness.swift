@@ -28,7 +28,7 @@ enum DebugScreen: String {
 /// opens the sentence tutor as a tap there would, `ask TEXT` asks it, `tutor-close` closes it;
 /// `tap X Y` taps the page at a screen point, through the reader's own tap handling.
 /// Stories: `story ID` opens one; `say TEXT` answers, `line TURN LINE` taps a line, `choice N` taps
-/// a choice, and `answers`, `back` and `restart` press those buttons.
+/// a choice, and `next`, `answers`, `back` and `restart` press those buttons.
 @Observable @MainActor final class DebugHarness {
     static let shared = DebugHarness()
     var fixture: Fixture?
