@@ -611,9 +611,9 @@ dependencies = [
 
 [[package]]
 name = "bridgerton"
-version = "0.2.0"
+version = "0.3.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ae997a297a9a240316500238f08b73fff85ed10222a7bb53287f31484be4a32a"
+checksum = "1c7547091e28a3ba17c3f3430a8a4695471d26d2c1acc0645893b67993e42ebe"
 dependencies = [
  "abort-signal",
  "bridgerton-macros",
@@ -623,6 +623,7 @@ dependencies = [
  "futures",
  "gloo-timers",
  "inventory",
+ "jni-sys",
  "js-sys",
  "log 0.4.31",
  "serde",
@@ -640,9 +641,9 @@ dependencies = [
 
 [[package]]
 name = "bridgerton-macros"
-version = "0.2.0"
+version = "0.3.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e494b1c912300a8b604f39156d3e4ff9d6c3a3edf064f4f1cf6a845f559ad504"
+checksum = "bf9f20e1f5a03493b5b95015ebe1d31c054160202a324222fb839709a7a717c1"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -766,6 +767,19 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "bea8dcd42434048e4f7a304411d9273a411f647446c1234a65ce0554923f4cff"
 dependencies = [
  "libbz2-rs-sys",
+]
+
+[[package]]
+name = "cargo-bridgerton"
+version = "0.3.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "6ad349c17ee7db2441032e96c047ab83e2c1b9259734333771a843945ad00a59"
+dependencies = [
+ "clap",
+ "libloading",
+ "serde_json",
+ "sha2 0.10.9",
+ "shlex",
 ]
 
 [[package]]
@@ -3838,6 +3852,16 @@ name = "libc"
 version = "0.2.186"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "68ab91017fe16c622486840e4c83c9a37afeff978bd239b5293d61ece587de66"
+
+[[package]]
+name = "libloading"
+version = "0.9.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a1832accd5a4ca2795ace4d05d15c4039be15b62d3b950eff99746a990e3cc10"
+dependencies = [
+ "cfg-if",
+ "windows-link 0.2.1",
+]
 
 [[package]]
 name = "libm"
@@ -8710,6 +8734,7 @@ checksum = "66fee0b777b0f5ac1c69bb06d361268faafa61cd4682ae064a171c16c433e9e4"
 name = "xtask"
 version = "0.1.0"
 dependencies = [
+ "cargo-bridgerton",
  "clap",
  "dotenvy",
  "language-utils",

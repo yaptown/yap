@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 To clean up unused imports in rust code, you can generally just run `cargo fix`. No need to do it yourself! Then run `cargo fmt` afterwards to clean everything up. Make sure everything passes `cargo clippy`, it's very helpful! One important tip: you do not need to cd anywhere to use these commands. You can use them from the root of the project, because the root of the project defines a cargo workspace.
 
-To make sure you can still make a release WASM build with LTO, run `CARGO_PROFILE_RELEASE_LTO=true cargo bridgerton web --package yap-frontend-rs --release --features local-backend` from the repo root. It wraps wasm-pack; `cargo bridgerton swift --package yap-ios-host --out-dir yap-ios/Generated/Bindings` is the Swift counterpart.
+To make sure you can still make a release WASM build with LTO, run `CARGO_PROFILE_RELEASE_LTO=true cargo xtask bridgerton web --package yap-frontend-rs --release --features local-backend` from the repo root. It wraps wasm-pack; `cargo xtask bridgerton swift --package yap-ios-host --out-dir yap-ios/Generated/Bindings` is the Swift counterpart.
 
 Whenever possible, I want you to use `cargo fix`, `cargo clippy --fix`, and `cargo fmt`.
 
@@ -72,11 +72,8 @@ cmake --version
 # Generate dictionary data from Anki decks
 cargo run --bin generate-data
 
-# Install the pinned CLI for web and iOS builds
-cargo install-bridgerton
-
 # Build WASM module (wraps wasm-pack)
-CARGO_PROFILE_RELEASE_LTO=true cargo bridgerton web --package yap-frontend-rs --release
+CARGO_PROFILE_RELEASE_LTO=true cargo xtask bridgerton web --package yap-frontend-rs --release
 
 # Install frontend dependencies and build
 cd yap-frontend && pnpm install && pnpm build

@@ -77,7 +77,7 @@ driver reviews append real, immutable events to that test account.
 ## Render
 
 - **Web:** build WASM with
-  `CARGO_PROFILE_RELEASE_LTO=true cargo bridgerton web --package yap-frontend-rs --release`,
+  `CARGO_PROFILE_RELEASE_LTO=true cargo xtask bridgerton web --package yap-frontend-rs --release`,
   then `cd yap-frontend && pnpm dev`. Select French and open `/fixture/<name>`.
   The route and `/__fixtures/index.json` exist only in development. TypeScript
   parses the fixture directly; production WASM does not include the fixture JSON

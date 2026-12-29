@@ -90,6 +90,7 @@ pub fn run(args: Args) -> Result<()> {
             exec(
                 command("cargo")
                     .args([
+                        "xtask",
                         "bridgerton",
                         "web",
                         "--package",

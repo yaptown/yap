@@ -23,6 +23,9 @@ struct Cli {
 
 #[derive(Subcommand)]
 enum Task {
+    /// Build the web package or generate Swift bindings from the shared Rust crates.
+    #[command(subcommand)]
+    Bridgerton(cargo_bridgerton::Bridgerton),
     /// Regenerate web and SwiftUI shaders from the shared WGSL.
     Shaders,
     /// Build Rust libraries, host-generated bindings, and the XcodeGen iOS app.
@@ -39,6 +42,7 @@ fn main() {
     // The repo .env holds SENTRY_AUTH_TOKEN for `ios --archive`.
     dotenvy::from_path(root().join(".env")).ok();
     let result = match Cli::parse().task {
+        Task::Bridgerton(task) => task.run(),
         Task::Shaders => shaders::run(),
         Task::Ios(args) => ios::run(args),
         Task::Smoke(args) => smoke::run(args),

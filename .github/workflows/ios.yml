@@ -27,8 +27,6 @@ jobs:
       - uses: ./.github/actions/rust
         with:
           targets: aarch64-apple-ios,aarch64-apple-ios-sim
-      - name: Install Bridgerton CLI
-        run: cargo install-bridgerton --root ~/.cargo-tools
       - name: Install XcodeGen
         run: brew install xcodegen
       - name: Build simulator app

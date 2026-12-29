@@ -123,7 +123,7 @@ pub fn run(args: Args) -> Result<()> {
         lines.push(format!("OTHER_LDFLAGS[sdk={sdk}*] = $(inherited) {flags}"));
     }
     let mut bridge = command("cargo");
-    bridge.args(["bridgerton", "swift", "--package", "yap-ios-host"]);
+    bridge.args(["xtask", "bridgerton", "swift", "--package", "yap-ios-host"]);
     if release {
         bridge.arg("--release");
     }

@@ -29,7 +29,6 @@ runs:
         rustup toolchain install "$toolchain" --profile minimal \
           --component rustfmt,clippy --target ${{ inputs.targets }}
         echo "RUSTUP_TOOLCHAIN=$toolchain" >> "$GITHUB_ENV"
-        echo "$HOME/.cargo-tools/bin" >> "$GITHUB_PATH"
 
     # A volume, not actions/cache: it is mounted rather than downloaded, and
     # our target/ directories alone overflow GitHub's 10 GB per repository. A
@@ -40,7 +39,6 @@ runs:
         path: |
           ~/.cargo/registry
           ~/.cargo/git
-          ~/.cargo-tools
           ~/.local/share/pnpm/store
           target
 

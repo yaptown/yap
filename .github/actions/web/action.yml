@@ -12,5 +12,4 @@ runs:
     - shell: bash
       run: |
         pnpm config set store-dir ~/.local/share/pnpm/store --global
-        cargo install-bridgerton --root ~/.cargo-tools
         command -v wasm-pack || curl https://rustwasm.github.io/wasm-pack/installer/init.sh -sSf | sh

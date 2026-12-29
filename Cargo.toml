@@ -43,7 +43,7 @@ resolver = "3"
 [workspace.dependencies]
 omnigram = { path = "libraries/omnigram" }
 pack-builder = { path = "libraries/pack-builder" }
-bridgerton = "=0.2.0"
+bridgerton = "=0.3.1"
 web-time = "1.1.0"
 html2text = "0.17"
 html-escape = "0.2"
@@ -112,7 +112,7 @@ opt-level = "s"
 lto = false
 # Cargo's default release strip ("debuginfo") makes Xcode 27's toolchain emit
 # dylibs that macOS 27's dyld rejects ("mis-aligned LINKEDIT string pool"), which
-# breaks `cargo bridgerton swift` loading the yap-ios-host library.
+# breaks `cargo xtask bridgerton swift` loading the yap-ios-host library.
 strip = "none"
 
 # Native data-pipeline crates with hot numeric loops (embedding mining,
