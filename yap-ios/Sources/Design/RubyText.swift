@@ -9,20 +9,14 @@ struct RubyText: View {
     let segments: [RubySegment]
     let rubyFont: Font
     /// For one word of a sentence: keep an empty reading line over plain text,
-    /// so it sits level with ruby on the words beside it, and don't wrap.
-    /// Otherwise the text wraps like a plain `Text`.
+    /// so it sits level with ruby on the words beside it, and take no more
+    /// width than the word does.
     var reserve = false
     var body: some View {
         if segments.isEmpty && !reserve {
             Text(text)
-        } else if !reserve {
-            RubyFlow(segments: segments, rubyFont: rubyFont)
         } else {
-            HStack(alignment: .lastTextBaseline, spacing: 0) {
-                ForEach(Array((segments.isEmpty ? [RubySegment(base: text, ruby: nil)] : segments).enumerated()), id: \.offset) { _, segment in
-                    RubyCell(segment: segment, rubyFont: rubyFont)
-                }
-            }
+            RubyFlow(segments: segments.isEmpty ? [RubySegment(base: text, ruby: nil)] : segments, rubyFont: rubyFont, hugs: reserve)
         }
     }
 }
@@ -33,8 +27,9 @@ struct RubyText: View {
 struct RubyFlow: View {
     let segments: [RubySegment]
     let rubyFont: Font
+    var hugs = false
     var body: some View {
-        SentenceFlow(spacing: 0) {
+        SentenceFlow(spacing: 0, hugs: hugs) {
             ForEach(Array(unbreakable.enumerated()), id: \.offset) { _, cells in
                 HStack(alignment: .lastTextBaseline, spacing: 0) {
                     ForEach(Array(cells.enumerated()), id: \.offset) { _, segment in

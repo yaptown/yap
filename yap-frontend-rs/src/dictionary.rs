@@ -217,6 +217,7 @@ pub(crate) fn word_audio_request(text: &str, language: Language) -> AudioRequest
             instructions: None,
             speed: 1.0,
             verification_hints: Vec::new(),
+            voice: None,
         },
         provider: TtsProvider::Google,
     }

@@ -12,6 +12,7 @@ mod clips;
 pub mod reading;
 pub mod stories;
 mod story_cast;
+mod story_speech;
 pub use books::*;
 use cards::Cards;
 pub use stories::*;
@@ -416,6 +417,19 @@ impl Weapon {
         story: String,
     ) -> Result<Option<String>, language_pack::LanguageDataError> {
         Ok(self.illustrations(course).await?.story_cover(&story))
+    }
+
+    /// A character's face as SVG, for a circle to frame.
+    pub async fn story_portrait(
+        &self,
+        course: Course,
+        portrait: StoryPortrait,
+    ) -> Result<Option<String>, language_pack::LanguageDataError> {
+        let cover = self
+            .illustrations(course)
+            .await?
+            .story_cover(&portrait.story);
+        Ok(cover.map(|svg| stories::portrait(&svg, &portrait)))
     }
 
     /// Whether the user's review history can be treated as complete: either

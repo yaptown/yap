@@ -200,6 +200,7 @@ impl ReviewInfo {
                 instructions: None,
                 speed: 1.0,
                 verification_hints: Vec::new(),
+                voice: None,
             },
             provider: TtsProvider::Google,
         };
@@ -351,6 +352,7 @@ impl ReviewInfo {
                 instructions: None,
                 speed: 1.0,
                 verification_hints: Vec::new(),
+                voice: None,
             },
             provider: TtsProvider::Google,
         };
@@ -543,6 +545,7 @@ impl Deck {
                     instructions: None,
                     speed: 1.0,
                     verification_hints: verification_hints(&proper_noun_definitions),
+                    voice: None,
                 },
                 // Gemini reads whole sentences with far more natural
                 // prosody than Chirp3, which is what a transcription
@@ -717,6 +720,7 @@ impl Deck {
                     instructions: None,
                     speed: 1.0,
                     verification_hints: verification_hints(&proper_noun_definitions),
+                    voice: None,
                 },
                 provider: TtsProvider::ElevenLabs,
             },
@@ -801,6 +805,7 @@ impl ReviewInfo {
                             ),
                             speed: 1.0,
                             verification_hints: Vec::new(),
+                            voice: None,
                         },
                         provider: TtsProvider::Gemini,
                     },

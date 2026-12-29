@@ -232,8 +232,10 @@ struct DefinitionExamples: View {
 struct SentenceFlow: Layout {
     var spacing: CGFloat = 6
     var alignment: HorizontalAlignment = .leading
+    /// As wide as its longest row, for a bubble, rather than all it's offered.
+    var hugs = false
     func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
-        arrange(width: proposal.width ?? 320, subviews: subviews).size
+        arrange(width: proposal.width ?? (hugs ? .infinity : 320), subviews: subviews).size
     }
     func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
         let layout = arrange(width: bounds.width, subviews: subviews)
@@ -243,7 +245,7 @@ struct SentenceFlow: Layout {
         }
     }
     private func arrange(width: CGFloat, subviews: Subviews) -> (size: CGSize, points: [CGPoint]) {
-        var x: CGFloat = 0, y: CGFloat = 0, row: CGFloat = 0
+        var x: CGFloat = 0, y: CGFloat = 0, row: CGFloat = 0, longest: CGFloat = 0
         var points: [CGPoint] = []
         var sizes: [CGSize] = []
         var rowStart = 0
@@ -261,8 +263,9 @@ struct SentenceFlow: Layout {
             let size = view.sizeThatFits(ProposedViewSize(width: min(width, ideal.width), height: nil))
             if x > 0 && x + size.width > width { finishRow(); rowStart = points.count; x = 0; y += row + spacing; row = 0 }
             points.append(CGPoint(x: x, y: y)); sizes.append(size); x += size.width + spacing; row = max(row, size.height)
+            longest = max(longest, x - spacing)
         }
         finishRow()
-        return (CGSize(width: width, height: y + row), points)
+        return (CGSize(width: hugs ? longest : width, height: y + row), points)
     }
 }

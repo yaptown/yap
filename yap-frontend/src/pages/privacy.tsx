@@ -24,7 +24,7 @@ export function PrivacyPage() {
               sell your data, we don't run ads, and there are no advertising or
               analytics trackers on the site.
             </p>
-            <p className="text-sm">Effective December 28, 2026.</p>
+            <p className="text-sm">Effective December 29, 2026.</p>
           </div>
         </Card>
 
@@ -75,9 +75,6 @@ export function PrivacyPage() {
               scene, to work out which choice you meant.
               If Gemini fails, we may send the same answers, or book text and
               conversation, to OpenAI instead.
-              Story playback uses your browser or device’s speech service,
-              which may process the published story line online. We don’t send
-              your typed replies to that service.
               The iOS app also saves unfinished typed
               answers, tapped-word hints, and grading results locally on your
               device so you can resume an interrupted review. That pending
@@ -85,7 +82,8 @@ export function PrivacyPage() {
               not to build a profile of you. Audio we generate for sentences is
               kept in a shared cache on Cloudflare so it doesn't have to be
               generated again for the next learner; those clips are keyed by
-              the sentence text alone and contain nothing about you.
+              the text and the voice it's read in, and contain nothing about
+              you.
             </p>
             <p>
               <span className="text-foreground">Issue reports.</span> When you

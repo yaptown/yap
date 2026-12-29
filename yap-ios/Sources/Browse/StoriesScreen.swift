@@ -1,4 +1,3 @@
-import AVFAudio
 import SwiftUI
 
 struct StoriesScreen: View {
@@ -83,33 +82,62 @@ private struct StoryCover: View {
     }
 }
 
-/// Plays a story through Rust's `story` reducer, shared with the web.
+/// Plays a story through Rust's `story` reducer, shared with the web, as a thread of messages.
 struct StoryScreen: View {
     @Environment(\.dismiss) private var dismiss
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(AudioPlayer.self) private var audio
     let session: YapSession
     let deck: Deck
     let id: String
     /// Opened once: a deck that updates mid-story mustn't restart it.
     @State private var state: StoryState?
-    @State private var speech = StorySpeech()
+    @State private var faces: [StoryPortrait: UIImage] = [:]
+    @State private var stills = DrawingStills()
+    @State private var height: CGFloat = 0
+    @State private var focused = false
     var body: some View {
+        let view = state.map { story_view(state: $0) }
         ScrollViewReader { scroll in
             ScrollView {
-                if let state { content(story_view(state: state), story: state.story) }
+                if let view, let story = state?.story { content(view, story: story) }
             }
+            .onGeometryChange(for: CGFloat.self, of: \.size.height) { height = $0 }
             .scrollDismissesKeyboard(.interactively)
+            // The player's own words go to the top, and the next scene arrives under them.
             .onChange(of: state?.turns.count) { before, turns in
-                guard before != nil, let turns else { return }
-                speech.stop()
-                withAnimation(reduceMotion ? nil : .easeInOut) { scroll.scrollTo(turns - 1, anchor: .top) }
+                guard before != nil else { return }
+                audio.stop()
+                focused = false
+                if turns == 1 { withAnimation(reduceMotion ? nil : .easeInOut) { scroll.scrollTo(0, anchor: .top) } }
+            }
+            // The keyboard closing makes room under them, so they go up again.
+            .onChange(of: [state?.turns.count ?? 0, Int(height)]) { _, now in
+                guard now[0] > 1, view?.upcoming != nil else { return }
+                withAnimation(reduceMotion ? nil : .easeInOut) { scroll.scrollTo(now[0] - 1, anchor: .top) }
+            }
+            // Keeps the choices above the keyboard.
+            .onChange(of: focused) { _, focused in
+                if focused { withAnimation(reduceMotion ? nil : .easeInOut) { scroll.scrollTo("choices", anchor: .bottom) } }
             }
         }
-        .navigationTitle(state?.story.title ?? "")
-        .onDisappear { speech.stop() }
+        .safeAreaInset(edge: .bottom, spacing: 0) {
+            if let prompt = view?.prompt {
+                StoryComposer(prompt: prompt, focused: $focused, send: send)
+                    .padding(.horizontal, 12).padding(.vertical, 8).frame(maxWidth: .readableColumn).frame(maxWidth: .infinity)
+                    .background(Tokens.palette.card.color).overlay(alignment: .top) { Divider() }
+            }
+        }
+        .background(Tokens.palette.card.color.ignoresSafeArea())
+        .navigationTitle(view?.title ?? "").navigationBarTitleDisplayMode(.inline)
         .onAppear {
             guard state == nil else { return }
             if let start = deck.story(id: id) { apply(start) } else { dismiss() }
+        }
+        .task(id: session.online) { await loadFaces() }
+        .task(id: state.map { [$0.turns.count, Int($0.turns.last!.shown)] }) {
+            guard let wait = view?.upcoming?.wait_ms, (try? await Task.sleep(for: .milliseconds(Int(wait)))) != nil else { return }
+            withAnimation(reduceMotion ? .easeOut(duration: 0.2) : .spring(duration: 0.35, bounce: 0.3)) { send(.NextLine) }
         }
         #if DEBUG
         .onAppear { DebugHarness.shared.activeScreen = .story }
@@ -117,50 +145,58 @@ struct StoryScreen: View {
         #endif
     }
     private func content(_ view: StoryView, story: StoryContent) -> some View {
-        VStack(alignment: .leading, spacing: 24) {
-            StoryCover(session: session, course: Course(native_language: story.native_language, target_language: story.language), id: story.id)
-                .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
-            VStack(alignment: .leading, spacing: 4) {
-                Text(view.title).font(.largeTitle.bold()).foregroundStyle(Color.yapText).accessibilityAddTraits(.isHeader)
-                Text(view.title_translation).foregroundStyle(Color.yapMuted)
-            }
-            if !view.new_words.isEmpty {
-                VStack(alignment: .leading, spacing: 8) {
-                    Text(view.new_words_title).font(.subheadline.weight(.semibold)).foregroundStyle(Color.yapText).accessibilityAddTraits(.isHeader)
-                    Grid(alignment: .leadingFirstTextBaseline, horizontalSpacing: 16, verticalSpacing: 4) {
-                        ForEach(view.new_words, id: \.word) { word in
-                            GridRow {
-                                Text(word.word).fontWeight(.medium).foregroundStyle(Color.yapText)
-                                Text(word.meaning).foregroundStyle(Color.yapMuted)
+        VStack(alignment: .leading, spacing: 0) {
+            VStack(spacing: 16) {
+                StoryCover(session: session, course: Course(native_language: story.native_language, target_language: story.language), id: story.id)
+                    .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
+                VStack(spacing: 4) {
+                    Text(view.title).font(.largeTitle.bold()).foregroundStyle(Color.yapText).accessibilityAddTraits(.isHeader)
+                    Text(view.title_translation).foregroundStyle(Color.yapMuted)
+                }
+                if !view.new_words.isEmpty {
+                    VStack(alignment: .leading, spacing: 8) {
+                        Text(view.new_words_title).font(.subheadline.weight(.semibold)).foregroundStyle(Color.yapMuted).accessibilityAddTraits(.isHeader)
+                        SentenceFlow(spacing: 6) {
+                            ForEach(view.new_words, id: \.word) { word in
+                                Text("\(Text(word.word).fontWeight(.semibold).foregroundStyle(Color.yapText)) \(word.meaning)")
+                                    .foregroundStyle(Color.yapMuted).padding(.trailing, 12)
                             }
                         }
-                    }
+                    }.padding(16).background(Color.yapText.opacity(0.04), in: RoundedRectangle(cornerRadius: 16, style: .continuous))
                 }
-            }
-            if let hint = view.tap_hint { Text(hint).font(.subheadline).foregroundStyle(Color.yapMuted) }
+                if let hint = view.tap_hint { Text(hint).font(.subheadline).foregroundStyle(Color.yapMuted) }
+            }.multilineTextAlignment(.center).padding(.bottom, 8)
             ForEach(Array(view.turns.enumerated()), id: \.offset) { index, turn in
-                VStack(alignment: .leading, spacing: 12) {
+                let last = index == view.turns.count - 1
+                VStack(alignment: .leading, spacing: 6) {
+                    if index > 0, let said = view.turns[index - 1].said {
+                        Text(said).font(.title3).foregroundStyle(Color.yapOnAccent)
+                            .storyBubble(.trailing, fill: Color.yapAccent).padding(.top, 12)
+                    }
                     ForEach(Array(turn.lines.enumerated()), id: \.offset) { i, line in
-                        StoryBubble(line: line, controls: view.controls, speech: speech, key: "\(index):\(i)") {
-                            send(.LineTapped(turn: UInt64(index), line: UInt64(i)))
+                        StoryMessage(line: line, face: line.speaker?.portrait.flatMap { faces[$0] }) {
+                            withAnimation(reduceMotion ? nil : .easeOut(duration: 0.2)) { send(.LineTapped(turn: UInt64(index), line: UInt64(i))) }
                         }
-                        .fadeIn(duration: reduceMotion ? 0 : 0.24, delay: Double(min(i, 8)) * 0.14)
                     }
-                    if let said = turn.said {
-                        VStack(alignment: .leading, spacing: 4) {
-                            Text(view.controls.reply).font(.caption.weight(.semibold)).opacity(0.8)
-                            Text(said).font(.title3)
-                        }.foregroundStyle(Color.yapOnAccent)
-                            .padding(.horizontal, 16).padding(.vertical, 8)
-                            .background(Color.yapAccent, in: UnevenRoundedRectangle(
-                                topLeadingRadius: 16, bottomLeadingRadius: 16, bottomTrailingRadius: 4, topTrailingRadius: 16, style: .continuous))
-                            .padding(.leading, 48).frame(maxWidth: .infinity, alignment: .trailing)
+                    if last, let typing = view.upcoming?.typing {
+                        StoryTyping(speaker: typing.speaker, face: typing.speaker?.portrait.flatMap { faces[$0] })
                     }
-                }.id(index)
+                    if last, let prompt = view.prompt { StoryChoices(prompt: prompt, send: send).id("choices") }
+                    if last, let ending = view.ending { StoryEnding(ending: ending, send: send) { dismiss() } }
+                }
+                .frame(maxWidth: .infinity, minHeight: last && index > 0 ? height : nil, alignment: .topLeading)
+                .id(index)
             }
-            if let prompt = view.prompt { StoryPrompt(prompt: prompt, send: send) }
-            if let ending = view.ending { StoryEnding(ending: ending, send: send) { dismiss() } }
-        }.padding(20).frame(maxWidth: .readableColumn).frame(maxWidth: .infinity)
+        }.padding(16).frame(maxWidth: .readableColumn).frame(maxWidth: .infinity)
+    }
+    /// Fails when offline and never downloaded, so it's tried again once online.
+    private func loadFaces() async {
+        guard let story = state?.story, let weapon = session.weapon else { return }
+        let course = Course(native_language: story.native_language, target_language: story.language)
+        for portrait in story.characters.compactMap(\.portrait) where faces[portrait] == nil {
+            guard let svg = try? await weapon.story_portrait(course: course, portrait: portrait) else { continue }
+            faces[portrait] = await stills.image(svg, size: CGSize(width: 80, height: 80))
+        }
     }
     private func send(_ event: StoryEvent) {
         guard let state else { return }
@@ -199,123 +235,140 @@ struct StoryScreen: View {
     #endif
 }
 
-@MainActor @Observable
-private final class StorySpeech: NSObject, AVSpeechSynthesizerDelegate {
-    private let synth = AVSpeechSynthesizer()
-    private var request: AVSpeechUtterance?
-    private(set) var playing: String?
-    private(set) var failed: String?
-
-    func stop() {
-        request = nil
-        playing = nil
-        failed = nil
-        synth.stopSpeaking(at: .immediate)
-    }
-
-    func toggle(_ key: String, line: StoryLineView) {
-        let wasPlaying = playing == key
-        stop()
-        guard !wasPlaying else { return }
-        let voices = AVSpeechSynthesisVoice.speechVoices()
-            .filter { !$0.voiceTraits.contains(.isNoveltyVoice) && !$0.voiceTraits.contains(.isPersonalVoice) }
-            .sorted { $0.quality.rawValue > $1.quality.rawValue }
-        let plan = story_voice(language: line.language, role: line.speaker?.voice ?? 0, locales: voices.map(\.language))
-        guard let voice = plan.index.map({ voices[Int($0)] }) ?? AVSpeechSynthesisVoice(language: plan.locale) else {
-            failed = key
-            return
-        }
-        let utterance = AVSpeechUtterance(string: line.text)
-        utterance.voice = voice
-        utterance.pitchMultiplier = plan.pitch
-        request = utterance
-        playing = key
-        synth.delegate = self
-        synth.speak(utterance)
-    }
-
-    nonisolated func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didFinish utterance: AVSpeechUtterance) {
-        complete(ObjectIdentifier(utterance))
-    }
-    nonisolated func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didCancel utterance: AVSpeechUtterance) {
-        complete(ObjectIdentifier(utterance))
-    }
-    private nonisolated func complete(_ id: ObjectIdentifier) {
-        Task { @MainActor in
-            guard request.map(ObjectIdentifier.init) == id else { return }
-            request = nil
-            playing = nil
-        }
+private extension View {
+    /// A message bubble, tucked in at the corner nearest whoever says it.
+    func storyBubble(_ side: HorizontalEdge, tail: Bool = true, fill: Color = .clear, border: StrokeStyle? = nil) -> some View {
+        let corner: CGFloat = tail ? 6 : 20
+        let shape = UnevenRoundedRectangle(topLeadingRadius: side == .leading ? corner : 20, bottomLeadingRadius: 20,
+                                           bottomTrailingRadius: side == .trailing ? corner : 20, topTrailingRadius: 20, style: .circular)
+        return padding(.horizontal, 16).padding(.vertical, 10)
+            .background(fill, in: shape)
+            .overlay { if let border { shape.strokeBorder(Color.yapAccent.opacity(0.35), style: border) } }
+            .contentShape(shape)
+            .padding(side == .leading ? .trailing : .leading, side == .leading ? 0 : 48)
+            .frame(maxWidth: .infinity, alignment: side == .leading ? .leading : .trailing)
     }
 }
 
-private struct StoryBubble: View {
-    let line: StoryLineView
-    let controls: StoryControls
-    let speech: StorySpeech
-    let key: String
-    let translate: () -> Void
-
+/// Someone else's side of the thread: their face, and their name over the first bubble.
+private struct StoryTheirs<Content: View>: View {
+    let speaker: StoryCharacter?
+    /// Their initial stands in for a crowd, or while the face loads.
+    let face: UIImage?
+    @ViewBuilder let content: Content
     var body: some View {
-        let playing = speech.playing == key
         HStack(alignment: .top, spacing: 8) {
-            if let speaker = line.speaker {
-                Text(speaker.portrait).font(.title2).frame(width: 40, height: 40)
-                    .background(Tokens.palette.card.color, in: Circle())
-                    .overlay(Circle().strokeBorder(Color.yapBorder)).accessibilityHidden(true)
-            }
+            Group {
+                if let speaker {
+                    Circle().fill(Color.yapMutedSurface)
+                        .overlay {
+                            if let face { Image(uiImage: face).resizable() }
+                            else { Text(speaker.name.prefix(1)).font(.headline).foregroundStyle(Color.yapMuted) }
+                        }
+                        .clipShape(Circle())
+                } else { Color.clear }
+            }.frame(width: 40, height: speaker == nil ? 0 : 40).accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 4) {
-                HStack(spacing: 4) {
-                    Text(line.speaker?.label ?? controls.narrator).font(.subheadline.weight(.semibold))
-                    Spacer(minLength: 0)
-                    Button(action: translate) {
-                        Image(systemName: "translate").frame(width: 44, height: 44).contentShape(Rectangle())
-                    }.accessibilityLabel(controls.translate)
-                    Button { speech.toggle(key, line: line) } label: {
-                        Image(systemName: playing ? "stop.fill" : "speaker.wave.2.fill")
-                            .frame(width: 44, height: 44).contentShape(Rectangle())
-                    }.accessibilityLabel(playing ? controls.stop : controls.play)
-                }.buttonStyle(.plain).foregroundStyle(Color.yapMuted)
-                StoryText(line: line)
-                if let translation = line.translation {
-                    Divider().padding(.vertical, 4)
-                    Text(translation).foregroundStyle(Color.yapMuted)
+                if let speaker {
+                    Text(speaker.name).font(.footnote.weight(.semibold)).foregroundStyle(Color.yapMuted).padding(.horizontal, 4)
                 }
-                if speech.failed == key { Text(controls.unavailable).font(.footnote).foregroundStyle(Color.yapMuted) }
-            }
-            .padding(.horizontal, 16).padding(.bottom, 12).padding(.top, 4)
-            .background {
-                let shape = UnevenRoundedRectangle(topLeadingRadius: line.speaker == nil ? 16 : 4,
-                    bottomLeadingRadius: 16, bottomTrailingRadius: 16, topTrailingRadius: 16, style: .continuous)
-                shape.fill(Tokens.palette.card.color.opacity(line.speaker == nil ? 0.85 : 1))
-                    .overlay(shape.strokeBorder(Color.yapBorder.opacity(0.65)))
-                    .shadow(color: .black.opacity(0.06), radius: 2, y: 1)
+                content.storyBubble(.leading, tail: speaker != nil, fill: Color.yapAccent.opacity(0.07))
             }
         }
     }
 }
 
-private struct StoryPrompt: View {
+private struct StoryMessage: View {
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    let line: StoryLineView
+    let face: UIImage?
+    let translate: () -> Void
+    var body: some View {
+        Group {
+            switch line.side {
+            case .Narration: text(hugs: false)
+            case .Theirs: StoryTheirs(speaker: line.speaker, face: face) { text(hugs: true) }
+            case .Yours: text(hugs: true).storyBubble(.trailing, fill: Color.yapAccent.opacity(0.2))
+            }
+        }
+        // Bubbles in a row from one person sit together.
+        .padding(.top, line.side == .Theirs && line.speaker == nil ? 0 : 12)
+        .transition(.storyMessage(line.side == .Yours ? .bottomTrailing : .bottomLeading, reduceMotion: reduceMotion))
+    }
+    private func text(hugs: Bool) -> some View {
+        HStack(alignment: .lastTextBaseline, spacing: 4) {
+            VStack(alignment: .leading, spacing: 4) {
+                StoryText(line: line, hugs: hugs, translate: translate)
+                if let translation = line.translation { Text(translation).foregroundStyle(Color.yapMuted) }
+            }
+            // In the bubble's own margin, so its large target doesn't widen the bubble.
+            AudioButton(request: line.audio, reviewCount: 0).font(.subheadline)
+                .padding(.vertical, -12).padding(.trailing, -12)
+        }
+    }
+}
+
+/// Someone is typing.
+private struct StoryTyping: View {
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    let speaker: StoryCharacter?
+    let face: UIImage?
+    var body: some View {
+        StoryTheirs(speaker: speaker, face: face) {
+            Image(systemName: "ellipsis").font(.title2.bold()).symbolEffect(.variableColor.iterative, isActive: !reduceMotion)
+                .foregroundStyle(Color.yapMuted).frame(height: 28)
+        }
+        .padding(.top, speaker == nil ? 0 : 12)
+        .accessibilityHidden(true)
+        // What they were typing takes its place.
+        .transition(.asymmetric(insertion: .storyMessage(.bottomLeading, reduceMotion: reduceMotion), removal: .identity))
+    }
+}
+
+private extension AnyTransition {
+    static func storyMessage(_ anchor: UnitPoint, reduceMotion: Bool) -> AnyTransition {
+        reduceMotion ? .opacity : .scale(scale: 0.85, anchor: anchor).combined(with: .opacity)
+    }
+}
+
+/// What the player could say, as the bubbles it would become.
+private struct StoryChoices: View {
     let prompt: StoryPromptView
     let send: (StoryEvent) -> Void
-    @State private var focused = false
     var body: some View {
-        StudyCard(spacing: 16, raised: true, inset: 20) {
-            Text(prompt.title).font(.headline).foregroundStyle(Color.yapText).accessibilityAddTraits(.isHeader)
-            VStack(alignment: .leading, spacing: 12) {
-                ForEach(Array(prompt.choices.enumerated()), id: \.offset) { index, choice in
-                    if prompt.choices_tappable {
-                        Button { send(.ChoiceTapped(choice: UInt64(index))) } label: {
-                            label(choice).padding(12).frame(maxWidth: .infinity, alignment: .leading).insetSurface().contentShape(Rectangle())
-                        }.buttonStyle(.plain)
-                    } else {
-                        HStack(alignment: .firstTextBaseline, spacing: 12) {
-                            Text("•").foregroundStyle(Color.yapMuted).accessibilityHidden(true)
-                            label(choice)
-                        }.accessibilityElement(children: .combine)
-                    }
+        VStack(alignment: .trailing, spacing: 8) {
+            Text(prompt.title).font(.footnote.weight(.semibold)).foregroundStyle(Color.yapMuted).padding(.horizontal, 4).accessibilityAddTraits(.isHeader)
+            ForEach(Array(prompt.choices.enumerated()), id: \.offset) { index, choice in
+                let label = VStack(alignment: .leading, spacing: 2) {
+                    Text(choice.text)
+                    if let answer = choice.answer { Text(answer).font(.title3.weight(.semibold)) }
+                }.multilineTextAlignment(.leading).foregroundStyle(Color.yapText)
+                if prompt.choices_tappable {
+                    Button { send(.ChoiceTapped(choice: UInt64(index))) } label: { label.storyBubble(.trailing, border: StrokeStyle(lineWidth: 2)) }.buttonStyle(.plain)
+                } else {
+                    label.storyBubble(.trailing, border: StrokeStyle(lineWidth: 1.5, dash: [5, 4])).accessibilityElement(children: .combine)
                 }
             }
+            if let answers = prompt.show_answers_label {
+                Button { send(.ShowAnswers) } label: {
+                    Text(answers).font(.subheadline.weight(.medium)).underline().foregroundStyle(Color.yapMuted)
+                        .padding(.horizontal, 4).frame(minHeight: 44).contentShape(Rectangle())
+                }.buttonStyle(.plain)
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .trailing).padding(.top, 24)
+        .transition(.opacity)
+    }
+}
+
+/// Where the player types, kept at the bottom of the thread like a messenger's.
+private struct StoryComposer: View {
+    let prompt: StoryPromptView
+    @Binding var focused: Bool
+    let send: (StoryEvent) -> Void
+    var body: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            if let status = prompt.status { Text(status).font(.subheadline).foregroundStyle(Color.yapMuted).padding(.horizontal, 4) }
             HStack(alignment: .bottom, spacing: 8) {
                 SubmissionTextView(text: Binding(get: { prompt.draft }, set: { send(.DraftChanged(text: $0)) }), focused: $focused,
                                    label: prompt.placeholder, editable: prompt.editable, autocorrects: false) { send(.Submit) }
@@ -326,7 +379,7 @@ private struct StoryPrompt: View {
                         }
                     }
                     .padding(.horizontal, 16).padding(.vertical, 10)
-                    .insetSurface(cornerRadius: 22)
+                    .background(Color.yapMutedSurface, in: RoundedRectangle(cornerRadius: 22, style: .continuous))
                     .contentShape(Rectangle()).onTapGesture { focused = true }
                 Button { send(.Submit) } label: {
                     Group {
@@ -334,20 +387,10 @@ private struct StoryPrompt: View {
                     }.foregroundStyle(Color.yapOnAccent).frame(width: 44, height: 44).background(Color.yapAccent, in: Circle())
                 }.buttonStyle(.plain).disabled(!prompt.can_send).opacity(prompt.can_send ? 1 : 0.5).accessibilityLabel(prompt.send_label)
             }
-            if let status = prompt.status { Text(status).font(.subheadline).foregroundStyle(Color.yapMuted) }
-            if let answers = prompt.show_answers_label {
-                Button(answers) { send(.ShowAnswers) }.buttonStyle(.plain).font(.subheadline.weight(.medium)).foregroundStyle(Color.yapMuted)
-            }
         }
         .onChange(of: prompt.status) { _, status in
             if let status { AccessibilityNotification.Announcement(status).post() }
         }
-    }
-    private func label(_ choice: StoryChoiceView) -> some View {
-        VStack(alignment: .leading, spacing: 4) {
-            Text(choice.text).foregroundStyle(Color.yapText)
-            if let answer = choice.answer { Text(answer).foregroundStyle(Color.yapMuted) }
-        }.multilineTextAlignment(.leading)
     }
 }
 
@@ -356,14 +399,19 @@ private struct StoryEnding: View {
     let send: (StoryEvent) -> Void
     let done: () -> Void
     var body: some View {
-        StudyCard(alignment: .center, spacing: 16, raised: true, inset: 20) {
-            Text(ending.title).font(.title2.bold()).foregroundStyle(Color.yapText).accessibilityAddTraits(.isHeader)
+        VStack(spacing: 16) {
+            HStack(spacing: 16) {
+                Capsule().fill(Color.yapBorder).frame(height: 1)
+                Text(ending.title).font(.title3.bold()).foregroundStyle(Color.yapText).fixedSize().accessibilityAddTraits(.isHeader)
+                Capsule().fill(Color.yapBorder).frame(height: 1)
+            }
             VStack(spacing: 8) {
                 Button(action: done) { Text(ending.done_label).frame(maxWidth: .infinity) }
                     .buttonStyle(.borderedProminent).foregroundStyle(Color.yapOnAccent)
                 Button { send(.BackToChoice) } label: { Text(ending.back_label).frame(maxWidth: .infinity) }.buttonStyle(.bordered)
                 Button { send(.Restart) } label: { Text(ending.restart_label).frame(maxWidth: .infinity) }.buttonStyle(.borderless)
             }.controlSize(.large).frame(maxWidth: 320)
-        }
+        }.frame(maxWidth: .infinity).padding(.top, 40)
+            .transition(.opacity)
     }
 }

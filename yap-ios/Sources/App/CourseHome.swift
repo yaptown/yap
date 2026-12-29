@@ -106,7 +106,7 @@ struct CourseHome: View {
                 }
             }
             if DebugHarness.shared.activeScreen == .review, command.hasPrefix("audio-text ") {
-                let request = AudioRequest(request: TtsRequest(text: String(command.dropFirst(11)), language: deck.get_target_language(), is_ssml: false, instructions: nil, speed: 1, verification_hints: []), provider: .Google)
+                let request = AudioRequest(request: TtsRequest(text: String(command.dropFirst(11)), language: deck.get_target_language(), is_ssml: false, instructions: nil, speed: 1, verification_hints: [], voice: nil), provider: .Google)
                 Task {
                     do { try await audio.play(request: request, accessToken: session.accessToken()) }
                     catch { DebugHarness.log("audio-text failed: \(error)") }

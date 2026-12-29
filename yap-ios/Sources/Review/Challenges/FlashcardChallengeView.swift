@@ -244,7 +244,7 @@ private struct SenseView: View {
             if let example = sense.example {
                 HStack(alignment: .top, spacing: 4) {
                     AudioButton(request: AudioRequest(request: TtsRequest(text: example.target, language: host.deck.get_target_language(), is_ssml: false,
-                        instructions: nil, speed: 1, verification_hints: []), provider: .ElevenLabs),
+                        instructions: nil, speed: 1, verification_hints: [], voice: nil), provider: .ElevenLabs),
                         reviewCount: host.deck.get_total_reviews())
                     DefinitionExamples(example: example).frame(minHeight: 44, alignment: .center)
                 }

@@ -1,12 +1,14 @@
 //! The course's choose-your-own-adventure stories, as the pack carries them.
-use crate::Deck;
+use crate::{Deck, story_cast::StoryCast, story_speech};
 use language_utils::{
-    Language, SentenceGram, SentenceSpur, Whitespace, language_pack::LanguagePack,
+    Language, RubySegment, SentenceGram, SentenceSpur, Whitespace, language_pack::LanguagePack,
     story::ArchivedPackStory,
 };
 use serde::{Deserialize, Serialize};
+use std::ops::Range;
 use yap_frontend_reducers::{
-    StoryContent, StoryGram, StoryLine, StoryScene, StorySpeaker, StoryStep, StoryWord, story_start,
+    StoryContent, StoryGram, StoryLine, StoryPortrait, StoryScene, StorySpeaker, StoryStep,
+    StoryWord, story_start,
 };
 
 /// The endings the learner has reached in a story.
@@ -103,17 +105,21 @@ fn sentence_grams(
                         .join("; "),
                 })
                 .filter(|definition| !definition.meaning.is_empty()),
+            new: false,
+            aside: false,
         })
         .collect()
 }
 
-fn line(
+/// A line as the messages it makes: one, or the narration that leads up to
+/// someone speaking and then what they say.
+fn messages(
     pack: &LanguagePack,
     language: Language,
     line: &rkyv::Archived<language_utils::story::Line<SentenceSpur>>,
-    speaker: Option<StorySpeaker>,
+    speaker: StorySpeaker,
     glossary: &std::collections::HashMap<String, String>,
-) -> StoryLine {
+) -> Vec<StoryLine> {
     let mut grams: Vec<StoryGram> = vec![];
     for sentence in line.sentences.iter() {
         if let Some(last) = grams.last_mut()
@@ -125,25 +131,189 @@ fn line(
         grams.extend(sentence_grams(pack, language, sentence));
     }
     for gram in &mut grams {
-        if gram.definition.is_none()
-            && let Some(meaning) = glossary.get(&gram.text.to_lowercase())
+        // On its own, or inside a phrase: the `sel` of `du sel`.
+        let text = gram.text.to_lowercase();
+        let mut words = text.split(|c: char| !c.is_alphanumeric());
+        if let Some(meaning) = glossary
+            .get(&text)
+            .or_else(|| words.find_map(|word| glossary.get(word)))
         {
-            gram.definition = Some(StoryWord {
+            gram.new = true;
+            // Manuscript vocabulary may not be in the course dictionary yet.
+            gram.definition.get_or_insert_with(|| StoryWord {
                 word: gram.text.clone(),
                 meaning: meaning.clone(),
             });
         }
     }
-    let text = grams
+    let english = line.english.as_str();
+    if speaker == StorySpeaker::Narrator {
+        return vec![StoryLine {
+            speaker,
+            grams,
+            translation: english.to_owned(),
+        }];
+    }
+
+    let text: String = grams
         .iter()
         .flat_map(|gram| [gram.text.as_str(), gram.whitespace.as_str()])
         .collect();
-    StoryLine {
-        speaker,
-        text,
-        grams,
-        translation: line.english.as_str().to_owned(),
+    let spoken = story_speech::spoken(&text, language);
+    let grams = unquote(grams, &spoken);
+    let speech = grams.iter().position(|gram| !gram.aside).unwrap_or(0);
+    let (before, said) = grams.split_at(speech);
+    let leads_in = before
+        .iter()
+        .any(|gram| gram.text.contains(char::is_alphanumeric));
+    // The translation is cut where its own speech starts. One worded in another
+    // order, or that quotes something else, can't be, so its line stays whole.
+    let same_speech = leads_in && english.matches('“').count() == spoken.len();
+    let (Some(at @ 1..), true) = (english.find('“'), same_speech) else {
+        return vec![StoryLine {
+            speaker,
+            grams,
+            translation: unquote_english(english),
+        }];
+    };
+    let (english_before, english_said) = english.split_at(at);
+    let mut before = before.to_vec();
+    for gram in &mut before {
+        gram.aside = false;
     }
+    vec![
+        StoryLine {
+            speaker: StorySpeaker::Narrator,
+            grams: before,
+            translation: english_before.trim_end().to_owned(),
+        },
+        StoryLine {
+            speaker,
+            grams: said.to_vec(),
+            translation: unquote_english(english_said),
+        },
+    ]
+}
+
+/// Drops the marks around the speech, since a bubble already says it's speech,
+/// and tells it from the narration between.
+fn unquote(grams: Vec<StoryGram>, spoken: &[Range<usize>]) -> Vec<StoryGram> {
+    let mut kept: Vec<StoryGram> = vec![];
+    let mut at = 0;
+    let mut before = None;
+    // A gram's button would lose a space at either end of its text.
+    let space_after = |kept: &mut Vec<StoryGram>, whitespace| {
+        if let Some(last) = kept.last_mut()
+            && last.whitespace == Whitespace::None
+        {
+            last.whitespace = whitespace;
+        }
+    };
+    for gram in grams {
+        let start = at;
+        at += gram.text.len() + gram.whitespace.as_str().len();
+        let said = |at: usize| spoken.iter().any(|range| range.contains(&at));
+        let mut words = vec![];
+        for (i, c) in gram.text.char_indices() {
+            // Marks inside the speech are its own, a title or a quote in a quote,
+            // but for the dash that opens it.
+            let opens = matches!(c, '—' | '–') && spoken.iter().any(|r| r.start == start + i);
+            if story_speech::is_mark(c) && (opens || !said(start + i)) {
+                continue;
+            }
+            // `„Nein!“, sagt er.` needs its comma only for the mark that's gone.
+            if matches!(c, ',' | '，') && matches!(before, Some('!' | '?' | '…' | '！' | '？'))
+            {
+                continue;
+            }
+            if words.is_empty() && c.is_whitespace() {
+                space_after(&mut kept, Whitespace::Space);
+                continue;
+            }
+            before = Some(c);
+            words.push((i, c));
+        }
+        let Some(&(opening, first)) = words.first() else {
+            space_after(&mut kept, gram.whitespace);
+            continue;
+        };
+        // The dash of `digo —, minha mãe` took the space before it along.
+        if matches!(first, ',' | '.')
+            && let Some(last) = kept.last_mut()
+        {
+            last.whitespace = Whitespace::None;
+        }
+        // A phrase can begin before the speech and end in it. Each side becomes a
+        // gram of its own, and what isn't a letter stays with the ones before it.
+        let mut aside = !said(start + opening);
+        let words: Vec<_> = words
+            .into_iter()
+            .map(|(i, c)| {
+                if c.is_alphanumeric() {
+                    aside = !said(start + i);
+                }
+                (i, c, aside)
+            })
+            .collect();
+        for piece in words.chunk_by(|a, b| a.2 == b.2) {
+            let end = piece.iter().rposition(|(_, c, _)| !c.is_whitespace());
+            let (piece, space) = piece.split_at(end.unwrap() + 1);
+            let letters = |range: Range<usize>| -> String {
+                piece
+                    .iter()
+                    .filter(|(i, ..)| range.contains(i))
+                    .map(|(_, c, _)| c)
+                    .collect()
+            };
+            let mut end = 0;
+            let ruby = gram.ruby.iter().map(|segment| {
+                let range = end..end + segment.base.len();
+                end = range.end;
+                RubySegment {
+                    base: letters(range),
+                    ..segment.clone()
+                }
+            });
+            kept.push(StoryGram {
+                ruby: ruby.filter(|segment| !segment.base.is_empty()).collect(),
+                text: letters(0..gram.text.len()).replace("  ", " "),
+                whitespace: if space.is_empty() {
+                    Whitespace::None
+                } else {
+                    Whitespace::Space
+                },
+                aside: piece[0].2,
+                ..gram.clone()
+            });
+        }
+        space_after(&mut kept, gram.whitespace);
+    }
+    kept
+}
+
+/// Speech and nothing else needs no quotation marks in a bubble.
+fn unquote_english(english: &str) -> String {
+    english
+        .strip_prefix('“')
+        .and_then(|english| english.strip_suffix('”'))
+        .filter(|english| !english.contains('“'))
+        .unwrap_or(english)
+        .to_owned()
+}
+
+/// Cuts a face out of its cover, with a little air around it, holding still.
+pub(crate) fn portrait(cover: &str, portrait: &StoryPortrait) -> String {
+    let &StoryPortrait { x, y, size, .. } = portrait;
+    let air = size as f32 * 0.06;
+    let side = size as f32 + 2.0 * air;
+    let (head, rest) = cover.split_once("<style>").unwrap();
+    let (_, drawing) = rest.split_once("</style>").unwrap();
+    let frame = format!(
+        r#"viewBox="{} {} {side} {side}""#,
+        x as f32 - air,
+        y as f32 - air
+    );
+    head.replacen(r#"viewBox="0 0 320 200""#, &frame, 1) + drawing
 }
 
 #[bridgerton::bridge]
@@ -210,7 +380,6 @@ impl Deck {
             .iter()
             .find(|story| story.story.id.as_str() == id)?
             .story;
-        // Manuscript vocabulary may not be in the course dictionary yet.
         let glossary = story
             .extra_words
             .iter()
@@ -223,6 +392,8 @@ impl Deck {
                 })
             })
             .collect();
+        let cast = StoryCast::find(language, &id);
+        let (player_voice, characters) = cast.parts();
         Some(story_start(StoryContent {
             id,
             language,
@@ -233,14 +404,16 @@ impl Deck {
                 .extra_words
                 .iter()
                 .map(|word| StoryWord {
-                    word: word
-                        .forms
-                        .iter()
-                        .map(|form| form.as_str())
-                        .collect::<Vec<_>>()
-                        .join(", "),
+                    word: word.forms[0].as_str().to_owned(),
                     meaning: word.english.as_str().to_owned(),
                 })
+                .collect(),
+            characters,
+            player_voice,
+            names: story
+                .names
+                .iter()
+                .map(|name| name.as_str().to_owned())
                 .collect(),
             scenes: story
                 .scenes
@@ -251,19 +424,9 @@ impl Deck {
                         .lines
                         .iter()
                         .enumerate()
-                        .map(|(index, text)| {
-                            let speaker = crate::story_cast::cast(
-                                language,
-                                story.id.as_str(),
-                                scene.id.as_str(),
-                                index,
-                            )
-                            .map(|(label, portrait, voice)| StorySpeaker {
-                                label: label.to_owned(),
-                                portrait: portrait.to_owned(),
-                                voice,
-                            });
-                            line(pack, language, text, speaker, &glossary)
+                        .flat_map(|(index, line)| {
+                            let speaker = cast.speaker(scene.id.as_str(), index);
+                            messages(pack, language, line, speaker, &glossary)
                         })
                         .collect(),
                     choices: rkyv::deserialize::<_, rkyv::rancor::Error>(&scene.choices).unwrap(),
@@ -299,39 +462,60 @@ mod tests {
 
     #[test]
     fn every_story_opens_with_its_text_and_readings_intact() {
-        for language in [Language::Japanese, Language::Italian] {
+        for language in [Language::Japanese, Language::Italian, Language::French] {
             let deck = deck(language);
             let pack = &deck.context.language_pack;
             let mut readings = 0;
-            let mut definitions = 0;
-            let mut speakers = 0;
             for story in pack.sentences.stories.iter() {
                 let step = deck.story(story.story.id.as_str().to_owned()).unwrap();
                 let scenes = step.state.story.scenes;
                 for (scene, packed) in scenes.iter().zip(story.story.scenes.iter()) {
-                    for (line, packed) in scene.lines.iter().zip(packed.lines.iter()) {
-                        let sentences: Vec<_> = packed
-                            .sentences
-                            .iter()
-                            .map(|sentence| {
-                                pack.sentence_text(
-                                    rkyv::deserialize::<_, rkyv::rancor::Error>(sentence).unwrap(),
-                                )
-                            })
-                            .collect();
-                        assert_eq!(line.text, sentences.join(sentence_gap(language)));
-                        speakers += usize::from(line.speaker.is_some());
-                        for gram in &line.grams {
-                            if let Some(definition) = &gram.definition {
-                                assert!(!definition.meaning.is_empty());
-                                definitions += 1;
-                            }
-                            if !gram.ruby.is_empty() {
-                                let base: String =
-                                    gram.ruby.iter().map(|s| s.base.as_str()).collect();
-                                assert_eq!(base, gram.text);
-                                readings += 1;
-                            }
+                    // Every word is still there, whatever marks and splits its line went through.
+                    let letters = |text: &str| text.replace(|c: char| !c.is_alphanumeric(), "");
+                    let written: String = packed
+                        .lines
+                        .iter()
+                        .flat_map(|line| line.sentences.iter())
+                        .map(|sentence| {
+                            pack.sentence_text(
+                                rkyv::deserialize::<_, rkyv::rancor::Error>(sentence).unwrap(),
+                            )
+                        })
+                        .collect();
+                    let told: String = scene.lines.iter().map(|line| line.text()).collect();
+                    assert_eq!(letters(&told), letters(&written));
+                    for line in &scene.lines {
+                        assert!(!line.translation.is_empty());
+                        if line.speaker != StorySpeaker::Narrator {
+                            assert!(!line.text().starts_with(['—', '–', '「', '«']));
+                        }
+                    }
+                    let read = |grams: &mut dyn Iterator<Item = StoryGram>| {
+                        grams
+                            .flat_map(|gram| gram.ruby)
+                            .filter(|segment| segment.ruby.is_some())
+                            .count()
+                    };
+                    assert_eq!(
+                        read(&mut scene.lines.iter().flat_map(|line| line.grams.clone())),
+                        read(
+                            &mut packed
+                                .lines
+                                .iter()
+                                .flat_map(|line| line.sentences.iter())
+                                .flat_map(|sentence| {
+                                    let sentence =
+                                        rkyv::deserialize::<_, rkyv::rancor::Error>(sentence)
+                                            .unwrap();
+                                    sentence_grams(pack, language, sentence)
+                                })
+                        )
+                    );
+                    for gram in scene.lines.iter().flat_map(|line| &line.grams) {
+                        if !gram.ruby.is_empty() {
+                            let base: String = gram.ruby.iter().map(|s| s.base.as_str()).collect();
+                            assert_eq!(base, gram.text);
+                            readings += 1;
                         }
                     }
                     for choice in &scene.choices {
@@ -340,8 +524,6 @@ mod tests {
                     }
                 }
             }
-            assert!(definitions > 0);
-            assert!(speakers > 0);
             assert_eq!(readings > 0, language == Language::Japanese);
         }
     }

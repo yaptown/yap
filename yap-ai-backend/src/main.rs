@@ -13,7 +13,7 @@ use axum_extra::{
 use base64::Engine;
 use jsonwebtoken::{Algorithm, DecodingKey, Validation, decode};
 use language_utils::{
-    Language, TtsProvider, TtsRequest, autograde, clip_url,
+    CastVoice, Language, Sex, TtsProvider, TtsRequest, autograde, clip_url,
     profile::{
         FollowRequest, FollowResponse, FollowStatus, GetProfileQuery, Profile,
         UpdateLanguageStatsRequest, UpdateLanguageStatsResponse, UpdateProfileRequest,
@@ -160,8 +160,12 @@ fn fallback_chain(
     // has no speaking-rate control, so a slowed request it won would come
     // back at full speed, quietly dropping the one thing the learner asked
     // for. Substituting a voice is fine; substituting the request is not.
+    // It also has one voice per language here, so it can't play a cast part;
+    // Google's Chirp voices are Gemini's by the same names.
     let honors_request = |provider: &TtsProvider| match provider {
-        TtsProvider::ElevenLabs => (request.speed - 1.0).abs() <= f64::EPSILON,
+        TtsProvider::ElevenLabs => {
+            request.voice.is_none() && (request.speed - 1.0).abs() <= f64::EPSILON
+        }
         _ => true,
     };
 
@@ -615,6 +619,10 @@ async fn google_synthesize(request: &TtsRequest) -> Result<Option<Vec<u8>>, Synt
     let api_key = std::env::var("GOOGLE_CLOUD_API_KEY").map_err(|_| SynthError::Unsupported)?;
 
     let (language_code, voice_name) = request.language.google_tts_voice();
+    let voice_name = match request.voice {
+        Some(voice) => format!("{language_code}-Chirp3-HD-{}", cast_voice_name(voice)),
+        None => voice_name.to_string(),
+    };
 
     // One attempt per call: `synthesize_checked_bytes` owns the retry budget now, so
     // leaving the library's own loop enabled would multiply the two.
@@ -623,7 +631,7 @@ async fn google_synthesize(request: &TtsRequest) -> Result<Option<Vec<u8>>, Synt
         .synthesize(&google_speech::GoogleTtsRequest {
             text: request.text.clone(),
             language_code: language_code.to_string(),
-            voice_name: voice_name.to_string(),
+            voice_name,
             speed: request.speed,
             is_ssml: request.is_ssml,
         })
@@ -686,7 +694,10 @@ async fn gemini_synthesize(
     let gemini_request = google_speech::gemini::GeminiTtsRequest {
         style: gemini_tts_style(request),
         text: request.text.clone(),
-        voice: GEMINI_TTS_VOICE.to_string(),
+        voice: request
+            .voice
+            .map_or(GEMINI_TTS_VOICE, cast_voice_name)
+            .to_string(),
         language: request.language.tts_locale().to_string(),
     };
     match client.synthesize(&gemini_request).await {
@@ -767,6 +778,27 @@ fn wrap_pcm_in_wav(
 /// The Gemini voice the app's sentence audio uses. The cue clips in the
 /// language packs pick their own (see generate-data).
 const GEMINI_TTS_VOICE: &str = "Zephyr";
+
+/// The voices that play a story's cast, easiest to tell apart first. Gemini and
+/// Google's Chirp 3 HD share them.
+fn cast_voice_name(voice: CastVoice) -> &'static str {
+    let voices = match voice.sex {
+        Sex::Female => [
+            "Zephyr", "Gacrux", "Leda", "Kore", "Sulafat", "Despina", "Aoede", "Autonoe",
+        ],
+        Sex::Male => [
+            "Charon",
+            "Puck",
+            "Algieba",
+            "Fenrir",
+            "Orus",
+            "Achird",
+            "Iapetus",
+            "Enceladus",
+        ],
+    };
+    voices[usize::from(voice.index) % voices.len()]
+}
 
 /// Delivery metadata, separate from the transcript, in the text's own
 /// language (see [`Language::tts_direction`]). Gemini has no rate parameter,
@@ -2336,6 +2368,7 @@ mod tests {
                 speed: 1.0,
                 is_ssml: false,
                 verification_hints: vec![],
+                voice: None,
             };
             assert_eq!(
                 gemini_tts_style(&request),
@@ -2355,6 +2388,7 @@ mod tests {
             speed: 1.2,
             is_ssml: false,
             verification_hints: vec![],
+            voice: None,
         };
         assert_eq!(
             gemini_tts_style(&request),
@@ -2524,6 +2558,7 @@ mod tests {
             instructions: None,
             speed: 1.0,
             verification_hints: Vec::new(),
+            voice: None,
         }
     }
 
@@ -2610,6 +2645,19 @@ mod tests {
         assert!(chain.contains(&TtsProvider::ElevenLabs));
     }
 
+    #[test]
+    fn a_cast_part_is_only_played_by_providers_with_a_voice_for_it() {
+        let mut request = tts_request("bonjour");
+        request.voice = Some(CastVoice {
+            sex: Sex::Male,
+            index: 1,
+        });
+        assert_eq!(
+            fallback_chain(TtsProvider::Gemini, &INTERACTIVE_FALLBACKS, &request),
+            [TtsProvider::Gemini, TtsProvider::Google]
+        );
+    }
+
     /// The best-effort pick, exercised without touching the network. Ordering
     /// is the whole point: an earlier version took the primary's first reject
     /// unconditionally, which handed back silence whenever the requested
@@ -2655,6 +2703,7 @@ mod tests {
             instructions: None,
             speed: 1.0,
             verification_hints: Vec::new(),
+            voice: None,
         })
         .unwrap();
 

@@ -259,6 +259,7 @@ mod tests {
             instructions: None,
             speed: 1.0,
             verification_hints: Vec::new(),
+            voice: None,
         }
     }
 

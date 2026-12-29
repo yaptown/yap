@@ -52,27 +52,26 @@ struct Drawing: UIViewRepresentable {
     func updateUIView(_ view: DrawingView, context: Context) {}
 }
 
-/// Draws 8:5 drawings as images, one after another in a single web view.
+/// Draws drawings as images, one after another in a single web view.
 @MainActor final class DrawingStills: NSObject, WKNavigationDelegate {
     private lazy var web: WKWebView = {
-        let web = WKWebView.forDrawings(size: CGSize(width: 320, height: 200))
+        let web = WKWebView.forDrawings()
         web.navigationDelegate = self
         return web
     }()
     private var last: Task<UIImage?, Never>?
     private var loading: CheckedContinuation<Void, Never>?
 
-    func image(_ svg: String) async -> UIImage? {
+    func image(_ svg: String, size: CGSize = CGSize(width: 200, height: 125)) async -> UIImage? {
         let task = Task { [last] in
             _ = await last?.value
+            web.frame.size = size
             await withCheckedContinuation {
                 loading = $0
                 // The style only holds the animation.
                 web.load(drawing: svg.replacing(/<style>.*?<\/style>/.dotMatchesNewlines(), with: ""))
             }
-            let snapshot = WKSnapshotConfiguration()
-            snapshot.snapshotWidth = 200
-            return try? await web.takeSnapshot(configuration: snapshot)
+            return try? await web.takeSnapshot(configuration: nil)
         }
         last = task
         return await task.value

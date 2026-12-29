@@ -207,7 +207,7 @@ struct TranscriptionChallengeView: View {
         HStack(spacing: 12) {
             Text(verdict.compare_label).font(.subheadline.weight(.medium))
             AudioButton(request: AudioRequest(request: TtsRequest(text: verdict.compare.map { $0 + ";" }.joined(separator: " "),
-                language: screen.target_language, is_ssml: false, instructions: nil, speed: 0.8, verification_hints: []), provider: .Google),
+                language: screen.target_language, is_ssml: false, instructions: nil, speed: 0.8, verification_hints: [], voice: nil), provider: .Google),
                 reviewCount: screen.total_reviews)
             Text(verdict.compare.joined(separator: ",  ")).fontWeight(.medium).frame(maxWidth: .infinity)
         }.padding(.horizontal, 12).padding(.vertical, 4)

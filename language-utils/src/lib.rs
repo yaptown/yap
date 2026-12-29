@@ -5152,6 +5152,30 @@ pub struct TtsRequest {
     /// pack's NLP tags; the backend has no way to find proper nouns itself.
     #[serde(default, skip_serializing_if = "Vec::is_empty")]
     pub verification_hints: Vec<String>,
+    /// Who says it, where that matters. The default voice otherwise.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub voice: Option<CastVoice>,
+}
+
+#[bridgerton::bridge(transparent)]
+#[derive(
+    serde::Serialize, serde::Deserialize, Debug, Clone, Copy, PartialEq, schemars::JsonSchema,
+)]
+pub enum Sex {
+    Female,
+    Male,
+}
+
+/// A part to be spoken, whoever the speech provider is: the first woman, the
+/// second man. Each provider keeps its own list of voices to give the parts.
+#[bridgerton::bridge(transparent)]
+#[derive(
+    serde::Serialize, serde::Deserialize, Debug, Clone, Copy, PartialEq, schemars::JsonSchema,
+)]
+pub struct CastVoice {
+    pub sex: Sex,
+    /// Which one of that sex, from zero.
+    pub index: u8,
 }
 
 fn default_speed() -> f64 {
@@ -5172,6 +5196,7 @@ impl TtsRequest {
             instructions: None,
             speed: 1.0,
             verification_hints,
+            voice: None,
         }
     }
 }
@@ -5253,9 +5278,15 @@ pub fn tts_cache_filename(request: &TtsRequest, provider: &TtsProvider) -> Strin
     // single words from the pack) and length-prefixed like the other
     // free-form fields, so ["a", "b"] can't collide with ["a b"].
     let hints = request.verification_hints.join("\u{1f}");
+    // Absent rather than empty without one, so the clips that came before
+    // voices were cast keep their keys.
+    let voice = request
+        .voice
+        .map(|voice| format!("|{:?}{}", voice.sex, voice.index))
+        .unwrap_or_default();
     let cache_text = format!(
         "r{revision}|{provider:?}|{language}|{speed}|{is_ssml}\
-         |{tlen}:{text}|{itag}{ilen}:{instructions}|{hlen}:{hints}",
+         |{tlen}:{text}|{itag}{ilen}:{instructions}|{hlen}:{hints}{voice}",
         revision = synthesis_revision(provider),
         language = request.language.tts_name(),
         speed = request.speed,
@@ -5322,6 +5353,7 @@ mod tts_cache_key_tests {
             instructions: None,
             speed: 1.0,
             verification_hints: vec![],
+            voice: None,
         }
     }
 
@@ -5386,6 +5418,13 @@ mod tts_cache_key_tests {
             },
             TtsRequest {
                 verification_hints: vec!["Bonjour".into()],
+                ..base.clone()
+            },
+            TtsRequest {
+                voice: Some(CastVoice {
+                    sex: Sex::Female,
+                    index: 0,
+                }),
                 ..base.clone()
             },
         ];
