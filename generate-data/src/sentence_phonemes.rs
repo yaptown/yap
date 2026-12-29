@@ -432,10 +432,10 @@ mod tests {
     use language_utils::sentence_phonemes;
 
     #[test]
-    fn a_dictionary_phrase_must_realize_every_requested_reading() {
+    fn a_supplied_reading_outranks_a_dictionary_phrase() {
         let text = "На этой улице построили новые дома.";
         let start = text.find("дома").unwrap();
-        for (reading, valid) in [("d ʌ m ˈɑ", true), ("d ˈo m a", false)] {
+        for reading in ["d ʌ m ˈɑ", "d ˈo m a"] {
             let readings = [g2p::Reading {
                 start,
                 end: start + "дома".len(),
@@ -445,10 +445,13 @@ mod tests {
                 readings: &readings,
                 words: &[],
             };
-            assert_eq!(
-                phonemize_with_hints(g2p::Language::Russian, text, &hints, &[], &[]).is_ok(),
-                valid
-            );
+            let phonemized =
+                phonemize_with_hints(g2p::Language::Russian, text, &hints, &[], &[]).unwrap();
+            let tokens: Vec<_> = tokens(&phonemized)
+                .iter()
+                .map(|(_, t)| t.to_string())
+                .collect();
+            assert!(tokens.join(" ").ends_with(reading), "{tokens:?}");
         }
     }
 

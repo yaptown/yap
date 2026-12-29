@@ -2345,8 +2345,8 @@ dependencies = [
 
 [[package]]
 name = "g2p"
-version = "0.10.1"
-source = "git+https://github.com/anchpop/g2p?rev=be594c303c0e0cc626a9d26613349fbebafb136c#be594c303c0e0cc626a9d26613349fbebafb136c"
+version = "0.10.2"
+source = "git+https://github.com/anchpop/g2p?rev=57debce94bfa4f60872c6bec7c080ab858a11f51#57debce94bfa4f60872c6bec7c080ab858a11f51"
 dependencies = [
  "cmake",
  "dirs",
@@ -2368,7 +2368,7 @@ dependencies = [
 [[package]]
 name = "g2p-types"
 version = "0.5.1"
-source = "git+https://github.com/anchpop/g2p?rev=be594c303c0e0cc626a9d26613349fbebafb136c#be594c303c0e0cc626a9d26613349fbebafb136c"
+source = "git+https://github.com/anchpop/g2p?rev=57debce94bfa4f60872c6bec7c080ab858a11f51#57debce94bfa4f60872c6bec7c080ab858a11f51"
 dependencies = [
  "serde",
  "unicode-normalization",
@@ -3796,7 +3796,7 @@ checksum = "09edd9e8b54e49e587e4f6295a7d29c3ea94d469cb40ab8ca70b288248a81db2"
 [[package]]
 name = "lexide"
 version = "0.5.0"
-source = "git+https://github.com/anchpop/lexide.git?rev=b7eb84ec39a77df2444cfb9b4f53a0117e555bf3#b7eb84ec39a77df2444cfb9b4f53a0117e555bf3"
+source = "git+https://github.com/anchpop/lexide.git?rev=39ac211f131b770accce68d04672afb78cf4131f#39ac211f131b770accce68d04672afb78cf4131f"
 dependencies = [
  "anyhow",
  "async-stream",
@@ -3823,7 +3823,7 @@ dependencies = [
 [[package]]
 name = "lexide-tts"
 version = "0.1.0"
-source = "git+https://github.com/anchpop/lexide.git?rev=b7eb84ec39a77df2444cfb9b4f53a0117e555bf3#b7eb84ec39a77df2444cfb9b4f53a0117e555bf3"
+source = "git+https://github.com/anchpop/lexide.git?rev=39ac211f131b770accce68d04672afb78cf4131f#39ac211f131b770accce68d04672afb78cf4131f"
 dependencies = [
  "libm",
  "serde",
@@ -3835,7 +3835,7 @@ dependencies = [
 [[package]]
 name = "lexide-types"
 version = "0.1.1"
-source = "git+https://github.com/anchpop/lexide.git?rev=b7eb84ec39a77df2444cfb9b4f53a0117e555bf3#b7eb84ec39a77df2444cfb9b4f53a0117e555bf3"
+source = "git+https://github.com/anchpop/lexide.git?rev=39ac211f131b770accce68d04672afb78cf4131f#39ac211f131b770accce68d04672afb78cf4131f"
 dependencies = [
  "serde",
  "serde_plain",

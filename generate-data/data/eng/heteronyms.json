@@ -2368,6 +2368,24 @@
    "reading": "ɡ ɹ ˈæ dʒ uː ˌeɪ t s"
   }
  ],
+ "has": [
+  {
+   "gloss": "verb (has a dog, has to), said in full; the auxiliary (has eaten) is left to espeak",
+   "pos": [
+    "VERB"
+   ],
+   "reading": "h ˌæ z"
+  }
+ ],
+ "have": [
+  {
+   "gloss": "verb (have lunch, have to), said in full; the auxiliary (have eaten) is left to espeak",
+   "pos": [
+    "VERB"
+   ],
+   "reading": "h ˌæ v"
+  }
+ ],
  "house": [
   {
    "gloss": "noun",

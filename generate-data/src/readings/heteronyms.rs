@@ -108,6 +108,9 @@ impl Heteronyms {
         {
             return Resolution::None;
         }
+        if said_in_full(words, i) {
+            return Resolution::None;
+        }
         let (pos, lemma) = tag(word);
         let capitalized = word.text.starts_with(char::is_uppercase);
         let mut candidates: Vec<&Entry> = entries
@@ -139,6 +142,25 @@ impl Heteronyms {
                 None => Resolution::Ask(candidates),
             },
         }
+    }
+}
+
+/// Is this a "have" or "has" that espeak never reduces, so that its own stress
+/// should stand? It takes every "have" right after a modal or "not" for the
+/// auxiliary ("should've lunch"), and every "has" but a clause's last ("she
+/// h'z a dog").
+fn said_in_full(words: &[Literal<String>], i: usize) -> bool {
+    match words[i].word.text.to_lowercase().as_str() {
+        "have" => !i.checked_sub(1).is_some_and(|j| {
+            matches!(
+                words[j].word.text.to_lowercase().as_str(),
+                "should" | "could" | "would" | "must" | "might" | "may" | "not" | "n't" | "n’t"
+            )
+        }),
+        "has" => words
+            .get(i + 1)
+            .is_none_or(|next| !next.word.text.contains(char::is_alphanumeric)),
+        _ => false,
     }
 }
 
@@ -549,6 +571,25 @@ mod tests {
         // A tag the table does not list is left to espeak.
         assert_eq!(resolve("the/DET live/INTJ", "live"), None);
         assert_eq!(resolve("the/DET cat/NOUN", "cat"), None);
+    }
+
+    #[test]
+    fn the_verb_have_is_said_in_full_where_espeak_would_reduce_it() {
+        for (spec, word, reading) in [
+            (
+                "we/PRON should/AUX have/VERB lunch/NOUN",
+                "have",
+                Some("h ˌæ v"),
+            ),
+            ("ca/AUX n't/PART have/VERB it/PRON", "have", Some("h ˌæ v")),
+            ("we/PRON should/AUX have/AUX eaten/VERB", "have", None),
+            ("we/PRON have/VERB lunch/NOUN", "have", None),
+            ("she/PRON has/VERB a/DET dog/NOUN", "has", Some("h ˌæ z")),
+            ("she/PRON has/AUX eaten/VERB", "has", None),
+            ("all/PRON she/PRON has/VERB ./SYM", "has", None),
+        ] {
+            assert_eq!(resolve(spec, word).as_deref(), reading, "{spec}");
+        }
     }
 
     #[test]

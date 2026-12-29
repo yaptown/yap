@@ -71,7 +71,7 @@ abort-signal = "0.1.0"
 # the renderer, not an assertion that a deployed model used identical labels;
 # corpus response keys separate actual WAV content and exact target sequences.
 # Needs cmake + a C compiler to build the embedded espeak fork.
-g2p = { git = "https://github.com/anchpop/g2p", rev = "be594c303c0e0cc626a9d26613349fbebafb136c" }
+g2p = { git = "https://github.com/anchpop/g2p", rev = "57debce94bfa4f60872c6bec7c080ab858a11f51" }
 xxhash-rust = { version = "0.8.15", features = ["xxh3", "const_xxh3"] }
 indexmap = { version = "2" }
 chrono = "0.4.44"
@@ -86,10 +86,10 @@ wasm-logger = "0.2.0"
 unicode-normalization = "0.1.25"
 # Shared browser/native named locks.
 weblocks = { git = "https://github.com/anchpop/weblocks", rev = "b4e7db5af829e357ab67407609e1fb896ee30cde" }
-lexide = { git = "https://github.com/anchpop/lexide.git", rev = "b7eb84ec39a77df2444cfb9b4f53a0117e555bf3", default-features = false }
-lexide-types = { git = "https://github.com/anchpop/lexide.git", rev = "b7eb84ec39a77df2444cfb9b4f53a0117e555bf3" }
+lexide = { git = "https://github.com/anchpop/lexide.git", rev = "39ac211f131b770accce68d04672afb78cf4131f", default-features = false }
+lexide-types = { git = "https://github.com/anchpop/lexide.git", rev = "39ac211f131b770accce68d04672afb78cf4131f" }
 # Pizza, the on-device voice for when there is no network.
-lexide-tts = { git = "https://github.com/anchpop/lexide.git", rev = "b7eb84ec39a77df2444cfb9b4f53a0117e555bf3" }
+lexide-tts = { git = "https://github.com/anchpop/lexide.git", rev = "39ac211f131b770accce68d04672afb78cf4131f" }
 indicatif = "0.18"
 
 [workspace.dependencies.rkyv]
