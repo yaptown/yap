@@ -297,7 +297,7 @@ pub(super) fn finish(
     if tysm::measurement::enabled() {
         return Ok(());
     }
-    // Retain full evidence across reruns too: temporary IDs are interpreted
+    // Record the hierarchy with each label: temporary IDs are interpreted
     // against the exact hierarchy C saw, not the subsequently compacted file.
     let mut file =
         std::io::BufWriter::new(std::fs::OpenOptions::new().create(true).append(true).open(

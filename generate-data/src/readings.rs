@@ -916,6 +916,13 @@ impl CorpusReadings {
             manual_sentences: manual_sentences.iter().map(|&s| s.to_owned()).collect(),
             ..Default::default()
         };
+        // Stages append to these logs, which hold one full run: a rerun derives
+        // the same evidence again from cached responses.
+        if data.sample.is_none() && !tysm::measurement::enabled() {
+            for log in ["hierarchies", "occurrence-rounds", "occurrences"] {
+                std::fs::File::create(format!(".cache/readings/{}-{log}.jsonl", language.code()))?;
+            }
+        }
         let groups = corpus_groups(language, app, restricted, interners);
         data.annotate(language, &groups, store).await?;
         Ok(data)
