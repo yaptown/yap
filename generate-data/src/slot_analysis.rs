@@ -422,18 +422,43 @@ fn children_of(tokens: &[Token], idx: usize) -> impl Iterator<Item = usize> + '_
         .map(|(j, _)| j)
 }
 
+/// Whether a pattern still requires a word that hangs off a placeholder. A
+/// placeholder's own parts vanish with it ("quelque" in "quelque chose"), but
+/// a parser also hangs fixed words of the term there: without "like lemonade",
+/// "drink something like lemonade" matches everyone who drinks anything.
+fn kept_under_slot(role: SlotRole, realization: SlotRealization, dep: DependencyRelation) -> bool {
+    match (role, dep) {
+        // The dummy verb's object and adverbs are placeholders too.
+        (SlotRole::InfinitiveComplement, _) => {
+            matches!(dep, DependencyRelation::Mark | DependencyRelation::Case)
+        }
+        (_, DependencyRelation::Case) => realization != SlotRealization::Clitic,
+        _ => !matches!(
+            dep,
+            DependencyRelation::Det
+                | DependencyRelation::DetPoss
+                | DependencyRelation::Fixed
+                | DependencyRelation::Flat
+                | DependencyRelation::Conj
+        ),
+    }
+}
+
 /// Compile the loosened realizations of a slotted citation form.
 ///
 /// The tree math is stated purely in UD vocabulary, so it holds for every
 /// language the pipeline parses:
-/// - `Filled`: the slot node becomes a nominal wildcard; only its case-marker
-///   children are kept as requirements (its determiners — "quelque" — vanish
-///   with the placeholder).
-/// - `Clitic`: the slot subtree is removed and the head instead requires a
+/// - `Filled`: the slot node becomes a nominal wildcard, keeping its case
+///   marker as a requirement.
+/// - `Clitic`: the slot node and its case marker go, and the head requires a
 ///   pronoun from the slot's clitic set as `iobj`/`obj` (case-marked and
 ///   direct slots), or a possessive determiner (possessive slots). UD
 ///   annotates clitic datives as `iobj` uniformly across languages, which is
 ///   what makes this a single rule.
+///
+/// Either way, fixed words hanging off the slot stay required
+/// ([`kept_under_slot`]). Real arguments may hang arbitrary words of their own
+/// off the filler: children are requirements, not an exhaustive list.
 ///
 /// A term with several slots yields only all-filled and all-cliticized
 /// patterns, not the mixed realizations in between; almost every slotted
@@ -471,51 +496,10 @@ pub fn compile_realizations(
         realization: SlotRealization,
         slot_by_idx: &BTreeMap<usize, &SlotSpec>,
     ) -> Option<PatternNode> {
-        let token = &tokens[idx];
-        if let Some(slot) = slot_by_idx.get(&idx) {
-            // Only reachable in Filled mode (Clitic replaces the slot at the
-            // parent): a wildcard node keeping just the marker children —
-            // the case marker for nominal slots ("à quelqu'un"), the
-            // mark/case of the infinitive for verbal ones ("de faire ...").
-            // Everything else in the placeholder's subtree (determiners,
-            // the placeholder's own dummy object) vanishes with it; subject
-            // trees may hang arbitrary real arguments off the filler, which
-            // pattern matching permits (children are requirements, not an
-            // exhaustive list).
-            let (wildcard_pos, kept_deps): (BTreeSet<PartOfSpeech>, BTreeSet<DependencyRelation>) =
-                match slot.role {
-                    SlotRole::InfinitiveComplement => (
-                        verbal_pos(),
-                        BTreeSet::from([DependencyRelation::Mark, DependencyRelation::Case]),
-                    ),
-                    _ => (nominal_pos(), BTreeSet::from([DependencyRelation::Case])),
-                };
-            let children = children_of(tokens, idx)
-                .filter(|&c| kept_deps.contains(&tokens[c].dep))
-                .map(|c| {
-                    (
-                        BTreeSet::from([tokens[c].dep]),
-                        PatternNode {
-                            matcher: NodeMatcher::Lemma(tokens[c].lemma.lemma.clone()),
-                            children: vec![],
-                        },
-                    )
-                })
-                .collect();
-            return Some(PatternNode {
-                matcher: NodeMatcher::AnyPos(wildcard_pos),
-                children,
-            });
-        }
-
-        let mut children = Vec::new();
-        for c in children_of(tokens, idx) {
-            if tokens[c].dep == DependencyRelation::Punct {
-                continue;
-            }
-            if realization == SlotRealization::Clitic
-                && let Some(slot) = slot_by_idx.get(&c)
-            {
+        let slot = slot_by_idx.get(&idx);
+        let matcher = match (slot, realization) {
+            (None, _) => NodeMatcher::Lemma(tokens[idx].lemma.lemma.clone()),
+            (Some(slot), SlotRealization::Clitic) => {
                 // An infinitive clause has no clitic realization (the clitics
                 // one sees — "de vous rencontrer" — belong to the filler verb,
                 // not to the slot); only the Filled pattern exists for it.
@@ -524,46 +508,58 @@ pub fn compile_realizations(
                 {
                     return None; // this slot can't cliticize
                 }
-                let lemmas: BTreeSet<String> = slot.clitic_pronoun_lemmas.iter().cloned().collect();
-                let (deps, pos) = match slot.role {
-                    SlotRole::Possessive => (
-                        possessive_relations(),
-                        BTreeSet::from([PartOfSpeech::Det, PartOfSpeech::Pron]),
-                    ),
-                    SlotRole::CaseMarkedArgument => (
-                        BTreeSet::from([DependencyRelation::Iobj, DependencyRelation::Obj]),
-                        BTreeSet::from([PartOfSpeech::Pron]),
-                    ),
-                    // InfinitiveComplement is unreachable here (the early
-                    // return above rejects Clitic mode for it), included for
-                    // totality only.
-                    SlotRole::DirectObject | SlotRole::InfinitiveComplement | SlotRole::Other => (
-                        BTreeSet::from([DependencyRelation::Obj]),
-                        BTreeSet::from([PartOfSpeech::Pron]),
-                    ),
-                };
-                children.push((
-                    deps,
-                    PatternNode {
-                        matcher: NodeMatcher::LemmaSet { lemmas, pos },
-                        children: vec![],
+                NodeMatcher::LemmaSet {
+                    lemmas: slot.clitic_pronoun_lemmas.iter().cloned().collect(),
+                    pos: match slot.role {
+                        SlotRole::Possessive => {
+                            BTreeSet::from([PartOfSpeech::Det, PartOfSpeech::Pron])
+                        }
+                        _ => BTreeSet::from([PartOfSpeech::Pron]),
                     },
-                ));
+                }
+            }
+            (Some(slot), _) => NodeMatcher::AnyPos(match slot.role {
+                SlotRole::InfinitiveComplement => verbal_pos(),
+                _ => nominal_pos(),
+            }),
+        };
+
+        let mut children = Vec::new();
+        for c in children_of(tokens, idx) {
+            let dep = tokens[c].dep;
+            if dep == DependencyRelation::Punct
+                || slot.is_some_and(|slot| !kept_under_slot(slot.role, realization, dep))
+            {
                 continue;
             }
-            let child = build(tokens, c, realization, slot_by_idx)?;
+            // A slot's edge follows what fills it, not the citation form's
+            // placeholder.
             let deps = match slot_by_idx.get(&c) {
-                // A filled slot's edge follows the filler, not the citation
-                // form's placeholder.
-                Some(slot) => filled_slot_relations(slot.role, tokens[c].dep),
-                None => BTreeSet::from([tokens[c].dep]),
+                None => BTreeSet::from([dep]),
+                Some(slot) if realization == SlotRealization::Clitic => match slot.role {
+                    SlotRole::Possessive => possessive_relations(),
+                    SlotRole::CaseMarkedArgument => {
+                        BTreeSet::from([DependencyRelation::Iobj, DependencyRelation::Obj])
+                    }
+                    _ => BTreeSet::from([DependencyRelation::Obj]),
+                },
+                Some(slot) => filled_slot_relations(slot.role, dep),
+            };
+            // A slot's marker counts alone: the parser hangs "for" off the "'s"
+            // of "for someone's sake", but off "sake" in "for God's sake".
+            let marker = slot.is_some()
+                && matches!(dep, DependencyRelation::Case | DependencyRelation::Mark);
+            let child = if marker {
+                PatternNode {
+                    matcher: NodeMatcher::Lemma(tokens[c].lemma.lemma.clone()),
+                    children: vec![],
+                }
+            } else {
+                build(tokens, c, realization, slot_by_idx)?
             };
             children.push((deps, child));
         }
-        Some(PatternNode {
-            matcher: NodeMatcher::Lemma(token.lemma.lemma.clone()),
-            children,
-        })
+        Some(PatternNode { matcher, children })
     }
 
     // A pattern whose slots are all infinitive complements is labeled with
@@ -1197,6 +1193,67 @@ mod tests {
         let tree = TreeNode::try_from(nominal).unwrap();
         let matcher = DependencyMatcher::new(&[("test".to_string(), filled.clone())]);
         assert_eq!(matcher.find_all(&tree).len(), 0);
+    }
+
+    #[test]
+    fn fixed_words_under_a_slot_stay_required() {
+        use lexide::matching::{DependencyMatcher, TreeNode};
+
+        let drink = |object: &str, tail: bool| {
+            let mut tokens = vec![
+                tok(
+                    "drink",
+                    "drink",
+                    PartOfSpeech::Verb,
+                    DependencyRelation::Root,
+                    0,
+                ),
+                tok(
+                    object,
+                    object,
+                    PartOfSpeech::Pron,
+                    DependencyRelation::Obj,
+                    1,
+                ),
+            ];
+            if tail {
+                tokens.extend([
+                    tok(
+                        "like",
+                        "like",
+                        PartOfSpeech::Adp,
+                        DependencyRelation::Case,
+                        4,
+                    ),
+                    tok(
+                        "lemonade",
+                        "lemonade",
+                        PartOfSpeech::Noun,
+                        DependencyRelation::Nmod,
+                        2,
+                    ),
+                ]);
+            }
+            tokenization(tokens)
+        };
+        let slot = SlotSpec {
+            token_index: 1,
+            is_slot: true,
+            role: SlotRole::DirectObject,
+            clitic_pronoun_lemmas: vec!["it".to_string()],
+        };
+        let realizations = compile_realizations(&drink("something", true), &[slot]);
+        assert_eq!(realizations.len(), 2);
+        for (realization, pattern) in realizations {
+            let matcher = DependencyMatcher::new(&[((), pattern)]);
+            let matches = |sentence| {
+                matcher
+                    .find_all(&TreeNode::try_from(sentence).unwrap())
+                    .len()
+            };
+            assert_eq!(matches(drink("it", true)), 1, "{realization}");
+            assert_eq!(matches(drink("it", false)), 0, "{realization}");
+        }
     }
 
     #[test]

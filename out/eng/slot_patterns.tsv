@@ -1,27 +1,10 @@
 term	realization	matches	good	total	precision	kept	example_failure	example_failure_bound_words
-have a normal one	filled	19871	6	12	0.50	no	Do Palestinians have the right to have rights?	have … right
-have someone going	filled	19871	0	12	0.00	no	"All Blacks have rhythm."	have … rhythm
-have something going for one	filled	19871	0	12	0.00	no	"All Blacks have rhythm."	have … rhythm
-have something on good authority	filled	19871	0	12	0.00	no	"All Blacks have rhythm."	have … rhythm
-have something over someone	filled	19871	0	12	0.00	no	"All Blacks have rhythm."	have … rhythm
-have something to show for something	filled	19871	0	12	0.00	no	"All Blacks have rhythm."	have … rhythm
 all one wants	filled	13280	0	12	0.00	no	"A favor I don't want anyone else to know.”	I … want
-do someone like that	filled	12246	0	12	0.00	no	"Ajay has done it.."	done … it
 make one	filled	6979	2	12	0.17	no	"Because I have made pain my friend."	made … pain
 all one likes	filled	6918	1	12	0.08	no	Do you like to dance?	you … like
 know someone	filled	4277	5	12	0.42	no	"A favor I don't want anyone else to know.”	anyone … know
-know someone from Adam	filled	4277	4	12	0.33	no	"A favor I don't want anyone else to know.”	anyone … know
-know someone from Adam's off ox	filled	4277	0	12	0.00	no	"A favor I don't want anyone else to know.”	anyone … know
-know someone from Eve	filled	4277	5	12	0.42	no	"A favor I don't want anyone else to know.”	anyone … know
-know someone from a can of paint	filled	4277	0	12	0.00	no	"A favor I don't want anyone else to know.”	anyone … know
-know someone from a hole in the ground	filled	4277	0	12	0.00	no	"A favor I don't want anyone else to know.”	anyone … know
-know someone from a hole in the wall	filled	4277	0	12	0.00	no	"A favor I don't want anyone else to know.”	anyone … know
-know someone from the man in the moon	filled	4277	0	12	0.00	no	"A favor I don't want anyone else to know.”	anyone … know
-know someone from the man on the moon	filled	4277	0	12	0.00	no	"A favor I don't want anyone else to know.”	anyone … know
-give someone something to think about	filled	3694	0	12	0.00	no	"Barlemnon, give Amanda a geo overlay, lowest labeled resolution.”	give … Amanda … overlay
 find oneself	filled	3490	0	12	0.00	no	"And we found this stranger instead.”	found … stranger
 help oneself	filled	2497	0	12	0.00	no	"A job that helps out journeys."	helps … journeys
-buy the big one	filled	2188	0	12	0.00	no	"And if I want to buy another fishing dory?"	buy … dory
 kill oneself	filled	2071	0	12	0.00	no	"Clashed with Aziz again, nearly killed him too."	killed … him
 talk to oneself	filled	1496	0	12	0.00	no	"I need to talk to her about boats."	talk … to … her
 you know something	filled	1346	12	12	1.00	yes		
@@ -30,38 +13,23 @@ make one	clitic	1152	7	12	0.58	no	Capuano wanted to come, but he couldn't make i
 come to oneself	filled	1092	0	12	0.00	no	"Be bold, and mighty forces will come to your aid."	come … to … aid
 show oneself	filled	1022	1	12	0.08	no	Come over here and I'll show you.	show … you
 forget oneself	filled	869	0	12	0.00	no	"Did you forget my things?"	forget … things
-know someone from Adam	clitic	834	0	12	0.00	no	"We both knew it at the costume party."	knew … it
-know someone from Adam's off ox	clitic	834	0	12	0.00	no	"We both knew it at the costume party."	knew … it
-know someone from a can of paint	clitic	834	0	12	0.00	no	"We both knew it at the costume party."	knew … it
-know someone from a hole in the ground	clitic	834	8	12	0.67	yes	"We both knew it at the costume party."	knew … it
-know someone from the man in the moon	clitic	834	0	12	0.00	no	"We both knew it at the costume party."	knew … it
 be oneself	filled	822	0	12	0.00	no	"I want to be your and make you mine, too."	be … your
 change oneself	filled	821	0	12	0.00	no	"Change you mind, dear, change your mind!"	Change … mind
-drink something like lemonade	filled	773	12	12	1.00	yes		
-have something on good authority	clitic	687	0	12	0.00	no	"Stop, I should like to have it also at my house."	have … it
-have something to show for something	clitic	687	0	12	0.00	no	"Stop, I should like to have it also at my house."	have … it
 cut oneself	filled	614	1	12	0.08	no	"It cuts deep gorges through the rock to keep flowing!"	cuts … gorges
-teach someone who's the boss	filled	593	0	12	0.00	no	"Do teach Marc how to sign, I have lots to complain about you."	teach … Marc
-trust someone across the street	filled	592	0	12	0.00	no	"Trust me," he said.	Trust … me
 say to oneself	filled	504	0	12	0.00	no	"Here I am", said I to chaos.	said … to … chaos
 carry oneself	filled	467	0	12	0.00	no	"I carry the fragrance of my Motherland."	carry … fragrance
-have something going for one	clitic	449	0	12	0.00	no	"Stop, I should like to have it also at my house."	have … it
 enjoy oneself	filled	446	2	12	0.17	no	"Come and enjoy me."	enjoy … me
 know someone	clitic	432	3	12	0.25	no	"We both knew it at the costume party."	knew … it
-know someone from the man on the moon	clitic	432	0	12	0.00	no	"We both knew it at the costume party."	knew … it
 beat oneself	filled	388	2	12	0.17	no	"A stranger beat you up"?	beat … you
 one's way	filled	382	4	12	0.33	no	Ask them the way to the station.	way … station
 pull oneself	filled	379	9	12	0.75	yes	He can pull strings for you.	pull … strings
 let one go	filled	372	7	12	0.58	no	Don't let her go out after dark.	let … her … go
 let oneself go	filled	372	0	12	0.00	no	Alika, as the Eagle Woman I command you to let me go.	let … me … go
 let someone go	filled	372	12	12	1.00	yes		
-have someone going	clitic	370	0	12	0.00	no	"Why not have him put down the money?”	have … him
 in something's way	clitic	328	0	12	0.00	no	"Ashwariya walked my way."	my … way
 one's way	clitic	328	12	12	1.00	yes		
-have something over someone	clitic	317	0	12	0.00	no	"Stop, I should like to have it also at my house."	have … it
 good for someone	filled	308	6	12	0.50	no	"You will never be good enough for my son"?	good … for … son
 piece of someone	filled	302	4	12	0.33	no	Come here, you piece of shit.	piece … of … shit
-trust someone across the street	clitic	296	0	12	0.00	no	"Trust me," he said.	Trust … me
 cross oneself	filled	294	1	12	0.08	no	A deer crossed the road.	crossed … road
 let one go	clitic	291	11	12	0.92	yes	Let it go for a while.	Let … it … go
 handle oneself	filled	261	1	12	0.08	no	And he can handle his relationship by himself.	handle … relationship
@@ -70,13 +38,10 @@ live with oneself	filled	217	0	12	0.00	no	"I cannot bear to live with this false
 give it to someone	filled	216	12	12	1.00	yes		
 rest one's case	filled	195	0	12	0.00	no	"For laming you for the rest of your life?"	rest … life
 work one's passage	clitic	194	0	12	0.00	no	A few minutes after he finished his work, he went to bed.	his … work
-know someone from Eve	clitic	184	0	12	0.00	no	After all, you know me.	know … me
-know someone from a hole in the wall	clitic	184	0	12	0.00	no	After all, you know me.	know … me
 what can one do	filled	184	1	12	0.08	no	About your request, I'll see what I can do.	what … I … can … do
 owe someone one	filled	165	3	12	0.25	no	And you owe me a new car too.	owe … me … car
 live one	filled	164	7	12	0.58	no	"Long live the revolution".	live … revolution
 collect oneself	filled	160	0	12	0.00	no	"Was not and would not ever collect data on British citizens."	collect … data
-teach someone who's the boss	clitic	156	1	12	0.08	no	Anand Sir taught us to see.	taught … us
 of someone's life	clitic	155	12	12	1.00	yes		
 bear oneself	filled	148	0	12	0.00	no	"We'll bear the pall."	bear … pall
 in one's life	clitic	146	7	12	0.58	no	After your husband, the only man in your life is me.	in … your … life
@@ -111,7 +76,6 @@ show oneself	clitic	87	2	12	0.17	no	Come here, I'll show you.	show … you
 know what one is doing	filled	84	4	12	0.33	no	And you know what I'm gonna do to nitpicking pricks?	know … what … I … 'm … do
 get over oneself	filled	83	0	12	0.00	no	All right, let's get this over with.	get … this … over
 on one's way	filled	83	11	12	0.92	yes	My house is on the way to Gabriel's.	on … way … Gabriel
-out of someone's hands	filled	83	0	12	0.00	no	Ah yes, it was "out of curiosity".	out … of … curiosity
 take one up	filled	81	9	12	0.75	yes	Having finished scone and tea, I took the private stairs up.	took … stairs … up
 sure of oneself	filled	78	1	12	0.08	no	"I'm sure of it."	sure … of … it
 get someone there	filled	77	4	12	0.33	no	And I got a piece of the action there.	got … piece … there
@@ -128,13 +92,12 @@ how dare someone	filled	64	12	12	1.00	yes
 one's hour	filled	63	0	12	0.00	no	"It's my goddamn hour of need."	hour … need
 piss oneself	filled	59	1	12	0.08	no	And it's really starting to piss me off, Dave, because I can't cry for her.	piss … me
 in someone's eyes	clitic	56	0	12	0.00	no	A blood vessel broke in my eye.	in … my … eye
-pick on someone your own size	clitic	56	0	12	0.00	no	Because your mom said she'd pick you up?	pick … you
 happy to see someone	filled	55	12	12	1.00	yes		
+have someone going	filled	54	0	12	0.00	no	A bus, you see, always has a set route, a set place to go.	has … place … go
 master of one's time	clitic	54	0	12	0.00	no	Another half hour, and our master will be back here.	our … master
 see for oneself	filled	54	8	12	0.67	yes	And so I saw the Black Sea for the first time.	saw … for … time
 change one's mind	clitic	53	12	12	1.00	yes		
 change someone's mind	clitic	53	12	12	1.00	yes		
-king of all one surveys	filled	53	6	12	0.50	no	A record won't make you into the king of England.	king … of … England
 give someone a hand	filled	52	12	12	1.00	yes		
 in someone's time	filled	52	0	12	0.00	no	Anyone who increases his wealth in time of war is a war profiteer.	in … time … war
 pain in one's ass	filled	52	7	12	0.58	no	He felt severe pain in his back and legs.	pain … in … back
@@ -143,7 +106,6 @@ wash one's hands	clitic	50	1	12	0.08	no	Before eating anything, you should wash 
 in one's pocket	clitic	49	0	12	0.00	no	And why do I have it here in my pocket?	in … my … pocket
 in someone's pocket	clitic	49	0	12	0.00	no	And why do I have it here in my pocket?	in … my … pocket
 trust someone to	filled	49	0	12	0.00	no	Before God, his grace is bold to trust these traitors.	to … trust … traitors
-drink something like lemonade	clitic	48	12	12	1.00	yes		
 have someone there	filled	47	8	12	0.67	yes	Agnelli has coffee there every morning and he confided in him.	has … coffee … there
 hold one's nose	filled	47	0	12	0.00	no	Dharamdas, get a hold on yourself.	hold … yourself
 hold one's peace	filled	47	0	12	0.00	no	Dharamdas, get a hold on yourself.	hold … yourself
@@ -176,6 +138,7 @@ see someone off	filled	34	12	12	1.00	yes
 burn one down	filled	33	0	12	0.00	no	Burn down the house and blame Winston Churchill.	Burn … down … house
 call outta one's name	clitic	33	0	12	0.00	no	"My call"?	My … call
 look out for someone	filled	33	5	12	0.42	no	Look out for cars when you cross the road.	Look … out … for … cars
+do someone like that	filled	32	0	12	0.00	no	Because he was known to do things like that.	do … things … like … that
 give someone a break	filled	32	12	12	1.00	yes		
 on someone's hands	clitic	32	1	12	0.08	no	As to your enquiry on my hand.	on … my … hand
 give someone one	filled	31	1	12	0.08	no	Can you give him the new one?	give … him … one
@@ -187,13 +150,10 @@ on one's side	clitic	30	8	12	0.67	yes	I want you to get out on my side, keep you
 on someone's side	clitic	30	8	12	0.67	yes	I want you to get out on my side, keep your head down and keep it forward.	on … my … side
 risk one's neck	filled	30	0	12	0.00	no	A government statement warned of the risk of war in the country.	risk … war
 behind someone's back	clitic	29	6	12	0.50	no	"I could beat you with one hand tied behind my back."	behind … my … back
-victim of one's own success	filled	29	0	12	0.00	no	But my son is also just a victim of this misfortune.	victim … of … misfortune
 in someone's face	clitic	28	5	12	0.42	no	But some of its blood got sprayed in my face.	in … my … face
 knock one out	filled	28	8	12	0.67	yes	Come one step closer and I will knock his teeth out.	knock … teeth … out
 knock oneself out	filled	28	1	12	0.08	no	A couple more years, and he'll knock you out cold.	knock … you … out
 master of one's time	filled	28	6	12	0.50	no	A master of disguises appeared and vanished at will.	master … of … disguises
-taste of one's own medicine	filled	28	1	12	0.08	no	All these years, we've missed the taste of that wonderful fish.	taste … of … fish
-taste of one's own poison	filled	28	1	12	0.08	no	All these years, we've missed the taste of that wonderful fish.	taste … of … fish
 tie someone up	filled	28	10	12	0.83	yes	She tied up the parcel with string.	tied … up … parcel
 for all of someone	filled	27	12	12	1.00	yes		
 lay one down	filled	27	4	12	0.33	no	I would lay down my life for you.	lay … down … life
@@ -218,15 +178,14 @@ where someone lives	filled	24	12	12	1.00	yes
 be onto something	clitic	23	0	12	0.00	no	"I want to be your and make you mine, too."	be … your
 drive someone mad	filled	23	12	12	1.00	yes		
 flat on one's back	clitic	23	0	12	0.00	no	Daddy was in his office, under our flat.	our … flat
+have something over someone	filled	23	7	12	0.58	no	Carson has a patch over one eye.	has … patch … over … eye
 hold one's breath	clitic	23	12	12	1.00	yes		
 keep one's mouth shut	clitic	23	12	12	1.00	yes		
 on one's mind	clitic	23	12	12	1.00	yes		
 on someone's mind	clitic	23	12	12	1.00	yes		
 trust someone to	clitic	23	0	12	0.00	no	Boy, you have to trust me, okay?	to … trust … me
-weight off someone's mind	clitic	23	0	12	0.00	no	Are you happy with your weight?	your … weight
 with one's own eyes	clitic	23	12	12	1.00	yes		
 do somebody wrong	filled	22	0	12	0.00	no	I don't know what I did wrong with Rosa.	what … did … wrong
-price on someone's head	clitic	22	0	12	0.00	no	Each mathematical formula in a book divides its selling price by two.	its … price
 ease oneself	filled	21	0	12	0.00	no	"Ease his pain."	Ease … pain
 in someone's face	filled	21	0	12	0.00	no	But it's not easy to live in the face of a deadly threat.	in … face … threat
 keep someone busy	filled	21	12	12	1.00	yes		
@@ -248,7 +207,6 @@ watch one's tongue	filled	19	0	12	0.00	no	And set a watch on the surround.	watch
 worth one's salt	filled	19	0	12	0.00	no	A man's worth lies in what he is rather than what he has.	man … worth
 worth one's while	filled	19	0	12	0.00	no	A man's worth lies in what he is rather than what he has.	man … worth
 all over oneself	filled	18	2	12	0.17	no	All over the place.	All … over … place
-pick on someone your own size	filled	18	7	12	0.58	no	A man is picking out a tune on the guitar.	picking … on … guitar
 wag one	filled	18	10	12	0.83	yes	Must I hear the Devil wag his tongue in thy mouth?	wag … tongue
 at one's feet	filled	17	1	12	0.08	no	Gloria was in great danger at the foot of the escalator.	at … foot … escalator
 break one's fall	filled	17	0	12	0.00	no	Do you have some kind of, what, break in the case?	break … case
@@ -259,7 +217,6 @@ live one	clitic	17	6	12	0.50	no	I lived it up for five days, and I'm ready to tr
 step on someone's toes	clitic	17	0	12	0.00	no	And stick to my steps.	my … steps
 take one's place	filled	17	10	12	0.83	yes	Father took his place at the head of the table and began to say grace.	took … place … head
 take someone's place	filled	17	10	12	0.83	yes	Father took his place at the head of the table and began to say grace.	took … place … head
-taste of one's own medicine	clitic	17	0	12	0.00	no	Each has his own taste.	his … taste
 wet oneself	filled	17	11	12	0.92	yes	Care to wet your whistle, Marcus?	wet … whistle
 God help someone	filled	16	5	12	0.42	no	"So help me, God."	help … me … God
 for someone's sake	clitic	16	12	12	1.00	yes		
@@ -300,7 +257,6 @@ beside oneself	filled	13	8	12	0.67	yes	Darling, if you like the music, sit besid
 blow one's chance	filled	13	0	12	0.00	no	A blow from a falling stone killed him.	blow … stone
 blow one's lid	filled	13	0	12	0.00	no	A blow from a falling stone killed him.	blow … stone
 catch someone's eye	clitic	13	12	12	1.00	yes		
-do someone like that	clitic	13	2	12	0.17	no	I didn't do you out of your job.	do … you
 find one's way	filled	13	6	12	0.50	no	Grace, we're gonna find a way out of this, I promise.	find … way … this
 give someone the creeps	filled	13	12	12	1.00	yes		
 keep one's eyes open	clitic	13	9	12	0.75	yes	As I said, I couldn't keep my eyes open.	keep … my … eyes … open
@@ -315,7 +271,6 @@ put something behind one	filled	13	5	12	0.42	no	Men, put your hands behind your 
 put up one's hand	clitic	13	8	12	0.67	yes	How can I put my hands up when I'm holding on to the rope?	put … my … hands … up
 put up one's hands	clitic	13	3	12	0.25	no	He put up his hand to ask a question.	put … up … his … hand
 raise one's voice	clitic	13	12	12	1.00	yes		
-slip into something more comfortable	filled	13	3	12	0.25	no	He slipped a love letter into her coat.	slipped … into … coat
 take one's turn	filled	13	0	12	0.00	no	Gradisca's taking off!	Gradisca … taking
 with one's eyes closed	clitic	13	3	12	0.25	no	Can you walk with your eyes closed?	with … your … eyes … closed
 do one's job	filled	12	11	12	0.92	yes	He did a real snow job on my daughter.	did … job … daughter
@@ -356,7 +311,6 @@ be on one's bullshit	clitic	10	0	9	0.00	no	And I am sure Aunt Em will be dreadfu
 be on someone's dick	clitic	10	0	9	0.00	no	And I am sure Aunt Em will be dreadfully worried over my being away so long.	my … being
 believe one's eyes	clitic	10	10	10	1.00	yes		
 bust someone's balls	clitic	10	10	10	1.00	yes		
-fool to oneself	clitic	10	10	10	1.00	yes		
 give someone a hard time	filled	10	10	10	1.00	yes		
 give something a try	clitic	10	10	10	1.00	yes		
 go one's way	clitic	10	5	10	0.50	no	Go away, out of my way!	Go … my … way
@@ -376,7 +330,6 @@ because one can	filled	9	1	6	0.17	no	Because I can't.	Because … I … can
 before one's eyes	clitic	9	9	9	1.00	yes		
 beg someone's pardon	clitic	9	9	9	1.00	yes		
 bet one's ass	clitic	9	0	9	0.00	no	And did Gina win her bet?	her … bet
-bird of one's own brain	filled	9	0	9	0.00	no	A falcon is a bird of prey.	bird … of … prey
 bite one's thumb	filled	9	0	8	0.00	no	A bite of heaven, on earth.	bite … heaven
 bite one's tongue	filled	9	0	8	0.00	no	A bite of heaven, on earth.	bite … heaven
 break one's fall	clitic	9	0	9	0.00	no	Check out my break!	my … break
@@ -393,10 +346,8 @@ lie at one's door	clitic	9	0	9	0.00	no	His confusion betrayed his lie.	his … l
 make one's way	filled	9	6	9	0.67	yes	Get back, make way for the gentleman!	make … way … gentleman
 of one's word	clitic	9	4	9	0.44	no	He soon comprehended the significance of her words.	of … her … words
 owe it to oneself	filled	9	1	10	0.10	no	And you owe it to me.	owe … it … to … me
-price on someone's head	filled	9	1	8	0.12	no	I let Kat discuss prices on dyes.	prices … on … dyes
 serve someone right	filled	9	8	9	0.89	yes	You loved the book, if memory serves me right.	serves … me … right
 slip one's wind	filled	9	0	8	0.00	no	A slip of the tongue is sometimes fatal to a politician.	slip … tongue
-stick to one's last	clitic	9	0	9	0.00	no	He beat on a drunken man with his stick.	his … stick
 sugar in one's tank	filled	9	0	9	0.00	no	A diabetic has too much sugar in his blood and in his urine.	sugar … in … blood
 up someone's ass	clitic	9	9	9	1.00	yes		
 use one's head	clitic	9	10	10	1.00	yes		
@@ -404,6 +355,7 @@ come one's way	filled	8	0	7	0.00	no	But it's coming all the way from America!	co
 feel someone's pain	filled	8	0	8	0.00	no	All of a sudden, I felt a sharp pain in my stomach.	felt … pain … stomach
 fill one's hand	clitic	8	0	8	0.00	no	Better eat your fill.	your … fill
 from the bottom of one's heart	clitic	8	8	8	1.00	yes		
+have a normal one	filled	8	8	8	1.00	yes		
 let one off	clitic	8	7	8	0.88	yes	They let me off for one day only.	let … me … off
 make someone's day	clitic	8	8	8	1.00	yes		
 on one's own	filled	8	7	8	0.88	yes	A stone is heavy on its own turf.	on … own … turf
@@ -419,7 +371,6 @@ to one's way of thinking	clitic	8	1	8	0.12	no	His way of thinking is very childi
 turn someone's head	clitic	8	0	8	0.00	no	The point is not just to turn your head.	turn … your … head
 watch one's step	clitic	8	7	8	0.88	yes	White devil will be watching your every step.	watching … your … step
 be oneself	clitic	7	6	7	0.86	yes	Someone you aspire to be yourself.	be … yourself
-bird of one's own brain	clitic	7	0	7	0.00	no	And all I have left are my clothes, my porcelain bird and my Hesperis diviniana.	my … bird
 break one's neck	clitic	7	0	7	0.00	no	A man could slip and break his neck!	break … his … neck
 comb one's hair	clitic	7	6	6	1.00	yes		
 cut someone slack	filled	7	7	7	1.00	yes		
@@ -474,7 +425,6 @@ that'll learn someone	filled	6	0	6	0.00	no	That is how she learns English.	That 
 that'll teach someone	clitic	6	6	6	1.00	yes		
 up one's sleeve	clitic	6	6	6	1.00	yes		
 up one's sleeves	clitic	6	6	6	1.00	yes		
-victim of one's own success	clitic	6	0	6	0.00	no	Authority corrupts its holder and debases its victims.	its … victims
 with one's bare hands	clitic	6	6	6	1.00	yes		
 bet one's ass	filled	5	0	5	0.00	no	He made a bet with her.	bet … her
 blow one's nose	clitic	5	5	5	1.00	yes		
@@ -546,6 +496,7 @@ about one's person	filled	4	0	4	0.00	no	But right now I'm worried about the peop
 behind someone's back	filled	4	3	4	0.75	yes	Put your hands behind your back.	behind … your … back
 break one's balls	clitic	4	4	4	1.00	yes		
 break someone's balls	clitic	4	4	4	1.00	yes		
+buy the big one	filled	4	0	4	0.00	no	Buy four big potatoes for me.	Buy … big … potatoes
 clench one's fists	clitic	4	4	4	1.00	yes		
 crap oneself	filled	4	3	4	0.75	yes	Because I was so scared that I was literally crapping liquid in my pants.	crapping … liquid
 cut of one's jib	clitic	4	0	4	0.00	no	Hey, my cut is gone!	my … cut
@@ -575,12 +526,10 @@ hold someone's hand	filled	4	4	4	1.00	yes
 in someone's shoes	filled	4	4	4	1.00	yes		
 in spite of oneself	filled	4	0	4	0.00	no	He came in spite of bad weather.	in … spite … of … weather
 keep one's countenance	clitic	4	0	4	0.00	no	After that, when it was stormy I paid my keep by cleaning around the Academy.	my … keep
-keep one's fingers crossed	clitic	4	0	4	0.00	no	After that, when it was stormy I paid my keep by cleaning around the Academy.	my … keep
 keep one's voice down	clitic	4	4	4	1.00	yes		
 keep someone guessing	filled	4	3	3	1.00	yes		
 keep someone occupied	filled	4	4	4	1.00	yes		
 keep someone posted	filled	4	4	4	1.00	yes		
-keep to one's own knitting	clitic	4	0	4	0.00	no	After that, when it was stormy I paid my keep by cleaning around the Academy.	my … keep
 lay one down	clitic	4	3	3	1.00	yes		
 leave someone in the lurch	filled	4	4	4	1.00	yes		
 let one loose	filled	4	3	3	1.00	yes		
@@ -660,14 +609,12 @@ get under someone's skin	clitic	3	2	3	0.67	yes	I've got the Devil under my skin!
 give someone line	filled	3	1	3	0.33	no	Give me the line!	Give … me … line
 give something a go	clitic	3	3	3	1.00	yes		
 go over someone's head	clitic	3	2	3	0.67	yes	Time and again, the water went over my head, driving me into the gunwale.	went … over … my … head
-go to someone's head	clitic	3	0	3	0.00	no	He objected to my going out yesterday.	my … going
 go with one's gut	clitic	3	0	3	0.00	no	He objected to my going out yesterday.	my … going
 grit one's teeth	clitic	3	3	3	1.00	yes		
 hang one's hat	clitic	3	0	3	0.00	no	He hung his hat on a nail.	hung … his … hat
 have one's fill	filled	3	3	3	1.00	yes		
 have someone's head	clitic	3	0	3	0.00	no	He had his head in the clouds in class.	had … his … head
 hurt someone's feelings	filled	3	4	4	1.00	yes		
-in a world of one's own	filled	3	0	3	0.00	no	I'm an exile in a world of dreary khaki.	in … a … world … of … khaki
 in one's bones	clitic	3	2	3	0.67	yes	My lowlife traits are like cancer in my bones.	in … my … bones
 in someone's blood	filled	3	0	3	0.00	no	I am washed in the blood of the lamb.	in … blood … lamb
 in someone's boots	clitic	3	1	3	0.33	no	There's a snake in my boot!	in … my … boot
@@ -688,7 +635,6 @@ make one's bed	filled	3	3	3	1.00	yes
 make one's bow	clitic	3	0	3	0.00	no	Do you mind my making a suggestion?	my … making
 make one's bow	filled	3	0	3	0.00	no	It'll give you the make and model of the van you're looking for.	make … van
 make someone's skin crawl	clitic	3	3	3	1.00	yes		
-oar in someone's boat	clitic	3	0	3	0.00	no	Leave me alone and mind your oars!	your … oars
 on one's deathbed	clitic	3	3	3	1.00	yes		
 on one's game	clitic	3	0	3	0.00	no	But come fall, I'll be focused on my game.	on … my … game
 on one's head	filled	3	3	3	1.00	yes		
@@ -722,7 +668,6 @@ show one's ass	clitic	3	2	3	0.67	yes	Show off your ass.	Show … your … ass
 show one's work	clitic	3	1	3	0.33	no	At the end of the year we show our work.	show … our … work
 show someone a good time	filled	3	3	3	1.00	yes		
 shut one's eyes	clitic	3	3	3	1.00	yes		
-slip off someone's tongue	clitic	3	0	3	0.00	no	Bring your pay slips?	your … slips
 slip one's wind	clitic	3	0	3	0.00	no	Bring your pay slips?	your … slips
 someone's jaw dropped	filled	3	3	3	1.00	yes		
 speak someone's language	filled	3	1	3	0.33	no	Do you speak any other language besides English?	speak … language … English
@@ -842,7 +787,6 @@ give someone the boot	filled	2	1	1	1.00	yes
 give someone the slip	filled	2	2	2	1.00	yes		
 give someone what for	filled	2	2	2	1.00	yes		
 go with one's gut	filled	2	0	2	0.00	no	Give him a go with gunpowder!	go … with … gunpowder
-harm a hair on someone's head	filled	2	2	2	1.00	yes		
 have butterflies in one's stomach	clitic	2	2	2	1.00	yes		
 have one's cake and eat it	clitic	2	2	2	1.00	yes		
 have one's hands full	clitic	2	2	2	1.00	yes		
@@ -877,7 +821,6 @@ knock someone for six	filled	2	2	2	1.00	yes
 knock someone's head off	clitic	2	2	2	1.00	yes		
 know one's place	filled	2	0	2	0.00	no	I know the perfect place for our party.	know … place … party
 know one's stuff	clitic	2	2	2	1.00	yes		
-laugh in someone's face	clitic	2	0	2	0.00	no	Her laugh was a lie that concealed her sorrow.	Her … laugh
 laugh one's head off	clitic	2	2	2	1.00	yes		
 lay down one's arms	clitic	2	2	2	1.00	yes		
 leave one's mark	clitic	2	2	2	1.00	yes		
@@ -956,7 +899,6 @@ slit someone's throat	clitic	2	2	2	1.00	yes
 smash someone's head	clitic	2	1	2	0.50	no	The hatchet that smashed his head was next to him.	smashed … his … head
 someone's cup of tea	filled	2	1	2	0.50	no	She brought me a cup of tea without sugar.	cup … of … tea … sugar
 sow one's oats	filled	2	0	1	0.00	no	Get back in your trough, you fucking sow!	you … sow
-spit in someone's face	clitic	2	0	2	0.00	no	Save your spit and fire for the bandits.	your … spit
 spread oneself thin	filled	2	2	2	1.00	yes		
 spread oneself too thin	filled	2	2	2	1.00	yes		
 stand one's ground	clitic	2	2	2	1.00	yes		
@@ -1145,16 +1087,14 @@ get one's house in order	clitic	1	1	1	1.00	yes
 get one's jollies	clitic	1	0	1	0.00	no	My getting involved with something like this after so long.	My … getting
 get one's juices flowing	clitic	1	1	1	1.00	yes		
 get someone's goat	filled	1	1	1	1.00	yes		
-get through one's thick skull	clitic	1	0	1	0.00	no	My getting involved with something like this after so long.	My … getting
 get to one's feet	clitic	1	0	1	0.00	no	My getting involved with something like this after so long.	My … getting
 get under someone's skin	filled	1	1	1	1.00	yes		
 give one's all	filled	1	1	1	1.00	yes		
-give one's right arm	clitic	1	0	1	0.00	no	Do you know about our giving birth?	our … giving
-give one's right arm	filled	1	0	1	0.00	no	That's all I can give you right now.	all … give
 give someone a buzz	filled	1	1	1	1.00	yes		
 give someone a jingle	filled	1	1	1	1.00	yes		
 give someone an earful	filled	1	1	1	1.00	yes		
 give someone enough rope	filled	1	1	1	1.00	yes		
+give someone something to think about	filled	1	1	1	1.00	yes		
 give someone the arm	filled	1	0	1	0.00	no	He was gonna give me the arms!	give … me … the … arms
 give someone the chair	filled	1	1	1	1.00	yes		
 give someone the cold shoulder	filled	1	1	1	1.00	yes		
@@ -1391,6 +1331,7 @@ show one's true colours	clitic	1	1	1	1.00	yes
 show one's work	filled	1	1	1	1.00	yes		
 show someone the door	filled	1	1	1	1.00	yes		
 sleep with one's fathers	filled	1	0	1	0.00	no	Do you think these days people care if a girl sleeps with her husband's father?	sleeps … with … husband … father
+slip into something more comfortable	filled	1	1	1	1.00	yes		
 slip through someone's fingers	clitic	1	1	1	1.00	yes		
 slip through someone's fingers	filled	1	1	1	1.00	yes		
 smash someone's head	filled	1	1	1	1.00	yes		
@@ -1433,6 +1374,8 @@ take something as it comes	filled	1	1	1	1.00	yes
 take something to the head	filled	1	1	1	1.00	yes		
 talk someone's ear off	clitic	1	1	1	1.00	yes		
 tan someone's hide	clitic	1	1	1	1.00	yes		
+taste of one's own medicine	filled	1	1	1	1.00	yes		
+taste of one's own poison	filled	1	1	1	1.00	yes		
 tear someone a new asshole	filled	1	1	1	1.00	yes		
 tell us another one	clitic	1	1	1	1.00	yes		
 test someone's patience	clitic	1	1	1	1.00	yes		
@@ -1485,5 +1428,3 @@ work with one's hands	clitic	1	1	1	1.00	yes
 worth one's weight in gold	clitic	1	1	1	1.00	yes		
 would it kill someone	clitic	1	0	1	0.00	no	It would have killed him.	It … would … killed … him
 would it kill someone	filled	1	0	1	0.00	no	It would have killed him.	It … would … killed … him
-would the real someone please stand up	filled	1	0	1	0.00	no	Mona, would you stand up, please?	would … you … stand … up … please
-you learn something new every day	filled	1	0	1	0.00	no	You are learning something every day.	You … learning … something … every … day

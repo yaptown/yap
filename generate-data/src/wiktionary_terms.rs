@@ -91,7 +91,25 @@ pub async fn ensure_multiword_terms_file(
             // "del" and "al"; and "supuesto que" matches "supongo que" by lemma.
             vec!["de el", "a el", "supuesto que"]
         }
-        Language::English => vec!["me thinketh"],
+        // Dialect, spelling and technical entries whose lemmas are ordinary words:
+        // "how bist" matches every "how are", "come ed" every "come and".
+        Language::English => vec![
+            "me thinketh",
+            "how bist",
+            "come ed",
+            "haver bread",
+            "can haz",
+            "how see",
+            "on seen",
+            "on ones",
+            "on twos",
+            "on threes",
+            "with ages",
+            "fool to oneself",
+            "slam door",
+            "driving car",
+            "Christmas's tree",
+        ],
         Language::Korean => vec![],
         Language::German => vec!["daß"],
 

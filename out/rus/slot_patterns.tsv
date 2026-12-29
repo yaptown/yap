@@ -2,7 +2,6 @@ term	realization	matches	good	total	precision	kept	example_failure	example_failu
 что значит ...	clitic	111	12	12	1.00	yes		
 что значит ...	filled	111	12	12	1.00	yes		
 вы принимаете какие-нибудь медикаменты	filled	33	3	12	0.25	no	Вы ведь принимаете кредитные карты?	Вы … принимаете … карты
-расскажи это кому-нибудь другому	filled	21	12	12	1.00	yes		
 в результате чего	filled	17	12	12	1.00	yes		
 насколько кому-либо известно	filled	4	4	4	1.00	yes		
 насколько кто понимает	filled	3	3	3	1.00	yes		
