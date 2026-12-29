@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { Link, Navigate, useNavigate, useParams } from "react-router-dom";
 import { ArrowUp, LoaderCircle } from "lucide-react";
 import {
@@ -24,7 +24,7 @@ import { TopPageLayout } from "@/components/TopPageLayout";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { useWeapon } from "@/core/weapon";
-import { cn, interruptPlayback } from "@/lib/utils";
+import { interruptPlayback } from "@/lib/utils";
 
 /** The story's cover. Its space is held until the course's drawings are here. */
 function StoryCover({ deck, id }: { deck: Deck; id: string }) {
@@ -171,6 +171,16 @@ function StoryEnding({ ending, send, done }: { ending: StoryEndingView; send: (e
   );
 }
 
+function onViewportResize(changed: () => void) {
+  visualViewport!.addEventListener("resize", changed);
+  return () => visualViewport!.removeEventListener("resize", changed);
+}
+
+/** The height left above an on-screen keyboard, which `dvh` doesn't take out. */
+function useVisibleHeight() {
+  return useSyncExternalStore(onViewportResize, () => Math.round(visualViewport!.height * visualViewport!.scale));
+}
+
 /** Plays a story through Rust's `story` reducer, shared with iOS. */
 function StoryPlayer({
   start,
@@ -218,6 +228,9 @@ function StoryPlayer({
 
   // The player's own words go to the top, and the next scene arrives under them.
   const latest = useRef<HTMLElement>(null);
+  // Room for that scroll while lines arrive; after, no blank over the keyboard.
+  const visibleHeight = useVisibleHeight();
+  const room = view.upcoming ? "100dvh" : `${visibleHeight}px`;
   const shown = useRef(turns);
   useEffect(() => {
     const moved = shown.current !== turns;
@@ -269,7 +282,8 @@ function StoryPlayer({
                 <section
                   key={index}
                   ref={last ? latest : undefined}
-                  className={cn("flex scroll-mt-2 flex-col gap-1.5", last && turns > 1 && "min-h-[calc(100dvh-8rem)]")}
+                  className="flex scroll-mt-2 flex-col gap-1.5"
+                  style={{ minHeight: last && turns > 1 ? `calc(${room} - 8rem)` : undefined }}
                 >
                   <StoryTurn
                     said={view.turns[index - 1]?.said}
