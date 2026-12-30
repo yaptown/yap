@@ -214,7 +214,7 @@ pub struct Weapon {
 
     // not this ofc
     language_pack: RefCell<Option<LoadedLanguagePack>>,
-    illustrations: RefCell<Option<(Course, Arc<PackIllustrations>)>>,
+    illustrations: RefCell<BTreeMap<Course, Arc<PackIllustrations>>>,
     directories: Directories,
     deck_fold: RefCell<Option<(Context, bool, weapon::data_model::FoldCache<Deck>)>>,
 }
@@ -290,7 +290,7 @@ impl Weapon {
             user_id,
             device_id,
             language_pack: RefCell::new(None),
-            illustrations: RefCell::new(None),
+            illustrations: RefCell::default(),
             directories,
             deck_fold: RefCell::new(None),
         })
@@ -430,6 +430,42 @@ impl Weapon {
             .await?
             .story_cover(&portrait.story);
         Ok(cover.map(|svg| stories::portrait(&svg, &portrait)))
+    }
+
+    /// Readies the course's drawings for `card_pictures`. Hosts call it when
+    /// the course has loaded, so no one card's life bounds the download.
+    pub async fn load_illustrations(
+        &self,
+        course: Course,
+    ) -> Result<(), language_pack::LanguageDataError> {
+        self.illustrations(course).await.map(drop)
+    }
+
+    /// What a flashcard's meanings look like, as SVGs: one for each that has a
+    /// picture, and one between any drawn alike. They give the meaning away,
+    /// so they belong with the answer. Waits for `load_illustrations`, but
+    /// never downloads: without the drawings there are none.
+    pub async fn card_pictures(
+        &self,
+        course: Course,
+        meanings: Vec<FlashcardMeaning>,
+    ) -> Result<Vec<String>, language_pack::LanguageDataError> {
+        let _guard = language_pack::acquire_illustrations_lock(course).await?;
+        let Some(illustrations) = self.loaded_illustrations(course) else {
+            return Ok(Vec::new());
+        };
+        let mut shown = BTreeSet::new();
+        Ok(meanings
+            .iter()
+            .filter_map(|meaning| {
+                meaning
+                    .cards
+                    .iter()
+                    .filter_map(CardIndicator::written_gram)
+                    .find_map(|card| illustrations.card_picture(card))
+            })
+            .filter(|picture| shown.insert(picture.clone()))
+            .collect())
     }
 
     /// Whether the user's review history can be treated as complete: either
@@ -941,18 +977,22 @@ impl Weapon {
         course: Course,
     ) -> Result<Arc<PackIllustrations>, language_pack::LanguageDataError> {
         // Held through the download, so a screen of covers starts only one.
-        let _guard = language_pack::acquire_cache_lock(course).await?;
-        if let Some((loaded, illustrations)) = &*self.illustrations.borrow()
-            && *loaded == course
-        {
-            return Ok(illustrations.clone());
+        let _guard = language_pack::acquire_illustrations_lock(course).await?;
+        if let Some(illustrations) = self.loaded_illustrations(course) {
+            return Ok(illustrations);
         }
         let illustrations = Arc::new(
             language_pack::load_illustrations(&self.directories.data_directory_handle, course)
                 .await?,
         );
-        *self.illustrations.borrow_mut() = Some((course, illustrations.clone()));
+        self.illustrations
+            .borrow_mut()
+            .insert(course, illustrations.clone());
         Ok(illustrations)
+    }
+
+    fn loaded_illustrations(&self, course: Course) -> Option<Arc<PackIllustrations>> {
+        self.illustrations.borrow().get(&course).cloned()
     }
 
     async fn ensure_reading_loaded(&self) -> Result<(), bridgerton::Error> {
@@ -5790,7 +5830,7 @@ mod tests {
             user_id: Some("deleted-user".into()),
             device_id: "device".into(),
             language_pack: RefCell::new(None),
-            illustrations: RefCell::new(None),
+            illustrations: RefCell::default(),
             directories: Directories {
                 data_directory_handle: parent.clone(),
                 current_user_directory_handle: user,

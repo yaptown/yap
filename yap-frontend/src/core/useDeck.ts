@@ -267,7 +267,10 @@ export function useDeck(): {
                   dispatch({ type: "CoreLoaded" });
                 }
                 await weapon.load_language_pack(selected, onProgress);
-                if (alive()) dispatch({ type: "FullLoaded" });
+                if (!alive()) return;
+                dispatch({ type: "FullLoaded" });
+                // Nothing needs the drawings; cards do without until they're here.
+                weapon.load_illustrations(selected).catch(() => {});
               } catch (error) {
                 if (!alive()) return;
                 const detail = (error as Partial<LanguageDataError> | null)

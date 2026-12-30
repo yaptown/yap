@@ -20,6 +20,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
+import { Drawing } from "@/components/Drawing";
 import { ChallengeCard } from "./ChallengeCard";
 import {
   motion,
@@ -53,6 +54,8 @@ function gramDisplayText(gram: Literal<string>[]): string {
 interface FlashcardChallengeProps {
   audioRequest: AudioRequest | undefined;
   content: CardContent;
+  /** SVGs of what a written card's meanings look like. */
+  pictures?: string[];
   view: FlashcardView;
   /** `meaningRatings` holds one rating per meaning of a written card; see
    * `flashcardReviews`. */
@@ -98,6 +101,16 @@ export const FlashcardFront = ({
     })
     .exhaustive();
 };
+
+/// What the card's meanings look like, in the space it leaves above the buttons.
+/// The card says it all in words, so they're decoration.
+const Pictures = ({ svgs, large }: { svgs: string[]; large: boolean }) => (
+  <div className="flex flex-1 flex-wrap items-center justify-center gap-4 py-4 animate-fade-in">
+    {svgs.map((svg) => (
+      <Drawing key={svg} svg={svg} alt="" className={large ? "size-40" : "size-24"} />
+    ))}
+  </div>
+);
 
 const CardBack = ({
   content,
@@ -404,6 +417,7 @@ const MarkToggle = ({
 export const FlashcardChallenge = function FlashcardChallenge({
   audioRequest,
   content,
+  pictures = [],
   view,
   onRating,
   accessToken,
@@ -763,6 +777,8 @@ export const FlashcardChallenge = function FlashcardChallenge({
               className="mt-6 flex flex-col items-center"
             />
           )}
+
+        {showAnswer && pictures.length > 0 && <Pictures svgs={pictures} large={meaningCount === 1} />}
 
         {/* Tutorial text below card */}
         {view.tutorial_hidden_hint && !showAnswer && (

@@ -198,6 +198,8 @@ struct CurriculumDraft: Equatable { let selection: SentenceListSelection? }
                 guard let self, self.active, self.generation == expected, !Task.isCancelled else { return }
                 self.dispatch(.FullLoaded)
                 Telemetry.breadcrumb("language-pack", "Full language pack loaded")
+                // Nothing needs the drawings; cards do without until they're here.
+                try? await weapon.load_illustrations(course: selected)
             } catch {
                 guard let self, self.active, self.generation == expected, !Task.isCancelled else { return }
                 let network: Bool

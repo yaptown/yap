@@ -44,8 +44,9 @@ final class DrawingView: UIView, WKNavigationDelegate {
 
 struct Drawing: UIViewRepresentable {
     let svg: String
+    var tint = Color.yapText.opacity(0.05)
     func makeUIView(context: Context) -> DrawingView {
-        let view = DrawingView(tint: UIColor(Color.yapText.opacity(0.05)))
+        let view = DrawingView(tint: UIColor(tint))
         view.show(svg)
         return view
     }

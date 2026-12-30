@@ -13,6 +13,7 @@ import { TargetLanguageText } from "@/components/TargetLanguageText";
 import { ChallengeCard } from "./ChallengeCard";
 import { ChallengeSentence } from "./translation-verdict";
 import { FlashcardChallenge, FlashcardFront } from "./FlashcardChallenge";
+import { useCardPictures } from "./useCardPictures";
 import {
   PronunciationChallenge,
   PronunciationPattern,
@@ -134,6 +135,11 @@ export function ChallengeView({
   translationState,
   pendingReviewScope,
 }: Props) {
+  const pictures = useCardPictures(
+    currentChallenge.type === "FlashCardReview" ? currentChallenge.flashcard.content : undefined,
+    targetLanguage,
+    nativeLanguage,
+  );
   return currentChallenge.type === "PronunciationChallenge" ? (
     <PronunciationChallenge
       view={pronunciationView(currentChallenge, targetLanguage)}
@@ -148,6 +154,7 @@ export function ChallengeView({
     <FlashcardChallenge
       audioRequest={currentChallenge.flashcard.audio}
       content={currentChallenge.flashcard.content}
+      pictures={pictures}
       view={flashcard_view(
         currentChallenge.flashcard,
         currentChallenge.is_new,

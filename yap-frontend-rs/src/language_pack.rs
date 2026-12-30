@@ -243,17 +243,30 @@ fn is_retryable_persistent_error(error: &persistent::Error) -> bool {
 pub(crate) async fn acquire_cache_lock(
     course: Course,
 ) -> Result<weblocks::LockGuard, LanguageDataError> {
-    weblocks::acquire(
-        &crate::language_pack_lock_name(course),
-        weblocks::AcquireOptions::exclusive(),
-    )
+    acquire_lock(&crate::language_pack_lock_name(course)).await
+}
+
+/// The drawings' own lock, so opening a course never waits for them. Clearing
+/// out old files leaves the current drawings alone, so the two can overlap.
+pub(crate) async fn acquire_illustrations_lock(
+    course: Course,
+) -> Result<weblocks::LockGuard, LanguageDataError> {
+    acquire_lock(&format!(
+        "{}-illustrations",
+        crate::language_pack_lock_name(course)
+    ))
     .await
-    .map_err(|e| {
-        LanguageDataError::InvalidData(yap_i18n::tr!(
-            "loading-lock-error",
-            error = format!("{e:?}")
-        ))
-    })
+}
+
+async fn acquire_lock(name: &str) -> Result<weblocks::LockGuard, LanguageDataError> {
+    weblocks::acquire(name, weblocks::AcquireOptions::exclusive())
+        .await
+        .map_err(|e| {
+            LanguageDataError::InvalidData(yap_i18n::tr!(
+                "loading-lock-error",
+                error = format!("{e:?}")
+            ))
+        })
 }
 
 /// Prefetch chunks only. The real load verifies the whole-part hash before archive validation.

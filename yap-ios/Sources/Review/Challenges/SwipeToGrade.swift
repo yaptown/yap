@@ -15,8 +15,6 @@ private struct SwipeToGrade: ViewModifier {
     let rememberedLabel: String
     let rate: (Rating) -> Void
     @State private var offset: CGFloat = 0
-    /// Set once a drag proves horizontal, so vertical scrolling keeps working.
-    @State private var horizontal: Bool?
 
     func body(content: Content) -> some View {
         let progress = max(-1, min(1, offset / 200))
@@ -37,21 +35,11 @@ private struct SwipeToGrade: ViewModifier {
             // If the same card comes straight back, swiping re-enables on this
             // view once grading finishes; bring the card back to rest then.
             .onChange(of: enabled) { _, enabled in if enabled { offset = 0 } }
-            .simultaneousGesture(
-                DragGesture(minimumDistance: 12)
-                    .onChanged { value in
-                        if horizontal == nil { horizontal = abs(value.translation.width) > abs(value.translation.height) }
-                        if horizontal == true { offset = value.translation.width }
-                    }
-                    .onEnded { value in
-                        defer { horizontal = nil }
-                        guard horizontal == true else { return }
-                        let dx = value.translation.width, vx = value.velocity.width
-                        if enabled, dx > 100, vx > 0 { fling(to: 300, rating: .Remembered) }
-                        else if enabled, dx < -100, vx < 0 { fling(to: -300, rating: .Again) }
-                        else { withAnimation(.spring(response: 0.35, dampingFraction: 0.6)) { offset = 0 } }
-                    }
-            )
+            .gesture(SidewaysPan(changed: { offset = $0 }) { dx, vx in
+                if enabled, dx > 100, vx > 0 { fling(to: 300, rating: .Remembered) }
+                else if enabled, dx < -100, vx < 0 { fling(to: -300, rating: .Again) }
+                else { withAnimation(.spring(response: 0.35, dampingFraction: 0.6)) { offset = 0 } }
+            })
     }
 
     private func fling(to target: CGFloat, rating: Rating) {
@@ -63,5 +51,37 @@ private struct SwipeToGrade: ViewModifier {
         Text(label.uppercased()).font(.title2.bold()).foregroundStyle(color)
             .rotationEffect(.degrees(angle)).padding(32)
             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: alignment)
+    }
+}
+
+/// A drag that only begins sideways, leaving the rest to the scroll view. SwiftUI's
+/// `DragGesture` takes every drag, so a card with one can't be scrolled.
+private struct SidewaysPan: UIGestureRecognizerRepresentable {
+    let changed: (CGFloat) -> Void
+    /// The drag's final distance and velocity.
+    let ended: (CGFloat, CGFloat) -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> UIPanGestureRecognizer {
+        let pan = UIPanGestureRecognizer()
+        pan.delegate = context.coordinator
+        return pan
+    }
+    func handleUIGestureRecognizerAction(_ pan: UIPanGestureRecognizer, context: Context) {
+        // Window coordinates: the card itself moves and turns with the drag.
+        let dx = pan.translation(in: nil).x
+        switch pan.state {
+        case .began, .changed: changed(dx)
+        case .ended: ended(dx, pan.velocity(in: nil).x)
+        case .cancelled, .failed: ended(0, 0)
+        default: break
+        }
+    }
+    func makeCoordinator(converter: CoordinateSpaceConverter) -> Coordinator { Coordinator() }
+
+    final class Coordinator: NSObject, UIGestureRecognizerDelegate {
+        func gestureRecognizerShouldBegin(_ recognizer: UIGestureRecognizer) -> Bool {
+            guard let velocity = (recognizer as? UIPanGestureRecognizer)?.velocity(in: nil) else { return false }
+            return abs(velocity.x) > abs(velocity.y)
+        }
     }
 }

@@ -34,6 +34,9 @@ struct FlashcardChallengeView: View {
     /// Per-meaning grades on a written card with several meanings; the grade
     /// buttons then apply to whichever meanings are left unmarked.
     @State private var marks: [Int: Rating] = [:]
+    /// What the meanings look like: a lone picture, which moves, or stills of several.
+    @State private var picture: String?
+    @State private var stills: [UIImage] = []
     private var view: FlashcardView {
         flashcard_view(flashcard: flashcard, is_new: isNew, total_card_count: screen.total_count,
                        times_type_seen: timesTypeSeen, target_language: screen.target_language,
@@ -105,6 +108,25 @@ struct FlashcardChallengeView: View {
             if !revealed, let hint = view.tutorial_hidden_hint {
                 TutorialHint(text: hint, pointing: .up).fadeIn(duration: 0.3, delay: 1.5)
             }
+            // Centred in the space the card leaves above the buttons. A moving one is there
+            // unseen from the start: WebKit takes half a second to draw one that's just appeared.
+            Spacer(minLength: 0)
+            if let picture {
+                let size: CGFloat = meanings.count == 1 ? 160 : 96
+                Drawing(svg: picture, tint: .clear).frame(width: size, height: size).padding(.vertical, 12)
+                    .opacity(revealed ? 1 : 0).animation(revealed ? .easeOut(duration: 0.2) : nil, value: revealed)
+                    .accessibilityHidden(true)
+            }
+            if revealed, !stills.isEmpty {
+                VStack(spacing: 16) {
+                    ForEach(Array(stride(from: 0, to: stills.count, by: 3)), id: \.self) { row in
+                        HStack(spacing: 16) {
+                            ForEach(stills[row..<min(row + 3, stills.count)], id: \.self) { Image(uiImage: $0) }
+                        }
+                    }
+                }
+                .padding(.vertical, 12).accessibilityHidden(true).fadeIn(duration: 0.2)
+            }
         } actions: {
             if revealed, let hint = view.tutorial_revealed_hint {
                 TutorialHint(text: hint, pointing: .down, arrowSize: 96).fadeIn(duration: 0.3, delay: 1.5)
@@ -127,6 +149,8 @@ struct FlashcardChallengeView: View {
         } footer: {
             ReportIssueLink(subject: .Flashcard(flashcard.content))
         }
+        // Before the answer shows, so they're ready with it.
+        .task { await loadPictures() }
         #if DEBUG
         .onChange(of: DebugHarness.shared.commandID) { _, _ in
             guard DebugHarness.shared.activeScreen == .review else { return }
@@ -147,6 +171,18 @@ struct FlashcardChallengeView: View {
         #endif
     }
     private func toggle() { revealed.toggle(); hasOpened = true }
+    private func loadPictures() async {
+        let course = Course(native_language: screen.native_language, target_language: screen.target_language)
+        guard picture == nil, stills.isEmpty, !meanings.isEmpty,
+              let pictures = try? await host.weapon?.card_pictures(course: course, meanings: meanings) else { return }
+        guard pictures.count > 1 else { picture = pictures.first; return }
+        let drawings = DrawingStills()
+        var drawn: [UIImage] = []
+        for svg in pictures {
+            if let still = await drawings.image(svg, size: CGSize(width: 96, height: 96)) { drawn.append(still) }
+        }
+        stills = drawn
+    }
     /// `rest` grades every meaning the learner hasn't marked individually.
     private func rate(_ rest: Rating) {
         guard canGrade, !actions.submitting else { return }
