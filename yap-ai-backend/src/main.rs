@@ -550,10 +550,10 @@ fn elevenlabs_voice(language: Language) -> Option<&'static str> {
         Language::Korean => "nbrxrAz3eYm9NgojrmFK",            // Korean
         Language::German => "IWm8DnJ4NGjFI7QAM5lM",            // Stephan - German voice
         Language::Italian => "sKbNSlHXq99bttvf8rRF",           // Nicola Lorusso - Italian voice
-        Language::PortugueseBrazilian => "HOfBIVLhom4mc9WvXfyH", // Andrea Lot - Brazilian Portuguese
-        Language::Russian => "hLjwV7lYzk15SWLUmhEH",             // Russian voice
-        Language::Japanese => "GxhGYQesaQaYKePCZDEC",            // Japanese voice
-        Language::Hindi => "K24eC7JpUgk8zMtQYrpV",               // Hindi voice
+        Language::PortugueseBrazilian => "RGymW84CSmfVugnA5tvA", // Roberta - Brazilian Portuguese
+        Language::Russian => "hLjwV7lYzk15SWLUmhEH",           // Russian voice
+        Language::Japanese => "GxhGYQesaQaYKePCZDEC",          // Japanese voice
+        Language::Hindi => "K24eC7JpUgk8zMtQYrpV",             // Hindi voice
 
         // Haoran (Beijing Mandarin) and Anna Su (Taiwan Mandarin). One voice
         // could cover both, since the model reads Traditional and Simplified
