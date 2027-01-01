@@ -107,6 +107,18 @@ Sentry.init({
       return null;
     }
 
+    // Browsers skip a view transition when the tab is hidden or another one
+    // starts, and reject its promises. React Router doesn't handle those
+    // rejections, so they surface as unhandled. The navigation still happens;
+    // only the animation is dropped.
+    if (
+      message.includes("Transition was skipped") ||
+      message.includes("Skipped ViewTransition") ||
+      message.includes("Transition was aborted because of invalid state")
+    ) {
+      return null;
+    }
+
     // Environmental audio-hardware failure surfaced by Howler's internal
     // AudioContext setup (e.g. the OS refuses to open an audio session).
     // Not something our code triggers or can recover from.

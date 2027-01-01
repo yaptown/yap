@@ -206,6 +206,9 @@ function initWebGL(
       gl.UNIFORM_BLOCK_DATA_SIZE,
     ) !== 176
   ) {
+    // A lost context answers these queries with null. That isn't a layout
+    // change; the webglcontextlost listener reports it as unavailable.
+    if (gl.isContextLost()) return;
     throw new Error("Generated background uniform block layout changed");
   }
   const indices = Array.from(

@@ -36,7 +36,13 @@ export function uiLanguage(): UiLanguage {
 }
 
 export async function initializeUiLanguage(): Promise<UiLanguage> {
-  const override = localStorage.getItem(UI_LANGUAGE_KEY);
+  let override: string | null = null;
+  try {
+    override = localStorage.getItem(UI_LANGUAGE_KEY);
+  } catch {
+    // Storage blocked by the browser's settings; use the browser's languages.
+    // This runs before anything renders, so throwing would block startup.
+  }
   await loadUiLanguage(negotiate(override ? [override] : navigator.languages));
   document.documentElement.lang = language;
   return language;
