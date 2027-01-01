@@ -30,6 +30,15 @@
           return;
         }
 
+        // The v16 SDK calls crypto.randomUUID() while creating its local
+        // user, so on browsers without it (Chrome < 92, Safari < 15.4)
+        // init() throws "crypto.randomUUID is not a function". Those
+        // browsers predate the push support we'd use anyway, so skip init.
+        if (typeof window.crypto?.randomUUID !== 'function') {
+          console.log('OneSignal init skipped: crypto.randomUUID unavailable');
+          return;
+        }
+
         const config = isDevelopment ? {
           // Local development
           appId: "cdde60d3-fd8c-4271-87cd-e3f18f6377b4",
