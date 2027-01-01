@@ -1381,7 +1381,7 @@ pub struct TodayStats {
     /// Cards the user actually *learned* today: cards that were New and the user
     /// got wrong at least once (lapses > 0) before learning them. Cards marked
     /// "remembered" on first review are excluded — the user already knew those.
-    pub new_cards: BTreeSet<CardIndicator<SpurGram, Spur>>,
+    pub missed_new_cards: BTreeSet<CardIndicator<SpurGram, Spur>>,
     /// Cards that went from Learning to Review state today
     pub learned_cards: BTreeSet<CardIndicator<SpurGram, Spur>>,
     /// Cards that went from Relearning to Review state today
@@ -1412,7 +1412,8 @@ pub struct TodayNewCard {
 pub struct DaySummary {
     pub reviews: u32,
     pub time_spent_seconds: u32,
-    pub new_cards: u32,
+    /// See [`TodayStats::missed_new_cards`].
+    pub missed_new_cards: u32,
     /// Cards that went from Learning to Review (introduced on an earlier day)
     pub learned_cards: u32,
     pub locked_in_cards: u32,
@@ -1426,8 +1427,9 @@ pub struct DayProgress {
     pub seconds: u32,
     pub target_seconds: u32,
     pub reviews: u32,
-    /// Cards that were in New state when first reviewed this day
-    pub new_cards: u32,
+    /// New cards the user got wrong this day. New cards remembered on their
+    /// first review are not counted.
+    pub missed_new_cards: u32,
     /// Cards that went from Learning to Review this day
     pub learned_cards: u32,
     /// Cards that went from Relearning back to Review this day
@@ -1442,8 +1444,8 @@ pub struct DayProgress {
 pub struct TodaySummary {
     pub reviews: u32,
     pub time_spent_seconds: u32,
-    pub new_cards: Vec<TodayNewCard>,
-    /// Cards that went from Learning to Review today (not in new_cards)
+    pub missed_new_cards: Vec<TodayNewCard>,
+    /// Cards that went from Learning to Review today (not in missed_new_cards)
     pub learned_cards: Vec<TodayNewCard>,
     /// Cards that went from Relearning to Review today (locked back in)
     pub locked_in_cards: Vec<TodayNewCard>,
@@ -2622,7 +2624,7 @@ impl DeckState {
             if let Some(today) = &mut self.stats.today {
                 if was_new {
                     if fsrs_card.lapses > 0 {
-                        today.new_cards.insert(card);
+                        today.missed_new_cards.insert(card);
                     }
                 } else {
                     // Track cards that graduated to Review state today
@@ -2690,7 +2692,7 @@ impl DeckState {
                     reviews: 1,
                     time_spent_seconds: MAX_REVIEW_SECONDS,
                     last_review_timestamp: *timestamp,
-                    new_cards: BTreeSet::new(),
+                    missed_new_cards: BTreeSet::new(),
                     learned_cards: BTreeSet::new(),
                     locked_in_cards: BTreeSet::new(),
                     reviewed_cards: BTreeSet::new(),
@@ -2709,16 +2711,16 @@ impl DeckState {
                 DaySummary {
                     reviews: today.reviews,
                     time_spent_seconds: today.time_spent_seconds,
-                    new_cards: today.new_cards.len() as u32,
+                    missed_new_cards: today.missed_new_cards.len() as u32,
                     learned_cards: today
                         .learned_cards
                         .iter()
-                        .filter(|c| !today.new_cards.contains(c))
+                        .filter(|c| !today.missed_new_cards.contains(c))
                         .count() as u32,
                     locked_in_cards: today
                         .locked_in_cards
                         .iter()
-                        .filter(|c| !today.new_cards.contains(c))
+                        .filter(|c| !today.missed_new_cards.contains(c))
                         .count() as u32,
                 },
             );
@@ -5532,7 +5534,7 @@ impl Deck {
                 return TodaySummary {
                     reviews: 0,
                     time_spent_seconds: 0,
-                    new_cards: vec![],
+                    missed_new_cards: vec![],
                     learned_cards: vec![],
                     locked_in_cards: vec![],
                     reviewed_words: vec![],
@@ -5605,19 +5607,20 @@ impl Deck {
             card_type: resolve_card_type(card),
         };
 
-        let new_cards: Vec<TodayNewCard> = today.new_cards.iter().map(to_new_card).collect();
+        let missed_new_cards: Vec<TodayNewCard> =
+            today.missed_new_cards.iter().map(to_new_card).collect();
 
         let learned_cards: Vec<TodayNewCard> = today
             .learned_cards
             .iter()
-            .filter(|card| !today.new_cards.contains(card))
+            .filter(|card| !today.missed_new_cards.contains(card))
             .map(to_new_card)
             .collect();
 
         let locked_in_cards: Vec<TodayNewCard> = today
             .locked_in_cards
             .iter()
-            .filter(|card| !today.new_cards.contains(card))
+            .filter(|card| !today.missed_new_cards.contains(card))
             .map(to_new_card)
             .collect();
 
@@ -5626,7 +5629,7 @@ impl Deck {
         TodaySummary {
             reviews: today.reviews,
             time_spent_seconds: today.time_spent_seconds,
-            new_cards,
+            missed_new_cards,
             learned_cards,
             locked_in_cards,
             reviewed_words,
@@ -5648,7 +5651,7 @@ impl Deck {
                 let summary = self.stats.past_days.get(&day_index);
                 let seconds = summary.map_or(0, |s| s.time_spent_seconds);
                 let reviews = summary.map_or(0, |s| s.reviews);
-                let new_cards = summary.map_or(0, |s| s.new_cards);
+                let missed_new_cards = summary.map_or(0, |s| s.missed_new_cards);
                 let learned_cards = summary.map_or(0, |s| s.learned_cards);
                 let locked_in_cards = summary.map_or(0, |s| s.locked_in_cards);
                 DayProgress {
@@ -5656,7 +5659,7 @@ impl Deck {
                     seconds,
                     target_seconds: target,
                     reviews,
-                    new_cards,
+                    missed_new_cards,
                     learned_cards,
                     locked_in_cards,
                     met_goal: target > 0 && seconds >= target,

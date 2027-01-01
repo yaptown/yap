@@ -138,13 +138,13 @@ export function AccomplishmentScreen({
       </div>
 
       {/* New today */}
-      {summary.new_cards.length > 0 && (
+      {summary.missed_new_cards.length > 0 && (
         <div className="w-full">
           <p className="text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-2">
             {t("accomplishment-screen-new-today")}
           </p>
           <div className="grid grid-cols-2 gap-2">
-            {summary.new_cards.map((card, i) => (
+            {summary.missed_new_cards.map((card, i) => (
               <Card key={i} className="p-3 gap-0">
                 <div className="flex justify-between items-start">
                   <p className="font-semibold">

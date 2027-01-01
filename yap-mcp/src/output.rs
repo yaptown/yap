@@ -267,7 +267,9 @@ pub struct DayOut {
     pub date: Option<String>,
     pub reviews: u32,
     pub time_spent_seconds: u32,
-    pub new_cards: u32,
+    /// New cards the user got wrong that day. New cards remembered on their
+    /// first review are not counted.
+    pub missed_new_cards: u32,
     /// Cards that graduated from Learning to Review that day.
     pub learned_cards: u32,
 }

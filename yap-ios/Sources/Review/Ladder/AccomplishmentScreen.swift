@@ -11,7 +11,7 @@ struct AccomplishmentScreen: View {
         ReviewStepScrollView {
             VStack(spacing: 24) {
                 header
-                cards(L("accomplishment-screen-new-today"), summary.new_cards)
+                cards(L("accomplishment-screen-new-today"), summary.missed_new_cards)
                 cards(L("common-learned"), summary.learned_cards)
                 cards(L("accomplishment-screen-back-on-track"), summary.locked_in_cards)
                 if !summary.reviewed_words.isEmpty {
